@@ -1,10 +1,10 @@
 # Technical audits — aws-deepracer
 
-Updated: 2026-11-28T07:15:18+00:00
+Updated: 2026-11-28T21:25:38+00:00
 
 ## Status counts
 
-- evidence_only: 30
+- evidence_only: 31
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -42,3 +42,4 @@ Updated: 2026-11-28T07:15:18+00:00
 | ros-video-recorder-501442568 | evidence_only | [ros-video-recorder-501442568.md](ros-video-recorder-501442568.md) | [ros-video-recorder-501442568.yaml](ros-video-recorder-501442568.yaml) |
 | ude-449488806 | evidence_only | [ude-449488806.md](ude-449488806.md) | [ude-449488806.yaml](ude-449488806.yaml) |
 | ude-gym-bridge-453241206 | evidence_only | [ude-gym-bridge-453241206.md](ude-gym-bridge-453241206.md) | [ude-gym-bridge-453241206.yaml](ude-gym-bridge-453241206.yaml) |
+| ude-ros-bridge-453240912 | evidence_only | [ude-ros-bridge-453240912.md](ude-ros-bridge-453240912.md) | [ude-ros-bridge-453240912.yaml](ude-ros-bridge-453240912.yaml) |

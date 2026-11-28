@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:05:18+00:00'
+evidence_fingerprint: 06d924a9ea06f7891e6986f21847f8430aa6ae8861dde4ecb870635952ccc1f6
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/ask-sdk-frameworks-java
+  repository_id: 143249569
+  url: https://github.com/amazon-archives/ask-sdk-frameworks-java
+  description: This repository contains framework and plugin libraries for building Alexa Custom Skills in Java.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-05-07T00:07:04Z'
+  stars: 12
+  readme_url: https://github.com/amazon-archives/ask-sdk-frameworks-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c6c9d916ed0241dd02c70e442892aa38b1c54379
+  manifest_paths:
+  - pom.xml
+  - ask-sdk-interaction-model-codegen/pom.xml
+  - ask-sdk-interaction-model-mapper/pom.xml
+  - ask-sdk-interaction-model/pom.xml
+  - ask-sdk-maven-plugins/pom.xml
+  - ask-sdk-mvc-freemarker/pom.xml
+  source_files_inspected:
+  - ask-sdk-interaction-model-codegen/src/main/java/com/amazon/ask/interaction/codegen/Application.java
+  - ask-sdk-interaction-model-codegen/src/main/java/com/amazon/ask/interaction/codegen/DialogParser.java
+  - ask-sdk-interaction-model-codegen/src/main/java/com/amazon/ask/interaction/codegen/Generator.java
+  - ask-sdk-interaction-model-codegen/src/main/java/com/amazon/ask/interaction/codegen/IntentFileGenerator.java
+  repository_tree:
+    status: captured
+    sha: 2f078fa1950ece757f60003549ed458804df1aa4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains framework and plugin libraries for building Alexa Custom Skills in Java. These
+    plugins are not under active development, are experimental in nature, and are not recommended for use with production
+    skills. The core Alexa Skills Kit SDK for Java is actively developed and supported and is recommended for these
+    use cases.
+  why_used: This repository contains framework and plugin libraries for building Alexa Custom Skills in Java.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - JavaScript
+    - FreeMarker
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - ask-sdk
+    - ask-sdk-core
+    - ask-sdk-frameworks-pom
+    - ask-sdk-interaction-model
+    - ask-sdk-interaction-model-codegen
+    - ask-sdk-interaction-model-mapper
+    - ask-sdk-maven-plugins
+    - ask-sdk-mvc
+    - ask-sdk-mvc-freemarker
+    - commons-cli
+    - freemarker
+    - jackson-annotations
+    - jackson-databind
+    - javapoet
+    - junit
+    - maven-assembly-plugin
+    - maven-compiler-plugin
+    - maven-core
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-plugin-annotations
+    - maven-plugin-api
+    - maven-plugin-plugin
+    - maven-source-plugin
+    - mockito-core
+    - nexus-staging-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ask-sdk-interaction-model-codegen/src/main/java/com/amazon/ask/interaction/codegen/Application.java,
+    ask-sdk-interaction-model-codegen/src/main/java/com/amazon/ask/interaction/codegen/DialogParser.java, ask-sdk-interaction-model-codegen/src/main/java/com/amazon/ask/interaction/codegen/Generator.java,
+    ask-sdk-interaction-model-codegen/src/main/java/com/amazon/ask/interaction/codegen/IntentFileGenerator.java'
+  setup_and_usage:
+  - 'Getting Started: To get started with a new MVC project, see the maven archetype.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/ask-sdk-frameworks-java/blob/master/README.md
+  path: README.md
+  blob_sha: c6c9d916ed0241dd02c70e442892aa38b1c54379
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: cfabc2a7a869e196121a856f8da0095124d8cc80
+  retrieved: true
+- type: manifest
+  path: ask-sdk-interaction-model-codegen/pom.xml
+  blob_sha: a80f44642d4852e2d6f41fcf4ab3a54e292987dd
+  retrieved: true
+- type: manifest
+  path: ask-sdk-interaction-model-mapper/pom.xml
+  blob_sha: 4c088660f0a3807c495c95767ea204e319cdc6d0
+  retrieved: true
+- type: manifest
+  path: ask-sdk-interaction-model/pom.xml
+  blob_sha: 334685f4b4be2a736dbefd0398eabaf4147b7809
+  retrieved: true
+- type: manifest
+  path: ask-sdk-maven-plugins/pom.xml
+  blob_sha: 922be4ab6034042d374f3e3ca63daf0b075143a2
+  retrieved: true
+- type: manifest
+  path: ask-sdk-mvc-freemarker/pom.xml
+  blob_sha: f950863f13de21dce02a5e20f71355abe0f2fbed
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1071417
+    JavaScript: 1006
+    FreeMarker: 790
+    Shell: 747
+- type: Git tree
+  status: captured
+  sha: 2f078fa1950ece757f60003549ed458804df1aa4
+  truncated: false
+- type: source_file
+  path: ask-sdk-interaction-model-codegen/src/main/java/com/amazon/ask/interaction/codegen/Application.java
+  blob_sha: 55265e4d22f5b5989ef9d196e62a00b3e842a04e
+  retrieved: true
+- type: source_file
+  path: ask-sdk-interaction-model-codegen/src/main/java/com/amazon/ask/interaction/codegen/DialogParser.java
+  blob_sha: bc8acbb5f2771d5e213d8567cd5d3aefd42cebb5
+  retrieved: true
+- type: source_file
+  path: ask-sdk-interaction-model-codegen/src/main/java/com/amazon/ask/interaction/codegen/Generator.java
+  blob_sha: c7bb36cc5514daca3312e00c176b35b5e1185376
+  retrieved: true
+- type: source_file
+  path: ask-sdk-interaction-model-codegen/src/main/java/com/amazon/ask/interaction/codegen/IntentFileGenerator.java
+  blob_sha: 90491fe3804fb3bb7bc74f3ee574d83631f1d530
+  retrieved: true

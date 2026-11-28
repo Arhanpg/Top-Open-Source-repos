@@ -1,0 +1,171 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:14:26+00:00'
+evidence_fingerprint: ad99a39d2e232ebb0062c933ce3066d011b9700a321a512daee643df3030e670
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/cuspatial
+  repository_id: 199666905
+  url: https://github.com/rapidsai/cuspatial
+  description: CUDA-accelerated GIS and spatiotemporal algorithms
+  default_branch: branch-25.04
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-28T21:46:45Z'
+  stars: 704
+  readme_url: https://github.com/rapidsai/cuspatial/blob/branch-25.04/README.md
+  readme_path: README.md
+  readme_sha: 5aee6db4314438814944075d319a5d8e751220f8
+  manifest_paths:
+  - pyproject.toml
+  - .devcontainer/Dockerfile
+  - cpp/CMakeLists.txt
+  - docs/Makefile
+  - java/pom.xml
+  - cpp/benchmarks/CMakeLists.txt
+  source_files_inspected:
+  - cpp/src/column/geometry_column_view.cpp
+  - cpp/src/utility/double_boolean_dispatch.hpp
+  - cpp/src/utility/iterator.hpp
+  - cpp/src/utility/multi_geometry_dispatch.hpp
+  repository_tree:
+    status: captured
+    sha: 0c6a11fe2b726339b0ecadab0d569cd4aed78fd4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > The final release of this project was v25.04. > See https://docs.rapids.ai/notices/rsn0045/
+    for details.'
+  why_used: CUDA-accelerated GIS and spatiotemporal algorithms
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - Jupyter Notebook
+    - Python
+    - C++
+    - CMake
+    - Cython
+    - Shell
+    - Java
+    - C
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cudf
+    - cuspatial
+    - gmaven-plugin
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - junit-jupiter-params
+    - junit-platform-surefire-provider
+    - maven-antrun-plugin
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-exec-plugin
+    - maven-failsafe-plugin
+    - maven-gpg-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-project-info-reports-plugin
+    - maven-resources-plugin
+    - maven-site-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - nexus-staging-maven-plugin
+    - slf4j-api
+    - slf4j-simple
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Maven project manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp/src/column/geometry_column_view.cpp,
+    cpp/src/utility/double_boolean_dispatch.hpp, cpp/src/utility/iterator.hpp, cpp/src/utility/multi_geometry_dispatch.hpp'
+  setup_and_usage:
+  - 'Quick start: Docker: Use the RAPIDS Release Selector, selecting Docker as the installation method. All RAPIDS
+    Docker images contain cuSpatial.'
+  - 'Quick start: Docker: An example command from the Release Selector:'
+  - 'Quick start: Docker: docker run --gpus all --pull always --rm -it \'
+  - 'Quick start: Docker: --shm-size=1g --ulimit memlock=-1 --ulimit stack=67108864 \'
+  - 'Quick start: Docker: -p 8888:8888 -p 8787:8787 -p 8786:8786 \'
+  - 'Quick start: Docker: nvcr.io/nvidia/rapidsai/notebooks:25.04-cuda11.8-py3.12'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/cuspatial/blob/branch-25.04/README.md
+  path: README.md
+  blob_sha: 5aee6db4314438814944075d319a5d8e751220f8
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 0de7433bd8e05638f6588ccd3cb9a356506e4882
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 95763953eed61b193b5426be134298d0f7528181
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: 9bf110fa16567e9c2790f83d9825960bfe3ebba2
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 17bb4cc46a3f684698eb4afbc52a23de6d47a8e9
+  retrieved: true
+- type: manifest
+  path: java/pom.xml
+  blob_sha: 7b6f55c1a4eacd269f8f52e922d0074981f71ff0
+  retrieved: true
+- type: manifest
+  path: cpp/benchmarks/CMakeLists.txt
+  blob_sha: 98506d9a4efe7e10213a30af65e17a09f5c35d1b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 1649562
+    Jupyter Notebook: 1640510
+    Python: 642175
+    C++: 427967
+    CMake: 71880
+    Cython: 50495
+    Shell: 30563
+    Java: 26923
+    C: 6272
+    HTML: 4704
+    Dockerfile: 869
+- type: Git tree
+  status: captured
+  sha: 0c6a11fe2b726339b0ecadab0d569cd4aed78fd4
+  truncated: false
+- type: source_file
+  path: cpp/src/column/geometry_column_view.cpp
+  blob_sha: c3353bce6cf78a79f5d0a51f5f1ecc65d5bf621a
+  retrieved: true
+- type: source_file
+  path: cpp/src/utility/double_boolean_dispatch.hpp
+  blob_sha: b0ef4c3f6a799ba5117dc75a57cee04f7f3fb610
+  retrieved: true
+- type: source_file
+  path: cpp/src/utility/iterator.hpp
+  blob_sha: 855aca54ede5200260cc3786210da8398c182b7c
+  retrieved: true
+- type: source_file
+  path: cpp/src/utility/multi_geometry_dispatch.hpp
+  blob_sha: e0cefc58d6e8f29e3a1880ca9e38917a919f9b3f
+  retrieved: true

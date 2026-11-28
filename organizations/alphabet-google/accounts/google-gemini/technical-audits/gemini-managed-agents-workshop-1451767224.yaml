@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:10:37+00:00'
+evidence_fingerprint: 32c75e60680d0d890c76a55523c63c8fe1ecfba962b19c001a8603ca2058f221
+repository_metadata:
+  company: Alphabet (Google)
+  account: google-gemini
+  full_name: google-gemini/gemini-managed-agents-workshop
+  repository_id: 1451767224
+  url: https://github.com/google-gemini/gemini-managed-agents-workshop
+  description: 'AIE Code Summit 40-min Hands-On Workshop: Build a GitHub PR Reviewer with Gemini Managed Agents,
+    Skills, Credentials API, and Remote MCP'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-11T00:54:37Z'
+  stars: 4
+  readme_url: https://github.com/google-gemini/gemini-managed-agents-workshop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 174f2741c1307088af6d201a95356daf479707db
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - server/app.ts
+  - server/index.ts
+  - server/auth.ts
+  - server/chat.ts
+  repository_tree:
+    status: captured
+    sha: 81ddb78e595d7de97fa1af2e4dcfb5e8910452c7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 40-minute hands-on workshop for AIE Code Summit. Start from this barebone starter (main branch) and pair
+    with your coding agent to build a stateful GitHub Pull Request Reviewer using Gemini Managed Agents (antigravity-preview-09-2026
+    + gemini-4-carbon), Custom Agents and Skills (agents.create), GitHub OAuth with the write-only Credentials Vault
+    (credentials.create), and Remote GitHub MCP (mcp_server).
+  why_used: 'AIE Code Summit 40-min Hands-On Workshop: Build a GitHub PR Reviewer with Gemini Managed Agents, Skills,
+    Credentials API, and Remote MCP'
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - TypeScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@fontsource-variable/google-sans-flex'
+    - '@google/genai'
+    - '@types/bun'
+    - '@types/express'
+    - '@types/express-session'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - csrf-sync
+    - express
+    - express-rate-limit
+    - express-session
+    - helmet
+    - memorystore
+    - react
+    - react-dom
+    - react-markdown
+    - remark-gfm
+    - typescript
+    - vite
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: server/app.ts, server/index.ts,
+    server/auth.ts, server/chat.ts'
+  setup_and_usage:
+  - 'Quickstart: 1. Copy .env.example to .env and add your keys:'
+  - 'Quickstart: - GEMINI_API_KEY: Gemini API key from Google AI Studio.'
+  - 'Quickstart: - GITHUB_CLIENT_ID and GITHUB_CLIENT_SECRET: GitHub OAuth App (https://github.com/settings/developers,
+    callback URL http://localhost:3000/auth/github/callback).'
+  - 'Quickstart: 2. Install dependencies and start the starter server:'
+  - 'Quickstart: 3. Open http://localhost:3000/slides for the workshop deck and http://localhost:3000 for the web
+    UI. Open your coding agent (Antigravity, Claude Code, Cursor, Gemini CLI, or Codex) in this directory and paste
+    each prompt from PROMPTS.md (AGENTS.md and .agents/skills/gemini-managed-agents/SKILL.md give your coding agent
+    full SDK context).'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google-gemini/gemini-managed-agents-workshop/blob/main/README.md
+  path: README.md
+  blob_sha: 174f2741c1307088af6d201a95356daf479707db
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f9b53951e8f5a9f3aca74b1a113f3f736a3bb29c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 1059316
+    TypeScript: 113678
+    CSS: 39702
+- type: Git tree
+  status: captured
+  sha: 81ddb78e595d7de97fa1af2e4dcfb5e8910452c7
+  truncated: false
+- type: source_file
+  path: server/app.ts
+  blob_sha: 2cfd8b467b2dbae2b92cff88ccb756ccb5764121
+  retrieved: true
+- type: source_file
+  path: server/index.ts
+  blob_sha: 948bf46fe68a92e9846015c369d9eaa7f7ec6802
+  retrieved: true
+- type: source_file
+  path: server/auth.ts
+  blob_sha: 21a421a33a91ca70c9f2503427f1d20f5af06317
+  retrieved: true
+- type: source_file
+  path: server/chat.ts
+  blob_sha: 9a7f0b0865ead263d9c21489f3dcacdb14bbbcb5
+  retrieved: true

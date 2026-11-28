@@ -1,10 +1,10 @@
 # Technical audits — google-gemini
 
-Updated: 2026-11-28T07:15:16+00:00
+Updated: 2026-11-28T21:25:41+00:00
 
 ## Status counts
 
-- evidence_only: 33
+- evidence_only: 38
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -43,5 +43,10 @@ Updated: 2026-11-28T07:15:16+00:00
 | gemini-fullstack-langgraph-quickstart-988337333 | evidence_only | [gemini-fullstack-langgraph-quickstart-988337333.md](gemini-fullstack-langgraph-quickstart-988337333.md) | [gemini-fullstack-langgraph-quickstart-988337333.yaml](gemini-fullstack-langgraph-quickstart-988337333.yaml) |
 | gemini-image-editing-nextjs-quickstart-949542298 | evidence_only | [gemini-image-editing-nextjs-quickstart-949542298.md](gemini-image-editing-nextjs-quickstart-949542298.md) | [gemini-image-editing-nextjs-quickstart-949542298.yaml](gemini-image-editing-nextjs-quickstart-949542298.yaml) |
 | gemini-live-api-examples-1157699202 | evidence_only | [gemini-live-api-examples-1157699202.md](gemini-live-api-examples-1157699202.md) | [gemini-live-api-examples-1157699202.yaml](gemini-live-api-examples-1157699202.yaml) |
+| gemini-live-translate-livekit-1238198028 | evidence_only | [gemini-live-translate-livekit-1238198028.md](gemini-live-translate-livekit-1238198028.md) | [gemini-live-translate-livekit-1238198028.yaml](gemini-live-translate-livekit-1238198028.yaml) |
+| gemini-managed-agents-templates-1231085769 | evidence_only | [gemini-managed-agents-templates-1231085769.md](gemini-managed-agents-templates-1231085769.md) | [gemini-managed-agents-templates-1231085769.yaml](gemini-managed-agents-templates-1231085769.yaml) |
+| gemini-managed-agents-workshop-1451767224 | evidence_only | [gemini-managed-agents-workshop-1451767224.md](gemini-managed-agents-workshop-1451767224.md) | [gemini-managed-agents-workshop-1451767224.yaml](gemini-managed-agents-workshop-1451767224.yaml) |
+| gemini-skills-1151113612 | evidence_only | [gemini-skills-1151113612.md](gemini-skills-1151113612.md) | [gemini-skills-1151113612.yaml](gemini-skills-1151113612.yaml) |
+| gemma-cookbook-1215598499 | evidence_only | [gemma-cookbook-1215598499.md](gemma-cookbook-1215598499.md) | [gemma-cookbook-1215598499.yaml](gemma-cookbook-1215598499.yaml) |
 | github-765449529 | insufficient_evidence | [github-765449529.md](github-765449529.md) | [github-765449529.yaml](github-765449529.yaml) |
 | journal-with-gemini-798431387 | evidence_only | [journal-with-gemini-798431387.md](journal-with-gemini-798431387.md) | [journal-with-gemini-798431387.yaml](journal-with-gemini-798431387.yaml) |

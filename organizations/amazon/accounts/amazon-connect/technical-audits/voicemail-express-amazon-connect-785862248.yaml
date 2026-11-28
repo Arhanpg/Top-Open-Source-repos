@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T20:59:45+00:00'
+evidence_fingerprint: f9e1c4d6e2f7a01f766014a16ef92cb5ffb871ab3ee2c6992de2f9a9f6b53247
+repository_metadata:
+  company: Amazon
+  account: amazon-connect
+  full_name: amazon-connect/voicemail-express-amazon-connect
+  repository_id: 785862248
+  url: https://github.com/amazon-connect/voicemail-express-amazon-connect
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-09T21:10:07Z'
+  stars: 65
+  readme_url: https://github.com/amazon-connect/voicemail-express-amazon-connect/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d0860421f987fd1db3811cd477a55f4745759a4c
+  manifest_paths: []
+  source_files_inspected:
+  - Code/sub_build_data_payload.py
+  - Code/sub_connect_guided_task.py
+  - Code/sub_connect_task.py
+  - Code/sub_genai_summary.py
+  repository_tree:
+    status: captured
+    sha: 136bfb5583cbc699fe3f37a699041b25efdd20f4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > **2025/11/05** - an issue has been identified in some regions that impacts how views
+    are processed with dynamic code. If you are using the Guided Flow experience, and suddenly the media player
+    bar is missing or greyed out, please follow the steps here to resolve. Once the corrected flow is added to the
+    templates and validated, this message will be removed.'
+  why_used: '> [!IMPORTANT] > **2025/11/05** - an issue has been identified in some regions that impacts how views
+    are processed with dynamic code. If you are using the Guided Flow experience, and suddenly the media player
+    bar is missing or greyed out, please follow the steps here to resolve. Once the corrected flow is added to the
+    templates and validated, this message will be removed.'
+  core_features:
+  - name: '**Security Enhancements**:'
+    description: '**Security Enhancements**:'
+    evidence:
+    - README.md#New Features
+  - name: Support for bucket versioning
+    description: Support for bucket versioning
+    evidence:
+    - README.md#New Features
+  - name: Validated operation with customer-managed KMS keys. Documented setup changes.
+    description: Validated operation with customer-managed KMS keys. Documented setup changes.
+    evidence:
+    - README.md#New Features
+  - name: '**Performance Validation**:'
+    description: '**Performance Validation**:'
+    evidence:
+    - README.md#New Features
+  - name: Validated functionality for voicemails up to 25 minutes long, including generative summary
+    description: Validated functionality for voicemails up to 25 minutes long, including generative summary
+    evidence:
+    - README.md#New Features
+  - name: Load tested voicemail capabilities up to 2000 voicemails per hour
+    description: Load tested voicemail capabilities up to 2000 voicemails per hour
+    evidence:
+    - README.md#New Features
+  - name: '**Example Flows**:'
+    description: '**Example Flows**:'
+    evidence:
+    - README.md#New Features
+  - name: Sample queue flow demonstrating how to cleanly do an uninterruptable voicemail while in a queue flow
+    description: Sample queue flow demonstrating how to cleanly do an uninterruptable voicemail while in a queue
+      flow
+    evidence:
+    - README.md#New Features
+  - name: Sample agent whisper flow which removes the voicemail flag when an agent is connected to a caller who
+      was leaving a voicemail
+    description: Sample agent whisper flow which removes the voicemail flag when an agent is connected to a caller
+      who was leaving a voicemail
+    evidence:
+    - README.md#New Features
+  - name: '**Documentation Updates**:'
+    description: '**Documentation Updates**:'
+    evidence:
+    - README.md#New Features
+  - name: Documented changes needed to support voicemail messages >5 minutes
+    description: Documented changes needed to support voicemail messages >5 minutes
+    evidence:
+    - README.md#New Features
+  - name: Documented configuration allowing for voicemail self-service
+    description: Documented configuration allowing for voicemail self-service
+    evidence:
+    - README.md#New Features
+  - name: Documented configuration for in-queue voicemails
+    description: Documented configuration for in-queue voicemails
+    evidence:
+    - README.md#New Features
+  - name: '**Fixes/Improvements:**'
+    description: '**Fixes/Improvements:**'
+    evidence:
+    - README.md#New Features
+  - name: Truncating voicemail transcripts longer than 2048 bytes ensure task compatability
+    description: Truncating voicemail transcripts longer than 2048 bytes ensure task compatability
+    evidence:
+    - README.md#New Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Code/sub_build_data_payload.py,
+    Code/sub_connect_guided_task.py, Code/sub_connect_task.py, Code/sub_genai_summary.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-connect/voicemail-express-amazon-connect/blob/main/README.md
+  path: README.md
+  blob_sha: d0860421f987fd1db3811cd477a55f4745759a4c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 181040
+- type: Git tree
+  status: captured
+  sha: 136bfb5583cbc699fe3f37a699041b25efdd20f4
+  truncated: false
+- type: source_file
+  path: Code/sub_build_data_payload.py
+  blob_sha: 9d81bf58da8d50839716ff355f05185c0ab89b21
+  retrieved: true
+- type: source_file
+  path: Code/sub_connect_guided_task.py
+  blob_sha: 791a2723ff35bd01787d29e9c9a9b8f3872f5689
+  retrieved: true
+- type: source_file
+  path: Code/sub_connect_task.py
+  blob_sha: f834cad6982b82482d43d368c0bc2a3ca72c905c
+  retrieved: true
+- type: source_file
+  path: Code/sub_genai_summary.py
+  blob_sha: c99eb49bfdac78c47f66b2920fae58f1a866101d
+  retrieved: true

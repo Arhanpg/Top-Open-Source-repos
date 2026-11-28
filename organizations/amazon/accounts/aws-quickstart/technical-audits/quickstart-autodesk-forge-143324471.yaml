@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:11:53+00:00'
+evidence_fingerprint: 402706b78943a731e002fc616b2745366265e6393f0945fabc671e9fae9c28ad
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-autodesk-forge
+  repository_id: 143324471
+  url: https://github.com/aws-quickstart/quickstart-autodesk-forge
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:48:07Z'
+  stars: 15
+  readme_url: https://github.com/aws-quickstart/quickstart-autodesk-forge/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 87bdbcd95beac528e0c0d2e9fd75de34b66c7856
+  manifest_paths:
+  - packages/forge-viewmodels-nodejs-aws/package.json
+  source_files_inspected:
+  - packages/forge-viewmodels-netcore-aws/Controllers/ModelDerivativeController.cs
+  - packages/forge-viewmodels-netcore-aws/Controllers/OAuthController.cs
+  - packages/forge-viewmodels-netcore-aws/Controllers/OSSController.cs
+  - packages/forge-viewmodels-netcore-aws/Program.cs
+  repository_tree:
+    status: captured
+    sha: 78fb0ec4af8c3813ba8709685df2a2375dbf41c8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - C#
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-param-store
+    - aws-sdk
+    - express
+    - forge-apis
+    - multer
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/forge-viewmodels-netcore-aws/Controllers/ModelDerivativeController.cs,
+    packages/forge-viewmodels-netcore-aws/Controllers/OAuthController.cs, packages/forge-viewmodels-netcore-aws/Controllers/OSSController.cs,
+    packages/forge-viewmodels-netcore-aws/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-autodesk-forge/blob/main/README.md
+  path: README.md
+  blob_sha: 87bdbcd95beac528e0c0d2e9fd75de34b66c7856
+  retrieved: true
+- type: manifest
+  path: packages/forge-viewmodels-nodejs-aws/package.json
+  blob_sha: e3c35c257ec3d6f24e118e107fb9c8d0f3218cf0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 26826
+    C#: 13519
+    HTML: 7796
+    CSS: 632
+- type: Git tree
+  status: captured
+  sha: 78fb0ec4af8c3813ba8709685df2a2375dbf41c8
+  truncated: false
+- type: source_file
+  path: packages/forge-viewmodels-netcore-aws/Controllers/ModelDerivativeController.cs
+  blob_sha: 4beba847e57ca73e1b47a917d264adb53c009017
+  retrieved: true
+- type: source_file
+  path: packages/forge-viewmodels-netcore-aws/Controllers/OAuthController.cs
+  blob_sha: 8d7a27290aa87ba92d9bd8cea66eda26e57cd8fa
+  retrieved: true
+- type: source_file
+  path: packages/forge-viewmodels-netcore-aws/Controllers/OSSController.cs
+  blob_sha: b551beca4fe21b4f48b03d1daf9963e9811007ab
+  retrieved: true
+- type: source_file
+  path: packages/forge-viewmodels-netcore-aws/Program.cs
+  blob_sha: d2da28e63cc379c7116bd864c37698097818c6f0
+  retrieved: true

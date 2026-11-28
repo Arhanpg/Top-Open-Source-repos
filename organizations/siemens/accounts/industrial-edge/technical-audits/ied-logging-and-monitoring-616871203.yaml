@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:25:37+00:00'
+evidence_fingerprint: df4e10dec39ce54b134a68c4d3d79a7a708e9c90c115d6abe43bd765dd4b50d1
+repository_metadata:
+  company: Siemens
+  account: industrial-edge
+  full_name: industrial-edge/ied-logging-and-monitoring
+  repository_id: 616871203
+  url: https://github.com/industrial-edge/ied-logging-and-monitoring
+  description: This documentation desribes how to setup and configure the Logging&Monitoring feature of the edge
+    device to send metrics data to a Postgres database.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-02T13:31:16Z'
+  stars: 2
+  readme_url: https://github.com/industrial-edge/ied-logging-and-monitoring/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 167a9b029f927aed87f6503457154f3b2d43e187
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: b7c4d8625fa05696d0f05c882f2236f42d2bd64a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This application example demonstrates functionality of the Edge devices metrics agent which allows you
+    to collect IED metrics and send them to some external service. The provided Logging & Monitoring service is
+    based on fluentbit technology. More information about this can be found here.
+  why_used: This documentation desribes how to setup and configure the Logging&Monitoring feature of the edge device
+    to send metrics data to a Postgres database.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Installation steps: To successfully run this application you need to follow three steps:'
+  - 'Installation steps: 2. Enable Logging & Monitoring service'
+  - 'Installation steps: 3. Create InfluxDB dashboard'
+  - 'Installation steps: Detailed description of the installation steps can be found here.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/industrial-edge/ied-logging-and-monitoring/blob/main/README.md
+  path: README.md
+  blob_sha: 167a9b029f927aed87f6503457154f3b2d43e187
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: b7c4d8625fa05696d0f05c882f2236f42d2bd64a
+  truncated: false

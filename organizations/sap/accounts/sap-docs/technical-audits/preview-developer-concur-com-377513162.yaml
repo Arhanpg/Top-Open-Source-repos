@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:25:22+00:00'
+evidence_fingerprint: a46ab3cb05083cda903ce1ea7b6ebd074ce996330396d2a95610bd4901399a75
+repository_metadata:
+  company: SAP
+  account: SAP-docs
+  full_name: SAP-docs/preview.developer.concur.com
+  repository_id: 377513162
+  url: https://github.com/SAP-docs/preview.developer.concur.com
+  description: This repo contains the documentation and support content for the Concur API developer audience. This
+    includes both internal and external developers.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T19:00:20Z'
+  stars: 27
+  readme_url: https://github.com/SAP-docs/preview.developer.concur.com/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 673f6288fe84a5d6c8e30402e44023385249a271
+  manifest_paths:
+  - Gemfile
+  - awscli-image/Dockerfile
+  - awscli-image/requirements.txt
+  - build/swagger-converter/package.json
+  source_files_inspected:
+  - src/assets/js/app.js
+  - src/_plugins/jekyll-breadcrumbs/breadcrumbs.rb
+  - src/_plugins/jekyll-breadcrumbs/drops/breadcrumb_item.rb
+  - src/_plugins/sitemap_generator.rb
+  repository_tree:
+    status: captured
+    sha: 507a370ac98e03eda6fcce0e7b90f30df0d54bb1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the documentation and support content for the Concur API developer audience. This
+    includes both internal and external developers.
+  why_used: This repo contains the documentation and support content for the Concur API developer audience. This
+    includes both internal and external developers.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    - SCSS
+    - Ruby
+    - Shell
+    - PowerShell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@concur/concur-utils'
+    - awscli
+    - commander
+    - underscore
+    - underscore.string
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/assets/js/app.js,
+    src/_plugins/jekyll-breadcrumbs/breadcrumbs.rb, src/_plugins/jekyll-breadcrumbs/drops/breadcrumb_item.rb, src/_plugins/sitemap_generator.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-docs/preview.developer.concur.com/blob/main/README.md
+  path: README.md
+  blob_sha: 673f6288fe84a5d6c8e30402e44023385249a271
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 6a5000b7b4a20529c294dee490de599d6674f1f3
+  retrieved: true
+- type: manifest
+  path: awscli-image/Dockerfile
+  blob_sha: af4990cd50ff46a42b029feb279dbf00445791e3
+  retrieved: true
+- type: manifest
+  path: awscli-image/requirements.txt
+  blob_sha: a15a249fa1809172a6f6e8ef2cf670c81c0115a4
+  retrieved: true
+- type: manifest
+  path: build/swagger-converter/package.json
+  blob_sha: 81a0f49fc42333af297d054ad3338c4417147295
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 2604230
+    HTML: 135331
+    CSS: 93964
+    SCSS: 26036
+    Ruby: 13607
+    Shell: 12336
+    PowerShell: 2673
+    Dockerfile: 510
+- type: Git tree
+  status: captured
+  sha: 507a370ac98e03eda6fcce0e7b90f30df0d54bb1
+  truncated: false
+- type: source_file
+  path: src/assets/js/app.js
+  blob_sha: cd1fd2a3b15cde671464929f2a9b752cfb4916b0
+  retrieved: true
+- type: source_file
+  path: src/_plugins/jekyll-breadcrumbs/breadcrumbs.rb
+  blob_sha: ccb413a15c5b3eb22443d4f37b417fb1f2c9ea8f
+  retrieved: true
+- type: source_file
+  path: src/_plugins/jekyll-breadcrumbs/drops/breadcrumb_item.rb
+  blob_sha: d2fc2f16ccaa48b6250dbe895a01c0fdc7cc8e96
+  retrieved: true
+- type: source_file
+  path: src/_plugins/sitemap_generator.rb
+  blob_sha: 0b4217aafb1a521eae8e75e0ec1db0bcefd1bd2a
+  retrieved: true

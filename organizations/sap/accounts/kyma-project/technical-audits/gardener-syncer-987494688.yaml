@@ -1,0 +1,190 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:03:49+00:00'
+evidence_fingerprint: 1d3f8603c9613c683c84a4f0a653c44c33dd332d57e4203ab6d7bd680cdf3fdd
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/gardener-syncer
+  repository_id: 987494688
+  url: https://github.com/kyma-project/gardener-syncer
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T21:32:08Z'
+  stars: 0
+  readme_url: https://github.com/kyma-project/gardener-syncer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a7083a42ae1af7b85a3621fa79a10521dec51b58
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/main.go
+  - pkg/convert.go
+  - pkg/convert_test.go
+  - pkg/fetch.go
+  repository_tree:
+    status: captured
+    sha: 6c9728d475ddda7c9e4f4a3b9996672bb01d1c3a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Gardener Syncer Job is a Cronjob that regularly synchronizes the Seed data from Gardener System to Kyma
+    Control Plane (KCP). The fetched Gardener Seed data for available cloud providers regions is stored inside a
+    ConfigMap.
+  why_used: Gardener Syncer Job is a Cronjob that regularly synchronizes the Seed data from Gardener System to Kyma
+    Control Plane (KCP). The fetched Gardener Seed data for available cloud providers regions is stored inside a
+    ConfigMap.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Masterminds/semver/v3
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/elliotchance/orderedmap/v3
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/fxamacker/cbor/v2
+    - github.com/gardener/gardener
+    - github.com/gardener/gardener/pkg/apis
+    - github.com/gardener/oidc-webhook-authenticator
+    - github.com/go-logr/logr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/google/gnostic-models
+    - github.com/google/uuid
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/json-iterator/go
+    - github.com/kyma-project/infrastructure-manager
+    - github.com/kyma-project/lifecycle-manager/api
+    - github.com/kyma-project/registry-cache
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/x448/float16
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/component-base
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/json
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v6
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/main.go, pkg/convert.go,
+    pkg/convert_test.go, pkg/fetch.go'
+  setup_and_usage:
+  - 'Installation and Configuration: The Gardener Syncer Job is installed and run as an ArgoCD application on KCP.'
+  - 'Installation and Configuration: For more information about the Gardener Syncer Job installation and configuration,
+    see the installation and configuration documentation.'
+  - 'Usage: The Gardener Syncer Job runs periodically and fetches the current Seed data from the Gardener System.
+    \'
+  - 'Usage: The fetched data is stored in a ConfigMap named gardener-seeds-cache in the kcp-system namespace.'
+  - 'Usage: The seed information, grouped as regions for all available cloud providers, is stored in the config
+    map structured as follows:'
+  - 'Usage: name: gardener-seeds-cache'
+  - 'Usage: namespace: kcp-system'
+  - 'Usage: You can check the status of the job by looking at the logs of the CronJob in the Kyma Control Plane.
+    The job will log any errors encountered during the synchronization process.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/gardener-syncer/blob/main/README.md
+  path: README.md
+  blob_sha: a7083a42ae1af7b85a3621fa79a10521dec51b58
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 0203ca33f0c096a8937f24f69c35a840b3dbf84f
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: e31f7b85092b6d620c4b344bcd9ab2a0dd94a538
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d1a21b7beca0de19dd5fde8046373519e7042b6b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 39534
+    Dockerfile: 1364
+    Makefile: 153
+- type: Git tree
+  status: captured
+  sha: 6c9728d475ddda7c9e4f4a3b9996672bb01d1c3a
+  truncated: false
+- type: source_file
+  path: cmd/main.go
+  blob_sha: c03c10c9d8985fa0372de721726accb3642561f2
+  retrieved: true
+- type: source_file
+  path: pkg/convert.go
+  blob_sha: c33f0980ce84a5198b848ffda1475b983c26e853
+  retrieved: true
+- type: source_file
+  path: pkg/convert_test.go
+  blob_sha: 0422d07b8e7a3966875f72428a54c8fef18e15ed
+  retrieved: true
+- type: source_file
+  path: pkg/fetch.go
+  blob_sha: 23333d64bfed2f47cccc7e3d9c7dce303190310d
+  retrieved: true

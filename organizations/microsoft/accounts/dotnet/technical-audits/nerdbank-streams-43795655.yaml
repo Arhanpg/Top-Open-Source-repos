@@ -1,0 +1,208 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:13:45+00:00'
+evidence_fingerprint: ca6e13c5b73ebb4567c7c7436bf5e516583b6eb3db39dd47540c74e6a240053b
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/Nerdbank.Streams
+  repository_id: 43795655
+  url: https://github.com/dotnet/Nerdbank.Streams
+  description: Specialized .NET Streams and pipes for full duplex in-proc communication, web sockets, and multiplexing
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T15:40:21Z'
+  stars: 723
+  readme_url: https://github.com/dotnet/Nerdbank.Streams/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c805654a471373d384c5e42d5d2f3a0cea610cc3
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  - src/nerdbank-streams-rs/Cargo.toml
+  - src/nerdbank-streams/package.json
+  source_files_inspected:
+  - src/nerdbank-streams-rs/src/lib.rs
+  - src/nerdbank-streams/src/index.ts
+  - src/AssemblyInfo.cs
+  - src/nerdbank-streams-rs/src/channel.rs
+  repository_tree:
+    status: captured
+    sha: b11fe7f25a20a3ecd3e65ca9fb89a9a9c735fbec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*Enhanced streams for communication in-proc or across the Internet.*'
+  why_used: Specialized .NET Streams and pipes for full duplex in-proc communication, web sockets, and multiplexing
+  core_features:
+  - name: SimplexStream is meant to allow two parties to communicate *one direction*.
+    description: SimplexStream is meant to allow two parties to communicate *one direction*.
+    evidence:
+    - README.md#Features
+  - name: FullDuplexStream creates a pair of bidirectional streams for
+    description: FullDuplexStream creates a pair of bidirectional streams for
+    evidence:
+    - README.md#Features
+  - name: MultiplexingStream allows you to split any bidirectional
+    description: MultiplexingStream allows you to split any bidirectional
+    evidence:
+    - README.md#Features
+  - name: AsStream() wraps a WebSocket, System.IO.Pipelines.PipeReader,
+    description: AsStream() wraps a WebSocket, System.IO.Pipelines.PipeReader,
+    evidence:
+    - README.md#Features
+  - name: UsePipe() enables reading from
+    description: UsePipe() enables reading from
+    evidence:
+    - README.md#Features
+  - name: Stream.ReadSlice(long) creates a sub-stream that ends after
+    description: Stream.ReadSlice(long) creates a sub-stream that ends after
+    evidence:
+    - README.md#Features
+  - name: PipeReader.ReadSlice(long) creates a sub-PipeReader that ends after
+    description: PipeReader.ReadSlice(long) creates a sub-PipeReader that ends after
+    evidence:
+    - README.md#Features
+  - name: MonitoringStream wraps another Stream and raises events for
+    description: MonitoringStream wraps another Stream and raises events for
+    evidence:
+    - README.md#Features
+  - name: WriteSubstream and ReadSubstream allow you to serialize data of
+    description: WriteSubstream and ReadSubstream allow you to serialize data of
+    evidence:
+    - README.md#Features
+  - name: Sequence is a builder for ReadOnlySequence .
+    description: Sequence is a builder for ReadOnlySequence .
+    evidence:
+    - README.md#Features
+  - name: PrefixingBufferWriter wraps another IBufferWriter
+    description: PrefixingBufferWriter wraps another IBufferWriter
+    evidence:
+    - README.md#Features
+  - name: BufferTextWriter is a TextWriter-derived type that can
+    description: BufferTextWriter is a TextWriter-derived type that can
+    evidence:
+    - README.md#Features
+  - name: SequenceTextReader is a TextReader-derived type that can
+    description: SequenceTextReader is a TextReader-derived type that can
+    evidence:
+    - README.md#Features
+  - name: DuplexPipe is a trivial implementation of IDuplexPipe.
+    description: DuplexPipe is a trivial implementation of IDuplexPipe.
+    evidence:
+    - README.md#Features
+  - name: Stream.ReadBlockAsync guarantees to fill the supplied buffer except under certain documented conditions,
+      instead of the regular ReadAsync guarantee of supplying
+    description: Stream.ReadBlockAsync guarantees to fill the supplied buffer except under certain documented conditions,
+      instead of the regular ReadAsync guarantee of supplying at least 1 byte.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C#
+    - TypeScript
+    - Rust
+    - PowerShell
+    - Dockerfile
+    - JavaScript
+    - Batchfile
+    - Visual Basic .NET
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/gulp'
+    - '@types/jest'
+    - '@types/msgpack-lite'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@typescript/native'
+    - await-semaphore
+    - cancellationtoken
+    - caught
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-import
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-prettier
+    - gulp
+    - gulp-typescript
+    - jest
+    - jshint
+    - mkdirp
+    - msgpack-lite
+    - nerdbank-gitversioning
+    - path
+    - prettier
+    - rand
+    - rmp
+    - tokio
+    - ts-jest
+    - ts-node
+    - typescript
+    - vscode-jsonrpc
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/nerdbank-streams-rs/src/lib.rs,
+    src/nerdbank-streams/src/index.ts, src/AssemblyInfo.cs, src/nerdbank-streams-rs/src/channel.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/Nerdbank.Streams/blob/main/README.md
+  path: README.md
+  blob_sha: c805654a471373d384c5e42d5d2f3a0cea610cc3
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: d98773075935c1303100846689fce562f30b9272
+  retrieved: true
+- type: manifest
+  path: src/nerdbank-streams-rs/Cargo.toml
+  blob_sha: cf8972a57aefa96401b79d29576b1d2ea47c5eea
+  retrieved: true
+- type: manifest
+  path: src/nerdbank-streams/package.json
+  blob_sha: e637fb35d1a9f5be8189f403c891d0576389d3ea
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1202821
+    TypeScript: 135012
+    Rust: 130995
+    PowerShell: 82025
+    Dockerfile: 1108
+    JavaScript: 998
+    Batchfile: 646
+    Visual Basic .NET: 277
+- type: Git tree
+  status: captured
+  sha: b11fe7f25a20a3ecd3e65ca9fb89a9a9c735fbec
+  truncated: false
+- type: source_file
+  path: src/nerdbank-streams-rs/src/lib.rs
+  blob_sha: 8d7173060c834d614d07ed880deb904740489307
+  retrieved: true
+- type: source_file
+  path: src/nerdbank-streams/src/index.ts
+  blob_sha: 692a51e5cae43f1980883b7ea0ba37ba6c842914
+  retrieved: true
+- type: source_file
+  path: src/AssemblyInfo.cs
+  blob_sha: dcfd388756b3dc97c8111a064a18c974d1cdafd7
+  retrieved: true
+- type: source_file
+  path: src/nerdbank-streams-rs/src/channel.rs
+  blob_sha: d18f5deff89a15884dbbfcc891319b7a54c2799d
+  retrieved: true

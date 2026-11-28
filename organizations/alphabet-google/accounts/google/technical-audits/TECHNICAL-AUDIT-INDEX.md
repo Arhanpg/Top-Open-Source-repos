@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-11-28T07:15:17+00:00
+Updated: 2026-11-28T21:25:41+00:00
 
 ## Status counts
 
-- evidence_only: 32
+- evidence_only: 37
 
 ## Repository dossiers
 
@@ -41,4 +41,9 @@ Updated: 2026-11-28T07:15:17+00:00
 | earlgrey-51094210 | evidence_only | [earlgrey-51094210.md](earlgrey-51094210.md) | [earlgrey-51094210.yaml](earlgrey-51094210.yaml) |
 | etwtopprof-267113923 | evidence_only | [etwtopprof-267113923.md](etwtopprof-267113923.md) | [etwtopprof-267113923.yaml](etwtopprof-267113923.yaml) |
 | exegesis-76657412 | evidence_only | [exegesis-76657412.md](exegesis-76657412.md) | [exegesis-76657412.yaml](exegesis-76657412.yaml) |
+| exoplayer-20818126 | evidence_only | [exoplayer-20818126.md](exoplayer-20818126.md) | [exoplayer-20818126.yaml](exoplayer-20818126.yaml) |
+| fakemaker-16993072 | evidence_only | [fakemaker-16993072.md](fakemaker-16993072.md) | [fakemaker-16993072.yaml](fakemaker-16993072.yaml) |
+| fluidnet-74393827 | evidence_only | [fluidnet-74393827.md](fluidnet-74393827.md) | [fluidnet-74393827.yaml](fluidnet-74393827.yaml) |
+| gcp-deployment-scripts-for-pi-core-335070914 | evidence_only | [gcp-deployment-scripts-for-pi-core-335070914.md](gcp-deployment-scripts-for-pi-core-335070914.md) | [gcp-deployment-scripts-for-pi-core-335070914.yaml](gcp-deployment-scripts-for-pi-core-335070914.yaml) |
 | github-170908616 | evidence_only | [github-170908616.md](github-170908616.md) | [github-170908616.yaml](github-170908616.yaml) |
+| gl-shader-validator-5753459 | evidence_only | [gl-shader-validator-5753459.md](gl-shader-validator-5753459.md) | [gl-shader-validator-5753459.yaml](gl-shader-validator-5753459.yaml) |

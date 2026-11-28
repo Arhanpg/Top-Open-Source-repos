@@ -1,0 +1,167 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:05:49+00:00'
+evidence_fingerprint: a34f8757af2441756edc8e6cee94df88293a9b5fa0090c78e8638f2f4789e63b
+repository_metadata:
+  company: Amazon
+  account: aws-amplify
+  full_name: aws-amplify/docs
+  repository_id: 149512426
+  url: https://github.com/aws-amplify/docs
+  description: AWS Amplify Framework Documentation
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T13:24:00Z'
+  stars: 505
+  readme_url: https://github.com/aws-amplify/docs/blob/main/Readme.md
+  readme_path: Readme.md
+  readme_sha: f59f45bb81dd91f434afb5bb1a7b4bd74b09d8d0
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/components/Accordion/index.ts
+  - src/components/BlockSwitcher/index.ts
+  - src/components/Callout/index.ts
+  - src/components/CliCommands/index.ts
+  repository_tree:
+    status: captured
+    sha: bf27b5c240dfe02f201a212c0d00cb971de43158
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> https://docs.amplify.aws'
+  why_used: AWS Amplify Framework Documentation
+  core_features: []
+  technology_stack:
+    languages:
+    - MDX
+    - TypeScript
+    - JavaScript
+    - SCSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@aws-amplify/amplify-cli-core'
+    - '@aws-amplify/ui-react'
+    - '@aws-amplify/ui-react-ai'
+    - '@axe-core/puppeteer'
+    - '@docsearch/react'
+    - '@mdx-js/loader'
+    - '@mdx-js/mdx'
+    - '@mdx-js/react'
+    - '@next/bundle-analyzer'
+    - '@next/mdx'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/url-parse'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - ajv
+    - aws-amplify
+    - axios
+    - cheerio
+    - classnames
+    - cross-env
+    - cspell
+    - dotenv
+    - eslint
+    - eslint-config-next
+    - eslint-config-prettier
+    - eslint-plugin-next
+    - eslint-plugin-prettier
+    - fs-extra
+    - husky
+    - jest
+    - jest-cli
+    - jest-environment-jsdom
+    - jest-puppeteer
+    - json5
+    - lint-staged
+    - next
+    - next-bundle-analyzer
+    - next-image-export-optimizer
+    - next-transpile-modules
+    - parse-imports
+    - prettier
+    - prism-react-renderer
+    - prismjs
+    - puppeteer
+    - react
+    - react-copy-to-clipboard
+    - react-dom
+    - react-icons
+    - rehype
+    - rehype-img-size
+    - rehype-mdx-code-props
+    - rehype-slug
+    - remark
+    - remark-gfm
+    - remark-mdx
+    - remark-mdx-searchable
+    - rollup-plugin-node-polyfills
+    - sass
+    - tiny-glob
+    - ts-jest
+    - ts-node
+    - typescript
+    - unist-util-visit
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/components/Accordion/index.ts,
+    src/components/BlockSwitcher/index.ts, src/components/Callout/index.ts, src/components/CliCommands/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-amplify/docs/blob/main/Readme.md
+  path: Readme.md
+  blob_sha: f59f45bb81dd91f434afb5bb1a7b4bd74b09d8d0
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4969a4506f87a480e5043f7c42c172fe2f16222c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    MDX: 12173030
+    TypeScript: 580855
+    JavaScript: 236298
+    SCSS: 71646
+    Shell: 92
+- type: Git tree
+  status: captured
+  sha: bf27b5c240dfe02f201a212c0d00cb971de43158
+  truncated: false
+- type: source_file
+  path: src/components/Accordion/index.ts
+  blob_sha: feee0c4f0983fa33da5b4e66930ba0834d1e0ba7
+  retrieved: true
+- type: source_file
+  path: src/components/BlockSwitcher/index.ts
+  blob_sha: 683892cbf6bb674ba5c0674e82f526634c6035c9
+  retrieved: true
+- type: source_file
+  path: src/components/Callout/index.ts
+  blob_sha: ebf53b6c7ff6dda1fb3ed696b1ea86f5f871f7c6
+  retrieved: true
+- type: source_file
+  path: src/components/CliCommands/index.ts
+  blob_sha: 278603a3088dd54606ea13f0be11f7ae37766f50
+  retrieved: true

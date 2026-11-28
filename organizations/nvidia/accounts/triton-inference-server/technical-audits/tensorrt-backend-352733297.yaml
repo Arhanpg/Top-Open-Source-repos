@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:14:33+00:00'
+evidence_fingerprint: aaa9af18ca3cda370fbcde25d697ad2cd7941321949e67d3f5650c7f5579ec2b
+repository_metadata:
+  company: NVIDIA
+  account: triton-inference-server
+  full_name: triton-inference-server/tensorrt_backend
+  repository_id: 352733297
+  url: https://github.com/triton-inference-server/tensorrt_backend
+  description: The Triton backend for TensorRT.
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T15:02:14Z'
+  stars: 97
+  readme_url: https://github.com/triton-inference-server/tensorrt_backend/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3db51f15ca7fa234cbea827c9a73f869340fd66f
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  source_files_inspected:
+  - src/instance_state.h
+  - src/io_binding_info.cc
+  - src/io_binding_info.h
+  - src/loader.cc
+  repository_tree:
+    status: captured
+    sha: 72769f6548b3dffbe4a41bc98e0870d496a86112
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: -->
+  why_used: The Triton backend for TensorRT.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/instance_state.h,
+    src/io_binding_info.cc, src/io_binding_info.h, src/loader.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/triton-inference-server/tensorrt_backend/blob/main/README.md
+  path: README.md
+  blob_sha: 3db51f15ca7fa234cbea827c9a73f869340fd66f
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 58b9aa92dd65fda1e4017e82633437e518262da6
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 1a8da1f4d366d75f2af71229a835ed5fd3102b5f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 345366
+    CMake: 12780
+- type: Git tree
+  status: captured
+  sha: 72769f6548b3dffbe4a41bc98e0870d496a86112
+  truncated: false
+- type: source_file
+  path: src/instance_state.h
+  blob_sha: 63ae4eec06908fabfa1bc1a57bc6607faa331d1d
+  retrieved: true
+- type: source_file
+  path: src/io_binding_info.cc
+  blob_sha: aaca2b3a5746ef8fb9ce72924a183c7dc06c678f
+  retrieved: true
+- type: source_file
+  path: src/io_binding_info.h
+  blob_sha: 5ff1c5645dd805f20f711948d10cc8a39cb87513
+  retrieved: true
+- type: source_file
+  path: src/loader.cc
+  blob_sha: 04e5cb8b3e3349aa334fd9251fe7924b5b32e120
+  retrieved: true

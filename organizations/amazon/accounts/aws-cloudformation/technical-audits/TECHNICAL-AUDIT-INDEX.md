@@ -1,10 +1,10 @@
 # Technical audits — aws-cloudformation
 
-Updated: 2026-11-28T07:15:18+00:00
+Updated: 2026-11-28T21:25:38+00:00
 
 ## Status counts
 
-- evidence_only: 31
+- evidence_only: 36
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -42,4 +42,9 @@ Updated: 2026-11-28T07:15:18+00:00
 | aws-cloudformation-resource-providers-databrew-315474943 | evidence_only | [aws-cloudformation-resource-providers-databrew-315474943.md](aws-cloudformation-resource-providers-databrew-315474943.md) | [aws-cloudformation-resource-providers-databrew-315474943.yaml](aws-cloudformation-resource-providers-databrew-315474943.yaml) |
 | aws-cloudformation-resource-providers-datasync-271648345 | evidence_only | [aws-cloudformation-resource-providers-datasync-271648345.md](aws-cloudformation-resource-providers-datasync-271648345.md) | [aws-cloudformation-resource-providers-datasync-271648345.yaml](aws-cloudformation-resource-providers-datasync-271648345.yaml) |
 | aws-cloudformation-resource-providers-datazone-690803346 | evidence_only | [aws-cloudformation-resource-providers-datazone-690803346.md](aws-cloudformation-resource-providers-datazone-690803346.md) | [aws-cloudformation-resource-providers-datazone-690803346.yaml](aws-cloudformation-resource-providers-datazone-690803346.yaml) |
+| aws-cloudformation-resource-providers-device-advisor-342409318 | evidence_only | [aws-cloudformation-resource-providers-device-advisor-342409318.md](aws-cloudformation-resource-providers-device-advisor-342409318.md) | [aws-cloudformation-resource-providers-device-advisor-342409318.yaml](aws-cloudformation-resource-providers-device-advisor-342409318.yaml) |
+| aws-cloudformation-resource-providers-devops-guru-314025883 | evidence_only | [aws-cloudformation-resource-providers-devops-guru-314025883.md](aws-cloudformation-resource-providers-devops-guru-314025883.md) | [aws-cloudformation-resource-providers-devops-guru-314025883.yaml](aws-cloudformation-resource-providers-devops-guru-314025883.yaml) |
+| aws-cloudformation-resource-providers-docdbelastic-542799852 | evidence_only | [aws-cloudformation-resource-providers-docdbelastic-542799852.md](aws-cloudformation-resource-providers-docdbelastic-542799852.md) | [aws-cloudformation-resource-providers-docdbelastic-542799852.yaml](aws-cloudformation-resource-providers-docdbelastic-542799852.yaml) |
+| aws-cloudformation-resource-providers-ec2-acmcerts-308473857 | evidence_only | [aws-cloudformation-resource-providers-ec2-acmcerts-308473857.md](aws-cloudformation-resource-providers-ec2-acmcerts-308473857.md) | [aws-cloudformation-resource-providers-ec2-acmcerts-308473857.yaml](aws-cloudformation-resource-providers-ec2-acmcerts-308473857.yaml) |
+| aws-cloudformation-resource-providers-ec2-cagw-285905675 | evidence_only | [aws-cloudformation-resource-providers-ec2-cagw-285905675.md](aws-cloudformation-resource-providers-ec2-cagw-285905675.md) | [aws-cloudformation-resource-providers-ec2-cagw-285905675.yaml](aws-cloudformation-resource-providers-ec2-cagw-285905675.yaml) |
 | github-171341618 | insufficient_evidence | [github-171341618.md](github-171341618.md) | [github-171341618.yaml](github-171341618.yaml) |

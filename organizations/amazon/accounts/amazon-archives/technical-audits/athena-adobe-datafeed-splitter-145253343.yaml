@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:10:49+00:00'
+evidence_fingerprint: 707c221ee9e16618b15adc83900e58a1ea7a905cb192f8a50550659b5d2cc8d6
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/athena-adobe-datafeed-splitter
+  repository_id: 145253343
+  url: https://github.com/amazon-archives/athena-adobe-datafeed-splitter
+  description: A utility to process Adobe Analytics Data Feed files into formats that are Athena-friendly
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:12:50Z'
+  stars: 5
+  readme_url: https://github.com/amazon-archives/athena-adobe-datafeed-splitter/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 11ea54c9ccfec1cbbdff0fd402d913b3aeb8b65c
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/athena/datafeedsplitter/CatalogManagerTrigger.java
+  - src/main/java/com/amazonaws/athena/datafeedsplitter/DataFeedReader.java
+  - src/main/java/com/amazonaws/athena/datafeedsplitter/DataFeedRecord.java
+  - src/main/java/com/amazonaws/athena/datafeedsplitter/DataFeedSplitterManager.java
+  repository_tree:
+    status: captured
+    sha: c280f507cc16dbddd604b11e9845abc07e4ba9eb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A utility to process Adobe Analytics Data Feed files into formats that are Athena-friendly
+  why_used: A utility to process Adobe Analytics Data Feed files into formats that are Athena-friendly
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - athena-adobe-datafeed-splitter
+    - aws-java-sdk-lambda
+    - aws-java-sdk-s3
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - commons-compress
+    - junit
+    - mockito-core
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/athena/datafeedsplitter/CatalogManagerTrigger.java,
+    src/main/java/com/amazonaws/athena/datafeedsplitter/DataFeedReader.java, src/main/java/com/amazonaws/athena/datafeedsplitter/DataFeedRecord.java,
+    src/main/java/com/amazonaws/athena/datafeedsplitter/DataFeedSplitterManager.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/athena-adobe-datafeed-splitter/blob/master/README.md
+  path: README.md
+  blob_sha: 11ea54c9ccfec1cbbdff0fd402d913b3aeb8b65c
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 0e9b0927249c66e2a62bdb93a36ae7cd5bfbff9a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 26391
+    Python: 6922
+- type: Git tree
+  status: captured
+  sha: c280f507cc16dbddd604b11e9845abc07e4ba9eb
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/athena/datafeedsplitter/CatalogManagerTrigger.java
+  blob_sha: 69ba1fdc747c7c9feda83a7cc218d9f4fdcab8a8
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/athena/datafeedsplitter/DataFeedReader.java
+  blob_sha: a3f274d96c5a8111631136cf9f221fbae64e4e3e
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/athena/datafeedsplitter/DataFeedRecord.java
+  blob_sha: 5f22de3bac09af8019f2413b0e6f6f847ee355ef
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/athena/datafeedsplitter/DataFeedSplitterManager.java
+  blob_sha: 5f651f15533810d4a297803351428327964182e5
+  retrieved: true

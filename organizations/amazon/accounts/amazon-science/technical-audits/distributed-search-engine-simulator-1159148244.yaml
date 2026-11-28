@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:10:57+00:00'
+evidence_fingerprint: 935dda6ccd82482a4b8d068c893b6f9c81499aa9ce195ce417d21a80c57970f7
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/Distributed-Search-Engine-Simulator
+  repository_id: 1159148244
+  url: https://github.com/amazon-science/Distributed-Search-Engine-Simulator
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-09T20:44:25Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/Distributed-Search-Engine-Simulator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 541dd69578f50599b854760b84f27b95ac43311f
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/dse_sim/__init__.py
+  - src/dse_sim/agent/__init__.py
+  - src/dse_sim/agent/agent.py
+  - src/dse_sim/agent/oblivious.py
+  repository_tree:
+    status: captured
+    sha: 3cab9b284ee97273d9bf271bca6c86bb5b0f9432
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A discrete-event simulation framework for distributed search engines designed for reinforcement learning
+    research and capacity planning optimization.
+  why_used: A discrete-event simulation framework for distributed search engines designed for reinforcement learning
+    research and capacity planning optimization.
+  core_features:
+  - name: '**Discrete-Event Simulation**: Async-based event-driven architecture for efficient simulation'
+    description: '**Discrete-Event Simulation**: Async-based event-driven architecture for efficient simulation'
+    evidence:
+    - README.md#Features
+  - name: '**Resource Modeling**: Simulates CPU, memory, disk, and network resources with configurable parameters'
+    description: '**Resource Modeling**: Simulates CPU, memory, disk, and network resources with configurable parameters'
+    evidence:
+    - README.md#Features
+  - name: '**Workload Generation**: Built-in generators for synthetic workload patterns (sinusoidal, custom)'
+    description: '**Workload Generation**: Built-in generators for synthetic workload patterns (sinusoidal, custom)'
+    evidence:
+    - README.md#Features
+  - name: '**RL Agent Framework**: Abstract agent interface for implementing custom scaling policies'
+    description: '**RL Agent Framework**: Abstract agent interface for implementing custom scaling policies'
+    evidence:
+    - README.md#Features
+  - name: '**Profiling & Metrics**: Comprehensive metrics collection and CSV export for analysis'
+    description: '**Profiling & Metrics**: Comprehensive metrics collection and CSV export for analysis'
+    evidence:
+    - README.md#Features
+  - name: '**HTTP Request Simulation**: Models GET, PUT, and SEARCH operations with realistic latency'
+    description: '**HTTP Request Simulation**: Models GET, PUT, and SEARCH operations with realistic latency'
+    evidence:
+    - README.md#Features
+  - name: '**Scaling Actions**: Support for scale up/down, scale in/out, and scale-to operations'
+    description: '**Scaling Actions**: Support for scale up/down, scale in/out, and scale-to operations'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - pandas
+    - termcolor
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dse_sim/__init__.py,
+    src/dse_sim/agent/__init__.py, src/dse_sim/agent/agent.py, src/dse_sim/agent/oblivious.py'
+  setup_and_usage:
+  - 'Installation: Requires Python 3.8 or higher.'
+  - 'Installation: - pandas - Data analysis and metrics handling'
+  - 'Installation: - termcolor - Colored terminal output'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/Distributed-Search-Engine-Simulator/blob/main/README.md
+  path: README.md
+  blob_sha: 541dd69578f50599b854760b84f27b95ac43311f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: bc273a3f12ac0bd1eb33420757c546288546c2e4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 88087
+- type: Git tree
+  status: captured
+  sha: 3cab9b284ee97273d9bf271bca6c86bb5b0f9432
+  truncated: false
+- type: source_file
+  path: src/dse_sim/__init__.py
+  blob_sha: 293df2c69679b92050891e562a72cd592db8b734
+  retrieved: true
+- type: source_file
+  path: src/dse_sim/agent/__init__.py
+  blob_sha: 293df2c69679b92050891e562a72cd592db8b734
+  retrieved: true
+- type: source_file
+  path: src/dse_sim/agent/agent.py
+  blob_sha: 6eb4e2ca7a1e81fd28b5cb2243bb571cbd57ce08
+  retrieved: true
+- type: source_file
+  path: src/dse_sim/agent/oblivious.py
+  blob_sha: 6e0a9e54473ae9326202524132f8e8196b08b61f
+  retrieved: true

@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:07:09+00:00'
+evidence_fingerprint: 8416412b3088360841d2d3420ed5d36782d956b4bec4cf893706c9a9e1e881ba
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/LogParserForKarpenter
+  repository_id: 967291757
+  url: https://github.com/awslabs/LogParserForKarpenter
+  description: Log parser for Karpenter controller logs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-06T14:17:01Z'
+  stars: 23
+  readme_url: https://github.com/awslabs/LogParserForKarpenter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bbde75eb028345040067d27f03fd32d8b00c62ef
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - main.go
+  - tools/lp4kchain/main.go
+  - tools/lp4kcm/main.go
+  - tools/lp4kstats/main.go
+  repository_tree:
+    status: captured
+    sha: 618d57a78942e3b7032d1ef75fe6f05356287628
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '----'
+  why_used: Log parser for Karpenter controller logs
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/andrew-d/go-termutil
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/checksum
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/internal/s3shared
+    - github.com/aws/aws-sdk-go-v2/service/s3
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/gogo/protobuf
+    - github.com/golang/protobuf
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/uuid
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/mailru/easyjson
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/nav-inc/datetime
+    - github.com/pkg/errors
+    - github.com/spf13/pflag
+    - github.com/x448/float16
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/json
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v4
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, tools/lp4kchain/main.go,
+    tools/lp4kcm/main.go, tools/lp4kstats/main.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/LogParserForKarpenter/blob/main/README.md
+  path: README.md
+  blob_sha: bbde75eb028345040067d27f03fd32d8b00c62ef
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 11eb7d32237caa0fad32ebac479d7084824b0ddc
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: f0446ccb5fbb4be8d10609b855f19cc5ebed82f8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 104698
+    Makefile: 2410
+- type: Git tree
+  status: captured
+  sha: 618d57a78942e3b7032d1ef75fe6f05356287628
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 38c40d8d860e3272d66428e6dd9721c703cf6932
+  retrieved: true
+- type: source_file
+  path: tools/lp4kchain/main.go
+  blob_sha: c8fc6370c1601f13d339adfbc478c7b1d358627d
+  retrieved: true
+- type: source_file
+  path: tools/lp4kcm/main.go
+  blob_sha: 13c1f12cf5ce71a88b45f38913db209509bab794
+  retrieved: true
+- type: source_file
+  path: tools/lp4kstats/main.go
+  blob_sha: 4763419acde7ee29962c44971e0c4ac9834e175b
+  retrieved: true

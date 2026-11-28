@@ -1,10 +1,10 @@
 # Technical audits — aws-observability
 
-Updated: 2026-11-28T07:15:20+00:00
+Updated: 2026-11-28T21:25:39+00:00
 
 ## Status counts
 
-- evidence_only: 30
+- evidence_only: 34
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -42,3 +42,7 @@ Updated: 2026-11-28T07:15:20+00:00
 | cdk-aws-observability-accelerator-639370870 | evidence_only | [cdk-aws-observability-accelerator-639370870.md](cdk-aws-observability-accelerator-639370870.md) | [cdk-aws-observability-accelerator-639370870.yaml](cdk-aws-observability-accelerator-639370870.yaml) |
 | cloudwatch-plugin-otel-go-1388159018 | evidence_only | [cloudwatch-plugin-otel-go-1388159018.md](cloudwatch-plugin-otel-go-1388159018.md) | [cloudwatch-plugin-otel-go-1388159018.yaml](cloudwatch-plugin-otel-go-1388159018.yaml) |
 | github-559009922 | insufficient_evidence | [github-559009922.md](github-559009922.md) | [github-559009922.yaml](github-559009922.yaml) |
+| helm-charts-761293662 | evidence_only | [helm-charts-761293662.md](helm-charts-761293662.md) | [helm-charts-761293662.yaml](helm-charts-761293662.yaml) |
+| log-ia-checker-936235783 | evidence_only | [log-ia-checker-936235783.md](log-ia-checker-936235783.md) | [log-ia-checker-936235783.yaml](log-ia-checker-936235783.yaml) |
+| observability-best-practices-565931758 | evidence_only | [observability-best-practices-565931758.md](observability-best-practices-565931758.md) | [observability-best-practices-565931758.yaml](observability-best-practices-565931758.yaml) |
+| terraform-aws-observability-accelerator-525290318 | evidence_only | [terraform-aws-observability-accelerator-525290318.md](terraform-aws-observability-accelerator-525290318.md) | [terraform-aws-observability-accelerator-525290318.yaml](terraform-aws-observability-accelerator-525290318.yaml) |

@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:24:42+00:00'
+evidence_fingerprint: de1c0bb2e7d655f8db6342c346a62816005d3d46b50de71a47ed1722a718c2ba
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/isaac_ros_jetson
+  repository_id: 808389872
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_jetson
+  description: Jetson support packages and tooling
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T06:57:09Z'
+  stars: 37
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_jetson/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bab559e65d806b99c08e5dc06c7461e5bc4ccd68
+  manifest_paths:
+  - isaac_ros_jetson_stats/setup.py
+  - isaac_ros_jetson_stats_services/CMakeLists.txt
+  source_files_inspected:
+  - isaac_ros_jetson_stats/isaac_ros_jetson_stats/__init__.py
+  - isaac_ros_jetson_stats/isaac_ros_jetson_stats/ros2_jtop_node.py
+  - isaac_ros_jetson_stats/isaac_ros_jetson_stats/utils.py
+  - isaac_ros_jetson_stats/launch/jtop.launch.py
+  repository_tree:
+    status: captured
+    sha: c6c113b1dd909b9254216fa5f9a8ff82a4738d69
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Isaac ROS Jetson
+  why_used: Jetson support packages and tooling
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_jetson_stats/isaac_ros_jetson_stats/__init__.py,
+    isaac_ros_jetson_stats/isaac_ros_jetson_stats/ros2_jtop_node.py, isaac_ros_jetson_stats/isaac_ros_jetson_stats/utils.py,
+    isaac_ros_jetson_stats/launch/jtop.launch.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_jetson/blob/main/README.md
+  path: README.md
+  blob_sha: bab559e65d806b99c08e5dc06c7461e5bc4ccd68
+  retrieved: true
+- type: manifest
+  path: isaac_ros_jetson_stats/setup.py
+  blob_sha: f7c198a507331af0bef1f05ae13898d37399dc39
+  retrieved: true
+- type: manifest
+  path: isaac_ros_jetson_stats_services/CMakeLists.txt
+  blob_sha: 8f178491b467f042838b4f9424b98696bb7b455b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 33325
+    CMake: 1828
+- type: Git tree
+  status: captured
+  sha: c6c113b1dd909b9254216fa5f9a8ff82a4738d69
+  truncated: false
+- type: source_file
+  path: isaac_ros_jetson_stats/isaac_ros_jetson_stats/__init__.py
+  blob_sha: 5d3cc7441b00558d1052bae9176ebfebafe9c1ba
+  retrieved: true
+- type: source_file
+  path: isaac_ros_jetson_stats/isaac_ros_jetson_stats/ros2_jtop_node.py
+  blob_sha: c71a43dd34803a1de104f9a1b5c8370b67407a1d
+  retrieved: true
+- type: source_file
+  path: isaac_ros_jetson_stats/isaac_ros_jetson_stats/utils.py
+  blob_sha: 13dcb131703b7755177a380022f6d31edafd48bc
+  retrieved: true
+- type: source_file
+  path: isaac_ros_jetson_stats/launch/jtop.launch.py
+  blob_sha: fa27f1a9af1d614b0da8a8d51c0f3448a4ab9809
+  retrieved: true

@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:08:05+00:00'
+evidence_fingerprint: 69fa0d5fbe1207f338c8d6a4001d25527520187c9f0130d26e52b0e78d631759
+repository_metadata:
+  company: Baidu
+  account: xuperchain
+  full_name: xuperchain/xuper-sdk-go
+  repository_id: 220874635
+  url: https://github.com/xuperchain/xuper-sdk-go
+  description: Xuper-SDK is a powerful tool for the Go developers to access and use public network of XuperChain
+    easily and quickly.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-14T09:10:31Z'
+  stars: 43
+  readme_url: https://github.com/xuperchain/xuper-sdk-go/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ef9d47ede1fc755207996b784e59d7e69a677836
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - account/account.go
+  - account/account_test.go
+  - account/address_trans.go
+  - account/address_trans_test.go
+  repository_tree:
+    status: captured
+    sha: c264324273ff131a948e1170f9e6305a75539c08
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This SDK enables Go developers to build solutions that interact with open chain network of XuperChain.
+  why_used: Xuper-SDK is a powerful tool for the Go developers to access and use public network of XuperChain easily
+    and quickly.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/btcsuite/btcutil
+    - github.com/golang/protobuf
+    - github.com/hyperledger/burrow
+    - github.com/pkg/errors
+    - github.com/xuperchain/crypto
+    - github.com/xuperchain/xuperchain
+    - google.golang.org/grpc
+    - gopkg.in/yaml.v2
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: account/account.go,
+    account/account_test.go, account/address_trans.go, account/address_trans_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/xuperchain/xuper-sdk-go/blob/master/README.md
+  path: README.md
+  blob_sha: ef9d47ede1fc755207996b784e59d7e69a677836
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 076e63fb1e1c13a1108889040743fdfe7c232222
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 8770db3b25ac078a7e883d5909ce2f24a65a162b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 165221
+    Makefile: 367
+- type: Git tree
+  status: captured
+  sha: c264324273ff131a948e1170f9e6305a75539c08
+  truncated: false
+- type: source_file
+  path: account/account.go
+  blob_sha: bd18eb01c35b01d89204e46355270c478bac7281
+  retrieved: true
+- type: source_file
+  path: account/account_test.go
+  blob_sha: 8bf7cb6331b0c3ed9f536886ed5573070e117ef3
+  retrieved: true
+- type: source_file
+  path: account/address_trans.go
+  blob_sha: d41b3036949175a0bad0e55147150d0424f35cf2
+  retrieved: true
+- type: source_file
+  path: account/address_trans_test.go
+  blob_sha: ebf8ff112e51a41759adc6aeec97cbbb4460a4c7
+  retrieved: true

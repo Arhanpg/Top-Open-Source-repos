@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:22:33+00:00'
+evidence_fingerprint: 3e499890125d370864e8c2622910af975a3dd927c37aa42188bcae20df429180
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Cohere-on-AWS
+  repository_id: 814845234
+  url: https://github.com/aws-samples/Cohere-on-AWS
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-28T18:24:09Z'
+  stars: 27
+  readme_url: https://github.com/aws-samples/Cohere-on-AWS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e73673b0d206c6e15248d8a4201ec5ec76336ae6
+  manifest_paths:
+  - demo-pdf-processing/requirements.txt
+  - embed-model/multimodal_embed/embedv4_bedrock/requirements.txt
+  source_files_inspected:
+  - rag-recipes/financial-research-assistant/src/ui/web/app.js
+  - demo-pdf-processing/app.py
+  - rag-recipes/financial-research-assistant/src/lambdas/data_setup/handler.py
+  - rag-recipes/financial-research-assistant/src/lambdas/ingest_page/handler.py
+  repository_tree:
+    status: captured
+    sha: f2a8b82b7779217ab35ecf3ed13c7fb58f460411
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Welcome to the repository hosting example use of Cohere models on AWS! You will find a few folders within
+    this repository that give various examples. Open a PR if you would like to contribute! :twisted_rightwards_arrows:'
+  why_used: 'Welcome to the repository hosting example use of Cohere models on AWS! You will find a few folders
+    within this repository that give various examples. Open a PR if you would like to contribute! :twisted_rightwards_arrows:'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - PyMuPDF
+    - PyPDF2
+    - Werkzeug
+    - bedrock-agentcore
+    - bedrock-agentcore-starter-toolkit
+    - boto3
+    - cohere
+    - cohere-aws
+    - flask
+    - numpy
+    - python-dotenv
+    - setuptools
+    - strands-agents
+    - strands-agents-tools
+    - uv
+    - wheel
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rag-recipes/financial-research-assistant/src/ui/web/app.js,
+    demo-pdf-processing/app.py, rag-recipes/financial-research-assistant/src/lambdas/data_setup/handler.py, rag-recipes/financial-research-assistant/src/lambdas/ingest_page/handler.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Cohere-on-AWS/blob/main/README.md
+  path: README.md
+  blob_sha: e73673b0d206c6e15248d8a4201ec5ec76336ae6
+  retrieved: true
+- type: manifest
+  path: demo-pdf-processing/requirements.txt
+  blob_sha: 802b12f1cbe0aa793157c0c14e3137d30185d46e
+  retrieved: true
+- type: manifest
+  path: embed-model/multimodal_embed/embedv4_bedrock/requirements.txt
+  blob_sha: e0b1cf67ce0cf7ddac97ab5e19a85d3ff4527abe
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: f2a8b82b7779217ab35ecf3ed13c7fb58f460411
+  truncated: false
+- type: source_file
+  path: rag-recipes/financial-research-assistant/src/ui/web/app.js
+  blob_sha: 6e58ea95e56eb3a63557eb81afdd2915c4d422f7
+  retrieved: true
+- type: source_file
+  path: demo-pdf-processing/app.py
+  blob_sha: 9942e2f63ca72f1ef4595b50346967f354da629b
+  retrieved: true
+- type: source_file
+  path: rag-recipes/financial-research-assistant/src/lambdas/data_setup/handler.py
+  blob_sha: 5cdac9e376f6e0f4862544f881c72256932c079b
+  retrieved: true
+- type: source_file
+  path: rag-recipes/financial-research-assistant/src/lambdas/ingest_page/handler.py
+  blob_sha: 19e78641f9e2a6928a7e39a797b3397a638589cb
+  retrieved: true

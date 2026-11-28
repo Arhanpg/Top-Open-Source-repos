@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-11-28T07:15:17+00:00
+Updated: 2026-11-28T21:25:38+00:00
 
 ## Status counts
 
-- evidence_only: 28
+- evidence_only: 33
 
 ## Repository dossiers
 
@@ -35,6 +35,11 @@ Updated: 2026-11-28T07:15:17+00:00
 | afun-demos-218607748 | evidence_only | [afun-demos-218607748.md](afun-demos-218607748.md) | [afun-demos-218607748.yaml](afun-demos-218607748.yaml) |
 | agic-installer-assistant-527419290 | evidence_only | [agic-installer-assistant-527419290.md](agic-installer-assistant-527419290.md) | [agic-installer-assistant-527419290.yaml](agic-installer-assistant-527419290.yaml) |
 | ahs-appservicedotnet-169285878 | evidence_only | [ahs-appservicedotnet-169285878.md](ahs-appservicedotnet-169285878.md) | [ahs-appservicedotnet-169285878.yaml](ahs-appservicedotnet-169285878.yaml) |
+| ai-206429675 | evidence_only | [ai-206429675.md](ai-206429675.md) | [ai-206429675.yaml](ai-206429675.yaml) |
+| ai-chat-app-hack-731707118 | evidence_only | [ai-chat-app-hack-731707118.md](ai-chat-app-hack-731707118.md) | [ai-chat-app-hack-731707118.yaml](ai-chat-app-hack-731707118.yaml) |
+| ai-developer-plugin-for-eclipse-704975441 | evidence_only | [ai-developer-plugin-for-eclipse-704975441.md](ai-developer-plugin-for-eclipse-704975441.md) | [ai-developer-plugin-for-eclipse-704975441.yaml](ai-developer-plugin-for-eclipse-704975441.yaml) |
+| ai-engineering-coach-1231291764 | evidence_only | [ai-engineering-coach-1231291764.md](ai-engineering-coach-1231291764.md) | [ai-engineering-coach-1231291764.yaml](ai-engineering-coach-1231291764.yaml) |
+| ai-for-beginners-344190478 | evidence_only | [ai-for-beginners-344190478.md](ai-for-beginners-344190478.md) | [ai-for-beginners-344190478.yaml](ai-for-beginners-344190478.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

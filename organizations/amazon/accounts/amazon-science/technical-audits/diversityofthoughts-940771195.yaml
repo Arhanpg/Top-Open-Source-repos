@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:21:29+00:00'
+evidence_fingerprint: 7691e1ad927c69289c8c30dffa11fa617fe9c658ef6412c13af0a5fa0a0cd5b1
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/DiversityOfThoughts
+  repository_id: 940771195
+  url: https://github.com/amazon-science/DiversityOfThoughts
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-13T20:46:41Z'
+  stars: 12
+  readme_url: https://github.com/amazon-science/DiversityOfThoughts/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d3d55d9543f173695f1b31a525f157ae7dd4f611
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - dot.py
+  - dot_bank.py
+  - evaluate_leet_results.py
+  repository_tree:
+    status: captured
+    sha: 2e30ab71c80b8ca288c8148aba74b79981443478
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Shield: [![CC BY 4.0][cc-by-shield]][cc-by]'
+  why_used: 'Shield: [![CC BY 4.0][cc-by-shield]][cc-by]'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - anthropic
+    - astunparse
+    - beautifulsoup4
+    - boto3
+    - datasets
+    - gym
+    - jsonlines
+    - openai
+    - pytest
+    - python-leetcode
+    - requests
+    - scipy
+    - tenacity
+    - termcolor
+    - torch
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, dot.py, dot_bank.py,
+    evaluate_leet_results.py'
+  setup_and_usage:
+  - 'Usage: We provide a sample script example_run.sh. Provide the output directory by changing the value for --root_dir
+    and run:'
+  - 'Usage: * --max_iters: maximum depth of search tree'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/DiversityOfThoughts/blob/main/README.md
+  path: README.md
+  blob_sha: d3d55d9543f173695f1b31a525f157ae7dd4f611
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 194c626c732eeb6cad3ab0620b8c6063f86fe86a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 181095
+    Shell: 1695
+- type: Git tree
+  status: captured
+  sha: 2e30ab71c80b8ca288c8148aba74b79981443478
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: e6508086e6e2b76afda1c997204d55564469c833
+  retrieved: true
+- type: source_file
+  path: dot.py
+  blob_sha: 84886b05a559ea3ecc952f5a1b8d2dd62fd9da23
+  retrieved: true
+- type: source_file
+  path: dot_bank.py
+  blob_sha: 440f9f4e029e8672daa044cf16027ebff167345e
+  retrieved: true
+- type: source_file
+  path: evaluate_leet_results.py
+  blob_sha: 03a7c8ac47d562f953102a6c816cc1264b89293e
+  retrieved: true

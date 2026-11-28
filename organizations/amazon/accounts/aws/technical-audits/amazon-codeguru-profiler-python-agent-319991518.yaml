@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:11:05+00:00'
+evidence_fingerprint: c03103d969b09a0f372d60784e1b1305108caea964de078e348f325129bd6517
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-codeguru-profiler-python-agent
+  repository_id: 319991518
+  url: https://github.com/aws/amazon-codeguru-profiler-python-agent
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-12T13:58:49Z'
+  stars: 16
+  readme_url: https://github.com/aws/amazon-codeguru-profiler-python-agent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d1453f70e5a2fc54813270544c0b081f0a1f107f
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - codeguru_profiler_agent/__main__.py
+  - codeguru_profiler_agent/__init__.py
+  - codeguru_profiler_agent/agent_metadata/__init__.py
+  - codeguru_profiler_agent/agent_metadata/agent_debug_info.py
+  repository_tree:
+    status: captured
+    sha: e9cf0f0d4a225deb2e4c4787006a86f8baa77822
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'For more details, check the documentation: https://docs.aws.amazon.com/codeguru/latest/profiler-ug/what-is-codeguru-profiler.html'
+  why_used: 'For more details, check the documentation: https://docs.aws.amazon.com/codeguru/latest/profiler-ug/what-is-codeguru-profiler.html'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: codeguru_profiler_agent/__main__.py,
+    codeguru_profiler_agent/__init__.py, codeguru_profiler_agent/agent_metadata/__init__.py, codeguru_profiler_agent/agent_metadata/agent_debug_info.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-codeguru-profiler-python-agent/blob/main/README.md
+  path: README.md
+  blob_sha: d1453f70e5a2fc54813270544c0b081f0a1f107f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a6f42607bc1567e621df6a4065b3ad2f57ff82c0
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 375d13003f1593fe96e292d646e7fd858cb87cd2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 391920
+    Shell: 726
+- type: Git tree
+  status: captured
+  sha: e9cf0f0d4a225deb2e4c4787006a86f8baa77822
+  truncated: false
+- type: source_file
+  path: codeguru_profiler_agent/__main__.py
+  blob_sha: 3d5efd1307ce24a542b470ac8cc66c725603ea72
+  retrieved: true
+- type: source_file
+  path: codeguru_profiler_agent/__init__.py
+  blob_sha: ae946266ee4e4e8be2cf5fe8c1e80519befceef9
+  retrieved: true
+- type: source_file
+  path: codeguru_profiler_agent/agent_metadata/__init__.py
+  blob_sha: b6e690fd59145ce8900fd9ab8d8a996ee7d33834
+  retrieved: true
+- type: source_file
+  path: codeguru_profiler_agent/agent_metadata/agent_debug_info.py
+  blob_sha: b3f81129d8febf9b97e8d99dd83b47ff939d2d52
+  retrieved: true

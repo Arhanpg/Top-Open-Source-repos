@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:12:41+00:00'
+evidence_fingerprint: 6001145c69617d5491aaaf7f3705dc4c5816f70d2ebbdfeb43f626b529c8c7d9
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-aws-sagemaker-role-manager
+  repository_id: 633534476
+  url: https://github.com/cdklabs/cdk-aws-sagemaker-role-manager
+  description: Create roles and policies for ML Activities and ML Personas
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T08:32:26Z'
+  stars: 7
+  readme_url: https://github.com/cdklabs/cdk-aws-sagemaker-role-manager/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d458f9bf4d6ea87dd2ad90dc7c0486e512eed447
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/activity.ts
+  - src/persona.ts
+  - src/util.ts
+  repository_tree:
+    status: captured
+    sha: d3d33bcb431f9e7f080ad8efc662ca057c058b15
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ts import { Stack } from 'aws-cdk-lib'; import { Activity } from '@cdklabs/cdk-aws-sagemaker-role-manager';
+  why_used: Create roles and policies for ML Activities and ML Personas
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - aws-sdk
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/activity.ts,
+    src/persona.ts, src/util.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-aws-sagemaker-role-manager/blob/main/README.md
+  path: README.md
+  blob_sha: d458f9bf4d6ea87dd2ad90dc7c0486e512eed447
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e239d698bdf20549bf1a27fa01403fe97ebab580
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 88668
+- type: Git tree
+  status: captured
+  sha: d3d33bcb431f9e7f080ad8efc662ca057c058b15
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: fe2503f6ed15b76ad94dd9cdcc96c3300e48ede2
+  retrieved: true
+- type: source_file
+  path: src/activity.ts
+  blob_sha: 1a2d5fa8fcdef14d94e024fd8bbd9f00512b33b1
+  retrieved: true
+- type: source_file
+  path: src/persona.ts
+  blob_sha: c14c995d3514f1acb46221e50533ba6b464f8663
+  retrieved: true
+- type: source_file
+  path: src/util.ts
+  blob_sha: 9f362ee1ffc6b994c54aa7aa5e104a2bb1fc6659
+  retrieved: true

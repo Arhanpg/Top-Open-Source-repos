@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:01:53+00:00'
+evidence_fingerprint: 48edc9ce714e5bab17022c033511c0091e524fd7bced5c8cc983ba9f8436695c
+repository_metadata:
+  company: Amazon
+  account: freertos
+  full_name: FreeRTOS/Lab-Project-FreeRTOS-POSIX
+  repository_id: 222994620
+  url: https://github.com/FreeRTOS/Lab-Project-FreeRTOS-POSIX
+  description: This repository contains FreeRTOS+POSIX source code, which could be consumed as a submodule.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-08T19:57:37Z'
+  stars: 145
+  readme_url: https://github.com/FreeRTOS/Lab-Project-FreeRTOS-POSIX/blob/main/README.md
+  readme_path: README.md
+  readme_sha: be6b57b063210c7c8d952d9a530272b4de110afe
+  manifest_paths:
+  - test/posix_build_test/CMakeLists.txt
+  source_files_inspected:
+  - FreeRTOS-Plus-POSIX/include/FreeRTOS_POSIX.h
+  - FreeRTOS-Plus-POSIX/include/FreeRTOS_POSIX_internal.h
+  - FreeRTOS-Plus-POSIX/include/FreeRTOS_POSIX_types.h
+  - FreeRTOS-Plus-POSIX/include/portable/espressif/esp32_devkitc_esp_wrover_kit/FreeRTOS_POSIX_portable.h
+  repository_tree:
+    status: captured
+    sha: 6a4a4247b5b2f40bc34ee367d77cc1d888c88a6f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Portable Operating System Interface (POSIX) is a family of standards specified by the IEEE Computer
+    Society for maintaining compatibility between operating systems. FreeRTOS+POSIX implements *a small subset*
+    of the POSIX threading API. This subset allows application developers familiar with POSIX API to develop a FreeRTOS
+    application using POSIX like threading primitives. FreeRTOS+POSIX does not implement more than 80% of the POSIX
+    API. Therefore, an existing POSIX compliant application or a POSIX compliant library cannot be ported to run
+    on FreeRTOS Kernel using only this wrapper.
+  why_used: This repository contains FreeRTOS+POSIX source code, which could be consumed as a submodule.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: FreeRTOS-Plus-POSIX/include/FreeRTOS_POSIX.h,
+    FreeRTOS-Plus-POSIX/include/FreeRTOS_POSIX_internal.h, FreeRTOS-Plus-POSIX/include/FreeRTOS_POSIX_types.h, FreeRTOS-Plus-POSIX/include/portable/espressif/esp32_devkitc_esp_wrover_kit/FreeRTOS_POSIX_portable.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/FreeRTOS/Lab-Project-FreeRTOS-POSIX/blob/main/README.md
+  path: README.md
+  blob_sha: be6b57b063210c7c8d952d9a530272b4de110afe
+  retrieved: true
+- type: manifest
+  path: test/posix_build_test/CMakeLists.txt
+  blob_sha: 6f50e2b64a27b1018c382b9181727bff9a3e5cf3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 233867
+    CMake: 1587
+- type: Git tree
+  status: captured
+  sha: 6a4a4247b5b2f40bc34ee367d77cc1d888c88a6f
+  truncated: false
+- type: source_file
+  path: FreeRTOS-Plus-POSIX/include/FreeRTOS_POSIX.h
+  blob_sha: d93870923e943e5c19a22aa6305a2efda36b587c
+  retrieved: true
+- type: source_file
+  path: FreeRTOS-Plus-POSIX/include/FreeRTOS_POSIX_internal.h
+  blob_sha: 3098f2b103d5de77cd7631140acb1e05359ef6cd
+  retrieved: true
+- type: source_file
+  path: FreeRTOS-Plus-POSIX/include/FreeRTOS_POSIX_types.h
+  blob_sha: 3b45b8d3fa2708eb8032b5b48afaed495dd4198b
+  retrieved: true
+- type: source_file
+  path: FreeRTOS-Plus-POSIX/include/portable/espressif/esp32_devkitc_esp_wrover_kit/FreeRTOS_POSIX_portable.h
+  blob_sha: c187043b34f611d7b77e6218c02cf18fa4c79f3b
+  retrieved: true

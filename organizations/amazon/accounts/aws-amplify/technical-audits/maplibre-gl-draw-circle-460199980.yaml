@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:16:33+00:00'
+evidence_fingerprint: 310e16100b6df163f941b1bb92a1a2a06a5e1f5d532c7cb36fc3358c9adc7106
+repository_metadata:
+  company: Amazon
+  account: aws-amplify
+  full_name: aws-amplify/maplibre-gl-draw-circle
+  repository_id: 460199980
+  url: https://github.com/aws-amplify/maplibre-gl-draw-circle
+  description: Supports drawing/editing a circle on a Mapbox map.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-17T22:49:45Z'
+  stars: 17
+  readme_url: https://github.com/aws-amplify/maplibre-gl-draw-circle/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 98092073da93e76b5d7695ca3414bdd795180a1a
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.js
+  - lib/modes/CircleMode.js
+  - lib/modes/DirectModeOverride.js
+  - lib/modes/DragCircleMode.js
+  repository_tree:
+    status: captured
+    sha: 20f02fab227c163fbd2f1c5f6672ab8ad4754bf6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package was forked from mapbox-gl-draw-circle. We originally reached out to @iamanvesh about working
+    together and received no response but are still open to doing so moving forward!
+  why_used: Supports drawing/editing a circle on a Mapbox map.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@mapbox/mapbox-gl-draw'
+    - '@turf/along'
+    - '@turf/circle'
+    - '@turf/distance'
+    - '@turf/helpers'
+    - '@turf/length'
+    - jest
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, lib/modes/CircleMode.js,
+    lib/modes/DirectModeOverride.js, lib/modes/DragCircleMode.js'
+  setup_and_usage:
+  - 'Installation: npm install maplibre-gl-draw-circle'
+  - 'Installation: } from ''maplibre-gl-draw-circle'';'
+  - 'Installation: // userProperties has to be enabled'
+  - 'Installation: const draw = new MapboxDraw({'
+  - 'Installation: defaultMode: "draw_circle",'
+  - 'Installation: userProperties: true,'
+  - 'Installation: draw_circle : CircleMode,'
+  - 'Installation: drag_circle : DragCircleMode,'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-amplify/maplibre-gl-draw-circle/blob/main/README.md
+  path: README.md
+  blob_sha: 98092073da93e76b5d7695ca3414bdd795180a1a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2fc4f507518eda544ac0ebbc377bee9225a3f4b9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 44982
+- type: Git tree
+  status: captured
+  sha: 20f02fab227c163fbd2f1c5f6672ab8ad4754bf6
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: 2522b7437ea134134fc55202d5880a071dc88c67
+  retrieved: true
+- type: source_file
+  path: lib/modes/CircleMode.js
+  blob_sha: 7a1f529c41d0960bf7c629cad6f514fab782b2cf
+  retrieved: true
+- type: source_file
+  path: lib/modes/DirectModeOverride.js
+  blob_sha: e14556192e447dbfe042804d17893b6e861336a0
+  retrieved: true
+- type: source_file
+  path: lib/modes/DragCircleMode.js
+  blob_sha: c9d1f90c81442f668f03745928ecd5a8807da9c3
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — swiftlang
 
-Updated: 2026-11-28T07:15:17+00:00
+Updated: 2026-11-28T21:25:40+00:00
 
 ## Status counts
 
-- evidence_only: 28
+- evidence_only: 33
 
 ## Repository dossiers
 
@@ -38,3 +38,8 @@ Updated: 2026-11-28T07:15:17+00:00
 | swift-corelibs-libdispatch-45863965 | evidence_only | [swift-corelibs-libdispatch-45863965.md](swift-corelibs-libdispatch-45863965.md) | [swift-corelibs-libdispatch-45863965.yaml](swift-corelibs-libdispatch-45863965.yaml) |
 | swift-corelibs-xctest-45864027 | evidence_only | [swift-corelibs-xctest-45864027.md](swift-corelibs-xctest-45864027.md) | [swift-corelibs-xctest-45864027.yaml](swift-corelibs-xctest-45864027.yaml) |
 | swift-crashlog-processing-1279354226 | evidence_only | [swift-crashlog-processing-1279354226.md](swift-crashlog-processing-1279354226.md) | [swift-crashlog-processing-1279354226.yaml](swift-crashlog-processing-1279354226.yaml) |
+| swift-docc-387531333 | evidence_only | [swift-docc-387531333.md](swift-docc-387531333.md) | [swift-docc-387531333.yaml](swift-docc-387531333.yaml) |
+| swift-docc-plugin-428449354 | evidence_only | [swift-docc-plugin-428449354.md](swift-docc-plugin-428449354.md) | [swift-docc-plugin-428449354.yaml](swift-docc-plugin-428449354.yaml) |
+| swift-docc-render-387532899 | evidence_only | [swift-docc-render-387532899.md](swift-docc-render-387532899.md) | [swift-docc-render-387532899.yaml](swift-docc-render-387532899.yaml) |
+| swift-docc-render-artifact-417578854 | evidence_only | [swift-docc-render-artifact-417578854.md](swift-docc-render-artifact-417578854.md) | [swift-docc-render-artifact-417578854.yaml](swift-docc-render-artifact-417578854.yaml) |
+| swift-docc-symbolkit-387533186 | evidence_only | [swift-docc-symbolkit-387533186.md](swift-docc-symbolkit-387533186.md) | [swift-docc-symbolkit-387533186.yaml](swift-docc-symbolkit-387533186.yaml) |

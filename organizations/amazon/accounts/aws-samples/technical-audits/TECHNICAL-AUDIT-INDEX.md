@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-11-28T07:15:18+00:00
+Updated: 2026-11-28T21:25:39+00:00
 
 ## Status counts
 
-- evidence_only: 29
+- evidence_only: 31
 
 ## Repository dossiers
 
@@ -38,4 +38,6 @@ Updated: 2026-11-28T07:15:18+00:00
 | building-a-connected-car-physical-prototype-with-aws-iot-services-811285966 | evidence_only | [building-a-connected-car-physical-prototype-with-aws-iot-services-811285966.md](building-a-connected-car-physical-prototype-with-aws-iot-services-811285966.md) | [building-a-connected-car-physical-prototype-with-aws-iot-services-811285966.yaml](building-a-connected-car-physical-prototype-with-aws-iot-services-811285966.yaml) |
 | centralize-best-practice-recommendations-for-your-cloud-operations-874961326 | evidence_only | [centralize-best-practice-recommendations-for-your-cloud-operations-874961326.md](centralize-best-practice-recommendations-for-your-cloud-operations-874961326.md) | [centralize-best-practice-recommendations-for-your-cloud-operations-874961326.yaml](centralize-best-practice-recommendations-for-your-cloud-operations-874961326.yaml) |
 | china-cloudfront-ssl-plugin-804796069 | evidence_only | [china-cloudfront-ssl-plugin-804796069.md](china-cloudfront-ssl-plugin-804796069.md) | [china-cloudfront-ssl-plugin-804796069.yaml](china-cloudfront-ssl-plugin-804796069.yaml) |
+| cloudinstanceoptimizer-853437465 | evidence_only | [cloudinstanceoptimizer-853437465.md](cloudinstanceoptimizer-853437465.md) | [cloudinstanceoptimizer-853437465.yaml](cloudinstanceoptimizer-853437465.yaml) |
+| cohere-on-aws-814845234 | evidence_only | [cohere-on-aws-814845234.md](cohere-on-aws-814845234.md) | [cohere-on-aws-814845234.yaml](cohere-on-aws-814845234.yaml) |
 | github-171341693 | evidence_only | [github-171341693.md](github-171341693.md) | [github-171341693.yaml](github-171341693.yaml) |

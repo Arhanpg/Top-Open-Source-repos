@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:07:41+00:00'
+evidence_fingerprint: 31c480c8e8f60f3ae26d2ddd58438b329561868111c93215e5661acc7992f97d
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-docc-plugin
+  repository_id: 428449354
+  url: https://github.com/swiftlang/swift-docc-plugin
+  description: Swift Package Manager command plugin for Swift-DocC
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T22:36:18Z'
+  stars: 385
+  readme_url: https://github.com/swiftlang/swift-docc-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 25cdcd24e7e9500ee18f91bc9c1e1b4f706b3d19
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - IntegrationTests/Package.swift
+  - Package.swift
+  - Plugins/SharedPackagePluginExtensions/ArgumentExtractor+extractSpecifiedTargets.swift
+  - Plugins/SharedPackagePluginExtensions/PackageExtensions.swift
+  repository_tree:
+    status: captured
+    sha: fa8a11371be2b714d275d697316cdcb0e43a8e37
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Swift-DocC plugin is a Swift Package Manager command plugin that supports building documentation
+    for SwiftPM libraries and executables.
+  why_used: Swift Package Manager command plugin for Swift-DocC
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: IntegrationTests/Package.swift,
+    Package.swift, Plugins/SharedPackagePluginExtensions/ArgumentExtractor+extractSpecifiedTargets.swift, Plugins/SharedPackagePluginExtensions/PackageExtensions.swift'
+  setup_and_usage:
+  - 'Usage: the plugin''s documentation'
+  - 'Usage: for more detailed usage instructions.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-docc-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: 25cdcd24e7e9500ee18f91bc9c1e1b4f706b3d19
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: db56bf5f9698c6e9d1fcc3b2871767c43e9deaa6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 343615
+    Shell: 9435
+    Dockerfile: 361
+- type: Git tree
+  status: captured
+  sha: fa8a11371be2b714d275d697316cdcb0e43a8e37
+  truncated: false
+- type: source_file
+  path: IntegrationTests/Package.swift
+  blob_sha: 6743f883fb0e165e183474dd3adab9be085ee10e
+  retrieved: true
+- type: source_file
+  path: Package.swift
+  blob_sha: ef103c9772aaef64368c0456f320fc9285411df5
+  retrieved: true
+- type: source_file
+  path: Plugins/SharedPackagePluginExtensions/ArgumentExtractor+extractSpecifiedTargets.swift
+  blob_sha: 135039ac46bd6cf0eefd977f6e4f51104b9c441f
+  retrieved: true
+- type: source_file
+  path: Plugins/SharedPackagePluginExtensions/PackageExtensions.swift
+  blob_sha: f414e184f4fafbdd96db9d5fe9abc904cff4419e
+  retrieved: true

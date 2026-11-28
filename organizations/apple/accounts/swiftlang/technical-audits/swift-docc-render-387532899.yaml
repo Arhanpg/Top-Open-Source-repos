@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:13:05+00:00'
+evidence_fingerprint: 55238bf085648979e4ca420909f8087ebc140f25572a348808663ba60e32065c
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-docc-render
+  repository_id: 387532899
+  url: https://github.com/swiftlang/swift-docc-render
+  description: Web renderer for Swift-DocC documentation.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T21:29:02Z'
+  stars: 371
+  readme_url: https://github.com/swiftlang/swift-docc-render/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6d4b18f6e4fd85716f032af90ba19cecd32c456a
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/directives/index.js
+  - src/lang/index.js
+  - index.js
+  - app/main.js
+  repository_tree:
+    status: captured
+    sha: 258bf62d346454a23c593cfc6f09572b25e0f0c1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Swift-DocC-Render is a web Single Page Application (SPA) powered by Vue.js for creating rich code documentation
+    websites. Pages and content are generated using render JSON data from DocC. It comes with a well suited design
+    for documentation websites. SPAs are web apps that render dynamically at runtime entirely in the browser, using
+    JavaScript.
+  why_used: Web renderer for Swift-DocC documentation.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Vue
+    - SCSS
+    - Shell
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@apple/highlightjs-pkl'
+    - '@babel/core'
+    - '@babel/eslint-parser'
+    - '@vue/cli-plugin-babel'
+    - '@vue/cli-plugin-eslint'
+    - '@vue/cli-plugin-unit-jest'
+    - '@vue/cli-service'
+    - '@vue/eslint-config-airbnb'
+    - '@vue/test-utils'
+    - '@vue/vue2-jest'
+    - babel-jest
+    - core-js
+    - css.escape
+    - eslint
+    - eslint-plugin-import
+    - eslint-plugin-vue
+    - eslint-plugin-vuejs-accessibility
+    - highlight.js
+    - html-loader
+    - intersection-observer
+    - jest
+    - portal-vue
+    - sass
+    - sass-loader
+    - tree-sitter
+    - tree-sitter-javascript
+    - tree-sitter-jsdoc
+    - tree-sitter-vue
+    - vue
+    - vue-i18n
+    - vue-router
+    - vue-template-compiler
+    - vue-virtual-scroller
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/directives/index.js,
+    src/lang/index.js, index.js, app/main.js'
+  setup_and_usage:
+  - 'Getting Started: > Note: requires Node.js v22.17.0'
+  - 'Getting Started: > and npm v10.9.2. An easy way to set these up is to install'
+  - 'Getting Started: > nvm and run nvm install from within the Swift-DocC-Render'
+  - 'Getting Started: > repository. To use these versions as the default, add --default to the installation command.'
+  - 'Getting Started: 1. **Download this repository and go to its folder**'
+  - 'Getting Started: git clone https://github.com/swiftlang/swift-docc-render.git'
+  - 'Getting Started: 2. **Install dependencies**'
+  - 'Getting Started: 3. **Run a local server with hot reload at localhost:8080**'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-docc-render/blob/main/README.md
+  path: README.md
+  blob_sha: 6d4b18f6e4fd85716f032af90ba19cecd32c456a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b9507187697cd60ae8234cc6ea48bb12143d8428
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1681811
+    Vue: 828816
+    SCSS: 88815
+    Shell: 8009
+    Python: 6108
+    HTML: 2473
+- type: Git tree
+  status: captured
+  sha: 258bf62d346454a23c593cfc6f09572b25e0f0c1
+  truncated: false
+- type: source_file
+  path: src/directives/index.js
+  blob_sha: 83de725b6211ca185d9bb22d8905fb468d394c4c
+  retrieved: true
+- type: source_file
+  path: src/lang/index.js
+  blob_sha: 3a5234022ec4af4b5081025f100d2eda013f807b
+  retrieved: true
+- type: source_file
+  path: index.js
+  blob_sha: 7abf100737dfc9d956e22fc2651c1ab7ea8299ee
+  retrieved: true
+- type: source_file
+  path: app/main.js
+  blob_sha: e0d92cfd564168a171571252c183596d6b525233
+  retrieved: true

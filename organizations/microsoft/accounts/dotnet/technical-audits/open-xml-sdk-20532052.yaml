@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:24:09+00:00'
+evidence_fingerprint: e85032d92325ec8aed494941c00bca0f6ae807de2e51f3a5976978dd57128320
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/Open-XML-SDK
+  repository_id: 20532052
+  url: https://github.com/dotnet/Open-XML-SDK
+  description: Open XML SDK by Microsoft
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T19:32:28Z'
+  stars: 4624
+  readme_url: https://github.com/dotnet/Open-XML-SDK/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 017de9265c0f1e561ee5c756ea3377edeb1492d2
+  manifest_paths: []
+  source_files_inspected:
+  - src/common/System/Collections/Concurrent/ConcurrentDictionary.cs
+  - src/common/System/Collections/Generic/IReadOnlyCollection.cs
+  - src/common/System/Collections/Generic/IReadOnlyDictionary.cs
+  - src/common/System/Diagnostics/CodeAnalysis/ExperimentalAttribute.cs
+  repository_tree:
+    status: captured
+    sha: 5ba79532bc9171ef759cf3155130aabaa8938de7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Open XML SDK ============
+  why_used: Open XML SDK by Microsoft
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/common/System/Collections/Concurrent/ConcurrentDictionary.cs,
+    src/common/System/Collections/Generic/IReadOnlyCollection.cs, src/common/System/Collections/Generic/IReadOnlyDictionary.cs,
+    src/common/System/Diagnostics/CodeAnalysis/ExperimentalAttribute.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: - On .NET Core and .NET 5 and following, ZIP packages do not have a way to stream data. Thus,
+    the working set can explode in certain situations. This is a known issue.'
+  - 'Known Issues: - On .NET Framework, an IsolatedStorageException may be thrown under certain circumstances. This
+    generally occurs when manipulating a large document in an environment with an AppDomain that does not have enough
+    evidence. A sample with a workaround is available here.'
+  - 'Reporting security issues and security bugs: Security issues and bugs should be reported privately, via email,
+    to the Microsoft Security Response Center (MSRC) secure@microsoft.com. You should receive a response within
+    24 hours. If for some reason you do not, please follow up via email to ensure we received your original message.
+    Further information, including the MSRC PGP key, can be found i'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/Open-XML-SDK/blob/main/README.md
+  path: README.md
+  blob_sha: 017de9265c0f1e561ee5c756ea3377edeb1492d2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 40219713
+- type: Git tree
+  status: captured
+  sha: 5ba79532bc9171ef759cf3155130aabaa8938de7
+  truncated: false
+- type: source_file
+  path: src/common/System/Collections/Concurrent/ConcurrentDictionary.cs
+  blob_sha: 0b1ad840ebabe56669b33a4a2d936370004f42fa
+  retrieved: true
+- type: source_file
+  path: src/common/System/Collections/Generic/IReadOnlyCollection.cs
+  blob_sha: f039354f7b3da794c44c6df20f694e24462d649f
+  retrieved: true
+- type: source_file
+  path: src/common/System/Collections/Generic/IReadOnlyDictionary.cs
+  blob_sha: 0b0da27729789d0953d566fc2e14617555a11bd7
+  retrieved: true
+- type: source_file
+  path: src/common/System/Diagnostics/CodeAnalysis/ExperimentalAttribute.cs
+  blob_sha: 0e37b513ce33162399b74b4f694bf958d66f5d74
+  retrieved: true

@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:23:45+00:00'
+evidence_fingerprint: ebf0f3649f1d883da9d8724730bd70dfc2d28550ea67ab4f836ebc17e500cafe
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/Paddle-iluvatar
+  repository_id: 1150456403
+  url: https://github.com/PaddlePaddle/Paddle-iluvatar
+  description: PaddlePaddle for Iluvatar GPU
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T02:19:23Z'
+  stars: 1
+  readme_url: https://github.com/PaddlePaddle/Paddle-iluvatar/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: eb9ce2082b1476ecbc7c12a2a3b8e408fa5d568c
+  manifest_paths:
+  - CMakeLists.txt
+  - cinn/CMakeLists.txt
+  - tests/CMakeLists.txt
+  - tests/rnn/CMakeLists.txt
+  source_files_inspected:
+  - build_inc.sh
+  - build_paddle.sh
+  - cinn/cinn_interface.cc
+  - cinn/cinn_interface.h
+  repository_tree:
+    status: captured
+    sha: 20a8c132168184f1da647b5e1cb4c630ae5e64aa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文
+  why_used: PaddlePaddle for Iluvatar GPU
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - Python
+    - C++
+    - CMake
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build_inc.sh, build_paddle.sh,
+    cinn/cinn_interface.cc, cinn/cinn_interface.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/Paddle-iluvatar/blob/develop/README.md
+  path: README.md
+  blob_sha: eb9ce2082b1476ecbc7c12a2a3b8e408fa5d568c
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 84e84996f15632305ab96f5388131a2164011b17
+  retrieved: true
+- type: manifest
+  path: cinn/CMakeLists.txt
+  blob_sha: 0638446b75862d695eefa46d5ac1d4deab7e2d4f
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 4fa2f4c7ba614ce1fb06ba01ef152522d04101a1
+  retrieved: true
+- type: manifest
+  path: tests/rnn/CMakeLists.txt
+  blob_sha: 9a6347748fc61fb208a746ad9f4003bc258ba61a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 1065288
+    Python: 967350
+    C++: 722193
+    CMake: 59868
+    Shell: 23877
+    C: 3724
+- type: Git tree
+  status: captured
+  sha: 20a8c132168184f1da647b5e1cb4c630ae5e64aa
+  truncated: false
+- type: source_file
+  path: build_inc.sh
+  blob_sha: f20759463e8d2b7e7aaa7dd0d1b43a2b37d4e6e2
+  retrieved: true
+- type: source_file
+  path: build_paddle.sh
+  blob_sha: a30ebaf19c37aaf9a9b4aebed135f0c42bbdaf64
+  retrieved: true
+- type: source_file
+  path: cinn/cinn_interface.cc
+  blob_sha: f1456e5cbd0fed87b1c39ca1d9b7ee35d151a778
+  retrieved: true
+- type: source_file
+  path: cinn/cinn_interface.h
+  blob_sha: cf2b045fd7476a8db83a2934c9fd68bf86ea3126
+  retrieved: true

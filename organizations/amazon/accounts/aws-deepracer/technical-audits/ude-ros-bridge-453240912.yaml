@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:00:35+00:00'
+evidence_fingerprint: 9761d77991e87ee0c1328c8ca37abbfdbbb0b839ff9e9d4b4a19a176eb6095f8
+repository_metadata:
+  company: Amazon
+  account: aws-deepracer
+  full_name: aws-deepracer/ude-ros-bridge
+  repository_id: 453240912
+  url: https://github.com/aws-deepracer/ude-ros-bridge
+  description: A bridge implementation of Unified Distributed Environment (UDE) to provide the integration between
+    UDE and ROS.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-07-22T17:09:18Z'
+  stars: 2
+  readme_url: https://github.com/aws-deepracer/ude-ros-bridge/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 40f6664f91005ee1678499b18be6954e9678e902
+  manifest_paths:
+  - ude_ros_env/CMakeLists.txt
+  - ude_ros_env/setup.py
+  - ude_ros_msgs/CMakeLists.txt
+  - ude_ros_server/CMakeLists.txt
+  - ude_ros_server/setup.py
+  source_files_inspected:
+  - ude_ros_env/pytest_runner.py
+  - ude_ros_env/setup.py
+  - ude_ros_env/ude_ros_env/__init__.py
+  - ude_ros_env/ude_ros_env/constants.py
+  repository_tree:
+    status: captured
+    sha: af0b8b426950361f4bee7c00735362325f90e772
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The UDE ROS Bridge package is a bridge implementation of the Unified Distributed Environment (UDE) that
+    provides integration between UDE and ROS.
+  why_used: A bridge implementation of Unified Distributed Environment (UDE) to provide the integration between
+    UDE and ROS.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ude_ros_env/pytest_runner.py,
+    ude_ros_env/setup.py, ude_ros_env/ude_ros_env/__init__.py, ude_ros_env/ude_ros_env/constants.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-deepracer/ude-ros-bridge/blob/main/README.md
+  path: README.md
+  blob_sha: 40f6664f91005ee1678499b18be6954e9678e902
+  retrieved: true
+- type: manifest
+  path: ude_ros_env/CMakeLists.txt
+  blob_sha: 566a04f13c307fcf36b131f048f0840c4c977cf5
+  retrieved: true
+- type: manifest
+  path: ude_ros_env/setup.py
+  blob_sha: 61cf4ea666c2afd441ac7d4a6b53ae6d2b5ba05a
+  retrieved: true
+- type: manifest
+  path: ude_ros_msgs/CMakeLists.txt
+  blob_sha: 8836969f97129dee36e29646fd790ff3ce544cd6
+  retrieved: true
+- type: manifest
+  path: ude_ros_server/CMakeLists.txt
+  blob_sha: 926bca9a87994c2391abcd1cd70e61947a44f505
+  retrieved: true
+- type: manifest
+  path: ude_ros_server/setup.py
+  blob_sha: 8f6a7aa809b97fcdf10eef89dd4f59c9875b62c5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 153657
+    CMake: 1512
+- type: Git tree
+  status: captured
+  sha: af0b8b426950361f4bee7c00735362325f90e772
+  truncated: false
+- type: source_file
+  path: ude_ros_env/pytest_runner.py
+  blob_sha: c40ee88d2df2bb77a8088baf0cb0bc0e4e20a605
+  retrieved: true
+- type: source_file
+  path: ude_ros_env/setup.py
+  blob_sha: 61cf4ea666c2afd441ac7d4a6b53ae6d2b5ba05a
+  retrieved: true
+- type: source_file
+  path: ude_ros_env/ude_ros_env/__init__.py
+  blob_sha: 7667d98b62ea0ac8b59af56213b09c6e2b0eaae9
+  retrieved: true
+- type: source_file
+  path: ude_ros_env/ude_ros_env/constants.py
+  blob_sha: 9f241dfa5d3f6089b78f727e77e81501c14e4ffa
+  retrieved: true

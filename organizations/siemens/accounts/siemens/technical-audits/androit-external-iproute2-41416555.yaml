@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:04:38+00:00'
+evidence_fingerprint: c590c6e833cb0b44e3c0fc4363f9354d408d5a5b64043feb09a16db2f7fee7d7
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/androit_external_iproute2
+  repository_id: 41416555
+  url: https://github.com/siemens/androit_external_iproute2
+  description: 'Androit: slightly extended tc tool'
+  default_branch: cm-10.2-androit
+  license_spdx: GPL-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2015-08-26T09:24:16Z'
+  stars: 0
+  readme_url: https://github.com/siemens/androit_external_iproute2/blob/cm-10.2-androit/README
+  readme_path: README
+  readme_sha: 7d54bd2d4d7c81ed20f968c4b81391fd85574450
+  manifest_paths:
+  - Makefile
+  - doc/Makefile
+  - genl/Makefile
+  - ip/Makefile
+  - lib/Makefile
+  - misc/Makefile
+  source_files_inspected:
+  - lib/dnet_ntop.c
+  - lib/dnet_pton.c
+  - lib/inet_proto.c
+  - lib/ipx_ntop.c
+  repository_tree:
+    status: captured
+    sha: b984fed5e4734b0b941a868b4ebf3a0dccab54f5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Primary site is: http://developer.osdl.org/dev/iproute2'
+  why_used: 'Androit: slightly extended tc tool'
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Groff
+    - Makefile
+    - Shell
+    - Yacc
+    - Lex
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/dnet_ntop.c, lib/dnet_pton.c,
+    lib/inet_proto.c, lib/ipx_ntop.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/androit_external_iproute2/blob/cm-10.2-androit/README
+  path: README
+  blob_sha: 7d54bd2d4d7c81ed20f968c4b81391fd85574450
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 77a85c6e6071c81bdf1f7bd9903ff86817d5b020
+  retrieved: true
+- type: manifest
+  path: doc/Makefile
+  blob_sha: 84836a28b5f7a360ba66c69d3bfff652d90487a7
+  retrieved: true
+- type: manifest
+  path: genl/Makefile
+  blob_sha: 44bb83cd05865a5b5ead66b7cba16a7134a68ea8
+  retrieved: true
+- type: manifest
+  path: ip/Makefile
+  blob_sha: 2f223ca63c963339af195c8643c2f3100f985e04
+  retrieved: true
+- type: manifest
+  path: lib/Makefile
+  blob_sha: da2f0fcbe85b0dead52e2e526bd864ed2ab1d121
+  retrieved: true
+- type: manifest
+  path: misc/Makefile
+  blob_sha: 8c25381571b57b9616672b84bfab844506be289f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 1205209
+    Groff: 19018
+    Makefile: 16838
+    Shell: 10064
+    Yacc: 6984
+    Lex: 3396
+- type: Git tree
+  status: captured
+  sha: b984fed5e4734b0b941a868b4ebf3a0dccab54f5
+  truncated: false
+- type: source_file
+  path: lib/dnet_ntop.c
+  blob_sha: 507a7eb8e5f68896083286eb057894bc60899fc3
+  retrieved: true
+- type: source_file
+  path: lib/dnet_pton.c
+  blob_sha: 73857562be0243c45b6b2ab175a4a201d2e230f5
+  retrieved: true
+- type: source_file
+  path: lib/inet_proto.c
+  blob_sha: a55e0e7ba3239eee32e87878f47ce458710f3087
+  retrieved: true
+- type: source_file
+  path: lib/ipx_ntop.c
+  blob_sha: 7b6d728d938c133a0839a323152988b94cda9774
+  retrieved: true

@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:03:10+00:00'
+evidence_fingerprint: ad6c5a34c4e0a4871ae31cefcf8c8831a386095b04ceabeb2cb36ba1727eb811
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/DCGM
+  repository_id: 321811880
+  url: https://github.com/NVIDIA/DCGM
+  description: NVIDIA Data Center GPU Manager (DCGM) is a project for gathering telemetry and measuring the health
+    of NVIDIA GPUs
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T23:58:15Z'
+  stars: 820
+  readme_url: https://github.com/NVIDIA/DCGM/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5cbb2a059163df5f5ee6c8c7cff64a524f31725d
+  manifest_paths:
+  - Cargo.toml
+  - CMakeLists.txt
+  - common/CMakeLists.txt
+  - config-files/CMakeLists.txt
+  - data/CMakeLists.txt
+  - dcgm_stub/CMakeLists.txt
+  source_files_inspected:
+  - hostengine/src/main.cpp
+  - nvvs/plugin_src/cpu_sdc/src/lib.rs
+  - rust/child-process/src/lib.rs
+  - rust/dcgm-bindgen/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: c15875476418b28b3610903dfcc7dca4baf277bd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: =======================
+  why_used: NVIDIA Data Center GPU Manager (DCGM) is a project for gathering telemetry and measuring the health
+    of NVIDIA GPUs
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Python
+    - CMake
+    - Rust
+    - Shell
+    - Cuda
+    - Dockerfile
+    - HCL
+    - Awk
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Cargo manifest
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hostengine/src/main.cpp,
+    nvvs/plugin_src/cpu_sdc/src/lib.rs, rust/child-process/src/lib.rs, rust/dcgm-bindgen/src/lib.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Reporting Security Issues: We ask that all community members and users of DCGM follow the standard Nvidia process
+    for reporting security vulnerabilities. This process is documented at the NVIDIA Product Security website.'
+  - 'Reporting Security Issues: Following the process will result in any needed CVE being created as well as appropriate
+    notifications being communicated'
+  - 'Reporting Security Issues: to the entire DCGM community.'
+  - 'Reporting Security Issues: Please refer to the policies listed there to answer questions related to reporting
+    security issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/DCGM/blob/master/README.md
+  path: README.md
+  blob_sha: 5cbb2a059163df5f5ee6c8c7cff64a524f31725d
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 7f2f8c802d9a726eccacf65be64503585c823995
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 2e3ee61540250a8076fc1706ada0c7984063a339
+  retrieved: true
+- type: manifest
+  path: common/CMakeLists.txt
+  blob_sha: f7665d924bc0a51e497b69786b7ea1b4dd02cb2e
+  retrieved: true
+- type: manifest
+  path: config-files/CMakeLists.txt
+  blob_sha: a7cbb415c6041efb63283392d32905ada4d81521
+  retrieved: true
+- type: manifest
+  path: data/CMakeLists.txt
+  blob_sha: 3b4ac2999e90c6bf0f379b2fe7df89e952721a0d
+  retrieved: true
+- type: manifest
+  path: dcgm_stub/CMakeLists.txt
+  blob_sha: f2374c61015b1222dfe3bd9cba108c23f1137e57
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 18571533
+    C: 4537612
+    Python: 3634960
+    CMake: 363132
+    Rust: 313123
+    Shell: 139314
+    Cuda: 38886
+    Dockerfile: 30028
+    HCL: 2036
+    Awk: 1929
+- type: Git tree
+  status: captured
+  sha: c15875476418b28b3610903dfcc7dca4baf277bd
+  truncated: false
+- type: source_file
+  path: hostengine/src/main.cpp
+  blob_sha: ce290004602e1f365108128e2ef00eb7e8ecdd06
+  retrieved: true
+- type: source_file
+  path: nvvs/plugin_src/cpu_sdc/src/lib.rs
+  blob_sha: 79657a89b4deeede00910bbad383049e2f62239c
+  retrieved: true
+- type: source_file
+  path: rust/child-process/src/lib.rs
+  blob_sha: d76e7c2e05baa1e566220d6e8516e5cd26e4f7e0
+  retrieved: true
+- type: source_file
+  path: rust/dcgm-bindgen/src/lib.rs
+  blob_sha: 2202fe409b398f6e491724ee98a19a1e8206a0fa
+  retrieved: true

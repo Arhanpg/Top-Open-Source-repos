@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:10:05+00:00'
+evidence_fingerprint: 05d355d7467c7cd3483b4e37a3eb6e62beac70108824e1a54794da871fdc69d3
+repository_metadata:
+  company: Siemens
+  account: mindsphere
+  full_name: mindsphere/start-for-free-demo-app
+  repository_id: 298357797
+  url: https://github.com/mindsphere/start-for-free-demo-app
+  description: 'A small demo app which can be used as a starting point for your MindSphere #StartForFree developer
+    experience.'
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-25T19:25:59Z'
+  stars: 10
+  readme_url: https://github.com/mindsphere/start-for-free-demo-app/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fec7043a7d6463c49f089fd7f5d4b59066c2e87b
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/AssetList.tsx
+  - src/AssetMap.tsx
+  - src/index.tsx
+  - src/react-app-env.d.ts
+  repository_tree:
+    status: captured
+    sha: 3612ac13fcf6300a2c20bb7f4321e4a02b45cf42
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a simple React application which was bootstrapped with Create React App.
+  why_used: 'A small demo app which can be used as a starting point for your MindSphere #StartForFree developer
+    experience.'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@mindconnect/mindconnect-nodejs'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - react
+    - react-dom
+    - react-scripts
+    - serve
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AssetList.tsx,
+    src/AssetMap.tsx, src/index.tsx, src/react-app-env.d.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/mindsphere/start-for-free-demo-app/blob/master/README.md
+  path: README.md
+  blob_sha: fec7043a7d6463c49f089fd7f5d4b59066c2e87b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 614bc89637fc18b0509d44107234b7afb3fe9172
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 13972
+    HTML: 5229
+    CSS: 366
+- type: Git tree
+  status: captured
+  sha: 3612ac13fcf6300a2c20bb7f4321e4a02b45cf42
+  truncated: false
+- type: source_file
+  path: src/AssetList.tsx
+  blob_sha: 01de1e7daec99b2b6f28a17cc5bdaa4d7570bd0d
+  retrieved: true
+- type: source_file
+  path: src/AssetMap.tsx
+  blob_sha: 216172eb6ee26ab2db48eecd4e55e8f68df707c1
+  retrieved: true
+- type: source_file
+  path: src/index.tsx
+  blob_sha: a3e8bccafb4a58e92b2b3fcd704403298ea9c340
+  retrieved: true
+- type: source_file
+  path: src/react-app-env.d.ts
+  blob_sha: 6431bc5fc6b2c932dfe5d0418fc667b86c18b9fc
+  retrieved: true

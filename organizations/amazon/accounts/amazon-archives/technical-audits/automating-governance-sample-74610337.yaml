@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:16:09+00:00'
+evidence_fingerprint: 917b2fe02f92adb6c759600f8663ea25f3c01a72e9e120599ce12e404af9b0cb
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/automating-governance-sample
+  repository_id: 74610337
+  url: https://github.com/amazon-archives/automating-governance-sample
+  description: Sample pipeline for handling of security events in AWS.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-11-01T13:14:10Z'
+  stars: 134
+  readme_url: https://github.com/amazon-archives/automating-governance-sample/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 90f7deec2c8db0f432a78bd7b45c31d901d5ebcd
+  manifest_paths:
+  - Bluegreen-AMI-Application-Deployment-blog/part2/pom.xml
+  source_files_inspected:
+  - Bluegreen-AMI-Application-Deployment-blog/part2/src/main/java/com/amazonaws/labs/sampleapp/IndexController.java
+  - Bluegreen-AMI-Application-Deployment-blog/part2/src/main/java/com/amazonaws/labs/sampleapp/MvcConfiguration.java
+  - Bluegreen-AMI-Application-Deployment-blog/part1/AutomationGetSourceAMI.py
+  - Bluegreen-AMI-Application-Deployment-blog/part1/AutomationUpdateSsmParam.py
+  repository_tree:
+    status: captured
+    sha: cf61b4f059f319c5ceda379a0b7079acd47b3560
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Sample pipeline for handling of security events in AWS.
+  why_used: Sample pipeline for handling of security events in AWS.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Java
+    - Shell
+    - XSLT
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - SampleMavenTomcatApp
+    - aws-java-sdk-autoscaling
+    - aws-java-sdk-bom
+    - aws-java-sdk-codedeploy
+    - aws-java-sdk-ec2
+    - bootstrap
+    - commons-logging
+    - javax.servlet-api
+    - jquery
+    - junit
+    - maven-compiler-plugin
+    - maven-eclipse-plugin
+    - spring-core
+    - spring-webmvc
+    - tomcat7-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Bluegreen-AMI-Application-Deployment-blog/part2/src/main/java/com/amazonaws/labs/sampleapp/IndexController.java,
+    Bluegreen-AMI-Application-Deployment-blog/part2/src/main/java/com/amazonaws/labs/sampleapp/MvcConfiguration.java,
+    Bluegreen-AMI-Application-Deployment-blog/part1/AutomationGetSourceAMI.py, Bluegreen-AMI-Application-Deployment-blog/part1/AutomationUpdateSsmParam.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/automating-governance-sample/blob/master/README.md
+  path: README.md
+  blob_sha: 90f7deec2c8db0f432a78bd7b45c31d901d5ebcd
+  retrieved: true
+- type: manifest
+  path: Bluegreen-AMI-Application-Deployment-blog/part2/pom.xml
+  blob_sha: 6262b82974bfe7f84f888e8a9aeccc525b4f42a1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 73222
+    Java: 15062
+    Shell: 3515
+    XSLT: 474
+    CSS: 255
+- type: Git tree
+  status: captured
+  sha: cf61b4f059f319c5ceda379a0b7079acd47b3560
+  truncated: false
+- type: source_file
+  path: Bluegreen-AMI-Application-Deployment-blog/part2/src/main/java/com/amazonaws/labs/sampleapp/IndexController.java
+  blob_sha: 580f664da31cde363d75491aa49aab75cfa8e36c
+  retrieved: true
+- type: source_file
+  path: Bluegreen-AMI-Application-Deployment-blog/part2/src/main/java/com/amazonaws/labs/sampleapp/MvcConfiguration.java
+  blob_sha: 4ab6e98fa22a8a1301d92ccd7b3ddc6ebb7a656a
+  retrieved: true
+- type: source_file
+  path: Bluegreen-AMI-Application-Deployment-blog/part1/AutomationGetSourceAMI.py
+  blob_sha: 37f2eeaa07c5e379e851016d8a813369376efa49
+  retrieved: true
+- type: source_file
+  path: Bluegreen-AMI-Application-Deployment-blog/part1/AutomationUpdateSsmParam.py
+  blob_sha: 78b0e00b9ac5a011970e881562a609f37f54942d
+  retrieved: true

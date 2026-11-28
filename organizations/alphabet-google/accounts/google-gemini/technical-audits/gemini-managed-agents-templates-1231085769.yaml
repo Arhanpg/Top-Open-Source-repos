@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:05:02+00:00'
+evidence_fingerprint: 448beec8f76ecfe1cff5d06c48dd1a5dd141136eab557e6b79e26e75bee00b34
+repository_metadata:
+  company: Alphabet (Google)
+  account: google-gemini
+  full_name: google-gemini/gemini-managed-agents-templates
+  repository_id: 1231085769
+  url: https://github.com/google-gemini/gemini-managed-agents-templates
+  description: 'This repository contains a collection of templates for building and deploying Gemini Managed Agents
+    using the Gemini API. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-19T17:09:50Z'
+  stars: 116
+  readme_url: https://github.com/google-gemini/gemini-managed-agents-templates/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5df5df0e795de4f8e220a5188199a9049b7beeef
+  manifest_paths:
+  - ai-radio/requirements.txt
+  - data-analyst/requirements.txt
+  - document-processor/requirements.txt
+  - news-curator/requirements.txt
+  source_files_inspected:
+  - ai-radio/probers.sh
+  - ai-radio/skills/audio-mixing/scripts/mix_audio.py
+  - ai-radio/skills/cover-image-generation/scripts/generate_image.py
+  - ai-radio/skills/metadata-generation/scripts/generate_metadata.py
+  repository_tree:
+    status: captured
+    sha: 1cc9d856fbc90e310913683782191d45f084d7f1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a collection of templates for building and deploying Gemini Managed Agents using
+    the Gemini API. These templates demonstrate the power of the Gemini API sandbox, including code execution, filesystem
+    operations, and web search.
+  why_used: This repository contains a collection of templates for building and deploying Gemini Managed Agents
+    using the Gemini API.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - google-genai
+    - numpy
+    - pandas
+    - pydub
+    - pypdf
+    - requests
+    - scikit-learn
+    - statsmodels
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ai-radio/probers.sh,
+    ai-radio/skills/audio-mixing/scripts/mix_audio.py, ai-radio/skills/cover-image-generation/scripts/generate_image.py,
+    ai-radio/skills/metadata-generation/scripts/generate_metadata.py'
+  setup_and_usage:
+  - 'Getting Started: To use these templates, you can reference them in your Gemini API calls or use the Gemini
+    API CLI to scaffold new agents based on these templates.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google-gemini/gemini-managed-agents-templates/blob/main/README.md
+  path: README.md
+  blob_sha: 5df5df0e795de4f8e220a5188199a9049b7beeef
+  retrieved: true
+- type: manifest
+  path: ai-radio/requirements.txt
+  blob_sha: 5e795dd6254ea4d70e9435a7999aca4b1c53c589
+  retrieved: true
+- type: manifest
+  path: data-analyst/requirements.txt
+  blob_sha: 62002ba0f0e76f40484b17910d3584a5ae917c9e
+  retrieved: true
+- type: manifest
+  path: document-processor/requirements.txt
+  blob_sha: bd01ab73170c7efd25f41d0c2d9d0b258117a6a7
+  retrieved: true
+- type: manifest
+  path: news-curator/requirements.txt
+  blob_sha: 2aab93b09699cf1e8a838be6c8bd2ce5f0b1a593
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 142013
+    Shell: 9239
+- type: Git tree
+  status: captured
+  sha: 1cc9d856fbc90e310913683782191d45f084d7f1
+  truncated: false
+- type: source_file
+  path: ai-radio/probers.sh
+  blob_sha: 9976f81ab50db9c63c3839fc25f7c35218362fee
+  retrieved: true
+- type: source_file
+  path: ai-radio/skills/audio-mixing/scripts/mix_audio.py
+  blob_sha: f505f0b19b7063ecf038fc71ac37fe47cd76202f
+  retrieved: true
+- type: source_file
+  path: ai-radio/skills/cover-image-generation/scripts/generate_image.py
+  blob_sha: 7cc99f075421cfb5e626845267d5f33245349e68
+  retrieved: true
+- type: source_file
+  path: ai-radio/skills/metadata-generation/scripts/generate_metadata.py
+  blob_sha: bf4d11b72e34b2f8e06685dde857f2569035f232
+  retrieved: true

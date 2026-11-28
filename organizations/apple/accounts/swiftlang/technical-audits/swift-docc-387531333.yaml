@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:02:10+00:00'
+evidence_fingerprint: d5e7e93cf73bbf4082f5fa9e96a1c96b3e1dfde6198e9b8b6971415f2334a40d
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-docc
+  repository_id: 387531333
+  url: https://github.com/swiftlang/swift-docc
+  description: Documentation compiler that produces rich API reference documentation and interactive tutorials for
+    your Swift framework or package.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T12:48:01Z'
+  stars: 1372
+  readme_url: https://github.com/swiftlang/swift-docc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8e6e7c7f4bcf925be89215cd1d24e7fce46c8781
+  manifest_paths:
+  - CMakeLists.txt
+  - Dockerfile
+  - Sources/CMakeLists.txt
+  - Sources/docc/CMakeLists.txt
+  - Sources/DocCCommandLine/CMakeLists.txt
+  - Sources/DocCCommon/CMakeLists.txt
+  source_files_inspected:
+  - .github/scripts/prebuild.sh
+  - bin/benchmark/Package.swift
+  - bin/benchmark/Sources/benchmark/BenchmarkResultSeries.swift
+  - bin/benchmark/Sources/benchmark/Commands.swift
+  repository_tree:
+    status: captured
+    sha: f14ffc116c358d307bdd83d74527e8e5959ef30d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Swift-DocC is a documentation compiler for Swift frameworks and packages aimed at making it easy to write
+    and publish great developer documentation
+  why_used: Documentation compiler that produces rich API reference documentation and interactive tutorials for
+    your Swift framework or package.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - CMake
+    - Shell
+    - Python
+    - HTML
+    - Objective-C
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/prebuild.sh,
+    bin/benchmark/Package.swift, bin/benchmark/Sources/benchmark/BenchmarkResultSeries.swift, bin/benchmark/Sources/benchmark/Commands.swift'
+  setup_and_usage:
+  - 'Getting Started with DocC: docc is the command line interface (CLI) for Swift-DocC and provides'
+  - 'Getting Started with DocC: support for generating and previewing documentation.'
+  - 'Getting Started with DocC: There are multiple ways you can make use of DocC depending on your use case:'
+  - 'Getting Started with DocC: **1. For documenting packages via SwiftPM:**'
+  - 'Getting Started with DocC: If you want to generate documentation for your Swift package we recommend using
+    the Swift-DocC Plugin. Please'
+  - 'Getting Started with DocC: refer to the Plugin''s documentation to get started with'
+  - 'Getting Started with DocC: building, previewing,'
+  - 'Getting Started with DocC: and publishing your documentation to your website or GitHub Pages.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-docc/blob/main/README.md
+  path: README.md
+  blob_sha: 8e6e7c7f4bcf925be89215cd1d24e7fce46c8781
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 72fc67b5dbdca6326a9f280ad1f165023980e983
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: b3b1456d4e3f721ae026061323a2c499689abfce
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 9470b09c8cdf6dc23aafa24d882bc4f6f6b8217d
+  retrieved: true
+- type: manifest
+  path: Sources/docc/CMakeLists.txt
+  blob_sha: 1e9354eb4fd2fdd6e68beb3f4f85b77c280d17fd
+  retrieved: true
+- type: manifest
+  path: Sources/DocCCommandLine/CMakeLists.txt
+  blob_sha: 041e54606de5c4fefa8bba11310d2fd5067a0df5
+  retrieved: true
+- type: manifest
+  path: Sources/DocCCommon/CMakeLists.txt
+  blob_sha: 4da69978899294bb953ccb46934b92c12f75f920
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 8887186
+    CMake: 32531
+    Shell: 17928
+    Python: 17133
+    HTML: 7175
+    Objective-C: 1326
+    Dockerfile: 658
+- type: Git tree
+  status: captured
+  sha: f14ffc116c358d307bdd83d74527e8e5959ef30d
+  truncated: false
+- type: source_file
+  path: .github/scripts/prebuild.sh
+  blob_sha: 0ae0089c59a7e753d4cb462a47d93e51fc99ea9d
+  retrieved: true
+- type: source_file
+  path: bin/benchmark/Package.swift
+  blob_sha: 0317549b76a4f88848c0f6af2e46b133d1e41a4d
+  retrieved: true
+- type: source_file
+  path: bin/benchmark/Sources/benchmark/BenchmarkResultSeries.swift
+  blob_sha: 008a206e465e36a0ab1e52fbfadeb2941a5b9120
+  retrieved: true
+- type: source_file
+  path: bin/benchmark/Sources/benchmark/Commands.swift
+  blob_sha: 9e3d5da1c16cffb9a26b2d7cb990e7508d969f0d
+  retrieved: true

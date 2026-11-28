@@ -1,0 +1,238 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:14:41+00:00'
+evidence_fingerprint: 848be88518bbbfb09b5f9fe44f833d0b7db28cfb779a24ced73121e9ab38c39b
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/gpu-driver
+  repository_id: 924059196
+  url: https://github.com/kyma-project/gpu-driver
+  description: Experimental, not maintained. NVIDIA GPU driver installer for Kyma clusters, offered on a best-effort
+    basis.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-30T13:34:47Z'
+  stars: 0
+  readme_url: https://github.com/kyma-project/gpu-driver/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 01a8fdf6c917e4839befc80392400f73911af822
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - resources/workload/Dockerfile
+  - resources/workload/requirements.txt
+  source_files_inspected:
+  - cmd/main.go
+  - resources/workload/main.py
+  - api/v1beta1/gpudriver_types.go
+  - api/v1beta1/groupversion_info.go
+  repository_tree:
+    status: captured
+    sha: 2a999c8d218d82912d3f8fec4b533b3ef91be1ee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!WARNING] > **Experimental and not maintained.** This repository is experimental and offered on a
+    best-effort basis. It is not maintained. Do not use it for production workloads.'
+  why_used: Experimental, not maintained. NVIDIA GPU driver installer for Kyma clusters, offered on a best-effort
+    basis.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - JavaScript
+    - Go Template
+    - Dockerfile
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - github.com/antlr4-go/antlr/v4
+    - github.com/asaskevich/govalidator
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cenkalti/backoff/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/elliotchance/pie/v2
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-task/slim-sprig/v3
+    - github.com/gogo/protobuf
+    - github.com/golang/protobuf
+    - github.com/google/btree
+    - github.com/google/cel-go
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/hashicorp/hcl
+    - github.com/inconshreveable/mousetrap
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/magiconair/properties
+    - github.com/mailru/easyjson
+    - github.com/mitchellh/mapstructure
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/pelletier/go-toml/v2
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/sagikazarmark/locafero
+    - github.com/sagikazarmark/slog-shim
+    - github.com/sourcegraph/conc
+    - github.com/spf13/afero
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/spf13/viper
+    - github.com/stoewer/go-strcase
+    - github.com/stretchr/testify
+    - github.com/subosito/gotenv
+    - github.com/x448/float16
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - gopkg.in/ini.v1
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/apiserver
+    - k8s.io/client-go
+    - k8s.io/component-base
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - numpy
+    - pyyaml
+    - sigs.k8s.io/apiserver-network-proxy/konnectivity-client
+    - torch
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/main.go, resources/workload/main.py,
+    api/v1beta1/gpudriver_types.go, api/v1beta1/groupversion_info.go'
+  setup_and_usage:
+  - 'Installation: You can install Kyma GPU driver operator by Helm chart and with plain manifest.'
+  - 'Installation: Helm chart is recommended since it simplifies the removal of unnecessary resources'
+  - 'Usage and API: To instruct Kyma GPU driver operator on which nodes you would like to have'
+  - 'Usage and API: GPU driver installed you should create a GpuDriver custom resource.'
+  - 'Usage and API: apiVersion: gpu.kyma-project.io/v1beta1'
+  - 'Usage and API: worker.gardener.cloud/pool: gpu-worker-pool'
+  - 'Usage and API: The resource above specifies that all nodes from the node pool gpu-worker-pool, will be instrumented'
+  - 'Usage and API: with the GPU driver. You can use any other set of labels as node selector. If node selector
+    is empty, it'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/gpu-driver/blob/main/README.md
+  path: README.md
+  blob_sha: 01a8fdf6c917e4839befc80392400f73911af822
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 139b73adc722c5dea83b800a353f1132b7d0cde4
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: ab9fd0effdc645235ee595a2eaeed271a28d58e7
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 4219a5d31603d8246805841fee668a0cf8375e86
+  retrieved: true
+- type: manifest
+  path: resources/workload/Dockerfile
+  blob_sha: e9f47d9af83f2353ed5b022b1ff6a7a612ba1138
+  retrieved: true
+- type: manifest
+  path: resources/workload/requirements.txt
+  blob_sha: 72f809224319bbfd78fe2253435589af7f59bc80
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 122917
+    Shell: 59719
+    Makefile: 10416
+    JavaScript: 7236
+    Go Template: 2584
+    Dockerfile: 1857
+    Python: 283
+- type: Git tree
+  status: captured
+  sha: 2a999c8d218d82912d3f8fec4b533b3ef91be1ee
+  truncated: false
+- type: source_file
+  path: cmd/main.go
+  blob_sha: dc91a2c538cf696c57b9d0700ac243cb55cc9672
+  retrieved: true
+- type: source_file
+  path: resources/workload/main.py
+  blob_sha: 27f711b9977c795c5a0d4654b3b9f5a24c968a6d
+  retrieved: true
+- type: source_file
+  path: api/v1beta1/gpudriver_types.go
+  blob_sha: 461c0ff3b9bcc64c14a63257416a2f70fb24bc80
+  retrieved: true
+- type: source_file
+  path: api/v1beta1/groupversion_info.go
+  blob_sha: 9498f7230147bb26983dd8cfdb7204a2e9137d18
+  retrieved: true

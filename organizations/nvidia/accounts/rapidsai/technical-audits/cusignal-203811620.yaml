@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:09:01+00:00'
+evidence_fingerprint: 16c07d30744cd54e68a603babb10c4415673b769a7bc610d3480406868cdcc52
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/cusignal
+  repository_id: 203811620
+  url: https://github.com/rapidsai/cusignal
+  description: cuSignal - RAPIDS Signal Processing Library
+  default_branch: branch-23.10
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-21T18:53:21Z'
+  stars: 744
+  readme_url: https://github.com/rapidsai/cusignal/blob/branch-23.10/README.md
+  readme_path: README.md
+  readme_sha: af364a419a50f1f37979b037f679fe5eccf882ca
+  manifest_paths:
+  - docker/Dockerfile
+  - docs/Makefile
+  - python/setup.py
+  source_files_inspected:
+  - build.sh
+  - ci/build_docs.sh
+  - ci/build_python.sh
+  repository_tree:
+    status: captured
+    sha: d149c62793fb378598cae029865590e7f3c00c46
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: RAPIDS v23.08 is the last formal release for cuSignal. Starting in 2019, cuSignal strived to provide
+    a simple to use and highly performant library for signal processing developers working in Python. With over
+    400,000 total Anaconda downloads, we built an incredible community together. We are pleased to announce that
+    much of the cuSignal codebase is moving to CuPy and is highly aligned with CuPy's goal to GPU-accelerate the
+    NumPy and SciPy ecosystems. By moving our work to CuPy, we allow developers to use a single library for signal
+    processing (and more!) while also reducing software dependencies.
+  why_used: cuSignal - RAPIDS Signal Processing Library
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Cuda
+    - Jupyter Notebook
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmarks/__init__.py,
+    build.sh, ci/build_docs.sh, ci/build_python.sh'
+  setup_and_usage:
+  - 'Quick Start: A polyphase resampler changes the sample rate of an incoming signal while using polyphase filter
+    banks to preserve the overall shape of the original signal. The following example shows how cuSignal serves
+    as a drop-in replacement for SciPy Signal''s polyphase resampler and how cuSignal interacts with data generated
+    on GPU with CuPy, a drop-in replac'
+  - 'Quick Start: **Scipy Signal and NumPy (CPU)**'
+  - 'Quick Start: from scipy import signal'
+  - 'Quick Start: cx = np.linspace(start, stop, num_samps, endpoint=False)'
+  - 'Quick Start: cy = np.cos(-cx**2/6.0)'
+  - 'Quick Start: cf = signal.resample_poly(cy, resample_up, resample_down, window=(''kaiser'', 0.5))'
+  - 'Quick Start: This code executes on 2x Xeon E5-2600 in 2.36 sec.'
+  - 'Quick Start: **cuSignal and CuPy (GPU)**'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/cusignal/blob/branch-23.10/README.md
+  path: README.md
+  blob_sha: af364a419a50f1f37979b037f679fe5eccf882ca
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 3ba092a66ca08584ae08968d5964901533626522
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 653980d4b4c91655edec4ec9efb8b6e908b7076f
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: 3bb8df1e996d81d0d8e8301b33913eff5d5fdb9b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 689716
+    Cuda: 143015
+    Jupyter Notebook: 90674
+    Shell: 19789
+    Dockerfile: 580
+- type: Git tree
+  status: captured
+  sha: d149c62793fb378598cae029865590e7f3c00c46
+  truncated: false
+- type: source_file
+  path: benchmarks/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: build.sh
+  blob_sha: 5a885c7a7e75d536c69101b1e666fb087af352d6
+  retrieved: true
+- type: source_file
+  path: ci/build_docs.sh
+  blob_sha: 0a74861d6599c360112dca57f7ff52aed0c087db
+  retrieved: true
+- type: source_file
+  path: ci/build_python.sh
+  blob_sha: 58dfa99a0d65aab6e0d20a639b08705686313bfe
+  retrieved: true

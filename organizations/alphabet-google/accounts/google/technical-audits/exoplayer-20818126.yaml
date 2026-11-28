@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T20:59:14+00:00'
+evidence_fingerprint: 0ce7f7853ced8838c0fca4a45b5a7c9770dc889d26e9fb097d6577368ccbe915
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/ExoPlayer
+  repository_id: 20818126
+  url: https://github.com/google/ExoPlayer
+  description: This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media
+  default_branch: release-v2
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-23T16:39:03Z'
+  stars: 21937
+  readme_url: https://github.com/google/ExoPlayer/blob/release-v2/README.md
+  readme_path: README.md
+  readme_sha: 13ac27818f2bdb9ad25dbfa5cfce2334863797b6
+  manifest_paths:
+  - build.gradle
+  - docs/Gemfile
+  - playbacktests/build.gradle
+  - robolectricutils/build.gradle
+  - testdata/build.gradle
+  - testutils/build.gradle
+  source_files_inspected:
+  - demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/DemoApplication.java
+  - demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/DemoUtil.java
+  - demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/MainActivity.java
+  - demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/package-info.java
+  repository_tree:
+    status: captured
+    sha: 2b47eac3829febbde23edd3dc8e534edeec86d07
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This GitHub project is deprecated.** The latest version of ExoPlayer is published as part of [AndroidX
+    Media3][].'
+  why_used: This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - C++
+    - GLSL
+    - Shell
+    - Makefile
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/DemoApplication.java,
+    demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/DemoUtil.java, demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/MainActivity.java,
+    demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/package-info.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/ExoPlayer/blob/release-v2/README.md
+  path: README.md
+  blob_sha: 13ac27818f2bdb9ad25dbfa5cfce2334863797b6
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 3090784fec9abbc9941ba55fc71940d91521a2e5
+  retrieved: true
+- type: manifest
+  path: docs/Gemfile
+  blob_sha: c8ae80104516b153b1264bad26f6de7b22d0ecd3
+  retrieved: true
+- type: manifest
+  path: playbacktests/build.gradle
+  blob_sha: e8eaca71fbfd87b2bc56fc8d9fa853bb0280127c
+  retrieved: true
+- type: manifest
+  path: robolectricutils/build.gradle
+  blob_sha: 5c99f1482d4f8b9cdfebc2a884420dbfee1085d9
+  retrieved: true
+- type: manifest
+  path: testdata/build.gradle
+  blob_sha: cd4d10205a9dc21e66f5433f4fb4dc54f9e1c9c0
+  retrieved: true
+- type: manifest
+  path: testutils/build.gradle
+  blob_sha: c507a57e5b3e438c39dcd866fd9c9211c8b1522b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 18260429
+    C++: 112860
+    GLSL: 48506
+    Shell: 25635
+    Makefile: 11496
+    CMake: 3728
+- type: Git tree
+  status: captured
+  sha: 2b47eac3829febbde23edd3dc8e534edeec86d07
+  truncated: false
+- type: source_file
+  path: demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/DemoApplication.java
+  blob_sha: 70988411dccaf1620e88803a57d56c27bd35f34f
+  retrieved: true
+- type: source_file
+  path: demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/DemoUtil.java
+  blob_sha: 18d8dff8c2f923f25ee1a0196d2df3a911118a66
+  retrieved: true
+- type: source_file
+  path: demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/MainActivity.java
+  blob_sha: 56e04686b9a56a8d4db9371fbe1a37f91cb86a66
+  retrieved: true
+- type: source_file
+  path: demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/package-info.java
+  blob_sha: 70e2af79dfb8efeaa2f6e77319dee7357bc2b31c
+  retrieved: true

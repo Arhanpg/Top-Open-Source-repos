@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:53:57+00:00
+- Generated: 2026-11-28T21:06:45+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: HCL, Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: websocket-client
 - Build/package tools: pip requirements file
@@ -54,7 +54,7 @@ No setup information established.
 - Manifests: function/requirements.txt
 - Sampled source files: function/app.py, function/secretsmanager.py, function/websocket_handler.py, function/workflow.py
 - Git tree state: captured
-- Evidence fingerprint: da14ceae0d6323f01b3093e348831efcb1c518bdc2d322d99538e2ba7b593dce
+- Evidence fingerprint: cbd2dd6ef036d72bdd4576635ceba37f5791f42a2524bde39882eba988bb293a
 
 ## Unverified / unknown
 

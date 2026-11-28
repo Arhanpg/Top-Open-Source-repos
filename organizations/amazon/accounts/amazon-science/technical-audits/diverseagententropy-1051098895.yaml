@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:16:17+00:00'
+evidence_fingerprint: 51f48c9d1f530e4b397671b2e03c39fe16a4eeb6352d73df6165653b8924238e
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/DiverseAgentEntropy
+  repository_id: 1051098895
+  url: https://github.com/amazon-science/DiverseAgentEntropy
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-12T14:37:50Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/DiverseAgentEntropy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 25167f1ae28ad54c55b96cadb3dd027412332207
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - code/agent_interaction/pipeline_agent_interaction.py
+  repository_tree:
+    status: captured
+    sha: 799aa33a24bea9d9832ecc4c50ed33f135f3ff47
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the repo to reproduce the paper DiverseAgentEntropy, a novel method for quantifying the uncertainty
+    in the factual parametric knowledge of Large Language Models (LLMs).
+  why_used: This is the repo to reproduce the paper DiverseAgentEntropy, a novel method for quantifying the uncertainty
+    in the factual parametric knowledge of Large Language Models (LLMs).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - sentence-transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/__init__.py,
+    code/agent_interaction/__init__.py, code/agent_interaction/pipeline_agent_interaction.py, code/baseline/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/DiverseAgentEntropy/blob/main/README.md
+  path: README.md
+  blob_sha: 25167f1ae28ad54c55b96cadb3dd027412332207
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1e7f81da81ea34537246a64e22221cf94634388a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 132950
+- type: Git tree
+  status: captured
+  sha: 799aa33a24bea9d9832ecc4c50ed33f135f3ff47
+  truncated: false
+- type: source_file
+  path: code/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: code/agent_interaction/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: code/agent_interaction/pipeline_agent_interaction.py
+  blob_sha: 6f75e6cbe5ed7e6e285ca0ab4e2a284ae53264f4
+  retrieved: true
+- type: source_file
+  path: code/baseline/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

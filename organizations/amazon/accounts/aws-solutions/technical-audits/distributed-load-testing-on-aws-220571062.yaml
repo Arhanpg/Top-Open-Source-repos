@@ -1,0 +1,217 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:06:54+00:00'
+evidence_fingerprint: aa17c9aac1c5ae55ebeaa424e09190fa78081ffc9fcc3cf10dcc665946c8f9cf
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/distributed-load-testing-on-aws
+  repository_id: 220571062
+  url: https://github.com/aws-solutions/distributed-load-testing-on-aws
+  description: Distributed Load Testing on AWS automates performance testing at scale, demonstrating how systems
+    behave under different load conditions and helping identify potential performance issues throughout their lifecycle.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T15:25:46Z'
+  stars: 424
+  readme_url: https://github.com/aws-solutions/distributed-load-testing-on-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 482c97bb37bf016094d6dbd1eb8d275546f83d6f
+  manifest_paths:
+  - Makefile
+  - package.json
+  - source/package.json
+  - source/api-services/package.json
+  - source/cli/package.json
+  - source/common/package.json
+  source_files_inspected:
+  - source/api-services/lib/agent-spaces/index.js
+  - source/api-services/lib/integrations/aidevops/index.js
+  - source/api-services/lib/investigations/index.js
+  - source/api-services/lib/validation/index.ts
+  repository_tree:
+    status: captured
+    sha: 4384f25030a42e72459fd62743d79914f18e6ee6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Distributed Load Testing on AWS helps you automate performance testing of your software applications
+    at scale to identify bottlenecks before you release your application. This solution simulates thousands of connected
+    users generating HTTP requests at a sustained rate without the need to provision servers.
+  why_used: Distributed Load Testing on AWS automates performance testing at scale, demonstrating how systems behave
+    under different load conditions and helping identify potential performance issues throughout their lifecycle.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    - Python
+    - Makefile
+    - Dockerfile
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@amzn/dlt-common'
+    - '@aws-lambda-powertools/logger'
+    - '@aws-sdk/client-cloudformation'
+    - '@aws-sdk/client-cloudwatch'
+    - '@aws-sdk/client-cloudwatch-events'
+    - '@aws-sdk/client-cloudwatch-logs'
+    - '@aws-sdk/client-cognito-identity'
+    - '@aws-sdk/client-cognito-identity-provider'
+    - '@aws-sdk/client-devops-agent'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-ecs'
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-scheduler'
+    - '@aws-sdk/client-service-quotas'
+    - '@aws-sdk/client-sfn'
+    - '@aws-sdk/credential-providers'
+    - '@aws-sdk/lib-dynamodb'
+    - '@babel/preset-env'
+    - '@babel/preset-typescript'
+    - '@eslint/js'
+    - '@rollup/rollup-linux-x64-gnu'
+    - '@types/archiver'
+    - '@types/aws-lambda'
+    - '@types/aws4'
+    - '@types/jest'
+    - '@types/luxon'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vitest/coverage-v8'
+    - archiver
+    - aws-sdk-client-mock
+    - aws4
+    - axios
+    - axios-mock-adapter
+    - chalk
+    - cognito-srp-helper
+    - commander
+    - cron-parser
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-config-standard
+    - eslint-plugin-cypress
+    - eslint-plugin-header
+    - eslint-plugin-import
+    - eslint-plugin-jsdoc
+    - eslint-plugin-node
+    - eslint-plugin-prettier
+    - eslint-plugin-react
+    - globals
+    - jest
+    - jiti
+    - luxon
+    - memfs
+    - nanoid
+    - open
+    - prettier
+    - solution-utils
+    - syncpack
+    - ts-node
+    - typescript
+    - typescript-eslint
+    - vitest
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/api-services/lib/agent-spaces/index.js,
+    source/api-services/lib/integrations/aidevops/index.js, source/api-services/lib/investigations/index.js, source/api-services/lib/validation/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Regional Stack Version Compatibility: The hub stack validates that each regional (spoke) stack is running a
+    compatible version before allowing a test to proceed. Two rules are enforced:'
+  - 'Regional Stack Version Compatibility: 1. The regional stack version must be greater than or equal to the minimum
+    compatible version declared in regional-compatibility.json.'
+  - 'Regional Stack Version Compatibility: 2. The regional stack version must be less than or equal to the hub stack
+    version. This enforces a hub-first upgrade order since the hub builds the regional CloudFormation template.'
+  - 'Regional Stack Version Compatibility: If a test targets an incompatible region, the API rejects the request
+    with a descriptive error and writes a failed test run to the history table so the failure is visible in the
+    web console.'
+  - 'Regional Stack Version Compatibility: **When to bump minimumCompatibleVersion**: Update the minimumCompatibleVersion
+    field in regional-compatibility.json when a release introduces a change that requires redeployment of regional
+    stacks. Examples include changes to the ECS task definition, the container image or load-test.sh entrypoint,
+    ECS cluster configuration, networking resources, or'
+  - 'Regional Stack Version Compatibility: **How to bump**: Edit regional-compatibility.json at the repo root and
+    set minimumCompatibleVersion to the version that introduces the breaking change.'
+  - 'Regional Stack Version Compatibility: "minimumCompatibleVersion": "4.3.0"'
+  - 'Regional Stack Version Compatibility: **Upgrade order**: Always deploy the hub stack first (or simultaneously
+    with regional stacks). The hub generates the regional CloudFormation template, so regional stacks deployed after
+    a hub upgrade will use the latest template. Existing regional stacks must be redeployed to pick up the changes.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/distributed-load-testing-on-aws/blob/main/README.md
+  path: README.md
+  blob_sha: 482c97bb37bf016094d6dbd1eb8d275546f83d6f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 90759013c08f167b0b2d5ca29629f02417884d7d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: dd532d39d86ea7d03d95b84de2c1a36cb0e851db
+  retrieved: true
+- type: manifest
+  path: source/package.json
+  blob_sha: f7e953b30e432def9d361e728b47ba6e191ee305
+  retrieved: true
+- type: manifest
+  path: source/api-services/package.json
+  blob_sha: d495c3dbbb9adfeea0d89aee7ce814f0ec9e9521
+  retrieved: true
+- type: manifest
+  path: source/cli/package.json
+  blob_sha: 734bbceb001e952f0de923b27df0449fbd4b9a99
+  retrieved: true
+- type: manifest
+  path: source/common/package.json
+  blob_sha: 38aac0a78c97871adfdd0e5a582368ab037d6437
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 3749601
+    JavaScript: 3055617
+    Shell: 99500
+    Python: 12145
+    Makefile: 11485
+    Dockerfile: 8143
+    CSS: 1431
+    HTML: 552
+- type: Git tree
+  status: captured
+  sha: 4384f25030a42e72459fd62743d79914f18e6ee6
+  truncated: false
+- type: source_file
+  path: source/api-services/lib/agent-spaces/index.js
+  blob_sha: f154c7d4a4774c53cbe46246185eb0519075c846
+  retrieved: true
+- type: source_file
+  path: source/api-services/lib/integrations/aidevops/index.js
+  blob_sha: af9b39dccd95c5537d33284193c9554bbb5c111f
+  retrieved: true
+- type: source_file
+  path: source/api-services/lib/investigations/index.js
+  blob_sha: 2102b0e2f6e731010b9f876eddf43e84f8152a9c
+  retrieved: true
+- type: source_file
+  path: source/api-services/lib/validation/index.ts
+  blob_sha: bcc56dc4515856be6bb97b09a12f9d056d780ea3
+  retrieved: true

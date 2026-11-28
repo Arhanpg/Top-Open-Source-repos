@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:18:33+00:00'
+evidence_fingerprint: 1f5ae7ab8e39dd1672247d5355857fc2f7775840b5ba598105f005e4e19337b1
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/babylon
+  repository_id: 791729011
+  url: https://github.com/baidu/babylon
+  description: High-Performance C++ Fundamental Library
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-16T01:33:33Z'
+  stars: 658
+  readme_url: https://github.com/baidu/babylon/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b636b4780a77fa3d0e9dc55bcb4bb4f3db35e27d
+  manifest_paths:
+  - CMakeLists.txt
+  - example/depend-use-cmake-fetch/CMakeLists.txt
+  - example/depend-use-cmake-find/CMakeLists.txt
+  - example/depend-use-cmake-subdir/CMakeLists.txt
+  source_files_inspected:
+  - src/babylon/absl_base_internal_invoke.h
+  - src/babylon/absl_numeric_bits.h
+  - src/babylon/any.cpp
+  - src/babylon/any.h
+  repository_tree:
+    status: captured
+    sha: 1a6a7b126b001058004a96280df42cacc57e3db0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: README.zh-cn.md
+  why_used: High-Performance C++ Fundamental Library
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - NASL
+    - Starlark
+    - Cuda
+    - C
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/babylon/absl_base_internal_invoke.h,
+    src/babylon/absl_numeric_bits.h, src/babylon/any.cpp, src/babylon/any.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/babylon/blob/main/README.md
+  path: README.md
+  blob_sha: b636b4780a77fa3d0e9dc55bcb4bb4f3db35e27d
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 02b089fa94794ad12f2a0404a445ab3b6e524f54
+  retrieved: true
+- type: manifest
+  path: example/depend-use-cmake-fetch/CMakeLists.txt
+  blob_sha: efd7785bf3420728a41cd8dfc4384a0d37a26949
+  retrieved: true
+- type: manifest
+  path: example/depend-use-cmake-find/CMakeLists.txt
+  blob_sha: 913e2932f2a2ddc01133942c31cbdd5cb04c4103
+  retrieved: true
+- type: manifest
+  path: example/depend-use-cmake-subdir/CMakeLists.txt
+  blob_sha: ea0bc12be0a5427626b2928f54c29f147c1ba3d0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1692785
+    NASL: 341429
+    Starlark: 99182
+    Cuda: 10645
+    C: 9815
+    CMake: 7216
+    Shell: 3678
+- type: Git tree
+  status: captured
+  sha: 1a6a7b126b001058004a96280df42cacc57e3db0
+  truncated: false
+- type: source_file
+  path: src/babylon/absl_base_internal_invoke.h
+  blob_sha: 9fcc4dcd6af39dfb2590bf56be6d24d357d4058c
+  retrieved: true
+- type: source_file
+  path: src/babylon/absl_numeric_bits.h
+  blob_sha: 3797def6b9bce5d291105e28c9745b6dcac3f2e2
+  retrieved: true
+- type: source_file
+  path: src/babylon/any.cpp
+  blob_sha: 8285834e113035aabf9b580ff53dc084270f72fb
+  retrieved: true
+- type: source_file
+  path: src/babylon/any.h
+  blob_sha: 6c2d84aa55a46ca18d2f029071c619f0855b4cea
+  retrieved: true

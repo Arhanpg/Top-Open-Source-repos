@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T20:59:37+00:00'
+evidence_fingerprint: b8783e2ae781d233cce0ab282dea846564e8abc39d40ce5eae8fb84b9a5708f1
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/appsync-lambda-ai
+  repository_id: 139794147
+  url: https://github.com/amazon-archives/appsync-lambda-ai
+  description: 'Demo of using a GraphQL resolver to hit a lambda function, interact with Amazon Translate & Amazon
+    Polly, return the response & play it back in the app. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-04-03T19:32:48Z'
+  stars: 16
+  readme_url: https://github.com/amazon-archives/appsync-lambda-ai/blob/master/README.md
+  readme_path: README.md
+  readme_sha: dd804ddd34a76773c71ea9f36b5b228291e1f542
+  manifest_paths:
+  - package.json
+  - android/build.gradle
+  - lambda/package.json
+  - android/app/build.gradle
+  source_files_inspected:
+  - App.js
+  - index.js
+  - lambda/index.js
+  - android/app/src/main/java/com/rntranslate/MainActivity.java
+  repository_tree:
+    status: captured
+    sha: 105f6018ad060e06a6813cab3171a00d0ff93156
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This app demonstrates how you can use a Lambda function as an AWS AppSync datasource to perform really
+    cool operations and return the result in a GraphQL query. In this example, we build an app that allows someone
+    to put the text they would like to translate into the app, the app then returns the translation into voice for
+    the user to play back.
+  why_used: Demo of using a GraphQL resolver to hit a lambda function, interact with Amazon Translate & Amazon Polly,
+    return the response & play it back in the app.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Objective-C
+    - Starlark
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-amplify
+    - aws-sdk
+    - babel-preset-react-native
+    - buffer
+    - jest
+    - react
+    - react-native
+    - react-native-elements
+    - react-native-sound
+    - react-native-vector-icons
+    - react-test-renderer
+    - util
+    - uuid
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: App.js, index.js,
+    lambda/index.js, android/app/src/main/java/com/rntranslate/MainActivity.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/appsync-lambda-ai/blob/master/README.md
+  path: README.md
+  blob_sha: dd804ddd34a76773c71ea9f36b5b228291e1f542
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ab9170fa6fccf64ffb904a7e88da2ea70b171386
+  retrieved: true
+- type: manifest
+  path: android/build.gradle
+  blob_sha: eed9972b5c13ea781f87b5aa6c065900984713ad
+  retrieved: true
+- type: manifest
+  path: lambda/package.json
+  blob_sha: 46ada216cc2826be50547f7ecceaf2293514663e
+  retrieved: true
+- type: manifest
+  path: android/app/build.gradle
+  blob_sha: c8e9f533c5efb109c869e0c7c94a261e6b267853
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 5676
+    Objective-C: 3912
+    Starlark: 1732
+    Java: 1658
+- type: Git tree
+  status: captured
+  sha: 105f6018ad060e06a6813cab3171a00d0ff93156
+  truncated: false
+- type: source_file
+  path: App.js
+  blob_sha: 6dd5660ccc0d88d065ef52c567c9bcd9da82f3b5
+  retrieved: true
+- type: source_file
+  path: index.js
+  blob_sha: 81cf81f5b774eef0057c76a9f0b4797b7dd637b2
+  retrieved: true
+- type: source_file
+  path: lambda/index.js
+  blob_sha: 71b693a45aa4f0c36e1f470b56c01f2a5777c59e
+  retrieved: true
+- type: source_file
+  path: android/app/src/main/java/com/rntranslate/MainActivity.java
+  blob_sha: afee19010e909bfa735ea8c60bff3c3dcab7a43e
+  retrieved: true

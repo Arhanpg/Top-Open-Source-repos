@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:20:56+00:00'
+evidence_fingerprint: 5005dd96f03531deab852c95d46fe79ce2f14b0fde35993a0342141cdfc00869
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/GL-Shader-Validator
+  repository_id: 5753459
+  url: https://github.com/google/GL-Shader-Validator
+  description: null
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-06-28T16:40:20Z'
+  stars: 40
+  readme_url: https://github.com/google/GL-Shader-Validator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9b11d8ceb3c2c0d9ff86ac7e2758ccbeccd6e61c
+  manifest_paths: []
+  source_files_inspected:
+  - GLShaderValidator.py
+  repository_tree:
+    status: captured
+    sha: 9951be31ec2a942401f43f8a155b2b2ff1fb1f48
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a Sublime Text 2 / 3 plugin that passes GLSL / ESSL to ANGLE's preprocessor / compiler for validation.
+    Any errors that ANGLE finds are routed back to Sublime and the tokens in the shader are highlighted for your
+    convenience and debugging joy. To see the details of the error check the status message in the bottom left of
+    the Sublime view.
+  why_used: This is a Sublime Text 2 / 3 plugin that passes GLSL / ESSL to ANGLE's preprocessor / compiler for validation.
+    Any errors that ANGLE finds are routed back to Sublime and the tokens in the shader are highlighted for your
+    convenience and debugging joy. To see the details of the error check the status message in the bottom left of
+    the Sublime view.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: GLShaderValidator.py'
+  setup_and_usage:
+  - 'Installation: **You can, and probably should, install GL Shader Validator via Package Control**'
+  - 'Installation: If you would like to install it manually, clone this repo into your packages folder'
+  - 'Installation: (typically ~/Library/Application Support/Sublime Text 2/Packages).'
+  - 'Installation: cd ~/Library/Application\ Support/Sublime\ Text\ 2/Packages'
+  - 'Installation: git clone git://github.com/WebGLTools/GL-Shader-Validator.git "GL Shader Validator"'
+  - 'Installation: If you''re on Windows 7 the path looks more like this, assuming you have Git installed:'
+  - 'Installation: cd c:\users\YOUR_ACCOUNT\AppData\Roaming\Sublime Text 2\Packages'
+  - 'Installation: git clone git://github.com/WebGLTools/GL-Shader-Validator.git "GL Shader Validator"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/GL-Shader-Validator/blob/master/README.md
+  path: README.md
+  blob_sha: 9b11d8ceb3c2c0d9ff86ac7e2758ccbeccd6e61c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 9168
+- type: Git tree
+  status: captured
+  sha: 9951be31ec2a942401f43f8a155b2b2ff1fb1f48
+  truncated: false
+- type: source_file
+  path: GLShaderValidator.py
+  blob_sha: 3ac37c9ce834fcbab41fe6d5663bcd035409351d
+  retrieved: true

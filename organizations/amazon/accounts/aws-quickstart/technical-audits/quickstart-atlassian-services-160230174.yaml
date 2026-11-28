@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:06:28+00:00'
+evidence_fingerprint: a4ba07bfa39a8d2026f5ee2a80d06691628d2c17d01d1fc96f0e2a70c88842a9
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-atlassian-services
+  repository_id: 160230174
+  url: https://github.com/aws-quickstart/quickstart-atlassian-services
+  description: A highly available, secure VPC for hosting Atlassian Data Center products
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:48:57Z'
+  stars: 8
+  readme_url: https://github.com/aws-quickstart/quickstart-atlassian-services/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a8c5466af1c0834defd60187980a60b257a14595
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - scripts/update-tags.py
+  repository_tree:
+    status: captured
+    sha: 6a223080e818212c649cfdced4f75ba3798dfece
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: A highly available, secure VPC for hosting Atlassian Data Center products
+  core_features: []
+  technology_stack:
+    languages:
+    - Makefile
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/update-tags.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-atlassian-services/blob/main/README.md
+  path: README.md
+  blob_sha: a8c5466af1c0834defd60187980a60b257a14595
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 55d2f616367a76ba2b5524c1341a6a27aed3e6db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Makefile: 1703
+    Python: 1389
+    Shell: 418
+- type: Git tree
+  status: captured
+  sha: 6a223080e818212c649cfdced4f75ba3798dfece
+  truncated: false
+- type: source_file
+  path: scripts/update-tags.py
+  blob_sha: 72a186e742bca5e8716104355f943d0328c99224
+  retrieved: true

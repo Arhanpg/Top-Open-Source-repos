@@ -1,0 +1,222 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:17:38+00:00'
+evidence_fingerprint: 287fc42d43f78de38b8a89018b8f9577421b60d59f60e51a3f4ad1995542f446
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/dynamic-image-transformation-for-amazon-cloudfront
+  repository_id: 90708405
+  url: https://github.com/aws-solutions/dynamic-image-transformation-for-amazon-cloudfront
+  description: ' Transform, optimize, and deliver images in real time at a fraction of the cost.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-29T18:35:28Z'
+  stars: 1472
+  readme_url: https://github.com/aws-solutions/dynamic-image-transformation-for-amazon-cloudfront/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 378b4beefd7428aba017976c719f7039d3d15577
+  manifest_paths:
+  - source/Dockerfile
+  - source/package.json
+  - deployment/cdk-solution-helper/package.json
+  - source/admin-ui/package.json
+  - source/constructs/package.json
+  - source/container/package.json
+  source_files_inspected:
+  - source/admin-ui/src/__tests__/fixtures/index.ts
+  - source/admin-ui/src/components/help/index.ts
+  - source/admin-ui/src/e2e-tests/cypress/plugins/index.ts
+  - source/admin-ui/src/e2e-tests/cypress/support/selectors/index.ts
+  repository_tree:
+    status: captured
+    sha: 2c7f6b89fcd9b2aefbfb212505ecfd3b8d8a8620
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Dynamic Image Transformation for Amazon CloudFront** | **🚧 Feature request** | **🐛 Bug Report** |
+    **❓ General Question**'
+  why_used: Transform, optimize, and deliver images in real time at a fraction of the cost.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    - Shell
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/ui-react'
+    - '@aws-lambda-powertools/logger'
+    - '@aws-sdk/client-cloudformation'
+    - '@aws-sdk/client-cloudfront'
+    - '@aws-sdk/client-cloudwatch'
+    - '@aws-sdk/client-cloudwatch-logs'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-ecs'
+    - '@aws-sdk/client-rekognition'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-sqs'
+    - '@aws-sdk/lib-dynamodb'
+    - '@aws-sdk/util-dynamodb'
+    - '@aws-solutions-constructs/aws-alb-fargate'
+    - '@aws-solutions-constructs/aws-apigateway-lambda'
+    - '@aws-solutions-constructs/aws-cloudfront-apigateway-lambda'
+    - '@aws-solutions-constructs/aws-cloudfront-s3'
+    - '@aws-solutions-constructs/aws-lambda-dynamodb'
+    - '@aws-solutions-constructs/aws-openapigateway-lambda'
+    - '@aws-solutions-constructs/core'
+    - '@cloudscape-design/collection-hooks'
+    - '@cloudscape-design/component-toolkit'
+    - '@cloudscape-design/components'
+    - '@cloudscape-design/global-styles'
+    - '@dit/data-models'
+    - '@eslint/js'
+    - '@middy/core'
+    - '@middy/http-header-normalizer'
+    - '@middy/http-router'
+    - '@smithy/core'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/adm-zip'
+    - '@types/aws-lambda'
+    - '@types/compression'
+    - '@types/cors'
+    - '@types/eslint__js'
+    - '@types/express'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/supertest'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vitejs/plugin-react'
+    - '@vitest/coverage-v8'
+    - adm-zip
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-jwt-verify
+    - aws-sdk-client-mock
+    - color
+    - compression
+    - constructs
+    - cors
+    - cross-env
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-config-standard
+    - eslint-plugin-header
+    - eslint-plugin-import
+    - eslint-plugin-jsdoc
+    - eslint-plugin-node
+    - eslint-plugin-prettier
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - express
+    - fast-check
+    - globals
+    - helmet
+    - jest
+    - jsdom
+    - metrics-utils
+    - morgan
+    - msw
+    - prettier
+    - prettier-plugin-organize-imports
+    - qs
+    - react
+    - react-dom
+    - react-router
+    - sharp
+    - supertest
+    - ts-jest
+    - ts-node
+    - tsx
+    - typescript
+    - typescript-eslint
+    - vite
+    - vitest
+    - zod
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/admin-ui/src/__tests__/fixtures/index.ts,
+    source/admin-ui/src/components/help/index.ts, source/admin-ui/src/e2e-tests/cypress/plugins/index.ts, source/admin-ui/src/e2e-tests/cypress/support/selectors/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/dynamic-image-transformation-for-amazon-cloudfront/blob/main/README.md
+  path: README.md
+  blob_sha: 378b4beefd7428aba017976c719f7039d3d15577
+  retrieved: true
+- type: manifest
+  path: source/Dockerfile
+  blob_sha: 6d39d1862ee50ca5c56cb27305664ead258f5c19
+  retrieved: true
+- type: manifest
+  path: source/package.json
+  blob_sha: 6965dfb5ae0eb722d882801487f83d4da4b1b00f
+  retrieved: true
+- type: manifest
+  path: deployment/cdk-solution-helper/package.json
+  blob_sha: afdb9c9cc566bc962eba0b40537492e4c24d99ad
+  retrieved: true
+- type: manifest
+  path: source/admin-ui/package.json
+  blob_sha: d7ee31986c899725bab8980871afac6020b6a46e
+  retrieved: true
+- type: manifest
+  path: source/constructs/package.json
+  blob_sha: dd7e9a93ff4d1b9d1963fab250f06790cee96478
+  retrieved: true
+- type: manifest
+  path: source/container/package.json
+  blob_sha: f73c44608b96654d8386849afc28fb04eb823179
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2723061
+    JavaScript: 31688
+    HTML: 12391
+    Shell: 7016
+    Dockerfile: 2925
+    CSS: 838
+- type: Git tree
+  status: captured
+  sha: 2c7f6b89fcd9b2aefbfb212505ecfd3b8d8a8620
+  truncated: false
+- type: source_file
+  path: source/admin-ui/src/__tests__/fixtures/index.ts
+  blob_sha: 6605fb1986f8cb7d89623e30505278a3ae666b0e
+  retrieved: true
+- type: source_file
+  path: source/admin-ui/src/components/help/index.ts
+  blob_sha: d4ece77930efcac42b566d7a1b87951acb10d666
+  retrieved: true
+- type: source_file
+  path: source/admin-ui/src/e2e-tests/cypress/plugins/index.ts
+  blob_sha: af5d2295acde360ace9effec2f837b4d4b10df70
+  retrieved: true
+- type: source_file
+  path: source/admin-ui/src/e2e-tests/cypress/support/selectors/index.ts
+  blob_sha: f8f23eb7204d6e4d6dc0defb77da8ad7aee77f50
+  retrieved: true

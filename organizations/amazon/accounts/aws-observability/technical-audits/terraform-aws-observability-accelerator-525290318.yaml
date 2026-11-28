@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:17:05+00:00'
+evidence_fingerprint: 669d5199f11fdbfe4af9ad966fb6b556b2cffd06fd25f9390bb4f5e08b485a54
+repository_metadata:
+  company: Amazon
+  account: aws-observability
+  full_name: aws-observability/terraform-aws-observability-accelerator
+  repository_id: 525290318
+  url: https://github.com/aws-observability/terraform-aws-observability-accelerator
+  description: Open source project to help accelerate and ease observability setup on AWS environments
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-24T12:35:48Z'
+  stars: 342
+  readme_url: https://github.com/aws-observability/terraform-aws-observability-accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5a4e43b75f2f4e1841822539362490634c486e1a
+  manifest_paths: []
+  source_files_inspected:
+  - .github/workflows/plan-examples.py
+  - demo/config.sh
+  - demo/setup.sh
+  - demo/teardown.sh
+  repository_tree:
+    status: captured
+    sha: 5b10cbdec00d7393cdac7e3c70bf2d00e60eac9d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the AWS Observability Accelerator for Terraform!
+  why_used: Open source project to help accelerate and ease observability setup on AWS environments
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/workflows/plan-examples.py,
+    demo/config.sh, demo/setup.sh, demo/teardown.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-observability/terraform-aws-observability-accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: 5a4e43b75f2f4e1841822539362490634c486e1a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 65782
+    Python: 3400
+    Go: 409
+- type: Git tree
+  status: captured
+  sha: 5b10cbdec00d7393cdac7e3c70bf2d00e60eac9d
+  truncated: false
+- type: source_file
+  path: .github/workflows/plan-examples.py
+  blob_sha: 4b339d1810135892b3040a23ee2357f2711761f7
+  retrieved: true
+- type: source_file
+  path: demo/config.sh
+  blob_sha: 420f24a7ca988863ba97b52c9fb5248491d4b18b
+  retrieved: true
+- type: source_file
+  path: demo/setup.sh
+  blob_sha: e072aaacfb48e945747f9129216229929b696f93
+  retrieved: true
+- type: source_file
+  path: demo/teardown.sh
+  blob_sha: 78a0c2ac70ee26bb40cb06beceb46c5655427397
+  retrieved: true

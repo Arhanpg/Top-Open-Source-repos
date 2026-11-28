@@ -1,0 +1,173 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:15:38+00:00'
+evidence_fingerprint: a24ef8419d2b67e6db32f353c7a8aabafc18af9459a8a818b5415a9ccc2f8a4c
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/DCache
+  repository_id: 177738321
+  url: https://github.com/Tencent/DCache
+  description: A distributed in-memory NOSQL system based on TARS framework, support LRU algorithm and data persists
+    on  back-end database. Users can easily deploy, publish, and scale services on the web interface.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-12T02:28:14Z'
+  stars: 744
+  readme_url: https://github.com/Tencent/DCache/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9b25a55e2d48b343c3b66a99ed4e7f40da085ee4
+  manifest_paths:
+  - CMakeLists.txt
+  - dockerfile/Dockerfile
+  - src/CMakeLists.txt
+  - test/CMakeLists.txt
+  - web/package.json
+  - src/CombinDbAccessServer/CMakeLists.txt
+  source_files_inspected:
+  - src/KVCacheServer/main.cpp
+  - src/OptServer/main.cpp
+  - src/Proxy/main.cpp
+  - src/Router/main.cpp
+  repository_tree:
+    status: captured
+    sha: 835bacf54b6116c62badd4682d27b007dd680c03
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DCache是一个基于TARS框架开发的分布式NoSQL存储系统，数据采用内存存储，支持连接后端DB实现数据持久化。DCache采用集群模式，具有高扩展、高可用的特点。
+  why_used: A distributed in-memory NOSQL system based on TARS framework, support LRU algorithm and data persists
+    on  back-end database. Users can easily deploy, publish, and scale services on the web interface.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - JavaScript
+    - Vue
+    - CMake
+    - Shell
+    - CSS
+    - C
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@tars/config'
+    - '@tars/logs'
+    - '@tars/rpc'
+    - '@tars/stream'
+    - axios
+    - circular-json
+    - compressing
+    - cross-env
+    - debug
+    - eslint
+    - fs-extra
+    - har-validator
+    - koa
+    - koa-bodyparser
+    - koa-compress
+    - koa-convert
+    - koa-helmet
+    - koa-json
+    - koa-limit
+    - koa-logger
+    - koa-multer
+    - koa-onerror
+    - koa-router
+    - koa-session
+    - koa-static
+    - koa-views
+    - loadash
+    - lodash
+    - moment
+    - mysql
+    - mysql2
+    - nodemon
+    - request-promise
+    - request-promise-any
+    - resolve-url
+    - sequelize
+    - static-koa-router
+    - urix
+    - url
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/KVCacheServer/main.cpp,
+    src/OptServer/main.cpp, src/Proxy/main.cpp, src/Router/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/DCache/blob/master/README.md
+  path: README.md
+  blob_sha: 9b25a55e2d48b343c3b66a99ed4e7f40da085ee4
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 9de2bb566f84a8c5ca2d48a8c8a367774414c5b8
+  retrieved: true
+- type: manifest
+  path: dockerfile/Dockerfile
+  blob_sha: 4e9b80aef671ff177332444ecf7a2d699e06e41f
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: cfcdb599c10bc08f0f5048622ebf06a61e0ef018
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: a0fd0a9cfaf44191a72708f1ee1ea00e644114c0
+  retrieved: true
+- type: manifest
+  path: web/package.json
+  blob_sha: 900a5983334783b56ca7131f3a4e28cf5293e671
+  retrieved: true
+- type: manifest
+  path: src/CombinDbAccessServer/CMakeLists.txt
+  blob_sha: 6119074ebc6950a6dd8edf5f258b6a24f87074c4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 4452419
+    JavaScript: 881595
+    Vue: 526059
+    CMake: 31054
+    Shell: 11865
+    CSS: 3488
+    C: 874
+    HTML: 616
+    Dockerfile: 187
+- type: Git tree
+  status: captured
+  sha: 835bacf54b6116c62badd4682d27b007dd680c03
+  truncated: false
+- type: source_file
+  path: src/KVCacheServer/main.cpp
+  blob_sha: ba0e6f7e283201c082fc552df6e3b400c459303c
+  retrieved: true
+- type: source_file
+  path: src/OptServer/main.cpp
+  blob_sha: 6489910666d9c70ba8736bbe2b92efe6f4c2df60
+  retrieved: true
+- type: source_file
+  path: src/Proxy/main.cpp
+  blob_sha: 80f2e0cb71f9e7f9f7b578747f835fe234f1b91f
+  retrieved: true
+- type: source_file
+  path: src/Router/main.cpp
+  blob_sha: 9cbdd928693b0266dd879c1f61e782586380e8ed
+  retrieved: true

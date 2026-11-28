@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:01:45+00:00'
+evidence_fingerprint: ea3796b5c5e082ee5797de55908bc6af16a0cc0569adf34fac00d0c31b9b6c92
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-aws-iot-thing-certificate-policy
+  repository_id: 794760654
+  url: https://github.com/cdklabs/cdk-aws-iot-thing-certificate-policy
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T00:14:49Z'
+  stars: 1
+  readme_url: https://github.com/cdklabs/cdk-aws-iot-thing-certificate-policy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4129692898381d8c735fa24f1e894a421179a4aa
+  manifest_paths:
+  - package.json
+  - src/thing_cert_policy/requirements.txt
+  source_files_inspected:
+  - src/index.ts
+  - src/handler.ts
+  - src/iot-thing-certificate-policy.ts
+  - src/provider.ts
+  repository_tree:
+    status: captured
+    sha: 1315f08b2ad45f1e38d3169a6f70d229b0808cb1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: '---'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - aws-lambda-context
+    - awslint
+    - boto3
+    - botocore
+    - cdk-nag
+    - cdklabs-projen-project-types
+    - cffi
+    - commit-and-tag-version
+    - constructs
+    - cryptography
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - handlebars
+    - jest
+    - jest-junit
+    - jmespath
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - prettier
+    - projen
+    - pycparser
+    - python-dateutil
+    - s3transfer
+    - six
+    - ts-jest
+    - ts-node
+    - typescript
+    - urllib3
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/handler.ts,
+    src/iot-thing-certificate-policy.ts, src/provider.ts'
+  setup_and_usage:
+  - 'Usage: import * as cdk from "aws-cdk-lib";'
+  - 'Usage: import { IotThingCertificatePolicy } from "@cdklabs/cdk-aws-iot-thing-certificate-policy";'
+  - 'Usage: * A minimum IoT Policy template using substitution variables for actual'
+  - 'Usage: * policy to be deployed for "region", "account", and "thingname". Allows'
+  - 'Usage: * the thing to publish and subscribe on any topics under "thing/*" topic'
+  - 'Usage: * namespace. Normal IoT Policy conventions such as "*", apply.'
+  - 'Usage: const minimalIotPolicy = {'
+  - 'Usage: "Version": "2012-10-17",'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-aws-iot-thing-certificate-policy/blob/main/README.md
+  path: README.md
+  blob_sha: 4129692898381d8c735fa24f1e894a421179a4aa
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 55f34c6a06d383f9f6a955367323de9b5b94a577
+  retrieved: true
+- type: manifest
+  path: src/thing_cert_policy/requirements.txt
+  blob_sha: e66bf86156a9e8203f6972b57c90cf9e11c2a89c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 29086
+    Python: 13047
+    Shell: 50
+- type: Git tree
+  status: captured
+  sha: 1315f08b2ad45f1e38d3169a6f70d229b0808cb1
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 45556565cc620b3db907a2133d6b5b7a62f61c58
+  retrieved: true
+- type: source_file
+  path: src/handler.ts
+  blob_sha: d486eb29ab48bd50130dc20388972121c21a887a
+  retrieved: true
+- type: source_file
+  path: src/iot-thing-certificate-policy.ts
+  blob_sha: e11a5c142b46d1ef1578641bcbc65818e5ac6642
+  retrieved: true
+- type: source_file
+  path: src/provider.ts
+  blob_sha: 127423f3b7afe5db0a8b605377486fe0398bdd6b
+  retrieved: true

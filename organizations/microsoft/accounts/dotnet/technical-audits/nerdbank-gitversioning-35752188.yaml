@@ -1,0 +1,170 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:08:22+00:00'
+evidence_fingerprint: 07fefc0f43ce7cd9221668aacc717b1081ab5cea0d00decdfcd556c24ab8fc01
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/Nerdbank.GitVersioning
+  repository_id: 35752188
+  url: https://github.com/dotnet/Nerdbank.GitVersioning
+  description: Stamp your assemblies, packages and more with a unique version generated from a single, simple version.json
+    file and include git commit IDs for non-official builds.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-22T21:39:15Z'
+  stars: 1595
+  readme_url: https://github.com/dotnet/Nerdbank.GitVersioning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bb25f1d0f3a967e782a7a59dd1f34437b33413fc
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  - go/go.mod
+  - java/build.gradle
+  - java/adapter-core/build.gradle
+  - java/gradle-plugin/build.gradle
+  - java/maven-extension/build.gradle
+  source_files_inspected:
+  - go/cmd/nbgv-go/main.go
+  - src/nerdbank-gitversioning-rs/cargo-nbgv/src/main.rs
+  - src/nerdbank-gitversioning-rs/nbgv/src/main.rs
+  - src/nerdbank-gitversioning-rs/src/cloud_build_services/mod.rs
+  repository_tree:
+    status: captured
+    sha: 52866ae7fa8e648e1dd483b04f4cb345ecad844e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: "\uFEFF# Nerdbank.GitVersioning"
+  why_used: Stamp your assemblies, packages and more with a unique version generated from a single, simple version.json
+    file and include git commit IDs for non-official builds.
+  core_features:
+  - name: Ensure unique versions generated for every git commit that conform to semantic versioning.
+    description: Ensure unique versions generated for every git commit that conform to semantic versioning.
+    evidence:
+    - README.md#Features
+  - name: Optional CLI tool calculates versions and backtracks from a computed version to its source git commit.
+    description: Optional CLI tool calculates versions and backtracks from a computed version to its source git
+      commit.
+    evidence:
+    - README.md#Features
+  - name: 'MSBuild and NPM integration to automatically stamp various packaging and executables with the computed
+      version. MSBuild integration includes ThisAssembly class '
+    description: MSBuild and NPM integration to automatically stamp various packaging and executables with the computed
+      version. MSBuild integration includes ThisAssembly class generation that provides your code with runtime access
+      to all kinds of version information, strong name keys, etc.
+    evidence:
+    - README.md#Features
+  - name: Gives you control over the base version number, placement for the git 'height' incrementing integer, and
+      the prerelease label identifiers via a version.json fil
+    description: Gives you control over the base version number, placement for the git 'height' incrementing integer,
+      and the prerelease label identifiers via a version.json file.
+    evidence:
+    - README.md#Features
+  - name: Update cloud build names with version number for easy correlation.
+    description: Update cloud build names with version number for easy correlation.
+    evidence:
+    - README.md#Features
+  - name: Cross platform. Runs everywhere .NET runs.
+    description: Cross platform. Runs everywhere .NET runs.
+    evidence:
+    - README.md#Features
+  - name: Source-preview adapters bring the same version calculation to Rust/Cargo, Go,
+    description: Source-preview adapters bring the same version calculation to Rust/Cargo, Go,
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C#
+    - Rust
+    - PowerShell
+    - Java
+    - Go
+    - TypeScript
+    - JavaScript
+    - Dockerfile
+    - Batchfile
+    - Visual Basic .NET
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: go/cmd/nbgv-go/main.go,
+    src/nerdbank-gitversioning-rs/cargo-nbgv/src/main.rs, src/nerdbank-gitversioning-rs/nbgv/src/main.rs, src/nerdbank-gitversioning-rs/src/cloud_build_services/mod.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/Nerdbank.GitVersioning/blob/main/README.md
+  path: README.md
+  blob_sha: bb25f1d0f3a967e782a7a59dd1f34437b33413fc
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: a677214aabd0453854dcae4d3bf7acc037c8a795
+  retrieved: true
+- type: manifest
+  path: go/go.mod
+  blob_sha: 99da6612a5f2828719049ebaffd3ce9d7818344a
+  retrieved: true
+- type: manifest
+  path: java/build.gradle
+  blob_sha: f82fefcb7db2807cbc1e430d7a9902f5f30a8240
+  retrieved: true
+- type: manifest
+  path: java/adapter-core/build.gradle
+  blob_sha: e16d8992416e67202526b4eefeeedbd490fdf51a
+  retrieved: true
+- type: manifest
+  path: java/gradle-plugin/build.gradle
+  blob_sha: 21ef39f88610ee1a3084992585542ae5c464dbcb
+  retrieved: true
+- type: manifest
+  path: java/maven-extension/build.gradle
+  blob_sha: b9ae546dded10fc3d6f5a05e9e1410c5004a0e40
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1229955
+    Rust: 460651
+    PowerShell: 120735
+    Java: 81385
+    Go: 48815
+    TypeScript: 6762
+    JavaScript: 1705
+    Dockerfile: 964
+    Batchfile: 714
+    Visual Basic .NET: 290
+- type: Git tree
+  status: captured
+  sha: 52866ae7fa8e648e1dd483b04f4cb345ecad844e
+  truncated: false
+- type: source_file
+  path: go/cmd/nbgv-go/main.go
+  blob_sha: 8827325f49f86b5a29e237dd3a2ebeae8dea5ce3
+  retrieved: true
+- type: source_file
+  path: src/nerdbank-gitversioning-rs/cargo-nbgv/src/main.rs
+  blob_sha: 18d8de512281c6159bb915692abaff9dc1669584
+  retrieved: true
+- type: source_file
+  path: src/nerdbank-gitversioning-rs/nbgv/src/main.rs
+  blob_sha: 55700cf22599a879b357e62a7b13caac3c689f97
+  retrieved: true
+- type: source_file
+  path: src/nerdbank-gitversioning-rs/src/cloud_build_services/mod.rs
+  blob_sha: 51ca5f23ed183f2dab9d57d8d4a8d1d572048b8d
+  retrieved: true

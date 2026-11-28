@@ -1,10 +1,10 @@
 # Technical audits — paddlepaddle
 
-Updated: 2026-11-28T07:15:19+00:00
+Updated: 2026-11-28T21:25:37+00:00
 
 ## Status counts
 
-- evidence_only: 28
+- evidence_only: 33
 
 ## Repository dossiers
 
@@ -31,7 +31,12 @@ Updated: 2026-11-28T07:15:19+00:00
 | mobile-98599362 | evidence_only | [mobile-98599362.md](mobile-98599362.md) | [mobile-98599362.yaml](mobile-98599362.yaml) |
 | paconvert-608649692 | evidence_only | [paconvert-608649692.md](paconvert-608649692.md) | [paconvert-608649692.yaml](paconvert-608649692.yaml) |
 | paddle-65711522 | evidence_only | [paddle-65711522.md](paddle-65711522.md) | [paddle-65711522.yaml](paddle-65711522.yaml) |
+| paddle-bot-259220361 | evidence_only | [paddle-bot-259220361.md](paddle-bot-259220361.md) | [paddle-bot-259220361.yaml](paddle-bot-259220361.yaml) |
+| paddle-iluvatar-1150456403 | evidence_only | [paddle-iluvatar-1150456403.md](paddle-iluvatar-1150456403.md) | [paddle-iluvatar-1150456403.yaml](paddle-iluvatar-1150456403.yaml) |
 | paddle-inference-demo-261698998 | evidence_only | [paddle-inference-demo-261698998.md](paddle-inference-demo-261698998.md) | [paddle-inference-demo-261698998.yaml](paddle-inference-demo-261698998.yaml) |
+| paddle-lite-104208128 | evidence_only | [paddle-lite-104208128.md](paddle-lite-104208128.md) | [paddle-lite-104208128.yaml](paddle-lite-104208128.yaml) |
+| paddle-lite-demo-203514079 | evidence_only | [paddle-lite-demo-203514079.md](paddle-lite-demo-203514079.md) | [paddle-lite-demo-203514079.yaml](paddle-lite-demo-203514079.yaml) |
+| paddle-metax-1238495667 | evidence_only | [paddle-metax-1238495667.md](paddle-metax-1238495667.md) | [paddle-metax-1238495667.yaml](paddle-metax-1238495667.yaml) |
 | padiff-583199561 | evidence_only | [padiff-583199561.md](padiff-583199561.md) | [padiff-583199561.yaml](padiff-583199561.yaml) |
 | palm-210520127 | evidence_only | [palm-210520127.md](palm-210520127.md) | [palm-210520127.yaml](palm-210520127.yaml) |
 | parl-131044128 | evidence_only | [parl-131044128.md](parl-131044128.md) | [parl-131044128.yaml](parl-131044128.yaml) |

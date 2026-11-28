@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-11-28T07:15:20+00:00
+Updated: 2026-11-28T21:25:38+00:00
 
 ## Status counts
 
-- evidence_only: 28
+- evidence_only: 33
 
 ## Repository dossiers
 
@@ -38,3 +38,8 @@ Updated: 2026-11-28T07:15:20+00:00
 | dali-135768037 | evidence_only | [dali-135768037.md](dali-135768037.md) | [dali-135768037.yaml](dali-135768037.yaml) |
 | dali-deps-348020227 | evidence_only | [dali-deps-348020227.md](dali-deps-348020227.md) | [dali-deps-348020227.yaml](dali-deps-348020227.yaml) |
 | dali-extra-153647177 | evidence_only | [dali-extra-153647177.md](dali-extra-153647177.md) | [dali-extra-153647177.yaml](dali-extra-153647177.yaml) |
+| dataset-synthesizer-139643430 | evidence_only | [dataset-synthesizer-139643430.md](dataset-synthesizer-139643430.md) | [dataset-synthesizer-139643430.yaml](dataset-synthesizer-139643430.yaml) |
+| dcgm-321811880 | evidence_only | [dcgm-321811880.md](dcgm-321811880.md) | [dcgm-321811880.yaml](dcgm-321811880.yaml) |
+| digits-32403967 | evidence_only | [digits-32403967.md](digits-32403967.md) | [digits-32403967.yaml](digits-32403967.yaml) |
+| dl4agx-180070507 | evidence_only | [dl4agx-180070507.md](dl4agx-180070507.md) | [dl4agx-180070507.yaml](dl4agx-180070507.yaml) |
+| dlss-390024694 | evidence_only | [dlss-390024694.md](dlss-390024694.md) | [dlss-390024694.yaml](dlss-390024694.yaml) |

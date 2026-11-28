@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:15:04+00:00'
+evidence_fingerprint: 1976b3b876fb78df3e0ac9d7421a9915a35b8dc06f7c2d52f7e0a4fccba310e0
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/abap-platform-rap630
+  repository_id: 720179899
+  url: https://github.com/SAP-samples/abap-platform-rap630
+  description: This repository contains the material for the RAP hands-on workshop called RAP630 - Use ABAP Cloud
+    for developer extensibility.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-03T09:04:13Z'
+  stars: 48
+  readme_url: https://github.com/SAP-samples/abap-platform-rap630/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ad2d2cb2c40e561fb8714acb079f6b0fb1c0d47c
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 3f756d563f1464388164feebf958af04b0a1d806
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: https://github.com/SAP-samples/abap-platform-rap630/tree/main
+  why_used: This repository contains the material for the RAP hands-on workshop called RAP630 - Use ABAP Cloud for
+    developer extensibility.
+  core_features: []
+  technology_stack:
+    languages:
+    - ABAP
+    - ABAP CDS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Download and Installation: The packages **ZRAP630_SOL** and **ZRAP630_SOL_EXT** that contain the solutions
+    of this workshop can be downloaded via abapGIT into an *SAP BTP, ABAP Environment* system or into the *SAP S/4HANA
+    Cloud, ABAP environment* system.'
+  - 'Download and Installation: > Please note that these packages have already been installed in the SAP BTP, ABAP
+    Environment Trial systems !'
+  - 'Download and Installation: > So there is no need to install them on an ABAP Environment trial system.'
+  - 'Download and Installation: Click to expand download and installation steps.'
+  - 'Download and Installation: The steps to download and install the package of the base RAP business object can
+    be found here:'
+  - 'Download and Installation: 1. Create a package **''ZRAP630_SOL''** with **''ZLOCAL''** as the superpackage.'
+  - 'Download and Installation: 2. Link this package with the URL of the RAP630 GitHub repository https://github.com/SAP-samples/abap-platform-rap630.'
+  - 'Download and Installation: 3. Use the branch main.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/abap-platform-rap630/blob/main/README.md
+  path: README.md
+  blob_sha: ad2d2cb2c40e561fb8714acb079f6b0fb1c0d47c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    ABAP: 5745
+    ABAP CDS: 5567
+- type: Git tree
+  status: captured
+  sha: 3f756d563f1464388164feebf958af04b0a1d806
+  truncated: false

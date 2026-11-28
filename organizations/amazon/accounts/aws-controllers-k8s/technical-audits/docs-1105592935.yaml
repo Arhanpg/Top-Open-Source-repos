@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:11:29+00:00'
+evidence_fingerprint: 649b1aa5ac491d52008536620cca75af790c07b9e2edf3a58f215a913578d38f
+repository_metadata:
+  company: Amazon
+  account: aws-controllers-k8s
+  full_name: aws-controllers-k8s/docs
+  repository_id: 1105592935
+  url: https://github.com/aws-controllers-k8s/docs
+  description: Official ACK documentation website
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T09:03:13Z'
+  stars: 0
+  readme_url: https://github.com/aws-controllers-k8s/docs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: af36f05b3b676ccbb5887335c976b6d35d596ded
+  manifest_paths:
+  - Makefile
+  - website/package.json
+  - cmd/gen-services/go.mod
+  - cmd/gen-services/Makefile
+  source_files_inspected:
+  - cmd/gen-services/main.go
+  - cmd/gen-services/internal/generator/generator.go
+  - cmd/gen-services/internal/scanner/scanner.go
+  - cmd/gen-services/internal/types/types.go
+  repository_tree:
+    status: captured
+    sha: 08ebb21d394eb758aa686799731698abeb75bf34
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Source for the ACK documentation website.
+  why_used: Official ACK documentation website
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - CSS
+    - Go
+    - Makefile
+    - MDX
+    frameworks_and_libraries: []
+    dependencies:
+    - '@docusaurus/core'
+    - '@docusaurus/module-type-aliases'
+    - '@docusaurus/preset-classic'
+    - '@docusaurus/theme-mermaid'
+    - '@docusaurus/tsconfig'
+    - '@docusaurus/types'
+    - '@easyops-cn/docusaurus-search-local'
+    - '@mdx-js/react'
+    - clsx
+    - js-yaml
+    - prism-react-renderer
+    - react
+    - react-dom
+    - react-markdown
+    - remark-gfm
+    - typescript
+    build_and_package_tools:
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/gen-services/main.go,
+    cmd/gen-services/internal/generator/generator.go, cmd/gen-services/internal/scanner/scanner.go, cmd/gen-services/internal/types/types.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-controllers-k8s/docs/blob/main/README.md
+  path: README.md
+  blob_sha: af36f05b3b676ccbb5887335c976b6d35d596ded
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 18dc525a6e18be91300f86de8a57cf4a76c61ef7
+  retrieved: true
+- type: manifest
+  path: website/package.json
+  blob_sha: 32a11537ce9fe2615c9ceb5d41ccd55e1259adbd
+  retrieved: true
+- type: manifest
+  path: cmd/gen-services/go.mod
+  blob_sha: 95be4ca2c5bd0cc74b9aaf114217c2e7cd60b962
+  retrieved: true
+- type: manifest
+  path: cmd/gen-services/Makefile
+  blob_sha: 370a7094f64a6ecfcc7d3519154a73fca75465fa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 57171
+    CSS: 54484
+    Go: 19972
+    Makefile: 671
+    MDX: 512
+- type: Git tree
+  status: captured
+  sha: 08ebb21d394eb758aa686799731698abeb75bf34
+  truncated: false
+- type: source_file
+  path: cmd/gen-services/main.go
+  blob_sha: 0f9c725a3f0d23beb156903dfbe423f135e983da
+  retrieved: true
+- type: source_file
+  path: cmd/gen-services/internal/generator/generator.go
+  blob_sha: b7b716ef4dec230d85da5763a8e4d2b6cd3bb49c
+  retrieved: true
+- type: source_file
+  path: cmd/gen-services/internal/scanner/scanner.go
+  blob_sha: 0d27dcc9f6dc95616ef07a3b74ab70ed3848d5d6
+  retrieved: true
+- type: source_file
+  path: cmd/gen-services/internal/types/types.go
+  blob_sha: 4925a2e5026ef1c08f916dd00872bdc280482699
+  retrieved: true

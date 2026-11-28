@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-11-28T07:15:20+00:00
+Updated: 2026-11-28T21:25:40+00:00
 
 ## Status counts
 
-- evidence_only: 27
+- evidence_only: 32
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -37,5 +37,10 @@ Updated: 2026-11-28T07:15:20+00:00
 | cuhornet-193782992 | evidence_only | [cuhornet-193782992.md](cuhornet-193782992.md) | [cuhornet-193782992.yaml](cuhornet-193782992.yaml) |
 | cumlprims-mg-1041037921 | evidence_only | [cumlprims-mg-1041037921.md](cumlprims-mg-1041037921.md) | [cumlprims-mg-1041037921.yaml](cumlprims-mg-1041037921.yaml) |
 | cupy-392724414 | evidence_only | [cupy-392724414.md](cupy-392724414.md) | [cupy-392724414.yaml](cupy-392724414.yaml) |
+| cupy-feedstock-619937820 | evidence_only | [cupy-feedstock-619937820.md](cupy-feedstock-619937820.md) | [cupy-feedstock-619937820.yaml](cupy-feedstock-619937820.yaml) |
+| cusignal-203811620 | evidence_only | [cusignal-203811620.md](cusignal-203811620.md) | [cusignal-203811620.yaml](cusignal-203811620.yaml) |
+| cuspatial-199666905 | evidence_only | [cuspatial-199666905.md](cuspatial-199666905.md) | [cuspatial-199666905.yaml](cuspatial-199666905.yaml) |
+| custrings-167052263 | evidence_only | [custrings-167052263.md](custrings-167052263.md) | [custrings-167052263.yaml](custrings-167052263.yaml) |
+| cuxfilter-161231707 | evidence_only | [cuxfilter-161231707.md](cuxfilter-161231707.md) | [cuxfilter-161231707.yaml](cuxfilter-161231707.yaml) |
 | gaas-483302477 | evidence_only | [gaas-483302477.md](gaas-483302477.md) | [gaas-483302477.yaml](gaas-483302477.yaml) |
 | github-506698882 | insufficient_evidence | [github-506698882.md](github-506698882.md) | [github-506698882.yaml](github-506698882.yaml) |

@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:11:13+00:00'
+evidence_fingerprint: 234d08ac7ad90089f034b76ad953db5c829edeafdc9191d17b610256576f06c5
+repository_metadata:
+  company: Amazon
+  account: aws-amplify
+  full_name: aws-amplify/learn
+  repository_id: 181988412
+  url: https://github.com/aws-amplify/learn
+  description: AWS Amplify Learn
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-05T17:24:35Z'
+  stars: 268
+  readme_url: https://github.com/aws-amplify/learn/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 758932288fa5cb69740b5f9798bb6dc8649356a8
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/components/ActionLayout/index.ts
+  - src/components/Banner/index.ts
+  - src/components/BreadcrumbLayout/index.ts
+  - src/components/CardLayout/index.ts
+  repository_tree:
+    status: captured
+    sha: ed5cb89be788e6fd90ebb5e25fb15f1578718a11
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This project has been archived. Please check out the Amplify docs site.**'
+  why_used: AWS Amplify Learn
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - SCSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/ui-react'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-copy-to-clipboard'
+    - '@types/react-dom'
+    - '@types/react-modal'
+    - '@types/react-syntax-highlighter'
+    - aws-amplify
+    - eslint
+    - eslint-config-next
+    - husky
+    - mapbox-gl
+    - next
+    - react
+    - react-copy-to-clipboard
+    - react-dom
+    - react-markdown
+    - react-modal
+    - react-syntax-highlighter
+    - rehype-external-links
+    - sass
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/components/ActionLayout/index.ts,
+    src/components/Banner/index.ts, src/components/BreadcrumbLayout/index.ts, src/components/CardLayout/index.ts'
+  setup_and_usage:
+  - 'Getting Started: 1. Fork the repo: https://github.com/aws-amplify/learn/fork and clone it.'
+  - 'Getting Started: 2. In your terminal, navigate to the _root_ of your local clone.'
+  - 'Getting Started: - This will initialize an Amplify app within your local directory.'
+  - 'Getting Started: - Follow the steps in the terminal to set up your project.'
+  - 'Getting Started: - After completing these steps, Amplify CLI will set up the cloud resources needed for the
+    Learn repo.'
+  - 'Getting Started: 5. If you want to push up these changes to AWS, run amplify push'
+  - 'Getting Started: - This will create AWS resources on your account required by the Learn app. More details in
+    the Amplify Backend Environment section.'
+  - 'Getting Started: 7. Navigate to localhost:3000/learn to view the site in your dev environment.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-amplify/learn/blob/main/README.md
+  path: README.md
+  blob_sha: 758932288fa5cb69740b5f9798bb6dc8649356a8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f79e33db3436d08751365ff7bb2d363d10300e68
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 298709
+    TypeScript: 137266
+    SCSS: 15279
+    Shell: 981
+- type: Git tree
+  status: captured
+  sha: ed5cb89be788e6fd90ebb5e25fb15f1578718a11
+  truncated: false
+- type: source_file
+  path: src/components/ActionLayout/index.ts
+  blob_sha: d1092942a75b7e3d2e7734712591da8f51650a56
+  retrieved: true
+- type: source_file
+  path: src/components/Banner/index.ts
+  blob_sha: 06353f15e0159c7f654b6f5161c23a0f2ac2b426
+  retrieved: true
+- type: source_file
+  path: src/components/BreadcrumbLayout/index.ts
+  blob_sha: 681abe326e26dca71e64b318790c54a6e8f99f08
+  retrieved: true
+- type: source_file
+  path: src/components/CardLayout/index.ts
+  blob_sha: d4a0965520563c53c896259dfc4b4b4ea1f413cc
+  retrieved: true

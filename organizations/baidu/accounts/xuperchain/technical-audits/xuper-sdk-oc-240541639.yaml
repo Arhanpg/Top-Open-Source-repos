@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:23:53+00:00'
+evidence_fingerprint: dc863b5b51a67cdc0c624fbd2d8d23befeeb8562b3ca649566e5fd39f5a5a6b5
+repository_metadata:
+  company: Baidu
+  account: xuperchain
+  full_name: xuperchain/xuper-sdk-oc
+  repository_id: 240541639
+  url: https://github.com/xuperchain/xuper-sdk-oc
+  description: This is a sample Objective-c SDK for XuperChain
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2019-12-31T04:30:40Z'
+  stars: 1
+  readme_url: https://github.com/xuperchain/xuper-sdk-oc/blob/master/README.md
+  readme_path: README.md
+  readme_sha: eda52845482beef0be4a37ff8a2e903e27ca2f42
+  manifest_paths: []
+  source_files_inspected:
+  - xuper-sdk-oc/XBigInt/XBigInt.h
+  - xuper-sdk-oc/XBigInt/XBigInt.m
+  - xuper-sdk-oc/XCategory/NSData+xCodeable.h
+  - xuper-sdk-oc/XCategory/NSData+xCodeable.m
+  repository_tree:
+    status: captured
+    sha: cf51d51c789cb1d1b2310e07985060243fa8f064
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '&emsp;&emsp;'
+  why_used: This is a sample Objective-c SDK for XuperChain
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: xuper-sdk-oc/XBigInt/XBigInt.h,
+    xuper-sdk-oc/XBigInt/XBigInt.m, xuper-sdk-oc/XCategory/NSData+xCodeable.h, xuper-sdk-oc/XCategory/NSData+xCodeable.m'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/xuperchain/xuper-sdk-oc/blob/master/README.md
+  path: README.md
+  blob_sha: eda52845482beef0be4a37ff8a2e903e27ca2f42
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 361906
+    Ruby: 7106
+- type: Git tree
+  status: captured
+  sha: cf51d51c789cb1d1b2310e07985060243fa8f064
+  truncated: false
+- type: source_file
+  path: xuper-sdk-oc/XBigInt/XBigInt.h
+  blob_sha: b525a43129a358893cbef96d32bc0b158da6dc98
+  retrieved: true
+- type: source_file
+  path: xuper-sdk-oc/XBigInt/XBigInt.m
+  blob_sha: 1b3689b752874619d6e7627fc3da03b840b52575
+  retrieved: true
+- type: source_file
+  path: xuper-sdk-oc/XCategory/NSData+xCodeable.h
+  blob_sha: c47eb12c5b1235848b999b1ba2c9076fce114e83
+  retrieved: true
+- type: source_file
+  path: xuper-sdk-oc/XCategory/NSData+xCodeable.m
+  blob_sha: 7a584968730980ea44845045239142e8d921806a
+  retrieved: true

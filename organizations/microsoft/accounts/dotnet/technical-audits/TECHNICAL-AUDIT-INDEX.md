@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-11-28T07:15:21+00:00
+Updated: 2026-11-28T21:25:42+00:00
 
 ## Status counts
 
-- evidence_only: 28
+- evidence_only: 33
 
 ## Repository dossiers
 
@@ -36,5 +36,10 @@ Updated: 2026-11-28T07:15:21+00:00
 | microsoft-data-sqlite-apidocs-109081462 | evidence_only | [microsoft-data-sqlite-apidocs-109081462.md](microsoft-data-sqlite-apidocs-109081462.md) | [microsoft-data-sqlite-apidocs-109081462.yaml](microsoft-data-sqlite-apidocs-109081462.yaml) |
 | microsoft-maui-graphics-307816689 | evidence_only | [microsoft-maui-graphics-307816689.md](microsoft-maui-graphics-307816689.md) | [microsoft-maui-graphics-307816689.yaml](microsoft-maui-graphics-307816689.yaml) |
 | microsoft-maui-graphics-controls-322394142 | evidence_only | [microsoft-maui-graphics-controls-322394142.md](microsoft-maui-graphics-controls-322394142.md) | [microsoft-maui-graphics-controls-322394142.yaml](microsoft-maui-graphics-controls-322394142.yaml) |
+| mobileblazorbindings-201976298 | evidence_only | [mobileblazorbindings-201976298.md](mobileblazorbindings-201976298.md) | [mobileblazorbindings-201976298.yaml](mobileblazorbindings-201976298.yaml) |
 | mqttnet-85242321 | evidence_only | [mqttnet-85242321.md](mqttnet-85242321.md) | [mqttnet-85242321.yaml](mqttnet-85242321.yaml) |
 | mvpsummithackathon2016-72705864 | evidence_only | [mvpsummithackathon2016-72705864.md](mvpsummithackathon2016-72705864.md) | [mvpsummithackathon2016-72705864.yaml](mvpsummithackathon2016-72705864.yaml) |
+| nerdbank-gitversioning-35752188 | evidence_only | [nerdbank-gitversioning-35752188.md](nerdbank-gitversioning-35752188.md) | [nerdbank-gitversioning-35752188.yaml](nerdbank-gitversioning-35752188.yaml) |
+| nerdbank-streams-43795655 | evidence_only | [nerdbank-streams-43795655.md](nerdbank-streams-43795655.md) | [nerdbank-streams-43795655.yaml](nerdbank-streams-43795655.yaml) |
+| nuget-buildtasks-47655011 | evidence_only | [nuget-buildtasks-47655011.md](nuget-buildtasks-47655011.md) | [nuget-buildtasks-47655011.yaml](nuget-buildtasks-47655011.yaml) |
+| open-xml-sdk-20532052 | evidence_only | [open-xml-sdk-20532052.md](open-xml-sdk-20532052.md) | [open-xml-sdk-20532052.yaml](open-xml-sdk-20532052.yaml) |

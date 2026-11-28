@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T23:01:21+00:00
+- Generated: 2026-11-28T21:01:13+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Rust, Shell, CSS, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: anyio, click, cryptography, defusedxml, gitpython, httpx, idna, lightgbm, mako, mcp, numpy, optuna, pandas, pillow, pyasn1, pydantic, pydantic-settings, pyjwt, python-dotenv, python-frontmatter, python-multipart, pyyaml, rich, scikit-learn, scipy, setuptools, shap, skops, starlette, strands-agents, textual, urllib3, xgboost
 - Build/package tools: Cargo manifest, Docker build configuration, Python project manifest
@@ -55,11 +55,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: pro
 ## Evidence and provenance
 
 - README: https://github.com/aws-samples/AMLAS--sample-ml-engineering-agent-swarm/blob/main/README.md
-- README SHA: f64dc3a7426b9e4c3c33a89a8a6279196ec66961
+- README SHA: f0acc8587098ed32fc7dd2d74c5680cf78f491fc
 - Manifests: Dockerfile, pyproject.toml, processing_bootstrap/Cargo.toml
 - Sampled source files: processing_bootstrap/src/lib.rs, processing_bootstrap/src/main.rs, src/amlas/app.py, src/amlas/cli/__main__.py
 - Git tree state: captured
-- Evidence fingerprint: 1945afaccb6f7dbbea682c5721b6868460ca6184620415bb13ddeb8fc1fc3617
+- Evidence fingerprint: 0db8754a45a59d8d8fa516633853d2d0984cdb1c72af58fb971ef0dc05779586
 
 ## Unverified / unknown
 

@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-11-28T07:15:16+00:00
+Updated: 2026-11-28T21:25:42+00:00
 
 ## Status counts
 
-- evidence_only: 27
+- evidence_only: 32
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -36,6 +36,11 @@ Updated: 2026-11-28T07:15:16+00:00
 | amazon-corretto-11-user-guide-183485599 | evidence_only | [amazon-corretto-11-user-guide-183485599.md](amazon-corretto-11-user-guide-183485599.md) | [amazon-corretto-11-user-guide-183485599.yaml](amazon-corretto-11-user-guide-183485599.yaml) |
 | amazon-corretto-8-user-guide-183511616 | evidence_only | [amazon-corretto-8-user-guide-183511616.md](amazon-corretto-8-user-guide-183511616.md) | [amazon-corretto-8-user-guide-183511616.yaml](amazon-corretto-8-user-guide-183511616.yaml) |
 | amazon-detective-admin-guide-256119517 | evidence_only | [amazon-detective-admin-guide-256119517.md](amazon-detective-admin-guide-256119517.md) | [amazon-detective-admin-guide-256119517.yaml](amazon-detective-admin-guide-256119517.yaml) |
+| amazon-detective-user-guide-256217678 | evidence_only | [amazon-detective-user-guide-256217678.md](amazon-detective-user-guide-256217678.md) | [amazon-detective-user-guide-256217678.yaml](amazon-detective-user-guide-256217678.yaml) |
+| amazon-devops-guru-user-guide-322695356 | evidence_only | [amazon-devops-guru-user-guide-322695356.md](amazon-devops-guru-user-guide-322695356.md) | [amazon-devops-guru-user-guide-322695356.yaml](amazon-devops-guru-user-guide-322695356.yaml) |
+| amazon-dynamodb-developer-guide-113905003 | evidence_only | [amazon-dynamodb-developer-guide-113905003.md](amazon-dynamodb-developer-guide-113905003.md) | [amazon-dynamodb-developer-guide-113905003.yaml](amazon-dynamodb-developer-guide-113905003.yaml) |
+| amazon-ec2-auto-scaling-user-guide-120047161 | evidence_only | [amazon-ec2-auto-scaling-user-guide-120047161.md](amazon-ec2-auto-scaling-user-guide-120047161.md) | [amazon-ec2-auto-scaling-user-guide-120047161.yaml](amazon-ec2-auto-scaling-user-guide-120047161.yaml) |
+| amazon-ec2-user-guide-119881237 | evidence_only | [amazon-ec2-user-guide-119881237.md](amazon-ec2-user-guide-119881237.md) | [amazon-ec2-user-guide-119881237.yaml](amazon-ec2-user-guide-119881237.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

@@ -1,0 +1,172 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:09:34+00:00'
+evidence_fingerprint: 7ba729d57dba7d6c7fc6429efc1ae38503b51bea791c163cd23d01d1333276d6
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/apibusinesshub-integration-recipes
+  repository_id: 203883619
+  url: https://github.com/SAP/apibusinesshub-integration-recipes
+  description: 'Accelerate integration projects using SAP Cloud Platform Integration with crowdsourced best practices,
+    curated by experts, designed for developers. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T05:30:52Z'
+  stars: 171
+  readme_url: https://github.com/SAP/apibusinesshub-integration-recipes/blob/master/readme.md
+  readme_path: readme.md
+  readme_sha: 1ea54a051c170d828021cd4e6ab5c5d67508ad35
+  manifest_paths:
+  - Recipes/for/azure-integration-adapter/Project-Source/camel-azure/pom.xml
+  - Recipes/for/cmis-integration-adapter/Project-Source/camel-cmis/pom.xml
+  - Recipes/for/mongodb-integration-adapter/Project-Source/camel-mongodb/pom.xml
+  - Recipes/for/pricefx-integration-adapter/Project-Source/pricefx-integration-adapter/pom.xml
+  - Recipes/for/pricefx-integration-adapter/Project-Source/pricefx-sap-rabbitmq-connector/pom.xml
+  - Recipes/for/rabbitmq-integration-adapter/Project-Source/camel-rabbitmq/pom.xml
+  source_files_inspected:
+  - Recipes/for/azure-integration-adapter/Project-Source/camel-azure/src/main/java/org/apache/camel/component/azure/blob/BlobBlock.java
+  - Recipes/for/azure-integration-adapter/Project-Source/camel-azure/src/main/java/org/apache/camel/component/azure/blob/BlobServiceComponent.java
+  - Recipes/for/azure-integration-adapter/Project-Source/camel-azure/src/main/java/org/apache/camel/component/azure/blob/BlobServiceConfiguration.java
+  - Recipes/for/azure-integration-adapter/Project-Source/camel-azure/src/main/java/org/apache/camel/component/azure/blob/BlobServiceConstants.java
+  repository_tree:
+    status: captured
+    sha: a4040d9b11bddbaaa160afe23832fe2c52e87938
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: \| Recipes by Topic \| Recipes by Author \| Recipes by Artefact Type \| Request a Recipe \| Report a
+    broken link \| Contribute \|
+  why_used: Accelerate integration projects using SAP Cloud Platform Integration with crowdsourced best practices,
+    curated by experts, designed for developers.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Groovy
+    - HTML
+    - XSLT
+    frameworks_and_libraries: []
+    dependencies:
+    - adapter.api
+    - amqp-client
+    - azure-storage
+    - build-helper-maven-plugin
+    - camel-azure
+    - camel-cmis
+    - camel-core
+    - camel-jackson
+    - camel-mongodb
+    - camel-rabbitmq
+    - camel-test
+    - chemistry-opencmis-client-impl
+    - com.sap.cloud.adk.build.archive
+    - commons-pool
+    - dom
+    - generic.api
+    - guava
+    - jackson-databind
+    - jacoco-maven-plugin
+    - javax.activation
+    - jaxb-api
+    - jsr305
+    - junit
+    - license-maven-plugin
+    - maven-bundle-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-surefire-plugin
+    - mongo-java-driver
+    - org.apache.servicemix.bundles.okhttp
+    - org.apache.servicemix.bundles.okio
+    - org.osgi.core
+    - pricefx-integration-adapter
+    - pricefx-mq-connector
+    - spock-core
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Recipes/for/azure-integration-adapter/Project-Source/camel-azure/src/main/java/org/apache/camel/component/azure/blob/BlobBlock.java,
+    Recipes/for/azure-integration-adapter/Project-Source/camel-azure/src/main/java/org/apache/camel/component/azure/blob/BlobServiceComponent.java,
+    Recipes/for/azure-integration-adapter/Project-Source/camel-azure/src/main/java/org/apache/camel/component/azure/blob/BlobServiceConfiguration.java,
+    Recipes/for/azure-integration-adapter/Project-Source/camel-azure/src/main/java/org/apache/camel/component/azure/blob/BlobServiceConstants.java'
+  setup_and_usage:
+  - 'Download and Installation: This repository contains'
+  - 'Download and Installation: 1. XSLT Scripts or Groovy Scripts that can be used in already created integration
+    flows'
+  - 'Download and Installation: 2. Reusable integration flows that can be reused by your integration flows with
+    necessary configurations.'
+  - 'Download and Installation: 3. Sample integration flows as zip file that can be uploaded into already created
+    integration packages'
+  - 'Download and Installation: 4. Reusable Integration Packages, also shared on the SAP API Business Hub with near
+    production quality code, just add your customizations'
+  - 'Download and Installation: 5. Reusable CI CD templates to create CI/CD pipelines.'
+  - 'Download and Installation: These artifacts embody Integration Recipes to deliver specific features or capabilities
+    in your integration scenarios.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/apibusinesshub-integration-recipes/blob/master/readme.md
+  path: readme.md
+  blob_sha: 1ea54a051c170d828021cd4e6ab5c5d67508ad35
+  retrieved: true
+- type: manifest
+  path: Recipes/for/azure-integration-adapter/Project-Source/camel-azure/pom.xml
+  blob_sha: 4be94fab2f73078710540d3af3168d04e0bf39c7
+  retrieved: true
+- type: manifest
+  path: Recipes/for/cmis-integration-adapter/Project-Source/camel-cmis/pom.xml
+  blob_sha: 5834c5c765b753792e058006648cc51ff87a12b5
+  retrieved: true
+- type: manifest
+  path: Recipes/for/mongodb-integration-adapter/Project-Source/camel-mongodb/pom.xml
+  blob_sha: e817194d0cd9937243273f576657dbfd8a5265e6
+  retrieved: true
+- type: manifest
+  path: Recipes/for/pricefx-integration-adapter/Project-Source/pricefx-integration-adapter/pom.xml
+  blob_sha: a1f5b1258e0d3bee7cb9fcfdf8854712734e1fc6
+  retrieved: true
+- type: manifest
+  path: Recipes/for/pricefx-integration-adapter/Project-Source/pricefx-sap-rabbitmq-connector/pom.xml
+  blob_sha: 3e645cfa8ac454e79df05d56e37ca438d2810bcf
+  retrieved: true
+- type: manifest
+  path: Recipes/for/rabbitmq-integration-adapter/Project-Source/camel-rabbitmq/pom.xml
+  blob_sha: 4cae8a532d97f6afbacf2904c479dbbb3abf5c22
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 802965
+    Groovy: 292225
+    HTML: 139453
+    XSLT: 965
+- type: Git tree
+  status: captured
+  sha: a4040d9b11bddbaaa160afe23832fe2c52e87938
+  truncated: false
+- type: source_file
+  path: Recipes/for/azure-integration-adapter/Project-Source/camel-azure/src/main/java/org/apache/camel/component/azure/blob/BlobBlock.java
+  blob_sha: dcf8aa1238a7ef94db2f0afdacd0eebf4fe4a2bc
+  retrieved: true
+- type: source_file
+  path: Recipes/for/azure-integration-adapter/Project-Source/camel-azure/src/main/java/org/apache/camel/component/azure/blob/BlobServiceComponent.java
+  blob_sha: 53d65dfd465406a44b2264cf6e3e585dca194e04
+  retrieved: true
+- type: source_file
+  path: Recipes/for/azure-integration-adapter/Project-Source/camel-azure/src/main/java/org/apache/camel/component/azure/blob/BlobServiceConfiguration.java
+  blob_sha: a94dbfdadc6088a30d0028174cc7c0a9d2813d5a
+  retrieved: true
+- type: source_file
+  path: Recipes/for/azure-integration-adapter/Project-Source/camel-azure/src/main/java/org/apache/camel/component/azure/blob/BlobServiceConstants.java
+  blob_sha: 2fd1a99d0971555e6eb50496709dbc744179f684
+  retrieved: true

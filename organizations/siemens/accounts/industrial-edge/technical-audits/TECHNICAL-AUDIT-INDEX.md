@@ -1,10 +1,10 @@
 # Technical audits — industrial-edge
 
-Updated: 2026-11-28T07:15:17+00:00
+Updated: 2026-11-28T21:25:40+00:00
 
 ## Status counts
 
-- evidence_only: 27
+- evidence_only: 32
 
 ## Repository dossiers
 
@@ -29,7 +29,12 @@ Updated: 2026-11-28T07:15:17+00:00
 | device-kit-system-service-429713522 | evidence_only | [device-kit-system-service-429713522.md](device-kit-system-service-429713522.md) | [device-kit-system-service-429713522.yaml](device-kit-system-service-429713522.yaml) |
 | distributed-industrial-edge-operations-over-lte-1422084813 | evidence_only | [distributed-industrial-edge-operations-over-lte-1422084813.md](distributed-industrial-edge-operations-over-lte-1422084813.md) | [distributed-industrial-edge-operations-over-lte-1422084813.yaml](distributed-industrial-edge-operations-over-lte-1422084813.yaml) |
 | energy-manager-getting-started-348719643 | evidence_only | [energy-manager-getting-started-348719643.md](energy-manager-getting-started-348719643.md) | [energy-manager-getting-started-348719643.yaml](energy-manager-getting-started-348719643.yaml) |
+| ethernet-ip-getting-started-362000200 | evidence_only | [ethernet-ip-getting-started-362000200.md](ethernet-ip-getting-started-362000200.md) | [ethernet-ip-getting-started-362000200.yaml](ethernet-ip-getting-started-362000200.yaml) |
 | github-448000744 | evidence_only | [github-448000744.md](github-448000744.md) | [github-448000744.yaml](github-448000744.yaml) |
+| hello-world-341116581 | evidence_only | [hello-world-341116581.md](hello-world-341116581.md) | [hello-world-341116581.yaml](hello-world-341116581.yaml) |
+| hello-world-at-scale-423480515 | evidence_only | [hello-world-at-scale-423480515.md](hello-world-at-scale-423480515.md) | [hello-world-at-scale-423480515.yaml](hello-world-at-scale-423480515.yaml) |
+| iectl-workflow-456937703 | evidence_only | [iectl-workflow-456937703.md](iectl-workflow-456937703.md) | [iectl-workflow-456937703.yaml](iectl-workflow-456937703.yaml) |
+| ied-logging-and-monitoring-616871203 | evidence_only | [ied-logging-and-monitoring-616871203.md](ied-logging-and-monitoring-616871203.md) | [ied-logging-and-monitoring-616871203.yaml](ied-logging-and-monitoring-616871203.yaml) |
 | ledgebuffer-getting-started-375333797 | evidence_only | [ledgebuffer-getting-started-375333797.md](ledgebuffer-getting-started-375333797.md) | [ledgebuffer-getting-started-375333797.yaml](ledgebuffer-getting-started-375333797.yaml) |
 | performance-analytics-408793816 | evidence_only | [performance-analytics-408793816.md](performance-analytics-408793816.md) | [performance-analytics-408793816.yaml](performance-analytics-408793816.yaml) |
 | performance-insight-oee-dashboard-374545237 | evidence_only | [performance-insight-oee-dashboard-374545237.md](performance-insight-oee-dashboard-374545237.md) | [performance-insight-oee-dashboard-374545237.yaml](performance-insight-oee-dashboard-374545237.yaml) |

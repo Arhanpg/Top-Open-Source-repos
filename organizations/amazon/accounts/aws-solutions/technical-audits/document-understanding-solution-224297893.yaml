@@ -1,0 +1,223 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:12:17+00:00'
+evidence_fingerprint: a2a5512837ea38246134ef90438e6c549e00925eb81b5818d356a89960670b58
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/document-understanding-solution
+  repository_id: 224297893
+  url: https://github.com/aws-solutions/document-understanding-solution
+  description: Example of integrating & using Amazon Textract, Amazon Comprehend, Amazon Comprehend Medical, Amazon
+    Kendra to automate the processing of documents for use cases such as enterprise search and discovery, control
+    and compliance, and general business process workflow.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-25T22:30:27Z'
+  stars: 229
+  readme_url: https://github.com/aws-solutions/document-understanding-solution/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6161b1c737e9c0b7d8970d25bcd9ead21da3dbfa
+  manifest_paths:
+  - source/package.json
+  - deployment/document-understanding-cicd/package.json
+  - deployment/logger/package.json
+  - source/lambda/boto3/requirements.txt
+  - source/lambda/elasticsearch/requirements.txt
+  source_files_inspected:
+  - source/app/pages/documents/index.js
+  - source/app/pages/index.js
+  - source/app/pages/styleguide/index.js
+  - deployment/document-understanding-cicd/index.js
+  repository_tree:
+    status: captured
+    sha: 7710b468adaac26b07b05debe60b434e72f33f36
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'As of 09/14/2023, Document Understanding Solution has been deprecated and will not be receiving any
+    additional features or updates. We encourage customers to explore the new solution: https://aws.amazon.com/solutions/implementations/enhanced-document-understanding-on-aws/.'
+  why_used: Example of integrating & using Amazon Textract, Amazon Comprehend, Amazon Comprehend Medical, Amazon
+    Kendra to automate the processing of documents for use cases such as enterprise search and discovery, control
+    and compliance, and general business process workflow.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - TypeScript
+    - SCSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-apigateway'
+    - '@aws-cdk/aws-cloudformation'
+    - '@aws-cdk/aws-cognito'
+    - '@aws-cdk/aws-dynamodb'
+    - '@aws-cdk/aws-ec2'
+    - '@aws-cdk/aws-elasticsearch'
+    - '@aws-cdk/aws-events'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/aws-lambda'
+    - '@aws-cdk/aws-lambda-event-sources'
+    - '@aws-cdk/aws-logs'
+    - '@aws-cdk/aws-s3'
+    - '@aws-cdk/aws-s3-deployment'
+    - '@aws-cdk/aws-s3-notifications'
+    - '@aws-cdk/aws-sns'
+    - '@aws-cdk/aws-sqs'
+    - '@aws-cdk/core'
+    - '@babel/helper-validator-identifier'
+    - '@types/node'
+    - adm-zip
+    - autoprefixer
+    - aws-amplify
+    - aws-cdk
+    - aws-sdk
+    - aws-sdk-mock
+    - babel-eslint
+    - boto3
+    - botocore
+    - certifi
+    - chai
+    - chardet
+    - classnames
+    - date-fns
+    - docutils
+    - dotenv
+    - elasticsearch
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - express
+    - filetype
+    - idna
+    - inquirer
+    - jmespath
+    - legally
+    - lodash
+    - logger
+    - minimist
+    - mocha
+    - next
+    - next-redux-wrapper
+    - node-fetch
+    - normalizr
+    - npm-run-all
+    - prettier
+    - proxyquire
+    - python_dateutil
+    - query-string
+    - ramda
+    - react
+    - react-dom
+    - react-dropzone
+    - react-highlighter
+    - react-intersection-observer
+    - react-joyride
+    - react-pdf
+    - react-redux
+    - react-webcam
+    - readline-sync
+    - redux
+    - redux-actions
+    - redux-devtools-extension
+    - redux-promise
+    - redux-thunk
+    - requests
+    - requests-aws4auth
+    - s3transfer
+    - sass
+    - serialize-javascript
+    - short-uuid
+    - sinon
+    - sinon-chai
+    - six
+    - susy
+    - typescript
+    - urllib3
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/app/pages/documents/index.js,
+    source/app/pages/index.js, source/app/pages/styleguide/index.js, deployment/document-understanding-cicd/index.js'
+  setup_and_usage:
+  - 'Getting Started with CICD Deploy: - Create a bucket to act as the target Amazon S3 distribution bucket'
+  - 'Getting Started with CICD Deploy: _Note:_ You will have to create an S3 bucket with the template ''my-bucket-name-
+    ''; aws_region is where you are testing the customized solution.'
+  - 'Getting Started with CICD Deploy: For example, you create a bucket called my-solutions-bucket-us-east-1,'
+  - 'Getting Started with CICD Deploy: - Now build the distributable:'
+  - 'Getting Started with CICD Deploy: chmod +x ./deployment/build-s3-dist.sh'
+  - 'Getting Started with CICD Deploy: ./deployment/build-s3-dist.sh'
+  - 'Getting Started with CICD Deploy: ./deployment/build-s3-dist.sh my-solutions-bucket document-understanding-solution
+    v1.0.0'
+  - 'Getting Started with CICD Deploy: - Deploy the distributable to an Amazon S3 bucket in your account. _Note:_
+    you must have the AWS Command Line Interface installed.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/document-understanding-solution/blob/main/README.md
+  path: README.md
+  blob_sha: 6161b1c737e9c0b7d8970d25bcd9ead21da3dbfa
+  retrieved: true
+- type: manifest
+  path: source/package.json
+  blob_sha: f175f124ae0164f6b123a739aaa08831168fa469
+  retrieved: true
+- type: manifest
+  path: deployment/document-understanding-cicd/package.json
+  blob_sha: 2df511ead61b6373b389e04c71fa40b02f80c058
+  retrieved: true
+- type: manifest
+  path: deployment/logger/package.json
+  blob_sha: 8b41016a710240d83207095e51354e0854924f3a
+  retrieved: true
+- type: manifest
+  path: source/lambda/boto3/requirements.txt
+  blob_sha: 0ac97188df17b47d5beb31ca3aef2c264c98b022
+  retrieved: true
+- type: manifest
+  path: source/lambda/elasticsearch/requirements.txt
+  blob_sha: 35273d5315e6f4f29b9777e839a3d8d5bcb0948d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 369599
+    Python: 161263
+    TypeScript: 73529
+    SCSS: 70164
+    Shell: 13670
+- type: Git tree
+  status: captured
+  sha: 7710b468adaac26b07b05debe60b434e72f33f36
+  truncated: false
+- type: source_file
+  path: source/app/pages/documents/index.js
+  blob_sha: 70f744d847d7ce567c38c7f4c53c98db6aa6c1f5
+  retrieved: true
+- type: source_file
+  path: source/app/pages/index.js
+  blob_sha: c77cd0230ae547dbd9734555db159f6405372e17
+  retrieved: true
+- type: source_file
+  path: source/app/pages/styleguide/index.js
+  blob_sha: b06d9e650056369f47d19c7628518e339e0a516b
+  retrieved: true
+- type: source_file
+  path: deployment/document-understanding-cicd/index.js
+  blob_sha: 95af74312ca8033c483428069cab07b522438450
+  retrieved: true

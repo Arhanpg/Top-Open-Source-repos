@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:18:41+00:00'
+evidence_fingerprint: e6068ab016d2f053fd3f1d1a260e47227b028e25a76adb7ae152759a463d7207
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/Paddle-bot
+  repository_id: 259220361
+  url: https://github.com/PaddlePaddle/Paddle-bot
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-22T07:46:14Z'
+  stars: 17
+  readme_url: https://github.com/PaddlePaddle/Paddle-bot/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3af48191455a2005a610b9490b5057848af09933
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - gitee/GithubLabelToGitee.py
+  - gitee/GithubToGitee.py
+  - gitee/handler.py
+  repository_tree:
+    status: captured
+    sha: 0e90b4b8507dfe7f56702ed8708e0bf7be5fc220
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Unknown from inspected evidence
+  why_used: Unknown from inspected evidence
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aiohttp
+    - apscheduler
+    - gidgethub
+    - influxdb
+    - jwt
+    - pandas
+    - requests
+    - rsa
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gitee/__init__.py,
+    gitee/GithubLabelToGitee.py, gitee/GithubToGitee.py, gitee/handler.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/Paddle-bot/blob/master/README.md
+  path: README.md
+  blob_sha: 3af48191455a2005a610b9490b5057848af09933
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 19595b15116c1db32087de9c5efa0b767a87d535
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: dbde3d88a2977b9070665a2af609a39764aae20e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 422736
+    Shell: 5637
+- type: Git tree
+  status: captured
+  sha: 0e90b4b8507dfe7f56702ed8708e0bf7be5fc220
+  truncated: false
+- type: source_file
+  path: gitee/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: gitee/GithubLabelToGitee.py
+  blob_sha: 696d47be4c50dacc3d3a6eacb87e0fd7bd97df71
+  retrieved: true
+- type: source_file
+  path: gitee/GithubToGitee.py
+  blob_sha: d33546db87de67a563cc0913234bc0bb1d48d08b
+  retrieved: true
+- type: source_file
+  path: gitee/handler.py
+  blob_sha: 1c261b27d1e1955d20b1b00a6723c0327d7a3330
+  retrieved: true

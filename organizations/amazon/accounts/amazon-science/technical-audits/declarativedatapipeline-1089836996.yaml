@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T20:59:53+00:00'
+evidence_fingerprint: b1712258dd6bb98108e9003a5f38d04e782d01dd5cabd94dde47e2268b75b1eb
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/DeclarativeDataPipeline
+  repository_id: 1089836996
+  url: https://github.com/amazon-science/DeclarativeDataPipeline
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-05T21:53:42Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/DeclarativeDataPipeline/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1ddb004417cf6f77611ae15bf6ebc2d10ed21200
+  manifest_paths: []
+  source_files_inspected:
+  - core/src/main/java/com/amazonaws/declarative/data/pipeline/infrastructure/constants/InferenceConstants.java
+  - core/src/main/java/com/amazonaws/declarative/data/pipeline/infrastructure/declare/DataDeclare.java
+  - core/src/main/java/com/amazonaws/declarative/data/pipeline/infrastructure/declare/DataRegistry.java
+  - core/src/main/java/com/amazonaws/declarative/data/pipeline/infrastructure/declare/internal/AccumulatorDeclare.java
+  repository_tree:
+    status: captured
+    sha: 1bb2d15746e1fc493ce2001cd0cacf92ee498386
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A multi-module Spark-based data pipeline application built with Scala and Java.
+  why_used: A multi-module Spark-based data pipeline application built with Scala and Java.
+  core_features: []
+  technology_stack:
+    languages:
+    - Scala
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core/src/main/java/com/amazonaws/declarative/data/pipeline/infrastructure/constants/InferenceConstants.java,
+    core/src/main/java/com/amazonaws/declarative/data/pipeline/infrastructure/declare/DataDeclare.java, core/src/main/java/com/amazonaws/declarative/data/pipeline/infrastructure/declare/DataRegistry.java,
+    core/src/main/java/com/amazonaws/declarative/data/pipeline/infrastructure/declare/internal/AccumulatorDeclare.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/DeclarativeDataPipeline/blob/main/README.md
+  path: README.md
+  blob_sha: 1ddb004417cf6f77611ae15bf6ebc2d10ed21200
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Scala: 438282
+    Java: 216610
+- type: Git tree
+  status: captured
+  sha: 1bb2d15746e1fc493ce2001cd0cacf92ee498386
+  truncated: false
+- type: source_file
+  path: core/src/main/java/com/amazonaws/declarative/data/pipeline/infrastructure/constants/InferenceConstants.java
+  blob_sha: 623c0af2e23596a56e4ce4c6d15ce742b1a4f49e
+  retrieved: true
+- type: source_file
+  path: core/src/main/java/com/amazonaws/declarative/data/pipeline/infrastructure/declare/DataDeclare.java
+  blob_sha: 0a25456abdfd5e1dcc94707ed2410d7776e95308
+  retrieved: true
+- type: source_file
+  path: core/src/main/java/com/amazonaws/declarative/data/pipeline/infrastructure/declare/DataRegistry.java
+  blob_sha: 0890028f019b5621fad5dfbd69ea774eb8237ddf
+  retrieved: true
+- type: source_file
+  path: core/src/main/java/com/amazonaws/declarative/data/pipeline/infrastructure/declare/internal/AccumulatorDeclare.java
+  blob_sha: 5dd13a83189db117eaeed828d06497b69b000c95
+  retrieved: true

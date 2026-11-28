@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:06:36+00:00'
+evidence_fingerprint: 1d0a7c53c3151246e50ff7f00f0fc43dc88a39d662188da2d54c7aa0dbed905e
+repository_metadata:
+  company: Amazon
+  account: aws-robotics
+  full_name: aws-robotics/monitoringmessages-ros2
+  repository_id: 168239904
+  url: https://github.com/aws-robotics/monitoringmessages-ros2
+  description: ROS packages for facilitating the use of AWS cloud services.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-08T18:04:34Z'
+  stars: 1
+  readme_url: https://github.com/aws-robotics/monitoringmessages-ros2/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ecc569904c78e098a23d1f719c0b7f5ce5306701
+  manifest_paths:
+  - ros_monitoring_msgs/CMakeLists.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: f6314e143c2fd5e16a7f5341593065d4902e2121
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package primarily provides ROS message types for use with Amazon CloudWatch, and is used by the
+    cloudwatch_metrics_collector node. For example, the MetricData message corresponds to a MetricDatum, and the
+    MetricDimension to Dimension.
+  why_used: ROS packages for facilitating the use of AWS cloud services.
+  core_features: []
+  technology_stack:
+    languages:
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-robotics/monitoringmessages-ros2/blob/master/README.md
+  path: README.md
+  blob_sha: ecc569904c78e098a23d1f719c0b7f5ce5306701
+  retrieved: true
+- type: manifest
+  path: ros_monitoring_msgs/CMakeLists.txt
+  blob_sha: 06994ed791f7eb36a220b9a8568db39c6e2a7d0f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CMake: 822
+- type: Git tree
+  status: captured
+  sha: f6314e143c2fd5e16a7f5341593065d4902e2121
+  truncated: false

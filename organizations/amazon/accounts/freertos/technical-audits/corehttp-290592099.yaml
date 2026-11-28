@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:23:14+00:00'
+evidence_fingerprint: 57eaf4d1af64484ac74ca701fb8f7ac111a8ae0a67db95ad41ddf7228c14242e
+repository_metadata:
+  company: Amazon
+  account: freertos
+  full_name: FreeRTOS/coreHTTP
+  repository_id: 290592099
+  url: https://github.com/FreeRTOS/coreHTTP
+  description: Client implementation of a subset of HTTP 1.1 protocol designed for embedded devices.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T18:17:58Z'
+  stars: 115
+  readme_url: https://github.com/FreeRTOS/coreHTTP/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 188c22b2f1b080c721d50881ecdd1c1a773ee9c2
+  manifest_paths:
+  - CMakeLists.txt
+  - test/CMakeLists.txt
+  - test/unit-test/CMakeLists.txt
+  - test/cbmc/proofs/findHeaderFieldParserCallback/Makefile
+  - test/cbmc/proofs/findHeaderOnHeaderCompleteCallback/Makefile
+  - test/cbmc/proofs/findHeaderValueParserCallback/Makefile
+  source_files_inspected:
+  - source/include/core_http_client.h
+  - source/include/core_http_client_private.h
+  - source/include/core_http_config_defaults.h
+  - source/interface/transport_interface.h
+  repository_tree:
+    status: captured
+    sha: 74529ee355b5f0e03942825d175f458854fc2c0c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**API Documentation Pages for current and previous releases of this library can be found here**'
+  why_used: Client implementation of a subset of HTTP 1.1 protocol designed for embedded devices.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    - CMake
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/include/core_http_client.h,
+    source/include/core_http_client_private.h, source/include/core_http_config_defaults.h, source/interface/transport_interface.h'
+  setup_and_usage: []
+  limitations:
+  - 'Platform Prerequisites: - For running unit tests, the following are required:'
+  - 'Platform Prerequisites: - **C90 compiler** like gcc'
+  - 'Platform Prerequisites: - **CMake 3.13.0 or later**'
+  - 'Platform Prerequisites: - **Ruby 2.0.0 or later** is required for this repository''s'
+  - 'Platform Prerequisites: CMock test framework.'
+  - 'Platform Prerequisites: - For running the coverage target, the following are required:'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/FreeRTOS/coreHTTP/blob/main/README.md
+  path: README.md
+  blob_sha: 188c22b2f1b080c721d50881ecdd1c1a773ee9c2
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 7d693d28a6afbae2fafc589571696e4a23e12f1c
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: 3c41e1c94de0851bf22ce736e6ab7ac5aebcecd6
+  retrieved: true
+- type: manifest
+  path: test/unit-test/CMakeLists.txt
+  blob_sha: bf0baf5a776b666e2b974d46c84146472bc439ea
+  retrieved: true
+- type: manifest
+  path: test/cbmc/proofs/findHeaderFieldParserCallback/Makefile
+  blob_sha: 57d26c84a5d950dbfbcd90dd0a1b1ed148bc1552
+  retrieved: true
+- type: manifest
+  path: test/cbmc/proofs/findHeaderOnHeaderCompleteCallback/Makefile
+  blob_sha: f39923a95a644c1ac7d8cca512f5f2f1a7f9c86d
+  retrieved: true
+- type: manifest
+  path: test/cbmc/proofs/findHeaderValueParserCallback/Makefile
+  blob_sha: 226b1f8e27861d7cccc209bc88509deb432ff06f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 434341
+    Makefile: 63194
+    CMake: 21830
+    Python: 20324
+- type: Git tree
+  status: captured
+  sha: 74529ee355b5f0e03942825d175f458854fc2c0c
+  truncated: false
+- type: source_file
+  path: source/include/core_http_client.h
+  blob_sha: b33b78b0bf62557974f1cbd9f76c5995a9fb53c7
+  retrieved: true
+- type: source_file
+  path: source/include/core_http_client_private.h
+  blob_sha: e737384797d9611f851fee24fd827e5c1264163b
+  retrieved: true
+- type: source_file
+  path: source/include/core_http_config_defaults.h
+  blob_sha: c7a66f7719f5eaa408600f593185bcb5df8c964c
+  retrieved: true
+- type: source_file
+  path: source/interface/transport_interface.h
+  blob_sha: 3664a1d81a3b5eee09b56b1ddfa34607ad476d81
+  retrieved: true

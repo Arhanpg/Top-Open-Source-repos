@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:18:01+00:00'
+evidence_fingerprint: 58c5d9a824e7ba7f28c8af9d89236f10ee6c4103c2561e92b3a2ef526fc1b219
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-aws-sagemaker-role-manager-go
+  repository_id: 653534511
+  url: https://github.com/cdklabs/cdk-aws-sagemaker-role-manager-go
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-28T06:58:03Z'
+  stars: 1
+  readme_url: https://github.com/cdklabs/cdk-aws-sagemaker-role-manager-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 847260ca5152a8bc296dc62b079cd4828de63e8a
+  manifest_paths:
+  - cdklabscdkawssagemakerrolemanager/go.mod
+  source_files_inspected:
+  - cdklabscdkawssagemakerrolemanager/main.go
+  - cdklabscdkawssagemakerrolemanager/AccessAwsServicesOptions.go
+  - cdklabscdkawssagemakerrolemanager/AccessS3AllResourcesOptions.go
+  - cdklabscdkawssagemakerrolemanager/AccessS3AllResourcesV2Options.go
+  repository_tree:
+    status: captured
+    sha: 2e72c3db2c6fdd2493c29a81379a0b0a5e9e918b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'TODO: Fill this README out!'
+  why_used: 'TODO: Fill this README out!'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-cdk-go/awscdk/v2
+    - github.com/aws/constructs-go/constructs/v10
+    - github.com/aws/jsii-runtime-go
+    - github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2
+    - github.com/cdklabs/awscdk-asset-kubectl-go/kubectlv20/v2
+    - github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv5/v2
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdklabscdkawssagemakerrolemanager/main.go,
+    cdklabscdkawssagemakerrolemanager/AccessAwsServicesOptions.go, cdklabscdkawssagemakerrolemanager/AccessS3AllResourcesOptions.go,
+    cdklabscdkawssagemakerrolemanager/AccessS3AllResourcesV2Options.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-aws-sagemaker-role-manager-go/blob/main/README.md
+  path: README.md
+  blob_sha: 847260ca5152a8bc296dc62b079cd4828de63e8a
+  retrieved: true
+- type: manifest
+  path: cdklabscdkawssagemakerrolemanager/go.mod
+  blob_sha: 6ea936a93138fd28470f94ca7b3d832c07c871ad
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 55571
+- type: Git tree
+  status: captured
+  sha: 2e72c3db2c6fdd2493c29a81379a0b0a5e9e918b
+  truncated: false
+- type: source_file
+  path: cdklabscdkawssagemakerrolemanager/main.go
+  blob_sha: 340fe94536b2e5690e4f8cbab9b136edd33e9bbe
+  retrieved: true
+- type: source_file
+  path: cdklabscdkawssagemakerrolemanager/AccessAwsServicesOptions.go
+  blob_sha: ffa94d6ad8cb694ac95d93bf0a727c34e5fe802f
+  retrieved: true
+- type: source_file
+  path: cdklabscdkawssagemakerrolemanager/AccessS3AllResourcesOptions.go
+  blob_sha: bfeda453d04f310b9a402ff6bb83443a76c4105c
+  retrieved: true
+- type: source_file
+  path: cdklabscdkawssagemakerrolemanager/AccessS3AllResourcesV2Options.go
+  blob_sha: 930118dd6dd5339e05540a83b39226250b4e9264
+  retrieved: true

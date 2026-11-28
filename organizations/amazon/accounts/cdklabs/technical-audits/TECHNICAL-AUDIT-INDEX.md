@@ -1,10 +1,10 @@
 # Technical audits — cdklabs
 
-Updated: 2026-11-28T07:15:21+00:00
+Updated: 2026-11-28T21:25:38+00:00
 
 ## Status counts
 
-- evidence_only: 28
+- evidence_only: 33
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -39,4 +39,9 @@ Updated: 2026-11-28T07:15:21+00:00
 | cdk-appmod-catalog-blueprints-1063203562 | evidence_only | [cdk-appmod-catalog-blueprints-1063203562.md](cdk-appmod-catalog-blueprints-1063203562.md) | [cdk-appmod-catalog-blueprints-1063203562.yaml](cdk-appmod-catalog-blueprints-1063203562.yaml) |
 | cdk-assets-817986118 | evidence_only | [cdk-assets-817986118.md](cdk-assets-817986118.md) | [cdk-assets-817986118.yaml](cdk-assets-817986118.yaml) |
 | cdk-atmosphere-client-901298170 | evidence_only | [cdk-atmosphere-client-901298170.md](cdk-atmosphere-client-901298170.md) | [cdk-atmosphere-client-901298170.yaml](cdk-atmosphere-client-901298170.yaml) |
+| cdk-aws-iot-thing-certificate-policy-794760654 | evidence_only | [cdk-aws-iot-thing-certificate-policy-794760654.md](cdk-aws-iot-thing-certificate-policy-794760654.md) | [cdk-aws-iot-thing-certificate-policy-794760654.yaml](cdk-aws-iot-thing-certificate-policy-794760654.yaml) |
+| cdk-aws-iot-thing-certificate-policy-go-794782852 | evidence_only | [cdk-aws-iot-thing-certificate-policy-go-794782852.md](cdk-aws-iot-thing-certificate-policy-go-794782852.md) | [cdk-aws-iot-thing-certificate-policy-go-794782852.yaml](cdk-aws-iot-thing-certificate-policy-go-794782852.yaml) |
+| cdk-aws-sagemaker-role-manager-633534476 | evidence_only | [cdk-aws-sagemaker-role-manager-633534476.md](cdk-aws-sagemaker-role-manager-633534476.md) | [cdk-aws-sagemaker-role-manager-633534476.yaml](cdk-aws-sagemaker-role-manager-633534476.yaml) |
+| cdk-aws-sagemaker-role-manager-go-653534511 | evidence_only | [cdk-aws-sagemaker-role-manager-go-653534511.md](cdk-aws-sagemaker-role-manager-go-653534511.md) | [cdk-aws-sagemaker-role-manager-go-653534511.yaml](cdk-aws-sagemaker-role-manager-go-653534511.yaml) |
+| cdk-cdk8s-reinvent-2021-418185053 | evidence_only | [cdk-cdk8s-reinvent-2021-418185053.md](cdk-cdk8s-reinvent-2021-418185053.md) | [cdk-cdk8s-reinvent-2021-418185053.yaml](cdk-cdk8s-reinvent-2021-418185053.yaml) |
 | github-744758625 | insufficient_evidence | [github-744758625.md](github-744758625.md) | [github-744758625.yaml](github-744758625.yaml) |

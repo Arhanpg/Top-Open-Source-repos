@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:23:21+00:00'
+evidence_fingerprint: 71e117d422f776a5ded6d6a9a1c7fb94b319d9147bfe5f3bbc2282e6f5b7b7ee
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/container
+  repository_id: 993475914
+  url: https://github.com/apple/container
+  description: 'A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It
+    is written in Swift, and optimized for Apple silicon. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T12:58:29Z'
+  stars: 52042
+  readme_url: https://github.com/apple/container/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7077937f1c3d362ab32a6488cc9e2f9164b001c8
+  manifest_paths:
+  - Makefile
+  - cluster-shim/Dockerfile
+  - cluster-shim/Makefile
+  - docs/assets/demo/Dockerfile
+  source_files_inspected:
+  - Sources/Services/ContainerAPIService/Server/Containers/AttachmentNameValidator.swift
+  - Sources/Services/ContainerAPIService/Server/Containers/ContainersHarness.swift
+  - Sources/Services/ContainerAPIService/Server/Containers/ContainersService.swift
+  - Sources/Services/ContainerAPIService/Server/Containers/RuntimeCleanupHook.swift
+  repository_tree:
+    status: captured
+    sha: d8fd5697604d0241d551806e1989ac3f096685bb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '&nbsp;container'
+  why_used: A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is
+    written in Swift, and optimized for Apple silicon.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Makefile
+    - Shell
+    - C
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Sources/Services/ContainerAPIService/Server/Containers/AttachmentNameValidator.swift,
+    Sources/Services/ContainerAPIService/Server/Containers/ContainersHarness.swift, Sources/Services/ContainerAPIService/Server/Containers/ContainersService.swift,
+    Sources/Services/ContainerAPIService/Server/Containers/RuntimeCleanupHook.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/container/blob/main/README.md
+  path: README.md
+  blob_sha: 7077937f1c3d362ab32a6488cc9e2f9164b001c8
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: eded7c95de55d45fbd1a9f4dac627b54bcce608b
+  retrieved: true
+- type: manifest
+  path: cluster-shim/Dockerfile
+  blob_sha: 22a3c91a87d9b0b836e08f0662d02ac4f6575436
+  retrieved: true
+- type: manifest
+  path: cluster-shim/Makefile
+  blob_sha: 37f8fc91321571e186670d0bbc246faa01760e77
+  retrieved: true
+- type: manifest
+  path: docs/assets/demo/Dockerfile
+  blob_sha: 339f66ba6f2ee45cf19fd773dc35a57dbc17e78d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 4260711
+    Makefile: 36603
+    Shell: 30440
+    C: 4088
+    Dockerfile: 1276
+- type: Git tree
+  status: captured
+  sha: d8fd5697604d0241d551806e1989ac3f096685bb
+  truncated: false
+- type: source_file
+  path: Sources/Services/ContainerAPIService/Server/Containers/AttachmentNameValidator.swift
+  blob_sha: 20172b39b8da2d5eba440df9ef37666eb9fe2cfd
+  retrieved: true
+- type: source_file
+  path: Sources/Services/ContainerAPIService/Server/Containers/ContainersHarness.swift
+  blob_sha: 72f78b337b986ea9d53956df2e313856d12b2fb9
+  retrieved: true
+- type: source_file
+  path: Sources/Services/ContainerAPIService/Server/Containers/ContainersService.swift
+  blob_sha: 548f6e7afcc11bc4c841df8bb6cc94c562d8af6e
+  retrieved: true
+- type: source_file
+  path: Sources/Services/ContainerAPIService/Server/Containers/RuntimeCleanupHook.swift
+  blob_sha: 66e8ef89caa7c2b75a54ff59793ce878e92c1fd0
+  retrieved: true

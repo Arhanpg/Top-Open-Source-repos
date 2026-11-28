@@ -1,10 +1,10 @@
 # Technical audits — triton-inference-server
 
-Updated: 2026-11-28T07:15:17+00:00
+Updated: 2026-11-28T21:25:40+00:00
 
 ## Status counts
 
-- evidence_only: 28
+- evidence_only: 33
 
 ## Repository dossiers
 
@@ -37,4 +37,9 @@ Updated: 2026-11-28T07:15:17+00:00
 | repeat-backend-292940396 | evidence_only | [repeat-backend-292940396.md](repeat-backend-292940396.md) | [repeat-backend-292940396.yaml](repeat-backend-292940396.yaml) |
 | server-151636194 | evidence_only | [server-151636194.md](server-151636194.md) | [server-151636194.yaml](server-151636194.yaml) |
 | square-backend-292943230 | evidence_only | [square-backend-292943230.md](square-backend-292943230.md) | [square-backend-292943230.yaml](square-backend-292943230.yaml) |
+| stateful-backend-406896837 | evidence_only | [stateful-backend-406896837.md](stateful-backend-406896837.md) | [stateful-backend-406896837.yaml](stateful-backend-406896837.yaml) |
+| tensorflow-backend-294754812 | evidence_only | [tensorflow-backend-294754812.md](tensorflow-backend-294754812.md) | [tensorflow-backend-294754812.yaml](tensorflow-backend-294754812.yaml) |
+| tensorrt-backend-352733297 | evidence_only | [tensorrt-backend-352733297.md](tensorrt-backend-352733297.md) | [tensorrt-backend-352733297.yaml](tensorrt-backend-352733297.yaml) |
 | tensorrt-llm-1130520542 | evidence_only | [tensorrt-llm-1130520542.md](tensorrt-llm-1130520542.md) | [tensorrt-llm-1130520542.yaml](tensorrt-llm-1130520542.yaml) |
+| tensorrtllm-backend-690665848 | evidence_only | [tensorrtllm-backend-690665848.md](tensorrtllm-backend-690665848.md) | [tensorrtllm-backend-690665848.yaml](tensorrtllm-backend-690665848.yaml) |
+| third-party-310102319 | evidence_only | [third-party-310102319.md](third-party-310102319.md) | [third-party-310102319.yaml](third-party-310102319.yaml) |

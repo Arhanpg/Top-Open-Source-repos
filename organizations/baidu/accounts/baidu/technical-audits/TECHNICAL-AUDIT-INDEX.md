@@ -1,17 +1,21 @@
 # Technical audits — baidu
 
-Updated: 2026-11-28T07:15:17+00:00
+Updated: 2026-11-28T21:25:39+00:00
 
 ## Status counts
 
-- evidence_only: 28
+- evidence_only: 33
 
 ## Repository dossiers
 
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
+| amis-183874244 | evidence_only | [amis-183874244.md](amis-183874244.md) | [amis-183874244.yaml](amis-183874244.yaml) |
 | anyq-139385775 | evidence_only | [anyq-139385775.md](anyq-139385775.md) | [anyq-139385775.yaml](anyq-139385775.yaml) |
+| ar-sdk-99781329 | evidence_only | [ar-sdk-99781329.md](ar-sdk-99781329.md) | [ar-sdk-99781329.yaml](ar-sdk-99781329.yaml) |
 | ark-140906275 | evidence_only | [ark-140906275.md](ark-140906275.md) | [ark-140906275.yaml](ark-140906275.yaml) |
+| babylon-791729011 | evidence_only | [babylon-791729011.md](babylon-791729011.md) | [babylon-791729011.yaml](babylon-791729011.yaml) |
+| baidu-iot-samples-109917694 | evidence_only | [baidu-iot-samples-109917694.md](baidu-iot-samples-109917694.md) | [baidu-iot-samples-109917694.yaml](baidu-iot-samples-109917694.yaml) |
 | baikaldb-143436277 | evidence_only | [baikaldb-143436277.md](baikaldb-143436277.md) | [baikaldb-143436277.yaml](baikaldb-143436277.yaml) |
 | biplatform-93741577 | evidence_only | [biplatform-93741577.md](biplatform-93741577.md) | [biplatform-93741577.yaml](biplatform-93741577.yaml) |
 | cafe-4155910 | evidence_only | [cafe-4155910.md](cafe-4155910.md) | [cafe-4155910.yaml](cafe-4155910.yaml) |
@@ -38,3 +42,4 @@ Updated: 2026-11-28T07:15:17+00:00
 | rubik-504447693 | evidence_only | [rubik-504447693.md](rubik-504447693.md) | [rubik-504447693.yaml](rubik-504447693.yaml) |
 | senta-139385822 | evidence_only | [senta-139385822.md](senta-139385822.md) | [senta-139385822.yaml](senta-139385822.yaml) |
 | unlimited-ocr-1273138090 | evidence_only | [unlimited-ocr-1273138090.md](unlimited-ocr-1273138090.md) | [unlimited-ocr-1273138090.yaml](unlimited-ocr-1273138090.yaml) |
+| youtube-8m-95624764 | evidence_only | [youtube-8m-95624764.md](youtube-8m-95624764.md) | [youtube-8m-95624764.yaml](youtube-8m-95624764.yaml) |

@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:23:29+00:00'
+evidence_fingerprint: 6530c41202953a0f90ec2a69681a3aa2cf44316fa45c47b6f9fbf9fe89722c83
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-docc-symbolkit
+  repository_id: 387533186
+  url: https://github.com/swiftlang/swift-docc-symbolkit
+  description: A Swift package for encoding and decoding Swift Symbol Graph files.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-21T09:57:46Z'
+  stars: 216
+  readme_url: https://github.com/swiftlang/swift-docc-symbolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 42504ebb1ccec7e1b13f84afb3c1bccec4db0d6f
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - Sources/SymbolKit/CMakeLists.txt
+  source_files_inspected:
+  - Package.swift
+  - Sources/SymbolKit/Mixin/Mixin+Equals.swift
+  - Sources/SymbolKit/Mixin/Mixin+Hash.swift
+  - Sources/SymbolKit/Mixin/Mixin.swift
+  repository_tree:
+    status: captured
+    sha: 4d8c977e4e2a9244cf735afef9d03d38610fe632
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The specification and reference model for the *Symbol Graph* File Format.
+  why_used: A Swift package for encoding and decoding Swift Symbol Graph files.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/SymbolKit/Mixin/Mixin+Equals.swift,
+    Sources/SymbolKit/Mixin/Mixin+Hash.swift, Sources/SymbolKit/Mixin/Mixin.swift'
+  setup_and_usage:
+  - 'Getting Started Using SymbolKit: In your Package.swift Swift Package Manager manifest, add the following dependency
+    to your dependencies argument:'
+  - 'Getting Started Using SymbolKit: .package(url: "https://github.com/apple/swift-docc-symbolkit.git", .branch("main")),'
+  - 'Getting Started Using SymbolKit: Add the dependency to any targets you''ve declared in your manifest:'
+  - 'Getting Started Using SymbolKit: .target(name: "MyTarget", dependencies: ["SymbolKit"]),'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-docc-symbolkit/blob/main/README.md
+  path: README.md
+  blob_sha: 42504ebb1ccec7e1b13f84afb3c1bccec4db0d6f
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 4166ad8db2d2cecc5b97bde86e6785eefdd13e10
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 1cdcef090b85ca8a3790902f5e31d7c1e8d7eaca
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: abfa9463e5465ea0490231789a43d41c023ad019
+  retrieved: true
+- type: manifest
+  path: Sources/SymbolKit/CMakeLists.txt
+  blob_sha: 5d502fff6dd9420758b8d433bc5040a30f0f6951
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 539444
+    Shell: 8984
+    CMake: 4836
+- type: Git tree
+  status: captured
+  sha: 4d8c977e4e2a9244cf735afef9d03d38610fe632
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 71e2b441c3cc76525896175e45312b24d228d08f
+  retrieved: true
+- type: source_file
+  path: Sources/SymbolKit/Mixin/Mixin+Equals.swift
+  blob_sha: 6763ae8f9739e7191a48d5930a99d12db0807e78
+  retrieved: true
+- type: source_file
+  path: Sources/SymbolKit/Mixin/Mixin+Hash.swift
+  blob_sha: bfc29b0d56ca6e5badde0c615f17ef820dc8c913
+  retrieved: true
+- type: source_file
+  path: Sources/SymbolKit/Mixin/Mixin.swift
+  blob_sha: 2268128d55e2568abad5cd5812d0522bfdad73a0
+  retrieved: true

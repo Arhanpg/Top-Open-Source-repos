@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-11-28T07:15:19+00:00
+Updated: 2026-11-28T21:25:41+00:00
 
 ## Status counts
 
-- evidence_only: 32
+- evidence_only: 37
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -36,6 +36,11 @@ Updated: 2026-11-28T07:15:19+00:00
 | amediamanager-18274537 | insufficient_evidence | [amediamanager-18274537.md](amediamanager-18274537.md) | [amediamanager-18274537.yaml](amediamanager-18274537.yaml) |
 | amplify-photo-gallery-workshop-158659849 | evidence_only | [amplify-photo-gallery-workshop-158659849.md](amplify-photo-gallery-workshop-158659849.md) | [amplify-photo-gallery-workshop-158659849.yaml](amplify-photo-gallery-workshop-158659849.yaml) |
 | app-analytics-hub-228486761 | evidence_only | [app-analytics-hub-228486761.md](app-analytics-hub-228486761.md) | [app-analytics-hub-228486761.yaml](app-analytics-hub-228486761.yaml) |
+| appsync-lambda-ai-139794147 | evidence_only | [appsync-lambda-ai-139794147.md](appsync-lambda-ai-139794147.md) | [appsync-lambda-ai-139794147.yaml](appsync-lambda-ai-139794147.yaml) |
+| ask-sdk-frameworks-java-143249569 | evidence_only | [ask-sdk-frameworks-java-143249569.md](ask-sdk-frameworks-java-143249569.md) | [ask-sdk-frameworks-java-143249569.yaml](ask-sdk-frameworks-java-143249569.yaml) |
+| athena-adobe-datafeed-splitter-145253343 | evidence_only | [athena-adobe-datafeed-splitter-145253343.md](athena-adobe-datafeed-splitter-145253343.md) | [athena-adobe-datafeed-splitter-145253343.yaml](athena-adobe-datafeed-splitter-145253343.yaml) |
+| automating-governance-sample-74610337 | evidence_only | [automating-governance-sample-74610337.md](automating-governance-sample-74610337.md) | [automating-governance-sample-74610337.yaml](automating-governance-sample-74610337.yaml) |
+| aws-ai-tracking-bot-92872366 | evidence_only | [aws-ai-tracking-bot-92872366.md](aws-ai-tracking-bot-92872366.md) | [aws-ai-tracking-bot-92872366.yaml](aws-ai-tracking-bot-92872366.yaml) |
 | aws-mimic-iiitoomop-91026662 | evidence_only | [aws-mimic-iiitoomop-91026662.md](aws-mimic-iiitoomop-91026662.md) | [aws-mimic-iiitoomop-91026662.yaml](aws-mimic-iiitoomop-91026662.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |

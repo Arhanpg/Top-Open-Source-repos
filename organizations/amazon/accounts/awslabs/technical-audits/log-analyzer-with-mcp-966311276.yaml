@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:01:37+00:00'
+evidence_fingerprint: cb6072c345f082ddeaa3a3edc09c17bdaf71f0e55e118aa700827f4f32a88bf7
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/Log-Analyzer-with-MCP
+  repository_id: 966311276
+  url: https://github.com/awslabs/Log-Analyzer-with-MCP
+  description: A Model Context Protocol (MCP) server that provides AI assistants access to AWS CloudWatch Logs for
+    analysis, searching, and correlation
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-05T08:27:38Z'
+  stars: 173
+  readme_url: https://github.com/awslabs/Log-Analyzer-with-MCP/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 59cd5241fda3c36a1a5e24bd639095eace288b69
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/cw_mcp_server/server.py
+  - src/client.py
+  repository_tree:
+    status: captured
+    sha: f6aafaacaf907a7a4116fb08d5efc5384093133b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Model Context Protocol (MCP) server that provides AI assistants access to AWS CloudWatch Logs for analysis,
+    searching, and correlation.
+  why_used: A Model Context Protocol (MCP) server that provides AI assistants access to AWS CloudWatch Logs for
+    analysis, searching, and correlation
+  core_features:
+  - name: Browse and search CloudWatch Log Groups
+    description: Browse and search CloudWatch Log Groups
+    evidence:
+    - README.md#✨ Features
+  - name: Search logs using CloudWatch Logs Insights query syntax
+    description: Search logs using CloudWatch Logs Insights query syntax
+    evidence:
+    - README.md#✨ Features
+  - name: Generate log summaries and identify error patterns
+    description: Generate log summaries and identify error patterns
+    evidence:
+    - README.md#✨ Features
+  - name: Correlate logs across multiple AWS services
+    description: Correlate logs across multiple AWS services
+    evidence:
+    - README.md#✨ Features
+  - name: AI-optimized tools for assistants like Claude
+    description: AI-optimized tools for assistants like Claude
+    evidence:
+    - README.md#✨ Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - mcp
+    - python-dateutil
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cw_mcp_server/server.py,
+    src/client.py, src/cw_mcp_server/__init__.py, src/cw_mcp_server/resources/__init__.py'
+  setup_and_usage:
+  - '🚦 Quick Start: 1. Make sure to have configured your AWS credentials as described here'
+  - '🚦 Quick Start: 2. Update your claude_desktop_config.json file with the proper configuration outlined in the
+    AI integration guide'
+  - '🚦 Quick Start: 3. Open Claude for Desktop and start chatting!'
+  - '🚦 Quick Start: For more examples and advanced usage, see the detailed usage guide.'
+  limitations:
+  - '🔒 Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/Log-Analyzer-with-MCP/blob/main/README.md
+  path: README.md
+  blob_sha: 59cd5241fda3c36a1a5e24bd639095eace288b69
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: ef34c095f80814ca87babea4bfa1771de57cd64b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 85565
+- type: Git tree
+  status: captured
+  sha: f6aafaacaf907a7a4116fb08d5efc5384093133b
+  truncated: false
+- type: source_file
+  path: src/cw_mcp_server/server.py
+  blob_sha: 95114aa77e4a0e6b8242d3c8c90983c6eea420a2
+  retrieved: true
+- type: source_file
+  path: src/client.py
+  blob_sha: 0e8b8b8d6bc004059a863ca6fd02c583fdf59319
+  retrieved: true
+- type: source_file
+  path: src/cw_mcp_server/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/cw_mcp_server/resources/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

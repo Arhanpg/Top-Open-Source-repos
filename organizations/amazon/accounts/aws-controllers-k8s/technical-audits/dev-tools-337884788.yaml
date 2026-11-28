@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:00:25+00:00'
+evidence_fingerprint: 762ecaa0e49d3873a31f689c92c8003a4e1f130a63cd3d33468cd2ccf80ab056
+repository_metadata:
+  company: Amazon
+  account: aws-controllers-k8s
+  full_name: aws-controllers-k8s/dev-tools
+  repository_id: 337884788
+  url: https://github.com/aws-controllers-k8s/dev-tools
+  description: Tools for the ACK contributor
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-12T00:15:50Z'
+  stars: 3
+  readme_url: https://github.com/aws-controllers-k8s/dev-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cbbdd58d050808c1e43dc69f0c71f6ec438673a2
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/ackdev/main.go
+  - cmd/ackdev/cmd/add.go
+  - cmd/ackdev/cmd/add_repo.go
+  - cmd/ackdev/cmd/common.go
+  repository_tree:
+    status: captured
+    sha: 63dbf988cd01d6a2450124230682b4080437d606
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A list of tools and binaries that will make your contributor journey easier and much more enjoyable.
+  why_used: Tools for the ACK contributor
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - dario.cat/mergo
+    - github.com/Microsoft/go-winio
+    - github.com/ProtonMail/go-crypto
+    - github.com/cloudflare/circl
+    - github.com/cyphar/filepath-securejoin
+    - github.com/davecgh/go-spew
+    - github.com/emirpasic/gods
+    - github.com/ghodss/yaml
+    - github.com/go-git/gcfg
+    - github.com/go-git/go-billy/v5
+    - github.com/go-git/go-git/v5
+    - github.com/golang/groupcache
+    - github.com/google/go-github/v61
+    - github.com/google/go-querystring
+    - github.com/inconshreveable/mousetrap
+    - github.com/jbenet/go-context
+    - github.com/kevinburke/ssh_config
+    - github.com/klauspost/cpuid/v2
+    - github.com/mattn/go-runewidth
+    - github.com/mitchellh/go-homedir
+    - github.com/olekukonko/tablewriter
+    - github.com/pjbgf/sha1cd
+    - github.com/pmezard/go-difflib
+    - github.com/sergi/go-diff
+    - github.com/sirupsen/logrus
+    - github.com/skeema/knownhosts
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - github.com/xanzy/ssh-agent
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    - gopkg.in/warnings.v0
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/ackdev/main.go,
+    cmd/ackdev/cmd/add.go, cmd/ackdev/cmd/add_repo.go, cmd/ackdev/cmd/common.go'
+  setup_and_usage:
+  - 'Usage: Call ackdev help for detailed usage instructions.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-controllers-k8s/dev-tools/blob/main/README.md
+  path: README.md
+  blob_sha: cbbdd58d050808c1e43dc69f0c71f6ec438673a2
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: bcb9f4342c751b8ff862bbe1c9ed5b41106d42ae
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 47ade8808bcf7be5c87352595ee1b878740bdabf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 83057
+    Makefile: 910
+- type: Git tree
+  status: captured
+  sha: 63dbf988cd01d6a2450124230682b4080437d606
+  truncated: false
+- type: source_file
+  path: cmd/ackdev/main.go
+  blob_sha: b2036a536e21cd6a4fc69aa352ad478f9601a612
+  retrieved: true
+- type: source_file
+  path: cmd/ackdev/cmd/add.go
+  blob_sha: 61e3c765d6a3cac53b23eb756444c53b9d649b11
+  retrieved: true
+- type: source_file
+  path: cmd/ackdev/cmd/add_repo.go
+  blob_sha: f3f9494a22c0348536ced6b326da78323b68d776
+  retrieved: true
+- type: source_file
+  path: cmd/ackdev/cmd/common.go
+  blob_sha: b4946d53a999851a739c24b3c46807cc7a1e4640
+  retrieved: true

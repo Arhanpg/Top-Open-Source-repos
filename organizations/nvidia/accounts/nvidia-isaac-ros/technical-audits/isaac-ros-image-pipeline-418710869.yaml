@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:14:18+00:00'
+evidence_fingerprint: bfaf87410c99b2fafaaedf11c19ab9c733ce1247bbf7ab05db8d5f819f0ada95
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/isaac_ros_image_pipeline
+  repository_id: 418710869
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_image_pipeline
+  description: NVIDIA-accelerated ROS 2 packages for camera image processing.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T06:57:06Z'
+  stars: 195
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_image_pipeline/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0a8e4ee2133a742e453abaf6aa45537ac2905a92
+  manifest_paths:
+  - cvcuda_conversions/CMakeLists.txt
+  - isaac_ros_cvcuda_utils/CMakeLists.txt
+  - isaac_ros_depth_image_proc/CMakeLists.txt
+  - isaac_ros_image_pipeline/CMakeLists.txt
+  - isaac_ros_image_proc/CMakeLists.txt
+  - isaac_ros_stereo_image_proc/CMakeLists.txt
+  source_files_inspected:
+  - isaac_ros_cvcuda_utils/src/cvcuda_utilities.cpp
+  - isaac_ros_depth_image_proc/src/align_depth_to_color_node.cpp
+  - isaac_ros_depth_image_proc/src/convert_metric_node.cpp
+  - isaac_ros_depth_image_proc/src/depth_mask_to_point_cloud.cpp
+  repository_tree:
+    status: captured
+    sha: 6a0ec976679bab967f80be0ef516e39e8ebfeca6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA-accelerated Image Pipeline.
+  why_used: NVIDIA-accelerated ROS 2 packages for camera image processing.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Cuda
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_cvcuda_utils/src/cvcuda_utilities.cpp,
+    isaac_ros_depth_image_proc/src/align_depth_to_color_node.cpp, isaac_ros_depth_image_proc/src/convert_metric_node.cpp,
+    isaac_ros_depth_image_proc/src/depth_mask_to_point_cloud.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_image_pipeline/blob/main/README.md
+  path: README.md
+  blob_sha: 0a8e4ee2133a742e453abaf6aa45537ac2905a92
+  retrieved: true
+- type: manifest
+  path: cvcuda_conversions/CMakeLists.txt
+  blob_sha: 5585e724069a80121a2cf7b2e7a9a6dfa24a7974
+  retrieved: true
+- type: manifest
+  path: isaac_ros_cvcuda_utils/CMakeLists.txt
+  blob_sha: 31430fb15d8ae661ac446594c4e93d022259f354
+  retrieved: true
+- type: manifest
+  path: isaac_ros_depth_image_proc/CMakeLists.txt
+  blob_sha: a1103ea084c0f96a2681f9b9139189d3277f3f55
+  retrieved: true
+- type: manifest
+  path: isaac_ros_image_pipeline/CMakeLists.txt
+  blob_sha: dcb6daa385610983a16a32e0f5a46bd8b4b627ec
+  retrieved: true
+- type: manifest
+  path: isaac_ros_image_proc/CMakeLists.txt
+  blob_sha: 6fbf37783acfe133b3dfb51867a426df89ee355d
+  retrieved: true
+- type: manifest
+  path: isaac_ros_stereo_image_proc/CMakeLists.txt
+  blob_sha: 3dbc9d6ab345df9d7ce76fee9e02299f82b6fd9a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 417107
+    CMake: 35847
+    Cuda: 26428
+- type: Git tree
+  status: captured
+  sha: 6a0ec976679bab967f80be0ef516e39e8ebfeca6
+  truncated: false
+- type: source_file
+  path: isaac_ros_cvcuda_utils/src/cvcuda_utilities.cpp
+  blob_sha: 2a94cd7e0a26c6da37ea6924592f42b0eefaa7ae
+  retrieved: true
+- type: source_file
+  path: isaac_ros_depth_image_proc/src/align_depth_to_color_node.cpp
+  blob_sha: e240f98a568858483575316fe6971b331c6e4b77
+  retrieved: true
+- type: source_file
+  path: isaac_ros_depth_image_proc/src/convert_metric_node.cpp
+  blob_sha: 01cac0a52ff67dc3c1051a2745e6eccaa73d33ff
+  retrieved: true
+- type: source_file
+  path: isaac_ros_depth_image_proc/src/depth_mask_to_point_cloud.cpp
+  blob_sha: 4998987198711088defa1f64713ceae77cb95db4
+  retrieved: true

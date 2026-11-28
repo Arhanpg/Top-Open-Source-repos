@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:13:29+00:00'
+evidence_fingerprint: 26c6fdcc8a139fecff82a006d9cbff82307ae7e7061fd62cd1086d12cff69a2e
+repository_metadata:
+  company: Baidu
+  account: xuperchain
+  full_name: xuperchain/xuper-sdk-go-example
+  repository_id: 220878058
+  url: https://github.com/xuperchain/xuper-sdk-go-example
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-11-11T01:50:07Z'
+  stars: 1
+  readme_url: https://github.com/xuperchain/xuper-sdk-go-example/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a3489084a98189b747469d9bcfd9ebc706c3e826
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - vendor/google.golang.org/grpc/go.mod
+  - vendor/google.golang.org/grpc/Makefile
+  - vendor/gopkg.in/yaml.v2/go.mod
+  - vendor/github.com/go-stack/stack/go.mod
+  source_files_inspected:
+  - build.sh
+  - crypto/client/xchain/xchain_crypto_client.go
+  - sample.go
+  repository_tree:
+    status: captured
+    sha: 41f81a83b3ed0f9eb1ffb3cdbfa86c66ed5b9c80
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: xuper-sdk-go use example
+  why_used: xuper-sdk-go use example
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go
+    - github.com/BurntSushi/toml
+    - github.com/client9/misspell
+    - github.com/golang/glog
+    - github.com/golang/mock
+    - github.com/golang/protobuf
+    - github.com/google/go-cmp
+    - github.com/xuperchain/xuper-sdk-go
+    - github.com/xuperchain/xuperunion
+    - golang.org/x/lint
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/tools
+    - google.golang.org/appengine
+    - google.golang.org/genproto
+    - honnef.co/go/tools
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build.sh, crypto/client/xchain/xchain_crypto_client.go,
+    sample.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/xuperchain/xuper-sdk-go-example/blob/master/README.md
+  path: README.md
+  blob_sha: a3489084a98189b747469d9bcfd9ebc706c3e826
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 5dda5be2683ec203ed84a65ff9652a7f3ff4a1c9
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 365097488944d2eab7bc66798c71854d452e0019
+  retrieved: true
+- type: manifest
+  path: vendor/google.golang.org/grpc/go.mod
+  blob_sha: c7f3fa3f36359bf1de1494b58bc84adbd521d89d
+  retrieved: true
+- type: manifest
+  path: vendor/google.golang.org/grpc/Makefile
+  blob_sha: db982aabde6f7c682c87ce757329b29e4b71aeb0
+  retrieved: true
+- type: manifest
+  path: vendor/gopkg.in/yaml.v2/go.mod
+  blob_sha: 1934e876945021c3ac47d0aab161477e43ae35a4
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/go-stack/stack/go.mod
+  blob_sha: 96a53a10926d51243b3b7d38438ec8e145531d90
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 9917
+    Makefile: 336
+    Shell: 203
+- type: Git tree
+  status: captured
+  sha: 41f81a83b3ed0f9eb1ffb3cdbfa86c66ed5b9c80
+  truncated: false
+- type: source_file
+  path: build.sh
+  blob_sha: 26ef66ec2340f9b222d173dbdd52c3d2cb880900
+  retrieved: true
+- type: source_file
+  path: crypto/client/xchain/xchain_crypto_client.go
+  blob_sha: ef58169fbae4edaa2227c9c61b7ff27da977bb61
+  retrieved: true
+- type: source_file
+  path: sample.go
+  blob_sha: deeba824d2275c7c2469c520c15e5f8fae926486
+  retrieved: true

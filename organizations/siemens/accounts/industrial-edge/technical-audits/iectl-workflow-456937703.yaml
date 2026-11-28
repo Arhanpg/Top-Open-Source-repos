@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:20:33+00:00'
+evidence_fingerprint: 60ab7729e3a9fc264afa12a5567581c8bbcd987a3c769112dc88a40e5a7f7527
+repository_metadata:
+  company: Siemens
+  account: industrial-edge
+  full_name: industrial-edge/iectl-workflow
+  repository_id: 456937703
+  url: https://github.com/industrial-edge/iectl-workflow
+  description: 'This application example shows how to use IECTL tool for automatic IEM/IED provisioning and application
+    deployment. '
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-15T09:35:59Z'
+  stars: 1
+  readme_url: https://github.com/industrial-edge/iectl-workflow/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a917c3170e9805c2bf07f449a1165a959535e168
+  manifest_paths: []
+  source_files_inspected:
+  - src/activate-ied.sh
+  - src/create-ied.sh
+  - src/deploy-app.sh
+  - src/script/getAppId.py
+  repository_tree:
+    status: captured
+    sha: 28a0a08eb4e9795deb0ca3f8d225f0921cb5d9b0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Industrial Edge Control (IECTL) is a command line tool that enables you to interact with APIs of Industrial
+    Edge components using just commands. This document describes how to use IECTL to automate workflow from onboarding
+    Edge Devices to automatically deploying Edge applications. More information about the tool as well as the official
+    documentation can be found here.
+  why_used: This application example shows how to use IECTL tool for automatic IEM/IED provisioning and application
+    deployment.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/activate-ied.sh,
+    src/create-ied.sh, src/deploy-app.sh, src/script/getAppId.py'
+  setup_and_usage:
+  - 'Installation: The installation steps can be found here.'
+  - 'Installation: The installation consist of following steps:'
+  - 'Installation: * Deploying self developed app'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/industrial-edge/iectl-workflow/blob/main/README.md
+  path: README.md
+  blob_sha: a917c3170e9805c2bf07f449a1165a959535e168
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 18014
+    Python: 971
+    HTML: 343
+- type: Git tree
+  status: captured
+  sha: 28a0a08eb4e9795deb0ca3f8d225f0921cb5d9b0
+  truncated: false
+- type: source_file
+  path: src/activate-ied.sh
+  blob_sha: 76e6fb2af8e5e0d6d6243f4585175bd39a2be670
+  retrieved: true
+- type: source_file
+  path: src/create-ied.sh
+  blob_sha: 3eb77f1d4bc4cca55694172027a4de3bb05a7cab
+  retrieved: true
+- type: source_file
+  path: src/deploy-app.sh
+  blob_sha: d2429a5c4e8d1913540f8474de6a4532c67c913c
+  retrieved: true
+- type: source_file
+  path: src/script/getAppId.py
+  blob_sha: 5c4db841751305512ab9db87afdb851d9d5bcc24
+  retrieved: true

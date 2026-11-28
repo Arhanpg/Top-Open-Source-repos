@@ -1,0 +1,97 @@
+# aws-samples/api-gw-http-only-cookie-auth
+
+- Company: Amazon
+- GitHub account: [https://github.com/aws-samples](https://github.com/aws-samples)
+- Mapping status: official-directory-listed
+- Repository: [aws-samples/api-gw-http-only-cookie-auth](https://github.com/aws-samples/api-gw-http-only-cookie-auth)
+- Default branch: main
+- README: [Open upstream README](https://github.com/aws-samples/api-gw-http-only-cookie-auth/blob/main/README.md)
+- README blob SHA: 693de5c096426a9007eb93ab819672098b31e6a1
+- README bytes captured: 5664
+- README truncated at capture limit: False
+- Repository ID: 528540271
+- Evidence state: evidence captured; manual review pending
+- Manual review: manual technical interpretation pending
+
+## Upstream description
+
+No GitHub description supplied.
+
+This is repository-owner metadata, not an independently verified technical summary.
+
+## README capture
+
+- Status: captured
+- Unavailable reason: Not applicable
+- Captured: 2026-11-28T19:58:07+00:00
+
+### Short excerpt (up to 300 words)
+
+> See CONTRIBUTING for more
+
+### README headings
+
+- How to implement HttpOnly cookie authentication in Amazon API Gateway
+- Pre-requisites
+- Deployment
+- Testing
+- Unit tests
+- Tear down
+- Security
+- License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
+
+## GitHub language statistics
+
+GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
+
+| Language | Bytes |
+|---|---:|
+| TypeScript | 28,293 |
+| JavaScript | 5,052 |
+| Shell | 510 |
+
+## Build and dependency manifest paths
+
+These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
+
+- package.json (capture: captured) — dependency clues: @types/jest, @types/node, aws-cdk, aws-cdk-lib, constructs, jest, source-map-support, ts-jest, ts-node, typescript
+- src/oAuth2Authorizer/package.json (capture: captured) — dependency clues: aws-jwt-verify
+- src/oAuth2Callback/package.json (capture: captured) — dependency clues: axios, qs
+
+- Manifest scan truncated by GitHub: False
+- Manifest capture state: captured
+
+## Lifecycle metadata
+
+- Archived: False
+- Fork: False
+- Disabled: False
+- Licence SPDX: MIT-0
+- Stars at capture: 24
+- Forks at capture: 0
+- Last updated: 2026-10-23T15:01:43Z
+- Last pushed: 2026-10-23T15:01:37Z
+- Topics: api-gateway, aws, cognito, http-only-cookies
+
+## Required manual review
+
+Interpret the README's purpose and capabilities; confirm framework/library claims against manifests and relevant source; inspect architecture, tests, licence, security guidance, platform constraints and maintenance status. Only then change the manual review state to README reviewed.
+
+## Upstream links
+
+- [Repository](https://github.com/aws-samples/api-gw-http-only-cookie-auth)
+- [README](https://github.com/aws-samples/api-gw-http-only-cookie-auth/blob/main/README.md)
+- [Issues](https://github.com/aws-samples/api-gw-http-only-cookie-auth/issues)
+- [Releases](https://github.com/aws-samples/api-gw-http-only-cookie-auth/releases)
+
+Capture errors: None
+
+*Generated evidence capture only. This page is not labelled README reviewed until a human has interpreted and checked the upstream material.*

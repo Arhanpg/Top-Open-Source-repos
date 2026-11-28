@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:13:21+00:00'
+evidence_fingerprint: de39766bf19c47d9907c60cefa7071e3e02b424ab3076027f2fbfab2dc67c4f9
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/Paddle-Metax
+  repository_id: 1238495667
+  url: https://github.com/PaddlePaddle/Paddle-Metax
+  description: null
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-25T06:41:29Z'
+  stars: 1
+  readme_url: https://github.com/PaddlePaddle/Paddle-Metax/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 84b9a7c6d7f3efd6930bce8e62d03b88a79d316e
+  manifest_paths:
+  - CMakeLists.txt
+  - cinn/CMakeLists.txt
+  - tests/CMakeLists.txt
+  source_files_inspected:
+  - build_inc.sh
+  - build_inc_CI.sh
+  - change_patch.sh
+  - cinn/cinn_interface.cc
+  repository_tree:
+    status: captured
+    sha: db08305dd0762a13c8d7473a82c41c9d0b3377de
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文
+  why_used: English | 简体中文
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - CMake
+    - Shell
+    - C
+    - Linker Script
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build_inc.sh, build_inc_CI.sh,
+    change_patch.sh, cinn/cinn_interface.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/Paddle-Metax/blob/master/README.md
+  path: README.md
+  blob_sha: 84b9a7c6d7f3efd6930bce8e62d03b88a79d316e
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 2745de73134238c81c80610e922e8ab2cf852d21
+  retrieved: true
+- type: manifest
+  path: cinn/CMakeLists.txt
+  blob_sha: 0c122669a31ae9c9d88ea14a66f9e5a1ba290d39
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 3de469aa76b36671e6784d302411880287d07c48
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1997513
+    C++: 1581146
+    Cuda: 1437638
+    CMake: 151890
+    Shell: 20608
+    C: 1686
+    Linker Script: 89
+- type: Git tree
+  status: captured
+  sha: db08305dd0762a13c8d7473a82c41c9d0b3377de
+  truncated: false
+- type: source_file
+  path: build_inc.sh
+  blob_sha: 4b114b46c749bdd01f3286ce104025dd39bb7d0e
+  retrieved: true
+- type: source_file
+  path: build_inc_CI.sh
+  blob_sha: 6e5fd226fa1c8eb71104b9b881c4834ef10337e3
+  retrieved: true
+- type: source_file
+  path: change_patch.sh
+  blob_sha: 18f3c0a9f88df387c024d5a12abca1cb5d127b16
+  retrieved: true
+- type: source_file
+  path: cinn/cinn_interface.cc
+  blob_sha: a01bd0e67eb8479341d2f6358141f70e6bd7170b
+  retrieved: true

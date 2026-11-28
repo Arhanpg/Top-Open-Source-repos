@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:21:37+00:00'
+evidence_fingerprint: 7dfbf4297efe57d4b15a2b6087cbfc1e94a0a8a7651bc1c82dca0ce4140b030c
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-cognito-identity-js
+  repository_id: 56260598
+  url: https://github.com/aws/amazon-cognito-identity-js
+  description: Amazon Cognito Identity SDK for JavaScript
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2018-02-13T20:16:36Z'
+  stars: 982
+  readme_url: https://github.com/aws/amazon-cognito-identity-js/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 59e08cff0592ac7314352a2b695c4e051fb34bd5
+  manifest_paths:
+  - package.json
+  - android/build.gradle
+  - examples/babel-webpack/package.json
+  source_files_inspected:
+  - lib/index.js
+  - src/index.js
+  - android/src/main/java/com/amazonaws/RNAWSCognitoModule.java
+  - android/src/main/java/com/amazonaws/RNAWSCognitoPackage.java
+  repository_tree:
+    status: captured
+    sha: a43900d6983d4c544de6e6b1e59522458b9ecb5b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**NOTE: We have discontinued developing this library as part of this GitHub repository. We will continue
+    to develop it as part of the AWS Amplify GitHub repository. You can still reach us by creating an issue on the
+    AWS Amplify GitHub repository or posting to the Amazon Cognito Identity forums. Versions 1.x will still be available
+    via NPM. Future development will continue on the 2.x versions.**'
+  why_used: Amazon Cognito Identity SDK for JavaScript
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - C
+    - Objective-C
+    - Java
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-cognito-identity-js
+    - aws-sdk
+    - babel-cli
+    - babel-core
+    - babel-loader
+    - babel-plugin-transform-es2015-modules-commonjs
+    - babel-preset-es2015
+    - babel-preset-react
+    - babel-preset-stage-0
+    - babel-register
+    - cross-env
+    - eslint
+    - eslint-config-airbnb-base
+    - eslint-import-resolver-webpack
+    - eslint-plugin-import
+    - eslint-plugin-node
+    - eslint-plugin-promise
+    - eslint-plugin-standard
+    - js-cookie
+    - jsdoc
+    - json-loader
+    - react
+    - react-dom
+    - react-native
+    - rimraf
+    - webpack
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/index.js, src/index.js,
+    android/src/main/java/com/amazonaws/RNAWSCognitoModule.java, android/src/main/java/com/amazonaws/RNAWSCognitoPackage.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-cognito-identity-js/blob/master/README.md
+  path: README.md
+  blob_sha: 59e08cff0592ac7314352a2b695c4e051fb34bd5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 18b25b5ae4597142cba09463b0e2c07c5e525b0d
+  retrieved: true
+- type: manifest
+  path: android/build.gradle
+  blob_sha: a346f90c781175d08bd62de3fe3149f1fff8812d
+  retrieved: true
+- type: manifest
+  path: examples/babel-webpack/package.json
+  blob_sha: 55af25a3a26c8533536af794d834f26a57f27de6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 252704
+    C: 194440
+    Objective-C: 22187
+    Java: 3999
+    Ruby: 815
+- type: Git tree
+  status: captured
+  sha: a43900d6983d4c544de6e6b1e59522458b9ecb5b
+  truncated: false
+- type: source_file
+  path: lib/index.js
+  blob_sha: 51605eea73ab0301a76ffe4d7498f2b2e2523f2a
+  retrieved: true
+- type: source_file
+  path: src/index.js
+  blob_sha: 6945817a83eb032f4dc7cc9c61d7ad49a0c2feab
+  retrieved: true
+- type: source_file
+  path: android/src/main/java/com/amazonaws/RNAWSCognitoModule.java
+  blob_sha: 5e43b22f1efba6a7c1e65213bc276494447bab17
+  retrieved: true
+- type: source_file
+  path: android/src/main/java/com/amazonaws/RNAWSCognitoPackage.java
+  blob_sha: 636e20a816f840a7f80999907a621a5aa365edbe
+  retrieved: true

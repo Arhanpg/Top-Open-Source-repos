@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:12:49+00:00'
+evidence_fingerprint: 07b2578648e0edfeda04379c7b820cb8da198998ff60f70bdbbd57246b1965ae
+repository_metadata:
+  company: Amazon
+  account: freertos
+  full_name: FreeRTOS/Lab-Project-ota-example-for-AWS-IoT-Core
+  repository_id: 659950619
+  url: https://github.com/FreeRTOS/Lab-Project-ota-example-for-AWS-IoT-Core
+  description: An example of an AWS IoT Core OTA orchestrator, running on the FreeRTOS POSIX port
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-26T23:02:51Z'
+  stars: 10
+  readme_url: https://github.com/FreeRTOS/Lab-Project-ota-example-for-AWS-IoT-Core/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f11c2f5b8f84fcf4ee590b213a0871af9391a828
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - demo/ota-Agent-Orchestrator/main.c
+  - demo/simple-Ota-Orchestrator/main.c
+  - lib/mqtt_wrapper/mqtt_wrapper.c
+  - lib/mqtt_wrapper/mqtt_wrapper.h
+  repository_tree:
+    status: captured
+    sha: ee4096e171f53af077625cf58ded927d1bc5b400
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project, provided for demonstration
+    and evaluation purposes only, and should not be used in production.'
+  why_used: An example of an AWS IoT Core OTA orchestrator, running on the FreeRTOS POSIX port
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    - Nix
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demo/ota-Agent-Orchestrator/main.c,
+    demo/simple-Ota-Orchestrator/main.c, lib/mqtt_wrapper/mqtt_wrapper.c, lib/mqtt_wrapper/mqtt_wrapper.h'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/FreeRTOS/Lab-Project-ota-example-for-AWS-IoT-Core/blob/main/README.md
+  path: README.md
+  blob_sha: f11c2f5b8f84fcf4ee590b213a0871af9391a828
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 9a8c6aa2a3a2076da3b41cab92f39078a160cb80
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 11246
+    CMake: 6630
+    Nix: 3679
+- type: Git tree
+  status: captured
+  sha: ee4096e171f53af077625cf58ded927d1bc5b400
+  truncated: false
+- type: source_file
+  path: demo/ota-Agent-Orchestrator/main.c
+  blob_sha: b608031abf16d1ab09765812f2a078bcb04c9626
+  retrieved: true
+- type: source_file
+  path: demo/simple-Ota-Orchestrator/main.c
+  blob_sha: 6325cc1dcfd3e699c68a8163def788b70104fbb5
+  retrieved: true
+- type: source_file
+  path: lib/mqtt_wrapper/mqtt_wrapper.c
+  blob_sha: cd4ce5941f5b71b7734b61159396e520f946bfb7
+  retrieved: true
+- type: source_file
+  path: lib/mqtt_wrapper/mqtt_wrapper.h
+  blob_sha: a76af0e4e0f4ce41a9d7bb3254f0559ef238c610
+  retrieved: true

@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:17:53+00:00'
+evidence_fingerprint: 777e729be958b29c0094bfc49d925a2c2c1d43dec91c55d37d5a5086add6b7d8
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ProTOD
+  repository_id: 936325693
+  url: https://github.com/awslabs/ProTOD
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T20:12:45Z'
+  stars: 7
+  readme_url: https://github.com/awslabs/ProTOD/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7037964bb273384f15959386ceeeabe6e16b074d
+  manifest_paths:
+  - pyproject.toml
+  - taph/pyproject.toml
+  - taph/requirements.txt
+  source_files_inspected:
+  - taph/taph/app.py
+  - cloudformation/lambda/LambdaCleanUp.py
+  - cloudformation/lambda/LambdaSignedURL.py
+  - protod-tools/supporting-files/generativeai.py
+  repository_tree:
+    status: captured
+    sha: 260688a5ea5d94cd53009b8060cca24565ba24f7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Professional-Tools-On-Demand is a flexible web interface for engagement automation.
+  why_used: Professional-Tools-On-Demand is a flexible web interface for engagement automation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - HTML
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Flask-Session
+    - Flask-WTF
+    - Jinja2
+    - MarkupSafe
+    - PyJWT
+    - WTForms
+    - Werkzeug
+    - blinker
+    - boto3
+    - botocore
+    - cachelib
+    - cffi
+    - click
+    - cryptography
+    - gunicorn
+    - itsdangerous
+    - jmespath
+    - msgspec
+    - packaging
+    - pycparser
+    - python-dateutil
+    - redis
+    - s3transfer
+    - six
+    - urllib3
+    - valkey
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: taph/taph/app.py,
+    cloudformation/lambda/LambdaCleanUp.py, cloudformation/lambda/LambdaSignedURL.py, protod-tools/supporting-files/generativeai.py'
+  setup_and_usage:
+  - 'Installation Continued ...: 3. Create a new S3 bucket in the region where you''ll be deploying ProTOD. This
+    will be used during the build process.'
+  - 'Installation Continued ...: 4. Download the ProTOD source code'
+  - 'Installation Continued ...: 5. From Terminal, start a bash shell by running:'
+  - 'Installation Continued ...: 6. Connect your AWS CLI to your AWS account.'
+  - 'Installation Continued ...: 7. Change to the scripts directory'
+  - 'Installation Continued ...: 8. Set the default region of your AWS CLI to the region where you''d like ProTOD
+    to be deployed, for example:'
+  - 'Installation Continued ...: export AWS_DEFAULT_REGION=us-east-1'
+  - 'Installation Continued ...: 9. Install dependencioes'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ProTOD/blob/main/README.md
+  path: README.md
+  blob_sha: 7037964bb273384f15959386ceeeabe6e16b074d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3522f6d2a73dd1fde2d809c00b0e03d32d577e08
+  retrieved: true
+- type: manifest
+  path: taph/pyproject.toml
+  blob_sha: 346336fe240ade2db896ab89cadf179ae8c54a73
+  retrieved: true
+- type: manifest
+  path: taph/requirements.txt
+  blob_sha: 9b88c18f8c616f5daa07d00ce05ce2574f5867fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 106943
+    Shell: 88168
+    HTML: 42685
+    JavaScript: 2085
+    CSS: 1015
+- type: Git tree
+  status: captured
+  sha: 260688a5ea5d94cd53009b8060cca24565ba24f7
+  truncated: false
+- type: source_file
+  path: taph/taph/app.py
+  blob_sha: 6321c87a1d52d167652747953c580be8df07b22f
+  retrieved: true
+- type: source_file
+  path: cloudformation/lambda/LambdaCleanUp.py
+  blob_sha: 6d5dd55a5ade63062b0a35a975f1d96d79f934e3
+  retrieved: true
+- type: source_file
+  path: cloudformation/lambda/LambdaSignedURL.py
+  blob_sha: 2865043840ec745c31f36617ef2989b00c421029
+  retrieved: true
+- type: source_file
+  path: protod-tools/supporting-files/generativeai.py
+  blob_sha: 913e47b7bdfcc4b35b6bf605f39c6464374871b0
+  retrieved: true

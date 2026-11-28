@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:03:17+00:00'
+evidence_fingerprint: eacad56aa7fbafaedb173a8c30a01987579589b3740e1f222cdaf977ad3a9132
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/isaac_ros_freespace_segmentation
+  repository_id: 620539588
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_freespace_segmentation
+  description: NVIDIA-accelerated, deep-learned freespace segmentation
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-11T06:15:39Z'
+  stars: 44
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_freespace_segmentation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cd60a0c5692835c271efd3c478b9fc8e1ac17f64
+  manifest_paths:
+  - gxf_isaac_occupancy_grid_projector/CMakeLists.txt
+  - isaac_ros_bi3d_freespace/CMakeLists.txt
+  source_files_inspected:
+  - isaac_ros_bi3d_freespace/src/freespace_segmentation_node.cpp
+  - gxf_isaac_occupancy_grid_projector/gxf/occupancy_grid_projector.cpp
+  - gxf_isaac_occupancy_grid_projector/gxf/occupancy_grid_projector.cu.cpp
+  - gxf_isaac_occupancy_grid_projector/gxf/occupancy_grid_projector.cu.hpp
+  repository_tree:
+    status: captured
+    sha: 8c95d3945f12b05018146a4c19bcb979e2325c4c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA-accelerated, deep-learned freespace segmentation
+  why_used: NVIDIA-accelerated, deep-learned freespace segmentation
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_bi3d_freespace/src/freespace_segmentation_node.cpp,
+    gxf_isaac_occupancy_grid_projector/gxf/occupancy_grid_projector.cpp, gxf_isaac_occupancy_grid_projector/gxf/occupancy_grid_projector.cu.cpp,
+    gxf_isaac_occupancy_grid_projector/gxf/occupancy_grid_projector.cu.hpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_freespace_segmentation/blob/main/README.md
+  path: README.md
+  blob_sha: cd60a0c5692835c271efd3c478b9fc8e1ac17f64
+  retrieved: true
+- type: manifest
+  path: gxf_isaac_occupancy_grid_projector/CMakeLists.txt
+  blob_sha: cf7ec9a4d37ee7a05cf15f9e71c1819f07b883f4
+  retrieved: true
+- type: manifest
+  path: isaac_ros_bi3d_freespace/CMakeLists.txt
+  blob_sha: 1d1612553dee53f57bb19ed0ef928def1ca71c79
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 31162
+    CMake: 5557
+- type: Git tree
+  status: captured
+  sha: 8c95d3945f12b05018146a4c19bcb979e2325c4c
+  truncated: false
+- type: source_file
+  path: isaac_ros_bi3d_freespace/src/freespace_segmentation_node.cpp
+  blob_sha: 7eb6d5918d77ef497022e13a45cf0eb4b4d55f14
+  retrieved: true
+- type: source_file
+  path: gxf_isaac_occupancy_grid_projector/gxf/occupancy_grid_projector.cpp
+  blob_sha: fb39f6e0219de0f71cb0ef0f4f005d81d5f52aec
+  retrieved: true
+- type: source_file
+  path: gxf_isaac_occupancy_grid_projector/gxf/occupancy_grid_projector.cu.cpp
+  blob_sha: 2745024f96cbc3b852a674847042400d94dfc9ec
+  retrieved: true
+- type: source_file
+  path: gxf_isaac_occupancy_grid_projector/gxf/occupancy_grid_projector.cu.hpp
+  blob_sha: 40e79450d5d40c9dcc10eda295d5b40e0dfe7b4e
+  retrieved: true

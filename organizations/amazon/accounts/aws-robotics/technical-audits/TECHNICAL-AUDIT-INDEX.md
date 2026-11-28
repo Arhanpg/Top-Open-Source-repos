@@ -1,10 +1,10 @@
 # Technical audits — aws-robotics
 
-Updated: 2026-11-28T07:15:21+00:00
+Updated: 2026-11-28T21:25:42+00:00
 
 ## Status counts
 
-- evidence_only: 31
+- evidence_only: 36
 
 ## Repository dossiers
 
@@ -40,4 +40,9 @@ Updated: 2026-11-28T07:15:21+00:00
 | lex-common-168239664 | evidence_only | [lex-common-168239664.md](lex-common-168239664.md) | [lex-common-168239664.yaml](lex-common-168239664.yaml) |
 | lex-ros1-154743420 | evidence_only | [lex-ros1-154743420.md](lex-ros1-154743420.md) | [lex-ros1-154743420.yaml](lex-ros1-154743420.yaml) |
 | lex-ros2-168239718 | evidence_only | [lex-ros2-168239718.md](lex-ros2-168239718.md) | [lex-ros2-168239718.yaml](lex-ros2-168239718.yaml) |
+| monitoringmessages-ros1-154743323 | evidence_only | [monitoringmessages-ros1-154743323.md](monitoringmessages-ros1-154743323.md) | [monitoringmessages-ros1-154743323.yaml](monitoringmessages-ros1-154743323.yaml) |
+| monitoringmessages-ros2-168239904 | evidence_only | [monitoringmessages-ros2-168239904.md](monitoringmessages-ros2-168239904.md) | [monitoringmessages-ros2-168239904.yaml](monitoringmessages-ros2-168239904.yaml) |
+| ros-book-sample-code-264081866 | evidence_only | [ros-book-sample-code-264081866.md](ros-book-sample-code-264081866.md) | [ros-book-sample-code-264081866.yaml](ros-book-sample-code-264081866.yaml) |
+| ros2-launch-file-migrator-223047938 | evidence_only | [ros2-launch-file-migrator-223047938.md](ros2-launch-file-migrator-223047938.md) | [ros2-launch-file-migrator-223047938.yaml](ros2-launch-file-migrator-223047938.yaml) |
 | ros2-sectest-187255145 | evidence_only | [ros2-sectest-187255145.md](ros2-sectest-187255145.md) | [ros2-sectest-187255145.yaml](ros2-sectest-187255145.yaml) |
+| rosbag-uploader-ros1-221550863 | evidence_only | [rosbag-uploader-ros1-221550863.md](rosbag-uploader-ros1-221550863.md) | [rosbag-uploader-ros1-221550863.yaml](rosbag-uploader-ros1-221550863.yaml) |

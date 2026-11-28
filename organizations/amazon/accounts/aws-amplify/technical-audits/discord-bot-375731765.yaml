@@ -1,0 +1,270 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:00:10+00:00'
+evidence_fingerprint: a43ee1eaae2481d26298b0c80ac1dd62defc3e58c3239eaddb37bcc810300d0f
+repository_metadata:
+  company: Amazon
+  account: aws-amplify
+  full_name: aws-amplify/discord-bot
+  repository_id: 375731765
+  url: https://github.com/aws-amplify/discord-bot
+  description: Discord bot for the AWS Amplify Discord Server
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-02T17:21:19Z'
+  stars: 24
+  readme_url: https://github.com/aws-amplify/discord-bot/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eba97ac4fe9dff51e1306300ec56ba3df75cc5bc
+  manifest_paths:
+  - Dockerfile
+  - package.json
+  - cdk/package.json
+  - apps/discord-bot-frontend/package.json
+  - packages/scripts/package.json
+  - packages/support/package.json
+  source_files_inspected:
+  - apps/discord-bot-frontend/src/lib/discord/index.ts
+  - apps/discord-bot-frontend/src/lib/features/index.ts
+  - apps/discord-bot-frontend/src/server.ts
+  - cdk/src/app.ts
+  repository_tree:
+    status: captured
+    sha: de7ea13ccae919a8c4ed7321a358f1b0018371aa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the source code for the AWS Amplify Discord Server's bot!
+  why_used: Discord bot for the AWS Amplify Discord Server
+  core_features:
+  - name: auto-threads "help" channels; if a channel follows the -help naming convention messages will automatically
+      get converted into threads
+    description: auto-threads "help" channels; if a channel follows the -help naming convention messages will automatically
+      get converted into threads
+    evidence:
+    - README.md#Features
+  - name: thread data is tracked by title, original poster ID, and whether the thread is solved (GET /api/questions)
+    description: thread data is tracked by title, original poster ID, and whether the thread is solved (GET /api/questions)
+    evidence:
+    - README.md#Features
+  - name: dashboard component to visualize questions and channel "health"
+    description: dashboard component to visualize questions and channel "health"
+    evidence:
+    - README.md#Features
+  - name: support for GitHub to Discord webhooks (used for posting release notes)
+    description: support for GitHub to Discord webhooks (used for posting release notes)
+    evidence:
+    - README.md#Features
+  - name: 'command: /admin mirror accepts a REPOSITORY and posts the thread to GitHub Discussions'
+    description: 'command: /admin mirror accepts a REPOSITORY and posts the thread to GitHub Discussions'
+    evidence:
+    - README.md#Features
+  - name: 'command: /contribute - accepts an Amplify project argument and returns the GitHub contribution URL'
+    description: 'command: /contribute - accepts an Amplify project argument and returns the GitHub contribution
+      URL'
+    evidence:
+    - README.md#Features
+  - name: 'command: /github - accepts an Amplify project argument and returns the GitHub repository URL'
+    description: 'command: /github - accepts an Amplify project argument and returns the GitHub repository URL'
+    evidence:
+    - README.md#Features
+  - name: 'command: /giverole - accepts a ROLE and USER argument to grant a role (NOTE: this command is disabled
+      by default for @everyone)'
+    description: 'command: /giverole - accepts a ROLE and USER argument to grant a role (NOTE: this command is disabled
+      by default for @everyone)'
+    evidence:
+    - README.md#Features
+  - name: 'command: /login sends an ephemeral link to login to GitHub and link accounts'
+    description: 'command: /login sends an ephemeral link to login to GitHub and link accounts'
+    evidence:
+    - README.md#Features
+  - name: 'command: /thread - command suite for thread owners'
+    description: 'command: /thread - command suite for thread owners'
+    evidence:
+    - README.md#Features
+  - name: /thread rename - allows thread owners to rename their threads
+    description: /thread rename - allows thread owners to rename their threads
+    evidence:
+    - README.md#Features
+  - name: /thread archive - allows thread owners to optionally archive their thread
+    description: /thread archive - allows thread owners to optionally archive their thread
+    evidence:
+    - README.md#Features
+  - name: /thread solved - allows thread owners to mark their question (thread) as "solved", which changes prepended
+      ? with ✅
+    description: /thread solved - allows thread owners to mark their question (thread) as "solved", which changes
+      prepended ? with ✅
+    evidence:
+    - README.md#Features
+  - name: /thread reopen - allows thread owners to "reopen" their question (thread), which changes prepended ✅ with
+      ?
+    description: /thread reopen - allows thread owners to "reopen" their question (thread), which changes prepended
+      ✅ with ?
+    evidence:
+    - README.md#Features
+  - name: supports multiple guilds
+    description: supports multiple guilds
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - Svelte
+    - JavaScript
+    - Dockerfile
+    - CSS
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@auth/core'
+    - '@auth/sveltekit'
+    - '@aws-amplify/discord-bot-scripts'
+    - '@aws-amplify/discord-bot-support'
+    - '@aws-amplify/discord-bot-tsconfig'
+    - '@aws-crypto/sha256-js'
+    - '@aws-sdk/client-ssm'
+    - '@carbon/charts'
+    - '@carbon/charts-svelte'
+    - '@carbon/styles'
+    - '@discordjs/builders'
+    - '@discordjs/rest'
+    - '@faker-js/faker'
+    - '@next-auth/prisma-adapter'
+    - '@octokit/auth-app'
+    - '@octokit/graphql'
+    - '@octokit/rest'
+    - '@playwright/test'
+    - '@prisma/client'
+    - '@sveltejs/adapter-node'
+    - '@sveltejs/kit'
+    - '@sveltejs/vite-plugin-svelte'
+    - '@types/cookie'
+    - '@types/express'
+    - '@types/node'
+    - '@types/prettier'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - carbon-components-svelte
+    - carbon-icons-svelte
+    - carbon-preprocess-svelte
+    - command-line-args
+    - command-line-commands
+    - command-line-usage
+    - constructs
+    - cookie
+    - d3
+    - d3-cloud
+    - d3-sankey
+    - discord-api-types
+    - discord.js
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-svelte3
+    - express
+    - fast-glob
+    - jsdom
+    - lint-staged
+    - picocolors
+    - prettier
+    - prettier-plugin-svelte
+    - prisma
+    - rimraf
+    - source-map-support
+    - svelte
+    - svelte-check
+    - tasuku
+    - tslib
+    - typescript
+    - uuid
+    - vite
+    - vite-node
+    - vitest
+    - zod
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apps/discord-bot-frontend/src/lib/discord/index.ts,
+    apps/discord-bot-frontend/src/lib/features/index.ts, apps/discord-bot-frontend/src/server.ts, cdk/src/app.ts'
+  setup_and_usage:
+  - 'Quick Start: 1. gh repo fork aws-amplify/discord-bot'
+  - 'Quick Start: 3. Using .env.sample as a template, create a .env file and add necessary Discord environment values'
+  - 'Quick Start: 4. Run the application with pnpm dev'
+  - 'Quick Start: 5. As the server owner navigate to http://localhost:3000/, log in, and visit /admin to configure
+    the instance'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-amplify/discord-bot/blob/main/README.md
+  path: README.md
+  blob_sha: eba97ac4fe9dff51e1306300ec56ba3df75cc5bc
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: eac9df24abff33675cd212086b0322e3d56da5ab
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8491cb62f7e16622f087c2949fd485c76f34aa80
+  retrieved: true
+- type: manifest
+  path: cdk/package.json
+  blob_sha: a07012a71f35e819d983acc2e4243baae84a7510
+  retrieved: true
+- type: manifest
+  path: apps/discord-bot-frontend/package.json
+  blob_sha: 55f599e5bf34725ddf1c1d722fa5d8ea9af888cc
+  retrieved: true
+- type: manifest
+  path: packages/scripts/package.json
+  blob_sha: 71131841a9035731934d2ee22632b166d76623c5
+  retrieved: true
+- type: manifest
+  path: packages/support/package.json
+  blob_sha: b2ac488aba8bdcb0a7261dc6962d8bed85c1c18c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 290285
+    Svelte: 72340
+    JavaScript: 4455
+    Dockerfile: 2105
+    CSS: 1438
+    Shell: 411
+    HTML: 293
+- type: Git tree
+  status: captured
+  sha: de7ea13ccae919a8c4ed7321a358f1b0018371aa
+  truncated: false
+- type: source_file
+  path: apps/discord-bot-frontend/src/lib/discord/index.ts
+  blob_sha: a91dfdd2e97a94f6120a61e47be41f50876fcd6a
+  retrieved: true
+- type: source_file
+  path: apps/discord-bot-frontend/src/lib/features/index.ts
+  blob_sha: 2ce644dcd70a1f5d809da81a7b2ca96bdc5963aa
+  retrieved: true
+- type: source_file
+  path: apps/discord-bot-frontend/src/server.ts
+  blob_sha: 96ba66c60451b4ea9f951bfc95de1a51b3f2ccf9
+  retrieved: true
+- type: source_file
+  path: cdk/src/app.ts
+  blob_sha: 7fb448e1b8677e118a8860f6e7dad73dac471e21
+  retrieved: true

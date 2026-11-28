@@ -1,10 +1,10 @@
 # Technical audits — mindsphere
 
-Updated: 2026-11-28T07:15:21+00:00
+Updated: 2026-11-28T21:25:39+00:00
 
 ## Status counts
 
-- evidence_only: 25
+- evidence_only: 28
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -37,3 +37,6 @@ Updated: 2026-11-28T07:15:21+00:00
 | predictivelearning-examples-439314216 | evidence_only | [predictivelearning-examples-439314216.md](predictivelearning-examples-439314216.md) | [predictivelearning-examples-439314216.yaml](predictivelearning-examples-439314216.yaml) |
 | product-edc-fork-504026930 | evidence_only | [product-edc-fork-504026930.md](product-edc-fork-504026930.md) | [product-edc-fork-504026930.yaml](product-edc-fork-504026930.yaml) |
 | production-copilot-924606933 | evidence_only | [production-copilot-924606933.md](production-copilot-924606933.md) | [production-copilot-924606933.yaml](production-copilot-924606933.yaml) |
+| python-code-snippets-591321275 | evidence_only | [python-code-snippets-591321275.md](python-code-snippets-591321275.md) | [python-code-snippets-591321275.yaml](python-code-snippets-591321275.yaml) |
+| start-for-free-demo-app-298357797 | evidence_only | [start-for-free-demo-app-298357797.md](start-for-free-demo-app-298357797.md) | [start-for-free-demo-app-298357797.yaml](start-for-free-demo-app-298357797.yaml) |
+| vfc-examples-270641682 | evidence_only | [vfc-examples-270641682.md](vfc-examples-270641682.md) | [vfc-examples-270641682.yaml](vfc-examples-270641682.yaml) |

@@ -1,10 +1,10 @@
 # Technical audits — kyma-project
 
-Updated: 2026-11-28T07:15:19+00:00
+Updated: 2026-11-28T21:25:37+00:00
 
 ## Status counts
 
-- evidence_only: 27
+- evidence_only: 32
 
 ## Repository dossiers
 
@@ -36,4 +36,9 @@ Updated: 2026-11-28T07:15:19+00:00
 | eventing-publisher-proxy-730578500 | evidence_only | [eventing-publisher-proxy-730578500.md](eventing-publisher-proxy-730578500.md) | [eventing-publisher-proxy-730578500.yaml](eventing-publisher-proxy-730578500.yaml) |
 | eventing-tools-604195819 | evidence_only | [eventing-tools-604195819.md](eventing-tools-604195819.md) | [eventing-tools-604195819.yaml](eventing-tools-604195819.yaml) |
 | examples-139590641 | evidence_only | [examples-139590641.md](examples-139590641.md) | [examples-139590641.yaml](examples-139590641.yaml) |
+| gardener-syncer-987494688 | evidence_only | [gardener-syncer-987494688.md](gardener-syncer-987494688.md) | [gardener-syncer-987494688.yaml](gardener-syncer-987494688.yaml) |
 | github-678089458 | evidence_only | [github-678089458.md](github-678089458.md) | [github-678089458.yaml](github-678089458.yaml) |
+| gpu-1179869805 | evidence_only | [gpu-1179869805.md](gpu-1179869805.md) | [gpu-1179869805.yaml](gpu-1179869805.yaml) |
+| gpu-driver-924059196 | evidence_only | [gpu-driver-924059196.md](gpu-driver-924059196.md) | [gpu-driver-924059196.yaml](gpu-driver-924059196.yaml) |
+| hydroform-206016049 | evidence_only | [hydroform-206016049.md](hydroform-206016049.md) | [hydroform-206016049.yaml](hydroform-206016049.yaml) |
+| interactive-tutorials-609095898 | evidence_only | [interactive-tutorials-609095898.md](interactive-tutorials-609095898.md) | [interactive-tutorials-609095898.yaml](interactive-tutorials-609095898.yaml) |

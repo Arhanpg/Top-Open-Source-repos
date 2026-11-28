@@ -1,10 +1,10 @@
 # Technical audits — sap-docs
 
-Updated: 2026-11-28T07:15:16+00:00
+Updated: 2026-11-28T21:25:41+00:00
 
 ## Status counts
 
-- evidence_only: 27
+- evidence_only: 32
 
 ## Repository dossiers
 
@@ -36,4 +36,9 @@ Updated: 2026-11-28T07:15:16+00:00
 | btp-process-orchestration-migration-guide-465770467 | evidence_only | [btp-process-orchestration-migration-guide-465770467.md](btp-process-orchestration-migration-guide-465770467.md) | [btp-process-orchestration-migration-guide-465770467.yaml](btp-process-orchestration-migration-guide-465770467.yaml) |
 | btp-runtime-comparison-guide-904240709 | evidence_only | [btp-runtime-comparison-guide-904240709.md](btp-runtime-comparison-guide-904240709.md) | [btp-runtime-comparison-guide-904240709.yaml](btp-runtime-comparison-guide-904240709.yaml) |
 | btp-service-manager-568337755 | evidence_only | [btp-service-manager-568337755.md](btp-service-manager-568337755.md) | [btp-service-manager-568337755.yaml](btp-service-manager-568337755.yaml) |
+| btp-task-center-569276463 | evidence_only | [btp-task-center-569276463.md](btp-task-center-569276463.md) | [btp-task-center-569276463.yaml](btp-task-center-569276463.yaml) |
+| btp-ui-theme-designer-604085729 | evidence_only | [btp-ui-theme-designer-604085729.md](btp-ui-theme-designer-604085729.md) | [btp-ui-theme-designer-604085729.yaml](btp-ui-theme-designer-604085729.yaml) |
+| cloud-alm-setup-admin-guide-451855970 | evidence_only | [cloud-alm-setup-admin-guide-451855970.md](cloud-alm-setup-admin-guide-451855970.md) | [cloud-alm-setup-admin-guide-451855970.yaml](cloud-alm-setup-admin-guide-451855970.yaml) |
+| contribution-guidelines-343515079 | evidence_only | [contribution-guidelines-343515079.md](contribution-guidelines-343515079.md) | [contribution-guidelines-343515079.yaml](contribution-guidelines-343515079.yaml) |
 | github-362398258 | evidence_only | [github-362398258.md](github-362398258.md) | [github-362398258.yaml](github-362398258.yaml) |
+| preview-developer-concur-com-377513162 | evidence_only | [preview-developer-concur-com-377513162.md](preview-developer-concur-com-377513162.md) | [preview-developer-concur-com-377513162.yaml](preview-developer-concur-com-377513162.yaml) |

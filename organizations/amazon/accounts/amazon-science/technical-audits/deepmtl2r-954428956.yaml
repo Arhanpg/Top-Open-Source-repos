@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:05:33+00:00'
+evidence_fingerprint: 5a71165f786636fda42ac426b881c3296bfeada96d4eae9dcb8d2e0a1cc6b5e0
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/DeepMTL2R
+  repository_id: 954428956
+  url: https://github.com/amazon-science/DeepMTL2R
+  description: Deep Multi-task Learning to Rank
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-17T17:42:00Z'
+  stars: 15
+  readme_url: https://github.com/amazon-science/DeepMTL2R/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1164cb240f2f68ab98083f6f3bfe7fe1f0f23211
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - allrank/config.py
+  - allrank/data/dataset_loading.py
+  repository_tree:
+    status: captured
+    sha: e24a649fdad6295fa67c10a173c3807fa36b4b3b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DeepMTL2R is a deep learning framework used for multi-task learning to rank tasks.
+  why_used: Deep Multi-task Learning to Rank
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - attrs
+    - cvxopt
+    - cvxpy
+    - flatten_dict
+    - fsspec
+    - gcsfs
+    - google-auth
+    - matplotlib
+    - numpy
+    - pandas
+    - plotly
+    - scikit-learn
+    - seaborn
+    - tensorboardX
+    - torch
+    - torch_geometric
+    - torchaudio
+    - torchvision
+    - tqdm
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: allrank/__init__.py,
+    allrank/config.py, allrank/data/__init__.py, allrank/data/dataset_loading.py'
+  setup_and_usage:
+  - 'Usage: To train the model, configure the experiment in a config.json file. The code in allrank provides the
+    core components for model training. The task-specific files in DeepMTL2R uses core modules to run experiments.'
+  - 'Usage: We provide one example using MSLR30K data as follows.'
+  - 'Usage: CUDA_VISIBLE_DEVICES=0 python main_ntasks.py \'
+  - 'Usage: --config-file-path scripts/local_config_web.json \'
+  - 'Usage: --output-dir "allrank/run"'
+  - 'Usage: --task-indices 0,135 \'
+  - 'Usage: --task-weights 0,10 \'
+  - 'Usage: --dataset-name "original" \'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/DeepMTL2R/blob/main/README.md
+  path: README.md
+  blob_sha: 1164cb240f2f68ab98083f6f3bfe7fe1f0f23211
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 3d5df8e30ab097f41fd3bbfe055f2ede56eaf422
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 4a5416d27c0cbdf3c26a960e55abbaecb4bd96d4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 179685
+- type: Git tree
+  status: captured
+  sha: e24a649fdad6295fa67c10a173c3807fa36b4b3b
+  truncated: false
+- type: source_file
+  path: allrank/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: allrank/config.py
+  blob_sha: e7a1d858e8e8daa705e679e341ffdfdf84ca5ded
+  retrieved: true
+- type: source_file
+  path: allrank/data/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: allrank/data/dataset_loading.py
+  blob_sha: 5b0015e26e8aa1dbb4210d4eb84a9be1cc8aa304
+  retrieved: true

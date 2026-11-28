@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-25T23:01:21+00:00'
-evidence_fingerprint: 1945afaccb6f7dbbea682c5721b6868460ca6184620415bb13ddeb8fc1fc3617
+generated_at: '2026-11-28T21:01:13+00:00'
+evidence_fingerprint: 0db8754a45a59d8d8fa516633853d2d0984cdb1c72af58fb971ef0dc05779586
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -20,7 +20,7 @@ repository_metadata:
   stars: 4
   readme_url: https://github.com/aws-samples/AMLAS--sample-ml-engineering-agent-swarm/blob/main/README.md
   readme_path: README.md
-  readme_sha: f64dc3a7426b9e4c3c33a89a8a6279196ec66961
+  readme_sha: f0acc8587098ed32fc7dd2d74c5680cf78f491fc
   manifest_paths:
   - Dockerfile
   - pyproject.toml
@@ -32,7 +32,7 @@ repository_metadata:
   - src/amlas/cli/__main__.py
   repository_tree:
     status: captured
-    sha: 3931db760f1798cc13b5f59f7f9370c4ac1c74bf
+    sha: c36d5fe1ef75c6a1ce0a839479064aff88eeda36
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -42,7 +42,12 @@ analysis:
     in the ML lifecycle.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Rust
+    - Shell
+    - CSS
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - anyio
@@ -109,7 +114,7 @@ evidence_sources:
 - type: README
   url: https://github.com/aws-samples/AMLAS--sample-ml-engineering-agent-swarm/blob/main/README.md
   path: README.md
-  blob_sha: f64dc3a7426b9e4c3c33a89a8a6279196ec66961
+  blob_sha: f0acc8587098ed32fc7dd2d74c5680cf78f491fc
   retrieved: true
 - type: manifest
   path: Dockerfile
@@ -117,17 +122,22 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 5c1ff93f46b1ff38153027e5dff045c3146f2e94
+  blob_sha: 2fd856ca4b69830e23e07da9aa4cb2b237fb2b68
   retrieved: true
 - type: manifest
   path: processing_bootstrap/Cargo.toml
   blob_sha: e09ce1308675924dd3ae6c381d73b539b6992c9d
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 11643713
+    Rust: 254504
+    Shell: 158903
+    CSS: 8262
+    Dockerfile: 2470
 - type: Git tree
   status: captured
-  sha: 3931db760f1798cc13b5f59f7f9370c4ac1c74bf
+  sha: c36d5fe1ef75c6a1ce0a839479064aff88eeda36
   truncated: false
 - type: source_file
   path: processing_bootstrap/src/lib.rs
@@ -139,7 +149,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/amlas/app.py
-  blob_sha: 50ca0648afa4b75d2541da3b5110269c39c7fcad
+  blob_sha: fd07564f5c8f1068bfe5b44586ad64f38feabad8
   retrieved: true
 - type: source_file
   path: src/amlas/cli/__main__.py

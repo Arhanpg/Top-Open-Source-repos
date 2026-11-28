@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-11-28T07:15:16+00:00
+Updated: 2026-11-28T21:25:41+00:00
 
 ## Status counts
 
-- evidence_only: 29
+- evidence_only: 34
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -42,3 +42,8 @@ Updated: 2026-11-28T07:15:16+00:00
 | quickstart-atlassian-bitbucket-59854589 | evidence_only | [quickstart-atlassian-bitbucket-59854589.md](quickstart-atlassian-bitbucket-59854589.md) | [quickstart-atlassian-bitbucket-59854589.yaml](quickstart-atlassian-bitbucket-59854589.yaml) |
 | quickstart-atlassian-confluence-77945466 | evidence_only | [quickstart-atlassian-confluence-77945466.md](quickstart-atlassian-confluence-77945466.md) | [quickstart-atlassian-confluence-77945466.yaml](quickstart-atlassian-confluence-77945466.yaml) |
 | quickstart-atlassian-crowd-217599782 | evidence_only | [quickstart-atlassian-crowd-217599782.md](quickstart-atlassian-crowd-217599782.md) | [quickstart-atlassian-crowd-217599782.yaml](quickstart-atlassian-crowd-217599782.yaml) |
+| quickstart-atlassian-jira-66596812 | evidence_only | [quickstart-atlassian-jira-66596812.md](quickstart-atlassian-jira-66596812.md) | [quickstart-atlassian-jira-66596812.yaml](quickstart-atlassian-jira-66596812.yaml) |
+| quickstart-atlassian-services-160230174 | evidence_only | [quickstart-atlassian-services-160230174.md](quickstart-atlassian-services-160230174.md) | [quickstart-atlassian-services-160230174.yaml](quickstart-atlassian-services-160230174.yaml) |
+| quickstart-autodesk-forge-143324471 | evidence_only | [quickstart-autodesk-forge-143324471.md](quickstart-autodesk-forge-143324471.md) | [quickstart-autodesk-forge-143324471.yaml](quickstart-autodesk-forge-143324471.yaml) |
+| quickstart-aws-acm-certificate-238059514 | evidence_only | [quickstart-aws-acm-certificate-238059514.md](quickstart-aws-acm-certificate-238059514.md) | [quickstart-aws-acm-certificate-238059514.yaml](quickstart-aws-acm-certificate-238059514.yaml) |
+| quickstart-aws-amb-fabric-186050735 | evidence_only | [quickstart-aws-amb-fabric-186050735.md](quickstart-aws-amb-fabric-186050735.md) | [quickstart-aws-amb-fabric-186050735.yaml](quickstart-aws-amb-fabric-186050735.yaml) |

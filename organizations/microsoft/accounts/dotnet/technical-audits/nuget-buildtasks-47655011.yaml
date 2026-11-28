@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:19:05+00:00'
+evidence_fingerprint: fbd404ee3972d1488412e6bd1372511673977dd815beafaeaec706ab9674decd
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/NuGet.BuildTasks
+  repository_id: 47655011
+  url: https://github.com/dotnet/NuGet.BuildTasks
+  description: The build tasks used to pick up package content from project.lock.json.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-21T02:01:46Z'
+  stars: 47
+  readme_url: https://github.com/dotnet/NuGet.BuildTasks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 54a8cd96fa7cefa54e7655b9707b6f699d63ab6f
+  manifest_paths: []
+  source_files_inspected:
+  - src/Microsoft.NuGet.Build.Tasks.Tests/AnalyzerResolutionTests.cs
+  - src/Microsoft.NuGet.Build.Tasks.Tests/AssertHelpers.cs
+  - src/Microsoft.NuGet.Build.Tasks.Tests/Helpers/DisposableDirectory.cs
+  - src/Microsoft.NuGet.Build.Tasks.Tests/Helpers/DisposableFile.cs
+  repository_tree:
+    status: captured
+    sha: b6699380991b30486c2772e2c64e6ddef35fca91
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The build tasks used to pick up package content from project.assets.json.
+  why_used: The build tasks used to pick up package content from project.lock.json.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - PowerShell
+    - C#
+    - Python
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.NuGet.Build.Tasks.Tests/AnalyzerResolutionTests.cs,
+    src/Microsoft.NuGet.Build.Tasks.Tests/AssertHelpers.cs, src/Microsoft.NuGet.Build.Tasks.Tests/Helpers/DisposableDirectory.cs,
+    src/Microsoft.NuGet.Build.Tasks.Tests/Helpers/DisposableFile.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/NuGet.BuildTasks/blob/main/README.md
+  path: README.md
+  blob_sha: 54a8cd96fa7cefa54e7655b9707b6f699d63ab6f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 156177
+    PowerShell: 148971
+    C#: 145075
+    Python: 17004
+    CMake: 16012
+    Batchfile: 853
+- type: Git tree
+  status: captured
+  sha: b6699380991b30486c2772e2c64e6ddef35fca91
+  truncated: false
+- type: source_file
+  path: src/Microsoft.NuGet.Build.Tasks.Tests/AnalyzerResolutionTests.cs
+  blob_sha: 65d2409386f9a5f38f7b281f38e57579d703f067
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.NuGet.Build.Tasks.Tests/AssertHelpers.cs
+  blob_sha: a8509a6e67184c32cba9c59e90c50b22a0547c7d
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.NuGet.Build.Tasks.Tests/Helpers/DisposableDirectory.cs
+  blob_sha: ad6ba43b9d6d81d87635e79ff8a06a143cf9799e
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.NuGet.Build.Tasks.Tests/Helpers/DisposableFile.cs
+  blob_sha: 585023c0e33af88cdf7c1f6ed95ace564c87f79b
+  retrieved: true

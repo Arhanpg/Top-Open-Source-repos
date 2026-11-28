@@ -1,16 +1,17 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-11-28T07:15:16+00:00
+Updated: 2026-11-28T21:25:38+00:00
 
 ## Status counts
 
-- evidence_only: 24
-- insufficient_evidence: 1
+- evidence_only: 27
+- insufficient_evidence: 2
 
 ## Repository dossiers
 
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
+| aactl-614624914 | evidence_only | [aactl-614624914.md](aactl-614624914.md) | [aactl-614624914.yaml](aactl-614624914.yaml) |
 | allstar-557646473 | evidence_only | [allstar-557646473.md](allstar-557646473.md) | [allstar-557646473.yaml](allstar-557646473.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |
@@ -36,3 +37,6 @@ Updated: 2026-11-28T07:15:16+00:00
 | perfkitexplorer-21950873 | evidence_only | [perfkitexplorer-21950873.md](perfkitexplorer-21950873.md) | [perfkitexplorer-21950873.yaml](perfkitexplorer-21950873.yaml) |
 | sensitive-data-protection-for-vertex-ai-palm2-670669117 | evidence_only | [sensitive-data-protection-for-vertex-ai-palm2-670669117.md](sensitive-data-protection-for-vertex-ai-palm2-670669117.md) | [sensitive-data-protection-for-vertex-ai-palm2-670669117.yaml](sensitive-data-protection-for-vertex-ai-palm2-670669117.yaml) |
 | sourcexcloud-33134801 | evidence_only | [sourcexcloud-33134801.md](sourcexcloud-33134801.md) | [sourcexcloud-33134801.yaml](sourcexcloud-33134801.yaml) |
+| template-7511959 | evidence_only | [template-7511959.md](template-7511959.md) | [template-7511959.yaml](template-7511959.yaml) |
+| universal-commerce-protocol-analytics-1246967485 | insufficient_evidence | [universal-commerce-protocol-analytics-1246967485.md](universal-commerce-protocol-analytics-1246967485.md) | [universal-commerce-protocol-analytics-1246967485.yaml](universal-commerce-protocol-analytics-1246967485.yaml) |
+| vmware-solution-1357448870 | evidence_only | [vmware-solution-1357448870.md](vmware-solution-1357448870.md) | [vmware-solution-1357448870.yaml](vmware-solution-1357448870.yaml) |

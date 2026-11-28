@@ -1,10 +1,10 @@
 # Technical audits — cap-js
 
-Updated: 2026-11-28T07:15:19+00:00
+Updated: 2026-11-28T21:25:39+00:00
 
 ## Status counts
 
-- evidence_only: 28
+- evidence_only: 30
 - manual_reviewed: 1
 
 ## Repository dossiers
@@ -40,3 +40,5 @@ Updated: 2026-11-28T07:15:19+00:00
 | ord-740880190 | evidence_only | [ord-740880190.md](ord-740880190.md) | [ord-740880190.yaml](ord-740880190.yaml) |
 | print-990470701 | evidence_only | [print-990470701.md](print-990470701.md) | [print-990470701.yaml](print-990470701.yaml) |
 | process-1149838494 | evidence_only | [process-1149838494.md](process-1149838494.md) | [process-1149838494.yaml](process-1149838494.yaml) |
+| sdm-761573353 | evidence_only | [sdm-761573353.md](sdm-761573353.md) | [sdm-761573353.yaml](sdm-761573353.yaml) |
+| telemetry-676894829 | evidence_only | [telemetry-676894829.md](telemetry-676894829.md) | [telemetry-676894829.yaml](telemetry-676894829.yaml) |

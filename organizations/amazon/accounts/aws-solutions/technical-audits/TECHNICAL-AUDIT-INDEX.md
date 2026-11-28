@@ -1,10 +1,10 @@
 # Technical audits — aws-solutions
 
-Updated: 2026-11-28T07:15:21+00:00
+Updated: 2026-11-28T21:25:37+00:00
 
 ## Status counts
 
-- evidence_only: 29
+- evidence_only: 34
 
 ## Repository dossiers
 
@@ -38,4 +38,9 @@ Updated: 2026-11-28T07:15:21+00:00
 | data-connectors-for-aws-clean-rooms-569002831 | evidence_only | [data-connectors-for-aws-clean-rooms-569002831.md](data-connectors-for-aws-clean-rooms-569002831.md) | [data-connectors-for-aws-clean-rooms-569002831.yaml](data-connectors-for-aws-clean-rooms-569002831.yaml) |
 | deepracer-on-aws-1132984639 | evidence_only | [deepracer-on-aws-1132984639.md](deepracer-on-aws-1132984639.md) | [deepracer-on-aws-1132984639.yaml](deepracer-on-aws-1132984639.yaml) |
 | digital-evidence-archive-on-aws-547390948 | evidence_only | [digital-evidence-archive-on-aws-547390948.md](digital-evidence-archive-on-aws-547390948.md) | [digital-evidence-archive-on-aws-547390948.yaml](digital-evidence-archive-on-aws-547390948.yaml) |
+| discovering-hot-topics-using-machine-learning-290033624 | evidence_only | [discovering-hot-topics-using-machine-learning-290033624.md](discovering-hot-topics-using-machine-learning-290033624.md) | [discovering-hot-topics-using-machine-learning-290033624.yaml](discovering-hot-topics-using-machine-learning-290033624.yaml) |
+| distributed-load-testing-on-aws-220571062 | evidence_only | [distributed-load-testing-on-aws-220571062.md](distributed-load-testing-on-aws-220571062.md) | [distributed-load-testing-on-aws-220571062.yaml](distributed-load-testing-on-aws-220571062.yaml) |
+| document-understanding-solution-224297893 | evidence_only | [document-understanding-solution-224297893.md](document-understanding-solution-224297893.md) | [document-understanding-solution-224297893.yaml](document-understanding-solution-224297893.yaml) |
+| dynamic-image-transformation-for-amazon-cloudfront-90708405 | evidence_only | [dynamic-image-transformation-for-amazon-cloudfront-90708405.md](dynamic-image-transformation-for-amazon-cloudfront-90708405.md) | [dynamic-image-transformation-for-amazon-cloudfront-90708405.yaml](dynamic-image-transformation-for-amazon-cloudfront-90708405.yaml) |
+| dynamic-object-and-rule-extensions-for-anfw-457540158 | evidence_only | [dynamic-object-and-rule-extensions-for-anfw-457540158.md](dynamic-object-and-rule-extensions-for-anfw-457540158.md) | [dynamic-object-and-rule-extensions-for-anfw-457540158.yaml](dynamic-object-and-rule-extensions-for-anfw-457540158.yaml) |
 | github-178254703 | evidence_only | [github-178254703.md](github-178254703.md) | [github-178254703.yaml](github-178254703.yaml) |

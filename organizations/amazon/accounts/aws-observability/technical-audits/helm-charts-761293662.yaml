@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:00:49+00:00'
+evidence_fingerprint: d26e87c0e7c9fca3da9688d05bb72043fc1487cad036372d82c038d14612b8b2
+repository_metadata:
+  company: Amazon
+  account: aws-observability
+  full_name: aws-observability/helm-charts
+  repository_id: 761293662
+  url: https://github.com/aws-observability/helm-charts
+  description: The AWS Observability Helm Charts repository contains Helm charts to provide easy mechanisms to setup
+    the CloudWatch Agent and other collection agents to collect telemetry data such as metrics, logs and traces
+    to send to AWS monitoring services.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T14:36:28Z'
+  stars: 48
+  readme_url: https://github.com/aws-observability/helm-charts/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5d77411bc172996894d5a7ed814ffee269daf532
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - integration-tests/amazon-cloudwatch-observability/util/k8sclient.go
+  - integration-tests/amazon-cloudwatch-observability/validations/eks/java_profiling_e2e.sh
+  - integration-tests/amazon-cloudwatch-observability/validations/eks/resource_counts_linuxonly.go
+  - integration-tests/amazon-cloudwatch-observability/validations/eks/resource_counts_windowslinux.go
+  repository_tree:
+    status: captured
+    sha: b2d9e210188134437e02cfe46bb7bad9fd1e3b1f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS Observability Helm Charts repository contains Helm charts to provide easy mechanisms to setup
+    the CloudWatch Agent and other collection agents to collect telemetry data such as metrics, logs and traces
+    to send to AWS monitoring services.
+  why_used: The AWS Observability Helm Charts repository contains Helm charts to provide easy mechanisms to setup
+    the CloudWatch Agent and other collection agents to collect telemetry data such as metrics, logs and traces
+    to send to AWS monitoring services.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Go Template
+    - Go
+    - HCL
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/go-logr/logr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/gogo/protobuf
+    - github.com/golang/protobuf
+    - github.com/google/gnostic-models
+    - github.com/google/gofuzz
+    - github.com/google/uuid
+    - github.com/imdario/mergo
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/mailru/easyjson
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/pmezard/go-difflib
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/appengine
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/json
+    - sigs.k8s.io/structured-merge-diff/v4
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: integration-tests/amazon-cloudwatch-observability/util/k8sclient.go,
+    integration-tests/amazon-cloudwatch-observability/validations/eks/java_profiling_e2e.sh, integration-tests/amazon-cloudwatch-observability/validations/eks/resource_counts_linuxonly.go,
+    integration-tests/amazon-cloudwatch-observability/validations/eks/resource_counts_windowslinux.go'
+  setup_and_usage:
+  - 'Getting Started: Helm must be installed to use the chart. Please refer to Helm''s documentation to get started.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-observability/helm-charts/blob/main/README.md
+  path: README.md
+  blob_sha: 5d77411bc172996894d5a7ed814ffee269daf532
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 9c68107a6cfd63b46c6e913588f0334f1a4c1c2a
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e9122c27d64eac6ac599e7a1c8f0115dcb136eef
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 297250
+    Go Template: 284250
+    Go: 187635
+    HCL: 47402
+    Python: 6423
+    Makefile: 3632
+- type: Git tree
+  status: captured
+  sha: b2d9e210188134437e02cfe46bb7bad9fd1e3b1f
+  truncated: false
+- type: source_file
+  path: integration-tests/amazon-cloudwatch-observability/util/k8sclient.go
+  blob_sha: 47249f358484826a873cd19ec03a77e5fe915ce7
+  retrieved: true
+- type: source_file
+  path: integration-tests/amazon-cloudwatch-observability/validations/eks/java_profiling_e2e.sh
+  blob_sha: 101602b368fccc0415d46a4bf668f5e926b1d728
+  retrieved: true
+- type: source_file
+  path: integration-tests/amazon-cloudwatch-observability/validations/eks/resource_counts_linuxonly.go
+  blob_sha: 368546fc546e7cbee831dceb8dad5a2666d53379
+  retrieved: true
+- type: source_file
+  path: integration-tests/amazon-cloudwatch-observability/validations/eks/resource_counts_windowslinux.go
+  blob_sha: 22097a041c7168886a8ed81ad962dbfaa9603ed0
+  retrieved: true

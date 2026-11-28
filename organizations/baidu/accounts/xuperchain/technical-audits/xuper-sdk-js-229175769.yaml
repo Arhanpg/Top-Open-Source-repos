@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:18:49+00:00'
+evidence_fingerprint: 942a9ad7218c4d2476441182e9aa6f4b10a177ebf08cb365abc74bbec358702b
+repository_metadata:
+  company: Baidu
+  account: xuperchain
+  full_name: xuperchain/xuper-sdk-js
+  repository_id: 229175769
+  url: https://github.com/xuperchain/xuper-sdk-js
+  description: The JS(TS) SDK for XuperChain
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-13T11:46:40Z'
+  stars: 14
+  readme_url: https://github.com/xuperchain/xuper-sdk-js/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6fd01efec3403a2784122e9493fdb0e8cd2944b5
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/plugins/index.ts
+  - src/account.ts
+  - src/constants.ts
+  repository_tree:
+    status: captured
+    sha: 448c034578a576b3b520b29fec8bcec47fa8ecba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Xuper SDK (JS/TS) is a software development kit that allows developers to quickly use XuperChain.
+  why_used: The JS(TS) SDK for XuperChain
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@grpc/grpc-js'
+    - '@grpc/proto-loader'
+    - '@types/aes-js'
+    - '@types/bn.js'
+    - '@types/elliptic'
+    - '@types/jest'
+    - '@types/json-stable-stringify'
+    - '@types/long'
+    - '@types/pbkdf2'
+    - '@types/sha256'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aes-js
+    - awesome-typescript-loader
+    - bn.js
+    - clean-webpack-plugin
+    - coveralls
+    - cz-conventional-changelog
+    - dotenv
+    - elliptic
+    - eslint
+    - git-cz
+    - husky
+    - jest
+    - jest-environment-jsdom-fourteen
+    - json-stable-stringify
+    - long
+    - node-fetch
+    - pbkdf2
+    - ripemd160-min
+    - rollup-plugin-copy
+    - sha256
+    - standard-version
+    - ts-jest
+    - ts-loader
+    - tsdx
+    - tslib
+    - typedoc
+    - typescript
+    - whatwg-fetch
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/plugins/index.ts,
+    src/account.ts, src/constants.ts'
+  setup_and_usage:
+  - 'Quick start: import XuperSDK from ''@xuperchain/xuper-sdk'';'
+  - 'Quick start: const node = ''''; // node'
+  - 'Quick start: const chain = ''''; // chain'
+  - 'Quick start: const xsdk = XuperSDK.getInstance({'
+  - 'Quick start: const start = async () => {'
+  - 'Quick start: const result = await xsdk.getBlockChains();'
+  - 'Quick start: *Details - API reference*'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/xuperchain/xuper-sdk-js/blob/master/README.md
+  path: README.md
+  blob_sha: 6fd01efec3403a2784122e9493fdb0e8cd2944b5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 67c11db73e0a52df30736dba811d6bf25c532362
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 114840
+    JavaScript: 5075
+- type: Git tree
+  status: captured
+  sha: 448c034578a576b3b520b29fec8bcec47fa8ecba
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 998b55508482a73150c3781e051c15b85a9d9d5b
+  retrieved: true
+- type: source_file
+  path: src/plugins/index.ts
+  blob_sha: 8616ad4886b89a63d1fda19a485b339e19f208bc
+  retrieved: true
+- type: source_file
+  path: src/account.ts
+  blob_sha: f6b8ff2a64e5a03ac7f8e1195d0c666c0902e104
+  retrieved: true
+- type: source_file
+  path: src/constants.ts
+  blob_sha: 00d511832b915b1c95ae22af8c3fce54957c15e3
+  retrieved: true

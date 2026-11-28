@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:12:57+00:00'
+evidence_fingerprint: 8a374d453d7dc9eaecaba13f4e722e5ffcf714935b40e18184991cae193f8f4f
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/ccs-pysecuretransport
+  repository_id: 64889672
+  url: https://github.com/apple/ccs-pysecuretransport
+  description: Twisted SecureTransport library used by CalendarServer
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-02-27T21:30:42Z'
+  stars: 23
+  readme_url: https://github.com/apple/ccs-pysecuretransport/blob/master/README
+  readme_path: README
+  readme_sha: ac2e51e2bf6beb78927800520cfa90244d2226bc
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - OpenSSL/__init__.py
+  - OpenSSL/crypto.py
+  - OpenSSL/SSL.py
+  - OpenSSL/version.py
+  repository_tree:
+    status: captured
+    sha: 0947633daf5c9857ee8d1ea2c11901543d15220b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Getting Started ===============
+  why_used: Twisted SecureTransport library used by CalendarServer
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: OpenSSL/__init__.py,
+    OpenSSL/crypto.py, OpenSSL/SSL.py, OpenSSL/version.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/ccs-pysecuretransport/blob/master/README
+  path: README
+  blob_sha: ac2e51e2bf6beb78927800520cfa90244d2226bc
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: fc48f45a34c4f8fbca1caa60147e812a60a9392a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 37883
+- type: Git tree
+  status: captured
+  sha: 0947633daf5c9857ee8d1ea2c11901543d15220b
+  truncated: false
+- type: source_file
+  path: OpenSSL/__init__.py
+  blob_sha: b060f8dad928ce0db71a5302eb8b47da2b29ba09
+  retrieved: true
+- type: source_file
+  path: OpenSSL/crypto.py
+  blob_sha: ae4bce8e40f5f918259b2ec2dbc6206745de5ccc
+  retrieved: true
+- type: source_file
+  path: OpenSSL/SSL.py
+  blob_sha: a4c16a194174a4ae742b998f5b942029067be388
+  retrieved: true
+- type: source_file
+  path: OpenSSL/version.py
+  blob_sha: 484e9dda51dc903799ec4b4adde58993efd566e9
+  retrieved: true

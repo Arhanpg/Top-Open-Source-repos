@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:22:26+00:00'
+evidence_fingerprint: a3facfb32a7fe7fcafe97be3b5b308d30ee8de746de9a500b56d4e05791e2ac7
+repository_metadata:
+  company: Amazon
+  account: aws-robotics
+  full_name: aws-robotics/rosbag-uploader-ros1
+  repository_id: 221550863
+  url: https://github.com/aws-robotics/rosbag-uploader-ros1
+  description: ROS packages for uploading rosbags to AWS cloud services.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-08T16:17:25Z'
+  stars: 31
+  readme_url: https://github.com/aws-robotics/rosbag-uploader-ros1/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 72f78a67f6afe7e09c7c8eb5091988240756930b
+  manifest_paths:
+  - file_uploader_msgs/CMakeLists.txt
+  - integ_tests/CMakeLists.txt
+  - recorder_msgs/CMakeLists.txt
+  - rosbag_cloud_recorders/CMakeLists.txt
+  - s3_common/CMakeLists.txt
+  - s3_file_uploader/CMakeLists.txt
+  source_files_inspected:
+  - rosbag_cloud_recorders/src/duration_recorder/main.cpp
+  - rosbag_cloud_recorders/src/rolling_recorder/main.cpp
+  - s3_file_uploader/src/main.cpp
+  - .github/actions/clang-tidy/src/clang-tidy.ts
+  repository_tree:
+    status: captured
+    sha: 3f39f8c2f33e3a6269060645c9ba0877da2719a4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains ROS nodes for recording rosbags and uploading them to Amazon S3.
+  why_used: ROS packages for uploading rosbags to AWS cloud services.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    - TypeScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rosbag_cloud_recorders/src/duration_recorder/main.cpp,
+    rosbag_cloud_recorders/src/rolling_recorder/main.cpp, s3_file_uploader/src/main.cpp, .github/actions/clang-tidy/src/clang-tidy.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-robotics/rosbag-uploader-ros1/blob/master/README.md
+  path: README.md
+  blob_sha: 72f78a67f6afe7e09c7c8eb5091988240756930b
+  retrieved: true
+- type: manifest
+  path: file_uploader_msgs/CMakeLists.txt
+  blob_sha: be340a377a149799f4650b1d2f430c47cc0ad86e
+  retrieved: true
+- type: manifest
+  path: integ_tests/CMakeLists.txt
+  blob_sha: 6d0cdaa3fcb76ec4d50ac94f772c59a92775933f
+  retrieved: true
+- type: manifest
+  path: recorder_msgs/CMakeLists.txt
+  blob_sha: ef6e84f7a07c0da673342c136f961df8e640c597
+  retrieved: true
+- type: manifest
+  path: rosbag_cloud_recorders/CMakeLists.txt
+  blob_sha: 048d8fd629d9757c51e78316940a21dac4fca526
+  retrieved: true
+- type: manifest
+  path: s3_common/CMakeLists.txt
+  blob_sha: cd6b1a0b7b14856cf52585abd5d4938b50e59ace
+  retrieved: true
+- type: manifest
+  path: s3_file_uploader/CMakeLists.txt
+  blob_sha: 1a49b91ae08ad059a153f9740fed77408faeb6fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 197012
+    Python: 48620
+    CMake: 17116
+    TypeScript: 925
+    Shell: 239
+- type: Git tree
+  status: captured
+  sha: 3f39f8c2f33e3a6269060645c9ba0877da2719a4
+  truncated: false
+- type: source_file
+  path: rosbag_cloud_recorders/src/duration_recorder/main.cpp
+  blob_sha: 8590364e85f90f37a8887f8cc3ebd1f889853051
+  retrieved: true
+- type: source_file
+  path: rosbag_cloud_recorders/src/rolling_recorder/main.cpp
+  blob_sha: dfc05eaf2295b357a1332ca8f25151bf899ff433
+  retrieved: true
+- type: source_file
+  path: s3_file_uploader/src/main.cpp
+  blob_sha: 301d7590de19ed5deef14d62d7cea2a0c5121a0d
+  retrieved: true
+- type: source_file
+  path: .github/actions/clang-tidy/src/clang-tidy.ts
+  blob_sha: a88ae8257ab8a1f15624aec6a80a3eea8ece9070
+  retrieved: true

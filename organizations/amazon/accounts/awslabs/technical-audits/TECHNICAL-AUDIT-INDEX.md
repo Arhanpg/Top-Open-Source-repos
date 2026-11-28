@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-11-28T07:15:16+00:00
+Updated: 2026-11-28T21:25:40+00:00
 
 ## Status counts
 
-- evidence_only: 24
+- evidence_only: 29
 
 ## Repository dossiers
 
@@ -34,3 +34,8 @@ Updated: 2026-11-28T07:15:16+00:00
 | legacy-code-migration-pipeline-1077726533 | evidence_only | [legacy-code-migration-pipeline-1077726533.md](legacy-code-migration-pipeline-1077726533.md) | [legacy-code-migration-pipeline-1077726533.yaml](legacy-code-migration-pipeline-1077726533.yaml) |
 | libformalpqc-749750734 | evidence_only | [libformalpqc-749750734.md](libformalpqc-749750734.md) | [libformalpqc-749750734.yaml](libformalpqc-749750734.yaml) |
 | lisa-800657426 | evidence_only | [lisa-800657426.md](lisa-800657426.md) | [lisa-800657426.yaml](lisa-800657426.yaml) |
+| log-analyzer-with-mcp-966311276 | evidence_only | [log-analyzer-with-mcp-966311276.md](log-analyzer-with-mcp-966311276.md) | [log-analyzer-with-mcp-966311276.yaml](log-analyzer-with-mcp-966311276.yaml) |
+| logparserforkarpenter-967291757 | evidence_only | [logparserforkarpenter-967291757.md](logparserforkarpenter-967291757.md) | [logparserforkarpenter-967291757.yaml](logparserforkarpenter-967291757.yaml) |
+| mxnet2coreml-ios-sample-app-102652582 | evidence_only | [mxnet2coreml-ios-sample-app-102652582.md](mxnet2coreml-ios-sample-app-102652582.md) | [mxnet2coreml-ios-sample-app-102652582.yaml](mxnet2coreml-ios-sample-app-102652582.yaml) |
+| protod-936325693 | evidence_only | [protod-936325693.md](protod-936325693.md) | [protod-936325693.yaml](protod-936325693.yaml) |
+| recoe-892826633 | evidence_only | [recoe-892826633.md](recoe-892826633.md) | [recoe-892826633.yaml](recoe-892826633.yaml) |

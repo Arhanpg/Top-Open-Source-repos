@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:13:37+00:00'
+evidence_fingerprint: 288a5e21866bdf886395e2e9c44d9582fd089c3f8233b78c58706d36b51b6240
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AKS-DevSecOps-Workshop
+  repository_id: 589711177
+  url: https://github.com/Azure/AKS-DevSecOps-Workshop
+  description: A repo with one or two labs for implementing a best practice for each phase of DevSecOps lifecycle
+    for AKS
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T19:06:55Z'
+  stars: 31
+  readme_url: https://github.com/Azure/AKS-DevSecOps-Workshop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0
+  manifest_paths:
+  - docs/Gemfile
+  - tools/deploy/module2/pom.xml
+  - tools/deploy/module3/pom.xml
+  source_files_inspected:
+  - tools/deploy/module2/src/main/java/com/vulnerable/vulnerableapp/Employee.java
+  - tools/deploy/module2/src/main/java/com/vulnerable/vulnerableapp/EmployeeRepository.java
+  - tools/deploy/module2/src/main/java/com/vulnerable/vulnerableapp/HttpController.java
+  - tools/deploy/module2/src/main/java/com/vulnerable/vulnerableapp/JDBCManager.java
+  repository_tree:
+    status: captured
+    sha: 36469e8ac69d51dbb7b7da4cbf4752eb82f1092c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This repo has been populated by an initial template to help get you started. Please > make sure to
+    update the content to build a great experience for community-building.'
+  why_used: A repo with one or two labs for implementing a best practice for each phase of DevSecOps lifecycle for
+    AKS
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - HTML
+    - Bicep
+    frameworks_and_libraries: []
+    dependencies:
+    - bookstore-security
+    - checkstyle
+    - echo-maven-plugin
+    - h2
+    - jacoco-maven-plugin
+    - jetty-bom
+    - jetty-server
+    - jetty-servlet
+    - jjwt
+    - json
+    - junit
+    - log4j
+    - log4j-slf4j18-impl
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-resources-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - sonar-jacoco-listeners
+    - spring-boot-maven-plugin
+    - spring-boot-starter-data-jpa
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-web
+    - sqlite-jdbc
+    - thymeleaf
+    - vulnerableapp
+    - xstream
+    build_and_package_tools:
+    - Bundler manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/deploy/module2/src/main/java/com/vulnerable/vulnerableapp/Employee.java,
+    tools/deploy/module2/src/main/java/com/vulnerable/vulnerableapp/EmployeeRepository.java, tools/deploy/module2/src/main/java/com/vulnerable/vulnerableapp/HttpController.java,
+    tools/deploy/module2/src/main/java/com/vulnerable/vulnerableapp/JDBCManager.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AKS-DevSecOps-Workshop/blob/main/README.md
+  path: README.md
+  blob_sha: 5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0
+  retrieved: true
+- type: manifest
+  path: docs/Gemfile
+  blob_sha: 92b166369873e8d1f7398b91123bef79d8498213
+  retrieved: true
+- type: manifest
+  path: tools/deploy/module2/pom.xml
+  blob_sha: 3c3819e1b8ca1dede94b519429be27966192a460
+  retrieved: true
+- type: manifest
+  path: tools/deploy/module3/pom.xml
+  blob_sha: fbca9acecb3a58586f0fd1e9803e9a6fd89d9fbd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 29194
+    HTML: 3751
+    Bicep: 2558
+- type: Git tree
+  status: captured
+  sha: 36469e8ac69d51dbb7b7da4cbf4752eb82f1092c
+  truncated: false
+- type: source_file
+  path: tools/deploy/module2/src/main/java/com/vulnerable/vulnerableapp/Employee.java
+  blob_sha: ea56c355b6e040d10828bc965ccb568d5ec3d3cc
+  retrieved: true
+- type: source_file
+  path: tools/deploy/module2/src/main/java/com/vulnerable/vulnerableapp/EmployeeRepository.java
+  blob_sha: c0ec9ec7cd11e3dcfbe81902579de55b9c02a0db
+  retrieved: true
+- type: source_file
+  path: tools/deploy/module2/src/main/java/com/vulnerable/vulnerableapp/HttpController.java
+  blob_sha: 9f8a893d93b22f7a8a77bf77e6bf9adbe380b350
+  retrieved: true
+- type: source_file
+  path: tools/deploy/module2/src/main/java/com/vulnerable/vulnerableapp/JDBCManager.java
+  blob_sha: 93d703c0afaffba90da68dcef1d8da185ed5160e
+  retrieved: true

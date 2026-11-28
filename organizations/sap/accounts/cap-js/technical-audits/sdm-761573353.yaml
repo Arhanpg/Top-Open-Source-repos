@@ -1,0 +1,216 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:03:42+00:00'
+evidence_fingerprint: 674208dd96c9e40c249a41226a3ba2606be3715f563041afc2aa77ae9a154203
+repository_metadata:
+  company: SAP
+  account: cap-js
+  full_name: cap-js/sdm
+  repository_id: 761573353
+  url: https://github.com/cap-js/sdm
+  description: CAP Plugin for SAP Document Management service
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T11:34:16Z'
+  stars: 24
+  readme_url: https://github.com/cap-js/sdm/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: b069ab9e31c5fc4b2d47c792c4b84d095079e85d
+  manifest_paths:
+  - package.json
+  - app/multi-tenant/central-space/cap-js-incidents-app/package.json
+  - app/multi-tenant/personal-space/cap-js-incidents-app/package.json
+  - app/single-tenant/central-space/incidents-app/package.json
+  - app/single-tenant/personal-space/incidents-app/package.json
+  - app/multi-tenant/central-space/cap-js-incidents-app/.devcontainer/Dockerfile
+  source_files_inspected:
+  - app/multi-tenant/central-space/cap-js-incidents-app/mtx/sidecar/server.js
+  - app/multi-tenant/central-space/cap-js-incidents-app/srv/server.js
+  - app/multi-tenant/personal-space/cap-js-incidents-app/mtx/sidecar/server.js
+  - app/multi-tenant/personal-space/cap-js-incidents-app/srv/server.js
+  repository_tree:
+    status: captured
+    sha: cb8f65bc1e67bf41dec5b1c6cff275a882b495f3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **@cap-js/sdm** package is cds-plugin that provides an easy CAP-level integration with SAP Document
+    Management Service. This package supports handling of attachments(documents) by using an aspect Attachments
+    in SAP Document Management Service. This plugin can be consumed by the CAP application deployed on BTP to store
+    their documents in the form of attachments in Document Management Repository.
+  why_used: CAP Plugin for SAP Document Management service
+  core_features:
+  - name: 'Create attachment : Provides the capability to upload new attachments.'
+    description: 'Create attachment : Provides the capability to upload new attachments.'
+    evidence:
+    - README.md#Key features
+  - name: 'Open attachment : Provides the capability to preview attachments.'
+    description: 'Open attachment : Provides the capability to preview attachments.'
+    evidence:
+    - README.md#Key features
+  - name: 'Delete attachment : Provides the capability to remove attachments.'
+    description: 'Delete attachment : Provides the capability to remove attachments.'
+    evidence:
+    - README.md#Key features
+  - name: 'Rename attachment : Provides the capability to rename attachments.'
+    description: 'Rename attachment : Provides the capability to rename attachments.'
+    evidence:
+    - README.md#Key features
+  - name: 'Virus scanning : Provides the capability to support virus scan for virus scan enabled repositories.'
+    description: 'Virus scanning : Provides the capability to support virus scan for virus scan enabled repositories.'
+    evidence:
+    - README.md#Key features
+  - name: 'Draft functionality : Provides the capability of working with draft attachments.'
+    description: 'Draft functionality : Provides the capability of working with draft attachments.'
+    evidence:
+    - README.md#Key features
+  - name: 'Display attachments specific to repository: Lists attachments contained in the repository that is configured
+      with the CAP application.'
+    description: 'Display attachments specific to repository: Lists attachments contained in the repository that
+      is configured with the CAP application.'
+    evidence:
+    - README.md#Key features
+  - name: 'Custom properties in attachments : Provides the capability to define custom properties for attachments
+      in SDM.'
+    description: 'Custom properties in attachments : Provides the capability to define custom properties for attachments
+      in SDM.'
+    evidence:
+    - README.md#Key features
+  - name: 'Link as attachments: Provides the capability to support link or URL as attachments.'
+    description: 'Link as attachments: Provides the capability to support link or URL as attachments.'
+    evidence:
+    - README.md#Key features
+  - name: 'Edit Link-type attachments: Provides the capability to update URL of link-type attachments.'
+    description: 'Edit Link-type attachments: Provides the capability to update URL of link-type attachments.'
+    evidence:
+    - README.md#Key features
+  - name: 'Non-Draft Attachments: Provides the capability to work with attachments in non-draft (active) entities.'
+    description: 'Non-Draft Attachments: Provides the capability to work with attachments in non-draft (active)
+      entities.'
+    evidence:
+    - README.md#Key features
+  - name: 'Technical user flow: Provides the capability to use technical user flow.'
+    description: 'Technical user flow: Provides the capability to use technical user flow.'
+    evidence:
+    - README.md#Key features
+  - name: '**Add the editLink action to application''s service definition**'
+    description: '**Add the editLink action to application''s service definition**'
+    evidence:
+    - README.md#Steps to Enable Edit Link Feature in CAP Application
+  - name: 'Purpose: Enables users to edit URL of previously created links.'
+    description: 'Purpose: Enables users to edit URL of previously created links.'
+    evidence:
+    - README.md#Steps to Enable Edit Link Feature in CAP Application
+  - name: 'Validation: Ensures only valid HTTP(S) URLs are accepted.'
+    description: 'Validation: Ensures only valid HTTP(S) URLs are accepted.'
+    evidence:
+    - README.md#Steps to Enable Edit Link Feature in CAP Application
+  technology_stack:
+    languages:
+    - JavaScript
+    - CAP CDS
+    - Shell
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/attachments'
+    - '@cap-js/audit-logging'
+    - '@cap-js/hana'
+    - '@cap-js/sdm'
+    - '@cap-js/sqlite'
+    - '@eslint/js'
+    - '@sap-cloud-sdk/connectivity'
+    - '@sap-cloud-sdk/http-client'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/cds-mtxs'
+    - '@sap/cds-odata-v2-adapter-proxy'
+    - '@sap/ux-specification'
+    - '@sap/xssec'
+    - axios
+    - chai
+    - chai-as-promised
+    - chai-subset
+    - eslint
+    - eslint-plugin-jest
+    - express
+    - globals
+    - jest
+    - node-cache
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/multi-tenant/central-space/cap-js-incidents-app/mtx/sidecar/server.js,
+    app/multi-tenant/central-space/cap-js-incidents-app/srv/server.js, app/multi-tenant/personal-space/cap-js-incidents-app/mtx/sidecar/server.js,
+    app/multi-tenant/personal-space/cap-js-incidents-app/srv/server.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cap-js/sdm/blob/develop/README.md
+  path: README.md
+  blob_sha: b069ab9e31c5fc4b2d47c792c4b84d095079e85d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: fa5c6c4a043447087347894ef9c7f1c380e9e010
+  retrieved: true
+- type: manifest
+  path: app/multi-tenant/central-space/cap-js-incidents-app/package.json
+  blob_sha: fe8079026920a66ec5b1dd414aa1891f16741556
+  retrieved: true
+- type: manifest
+  path: app/multi-tenant/personal-space/cap-js-incidents-app/package.json
+  blob_sha: fe8079026920a66ec5b1dd414aa1891f16741556
+  retrieved: true
+- type: manifest
+  path: app/single-tenant/central-space/incidents-app/package.json
+  blob_sha: 10853b29d1cec266784dc244dc5083e80b950833
+  retrieved: true
+- type: manifest
+  path: app/single-tenant/personal-space/incidents-app/package.json
+  blob_sha: 499e439f6ce12079b3aa0e375437faad098b8d88
+  retrieved: true
+- type: manifest
+  path: app/multi-tenant/central-space/cap-js-incidents-app/.devcontainer/Dockerfile
+  blob_sha: 3f0d2c7c4ad17f7ea429dca04e4fe77f8d52e7bd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1129422
+    CAP CDS: 87361
+    Shell: 58701
+    HTML: 22568
+    Dockerfile: 2192
+- type: Git tree
+  status: captured
+  sha: cb8f65bc1e67bf41dec5b1c6cff275a882b495f3
+  truncated: false
+- type: source_file
+  path: app/multi-tenant/central-space/cap-js-incidents-app/mtx/sidecar/server.js
+  blob_sha: 07aad5ef9ac291e0c27906d53f7f9de8e4b168a0
+  retrieved: true
+- type: source_file
+  path: app/multi-tenant/central-space/cap-js-incidents-app/srv/server.js
+  blob_sha: 6a3c9be23255a174a50200fee847a97a91c21fce
+  retrieved: true
+- type: source_file
+  path: app/multi-tenant/personal-space/cap-js-incidents-app/mtx/sidecar/server.js
+  blob_sha: 07aad5ef9ac291e0c27906d53f7f9de8e4b168a0
+  retrieved: true
+- type: source_file
+  path: app/multi-tenant/personal-space/cap-js-incidents-app/srv/server.js
+  blob_sha: 6a3c9be23255a174a50200fee847a97a91c21fce
+  retrieved: true

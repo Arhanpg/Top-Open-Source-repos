@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:02:56+00:00'
+evidence_fingerprint: 4f34a39948c055931fd88a72717de2ea23c33fb6a820dc4639048034f5d2ced3
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AI
+  repository_id: 206429675
+  url: https://github.com/microsoft/AI
+  description: Microsoft AI
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-10T20:24:19Z'
+  stars: 2985
+  readme_url: https://github.com/microsoft/AI/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1749821e08dbdfd6999bc8fa0d35820a50d575dc
+  manifest_paths: []
+  source_files_inspected:
+  - .ci/scripts/aml_attach_blob.py
+  - .ci/scripts/aml_creation.py
+  - .ci/scripts/set_secret.py
+  repository_tree:
+    status: captured
+    sha: 13bb7f5409414363482df31e1b7e19b13ebf4193
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Artificial intelligence (AI) is intelligence demonstrated by machines, as opposed to intelligence of
+    humans and other animals. Example tasks in which this is done include speech recognition, computer vision, translation
+    between (natural) languages, as well as other mappings of inputs.
+  why_used: Microsoft AI
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .ci/scripts/aml_attach_blob.py,
+    .ci/scripts/aml_creation.py, .ci/scripts/set_secret.py'
+  setup_and_usage:
+  - 'Getting Started: This repository is arranged as submodules so you can either pull all the tutorials or simply
+    the ones you want.'
+  - 'Getting Started: To pull all the tutorials run:'
+  - 'Getting Started: git clone --recurse-submodules https://github.com/microsoft/ai'
+  - 'Getting Started: if you have git older than 2.13 run:'
+  - 'Getting Started: git clone --recursive https://github.com/microsoft/ai.git'
+  - 'Getting Started: To pull a single submodule (e.g. DeployDeepModelKubernetes) run:'
+  - 'Getting Started: git clone https://github.com/microsoft/ai'
+  - 'Getting Started: git submodule init submodules/DeployDeepModelKubernetes'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AI/blob/master/README.md
+  path: README.md
+  blob_sha: 1749821e08dbdfd6999bc8fa0d35820a50d575dc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5276
+    PowerShell: 2269
+- type: Git tree
+  status: captured
+  sha: 13bb7f5409414363482df31e1b7e19b13ebf4193
+  truncated: false
+- type: source_file
+  path: .ci/scripts/aml_attach_blob.py
+  blob_sha: 2bd2b0cf44bc1bdd96dd98020082b52ba9e9d923
+  retrieved: true
+- type: source_file
+  path: .ci/scripts/aml_creation.py
+  blob_sha: c5bfc46b7c37679f30f1a20e56e656d11749e5ba
+  retrieved: true
+- type: source_file
+  path: .ci/scripts/set_secret.py
+  blob_sha: ec10c1ceb61a37d051145f5a17eb268a519a8cdb
+  retrieved: true

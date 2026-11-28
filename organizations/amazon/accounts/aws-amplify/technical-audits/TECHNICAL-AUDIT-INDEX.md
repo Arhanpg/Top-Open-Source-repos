@@ -1,10 +1,10 @@
 # Technical audits — aws-amplify
 
-Updated: 2026-11-28T07:15:15+00:00
+Updated: 2026-11-28T21:25:41+00:00
 
 ## Status counts
 
-- evidence_only: 31
+- evidence_only: 36
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -42,4 +42,9 @@ Updated: 2026-11-28T07:15:15+00:00
 | aws-sdk-android-21634100 | evidence_only | [aws-sdk-android-21634100.md](aws-sdk-android-21634100.md) | [aws-sdk-android-21634100.yaml](aws-sdk-android-21634100.yaml) |
 | aws-sdk-ios-20738855 | evidence_only | [aws-sdk-ios-20738855.md](aws-sdk-ios-20738855.md) | [aws-sdk-ios-20738855.yaml](aws-sdk-ios-20738855.yaml) |
 | aws-sdk-ios-spm-331445987 | evidence_only | [aws-sdk-ios-spm-331445987.md](aws-sdk-ios-spm-331445987.md) | [aws-sdk-ios-spm-331445987.yaml](aws-sdk-ios-spm-331445987.yaml) |
+| discord-bot-375731765 | evidence_only | [discord-bot-375731765.md](discord-bot-375731765.md) | [discord-bot-375731765.yaml](discord-bot-375731765.yaml) |
+| docs-149512426 | evidence_only | [docs-149512426.md](docs-149512426.md) | [docs-149512426.yaml](docs-149512426.yaml) |
 | github-171341614 | insufficient_evidence | [github-171341614.md](github-171341614.md) | [github-171341614.yaml](github-171341614.yaml) |
+| learn-181988412 | evidence_only | [learn-181988412.md](learn-181988412.md) | [learn-181988412.yaml](learn-181988412.yaml) |
+| maplibre-gl-draw-circle-460199980 | evidence_only | [maplibre-gl-draw-circle-460199980.md](maplibre-gl-draw-circle-460199980.md) | [maplibre-gl-draw-circle-460199980.yaml](maplibre-gl-draw-circle-460199980.yaml) |
+| maplibre-gl-js-amplify-371171507 | evidence_only | [maplibre-gl-js-amplify-371171507.md](maplibre-gl-js-amplify-371171507.md) | [maplibre-gl-js-amplify-371171507.yaml](maplibre-gl-js-amplify-371171507.yaml) |

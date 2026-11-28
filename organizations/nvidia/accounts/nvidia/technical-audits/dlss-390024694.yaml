@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:19:28+00:00'
+evidence_fingerprint: 14fab737507d5dcfe5e1c5dcf76db5bb37d77f633c4bdeee86c0afffa4b4a707
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/DLSS
+  repository_id: 390024694
+  url: https://github.com/NVIDIA/DLSS
+  description: NVIDIA DLSS is a new and improved deep learning neural network that boosts frame rates and generates
+    beautiful, sharp images for your games
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-16T16:07:09Z'
+  stars: 1686
+  readme_url: https://github.com/NVIDIA/DLSS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 53eabf65f9013d58bd280b7ffba9a41b37522905
+  manifest_paths: []
+  source_files_inspected:
+  - include/nvsdk_ngx.h
+  - include/nvsdk_ngx_defs.h
+  - include/nvsdk_ngx_defs_dlssd.h
+  - include/nvsdk_ngx_defs_dlssg.h
+  repository_tree:
+    status: captured
+    sha: 8644bc99265854f38e571d80ce48e222e059ab53
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Public repo for NVIDIA RTX DLSS SDK. The DLSS Sample app is included only in the releases.
+  why_used: NVIDIA DLSS is a new and improved deep learning neural network that boosts frame rates and generates
+    beautiful, sharp images for your games
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: include/nvsdk_ngx.h,
+    include/nvsdk_ngx_defs.h, include/nvsdk_ngx_defs_dlssd.h, include/nvsdk_ngx_defs_dlssg.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/DLSS/blob/main/README.md
+  path: README.md
+  blob_sha: 53eabf65f9013d58bd280b7ffba9a41b37522905
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 382526
+    C++: 70550
+- type: Git tree
+  status: captured
+  sha: 8644bc99265854f38e571d80ce48e222e059ab53
+  truncated: false
+- type: source_file
+  path: include/nvsdk_ngx.h
+  blob_sha: ae6b49174049eed69cc377b2fffd3c901651f764
+  retrieved: true
+- type: source_file
+  path: include/nvsdk_ngx_defs.h
+  blob_sha: 807fa2475e90214f6846b9b4840be92e7bd66b5b
+  retrieved: true
+- type: source_file
+  path: include/nvsdk_ngx_defs_dlssd.h
+  blob_sha: 8b73e3f347fab4f315443869ad57eeeb61168d7f
+  retrieved: true
+- type: source_file
+  path: include/nvsdk_ngx_defs_dlssg.h
+  blob_sha: 367a3a05c952e6de062797490979fd4616de83e2
+  retrieved: true

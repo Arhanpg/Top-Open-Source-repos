@@ -1,0 +1,212 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:05:25+00:00'
+evidence_fingerprint: 9319667e283b2eb6de496ff77fcd271f99bd526677643c1be76ae87bbac45b28
+repository_metadata:
+  company: Amazon
+  account: amazon-connect
+  full_name: amazon-connect/voicemail-for-amazon-connect
+  repository_id: 237274873
+  url: https://github.com/amazon-connect/voicemail-for-amazon-connect
+  description: 'The Voicemail for Amazon Connect solution helps call center administrators and managers automate
+    a voicemail solution using Amazon Connect. A customer can call in, enter the extension number of the agent they
+    want to speak with, and leave a voicemail for that specific agent. The solution generates voicemail recordings
+    and transcripts that are delivered to agents using their preferred communication setting: SMS and/or email.'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-07T17:28:03Z'
+  stars: 71
+  readme_url: https://github.com/amazon-connect/voicemail-for-amazon-connect/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f07e8a878ec108956f3298e2400c498e121ee3c9
+  manifest_paths:
+  - source/aws-connect-vm-portal/package.json
+  - source/aws-connect-vm-serverless/package.json
+  - source/aws-connect-vm-serverless/pom.xml
+  source_files_inspected:
+  - source/aws-connect-vm-portal/src/agents/Agents.js
+  - source/aws-connect-vm-portal/src/agents/AgentSettings.js
+  - source/aws-connect-vm-portal/src/agents/AgentsNoAuth.js
+  - source/aws-connect-vm-portal/src/agents/AgentsTable.js
+  repository_tree:
+    status: captured
+    sha: 1a2308b0cc6a711b5cadc4222aefe132875df06e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> As of January 1st, 2024 this version of the Voicemail for Amazon Connect solution has been archived
+    and is not currently supported. Amazon Connect customers that require a voicemail solution should use Voicemail
+    Express'
+  why_used: 'The Voicemail for Amazon Connect solution helps call center administrators and managers automate a
+    voicemail solution using Amazon Connect. A customer can call in, enter the extension number of the agent they
+    want to speak with, and leave a voicemail for that specific agent. The solution generates voicemail recordings
+    and transcripts that are delivered to agents using their preferred communication setting: SMS and/or email.'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - Java
+    - Python
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@colors/colors'
+    - '@material-ui/core'
+    - '@material-ui/icons'
+    - '@types/jest'
+    - '@types/material-ui'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-redux'
+    - '@types/react-router'
+    - '@types/react-router-dom'
+    - '@types/redux-thunk'
+    - '@types/request-promise'
+    - amazon-cognito-identity-js
+    - amazon-kinesis-video-streams-parser-library
+    - apache-client
+    - awesome-phonenumber
+    - aws-amplify
+    - aws-amplify-react
+    - aws-connect-vm
+    - aws-java-sdk-cloudwatch
+    - aws-java-sdk-dynamodb
+    - aws-java-sdk-kinesisvideo
+    - aws-java-sdk-s3
+    - aws-java-sdk-transcribe
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - aws-lambda-java-log4j2
+    - aws-sdk
+    - babel-cli
+    - babel-core
+    - babel-jest
+    - babel-loader
+    - babel-plugin-transform-runtime
+    - babel-plugin-webpack-aliases
+    - babel-preset-env
+    - babel-preset-es2015
+    - babel-preset-stage-2
+    - babel-runtime
+    - classnames
+    - command-line-args
+    - command-line-usage
+    - commons-lang3
+    - eslint
+    - glob
+    - history
+    - is-nan
+    - jest
+    - jmespath
+    - json
+    - junit
+    - log4j-api
+    - log4j-core
+    - log4j-slf4j18-impl
+    - material-ui-phone-number
+    - maven-shade-plugin
+    - maven-shade-plugin.log4j2-cachefile-transformer
+    - minimist
+    - netty-nio-client
+    - node-fetch
+    - node-jose
+    - nodemailer
+    - prop-types
+    - react
+    - react-dom
+    - react-redux
+    - react-router
+    - react-router-dom
+    - react-scripts
+    - redux
+    - redux-thunk
+    - remote-redux-devtools
+    - replace-in-file
+    - request
+    - request-promise
+    - rxjava
+    - serverless
+    - serverless-offline
+    - serverless-prune-plugin
+    - serverless-webpack
+    - slf4j-api
+    - slf4j-simple
+    - source-map-support
+    - transcribestreaming
+    - typescript
+    - utf8
+    - uuid
+    - webpack
+    - webpack-cli
+    - webpack-node-externals
+    - xml2js
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/aws-connect-vm-portal/src/agents/Agents.js,
+    source/aws-connect-vm-portal/src/agents/AgentSettings.js, source/aws-connect-vm-portal/src/agents/AgentsNoAuth.js,
+    source/aws-connect-vm-portal/src/agents/AgentsTable.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-connect/voicemail-for-amazon-connect/blob/master/README.md
+  path: README.md
+  blob_sha: f07e8a878ec108956f3298e2400c498e121ee3c9
+  retrieved: true
+- type: manifest
+  path: source/aws-connect-vm-portal/package.json
+  blob_sha: 8bd926c5d72d0375248efa9bc18f3d143c837e40
+  retrieved: true
+- type: manifest
+  path: source/aws-connect-vm-serverless/package.json
+  blob_sha: 4e4731db2cc0d0136c277971c28b8b1d6350fa86
+  retrieved: true
+- type: manifest
+  path: source/aws-connect-vm-serverless/pom.xml
+  blob_sha: 5e85b82fafddbfc4a0e07d8d2051c1c444698200
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 271191
+    TypeScript: 71375
+    Java: 52948
+    Python: 15832
+    Shell: 9945
+    HTML: 1996
+- type: Git tree
+  status: captured
+  sha: 1a2308b0cc6a711b5cadc4222aefe132875df06e
+  truncated: false
+- type: source_file
+  path: source/aws-connect-vm-portal/src/agents/Agents.js
+  blob_sha: 7483d51fee1021bf99b034b2148a771c052b69b9
+  retrieved: true
+- type: source_file
+  path: source/aws-connect-vm-portal/src/agents/AgentSettings.js
+  blob_sha: 1fcb37805dd2c39ed59085791ff86cf8e71345da
+  retrieved: true
+- type: source_file
+  path: source/aws-connect-vm-portal/src/agents/AgentsNoAuth.js
+  blob_sha: d7576b859ae760eac15ce2224771091597dab6b3
+  retrieved: true
+- type: source_file
+  path: source/aws-connect-vm-portal/src/agents/AgentsTable.js
+  blob_sha: 0ef03e402d57039433e293c88584b17692724b44
+  retrieved: true

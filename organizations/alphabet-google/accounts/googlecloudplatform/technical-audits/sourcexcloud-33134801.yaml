@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-28T07:13:39+00:00'
-evidence_fingerprint: 67063c28c3f54a285656fc86e75e7ff4b48b87118e05df8b7b6e04b1e7b5d8eb
+generated_at: '2026-11-28T20:59:29+00:00'
+evidence_fingerprint: d27f41956ab16084a04fe8782416e5c74aa6fef7676531115c3d9b6f2bccd9c7
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -37,7 +37,9 @@ analysis:
     provider.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -60,7 +62,9 @@ evidence_sources:
   blob_sha: 3e128d663dc4d09501206dfde1c0a0488d17c62c
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 43320
+    Shell: 2564
 - type: Git tree
   status: captured
   sha: 444ccf1005c9618d8c821fad6b55081479ef4513

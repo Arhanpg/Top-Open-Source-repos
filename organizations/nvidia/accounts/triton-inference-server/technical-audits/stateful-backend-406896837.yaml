@@ -1,0 +1,199 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:03:33+00:00'
+evidence_fingerprint: ac05c14e09610624836afd9468e8f1a6bec611d7b03115897a6e80bc048a20d1
+repository_metadata:
+  company: NVIDIA
+  account: triton-inference-server
+  full_name: triton-inference-server/stateful_backend
+  repository_id: 406896837
+  url: https://github.com/triton-inference-server/stateful_backend
+  description: Triton backend for managing the model state tensors automatically in sequence batcher
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-12T16:39:27Z'
+  stars: 17
+  readme_url: https://github.com/triton-inference-server/stateful_backend/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 553607c6a13314bfd410096837dac1ee78070e14
+  manifest_paths:
+  - CMakeLists.txt
+  - client/CMakeLists.txt
+  source_files_inspected:
+  - src/buffers_internal.h
+  - src/onnx_model_runner.cc
+  - src/onnx_model_runner.h
+  - src/request_util.cc
+  repository_tree:
+    status: captured
+    sha: fec09f68be3d67258e875edc1c83e5819e3a5696
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the Stateful Backend for Triton Inference Server. You can learn more about backends
+    in the backend repo. Ask questions or report problems in the main Triton issues page.
+  why_used: Triton backend for managing the model state tensors automatically in sequence batcher
+  core_features:
+  - name: CUDA Graph based execution support was added for ORT-TRT path only.
+    description: CUDA Graph based execution support was added for ORT-TRT path only.
+    evidence:
+    - README.md#Additional features
+  - name: CUDA Graph capture in ORT is not thread-safe. If you have multiple model instances, each one needs to
+      be loaded sequentially (Triton's default behavior) to capt
+    description: CUDA Graph capture in ORT is not thread-safe. If you have multiple model instances, each one needs
+      to be loaded sequentially (Triton's default behavior) to capture the graphs sequentially.
+    evidence:
+    - README.md#Additional features
+  - name: If you have multiple models to load in the same Triton server, you need to load them sequentially as well
+      if more than one model is trying to utilize CUDA Graph
+    description: If you have multiple models to load in the same Triton server, you need to load them sequentially
+      as well if more than one model is trying to utilize CUDA Graph (use --model-load-thread-count 1 when launching
+      the server).
+    evidence:
+    - README.md#Additional features
+  - name: Even if both of the above conditions are met, you should check ORT logs to make sure that the graph is
+      captured correctly during model loading so that it will o
+    description: Even if both of the above conditions are met, you should check ORT logs to make sure that the graph
+      is captured correctly during model loading so that it will only replay during inference requests.
+    evidence:
+    - README.md#Additional features
+  - name: 'If ORT needs to rebuild the engine due to an input shape change, for example, it will trigger another
+      graph capture which might **crash** the server if another '
+    description: If ORT needs to rebuild the engine due to an input shape change, for example, it will trigger another
+      graph capture which might **crash** the server if another model instance is trying to replay their own CUDA
+      graph.
+    evidence:
+    - README.md#Additional features
+  - name: 'Stateful backend can do dynamic batching along any tensor dimension. The batch dimension should be marked
+      with -1 in the model configuration file for the input '
+    description: Stateful backend can do dynamic batching along any tensor dimension. The batch dimension should
+      be marked with -1 in the model configuration file for the input and output tensors.
+    evidence:
+    - README.md#Additional features
+  - name: The state tensors can only have one dynamic dimension that is assumed to be the batch dimension.
+    description: The state tensors can only have one dynamic dimension that is assumed to be the batch dimension.
+    evidence:
+    - README.md#Additional features
+  - name: The ONNX model should contain the initial values for the state tensors. CONTROL_SEQUENCE_START control
+      input can be mapped to a boolean model input tensor
+    description: The ONNX model should contain the initial values for the state tensors. CONTROL_SEQUENCE_START
+      control input can be mapped to a boolean model input tensor
+    evidence:
+    - README.md#Additional features
+  - name: ort_ep model config parameter to choose the ORT backend between trt and cuda
+    description: ort_ep model config parameter to choose the ORT backend between trt and cuda
+    evidence:
+    - README.md#Additional features
+  - name: compute_precision model config parameter to specify the precision (fp32 or fp16). fp16 is only supported
+      for ORT trt EP.
+    description: compute_precision model config parameter to specify the precision (fp32 or fp16). fp16 is only
+      supported for ORT trt EP.
+    evidence:
+    - README.md#Additional features
+  - name: always_pad_to_max_batch model config parameter to specify whether the batch dimension should be padded
+      to max batch size for model execution (set value to 1)
+    description: always_pad_to_max_batch model config parameter to specify whether the batch dimension should be
+      padded to max batch size for model execution (set value to 1)
+    evidence:
+    - README.md#Additional features
+  - name: store_states_as_fp16 model config paramter to specify whether the internal states are stored as FP16 to
+      reduce memory consumption (set value to 1).
+    description: store_states_as_fp16 model config paramter to specify whether the internal states are stored as
+      FP16 to reduce memory consumption (set value to 1).
+    evidence:
+    - README.md#Additional features
+  - name: metric_logging_frequency_seconds controls how frequently the backend logs the inference statistics. Default
+      is 0 to disable such logs.
+    description: metric_logging_frequency_seconds controls how frequently the backend logs the inference statistics.
+      Default is 0 to disable such logs.
+    evidence:
+    - README.md#Additional features
+  - name: enable_trt_caching and trt_cache_dir to control the engine caching from TRT. The default values are 0
+      (disabled) and /tmp respectively.
+    description: enable_trt_caching and trt_cache_dir to control the engine caching from TRT. The default values
+      are 0 (disabled) and /tmp respectively.
+    evidence:
+    - README.md#Additional features
+  - name: logging_level controls the level of details in the backend's model runner logs. Possible values are NONE,
+      INFO and VERBOSE. Default is INFO. Two additional para
+    description: 'logging_level controls the level of details in the backend''s model runner logs. Possible values
+      are NONE, INFO and VERBOSE. Default is INFO. Two additional parameters to further control some logs:'
+    evidence:
+    - README.md#Additional features
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cuda
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/buffers_internal.h,
+    src/onnx_model_runner.cc, src/onnx_model_runner.h, src/request_util.cc'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: * Stateful backend only works with ONNX models'
+  - 'Limitations: * All tensor dimensions except for the batch dimension is fixed for a model instance'
+  - 'Limitations: * Model state reset tensor should be a boolean tensor'
+  - 'Limitations: * Only oldest sequence batching strategy is supported'
+  - 'Limitations: * **NOTE**: The backend cannot be loaded/unloaded repeatedly (e.g. Triton''s explicit loading
+    mode) since ORT doesn''t allow destroying'
+  - 'Limitations: and then re-creating Ort::Env objects. This should be mitigated once Triton is updated so that
+    model unloading doesn''t trigger the backend unloading.'
+  - 'Limitations: Also, for the same reason, beware of using this backend along with any other ORT-based backend
+    in the same Triton instance. May cause stability issues in ORT.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/triton-inference-server/stateful_backend/blob/main/README.md
+  path: README.md
+  blob_sha: 553607c6a13314bfd410096837dac1ee78070e14
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: b42acc2763db21ec42d902e32a74e1cbfa0d0c1f
+  retrieved: true
+- type: manifest
+  path: client/CMakeLists.txt
+  blob_sha: 65e5dfd5148084b83c997fe088951ab796462bf5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 196869
+    Python: 47824
+    Cuda: 8574
+    CMake: 8296
+    Shell: 1244
+- type: Git tree
+  status: captured
+  sha: fec09f68be3d67258e875edc1c83e5819e3a5696
+  truncated: false
+- type: source_file
+  path: src/buffers_internal.h
+  blob_sha: 300f5c9b0f9c9c8e9f8315818f2bb061ed4413db
+  retrieved: true
+- type: source_file
+  path: src/onnx_model_runner.cc
+  blob_sha: 2236d7cecf366f19f497ef7437a3e77f575c2a03
+  retrieved: true
+- type: source_file
+  path: src/onnx_model_runner.h
+  blob_sha: 35d5425c1678206793fd116b5f976c48bfcbc8cc
+  retrieved: true
+- type: source_file
+  path: src/request_util.cc
+  blob_sha: 282aea99ff30763486851d21f38ed0b329e9293a
+  retrieved: true

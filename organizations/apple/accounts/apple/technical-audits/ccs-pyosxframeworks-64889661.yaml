@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:07:33+00:00'
+evidence_fingerprint: d373e3b1e12f9acc36a1501ca8b72b658a0edef34d43ac75ae889757214e5ff4
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/ccs-pyosxframeworks
+  repository_id: 64889661
+  url: https://github.com/apple/ccs-pyosxframeworks
+  description: Python Framework for macOS APIs used by CalendarServer
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-02-27T21:32:24Z'
+  stars: 27
+  readme_url: https://github.com/apple/ccs-pyosxframeworks/blob/master/README
+  readme_path: README
+  readme_sha: 9fb05dea65450152cccba102e691dd2536d06510
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - osx/__init__.py
+  - osx/_corefoundation_cffi_build.py
+  - osx/corefoundation.py
+  - osx/frameworks/__init__.py
+  repository_tree:
+    status: captured
+    sha: 0b59145b3ab6baf9ff4056017e562277b89acac4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Getting Started ===============
+  why_used: Python Framework for macOS APIs used by CalendarServer
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: osx/__init__.py, osx/_corefoundation_cffi_build.py,
+    osx/corefoundation.py, osx/frameworks/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/ccs-pyosxframeworks/blob/master/README
+  path: README
+  blob_sha: 9fb05dea65450152cccba102e691dd2536d06510
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: d1b31ed9af750cced55995b1ec71d074f5e139da
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 96824
+- type: Git tree
+  status: captured
+  sha: 0b59145b3ab6baf9ff4056017e562277b89acac4
+  truncated: false
+- type: source_file
+  path: osx/__init__.py
+  blob_sha: d4991857d108be9516e587124c47007c402e61da
+  retrieved: true
+- type: source_file
+  path: osx/_corefoundation_cffi_build.py
+  blob_sha: 81213fe701c7a55e241d5d15becddceb99c4df99
+  retrieved: true
+- type: source_file
+  path: osx/corefoundation.py
+  blob_sha: 56789b90b78cf6519b6e7a8ccff037c2c0398c5d
+  retrieved: true
+- type: source_file
+  path: osx/frameworks/__init__.py
+  blob_sha: ce237b150a1df26fe742254efdb3f81048ea4b9b
+  retrieved: true

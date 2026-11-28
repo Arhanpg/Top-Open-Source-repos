@@ -1,10 +1,10 @@
 # Technical audits — amazon-connect
 
-Updated: 2026-11-28T07:15:22+00:00
+Updated: 2026-11-28T21:25:40+00:00
 
 ## Status counts
 
-- evidence_only: 33
+- evidence_only: 35
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -45,3 +45,5 @@ Updated: 2026-11-28T07:15:22+00:00
 | touchpoint-android-1412090582 | evidence_only | [touchpoint-android-1412090582.md](touchpoint-android-1412090582.md) | [touchpoint-android-1412090582.yaml](touchpoint-android-1412090582.yaml) |
 | touchpoint-ios-1412089480 | evidence_only | [touchpoint-ios-1412089480.md](touchpoint-ios-1412089480.md) | [touchpoint-ios-1412089480.yaml](touchpoint-ios-1412089480.yaml) |
 | video-call-escalation-339152559 | evidence_only | [video-call-escalation-339152559.md](video-call-escalation-339152559.md) | [video-call-escalation-339152559.yaml](video-call-escalation-339152559.yaml) |
+| voicemail-express-amazon-connect-785862248 | evidence_only | [voicemail-express-amazon-connect-785862248.md](voicemail-express-amazon-connect-785862248.md) | [voicemail-express-amazon-connect-785862248.yaml](voicemail-express-amazon-connect-785862248.yaml) |
+| voicemail-for-amazon-connect-237274873 | evidence_only | [voicemail-for-amazon-connect-237274873.md](voicemail-for-amazon-connect-237274873.md) | [voicemail-for-amazon-connect-237274873.yaml](voicemail-for-amazon-connect-237274873.yaml) |

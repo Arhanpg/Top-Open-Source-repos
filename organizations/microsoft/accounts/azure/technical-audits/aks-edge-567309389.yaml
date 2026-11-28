@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:18:56+00:00'
+evidence_fingerprint: a99b391c5b5a5bb9fd79e3e5cba10f7cacccf5c94a4afff5f362525e2a8fcb60
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AKS-Edge
+  repository_id: 567309389
+  url: https://github.com/Azure/AKS-Edge
+  description: ' Welcome to the Azure Kubernetes Service (AKS) Edge repo.'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-27T19:51:08Z'
+  stars: 64
+  readme_url: https://github.com/Azure/AKS-Edge/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5b18f59ad19cce02f624122a27cb3b049e530cf5
+  manifest_paths: []
+  source_files_inspected:
+  - tools/scripts/AksEdgeDiagnostics/collect-aksedge-linux-logs.sh
+  repository_tree:
+    status: captured
+    sha: 53979bc262838bda53e49d66ed32e374c618aff7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is offered for tracking features and issues with the Azure Kubernetes Service (AKS) Edge
+    Essentials. This repository is monitored by the AKS Edge Essentials product team in order to engage with our
+    community and discuss questions, customer scenarios, or feature requests.
+  why_used: Welcome to the Azure Kubernetes Service (AKS) Edge repo.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/scripts/AksEdgeDiagnostics/collect-aksedge-linux-logs.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AKS-Edge/blob/main/README.md
+  path: README.md
+  blob_sha: 5b18f59ad19cce02f624122a27cb3b049e530cf5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 262643
+    Shell: 7237
+    Batchfile: 310
+- type: Git tree
+  status: captured
+  sha: 53979bc262838bda53e49d66ed32e374c618aff7
+  truncated: false
+- type: source_file
+  path: tools/scripts/AksEdgeDiagnostics/collect-aksedge-linux-logs.sh
+  blob_sha: e79fb52398c9e3c752c87d11fbe12707ede9355f
+  retrieved: true

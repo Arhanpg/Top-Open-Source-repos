@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-11-28T07:15:20+00:00
+Updated: 2026-11-28T21:25:39+00:00
 
 ## Status counts
 
-- evidence_only: 32
+- evidence_only: 37
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -42,5 +42,10 @@ Updated: 2026-11-28T07:15:20+00:00
 | csr-bench-951612468 | evidence_only | [csr-bench-951612468.md](csr-bench-951612468.md) | [csr-bench-951612468.yaml](csr-bench-951612468.yaml) |
 | ctf-dojo-1062066165 | evidence_only | [ctf-dojo-1062066165.md](ctf-dojo-1062066165.md) | [ctf-dojo-1062066165.yaml](ctf-dojo-1062066165.yaml) |
 | cyber-zero-1027905255 | evidence_only | [cyber-zero-1027905255.md](cyber-zero-1027905255.md) | [cyber-zero-1027905255.yaml](cyber-zero-1027905255.yaml) |
+| declarativedatapipeline-1089836996 | evidence_only | [declarativedatapipeline-1089836996.md](declarativedatapipeline-1089836996.md) | [declarativedatapipeline-1089836996.yaml](declarativedatapipeline-1089836996.yaml) |
+| deepmtl2r-954428956 | evidence_only | [deepmtl2r-954428956.md](deepmtl2r-954428956.md) | [deepmtl2r-954428956.yaml](deepmtl2r-954428956.yaml) |
+| distributed-search-engine-simulator-1159148244 | evidence_only | [distributed-search-engine-simulator-1159148244.md](distributed-search-engine-simulator-1159148244.md) | [distributed-search-engine-simulator-1159148244.yaml](distributed-search-engine-simulator-1159148244.yaml) |
+| diverseagententropy-1051098895 | evidence_only | [diverseagententropy-1051098895.md](diverseagententropy-1051098895.md) | [diverseagententropy-1051098895.yaml](diverseagententropy-1051098895.yaml) |
+| diversityofthoughts-940771195 | evidence_only | [diversityofthoughts-940771195.md](diversityofthoughts-940771195.md) | [diversityofthoughts-940771195.yaml](diversityofthoughts-940771195.yaml) |
 | dossier-842732998 | evidence_only | [dossier-842732998.md](dossier-842732998.md) | [dossier-842732998.yaml](dossier-842732998.yaml) |
 | github-291827029 | insufficient_evidence | [github-291827029.md](github-291827029.md) | [github-291827029.yaml](github-291827029.yaml) |

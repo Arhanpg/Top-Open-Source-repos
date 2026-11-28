@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-11-28T07:15:20+00:00
+Updated: 2026-11-28T21:25:37+00:00
 
 ## Status counts
 
-- evidence_only: 26
+- evidence_only: 30
 
 ## Repository dossiers
 
@@ -34,5 +34,9 @@ Updated: 2026-11-28T07:15:20+00:00
 | codeanalysis-442433063 | evidence_only | [codeanalysis-442433063.md](codeanalysis-442433063.md) | [codeanalysis-442433063.yaml](codeanalysis-442433063.yaml) |
 | cogkernel-904512613 | evidence_only | [cogkernel-904512613.md](cogkernel-904512613.md) | [cogkernel-904512613.yaml](cogkernel-904512613.yaml) |
 | cognitivekernel-pro-1030036185 | evidence_only | [cognitivekernel-pro-1030036185.md](cognitivekernel-pro-1030036185.md) | [cognitivekernel-pro-1030036185.yaml](cognitivekernel-pro-1030036185.yaml) |
+| contextpilot-1347104725 | evidence_only | [contextpilot-1347104725.md](contextpilot-1347104725.md) | [contextpilot-1347104725.yaml](contextpilot-1347104725.yaml) |
+| covo-audio-1182868007 | evidence_only | [covo-audio-1182868007.md](covo-audio-1182868007.md) | [covo-audio-1182868007.yaml](covo-audio-1182868007.yaml) |
 | cuarewardbench-1244147963 | evidence_only | [cuarewardbench-1244147963.md](cuarewardbench-1244147963.md) | [cuarewardbench-1244147963.yaml](cuarewardbench-1244147963.yaml) |
+| dcache-177738321 | evidence_only | [dcache-177738321.md](dcache-177738321.md) | [dcache-177738321.yaml](dcache-177738321.yaml) |
+| dogr-1033058239 | evidence_only | [dogr-1033058239.md](dogr-1033058239.md) | [dogr-1033058239.yaml](dogr-1033058239.yaml) |
 | github-1010860903 | evidence_only | [github-1010860903.md](github-1010860903.md) | [github-1010860903.yaml](github-1010860903.yaml) |

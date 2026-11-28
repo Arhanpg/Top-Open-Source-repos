@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:09:17+00:00'
+evidence_fingerprint: f4188d55a16a047800c99e4e63b27fcd5e293f4b2c84a0524310cc3f4f1debd0
+repository_metadata:
+  company: SAP
+  account: cap-js
+  full_name: cap-js/telemetry
+  repository_id: 676894829
+  url: https://github.com/cap-js/telemetry
+  description: CDS plugin providing observability features, incl. automatic OpenTelemetry instrumentation.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T22:04:21Z'
+  stars: 18
+  readme_url: https://github.com/cap-js/telemetry/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e4990d09d4ea42108ad1a578199a1c935403093c
+  manifest_paths:
+  - package.json
+  - test/bookshop/package.json
+  source_files_inspected:
+  - lib/exporter/index.js
+  - lib/index.js
+  - lib/logging/index.js
+  - lib/metrics/index.js
+  repository_tree:
+    status: captured
+    sha: a35a53d82fd6c40ae49bee57a79dd2e667f7f4dc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '@cap-js/telemetry is a CDS plugin providing observability features, including automatic OpenTelemetry
+    instrumentation.'
+  why_used: CDS plugin providing observability features, incl. automatic OpenTelemetry instrumentation.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CAP CDS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/cds-test'
+    - '@cap-js/sqlite'
+    - '@cap-js/telemetry'
+    - '@grpc/grpc-js'
+    - '@opentelemetry/api'
+    - '@opentelemetry/core'
+    - '@opentelemetry/exporter-metrics-otlp-grpc'
+    - '@opentelemetry/exporter-metrics-otlp-proto'
+    - '@opentelemetry/exporter-trace-otlp-grpc'
+    - '@opentelemetry/exporter-trace-otlp-proto'
+    - '@opentelemetry/instrumentation'
+    - '@opentelemetry/instrumentation-host-metrics'
+    - '@opentelemetry/instrumentation-http'
+    - '@opentelemetry/instrumentation-runtime-node'
+    - '@opentelemetry/instrumentation-undici'
+    - '@opentelemetry/resources'
+    - '@opentelemetry/sdk-metrics'
+    - '@opentelemetry/sdk-trace-base'
+    - '@opentelemetry/sdk-trace-node'
+    - '@opentelemetry/semantic-conventions'
+    - '@sap-cloud-sdk/connectivity'
+    - '@sap-cloud-sdk/http-client'
+    - '@sap-cloud-sdk/resilience'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/cds-mtxs'
+    - axios
+    - eslint
+    - oxfmt
+    - vitest
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/exporter/index.js,
+    lib/index.js, lib/logging/index.js, lib/metrics/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cap-js/telemetry/blob/main/README.md
+  path: README.md
+  blob_sha: e4990d09d4ea42108ad1a578199a1c935403093c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 0ef072d1027b00b2ed181e2267b2e9989750c4f6
+  retrieved: true
+- type: manifest
+  path: test/bookshop/package.json
+  blob_sha: 0c5c0c71fc62a00d40929df826f120dfbea99d8a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 297673
+    CAP CDS: 2489
+- type: Git tree
+  status: captured
+  sha: a35a53d82fd6c40ae49bee57a79dd2e667f7f4dc
+  truncated: false
+- type: source_file
+  path: lib/exporter/index.js
+  blob_sha: 6bb917bdc251cc4589cea708a600c8955b9a1305
+  retrieved: true
+- type: source_file
+  path: lib/index.js
+  blob_sha: d13cf547fe850bf81f69bc8691a64625b8379d05
+  retrieved: true
+- type: source_file
+  path: lib/logging/index.js
+  blob_sha: 94644f0ce05e583bc759e8168a33cda15eeebce3
+  retrieved: true
+- type: source_file
+  path: lib/metrics/index.js
+  blob_sha: a9c938954642c9b735b508a66591edba1ab67056
+  retrieved: true

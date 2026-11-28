@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T06:59:44+00:00
+- Generated: 2026-11-28T21:12:08+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Shell, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Docker build configuration
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile
 - Sampled source files: entrypoint.sh, lambda_function.py
 - Git tree state: captured
-- Evidence fingerprint: 3191efa3b2c02600bc487e1586fa6ea60cc36e9a14d9e8632aba112393613d40
+- Evidence fingerprint: 4fb6cfb7c883d29978a6c0228644fe8dc7d47c264affa5b9d27cf26d5bbb4a03
 
 ## Unverified / unknown
 

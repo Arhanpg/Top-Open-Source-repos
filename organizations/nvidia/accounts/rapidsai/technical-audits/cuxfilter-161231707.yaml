@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:24:50+00:00'
+evidence_fingerprint: 3666fcbcd7d5389b39e354926a74b78b8e9547a9a3479a31a4631a391d4bd52e
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/cuxfilter
+  repository_id: 161231707
+  url: https://github.com/rapidsai/cuxfilter
+  description: GPU accelerated cross filtering with cuDF.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-07T21:47:18Z'
+  stars: 313
+  readme_url: https://github.com/rapidsai/cuxfilter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b60ac25675a2769d5bee0ee40fd9816828449669
+  manifest_paths:
+  - pyproject.toml
+  - docs/Makefile
+  - python/pyproject.toml
+  source_files_inspected:
+  - python/cuxfilter/charts/core/__init__.py
+  - python/cuxfilter/charts/core/aggregate/__init__.py
+  - python/cuxfilter/charts/core/aggregate/core_aggregate.py
+  - python/cuxfilter/charts/core/aggregate/core_aggregate_choropleth.py
+  repository_tree:
+    status: captured
+    sha: 872daa7a7db7be9543ddda8b50231ac534bb95d5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!CAUTION] > version 26.06 was the final release of cuxfilter Python packages. > This repository''s
+    main branch may be repurposed for other development. > To view the source code for the 26.06 release, navigate
+    to https://github.com/rapidsai/cuxfilter/tree/release/26.06. > > See https://docs.rapids.ai/notices/rsn0060/
+    for more details.'
+  why_used: GPU accelerated cross filtering with cuDF.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - bokeh
+    - certifi
+    - cudf
+    - cupy-cuda13x
+    - dask-cudf
+    - datashader
+    - geopandas
+    - holoviews
+    - jupyter-server-proxy
+    - numba
+    - numba-cuda
+    - numpy
+    - packaging
+    - panel
+    - requests
+    - shapely
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/cuxfilter/charts/core/__init__.py,
+    python/cuxfilter/charts/core/aggregate/__init__.py, python/cuxfilter/charts/core/aggregate/core_aggregate.py,
+    python/cuxfilter/charts/core/aggregate/core_aggregate_choropleth.py'
+  setup_and_usage:
+  - 'Quick Start: Please see the Demo Docker Repository, choosing a tag based on the NVIDIA CUDA version you’re
+    running. This provides a ready to run Docker container with example notebooks and data, showcasing how you can
+    utilize cuxfilter, cuDF and other RAPIDS libraries.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/cuxfilter/blob/main/README.md
+  path: README.md
+  blob_sha: b60ac25675a2769d5bee0ee40fd9816828449669
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8de04813fc940d59e8303876c01253deab075eda
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 53d5cb25fa5917cc96eb022901ed9a2c6d686ae2
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: d4a160ddd57bdc6ff554c69ed2200bf850993636
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 363050
+    Jupyter Notebook: 161078
+    Shell: 21515
+- type: Git tree
+  status: captured
+  sha: 872daa7a7db7be9543ddda8b50231ac534bb95d5
+  truncated: false
+- type: source_file
+  path: python/cuxfilter/charts/core/__init__.py
+  blob_sha: 4c33358adad05254ce7262d6aa97d29314d48a97
+  retrieved: true
+- type: source_file
+  path: python/cuxfilter/charts/core/aggregate/__init__.py
+  blob_sha: 812adf3ed643e28c66db9aa3aa271d4572bd3a8b
+  retrieved: true
+- type: source_file
+  path: python/cuxfilter/charts/core/aggregate/core_aggregate.py
+  blob_sha: 6765a5e837a314d26051c8f8184625745cec418c
+  retrieved: true
+- type: source_file
+  path: python/cuxfilter/charts/core/aggregate/core_aggregate_choropleth.py
+  blob_sha: c4f9fb3f73a73641bd991ee830f5986c0eaad482
+  retrieved: true

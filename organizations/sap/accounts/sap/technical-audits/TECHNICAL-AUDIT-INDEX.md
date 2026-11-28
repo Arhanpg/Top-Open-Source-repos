@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-11-28T07:15:16+00:00
+Updated: 2026-11-28T21:25:39+00:00
 
 ## Status counts
 
-- evidence_only: 27
+- evidence_only: 32
 
 ## Repository dossiers
 
@@ -30,6 +30,11 @@ Updated: 2026-11-28T07:15:16+00:00
 | ai-sdk-python-1160617207 | evidence_only | [ai-sdk-python-1160617207.md](ai-sdk-python-1160617207.md) | [ai-sdk-python-1160617207.yaml](ai-sdk-python-1160617207.yaml) |
 | ai-skills-library-1231995778 | evidence_only | [ai-skills-library-1231995778.md](ai-skills-library-1231995778.md) | [ai-skills-library-1231995778.yaml](ai-skills-library-1231995778.yaml) |
 | alert-notification-node-client-309932479 | evidence_only | [alert-notification-node-client-309932479.md](alert-notification-node-client-309932479.md) | [alert-notification-node-client-309932479.yaml](alert-notification-node-client-309932479.yaml) |
+| alm-plug-in-for-grafana-341493599 | evidence_only | [alm-plug-in-for-grafana-341493599.md](alm-plug-in-for-grafana-341493599.md) | [alm-plug-in-for-grafana-341493599.yaml](alm-plug-in-for-grafana-341493599.yaml) |
+| apibusinesshub-integration-recipes-203883619 | evidence_only | [apibusinesshub-integration-recipes-203883619.md](apibusinesshub-integration-recipes-203883619.md) | [apibusinesshub-integration-recipes-203883619.yaml](apibusinesshub-integration-recipes-203883619.yaml) |
+| app-studio-toolkit-328404527 | evidence_only | [app-studio-toolkit-328404527.md](app-studio-toolkit-328404527.md) | [app-studio-toolkit-328404527.yaml](app-studio-toolkit-328404527.yaml) |
+| architecture-center-899225408 | evidence_only | [architecture-center-899225408.md](architecture-center-899225408.md) | [architecture-center-899225408.yaml](architecture-center-899225408.yaml) |
+| arp142-hana-385881698 | evidence_only | [arp142-hana-385881698.md](arp142-hana-385881698.md) | [arp142-hana-385881698.yaml](arp142-hana-385881698.yaml) |
 | bipec-a-combined-change-point-analyzer-840247219 | evidence_only | [bipec-a-combined-change-point-analyzer-840247219.md](bipec-a-combined-change-point-analyzer-840247219.md) | [bipec-a-combined-change-point-analyzer-840247219.yaml](bipec-a-combined-change-point-analyzer-840247219.yaml) |
 | github-358244620 | evidence_only | [github-358244620.md](github-358244620.md) | [github-358244620.yaml](github-358244620.yaml) |
 | infrabox-126344645 | evidence_only | [infrabox-126344645.md](infrabox-126344645.md) | [infrabox-126344645.yaml](infrabox-126344645.yaml) |

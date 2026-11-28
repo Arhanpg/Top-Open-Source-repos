@@ -1,0 +1,173 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:22:42+00:00'
+evidence_fingerprint: fb0fbb7d6cb0c3ec929888714b400a3e27f2b08f0f8a603bcdf12401b1e19e60
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/dynamic-object-and-rule-extensions-for-anfw
+  repository_id: 457540158
+  url: https://github.com/aws-solutions/dynamic-object-and-rule-extensions-for-anfw
+  description: Solution to specify elastic and dynamic cloud resources as objects that can be easily referenced
+    within AWS Network Firewall rules
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-19T22:37:30Z'
+  stars: 18
+  readme_url: https://github.com/aws-solutions/dynamic-object-and-rule-extensions-for-anfw/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e2ba02b3a5648ce90ec9bbdbf1133a95c60c4f18
+  manifest_paths:
+  - source/package.json
+  - source/ecs_sidecar/Dockerfile
+  - source/integration-tests/package.json
+  - source/opa/Dockerfile
+  - source/opa/Makefile
+  - source/lambda/app-registry-cr/package.json
+  source_files_inspected:
+  - source/lambda/canary/src/index.ts
+  - source/lambda/firewall-auto-config/src/App.ts
+  - source/lambda/firewall-config-api/src/App.ts
+  - source/lambda/firewall-config-scheduler/src/App.ts
+  repository_tree:
+    status: captured
+    sha: ec7569bc2722bae9515710b0ffbb8bf3fb6fa640
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**You can find other AWS Solutions in the AWS Solutions Library.**'
+  why_used: Solution to specify elastic and dynamic cloud resources as objects that can be easily referenced within
+    AWS Network Firewall rules
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Open Policy Agent
+    - Dockerfile
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-servicecatalogappregistry-alpha'
+    - '@aws-cdk/aws-synthetics-alpha'
+    - '@aws-sdk/client-auto-scaling'
+    - '@aws-sdk/client-cloudformation'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/client-network-firewall'
+    - '@aws-sdk/client-service-catalog-appregistry'
+    - '@aws-sdk/client-sts'
+    - '@aws-sdk/credential-providers'
+    - '@aws-sdk/util-dynamodb'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-crt
+    - aws-lambda
+    - aws-sdk
+    - babel-loader
+    - clean-webpack-plugin
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-header
+    - eslint-plugin-prettier
+    - jest
+    - jest-junit
+    - prettier
+    - shared_types
+    - short-uuid
+    - source-map-support
+    - ts-jest
+    - ts-loader
+    - ts-mockito
+    - ts-node
+    - typescript
+    - uuid
+    - webpack
+    - webpack-cli
+    - webpack-node-externals
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/lambda/canary/src/index.ts,
+    source/lambda/firewall-auto-config/src/App.ts, source/lambda/firewall-config-api/src/App.ts, source/lambda/firewall-config-scheduler/src/App.ts'
+  setup_and_usage:
+  - 'API usage example: see more in API-Usage-example.md'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/dynamic-object-and-rule-extensions-for-anfw/blob/main/README.md
+  path: README.md
+  blob_sha: e2ba02b3a5648ce90ec9bbdbf1133a95c60c4f18
+  retrieved: true
+- type: manifest
+  path: source/package.json
+  blob_sha: 7f3e36604f5d8981d4c7847fe3a62187a13d10db
+  retrieved: true
+- type: manifest
+  path: source/ecs_sidecar/Dockerfile
+  blob_sha: 47a727491ce0c5e4f9d5fddc454fa90b65bf7dac
+  retrieved: true
+- type: manifest
+  path: source/integration-tests/package.json
+  blob_sha: 89fcfe82ac3e9413c608f20a75a5d3a22e254bcc
+  retrieved: true
+- type: manifest
+  path: source/opa/Dockerfile
+  blob_sha: 4e3fe1c4c1f5a8fd53f98bc7430bfa2707e75129
+  retrieved: true
+- type: manifest
+  path: source/opa/Makefile
+  blob_sha: 58e9431512b1524d982b7068f53893dac123b5fe
+  retrieved: true
+- type: manifest
+  path: source/lambda/app-registry-cr/package.json
+  blob_sha: ff37beb7bc9c4cefa298163b35c2d9fb8aa622f7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 887395
+    JavaScript: 26680
+    Open Policy Agent: 19400
+    Dockerfile: 1239
+    Shell: 919
+    Makefile: 817
+- type: Git tree
+  status: captured
+  sha: ec7569bc2722bae9515710b0ffbb8bf3fb6fa640
+  truncated: false
+- type: source_file
+  path: source/lambda/canary/src/index.ts
+  blob_sha: ae4684d2732d84b107c76735e40fb774c485e233
+  retrieved: true
+- type: source_file
+  path: source/lambda/firewall-auto-config/src/App.ts
+  blob_sha: 645ee0aa9a20ca874149f7db53553b8f0a6ae751
+  retrieved: true
+- type: source_file
+  path: source/lambda/firewall-config-api/src/App.ts
+  blob_sha: 412f11960f9cb9e080b9b4bf4b6ea95b752e00e3
+  retrieved: true
+- type: source_file
+  path: source/lambda/firewall-config-scheduler/src/App.ts
+  blob_sha: 8c87eb9ad199da7d98cbca7f0b9251fadc25305c
+  retrieved: true

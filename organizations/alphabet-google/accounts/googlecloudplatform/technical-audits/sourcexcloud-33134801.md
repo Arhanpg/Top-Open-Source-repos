@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:13:39+00:00
+- Generated: 2026-11-28T20:59:29+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: lib/sxc/__init__.py, lib/sxc/actuator.py, lib/sxc/aggregator.py, lib/sxc/command.py
 - Git tree state: captured
-- Evidence fingerprint: 67063c28c3f54a285656fc86e75e7ff4b48b87118e05df8b7b6e04b1e7b5d8eb
+- Evidence fingerprint: d27f41956ab16084a04fe8782416e5c74aa6fef7676531115c3d9b6f2bccd9c7
 
 ## Unverified / unknown
 

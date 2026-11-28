@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-11-28T07:15:21+00:00
+Updated: 2026-11-28T21:25:42+00:00
 
 ## Status counts
 
-- evidence_only: 28
+- evidence_only: 33
 
 ## Repository dossiers
 
@@ -36,5 +36,10 @@ Updated: 2026-11-28T07:15:21+00:00
 | ai-on-infra-lab-921338085 | evidence_only | [ai-on-infra-lab-921338085.md](ai-on-infra-lab-921338085.md) | [ai-on-infra-lab-921338085.yaml](ai-on-infra-lab-921338085.yaml) |
 | ai-predictivemaintenance-117167227 | evidence_only | [ai-predictivemaintenance-117167227.md](ai-predictivemaintenance-117167227.md) | [ai-predictivemaintenance-117167227.yaml](ai-predictivemaintenance-117167227.yaml) |
 | ai-security-risk-assessment-434393980 | evidence_only | [ai-security-risk-assessment-434393980.md](ai-security-risk-assessment-434393980.md) | [ai-security-risk-assessment-434393980.yaml](ai-security-risk-assessment-434393980.yaml) |
+| aks-108296269 | evidence_only | [aks-108296269.md](aks-108296269.md) | [aks-108296269.yaml](aks-108296269.yaml) |
+| aks-construction-379248577 | evidence_only | [aks-construction-379248577.md](aks-construction-379248577.md) | [aks-construction-379248577.yaml](aks-construction-379248577.yaml) |
+| aks-devsecops-workshop-589711177 | evidence_only | [aks-devsecops-workshop-589711177.md](aks-devsecops-workshop-589711177.md) | [aks-devsecops-workshop-589711177.yaml](aks-devsecops-workshop-589711177.yaml) |
+| aks-edge-567309389 | evidence_only | [aks-edge-567309389.md](aks-edge-567309389.md) | [aks-edge-567309389.yaml](aks-edge-567309389.yaml) |
+| aks-edge-labs-592751472 | evidence_only | [aks-edge-labs-592751472.md](aks-edge-labs-592751472.md) | [aks-edge-labs-592751472.yaml](aks-edge-labs-592751472.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

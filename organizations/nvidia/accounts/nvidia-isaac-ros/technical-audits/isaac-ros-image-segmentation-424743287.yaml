@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:19:37+00:00'
+evidence_fingerprint: bdba8b2adf1e612446aa59dead1b96863547f8c265cc42cb3ec5d9f99e4f55ce
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation
+  repository_id: 424743287
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation
+  description: NVIDIA-accelerated, deep learned semantic image segmentation
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T06:57:07Z'
+  stars: 128
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 802d0037369bb98f57e05f597ef3d1923fb3acf1
+  manifest_paths:
+  - isaac_ros_peoplesemseg_models_install/CMakeLists.txt
+  - isaac_ros_segformer/CMakeLists.txt
+  - isaac_ros_segment_anything/CMakeLists.txt
+  - isaac_ros_segment_anything2/CMakeLists.txt
+  - isaac_ros_segment_anything2_interfaces/CMakeLists.txt
+  - isaac_ros_unet/CMakeLists.txt
+  source_files_inspected:
+  - isaac_ros_segment_anything/src/segment_anything_data_encoder_node.cpp
+  - isaac_ros_segment_anything/src/segment_anything_decoder_node.cpp
+  - isaac_ros_segment_anything/src/segment_anything_dummy_mask_publisher_node.cpp
+  - isaac_ros_segment_anything/src/segment_anything_point_triggered_node.cpp
+  repository_tree:
+    status: captured
+    sha: 01dcc7b28bfd4a739a53d1bf9d0f3a7251b7499f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA-accelerated, deep learned semantic image segmentation
+  why_used: NVIDIA-accelerated, deep learned semantic image segmentation
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Shell
+    - Cuda
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_segment_anything/src/segment_anything_data_encoder_node.cpp,
+    isaac_ros_segment_anything/src/segment_anything_decoder_node.cpp, isaac_ros_segment_anything/src/segment_anything_dummy_mask_publisher_node.cpp,
+    isaac_ros_segment_anything/src/segment_anything_point_triggered_node.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation/blob/main/README.md
+  path: README.md
+  blob_sha: 802d0037369bb98f57e05f597ef3d1923fb3acf1
+  retrieved: true
+- type: manifest
+  path: isaac_ros_peoplesemseg_models_install/CMakeLists.txt
+  blob_sha: 8cc1cb8680ca14a7f693cc8f086cdcd5dbb05b5e
+  retrieved: true
+- type: manifest
+  path: isaac_ros_segformer/CMakeLists.txt
+  blob_sha: 1b4388104ec8a5e76c4df4add7731cfd7f79d69e
+  retrieved: true
+- type: manifest
+  path: isaac_ros_segment_anything/CMakeLists.txt
+  blob_sha: 3e305c1d4b0a67d24341ec95ebe6f5fc41361c2e
+  retrieved: true
+- type: manifest
+  path: isaac_ros_segment_anything2/CMakeLists.txt
+  blob_sha: c53f2d98f422248aef042e599786a24c49098d5b
+  retrieved: true
+- type: manifest
+  path: isaac_ros_segment_anything2_interfaces/CMakeLists.txt
+  blob_sha: 8ec7e78e1c34d66b3a133de6851bacc9b36e41fd
+  retrieved: true
+- type: manifest
+  path: isaac_ros_unet/CMakeLists.txt
+  blob_sha: aea2e6ae6c8b8d460568cea751ba3e81adac2dba
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 174763
+    CMake: 20682
+    Shell: 5598
+    Cuda: 5503
+- type: Git tree
+  status: captured
+  sha: 01dcc7b28bfd4a739a53d1bf9d0f3a7251b7499f
+  truncated: false
+- type: source_file
+  path: isaac_ros_segment_anything/src/segment_anything_data_encoder_node.cpp
+  blob_sha: b18cd2b3bad792092c2129c48941338721d226f2
+  retrieved: true
+- type: source_file
+  path: isaac_ros_segment_anything/src/segment_anything_decoder_node.cpp
+  blob_sha: 3bc92d7f3e43a8dd5c78dd1dad20bbba1a16a085
+  retrieved: true
+- type: source_file
+  path: isaac_ros_segment_anything/src/segment_anything_dummy_mask_publisher_node.cpp
+  blob_sha: a05dbb5d356e7824733b26eb82ecedf53dfb4353
+  retrieved: true
+- type: source_file
+  path: isaac_ros_segment_anything/src/segment_anything_point_triggered_node.cpp
+  blob_sha: dac6949a3410809876bfa84ffbd8043bd974fe66
+  retrieved: true

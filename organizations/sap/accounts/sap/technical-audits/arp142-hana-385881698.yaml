@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:25:13+00:00'
+evidence_fingerprint: 6e77f4700b23275d6373fc99ccd11a8d4ca582f5bdd03044417596f7b4b49504
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/arp142-hana
+  repository_id: 385881698
+  url: https://github.com/SAP/arp142-hana
+  description: Project "Arp 142" - Linux OS checks for HANA environments - SLES,RHEL for Intel x64 and IBM Power
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-22T19:05:09Z'
+  stars: 14
+  readme_url: https://github.com/SAP/arp142-hana/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1dd4932adf8016fb11fb089d3a14c9b6db5a14f0
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/lib/check_staging_area/2330_swap_space.bashunit.sh
+  - scripts/lib/check_staging_area/2330_swap_space_test.sh
+  - scripts/bin/saphana-check.sh
+  repository_tree:
+    status: captured
+    sha: 973688832525e2dea835cdd68e6d8aeec12a960f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Linux OS checks for SAP HANA environments - SLES,RHEL for Intel x64 and IBM Power
+  why_used: Project "Arp 142" - Linux OS checks for HANA environments - SLES,RHEL for Intel x64 and IBM Power
+  core_features:
+  - name: '**Early OS Validation**: Automatically blocks execution on unsupported distributions (Ubuntu, Debian,
+      CentOS, Fedora) and end-of-life OS versions'
+    description: '**Early OS Validation**: Automatically blocks execution on unsupported distributions (Ubuntu,
+      Debian, CentOS, Fedora) and end-of-life OS versions'
+    evidence:
+    - README.md#New Features
+  - name: '**OS Override Capability**: New --os_override flag allows testing checks against different OS versions
+      without system changes'
+    description: '**OS Override Capability**: New --os_override flag allows testing checks against different OS
+      versions without system changes'
+    evidence:
+    - README.md#New Features
+  technology_stack:
+    languages:
+    - Shell
+    - Perl
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/lib/check_staging_area/2330_swap_space.bashunit.sh,
+    scripts/lib/check_staging_area/2330_swap_space_test.sh, scripts/bin/saphana-check.sh'
+  setup_and_usage:
+  - '-h (usage): ./saphana-check.sh -h'
+  - '-h (usage): -c,--checks: a comma-separated list of checks that will be performed. (default: '''')'
+  - '-h (usage): -C,--checkset: a textfile stored within lib/checkset containing the various checks to perform.
+    (default: '''')'
+  - '-h (usage): -l,--loglevel: notify/silent=0 (always), error=1, warn=2, info=3, debug=5, trace=6 (default: 4)'
+  - '-h (usage): -v,--[no]verbose: enable chk_verbose mode (set loglevel=4) (default: false)'
+  - '-h (usage): -d,--[no]debug: enable debug mode (set loglevel=5) (default: false)'
+  - '-h (usage): -t,--[no]trace: enable trace mode (set loglevel=6) (default: false)'
+  - '-h (usage): --[no]color: enable color mode (default: false)'
+  limitations:
+  - 'Platform Support: - **IBM Power11**: Added support for new S1122, E1150, and E1180 systems on IBM Cloud'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/arp142-hana/blob/main/README.md
+  path: README.md
+  blob_sha: 1dd4932adf8016fb11fb089d3a14c9b6db5a14f0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 1657152
+    Perl: 1300
+- type: Git tree
+  status: captured
+  sha: 973688832525e2dea835cdd68e6d8aeec12a960f
+  truncated: false
+- type: source_file
+  path: scripts/lib/check_staging_area/2330_swap_space.bashunit.sh
+  blob_sha: a75826c148bb776f5830c220387933487a26c6a2
+  retrieved: true
+- type: source_file
+  path: scripts/lib/check_staging_area/2330_swap_space_test.sh
+  blob_sha: d34be7cdb7015eabcd97a9caf34feaf8015aec78
+  retrieved: true
+- type: source_file
+  path: scripts/bin/saphana-check.sh
+  blob_sha: 6cef04d0e9c91c6af23b16f762cb32d5abb11f2a
+  retrieved: true

@@ -1,11 +1,11 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-11-28T07:15:16+00:00
+Updated: 2026-11-28T21:25:40+00:00
 
 ## Status counts
 
-- evidence_only: 27
-- insufficient_evidence: 1
+- evidence_only: 31
+- insufficient_evidence: 2
 
 ## Repository dossiers
 
@@ -38,4 +38,9 @@ Updated: 2026-11-28T07:15:16+00:00
 | docscontentnav-241456640 | evidence_only | [docscontentnav-241456640.md](docscontentnav-241456640.md) | [docscontentnav-241456640.yaml](docscontentnav-241456640.yaml) |
 | docyamlauthoringdemo-198337831 | evidence_only | [docyamlauthoringdemo-198337831.md](docyamlauthoringdemo-198337831.md) | [docyamlauthoringdemo-198337831.yaml](docyamlauthoringdemo-198337831.yaml) |
 | dynamicsax2012-msdn-135879903 | insufficient_evidence | [dynamicsax2012-msdn-135879903.md](dynamicsax2012-msdn-135879903.md) | [dynamicsax2012-msdn-135879903.yaml](dynamicsax2012-msdn-135879903.yaml) |
+| dynamicsax2012-technet-132710343 | insufficient_evidence | [dynamicsax2012-technet-132710343.md](dynamicsax2012-technet-132710343.md) | [dynamicsax2012-technet-132710343.yaml](dynamicsax2012-technet-132710343.yaml) |
+| e2e-mic-transfer-dynamic-95089449 | evidence_only | [e2e-mic-transfer-dynamic-95089449.md](e2e-mic-transfer-dynamic-95089449.md) | [e2e-mic-transfer-dynamic-95089449.yaml](e2e-mic-transfer-dynamic-95089449.yaml) |
+| e2e-microsoftdocs-dynamic-95073105 | evidence_only | [e2e-microsoftdocs-dynamic-95073105.md](e2e-microsoftdocs-dynamic-95073105.md) | [e2e-microsoftdocs-dynamic-95073105.yaml](e2e-microsoftdocs-dynamic-95073105.yaml) |
+| e2e-private-microsoftdocs-dynamic-94850861 | evidence_only | [e2e-private-microsoftdocs-dynamic-94850861.md](e2e-private-microsoftdocs-dynamic-94850861.md) | [e2e-private-microsoftdocs-dynamic-94850861.yaml](e2e-private-microsoftdocs-dynamic-94850861.yaml) |
+| e2e-serviceaccount-test-161265595 | evidence_only | [e2e-serviceaccount-test-161265595.md](e2e-serviceaccount-test-161265595.md) | [e2e-serviceaccount-test-161265595.yaml](e2e-serviceaccount-test-161265595.yaml) |
 | github-194900040 | evidence_only | [github-194900040.md](github-194900040.md) | [github-194900040.yaml](github-194900040.yaml) |

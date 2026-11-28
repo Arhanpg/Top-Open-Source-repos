@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:25:05+00:00'
+evidence_fingerprint: 3a500dabf99411774b83e7607e81f194a42ddca7f99a14ac8537239f1ea2238f
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/interactive-tutorials
+  repository_id: 609095898
+  url: https://github.com/kyma-project/interactive-tutorials
+  description: Interactive tutorials for killercoda.com/kyma-project
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T14:20:12Z'
+  stars: 0
+  readme_url: https://github.com/kyma-project/interactive-tutorials/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 243d466fca95aeed8f18e9e802a446fb3221c6cf
+  manifest_paths: []
+  source_files_inspected:
+  - btp-services/init.sh
+  - cluster-ip/init.sh
+  - modular-kyma/kyma-init.sh
+  - rate-limit/init.sh
+  repository_tree:
+    status: captured
+    sha: db43bb5c7a946492ff1380cc705828c0c08c3632
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Visit https://killercoda.com/kyma-project/ to view the profile and interactive scenarios
+  why_used: Interactive tutorials for killercoda.com/kyma-project
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: btp-services/init.sh,
+    cluster-ip/init.sh, modular-kyma/kyma-init.sh, rate-limit/init.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/interactive-tutorials/blob/main/README.md
+  path: README.md
+  blob_sha: 243d466fca95aeed8f18e9e802a446fb3221c6cf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 1216
+- type: Git tree
+  status: captured
+  sha: db43bb5c7a946492ff1380cc705828c0c08c3632
+  truncated: false
+- type: source_file
+  path: btp-services/init.sh
+  blob_sha: 6178403159c5d6c0e2ca0acfd1f3149678a7d632
+  retrieved: true
+- type: source_file
+  path: cluster-ip/init.sh
+  blob_sha: ef0e27abf1e13ef4caf9c0c1e51aa62338d16a87
+  retrieved: true
+- type: source_file
+  path: modular-kyma/kyma-init.sh
+  blob_sha: 03f281244373d93dec4c2413a306450a3a063b5d
+  retrieved: true
+- type: source_file
+  path: rate-limit/init.sh
+  blob_sha: f24228cb23de2d6856abaf3aad71e7bb29d4f510
+  retrieved: true

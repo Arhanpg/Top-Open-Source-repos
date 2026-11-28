@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:16:25+00:00'
+evidence_fingerprint: f7badb5efb61b9e7a35d79d276536d4361ee0ccbe819eecc7dcf9ba56a51cb4c
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-cognito-dotnet
+  repository_id: 39026916
+  url: https://github.com/aws/amazon-cognito-dotnet
+  description: Official repository for Amazon Cognito Sync Manager SDK for Dotnet.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-10T09:19:33Z'
+  stars: 10
+  readme_url: https://github.com/aws/amazon-cognito-dotnet/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 243b51359e121b086d243fcf1f0b5a294db8f286
+  manifest_paths: []
+  source_files_inspected:
+  - buildtools/CustomFxCopRules/CustomFxCopRules.Test/Program.cs
+  - buildtools/CustomFxCopRules/CustomFxCopRules.Test/Properties/AssemblyInfo.cs
+  - buildtools/CustomFxCopRules/ILoggerUser.cs
+  - buildtools/CustomFxCopRules/MD5User.cs
+  repository_tree:
+    status: captured
+    sha: f385d13e0470894929d71e4badbe0125c66d50fc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: OBSOLETE - This repository is now obsolete. Cognito Sync Manager is now included directly in the AWS
+    SDK for .NET.
+  why_used: Official repository for Amazon Cognito Sync Manager SDK for Dotnet.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - XSLT
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: buildtools/CustomFxCopRules/CustomFxCopRules.Test/Program.cs,
+    buildtools/CustomFxCopRules/CustomFxCopRules.Test/Properties/AssemblyInfo.cs, buildtools/CustomFxCopRules/ILoggerUser.cs,
+    buildtools/CustomFxCopRules/MD5User.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-cognito-dotnet/blob/master/README.md
+  path: README.md
+  blob_sha: 243b51359e121b086d243fcf1f0b5a294db8f286
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 21934
+    XSLT: 7010
+    PowerShell: 917
+- type: Git tree
+  status: captured
+  sha: f385d13e0470894929d71e4badbe0125c66d50fc
+  truncated: false
+- type: source_file
+  path: buildtools/CustomFxCopRules/CustomFxCopRules.Test/Program.cs
+  blob_sha: 6540b3491a8a538a6dc7140686a6701078acb267
+  retrieved: true
+- type: source_file
+  path: buildtools/CustomFxCopRules/CustomFxCopRules.Test/Properties/AssemblyInfo.cs
+  blob_sha: a00432c9adb10f461a779ab5c54343862a4c90ef
+  retrieved: true
+- type: source_file
+  path: buildtools/CustomFxCopRules/ILoggerUser.cs
+  blob_sha: 18121511011fb7a61854b329281e94ca83ce71ff
+  retrieved: true
+- type: source_file
+  path: buildtools/CustomFxCopRules/MD5User.cs
+  blob_sha: 8a87194be391facfadcc399d7a0e1101ffe722bd
+  retrieved: true

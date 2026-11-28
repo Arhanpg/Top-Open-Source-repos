@@ -1,0 +1,175 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:20:01+00:00'
+evidence_fingerprint: 2c38918df16ce3cb04924bab0aec66f655a5e1f117b39fa5bd41985d6c7c5d86
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/hydroform
+  repository_id: 206016049
+  url: https://github.com/kyma-project/hydroform
+  description: Infrastructure SDK for provisioning and managing Kubernetes cluster based on Terraform
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-19T19:16:37Z'
+  stars: 8
+  readme_url: https://github.com/kyma-project/hydroform/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c00e6a6e69461868de15f17da02cb4fc1517cb0d
+  manifest_paths:
+  - Makefile
+  - function/go.mod
+  - provision/go.mod
+  - function/examples/go.mod
+  source_files_inspected:
+  - function/pkg/client/automock/client.go
+  - function/pkg/client/client.go
+  - function/pkg/client/status.go
+  - function/pkg/client/status_test.go
+  repository_tree:
+    status: captured
+    sha: 9143b674b202abb251bf8a38d389f51f3b376525
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Hydroform is the Kyma Go SDK. It bundles together different Go modules that provide libraries and APIs
+    to create and manage Kyma clusters and its resources.
+  why_used: Infrastructure SDK for provisioning and managing Kubernetes cluster based on Terraform
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Azure/go-ansiterm
+    - github.com/Microsoft/go-winio
+    - github.com/davecgh/go-spew
+    - github.com/docker/cli
+    - github.com/docker/distribution
+    - github.com/docker/docker
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/docopt/docopt-go
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch
+    - github.com/gardener/gardener
+    - github.com/go-logr/logr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/gogo/protobuf
+    - github.com/golang/mock
+    - github.com/golang/protobuf
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/uuid
+    - github.com/iancoleman/orderedmap
+    - github.com/imdario/mergo
+    - github.com/invopop/jsonschema
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/kyma-project/hydroform/function
+    - github.com/mailru/easyjson
+    - github.com/moby/moby
+    - github.com/moby/term
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/morikuni/aec
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/gomega
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/sirupsen/logrus
+    - github.com/spf13/pflag
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/appengine
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - gotest.tools/v3
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/json
+    - sigs.k8s.io/structured-merge-diff/v4
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: function/pkg/client/automock/client.go,
+    function/pkg/client/client.go, function/pkg/client/status.go, function/pkg/client/status_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/hydroform/blob/main/README.md
+  path: README.md
+  blob_sha: c00e6a6e69461868de15f17da02cb4fc1517cb0d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: ad90d531e68e83029feaffe2b7d65d97a461fa3e
+  retrieved: true
+- type: manifest
+  path: function/go.mod
+  blob_sha: 0550cb6a532c17b621eb2d9d33b33429bce400c7
+  retrieved: true
+- type: manifest
+  path: provision/go.mod
+  blob_sha: 7a5cc53c9887a1f6b0c808b9fda6a781ed910a56
+  retrieved: true
+- type: manifest
+  path: function/examples/go.mod
+  blob_sha: e11ed3239bb8ef8bcee146fe3f23f7568c95a80c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 373668
+    Shell: 7071
+    Makefile: 1069
+- type: Git tree
+  status: captured
+  sha: 9143b674b202abb251bf8a38d389f51f3b376525
+  truncated: false
+- type: source_file
+  path: function/pkg/client/automock/client.go
+  blob_sha: b995c275c4054b3219812e5217ac8edb931eebec
+  retrieved: true
+- type: source_file
+  path: function/pkg/client/client.go
+  blob_sha: 2aaa78f12c92c21e301ddb189ffa9274403258c0
+  retrieved: true
+- type: source_file
+  path: function/pkg/client/status.go
+  blob_sha: 40baba00fd8f1848f2def4acbaf638c0fe7f5cd7
+  retrieved: true
+- type: source_file
+  path: function/pkg/client/status_test.go
+  blob_sha: 4f93dfde9d11648a2ff3fff38201f272ff8c2708
+  retrieved: true

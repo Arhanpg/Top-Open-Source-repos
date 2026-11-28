@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:21:45+00:00'
+evidence_fingerprint: dc5f315eccfd411e4b84b914adae8c4c685a137fbc28b8f11f6deb8c71756f23
+repository_metadata:
+  company: Amazon
+  account: aws-amplify
+  full_name: aws-amplify/maplibre-gl-js-amplify
+  repository_id: 371171507
+  url: https://github.com/aws-amplify/maplibre-gl-js-amplify
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-22T13:54:59Z'
+  stars: 14
+  readme_url: https://github.com/aws-amplify/maplibre-gl-js-amplify/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 138cac6968b1bad19ed4f01fe48b38cbc1b979a4
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/AmplifyGeofenceControl/index.ts
+  - src/index.ts
+  - src/AmplifyGeofenceControl/AmplifyMapDraw.ts
+  - src/AmplifyGeofenceControl/icons.ts
+  repository_tree:
+    status: captured
+    sha: 0295e1fee52528e6469507605e5b606b9b10f83e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A plugin for maplibre-gl-js for integration with Amplify Geo.
+  why_used: A plugin for maplibre-gl-js for integration with Amplify Geo.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - CSS
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/core'
+    - '@aws-amplify/geo'
+    - '@babel/preset-env'
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@mapbox/mapbox-gl-draw'
+    - '@maplibre/maplibre-gl-geocoder'
+    - '@turf/along'
+    - '@turf/circle'
+    - '@turf/distance'
+    - '@turf/helpers'
+    - '@turf/length'
+    - '@turf/line-slice'
+    - '@types/debounce'
+    - '@types/geojson'
+    - '@types/jest'
+    - '@types/mapbox__mapbox-gl-draw'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-amplify
+    - babel-jest
+    - debounce
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-import
+    - eslint-plugin-jest
+    - eslint-plugin-prettier
+    - husky
+    - jest
+    - jest-fetch-mock
+    - jest-transform-stub
+    - jest-webgl-canvas-mock
+    - lint-staged
+    - maplibre-gl
+    - maplibre-gl-draw-circle
+    - prettier
+    - rollup
+    - rollup-plugin-import-css
+    - rollup-plugin-svg
+    - semantic-release
+    - terser
+    - ts-jest
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AmplifyGeofenceControl/index.ts,
+    src/index.ts, src/AmplifyGeofenceControl/AmplifyMapDraw.ts, src/AmplifyGeofenceControl/icons.ts'
+  setup_and_usage:
+  - 'Usage: yarn add maplibre-gl-js-amplify'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-amplify/maplibre-gl-js-amplify/blob/main/README.md
+  path: README.md
+  blob_sha: 138cac6968b1bad19ed4f01fe48b38cbc1b979a4
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 86fa3bceb1d54c74972d4f17023439fee154b731
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 152148
+    CSS: 8775
+    JavaScript: 5446
+    Shell: 126
+- type: Git tree
+  status: captured
+  sha: 0295e1fee52528e6469507605e5b606b9b10f83e
+  truncated: false
+- type: source_file
+  path: src/AmplifyGeofenceControl/index.ts
+  blob_sha: 4ddf21efc359d623c555795a7d5b091ed18ac16d
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: a0dfed24c4031df2063369e7b97820268c231e25
+  retrieved: true
+- type: source_file
+  path: src/AmplifyGeofenceControl/AmplifyMapDraw.ts
+  blob_sha: 15ab121e41c70c4532ab9c58d029dfeecb7222d4
+  retrieved: true
+- type: source_file
+  path: src/AmplifyGeofenceControl/icons.ts
+  blob_sha: c383dcce952871f8d404dc1cab830f62f1edf4c2
+  retrieved: true

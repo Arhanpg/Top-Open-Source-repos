@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:00:01+00:00'
+evidence_fingerprint: 4c1bf341c13f9f7f974a50ecbc50126ec9669d5fda94d71b997cd1e1a335899a
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-cloudwatch-logs-for-fluent-bit
+  repository_id: 184342950
+  url: https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit
+  description: A Fluent Bit output plugin for CloudWatch Logs
+  default_branch: mainline
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-24T19:36:15Z'
+  stars: 189
+  readme_url: https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: d0ce29e454fd13eb7bba6d0453bfa3e2a2e84693
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cloudwatch/cloudwatch.go
+  - cloudwatch/cloudwatch_test.go
+  - cloudwatch/generate_mock.go
+  - cloudwatch/handlers.go
+  repository_tree:
+    status: captured
+    sha: f11973bc5b742e01f6dbeca8e1d28bdd939c844d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**NOTE: A new higher performance Fluent Bit CloudWatch Logs Plugin has been released.** Check out our
+    official guidance.'
+  why_used: A Fluent Bit output plugin for CloudWatch Logs
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/amazon-kinesis-firehose-for-fluent-bit
+    - github.com/aws/aws-sdk-go
+    - github.com/davecgh/go-spew
+    - github.com/fluent/fluent-bit-go
+    - github.com/golang/mock
+    - github.com/jmespath/go-jmespath
+    - github.com/json-iterator/go
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/pmezard/go-difflib
+    - github.com/segmentio/ksuid
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/testify
+    - github.com/ugorji/go/codec
+    - github.com/valyala/bytebufferpool
+    - github.com/valyala/fasttemplate
+    - golang.org/x/sys
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloudwatch/cloudwatch.go,
+    cloudwatch/cloudwatch_test.go, cloudwatch/generate_mock.go, cloudwatch/handlers.go'
+  setup_and_usage:
+  - 'Usage: Run make to build ./bin/cloudwatch.so. Then use with Fluent Bit:'
+  - 'Usage: ./fluent-bit -e ./cloudwatch.so -i cpu \'
+  - 'Usage: -p "region=us-west-2" \'
+  - 'Usage: -p "log_group_name=fluent-bit-cloudwatch" \'
+  - 'Usage: -p "log_stream_name=testing" \'
+  - 'Usage: -p "auto_create_group=true"'
+  - 'Usage: For building Windows binaries, we need to install mingw-w64 for cross-compilation. The same can be done
+    using-'
+  - 'Usage: sudo apt-get install -y gcc-multilib gcc-mingw-w64'
+  limitations:
+  - 'Security disclosures: If you think you’ve found a potential security issue, please do not post it in the Issues.
+    Instead, please follow the instructions here or email AWS security directly at aws-security@amazon.com.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit/blob/mainline/README.md
+  path: README.md
+  blob_sha: d0ce29e454fd13eb7bba6d0453bfa3e2a2e84693
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 8f74402029a1953905ae9b75604b562db36b85f1
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: a300598ab0552e8d88eeccae9cfaa90009ad034e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 95774
+    Makefile: 1660
+    Shell: 1513
+- type: Git tree
+  status: captured
+  sha: f11973bc5b742e01f6dbeca8e1d28bdd939c844d
+  truncated: false
+- type: source_file
+  path: cloudwatch/cloudwatch.go
+  blob_sha: cf0191c82bc2aacb0586bfa2f1f8691d2358105e
+  retrieved: true
+- type: source_file
+  path: cloudwatch/cloudwatch_test.go
+  blob_sha: dc33bf82d6f54ccab16b59ffd5c4ce59b7a19446
+  retrieved: true
+- type: source_file
+  path: cloudwatch/generate_mock.go
+  blob_sha: 8abeb4fbd5b9f96e6cbdc383e0f0a39e8a540f57
+  retrieved: true
+- type: source_file
+  path: cloudwatch/handlers.go
+  blob_sha: 4a2e1dacd1f23a7f3e819bdb9d33566b4979e61a
+  retrieved: true

@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:15:29+00:00'
+evidence_fingerprint: c07d4034e97649d36ea91f43ba4079c41539ddb5e9fcb7bb98ec78a8b0e2c92b
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/androit_shmem
+  repository_id: 41414269
+  url: https://github.com/siemens/androit_shmem
+  description: 'Androit: Real-time capable Android shared memory service'
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2015-08-26T08:40:48Z'
+  stars: 4
+  readme_url: https://github.com/siemens/androit_shmem/blob/master/README
+  readme_path: README
+  readme_sha: e41bd5a667e0dd710c778aa197b782dea50d2617
+  manifest_paths: []
+  source_files_inspected:
+  - app/AndroitShmemApp/src/com/androit/SharedMem.java
+  - app/AndroitShmemApp/src/com/marvin/androitshmem/AndroitShmemAppActivity.java
+  - AndroitShmemClient.cc
+  - AndroitShmemClient_timemeasure.cc
+  repository_tree:
+    status: captured
+    sha: 5d1e1cf8aad6305df752f3f59bd6721a6c721583
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AndroitShmem is a shared memory service for Androit. Androit itself is an effort to make the Android
+    operating system real-time capable and fulfil industrial needs in terms of usability and determinism.
+  why_used: 'Androit: Real-time capable Android shared memory service'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Java
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/AndroitShmemApp/src/com/androit/SharedMem.java,
+    app/AndroitShmemApp/src/com/marvin/androitshmem/AndroitShmemAppActivity.java, AndroitShmemClient.cc, AndroitShmemClient_timemeasure.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/androit_shmem/blob/master/README
+  path: README
+  blob_sha: e41bd5a667e0dd710c778aa197b782dea50d2617
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 26587
+    Java: 4101
+    Makefile: 2045
+    Shell: 79
+- type: Git tree
+  status: captured
+  sha: 5d1e1cf8aad6305df752f3f59bd6721a6c721583
+  truncated: false
+- type: source_file
+  path: app/AndroitShmemApp/src/com/androit/SharedMem.java
+  blob_sha: 4128bc383f553492d4174557cd175a8947493b5f
+  retrieved: true
+- type: source_file
+  path: app/AndroitShmemApp/src/com/marvin/androitshmem/AndroitShmemAppActivity.java
+  blob_sha: a34c9acbad718aad8786b7173669a94d5fb3a481
+  retrieved: true
+- type: source_file
+  path: AndroitShmemClient.cc
+  blob_sha: 347c7d5c4be35fd4df1246901328a187e9a87672
+  retrieved: true
+- type: source_file
+  path: AndroitShmemClient_timemeasure.cc
+  blob_sha: 8d30833f2eeabb43ca1388ff79289aded969381e
+  retrieved: true

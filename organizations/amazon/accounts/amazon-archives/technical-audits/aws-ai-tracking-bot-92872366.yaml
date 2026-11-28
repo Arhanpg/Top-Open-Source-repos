@@ -1,0 +1,215 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:21:21+00:00'
+evidence_fingerprint: 886425899e4c882ff74d566bac21712c8c697790c44eba160566301a5f2c3b12
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-ai-tracking-bot
+  repository_id: 92872366
+  url: https://github.com/amazon-archives/aws-ai-tracking-bot
+  description: Code samples related to "Activity Tracking with a Voice-Enabled Bot on AWS" published on the AWS
+    AI Blog
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:21:34Z'
+  stars: 18
+  readme_url: https://github.com/amazon-archives/aws-ai-tracking-bot/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bc3a712ba5ef997564cbac017a4ea643c792f9d0
+  manifest_paths:
+  - package.json
+  - dashboard-app/Makefile
+  - LexAppBuilder/package.json
+  - dashboard-app/dashboard-app/package.json
+  - LexAppBuilder/cfresources/package.json
+  - TrackingBot-aws-my-sample-app-android/MySampleApp/build.gradle
+  source_files_inspected:
+  - TrackingBot-aws-my-sample-app-android/MySampleApp/app/src/main/java/com/mysampleapp/Application.java
+  - dashboard-app/dashboard-app/config/index.js
+  - dashboard-app/dashboard-app/src/bot-loader-vue.js
+  - dashboard-app/dashboard-app/src/logger.js
+  repository_tree:
+    status: captured
+    sha: 043a8999f21ad3493dd9b2f4848101e3f6bd937a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A sample application that uses Lex, Polly, Cognito, and DynamobDB for a the implementation of a tracking
+    application. A model described in a json file drives the creation of a Lex Bot using CloudFormation custom resources.
+    This model can be extended, changed, replaced, reused easily driving the creation of a new tracking application
+    with a web and android user interface. It is a model driven approach.
+  why_used: Code samples related to "Activity Tracking with a Voice-Enabled Bot on AWS" published on the AWS AI
+    Blog
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - JavaScript
+    - Vue
+    - HTML
+    - Python
+    - Makefile
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - adm-zip
+    - amazon-cognito-auth-js
+    - autoprefixer
+    - aws-lex-web-ui
+    - aws-sdk
+    - babel-core
+    - babel-eslint
+    - babel-loader
+    - babel-plugin-istanbul
+    - babel-plugin-transform-runtime
+    - babel-preset-env
+    - babel-preset-stage-2
+    - babel-register
+    - chai
+    - chalk
+    - chromedriver
+    - connect-history-api-fallback
+    - copy-webpack-plugin
+    - cross-env
+    - cross-spawn
+    - css-loader
+    - d3
+    - eslint
+    - eslint-config-airbnb-base
+    - eslint-friendly-formatter
+    - eslint-import-resolver-webpack
+    - eslint-loader
+    - eslint-plugin-html
+    - eslint-plugin-import
+    - eventsource-polyfill
+    - express
+    - extract-text-webpack-plugin
+    - file-loader
+    - friendly-errors-webpack-plugin
+    - function-bind
+    - html-webpack-plugin
+    - http-proxy-middleware
+    - inject-loader
+    - json-loader
+    - jsonschema
+    - jsonwebtoken
+    - karma
+    - karma-coverage
+    - karma-mocha
+    - karma-phantomjs-launcher
+    - karma-sourcemap-loader
+    - karma-spec-reporter
+    - karma-webpack
+    - lolex
+    - material-design-icons
+    - minimist
+    - mocha
+    - moment
+    - nightwatch
+    - opn
+    - optimize-css-assets-webpack-plugin
+    - ora
+    - phantomjs-prebuilt
+    - radial-progress-chart
+    - rimraf
+    - roboto-fontface
+    - selenium-server
+    - semver
+    - url-loader
+    - uuid-js
+    - v-tooltip
+    - vue
+    - vue-cookies
+    - vue-loader
+    - vue-router
+    - vue-style-loader
+    - vue-tables-2
+    - vue-template-compiler
+    - vueleton
+    - vuetify
+    - vuex
+    - webpack
+    - webpack-bundle-analyzer
+    - webpack-dev-middleware
+    - webpack-hot-middleware
+    - webpack-merge
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: TrackingBot-aws-my-sample-app-android/MySampleApp/app/src/main/java/com/mysampleapp/Application.java,
+    dashboard-app/dashboard-app/config/index.js, dashboard-app/dashboard-app/src/bot-loader-vue.js, dashboard-app/dashboard-app/src/logger.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-ai-tracking-bot/blob/master/README.md
+  path: README.md
+  blob_sha: bc3a712ba5ef997564cbac017a4ea643c792f9d0
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 345f3401ce42006978de0276c1414dc0b777a5c7
+  retrieved: true
+- type: manifest
+  path: dashboard-app/Makefile
+  blob_sha: 809ba686e587bd919db8455f147b0b9f83e122db
+  retrieved: true
+- type: manifest
+  path: LexAppBuilder/package.json
+  blob_sha: 494d48cf592bc6c761db459b463f408ffa2a564d
+  retrieved: true
+- type: manifest
+  path: dashboard-app/dashboard-app/package.json
+  blob_sha: ca491494922a4fd3d17100cee7de43490c095cac
+  retrieved: true
+- type: manifest
+  path: LexAppBuilder/cfresources/package.json
+  blob_sha: 1391f30e70be50a814187462b53027711879cca9
+  retrieved: true
+- type: manifest
+  path: TrackingBot-aws-my-sample-app-android/MySampleApp/build.gradle
+  blob_sha: b674d3525e48aff533290e8944d8fc1629e95849
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 194684
+    JavaScript: 123714
+    Vue: 45125
+    HTML: 45047
+    Python: 16108
+    Makefile: 1748
+    CSS: 803
+    Shell: 380
+- type: Git tree
+  status: captured
+  sha: 043a8999f21ad3493dd9b2f4848101e3f6bd937a
+  truncated: false
+- type: source_file
+  path: TrackingBot-aws-my-sample-app-android/MySampleApp/app/src/main/java/com/mysampleapp/Application.java
+  blob_sha: 1934cc054a33af506b912386b1ce29ba9c911e74
+  retrieved: true
+- type: source_file
+  path: dashboard-app/dashboard-app/config/index.js
+  blob_sha: cd2ac6307058bdd37600cf2ab3424956c846841d
+  retrieved: true
+- type: source_file
+  path: dashboard-app/dashboard-app/src/bot-loader-vue.js
+  blob_sha: 7706ec66b1cc04928f164f73731ff84d05b8ffce
+  retrieved: true
+- type: source_file
+  path: dashboard-app/dashboard-app/src/logger.js
+  blob_sha: 518e6f80e590229fb20f142c0f96d98be41cd66b
+  retrieved: true

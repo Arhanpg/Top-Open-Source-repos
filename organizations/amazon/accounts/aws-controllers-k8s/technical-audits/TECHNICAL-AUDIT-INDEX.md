@@ -1,10 +1,10 @@
 # Technical audits — aws-controllers-k8s
 
-Updated: 2026-11-28T07:15:18+00:00
+Updated: 2026-11-28T21:25:42+00:00
 
 ## Status counts
 
-- evidence_only: 31
+- evidence_only: 36
 
 ## Repository dossiers
 
@@ -40,4 +40,9 @@ Updated: 2026-11-28T07:15:18+00:00
 | cognitoidentityprovider-controller-889193785 | evidence_only | [cognitoidentityprovider-controller-889193785.md](cognitoidentityprovider-controller-889193785.md) | [cognitoidentityprovider-controller-889193785.yaml](cognitoidentityprovider-controller-889193785.yaml) |
 | community-217622305 | evidence_only | [community-217622305.md](community-217622305.md) | [community-217622305.yaml](community-217622305.yaml) |
 | controller-bootstrap-333426916 | evidence_only | [controller-bootstrap-333426916.md](controller-bootstrap-333426916.md) | [controller-bootstrap-333426916.yaml](controller-bootstrap-333426916.yaml) |
+| dev-tools-337884788 | evidence_only | [dev-tools-337884788.md](dev-tools-337884788.md) | [dev-tools-337884788.yaml](dev-tools-337884788.yaml) |
+| dms-controller-1238184868 | evidence_only | [dms-controller-1238184868.md](dms-controller-1238184868.md) | [dms-controller-1238184868.yaml](dms-controller-1238184868.yaml) |
+| docs-1105592935 | evidence_only | [docs-1105592935.md](docs-1105592935.md) | [docs-1105592935.yaml](docs-1105592935.yaml) |
+| documentdb-controller-745814928 | evidence_only | [documentdb-controller-745814928.md](documentdb-controller-745814928.md) | [documentdb-controller-745814928.yaml](documentdb-controller-745814928.yaml) |
+| drs-controller-718979874 | evidence_only | [drs-controller-718979874.md](drs-controller-718979874.md) | [drs-controller-718979874.yaml](drs-controller-718979874.yaml) |
 | github-397711626 | evidence_only | [github-397711626.md](github-397711626.md) | [github-397711626.yaml](github-397711626.yaml) |

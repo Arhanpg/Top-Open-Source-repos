@@ -1,10 +1,10 @@
 # Technical audits — nvidia-isaac-ros
 
-Updated: 2026-11-28T07:15:18+00:00
+Updated: 2026-11-28T21:25:39+00:00
 
 ## Status counts
 
-- evidence_only: 28
+- evidence_only: 33
 
 ## Repository dossiers
 
@@ -34,6 +34,11 @@ Updated: 2026-11-28T07:15:18+00:00
 | isaac-ros-dnn-inference-416922955 | evidence_only | [isaac-ros-dnn-inference-416922955.md](isaac-ros-dnn-inference-416922955.md) | [isaac-ros-dnn-inference-416922955.yaml](isaac-ros-dnn-inference-416922955.yaml) |
 | isaac-ros-dnn-stereo-depth-509288029 | evidence_only | [isaac-ros-dnn-stereo-depth-509288029.md](isaac-ros-dnn-stereo-depth-509288029.md) | [isaac-ros-dnn-stereo-depth-509288029.yaml](isaac-ros-dnn-stereo-depth-509288029.yaml) |
 | isaac-ros-examples-808389477 | evidence_only | [isaac-ros-examples-808389477.md](isaac-ros-examples-808389477.md) | [isaac-ros-examples-808389477.yaml](isaac-ros-examples-808389477.yaml) |
+| isaac-ros-freespace-segmentation-620539588 | evidence_only | [isaac-ros-freespace-segmentation-620539588.md](isaac-ros-freespace-segmentation-620539588.md) | [isaac-ros-freespace-segmentation-620539588.yaml](isaac-ros-freespace-segmentation-620539588.yaml) |
+| isaac-ros-grasping-1440241745 | evidence_only | [isaac-ros-grasping-1440241745.md](isaac-ros-grasping-1440241745.md) | [isaac-ros-grasping-1440241745.yaml](isaac-ros-grasping-1440241745.yaml) |
+| isaac-ros-image-pipeline-418710869 | evidence_only | [isaac-ros-image-pipeline-418710869.md](isaac-ros-image-pipeline-418710869.md) | [isaac-ros-image-pipeline-418710869.yaml](isaac-ros-image-pipeline-418710869.yaml) |
+| isaac-ros-image-segmentation-424743287 | evidence_only | [isaac-ros-image-segmentation-424743287.md](isaac-ros-image-segmentation-424743287.md) | [isaac-ros-image-segmentation-424743287.yaml](isaac-ros-image-segmentation-424743287.yaml) |
+| isaac-ros-jetson-808389872 | evidence_only | [isaac-ros-jetson-808389872.md](isaac-ros-jetson-808389872.md) | [isaac-ros-jetson-808389872.yaml](isaac-ros-jetson-808389872.yaml) |
 | nvidia-isaac-ros-github-io-699560470 | evidence_only | [nvidia-isaac-ros-github-io-699560470.md](nvidia-isaac-ros-github-io-699560470.md) | [nvidia-isaac-ros-github-io-699560470.yaml](nvidia-isaac-ros-github-io-699560470.yaml) |
 | rmp220-sdk-781570117 | evidence_only | [rmp220-sdk-781570117.md](rmp220-sdk-781570117.md) | [rmp220-sdk-781570117.yaml](rmp220-sdk-781570117.yaml) |
 | universal-robots-client-library-986625231 | evidence_only | [universal-robots-client-library-986625231.md](universal-robots-client-library-986625231.md) | [universal-robots-client-library-986625231.yaml](universal-robots-client-library-986625231.yaml) |

@@ -1,0 +1,236 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:21:14+00:00'
+evidence_fingerprint: 731e2d8af52c53f0dd6796dcb784bd4fda2f8c18f8d7184f9c7f0eb4ef30c5bf
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/aactl
+  repository_id: 614624914
+  url: https://github.com/GoogleCloudPlatform/aactl
+  description: Google Container Analysis data import utility, supports OSS vulnerability scanner reports, SLSA provenance
+    and sigstore attestations.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-05T18:20:15Z'
+  stars: 12
+  readme_url: https://github.com/GoogleCloudPlatform/aactl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8a1768ee81bf03260ee490acf85fc2f44ec7d6b5
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - examples/cloud-build/Dockerfile
+  - examples/cloud-build/package.json
+  - vendor/go.opencensus.io/Makefile
+  source_files_inspected:
+  - cmd/aactl/main.go
+  - cmd/aactl/cli/attest.go
+  - cmd/aactl/cli/cmd.go
+  - cmd/aactl/cli/flag.go
+  repository_tree:
+    status: captured
+    sha: 8d9f26f0d2a4abc962d56e58e834e8e7bc45ea1c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Google Artifact Analysis (AA) service data import utility, supports OSS vulnerability scanner reports,
+    SLSA provenance, and sigstore attestations.
+  why_used: Google Container Analysis data import utility, supports OSS vulnerability scanner reports, SLSA provenance
+    and sigstore attestations.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/storage'
+    - '@google-cloud/vision'
+    - cloud.google.com/go/compute
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/containeranalysis
+    - cloud.google.com/go/grafeas
+    - cloud.google.com/go/iam
+    - express
+    - filippo.io/edwards25519
+    - github.com/AliyunContainerService/ack-ram-tool/pkg/credentials/alibabacloudsdkgo/helper
+    - github.com/Azure/azure-sdk-for-go
+    - github.com/Azure/go-autorest
+    - github.com/Azure/go-autorest/autorest
+    - github.com/Azure/go-autorest/autorest/adal
+    - github.com/Azure/go-autorest/autorest/azure/auth
+    - github.com/Azure/go-autorest/autorest/azure/cli
+    - github.com/Azure/go-autorest/autorest/date
+    - github.com/Azure/go-autorest/logger
+    - github.com/Azure/go-autorest/tracing
+    - github.com/Jeffail/gabs/v2
+    - github.com/ProtonMail/go-crypto
+    - github.com/ThalesIgnite/crypto11
+    - github.com/alibabacloud-go/alibabacloud-gateway-spi
+    - github.com/alibabacloud-go/cr-20160607
+    - github.com/alibabacloud-go/cr-20181201
+    - github.com/alibabacloud-go/darabonba-openapi
+    - github.com/alibabacloud-go/debug
+    - github.com/alibabacloud-go/endpoint-util
+    - github.com/alibabacloud-go/openapi-util
+    - github.com/alibabacloud-go/tea
+    - github.com/alibabacloud-go/tea-utils
+    - github.com/alibabacloud-go/tea-xml
+    - github.com/aliyun/credentials-go
+    - github.com/asaskevich/govalidator
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/ecr
+    - github.com/aws/aws-sdk-go-v2/service/ecrpublic
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/awslabs/amazon-ecr-credential-helper/ecr-login
+    - github.com/blang/semver
+    - github.com/chrismellard/docker-credential-acr-env
+    - github.com/clbanning/mxj/v2
+    - github.com/cloudflare/circl
+    - github.com/common-nighthawk/go-figure
+    - github.com/containerd/stargz-snapshotter/estargz
+    - github.com/coreos/go-oidc/v3
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/cyberphone/json-canonicalization
+    - github.com/davecgh/go-spew
+    - github.com/digitorus/pkcs7
+    - github.com/digitorus/timestamp
+    - github.com/dimchansky/utfbom
+    - github.com/docker/cli
+    - github.com/docker/distribution
+    - github.com/docker/docker
+    - github.com/docker/docker-credential-helpers
+    - github.com/emicklei/go-restful/v3
+    - github.com/fsnotify/fsnotify
+    - github.com/gabriel-vasile/mimetype
+    - github.com/go-chi/chi
+    - github.com/go-jose/go-jose/v3
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-openapi/analysis
+    - github.com/go-openapi/errors
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/loads
+    - github.com/go-openapi/runtime
+    - github.com/go-openapi/spec
+    - github.com/go-openapi/strfmt
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/validate
+    - github.com/go-playground/locales
+    - github.com/go-playground/universal-translator
+    - github.com/go-playground/validator/v10
+    - github.com/gogo/protobuf
+    - github.com/golang-jwt/jwt/v4
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/golang/snappy
+    - github.com/google/certificate-transparency-go
+    - github.com/google/gnostic
+    - github.com/google/go-cmp
+    - github.com/google/go-containerregistry
+    - github.com/google/go-github/v50
+    - github.com/google/go-querystring
+    - github.com/google/gofuzz
+    - github.com/google/pprof
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - gm
+    - google-auth-library
+    - got
+    - mocha
+    - supertest
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/aactl/main.go,
+    cmd/aactl/cli/attest.go, cmd/aactl/cli/cmd.go, cmd/aactl/cli/flag.go'
+  setup_and_usage:
+  - 'Usage: aactl supports imports of two data types: vulnerability and attestation.'
+  - 'Usage: > In addition to CLI, aactl can also be used in your CI/CD pipeline as a Google Cloud Build builder
+    (example) or GitHub Actions action (examples).'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/aactl/blob/main/README.md
+  path: README.md
+  blob_sha: 8a1768ee81bf03260ee490acf85fc2f44ec7d6b5
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 7af7b07c9c3ad46094b0e1724a85885613f3595e
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 7cc902baceec3412d38edfce85260c1b05e15278
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 4eeeb5bccdc9f1cab4817773f03e1ca5e6c7ab11
+  retrieved: true
+- type: manifest
+  path: examples/cloud-build/Dockerfile
+  blob_sha: 4ccc92366e336aec34ffc9fb47dfb66b3b25c696
+  retrieved: true
+- type: manifest
+  path: examples/cloud-build/package.json
+  blob_sha: 3881b2ead3c0807e89e448d08c2fc4bdc07c018a
+  retrieved: true
+- type: manifest
+  path: vendor/go.opencensus.io/Makefile
+  blob_sha: d896edc996813d748604643f271b0bf0291ed2ce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 91441
+    Makefile: 2602
+    Shell: 1659
+    Dockerfile: 1171
+- type: Git tree
+  status: captured
+  sha: 8d9f26f0d2a4abc962d56e58e834e8e7bc45ea1c
+  truncated: false
+- type: source_file
+  path: cmd/aactl/main.go
+  blob_sha: 17e79a8442428a5350d4d74b7a03f327270d98cd
+  retrieved: true
+- type: source_file
+  path: cmd/aactl/cli/attest.go
+  blob_sha: 84616529e2fadfaeb085bddfc192f8df4cab5c8e
+  retrieved: true
+- type: source_file
+  path: cmd/aactl/cli/cmd.go
+  blob_sha: 8558c9e36a88da4345ed015f9bab634192321203
+  retrieved: true
+- type: source_file
+  path: cmd/aactl/cli/flag.go
+  blob_sha: 3d99fe5271ab188952cf92daed284a9aea1a6c84
+  retrieved: true

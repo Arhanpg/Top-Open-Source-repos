@@ -1,0 +1,166 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:01:22+00:00'
+evidence_fingerprint: 030d930488899021236f75343e0b45f48e83ca950c77f3483859bd88665c1134
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/discovering-hot-topics-using-machine-learning
+  repository_id: 290033624
+  url: https://github.com/aws-solutions/discovering-hot-topics-using-machine-learning
+  description: The Discovering Hot Topics Using Machine Learning solution helps brand-conscious customers understand
+    the most popular topics being actively discussed by ingesting digital assets and performing near real-time inferences
+    and analytics
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-30T18:25:04Z'
+  stars: 70
+  readme_url: https://github.com/aws-solutions/discovering-hot-topics-using-machine-learning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cc3ea349d204aad55a5233354cdb869cc6a52d63
+  manifest_paths:
+  - source/package.json
+  - deployment/cdk-solution-helper/package.json
+  - source/lambda/capture_news_feed/requirements.txt
+  - source/lambda/firehose-text-proxy/package.json
+  - source/lambda/firehose_topic_proxy/requirements.txt
+  - source/lambda/ingestion-consumer/package.json
+  source_files_inspected:
+  - deployment/cdk-solution-helper/index.js
+  - source/lambda/firehose-text-proxy/index.js
+  - source/lambda/ingestion-consumer/index.js
+  - source/lambda/ingestion-producer/index.js
+  repository_tree:
+    status: captured
+    sha: c3e756527a30e3bb15f8f9c892967ff01bc19806
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: As of 12/20/2024, The Discovering Hot Topics Using Machine Learning solution has been deprecated and
+    will not be receiving any additional features or updates. You can explore other Solutions in the AWS Solutions
+    Library.
+  why_used: The Discovering Hot Topics Using Machine Learning solution helps brand-conscious customers understand
+    the most popular topics being actively discussed by ingesting digital assets and performing near real-time inferences
+    and analytics
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - TypeScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-glue-alpha'
+    - '@aws-cdk/aws-lambda-python-alpha'
+    - '@aws-cdk/aws-servicecatalogappregistry-alpha'
+    - '@aws-sdk/client-firehose'
+    - '@aws-sdk/client-sfn'
+    - '@aws-solutions-constructs/aws-eventbridge-lambda'
+    - '@aws-solutions-constructs/aws-kinesisfirehose-s3'
+    - '@aws-solutions-constructs/aws-kinesisstreams-lambda'
+    - '@aws-solutions-constructs/aws-lambda-dynamodb'
+    - '@aws-solutions-constructs/aws-lambda-s3'
+    - '@aws-solutions-constructs/aws-lambda-stepfunctions'
+    - '@aws-solutions-constructs/aws-sqs-lambda'
+    - '@aws-solutions-constructs/core'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/sinon'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-sdk-client-mock
+    - cdk-nag
+    - chai
+    - constructs
+    - esbuild
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - feedparser
+    - fs
+    - jest
+    - moment
+    - prettier
+    - sinon
+    - source-map-support
+    - tldextract
+    - ts-jest
+    - ts-node
+    - typescript
+    - urllib3
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/cdk-solution-helper/index.js,
+    source/lambda/firehose-text-proxy/index.js, source/lambda/ingestion-consumer/index.js, source/lambda/ingestion-producer/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/discovering-hot-topics-using-machine-learning/blob/main/README.md
+  path: README.md
+  blob_sha: cc3ea349d204aad55a5233354cdb869cc6a52d63
+  retrieved: true
+- type: manifest
+  path: source/package.json
+  blob_sha: 555ee69b20e9ddacbd5bb4c1bc22ca142d87cdd5
+  retrieved: true
+- type: manifest
+  path: deployment/cdk-solution-helper/package.json
+  blob_sha: 6e5c061b1be7e128e6765a7711f37729670b9dc4
+  retrieved: true
+- type: manifest
+  path: source/lambda/capture_news_feed/requirements.txt
+  blob_sha: dc7585ceb035c5f334691098c543afd392ce28a5
+  retrieved: true
+- type: manifest
+  path: source/lambda/firehose-text-proxy/package.json
+  blob_sha: dbb5c39a57636525fe7bc21b8912486b6ec5e55b
+  retrieved: true
+- type: manifest
+  path: source/lambda/firehose_topic_proxy/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: source/lambda/ingestion-consumer/package.json
+  blob_sha: 0f7f2eed649f278d73b95ff92b979c5b34989910
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 574900
+    Python: 410276
+    TypeScript: 162506
+    Shell: 17477
+- type: Git tree
+  status: captured
+  sha: c3e756527a30e3bb15f8f9c892967ff01bc19806
+  truncated: false
+- type: source_file
+  path: deployment/cdk-solution-helper/index.js
+  blob_sha: cb6ca3bdf3590963bf2e399f5d048befbb5dd5d2
+  retrieved: true
+- type: source_file
+  path: source/lambda/firehose-text-proxy/index.js
+  blob_sha: 97701d703e3a195fe9f72a4bd81a5ee44b4cdd57
+  retrieved: true
+- type: source_file
+  path: source/lambda/ingestion-consumer/index.js
+  blob_sha: d96b891f6227cc8c865a750e6db7da12ffffd7ec
+  retrieved: true
+- type: source_file
+  path: source/lambda/ingestion-producer/index.js
+  blob_sha: 73c10529194a5ff527d49956dc764a66dd53c091
+  retrieved: true

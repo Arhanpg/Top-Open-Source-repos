@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:24:01+00:00'
+evidence_fingerprint: 9151de0a24ee1a743eb97e79b5810236f21a848824a3d5beef7c93584694c750
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AKS-Edge-Labs
+  repository_id: 592751472
+  url: https://github.com/Azure/AKS-Edge-Labs
+  description: Welcome to the Azure Kubernetes Service (AKS) Edge Lab repo. This is where the AKS-Edge team will
+    upload our labs and workshops.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-20T21:56:11Z'
+  stars: 15
+  readme_url: https://github.com/Azure/AKS-Edge-Labs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0c97fddcfed3cad134e165c3cde7644d9f03190f
+  manifest_paths:
+  - Samples/interop-textmsg-consoleapp/EdgeInterop/Dockerfile
+  - Samples/Welding-Demo/modules/modules/telegraf/src/requirements.txt
+  source_files_inspected:
+  - Samples/Welding-Demo/modules/modules/opcua/src/server.py
+  - Samples/Welding-Demo/main.py
+  - Samples/Welding-Demo/modules/modules/pipeline/src/run.sh
+  - Samples/Welding-Demo/modules/modules/pipeline/src/weld_porosity.py
+  repository_tree:
+    status: captured
+    sha: 46d6c9e4ee6049248aa556f861f3c0fb11bafe61
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is offered for training programs oriented to accelerate time-to-market of AKS Edge Essentials.
+    This repository is monitored by the AKS Edge Essentials product team. Support through issues on this repository
+    is provided on a **best-effort basis**.
+  why_used: Welcome to the Azure Kubernetes Service (AKS) Edge Lab repo. This is where the AKS-Edge team will upload
+    our labs and workshops.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - flask
+    - numpy
+    - paho-mqtt
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Samples/Welding-Demo/modules/modules/opcua/src/server.py,
+    Samples/Welding-Demo/main.py, Samples/Welding-Demo/modules/modules/pipeline/src/run.sh, Samples/Welding-Demo/modules/modules/pipeline/src/weld_porosity.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AKS-Edge-Labs/blob/main/README.md
+  path: README.md
+  blob_sha: 0c97fddcfed3cad134e165c3cde7644d9f03190f
+  retrieved: true
+- type: manifest
+  path: Samples/interop-textmsg-consoleapp/EdgeInterop/Dockerfile
+  blob_sha: 69fd1b066f42a71119f7f31374bc99507e1b7863
+  retrieved: true
+- type: manifest
+  path: Samples/Welding-Demo/modules/modules/telegraf/src/requirements.txt
+  blob_sha: 54218cb96a2d16abea85dd1620698272cfd1871a
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 46d6c9e4ee6049248aa556f861f3c0fb11bafe61
+  truncated: false
+- type: source_file
+  path: Samples/Welding-Demo/modules/modules/opcua/src/server.py
+  blob_sha: 7f495eac6a4c2d0f98270434453293d684fd2eb7
+  retrieved: true
+- type: source_file
+  path: Samples/Welding-Demo/main.py
+  blob_sha: c71cc9218d0640bea64101d1a0e7b8cc474437bd
+  retrieved: true
+- type: source_file
+  path: Samples/Welding-Demo/modules/modules/pipeline/src/run.sh
+  blob_sha: 5f8d14f8ca39171e97eb114471ea7cca494bbd1e
+  retrieved: true
+- type: source_file
+  path: Samples/Welding-Demo/modules/modules/pipeline/src/weld_porosity.py
+  blob_sha: 9bb41a121c491312ce584269e37baf7e4a7ae930
+  retrieved: true

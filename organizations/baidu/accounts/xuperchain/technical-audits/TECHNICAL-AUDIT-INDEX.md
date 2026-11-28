@@ -1,10 +1,10 @@
 # Technical audits — xuperchain
 
-Updated: 2026-11-28T07:15:20+00:00
+Updated: 2026-11-28T21:25:41+00:00
 
 ## Status counts
 
-- evidence_only: 28
+- evidence_only: 33
 
 ## Repository dossiers
 
@@ -38,3 +38,8 @@ Updated: 2026-11-28T07:15:20+00:00
 | xuper-front-375565578 | evidence_only | [xuper-front-375565578.md](xuper-front-375565578.md) | [xuper-front-375565578.yaml](xuper-front-375565578.yaml) |
 | xuper-java-sdk-224450716 | evidence_only | [xuper-java-sdk-224450716.md](xuper-java-sdk-224450716.md) | [xuper-java-sdk-224450716.yaml](xuper-java-sdk-224450716.yaml) |
 | xuper-python-sdk-219691999 | evidence_only | [xuper-python-sdk-219691999.md](xuper-python-sdk-219691999.md) | [xuper-python-sdk-219691999.yaml](xuper-python-sdk-219691999.yaml) |
+| xuper-sdk-csharp-223408942 | evidence_only | [xuper-sdk-csharp-223408942.md](xuper-sdk-csharp-223408942.md) | [xuper-sdk-csharp-223408942.yaml](xuper-sdk-csharp-223408942.yaml) |
+| xuper-sdk-go-220874635 | evidence_only | [xuper-sdk-go-220874635.md](xuper-sdk-go-220874635.md) | [xuper-sdk-go-220874635.yaml](xuper-sdk-go-220874635.yaml) |
+| xuper-sdk-go-example-220878058 | evidence_only | [xuper-sdk-go-example-220878058.md](xuper-sdk-go-example-220878058.md) | [xuper-sdk-go-example-220878058.yaml](xuper-sdk-go-example-220878058.yaml) |
+| xuper-sdk-js-229175769 | evidence_only | [xuper-sdk-js-229175769.md](xuper-sdk-js-229175769.md) | [xuper-sdk-js-229175769.yaml](xuper-sdk-js-229175769.yaml) |
+| xuper-sdk-oc-240541639 | evidence_only | [xuper-sdk-oc-240541639.md](xuper-sdk-oc-240541639.md) | [xuper-sdk-oc-240541639.yaml](xuper-sdk-oc-240541639.yaml) |

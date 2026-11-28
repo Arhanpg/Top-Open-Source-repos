@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:23:38+00:00'
+evidence_fingerprint: 85d17dfdf8c141965026e952fae289e94e3bab424c238890d5bd733fd67fb495
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/baidu-iot-samples
+  repository_id: 109917694
+  url: https://github.com/baidu/baidu-iot-samples
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-10-30T07:34:18Z'
+  stars: 63
+  readme_url: https://github.com/baidu/baidu-iot-samples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7de3f63889c626d81cf09febc05a634ce5e4eec8
+  manifest_paths:
+  - ESP32/sample/Makefile
+  - ESP8266/EspWifiConfig-Android/build.gradle
+  - ota/esp32_baidu_ota_demo/Makefile
+  - ESP8266/EspWifiConfig-Android/app/build.gradle
+  - STM32/I-CUBE-BAIDU/Middlewares/Third_Party/mbedTLS/CMakeLists.txt
+  - STM32/I-CUBE-BAIDU/Middlewares/Third_Party/mbedTLS/Makefile
+  source_files_inspected:
+  - STM32/I-CUBE-BAIDU/Projects/B-L475E-IOT01/Applications/Cloud/Baidu/Src/main.c
+  - STM32/I-CUBE-BAIDU/Projects/STM32L496G-Discovery/Applications/Cloud/Baidu/Src/main.c
+  - ESP32/sample/main/main.c
+  - ota/esp32_baidu_ota_demo/main/main.c
+  repository_tree:
+    status: captured
+    sha: 931ddec59734b99d8c19ff9d6183af66a2753e9e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '"# iot-edge-sdk-samples"'
+  why_used: '"# iot-edge-sdk-samples"'
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Assembly
+    - HTML
+    - Rich Text Format
+    - C++
+    - Java
+    - Makefile
+    - Batchfile
+    - Objective-C
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: STM32/I-CUBE-BAIDU/Projects/B-L475E-IOT01/Applications/Cloud/Baidu/Src/main.c,
+    STM32/I-CUBE-BAIDU/Projects/STM32L496G-Discovery/Applications/Cloud/Baidu/Src/main.c, ESP32/sample/main/main.c,
+    ota/esp32_baidu_ota_demo/main/main.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/baidu-iot-samples/blob/master/README.md
+  path: README.md
+  blob_sha: 7de3f63889c626d81cf09febc05a634ce5e4eec8
+  retrieved: true
+- type: manifest
+  path: ESP32/sample/Makefile
+  blob_sha: 9b2849796e8a07289db4d1c3a160c65158dc6c41
+  retrieved: true
+- type: manifest
+  path: ESP8266/EspWifiConfig-Android/build.gradle
+  blob_sha: e6b32bc7884bb98a5024981d37fec787514b56c8
+  retrieved: true
+- type: manifest
+  path: ota/esp32_baidu_ota_demo/Makefile
+  blob_sha: 9b2849796e8a07289db4d1c3a160c65158dc6c41
+  retrieved: true
+- type: manifest
+  path: ESP8266/EspWifiConfig-Android/app/build.gradle
+  blob_sha: 5183ba769f7b259ee47a2cd7527b4a2ef415dd35
+  retrieved: true
+- type: manifest
+  path: STM32/I-CUBE-BAIDU/Middlewares/Third_Party/mbedTLS/CMakeLists.txt
+  blob_sha: 3e47224ea1035dfabfc90e9787f954e08e38c3b3
+  retrieved: true
+- type: manifest
+  path: STM32/I-CUBE-BAIDU/Middlewares/Third_Party/mbedTLS/Makefile
+  blob_sha: d475868a710e705b284f9e0cd6ea0eb46d2a4ba6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 52835961
+    Assembly: 1327326
+    HTML: 631870
+    Rich Text Format: 202215
+    C++: 185825
+    Java: 70589
+    Makefile: 5868
+    Batchfile: 4636
+    Objective-C: 4008
+    PowerShell: 3802
+- type: Git tree
+  status: captured
+  sha: 931ddec59734b99d8c19ff9d6183af66a2753e9e
+  truncated: false
+- type: source_file
+  path: STM32/I-CUBE-BAIDU/Projects/B-L475E-IOT01/Applications/Cloud/Baidu/Src/main.c
+  blob_sha: 767757ee1b722f977046329877a90cbc8cc32eff
+  retrieved: true
+- type: source_file
+  path: STM32/I-CUBE-BAIDU/Projects/STM32L496G-Discovery/Applications/Cloud/Baidu/Src/main.c
+  blob_sha: 31820826ce430223e99a0f09a47db95f1ca031c5
+  retrieved: true
+- type: source_file
+  path: ESP32/sample/main/main.c
+  blob_sha: 64f6e9eb900a6436b52b4b821560d53c179186c2
+  retrieved: true
+- type: source_file
+  path: ota/esp32_baidu_ota_demo/main/main.c
+  blob_sha: afe861c7076c82da906b33c52db6f9f6880224f1
+  retrieved: true

@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:14:09+00:00'
+evidence_fingerprint: a062dee8b169314972c6fef2c7f06f60c854ef91c6c64f9ba9374aaa336eee25
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/DL4AGX
+  repository_id: 180070507
+  url: https://github.com/NVIDIA/DL4AGX
+  description: Deep Learning tools and applications for NVIDIA AGX platforms.
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-13T18:07:42Z'
+  stars: 304
+  readme_url: https://github.com/NVIDIA/DL4AGX/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1201ee864225883884a317cfaf3435f5c2242c74
+  manifest_paths:
+  - AV-Solutions/dcnv4-trt/CMakeLists.txt
+  - AV-Solutions/mtmi/requirements.txt
+  - AV-Solutions/petr-trt/dockerfile
+  - AV-Solutions/vad-trt/dockerfile
+  - AV-Solutions/dcnv4-trt/plugins/CMakeLists.txt
+  - AV-Solutions/far3d-trt/docker/Dockerfile
+  source_files_inspected:
+  - AV-Solutions/dcnv4-trt/src/main.cpp
+  - AV-Solutions/far3d-trt/inference_app/src/main.cpp
+  - AV-Solutions/uniad-trt/inference_app/enqueueV2/src/main.cpp
+  - AV-Solutions/uniad-trt/inference_app/enqueueV3/src/main.cpp
+  repository_tree:
+    status: captured
+    sha: 4598fb1a529443d0d4beedd2482866328a1f2b9f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains model designs, deployment solutions for state-of-the-art networks, and inference
+    samples for Autonomous Vehicle (AV) applications on NVIDIA DRIVE Platforms.
+  why_used: Deep Learning tools and applications for NVIDIA AGX platforms.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - C++
+    - Python
+    - Cuda
+    - CMake
+    - Dockerfile
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - onnx
+    - onnx-graphsurgeon
+    - onnxruntime
+    - onnxsim
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AV-Solutions/dcnv4-trt/src/main.cpp,
+    AV-Solutions/far3d-trt/inference_app/src/main.cpp, AV-Solutions/uniad-trt/inference_app/enqueueV2/src/main.cpp,
+    AV-Solutions/uniad-trt/inference_app/enqueueV3/src/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/DL4AGX/blob/master/README.md
+  path: README.md
+  blob_sha: 1201ee864225883884a317cfaf3435f5c2242c74
+  retrieved: true
+- type: manifest
+  path: AV-Solutions/dcnv4-trt/CMakeLists.txt
+  blob_sha: 9b06b5c5ce3622aeb908bbb85dcc0efdb223e293
+  retrieved: true
+- type: manifest
+  path: AV-Solutions/mtmi/requirements.txt
+  blob_sha: a7616ae6d31191f59de8b56afd5a3df234d32f91
+  retrieved: true
+- type: manifest
+  path: AV-Solutions/petr-trt/dockerfile
+  blob_sha: 9713b7a0f9c2ad5328383fe409342ae5cf297729
+  retrieved: true
+- type: manifest
+  path: AV-Solutions/vad-trt/dockerfile
+  blob_sha: 8b004bd8fd5ab963881c516040ea0ff17b6fd9ec
+  retrieved: true
+- type: manifest
+  path: AV-Solutions/dcnv4-trt/plugins/CMakeLists.txt
+  blob_sha: eee25db69aaed25fde62ef13ae42f9a7859e0a1f
+  retrieved: true
+- type: manifest
+  path: AV-Solutions/far3d-trt/docker/Dockerfile
+  blob_sha: 5727a001ca5d1b8ca2e22703e743a2dc73903ebe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 2239459
+    C++: 853713
+    Python: 777476
+    Cuda: 289501
+    CMake: 36686
+    Dockerfile: 12638
+    C: 453
+- type: Git tree
+  status: captured
+  sha: 4598fb1a529443d0d4beedd2482866328a1f2b9f
+  truncated: false
+- type: source_file
+  path: AV-Solutions/dcnv4-trt/src/main.cpp
+  blob_sha: 899d58678c830cbd2035217d9a83d154684e9c9e
+  retrieved: true
+- type: source_file
+  path: AV-Solutions/far3d-trt/inference_app/src/main.cpp
+  blob_sha: 087d57de6de16aca736c132eef03cd8b3d6ede2b
+  retrieved: true
+- type: source_file
+  path: AV-Solutions/uniad-trt/inference_app/enqueueV2/src/main.cpp
+  blob_sha: c2075a3f01d9a44980574a432c10134c4f697545
+  retrieved: true
+- type: source_file
+  path: AV-Solutions/uniad-trt/inference_app/enqueueV3/src/main.cpp
+  blob_sha: 1fa0571a1ceb68eaa63842efb94d231bf3006445
+  retrieved: true

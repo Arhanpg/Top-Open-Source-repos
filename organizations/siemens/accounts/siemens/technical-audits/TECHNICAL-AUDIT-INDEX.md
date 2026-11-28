@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-11-28T07:15:17+00:00
+Updated: 2026-11-28T21:25:38+00:00
 
 ## Status counts
 
-- evidence_only: 26
+- evidence_only: 29
 
 ## Repository dossiers
 
@@ -13,6 +13,9 @@ Updated: 2026-11-28T07:15:17+00:00
 | agent-router-1451620891 | evidence_only | [agent-router-1451620891.md](agent-router-1451620891.md) | [agent-router-1451620891.yaml](agent-router-1451620891.yaml) |
 | amazon2023-cis-734020906 | evidence_only | [amazon2023-cis-734020906.md](amazon2023-cis-734020906.md) | [amazon2023-cis-734020906.yaml](amazon2023-cis-734020906.yaml) |
 | android-x86-siemens-6140215 | evidence_only | [android-x86-siemens-6140215.md](android-x86-siemens-6140215.md) | [android-x86-siemens-6140215.yaml](android-x86-siemens-6140215.yaml) |
+| androit-external-iproute2-41416555 | evidence_only | [androit-external-iproute2-41416555.md](androit-external-iproute2-41416555.md) | [androit-external-iproute2-41416555.yaml](androit-external-iproute2-41416555.yaml) |
+| androit-shmem-41414269 | evidence_only | [androit-shmem-41414269.md](androit-shmem-41414269.md) | [androit-shmem-41414269.yaml](androit-shmem-41414269.yaml) |
+| angular-407153197 | evidence_only | [angular-407153197.md](angular-407153197.md) | [angular-407153197.yaml](angular-407153197.yaml) |
 | aslanppconnector-10500137 | evidence_only | [aslanppconnector-10500137.md](aslanppconnector-10500137.md) | [aslanppconnector-10500137.yaml](aslanppconnector-10500137.yaml) |
 | azuread-oauth-codeexamples-330718683 | evidence_only | [azuread-oauth-codeexamples-330718683.md](azuread-oauth-codeexamples-330718683.md) | [azuread-oauth-codeexamples-330718683.yaml](azuread-oauth-codeexamples-330718683.yaml) |
 | ctrlppcheck-577744078 | evidence_only | [ctrlppcheck-577744078.md](ctrlppcheck-577744078.md) | [ctrlppcheck-577744078.yaml](ctrlppcheck-577744078.yaml) |

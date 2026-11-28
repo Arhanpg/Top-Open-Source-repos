@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:15:12+00:00'
+evidence_fingerprint: d7bc6ee6d3aa0ba3a44b7486412b7178146303a5c77c7aed1a7333d06dee2ec7
+repository_metadata:
+  company: Siemens
+  account: industrial-edge
+  full_name: industrial-edge/hello-world-at-scale
+  repository_id: 423480515
+  url: https://github.com/industrial-edge/hello-world-at-scale
+  description: This application example shows how to use configuration files and device tags for mass deployment.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-18T10:44:42Z'
+  stars: 3
+  readme_url: https://github.com/industrial-edge/hello-world-at-scale/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 06d27d2d6751d88eff6725c05b774f82a528a017
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 761e7c5ae3a5037c8862e31da2004af90ed93a2a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This application example shows how to use configuration files and device tags for mass demployment.
+  why_used: This application example shows how to use configuration files and device tags for mass deployment.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Installation: This example is based on the Hello World application, you can find how to install it here'
+  - 'Usage: After installing the application, login to the Industrial Edge Device and click on the application icon
+    to open a web page in your browser.'
+  - 'Usage: As we can see, the application looks the same as the original Hello World application.'
+  - 'Usage: We will create new JSON file that will contain our configuration with the following content.'
+  - 'Usage: "title": "Configuration and Device Tags",'
+  - 'Usage: "deviceName": "##$deviceName$##"'
+  - 'Usage: The *##$ip$##* and *##$deviceName$##* indicate placeholders that will be replaced by device tags.'
+  - 'Usage: Let''s now create the device tags. Head over to Industrial Edge Management and open *Edge Devices/My
+    Edge Devices/.../Tags*.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/industrial-edge/hello-world-at-scale/blob/main/README.md
+  path: README.md
+  blob_sha: 06d27d2d6751d88eff6725c05b774f82a528a017
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 1508
+    CSS: 872
+- type: Git tree
+  status: captured
+  sha: 761e7c5ae3a5037c8862e31da2004af90ed93a2a
+  truncated: false

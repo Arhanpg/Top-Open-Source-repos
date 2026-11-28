@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-11-28T07:15:20+00:00
+Updated: 2026-11-28T21:25:38+00:00
 
 ## Status counts
 
-- evidence_only: 26
+- evidence_only: 31
 - insufficient_evidence: 1
 - manual_reviewed: 1
 
@@ -28,6 +28,11 @@ Updated: 2026-11-28T07:15:20+00:00
 | amazon-cloudwatch-agent-operator-673479242 | evidence_only | [amazon-cloudwatch-agent-operator-673479242.md](amazon-cloudwatch-agent-operator-673479242.md) | [amazon-cloudwatch-agent-operator-673479242.yaml](amazon-cloudwatch-agent-operator-673479242.yaml) |
 | amazon-cloudwatch-agent-selinux-942236796 | evidence_only | [amazon-cloudwatch-agent-selinux-942236796.md](amazon-cloudwatch-agent-selinux-942236796.md) | [amazon-cloudwatch-agent-selinux-942236796.yaml](amazon-cloudwatch-agent-selinux-942236796.yaml) |
 | amazon-cloudwatch-agent-test-555027102 | evidence_only | [amazon-cloudwatch-agent-test-555027102.md](amazon-cloudwatch-agent-test-555027102.md) | [amazon-cloudwatch-agent-test-555027102.yaml](amazon-cloudwatch-agent-test-555027102.yaml) |
+| amazon-cloudwatch-logs-for-fluent-bit-184342950 | evidence_only | [amazon-cloudwatch-logs-for-fluent-bit-184342950.md](amazon-cloudwatch-logs-for-fluent-bit-184342950.md) | [amazon-cloudwatch-logs-for-fluent-bit-184342950.yaml](amazon-cloudwatch-logs-for-fluent-bit-184342950.yaml) |
+| amazon-codeguru-jupyterlab-extension-634050366 | evidence_only | [amazon-codeguru-jupyterlab-extension-634050366.md](amazon-codeguru-jupyterlab-extension-634050366.md) | [amazon-codeguru-jupyterlab-extension-634050366.yaml](amazon-codeguru-jupyterlab-extension-634050366.yaml) |
+| amazon-codeguru-profiler-python-agent-319991518 | evidence_only | [amazon-codeguru-profiler-python-agent-319991518.md](amazon-codeguru-profiler-python-agent-319991518.md) | [amazon-codeguru-profiler-python-agent-319991518.yaml](amazon-codeguru-profiler-python-agent-319991518.yaml) |
+| amazon-cognito-dotnet-39026916 | evidence_only | [amazon-cognito-dotnet-39026916.md](amazon-cognito-dotnet-39026916.md) | [amazon-cognito-dotnet-39026916.yaml](amazon-cognito-dotnet-39026916.yaml) |
+| amazon-cognito-identity-js-56260598 | evidence_only | [amazon-cognito-identity-js-56260598.md](amazon-cognito-identity-js-56260598.md) | [amazon-cognito-identity-js-56260598.yaml](amazon-cognito-identity-js-56260598.yaml) |
 | audit-plugin-for-mysql-491703714 | manual_reviewed | [audit-plugin-for-mysql-491703714.md](audit-plugin-for-mysql-491703714.md) | [audit-plugin-for-mysql-491703714.yaml](audit-plugin-for-mysql-491703714.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |

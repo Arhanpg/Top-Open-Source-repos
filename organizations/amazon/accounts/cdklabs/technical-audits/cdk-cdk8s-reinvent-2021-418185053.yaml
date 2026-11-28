@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-28T21:23:05+00:00'
+evidence_fingerprint: 42bbc4aa993b6ee441653aca5ff9f5e6ad8d59870cf964471849f513083856c6
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-cdk8s-reinvent-2021
+  repository_id: 418185053
+  url: https://github.com/cdklabs/cdk-cdk8s-reinvent-2021
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-28T11:58:27Z'
+  stars: 2
+  readme_url: https://github.com/cdklabs/cdk-cdk8s-reinvent-2021/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e077d9fb0673f93fd1e50a983dee0a028e2e7a7f
+  manifest_paths:
+  - Makefile
+  - pom.xml
+  - image/Dockerfile
+  source_files_inspected:
+  - src/main/java/com/myorg/springbootapp/Main.java
+  - src/main/java/com/myorg/springbootdeploy/aws/Main.java
+  - src/main/java/com/myorg/springbootdeploy/k8s/Main.java
+  - src/main/java/com/myorg/springbootapp/GreetController.java
+  repository_tree:
+    status: captured
+    sha: 0a1c48d2ebb8f0cd3c9819f388758656e9cc4b8c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Demo application used to demonstrate the AWS CDK and CDK8s working side by side.
+  why_used: Demo application used to demonstrate the AWS CDK and CDK8s working side by side.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Makefile
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - assertj-core
+    - cdk-cdk8s-reinvent-2021
+    - cdk8s
+    - cdk8s-plus-21
+    - constructs
+    - core
+    - ec2
+    - ecr-assets
+    - eks
+    - exec-maven-plugin
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-jar-plugin
+    - spring-boot-devtools
+    - spring-boot-maven-plugin
+    - spring-boot-starter-test
+    - spring-boot-starter-thymeleaf
+    - spring-boot-starter-web
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/myorg/springbootapp/Main.java,
+    src/main/java/com/myorg/springbootdeploy/aws/Main.java, src/main/java/com/myorg/springbootdeploy/k8s/Main.java,
+    src/main/java/com/myorg/springbootapp/GreetController.java'
+  setup_and_usage:
+  - 'Usage: All operations in this application are invoked via the Makefile, which contains some useful targets.'
+  - 'Usage: - make deploy: Compile and deploy the application.'
+  - 'Usage: - make destroy: Destroy the application.'
+  - 'Usage: - make stack: Synthesize the CloudFormation stack into cdk.out directory.'
+  - 'Usage: - make manifest: Synthesize the Kubernetes manifest into dist directory.'
+  - 'Usage: - make install: Install application dependencies.'
+  - 'Usage: - make run: Run the application locally.'
+  - 'Usage: - make container: Run the application locally inside a container.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-cdk8s-reinvent-2021/blob/main/README.md
+  path: README.md
+  blob_sha: e077d9fb0673f93fd1e50a983dee0a028e2e7a7f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 439948119e4e08c2cdff907f486fed500f4b6e41
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 9a2411e99c90dfac8371751d52b74ae2f6936b67
+  retrieved: true
+- type: manifest
+  path: image/Dockerfile
+  blob_sha: 9bd30e7afc1de0a7a58c41701b36c68fb6fa6db5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 4390
+    Makefile: 790
+    HTML: 296
+    Dockerfile: 109
+- type: Git tree
+  status: captured
+  sha: 0a1c48d2ebb8f0cd3c9819f388758656e9cc4b8c
+  truncated: false
+- type: source_file
+  path: src/main/java/com/myorg/springbootapp/Main.java
+  blob_sha: 65e7851749eb9a7db988bc7c5c9e96ca84a5c836
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/myorg/springbootdeploy/aws/Main.java
+  blob_sha: 1898a7ffcf817e6e1f0158f5801ce19634f6531a
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/myorg/springbootdeploy/k8s/Main.java
+  blob_sha: 703729782ec297db744a8cc4fa8917a549011796
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/myorg/springbootapp/GreetController.java
+  blob_sha: 37426d4dadfe310bbcc259b6fd48b2f652917524
+  retrieved: true
