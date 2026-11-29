@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-connect/amazon-connect-chat-ios/blob/main/README.md)
 - README blob SHA: 29f61ff77c52cbb0b87e6a5ac5e6f08fb8753cf8
+- README bytes captured: 47843
+- README truncated at capture limit: False
 - Repository ID: 777438185
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:38:35+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:41:15+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> * About * Installation Steps * Migrating from 2.x * Getting Started * How to receive messages * Advanced Configuration * Custom Client Implementation * API List * GlobalConfig * GlobalConfig.init * Updating configuration * SDKLogger * ChatSession APIs * ChatSession Events * Classes and Structs * Security * License The Amazon Connect Chat SDK for iOS is a Swift library that gives you the power to easily integrate Amazon Connect Chat directly into your native iOS applications. The Amazon Connect Chat SDK helps handle client side chat logic and back-end communications similar to the Amazon Connect ChatJS Library. The
+> The Amazon Connect Chat Features are a list Swift Package Manager is See CONTRIBUTING for more
 
 ### README headings
 
@@ -59,6 +62,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - ChatSession APIs
 - `ChatSession.configure`
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About
+
+> The Amazon Connect Chat
+
+### Features and capabilities: Features
+
+> Features are a list
+
+### Getting started and usage: Installation Steps
+
+> Swift Package Manager is
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -86,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 6
 - Last updated: 2026-11-03T00:04:45Z
-- Last pushed: 2026-11-12T21:56:06Z
+- Last pushed: 2026-11-25T00:22:37Z
 - Topics: amazon-connect, amazon-connect-chat, ios-sdk, swift
 
 ## Required manual review

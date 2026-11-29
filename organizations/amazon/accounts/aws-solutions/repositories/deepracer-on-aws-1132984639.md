@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-solutions/deepracer-on-aws/blob/main/README.md)
 - README blob SHA: c517623a3e92e32f5859e2ea3e0557776bbd76ff
+- README bytes captured: 30268
+- README truncated at capture limit: False
 - Repository ID: 1132984639
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:12:41+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:43:28+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> DeepRacer on AWS is a solution that allows you to train and evaluate reinforcement learning models in a three-dimensional simulated autonomous-driving environment. The trained model can then be downloaded to a AWS DeepRacer vehicle (a 1/18th scale RC car capable of running inference on a trained AWS DeepRacer model for autonomous driving) so it can drive in a physical environment. You can also submit your model to a virtual race and have its performance ranked against other models in a virtual leaderboard. Deploying this solution with the default parameters deploys the following components in your AWS account. The diagram groups
+> DeepRacer on AWS is cd ./deployment chmod +x Follow the instructions for Deploying this solution with AWS Command Line Interface
 
 ### README headings
 
@@ -55,6 +58,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - Build
 - Deploy
 - Collection of Operational Metrics
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> DeepRacer on AWS is
+
+### Features and capabilities: After introducing changes, run the unit tests to make sure the customizations don't break existing functionality
+
+> cd ./deployment chmod +x
+
+### Getting started and usage: Install Java
+
+> Follow the instructions for
+
+### Architecture and design: Architecture
+
+> Deploying this solution with
+
+### Technology and requirements: Prerequisites
+
+> AWS Command Line Interface
 
 ## GitHub language statistics
 
@@ -94,7 +121,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 29
 - Forks at capture: 8
 - Last updated: 2026-11-10T15:16:44Z
-- Last pushed: 2026-11-19T16:32:50Z
+- Last pushed: 2026-11-24T15:50:20Z
 - Topics: Not supplied
 
 ## Required manual review

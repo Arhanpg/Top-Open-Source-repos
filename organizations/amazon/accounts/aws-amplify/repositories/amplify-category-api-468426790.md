@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-amplify/amplify-category-api/blob/main/Readme.md)
 - README blob SHA: d6df3385cfda7dd216a53e3ac92811f0269f1a27
+- README bytes captured: 3131
+- README truncated at capture limit: False
 - Repository ID: 468426790
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:39:55+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:05:32+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This next generation of Amplify’s backend building experience lets you author your frontend and backend definition completely with TypeScript, a file convention, and Git branch-based environments. To learn more, visit AWS Amplify Gen 2. This repo manages the data within Amplify. Data is responsible for managing graphql build and transformation processes, generating resources to deploy into your cloud stack in order to compute and store data for your graphql and REST endpoints, and providing inputs to codegen processes for use later in your end application. To get started with Amplify Gen 2, visit AWS Amplify Gen 2 Quickstart. npm create
+> To get started with If you discover a
 
 ### README headings
 
@@ -37,6 +40,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Community
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Quickstart
+
+> To get started with
+
+### Limitations and security: Security
+
+> If you discover a
 
 ## GitHub language statistics
 
@@ -73,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 95
 - Forks at capture: 96
 - Last updated: 2026-11-12T15:43:31Z
-- Last pushed: 2026-11-23T02:53:36Z
+- Last pushed: 2026-11-24T16:51:37Z
 - Topics: api, aws, aws-amplify, aws-appsync, fullstack, graphql, mobile-development, sql, web-development
 
 ## Required manual review

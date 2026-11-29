@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: unavailable
 - Unavailable reason: GitHub returned 404 for a README
-- Captured: 2026-11-24T10:05:15+00:00
+- Captured: 2026-11-29T13:51:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -45,9 +45,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HTML | 4,597,138 |
-| CSS | 14,792 |
-| JavaScript | 2,533 |
+| HTML | 2,288,075 |
+| CSS | 9,346 |
+| JavaScript | 1,212 |
 
 ## Build and dependency manifest paths
 
@@ -67,7 +67,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 1
 - Last updated: 2026-11-09T17:17:13Z
-- Last pushed: 2026-11-23T13:57:24Z
+- Last pushed: 2026-11-25T18:07:43Z
 - Topics: Not supplied
 
 ## Required manual review

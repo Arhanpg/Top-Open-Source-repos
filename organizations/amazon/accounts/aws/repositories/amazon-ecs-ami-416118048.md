@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-ecs-ami/blob/main/README.md)
 - README blob SHA: dda3a8406a1af59e2c585085bbaecea30124b711
+- README bytes captured: 5408
+- README truncated at capture limit: False
 - Repository ID: 416118048
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:25:20+00:00
+- Captured: 2026-11-29T12:05:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This is a packer recipe for creating an ECS-optimized AMI. It will create a private AMI in whatever account you are running it in. 1. Setup AWS cli credentials. 2. Make the recipe that you want, REGION must be specified. Options are: al2, al2arm, al2gpu, al2keplergpu, al2inf, al2kernel5dot10, al2kernel5dot10arm, al2kernel5dot10gpu, al2kernel5dot10inf, al2023, al2023arm, al2023neu, al2023gpu. REGION=us-west-2 make al2023 **NOTE**: `al2keplergpu` is a build recipe that this package supports to build ECS-Optimized GPU AMIs for instances with GPUs with Kepler architecture (such as P2 type instances). ECS-Optimized GPU AMIs for this target are not officially built and published. This recipe allows
+> The ECS logs collector See CONTRIBUTING for more
 
 ### README headings
 
@@ -44,6 +46,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Memory Overcommit Fix for g6f.large instance type
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation Details
+
+> The ECS logs collector
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -71,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 240
-- Forks at capture: 67
+- Forks at capture: 66
 - Last updated: 2026-11-19T23:55:53Z
-- Last pushed: 2026-11-23T18:16:04Z
+- Last pushed: 2026-11-26T02:58:32Z
 - Topics: Not supplied
 
 ## Required manual review

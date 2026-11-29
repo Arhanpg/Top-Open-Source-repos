@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/BrowserSkill/blob/main/README.md)
 - README blob SHA: 569200c9d68c4150263cdf6cf90c79a7025025d7
+- README bytes captured: 38753
+- README truncated at capture limit: False
 - Repository ID: 1276665883
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:35:23+00:00
+- Captured: 2026-11-29T11:29:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Turn the browser you already use into a workspace for your AI agent. English · <a href="README.zh-CN.md">中文</a><br /> **BrowserSkill connects your AI agent to Chrome or Microsoft Edge, using your existing logins.** Give it a task to read, click, fill, or investigate. Work stays visible in a separate **Agent Window**, and you can take over when needed. Existing tabs can be explicitly borrowed and returned when the task ends. https://github.com/user-attachments/assets/6111d978-baa6-4a76-92c4-4f51d47ae617 Click the cover to expand the video · <a href="docs/assets/demo/browserskill-demo-en.mp4">Download MP4</a><br /> Real browser actions on a local demo workspace, recorded from main. Qoder, Qoder CN, and DeepSeek Harness are
+> For local automation, you
 
 ### README headings
 
@@ -55,17 +57,25 @@ This is repository-owner metadata, not an independently verified technical summa
 - License
 - Reading dynamic pages (unreleased, protocol 1.9)
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Quick Start
+
+> For local automation, you
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 8,404,063 |
-| Rust | 4,626,967 |
-| JavaScript | 503,434 |
+| TypeScript | 8,451,714 |
+| Rust | 4,680,651 |
+| JavaScript | 507,366 |
 | HTML | 245,338 |
-| Python | 214,779 |
+| Python | 221,986 |
 | PowerShell | 42,990 |
 | CSS | 12,207 |
 | Shell | 6,059 |
@@ -90,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 10684
-- Forks at capture: 778
-- Last updated: 2026-11-23T17:41:00Z
-- Last pushed: 2026-11-23T09:22:28Z
+- Stars at capture: 10789
+- Forks at capture: 793
+- Last updated: 2026-11-29T07:48:32Z
+- Last pushed: 2026-11-28T05:54:19Z
 - Topics: agent, browser-use, dsh-plugin
 
 ## Required manual review

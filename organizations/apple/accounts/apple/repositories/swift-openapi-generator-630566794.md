@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T22:53:49+00:00
+- Captured: 2026-11-29T13:03:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2010
-- Forks at capture: 199
-- Last updated: 2026-11-23T08:41:45Z
-- Last pushed: 2026-11-23T13:33:24Z
+- Stars at capture: 2015
+- Forks at capture: 198
+- Last updated: 2026-11-29T06:25:46Z
+- Last pushed: 2026-11-25T09:37:26Z
 - Topics: ios-swift, openapi, plugin, server-side-swift, swift, swiftpm
 
 ## Required manual review

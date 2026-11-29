@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/model-checking/kani-vscode-extension/blob/main/README.md)
 - README blob SHA: 3f742d204aa377e6ade831a0fd17a93b6881b1c1
+- README bytes captured: 3482
+- README truncated at capture limit: False
 - Repository ID: 550298157
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:37:42+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:55:52+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A Visual Studio Code extension that allows users to run and debug their Kani Rust Verifier harnesses in VS Code. 1. Open a Rust package in Visual Studio Code. 2. Navigate to the testing panel and expand on the Kani harness tree view where the harnesses are shown. 3. Click on the play button beside the harness or the filename or the crate to run Kani on the respective test case. Check user guide for more detailed information. - Automatically indexes and shows Kani harnesses in a tree view. - One-click button for verifying Kani harnesses. - Generate counterexamples as
+> Automatically indexes and shows 1. Open a Rust Visual Studio Code 1.50 See SECURITY for more
 
 ### README headings
 
@@ -38,6 +41,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - License
 - Code of conduct
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Features
+
+> Automatically indexes and shows
+
+### Getting started and usage: Usage
+
+> 1. Open a Rust
+
+### Technology and requirements: Requirements
+
+> Visual Studio Code 1.50
+
+### Limitations and security: Security
+
+> See SECURITY for more
 
 ## GitHub language statistics
 
@@ -72,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 23
 - Forks at capture: 13
 - Last updated: 2026-11-12T16:01:11Z
-- Last pushed: 2026-11-21T15:02:17Z
+- Last pushed: 2026-11-24T23:13:38Z
 - Topics: Not supplied
 
 ## Required manual review

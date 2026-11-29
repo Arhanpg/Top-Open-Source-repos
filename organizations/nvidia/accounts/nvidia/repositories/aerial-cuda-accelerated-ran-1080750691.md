@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/aerial-cuda-accelerated-ran/blob/main/README.md)
 - README blob SHA: 90fb25426cb06b6e45e0261b6a3b353e85a75d21
+- README bytes captured: 4612
+- README truncated at capture limit: False
 - Repository ID: 1080750691
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:26:28+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:58:20+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> NVIDIA Aerial™ CUDA-Accelerated RAN is a part of NVIDIA AI Aerial™, a portfolio of accelerated computing platforms, software and tools to build, train, simulate, and deploy AI-native wireless networks. Documentation for AI Aerial™ can be found here. The following AI Aerial™ software is available as open source: - NVIDIA Aerial™ CUDA-Accelerated RAN (this repository) - NVIDIA Aerial™ Framework - NVIDIA Aerial™ Omniverse Digital Twin (client) - NVIDIA AI Aerial™ Sample Applications Updates on new software releases, NVIDIA 6G events and technical training for AI Aerial™ are available via the NVIDIA 6G Developer Program. The **Aerial CUDA-Accelerated RAN** SDK includes: -
+> NVIDIA Aerial™ CUDA-Accelerated RAN Vulnerability disclosure: SECURITY.md **Do
 
 ### README headings
 
@@ -44,21 +47,33 @@ This is repository-owner metadata, not an independently verified technical summa
 - License
 - Citation
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> NVIDIA Aerial™ CUDA-Accelerated RAN
+
+### Limitations and security: Security
+
+> Vulnerability disclosure: SECURITY.md **Do
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C++ | 31,380,228 |
+| C++ | 31,406,837 |
 | HTML | 16,678,113 |
-| Cuda | 14,314,888 |
+| Cuda | 14,316,052 |
 | MATLAB | 5,877,541 |
-| C | 4,476,685 |
-| Python | 4,371,643 |
-| Shell | 1,064,451 |
+| C | 4,477,066 |
+| Python | 4,372,194 |
+| Shell | 1,066,338 |
 | CMake | 552,029 |
-| Jupyter Notebook | 237,139 |
+| Jupyter Notebook | 237,261 |
 | Makefile | 13,306 |
 | Dockerfile | 1,365 |
 
@@ -82,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 464
-- Forks at capture: 153
-- Last updated: 2026-11-23T12:21:07Z
-- Last pushed: 2026-09-16T15:52:24Z
+- Stars at capture: 465
+- Forks at capture: 155
+- Last updated: 2026-11-24T19:13:44Z
+- Last pushed: 2026-11-24T22:13:05Z
 - Topics: Not supplied
 
 ## Required manual review

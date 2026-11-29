@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/android-libraries/blob/main/README.md)
 - README blob SHA: 51820fa5d3aac2007be5b680baf73e83d1212303
+- README bytes captured: 4206
+- README truncated at capture limit: False
 - Repository ID: 222508781
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:22:12+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:09:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Microsoft creates and maintains .NET for Android bindings for many of Google's Java/Kotlin Android libraries and their required third-party dependency libraries, such as: - AndroidX (Google Release Notes) - Google Play Services (Google Release Notes) - Firebase (Google Release Notes) - ML Kit (Google Release Notes) Note that support for Xamarin.Android ended on May 1st, 2024. New versions of these packages will only support .NET for Android. - This repository binds over 600 Android libraries that are published to NuGet.org. The full package list can be found in config.json. - Most Google Java/Kotlin artifacts and some dependencies come from Google's
+> Microsoft creates and maintains .NET for Android bindings for many of Google's Java/Kotlin Android libraries and their required third-party dependency libraries, such as: AndroidX (Google
 
 ### README headings
 
@@ -36,6 +39,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Building
 - Contribution Guidelines
 - .NET Foundation
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Third Party Library Bindings for .NET for Android
+
+> Microsoft creates and maintains .NET for Android bindings for many of Google's Java/Kotlin Android libraries and their required third-party dependency libraries, such as: AndroidX (Google
 
 ## GitHub language statistics
 
@@ -75,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 319
 - Forks at capture: 74
 - Last updated: 2026-11-22T20:39:07Z
-- Last pushed: 2026-11-23T18:22:55Z
+- Last pushed: 2026-11-24T21:30:43Z
 - Topics: android, androidx, dotnet, firebase, google-play-services, maui, mlkit
 
 ## Required manual review

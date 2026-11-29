@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T04:09:47+00:00
+- Captured: 2026-11-29T11:42:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 6
 - Last updated: 2026-10-29T20:24:17Z
-- Last pushed: 2026-10-30T21:10:23Z
+- Last pushed: 2026-11-24T06:04:43Z
 - Topics: diffusion-models, lda, machine-learning, natural-language-processing, nlp, sentence-embeddings, t5, text-embedding, text-embeddings, text-generation, topic, topic-modeling, topic-models, transformers
 
 ## Required manual review

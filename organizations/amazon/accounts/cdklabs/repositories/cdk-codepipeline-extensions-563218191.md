@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-codepipeline-extensions/blob/main/README.md)
 - README blob SHA: cfe9e3971e6fb16a15681a317557a617dbc4eb13
+- README bytes captured: 292
+- README truncated at capture limit: False
 - Repository ID: 563218191
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:31:17+00:00
+- Captured: 2026-11-29T12:47:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This project is for use in the workshop DOP 402: Get better at building AWS CDK constructs. See CONTRIBUTING for more information. This project is licensed under the Apache-2.0 License.
+> See CONTRIBUTING for more
 
 ### README headings
 
 - CDK CodePipeline Extensions
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -60,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 1
 - Last updated: 2026-11-09T23:29:01Z
-- Last pushed: 2026-11-23T00:20:14Z
+- Last pushed: 2026-11-23T22:22:50Z
 - Topics: Not supplied
 
 ## Required manual review

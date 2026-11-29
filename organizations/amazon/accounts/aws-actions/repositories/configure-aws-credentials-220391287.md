@@ -6,7 +6,9 @@
 - Repository: [aws-actions/configure-aws-credentials](https://github.com/aws-actions/configure-aws-credentials)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-actions/configure-aws-credentials/blob/main/README.md)
-- README blob SHA: 6dfeb15c9c439ddba1aa54362e43005eb4429b3a
+- README blob SHA: cf509270d5114a0fa95b60a5d037dbe7e4b128ef
+- README bytes captured: 50192
+- README truncated at capture limit: False
 - Repository ID: 220391287
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:12:46+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:04:59+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Authenticate to AWS in GitHub Actions (and others)! Works especially well with 1. Create an IAM Identity Provider in your AWS account for GitHub OIDC. (See 2. Create an IAM Role in your AWS account with a trust policy that allows GitHub Actions to assume it. (Expand the sections below) <details> { "Version": "2012-10-17", "Statement": [ { "Effect": "Allow", "Principal": { "Federated": "arn:aws:iam::<AWS_ACCOUNT_ID>:oidc-provider/token.actions.githubusercontent.com" }, "Action": "sts:AssumeRoleWithWebIdentity", "Condition": { "StringEquals": { "token.actions.githubusercontent.com:aud": "sts.amazonaws.com", "token.actions.githubusercontent.com:sub": "repo:<GITHUB_ORG>@<ORG_ID>/<GITHUB_REPOSITORY>@<REPO_ID>:ref:refs/heads/<GITHUB_BRANCH>" } } } ] } Note: The value of the `sub` claim may be different depending on the workflow and the environment in which it's running.
+> For further information on 1. Create an IAM Use temporary credentials when
 
 ### README headings
 
@@ -59,13 +62,29 @@ This is repository-owner metadata, not an independently verified technical summa
 - Inspecting the token
 - Further information about OIDC
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Further information about OIDC
+
+> For further information on
+
+### Getting started and usage: Quick Start (OIDC, recommended)
+
+> 1. Create an IAM
+
+### Limitations and security: Security Recommendations
+
+> Use temporary credentials when
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 199,743 |
+| TypeScript | 206,334 |
 | JavaScript | 54 |
 
 ## Build and dependency manifest paths
@@ -83,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3031
+- Stars at capture: 3033
 - Forks at capture: 583
-- Last updated: 2026-11-22T17:23:08Z
-- Last pushed: 2026-11-17T03:44:04Z
+- Last updated: 2026-11-28T15:34:39Z
+- Last pushed: 2026-11-25T18:22:34Z
 - Topics: Not supplied
 
 ## Required manual review

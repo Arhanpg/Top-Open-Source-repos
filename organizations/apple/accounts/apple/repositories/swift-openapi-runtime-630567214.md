@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T22:58:01+00:00
+- Captured: 2026-11-29T13:06:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 272
+- Stars at capture: 276
 - Forks at capture: 79
-- Last updated: 2026-11-10T15:55:11Z
-- Last pushed: 2026-11-23T08:09:29Z
+- Last updated: 2026-11-29T06:21:21Z
+- Last pushed: 2026-11-27T08:16:29Z
 - Topics: middleware, openapi, swift, transport
 
 ## Required manual review

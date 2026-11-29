@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-actions/amazon-ecr-login/blob/main/README.md)
 - README blob SHA: 8b5737e3bc742da6c0dae046941b8c748ab1d96a
+- README bytes captured: 16859
+- README truncated at capture limit: False
 - Repository ID: 220389860
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:33:15+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:42:04+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Logs in the local Docker client to one or more Amazon ECR Private registries or an Amazon ECR Public registry. **Table of Contents** - New v2 Release - Example of Usage - Building and pushing an image - Using an image as a service - Credentials - AWS credentials - ECR Private token type - Docker credentials - Self-Hosted Runners - Proxy configuration - Permissions - ECR Private - ECR Public - Troubleshooting - License Summary - Security Disclosures In the new major version for this action, the default value of the `mask-password` input has changed from `false` to `true`.
+> This code is made name: Checkout repo uses: If you would like
 
 ### README headings
 
@@ -55,6 +58,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - License Summary
 - Security Disclosures
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: License Summary
+
+> This code is made
+
+### Getting started and usage: Before each of the following examples, make sure to include the following:
+
+> name: Checkout repo uses:
+
+### Limitations and security: Security Disclosures
+
+> If you would like
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -83,7 +102,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1063
 - Forks at capture: 211
 - Last updated: 2026-11-19T21:35:43Z
-- Last pushed: 2026-11-18T00:11:18Z
+- Last pushed: 2026-11-25T00:34:34Z
 - Topics: Not supplied
 
 ## Required manual review

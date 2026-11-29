@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:23:27+00:00
+- Generated: 2026-11-29T14:45:48+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Rust, Go, Shell, Makefile, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: amazon-ecs-cni-plugins, amazon-ssm-agent, amazon-vpc-cni-plugins, aws-iam-authenticator, aws-otel-collector, aws-signer-notation-plugin, aws-signing-helper, bash, binutils, chrony, cni, cni-plugins, conntrack-tools, containerd-1_7, containerd-2_2, containerd-2_3, coreutils, cri-tools, dbus-broker, docker-cli-25, docker-cli-29, docker-engine-25, docker-engine-29, docker-init, dranet, e2fsprogs, early-boot-config, ecr-credential-helper, ecr-credential-provider-1_31, ecr-credential-provider-1_32, ecr-credential-provider-1_33, ecr-credential-provider-1_34, ecr-credential-provider-1_35, ecr-credential-provider-1_36, ecr-credential-provider-1_37, ecs-agent, ecs-gpu-init, erofs-utils, ethtool, filesystem, findutils, glibc, grep, host-ctr, hwloc, iproute, iptables, iputils, kexec-tools, keyutils, kmod, kubernetes-1_31, kubernetes-1_32, kubernetes-1_33, kubernetes-1_34, kubernetes-1_35, kubernetes-1_36, kubernetes-1_37, libacl, libaio, libattr, libaudit, libbpf, libcap, libcrypto, libcryptsetup, libdevmapper, libelf, libffi, libgcc, libglib, libinih, libisal, libjansson, libjson-c, libmnl, libncurses, libnetfilter_conntrack, libnetfilter_cthelper, libnetfilter_cttimeout, libnetfilter_queue, libnfnetlink, libnftnl, libnl, libnvidia-container, libnvme, libpcre, libpopt, libseccomp, libselinux, libsemanage, libsepol, libstd-rust, libtirpc, libtss2, liburcu, libxcrypt, libz, libzstd, login
 - Build/package tools: Cargo manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cargo.toml, Makefile, sources/Cargo.toml, kits/bottlerocket-core-kit/Cargo.toml, packages/amazon-ecs-cni-plugins/Cargo.toml, packages/amazon-ssm-agent/Cargo.toml
 - Sampled source files: sources/api/apiclient/src/lib.rs, sources/api/apiclient/src/main.rs, sources/api/apiserver/src/lib.rs, sources/api/apiserver/src/server/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: 4eff2f737ece95a9f1856523f6ac367a6caca65824cdddb7222fea686af39c17
+- Evidence fingerprint: 49e73cc9098f652d1a35e9b4da9515d4e2c3a3e4e7e20d0617d952d249d8d64e
 
 ## Unverified / unknown
 

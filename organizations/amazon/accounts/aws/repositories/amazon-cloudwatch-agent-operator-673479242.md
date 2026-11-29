@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-cloudwatch-agent-operator/blob/main/README.md)
 - README blob SHA: 706926de2d5502561b708075bbf375887ef9acc0
+- README bytes captured: 4257
+- README truncated at capture limit: False
 - Repository ID: 673479242
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:02:00+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:43:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Amazon CloudWatch Agent Operator is software developed to manage the CloudWatch Agent on kubernetes. Supported Languages: - Java - Python - .NET - NodeJS This repo is based off of the OpenTelemetry Operator - Image can be built using `make container` - Deploy kubernetes objects to your cluster `make deploy` 1. Have an existing kubernetes cluster, such as minikube 2. Install cert-manager on your cluster kubectl apply -f https://github.com/cert-manager/cert-manager/releases/download/v1.12.0/cert-manager.yaml 1. Set a shortcut for kubectl for the operator namespace kubectl config set-context --current --namespace=amazon-cloudwatch 2. Look at all resources created kubectl get all 3. Look at the manager pod
+> 1. Set a shortcut See CONTRIBUTING for more
 
 ### README headings
 
@@ -36,13 +39,25 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Getting started
+
+> 1. Set a shortcut
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,866,863 |
+| Go | 1,871,789 |
 | Makefile | 12,764 |
 | Shell | 5,651 |
 | HCL | 5,648 |
@@ -69,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 33
 - Forks at capture: 45
 - Last updated: 2026-11-12T12:42:25Z
-- Last pushed: 2026-11-17T14:07:52Z
+- Last pushed: 2026-11-27T18:27:47Z
 - Topics: Not supplied
 
 ## Required manual review

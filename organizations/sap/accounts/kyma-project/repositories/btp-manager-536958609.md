@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/kyma-project/btp-manager/blob/main/README.md)
 - README blob SHA: 940ef642df2b689e9a4c149750b248277abd8064
+- README bytes captured: 4407
+- README truncated at capture limit: False
 - Repository ID: 536958609
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:37:11+00:00
+- Captured: 2026-11-29T11:11:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> BTP Manager is an operator for the SAP BTP service operator based on the Kubebuilder framework. It extends Kubernetes API by providing BtpOperator CustomResourceDefinition (CRD), which allows you to manage the SAP BTP service operator resource through custom resource (CR). BTP Manager and the SAP BTP service operator constitute the SAP BTP Operator module. To enable the SAP BTP Operator module from the latest release, you must install BTP Manager. For installation instructions, see Install the SAP BTP Operator module. Use SAP BTP Operator to create SAP BTP services in your Kyma cluster. To find out how to do it,
+> BTP Manager is an To enable the SAP
 
 ### README headings
 
@@ -38,6 +40,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> BTP Manager is an
+
+### Getting started and usage: Installation
+
+> To enable the SAP
 
 ## GitHub language statistics
 
@@ -75,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 25
 - Last updated: 2026-11-12T07:16:14Z
-- Last pushed: 2026-11-20T20:22:05Z
+- Last pushed: 2026-11-24T03:44:00Z
 - Topics: Not supplied
 
 ## Required manual review

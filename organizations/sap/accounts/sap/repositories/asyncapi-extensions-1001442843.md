@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/asyncapi-extensions/blob/main/README.md)
 - README blob SHA: 170d85f0b63f77ba2482505bef326df0363526d9
+- README bytes captured: 58994
+- README truncated at capture limit: False
 - Repository ID: 1001442843
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:35:41+00:00
+- Captured: 2026-11-29T12:29:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The document describes events that comply with the _CloudEvents specification for SAP ecosystem_ and additional SAP-specific extensions. The goal of these extensions is to describe a standardized event catalog format that enables a central and uniform event publication and event discovery. It is used to publish content on SAP Business Accelerator Hub. These extensions are based on the AsyncAPI Specification 2.0.0. Every document following the schema defined in this document is also a valid AsyncAPI 2.0 document. It is RECOMMENDED to first get familiar with AsyncAPI 2.0.0. - Notational Conventions - Terminology - Specification - AsyncAPI Object - `asyncapi` -
+> The description is displayed A simplified example can The components field is Event catalog documents MUST
 
 ### README headings
 
@@ -60,6 +62,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - `messages`
 - `schemas`
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: `description`
+
+> The description is displayed
+
+### Getting started and usage: Examples
+
+> A simplified example can
+
+### Architecture and design: `components`
+
+> The components field is
+
+### Limitations and security: Event Catalog Compatibility, Versioning and Lifecycle
+
+> Event catalog documents MUST
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -86,7 +108,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 3
 - Last updated: 2026-10-26T22:29:24Z
-- Last pushed: 2026-11-23T16:45:42Z
+- Last pushed: 2026-11-26T13:45:35Z
 - Topics: Not supplied
 
 ## Required manual review

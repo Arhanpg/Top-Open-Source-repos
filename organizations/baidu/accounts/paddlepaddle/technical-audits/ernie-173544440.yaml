@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:24:55+00:00'
-evidence_fingerprint: 88a6545395861154ecc7eaf2d25de5fbae63b90eff1966064ac148a36d1d9cce
+generated_at: '2026-11-29T14:47:16+00:00'
+evidence_fingerprint: e42357e7c8bb44027f16b6027de3a0a7690266da475c7a196157bb69d89ba74f
 repository_metadata:
   company: Baidu
   account: PaddlePaddle
@@ -70,7 +70,12 @@ analysis:
     evidence:
     - README.md#Highlights
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    - Makefile
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - decord
@@ -127,7 +132,12 @@ evidence_sources:
   blob_sha: 9199c95104324e418d7635411f89cda3a4b5f0dd
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 2724762
+    Jupyter Notebook: 1750314
+    Shell: 9551
+    Makefile: 2074
+    Dockerfile: 537
 - type: Git tree
   status: captured
   sha: 4e9c9bf0c296be9b4ddbf03e188ffcd265220201

@@ -421,26 +421,152 @@
         "bottlerocket"
       ],
       "last_seen_scan_id": "2026-11-29T09:10:57+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/bottlerocket-os/bottlerocket-core-kit/blob/develop/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "1f3ef5b98b6c7c69069deb0adfdf68be41da4616",
+      "readme_excerpt": "This is the core kit for Bottlerocket. It includes many common dependencies for downstream package and variant builds.",
+      "readme_headings": [
+        "Bottlerocket Core Kit",
+        "Contents",
+        "Availability",
+        "Development"
+      ],
+      "languages_bytes": {
+        "Rust": 2388182,
+        "Go": 72492,
+        "Shell": 17581,
+        "Makefile": 1924,
+        "JavaScript": 1893
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "Cargo.toml",
+          "sha": "3b51702903c87ab4e9e71b78955252a610e00203",
+          "size": 3458,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Makefile",
+          "sha": "a5a371389cabcc565b88610ff8093e0f38e0125c",
+          "size": 1924,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "sources/Cargo.toml",
+          "sha": "92400d59032abdaff2f5504ce2d1c7373c823046",
+          "size": 7336,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "kits/bottlerocket-core-kit/Cargo.toml",
+          "sha": "ef540bcf0566820ee8cd2a0f5be060c2657e984e",
+          "size": 7382,
+          "content_status": "captured",
+          "dependency_hints": [
+            "amazon-ecs-cni-plugins",
+            "amazon-ssm-agent",
+            "amazon-vpc-cni-plugins",
+            "aws-iam-authenticator",
+            "aws-otel-collector",
+            "aws-signer-notation-plugin",
+            "aws-signing-helper",
+            "bash",
+            "binutils",
+            "chrony",
+            "cni",
+            "cni-plugins",
+            "conntrack-tools",
+            "containerd-1_7",
+            "containerd-2_2",
+            "containerd-2_3",
+            "coreutils",
+            "cri-tools",
+            "dbus-broker",
+            "docker-cli-25",
+            "docker-cli-29",
+            "docker-engine-25",
+            "docker-engine-29",
+            "docker-init",
+            "dranet",
+            "e2fsprogs",
+            "early-boot-config",
+            "ecr-credential-helper",
+            "ecr-credential-provider-1_31",
+            "ecr-credential-provider-1_32",
+            "ecr-credential-provider-1_33",
+            "ecr-credential-provider-1_34",
+            "ecr-credential-provider-1_35",
+            "ecr-credential-provider-1_36",
+            "ecr-credential-provider-1_37",
+            "ecs-agent",
+            "ecs-gpu-init",
+            "erofs-utils",
+            "ethtool",
+            "filesystem",
+            "findutils",
+            "glibc",
+            "grep",
+            "host-ctr",
+            "hwloc",
+            "iproute",
+            "iptables",
+            "iputils",
+            "kexec-tools",
+            "keyutils",
+            "kmod",
+            "kubernetes-1_31",
+            "kubernetes-1_32",
+            "kubernetes-1_33",
+            "kubernetes-1_34",
+            "kubernetes-1_35",
+            "kubernetes-1_36",
+            "kubernetes-1_37",
+            "libacl",
+            "libaio"
+          ]
+        },
+        {
+          "path": "packages/amazon-ecs-cni-plugins/Cargo.toml",
+          "sha": "d7ce9e1408d5c7d95236c196d43301da273374b4",
+          "size": 935,
+          "content_status": "captured",
+          "dependency_hints": [
+            "glibc"
+          ]
+        },
+        {
+          "path": "packages/amazon-ssm-agent/Cargo.toml",
+          "sha": "a9424d28a56ce2193f4b215983ac451f74c6f66d",
+          "size": 585,
+          "content_status": "captured",
+          "dependency_hints": [
+            "glibc"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T19:36:00+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-11-29T10:44:16+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Bottlerocket Core Kit",
+          "excerpt": "This is the core kit for Bottlerocket. It includes many common dependencies for downstream package and variant builds."
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 775,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "bottlerocket-os/bottlerocket-ecs-updater": {
       "id": 322691393,
@@ -556,26 +682,113 @@
       "open_issues": 14,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:10:57+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/bottlerocket-os/bottlerocket-kernel-kit/blob/develop/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "1dd81f483fca49a64e86865df22bf80abd2e7aec",
+      "readme_excerpt": "This is the kernel kit for Bottlerocket. It includes Linux kernels and dependencies for downstream package and variant builds.",
+      "readme_headings": [
+        "Bottlerocket Kernel Kit",
+        "Contents",
+        "Availability",
+        "Development"
+      ],
+      "languages_bytes": {
+        "Shell": 39336,
+        "Rust": 35864,
+        "Makefile": 1920,
+        "JavaScript": 1895
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "Cargo.toml",
+          "sha": "cf277f46a26d8c2c1300123e6ec63243e21649e7",
+          "size": 852,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Makefile",
+          "sha": "7be6bc72a61010da06bfc8f427e2eff78e444695",
+          "size": 1920,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "sources/Cargo.toml",
+          "sha": "1ae2754983e2b3e8c46e38173d7fcc7076f92b47",
+          "size": 378,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "kits/bottlerocket-kernel-kit/Cargo.toml",
+          "sha": "48c70bd03621b9830cc33792acd0942ed6669f13",
+          "size": 1677,
+          "content_status": "captured",
+          "dependency_hints": [
+            "grub",
+            "kernel-6_1",
+            "kernel-6_12",
+            "kernel-6_18",
+            "kernel-6_18-microvm",
+            "kernel-6_18-shared-configs",
+            "kernel-next",
+            "kmod-6_1-efa",
+            "kmod-6_1-nvidia-r580",
+            "kmod-6_1-nvidia-r595",
+            "kmod-6_12-efa",
+            "kmod-6_12-nvidia-r580",
+            "kmod-6_12-nvidia-r595",
+            "kmod-6_18-efa",
+            "kmod-6_18-nvidia-r580",
+            "kmod-6_18-nvidia-r595",
+            "kmod-next-efa",
+            "kmod-next-nvidia-r620",
+            "libkcapi",
+            "linux-firmware",
+            "microcode",
+            "nvidia-migmanager",
+            "nvlsm",
+            "shim"
+          ]
+        },
+        {
+          "path": "packages/grub/Cargo.toml",
+          "sha": "ee12a695e575b684268958c902e3fa120e1ae07e",
+          "size": 495,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "packages/kernel-6.1/Cargo.toml",
+          "sha": "eb54698a25dd4525df6669acb24017c6c735793d",
+          "size": 1318,
+          "content_status": "captured",
+          "dependency_hints": [
+            "microcode"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T19:36:05+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-11-29T10:55:04+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Bottlerocket Kernel Kit",
+          "excerpt": "This is the kernel kit for Bottlerocket. It includes Linux kernels and dependencies for downstream package and variant builds."
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 715,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "bottlerocket-os/bottlerocket-project-website": {
       "id": 525824226,
@@ -598,26 +811,87 @@
       "open_issues": 38,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:10:57+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/bottlerocket-os/bottlerocket-project-website/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "67571434d4f9da514ef2142b614cfd15f1753f74",
+      "readme_excerpt": "Site templates, source code, Hugo is available for See CONTRIBUTING for more",
+      "readme_headings": [
+        "Bottlerocket Project Website",
+        "Contributing",
+        "Rendering Locally",
+        "Rendering",
+        "To render everything, including draft posts",
+        "To render the site as it will appear when being published",
+        "Hugo Installation",
+        "Security",
+        "License Summary"
+      ],
+      "languages_bytes": {
+        "HTML": 112142,
+        "SCSS": 30713,
+        "Shell": 16626,
+        "Makefile": 551
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "67b750a5ac383d29a93a1c0eca99da5254492a00",
+          "size": 174,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/google/docsy",
+            "github.com/google/docsy/dependencies"
+          ]
+        },
+        {
+          "path": "Makefile",
+          "sha": "d8a0246545a4c34a1bae9efee25285ab685f4d18",
+          "size": 551,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "package.json",
+          "sha": "3e70e7c3ab53a60b70cca307b625d502673becd9",
+          "size": 141,
+          "content_status": "captured",
+          "dependency_hints": [
+            "autoprefixer",
+            "postcss",
+            "postcss-cli"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T19:36:08+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-11-29T11:07:17+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "License Summary",
+          "excerpt": "Site templates, source code,"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Hugo Installation",
+          "excerpt": "Hugo is available for"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 1839,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "bottlerocket-os/bottlerocket-sdk": {
       "id": 240619521,
@@ -640,26 +914,162 @@
       "open_issues": 14,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:10:57+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/bottlerocket-os/bottlerocket-sdk/blob/develop/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "2a8eaa1262a9c3227826b7d6d119473474465d4d",
+      "readme_excerpt": "This is the SDK for Bottlerocket. It provides the base layer used by package and variant builds.",
+      "readme_headings": [
+        "Bottlerocket SDK",
+        "Contents",
+        "Availability",
+        "Development"
+      ],
+      "languages_bytes": {
+        "Go": 212075,
+        "Dockerfile": 38209,
+        "Shell": 29827,
+        "Rust": 29250,
+        "Makefile": 2393
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "398d976429b64a507e2a8044b01386405b4c965e",
+          "size": 38209,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Makefile",
+          "sha": "bff28459d12ff0bdeba4e477ef5ab6f20067a9b0",
+          "size": 787,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "license-scan/Cargo.toml",
+          "sha": "43edb003b13d0c161ca650bbd03bf957ae332029",
+          "size": 752,
+          "content_status": "captured",
+          "dependency_hints": [
+            "anyhow",
+            "askalono",
+            "cargo_metadata",
+            "clap",
+            "ignore",
+            "maplit",
+            "semver",
+            "serde",
+            "spdx",
+            "tempfile",
+            "toml",
+            "twox-hash",
+            "walkdir"
+          ]
+        },
+        {
+          "path": "license-scan/Makefile",
+          "sha": "42865905eb04a189b03c3dbc619041be496aa9f1",
+          "size": 380,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "sbomtool/go.mod",
+          "sha": "e9fd001589364fd1aafac0bad37b9e4a1c9dd4e6",
+          "size": 15248,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cel.dev/expr",
+            "cloud.google.com/go",
+            "cloud.google.com/go/auth",
+            "cloud.google.com/go/auth/oauth2adapt",
+            "cloud.google.com/go/compute/metadata",
+            "cloud.google.com/go/iam",
+            "cloud.google.com/go/monitoring",
+            "cloud.google.com/go/storage",
+            "cyphar.com/go-pathrs",
+            "dario.cat/mergo",
+            "github.com/BurntSushi/toml",
+            "github.com/CycloneDX/cyclonedx-go",
+            "github.com/DataDog/zstd",
+            "github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp",
+            "github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric",
+            "github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping",
+            "github.com/Masterminds/goutils",
+            "github.com/Masterminds/semver/v3",
+            "github.com/Masterminds/sprig/v3",
+            "github.com/Microsoft/go-winio",
+            "github.com/Microsoft/hcsshim",
+            "github.com/OneOfOne/xxhash",
+            "github.com/ProtonMail/go-crypto",
+            "github.com/STARRY-S/zip",
+            "github.com/acobaugh/osrelease",
+            "github.com/adrg/xdg",
+            "github.com/agext/levenshtein",
+            "github.com/anchore/clio",
+            "github.com/anchore/fangs",
+            "github.com/anchore/go-collections",
+            "github.com/anchore/go-homedir",
+            "github.com/anchore/go-logger",
+            "github.com/anchore/go-lzo",
+            "github.com/anchore/go-macholibre",
+            "github.com/anchore/go-rpmdb",
+            "github.com/anchore/go-struct-converter",
+            "github.com/anchore/go-sync",
+            "github.com/anchore/go-version",
+            "github.com/anchore/packageurl-go",
+            "github.com/anchore/stereoscope",
+            "github.com/anchore/syft",
+            "github.com/andybalholm/brotli",
+            "github.com/apparentlymart/go-textseg/v15",
+            "github.com/aquasecurity/go-pep440-version",
+            "github.com/aquasecurity/go-version",
+            "github.com/aws/aws-sdk-go-v2",
+            "github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream",
+            "github.com/aws/aws-sdk-go-v2/config",
+            "github.com/aws/aws-sdk-go-v2/credentials",
+            "github.com/aws/aws-sdk-go-v2/feature/ec2/imds",
+            "github.com/aws/aws-sdk-go-v2/internal/configsources",
+            "github.com/aws/aws-sdk-go-v2/internal/endpoints/v2",
+            "github.com/aws/aws-sdk-go-v2/internal/v4a",
+            "github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding",
+            "github.com/aws/aws-sdk-go-v2/service/internal/checksum",
+            "github.com/aws/aws-sdk-go-v2/service/internal/presigned-url",
+            "github.com/aws/aws-sdk-go-v2/service/internal/s3shared",
+            "github.com/aws/aws-sdk-go-v2/service/s3",
+            "github.com/aws/aws-sdk-go-v2/service/signin",
+            "github.com/aws/aws-sdk-go-v2/service/sso"
+          ]
+        },
+        {
+          "path": "sbomtool/Makefile",
+          "sha": "bdec69efa59bf94d1c8a725dbf1dbe667ee284c4",
+          "size": 1226,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T19:36:10+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-11-29T11:16:53+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Bottlerocket SDK",
+          "excerpt": "This is the SDK for Bottlerocket. It provides the base layer used by package and variant builds."
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 753,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "bottlerocket-os/bottlerocket-settings-sdk": {
       "id": 656847257,
@@ -1187,26 +1597,186 @@
         "bottlerocket"
       ],
       "last_seen_scan_id": "2026-11-29T09:10:57+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/bottlerocket-os/twoliter/blob/develop/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "64eafa0790994fe3fe04c95c961e9fc64b2c515e",
+      "readme_excerpt": "A build tool for creating custom [Bottlerocket] variants. See the [design doc] describing how Twoliter works. We welcome ideas and requirements in the form of",
+      "readme_headings": [
+        "Twoliter",
+        "For Maintainers",
+        "Unit Tests and Integration Tests",
+        "Testing the Binary in a Project",
+        "Testing Twoliter Changes in the Bottlerocket Repo",
+        "The URL to the Twoliter git repository. This can be anything that git remote add would accept.",
+        "Here we are using a path on the local filesystem.",
+        "The sha of the commit you want to use. Make sure changes have been committed!",
+        "These need to be set as follows.",
+        "Alternative Method of Testing in the Bottlerocket Repo",
+        "Releasing"
+      ],
+      "languages_bytes": {
+        "Rust": 1782838,
+        "Shell": 264967,
+        "Dockerfile": 31957,
+        "Makefile": 1419,
+        "Go": 184
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "Cargo.toml",
+          "sha": "51f17eb334f1967883a2a4323ce13af40e3d4caf",
+          "size": 8690,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Makefile",
+          "sha": "75deb6607bdbbb8d7673af4032767eb3ea9db3bc",
+          "size": 1419,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "twoliter/Cargo.toml",
+          "sha": "f6db2b1d02a5ad845681faf0d4fbea274cd13824",
+          "size": 2390,
+          "content_status": "captured",
+          "dependency_hints": [
+            "anyhow",
+            "async-recursion",
+            "async-trait",
+            "async-walkdir",
+            "aws-config",
+            "aws-sdk-ec2",
+            "aws-sdk-sts",
+            "base64",
+            "buildsys-config",
+            "bytes",
+            "clap",
+            "env_logger",
+            "error-utils",
+            "filetime",
+            "flate2",
+            "futures",
+            "krane-bundle",
+            "lazy_static",
+            "log",
+            "maplit",
+            "mockall",
+            "oci-cli-wrapper",
+            "olpc-cjson",
+            "path-absolutize",
+            "semver",
+            "serde",
+            "serde_json",
+            "sha2",
+            "strum",
+            "tar",
+            "tempfile",
+            "test-case",
+            "tokio",
+            "toml",
+            "tracing",
+            "twoliter-tool-advisory-checker",
+            "twoliter-tool-buildsys",
+            "twoliter-tool-eif-builder",
+            "twoliter-tool-embedded-bundle",
+            "twoliter-tool-pcrsys",
+            "twoliter-tool-pipesys",
+            "twoliter-tool-pubsys",
+            "twoliter-tool-pubsys-setup",
+            "twoliter-tool-reprosys",
+            "twoliter-tool-tuftool",
+            "twoliter-tool-ukisys",
+            "twoliter-tool-unplug",
+            "uuid",
+            "which",
+            "zstd"
+          ]
+        },
+        {
+          "path": "tests/integration-tests/Cargo.toml",
+          "sha": "762af8a329436548be5705ed0ca2232d0b46ce94",
+          "size": 654,
+          "content_status": "captured",
+          "dependency_hints": [
+            "advisory-checker",
+            "duct",
+            "flate2",
+            "libc",
+            "lzma-rs",
+            "once_cell",
+            "rand",
+            "regex",
+            "reqwest",
+            "semver",
+            "serde",
+            "serde_json",
+            "tar",
+            "tempfile",
+            "tokio",
+            "toml",
+            "twoliter",
+            "walkdir",
+            "which"
+          ]
+        },
+        {
+          "path": "tools/advisory-checker/Cargo.toml",
+          "sha": "dee5f0913ea530b0298dbc699cb86468de07fe2d",
+          "size": 483,
+          "content_status": "captured",
+          "dependency_hints": [
+            "clap",
+            "nutype",
+            "regex",
+            "rpm",
+            "serde",
+            "snafu",
+            "test-case",
+            "toml"
+          ]
+        },
+        {
+          "path": "tools/amispec/Cargo.toml",
+          "sha": "397e05c4b4a2f157d7d871fcd0d53f2df43a5e8b",
+          "size": 595,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-sdk-ec2",
+            "bon",
+            "bounded-integer",
+            "maplit",
+            "num-traits",
+            "serde",
+            "serde-templated",
+            "serde_plain",
+            "snafu",
+            "test-case",
+            "toml"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:06:18+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-11-29T11:24:53+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Twoliter",
+          "excerpt": "A build tool for creating custom [Bottlerocket] variants. See the [design doc] describing how Twoliter works. We welcome ideas and requirements in the form of"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 6309,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     }
   },
   "pages_fetched": 2,
@@ -1219,5 +1789,7 @@
   "scan_id": "2026-11-29T09:10:57+00:00",
   "refresh_in_progress": false,
   "repository_count": 15,
-  "retrieved_at": "2026-11-29T09:11:01+00:00"
+  "retrieved_at": "2026-11-29T09:11:01+00:00",
+  "enrichment_cursor": "bottlerocket-os/twoliter",
+  "last_enrichment_run_at": "2026-11-29T11:24:53+00:00"
 }

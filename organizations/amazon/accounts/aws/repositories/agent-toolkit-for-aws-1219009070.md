@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/agent-toolkit-for-aws/blob/main/README.md)
 - README blob SHA: ccd48d4cf8f9a397039a464b728b4045f45f453c
+- README bytes captured: 16338
+- README truncated at capture limit: False
 - Repository ID: 1219009070
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:26:47+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:41:52+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Help AI coding agents build, deploy, and manage applications on AWS. The Agent Toolkit for AWS gives AI coding agents the tools, knowledge, and guardrails they need to work with AWS services. It works with the coding agents developers already use — including Claude Code, Codex, Cursor, Devin, Kiro, and fx. Use the Agent Toolkit directly from your terminal with the AWS CLI: aws configure agent-toolkit See the AWS CLI integration guide for setup, configuration, and usage instructions. The plugins are available on the official Anthropic marketplace (`claude-plugins-official`) which is added to your Claude Code installation by default. Use the
+> Help AI coding agents build, deploy, and manage applications on AWS. The Agent Toolkit for AWS gives AI coding agents the tools, knowledge, and guardrails
 
 ### README headings
 
@@ -50,17 +53,25 @@ This is repository-owner metadata, not an independently verified technical summa
 - How the Agent Toolkit relates to the MCP servers, skills, and plugins in AWS Labs
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Agent Toolkit for AWS
+
+> Help AI coding agents build, deploy, and manage applications on AWS. The Agent Toolkit for AWS gives AI coding agents the tools, knowledge, and guardrails
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 10,121,310 |
+| Python | 11,328,343 |
+| HTML | 334,754 |
 | TypeScript | 266,339 |
 | Shell | 228,435 |
-| HCL | 169,453 |
-| HTML | 96,759 |
+| HCL | 169,449 |
 | JavaScript | 43,909 |
 | Go Template | 24,072 |
 | Java | 15,287 |
@@ -87,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3550
-- Forks at capture: 483
-- Last updated: 2026-11-23T17:41:14Z
-- Last pushed: 2026-11-23T19:24:59Z
+- Stars at capture: 3605
+- Forks at capture: 492
+- Last updated: 2026-11-29T08:47:44Z
+- Last pushed: 2026-11-28T17:17:39Z
 - Topics: Not supplied
 
 ## Required manual review

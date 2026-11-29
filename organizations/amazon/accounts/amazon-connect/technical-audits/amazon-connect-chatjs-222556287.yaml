@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:28:55+00:00'
-evidence_fingerprint: fed27325e351ae67fb01ecdf5ea2815884962f7176607802c0cb9b34aaa06810
+generated_at: '2026-11-29T14:51:16+00:00'
+evidence_fingerprint: 903f2379c4fdf3e00cac7a98156209746f1eaa9b1f6bce994f34ac9b3859f510
 repository_metadata:
   company: Amazon
   account: amazon-connect
@@ -69,7 +69,9 @@ analysis:
     evidence:
     - README.md#Features
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - TypeScript
     frameworks_and_libraries: []
     dependencies:
     - '@babel/cli'
@@ -118,7 +120,9 @@ evidence_sources:
   blob_sha: 7b74ed5bc8975ac93b5b27dee445a8a7f7939637
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 545150
+    TypeScript: 2533
 - type: Git tree
   status: captured
   sha: 1c13776feec7668eaa07268e705f481f1a5d3f9a

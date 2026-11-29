@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T23:55:29+00:00
+- Captured: 2026-11-29T11:06:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 230,423 |
+| HCL | 230,680 |
 
 ## Build and dependency manifest paths
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 402
 - Forks at capture: 187
 - Last updated: 2026-10-31T20:31:29Z
-- Last pushed: 2026-10-28T08:15:09Z
+- Last pushed: 2026-11-25T14:37:36Z
 - Topics: amazon-eks, aws, aws-eks, eks-addons, elastic-kubernetes-service, kubernetes, terraform, terraform-module
 
 ## Required manual review

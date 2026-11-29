@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-solutions/distributed-load-testing-on-aws/blob/main/README.md)
 - README blob SHA: 482c97bb37bf016094d6dbd1eb8d275546f83d6f
+- README bytes captured: 29862
+- README truncated at capture limit: False
 - Repository ID: 220571062
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:28:25+00:00
+- Captured: 2026-11-29T10:54:16+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Distributed Load Testing on AWS helps you automate performance testing of your software applications at scale to identify bottlenecks before you release your application. This solution simulates thousands of connected users generating HTTP requests at a sustained rate without the need to provision servers. - Deploy Amazon ECS on AWS Fargate containers that run independently to test the load capacity of your application. - Simulate tens of thousands of concurrent users across multiple AWS Regions generating requests at a continuous pace. - Customize your application tests using JMeter, K6, Locust test scripts, or simple HTTP endpoint configuration. - Schedule load
+> Deploying this solution with Deploying this solution with Node.js 24.x or later The hub stack validates
 
 ### README headings
 
@@ -54,6 +56,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - Third-party testing frameworks
 - Collection of operational metrics
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Architecture Overview
+
+> Deploying this solution with
+
+### Architecture and design: Architecture Overview
+
+> Deploying this solution with
+
+### Technology and requirements: Prerequisites
+
+> Node.js 24.x or later
+
+### Limitations and security: Regional Stack Version Compatibility
+
+> The hub stack validates
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -65,7 +87,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Shell | 99,500 |
 | Python | 12,145 |
 | Makefile | 11,485 |
-| Dockerfile | 8,143 |
+| Dockerfile | 7,828 |
 | CSS | 1,431 |
 | HTML | 552 |
 
@@ -92,7 +114,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 424
 - Forks at capture: 155
 - Last updated: 2026-11-19T21:35:46Z
-- Last pushed: 2026-11-16T15:25:46Z
+- Last pushed: 2026-11-23T22:13:22Z
 - Topics: api, aws, jmeter, k6, load-testing, locust, mcp, scale
 
 ## Required manual review

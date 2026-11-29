@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/UI5/cli-extensions/blob/main/README.md)
 - README blob SHA: d5c61e2e4ef246bc3ce1db6267f9ffc14f75ef60
+- README bytes captured: 2480
+- README truncated at capture limit: False
 - Repository ID: 577726687
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:37:28+00:00
+- Captured: 2026-11-29T11:02:24+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The offered extensions require UI5 CLI Version 5 and above. UI5 CLI Extensions consist of multiple packages managed in a separate folder: - middleware-code-coverage: A custom server middleware providing an endpoint for code instrumentation These extensions are developed and maintained by SAP. There are many more UI5 CLI extensions available developed by the open-source community. Check out Best of UI5 to explore the world of custom UI5 CLI middlewares/tasks, UI5 controls and more. Please check our Code of Conduct. Please check our Contribution Guidelines. Please follow our Contribution Guidelines on how to report an issue. Or chat with us in
+> The offered extensions require
 
 ### README headings
 
@@ -36,6 +38,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Support
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Technology and requirements: Requirements
+
+> The offered extensions require
 
 ## GitHub language statistics
 
@@ -70,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 2
 - Last updated: 2026-11-11T14:37:30Z
-- Last pushed: 2026-11-22T10:05:26Z
+- Last pushed: 2026-11-27T15:45:57Z
 - Topics: ui5, ui5-cli, ui5-middleware, ui5-task, ui5-tooling, ui5-tooling-extensions, ui5cli
 
 ## Required manual review

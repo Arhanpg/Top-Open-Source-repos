@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/SAP-cloud-infrastructure/terraform-provider-sci/blob/master/README.md)
 - README blob SHA: 1959217cecb1e82ac11a7113be5844d6517e6896
+- README bytes captured: 4969
+- README truncated at capture limit: False
 - Repository ID: 139866035
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,15 +23,23 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:49:33+00:00
+- Captured: 2026-11-29T11:52:54+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> SAP Cloud Infrastructure - Terraform Provider ======================================================= Documentation: registry.terraform.io Maintainers This provider plugin is maintained by: * @kayrus * @bugroger Requirements - Terraform 1.x - Go 1.27 (to build the provider plugin) Usage The SAP Cloud Infrastructure provider is an extension to the [OpenStack Terraform Provider](https://github.com/terraform-provider-openstack/terraform-provider-openstack). It provides resources that allow to use Terraform for SAP Cloud Infrastructure's additional services: * Kubernikus (Kubernetes as a Service) * Billing for Billing management * Andromeda for GSLB / GTM (Global Server Load Balancing / Global Traffic Management) * Archer for Endpoint Services The provider needs to be configured with the proper OpenStack
+> SAP Cloud Infrastructure -
 
 ### README headings
 
 - No headings captured
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> SAP Cloud Infrastructure -
 
 ## GitHub language statistics
 
@@ -56,10 +66,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MPL-2.0
-- Stars at capture: 11
+- Stars at capture: 10
 - Forks at capture: 6
-- Last updated: 2026-10-05T17:37:24Z
-- Last pushed: 2026-11-20T05:04:53Z
+- Last updated: 2026-11-27T22:04:21Z
+- Last pushed: 2026-11-25T23:46:22Z
 - Topics: andromeda, archer, bgpvpn, kubernikus, openstack, terraform, terraform-provider
 
 ## Required manual review

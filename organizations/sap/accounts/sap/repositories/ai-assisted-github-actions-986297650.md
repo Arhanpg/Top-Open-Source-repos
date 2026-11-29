@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/ai-assisted-github-actions/blob/main/README.md)
 - README blob SHA: 5e87eb6f165da241904fc9b8e1e42ec0da5b8ad4
+- README bytes captured: 4812
+- README truncated at capture limit: False
 - Repository ID: 986297650
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:41:55+00:00
+- Captured: 2026-11-29T11:34:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> _Automate your PR workflow with GitHub Actions powered by SAP AI Core. Get instant summaries and reviews—no more manual grunt work._ The following GitHub Actions are available to assist with pull requests: - **Pull Request Summary** This action calls SAP AI Core to create a comment with a summary of the pull request. Usage: `SAP/ai-assisted-github-actions/pr-summary@v3` - **Pull Request Review** This action calls SAP AI Core to create a review of the pull request (as comment). Usage: `SAP/ai-assisted-github-actions/pr-review@v3` These actions access models available via _SAP AI Core Orchestration_ service. To get started, you'll need to configure both _GitHub Actions_ and _SAP
+> Create a GitHub Actions To get started, you'll If you find any
 
 ### README headings
 
@@ -38,6 +40,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - SAP-internal Usage
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> Create a GitHub Actions
+
+### Technology and requirements: Requirements and Setup
+
+> To get started, you'll
+
+### Limitations and security: Security / Disclosure
+
+> If you find any
 
 ## GitHub language statistics
 
@@ -67,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 5
 - Last updated: 2026-08-02T12:43:07Z
-- Last pushed: 2026-11-21T14:16:39Z
+- Last pushed: 2026-11-26T05:36:44Z
 - Topics: github-actions, sap-ai-core
 
 ## Required manual review

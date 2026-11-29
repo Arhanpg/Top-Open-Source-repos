@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/aws-delivlib/blob/main/README.md)
 - README blob SHA: 4b3c3e5f8a7c8e1de25cb0cedccbec91b908e227
+- README bytes captured: 31467
+- README truncated at capture limit: False
 - Repository ID: 153164192
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:39:00+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:55:16+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> **aws-delivlib** is a fabulous library for defining continuous pipelines for building, testing and publishing code libraries through AWS CodeBuild and AWS CodePipeline. **aws-delivlib** is used by the AWS Cloud Development Kit and was designed to support simultaneous delivery of the AWS CDK in multiple programming languages packaged via jsii. A delivlib pipeline consists of the following sequential stages. Each stage will execute all tasks concurrently: +-----------+ +-----------+ +-----------+ +----------------+ +-----------+ +-----------+ +-----+-----+ +-------+--------+ v v +-----+-----+ +-------+-------+ +-----------+ +---------------+ +-----------+ +---------------+ +-----------+ +---------------+ +-----------+ +---------------+ +---------------+ +---------------+ The following sections describe each stage and the configuration options available: - aws-delivlib
+> To install, use npm
 
 ### README headings
 
@@ -58,6 +61,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Metrics
 - Automatic Bumps and Pull Request Builds
 - GitHub Access
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation
+
+> To install, use npm
 
 ## GitHub language statistics
 
@@ -93,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 377
 - Forks at capture: 37
 - Last updated: 2026-11-19T21:08:06Z
-- Last pushed: 2026-11-23T00:16:21Z
+- Last pushed: 2026-11-23T22:25:55Z
 - Topics: Not supplied
 
 ## Required manual review

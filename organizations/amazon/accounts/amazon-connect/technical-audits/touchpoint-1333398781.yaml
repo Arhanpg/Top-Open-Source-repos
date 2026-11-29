@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:43:42+00:00'
-evidence_fingerprint: eb5c4b8ccbe01c3505a472669aebaea3c6e70c9b6bc8f53e137380086a96f91b
+generated_at: '2026-11-29T15:05:56+00:00'
+evidence_fingerprint: cac4ff39eeb905fb995a274a88bb6c5f26f41428f3cf39b18255906db2d78ff7
 repository_metadata:
   company: Amazon
   account: amazon-connect
@@ -38,7 +38,11 @@ analysis:
   why_used: Touchpoint for Amazon Connect Customer
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - CSS
+    - JavaScript
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - '@base-ui/react'
@@ -111,7 +115,11 @@ evidence_sources:
   blob_sha: ed55d8284cffe2377db7249d4a89ae69c87e6edd
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 812966
+    CSS: 12060
+    JavaScript: 4291
+    HTML: 805
 - type: Git tree
   status: captured
   sha: 3100b08c2c5d6d69384e101e673201379b208f8c

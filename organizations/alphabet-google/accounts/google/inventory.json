@@ -122733,24 +122733,165 @@
       "open_issues": 118,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "evidence stale; recapture required",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_url": "https://github.com/google/libphonenumber/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "27fbcaa682c60dc9f1afa4b26fb2e9d3ca86609a",
+      "readme_excerpt": "Google's common Java, C++ Parsing, formatting, and validating Let's say you have",
+      "readme_headings": [
+        "What is it?",
+        "Quick links",
+        "Highlights of functionality",
+        "Demo",
+        "Java",
+        "Demo App",
+        "JavaScript",
+        "Java code",
+        "Javadoc",
+        "Versioning and Announcements",
+        "Quick Examples",
+        "Formatting Phone Numbers 'as you type'",
+        "Geocoding Phone Numbers",
+        "Mapping Phone Numbers to original carriers",
+        "Third-party Ports"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "What is it?",
+          "excerpt": "Google's common Java, C++"
+        },
+        {
+          "category": "Features and capabilities",
+          "heading": "Highlights of functionality",
+          "excerpt": "Parsing, formatting, and validating"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Quick Examples",
+          "excerpt": "Let's say you have"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "manifest_paths": [],
+      "readme_bytes": 11812,
+      "languages_bytes": {
+        "C++": 3979712,
+        "Java": 2256221,
+        "JavaScript": 1183239,
+        "CMake": 28581,
+        "C": 17110,
+        "Closure Templates": 9848,
+        "HTML": 7719,
+        "Shell": 3845,
+        "CSS": 2572
+      },
+      "manifest_paths": [
+        {
+          "path": "pom.xml",
+          "sha": "d5aa0b376dd1e5304163fe4a15fe00b62aaa465d",
+          "size": 867,
+          "content_status": "captured",
+          "dependency_hints": [
+            "libphonenumber-build-parent"
+          ]
+        },
+        {
+          "path": "cpp/CMakeLists.txt",
+          "sha": "e5e8d5cc862c885b2e23b9ad746255898cec2ae6",
+          "size": 24902,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "java/pom.xml",
+          "sha": "599fc83fef0efc94f7d29282402d875fa7935251",
+          "size": 7194,
+          "content_status": "captured",
+          "dependency_hints": [
+            "animal-sniffer-maven-plugin",
+            "central-publishing-maven-plugin",
+            "junit",
+            "libphonenumber-parent",
+            "maven-bundle-plugin",
+            "maven-compiler-plugin",
+            "maven-gpg-plugin",
+            "maven-jar-plugin",
+            "maven-javadoc-plugin",
+            "maven-release-plugin",
+            "maven-scm-api",
+            "maven-scm-provider-gitexe",
+            "maven-source-plugin",
+            "maven-surefire-plugin",
+            "mockito-core"
+          ]
+        },
+        {
+          "path": "metadata/pom.xml",
+          "sha": "3dd78cddc577fe3f8df01b182f9a5b9c708d9ed0",
+          "size": 5350,
+          "content_status": "captured",
+          "dependency_hints": [
+            "auto-value",
+            "auto-value-annotations",
+            "commons-io",
+            "guava",
+            "icu4j",
+            "jsr305",
+            "maven-compiler-plugin",
+            "maven-javadoc-plugin",
+            "metadata",
+            "plexus-utils",
+            "protobuf-java",
+            "protoc-jar-maven-plugin",
+            "truth",
+            "truth-java8-extension"
+          ]
+        },
+        {
+          "path": "migrator/pom.xml",
+          "sha": "58fb5a972950f62ec8305f94802f70030ea4ea2c",
+          "size": 3149,
+          "content_status": "captured",
+          "dependency_hints": [
+            "auto-value",
+            "auto-value-annotations",
+            "junit",
+            "maven-assembly-plugin",
+            "maven-compiler-plugin",
+            "metadata",
+            "migrator",
+            "picocli",
+            "truth",
+            "truth-java8-extension"
+          ]
+        },
+        {
+          "path": "java/carrier/pom.xml",
+          "sha": "67c77f3ab3d049514f3cb6736bd0c141ab36897d",
+          "size": 2983,
+          "content_status": "captured",
+          "dependency_hints": [
+            "animal-sniffer-maven-plugin",
+            "carrier",
+            "java15",
+            "libphonenumber",
+            "libphonenumber-parent",
+            "maven-bundle-plugin",
+            "maven-jar-plugin",
+            "prefixmapper"
+          ]
+        }
+      ],
       "manifest_truncated": false,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T10:40:40+00:00"
     },
     "google/libprio-cc": {
       "id": 296697975,
@@ -122773,12 +122914,41 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C++": 180373,
+        "Starlark": 14608
+      },
+      "readme_url": "https://github.com/google/libprio-cc/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "2fc2cc7cac16b1eb9805d41109ce224ce8b78e7f",
+      "readme_excerpt": "Prio is a cryptographic",
+      "readme_headings": [
+        "libprio-cc: A Prio implementation in C++ and its JNI wrapper",
+        "About Prio",
+        "Building/Running Tests",
+        "Building JNI shared object",
+        "Disclaimer"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "About Prio",
+          "excerpt": "Prio is a cryptographic"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2310,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T10:51:27+00:00"
     },
     "google/libprotobuf-mutator": {
       "id": 78687528,
@@ -122801,12 +122971,100 @@
       "open_issues": 36,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C++": 113092,
+        "CMake": 11122,
+        "Starlark": 847,
+        "C": 731
+      },
+      "readme_url": "https://github.com/google/libprotobuf-mutator/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "7a705306d44d7bad71d3ec2bb55fc6736b889d2a",
+      "readme_excerpt": "libprotobuf-mutator is a library Install prerequisites: sudo apt-get",
+      "readme_headings": [
+        "libprotobuf-mutator",
+        "Overview",
+        "Quick start on Debian/Ubuntu",
+        "Usage",
+        "Integrating with libFuzzer",
+        "Mutation post-processing (experimental)",
+        "UTF-8 strings",
+        "Extensions",
+        "Users of the library",
+        "Grammars",
+        "Bugs found with help of the library",
+        "Chromium",
+        "Envoy",
+        "Related materials"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "libprotobuf-mutator is a library"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Quick start on Debian/Ubuntu",
+          "excerpt": "Install prerequisites: sudo apt-get"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 8821,
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "a7ee4f3e5d08c9a8e9c65ba425391ffd107bb959",
+          "size": 6714,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "examples/CMakeLists.txt",
+          "sha": "d932aed80aa4c6e9977133da7c1abc540819cdce",
+          "size": 697,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "src/CMakeLists.txt",
+          "sha": "633d882dd40a0e76e02ea88ef87ffb27d188897a",
+          "size": 2455,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "examples/expat/CMakeLists.txt",
+          "sha": "dac1b1975067c6407131c1fde366a50fe5fbc235",
+          "size": 1567,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "examples/libfuzzer/CMakeLists.txt",
+          "sha": "2bf5788aeb5de64f90ee17727e387f283307c5dc",
+          "size": 1905,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "examples/libxml2/CMakeLists.txt",
+          "sha": "1debc7f28387b1983f64b67475548dd3c336d821",
+          "size": 1690,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:03:13+00:00"
     },
     "google/libprotobuf-mutator-asn1": {
       "id": 304126807,
@@ -122829,12 +123087,45 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C++": 40846
+      },
+      "readme_url": "https://github.com/google/libprotobuf-mutator-asn1/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "1176ee38fb4c8a3fd9444d2c5dcbe09cd0318910",
+      "readme_excerpt": "libprotobuf-mutator-asn1 is a library This project is still",
+      "readme_headings": [
+        "libprotobuf-mutator-asn1",
+        "Overview",
+        "X.509 Fuzzing",
+        "Usage",
+        "Disclaimer"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "libprotobuf-mutator-asn1 is a library"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "This project is still"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1255,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:13:53+00:00"
     },
     "google/library-wrapper-unity-common": {
       "id": 615182563,
@@ -122862,12 +123153,48 @@
         "librarywrapper"
       ],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C#": 13792
+      },
+      "readme_url": "https://github.com/google/library-wrapper-unity-common/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "4fea06825fc400baafc384fe70b0b6e03701f16a",
+      "readme_excerpt": "This package can be",
+      "readme_headings": [
+        "Library Wrapper Unity Common Library",
+        "Installation",
+        "How-tos",
+        "Converting to `AndroidJavaObject`",
+        "Implementing callbacks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "This package can be"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2267,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "3b7f0e0ecc79aa589e35da6e1939f2b806da863e",
+          "size": 389,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:22:29+00:00"
     },
     "google/library-wrapper-unity-openjdk8": {
       "id": 615237946,
@@ -122895,12 +123222,48 @@
         "librarywrapper"
       ],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C#": 2507777
+      },
+      "readme_url": "https://github.com/google/library-wrapper-unity-openjdk8/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "9928ce2b08d6963df275eb7ea7196f34a0be3c62",
+      "readme_excerpt": "This package can be",
+      "readme_headings": [
+        "Library Wrapper Unity OpenJDK8 Library",
+        "Installation",
+        "How-tos"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "This package can be"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1645,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "dab4b3814180c72eb18babe13df698424b8a7768",
+          "size": 592,
+          "content_status": "captured",
+          "dependency_hints": [
+            "com.google.librarywrapper.java"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:29:41+00:00"
     },
     "google/librato.dart": {
       "id": 35511949,
@@ -122923,12 +123286,45 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Dart": 7681
+      },
+      "readme_url": "https://github.com/google/librato.dart/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "00d43e2f9e2cecc46ae4f3e2d6f50fc51c265911",
+      "readme_excerpt": "Please file feature requests To use this library,",
+      "readme_headings": [
+        "Note: This project is no longer active",
+        "librato",
+        "Usage",
+        "Features and bugs",
+        "Notes"
+      ],
+      "readme_sections": [
+        {
+          "category": "Features and capabilities",
+          "heading": "Features and bugs",
+          "excerpt": "Please file feature requests"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "To use this library,"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 899,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:36:17+00:00"
     },
     "google/libsbc": {
       "id": 485372003,
@@ -122951,12 +123347,51 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C": 86636,
+        "Assembly": 31081,
+        "Makefile": 4746
+      },
+      "readme_url": "https://github.com/google/libsbc/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "c65d7a34eddf735367b0b99746bd448a6ba33f4e",
+      "readme_excerpt": "The directory layout is",
+      "readme_headings": [
+        "Subband Codec (SBC)",
+        "Overview",
+        "How to build",
+        "Cross compilation",
+        "Enabling assembly",
+        "Tools"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "The directory layout is"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2242,
+      "manifest_paths": [
+        {
+          "path": "Makefile",
+          "sha": "ee6a0fb95def2915b8559f7c270fe8ab5c12385a",
+          "size": 2971,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:42:29+00:00"
     },
     "google/libsxg": {
       "id": 202446177,
@@ -122979,12 +123414,71 @@
       "open_issues": 13,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C": 108775,
+        "C++": 61253,
+        "CMake": 12874,
+        "Shell": 3154,
+        "Makefile": 1068,
+        "Dockerfile": 668
+      },
+      "readme_url": "https://github.com/google/libsxg/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "4d8d68670073a7067874ceb896bf5826a42ae160",
+      "readme_excerpt": "Signed HTTP Exchange (SXG) Simple cmake project. $ tested on OpenSSL 1.1.1c.",
+      "readme_headings": [
+        "Signed HTTP Exchange library",
+        "Introduction",
+        "Requirements",
+        "Build \\& Install",
+        "Documentation",
+        "Quickstart"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Signed HTTP Exchange (SXG)"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Build \\& Install",
+          "excerpt": "Simple cmake project. $"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "tested on OpenSSL 1.1.1c."
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3249,
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "8fa8a9a4f05e5211d191a0f83637de40314ee476",
+          "size": 12874,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "packaging/Dockerfile",
+          "sha": "d84a48dabbb395de64e726a5555a1ae8ebf4a551",
+          "size": 668,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:48:17+00:00"
     },
     "google/libtracecmd-rs": {
       "id": 643781424,
@@ -123007,12 +123501,62 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Rust": 14134,
+        "Shell": 476
+      },
+      "readme_url": "https://github.com/google/libtracecmd-rs/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "a94112aac7ac805fbbe1eaaec720138f44ea69bc",
+      "readme_excerpt": "Let's see how it To use this crate",
+      "readme_headings": [
+        "libtracecmd-rs",
+        "Requirements",
+        "Example Usage",
+        "Contributing",
+        "License",
+        "Disclaimer"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Example Usage",
+          "excerpt": "Let's see how it"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "To use this crate"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2071,
+      "manifest_paths": [
+        {
+          "path": "Cargo.toml",
+          "sha": "66f418d7455e4dc2eb5b85046047dfd42a7cd573",
+          "size": 636,
+          "content_status": "captured",
+          "dependency_hints": [
+            "anyhow",
+            "argh",
+            "bindgen",
+            "once_cell",
+            "pkg-config",
+            "thiserror"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:54:05+00:00"
     },
     "google/libtrusttoken": {
       "id": 311990647,
@@ -123035,12 +123579,48 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C++": 9812,
+        "CMake": 2254
+      },
+      "readme_url": "https://github.com/google/libtrusttoken/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "b4e9873da175449195d92572db8e977cc211c554",
+      "readme_excerpt": "libtrusttoken is a basic library to expose Private State Token functionality to issuers as part of the Chrome Origin Trial. A non-production demo is shown",
+      "readme_headings": [
+        "libtrusttoken",
+        "Versions",
+        "Building",
+        "General API"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "libtrusttoken",
+          "excerpt": "libtrusttoken is a basic library to expose Private State Token functionality to issuers as part of the Chrome Origin Trial. A non-production demo is shown"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2465,
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "aa721429743d34b2aeacfb8ff7a379c5ddac9a5d",
+          "size": 1617,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:59:41+00:00"
     },
     "google/libultrahdr": {
       "id": 668905191,
@@ -123067,12 +123647,62 @@
         "ultrahdr"
       ],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C++": 1290791,
+        "Java": 99012,
+        "Yacc": 76800,
+        "CMake": 58790,
+        "C": 45872,
+        "Python": 19874,
+        "Shell": 923
+      },
+      "readme_url": "https://github.com/google/libultrahdr/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "846ea5d23c2cc84f62ac48b034260203358e3701",
+      "readme_excerpt": "libultrahdr is an image",
+      "readme_headings": [
+        "Introduction",
+        "Build from source using CMake",
+        "Using libultrahdr",
+        "Encoding api outline:",
+        "Decoding api outline:",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "libultrahdr is an image"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3957,
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "b5f748e92307863ecc55e8ee77740781da6f438d",
+          "size": 40286,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "third_party/image_io/src/modp_b64/Makefile",
+          "sha": "c33ff75008a85d16165eead03f860b80d002fee1",
+          "size": 747,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:05:05+00:00"
     },
     "google/liburing_cpp": {
       "id": 526688932,
@@ -123095,12 +123725,38 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C++": 15683,
+        "Lua": 410
+      },
+      "readme_url": "https://github.com/google/liburing_cpp/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "1efabaee0be35329131c29b9e9244af1fc04ce47",
+      "readme_excerpt": "This project provides a idiomatic C++ wrapper for liburing.",
+      "readme_headings": [
+        "liburing_cpp",
+        "Source Code Headers"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "liburing_cpp",
+          "excerpt": "This project provides a idiomatic C++ wrapper for liburing."
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 971,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:09:53+00:00"
     },
     "google/licensecheck": {
       "id": 181581646,
@@ -123123,12 +123779,44 @@
       "open_issues": 22,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 166521
+      },
+      "readme_url": "https://github.com/google/licensecheck/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "bee9e45905eb00950f681860c2e92082196ac490",
+      "readme_excerpt": "The licensecheck package scans source texts for known licenses. The design aims never to give a false positive. It also reports matches of known license",
+      "readme_headings": [
+        "Licensecheck"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Licensecheck",
+          "excerpt": "The licensecheck package scans source texts for known licenses. The design aims never to give a false positive. It also reports matches of known license"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 456,
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "ae7ca5fa51911ab9fcc70756a86c6aaa9068475f",
+          "size": 47,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:14:17+00:00"
     },
     "google/licenseclassifier": {
       "id": 87763861,
@@ -123155,12 +123843,64 @@
         "license-management"
       ],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 357649
+      },
+      "readme_url": "https://github.com/google/licenseclassifier/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "cbdddd6951f5947c78028e4e70e3ed03ff596f3a",
+      "readme_excerpt": "The license classifier is",
+      "readme_headings": [
+        "License Classifier",
+        "Introduction",
+        "Usage",
+        "One-time setup",
+        "Identifying licenses",
+        "Adding a new license"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "The license classifier is"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2316,
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "58e427a9b84f3138f1191110f48359a35b798027",
+          "size": 198,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/google/go-cmp",
+            "github.com/google/licenseclassifier/v2",
+            "github.com/sergi/go-diff"
+          ]
+        },
+        {
+          "path": "v2/go.mod",
+          "sha": "632bb234345a998f810555857c1d7c5dbcffe052",
+          "size": 169,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/davecgh/go-spew",
+            "github.com/google/go-cmp",
+            "github.com/sergi/go-diff"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:18:41+00:00"
     },
     "google/lifetime_value": {
       "id": 228682753,
@@ -123183,12 +123923,53 @@
       "open_issues": 15,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Jupyter Notebook": 92386,
+        "Python": 12954,
+        "Starlark": 1882
+      },
+      "readme_url": "https://github.com/google/lifetime_value/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "28e880dae736422ae1764d5128c949bcb0a9788f",
+      "readme_excerpt": "The easiest way is",
+      "readme_headings": [
+        "Lifetime Value",
+        "Paper",
+        "Installation",
+        "Usage",
+        "notebooks",
+        "[Kaggle Acquire Valued Shoppers Challenge Dataset](https://www.kaggle.com/c/acquire-valued-shoppers-challenge/data)",
+        "[KDD Cup 98](https://kdd.ics.uci.edu/databases/kddcup98/kddcup98.html)",
+        "People"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "The easiest way is"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4687,
+      "manifest_paths": [
+        {
+          "path": "setup.py",
+          "sha": "6d3da28acf27e556b66bc1febd293b767895437b",
+          "size": 1596,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:22:41+00:00"
     },
     "google/light-my-piano": {
       "id": 49048350,
@@ -123211,12 +123992,34 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 34910
+      },
+      "readme_url": "https://github.com/google/light-my-piano/blob/master/README",
+      "readme_path": "README",
+      "readme_sha": "a1fc170376f8df505b0f687cbefbba00badd85ba",
+      "readme_excerpt": "Light My Piano is",
+      "readme_headings": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Light My Piano is"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1611,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:26:41+00:00"
     },
     "google/lightflow": {
       "id": 1383270633,
@@ -123249,24 +124052,71 @@
         "workflow"
       ],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "evidence stale; recapture required",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_url": "https://github.com/google/lightflow/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "c98a983fdaec773a03a30ca528c3461e27d24d07",
+      "readme_excerpt": "Install the lightflow CLI",
+      "readme_headings": [
+        "Lightflow: Deterministic DAG Workflow Engine for AI Agents",
+        "Before & After: Prose Checklist vs. `lightflow.yaml`",
+        "Why Not Just a Python Script — or Just a Prose `SKILL.md`?",
+        "Core Concepts",
+        "When to Use Lightflow (and When Not To)",
+        "Installation",
+        "Into your current Python environment (pinned to a release tag)",
+        "Or install globally as a standalone CLI tool via uv or pipx",
+        "60-Second Runnable Quickstart",
+        "1. Dry-run simulation (validates DAG topology, CEL-like expressions & JSON Schemas)",
+        "2. Start execution (runs SQLite query + Python variance analysis, then pauses at 'draft_commentary' with exit code 2)",
+        "3. Supply the reviewed commentary (renders /tmp/q3_revenue_brief.md, then pauses at 'approve_send' with exit code 2)",
+        "4. Approve final delivery (dispatches report, writes receipt, and exits 0)",
+        "5. Generate a standalone interactive HTML5 DAG & timeline visualizer",
+        "Included Runnable Examples (`examples/`)",
+        "Authoring Your Own Workflow",
+        "Agent Ecosystem Setup",
+        "For Antigravity (`agy`) & Skill-Based Agents",
+        "Option A: Mount the entire repository as a single plugin",
+        "Option B: Mount only the on-demand skills",
+        "For Claude Code, Gemini CLI, Codex & Cursor",
+        "License & Disclaimer"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "Install the lightflow CLI"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "manifest_paths": [],
+      "readme_bytes": 16689,
+      "languages_bytes": {
+        "Python": 777555,
+        "HTML": 60207
+      },
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "dcb586223a367fbfbbd5988ef4f9aff92c3711ac",
+          "size": 1355,
+          "content_status": "captured",
+          "dependency_hints": [
+            "PyYAML",
+            "jsonschema",
+            "pytest"
+          ]
+        }
+      ],
       "manifest_truncated": false,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:30:41+00:00"
     },
     "google/lightweight_mmm": {
       "id": 457695550,
@@ -123295,12 +124145,108 @@
         "mmm"
       ],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 362829,
+        "Shell": 1257
+      },
+      "readme_url": "https://github.com/google/lightweight_mmm/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "427f84b7ccbf8ce69a39981706222dcd473768e3",
+      "readme_excerpt": "Estimate the optimal budget The recommended way of",
+      "readme_headings": [
+        "Lightweight (Bayesian) Marketing Mix Modeling",
+        "New Google MMM",
+        "LMMM is a python library that helps organisations understand and optimise marketing spend across media channels.",
+        "This is not an official Google product.",
+        "Introduction",
+        "Theory",
+        "Simplified Model Overview",
+        "Standard and Hierarchical models",
+        "Media Saturation and Lagging",
+        "Flow chart",
+        "Getting started",
+        "Installation",
+        "Preparing the data",
+        "Let's assume we have the following datasets with the following shapes (we use",
+        "Simple split of the data based on time.",
+        "Scale data",
+        "scale cost up by N since fit() will divide it by number of time periods",
+        "Training the model",
+        "Fit model.",
+        "See detailed explanation on custom priors in our documentation.",
+        "Fit model.",
+        "Model diagnostics",
+        "Convergence Check",
+        "Fitting check",
+        "Predictive check",
+        "Parameter estimation check",
+        "Media insights",
+        "Running the optimization",
+        "Run media optimization.",
+        "Save and load the model"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Estimate the optimal budget"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "The recommended way of"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 18188,
+      "manifest_paths": [
+        {
+          "path": "setup.py",
+          "sha": "f7e702116d8923c564ef69a7f1bcb5347109a291",
+          "size": 2684,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "docs/Makefile",
+          "sha": "a96060695b4f6fda12812bde865a1e97023152a4",
+          "size": 1154,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "requirements/requirements.txt",
+          "sha": "a074197e8291fb1f2c75d4e353604cc2ed36d332",
+          "size": 777,
+          "content_status": "captured",
+          "dependency_hints": [
+            "absl-py",
+            "arviz",
+            "immutabledict",
+            "jax",
+            "jaxlib",
+            "matplotlib",
+            "numpy",
+            "numpyro",
+            "pandas",
+            "scikit-learn",
+            "scipy",
+            "seaborn",
+            "statsmodels",
+            "tensorflow"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:34:42+00:00"
     },
     "google/linear-book-scanner": {
       "id": 23641885,
@@ -123323,12 +124269,36 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 31997,
+        "Max": 2677,
+        "Shell": 2362
+      },
+      "readme_url": "https://github.com/google/linear-book-scanner/blob/master/README",
+      "readme_path": "README",
+      "readme_sha": "83930011570015eefbefd1b28022ca1a84506f9e",
+      "readme_excerpt": "August 16, 2012 Jeff",
+      "readme_headings": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "August 16, 2012 Jeff"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2512,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:38:41+00:00"
     },
     "google/link-diver": {
       "id": 260050437,
@@ -123351,12 +124321,102 @@
       "open_issues": 13,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 78810,
+        "JavaScript": 8171,
+        "HTML": 4494,
+        "CSS": 2660
+      },
+      "readme_url": "https://github.com/google/link-diver/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "5013c0feba98e3886a0958bdb644c2a8bf4c86d2",
+      "readme_excerpt": "For installation instruction please",
+      "readme_headings": [
+        "Link Diver",
+        "Installation Instructions",
+        "Developer Instructions",
+        "How to build Link Diver from the source code",
+        "User Manual",
+        "Metadata",
+        "Fetching HTTP Status Codes",
+        "Filtering",
+        "Negation",
+        "Grouping",
+        "Sorting Groups",
+        "Group by Rewrite Rule",
+        "Sorting Links",
+        "Sort Links by Similarity",
+        "Refreshing Links",
+        "Viewing HTML Element Source",
+        "Highlighting"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation Instructions",
+          "excerpt": "For installation instruction please"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 12023,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "224482b7f75841eb018787149bf32566b555b684",
+          "size": 1584,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@angular-devkit/build-angular",
+            "@angular/animations",
+            "@angular/cdk",
+            "@angular/cli",
+            "@angular/common",
+            "@angular/compiler",
+            "@angular/compiler-cli",
+            "@angular/core",
+            "@angular/forms",
+            "@angular/material",
+            "@angular/platform-browser",
+            "@angular/platform-browser-dynamic",
+            "@angular/router",
+            "@types/chrome",
+            "@types/jasmine",
+            "@types/jasminewd2",
+            "@types/node",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "codelyzer",
+            "eslint",
+            "eslint-config-google",
+            "eslint-plugin-html",
+            "jasmine-core",
+            "jasmine-spec-reporter",
+            "karma",
+            "karma-chrome-launcher",
+            "karma-coverage-istanbul-reporter",
+            "karma-jasmine",
+            "karma-jasmine-html-reporter",
+            "protractor",
+            "rxjs",
+            "ts-node",
+            "tslib",
+            "tslint",
+            "turbocommons-ts",
+            "typescript",
+            "zone.js"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:42:41+00:00"
     },
     "google/link022": {
       "id": 106309436,
@@ -123383,12 +124443,38 @@
         "openconfig"
       ],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 849153,
+        "Python": 8544,
+        "Shell": 3012
+      },
+      "readme_url": "https://github.com/google/link022/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "1b437809e2b09637f39231cdf582cbf8530065c2",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "Link022: an open WiFi access point",
+        "Get Started",
+        "Link022 agent",
+        "Link022 demo",
+        "Link022 emulator",
+        "gNMI test kit.",
+        "Disclaimer"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1884,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:46:41+00:00"
     },
     "google/lintush": {
       "id": 202094449,
@@ -123411,12 +124497,60 @@
       "open_issues": 4,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 17901
+      },
+      "readme_url": "https://github.com/google/lintush/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "c70232b30d8aa347722e49a5be34bbefb31b494f",
+      "readme_excerpt": "npm i -g lintush",
+      "readme_headings": [
+        "Lintush - Commit made easy 🦄",
+        "Quick start",
+        "Writing commit messages"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Quick start",
+          "excerpt": "npm i -g lintush"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1124,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "92c09578feb3e738d2c8eb69d95d5fc80c4511f6",
+          "size": 959,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@commitlint/cli",
+            "@commitlint/format",
+            "@commitlint/lint",
+            "@commitlint/load",
+            "chalk",
+            "eslint",
+            "eslint-config-google",
+            "eslint-config-prettier",
+            "eslint-plugin-prettier",
+            "find-up",
+            "minimist",
+            "prettier",
+            "prompts"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:50:29+00:00"
     },
     "google/linux-sensor": {
       "id": 54234299,
@@ -123439,12 +124573,51 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C": 124771,
+        "Makefile": 10444,
+        "Shell": 4236
+      },
+      "readme_url": "https://github.com/google/linux-sensor/blob/master/README",
+      "readme_path": "README",
+      "readme_sha": "35d4d9f85c47629da9d20a4d0b7fee908f06b3ee",
+      "readme_excerpt": "Copyright (C) 2011 Battelle",
+      "readme_headings": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Copyright (C) 2011 Battelle"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 9705,
+      "manifest_paths": [
+        {
+          "path": "logging/Makefile",
+          "sha": "b3d5ce4c2bc9274b35a146c6901724cecbb30dfb",
+          "size": 535,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "src/Makefile",
+          "sha": "c076fb0881812bd80fec2ec0161844440a606f33",
+          "size": 7068,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:54:17+00:00"
     },
     "google/lipsync": {
       "id": 276510627,
@@ -123467,12 +124640,36 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 18800,
+        "HTML": 3577
+      },
+      "readme_url": "https://github.com/google/lipsync/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "be43dd5b7f943ce4c8ceb58ee2924fe93510ca18",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "Lipsync",
+        "How it works",
+        "1. Using TensorFlow.js facemesh",
+        "2. Measuring the shape of the mouth",
+        "Setup",
+        "Live Demo"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1760,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:58:05+00:00"
     },
     "google/liquidfun": {
       "id": 14725230,
@@ -123495,12 +124692,93 @@
       "open_issues": 69,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C++": 4400008,
+        "C": 1544826,
+        "JavaScript": 1071297,
+        "Python": 248161,
+        "HTML": 134605,
+        "Shell": 118704,
+        "Objective-C": 88744,
+        "Makefile": 87732,
+        "CMake": 64176,
+        "Objective-C++": 34809,
+        "Batchfile": 26713,
+        "C#": 19335,
+        "Assembly": 19181,
+        "M4": 19093,
+        "GLSL": 7319
+      },
+      "readme_url": "https://github.com/google/liquidfun/blob/master/Readme.md",
+      "readme_path": "Readme.md",
+      "readme_sha": "fa164ab04fe8810cee366164ebf14be347a9dfff",
+      "readme_excerpt": "alt=\"LiquidFun logo\" style=\"float:right;\" />",
+      "readme_headings": [
+        "Welcome to LiquidFun!"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "alt=\"LiquidFun logo\" style=\"float:right;\" />"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2177,
+      "manifest_paths": [
+        {
+          "path": "freeglut/CMakeLists.txt",
+          "sha": "0d7f9c91124159f628bddd862d22998a449d212c",
+          "size": 18755,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "googletest/CMakeLists.txt",
+          "sha": "57470c84f3af0772c411bbb8bbbb41b515747ecd",
+          "size": 9120,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "googletest/make/Makefile",
+          "sha": "9ac74493ba55246597e90b898fae847ae358eab5",
+          "size": 2753,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "googletest/msvc/gtest-md.sln",
+          "sha": "829b4019ae3ae51fd00603e934793c4db83850ce",
+          "size": 2411,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "googletest/msvc/gtest.sln",
+          "sha": "c1b2929649ff69a109eea5b4b7f6dcc71c51cd4a",
+          "size": 2387,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "liquidfun/Box2D/CMakeLists.txt",
+          "sha": "4f2461c5b7bf0333c9ec78f5f3b34e1700ee2a54",
+          "size": 6446,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:01:54+00:00"
     },
     "google/LiquidFunPaint": {
       "id": 20580961,
@@ -123523,12 +124801,42 @@
       "open_issues": 4,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Java": 152168,
+        "Python": 28746,
+        "GLSL": 10249,
+        "Makefile": 1590
+      },
+      "readme_url": "https://github.com/google/LiquidFunPaint/blob/develop/Readme.md",
+      "readme_path": "Readme.md",
+      "readme_sha": "b974619bd83391d90907c55abaf00f3161611e74",
+      "readme_excerpt": "LiquidFun Paint Version 1.0.0",
+      "readme_headings": [
+        "Overview",
+        "Releases",
+        "Documentation",
+        "Tracking"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "LiquidFun Paint Version 1.0.0"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2098,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:05:41+00:00"
     },
     "google/lisp-koans": {
       "id": 10070738,
@@ -123551,12 +124859,40 @@
       "open_issues": 5,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Common Lisp": 294054,
+        "NewLisp": 2052,
+        "Shell": 1989,
+        "Starlark": 88
+      },
+      "readme_url": "https://github.com/google/lisp-koans/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "14de99123508b4f454b8f8dc765ba66ccacb2885",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "Lisp Koans",
+        "Getting Started",
+        "One-time Method",
+        "Watching the Koans",
+        "Results of Contemplation",
+        "Testing",
+        "Quoting the Ruby Koans instructions",
+        "Content"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3815,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:09:29+00:00"
     },
     "google/litmus": {
       "id": 814860684,
@@ -123591,12 +124927,231 @@
         "testing-tools"
       ],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Vue": 180954,
+        "Python": 125516,
+        "Go": 121750,
+        "SCSS": 29704,
+        "TypeScript": 15259,
+        "Dockerfile": 3196,
+        "JavaScript": 1083,
+        "HTML": 896
+      },
+      "readme_url": "https://github.com/google/litmus/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "534684a60ef20de837211bfbde0a3cca15793ecf",
+      "readme_excerpt": "**Automated Test Execution:** Submit **1. Quick Deployment with Litmus is a comprehensive",
+      "readme_headings": [
+        "Litmus: A comprehensive LLM testing and evaluation tool designed for GenAI Application Development.",
+        "Features",
+        "Architecture",
+        "Getting Started",
+        "Code Structure",
+        "Contributing",
+        "License",
+        "Disclaimer"
+      ],
+      "readme_sections": [
+        {
+          "category": "Features and capabilities",
+          "heading": "Features",
+          "excerpt": "**Automated Test Execution:** Submit"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting Started",
+          "excerpt": "**1. Quick Deployment with"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "Litmus: A comprehensive LLM testing and evaluation tool designed for GenAI Application Development.",
+          "excerpt": "Litmus is a comprehensive"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 8455,
+      "manifest_paths": [
+        {
+          "path": "api/Dockerfile",
+          "sha": "d8e87f333c422a2aea3fdfc1f5cbd68117137ac9",
+          "size": 1400,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "api/requirements.txt",
+          "sha": "b01b00236fd7d4fe2ed004efde557038caa5e3d3",
+          "size": 1034,
+          "content_status": "captured",
+          "dependency_hints": [
+            "Brotli",
+            "Deprecated",
+            "Flask",
+            "Flask-Compress",
+            "Flask-HTTPAuth",
+            "Jinja2",
+            "MarkupSafe",
+            "Werkzeug",
+            "blinker",
+            "cachetools",
+            "certifi",
+            "charset-normalizer",
+            "click",
+            "google-api-core",
+            "google-auth",
+            "google-cloud-aiplatform",
+            "google-cloud-appengine-logging",
+            "google-cloud-audit-log",
+            "google-cloud-bigquery",
+            "google-cloud-core",
+            "google-cloud-firestore",
+            "google-cloud-logging",
+            "google-cloud-run",
+            "google-cloud-storage",
+            "google-crc32c",
+            "google-resumable-media",
+            "googleapis-common-protos",
+            "grpc-google-iam-v1",
+            "grpcio",
+            "grpcio-status",
+            "gunicorn",
+            "idna",
+            "importlib_metadata",
+            "itsdangerous",
+            "opentelemetry-api",
+            "packaging",
+            "proto-plus",
+            "protobuf",
+            "pyasn1",
+            "pyasn1_modules",
+            "python-dateutil",
+            "reportlab",
+            "requests",
+            "rsa",
+            "six",
+            "urllib3",
+            "uuid",
+            "wrapt",
+            "zipp",
+            "zstandard"
+          ]
+        },
+        {
+          "path": "cli/go.mod",
+          "sha": "36e405c26a28aa0118ad01b6b125c2a24f708e7d",
+          "size": 2036,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cloud.google.com/go/auth",
+            "cloud.google.com/go/auth/oauth2adapt",
+            "cloud.google.com/go/compute/metadata",
+            "cloud.google.com/go/iam",
+            "cloud.google.com/go/secretmanager",
+            "github.com/briandowns/spinner",
+            "github.com/cespare/xxhash/v2",
+            "github.com/fatih/color",
+            "github.com/felixge/httpsnoop",
+            "github.com/go-logr/logr",
+            "github.com/go-logr/stdr",
+            "github.com/google/s2a-go",
+            "github.com/google/uuid",
+            "github.com/googleapis/enterprise-certificate-proxy",
+            "github.com/googleapis/gax-go/v2",
+            "github.com/mattn/go-colorable",
+            "github.com/mattn/go-isatty",
+            "go.opentelemetry.io/auto/sdk",
+            "go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc",
+            "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp",
+            "go.opentelemetry.io/otel",
+            "go.opentelemetry.io/otel/log",
+            "go.opentelemetry.io/otel/metric",
+            "go.opentelemetry.io/otel/trace",
+            "golang.org/x/crypto",
+            "golang.org/x/net",
+            "golang.org/x/oauth2",
+            "golang.org/x/sync",
+            "golang.org/x/sys",
+            "golang.org/x/term",
+            "golang.org/x/text",
+            "golang.org/x/time",
+            "google.golang.org/api",
+            "google.golang.org/genproto",
+            "google.golang.org/genproto/googleapis/api",
+            "google.golang.org/genproto/googleapis/rpc",
+            "google.golang.org/grpc",
+            "google.golang.org/protobuf"
+          ]
+        },
+        {
+          "path": "docs/package.json",
+          "sha": "01ad427625e2b89191610023b80e80195e56418d",
+          "size": 206,
+          "content_status": "captured",
+          "dependency_hints": [
+            "vitepress"
+          ]
+        },
+        {
+          "path": "proxy/Dockerfile",
+          "sha": "ad2f947986a086f2c5e5fa4f148a67eedadbec2a",
+          "size": 722,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "proxy/go.mod",
+          "sha": "fd480c90a2a7371075a12524dccf38f8adfbf816",
+          "size": 2525,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cloud.google.com/go",
+            "cloud.google.com/go/auth",
+            "cloud.google.com/go/auth/oauth2adapt",
+            "cloud.google.com/go/compute/metadata",
+            "cloud.google.com/go/logging",
+            "cloud.google.com/go/longrunning",
+            "github.com/cespare/xxhash/v2",
+            "github.com/felixge/httpsnoop",
+            "github.com/go-logr/logr",
+            "github.com/go-logr/stdr",
+            "github.com/golang/groupcache",
+            "github.com/google/s2a-go",
+            "github.com/google/uuid",
+            "github.com/googleapis/enterprise-certificate-proxy",
+            "github.com/googleapis/gax-go/v2",
+            "go.opentelemetry.io/auto/sdk",
+            "go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc",
+            "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp",
+            "go.opentelemetry.io/otel",
+            "go.opentelemetry.io/otel/log",
+            "go.opentelemetry.io/otel/metric",
+            "go.opentelemetry.io/otel/trace",
+            "golang.org/x/crypto",
+            "golang.org/x/net",
+            "golang.org/x/oauth2",
+            "golang.org/x/sync",
+            "golang.org/x/sys",
+            "golang.org/x/text",
+            "golang.org/x/time",
+            "google.golang.org/api",
+            "google.golang.org/genproto",
+            "google.golang.org/genproto/googleapis/api",
+            "google.golang.org/genproto/googleapis/rpc",
+            "google.golang.org/grpc",
+            "google.golang.org/protobuf"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:12:42+00:00"
     },
     "google/live-transcribe-speech-engine": {
       "id": 201338678,
@@ -123619,12 +125174,80 @@
       "open_issues": 11,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Java": 160483,
+        "C++": 17378,
+        "C": 2358,
+        "CMake": 1848,
+        "Shell": 1103
+      },
+      "readme_url": "https://github.com/google/live-transcribe-speech-engine/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "fd6ee323c9f81389b940880772c4a49c756b7a8e",
+      "readme_excerpt": "(This is not an official Google product!) Android application that provides real-time captioning for people who are deaf or hard of hearing. This repository contains",
+      "readme_headings": [
+        "The Live Transcribe Speech Engine",
+        "What this library does (and important tricks for getting good results):",
+        "Model selection",
+        "Codec notes",
+        "Running on different environments"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "The Live Transcribe Speech Engine",
+          "excerpt": "(This is not an official Google product!) Android application that provides real-time captioning for people who are deaf or hard of hearing. This repository contains"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 9302,
+      "manifest_paths": [
+        {
+          "path": "build.gradle",
+          "sha": "b30297bc7b42836ae0ea185d0e0b60aef7f6c044",
+          "size": 788,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "app/build.gradle",
+          "sha": "4a682b408eef44ffe71e2e34388cdc33e40b73ef",
+          "size": 2766,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "app/CMakeLists.txt",
+          "sha": "cafb47fff8aa6402fe86ece7681da8086b4ad6a1",
+          "size": 104,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "app/src/main/cpp/CMakeLists.txt",
+          "sha": "7483d5cabcc2867fc5416eff87376a56b0387d09",
+          "size": 1473,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "app/src/main/cpp/jni/CMakeLists.txt",
+          "sha": "76295ed9971fc8acfc0194e47f0d8ea2b57c52d4",
+          "size": 271,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:15:54+00:00"
     },
     "google/lkml-gerrit-bridge": {
       "id": 222740372,
@@ -123647,12 +125270,66 @@
       "open_issues": 17,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 89894,
+        "Dockerfile": 704
+      },
+      "readme_url": "https://github.com/google/lkml-gerrit-bridge/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "c385a87bbeaed6f4b2baae61db47bbd583c65933",
+      "readme_excerpt": "The LKML Gerrit Bridge attempts to provide a mechanism for getting changes and reviews posted on LKML into Gerrit. The long term goal is to",
+      "readme_headings": [
+        "LKML Gerrit Bridge",
+        "What can the LKML Gerrit Bridge do now?",
+        "How do I set LKML Gerrit Bridge up?",
+        "Setting up Gerrit cookies",
+        "Setting up Google Cloud credentials",
+        "Setting up Database information",
+        "Building a docker image",
+        "Running LKML Gerrit Bridge locally"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "LKML Gerrit Bridge",
+          "excerpt": "The LKML Gerrit Bridge attempts to provide a mechanism for getting changes and reviews posted on LKML into Gerrit. The long term goal is to"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3151,
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "30ab920997a0bdea6163d50e23a4f12b9a095c24",
+          "size": 704,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "requirements.txt",
+          "sha": "6975e6d343959990d47f909414d91ec1f3f33907",
+          "size": 140,
+          "content_status": "captured",
+          "dependency_hints": [
+            "absl-py",
+            "cloud-sql-python-connector",
+            "pygerrit2",
+            "python-dotenv",
+            "requests",
+            "requests-oauthlib"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:22:17+00:00"
     },
     "google/lk_onload_stub": {
       "id": 626049750,
@@ -123675,12 +125352,54 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C": 25669,
+        "Makefile": 557
+      },
+      "readme_url": "https://github.com/google/lk_onload_stub/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "34247404257690ecbdab2ead1f04e4be112c705a",
+      "readme_excerpt": "Implement a subset of Onload extensions to be able to run Onload applications on a Linux kernel. This library is a stub: it exports the",
+      "readme_headings": [
+        "Linux kernel stub for Onload network APIs",
+        "Supported Features",
+        "MSG\\_ONEPKT",
+        "SO\\_TIMESTAMPING: raw hardware timestamps",
+        "Non-accel API",
+        "Stacks API",
+        "WODA: wire order delivery API",
+        "Background",
+        "Contributing",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Linux kernel stub for Onload network APIs",
+          "excerpt": "Implement a subset of Onload extensions to be able to run Onload applications on a Linux kernel. This library is a stub: it exports the"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2519,
+      "manifest_paths": [
+        {
+          "path": "Makefile",
+          "sha": "9d299ca550b6c9c6555c348e2c4471cd426f6e4f",
+          "size": 557,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:19:05+00:00"
     },
     "google/lldb-eval": {
       "id": 296277315,
@@ -123708,12 +125427,55 @@
         "lldb"
       ],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C++": 766276,
+        "Starlark": 13369,
+        "Python": 3720
+      },
+      "readme_url": "https://github.com/google/lldb-eval/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "00cb86126cf25b2515ce06200bb607e6a3e2e641",
+      "readme_excerpt": "export LLVM_INSTALL_PATH=/usr/lib/llvm-10",
+      "readme_headings": [
+        "lldb-eval - blazing fast debug expression evaluation",
+        "What",
+        "Why",
+        "Build & Test",
+        "Dependencies",
+        "Linux",
+        "Windows",
+        "Build",
+        "(Linux) If you installed the packages via \"apt install\".",
+        "If you built from source using the instruction above.",
+        "(Windows) If you built from source using the instructions above.",
+        "Build and run all tests",
+        "Evaluate a sample expression",
+        "Local per-repo Bazel config",
+        "Building on Linux (usually don't need this, Bazel detects automatically)",
+        "Using statically linked liblldb.so",
+        "Publications",
+        "Disclaimer"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "(Linux) If you installed the packages via \"apt install\".",
+          "excerpt": "export LLVM_INSTALL_PATH=/usr/lib/llvm-10"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 5203,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:25:29+00:00"
     },
     "google/llm-sidebar-with-context": {
       "id": 1064562698,
@@ -123736,12 +125498,93 @@
       "open_issues": 3,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 478126,
+        "CSS": 25100,
+        "HTML": 12559,
+        "JavaScript": 4621
+      },
+      "readme_url": "https://github.com/google/llm-sidebar-with-context/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "00b3590ef7a85c1211821350600132e3a4291f05",
+      "readme_excerpt": "**Frontend Only:** This extension 1. **Open Sidebar:** Click Node.js (v20+) npm",
+      "readme_headings": [
+        "LLM Sidebar with Context",
+        "📦 Installation",
+        "🎬 Usage Examples",
+        "🚀 Features",
+        "🛠️ Build Manually (Development)",
+        "⚙️ Configuration",
+        "Gemini",
+        "Ollama",
+        "OpenRouter",
+        "🛠️ Usage",
+        "💻 Development",
+        "Prerequisites",
+        "Commands",
+        "Environment Variables",
+        "🤝 Contributing",
+        "📄 Disclaimer",
+        "📄 License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Features and capabilities",
+          "heading": "🚀 Features",
+          "excerpt": "**Frontend Only:** This extension"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "🛠️ Usage",
+          "excerpt": "1. **Open Sidebar:** Click"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "Node.js (v20+) npm"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 6524,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "0b9ef6d19866e60fa478c7855e8d6d40c4809c2b",
+          "size": 1433,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@eslint/js",
+            "@types/chrome",
+            "@types/node",
+            "@types/turndown",
+            "@vitest/coverage-v8",
+            "dotenv",
+            "esbuild",
+            "eslint",
+            "eslint-config-prettier",
+            "fs-extra",
+            "globals",
+            "husky",
+            "jsdom",
+            "marked",
+            "prettier",
+            "turndown",
+            "typescript",
+            "typescript-eslint",
+            "vitest"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:28:41+00:00"
     },
     "google/LLpatch": {
       "id": 397345350,
@@ -123764,12 +125607,93 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C++": 109466,
+        "Shell": 85675,
+        "C": 4508,
+        "Makefile": 2102
+      },
+      "readme_url": "https://github.com/google/LLpatch/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "539e7e96d798e9386109247add8004607c6cc760",
+      "readme_excerpt": "LLpatch: LLVM-based Kernel Livepatch $ ${path_to_llpatch}/llpatch --callbacks=${callback.c} ${patch_file} 1. clang++ The 'Makefile'",
+      "readme_headings": [
+        "Prerequisites for C++",
+        "Prerequisites for `llpatch`",
+        "Build LLpatch",
+        "print out help message on how we want to build",
+        "clean up",
+        "build LLpatch",
+        "assuming that you are under root of kernel repository.",
+        "prints out help message",
+        "generates kernel livepatch for x86_64 platform and creates binary package,",
+        "tarball, under ${kdir}/pkgs. ${kdir} is a path to a root of \"pre-built\"",
+        "kernel repository. If -k option is not given, CWD (Current Working Directory)",
+        "is assumed to be ${kdir}",
+        "generates kernel livepatch for x86_64 platform and creates binary package.",
+        "${callback.c} is used for the callbacks for kernel livepatch.",
+        "Find example code under $llpatch/examples.",
+        "generates kernel livepatch for arm64 platform and creates binary package,",
+        "tarball, under ${klp_dir}",
+        "Semi-Automatic Livepatch Generation (Advanced)",
+        "create livepatch wrapper, livepatch.c, under ${OUT_DIR}",
+        "once the wrapper is generated, edit ${OUT_DIR}/(${KMOD}|vmlinux)/livepatch.c",
+        "to implement the callbacks.",
+        "with the callbacks implemented in livepatch.c, next step is to build livepatch",
+        "create RELA sections for kernel livepatch.",
+        "create package for the livepatch.",
+        "KERNEL_RELEASE=\"$(strings \"init/version.o\" | awk '/^Linux version/ { print $3 }')\"",
+        "Semi-Automatic Livepatch Generation for Multiple Kernel Modules (Advanced)",
+        "Step1: generate kernel livepatches. Assuming that each patches modifies a single",
+        "${KMOD} or vmlinux.",
+        "Step2: merge kernel livepatches and put package binary under ${livepatch}",
+        "Debug Kernel Livepatch Generation (Advanced)"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "LLpatch: LLVM-based Kernel Livepatch"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Find example code under $llpatch/examples.",
+          "excerpt": "$ ${path_to_llpatch}/llpatch --callbacks=${callback.c} ${patch_file}"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites for C++",
+          "excerpt": "1. clang++ The 'Makefile'"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 14276,
+      "manifest_paths": [
+        {
+          "path": "Makefile",
+          "sha": "6ac8565acc468afb9982eb6ba394fc8dfd6305a5",
+          "size": 2102,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "third_party/llvm-diff/Makefile",
+          "sha": "c931221d490e32f366457bd96bf54f8f339789d9",
+          "size": 1736,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:31:41+00:00"
     },
     "google/llvm-bazel": {
       "id": 282062004,
@@ -123792,12 +125716,43 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Starlark": 407085,
+        "C": 25270,
+        "CMake": 11826,
+        "Shell": 5002,
+        "Python": 3102
+      },
+      "readme_url": "https://github.com/google/llvm-bazel/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "fce2ccd5763c8973294dd12b4e98de0317354d2f",
+      "readme_excerpt": "These build files are",
+      "readme_headings": [
+        "LLVM Bazel BUILD files",
+        "Status",
+        "Usage",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "These build files are"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2618,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:34:29+00:00"
     },
     "google/llvm-memprof": {
       "id": 995708009,
@@ -123820,12 +125775,63 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C++": 6611750,
+        "Shell": 23944,
+        "Python": 21608,
+        "Starlark": 21046
+      },
+      "readme_url": "https://github.com/google/llvm-memprof/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "1a6b15fd30d444a79a177a804a4c931a4812ad29",
+      "readme_excerpt": "This tool is an offline analysis tool for memory profiling aimed to support profile-guided memory optimizations. The tool is designed to interoperate directly with LLVM",
+      "readme_headings": [
+        "Heap allocation type resolution using Debug information",
+        "SPEC Leela field access count flamegraph",
+        "Setup",
+        "SPEC Setup",
+        "LLVM Setup",
+        "Run",
+        "Contributing",
+        "License",
+        "Disclaimer"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Heap allocation type resolution using Debug information",
+          "excerpt": "This tool is an offline analysis tool for memory profiling aimed to support profile-guided memory optimizations. The tool is designed to interoperate directly with LLVM"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3246,
+      "manifest_paths": [
+        {
+          "path": "requirements.txt",
+          "sha": "1b8cba0ca41bb6438b5a69901296aa4947574b73",
+          "size": 53,
+          "content_status": "captured",
+          "dependency_hints": [
+            "PyYAML",
+            "click",
+            "matplotlib",
+            "numpy",
+            "pandas",
+            "pyyaml",
+            "tabulate"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:37:17+00:00"
     },
     "google/llvm-premerge-checks": {
       "id": 214971543,
@@ -123848,12 +125854,129 @@
       "open_issues": 105,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 218129,
+        "Dockerfile": 28342,
+        "Shell": 24499,
+        "PowerShell": 17600,
+        "Jupyter Notebook": 10571,
+        "PLpgSQL": 2616,
+        "Batchfile": 81
+      },
+      "readme_url": "https://github.com/google/llvm-premerge-checks/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "cf711879859c54779395bc43abfdeb3c9349c875",
+      "readme_excerpt": "Presentation by Louis Dione The builds are only",
+      "readme_headings": [
+        "This Repository is Deprecated",
+        "Old Content",
+        "Overview",
+        "Feedback",
+        "Sign up for beta-test",
+        "Opt-out",
+        "Requirements",
+        "Accessing results on Phabricator",
+        "Restarting Buildbots",
+        "Contributing",
+        "Additional Information",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "Presentation by Louis Dione"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "The builds are only"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 5641,
+      "manifest_paths": [
+        {
+          "path": "Pipfile",
+          "sha": "4fa1a20a3a3d76802ce9019706e00b02caf84aae",
+          "size": 395,
+          "content_status": "captured",
+          "dependency_hints": [
+            "GitPython",
+            "backoff",
+            "certifi",
+            "chardet",
+            "lxml",
+            "name",
+            "pathspec",
+            "phabricator",
+            "pyaml",
+            "pytest",
+            "python-benedict",
+            "python_version",
+            "requests",
+            "types-pyyaml",
+            "unidiff",
+            "url",
+            "verify_ssl"
+          ]
+        },
+        {
+          "path": "scripts/requirements.txt",
+          "sha": "f321aa18eeb402d8359dddef3dc903c0c98c9521",
+          "size": 151,
+          "content_status": "captured",
+          "dependency_hints": [
+            "backoff",
+            "gitpython",
+            "lxml",
+            "pathspec",
+            "phabricator",
+            "pyaml",
+            "python-benedict",
+            "requests",
+            "unidiff"
+          ]
+        },
+        {
+          "path": "containers/bazel/Dockerfile",
+          "sha": "5324a11f5653774c8392e265360755dfe824d10a",
+          "size": 3370,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "containers/buildbot-linux/Dockerfile",
+          "sha": "64ebae3d28cfd3c19e6abbc126b99646e7774644",
+          "size": 3620,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "containers/buildbot-windows/Dockerfile",
+          "sha": "993b9818259cbe950a5dba21eb155b2ba06b9421",
+          "size": 5917,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "containers/buildkite-linux/Dockerfile",
+          "sha": "7c8abf33ebc44fc5b1ab022dffaecc2f98b89f34",
+          "size": 3938,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:40:07+00:00"
     },
     "google/llvm-project": {
       "id": 296730121,
@@ -123876,12 +125999,141 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C++": 274987595,
+        "LLVM": 181202386,
+        "C": 66259165,
+        "Assembly": 60509985,
+        "Python": 8461237,
+        "Objective-C": 4038439,
+        "MLIR": 3269011,
+        "CMake": 2192114,
+        "HTML": 1954383,
+        "Shell": 1319818,
+        "Objective-C++": 1034379,
+        "Fortran": 931835,
+        "Cuda": 595217,
+        "OCaml": 415486,
+        "Perl": 362749,
+        "Makefile": 301260,
+        "Scilab": 160404,
+        "Go": 149832,
+        "M4": 129475,
+        "Awk": 127355,
+        "JavaScript": 112684,
+        "TeX": 104495,
+        "CSS": 69988,
+        "MATLAB": 64561,
+        "Roff": 59273,
+        "Emacs Lisp": 54956,
+        "Julia": 49676,
+        "Batchfile": 41304,
+        "Smalltalk": 37624,
+        "Cool": 31739,
+        "C#": 27973,
+        "Pawn": 27270,
+        "Vim Script": 23730,
+        "Dockerfile": 11978,
+        "NASL": 6311,
+        "PHP": 5875,
+        "SuperCollider": 5672,
+        "Mathematica": 5584,
+        "M": 5280,
+        "GDB": 3752,
+        "Scala": 3666,
+        "SWIG": 3380,
+        "TypeScript": 2805,
+        "Common Lisp": 2325,
+        "Mercury": 2076,
+        "AppleScript": 1429,
+        "Pascal": 963,
+        "Forth": 925,
+        "RenderScript": 741,
+        "Starlark": 568,
+        "DTrace": 334,
+        "Swift": 271,
+        "Rust": 200,
+        "Lua": 105,
+        "Logos": 28
+      },
+      "readme_url": "https://github.com/google/llvm-project/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "6e02ee378eb3585788de8ed3e7d404bd1e5a7dad",
+      "readme_excerpt": "Welcome to the LLVM Taken from https://llvm.org/docs/GettingStarted.html.",
+      "readme_headings": [
+        "The LLVM Compiler Infrastructure",
+        "Getting Started with the LLVM System",
+        "Overview",
+        "Getting the Source Code and Building LLVM"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "Welcome to the LLVM"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting Started with the LLVM System",
+          "excerpt": "Taken from https://llvm.org/docs/GettingStarted.html."
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4526,
+      "manifest_paths": [
+        {
+          "path": "clang-tools-extra/CMakeLists.txt",
+          "sha": "2e73b6ba81d2eae76efb46cb64677996e4eee291",
+          "size": 1056,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "clang/CMakeLists.txt",
+          "sha": "3db476cffbf00b63c56f2a4313300f535590e58b",
+          "size": 33461,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "compiler-rt/CMakeLists.txt",
+          "sha": "9967e293749bd89e3c3820b441999e3368b99b13",
+          "size": 21856,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "debuginfo-tests/CMakeLists.txt",
+          "sha": "d3ac0a4aad90a4adfd065c4a943aa48c7c9678b2",
+          "size": 1816,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "flang/CMakeLists.txt",
+          "sha": "daae9e9b1246e2335072917e8d8919e9db5a25b5",
+          "size": 16194,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "libc/CMakeLists.txt",
+          "sha": "58613fdae1da3e229c28d8652f0e38a7655bfe40",
+          "size": 3630,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": true,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:43:02+00:00"
     },
     "google/llvm-propeller": {
       "id": 207363466,
@@ -123904,24 +126156,66 @@
       "open_issues": 32,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "evidence stale; recapture required",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_url": "https://github.com/google/llvm-propeller/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "d4b56347732461777ceb121ab9758b1652498454",
+      "readme_excerpt": "While the Propeller build",
+      "readme_headings": [
+        "LLVM Propeller",
+        "Quickstart",
+        "Prerequisites and dependencies",
+        "Common dependencies",
+        "Propeller builds with Clang 19.0.0 or newer.",
+        "For the CMake build",
+        "Building Propeller from source",
+        "CMake",
+        "Build and run tests (optional)",
+        "Bazel",
+        "Build and run tests (optional)",
+        "Generating a Propeller profile"
+      ],
+      "readme_sections": [
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites and dependencies",
+          "excerpt": "While the Propeller build"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "manifest_paths": [],
+      "readme_bytes": 1952,
+      "languages_bytes": {
+        "C++": 1116098,
+        "Starlark": 59495,
+        "Shell": 41495,
+        "CMake": 18408
+      },
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "07de464bb1fef862cf0b85efac67287183c42290",
+          "size": 2112,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "propeller/CMakeLists.txt",
+          "sha": "b455d45546bdfb44f392803fe92c3b6cb57e3349",
+          "size": 3669,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:45:49+00:00"
     },
     "google/lmctfy": {
       "id": 12872299,
@@ -123944,12 +126238,120 @@
       "open_issues": 9,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C++": 9321320,
+        "Shell": 682911,
+        "Python": 295172,
+        "C": 183073,
+        "Protocol Buffer": 33579,
+        "CMake": 25126,
+        "Makefile": 17754,
+        "Go": 8560
+      },
+      "readme_url": "https://github.com/google/lmctfy/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "ad208588dc7ca2e88bf386f79b3bd417b5814e54",
+      "readme_excerpt": "lmctfy (pronounced *l-m-c-t-fi*, IPA: This section describes building lmctfy depends on the",
+      "readme_headings": [
+        "lmctfy - Let Me Contain That For You",
+        "Note",
+        "Introduction",
+        "Current Status",
+        "Getting Started",
+        "Dependencies",
+        "Building the CLI",
+        "Building the C++ Library",
+        "Running Unit Tests",
+        "Initialization",
+        "Container Names",
+        "Examples:",
+        "CLI Commands",
+        "Create",
+        "Destroy",
+        "List",
+        "Run",
+        "Other",
+        "C++ Library",
+        "Roadmap",
+        "CL1",
+        "CL2",
+        "Kernel Support",
+        "Contributing",
+        "Mailing List"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "lmctfy (pronounced *l-m-c-t-fi*, IPA:"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting Started",
+          "excerpt": "This section describes building"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Dependencies",
+          "excerpt": "lmctfy depends on the"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 11206,
+      "manifest_paths": [
+        {
+          "path": "Makefile",
+          "sha": "f0374b6f706434af107f0e2ccb7aa36c703c0e32",
+          "size": 9526,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "gmock/CMakeLists.txt",
+          "sha": "572d0444bf14834b1fde7f3e7398638cf4e4b7ce",
+          "size": 6540,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "gmock/gtest/CMakeLists.txt",
+          "sha": "81107665c02e4e4771537f183ec23c089e80f508",
+          "size": 9038,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "gmock/make/Makefile",
+          "sha": "c1cc0e90f172b9f6a48fa9f74d72342d1d2e2585",
+          "size": 3673,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "gmock/gtest/make/Makefile",
+          "sha": "9ac74493ba55246597e90b898fae847ae358eab5",
+          "size": 2753,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "gmock/gtest/msvc/gtest-md.sln",
+          "sha": "f7908da11f630413c3829a67ec84a3f03fa21548",
+          "size": 2456,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:48:37+00:00"
     },
     "google/lmeval": {
       "id": 859587112,
@@ -123972,12 +126374,63 @@
       "open_issues": 9,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 317353,
+        "Jupyter Notebook": 38858
+      },
+      "readme_url": "https://github.com/google/lmeval/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "829eca056e0e2c4f0e6c336e34b230e31db8d93f",
+      "readme_excerpt": "pip install lmeval",
+      "readme_headings": [
+        "LMEval: Large Model Evaluation Framework",
+        "Installation",
+        "Dev setup",
+        "Disclaimer"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "pip install lmeval"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 594,
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "a13d8bb36f7bf28e5551ac3513d4dcd03f9892ac",
+          "size": 770,
+          "content_status": "captured",
+          "dependency_hints": [
+            "dash",
+            "dash-bootstrap-components",
+            "google-cloud-aiplatform",
+            "immutabledict",
+            "ipykernel",
+            "litellm",
+            "matplotlib",
+            "nbformat",
+            "openai",
+            "pandas",
+            "pydantic",
+            "tabulate",
+            "tink",
+            "typer"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:51:25+00:00"
     },
     "google/loaner": {
       "id": 127195182,
@@ -124000,12 +126453,126 @@
       "open_issues": 23,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 1039799,
+        "TypeScript": 851896,
+        "HTML": 95191,
+        "Starlark": 91293,
+        "CSS": 18441,
+        "JavaScript": 18378,
+        "Shell": 10190
+      },
+      "readme_url": "https://github.com/google/loaner/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "e0b0d848b812589978e3433039523bd4088794b3",
+      "readme_excerpt": "Grab n Go Loaners",
+      "readme_headings": [
+        "Important notice about Chrome Apps!",
+        "Current release: [Alpha (v0.7.1a)](https://github.com/google/loaner/tree/Alpha-(0.7.1))",
+        "Technical Stack",
+        "Documentation",
+        "Reference Documentation",
+        "Contributing",
+        "Disclaimers"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Grab n Go Loaners"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4716,
+      "manifest_paths": [
+        {
+          "path": "loaner/package.json",
+          "sha": "2d2590d06440daadefec7057a6a848b95b253097",
+          "size": 2901,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@angular-devkit/core",
+            "@angular-devkit/schematics",
+            "@angular/animations",
+            "@angular/cdk",
+            "@angular/cli",
+            "@angular/common",
+            "@angular/compiler",
+            "@angular/compiler-cli",
+            "@angular/core",
+            "@angular/flex-layout",
+            "@angular/forms",
+            "@angular/material",
+            "@angular/platform-browser",
+            "@angular/platform-browser-dynamic",
+            "@angular/router",
+            "@ngtools/webpack",
+            "@types/chrome-apps",
+            "@types/gapi",
+            "@types/gapi.auth2",
+            "@types/jasmine",
+            "@types/karma",
+            "@types/marked",
+            "@types/node",
+            "@types/node-fetch",
+            "angular2-template-loader",
+            "awesome-typescript-loader",
+            "copy-webpack-plugin",
+            "core-js",
+            "es6-shim",
+            "extract-text-webpack-plugin",
+            "file-loader",
+            "hammerjs",
+            "html-loader",
+            "html-webpack-plugin",
+            "jasmine-core",
+            "karma",
+            "karma-chrome-launcher",
+            "karma-jasmine",
+            "karma-sourcemap-loader",
+            "karma-spec-reporter",
+            "karma-webpack",
+            "marked",
+            "material-design-icons",
+            "moment",
+            "node-sass",
+            "raw-loader",
+            "reflect-metadata",
+            "rimraf",
+            "roboto-fontface",
+            "rxjs",
+            "sass-loader",
+            "svg-inline-loader",
+            "terser-webpack-plugin",
+            "to-string-loader",
+            "tslint",
+            "typescript",
+            "webpack",
+            "webpack-cli",
+            "webpack-dev-server",
+            "webpack-merge"
+          ]
+        },
+        {
+          "path": "third_party/requirements.txt",
+          "sha": "f7d3e237ac67a7ceb923753a503d063b53a47313",
+          "size": 16,
+          "content_status": "captured",
+          "dependency_hints": [
+            "pycrypto"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:54:01+00:00"
     },
     "google/localized-narratives": {
       "id": 235867589,
@@ -124032,12 +126599,37 @@
         "speech-analysis"
       ],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "HTML": 46126,
+        "Python": 10613
+      },
+      "readme_url": "https://github.com/google/localized-narratives/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "ddb176c6f205c34ede3acaa11c1217b54d6b7884",
+      "readme_excerpt": "Visit the project page for all the information about Localized Narratives, data downloads, visualizations, and much more.",
+      "readme_headings": [
+        "Localized Narratives"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Localized Narratives",
+          "excerpt": "Visit the project page for all the information about Localized Narratives, data downloads, visualizations, and much more."
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 196,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:56:37+00:00"
     },
     "google/localsubnetsetd": {
       "id": 368620190,
@@ -124062,12 +126654,38 @@
         "nftables"
       ],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 3310
+      },
+      "readme_url": "https://github.com/google/localsubnetsetd/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "b102c94e677872acefe1e7c7b649bc46137ed495",
+      "readme_excerpt": "localsubnetsetd is written in",
+      "readme_headings": [
+        "localsubnetsetd",
+        "Dependencies",
+        "Setup"
+      ],
+      "readme_sections": [
+        {
+          "category": "Technology and requirements",
+          "heading": "Dependencies",
+          "excerpt": "localsubnetsetd is written in"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 992,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:59:05+00:00"
     },
     "google/localtoast": {
       "id": 427042493,
@@ -124090,12 +126708,75 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 385864,
+        "Shell": 1041,
+        "Makefile": 1038
+      },
+      "readme_url": "https://github.com/google/localtoast/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "8f0d9858211a349e852420dda99537a3894bf19c",
+      "readme_excerpt": "To build Localtoast, you'll",
+      "readme_headings": [
+        "How to use",
+        "As a standalone binary:",
+        "Build and use OS-specific configs:",
+        "Build and run Localtoast with SQL scanning capabilities:",
+        "As a library:",
+        "Defining custom checks",
+        "Build dependencies",
+        "Contributing",
+        "License",
+        "Disclaimers"
+      ],
+      "readme_sections": [
+        {
+          "category": "Technology and requirements",
+          "heading": "Build dependencies",
+          "excerpt": "To build Localtoast, you'll"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3461,
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "f96dd4bb5f40c6d5a8defacae6c5e3cfdc756109",
+          "size": 668,
+          "content_status": "captured",
+          "dependency_hints": [
+            "bitbucket.org/creachadair/stringset",
+            "github.com/elastic/elastic-transport-go/v8",
+            "github.com/elastic/go-elasticsearch/v8",
+            "github.com/go-sql-driver/mysql",
+            "github.com/gocql/gocql",
+            "github.com/golang/protobuf",
+            "github.com/golang/snappy",
+            "github.com/google/go-cmp",
+            "github.com/hailocab/go-hostpool",
+            "golang.org/x/xerrors",
+            "google.golang.org/protobuf",
+            "gopkg.in/inf.v0"
+          ]
+        },
+        {
+          "path": "Makefile",
+          "sha": "5ae87d1ab343bed13c018800219a5791f5238662",
+          "size": 1038,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:01:21+00:00"
     },
     "google/log4jscanner": {
       "id": 442545507,
@@ -124118,12 +126799,54 @@
       "open_issues": 7,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 73585,
+        "Shell": 3975
+      },
+      "readme_url": "https://github.com/google/log4jscanner/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "24c960d83fd9554a644edaaf70eb8000d3303a27",
+      "readme_excerpt": "Pre-compiled binaries are available",
+      "readme_headings": [
+        "log4jscanner",
+        "Installing",
+        "Command line tool",
+        "Package",
+        "False positives",
+        "Contributors"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installing",
+          "excerpt": "Pre-compiled binaries are available"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4193,
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "5ce1d8d0221ab0de1dc96d0cefd33500a1aec0be",
+          "size": 174,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/google/go-cmp",
+            "golang.org/x/sys",
+            "rsc.io/binaryregexp"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:03:46+00:00"
     },
     "google/logger": {
       "id": 52376011,
@@ -124146,12 +126869,48 @@
       "open_issues": 8,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 18806
+      },
+      "readme_url": "https://github.com/google/logger/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "3a6615007054a153a2ec96a977450f5a48115955",
+      "readme_excerpt": "Set up the default",
+      "readme_headings": [
+        "logger #",
+        "Usage ##",
+        "Custom Format ##"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "Set up the default"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2900,
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "7aeadf70867a9260b8ce02ef9c089f626b1d2b52",
+          "size": 74,
+          "content_status": "captured",
+          "dependency_hints": [
+            "golang.org/x/sys"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:06:10+00:00"
     },
     "google/LogicLM": {
       "id": 795648666,
@@ -124174,12 +126933,75 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "HTML": 78569,
+        "Python": 43056
+      },
+      "readme_url": "https://github.com/google/LogicLM/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "13c987c07c8d70e094c4a5d5a7d9d35a9630983b",
+      "readme_excerpt": "LogicLM is a lightweight LogicLM repo comes with -->",
+      "readme_headings": [
+        "Copyright 2024 Google LLC",
+        "Licensed under the Apache License, Version 2.0 (the \"License\");",
+        "you may not use this file except in compliance with the License.",
+        "You may obtain a copy of the License at",
+        "http://www.apache.org/licenses/LICENSE-2.0",
+        "Unless required by applicable law or agreed to in writing, software",
+        "distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "See the License for the specific language governing permissions and",
+        "limitations under the License.",
+        "LogicLM: natural language data analytics",
+        "What is LogicLM?",
+        "Supported back-ends",
+        "LogicLM Configuration",
+        "Configuration Examples",
+        "Installation",
+        "Starting a UI server",
+        "Programmatic usage"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "What is LogicLM?",
+          "excerpt": "LogicLM is a lightweight"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Configuration Examples",
+          "excerpt": "LogicLM repo comes with"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "limitations under the License.",
+          "excerpt": "-->"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 5235,
+      "manifest_paths": [
+        {
+          "path": "requirements.txt",
+          "sha": "b8c84e325c64f12c2966fd25836a49031c39b0bf",
+          "size": 17,
+          "content_status": "captured",
+          "dependency_hints": [
+            "jsonschema",
+            "logica"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:08:34+00:00"
     },
     "google/longbet": {
       "id": 498927642,
@@ -124202,12 +127024,56 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C++": 1137749,
+        "R": 143130,
+        "C": 1334,
+        "Shell": 136
+      },
+      "readme_url": "https://github.com/google/longbet/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "cdd52a7c1b4aad3762abcca70a078ab9552e7864",
+      "readme_excerpt": "This package implements the It can be installed",
+      "readme_headings": [
+        "Bayesian Ensemble Trees for Causal Inference on Longitudinal Data (LongBet)",
+        "About",
+        "Installation",
+        "Usage",
+        "Arguments",
+        "See Also",
+        "Example",
+        "generate dcovariates",
+        "TODO: memory bug occurs when there's no categorical variable",
+        "untreated outcome",
+        "treatment effect",
+        "generate treatment",
+        "generate observations"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "About",
+          "excerpt": "This package implements the"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "It can be installed"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3318,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:10:58+00:00"
     },
     "google/longt5": {
       "id": 460232531,
@@ -124230,12 +127096,25 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "unavailable",
+      "languages_status": "captured",
+      "manifest_status": "unavailable",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": null,
+      "readme_path": null,
+      "readme_sha": null,
+      "readme_excerpt": "",
+      "readme_headings": [],
+      "readme_sections": [],
+      "readme_unavailable_reason": "GitHub returned 404 for a README",
+      "readme_truncated": false,
+      "readme_bytes": 0,
+      "manifest_unavailable_reason": "repository has no Git commit/tree",
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:13:22+00:00"
     },
     "google/look-before-you-speak": {
       "id": 355372752,
@@ -124258,12 +127137,29 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "unavailable",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "HTML": 17848,
+        "CSS": 2290
+      },
+      "readme_url": null,
+      "readme_path": null,
+      "readme_sha": null,
+      "readme_excerpt": "",
+      "readme_headings": [],
+      "readme_sections": [],
+      "readme_unavailable_reason": "GitHub returned 404 for a README",
+      "readme_truncated": false,
+      "readme_bytes": 0,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:15:46+00:00"
     },
     "google/looker-studio-dashboard-cloner": {
       "id": 582656460,
@@ -124286,12 +127182,62 @@
       "open_issues": 3,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 8357,
+        "JavaScript": 753
+      },
+      "readme_url": "https://github.com/google/looker-studio-dashboard-cloner/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "6237ef6ec801c64b63a61d9150e69b887d9fd3cd",
+      "readme_excerpt": "npm i -g lsd-cloner",
+      "readme_headings": [
+        "Looker Studio Dashboard Cloner (lsd-cloner)",
+        "Installation",
+        "Usage",
+        "Disclaimer"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "npm i -g lsd-cloner"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1412,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "f4e1c7c165b869afea7c09df219191a8cf8afe7b",
+          "size": 1102,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@types/clui",
+            "@types/inquirer",
+            "@types/inquirer-autocomplete-prompt",
+            "@types/node",
+            "chalk",
+            "clui",
+            "gts",
+            "inquirer",
+            "inquirer-autocomplete-prompt",
+            "minimist",
+            "open",
+            "ts-node",
+            "typescript"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:18:10+00:00"
     },
     "google/lottie-tools": {
       "id": 931670314,
@@ -124314,12 +127260,51 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Rust": 88367,
+        "Python": 2936
+      },
+      "readme_url": "https://github.com/google/lottie-tools/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "30fa0b79259d2fbe2e6278e37f31d9a1af43b31d",
+      "readme_excerpt": "This library allows fast verification of Lottie assets against Lottie spec and other profiles (such as Wear OS low power profile).",
+      "readme_headings": [
+        "Lottie Validator"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Lottie Validator",
+          "excerpt": "This library allows fast verification of Lottie assets against Lottie spec and other profiles (such as Wear OS low power profile)."
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 195,
+      "manifest_paths": [
+        {
+          "path": "Cargo.toml",
+          "sha": "d0f11dd437f51aa847edaba02381f5b01f54af68",
+          "size": 234,
+          "content_status": "captured",
+          "dependency_hints": [
+            "paste",
+            "regex",
+            "serde",
+            "serde_json",
+            "thiserror"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:20:34+00:00"
     },
     "google/loudness_ebur128": {
       "id": 940642461,
@@ -124342,12 +127327,56 @@
       "open_issues": 4,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C++": 70141,
+        "Starlark": 1308
+      },
+      "readme_url": "https://github.com/google/loudness_ebur128/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "532c52fc6ab4c5fbc9735876ebd47b939aa2e8cc",
+      "readme_excerpt": "This library is an This example uses loudness::EbuR128Analyzer This project requires Bazel",
+      "readme_headings": [
+        "loudness_ebur128",
+        "Introduction",
+        "Build instructions",
+        "Prerequisites",
+        "Build",
+        "Loudness measurement usage example",
+        "Construct the analyzer",
+        "Stream audio to the analyzer",
+        "Retrieve data from the analyzer",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "This library is an"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Loudness measurement usage example",
+          "excerpt": "This example uses loudness::EbuR128Analyzer"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "This project requires Bazel"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3378,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:22:58+00:00"
     },
     "google/lovefield": {
       "id": 24650236,
@@ -124370,12 +127399,129 @@
       "open_issues": 55,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 2062417,
+        "HTML": 22289,
+        "CSS": 4087,
+        "Shell": 501
+      },
+      "readme_url": "https://github.com/google/lovefield/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "aaae9115ed16522c291ed5ea032027544e5ae6a0",
+      "readme_excerpt": "https://travis-ci.org/google/lovefield) Lovefield is a relational database written in pure JavaScript. It provides SQL-like syntax and works cross-browser (currently supporting Chrome 37+, Firefox 31+, IE 11+,",
+      "readme_headings": [
+        "Lovefield"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Lovefield",
+          "excerpt": "https://travis-ci.org/google/lovefield) Lovefield is a relational database written in pure JavaScript. It provides SQL-like syntax and works cross-browser (currently supporting Chrome 37+, Firefox 31+, IE 11+,"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1153,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "d4c8855320cd112c2db01971d282762ae28896d2",
+          "size": 1312,
+          "content_status": "captured",
+          "dependency_hints": [
+            "chalk",
+            "firebase-token-generator",
+            "fs-extra",
+            "glob",
+            "google-closure-compiler-java",
+            "google-closure-library",
+            "gulp",
+            "gulp-closure-compiler",
+            "gulp-connect",
+            "gulp-gjslint",
+            "jasmine",
+            "js-yaml",
+            "mkdirp",
+            "nopt",
+            "request",
+            "selenium-webdriver",
+            "temporary",
+            "toposort-class"
+          ]
+        },
+        {
+          "path": "codelabs/stock_analyzer/package.json",
+          "sha": "60273053d7900ee41cf1faa3d7bc4b010db568ef",
+          "size": 393,
+          "content_status": "captured",
+          "dependency_hints": [
+            "csvtojson",
+            "d3",
+            "fs-extra",
+            "gulp",
+            "gulp-gjslint",
+            "gulp-webserver",
+            "nopt"
+          ]
+        },
+        {
+          "path": "demos/moviedb/package.json",
+          "sha": "36c048081683dfdf2c3de4789b0e0c24bf35a27f",
+          "size": 690,
+          "content_status": "captured",
+          "dependency_hints": [
+            "bootstrap",
+            "bootstrap-table",
+            "fs-extra",
+            "gulp",
+            "gulp-webserver",
+            "jquery",
+            "lovefield",
+            "nopt"
+          ]
+        },
+        {
+          "path": "demos/scrum/package.json",
+          "sha": "732a23d2c8f79199392aa9aa075144bc98b00fbe",
+          "size": 261,
+          "content_status": "captured",
+          "dependency_hints": [
+            "gulp",
+            "gulp-gjslint",
+            "gulp-webserver",
+            "nopt"
+          ]
+        },
+        {
+          "path": "demos/todo/package.json",
+          "sha": "17fdebc75222a2cb291106d6d9bf08c96169f6b5",
+          "size": 275,
+          "content_status": "captured",
+          "dependency_hints": [
+            "gulp",
+            "gulp-webserver",
+            "nopt"
+          ]
+        },
+        {
+          "path": "demos/todo_browserify/package.json",
+          "sha": "fe7a28cd7e4f2acce6c8f80b44a59dd96fdc8ef8",
+          "size": 271,
+          "content_status": "captured",
+          "dependency_hints": [
+            "browserify"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:25:14+00:00"
     },
     "google/lullaby": {
       "id": 93791731,
@@ -124407,12 +127553,57 @@
         "windows"
       ],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C++": 8482671,
+        "Starlark": 351303,
+        "Jsonnet": 139551,
+        "NASL": 43655,
+        "GLSL": 33494,
+        "C": 10495,
+        "Assembly": 4509,
+        "Objective-C++": 2753,
+        "Shell": 1376,
+        "Python": 1319
+      },
+      "readme_url": "https://github.com/google/lullaby/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "85a280b00afc83087d137e268957ee4de32c55f8",
+      "readme_excerpt": "Lullaby is a collection High-performance C++ libraries designed",
+      "readme_headings": [
+        "Lullaby",
+        "What is Lullaby?",
+        "Key Features",
+        "Documentation",
+        "Status",
+        "Contributing",
+        "License",
+        "Disclaimer"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "What is Lullaby?",
+          "excerpt": "Lullaby is a collection"
+        },
+        {
+          "category": "Features and capabilities",
+          "heading": "Key Features",
+          "excerpt": "High-performance C++ libraries designed"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1536,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:27:26+00:00"
     },
     "google/lut3d_utils": {
       "id": 631073099,
@@ -124435,12 +127626,41 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 48353
+      },
+      "readme_url": "https://github.com/google/lut3d_utils/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "ebcff1f2f88ec2cc5f993046b3dcd1aafcc88112",
+      "readme_excerpt": "From within the directory",
+      "readme_headings": [
+        "Tone Map Metadata (3D Look-Up-Table) Injector",
+        "Usage",
+        "Help",
+        "Inject",
+        "Examine",
+        "Running unit tests"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "From within the directory"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1334,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:29:38+00:00"
     },
     "google/lvmd": {
       "id": 94475235,
@@ -124469,12 +127689,74 @@
         "picoprod"
       ],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 28554,
+        "Makefile": 309,
+        "Dockerfile": 267
+      },
+      "readme_url": "https://github.com/google/lvmd/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "81b94476f6368c1e41402e6f8a7a072143a6013d",
+      "readme_excerpt": "**This is not an official Google product** LVMd provides GRPC-based access to LVM management.",
+      "readme_headings": [
+        "LVMd"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "LVMd",
+          "excerpt": "**This is not an official Google product** LVMd provides GRPC-based access to LVM management."
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 254,
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "7c6e508dc2f64d7810bb4bb54798f9fb849453d0",
+          "size": 267,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "go.mod",
+          "sha": "98ee593a1d4e1fba27b707513cf1651359efb1e6",
+          "size": 720,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/golang/glog",
+            "github.com/golang/protobuf",
+            "github.com/google/credstore",
+            "github.com/google/go-microservice-helpers",
+            "github.com/onsi/ginkgo",
+            "github.com/onsi/gomega",
+            "github.com/opentracing/opentracing-go",
+            "golang.org/x/net",
+            "golang.org/x/sys",
+            "golang.org/x/text",
+            "google.golang.org/appengine",
+            "google.golang.org/genproto",
+            "google.golang.org/grpc"
+          ]
+        },
+        {
+          "path": "Makefile",
+          "sha": "33dd556bd15d40837ef4cf0a41c778e10cfe4152",
+          "size": 309,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:31:50+00:00"
     },
     "google/lyra": {
       "id": 349522340,
@@ -124497,12 +127779,59 @@
       "open_issues": 88,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C++": 354533,
+        "Starlark": 41511,
+        "Java": 10915
+      },
+      "readme_url": "https://github.com/google/lyra/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "c1c3994503c522aa07128c2021338fa04e7f73ff",
+      "readme_excerpt": "is a high-quality, low-bitrate There are a few",
+      "readme_headings": [
+        "Lyra: a generative low bitrate speech codec",
+        "What is Lyra?",
+        "Overview",
+        "Prerequisites",
+        "Common setup",
+        "Android requirements",
+        "Building",
+        "Building for Linux",
+        "Building for Android",
+        "Android App",
+        "Android command-line binaries",
+        "Push the binary and the data it needs, including the model and .wav files:",
+        "Building for Mac",
+        "Building for Windows",
+        "API",
+        "License",
+        "Papers"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "What is Lyra?",
+          "excerpt": "is a high-quality, low-bitrate"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "There are a few"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 14587,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:34:02+00:00"
     },
     "google/MAB": {
       "id": 100524301,
@@ -124527,12 +127856,36 @@
         "multi-armed-bandit"
       ],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "R": 49714
+      },
+      "readme_url": "https://github.com/google/MAB/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "ed02a19006ddc3b7f49924c58d74beff89b39a72",
+      "readme_excerpt": "R package MAB is created to implement strategies for stationary and non-stationary multi-armed bandit problems. Various widely-used strategies and their ensembles are included in this",
+      "readme_headings": [
+        "MAB"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "MAB",
+          "excerpt": "R package MAB is created to implement strategies for stationary and non-stationary multi-armed bandit problems. Various widely-used strategies and their ensembles are included in this"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 793,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:36:14+00:00"
     },
     "google/macops": {
       "id": 23080035,
@@ -124555,12 +127908,82 @@
       "open_issues": 6,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 404292,
+        "Objective-C": 20064,
+        "Makefile": 19923,
+        "Ruby": 8289,
+        "Shell": 3514,
+        "C": 1775
+      },
+      "readme_url": "https://github.com/google/macops/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "29294381d04da3b60592004b711c76854ca7db56",
+      "readme_excerpt": "Overview ![Build Status](https://travis-ci.org/google/macops) ========",
+      "readme_headings": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Overview ![Build Status](https://travis-ci.org/google/macops) ========"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3035,
+      "manifest_paths": [
+        {
+          "path": "gmacpyutil/setup.py",
+          "sha": "ce7dc93b87e34e9dcb942ffaf2d3868a31881279",
+          "size": 920,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "macdestroyer/Makefile",
+          "sha": "4da5d56d71a88d0917913e246fdde73f59421b66",
+          "size": 751,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "packages/boost/Makefile",
+          "sha": "021acf3c648034843d57f5b4f853829500919fac",
+          "size": 793,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "packages/facter/Makefile",
+          "sha": "a020e91ee3c95f58cdf9785db16f10db9d085801",
+          "size": 2017,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "packages/leatherman/Makefile",
+          "sha": "703bd9eba210700f2f4172ef516442d509f44902",
+          "size": 1019,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "packages/openssl/Makefile",
+          "sha": "ea5dff69e0c404f4b7f7c8eab62f054c45a2ba81",
+          "size": 2815,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:38:26+00:00"
     },
     "google/macops-keychainminder": {
       "id": 43705614,
@@ -124583,12 +128006,60 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T08:56:53+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Objective-C": 47095,
+        "Python": 5267,
+        "Shell": 1931,
+        "Makefile": 1629,
+        "M": 816,
+        "Ruby": 194
+      },
+      "readme_url": "https://github.com/google/macops-keychainminder/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "567dd7629806fd214fd13f4f265f7987be2eaf4c",
+      "readme_excerpt": "Download the latest release During every login the",
+      "readme_headings": [
+        "Keychain Minder",
+        "Testing",
+        "Screenshots",
+        "Installation",
+        "Uninstallation",
+        "How it works",
+        "Acknowledgements"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "Download the latest release"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "How it works",
+          "excerpt": "During every login the"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4851,
+      "manifest_paths": [
+        {
+          "path": "Package/Makefile",
+          "sha": "c292df92ffae79df4b5d632539d43f8dc1d381d4",
+          "size": 1629,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:40:38+00:00"
     },
     "google/macops-MOLAuthenticatingURLSession": {
       "id": 59609723,
@@ -164735,6 +168206,6 @@
   "refresh_in_progress": false,
   "repository_count": 2947,
   "retrieved_at": "2026-11-29T08:58:53+00:00",
-  "enrichment_cursor": "google/libpam-policycache",
-  "last_enrichment_run_at": "2026-11-28T20:58:45+00:00"
+  "enrichment_cursor": "google/macops-keychainminder",
+  "last_enrichment_run_at": "2026-11-29T14:40:38+00:00"
 }

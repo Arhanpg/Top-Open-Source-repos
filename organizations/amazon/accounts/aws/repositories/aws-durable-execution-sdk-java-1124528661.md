@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T21:53:26+00:00
+- Captured: 2026-11-29T13:57:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 4,585,117 |
+| Java | 4,656,758 |
 | Python | 262,521 |
 
 ## Build and dependency manifest paths
@@ -90,9 +90,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 28
-- Forks at capture: 18
+- Forks at capture: 17
 - Last updated: 2026-11-09T23:10:16Z
-- Last pushed: 2026-11-23T18:14:30Z
+- Last pushed: 2026-11-27T23:43:42Z
 - Topics: aws, durable-execution, java, lambda, serverless
 
 ## Required manual review

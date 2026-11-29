@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T09:12:15+00:00
+- Captured: 2026-11-29T11:47:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 70
-- Forks at capture: 37
+- Forks at capture: 36
 - Last updated: 2026-11-18T05:42:30Z
-- Last pushed: 2026-11-17T08:33:25Z
+- Last pushed: 2026-11-24T15:26:19Z
 - Topics: sample, sample-code, sap-btp, terraform
 
 ## Required manual review

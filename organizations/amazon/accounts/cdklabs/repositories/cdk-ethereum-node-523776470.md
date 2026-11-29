@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-ethereum-node/blob/main/README.md)
 - README blob SHA: a1a635a10ce6a76d41495199a5190126d9c194c1
+- README bytes captured: 3525
+- README truncated at capture limit: False
 - Repository ID: 523776470
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:39:07+00:00
+- Captured: 2026-11-29T13:29:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains a CDK construct to deploy an Ethereum node running on Amazon Managed Blockchain. The following networks are supported: * Mainnet (default) * Testnet: Goerli * Testnet: Rinkeby * Testnet: Ropsten Note that this construct requires AWS CDK v2. npm install --save @cdklabs/cdk-ethereum-node pip3 install cdklabs.cdk-ethereum-node Add the following to `pom.xml`: dotnet add package Cdklabs.CdkEthereumNode A minimally complete deployment is shown below. By default, a `bc.t3.large` node will be created on the Ethereum Mainnet. import { Stack, StackProps } from 'aws-cdk-lib'; import { Construct } from 'constructs'; import { EthereumNode, Network, InstanceType } from '@cdklabs/cdk-ethereum-node'; export class MyStack
+> Note that this construct See CONTRIBUTING for more
 
 ### README headings
 
@@ -41,6 +43,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - Authors
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation
+
+> Note that this construct
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -68,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 5
 - Last updated: 2026-05-31T02:18:22Z
-- Last pushed: 2026-07-01T14:21:57Z
+- Last pushed: 2026-11-25T08:27:29Z
 - Topics: Not supplied
 
 ## Required manual review

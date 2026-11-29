@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:25:51+00:00
+- Captured: 2026-11-29T12:32:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,10 +71,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Unknown
-- Stars at capture: 12743
-- Forks at capture: 1077
-- Last updated: 2026-11-22T23:43:58Z
-- Last pushed: 2026-11-18T22:15:27Z
+- Stars at capture: 12742
+- Forks at capture: 1076
+- Last updated: 2026-11-28T23:34:41Z
+- Last pushed: 2026-11-25T23:55:25Z
 - Topics: csharp, language-design
 
 ## Required manual review

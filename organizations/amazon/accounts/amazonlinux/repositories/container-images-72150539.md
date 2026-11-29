@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/amazonlinux/container-images/blob/master/README.md)
 - README blob SHA: af483e2e2e78450956a29dd0dae72b8bca3743a0
+- README bytes captured: 1959
+- README truncated at capture limit: False
 - Repository ID: 72150539
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,17 +22,26 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:37:56+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:41:39+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains the base container images for Amazon Linux on This is more of an *artifact store* than a Git repository, for reasons explained later. Please note that **branches other than `master` are regularly force-pushed, and content may disappear without warning**. For more reliable sources of Amazon Linux container images, use the Amazon ECR. The [Docker Official Images program][doi] produces the top-level images available on Docker Hub, including the base OS images that serve as a starting point for most Docker users. The images are maintained in the open. Image generation starts from a file in [docker-library/official-images.git][doi-git] named connects
+> This repository contains the base container images for Amazon Linux on This is more of an *artifact store* than a Git repository, for reasons explained
 
 ### README headings
 
 - Amazon Linux container images
 - What we're doing here
 - Distribution SLAs
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Amazon Linux container images
+
+> This repository contains the base container images for Amazon Linux on This is more of an *artifact store* than a Git repository, for reasons explained
 
 ## GitHub language statistics
 
@@ -55,10 +66,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: GPL-2.0
-- Stars at capture: 234
+- Stars at capture: 235
 - Forks at capture: 54
-- Last updated: 2026-10-27T19:47:43Z
-- Last pushed: 2026-11-20T17:54:28Z
+- Last updated: 2026-11-27T08:23:40Z
+- Last pushed: 2026-11-27T19:41:44Z
 - Topics: Not supplied
 
 ## Required manual review

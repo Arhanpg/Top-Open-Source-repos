@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/MicrosoftDocs/azure-docs-powershell/blob/main/README.md)
 - README blob SHA: 3f9327ae3ae888856f5e1a2a120caa59c17bd9fb
+- README bytes captured: 1601
+- README truncated at capture limit: False
 - Repository ID: 65505914
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:46:49+00:00
+- Captured: 2026-11-29T12:12:06+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains the official product documentation for Azure PowerShell, published on This project has adopted the [Microsoft Open Source Code of Conduct][code-of-conduct]. We welcome public contributions to the Azure PowerShell documentation. There are two types of documentation hosted in this repository, with different workflows: - To submit a change for _conceptual_ documentation (content in the `docs-conceptual` directory), make a pull request against this repository. Conceptual documentation is maintained for every supported version, so update all the affected versions. - To submit a change for _current versions of reference_ documentation, submit a pull request against this repository. This only updates
+> This repository contains the official product documentation for Azure PowerShell, published on
 
 ### README headings
 
 - Azure PowerShell documentation
 - Microsoft Open Source Code of Conduct
 - Public contributions
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Azure PowerShell documentation
+
+> This repository contains the official product documentation for Azure PowerShell, published on
 
 ## GitHub language statistics
 
@@ -59,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 272
 - Forks at capture: 406
 - Last updated: 2026-11-09T17:01:52Z
-- Last pushed: 2026-11-23T17:42:50Z
+- Last pushed: 2026-11-23T22:05:15Z
 - Topics: hacktoberfest
 
 ## Required manual review

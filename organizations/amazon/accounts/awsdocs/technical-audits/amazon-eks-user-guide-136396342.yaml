@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T15:00:28+00:00'
+evidence_fingerprint: be48328536ac58090c8a3cacdf13d972651e6c7bb3b76a1769a233e1fb4f0907
+repository_metadata:
+  company: Amazon
+  account: awsdocs
+  full_name: awsdocs/amazon-eks-user-guide
+  repository_id: 136396342
+  url: https://github.com/awsdocs/amazon-eks-user-guide
+  description: The open source version of the Amazon EKS user guide. You can submit feedback & requests for changes
+    by submitting issues in this repo or by making proposed changes & submitting a pull request.
+  default_branch: mainline
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T17:47:46Z'
+  stars: 453
+  readme_url: https://github.com/awsdocs/amazon-eks-user-guide/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: 965fa47a7029074e031f5329bc6b6d1f6d41d534
+  manifest_paths: []
+  source_files_inspected:
+  - github-sync.sh
+  - latest/ug/manage-access/aws-access/process_all.sh
+  - latest/ug/manage-access/aws-access/process_doc.py
+  repository_tree:
+    status: captured
+    sha: a0f5d8a41c36b68a6778db9d67702309d2789db7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the Amazon EKS User Guide repository. This repository contains the open source version of
+    the Amazon EKS User Guide.
+  why_used: The open source version of the Amazon EKS user guide. You can submit feedback & requests for changes
+    by submitting issues in this repo or by making proposed changes & submitting a pull request.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - Perl
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: github-sync.sh, latest/ug/manage-access/aws-access/process_all.sh,
+    latest/ug/manage-access/aws-access/process_doc.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awsdocs/amazon-eks-user-guide/blob/mainline/README.md
+  path: README.md
+  blob_sha: 965fa47a7029074e031f5329bc6b6d1f6d41d534
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 3589
+    Python: 1458
+    Perl: 621
+- type: Git tree
+  status: captured
+  sha: a0f5d8a41c36b68a6778db9d67702309d2789db7
+  truncated: false
+- type: source_file
+  path: github-sync.sh
+  blob_sha: 5ffab2c3f966865fb629611ee3c0bc6ee3e4cb33
+  retrieved: true
+- type: source_file
+  path: latest/ug/manage-access/aws-access/process_all.sh
+  blob_sha: 4239c9c34c49d19deceba783e392bbba1c8df8ce
+  retrieved: true
+- type: source_file
+  path: latest/ug/manage-access/aws-access/process_doc.py
+  blob_sha: 7aa55e909c49742c02c57d895794ad6a3acbc373
+  retrieved: true

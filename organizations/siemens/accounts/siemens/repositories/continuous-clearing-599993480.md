@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/siemens/continuous-clearing/blob/main/README.md)
 - README blob SHA: fb26f1ac80943d5dc0d437244bd4120889317ec5
+- README bytes captured: 7873
+- README truncated at capture limit: False
 - Repository ID: 599993480
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:35:59+00:00
+- Captured: 2026-11-29T11:29:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Continuous Clearing Tool scans and collects the 3rd party OSS components used in a NPM/NuGet/Maven/Python/Debian and uploads it to SW360 and Fossology by accepting respective project ID for license clearing. The tool helps the developer/project manager to enable the clearing process faster by reducing the manual effort of creating SW360 and FOSSology workflows. To secure overall DevOps supply chain, we need to ensure that the coding is secure and other mandatory security aspects is integrated in Software development lifecycle from beginning to end. To ensure such practises are in place, we need to provide software bill of material (
+> The Continuous Clearing Tool
 
 ### README headings
 
@@ -41,13 +43,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contribute
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> The Continuous Clearing Tool
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C# | 3,888,787 |
+| C# | 3,892,061 |
 | PowerShell | 3,752 |
 | Dockerfile | 2,151 |
 | Batchfile | 1,184 |
@@ -75,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 35
 - Forks at capture: 15
 - Last updated: 2026-11-16T01:50:19Z
-- Last pushed: 2026-11-23T16:10:11Z
+- Last pushed: 2026-11-27T06:42:19Z
 - Topics: alpine, conan, container, cyclonedx, docker, license-clearing, maven, npm, nuget, nuget-package, python, sbom
 
 ## Required manual review

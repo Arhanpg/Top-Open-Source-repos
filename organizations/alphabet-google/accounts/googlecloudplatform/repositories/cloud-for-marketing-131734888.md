@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T07:49:22+00:00
+- Captured: 2026-11-29T13:51:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,21 +47,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 1,111,731 |
+| JavaScript | 1,437,343 |
 | Java | 143,761 |
 | Python | 136,085 |
-| Shell | 128,823 |
+| Shell | 128,909 |
 | Jupyter Notebook | 46,310 |
-| HTML | 16,816 |
+| HTML | 41,831 |
 | Dockerfile | 772 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- marketing-analytics/activation/data-tasks-coordinator/package.json (capture: captured) — dependency clues: @google-cloud/bigquery, @google-cloud/bigquery-data-transfer, @google-cloud/firestore, @google-cloud/functions-framework, @google-cloud/nodejs-common, @google-cloud/notebooks, @google-cloud/storage, google-ads-nodejs-client, jasmine, jsdom, json-logic-js, lodash, luxon, nanoid, strip-bom-stream, unzipper, xml-js
-- marketing-analytics/activation/gmp-googleads-connector/package.json (capture: captured) — dependency clues: @google-cloud/nodejs-common, @google-cloud/storage, jasmine, lodash, nanoid, ssh2-sftp-client
-- marketing-analytics/activation/sheets-based-installer/package.json (capture: captured) — dependency clues: fs-extra, glob, open, uglify-js
+- marketing-analytics/activation/data-tasks-coordinator/package.json (capture: captured) — dependency clues: @google-cloud/bigquery, @google-cloud/bigquery-data-transfer, @google-cloud/firestore, @google-cloud/functions-framework, @google-cloud/nodejs-common, @google-cloud/notebooks, @google-cloud/run, @google-cloud/storage, google-ads-nodejs-client, gts, jasmine, jsdom, json-logic-js, lodash, luxon, nanoid, prettier, strip-bom-stream, unzipper, xml-js
+- marketing-analytics/activation/gmp-googleads-connector/package.json (capture: captured) — dependency clues: @google-cloud/nodejs-common, @google-cloud/storage, gts, jasmine, lodash, nanoid, prettier, ssh2-sftp-client
+- marketing-analytics/activation/sheets-based-installer/package.json (capture: captured) — dependency clues: fs-extra, glob, gts, jasmine, open, prettier, uglify-js
 - marketing-analytics/predicting/future-customer-value-segments/requirements.txt (capture: captured) — dependency clues: annotated-types, apache-beam, async-timeout, attrs, autograd, avro-python3, backports-tarfile, build, cachetools, certifi, cffi, chardet, charset-normalizer, click, cloudpickle, contourpy, crcmod, cryptography, cycler, deprecated
 - marketing-analytics/predicting/future-customer-value-segments/setup.py (capture: captured)
 - marketing-analytics/predicting/ml-data-windowing-pipeline/pom.xml (capture: captured) — dependency clues: auto-value, avro, avro-compiler, avro-ipc, avro-maven-plugin, beam-runners-apex, beam-runners-direct-java, beam-runners-flink_2.11, beam-runners-gearpump, beam-runners-google-cloud-dataflow-java, beam-runners-spark, beam-sdks-java-core, beam-sdks-java-extensions-google-cloud-platform-core, beam-sdks-java-io-google-cloud-platform, beam-sdks-java-io-hadoop-file-system, commons-codec, commons-collections4, exec-maven-plugin, google-api-client, google-api-services-pubsub
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 212
 - Forks at capture: 82
 - Last updated: 2026-11-16T18:49:29Z
-- Last pushed: 2026-06-21T16:44:25Z
+- Last pushed: 2026-11-26T09:28:07Z
 - Topics: Not supplied
 
 ## Required manual review

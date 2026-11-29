@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/FreeRTOS/FreeRTOS-Cellular-Interface/blob/main/README.md)
 - README blob SHA: 2e77b2f7f5c794ab966b1beb82bd06fa8297c102
+- README bytes captured: 9762
+- README truncated at capture limit: False
 - Repository ID: 313835816
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:06:37+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:07:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> - Introduction - Getting Started - Download the Source Code - Folder Structure - Implement Comm Interface with MCU Platforms - Adding Support for New Cellular Modems - Integrate FreeRTOS Cellular Interface with Application - Building Unit Tests - Generating Documentation - Contributing The Cellular Interface library implement a simple unified that hide the complexity of AT commands. The cellular modems to be interchangeable with the popular options built upon TCP stack and exposes a socket-like interface to C programmers. Most cellular modems implement more or less the AT commands defined by the standard. This project provides an implementation of
+> The Cellular Interface library Please refer to the For building the unit
 
 ### README headings
 
@@ -46,13 +49,29 @@ This is repository-owner metadata, not an independently verified technical summa
 - Generating documentation
 - Contributing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> The Cellular Interface library
+
+### Getting started and usage: Reference examples
+
+> Please refer to the
+
+### Technology and requirements: Platform Prerequisites
+
+> For building the unit
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C | 1,602,361 |
+| C | 1,606,067 |
 | Makefile | 161,727 |
 | CMake | 25,493 |
 | Python | 19,901 |
@@ -80,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 101
 - Forks at capture: 73
 - Last updated: 2026-07-02T20:32:20Z
-- Last pushed: 2026-07-02T20:32:15Z
+- Last pushed: 2026-11-24T17:09:28Z
 - Topics: Not supplied
 
 ## Required manual review

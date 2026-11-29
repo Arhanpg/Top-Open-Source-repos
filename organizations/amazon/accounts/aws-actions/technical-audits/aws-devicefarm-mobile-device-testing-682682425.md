@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:29:27+00:00
+- Generated: 2026-11-29T14:51:48+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @actions/core, @actions/github, @aws-sdk/client-device-farm, @eslint/js, @rollup/plugin-commonjs, @rollup/plugin-json, @rollup/plugin-node-resolve, @vitest/coverage-v8, aws-sdk-client-mock, aws-sdk-client-mock-vitest, axios, eslint, globals, mock-fs, rollup, vitest
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: index.js, cleanup.js, cleanup.test.js, constants.js
 - Git tree state: captured
-- Evidence fingerprint: ce7708051586844964f6d4817814929521b32d3e47fc7f3c9f67d4d5a4e59647
+- Evidence fingerprint: 60c45932f6dcc1b5e0c38cf90b66438723769263751baecec659659f311c2c63
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T04:38:24+00:00
+- Captured: 2026-11-29T14:16:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,10 +60,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 1,324,837 |
-| Python | 473,991 |
+| Shell | 1,352,058 |
+| Python | 539,810 |
 | HCL | 263,272 |
-| Dockerfile | 50,074 |
+| Dockerfile | 50,176 |
 | Go | 19,824 |
 | Makefile | 9,047 |
 | Mustache | 5,974 |
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 499
+- Stars at capture: 501
 - Forks at capture: 219
-- Last updated: 2026-11-18T01:21:38Z
-- Last pushed: 2026-11-20T01:10:49Z
+- Last updated: 2026-11-28T08:06:41Z
+- Last pushed: 2026-11-28T20:55:35Z
 - Topics: aws, distributed-inference, distributed-training, efa, eks, generative-ai, gpu, hyperpod, kubernetes, parallelcluster, physical-ai, slurm
 
 ## Required manual review

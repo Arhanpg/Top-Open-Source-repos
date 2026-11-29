@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/sap-tutorials/btp-dev-guidance/blob/main/README.md)
 - README blob SHA: b416a62e67719d764c5371aa0ba88993f68464a6
+- README bytes captured: 7260
+- README truncated at capture limit: False
 - Repository ID: 679337026
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:38:43+00:00
+- Captured: 2026-11-29T11:21:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains tutorials created inline with the SAP BTP Developer's Guide. The tutorials are part of the SAP Developer Center and can be found on the SAP Tutorials page. The goal of the SAP BTP Developer’s Guide is to help developers implementing business applications on SAP BTP including the integration with the SAP cloud suite. SAP BTP Developer’s Guide condenses best practices and technologies that can be safely recommended to you, the business application developers on SAP BTP. The tutorials in this repository provide the related hands-on experience of the SAP BTP Developer's Guide for SAP Cloud Application Programming
+> This repository contains tutorials
 
 ### README headings
 
@@ -37,6 +39,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Groups
 - How to contribute
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Tutorials for [SAP Developer Center](https://developers.sap.com)
+
+> This repository contains tutorials
 
 ## GitHub language statistics
 
@@ -62,9 +72,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
 - Stars at capture: 9
-- Forks at capture: 11
+- Forks at capture: 10
 - Last updated: 2026-11-04T13:23:47Z
-- Last pushed: 2026-11-04T13:23:41Z
+- Last pushed: 2026-11-25T05:00:29Z
 - Topics: sap-business-technology-platform
 
 ## Required manual review

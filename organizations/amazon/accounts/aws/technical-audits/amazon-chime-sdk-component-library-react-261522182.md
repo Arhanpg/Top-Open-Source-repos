@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:43:58+00:00
+- Generated: 2026-11-29T15:06:12+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, MDX, JavaScript, Shell, HTML
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @babel/preset-env, @babel/preset-react, @babel/preset-typescript, @floating-ui/react, @rollup/plugin-commonjs, @rollup/plugin-node-resolve, @storybook/addon-a11y, @storybook/addon-essentials, @storybook/addon-storysource, @storybook/addon-themes, @storybook/blocks, @storybook/react, @storybook/react-webpack5, @storybook/testing-library, @storybook/theming, @testing-library/dom, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/classnames, @types/jest, @types/lodash.isequal, @types/puppeteer, @types/react, @types/react-dom, @types/react-router-dom, @types/react-test-renderer, @types/resize-observer-browser, @types/styled-system, @types/testing-library__react, @types/throttle-debounce, @types/uuid, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, add, amazon-chime-sdk-component-library-react, amazon-chime-sdk-js, aws-sdk, babel-loader, compression, concurrently, css-loader, eslint, eslint-config-prettier, eslint-plugin-prettier, eslint-plugin-react, eslint-plugin-react-hooks, eslint-plugin-simple-import-sort, eslint-plugin-storybook, fast-memoize, fs-extra, git-rev-sync, html-webpack-plugin, jest, jest-environment-jsdom, jest-image-snapshot, jest-puppeteer-docker, lodash.isequal, minimist, mocha, postcss-loader, postcss-preset-env, prettier, prompt-sync, prop-types, puppeteer, react, react-docgen-typescript-loader, react-dom, react-is, react-router-dom, resize-observer-polyfill, rimraf, rollup, rollup-plugin-peer-deps-external, rollup-plugin-typescript2, selenium-webdriver, start-server-and-test, storybook, style-loader, styled-components, styled-system, stylis, throttle-debounce, ts-jest, ts-loader, typescript, uuid, webpack, webpack-cli, webpack-dev-server
 - Build/package tools: npm-compatible manifest
@@ -52,7 +52,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, integration/package.json, integration/app/test-demo/package.json
 - Sampled source files: integration/app/test-demo/server.js, src/components/ui/Base/index.ts, src/components/ui/Utilities/index.ts, src/constants/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 3942de5b0302dc22ad50786c31b6148414f28a54ca2260126f137ac7272f1d90
+- Evidence fingerprint: b3f87c18c70c384eb032dcc36538a7ec9a3677abdcd64643bcc3c6d119d80cbb
 
 ## Unverified / unknown
 

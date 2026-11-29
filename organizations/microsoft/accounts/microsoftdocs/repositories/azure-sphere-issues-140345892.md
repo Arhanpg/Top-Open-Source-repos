@@ -6,8 +6,8 @@
 - Repository: [MicrosoftDocs/azure-sphere-issues](https://github.com/MicrosoftDocs/azure-sphere-issues)
 - Default branch: main
 - README: [Open upstream README](https://github.com/MicrosoftDocs/azure-sphere-issues/blob/main/README.md)
-- README blob SHA: 824a7c6d569a5b6bdddf8e1ee9d0f166fa81cf89
-- README bytes captured: 373
+- README blob SHA: 9a27302a2c85ca8f4dde4c93c21debd45fb84670
+- README bytes captured: 522
 - README truncated at capture limit: False
 - Repository ID: 140345892
 - Evidence state: evidence captured; manual review pending
@@ -23,23 +23,22 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:28:51+00:00
+- Captured: 2026-11-29T12:40:53+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This project has adopted the Microsoft Open Source Code of Conduct. For more information see the Code of Conduct FAQ or contact opencode@microsoft.com with any
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
+- [ARCHIVED]
 - Microsoft Open Source Code of Conduct
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Introduction: Microsoft Open Source Code of Conduct
-
-> This project has adopted the Microsoft Open Source Code of Conduct. For more information see the Code of Conduct FAQ or contact opencode@microsoft.com with any
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -60,14 +59,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
 - Stars at capture: 11
 - Forks at capture: 7
-- Last updated: 2024-11-13T10:25:48Z
-- Last pushed: 2024-11-13T10:26:00Z
+- Last updated: 2026-11-25T10:43:06Z
+- Last pushed: 2026-11-25T10:42:34Z
 - Topics: Not supplied
 
 ## Required manual review

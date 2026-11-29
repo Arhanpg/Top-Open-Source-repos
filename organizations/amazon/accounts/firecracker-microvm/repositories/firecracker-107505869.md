@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/firecracker-microvm/firecracker/blob/main/README.md)
 - README blob SHA: fc4aa8ee2250e9e953b4cff8bf603bc4e5de80c3
+- README bytes captured: 9416
+- README truncated at capture limit: False
 - Repository ID: 107505869
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:36:15+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:44:52+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Our mission is to enable secure, multi-tenant, minimal-overhead execution of container and function workloads. Read more about the Firecracker Charter here. Firecracker is an open source virtualization technology that is purpose-built for creating and managing secure, multi-tenant container and function-based services that provide serverless operational models. Firecracker runs workloads in lightweight virtual machines, called microVMs, which combine the security and isolation properties provided by hardware virtualization technology with the speed and flexibility of containers. The main component of Firecracker is a virtual machine monitor (VMM) that uses the Linux Kernel Virtual Machine (KVM) to create and run microVMs. Firecracker can
+> Our mission is to Firecracker consists of a To get started with Firecracker's overall architecture is The pl031 RTC device
 
 ### README headings
 
@@ -41,15 +44,39 @@ This is repository-owner metadata, not an independently verified technical summa
 - Policy for Security Disclosures
 - FAQ & Contact
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Our mission is to
+
+### Features and capabilities: Features & Capabilities
+
+> Firecracker consists of a
+
+### Getting started and usage: Getting Started
+
+> To get started with
+
+### Architecture and design: Design
+
+> Firecracker's overall architecture is
+
+### Limitations and security: Known issues and Limitations
+
+> The pl031 RTC device
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Rust | 5,192,127 |
-| Python | 1,292,338 |
-| Shell | 107,670 |
+| Rust | 5,343,191 |
+| Python | 1,331,983 |
+| Shell | 108,528 |
 | C | 43,039 |
 | Dockerfile | 14,678 |
 | Go | 3,759 |
@@ -74,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 38190
-- Forks at capture: 2776
-- Last updated: 2026-11-23T18:57:02Z
-- Last pushed: 2026-11-23T16:57:25Z
+- Stars at capture: 38270
+- Forks at capture: 2787
+- Last updated: 2026-11-29T08:34:41Z
+- Last pushed: 2026-11-27T11:35:00Z
 - Topics: containers, minimalist, open-source, oversubscription, rust, sandbox, serverless, virtual-machine, virtualization
 
 ## Required manual review

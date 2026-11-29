@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-construct-connect-datalake/blob/main/README.md)
 - README blob SHA: 7ea41d671b81595e30788d8f0d923240cc3be9c5
+- README bytes captured: 10580
+- README truncated at capture limit: False
 - Repository ID: 1166921404
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:45:31+00:00
+- Captured: 2026-11-29T12:55:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. SPDX-License-Identifier: Apache-2.0 --> An AWS Cloud Development Kit (CDK) construct that enables access to Amazon Connect analytics data lake. This solution automates the complete Connect Data Lake setup process, eliminating the need for manual configuration or custom CloudFormation templates. The construct uses a Lambda-backed custom resource to manage the deployment process. It handles associating Connect datasets, accepting RAM resource shares, granting Lake Formation permissions, and creating resource link tables in a centralized Glue database—with support for same-account and cross-account configurations. - Amazon Connect instance - AWS CDK v2 - For cross-account
+> Copyright Amazon.com, Inc. or Install the construct library **CloudFormation Custom Resource Provider**: Amazon Connect instance AWS **Table Naming**: Resource link
 
 ### README headings
 
@@ -47,6 +49,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - Support
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Copyright Amazon.com, Inc. or
+
+### Getting started and usage: Installation
+
+> Install the construct library
+
+### Architecture and design: Infrastructure Components
+
+> **CloudFormation Custom Resource Provider**:
+
+### Technology and requirements: Prerequisites
+
+> Amazon Connect instance AWS
+
+### Limitations and security: Limitations
+
+> **Table Naming**: Resource link
 
 ## GitHub language statistics
 
@@ -74,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-11-09T23:06:08Z
-- Last pushed: 2026-11-23T18:33:04Z
+- Last pushed: 2026-11-26T23:40:52Z
 - Topics: Not supplied
 
 ## Required manual review

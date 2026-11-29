@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/UI5/webcomponents-react/blob/main/README.md)
 - README blob SHA: 60d90c74afcefe6c7486e11b1d8ad2f33ef2a709
+- README bytes captured: 10938
+- README truncated at capture limit: False
 - Repository ID: 182085192
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:42:13+00:00
+- Captured: 2026-11-29T12:18:06+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> `ui5-webcomponents-react` is providing a Fiori-compliant React implementation by leveraging the UI5 Web Components. You can find our documentation under the following links: - Stable Release Documentation - Nightly Release Documentation - V1 Release Documentation - @ui5/webcomponents-react - Main Package - @ui5/webcomponents-react-charts - Charts Package (**deprecated**) - @ui5/webcomponents-react-base - Base Package - @ui5/webcomponents-react-compat - Legacy Components Package - @ui5/webcomponents-react-cli - Wrapper Generation & Code-Mod Package - @ui5/webcomponents-cypress-commands - Custom Cypress Commands & Queries Package - @ui5/webcomponents-ai-react - React wrapper for the `@ui5/webcomponents-ai` Package - React and React-DOM (**18.0.0 or higher**) - Node.js (**LTS version**) - If you're using TypeScript we recommend
+> ui5-webcomponents-react is providing a You can install @ui5/webcomponents-react 1. Install all required React and React-DOM (**18.0.0 Please take a look
 
 ### README headings
 
@@ -47,6 +49,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - Known Issues
 - How to obtain support
 - Contributing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> ui5-webcomponents-react is providing a
+
+### Getting started and usage: Download and Installation
+
+> You can install @ui5/webcomponents-react
+
+### Architecture and design: Add `@ui5/webcomponents-react` to an existing app
+
+> 1. Install all required
+
+### Technology and requirements: Requirements
+
+> React and React-DOM (**18.0.0
+
+### Limitations and security: Known Issues
+
+> Please take a look
 
 ## GitHub language statistics
 
@@ -81,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 543
+- Stars at capture: 544
 - Forks at capture: 113
-- Last updated: 2026-11-19T21:21:47Z
-- Last pushed: 2026-11-23T11:32:47Z
+- Last updated: 2026-11-25T14:52:25Z
+- Last pushed: 2026-11-29T02:09:51Z
 - Topics: open-source, react, typescript, ui-components, web-components
 
 ## Required manual review

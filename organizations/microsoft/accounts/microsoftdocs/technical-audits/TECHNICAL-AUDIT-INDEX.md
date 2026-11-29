@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-11-29T09:47:28+00:00
+Updated: 2026-11-29T15:09:33+00:00
 
 ## Status counts
 
-- evidence_only: 34
+- evidence_only: 38
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -42,8 +42,12 @@ Updated: 2026-11-29T09:47:28+00:00
 | e2e-mic-transfer-dynamic-95089449 | evidence_only | [e2e-mic-transfer-dynamic-95089449.md](e2e-mic-transfer-dynamic-95089449.md) | [e2e-mic-transfer-dynamic-95089449.yaml](e2e-mic-transfer-dynamic-95089449.yaml) |
 | e2e-microsoftdocs-dynamic-95073105 | evidence_only | [e2e-microsoftdocs-dynamic-95073105.md](e2e-microsoftdocs-dynamic-95073105.md) | [e2e-microsoftdocs-dynamic-95073105.yaml](e2e-microsoftdocs-dynamic-95073105.yaml) |
 | e2e-private-microsoftdocs-dynamic-94850861 | evidence_only | [e2e-private-microsoftdocs-dynamic-94850861.md](e2e-private-microsoftdocs-dynamic-94850861.md) | [e2e-private-microsoftdocs-dynamic-94850861.yaml](e2e-private-microsoftdocs-dynamic-94850861.yaml) |
+| e2e-private-sync-1115-110807448 | evidence_only | [e2e-private-sync-1115-110807448.md](e2e-private-sync-1115-110807448.md) | [e2e-private-sync-1115-110807448.yaml](e2e-private-sync-1115-110807448.yaml) |
+| e2e-public-reposync2-1120-111383160 | evidence_only | [e2e-public-reposync2-1120-111383160.md](e2e-public-reposync2-1120-111383160.md) | [e2e-public-reposync2-1120-111383160.yaml](e2e-public-reposync2-1120-111383160.yaml) |
 | e2e-serviceaccount-test-161265595 | evidence_only | [e2e-serviceaccount-test-161265595.md](e2e-serviceaccount-test-161265595.md) | [e2e-serviceaccount-test-161265595.yaml](e2e-serviceaccount-test-161265595.yaml) |
 | e2e-serviceaccount-v3-ppe-177098299 | evidence_only | [e2e-serviceaccount-v3-ppe-177098299.md](e2e-serviceaccount-v3-ppe-177098299.md) | [e2e-serviceaccount-v3-ppe-177098299.yaml](e2e-serviceaccount-v3-ppe-177098299.yaml) |
 | e2e-serviceaccount-v3-prod-177098886 | evidence_only | [e2e-serviceaccount-v3-prod-177098886.md](e2e-serviceaccount-v3-prod-177098886.md) | [e2e-serviceaccount-v3-prod-177098886.yaml](e2e-serviceaccount-v3-prod-177098886.yaml) |
 | e2e-test315-175552849 | evidence_only | [e2e-test315-175552849.md](e2e-test315-175552849.md) | [e2e-test315-175552849.yaml](e2e-test315-175552849.yaml) |
+| edge-enterprise-pr-pt-br-290371806 | evidence_only | [edge-enterprise-pr-pt-br-290371806.md](edge-enterprise-pr-pt-br-290371806.md) | [edge-enterprise-pr-pt-br-290371806.yaml](edge-enterprise-pr-pt-br-290371806.yaml) |
+| emdocs-50697969 | evidence_only | [emdocs-50697969.md](emdocs-50697969.md) | [emdocs-50697969.yaml](emdocs-50697969.yaml) |
 | github-194900040 | evidence_only | [github-194900040.md](github-194900040.md) | [github-194900040.yaml](github-194900040.yaml) |

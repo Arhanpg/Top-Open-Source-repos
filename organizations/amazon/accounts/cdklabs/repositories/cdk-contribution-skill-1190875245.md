@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-contribution-skill/blob/main/README.md)
 - README blob SHA: 5f195a85454aced48a2ae588528a7fbc465d9c73
+- README bytes captured: 10106
+- README truncated at capture limit: False
 - Repository ID: 1190875245
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:45:33+00:00
+- Captured: 2026-11-29T12:59:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> CDK Contribution Skill is an Agent Skill that combines multiple specialized subagents, AWS tooling, and Agent SOPs to streamline the entire contribution process. It helps experienced developers move faster from issue analysis to PR submission while maintaining human oversight at critical decision points. - **Lower Contribution Barriers**: Standardized LLM prompt templates maintained by the CDK team make it easier for new developers to contribute to AWS CDK - **Enhanced Development Efficiency**: Kiro IDE integration accelerates PR authoring and self-review processes - **Knowledge Standardization**: Codifies CDK team best practices into reusable, version-controlled prompt templates - **Skill Definition** (`cdk-contribution-skill/SKILL.md`) - Orchestrator instructions
+> The skill implements an **Kiro IDE** 1. Open **Skill Definition** (cdk-contribution-skill/SKILL.md) - Local clone of the See CONTRIBUTING for more
 
 ### README headings
 
@@ -55,6 +57,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: What It Does
+
+> The skill implements an
+
+### Getting started and usage: Install the Skill
+
+> **Kiro IDE** 1. Open
+
+### Architecture and design: Core Components
+
+> **Skill Definition** (cdk-contribution-skill/SKILL.md) -
+
+### Technology and requirements: Prerequisites
+
+> Local clone of the
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -81,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 112
 - Forks at capture: 7
 - Last updated: 2026-11-15T13:46:24Z
-- Last pushed: 2026-07-07T12:02:26Z
+- Last pushed: 2026-11-27T14:56:45Z
 - Topics: Not supplied
 
 ## Required manual review

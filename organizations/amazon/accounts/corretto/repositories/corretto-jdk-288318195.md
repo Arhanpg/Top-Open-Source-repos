@@ -7,6 +7,8 @@
 - Default branch: develop
 - README: [Open upstream README](https://github.com/corretto/corretto-jdk/blob/develop/README.md)
 - README blob SHA: 271938c1310efd3fc9e09da0f152fa67309602d6
+- README bytes captured: 1765
+- README truncated at capture limit: False
 - Repository ID: 288318195
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:13:44+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:32:09+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Amazon Corretto is a no-cost, multiplatform, production-ready distribution of the Open Java Development Kit (OpenJDK). Corretto is used internally at Amazon for production services. With Corretto, you can develop and run Java applications on operating systems such as Linux, Windows, and macOS. This repository is used to track OpenJDK upstream tip. Please look at the branches section for more information on Feature Releases. Documentation is available at https://docs.aws.amazon.com/corretto. Please read these files: "LICENSE", "ADDITIONAL_LICENSE_INFO", "ASSEMBLY_EXCEPTION", "TRADEMARKS.md". _develop_ : The default branch. The branch that consumes development and patches to upstream jdk. Corretto builds are generated from this branch. _upstream-jdk_ :
+> Amazon Corretto is a no-cost, multiplatform, production-ready distribution of the Open Java Development Kit (OpenJDK). Corretto is used internally at Amazon for production services. With
 
 ### README headings
 
@@ -34,20 +37,28 @@ This is repository-owner metadata, not an independently verified technical summa
 - Download Links
 - OpenJDK Readme
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Corretto JDK
+
+> Amazon Corretto is a no-cost, multiplatform, production-ready distribution of the Open Java Development Kit (OpenJDK). Corretto is used internally at Amazon for production services. With
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Java | 393,089,962 |
-| C++ | 76,772,397 |
-| C | 40,794,667 |
-| Assembly | 14,016,515 |
-| Objective-C | 1,968,441 |
-| HTML | 1,316,592 |
+| Java | 393,290,894 |
+| C++ | 76,825,022 |
+| C | 40,881,049 |
+| Assembly | 14,021,921 |
+| Objective-C | 1,968,485 |
+| HTML | 1,317,016 |
 | XSLT | 1,150,170 |
-| M4 | 823,524 |
+| M4 | 823,619 |
 | Shell | 688,400 |
 | Python | 334,564 |
 | CMake | 214,772 |
@@ -96,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 156
 - Forks at capture: 35
 - Last updated: 2026-11-12T09:13:25Z
-- Last pushed: 2026-11-23T08:16:02Z
+- Last pushed: 2026-11-29T08:12:07Z
 - Topics: Not supplied
 
 ## Required manual review

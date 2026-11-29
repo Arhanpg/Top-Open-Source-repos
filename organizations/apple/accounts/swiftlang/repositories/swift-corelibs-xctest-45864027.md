@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/swiftlang/swift-corelibs-xctest/blob/main/README.md)
 - README blob SHA: 7fa2ec9fa88024fb761eaa0f847991c996e97de7
+- README bytes captured: 5696
+- README truncated at capture limit: False
 - Repository ID: 45864027
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:41:07+00:00
+- Captured: 2026-11-29T12:01:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The XCTest library is designed to provide a common framework for writing unit tests in Swift, for Swift packages and applications. This version of XCTest implements the majority of unit testing APIs included in XCTest from Xcode 7 and later. Its goal is to enable your project's tests to run on all the platforms Swift supports without having to rewrite them. Your tests are organized into a simple hierarchy. Each `XCTestCase` subclass has a set of `test` methods, each of which should test one part of your code. For general information about using XCTest, see: * Testing with Xcode *
+> When used by itself,
 
 ### README headings
 
@@ -38,6 +40,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - This assumes you've cloned the entire Swift project earlier into a folder named "swift-project"
 - Using the Swift Build Script
 - Using Xcode
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Standalone Command Line Usage
+
+> When used by itself,
 
 ## GitHub language statistics
 
@@ -68,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1188
-- Forks at capture: 279
+- Forks at capture: 280
 - Last updated: 2026-11-18T07:54:03Z
-- Last pushed: 2026-11-21T09:55:33Z
+- Last pushed: 2026-11-27T13:59:55Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:12:39+00:00
+- Captured: 2026-11-29T12:59:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1285
-- Forks at capture: 242
-- Last updated: 2026-11-21T02:23:56Z
-- Last pushed: 2026-11-23T20:10:34Z
+- Stars at capture: 1287
+- Forks at capture: 243
+- Last updated: 2026-11-26T03:56:35Z
+- Last pushed: 2026-11-27T13:45:40Z
 - Topics: build-system, build-tool, llbuild, llvm, swift
 
 ## Required manual review

@@ -1,0 +1,190 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T15:00:20+00:00'
+evidence_fingerprint: 9e52edb63a66750fd3c0d3eabfe9466df8f97c56d51f8e34087b726d77d07577
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/fhir-works-on-aws
+  repository_id: 582737577
+  url: https://github.com/aws-solutions/fhir-works-on-aws
+  description: A serverless implementation of the FHIR standard that enables users to focus more on their business
+    needs/uniqueness rather than the FHIR specification.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-31T16:03:11Z'
+  stars: 39
+  readme_url: https://github.com/aws-solutions/fhir-works-on-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1b87a8a580ad809b35f43208d91a4edabe2ffa5c
+  manifest_paths:
+  - fwoa-tools/package.json
+  - fwoa-utilities/package.json
+  - core/eslint-custom/package.json
+  - deployment/cdk-solution-helper/package.json
+  - fwoa-core/authz-rbac/package.json
+  - fwoa-core/authz-smart/package.json
+  source_files_inspected:
+  - core/eslint-custom/src/index.ts
+  - fwoa-core/authz-rbac/src/index.ts
+  - fwoa-core/authz-smart/src/index.ts
+  - fwoa-core/interface/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 94be170429ae6951760f96e63334a4e3fe4624b5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**FHIR Works on AWS has reached End of Life. This repository will be archived and set as read only.
+    For migration alternatives please read the End of Life Notice below.**'
+  why_used: A serverless implementation of the FHIR standard that enables users to focus more on their business
+    needs/uniqueness rather than the FHIR specification.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Python
+    - Java
+    - Shell
+    - Nearley
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-servicecatalogappregistry-alpha'
+    - '@aws/eslint-config-fwoa-eslint-custom'
+    - '@aws/fhir-works-on-aws-interface'
+    - '@babel/traverse'
+    - '@rushstack/eslint-config'
+    - '@rushstack/heft'
+    - '@rushstack/heft-jest-plugin'
+    - '@rushstack/heft-node-rig'
+    - '@types/chance'
+    - '@types/heft-jest'
+    - '@types/jest'
+    - '@types/jsonwebtoken'
+    - '@types/lodash'
+    - '@types/node'
+    - '@types/object-hash'
+    - '@types/qs'
+    - '@types/shuffle-array'
+    - '@types/uuid'
+    - '@types/yargs'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - aws-sdk
+    - aws-sdk-mock
+    - aws4-axios
+    - axios
+    - axios-mock-adapter
+    - chance
+    - constructs
+    - csv-load-sync
+    - csv-writer
+    - depcheck
+    - dotenv
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-security
+    - fs
+    - jest
+    - jest-each
+    - jest-mock-extended
+    - jose
+    - json-2-csv
+    - jsonwebtoken
+    - jwks-rsa
+    - license-check-and-add
+    - license-checker
+    - lodash
+    - npm-package-json-lint
+    - npm-package-json-lint-config-default
+    - object-hash
+    - prettier
+    - qs
+    - readline
+    - shuffle-array
+    - sort-package-json
+    - standard-version
+    - ts-jest
+    - ts-node
+    - typescript
+    - uuid
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core/eslint-custom/src/index.ts,
+    fwoa-core/authz-rbac/src/index.ts, fwoa-core/authz-smart/src/index.ts, fwoa-core/interface/src/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security issue notifications: If you discover a potential security issue in this project we ask that you notify
+    AWS/Amazon Security via our vulnerability reporting page. Please do **not** create a public github issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/fhir-works-on-aws/blob/main/README.md
+  path: README.md
+  blob_sha: 1b87a8a580ad809b35f43208d91a4edabe2ffa5c
+  retrieved: true
+- type: manifest
+  path: fwoa-tools/package.json
+  blob_sha: 9fa42a9bc5b9587edeb7dd96f9ce538555af5e61
+  retrieved: true
+- type: manifest
+  path: fwoa-utilities/package.json
+  blob_sha: 3ac9693dabfbf5677b1bf97efa0de1a0d607bc78
+  retrieved: true
+- type: manifest
+  path: core/eslint-custom/package.json
+  blob_sha: 71bd5f45f5458dadca562f24f26923bbe8068ec4
+  retrieved: true
+- type: manifest
+  path: deployment/cdk-solution-helper/package.json
+  blob_sha: 16f3d0bf32519a2ffaf7ef1bb95d60c6c111ca19
+  retrieved: true
+- type: manifest
+  path: fwoa-core/authz-rbac/package.json
+  blob_sha: fa96c42aa750557ea97cb3cfc3886ad91513868d
+  retrieved: true
+- type: manifest
+  path: fwoa-core/authz-smart/package.json
+  blob_sha: 579fdf9a32c388b3cb6cdb6f5d50e4d4842bbf18
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2115495
+    JavaScript: 64271
+    Python: 44110
+    Java: 32932
+    Shell: 24457
+    Nearley: 4713
+- type: Git tree
+  status: captured
+  sha: 94be170429ae6951760f96e63334a4e3fe4624b5
+  truncated: false
+- type: source_file
+  path: core/eslint-custom/src/index.ts
+  blob_sha: 999b2e31f6d51e3ddbb685b068d82d05ca7cbb2d
+  retrieved: true
+- type: source_file
+  path: fwoa-core/authz-rbac/src/index.ts
+  blob_sha: 4e9e2168a388fec631db62bf14bf5dd7e0349d17
+  retrieved: true
+- type: source_file
+  path: fwoa-core/authz-smart/src/index.ts
+  blob_sha: 98406cfedbf94eb5b7fc9608895d24e210c92053
+  retrieved: true
+- type: source_file
+  path: fwoa-core/interface/src/index.ts
+  blob_sha: 41304a992c8508634b1fc8712db67d1155336553
+  retrieved: true

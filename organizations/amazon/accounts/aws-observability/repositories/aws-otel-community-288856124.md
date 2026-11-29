@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws-observability/aws-otel-community/blob/master/README.md)
 - README blob SHA: 6beef5571e9262a47b07a0c67b33fff40aef75c8
+- README bytes captured: 2673
+- README truncated at capture limit: False
 - Repository ID: 288856124
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:07:23+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:06:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> If you’re an open source observability user or contributor, we invite you to get involved. You can contribute in the following ways: * Ask a question by filing an issue. * File a bug by filing a pull request (PR). * Contribute an enhancement or a feature which you need and maintainers will be happy to code review. You can open an issue to discuss the design of your proposed enhancement and then file a PR. * If you’re just getting started, we welcome you to get started with issues tagged as “good first issues” and join Gitter to ask
+> If you discover a
 
 ### README headings
 
@@ -35,6 +38,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security issue notifications
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security issue notifications
+
+> If you discover a
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -44,8 +55,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Java | 84,020 |
 | Go | 38,618 |
 | Python | 21,594 |
+| JavaScript | 18,383 |
 | C# | 17,582 |
-| JavaScript | 16,001 |
 | Ruby | 12,624 |
 | Mustache | 5,231 |
 | Dockerfile | 3,289 |
@@ -75,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 115
 - Forks at capture: 110
 - Last updated: 2026-09-04T20:32:10Z
-- Last pushed: 2026-11-17T17:14:47Z
+- Last pushed: 2026-11-24T17:16:27Z
 - Topics: aws-xray, observability, opensource, opentelemetry, opentelemetry-api, opentelemetry-collector, opentelemetry-exporter, prometheus
 
 ## Required manual review

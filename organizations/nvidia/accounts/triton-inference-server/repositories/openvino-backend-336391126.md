@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/triton-inference-server/openvino_backend/blob/main/README.md)
 - README blob SHA: 98211ee86805189528fc20f32259f41b62b822b9
+- README bytes captured: 12683
+- README truncated at capture limit: False
 - Repository ID: 336391126
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:33:28+00:00
+- Captured: 2026-11-29T11:34:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> --> **Note: The OpenVINO backend is co-maintained by Nvidia and Intel.** The Triton backend for the can learn more about Triton backends in the [backend repo](https://github.com/triton-inference-server/backend). Ask questions or report problems in the main Triton [issues page](https://github.com/triton-inference-server/server/issues). The backend is designed to run models in Intermediate Representation (IR), TensorFlow saved_model, TensorFlow Lite, ONNX and PaddlePaddle. PyTorch models can be used after converting to IR or ONNX. See here for instruction. The backend is implemented using OpenVINO C++ API. OpenVINO backend in the public docker image version currently supports inference only on Intel CPU devices using OpenVINO CPU plugin. Note the
+> The Dockerfile.drivers adds OpenVINO Models with the scalar
 
 ### README headings
 
@@ -60,6 +62,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Using the OpenVINO Backend
 - Parameters
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Technology and requirements: Add Intel GPU and NPU dependencies to the image
+
+> The Dockerfile.drivers adds OpenVINO
+
+### Limitations and security: Known Issues
+
+> Models with the scalar
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -88,9 +102,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
 - Stars at capture: 39
-- Forks at capture: 24
+- Forks at capture: 25
 - Last updated: 2026-10-06T22:55:09Z
-- Last pushed: 2026-11-04T22:57:07Z
+- Last pushed: 2026-11-25T19:53:55Z
 - Topics: Not supplied
 
 ## Required manual review

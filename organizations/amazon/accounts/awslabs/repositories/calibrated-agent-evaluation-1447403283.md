@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T05:06:23+00:00
+- Captured: 2026-11-29T14:23:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-20T02:44:32Z
-- Last pushed: 2026-11-21T02:02:46Z
+- Last pushed: 2026-11-26T09:11:46Z
 - Topics: agents, aws, calibration, llm-agents, llm-as-a-judge, llm-evaluation, python
 
 ## Required manual review

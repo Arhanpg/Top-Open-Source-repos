@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T14:51:24+00:00'
+evidence_fingerprint: da255ced7654772596cf4f6cf5ac0c8f0ca7920524241a2fe0eeb035a305e701
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/ExTS
+  repository_id: 1372194961
+  url: https://github.com/amazon-science/ExTS
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-16T00:36:43Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/ExTS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f83c51e46431fbe048a5e675d96eafba1ac0f91f
+  manifest_paths: []
+  source_files_inspected:
+  - exts.py
+  - skills/exts-integration/assets/exts.py
+  repository_tree:
+    status: captured
+    sha: 58ac77afb1faed588948caebb4d4d9de84b3b2d0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**A drop-in candidate-selection policy you can readily inject into existing agentic, tree-search, and
+    evolutionary-search frameworks.**'
+  why_used: '**A drop-in candidate-selection policy you can readily inject into existing agentic, tree-search, and
+    evolutionary-search frameworks.**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: exts.py, skills/exts-integration/assets/exts.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/ExTS/blob/main/README.md
+  path: README.md
+  blob_sha: f83c51e46431fbe048a5e675d96eafba1ac0f91f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 46511
+- type: Git tree
+  status: captured
+  sha: 58ac77afb1faed588948caebb4d4d9de84b3b2d0
+  truncated: false
+- type: source_file
+  path: exts.py
+  blob_sha: 373e4cf8be99b2942938055f0fa1d4704894b297
+  retrieved: true
+- type: source_file
+  path: skills/exts-integration/assets/exts.py
+  blob_sha: 373e4cf8be99b2942938055f0fa1d4704894b297
+  retrieved: true

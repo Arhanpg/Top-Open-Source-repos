@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T23:15:13+00:00
+- Captured: 2026-11-29T14:38:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-11-01T01:06:18Z
-- Last pushed: 2026-11-23T19:15:20Z
+- Last pushed: 2026-11-28T02:21:46Z
 - Topics: documentation, invoke, python, sphinx, sphinx-extension, task
 
 ## Required manual review

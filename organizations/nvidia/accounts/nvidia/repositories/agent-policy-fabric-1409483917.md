@@ -6,7 +6,9 @@
 - Repository: [NVIDIA/agent-policy-fabric](https://github.com/NVIDIA/agent-policy-fabric)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/agent-policy-fabric/blob/main/README.md)
-- README blob SHA: 4fd4028b37f12a0e305713f5e27022fc9e886391
+- README blob SHA: 24e89fbee328ca3cd576461e56d2262a4700a122
+- README bytes captured: 8009
+- README truncated at capture limit: False
 - Repository ID: 1409483917
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:01:38+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:19:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> APF governs what agentic workloads are allowed to do. Policy is authored and signed once, independent of any execution environment, letting the enterprise — not the developer or the agent itself — set the rules every decision is evaluated against, rather than each agent or host carrying its own hand-built version of "what's allowed." Every agent follows one governed path: admitted once under signed policy, then gated at every layer on every action. Every layer has to agree before a call proceeds: - **Sandbox containment and admission** (OpenShell) — what a sandbox can even attempt, and which tools it may
+> Every agent follows one
 
 ### README headings
 
@@ -35,6 +38,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - License
 - Upstream license copies
 - Notice and disclaimer
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Architecture and design: How it works
+
+> Every agent follows one
 
 ## GitHub language statistics
 
@@ -70,9 +81,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 11
 - Forks at capture: 2
-- Last updated: 2026-11-16T01:12:13Z
-- Last pushed: 2026-11-03T17:45:13Z
-- Topics: Not supplied
+- Last updated: 2026-11-25T16:45:53Z
+- Last pushed: 2026-11-25T20:11:22Z
+- Topics: agent-policy-fabric, agent-safety, agentic-ai, ai-agents, ai-safety, apf, authorization, cedar-policy, nvidia, policy-as-code, rust
 
 ## Required manual review
 

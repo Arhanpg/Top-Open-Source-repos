@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/foundationdb/blob/main/README.md)
 - README blob SHA: 76d31712c522e37f466b83198dab4bb3cbf6f180
+- README bytes captured: 11216
+- README truncated at capture limit: False
 - Repository ID: 114187903
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:40:12+00:00
+- Captured: 2026-11-29T10:45:40+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> FoundationDB is a distributed database designed to handle large volumes of structured data across clusters of commodity servers. It organizes data as an ordered key-value store and employs ACID transactions for all operations. It is especially well-suited for read/write workloads, but also has excellent performance for write-intensive workloads. Users interact with the database using API language bindings. To learn more about FoundationDB, visit foundationdb.org Documentation can be found online at <https://apple.github.io/foundationdb/>. The documentation covers details of API usage, background information on design philosophy, and extensive usage examples. Docs are built from the source in this repo. Contributions to FoundationDB can
+> FoundationDB is a distributed
 
 ### README headings
 
@@ -46,13 +48,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Code Formatting and Static Analysis
 - Using IDEs
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> FoundationDB is a distributed
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C++ | 19,567,087 |
+| C++ | 19,568,413 |
 | C | 5,798,219 |
 | Python | 1,841,042 |
 | Java | 921,049 |
@@ -90,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 16870
-- Forks at capture: 1597
-- Last updated: 2026-11-22T09:41:03Z
-- Last pushed: 2026-11-21T17:16:19Z
+- Stars at capture: 16880
+- Forks at capture: 1598
+- Last updated: 2026-11-29T06:18:14Z
+- Last pushed: 2026-11-29T06:43:18Z
 - Topics: acid, distributed-database, foundationdb, key-value-store, transactional
 
 ## Required manual review

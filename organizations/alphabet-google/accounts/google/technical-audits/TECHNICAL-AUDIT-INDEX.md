@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-11-29T09:47:23+00:00
+Updated: 2026-11-29T15:09:34+00:00
 
 ## Status counts
 
-- evidence_only: 39
+- evidence_only: 43
 
 ## Repository dossiers
 
@@ -45,7 +45,11 @@ Updated: 2026-11-29T09:47:23+00:00
 | fakemaker-16993072 | evidence_only | [fakemaker-16993072.md](fakemaker-16993072.md) | [fakemaker-16993072.yaml](fakemaker-16993072.yaml) |
 | fluidnet-74393827 | evidence_only | [fluidnet-74393827.md](fluidnet-74393827.md) | [fluidnet-74393827.yaml](fluidnet-74393827.yaml) |
 | gcp-deployment-scripts-for-pi-core-335070914 | evidence_only | [gcp-deployment-scripts-for-pi-core-335070914.md](gcp-deployment-scripts-for-pi-core-335070914.md) | [gcp-deployment-scripts-for-pi-core-335070914.yaml](gcp-deployment-scripts-for-pi-core-335070914.yaml) |
+| geoexperimentsresearch-85719344 | evidence_only | [geoexperimentsresearch-85719344.md](geoexperimentsresearch-85719344.md) | [geoexperimentsresearch-85719344.yaml](geoexperimentsresearch-85719344.yaml) |
 | github-170908616 | evidence_only | [github-170908616.md](github-170908616.md) | [github-170908616.yaml](github-170908616.yaml) |
 | gl-shader-validator-5753459 | evidence_only | [gl-shader-validator-5753459.md](gl-shader-validator-5753459.md) | [gl-shader-validator-5753459.yaml](gl-shader-validator-5753459.yaml) |
 | gnm-1189671154 | evidence_only | [gnm-1189671154.md](gnm-1189671154.md) | [gnm-1189671154.yaml](gnm-1189671154.yaml) |
 | gos-conventions-56739562 | evidence_only | [gos-conventions-56739562.md](gos-conventions-56739562.md) | [gos-conventions-56739562.yaml](gos-conventions-56739562.yaml) |
+| gscxscanner-172998322 | evidence_only | [gscxscanner-172998322.md](gscxscanner-172998322.md) | [gscxscanner-172998322.yaml](gscxscanner-172998322.yaml) |
+| gtmappauth-65241557 | evidence_only | [gtmappauth-65241557.md](gtmappauth-65241557.md) | [gtmappauth-65241557.yaml](gtmappauth-65241557.yaml) |
+| gtxilib-126082613 | evidence_only | [gtxilib-126082613.md](gtxilib-126082613.md) | [gtxilib-126082613.yaml](gtxilib-126082613.yaml) |

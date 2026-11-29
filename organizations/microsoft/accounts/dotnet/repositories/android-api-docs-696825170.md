@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/android-api-docs/blob/main/README.md)
 - README blob SHA: fcbbb0e793aa055854478ffa31361567a278e99b
+- README bytes captured: 1344
+- README truncated at capture limit: False
 - Repository ID: 696825170
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,16 +22,25 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:22:10+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:57:28+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains the API documentation for .NET for Android. It's published at the .NET API browser. .NET Foundation and any contributors grant you a license to the .NET Foundation documentation and other content in this repository under the Creative Commons Attribution 4.0 International Public License, see the LICENSE file, and grant you a license to any code in the repository under the MIT License, see the Microsoft, Windows, Microsoft Azure and/or other Microsoft products and services referenced in the documentation may be either trademarks or registered trademarks of Microsoft in the United States and/or other countries. The licenses for
+> This repository contains the API documentation for .NET for Android. It's published at the .NET API browser.
 
 ### README headings
 
 - .NET for Android API documentation
 - Legal Notices
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: .NET for Android API documentation
+
+> This repository contains the API documentation for .NET for Android. It's published at the .NET API browser.
 
 ## GitHub language statistics
 
@@ -37,7 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 2,531,675 |
+| C# | 2,531,921 |
 | HTML | 109,879 |
 | Python | 52,725 |
 
@@ -59,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 14
 - Last updated: 2026-11-11T17:57:15Z
-- Last pushed: 2026-11-23T15:44:15Z
+- Last pushed: 2026-11-29T09:03:05Z
 - Topics: Not supplied
 
 ## Required manual review

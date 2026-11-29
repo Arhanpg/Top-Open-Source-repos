@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/kyma-project/application-connector-manager/blob/main/README.md)
 - README blob SHA: add96a12283452cb47b519f05e1052de8b430805
+- README bytes captured: 4206
+- README truncated at capture limit: False
 - Repository ID: 557757152
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:37:06+00:00
+- Captured: 2026-11-29T10:59:44+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains the following projects: - **Application Connector Manager** - operator compatible with Lifecycle Manager that manages the Application Connector module in Kyma. - **Application Connector Module build configuration** - delivers the functionality of Application Connector as a Kyma module. The Application Connector module represents a specific version of the Application Connector binaries. The configuration of the released module is described as a ModuleTemplate custom resource (CR) and delivered as an OCI image. You can install it in the Kyma cluster managed by Template Operator. The installed Application Connector module is represented as the ApplicationConnector Kubernetes CR. apiVersion: operator.kyma-project.io/v1alpha1
+> This repository contains the The Application Connector module
 
 ### README headings
 
@@ -37,13 +39,25 @@ This is repository-owner metadata, not an independently verified technical summa
 - Code of Conduct
 - Licensing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> This repository contains the
+
+### Architecture and design: How It Works
+
+> The Application Connector module
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,003,542 |
+| Go | 1,003,410 |
 | Makefile | 33,288 |
 | Shell | 11,886 |
 | Dockerfile | 4,243 |
@@ -74,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 17
 - Last updated: 2026-10-21T06:02:57Z
-- Last pushed: 2026-11-23T14:06:31Z
+- Last pushed: 2026-11-28T05:48:58Z
 - Topics: Not supplied
 
 ## Required manual review

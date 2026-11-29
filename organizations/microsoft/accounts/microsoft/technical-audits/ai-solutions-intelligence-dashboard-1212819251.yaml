@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T15:02:36+00:00'
+evidence_fingerprint: a586bfcd7a4ba86bae6e3cf04d0200c951bb8b11fdf12d241f8df1b094a75836
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AI-Solutions-Intelligence-Dashboard
+  repository_id: 1212819251
+  url: https://github.com/microsoft/AI-Solutions-Intelligence-Dashboard
+  description: Utilizing MSFT Defender to gather analytics around several AI Solutions
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-05T14:12:27Z'
+  stars: 2
+  readme_url: https://github.com/microsoft/AI-Solutions-Intelligence-Dashboard/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 68e9aae1d9d21c042688616d65beb6e657a8ac8a
+  manifest_paths:
+  - media/package.json
+  source_files_inspected:
+  - archive/design-reference/v26-illustrative-preview/build_sample_preview_v26.py
+  - build_v26_sample_data.py
+  - media/build_v27_storyboard.js
+  repository_tree:
+    status: captured
+    sha: 7d2130a867c49cdc4961f7aaf5c10d60dc047776
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**A single Power BI report that brings together source-dependent indicators for Copilot adoption, third-party
+    AI activity, OAuth consent risk, off-hours/geo patterns, and optional Defender for Cloud Apps data.**'
+  why_used: Utilizing MSFT Defender to gather analytics around several AI Solutions
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - pptxgenjs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: archive/design-reference/v26-illustrative-preview/build_sample_preview_v26.py,
+    build_v26_sample_data.py, media/build_v27_storyboard.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AI-Solutions-Intelligence-Dashboard/blob/main/README.md
+  path: README.md
+  blob_sha: 68e9aae1d9d21c042688616d65beb6e657a8ac8a
+  retrieved: true
+- type: manifest
+  path: media/package.json
+  blob_sha: 9fb4b6be3333d4ed96a668bda0884a07e2a8cae8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 344208
+    Python: 73519
+    JavaScript: 47725
+- type: Git tree
+  status: captured
+  sha: 7d2130a867c49cdc4961f7aaf5c10d60dc047776
+  truncated: false
+- type: source_file
+  path: archive/design-reference/v26-illustrative-preview/build_sample_preview_v26.py
+  blob_sha: 944d29270a303a8712b0c0a183e6b39450332b21
+  retrieved: true
+- type: source_file
+  path: build_v26_sample_data.py
+  blob_sha: 25cc8eb53e0aeb986fd52211845848b9d6c55eeb
+  retrieved: true
+- type: source_file
+  path: media/build_v27_storyboard.js
+  blob_sha: f8491f095b897d664d0396ea1a22ecd632a4ed6f
+  retrieved: true

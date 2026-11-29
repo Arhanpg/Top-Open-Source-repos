@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T02:21:42+00:00
+- Captured: 2026-11-29T14:34:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1663
-- Forks at capture: 508
-- Last updated: 2026-11-19T20:13:09Z
-- Last pushed: 2026-11-23T15:51:31Z
+- Stars at capture: 1664
+- Forks at capture: 509
+- Last updated: 2026-11-24T22:28:13Z
+- Last pushed: 2026-11-24T00:25:40Z
 - Topics: aws, aws-apigateway, aws-lambda, netcore, serverless
 
 ## Required manual review

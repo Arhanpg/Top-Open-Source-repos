@@ -6,7 +6,9 @@
 - Repository: [aws-controllers-k8s/ack-dev-skills](https://github.com/aws-controllers-k8s/ack-dev-skills)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-controllers-k8s/ack-dev-skills/blob/main/README.md)
-- README blob SHA: 2bb689f4c15c4fde63e7d9bbde0461c431f05293
+- README blob SHA: 5a1e81a1923bebb3ccef122b0fefa6f7f3ebba8d
+- README bytes captured: 9202
+- README truncated at capture limit: False
 - Repository ID: 1171951040
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:34:17+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:53:28+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Development guidance for AWS Controllers for Kubernetes (ACK), packaged as an Agent Skill for use with AI coding tools. This skill gives AI agents contextual expertise for ACK development tasks: - Setting up ACK development environments - Creating new controllers from scratch - Adding new or missing resources to existing controllers - Adding fields to CRDs with proper code generation - Implementing cross-resource references - Writing custom hooks and templates - Writing E2E tests - Debugging controller issues - Creating release PRs for a controller The guidance is distilled from ACK team practices, code reviews, and 84k+ documents including over
+> This skill gives AI The skill follows the
 
 ### README headings
 
@@ -43,6 +46,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Structure
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: What is this?
+
+> This skill gives AI
+
+### Getting started and usage: Installation
+
+> The skill follows the
 
 ## GitHub language statistics
 
@@ -68,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 3
-- Forks at capture: 8
+- Forks at capture: 9
 - Last updated: 2026-11-11T21:54:45Z
-- Last pushed: 2026-11-23T18:07:15Z
+- Last pushed: 2026-11-25T18:22:16Z
 - Topics: Not supplied
 
 ## Required manual review

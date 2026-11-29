@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-observability/aws-otel-dotnet-instrumentation/blob/main/README.md)
 - README blob SHA: 0f04e5dc962b8ac74fb5a162f1d9c4dd4a139530
+- README bytes captured: 3614
+- README truncated at capture limit: False
 - Repository ID: 794197298
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:07:29+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:16:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This project is a redistribution of the OpenTelemetry Agent for DotNet, preconfigured for use with AWS services. Please check out that project too to get a better understanding of the underlying internals. You won't see much code in this repository since we only apply some small configuration changes, and our OpenTelemetry friends takes care of the rest. 1. Having one of VSCode, Visual Studio, or ReSharper installed 2. Having dotnet cli installed. The AWS Distro for OpenTelemetry for .NET supports AWS SDK for .NET **v4** and requires .NET Framework **4.7.2** or later (see Supported Versions). AWS SDK for .NET v3
+> This project is a 1. Having one of See CONTRIBUTING for more
 
 ### README headings
 
@@ -41,6 +44,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - License
 - Checksum Verification
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> This project is a
+
+### Technology and requirements: Prerequisites
+
+> 1. Having one of
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -84,7 +103,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 23
 - Last updated: 2026-11-11T22:05:15Z
-- Last pushed: 2026-11-21T03:25:29Z
+- Last pushed: 2026-11-25T04:57:25Z
 - Topics: Not supplied
 
 ## Required manual review

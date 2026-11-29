@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/MicrosoftDocs/azure-docs-sdk-node/blob/main/README.md)
 - README blob SHA: 55c7b8a911ea6a902aa054e3b1b6a27cc23b6178
+- README bytes captured: 1994
+- README truncated at capture limit: False
 - Repository ID: 78446840
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,16 +23,24 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:47:00+00:00
+- Captured: 2026-11-29T12:28:54+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains the reference documentation for the "Azure for JavaScript & Node.js" SDK. Conceptual documentation has been moved to https://github.com/microsoftdocs/azure-dev-docs - please contribute changes and file issues there. Reference documentation is generated from a CI job located here.. Package targeting is established in the ci-configs directory. When manually onboarding or updating a package, keep its package metadata and pinned CI entry in sync: - Latest: metadata/latest and packages-latest.json. - Preview: metadata/preview and packages-preview.json. Microsoft and any contributors grant you a license to the Microsoft documentation and other content in this repository under the Creative Commons Attribution 4.0 International Public
+> This repository contains the reference documentation for the "Azure for JavaScript & Node.js" SDK. Conceptual documentation has been moved to https://github.com/microsoftdocs/azure-dev-docs - please contribute changes
 
 ### README headings
 
 - Azure for JavaScript & Node.js developers Documentation
 - Legal Notices
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Azure for JavaScript & Node.js developers Documentation
+
+> This repository contains the reference documentation for the "Azure for JavaScript & Node.js" SDK. Conceptual documentation has been moved to https://github.com/microsoftdocs/azure-dev-docs - please contribute changes
 
 ## GitHub language statistics
 
@@ -58,7 +68,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 112
 - Forks at capture: 203
 - Last updated: 2026-11-12T10:29:48Z
-- Last pushed: 2026-11-23T20:10:10Z
+- Last pushed: 2026-11-28T06:06:39Z
 - Topics: ms-x-reference
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/app-studio-toolkit/blob/main/README.md)
 - README blob SHA: 12a8e9ff3f00c0b49f6229e1ee25a693f7ba77a1
+- README bytes captured: 4828
+- README truncated at capture limit: False
 - Repository ID: 328404527
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:35:33+00:00
+- Captured: 2026-11-29T12:08:42+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> With the app-studio-toolkit extension, you can benefit from a rich tools for executing common platform tasks. This extension allows developers to execute common actions as "Launch Code-Snippet", "Run VS Code command", "Open File", "Execute handler". To get more help, support, and information please open a github issue. Contributing information can be found in the CONTRIBUTING.md file. This is a pnpm monorepo. Primary packages live under `packages/`; additional nested sub-projects live under `projects/`. Most projects are self-contained mini-monorepos with their own sub-packages; `vscode-mta-tools` and `vscode-webview-rpc-lib` are single root packages without a nested `packages/` structure. The following environment variables are injected by
+> With the app-studio-toolkit extension, This is a pnpm
 
 ### README headings
 
@@ -37,6 +39,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - `packages/`
 - `projects/`
 - Configuration
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Description
+
+> With the app-studio-toolkit extension,
+
+### Architecture and design: Architecture
+
+> This is a pnpm
 
 ## GitHub language statistics
 
@@ -75,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 22
 - Forks at capture: 23
 - Last updated: 2026-10-20T10:17:30Z
-- Last pushed: 2026-11-22T08:52:59Z
+- Last pushed: 2026-11-25T20:44:23Z
 - Topics: Not supplied
 
 ## Required manual review

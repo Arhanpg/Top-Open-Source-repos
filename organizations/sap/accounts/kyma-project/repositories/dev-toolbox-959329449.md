@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/kyma-project/dev-toolbox/blob/main/README.md)
 - README blob SHA: 5b2df3246b0a38b9adfc8b8afac1aed55921dadc
+- README bytes captured: 1963
+- README truncated at capture limit: False
 - Repository ID: 959329449
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:49:02+00:00
+- Captured: 2026-11-29T11:46:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The `dev-toolbox` project contains the most useful binaries in one image. It is an Alpine-based image that can be used, for example, as a script executor inside a cluster or base image for devcontainers. The image collects the most useful tools in one place from several areas, like: - integrations: - kubectl & krew - tofu - istioctl - helm - kyma-cli - modulectl - btp-cli - networking - curl - wget - telnet - tcpdump - files transformations - yq - jq - unzip - make - cmake europe-docker.pkg.dev/kyma-project/prod/dev-toolbox:main To run a local container, use the following command: docker
+> europe-docker.pkg.dev/kyma-project/prod/dev-toolbox:main To run a
 
 ### README headings
 
@@ -34,6 +36,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> europe-docker.pkg.dev/kyma-project/prod/dev-toolbox:main To run a
 
 ## GitHub language statistics
 
@@ -64,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 7
 - Last updated: 2026-08-11T07:05:36Z
-- Last pushed: 2026-11-16T20:54:19Z
+- Last pushed: 2026-11-25T10:06:36Z
 - Topics: Not supplied
 
 ## Required manual review

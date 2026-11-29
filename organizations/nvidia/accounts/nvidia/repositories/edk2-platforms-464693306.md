@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T02:45:10+00:00
+- Captured: 2026-11-29T14:42:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 17,544,737 |
+| C | 17,545,393 |
 | DenizenScript | 995,139 |
 | ASL | 740,559 |
 | BitBake | 474,448 |
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 6
 - Last updated: 2026-11-10T10:07:15Z
-- Last pushed: 2026-11-20T15:31:07Z
+- Last pushed: 2026-11-25T10:07:40Z
 - Topics: Not supplied
 
 ## Required manual review

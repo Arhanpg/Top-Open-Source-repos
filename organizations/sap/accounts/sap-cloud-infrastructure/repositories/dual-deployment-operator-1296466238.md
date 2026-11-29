@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-cloud-infrastructure/dual-deployment-operator/blob/main/README.md)
 - README blob SHA: b11f8c999fd87e2f9a9ef1ec0898736f7bc14dd4
+- README bytes captured: 12267
+- README truncated at capture limit: False
 - Repository ID: 1296466238
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:37:50+00:00
+- Captured: 2026-11-29T10:49:52+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A Kubernetes operator for **Gardener** environments that deploys a single Helm chart or kustomize source across **two clusters at once** — the seed (in-cluster) and its shoot (remote) — from one `DualDeploymentOperator` custom resource. You point it at a source, tell it which namespace to use on the shoot, and give it credentials to reach the shoot. On every reconcile it renders the source **twice** (once per cluster), applies your transformations, and server-side-applies each render to its target cluster. It tracks per-resource health, drift-corrects on a periodic reconcile, and cleans both clusters up on deletion. Splitting an operator's manifests into
+> The operator is deployed ┌─────────────────────────────────────────┐ DualDeploymentOperator │ render(seed) If you find a
 
 ### README headings
 
@@ -50,6 +52,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security / Disclosure
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Install
+
+> The operator is deployed
+
+### Architecture and design: How it works
+
+> ┌─────────────────────────────────────────┐ DualDeploymentOperator │ render(seed)
+
+### Limitations and security: Security / Disclosure
+
+> If you find a
 
 ## GitHub language statistics
 
@@ -86,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-11-11T13:19:46Z
-- Last pushed: 2026-11-21T16:09:36Z
+- Last pushed: 2026-11-26T02:01:10Z
 - Topics: cloud-native, controller, gardener, go, helm, kubernetes, kubernetes-operator, kustomize, operator, server-side-apply
 
 ## Required manual review

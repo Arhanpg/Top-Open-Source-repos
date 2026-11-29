@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T22:25:49+00:00
+- Captured: 2026-11-29T14:02:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 2,105,556,088 |
+| Rust | 2,105,802,448 |
 | Python | 16,612 |
 | Shell | 10,667 |
 | TypeScript | 4,959 |
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3353
+- Stars at capture: 3355
 - Forks at capture: 296
-- Last updated: 2026-11-19T22:11:23Z
-- Last pushed: 2026-11-23T18:35:20Z
+- Last updated: 2026-11-29T05:57:36Z
+- Last pushed: 2026-11-27T19:56:36Z
 - Topics: aws, rust
 
 ## Required manual review

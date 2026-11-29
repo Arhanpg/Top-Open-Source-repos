@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:12:15+00:00
+- Captured: 2026-11-29T14:07:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 29
+- Stars at capture: 30
 - Forks at capture: 2
-- Last updated: 2026-11-09T23:19:00Z
-- Last pushed: 2026-11-23T00:19:23Z
+- Last updated: 2026-11-26T00:23:37Z
+- Last pushed: 2026-11-23T22:11:43Z
 - Topics: amazon-verified-permissions, aws, cdk, cdk-constructs, typescript
 
 ## Required manual review

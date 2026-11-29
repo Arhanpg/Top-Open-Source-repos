@@ -6,7 +6,7 @@
 - Default branch: v1.x
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:29:20+00:00
+- Generated: 2026-11-29T14:51:40+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, Python, JavaScript, Dockerfile, Makefile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-cdk/cloudformation-diff, @aws-cdk/toolkit-lib, @aws-sdk/client-application-signals, @aws-sdk/client-bedrock-agent, @aws-sdk/client-bedrock-agentcore, @aws-sdk/client-bedrock-agentcore-control, @aws-sdk/client-cloudformation, @aws-sdk/client-cloudwatch-logs, @aws-sdk/client-iam, @aws-sdk/client-s3, @aws-sdk/client-sts, @aws-sdk/client-xray, @aws-sdk/util-endpoints, @aws/agent-inspector, @aws/agentcore-cdk, @napi-rs/keyring, @opentelemetry/api, @opentelemetry/exporter-metrics-otlp-http, @opentelemetry/otlp-transformer, @opentelemetry/resources, @opentelemetry/sdk-metrics, @secretlint/secretlint-rule-preset-recommend, @smithy/core, @tanstack/react-query, @types/bun, @types/cross-spawn, @types/node, @types/react, @types/semver, @types/ws, aws-cdk, aws-cdk-lib, bedrock-agentcore, cli-truncate, commander, constructs, cross-spawn, handlebars, husky, ink, ink-scroll-view, ink-testing-library, lint-staged, lodash, oxlint, prettier, react, react-devtools-core, react-router, secretlint, semver, smol-toml, string-width, terminal-size, typescript, vitest, winston, winston-daily-rotate-file, ws, yaml, zod
 - Build/package tools: Docker build configuration, npm-compatible manifest, Python project manifest
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, package.json, .github/harness/Dockerfile, src/assets/cdk/package.json, src/assets/evaluators/python-lambda/pyproject.toml, src/assets/templates/a2a-python-strands/pyproject.toml
 - Sampled source files: src/assets/templates/a2a-python-strands/main.py, src/assets/templates/agent-python-langchain/main.py, src/assets/templates/agent-python-minimal/main.py, src/assets/templates/agent-python-strands/main.py
 - Git tree state: captured
-- Evidence fingerprint: 922217a2725e742c855ced704f5a59ba1b150fe2b63687cb8ce3e44292d8ddfd
+- Evidence fingerprint: 59ca29cc0cb47e5bcdacc1ff1b90fedfd6ea12a82a0e7f9ebcc9dc84ca876e86
 
 ## Unverified / unknown
 

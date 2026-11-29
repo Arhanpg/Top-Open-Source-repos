@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T20:47:58+00:00
+- Captured: 2026-11-29T14:25:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -110,7 +110,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 346
 - Forks at capture: 92
 - Last updated: 2026-11-19T21:26:54Z
-- Last pushed: 2026-11-23T18:32:24Z
+- Last pushed: 2026-11-29T00:08:39Z
 - Topics: cloud-sql, libraries, python
 
 ## Required manual review

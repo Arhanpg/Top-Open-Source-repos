@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T21:51:26+00:00
+- Captured: 2026-11-29T13:48:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,8 +81,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Cuda | 91,488,765 |
-| Python | 90,002,803 |
-| C++ | 3,359,278 |
+| Python | 91,462,998 |
+| C++ | 3,377,764 |
 | C | 87,386 |
 | CMake | 22,097 |
 | Standard ML | 10,082 |
@@ -109,10 +109,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1011
-- Forks at capture: 344
-- Last updated: 2026-11-23T08:44:56Z
-- Last pushed: 2026-11-23T13:46:20Z
+- Stars at capture: 1015
+- Forks at capture: 347
+- Last updated: 2026-11-29T01:15:28Z
+- Last pushed: 2026-11-29T05:10:14Z
 - Topics: attention, blackwell, cuda, cuda-kernels, cuda-toolkit, deep-learning, flash-attention, fp8, gemm, gpu, grouped-gemm, hopper, mixture-of-experts, moe, mxfp8, normalization, nvfp4, nvidia, sdpa, transformer
 
 ## Required manual review

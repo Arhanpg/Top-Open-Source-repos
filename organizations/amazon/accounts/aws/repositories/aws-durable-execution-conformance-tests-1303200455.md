@@ -6,8 +6,8 @@
 - Repository: [aws/aws-durable-execution-conformance-tests](https://github.com/aws/aws-durable-execution-conformance-tests)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-durable-execution-conformance-tests/blob/main/README.md)
-- README blob SHA: 77f1dbfef85abdc179f17dec898fc9c848820f09
-- README bytes captured: 10347
+- README blob SHA: 412b9dcfa5f0e74c2c72ff00376354a58ef0ca64
+- README bytes captured: 10331
 - README truncated at capture limit: False
 - Repository ID: 1303200455
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T21:39:50+00:00
+- Captured: 2026-11-29T13:49:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,587,468 |
+| Python | 2,778,769 |
 | Shell | 1,133 |
 | TypeScript | 760 |
 | Go | 526 |
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 4
 - Last updated: 2026-11-10T23:06:09Z
-- Last pushed: 2026-11-23T19:13:17Z
+- Last pushed: 2026-11-27T23:25:30Z
 - Topics: Not supplied
 
 ## Required manual review

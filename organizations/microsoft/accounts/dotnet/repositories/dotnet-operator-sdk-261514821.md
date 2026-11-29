@@ -6,8 +6,8 @@
 - Repository: [dotnet/dotnet-operator-sdk](https://github.com/dotnet/dotnet-operator-sdk)
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/dotnet-operator-sdk/blob/main/README.md)
-- README blob SHA: 35abdb3c7328cad4d5bdd8e1f3c5258dec472cb8
-- README bytes captured: 12059
+- README blob SHA: c5078eb9cacfdda065e6d354ec878bdcf3adebfc
+- README bytes captured: 12072
 - README truncated at capture limit: False
 - Repository ID: 261514821
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T09:35:28+00:00
+- Captured: 2026-11-29T13:33:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,8 +65,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 1,909,775 |
-| JavaScript | 4,915 |
+| C# | 1,964,147 |
+| JavaScript | 4,920 |
 | Shell | 136 |
 
 ## Build and dependency manifest paths
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 376
+- Stars at capture: 378
 - Forks at capture: 91
-- Last updated: 2026-11-12T09:28:02Z
-- Last pushed: 2026-11-23T18:17:24Z
+- Last updated: 2026-11-27T08:04:18Z
+- Last pushed: 2026-11-29T01:29:27Z
 - Topics: crds, dotnet, kubernetes, kubernetes-operator-sdk, operator, sdk
 
 ## Required manual review

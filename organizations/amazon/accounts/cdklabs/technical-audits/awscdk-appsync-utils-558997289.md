@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:45:49+00:00
+- Generated: 2026-11-29T15:07:56+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-cdk/integ-runner, @aws-cdk/integ-tests-alpha, @aws-sdk/client-appsync, @stylistic/eslint-plugin, @types/aws-lambda, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk-lib, cdklabs-projen-project-types, commit-and-tag-version, constructs, eslint, eslint-import-resolver-typescript, eslint-plugin-import, jest, jest-junit, jsii, jsii-diff, jsii-docgen, jsii-pacmak, jsii-rosetta, projen, ts-jest, ts-node, typescript
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/mergeSourceApiSchemaHandler/index.ts, src/private.ts, src/schema-base.ts
 - Git tree state: captured
-- Evidence fingerprint: eb092fda6ef7b59d1ebbe69355cb341680458e1a081c711ede5f8dcf11fcf211
+- Evidence fingerprint: 311138cd4bb9b78d54479ba24f63f2eb4adfa846b6547189c3aca0ee686f660a
 
 ## Unverified / unknown
 

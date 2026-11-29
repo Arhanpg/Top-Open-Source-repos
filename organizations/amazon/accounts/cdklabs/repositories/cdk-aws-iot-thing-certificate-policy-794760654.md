@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-aws-iot-thing-certificate-policy/blob/main/README.md)
 - README blob SHA: 4129692898381d8c735fa24f1e894a421179a4aa
+- README bytes captured: 5932
+- README truncated at capture limit: False
 - Repository ID: 794760654
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:15:08+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T12:27:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> An L3 CDK construct to create and associate a singular AWS IoT Thing, Certificate, and IoT Policy. The construct also retrieves and returns AWS IoT account specific details such as the AWS IoT data endpoint and the AWS IoT Credential provider endpoint. The certificate and its private key are stored as AWS Systems Manager Parameter Store parameters that can be retrieved via the AWS Console or programmatically via construct members. npm install @cdklabs/cdk-aws-iot-thing-certificate-policy pip install cdklabs.cdk-aws-iot-thing-certificate-policy // add this to your pom.xml dotnet add package Cdklabs.CdkAwsIotThingCertificatePolicy --version X.X.X // Add this import "github.com/cdklabs/cdk-aws-iot-thing-certificate-policy-go/cdklabscdkawsiotthingcertificatepolicy" import * as cdk from "aws-cdk-lib"; import
+> import * as cdk
 
 ### README headings
 
@@ -36,6 +39,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - .NET
 - Go
 - Usage
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> import * as cdk
 
 ## GitHub language statistics
 
@@ -67,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-11-03T00:20:24Z
-- Last pushed: 2026-11-23T00:14:49Z
+- Last pushed: 2026-11-29T00:14:40Z
 - Topics: Not supplied
 
 ## Required manual review

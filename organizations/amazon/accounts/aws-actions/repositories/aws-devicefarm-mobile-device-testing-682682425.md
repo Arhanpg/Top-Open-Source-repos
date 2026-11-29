@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-actions/aws-devicefarm-mobile-device-testing/blob/main/README.md)
 - README blob SHA: 4f7c4ff2176fd819e027913e0d757ace887d2076
+- README bytes captured: 13493
+- README truncated at capture limit: False
 - Repository ID: 682682425
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:04:11+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:52:52+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Runs a Mobile Device Automated Test on AWS Device Farm. This GitHub Action allows you to run automated app testing on AWS Device Farm. For example, testing new versions of code being committed to a branch to ensure the App works as desired before proceeding with the next step in the release cycle. - AWS Device Farm Mobile Device Testing for GitHub Actions - Table of Contents - Input options - Output options - Examples of Usage - Running an Automated Test - Before each of the following examples, make sure to include the following - Run Device Farm Test
+> This code is made name: Checkout repo uses: If you would like
 
 ### README headings
 
@@ -45,6 +48,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Inputs
 - License Summary
 - Security Disclosures
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: License Summary
+
+> This code is made
+
+### Getting started and usage: Before each of the following examples, make sure to include the following
+
+> name: Checkout repo uses:
+
+### Limitations and security: Security Disclosures
+
+> If you would like
 
 ## GitHub language statistics
 
@@ -72,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 2
 - Last updated: 2026-11-10T10:14:14Z
-- Last pushed: 2026-11-20T15:23:05Z
+- Last pushed: 2026-11-27T15:23:24Z
 - Topics: Not supplied
 
 ## Required manual review

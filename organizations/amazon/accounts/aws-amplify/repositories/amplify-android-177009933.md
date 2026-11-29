@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-amplify/amplify-android/blob/main/README.md)
 - README blob SHA: cd8a60000eed1dc5a6a352eec0fe3be3ac33e79a
+- README bytes captured: 8518
+- README truncated at capture limit: False
 - Repository ID: 177009933
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:39:48+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:42:16+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Amplify Android library is AWS' preferred mechanism for interacting with AWS services from an Android device. The library provides a high-level interface to perform different **categories** of cloud operations. Each category may be fulfilled by a **plugin**, which you configure during setup. The default plugins that we provide are designed to facilitate interaction with Amazon Web Services (AWS). But, the Amplify Framework is designed to be extensible to any other backend or service. To familiarize yourself with Amplify, checkout our [Getting Started Guide](https://docs.amplify.aws/gen2/start/quickstart/). \* Predictions utilizes a range of Amazon's Machine Learning services, including: Amazon Comprehend, Amazon Polly, Amazon
+> To begin, include Amplify
 
 ### README headings
 
@@ -43,6 +46,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Report a Bug
 - Contribute to the Project
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Technology and requirements: Specifying Gradle Dependencies
+
+> To begin, include Amplify
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -50,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Java | 5,378,476 |
-| Kotlin | 4,999,542 |
+| Kotlin | 4,999,313 |
 | Shell | 35,739 |
 | Python | 32,729 |
 | Ruby | 2,341 |
@@ -78,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 287
 - Forks at capture: 133
 - Last updated: 2026-11-09T08:13:21Z
-- Last pushed: 2026-11-17T19:19:10Z
+- Last pushed: 2026-11-27T15:46:18Z
 - Topics: amplify, android, aws, aws-amplify
 
 ## Required manual review

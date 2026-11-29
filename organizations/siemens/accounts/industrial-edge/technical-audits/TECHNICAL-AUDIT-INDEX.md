@@ -1,10 +1,10 @@
 # Technical audits — industrial-edge
 
-Updated: 2026-11-29T09:47:23+00:00
+Updated: 2026-11-29T15:09:39+00:00
 
 ## Status counts
 
-- evidence_only: 33
+- evidence_only: 34
 
 ## Repository dossiers
 
@@ -36,6 +36,7 @@ Updated: 2026-11-29T09:47:23+00:00
 | iectl-workflow-456937703 | evidence_only | [iectl-workflow-456937703.md](iectl-workflow-456937703.md) | [iectl-workflow-456937703.yaml](iectl-workflow-456937703.yaml) |
 | ied-logging-and-monitoring-616871203 | evidence_only | [ied-logging-and-monitoring-616871203.md](ied-logging-and-monitoring-616871203.md) | [ied-logging-and-monitoring-616871203.yaml](ied-logging-and-monitoring-616871203.yaml) |
 | iem-pro-azure-aks-1206677428 | evidence_only | [iem-pro-azure-aks-1206677428.md](iem-pro-azure-aks-1206677428.md) | [iem-pro-azure-aks-1206677428.yaml](iem-pro-azure-aks-1206677428.yaml) |
+| iem-pro-on-k3s-659778021 | evidence_only | [iem-pro-on-k3s-659778021.md](iem-pro-on-k3s-659778021.md) | [iem-pro-on-k3s-659778021.yaml](iem-pro-on-k3s-659778021.yaml) |
 | ledgebuffer-getting-started-375333797 | evidence_only | [ledgebuffer-getting-started-375333797.md](ledgebuffer-getting-started-375333797.md) | [ledgebuffer-getting-started-375333797.yaml](ledgebuffer-getting-started-375333797.yaml) |
 | performance-analytics-408793816 | evidence_only | [performance-analytics-408793816.md](performance-analytics-408793816.md) | [performance-analytics-408793816.yaml](performance-analytics-408793816.yaml) |
 | performance-insight-oee-dashboard-374545237 | evidence_only | [performance-insight-oee-dashboard-374545237.md](performance-insight-oee-dashboard-374545237.md) | [performance-insight-oee-dashboard-374545237.yaml](performance-insight-oee-dashboard-374545237.yaml) |

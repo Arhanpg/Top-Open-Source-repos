@@ -7,6 +7,8 @@
 - Default branch: dev
 - README: [Open upstream README](https://github.com/aws-amplify/amplify-cli/blob/dev/Readme.md)
 - README blob SHA: 9075024adadca7b8b710f8659aff304eeee5a861
+- README bytes captured: 9966
+- README truncated at capture limit: False
 - Repository ID: 145880460
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:40:01+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:15:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Amplify Gen1 is in maintenance mode. Starting May 1, 2026, Gen 1 backends will receive only critical bug fixes and security patches and will reach end of life on May 1, 2027. Migrate your backend to Amplify Gen 2 using the migration guide and tooling to continue receiving new features and support. The AWS Amplify CLI is a toolchain which includes a robust feature set for simplifying mobile and web application development. The CLI uses AWS CloudFormation and nested stacks to allow you to add or modify configurations locally before you push them for execution in your account. - Install
+> The Amplify CLI supports Requires Node.js® version 22
 
 ### README headings
 
@@ -38,13 +41,25 @@ This is repository-owner metadata, not an independently verified technical summa
 - Developing
 - Contributing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Commands Summary
+
+> The Amplify CLI supports
+
+### Getting started and usage: Install the CLI
+
+> Requires Node.js® version 22
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 9,929,256 |
+| TypeScript | 9,950,306 |
 | Velocity Template Language | 2,620,670 |
 | JavaScript | 1,543,956 |
 | EJS | 247,513 |
@@ -82,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2875
+- Stars at capture: 2872
 - Forks at capture: 827
-- Last updated: 2026-11-23T09:16:48Z
-- Last pushed: 2026-11-23T16:22:49Z
+- Last updated: 2026-11-27T01:49:53Z
+- Last pushed: 2026-11-25T20:01:01Z
 - Topics: analytics, api, authentication, aws, aws-amplify, aws-appsync, aws-fargate, aws-lambda, cli, fullstack, graphql, lambda-functions, mobile-development, notifications, predictions, serverless, serverless-containers, storage, web-development
 
 ## Required manual review

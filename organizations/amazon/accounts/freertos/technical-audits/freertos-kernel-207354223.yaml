@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:39:02+00:00'
-evidence_fingerprint: b41e8177f264fa15ca9f3da5baea8051cc15777e111fdf1a9010bf4f15bac26e
+generated_at: '2026-11-29T15:01:16+00:00'
+evidence_fingerprint: b0e6135458ac1be1ae1b3bf571b0550ea449220176781afe65b8656c5b2328df
 repository_metadata:
   company: Amazon
   account: freertos
@@ -44,7 +44,12 @@ analysis:
   why_used: FreeRTOS kernel files only, submoduled into https://github.com/FreeRTOS/FreeRTOS and various other repos.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C
+    - Assembly
+    - CMake
+    - Python
+    - Batchfile
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -100,7 +105,12 @@ evidence_sources:
   blob_sha: e1034ebad2bdd292e52057a3a5a97b53da57a172
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C: 16095739
+    Assembly: 1666438
+    CMake: 83494
+    Python: 12978
+    Batchfile: 6591
 - type: Git tree
   status: captured
   sha: 770bda27f70503633e545a292434356ca99eee18

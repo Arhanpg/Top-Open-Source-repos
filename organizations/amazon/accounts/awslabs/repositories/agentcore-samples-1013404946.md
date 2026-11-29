@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/agentcore-samples/blob/main/README.md)
 - README blob SHA: 03397f94605df6f75f90b14e7761614b363fda49
+- README bytes captured: 10785
+- README truncated at capture limit: False
 - Repository ID: 1013404946
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:02:38+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:31:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Amazon Bedrock AgentCore Samples Deploy and operate AI agents securely at scale - using any framework and model ◆ <a href="https://github.com/aws/bedrock-agentcore-sdk-python">Python SDK</a> ◆ <a href="https://github.com/aws/agentcore-cli">AgentCore CLI</a> ◆ <a href="https://discord.gg/strands">Discord</a> Welcome to the Amazon Bedrock AgentCore Samples repository! Amazon Bedrock AgentCore is both framework-agnostic and model-agnostic, giving you the flexibility to deploy and operate advanced AI agents securely and at scale. Whether you’re building with Strands Agents, CrewAI, LangGraph, LlamaIndex, or any other framework—and running them on any Large Language Model (LLM)—Amazon Bedrock AgentCore provides the infrastructure to support them. By eliminating the undifferentiated heavy lifting of building and managing specialized
+> Amazon Bedrock AgentCore Samples **AgentCore Capabilities Deep Dives** The AgentCore CLI is An AWS account with
 
 ### README headings
 
@@ -53,13 +56,33 @@ This is repository-owner metadata, not an independently verified technical summa
 - 📄 License
 - Contributors
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Amazon Bedrock AgentCore Samples
+
+### Features and capabilities: 🧩 [`features/`](./features/)
+
+> **AgentCore Capabilities Deep Dives**
+
+### Getting started and usage: Quick Start with the AgentCore CLI
+
+> The AgentCore CLI is
+
+### Technology and requirements: Step 1: Prerequisites
+
+> An AWS account with
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 17,404,580 |
+| Python | 17,523,544 |
 | TypeScript | 3,450,118 |
 | Shell | 1,290,353 |
 | Jupyter Notebook | 722,856 |
@@ -94,10 +117,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3545
-- Forks at capture: 1394
-- Last updated: 2026-11-23T19:08:01Z
-- Last pushed: 2026-11-23T19:30:12Z
+- Stars at capture: 3560
+- Forks at capture: 1401
+- Last updated: 2026-11-28T17:57:54Z
+- Last pushed: 2026-11-25T23:58:37Z
 - Topics: agent, agentic-ai, agents, authentication, bedrock, core, gateway, identity-management, memory-management, production-code, runtime
 
 ## Required manual review

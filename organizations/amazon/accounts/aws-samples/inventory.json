@@ -138883,12 +138883,42 @@
       "open_issues": 9,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C": 310241,
+        "C++": 47690
+      },
+      "readme_url": "https://github.com/aws-samples/arduino-aws-greengrass-iot/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "d8f76f3c3d79da42162bfecee58b2ad62b389f09",
+      "readme_excerpt": "author: Bruno Vitali/Paul Shiner",
+      "readme_headings": [
+        "Device setup in AWS account",
+        "Deploy to device.",
+        "Description",
+        "Hardware",
+        "Monitoring the Device from AWS IoT Core",
+        "Controlling the Device from AWS IoT Core"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "author: Bruno Vitali/Paul Shiner"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 15090,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T10:43:15+00:00"
     },
     "aws-samples/argocd-on-amazon-eks-workshop": {
       "id": 691000676,
@@ -138911,12 +138941,64 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "HCL": 48186,
+        "Shell": 7973,
+        "Smarty": 2354
+      },
+      "readme_url": "https://github.com/aws-samples/argocd-on-amazon-eks-workshop/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "6af3afb104b64a091633ad0de15c178ebd14942e",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "ArgoCD on Amazon EKS Workshop",
+        "Use Cases",
+        "Module 1: Setup",
+        "Module 2: Platform",
+        "Deploy EKS Addons",
+        "Deploy Tenants/Teams",
+        "Verify Namespaces",
+        "Module 3: Workloads in Stage",
+        "Access Application UI",
+        "TODO we need script to wait for url to be OK/200",
+        "wait-lb http://$(kubectl --context prod-cluster get svc -n ui ui-nlb -o jsonpath='{.status.loadBalancer.ingress[0].hostname}')",
+        "Module 4: Day 2 Operations",
+        "Access Application UI in Prod",
+        "TODO we need script to wait for url to be OK/200",
+        "wait-lb http://$(kubectl --context prod-cluster get svc -n ui ui-nlb -o jsonpath='{.status.loadBalancer.ingress[0].hostname}')",
+        "Update Workload in Production",
+        "Clean",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 11141,
+      "manifest_paths": [
+        {
+          "path": "gitops/platform/charts/teams/Chart.yaml",
+          "sha": "dcdb6d739c7dcb5b061d5fd2e72eab18707167ee",
+          "size": 136,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T10:54:04+00:00"
     },
     "aws-samples/artifacts-and-tools-for-bedrock": {
       "id": 831202997,
@@ -138939,12 +139021,197 @@
       "open_issues": 4,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 114631,
+        "Python": 59735,
+        "SCSS": 2458,
+        "JavaScript": 1485,
+        "Dockerfile": 1150,
+        "HTML": 764
+      },
+      "readme_url": "https://github.com/aws-samples/artifacts-and-tools-for-bedrock/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "8d8d36669a2c8d20b65d8de0bb2e9e4db554bbf9",
+      "readme_excerpt": "This sample offers an When you build systems",
+      "readme_headings": [
+        "Artifacts and Tools for Bedrock",
+        "[>> EXAMPLES <<](EXAMPLES.md)",
+        "Table of contents",
+        "Overview",
+        "Sample queries",
+        "Configuration",
+        "Cross-Region Inference Considerations",
+        "For the most current information:",
+        "Deployment",
+        "Environment setup",
+        "Local deployment",
+        "Deploy with Github Codespaces",
+        "Deployment",
+        "Deployment Errors",
+        "Could not unzip uploaded file",
+        "Web Search Tool Configuration",
+        "Local Development",
+        "Get aws-exports.json from the backend",
+        "Run the App with backend access",
+        "Security",
+        "Supported AWS Regions",
+        "Quotas",
+        "Clean up"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "This sample offers an"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "When you build systems"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 10882,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "2c16ce3acd43c6f9bd19de3659d5ccbd4b12f987",
+          "size": 1115,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@aws-cdk/aws-cognito-identitypool-alpha",
+            "@aws-cdk/aws-lambda-python-alpha",
+            "@types/jest",
+            "@types/node",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "aws-cdk",
+            "aws-cdk-lib",
+            "constructs",
+            "eslint",
+            "eslint-plugin-react-hooks",
+            "eslint-plugin-react-refresh",
+            "jest",
+            "prettier",
+            "source-map-support",
+            "ts-jest",
+            "ts-node",
+            "typescript"
+          ]
+        },
+        {
+          "path": "lib/playground/user-interface/package.json",
+          "sha": "1fdef744b69859abb7a6c43316724c047799020d",
+          "size": 1690,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@aws-amplify/ui-react",
+            "@babel/standalone",
+            "@centralmind/artifacts",
+            "@cloudscape-design/code-view",
+            "@cloudscape-design/components",
+            "@cloudscape-design/design-tokens",
+            "@cloudscape-design/global-styles",
+            "@types/babel__standalone",
+            "@types/react",
+            "@types/react-dom",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@vitejs/plugin-react",
+            "@vue/compiler-sfc",
+            "autoprefixer",
+            "aws-amplify",
+            "esbuild-wasm",
+            "eslint",
+            "eslint-plugin-react-hooks",
+            "eslint-plugin-react-refresh",
+            "postcss",
+            "react",
+            "react-dom",
+            "react-markdown",
+            "react-router-dom",
+            "react-textarea-autosize",
+            "react-use-websocket",
+            "recharts",
+            "remark-gfm",
+            "sass",
+            "typescript",
+            "vite"
+          ]
+        },
+        {
+          "path": "lib/tools/code-interpreter/Dockerfile",
+          "sha": "5c3f3a85f553316fa4e78de6e582fd580656f69c",
+          "size": 959,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "lib/tools/code-interpreter/requirements.txt",
+          "sha": "a6916d3faed373101da892d9fe5238d15c3b9308",
+          "size": 310,
+          "content_status": "captured",
+          "dependency_hints": [
+            "Faker",
+            "diagrams",
+            "geopandas",
+            "imageio",
+            "jupyter",
+            "matplotlib",
+            "nbconvert",
+            "nbformat",
+            "networkx",
+            "numpy",
+            "opencv-python",
+            "openpyxl",
+            "pandas",
+            "pandoc",
+            "pyarrow",
+            "requests",
+            "scikit-learn",
+            "scipy",
+            "seaborn"
+          ]
+        },
+        {
+          "path": "lib/tools/web-search/Dockerfile",
+          "sha": "34e3439c6791f4e344def304b550e377315642ca",
+          "size": 191,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "lib/tools/web-search/package.json",
+          "sha": "6e0365ebf62a9ad9f1ca14347a4110ba9758d3fe",
+          "size": 669,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@apify/tsconfig",
+            "@aws-sdk/client-bedrock-runtime",
+            "@aws-sdk/client-secrets-manager",
+            "@mozilla/readability",
+            "@sparticuz/chromium",
+            "@types/turndown",
+            "crawlee",
+            "jquery",
+            "jsdom",
+            "playwright",
+            "turndown",
+            "turndown-plugin-gfm",
+            "typescript"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:06:29+00:00"
     },
     "aws-samples/artillery-example": {
       "id": 713677795,
@@ -138967,12 +139234,43 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/aws-samples/artillery-example/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "f7f2530a938c528a3d08a8c217371ef472c5b07f",
+      "readme_excerpt": "npm install -g artillery@latest See CONTRIBUTING for more",
+      "readme_headings": [
+        "artillery-example",
+        "Install Artillery",
+        "Run a load test",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Install Artillery",
+          "excerpt": "npm install -g artillery@latest"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 341,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:16:17+00:00"
     },
     "aws-samples/artist-time-tracking-with-amazon-rekognition": {
       "id": 644895459,
@@ -138995,12 +139293,89 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 17596
+      },
+      "readme_url": "https://github.com/aws-samples/artist-time-tracking-with-amazon-rekognition/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "2377d2a4c21e946bdc52b6582fff5199bcb8bd1d",
+      "readme_excerpt": "AWS CLI. Refer to See CONTRIBUTING for more",
+      "readme_headings": [
+        "Computing Artist Time on Screen with Amazon Rekognition",
+        "Deployment prerequisites",
+        "Deployment instructions",
+        "Clean up",
+        "AWS CloudFormation stack",
+        "Amazon S3 buckets",
+        "Amazon DynamoDB tables",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Technology and requirements",
+          "heading": "Deployment prerequisites",
+          "excerpt": "AWS CLI. Refer to"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3996,
+      "manifest_paths": [
+        {
+          "path": "lambdas/s3_events/requirements.txt",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "lambdas/step_extract_frames_rekognition/requirements.txt",
+          "sha": "6ab6d0d5707ac09584de0ce0e779a14b2c1877ad",
+          "size": 23,
+          "content_status": "captured",
+          "dependency_hints": [
+            "opencv-python-headless"
+          ]
+        },
+        {
+          "path": "lambdas/step_process_frame/requirements.txt",
+          "sha": "02ffd69985a66740c09a62cca5541fe4b97025c3",
+          "size": 15,
+          "content_status": "captured",
+          "dependency_hints": [
+            "pillow"
+          ]
+        },
+        {
+          "path": "lambdas/step_record_job/requirements.txt",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "lambdas/step_start_rekognition_shot_detection/requirements.txt",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:24:29+00:00"
     },
     "aws-samples/asdi-smsl-demo-delta": {
       "id": 501761160,
@@ -139023,12 +139398,38 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Jupyter Notebook": 5949088
+      },
+      "readme_url": "https://github.com/aws-samples/asdi-smsl-demo-delta/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "be7b276d6782c2bc828e117a5a541a346dd38c8d",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "Compare Cloud-Optimized Geotiffs from Amazon Sustainability Data Initiative (ASDI) hosted on S3 using SageMaker Studio Lab (SMSL)",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2717,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:31:29+00:00"
     },
     "aws-samples/asdi-smsl-wind-speed-data": {
       "id": 511633894,
@@ -139055,12 +139456,43 @@
         "weather"
       ],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Jupyter Notebook": 5489126
+      },
+      "readme_url": "https://github.com/aws-samples/asdi-smsl-wind-speed-data/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "dd1846bc9f05a959504e0c247404312ad855ad0e",
+      "readme_excerpt": "The documentation is made See CONTRIBUTING for more",
+      "readme_headings": [
+        "Explore wind speed images from Amazon Sustainability Data Initiative (ASDI) hosted on S3 using SageMaker Studio Lab (SMSL)",
+        "Security",
+        "License Summary"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "License Summary",
+          "excerpt": "The documentation is made"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2303,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:37:53+00:00"
     },
     "aws-samples/asea-serverless-sample-application": {
       "id": 424650060,
@@ -139083,12 +139515,114 @@
       "open_issues": 12,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 36114,
+        "JavaScript": 6070,
+        "Vue": 2915,
+        "HTML": 559
+      },
+      "readme_url": "https://github.com/aws-samples/asea-serverless-sample-application/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "aa5f3f56d962d331b16c13ec2825c37284918474",
+      "readme_excerpt": "This CDK sample application deploys the following architecture that is compatible with the default configuration of the ASEA.",
+      "readme_headings": [
+        "AWS Secure Environment Accelerator (ASEA) Sample Project",
+        "Instructions",
+        "Useful commands",
+        "Accessing the Database"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "AWS Secure Environment Accelerator (ASEA) Sample Project",
+          "excerpt": "This CDK sample application deploys the following architecture that is compatible with the default configuration of the ASEA."
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2135,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "3e970146208529b2d37656bf7bd534972365599b",
+          "size": 1360,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@aws-cdk/assert",
+            "@aws-cdk/aws-apigateway",
+            "@aws-cdk/aws-autoscaling",
+            "@aws-cdk/aws-cloudfront",
+            "@aws-cdk/aws-cloudfront-origins",
+            "@aws-cdk/aws-ec2",
+            "@aws-cdk/aws-ecr",
+            "@aws-cdk/aws-ecr-assets",
+            "@aws-cdk/aws-ecs",
+            "@aws-cdk/aws-elasticloadbalancingv2",
+            "@aws-cdk/aws-elasticloadbalancingv2-targets",
+            "@aws-cdk/aws-glue",
+            "@aws-cdk/aws-iam",
+            "@aws-cdk/aws-rds",
+            "@aws-cdk/aws-s3",
+            "@aws-cdk/aws-s3-deployment",
+            "@aws-cdk/aws-secretsmanager",
+            "@aws-cdk/aws-wafv2",
+            "@aws-cdk/core",
+            "@types/jest",
+            "@types/node",
+            "aws-cdk",
+            "jest",
+            "prettier",
+            "source-map-support",
+            "ts-jest",
+            "ts-node",
+            "typescript"
+          ]
+        },
+        {
+          "path": "sample-application/api/dockerfile",
+          "sha": "f7a6063f52449a3d4cc78cdd04f0f3e007ca6af2",
+          "size": 1146,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "sample-application/api/package.json",
+          "sha": "42b4f9825de64d8bf64973db669ce64e5f6603f6",
+          "size": 269,
+          "content_status": "captured",
+          "dependency_hints": [
+            "express",
+            "pg"
+          ]
+        },
+        {
+          "path": "sample-application/web/package.json",
+          "sha": "80fb656b965bc1c5a601fa6a19db0eac26a87e63",
+          "size": 877,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@vue/cli-plugin-babel",
+            "@vue/cli-plugin-eslint",
+            "@vue/cli-service",
+            "axios",
+            "babel-eslint",
+            "core-js",
+            "eslint",
+            "eslint-plugin-vue",
+            "vue",
+            "vue-template-compiler"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:43:53+00:00"
     },
     "aws-samples/ask-around-me": {
       "id": 267394154,
@@ -139116,12 +139650,132 @@
         "vuejs"
       ],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 65786,
+        "Vue": 25736,
+        "HTML": 1134
+      },
+      "readme_url": "https://github.com/aws-samples/ask-around-me/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "41ef86b7a3243448160d53dc302d4561018cdc9b",
+      "readme_excerpt": "1. Create an AWS AWS CLI already configured",
+      "readme_headings": [
+        "Ask Around Me - Get your questions answered by local users",
+        "Requirements",
+        "Auth0 configuration",
+        "Installation Instructions",
+        "Installing the realtime stack",
+        "Installing the DynamoDB geohash library",
+        "Installing the backend application",
+        "Installing the frontend application",
+        "Next steps"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation Instructions",
+          "excerpt": "1. Create an AWS"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "AWS CLI already configured"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 6631,
+      "manifest_paths": [
+        {
+          "path": "frontend/package.json",
+          "sha": "2e54e6209534124597f785b7d6fb32771581c421",
+          "size": 1363,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@auth0/auth0-spa-js",
+            "@vue/cli-plugin-babel",
+            "@vue/cli-plugin-eslint",
+            "@vue/cli-plugin-router",
+            "@vue/cli-service",
+            "aws-iot-device-sdk",
+            "aws-sdk",
+            "axios",
+            "babel-eslint",
+            "core-js",
+            "eslint",
+            "eslint-plugin-vue",
+            "gmaps-heatmap",
+            "moment",
+            "ngeohash",
+            "nodes2ts",
+            "sass",
+            "sass-loader",
+            "vue",
+            "vue-cli-plugin-vuetify",
+            "vue-router",
+            "vue-template-compiler",
+            "vue2-google-maps",
+            "vuetify",
+            "vuetify-loader",
+            "vuex"
+          ]
+        },
+        {
+          "path": "backend/answers/package.json",
+          "sha": "ed24bce83a9aca513eeab436f1acaefd3d439497",
+          "size": 332,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-sdk",
+            "dynamodb-geo"
+          ]
+        },
+        {
+          "path": "backend/setup/package.json",
+          "sha": "728ccb73d6b03f3a29bf73405868f46ff5d9c411",
+          "size": 329,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-sdk",
+            "dynamodb-geo"
+          ]
+        },
+        {
+          "path": "backend/answers/processAnswerGeo/package.json",
+          "sha": "456419803f5c8e8fd6688486944e2843c704e655",
+          "size": 311,
+          "content_status": "captured",
+          "dependency_hints": [
+            "ngeohash"
+          ]
+        },
+        {
+          "path": "backend/answers/processAnswerStar/package.json",
+          "sha": "96dc22d3aa7c21770d07bb687df580ffbe38f22c",
+          "size": 262,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "backend/questions/get/package.json",
+          "sha": "bffa2d0da1bc3fc0fe97db0681ae4115ec55657d",
+          "size": 340,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-sdk",
+            "dynamodb-geo"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:49:41+00:00"
     },
     "aws-samples/ask-form-sdk": {
       "id": 276557320,
@@ -139144,12 +139798,85 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 67421,
+        "JavaScript": 1117
+      },
+      "readme_url": "https://github.com/aws-samples/ask-form-sdk/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "13bc4bb0d1d659183fa3711554cf418c261f4ebd",
+      "readme_excerpt": "This Alexa Form SDK In order to support See CONTRIBUTING for more",
+      "readme_headings": [
+        "Alexa Form SDK",
+        "Introduction",
+        "Features",
+        "Getting started",
+        "Using the template",
+        "Troubleshooting",
+        "Adding to an existing skill.",
+        "Customising the Form and Slots definition",
+        "Code Generating the model",
+        "Tests",
+        "Authors",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "This Alexa Form SDK"
+        },
+        {
+          "category": "Features and capabilities",
+          "heading": "Features",
+          "excerpt": "In order to support"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 13254,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "62640abdad6d8c16f5e795e2a40b078e08617c11",
+          "size": 2097,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@types/expect",
+            "@types/mocha",
+            "@types/node",
+            "ask-sdk-core",
+            "ask-sdk-model",
+            "ask-sdk-test",
+            "chai",
+            "commander",
+            "mocha",
+            "npm-run-all",
+            "nyc",
+            "rimraf",
+            "ts-mocha",
+            "ts-node",
+            "tslint",
+            "typedoc",
+            "typescript"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:55:29+00:00"
     },
     "aws-samples/ask-form-template": {
       "id": 279431368,
@@ -139172,12 +139899,53 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 13275
+      },
+      "readme_url": "https://github.com/aws-samples/ask-form-template/blob/ask-cli-x/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "7b52bd748f1eb905c12f1d1588597bb51457a75b",
+      "readme_excerpt": "This is the Alexa skill template for ask-form-sdk.",
+      "readme_headings": [
+        "Alexa Form SDK Template",
+        "Getting started",
+        "Using the template",
+        "Troubleshooting"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Alexa Form SDK Template",
+          "excerpt": "This is the Alexa skill template for ask-form-sdk."
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3702,
+      "manifest_paths": [
+        {
+          "path": "lambda/package.json",
+          "sha": "62eaca211e79ad1c4c8e84d97149dd72cc66608b",
+          "size": 444,
+          "content_status": "captured",
+          "dependency_hints": [
+            "ask-form-sdk",
+            "ask-sdk-core",
+            "ask-sdk-dynamodb-persistence-adapter",
+            "ask-sdk-model",
+            "aws-sdk"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:00:53+00:00"
     },
     "aws-samples/aspnetcore-deployment-samples": {
       "id": 284484446,
@@ -139200,12 +139968,65 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "HTML": 6370,
+        "C#": 4383,
+        "PowerShell": 2956,
+        "Dockerfile": 616,
+        "CSS": 572,
+        "JavaScript": 226
+      },
+      "readme_url": "https://github.com/aws-samples/aspnetcore-deployment-samples/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "3792792760fc611402b1cb35b50a27beb65fa476",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "ASP.NET Deployment Samples",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 495,
+      "manifest_paths": [
+        {
+          "path": "ASPNETCoreDemo.csproj",
+          "sha": "9216aaa3eb4bfea93ea4de4c9cf9c626d8e29865",
+          "size": 777,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "ASPNETCoreDemo.sln",
+          "sha": "815f5898f865be423affa72f8a2918a6cfaeaed4",
+          "size": 1108,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Dockerfile",
+          "sha": "068243588612a87b52f61448ea50710fc041a016",
+          "size": 616,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:05:41+00:00"
     },
     "aws-samples/assessment-generator": {
       "id": 807018807,
@@ -139228,12 +140049,142 @@
       "open_issues": 4,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 218928,
+        "CSS": 1767,
+        "JavaScript": 1163,
+        "HTML": 366
+      },
+      "readme_url": "https://github.com/aws-samples/assessment-generator/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "d0648cd43e57fd168a66f7118cb6c8aaea7e6dfd",
+      "readme_excerpt": "Key features (Teacher) Course Key features (Teacher) Course The architecture can be Ensure you have the See CONTRIBUTING for more",
+      "readme_headings": [
+        "Welcome to GenAssess",
+        "Features Overview",
+        "Architecture",
+        "Prerequisites",
+        "Deployment",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Features Overview",
+          "excerpt": "Key features (Teacher) Course"
+        },
+        {
+          "category": "Features and capabilities",
+          "heading": "Features Overview",
+          "excerpt": "Key features (Teacher) Course"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "Architecture",
+          "excerpt": "The architecture can be"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "Ensure you have the"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2785,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "f2e928f5834a8e4033ffa3ae3667160818d11efa",
+          "size": 1942,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@aws-appsync/utils",
+            "@aws-cdk/aws-cognito-identitypool-alpha",
+            "@aws-lambda-powertools/batch",
+            "@aws-lambda-powertools/commons",
+            "@aws-lambda-powertools/logger",
+            "@aws-lambda-powertools/metrics",
+            "@aws-lambda-powertools/parameters",
+            "@aws-lambda-powertools/tracer",
+            "@aws-sdk/client-bedrock-agent",
+            "@aws-sdk/client-bedrock-agent-runtime",
+            "@aws-sdk/client-bedrock-runtime",
+            "@aws-sdk/client-cognito-identity-provider",
+            "@aws-sdk/client-dynamodb",
+            "@aws-sdk/client-lambda",
+            "@aws-sdk/client-opensearchserverless",
+            "@aws-sdk/client-s3",
+            "@aws-sdk/client-ssm",
+            "@aws-sdk/lib-dynamodb",
+            "@cdklabs/cdk-validator-cfnguard",
+            "@cloudscape-design/components",
+            "@cloudscape-design/global-styles",
+            "@opensearch-project/opensearch",
+            "@types/aws-lambda",
+            "@types/aws4",
+            "@types/fs-extra",
+            "@types/jest",
+            "@types/node",
+            "@types/uuid",
+            "aws-cdk",
+            "aws-cdk-lib",
+            "aws-lambda",
+            "aws4",
+            "cdk-nag",
+            "constructs",
+            "esbuild",
+            "fast-xml-parser",
+            "fs-extra",
+            "jest",
+            "source-map-support",
+            "ts-jest",
+            "ts-node",
+            "typescript",
+            "uuid"
+          ]
+        },
+        {
+          "path": "ui/package.json",
+          "sha": "8bef71cee74ff5a82aff811b1d341cfb4e2e2248",
+          "size": 942,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@aws-amplify/ui-react",
+            "@cloudscape-design/components",
+            "@cloudscape-design/global-styles",
+            "@types/react",
+            "@types/react-dom",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@vitejs/plugin-react",
+            "aws-amplify",
+            "eslint",
+            "eslint-plugin-react-hooks",
+            "eslint-plugin-react-refresh",
+            "react",
+            "react-dom",
+            "react-router-dom",
+            "typescript",
+            "vite"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:10:29+00:00"
     },
     "aws-samples/asset-prediction-sagemaker-pipelines-example": {
       "id": 458758754,
@@ -139269,12 +140220,221 @@
         "timeseries-forecasting"
       ],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 511642,
+        "JavaScript": 182973,
+        "Python": 39096,
+        "Shell": 5231,
+        "Jupyter Notebook": 1949,
+        "Raku": 1624,
+        "CSS": 930,
+        "HTML": 930
+      },
+      "readme_url": "https://github.com/aws-samples/asset-prediction-sagemaker-pipelines-example/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "b6cd59677930847297f3a360319b34ea843dc52a",
+      "readme_excerpt": "This **Asset Example** provides Quickstart guide Documentation Screenshots See CONTRIBUTING for more",
+      "readme_headings": [
+        "Asset Prediction Sagemaker Pipelines Example",
+        ":star: Introduction",
+        "Getting Started",
+        "Folder structure",
+        "Requirements",
+        "Dev Tools",
+        "AWS",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": ":star: Introduction",
+          "excerpt": "This **Asset Example** provides"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting Started",
+          "excerpt": "Quickstart guide Documentation Screenshots"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2828,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "02cd154544953d4e1f8ac31aec525b5740993ca5",
+          "size": 3355,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@types/jest",
+            "@types/node",
+            "@typescript-eslint/typescript-estree",
+            "aws-cdk-lib",
+            "cdk-constants",
+            "cdk-iam-actions",
+            "constructs",
+            "eslint",
+            "find-up",
+            "husky",
+            "hygen",
+            "immer",
+            "jest",
+            "lerna",
+            "lint-staged",
+            "lodash",
+            "minimist",
+            "node-notifier",
+            "prettier",
+            "shell-quote",
+            "ts-jest",
+            "ts-node",
+            "typescript"
+          ]
+        },
+        {
+          "path": "apps/asset-import/package.json",
+          "sha": "ceb040533d29ccd712914a167a16cbc3040cfb22",
+          "size": 1303,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@aws-sdk/client-dynamodb",
+            "@aws-sdk/client-s3",
+            "@aws-sdk/credential-provider-ini",
+            "@aws-sdk/lib-dynamodb",
+            "@types/aws-sdk",
+            "@types/command-line-args",
+            "@types/config",
+            "@types/debug",
+            "@types/lodash",
+            "aws-sdk",
+            "command-line-args",
+            "config",
+            "dayjs",
+            "debug",
+            "lodash",
+            "neat-csv",
+            "source-map-support",
+            "ts-node",
+            "typescript"
+          ]
+        },
+        {
+          "path": "apps/infra/package.json",
+          "sha": "0f416b52d986d907fc8cc87fc7cf1bb26bdd5ddc",
+          "size": 1780,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@infra/api-web",
+            "@infra/cognito-auth",
+            "@infra/common",
+            "@infra/data-storage",
+            "@infra/ml-pipeline",
+            "@infra/web-hosting",
+            "aws-cdk",
+            "aws-cdk-lib",
+            "config",
+            "constructs",
+            "source-map-support",
+            "ts-node",
+            "typescript"
+          ]
+        },
+        {
+          "path": "apps/website/package.json",
+          "sha": "73847afd18c82530979e684c91211b1ce71a2612",
+          "size": 2280,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@aws-amplify/auth",
+            "@aws-amplify/ui-react",
+            "@config/eslint",
+            "@testing-library/jest-dom",
+            "@testing-library/react",
+            "@testing-library/user-event",
+            "@types/jest",
+            "@types/lodash",
+            "@types/node",
+            "@types/react",
+            "@types/react-dom",
+            "@types/react-image-gallery",
+            "@types/react-router-dom",
+            "amazon-cognito-identity-js",
+            "aws-amplify",
+            "aws-northstar",
+            "axios",
+            "chart.js",
+            "dayjs",
+            "immer",
+            "kaktana-react-lightweight-charts",
+            "prettier",
+            "react",
+            "react-chartjs-2",
+            "react-dom",
+            "react-dropzone",
+            "react-dropzone-uploader",
+            "react-image-gallery",
+            "react-intl",
+            "react-router-dom",
+            "react-scripts",
+            "typescript",
+            "use-immer",
+            "uuid",
+            "web-vitals"
+          ]
+        },
+        {
+          "path": "packages/@config/commitlint/package.json",
+          "sha": "80c00f113c43de5b95dac9f1e93dceddf31aea7b",
+          "size": 564,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@commitlint/cli",
+            "@commitlint/config-conventional",
+            "commitizen",
+            "cz-lerna-changelog",
+            "husky"
+          ]
+        },
+        {
+          "path": "packages/@config/eslint/package.json",
+          "sha": "9497da00928403487890df8a33e87ffe0409f2f5",
+          "size": 1017,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "eslint",
+            "eslint-config-prettier",
+            "eslint-config-standard",
+            "eslint-import-resolver-typescript",
+            "eslint-plugin-import",
+            "eslint-plugin-jest",
+            "eslint-plugin-json",
+            "eslint-plugin-license-header",
+            "eslint-plugin-lodash",
+            "eslint-plugin-node",
+            "eslint-plugin-prettier",
+            "eslint-plugin-promise",
+            "eslint-plugin-react-hooks",
+            "eslint-plugin-standard"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:14:53+00:00"
     },
     "aws-samples/assignment-automation-4-aws-sso": {
       "id": 432184164,
@@ -139297,12 +140457,153 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 136290
+      },
+      "readme_url": "https://github.com/aws-samples/assignment-automation-4-aws-sso/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "43dd9a13ac54731346cc381d4eab5cae2f17c38b",
+      "readme_excerpt": "To install provided module To install provided module 1. As of current",
+      "readme_headings": [
+        "Assignment Automation for AWS Identity Center",
+        "Architecture Overview",
+        "Installation prerequisites",
+        "Deployment notes",
+        "Usage",
+        "Delegated Administrator",
+        "Create/Remove AWS Identity Center records",
+        "Add record for user and a single account",
+        "Add record for Organization and group. It's important to use OU name and not not the ID",
+        "Remove record for Tag and group",
+        "DB Records example",
+        "Limitations",
+        "Testing prerequisites",
+        "Additional Info",
+        "Useful commands",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation prerequisites",
+          "excerpt": "To install provided module"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Installation prerequisites",
+          "excerpt": "To install provided module"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Limitations",
+          "excerpt": "1. As of current"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 10485,
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "80e5e70ea73609ecba5f6a83194e9f849b3e2494",
+          "size": 58,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "requirements.txt",
+          "sha": "b256b6984452c67dc2a9137d8f64141388e094ee",
+          "size": 1886,
+          "content_status": "captured",
+          "dependency_hints": [
+            "attrs",
+            "aws-assume-role-lib",
+            "aws-cdk-asset-awscli-v1",
+            "aws-cdk-asset-kubectl-v20",
+            "aws-cdk-asset-node-proxy-agent-v6",
+            "aws-cdk-cloud-assembly-schema",
+            "aws-cdk-lib",
+            "aws-lambda-powertools",
+            "boto3",
+            "botocore",
+            "cattrs",
+            "constructs",
+            "importlib-resources",
+            "jmespath",
+            "jsii",
+            "publication",
+            "python-dateutil",
+            "s3transfer",
+            "six",
+            "typeguard",
+            "typing-extensions",
+            "urllib3"
+          ]
+        },
+        {
+          "path": "src/layers/common/requirements.txt",
+          "sha": "8952aec398e9dfdceda6d42acce022236ececa03",
+          "size": 770,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-assume-role-lib",
+            "aws-lambda-powertools",
+            "backoff",
+            "boto3",
+            "botocore",
+            "jmespath",
+            "python-dateutil",
+            "s3transfer",
+            "six",
+            "typing-extensions",
+            "urllib3"
+          ]
+        },
+        {
+          "path": "src/layers/orgz/requirements.txt",
+          "sha": "f0f20129514a5f4b51d16637e3f49e26bc3e94c6",
+          "size": 633,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-lambda-powertools",
+            "boto3",
+            "botocore",
+            "jmespath",
+            "python-dateutil",
+            "s3transfer",
+            "six",
+            "typing-extensions",
+            "urllib3"
+          ]
+        },
+        {
+          "path": "src/layers/sso/requirements.txt",
+          "sha": "f0f20129514a5f4b51d16637e3f49e26bc3e94c6",
+          "size": 633,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-lambda-powertools",
+            "boto3",
+            "botocore",
+            "jmespath",
+            "python-dateutil",
+            "s3transfer",
+            "six",
+            "typing-extensions",
+            "urllib3"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:19:17+00:00"
     },
     "aws-samples/asteroid-on-sagemaker": {
       "id": 463065643,
@@ -139325,12 +140626,49 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Jupyter Notebook": 75634,
+        "Python": 61179,
+        "Shell": 4405,
+        "Dockerfile": 893
+      },
+      "readme_url": "https://github.com/aws-samples/asteroid-on-sagemaker/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "ec972bd1ed7ab995762d997edfea6a1bcd170607",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "Asteroid on SageMaker",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 541,
+      "manifest_paths": [
+        {
+          "path": "code/Dockerfile",
+          "sha": "4083def879cb687808625a0e0f6ea3478e17317e",
+          "size": 893,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:23:17+00:00"
     },
     "aws-samples/async-stable-diffusion-image-api": {
       "id": 788126449,
@@ -139353,12 +140691,74 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 18609,
+        "Gherkin": 430
+      },
+      "readme_url": "https://github.com/aws-samples/async-stable-diffusion-image-api/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "4a2bd811a842277178f84e41e39ad0671d01872d",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "asynchronous-stable-diffusion-image-api",
+        "Prerequisiites",
+        "Architecture",
+        "Resources Deployed",
+        "Deploy the sample application",
+        "Call the API to Generate an Image",
+        "Cleanup",
+        "Resources",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4588,
+      "manifest_paths": [
+        {
+          "path": "requirements.txt",
+          "sha": "3d7303b5508fd7df8ec1a382030dff4d843db006",
+          "size": 52,
+          "content_status": "captured",
+          "dependency_hints": [
+            "behave",
+            "black",
+            "boto3",
+            "pillow",
+            "pytest",
+            "requests",
+            "websockets"
+          ]
+        },
+        {
+          "path": "app/requirements.txt",
+          "sha": "eb8e6ab578ceb03a7bdc17f0970a1186808da06c",
+          "size": 30,
+          "content_status": "captured",
+          "dependency_hints": [
+            "Pillow",
+            "boto",
+            "requests",
+            "urllib3"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:27:17+00:00"
     },
     "aws-samples/asynchronous-comprehend": {
       "id": 703710224,
@@ -139381,12 +140781,67 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 12497,
+        "Batchfile": 874
+      },
+      "readme_url": "https://github.com/aws-samples/asynchronous-comprehend/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "3f8d779a7b12feefdb9d88282ab762ccafcbb6da",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "Asynchronous Comprehend",
+        "Polling",
+        "S3 Events",
+        "Useful commands",
+        "License",
+        "Legal disclaimer"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1590,
+      "manifest_paths": [
+        {
+          "path": "requirements.txt",
+          "sha": "83864c86c68eeea2d14458dee47df398e47a82f8",
+          "size": 48,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-cdk-lib",
+            "constructs"
+          ]
+        },
+        {
+          "path": "s3Events/pyproject.toml",
+          "sha": "b99af4fc0b8fcdf2f391a8e0be06c2d5f9fe5e36",
+          "size": 325,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-cdk-lib",
+            "constructs"
+          ]
+        },
+        {
+          "path": "s3Events/requirements.txt",
+          "sha": "83864c86c68eeea2d14458dee47df398e47a82f8",
+          "size": 48,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-cdk-lib",
+            "constructs"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:31:17+00:00"
     },
     "aws-samples/asynchronous-event-processing-api-gateway-dynamodb-streams-cdk": {
       "id": 674575942,
@@ -139409,12 +140864,76 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 51807
+      },
+      "readme_url": "https://github.com/aws-samples/asynchronous-event-processing-api-gateway-dynamodb-streams-cdk/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "943506b06be23ed996a5ac3007fded37380280ef",
+      "readme_excerpt": "A typical workflow looks Install on your workstation See CONTRIBUTING for more",
+      "readme_headings": [
+        "Asynchronous Processing with API Gateway and DynamoDB Streams",
+        "Architecture",
+        "Prerequisites",
+        "Setup",
+        "Test",
+        "Lint",
+        "Scan",
+        "Release",
+        "Bootstrap",
+        "Deployment",
+        "Cleanup",
+        "Try it out",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Architecture and design",
+          "heading": "Architecture",
+          "excerpt": "A typical workflow looks"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "Install on your workstation"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 5825,
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "f887fc6231713d5a3cfa581f4e22ae419a143f84",
+          "size": 404,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "powertools/requirements.txt",
+          "sha": "c70504a5dfd20d5074ab49a0163243de15086b81",
+          "size": 30,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-lambda-powertools"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:35:17+00:00"
     },
     "aws-samples/asynchronous-event-processing-api-gateway-lambda-cdk": {
       "id": 577675670,
@@ -139437,12 +140956,78 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 33721
+      },
+      "readme_url": "https://github.com/aws-samples/asynchronous-event-processing-api-gateway-lambda-cdk/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "a19c04827ae150c0c60d77933b18bf51aba19051",
+      "readme_excerpt": "A typical workflow looks Install on your workstation See CONTRIBUTING for more",
+      "readme_headings": [
+        "Asynchronous Event Processing with API Gateway and Lambda",
+        "Architecture",
+        "Best Practices",
+        "Prerequisites",
+        "Setup",
+        "Test",
+        "Lint",
+        "Scan",
+        "Release",
+        "Bootstrap",
+        "Deployment",
+        "Cleanup",
+        "Try it out",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Architecture and design",
+          "heading": "Architecture",
+          "excerpt": "A typical workflow looks"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "Install on your workstation"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 7245,
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "9f41b4cd8317ed49b4603799139bf1fa340fbca4",
+          "size": 335,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "powertools/requirements.txt",
+          "sha": "915f41aa1541b1c06187f9ede582399b0472024d",
+          "size": 47,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-lambda-powertools",
+            "pydantic"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:39:17+00:00"
     },
     "aws-samples/asynchronous-event-processing-api-gateway-sqs-cdk": {
       "id": 602099706,
@@ -139465,12 +141050,97 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 40951,
+        "Dockerfile": 334
+      },
+      "readme_url": "https://github.com/aws-samples/asynchronous-event-processing-api-gateway-sqs-cdk/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "f62a299d5bff46576a11933c0b2cb85adc934fd0",
+      "readme_excerpt": "A typical workflow looks Install on your workstation See CONTRIBUTING for more",
+      "readme_headings": [
+        "Asynchronous Processing with API Gateway and SQS",
+        "Architecture",
+        "Best Practices",
+        "Prerequisites",
+        "Setup",
+        "Test",
+        "Lint",
+        "Scan",
+        "Release",
+        "Bootstrap",
+        "Deployment",
+        "Cleanup",
+        "Try it out",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Architecture and design",
+          "heading": "Architecture",
+          "excerpt": "A typical workflow looks"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "Install on your workstation"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 7351,
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "4800ef9d9afc09ea2f1e9660942735199288a2c5",
+          "size": 357,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "event_processing/Dockerfile",
+          "sha": "0a93121628203d2857fd50afb6e5de0b6e6f5dc6",
+          "size": 334,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "event_processing/requirements.txt",
+          "sha": "fd58b17dc42647427b6f32536e7cc07013cc2b04",
+          "size": 62,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-lambda-powertools",
+            "boto3",
+            "pydantic"
+          ]
+        },
+        {
+          "path": "powertools/requirements.txt",
+          "sha": "915f41aa1541b1c06187f9ede582399b0472024d",
+          "size": 47,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-lambda-powertools",
+            "pydantic"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:43:17+00:00"
     },
     "aws-samples/asynchronous-messaging-workshop": {
       "id": 220571836,
@@ -139503,12 +141173,85 @@
         "workshop"
       ],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "CSS": 88619,
+        "JavaScript": 42225,
+        "HTML": 41208,
+        "Python": 14722,
+        "Shell": 370
+      },
+      "readme_url": "https://github.com/aws-samples/asynchronous-messaging-workshop/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "d8001420db2d0cc9c7237c6fafc4775bec1bf254",
+      "readme_excerpt": "The Asynchronous Messaging Workshop",
+      "readme_headings": [
+        "___Asynchronous Messaging Workshop___",
+        "Overview",
+        "Get started"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "The Asynchronous Messaging Workshop"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2795,
+      "manifest_paths": [
+        {
+          "path": "code/lab-1/customer_accounting_service/requirements.txt",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "code/lab-1/customer_notification_service/requirements.txt",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "code/lab-1/extraordinary_rides_service/requirements.txt",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "code/lab-1/unicorn-management-service/requirements.txt",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "code/lab-2/generic-backend-microservice/requirements.txt",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "code/lab-2/unicorn-management-service/requirements.txt",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:47:18+00:00"
     },
     "aws-samples/asynchronously-query-data-lake-through-serverless-service": {
       "id": 459590331,
@@ -139531,12 +141274,52 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 12381
+      },
+      "readme_url": "https://github.com/aws-samples/asynchronously-query-data-lake-through-serverless-service/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "d7ba6ba9cbbcd6eb48189ec5456306cf96941575",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "Asynchronously Query Data Lake through Serverless Service",
+        "Create Lambda from sample code",
+        "Create a Step Function from json",
+        "Create API Gateway from swagger",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4864,
+      "manifest_paths": [
+        {
+          "path": "cdk/requirements.txt",
+          "sha": "81b36469d984e4f0f202224c900854567e6ef2bb",
+          "size": 46,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-cdk-lib",
+            "constructs"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:51:05+00:00"
     },
     "aws-samples/athena-materialize-query-using-batch": {
       "id": 537545557,
@@ -139559,12 +141342,92 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 22993,
+        "Dockerfile": 582,
+        "Makefile": 547
+      },
+      "readme_url": "https://github.com/aws-samples/athena-materialize-query-using-batch/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "881a2063b0d978fc150925e6ccffb60c6d5b70e8",
+      "readme_excerpt": "After installing the above Configure AWS CLI credentials.",
+      "readme_headings": [
+        "Materializing Athena Queries using AWS Batch",
+        "Context",
+        "Architecture",
+        "Deployment and Usage",
+        "Prerequisites",
+        "CDK Environment installation",
+        "Lambda based static file ingestion",
+        "Orchestrating an Athena Query with AWS Batch",
+        "App Structure",
+        "Local Testing",
+        "CDK Notes",
+        "Developing/Debugging script iteratively"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "CDK Environment installation",
+          "excerpt": "After installing the above"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "Configure AWS CLI credentials."
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 8929,
+      "manifest_paths": [
+        {
+          "path": "cdk/requirements.txt",
+          "sha": "8d123919cc3bf596bfd71812e2e09c2155b77dfa",
+          "size": 277,
+          "content_status": "captured",
+          "dependency_hints": [
+            "attrs",
+            "aws-cdk-lib",
+            "aws-cdk.aws-batch-alpha",
+            "boto3",
+            "botocore",
+            "cattrs",
+            "constructs",
+            "jmespath",
+            "jsii",
+            "publication",
+            "python-dateutil",
+            "s3transfer",
+            "six",
+            "typing-extensions",
+            "urllib3"
+          ]
+        },
+        {
+          "path": "src/Dockerfile",
+          "sha": "90b0caba7df99f878ec1d99ca9dc76d161271875",
+          "size": 582,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "src/Makefile",
+          "sha": "7da091b336a2e66ccc2fd358409ec2f03e927605",
+          "size": 547,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:54:53+00:00"
     },
     "aws-samples/athena-samples": {
       "id": 698388970,
@@ -139587,12 +141450,48 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/aws-samples/athena-samples/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "02e882c7040b633905681678a1b6dab93b6f07ca",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "Athena Samples",
+        "User Defined Functions",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 500,
+      "manifest_paths": [
+        {
+          "path": "examples/spark-udfs/java-udf/udf/pom.xml",
+          "sha": "e3fb1e38caaa1b67acf00790ae47452dc8de7913",
+          "size": 511,
+          "content_status": "captured",
+          "dependency_hints": [
+            "hive-exec",
+            "java-udf-demo"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:58:41+00:00"
     },
     "aws-samples/athena-single-query-analyzer": {
       "id": 468567128,
@@ -139615,12 +141514,36 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/aws-samples/athena-single-query-analyzer/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "5b930efdb5a9d51eb5b3a7f62c4f21fb142d6879",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "Amazon Athena real-time query analyzer",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 363,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:02:29+00:00"
     },
     "aws-samples/attribute-amazon-emr-costs-to-your-end-users": {
       "id": 657893484,
@@ -139643,12 +141566,46 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 35953,
+        "Batchfile": 437
+      },
+      "readme_url": "https://github.com/aws-samples/attribute-amazon-emr-costs-to-your-end-users/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "2ee83af375379e333a165a740a43b6362bff2601",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "How to attribute Amazon EMR costs to your end-users",
+        "How to Deploy the Solution",
+        "1. Create RDS Tables",
+        "2. Deploy AWS CDK stacks",
+        "Instructions needed to setup cloud 9 at least some pointers to create Enviornment"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4542,
+      "manifest_paths": [
+        {
+          "path": "requirements.txt",
+          "sha": "f46eea17ab24956c2d6e80d9467ed16d162339a4",
+          "size": 31,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-cdk-lib",
+            "constructs"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:06:17+00:00"
     },
     "aws-samples/audio-conversation-summary-with-hugging-face-and-transcribe": {
       "id": 567877712,
@@ -139671,12 +141628,57 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 21671,
+        "Batchfile": 437,
+        "Shell": 308
+      },
+      "readme_url": "https://github.com/aws-samples/audio-conversation-summary-with-hugging-face-and-transcribe/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "294d37da2e4098415689bf89d576ffbd951dbcaa",
+      "readme_excerpt": "The 2022 employee has",
+      "readme_headings": [
+        "AI-Generated Conversation Summary leveraging Hugging Face Containers for Amazon Sagemaker and Amazon Transcribe",
+        "What is the Problem being addressed in this Project ?",
+        "What is the proposed Solution?",
+        "How can this Project be used?",
+        "How to setup your Coding Environment?",
+        "How to deploy the CDK Stack?",
+        "How to test the Application ?"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "What is the Problem being addressed in this Project ?",
+          "excerpt": "The 2022 employee has"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4378,
+      "manifest_paths": [
+        {
+          "path": "infrastructure/requirements.txt",
+          "sha": "30615b9b4eaec8d318c47c63ef45ccf7daf9e6cf",
+          "size": 68,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-cdk-lib",
+            "boto3",
+            "cdk_nag",
+            "constructs"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:10:05+00:00"
     },
     "aws-samples/audio-ppt-summarization-bedrock-repo": {
       "id": 854374843,
@@ -139699,12 +141701,32 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Jupyter Notebook": 34393,
+        "Python": 12352
+      },
+      "readme_url": "https://github.com/aws-samples/audio-ppt-summarization-bedrock-repo/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "067105ac0d6228b30d3f7718731acee35784f6b3",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "PresentationAudioSummarizer",
+        "Summarizing meeting presentation along with meeting audio recording"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1682,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:13:17+00:00"
     },
     "aws-samples/audio-summarization-bedrock": {
       "id": 901629694,
@@ -139727,12 +141749,47 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 5870
+      },
+      "readme_url": "https://github.com/aws-samples/audio-summarization-bedrock/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "a3f635cd7890fabb5d5be8eb22e4fed07bbaa268",
+      "readme_excerpt": "The SAM defines these Create an AWS account",
+      "readme_headings": [
+        "Analyzing audio recordings and summarize key discussions and action items",
+        "Requirements",
+        "Deployment Instructions",
+        "Permissions",
+        "How it works",
+        "Testing",
+        "Cleanup"
+      ],
+      "readme_sections": [
+        {
+          "category": "Architecture and design",
+          "heading": "How it works",
+          "excerpt": "The SAM defines these"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "Create an AWS account"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 5157,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:16:29+00:00"
     },
     "aws-samples/audio-to-notes-demo-ai": {
       "id": 279648824,
@@ -139755,12 +141812,99 @@
       "open_issues": 4,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "HTML": 7763,
+        "Python": 4676,
+        "Dockerfile": 212
+      },
+      "readme_url": "https://github.com/aws-samples/audio-to-notes-demo-ai/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "6b0206cb9f36b0c63a783a0cf1eef20b69765d99",
+      "readme_excerpt": "Docker Docker Compose - See CONTRIBUTING for more",
+      "readme_headings": [
+        "audio-to-notes-demo-ai",
+        "Prerequisites:",
+        "The Architecture:",
+        "Provisioning the infrastructure:",
+        "The Lambda Stack:",
+        "The ECS Stack:",
+        "Provisioning the ECS Cluster:",
+        "How the application works:",
+        "Cleaning up:",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites:",
+          "excerpt": "Docker Docker Compose -"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 6450,
+      "manifest_paths": [
+        {
+          "path": "lambda_polly/requirements.txt",
+          "sha": "e0c285b068ba404d2c9df236c98c72c525528fb0",
+          "size": 134,
+          "content_status": "captured",
+          "dependency_hints": [
+            "boto3",
+            "botocore",
+            "docutils",
+            "jmespath",
+            "python-dateutil",
+            "s3transfer",
+            "six",
+            "urllib3"
+          ]
+        },
+        {
+          "path": "web_app/Dockerfile",
+          "sha": "0c140a9777da05d62a0b10ea5bf148e1f9e317e2",
+          "size": 212,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "web_app/requirements.txt",
+          "sha": "0d859ed26156803bc89848d4817efb820298e4af",
+          "size": 229,
+          "content_status": "captured",
+          "dependency_hints": [
+            "Flask",
+            "Jinja2",
+            "MarkupSafe",
+            "Werkzeug",
+            "boto3",
+            "botocore",
+            "click",
+            "docutils",
+            "itsdangerous",
+            "jmespath",
+            "python-dateutil",
+            "s3transfer",
+            "six",
+            "urllib3"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:19:41+00:00"
     },
     "aws-samples/audio-video-segmentation-sagemaker-groundtruth": {
       "id": 812815511,
@@ -139783,12 +141927,85 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 41857,
+        "HTML": 18231,
+        "Python": 9686,
+        "CSS": 6357
+      },
+      "readme_url": "https://github.com/aws-samples/audio-video-segmentation-sagemaker-groundtruth/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "53fc9fb657d42456a77394da09e192e502691098",
+      "readme_excerpt": "Zoom in/out on audio To get started with",
+      "readme_headings": [
+        "Audio and Video Segmentation using Wavesurfer",
+        "Features",
+        "Industry Use Cases",
+        "Screenshots",
+        "Video Segmentation",
+        "Audio Segmentation",
+        "Audio Segmentation Features",
+        "Installation",
+        "Usage",
+        "Customizing the Template",
+        "Running a SageMaker Ground Truth Job",
+        "Manifest File",
+        "Pre-Annotation Lambda Function",
+        "Contributing",
+        "License",
+        "Acknowledgments"
+      ],
+      "readme_sections": [
+        {
+          "category": "Features and capabilities",
+          "heading": "Features",
+          "excerpt": "Zoom in/out on audio"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "To get started with"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 10202,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "0f4e8898c477589a7caaefb89d4f6cbc206f22cf",
+          "size": 1178,
+          "content_status": "captured",
+          "dependency_hints": [
+            "ajv",
+            "bootstrap",
+            "eslint",
+            "eslint-config-semistandard",
+            "eslint-config-standard",
+            "eslint-plugin-import",
+            "eslint-plugin-node",
+            "eslint-plugin-promise",
+            "fabric",
+            "font-awesome",
+            "jquery",
+            "jquery-ui",
+            "lodash",
+            "popper.js",
+            "vite",
+            "vite-plugin-banner",
+            "wavesurfer.js"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:22:53+00:00"
     },
     "aws-samples/audit-aws-service-events-with-event-bridge-firehose": {
       "id": 457746460,
@@ -139811,12 +142028,37 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/aws-samples/audit-aws-service-events-with-event-bridge-firehose/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "85f778b95ec75cd2f89dac116d857e41f7e49e8f",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "Audit AWS account events with Amazon EventBridge and Kinesis Data Firehose",
+        "Technical Solution",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1212,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:26:05+00:00"
     },
     "aws-samples/audit-manager-custom-security-frameworks": {
       "id": 569823356,
@@ -139851,12 +142093,62 @@
         "security-tools"
       ],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 10999
+      },
+      "readme_url": "https://github.com/aws-samples/audit-manager-custom-security-frameworks/blob/main/readme.md",
+      "readme_path": "readme.md",
+      "readme_sha": "3a35c2cc059225041163d205eeedb8da55fe132b",
+      "readme_excerpt": "La solution proposée est :gb: In addition to",
+      "readme_headings": [
+        "AWS Audit Manager custom security frameworks",
+        "Conformité à l'échelle / Compliance at scale",
+        "Référentiels de sécurité supportés / Supported security frameworks",
+        "Principes d'architecture",
+        "Avant le déploiement",
+        "Utilisation",
+        "Création d'un cadre d'évaluation personnalisé.",
+        "Notes",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Architecture and design",
+          "heading": "Principes d'architecture",
+          "excerpt": "La solution proposée est"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "AWS Audit Manager custom security frameworks",
+          "excerpt": ":gb: In addition to"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 6858,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "95d4080dcafba5af4df12375edaa0b6360125d1f",
+          "size": 104,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-sdk",
+            "chalk",
+            "minimist"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:29:17+00:00"
     },
     "aws-samples/augment-your-huggingface-model-with-human-in-the-loop": {
       "id": 545376318,
@@ -139879,12 +142171,50 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Jupyter Notebook": 1440415,
+        "Python": 10843
+      },
+      "readme_url": "https://github.com/aws-samples/augment-your-huggingface-model-with-human-in-the-loop/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "10cf84dd39158723156155837db409661f2faf90",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "Augment your HuggingFace model with Human-in-the-Loop",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4884,
+      "manifest_paths": [
+        {
+          "path": "scripts/requirements.txt",
+          "sha": "37af714ab47da18fe2adfc414436229c9e9d41f7",
+          "size": 21,
+          "content_status": "captured",
+          "dependency_hints": [
+            "datasets",
+            "transformers"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:32:17+00:00"
     },
     "aws-samples/augmentedai-comprehendner-groundtruth": {
       "id": 279341941,
@@ -139907,12 +142237,46 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Jupyter Notebook": 81785
+      },
+      "readme_url": "https://github.com/aws-samples/augmentedai-comprehendner-groundtruth/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "b8a642fba61e07751bdc4c5e1d15b313541eb2cd",
+      "readme_excerpt": "Amazon A2I provides built-in See CONTRIBUTING for more",
+      "readme_headings": [
+        "Easily setup built-in human review loops for NLP based entity recognition workflows using Amazon SageMaker Ground Truth, Amazon Comprehend and Amazon Augmented AI",
+        "Introduction",
+        "Use Case 1 - Setup human review of Amazon Comprehend Entity Detection low confidence predictions with Amazon Augmented AI",
+        "Use Case 2 - Setup human review of NLP based Custom Entity Recognition workflows with Amazon SageMaker Ground Truth, Amazon Comprehend AutoML and Amazon Augmented AI (A2I)",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Amazon A2I provides built-in"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2600,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:35:05+00:00"
     },
     "aws-samples/aurora-and-database-migration-labs": {
       "id": 163018429,
@@ -139935,12 +142299,48 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Jupyter Notebook": 402886,
+        "Python": 205863,
+        "Java": 6961
+      },
+      "readme_url": "https://github.com/aws-samples/aurora-and-database-migration-labs/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "1ae1ce1a0777317e5d08cf568bee001c7bfae699",
+      "readme_excerpt": "This sample code is",
+      "readme_headings": [
+        "Aurora And Database Migration Labs",
+        "Current Labs",
+        "License Summary"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "License Summary",
+          "excerpt": "This sample code is"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3791,
+      "manifest_paths": [
+        {
+          "path": "Code/AuroraSLDataAPIDemo/amazon-rds-data-api-demo-master/build.gradle",
+          "sha": "57b6b50a62e066b831b1baa2587d453e22b4e982",
+          "size": 619,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:37:53+00:00"
     },
     "aws-samples/aurora-das-processing": {
       "id": 388308476,
@@ -139963,12 +142363,65 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 5150
+      },
+      "readme_url": "https://github.com/aws-samples/aurora-das-processing/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "16b0b807395a2780fe362ed6a3d6d40930bfd042",
+      "readme_excerpt": "This can all be AWS CLI already configured See CONTRIBUTING for more",
+      "readme_headings": [
+        "Customizing Aurora - Database Activity Streams (DAS)",
+        "Requirements",
+        "Getting started",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting started",
+          "excerpt": "This can all be"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "AWS CLI already configured"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1391,
+      "manifest_paths": [
+        {
+          "path": "requirements.txt",
+          "sha": "c5234999d3237e187d19b30f8b1ef610ba4880a5",
+          "size": 57,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws_encryption_sdk",
+            "base64",
+            "boto3",
+            "datetime",
+            "json",
+            "zlib"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:40:43+00:00"
     },
     "aws-samples/aurora-dsql-loader": {
       "id": 873903856,
@@ -139991,12 +142444,112 @@
       "open_issues": 5,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Rust": 877414
+      },
+      "readme_url": "https://github.com/aws-samples/aurora-dsql-loader/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "3f6f497f1874b306a513fe019ec9538de0ef965b",
+      "readme_excerpt": "**Download pre-built binary:** Latest **Rust**: 1.85 or later",
+      "readme_headings": [
+        "Aurora DSQL Data Loader",
+        "Contents",
+        "Commands",
+        "Quick Start",
+        "1. Install",
+        "Install Rust (if needed)",
+        "Clone and install",
+        "2. Configure AWS credentials",
+        "or",
+        "3. Load data",
+        "Examples",
+        "Load CSV, TSV, or Parquet",
+        "Load from a pg_dump file",
+        "1. Generate the dump on the source PG side:",
+        "2. Load. The target table must already exist with a compatible schema.",
+        "Driving multi-table loads with shell:",
+        "Migrate a full pg_dump into DSQL",
+        "1. Generate a FULL dump (no --data-only) so the DDL is included.",
+        "2. Migrate. Schema and data land in DSQL automatically.",
+        "Migrate from another DSQL cluster",
+        "1. Export the source cluster.",
+        "2. (Optional) edit dsql.sql — change a column type, add a constraint, etc.",
+        "3. Migrate it into the destination cluster.",
+        "CSV/TSV header behavior",
+        "Resuming Failed Loads",
+        "Initial load (note the Job ID in output)",
+        "Resume after failure",
+        "Atomic Loads (all-or-nothing)",
+        "Verification",
+        "Performance Tuning"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "1. Install",
+          "excerpt": "**Download pre-built binary:** Latest"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "**Rust**: 1.85 or later"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 17872,
+      "manifest_paths": [
+        {
+          "path": "Cargo.toml",
+          "sha": "e95383e81c467e203b3626f213b4b894019c3f46",
+          "size": 1567,
+          "content_status": "captured",
+          "dependency_hints": [
+            "anyhow",
+            "arrow",
+            "async-stream",
+            "async-trait",
+            "aurora-dsql-sqlx-connector",
+            "aws-config",
+            "aws-credential-types",
+            "aws-sdk-dsql",
+            "aws-sdk-s3",
+            "aws-types",
+            "bytes",
+            "chrono",
+            "clap",
+            "csv",
+            "derive_builder",
+            "dsql-lint",
+            "either",
+            "futures",
+            "hex",
+            "indicatif",
+            "parquet",
+            "proptest",
+            "rand",
+            "serde",
+            "serde_json",
+            "sqlx",
+            "tempfile",
+            "thiserror",
+            "tokio",
+            "tracing",
+            "tracing-subscriber",
+            "url",
+            "uuid"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:43:36+00:00"
     },
     "aws-samples/aurora-dsql-samples": {
       "id": 891161189,
@@ -140019,24 +142572,133 @@
       "open_issues": 44,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "evidence stale; recapture required",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_url": "https://github.com/aws-samples/aurora-dsql-samples/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "3c71c57a140d15178be5469c94045cf9a913e8d6",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "Aurora DSQL Samples",
+        "How this repository is organized",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "manifest_paths": [],
+      "readme_bytes": 6258,
+      "languages_bytes": {
+        "TypeScript": 497633,
+        "Python": 254408,
+        "Shell": 182951,
+        "Go": 118417,
+        "JavaScript": 109753,
+        "Ruby": 105662,
+        "Java": 85635,
+        "Rust": 73442,
+        "C#": 61065,
+        "HTML": 51943,
+        "C++": 34271,
+        "Dockerfile": 12259,
+        "CSS": 9570,
+        "HCL": 9229,
+        "Makefile": 9142,
+        "Jupyter Notebook": 6085,
+        "PHP": 4037,
+        "PLpgSQL": 1972,
+        "C": 685
+      },
+      "manifest_paths": [
+        {
+          "path": "lambda/package.json",
+          "sha": "9f158820b9491306e51cade5156b09a30ee06cf5",
+          "size": 225,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-cdk",
+            "aws-cdk-lib"
+          ]
+        },
+        {
+          "path": "sample-amazon-aurora-dsql-auth-session-mgmt/package.json",
+          "sha": "657c09ba08360b9595d909652cc4e8a375a625bf",
+          "size": 1134,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@aws-sdk/credential-providers",
+            "@aws-sdk/dsql-signer",
+            "@aws/aurora-dsql-node-postgres-connector",
+            "@types/bcryptjs",
+            "@types/express",
+            "@types/pg",
+            "@types/supertest",
+            "bcryptjs",
+            "express",
+            "pg",
+            "supertest",
+            "typescript",
+            "vitest"
+          ]
+        },
+        {
+          "path": "sample-amazon-aurora-dsql-flyway-migrations/Dockerfile",
+          "sha": "dcac939af8e564b19c4a207d866ab25e73022cf1",
+          "size": 5507,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "sample-amazon-aurora-dsql-flyway-migrations/Makefile",
+          "sha": "b74965866c80683b2f6d9731b0dc985e0ac1be57",
+          "size": 4128,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "sample-amazon-aurora-dsql-multi-tenant-crm/Dockerfile",
+          "sha": "bc34da9092e19af44f8dd050fcc832fa5a6a622d",
+          "size": 1046,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "sample-amazon-aurora-dsql-multi-tenant-crm/package.json",
+          "sha": "0ccc4fd0bd6d69ee21e1a5c5765e6f2038a69f40",
+          "size": 1214,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@aws-sdk/credential-providers",
+            "@aws-sdk/dsql-signer",
+            "@aws/aurora-dsql-node-postgres-connector",
+            "@types/express",
+            "@types/node",
+            "@types/pg",
+            "@types/supertest",
+            "@vitest/coverage-v8",
+            "express",
+            "pg",
+            "supertest",
+            "tsx",
+            "typescript",
+            "vitest"
+          ]
+        }
+      ],
       "manifest_truncated": false,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:46:25+00:00"
     },
     "aws-samples/aurora-pg-partitioning-for-performance-blogs": {
       "id": 388259605,
@@ -140059,12 +142721,47 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Shell": 36755,
+        "PLpgSQL": 1990
+      },
+      "readme_url": "https://github.com/aws-samples/aurora-pg-partitioning-for-performance-blogs/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "e8288d72a47227a31f2d8b166f2a0adff3563e32",
+      "readme_excerpt": "Purpose of this lab See CONTRIBUTING for more",
+      "readme_headings": [
+        "Partitioning for Performance",
+        "Overview",
+        "Setup Instructions:",
+        "Cleanup",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "Purpose of this lab"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2968,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:49:13+00:00"
     },
     "aws-samples/aurora-postgresql-pgvector": {
       "id": 663608515,
@@ -140087,12 +142784,149 @@
       "open_issues": 3,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 346262,
+        "Jupyter Notebook": 188981,
+        "Shell": 76921,
+        "PLpgSQL": 4492,
+        "Dockerfile": 336,
+        "Makefile": 37
+      },
+      "readme_url": "https://github.com/aws-samples/aurora-postgresql-pgvector/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "1d52d9e31660c7a6186f1076572a1fead1a8e1c8",
+      "readme_excerpt": "This is educational sample",
+      "readme_headings": [
+        "Generative AI Use Cases with pgvector, Aurora PostgreSQL, and Amazon Bedrock",
+        "What You Will Build",
+        "Workshop Labs",
+        "Choose a Path",
+        "Recommended Lab Order",
+        "Self-Paced Setup",
+        "Core Patterns",
+        "Platform Standards",
+        "Development Environment",
+        "Security and Cost Notes",
+        "Resources",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security and Cost Notes",
+          "excerpt": "This is educational sample"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 9102,
+      "manifest_paths": [
+        {
+          "path": "02-product-recommendations/requirements.txt",
+          "sha": "5550ffffb432d10ad7b50a1b723bf1b26670cc47",
+          "size": 504,
+          "content_status": "captured",
+          "dependency_hints": [
+            "boto3",
+            "numpy",
+            "pandarallel",
+            "pgvector",
+            "psycopg"
+          ]
+        },
+        {
+          "path": "04-aurora-ml-movie-recommendations/requirements.txt",
+          "sha": "79e43c8be0bf524ada529f6ceb0d14d2272b8737",
+          "size": 125,
+          "content_status": "captured",
+          "dependency_hints": [
+            "boto3",
+            "numpy",
+            "pgvector",
+            "psycopg",
+            "python-dotenv",
+            "streamlit",
+            "urllib3"
+          ]
+        },
+        {
+          "path": "05-blaize-bazaar/requirements.txt",
+          "sha": "4a030b081851fd1becec0142e23fd77878e0eb58",
+          "size": 136,
+          "content_status": "captured",
+          "dependency_hints": [
+            "boto3",
+            "numpy",
+            "pandas",
+            "pgvector",
+            "plotly",
+            "psycopg",
+            "python-dotenv",
+            "streamlit"
+          ]
+        },
+        {
+          "path": "07-aurora-ml-chatbot/requirements.txt",
+          "sha": "9e692cca60555267beac0dbae8c25f24dc0c12b1",
+          "size": 168,
+          "content_status": "captured",
+          "dependency_hints": [
+            "boto3",
+            "langchain",
+            "langchain-community",
+            "langchain-text-splitters",
+            "psycopg",
+            "pypdf",
+            "python-dotenv",
+            "streamlit"
+          ]
+        },
+        {
+          "path": "08-valkey-chatbot/requirements.txt",
+          "sha": "88bb291104d55e88f404c54e0adeac51647c0ba9",
+          "size": 88,
+          "content_status": "captured",
+          "dependency_hints": [
+            "boto3",
+            "psycopg",
+            "python-dotenv",
+            "redis",
+            "streamlit"
+          ]
+        },
+        {
+          "path": "03-retrieval-augmented-generation/question-answering-bedrock/requirements.txt",
+          "sha": "2d41c1cf54b7b9f19417953d27c0b9533f2e00de",
+          "size": 379,
+          "content_status": "captured",
+          "dependency_hints": [
+            "Pillow",
+            "altair",
+            "anthropic",
+            "boto3",
+            "langchain",
+            "langchain-aws",
+            "langchain-core",
+            "langchain-postgres",
+            "langchain-text-splitters",
+            "numpy",
+            "pgvector",
+            "psycopg",
+            "pypdf",
+            "python-dotenv",
+            "streamlit"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:52:01+00:00"
     },
     "aws-samples/authenticated-static-site": {
       "id": 404272425,
@@ -140115,12 +142949,73 @@
       "open_issues": 3,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 16022,
+        "Shell": 1174,
+        "JavaScript": 622
+      },
+      "readme_url": "https://github.com/aws-samples/authenticated-static-site/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "e109a53c8fadd433903f902f145d8c511596f86f",
+      "readme_excerpt": "A private GitHub repository See CONTRIBUTING for more",
+      "readme_headings": [
+        "Setting up an authenticated static site",
+        "Architecture diagram",
+        "Authorization using Cognito and Lambda@Edge",
+        "Deploying this solution",
+        "Prerequisites",
+        "1. Create a connection with your GitHub repository",
+        "2. Deploy",
+        "AWS CDK Deployment",
+        "3. Create users",
+        "4. Publish content",
+        "Clean Up",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "A private GitHub repository"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 5502,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "fc3bd3e27db38f322df072a3a643734922fefbbb",
+          "size": 685,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@types/jest",
+            "@types/node",
+            "aws-cdk",
+            "aws-cdk-lib",
+            "constructs",
+            "jest",
+            "prettier",
+            "source-map-support",
+            "ts-jest"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:54:37+00:00"
     },
     "aws-samples/authentication-flow-examples-with-dotnet-for-amazon-cognito": {
       "id": 768572743,
@@ -140143,12 +143038,77 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C#": 30465
+      },
+      "readme_url": "https://github.com/aws-samples/authentication-flow-examples-with-dotnet-for-amazon-cognito/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "b97ecd291f893cf7681a6f412b43c514466b7ed6",
+      "readme_excerpt": "This repository primarily contains This repository provides .NET See CONTRIBUTING for more",
+      "readme_headings": [
+        "Authentication flow examples with .NET for Amazon Cognito",
+        "Authentication flows",
+        "Which authentication flow to use?",
+        "How Cognito authentication flow works?",
+        "Repository overview",
+        "Deploy",
+        "Test",
+        "Clean up",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Repository overview",
+          "excerpt": "This repository primarily contains"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Authentication flow examples with .NET for Amazon Cognito",
+          "excerpt": "This repository provides .NET"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 5856,
+      "manifest_paths": [
+        {
+          "path": "src/CognitoAuthenticationFlows.sln",
+          "sha": "52b5ed581ebde9db6c3b1bc55c93d6d2293f3b66",
+          "size": 1610,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "src/CustomAuthLambdas/CustomAuthLambdas.csproj",
+          "sha": "603c8522912bfeaf70f0ef62b402520af25296bb",
+          "size": 1514,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "src/TestClient/TestClient.csproj",
+          "sha": "24eeb933cb230cc0d4665fd922def8dc2e8bde2b",
+          "size": 433,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:57:13+00:00"
     },
     "aws-samples/authorization-lambda-at-edge": {
       "id": 112799086,
@@ -140171,12 +143131,38 @@
       "open_issues": 7,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "HTML": 4008,
+        "JavaScript": 3112
+      },
+      "readme_url": "https://github.com/aws-samples/authorization-lambda-at-edge/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "4bfaa449883cd57d81f5f4a0e49e2c885eab0412",
+      "readme_excerpt": "Code demonstrates authorization with Lambda@Edge and JSON Web Tokens (JWTs)",
+      "readme_headings": [
+        "Authorization Lambda At Edge",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Authorization Lambda At Edge",
+          "excerpt": "Code demonstrates authorization with Lambda@Edge and JSON Web Tokens (JWTs)"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 178,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:59:41+00:00"
     },
     "aws-samples/auto-cloud-digital-forensics-incident-response": {
       "id": 378140021,
@@ -140199,12 +143185,60 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 15859,
+        "Shell": 2909
+      },
+      "readme_url": "https://github.com/aws-samples/auto-cloud-digital-forensics-incident-response/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "962d144d2b1d9c67aaf91b033ed88de804309f9b",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "Auto Cloud Digital Forensics Incident Response (DFIR)",
+        "Background",
+        "Solution Outline",
+        "DFIR Infrastructure Preparation Instructions",
+        "Assumptions - You can safely ignore this section if you do not have any existing VPC in your DFIR account",
+        "DFIR Infrastructure Deployment Instructions",
+        "Post-Incident Instructions",
+        "Tear Down Instructions A - Tear Down EFS, EFS Mount Targets and DataSync Agent EC2 Instance in Monitored Account",
+        "Tear Down Instructions B - Tear Down VPC (if any newly created), VPC Endpoints and Activate DataSync Agent EC2 Instance in DFIR Account",
+        "Tear Down Instructions C - Tear Down the Entire DFIR Infrastructure deployed",
+        "Contributing",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 12411,
+      "manifest_paths": [
+        {
+          "path": "requirements.txt",
+          "sha": "137be90116e66e6c1f56183dc695828c59dab167",
+          "size": 20,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cfnresponse",
+            "urllib3"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:01:57+00:00"
     },
     "aws-samples/auto-disposition-after-contact-using-genai": {
       "id": 832779022,
@@ -140227,12 +143261,65 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 11412
+      },
+      "readme_url": "https://github.com/aws-samples/auto-disposition-after-contact-using-genai/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "e8f9cbcffa2a17feb38b0931afc685b79bca0645",
+      "readme_excerpt": "Call dispositions are essential In the below architecture, It is assumed that",
+      "readme_headings": [
+        "Auto post contact disposition with Generative AI",
+        "Introduction",
+        "Prerequisites",
+        "Architecture diagram",
+        "Walkthrough",
+        "Validate",
+        "Conclusion"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Call dispositions are essential"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "Architecture diagram",
+          "excerpt": "In the below architecture,"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "It is assumed that"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 6681,
+      "manifest_paths": [
+        {
+          "path": "source-code/package.json",
+          "sha": "ef2a10bfa218565202d7ef7240f76598667b00fb",
+          "size": 503,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@aws-sdk/client-bedrock-runtime",
+            "@aws-sdk/client-connect",
+            "@aws-sdk/client-dynamodb",
+            "@aws-sdk/client-s3"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:04:22+00:00"
     },
     "aws-samples/auto-healing-persistent-virtual-network-functions": {
       "id": 433366181,
@@ -140255,12 +143342,85 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 44442
+      },
+      "readme_url": "https://github.com/aws-samples/auto-healing-persistent-virtual-network-functions/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "4cb80eb032dce7ee356f74c2bbfc6a2892eaee8b",
+      "readme_excerpt": "When virtualizing Network Functions Install the AWS SAM This sample code is See CONTRIBUTING for more",
+      "readme_headings": [
+        "Auto-healing persistent Virtual Network Functions on AWS",
+        "Summary",
+        "Deployment Prerequisites",
+        "1. AWS account credentials and permissions",
+        "2. AWS Serverless Application Model (SAM) CLI installation",
+        "3. Resource planning",
+        "4. AWS Marketplace subscription",
+        "Guided Deployment",
+        "Sample Deployment Choices",
+        "Sample SAM guided Amazon Linux2 deployment",
+        "Sample SAM guided Cisco CSR1000v deployment",
+        "Sample SAM guided Juniper vSRX deployment",
+        "Sample SAM guided Juniper vMX deployment",
+        "Advanced Configuration Deployment",
+        "Testing",
+        "Cleanup",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Summary",
+          "excerpt": "When virtualizing Network Functions"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "2. AWS Serverless Application Model (SAM) CLI installation",
+          "excerpt": "Install the AWS SAM"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Deployment Prerequisites",
+          "excerpt": "This sample code is"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 25017,
+      "manifest_paths": [
+        {
+          "path": "requirements.txt",
+          "sha": "fa256a11574266649710437030e19477cc227b12",
+          "size": 16,
+          "content_status": "captured",
+          "dependency_hints": [
+            "crhelper"
+          ]
+        },
+        {
+          "path": "src/requirements.txt",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:06:46+00:00"
     },
     "aws-samples/auto-start-stop-amazon-ec2-dedicated-host": {
       "id": 703978617,
@@ -140283,12 +143443,37 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/aws-samples/auto-start-stop-amazon-ec2-dedicated-host/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "4ccc0196a588d6b41c252bb4a66ba92a828697d1",
+      "readme_excerpt": "Dedicated host can help you bring your own licences for operating systems and applications, they can help in customising the underlying hardware infrastructure to meet",
+      "readme_headings": [
+        "auto-start-stop-dedicated-host",
+        "To Launch the Cloudformation Template via AWS Management Console",
+        "Pre-requisite",
+        "How it works"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "auto-start-stop-dedicated-host",
+          "excerpt": "Dedicated host can help you bring your own licences for operating systems and applications, they can help in customising the underlying hardware infrastructure to meet"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1847,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:09:10+00:00"
     },
     "aws-samples/autogluon-on-aws": {
       "id": 358438859,
@@ -140311,12 +143496,54 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Jupyter Notebook": 3094616,
+        "Python": 26601,
+        "Shell": 254
+      },
+      "readme_url": "https://github.com/aws-samples/autogluon-on-aws/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "f203dbf053fc3f984018f83c9a16dd88448d9a19",
+      "readme_excerpt": "AutoGluon은 AWS에서 구축한 오픈소스 See CONTRIBUTING for more",
+      "readme_headings": [
+        "AutoGluon on AWS Hands-on Lab",
+        "Introduction",
+        "[0. Setup - Required](0.setup)",
+        "[1. Tabular Data](1.tabular)",
+        "[2. Natural Language Processing](2.nlp)",
+        "[3. Computer Vision](3.cv)",
+        "[4. Multimodal Prediction](4.multimodal)",
+        "[5. Amazon SageMaker](5.sagemaker)",
+        "Contributors",
+        "References",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "AutoGluon은 AWS에서 구축한 오픈소스"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1719,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:11:34+00:00"
     },
     "aws-samples/AutoInspect-AI-Powered-vehicle-quality-inspection": {
       "id": 872389305,
@@ -140339,12 +143566,42 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 16740
+      },
+      "readme_url": "https://github.com/aws-samples/AutoInspect-AI-Powered-vehicle-quality-inspection/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "e662b714dbf09643195348f67daf75d897d48278",
+      "readme_excerpt": "**Automated vehicle inspection using See CONTRIBUTING for more",
+      "readme_headings": [
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "**Automated vehicle inspection using"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1743,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:13:58+00:00"
     },
     "aws-samples/automate-ad-users-lifecycle": {
       "id": 668473884,
@@ -140367,12 +143624,36 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/aws-samples/automate-ad-users-lifecycle/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "c915c0ca3794c488710ad21ff869b1d1e3df7708",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "Amazon Workspaces Disaster Recovery Example",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 486,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:16:22+00:00"
     },
     "aws-samples/automate-amazon-quicksight-user-and-group-management": {
       "id": 382476279,
@@ -140395,12 +143676,40 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 2990
+      },
+      "readme_url": "https://github.com/aws-samples/automate-amazon-quicksight-user-and-group-management/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "9ea7c18bad7c016273d9533c19f599cb362a66fd",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "Automate Amazon Quicksight User And Group Management",
+        "Contents",
+        "Architecture Overview",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 953,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:18:46+00:00"
     },
     "aws-samples/automate-and-simplify-aws-glue-data-asset-publish-to-amazon-datazone": {
       "id": 814661758,
@@ -140423,12 +143732,79 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 27457,
+        "Python": 14664,
+        "JavaScript": 1123
+      },
+      "readme_url": "https://github.com/aws-samples/automate-and-simplify-aws-glue-data-asset-publish-to-amazon-datazone/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "95c6086e8769136ab3f4b9a3355b98e60678c084",
+      "readme_excerpt": "To make it easy You need to have See CONTRIBUTING for more",
+      "readme_headings": [
+        "My Project",
+        "Getting started",
+        "Integrate with your tools",
+        "Pre-requisite",
+        "Local environment requirements",
+        "Test and Deploy",
+        "Bootstrap",
+        "Preparation",
+        "Configurations",
+        "Deploy",
+        "Cleanup",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting started",
+          "excerpt": "To make it easy"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Local environment requirements",
+          "excerpt": "You need to have"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 5108,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "59d89452704854776e86a5867b07feb48e856993",
+          "size": 701,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@types/jest",
+            "@types/node",
+            "aws-cdk",
+            "aws-cdk-lib",
+            "constructs",
+            "jest",
+            "source-map-support",
+            "ts-jest",
+            "ts-node",
+            "typescript"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:21:10+00:00"
     },
     "aws-samples/automate-centralized-deployment-sagemaker-studio": {
       "id": 359897339,
@@ -140451,12 +143827,38 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/aws-samples/automate-centralized-deployment-sagemaker-studio/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "4e683a408932fdae59ba2366c10757d17d168479",
+      "readme_excerpt": "This repository includes reference architecture and cloud formation templates for provisioning SageMaker Studio as covered in the blog post here *(link to the post once",
+      "readme_headings": [
+        "Automate Centralized Deployment of Amazon SageMaker Studio with AWS Service Catalog",
+        "Below are the steps you will go through:",
+        "Populate Sevice Catalog Products",
+        "Provision SageMaker Studio Domain",
+        "Provision SageMaker User Profiles"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Automate Centralized Deployment of Amazon SageMaker Studio with AWS Service Catalog",
+          "excerpt": "This repository includes reference architecture and cloud formation templates for provisioning SageMaker Studio as covered in the blog post here *(link to the post once"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 6089,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:23:34+00:00"
     },
     "aws-samples/automate-cloud-watch-subscription-filters": {
       "id": 399459028,
@@ -140479,12 +143881,76 @@
       "open_issues": 5,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 29033,
+        "JavaScript": 2633
+      },
+      "readme_url": "https://github.com/aws-samples/automate-cloud-watch-subscription-filters/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "c2bc5117d3302a52cd2f006635244f81b4766075",
+      "readme_excerpt": "Install NodeJS Set up",
+      "readme_headings": [
+        "CDK Project To Automate Cloud Watch Subscription Filter Creation",
+        "Flow",
+        "Prerequisites",
+        "Steps to run",
+        "Verify Resources",
+        "Test",
+        "Log Group Name Format",
+        "References"
+      ],
+      "readme_sections": [
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "Install NodeJS Set up"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3608,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "33133e79e3f183a47ff99863984539fe6f45b467",
+          "size": 1262,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@aws-cdk/assert",
+            "@aws-cdk/aws-events",
+            "@aws-cdk/aws-events-targets",
+            "@aws-cdk/aws-lambda",
+            "@aws-cdk/aws-lambda-nodejs",
+            "@aws-cdk/core",
+            "@aws-sdk/client-cloudwatch-logs",
+            "@types/jest",
+            "@types/node",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "aws-cdk",
+            "esbuild",
+            "eslint",
+            "eslint-config-standard",
+            "eslint-plugin-import",
+            "eslint-plugin-node",
+            "eslint-plugin-promise",
+            "jest",
+            "source-map-support",
+            "ts-jest",
+            "ts-node",
+            "typescript"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:25:50+00:00"
     },
     "aws-samples/automate-comprehend-custom-with-eventbridge-lambda": {
       "id": 848646943,
@@ -140507,12 +143973,64 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 8606
+      },
+      "readme_url": "https://github.com/aws-samples/automate-comprehend-custom-with-eventbridge-lambda/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "e3e2888b6d8f2c8109c7c73ef9f0feae214f918e",
+      "readme_excerpt": "The deployment creates two",
+      "readme_headings": [
+        "EventBridge -> Lambda -> Comprehend",
+        "Pre-requisities",
+        "Architecture",
+        "What resources will be created?",
+        "Requirements",
+        "Development Environment",
+        "AWS setup",
+        "Python >=3.9",
+        "AWS CDK",
+        "Setup",
+        "Set up environment and gather packages",
+        "Gather and deploy resources with the CDK",
+        "How it works",
+        "Testing",
+        "Cleanup"
+      ],
+      "readme_sections": [
+        {
+          "category": "Architecture and design",
+          "heading": "How it works",
+          "excerpt": "The deployment creates two"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 6550,
+      "manifest_paths": [
+        {
+          "path": "requirements.txt",
+          "sha": "0c161e234c25b0ff73da6545f12a6a562061d230",
+          "size": 97,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-cdk-lib",
+            "awscli",
+            "boto3",
+            "botocore",
+            "constructs"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:28:02+00:00"
     },
     "aws-samples/automate-cross-account-cicd-cfn-cdk": {
       "id": 441229207,
@@ -140535,12 +144053,61 @@
       "open_issues": 4,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 10023,
+        "Shell": 8451,
+        "JavaScript": 1534
+      },
+      "readme_url": "https://github.com/aws-samples/automate-cross-account-cicd-cfn-cdk/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "7f77b7f892c14a7a30ed06450a1cc67a1c43df87",
+      "readme_excerpt": "When building a deployment strategy for your applications, using a multi-account approach is a recommended best practice. This limits the impact for changes made and",
+      "readme_headings": [
+        "re:Invent 2021 DOP402 - Automating Cross-Account CI/CD Pipelines",
+        "Deploy",
+        "Clean Up",
+        "Troubleshooting",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "re:Invent 2021 DOP402 - Automating Cross-Account CI/CD Pipelines",
+          "excerpt": "When building a deployment strategy for your applications, using a multi-account approach is a recommended best practice. This limits the impact for changes made and"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 5444,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "91d1be4373e58984acad2a099adc8a5018f62eb5",
+          "size": 622,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@types/jest",
+            "@types/node",
+            "aws-cdk",
+            "aws-cdk-lib",
+            "constructs",
+            "jest",
+            "source-map-support",
+            "ts-jest",
+            "ts-node",
+            "typescript"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:30:14+00:00"
     },
     "aws-samples/automate-dbmigration-rds-sqlserver": {
       "id": 390934309,
@@ -140563,12 +144130,39 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 5281,
+        "PowerShell": 3371
+      },
+      "readme_url": "https://github.com/aws-samples/automate-dbmigration-rds-sqlserver/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "7f9220474bb6af7e8a1768aa94de6b8718280372",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "My Project",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 323,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:32:26+00:00"
     },
     "aws-samples/automate-deployment-and-version-update-of-kda-application": {
       "id": 536063149,
@@ -140595,12 +144189,89 @@
         "kinesis-data-analytics"
       ],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 20665,
+        "Python": 7607,
+        "Java": 1403,
+        "JavaScript": 648
+      },
+      "readme_url": "https://github.com/aws-samples/automate-deployment-and-version-update-of-kda-application/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "2593cca1dd90f2aadf4f5ba05ee3102ed2922ab7",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "Automate deployment and version updates for Amazon Managed Service for Apache Flink (formerly Amazon Kinesis Data Analytics) applications with AWS CodePipeline",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 989,
+      "manifest_paths": [
+        {
+          "path": "infrastructure-cdk/package.json",
+          "sha": "bd7736303faade716371a493de09ed141a2b38e3",
+          "size": 621,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@aws-cdk/aws-kinesisanalytics-flink-alpha",
+            "@types/jest",
+            "@types/node",
+            "@types/prettier",
+            "aws-cdk",
+            "aws-cdk-lib",
+            "cdk-nag",
+            "constructs",
+            "jest",
+            "ts-jest",
+            "ts-node",
+            "typescript"
+          ]
+        },
+        {
+          "path": "kinesis-analytics-application-python/requirements.txt",
+          "sha": "1db657b6b33513004179265762389a4e67e19f9f",
+          "size": 5,
+          "content_status": "captured",
+          "dependency_hints": [
+            "boto3"
+          ]
+        },
+        {
+          "path": "kinesis-analytics-application/pom.xml",
+          "sha": "826fd7baf6da4024ea05d16f4723d5fcf5c58a17",
+          "size": 7902,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aws-kinesisanalytics-runtime",
+            "flink-connector-kinesis_${scala.binary.version}",
+            "flink-streaming-java_${scala.binary.version}",
+            "kinesis-analytics-application",
+            "lifecycle-mapping",
+            "log4j-api",
+            "log4j-core",
+            "log4j-slf4j-impl",
+            "maven-compiler-plugin",
+            "maven-shade-plugin"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:34:38+00:00"
     },
     "aws-samples/automate-disaster-recovery-for-self-managed-active-directory-on-aws": {
       "id": 807135042,
@@ -140623,12 +144294,49 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/aws-samples/automate-disaster-recovery-for-self-managed-active-directory-on-aws/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "ac8aa0fa12bf2cd1c111e5dfde98cd95c24e88ff",
+      "readme_excerpt": "Taking regular backups is The instructions in this See CONTRIBUTING for more",
+      "readme_headings": [
+        "Automate disaster recovery for your self-managed Active Directory on AWS",
+        "Solution overview",
+        "Prerequisites",
+        "High Level Steps",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Solution overview",
+          "excerpt": "Taking regular backups is"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "The instructions in this"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4457,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:36:50+00:00"
     },
     "aws-samples/automate-document-processing-with-amazon-bedrock-prompt-flows": {
       "id": 870685145,
@@ -140651,12 +144359,68 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 17927,
+        "Shell": 2098
+      },
+      "readme_url": "https://github.com/aws-samples/automate-document-processing-with-amazon-bedrock-prompt-flows/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "022615f639b68a82b04570e0dd46ad87900f5ce6",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "Automate document processing with Amazon Bedrock Prompt Flows",
+        "Solution Architecture",
+        "Deployment Instructions",
+        "Testing",
+        "Cleanup",
+        "Expanding the Solution",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1821,
+      "manifest_paths": [
+        {
+          "path": "lambda/doc_analysis_flow_handler/requirements.txt",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "lambda/doc_classification_flow_handler/requirements.txt",
+          "sha": "8f7fa4de9d940e84de75e95bbf80b8c1b63711f2",
+          "size": 16,
+          "content_status": "captured",
+          "dependency_hints": [
+            "boto3"
+          ]
+        },
+        {
+          "path": "lambda/s3_event_handler/requirements.txt",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:39:02+00:00"
     },
     "aws-samples/automate-evidence-collection-for-assessment-reports": {
       "id": 593669465,
@@ -140679,12 +144443,48 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:01:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 22294,
+        "Shell": 1386,
+        "Dockerfile": 161
+      },
+      "readme_url": "https://github.com/aws-samples/automate-evidence-collection-for-assessment-reports/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "6464b0900063971ca859afd8732dae0a02d613a0",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "README",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 198,
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "8aae022d48100df6fde5a25a5821474e94653903",
+          "size": 161,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:41:14+00:00"
     },
     "aws-samples/automate-image-processing-with-amazon-bedrock": {
       "id": 756287733,
@@ -378392,6 +382192,6 @@
   "refresh_in_progress": false,
   "repository_count": 9607,
   "retrieved_at": "2026-11-29T09:07:37+00:00",
-  "enrichment_cursor": "aws-samples/archiving-rdbms-for-cost-reduction",
-  "last_enrichment_run_at": "2026-11-28T20:58:09+00:00"
+  "enrichment_cursor": "aws-samples/automate-evidence-collection-for-assessment-reports",
+  "last_enrichment_run_at": "2026-11-29T14:41:14+00:00"
 }

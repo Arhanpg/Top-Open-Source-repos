@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:44:30+00:00'
-evidence_fingerprint: 6f1cbcdcb8609d454c481ac2487c76194d3b60d6e2fa884f5aa9f3487e33a47f
+generated_at: '2026-11-29T15:06:44+00:00'
+evidence_fingerprint: e85e127e627305c703cfb74e7cb0c26e5461ab916442d6533704a51e00a80a03
 repository_metadata:
   company: Amazon
   account: aws-controllers-k8s
@@ -42,7 +42,13 @@ analysis:
     for Amazon Bedrock Agent Core Control.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - Python
+    - Go Template
+    - Smarty
+    - Makefile
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - acktest
@@ -175,7 +181,13 @@ evidence_sources:
   blob_sha: 180747526bcd173343f3bace47f796b69f62ffb4
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 168721
+    Python: 138540
+    Go Template: 7837
+    Smarty: 2921
+    Makefile: 1481
+    Dockerfile: 79
 - type: Git tree
   status: captured
   sha: 92f26f6308395e9abef6fb06657ea317b6ce7b91

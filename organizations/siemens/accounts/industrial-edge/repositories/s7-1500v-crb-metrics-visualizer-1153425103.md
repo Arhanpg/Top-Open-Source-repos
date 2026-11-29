@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T08:05:15+00:00
+- Captured: 2026-11-29T11:02:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 12,813 |
-| Dockerfile | 163 |
+| Dockerfile | 190 |
 
 ## Build and dependency manifest paths
 
@@ -105,7 +105,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-06-03T07:25:01Z
-- Last pushed: 2026-06-03T07:25:00Z
+- Last pushed: 2026-11-27T10:39:06Z
 - Topics: industrial-edge, metrics, s7-1500v
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [SAP/hybris-commerce-eclipse-plugin](https://github.com/SAP/hybris-commerce-eclipse-plugin)
 - Default branch: master
 - README: [Open upstream README](https://github.com/SAP/hybris-commerce-eclipse-plugin/blob/master/README.md)
-- README blob SHA: 9299c103ef07e68d438aceef8c8224dce31e3e41
-- README bytes captured: 4063
+- README blob SHA: d67cccafb32592451de68ddb3999df23fce23b06
+- README bytes captured: 4120
 - README truncated at capture limit: False
 - Repository ID: 76877431
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T22:42:38+00:00
+- Captured: 2026-11-29T14:22:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,8 +47,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,179,636 |
-| Python | 14,232 |
+| Java | 1,217,531 |
+| Python | 36,772 |
+| HTML | 6,080 |
 | Makefile | 818 |
 
 ## Build and dependency manifest paths
@@ -74,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 38
 - Forks at capture: 29
 - Last updated: 2026-11-23T12:46:06Z
-- Last pushed: 2026-11-23T10:48:11Z
+- Last pushed: 2026-11-27T13:25:22Z
 - Topics: commerce-cloud, eclipse-plugin, hacktoberfest, open-source, sap
 
 ## Required manual review

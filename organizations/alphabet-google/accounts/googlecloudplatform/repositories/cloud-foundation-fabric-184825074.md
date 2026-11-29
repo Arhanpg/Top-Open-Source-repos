@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T07:51:46+00:00
+- Captured: 2026-11-29T13:54:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,8 +49,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 3,667,939 |
-| Python | 698,124 |
+| HCL | 3,697,128 |
+| Python | 698,619 |
 | Smarty | 23,925 |
 | Shell | 19,256 |
 | Dockerfile | 3,500 |
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2146
+- Stars at capture: 2149
 - Forks at capture: 1288
-- Last updated: 2026-11-23T19:38:15Z
-- Last pushed: 2026-11-23T19:21:33Z
+- Last updated: 2026-11-28T05:34:19Z
+- Last pushed: 2026-11-26T17:13:32Z
 - Topics: gcp, google-cloud, terraform
 
 ## Required manual review

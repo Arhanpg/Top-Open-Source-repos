@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/event-mesh-client-nodejs-samples](https://github.com/SAP-samples/event-mesh-client-nodejs-samples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/event-mesh-client-nodejs-samples/blob/main/README.md)
-- README blob SHA: 7cb6c5827b9414dc789b75aff8a328a28dfdc883
-- README bytes captured: 3713
+- README blob SHA: 37ab81816009c420b76adc68f8b31d2bf525795a
+- README bytes captured: 4139
 - README truncated at capture limit: False
 - Repository ID: 140482198
 - Evidence state: evidence captured; manual review pending
@@ -23,15 +23,16 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T23:15:25+00:00
+- Captured: 2026-11-29T12:13:17+00:00
 
 ### Short excerpt (up to 300 words)
 
-> SAP Event Mesh provides To download and install To run the samples
+> SAP Event Mesh provides To download and install To run the samples WARNING: The REST endpoints
 
 ### README headings
 
 - Messaging Client Node.js - Samples for SAP Event Mesh
+- Security Notice
 - Note
 - Description
 - List of content and sample projects
@@ -55,6 +56,10 @@ Short excerpts are selected from matching upstream README sections. They are sou
 ### Technology and requirements: Requirements
 
 > To run the samples
+
+### Limitations and security: Security Notice
+
+> WARNING: The REST endpoints
 
 ## GitHub language statistics
 
@@ -83,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 14
 - Last updated: 2026-05-28T12:52:25Z
-- Last pushed: 2026-05-28T12:52:20Z
+- Last pushed: 2026-11-25T12:13:48Z
 - Topics: enterprise-messaging, node-js, sample, sample-code, sap-cloud-platform, sap-event-mesh
 
 ## Required manual review

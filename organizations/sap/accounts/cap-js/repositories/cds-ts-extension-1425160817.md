@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-js/cds-ts-extension/blob/main/README.md)
 - README blob SHA: a5173c222cb63544fe44d9d1dfbf32848031fb2c
+- README bytes captured: 6580
+- README truncated at capture limit: False
 - Repository ID: 1425160817
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:48:10+00:00
+- Captured: 2026-11-29T11:27:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A TypeScript Language Service Plugin that provides CQL-aware completions, hover, diagnostics, and type inference inside `` cds.ql`...` `` tagged template literals in `.js`/`.ts` files. It runs inside the TypeScript server process. After registration it has no dependency on the CDS Language Server — it resolves `@sap/cds` directly from the user's project (with a global-install fallback) via a child-process worker. - this extension currently does not work in a monorepo-scenario or when multiple workspaces are opened in a single vsode instance. - draft-only associations (e.g. `DraftAdministrativeData`) are not resolved in queries against `.drafts` entities, so a reference like `` cds.ql`SELECT DraftAdministrativeData.InProcessByUser
+> To **use** the plugin this extension currently does
 
 ### README headings
 
@@ -43,6 +45,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Technology and requirements: Requirements
+
+> To **use** the plugin
+
+### Limitations and security: Known Limitations
+
+> this extension currently does
 
 ## GitHub language statistics
 
@@ -73,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-11T10:47:40Z
-- Last pushed: 2026-11-23T13:49:59Z
+- Last pushed: 2026-11-24T23:15:35Z
 - Topics: cap, cds, cql, javascript, nodejs, plugin, sap-cap, typescript
 
 ## Required manual review

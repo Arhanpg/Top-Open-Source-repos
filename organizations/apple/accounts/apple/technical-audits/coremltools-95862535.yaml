@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T15:08:28+00:00'
+evidence_fingerprint: a1e63bad22c00fde6e1f5601914ae7807c15c6bbd9ede7e057bed0dbc89ff788
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/coremltools
+  repository_id: 95862535
+  url: https://github.com/apple/coremltools
+  description: Core ML tools contain supporting tools for Core ML model conversion, editing, and validation.
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-30T16:18:33Z'
+  stars: 5463
+  readme_url: https://github.com/apple/coremltools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2e12b0a22523e2c10bb34cef86327adac3a506df
+  manifest_paths:
+  - CMakeLists.txt
+  - Makefile
+  - setup.py
+  - deps/CMakeLists.txt
+  - docs-guides/Makefile
+  - docs/Makefile
+  source_files_inspected:
+  - deps/pybind11/pybind11/__main__.py
+  - deps/protobuf/benchmarks/java/src/main/java/com/google/protobuf/ProtoCaliperBenchmark.java
+  - deps/protobuf/csharp/compatibility_tests/v3.0.0/src/Google.Protobuf.Test/ByteStringTest.cs
+  - deps/protobuf/csharp/compatibility_tests/v3.0.0/src/Google.Protobuf.Test/CodedInputStreamExtensions.cs
+  repository_tree:
+    status: captured
+    sha: aa3df5284fc6fd646af382b75ce89b41e546b846
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Core ML Tools =======================
+  why_used: Core ML tools contain supporting tools for Core ML model conversion, editing, and validation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Swift
+    - C
+    - Objective-C++
+    - CMake
+    - Shell
+    - Objective-C
+    - Makefile
+    - Mustache
+    - Batchfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deps/pybind11/pybind11/__main__.py,
+    deps/protobuf/benchmarks/java/src/main/java/com/google/protobuf/ProtoCaliperBenchmark.java, deps/protobuf/csharp/compatibility_tests/v3.0.0/src/Google.Protobuf.Test/ByteStringTest.cs,
+    deps/protobuf/csharp/compatibility_tests/v3.0.0/src/Google.Protobuf.Test/CodedInputStreamExtensions.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/coremltools/blob/main/README.md
+  path: README.md
+  blob_sha: 2e12b0a22523e2c10bb34cef86327adac3a506df
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 5777bac01dee7c73fe82505948829967a3744185
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 28eabd0c0f512c2b693d8a11f80e9a47a8c0bec0
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 102d5aaf8d612a2a9984fd25d6c6fc05743f0a76
+  retrieved: true
+- type: manifest
+  path: deps/CMakeLists.txt
+  blob_sha: 5a95b9166fda7008d321a8d03b958c398a227a30
+  retrieved: true
+- type: manifest
+  path: docs-guides/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 9797718
+    C++: 1577042
+    Swift: 119840
+    C: 81167
+    Objective-C++: 70122
+    CMake: 21577
+    Shell: 21547
+    Objective-C: 12574
+    Makefile: 4782
+    Mustache: 2676
+    Batchfile: 765
+    CSS: 69
+- type: Git tree
+  status: captured
+  sha: aa3df5284fc6fd646af382b75ce89b41e546b846
+  truncated: false
+- type: source_file
+  path: deps/pybind11/pybind11/__main__.py
+  blob_sha: b656ce6feea2c1bfbc6424e5d51d30d91bd9e5be
+  retrieved: true
+- type: source_file
+  path: deps/protobuf/benchmarks/java/src/main/java/com/google/protobuf/ProtoCaliperBenchmark.java
+  blob_sha: a4402481b0a0703251bc918eb6e28819f86d447d
+  retrieved: true
+- type: source_file
+  path: deps/protobuf/csharp/compatibility_tests/v3.0.0/src/Google.Protobuf.Test/ByteStringTest.cs
+  blob_sha: 685e130a748c9ec9d75d36a0aff8b37fa5467412
+  retrieved: true
+- type: source_file
+  path: deps/protobuf/csharp/compatibility_tests/v3.0.0/src/Google.Protobuf.Test/CodedInputStreamExtensions.cs
+  blob_sha: 23af28870ab4bc62fa76a582ac75172a5b4206a7
+  retrieved: true

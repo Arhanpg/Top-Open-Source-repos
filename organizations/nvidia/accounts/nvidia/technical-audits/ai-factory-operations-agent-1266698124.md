@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:33:29+00:00
+- Generated: 2026-11-29T14:55:48+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, JavaScript, Python, Shell, HTML, Go Template
 - Frameworks/libraries: Unknown / not established
 - Dependency names: myst-parser, nvidia-sphinx-theme, pyyaml, sphinx, sphinx-copybutton
 - Build/package tools: npm-compatible manifest, Python project manifest
@@ -58,7 +58,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: hel
 - Manifests: docs/pyproject.toml, helm/mosaic-stack/files/openclaw-seed/extensions/automation-guard/package.json, helm/mosaic-stack/files/openclaw-seed/extensions/bcm/package.json, helm/mosaic-stack/files/openclaw-seed/extensions/dcgm/package.json, helm/mosaic-stack/files/openclaw-seed/extensions/diagnostic-agent/package.json, helm/mosaic-stack/files/openclaw-seed/extensions/grafana/package.json
 - Sampled source files: helm/mosaic-stack/files/openclaw-seed/extensions/automation-guard/index.ts, helm/mosaic-stack/files/openclaw-seed/extensions/bcm/index.ts, helm/mosaic-stack/files/openclaw-seed/extensions/dcgm/index.ts, helm/mosaic-stack/files/openclaw-seed/extensions/diagnostic-agent/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 4e319667f58a7411e2f02de1e70323bfc05bf324a089d51e501153177b222b11
+- Evidence fingerprint: 96a98654ae23de129ec3480e239857fa555be9c825075ea90c151165ec607e98
 
 ## Unverified / unknown
 

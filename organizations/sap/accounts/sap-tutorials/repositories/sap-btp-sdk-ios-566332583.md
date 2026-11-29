@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/sap-tutorials/sap-btp-sdk-ios/blob/main/README.md)
 - README blob SHA: a9d0e44248f744167e5e51f00e7cbaa500988adc
+- README bytes captured: 1550
+- README truncated at capture limit: False
 - Repository ID: 566332583
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:49:53+00:00
+- Captured: 2026-11-29T12:22:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This is the tutorials folder housing all the tutorials for SAP BTP SDK for iOS. This repository does not require any set-up to be done by the user. All the steps are mentioned on SAP's developer portal. This project is open to feature requests/suggestions, bug reports etc. via GitHub issues. Contribution and feedback are encouraged and always welcome. For more information about how to contribute, the project structure, as well as additional contribution information, see our Contribution Guidelines. We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone. By participating in this
+> This is the tutorials This repository does not
 
 ### README headings
 
@@ -35,6 +37,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Support, Feedback, Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About this project
+
+> This is the tutorials
+
+### Technology and requirements: Requirements and Setup
+
+> This repository does not
 
 ## GitHub language statistics
 
@@ -62,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 3
 - Last updated: 2026-10-17T20:55:31Z
-- Last pushed: 2026-10-17T20:55:28Z
+- Last pushed: 2026-11-25T05:02:12Z
 - Topics: Not supplied
 
 ## Required manual review

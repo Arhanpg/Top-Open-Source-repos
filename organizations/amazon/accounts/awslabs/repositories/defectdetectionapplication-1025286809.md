@@ -6,8 +6,8 @@
 - Repository: [awslabs/DefectDetectionApplication](https://github.com/awslabs/DefectDetectionApplication)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/DefectDetectionApplication/blob/main/README.md)
-- README blob SHA: 948590122ab6db2baadb6f3a102b1f4a2d5286a8
-- README bytes captured: 149348
+- README blob SHA: bf3bfdd42e57a2a4eda00c6cf3bb66edbbcfe4c5
+- README bytes captured: 150093
 - README truncated at capture limit: False
 - Repository ID: 1025286809
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T18:57:52+00:00
+- Captured: 2026-11-29T14:41:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,12 +92,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 41,710,725 |
-| TypeScript | 10,848,813 |
+| Python | 42,298,821 |
+| TypeScript | 10,971,753 |
 | Shell | 1,240,573 |
 | C++ | 1,131,558 |
 | Jupyter Notebook | 96,367 |
-| Dockerfile | 51,563 |
+| Dockerfile | 53,233 |
 | CMake | 38,342 |
 | SWIG | 22,439 |
 | CSS | 9,547 |
@@ -133,7 +133,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 24
 - Forks at capture: 5
 - Last updated: 2026-11-18T15:38:09Z
-- Last pushed: 2026-11-23T15:55:12Z
+- Last pushed: 2026-11-29T06:44:17Z
 - Topics: Not supplied
 
 ## Required manual review

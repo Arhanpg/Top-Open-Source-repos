@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-11-29T09:47:30+00:00
+Updated: 2026-11-29T15:09:38+00:00
 
 ## Status counts
 
-- evidence_only: 36
+- evidence_only: 40
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -40,6 +40,10 @@ Updated: 2026-11-29T09:47:30+00:00
 | container-examples-1431409878 | evidence_only | [container-examples-1431409878.md](container-examples-1431409878.md) | [container-examples-1431409878.yaml](container-examples-1431409878.yaml) |
 | containerization-992765044 | evidence_only | [containerization-992765044.md](containerization-992765044.md) | [containerization-992765044.yaml](containerization-992765044.yaml) |
 | coreai-models-1262530182 | evidence_only | [coreai-models-1262530182.md](coreai-models-1262530182.md) | [coreai-models-1262530182.yaml](coreai-models-1262530182.yaml) |
+| coreai-optimization-1250651755 | evidence_only | [coreai-optimization-1250651755.md](coreai-optimization-1250651755.md) | [coreai-optimization-1250651755.yaml](coreai-optimization-1250651755.yaml) |
+| coreai-torch-1250651738 | evidence_only | [coreai-torch-1250651738.md](coreai-torch-1250651738.md) | [coreai-torch-1250651738.yaml](coreai-torch-1250651738.yaml) |
+| corecrypto-1246797971 | evidence_only | [corecrypto-1246797971.md](corecrypto-1246797971.md) | [corecrypto-1246797971.yaml](corecrypto-1246797971.yaml) |
+| coremltools-95862535 | evidence_only | [coremltools-95862535.md](coremltools-95862535.md) | [coremltools-95862535.yaml](coremltools-95862535.yaml) |
 | fhirmodels-274484771 | evidence_only | [fhirmodels-274484771.md](fhirmodels-274484771.md) | [fhirmodels-274484771.yaml](fhirmodels-274484771.yaml) |
 | gcgc-423990530 | evidence_only | [gcgc-423990530.md](gcgc-423990530.md) | [gcgc-423990530.yaml](gcgc-423990530.yaml) |
 | github-590165204 | insufficient_evidence | [github-590165204.md](github-590165204.md) | [github-590165204.yaml](github-590165204.yaml) |

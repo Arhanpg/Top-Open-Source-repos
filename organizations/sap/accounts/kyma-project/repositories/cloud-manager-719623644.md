@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/kyma-project/cloud-manager/blob/main/README.md)
 - README blob SHA: dc280068b5e2ad57cd21e76f023d29b922e3ceae
+- README bytes captured: 1212
+- README truncated at capture limit: False
 - Repository ID: 719623644
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:48:48+00:00
+- Captured: 2026-11-29T11:34:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Cloud Manager is the central component for the Cloud Manager module. It brings and manages access to cloud providers' resources from SAP BTP, Kyma runtime in a secure way. Cloud Manager supports Amazon Web Services, Google Cloud, and Microsoft Azure as cloud providers for your Kyma runtime. See the user documentation. See CONTRIBUTING.md. See CODE_OF_CONDUCT.md. See the LICENSE file.
+> Cloud Manager is the See the user documentation.
 
 ### README headings
 
@@ -37,16 +39,28 @@ This is repository-owner metadata, not an independently verified technical summa
 - Code of Conduct
 - Licensing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> Cloud Manager is the
+
+### Getting started and usage: Usage
+
+> See the user documentation.
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Go | 7,350,972 |
-| Shell | 75,250 |
+| Go | 7,350,877 |
+| Shell | 75,412 |
 | Gherkin | 60,862 |
-| Makefile | 15,620 |
+| Makefile | 15,965 |
 | HCL | 13,998 |
 | JavaScript | 2,831 |
 | Dockerfile | 1,626 |
@@ -71,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 26
 - Last updated: 2026-11-12T09:38:10Z
-- Last pushed: 2026-11-23T11:47:20Z
+- Last pushed: 2026-11-27T11:07:29Z
 - Topics: Not supplied
 
 ## Required manual review

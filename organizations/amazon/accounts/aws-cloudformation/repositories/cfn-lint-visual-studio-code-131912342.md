@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T19:35:53+00:00
+- Captured: 2026-11-29T10:53:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 290
-- Forks at capture: 173
+- Forks at capture: 174
 - Last updated: 2026-11-05T02:13:01Z
-- Last pushed: 2026-11-23T16:05:34Z
+- Last pushed: 2026-11-27T00:13:56Z
 - Topics: aws, aws-cloudformation, cfn-lint, cloudformation, cloudformation-linter, linter, visual-studio-code
 
 ## Required manual review

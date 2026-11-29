@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/triton-inference-server/onnxruntime_backend/blob/main/README.md)
 - README blob SHA: cdd154ad2bb10932e19a759d9fad5d5c70333fa2
+- README bytes captured: 22228
+- README truncated at capture limit: False
 - Repository ID: 290372011
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:33:26+00:00
+- Captured: 2026-11-29T11:27:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> --> The Triton backend for the [ONNX Runtime](https://github.com/microsoft/onnxruntime). You can learn more about Triton backends in the [backend repo](https://github.com/triton-inference-server/backend). Ask questions or report problems on the [issues page](https://github.com/triton-inference-server/onnxruntime_backend/issues). Use a recent cmake to build and install in a local directory. Typically you will want to build an appropriate ONNX Runtime implementation as part of the build. You do this by specifying a ONNX Runtime version and a Triton container version that you want to use with the backend. You can find the combination of versions used in a particular Triton release in the TRITON_VERSION_MAP at the top of build.py in
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
@@ -60,6 +62,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - ONNX Runtime with OpenVINO optimization
 - Other Optimization Options with ONNX Runtime
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+No selected README section excerpts were captured.
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -67,8 +75,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C++ | 189,529 |
-| Python | 24,304 |
-| CMake | 21,663 |
+| Python | 24,649 |
+| CMake | 22,209 |
 
 ## Build and dependency manifest paths
 
@@ -89,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 188
 - Forks at capture: 90
 - Last updated: 2026-11-05T20:56:24Z
-- Last pushed: 2026-11-18T20:38:48Z
+- Last pushed: 2026-11-24T19:48:49Z
 - Topics: backend, inference, onnx-runtime, triton-inference-server
 
 ## Required manual review

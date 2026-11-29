@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/amazon-eks-ami/blob/main/README.md)
 - README blob SHA: e21e2557e491a6b66ddf0aebce35b51bfd0b063f
+- README bytes captured: 3963
+- README truncated at capture limit: False
 - Repository ID: 136244218
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:36:43+00:00
+- Captured: 2026-11-29T12:01:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains resources and configuration scripts for building a custom Amazon EKS AMI with HashiCorp Packer. This is the same configuration that Amazon EKS uses to create the official Amazon EKS-optimized AMI. **Check out the 📖 documentation to learn more.** If you are new to Amazon EKS, we recommend that you follow our Getting Started chapter in the Amazon EKS User Guide. If you already have a cluster, and you want to launch a node group with your new AMI, see [Launching Amazon EKS Worker Nodes](https://docs.aws.amazon.com/eks/latest/userguide/launch-workers.html). You must have Packer version 1.8.0 or later installed on your local system.
+> This sample code is If you are new For security issues or
 
 ### README headings
 
@@ -38,14 +40,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - 🔒 Security
 - ⚖️ License Summary
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: ⚖️ License Summary
+
+> This sample code is
+
+### Getting started and usage: 🚀 Getting started
+
+> If you are new
+
+### Limitations and security: 🔒 Security
+
+> For security issues or
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Go | 313,177 |
-| Shell | 246,076 |
+| Go | 314,351 |
+| Shell | 248,643 |
 | HCL | 31,495 |
 | PowerShell | 15,797 |
 | Makefile | 10,231 |
@@ -74,9 +92,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 2684
-- Forks at capture: 1205
-- Last updated: 2026-11-23T03:29:45Z
-- Last pushed: 2026-11-23T02:23:03Z
+- Forks at capture: 1207
+- Last updated: 2026-11-29T05:49:33Z
+- Last pushed: 2026-11-26T00:37:59Z
 - Topics: Not supplied
 
 ## Required manual review

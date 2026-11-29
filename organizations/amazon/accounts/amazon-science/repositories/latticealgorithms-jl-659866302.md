@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:42:30+00:00
+- Captured: 2026-11-29T11:23:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 11
 - Forks at capture: 2
 - Last updated: 2026-07-23T17:36:13Z
-- Last pushed: 2026-04-27T23:37:49Z
+- Last pushed: 2026-11-27T07:02:08Z
 - Topics: gottesman-kitaev-preskill-code, lattice, lattice-reduction
 
 ## Required manual review

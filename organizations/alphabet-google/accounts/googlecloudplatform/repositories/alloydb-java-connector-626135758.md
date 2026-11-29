@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:16:15+00:00
+- Captured: 2026-11-29T12:46:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 386,901 |
+| Java | 387,995 |
 | Shell | 6,211 |
 | Python | 1,009 |
 | Batchfile | 644 |
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 21
 - Forks at capture: 12
 - Last updated: 2026-11-11T01:04:15Z
-- Last pushed: 2026-11-19T22:09:04Z
+- Last pushed: 2026-11-24T19:34:58Z
 - Topics: alloydb, java, socket-factory
 
 ## Required manual review

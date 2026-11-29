@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T08:10:52+00:00
+- Captured: 2026-11-29T13:12:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,9 +87,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 222
-- Forks at capture: 80
+- Forks at capture: 81
 - Last updated: 2026-11-16T09:44:17Z
-- Last pushed: 2026-11-23T19:42:18Z
+- Last pushed: 2026-11-29T00:03:47Z
 - Topics: odata, openapi, sap-btp, sap-business-technology-platform, sap-cloud-platform, sap-cloud-sdk
 
 ## Required manual review

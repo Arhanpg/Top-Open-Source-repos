@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/kyma-project/api-gateway/blob/main/README.md)
 - README blob SHA: 89fcfd4daffdfa0c495419c997132a30f17a7a8e
+- README bytes captured: 4046
+- README truncated at capture limit: False
 - Repository ID: 519156227
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:37:02+00:00
+- Captured: 2026-11-29T10:49:28+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> API Gateway is a Kyma module with which you can expose and secure APIs. The API Gateway module offers the following features: - API Exposure: The module uses Istio features to help you easily and securely expose your workloads by creating APIRule custom resources. With an APIRule, you can perform the following actions: - Group multiple workloads and expose them under a single host. - Use a short host name to simplify the migration of resources to a new cluster. - Configure the **noAuth** access strategy, which offers a simple configuration to allow access to specific HTTP methods. - Secure
+> k3d
 
 ### README headings
 
@@ -38,13 +40,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Code of Conduct
 - Licensing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Technology and requirements: Prerequisites
+
+> k3d
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Go | 2,284,408 |
+| Go | 2,284,286 |
 | Shell | 48,233 |
 | Gherkin | 46,482 |
 | Makefile | 22,266 |
@@ -75,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 41
 - Last updated: 2026-11-10T10:29:46Z
-- Last pushed: 2026-11-23T09:03:53Z
+- Last pushed: 2026-11-28T11:34:18Z
 - Topics: cloud-native, gateway, hacktoberfest, istio, kubernetes, network
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-generate-synthetic-examples/blob/main/README.md)
 - README blob SHA: 222d5c16fa96608f1ae0aa2539c6a863e8eff7fa
+- README bytes captured: 2168
+- README truncated at capture limit: False
 - Repository ID: 435997334
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:39:10+00:00
+- Captured: 2026-11-29T13:35:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This tool will find all classes in the JSII assembly that don't yet have any example code associated with them, and will generate a synthetic example that shows how to instantiate the type. This is a method of last resort: we'd obviously prefer hand-written examples, but this will make sure all classes get something usable (which otherwise would not have any examples at all). It is designed to run during the build of a CDK Construct Library. This tool is published as an npm module, install locally: npm install cdk-generate-synthetic-examples Suppose you are in the base directory of your CDK
+> This tool will find See CONTRIBUTING for more
 
 ### README headings
 
@@ -35,6 +37,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - With [Rosetta:Extract](https://www.npmjs.com/package/jsii-rosetta)
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: CDK Generate Synthetic Examples
+
+> This tool will find
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -63,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 0
 - Last updated: 2026-11-09T23:17:49Z
-- Last pushed: 2026-11-23T00:29:26Z
+- Last pushed: 2026-11-23T22:11:39Z
 - Topics: Not supplied
 
 ## Required manual review

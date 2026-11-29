@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/capire/xtravels-java/blob/main/README.md)
 - README blob SHA: 5eb3df07df7a53fd6faca17aaed1d5d348ccd897
+- README bytes captured: 4457
+- README truncated at capture limit: False
 - Repository ID: 1071471240
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:41:41+00:00
+- Captured: 2026-11-29T11:20:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A travel booking application built with CAP Java using master data provided by capire/xflights-java. git clone https://github.com/capire/xtravels-java cd xtravels-java mvn package The package has dependencies to other `capire` packages, including _`sap.capire/xflights-data`_, that can be pulled from GitHub Packages or from a local workspace setup as follows... Reuse packages among the *capire samples* are published to the GitHub Packages registry. This includes Maven packages as well as NPM packages. Authenticate to GitHub's Maven repository by adding the following to your `~/.m2/settings.xml`: As password you're using a Personal Access Token (classic) with `read:packages` scope. Read more about it in Authenticating to GitHub
+> For more (extensive) examples,
 
 ### README headings
 
@@ -39,6 +41,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - With xflights
 - Additional Examples
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Additional Examples
+
+> For more (extensive) examples,
 
 ## GitHub language statistics
 
@@ -73,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 2
-- Forks at capture: 1
+- Forks at capture: 0
 - Last updated: 2026-11-02T09:15:03Z
-- Last pushed: 2026-11-20T13:03:14Z
+- Last pushed: 2026-11-24T00:53:53Z
 - Topics: cap, cds, data, federation, flights, java, reuse
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-observability/helm-charts/blob/main/README.md)
 - README blob SHA: 5d77411bc172996894d5a7ed814ffee269daf532
+- README bytes captured: 736
+- README truncated at capture limit: False
 - Repository ID: 761293662
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:30:28+00:00
+- Captured: 2026-11-29T11:55:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The AWS Observability Helm Charts repository contains Helm charts to provide easy mechanisms to setup the CloudWatch Agent and other collection agents to collect telemetry data such as metrics, logs and traces to send to AWS monitoring services. See CONTRIBUTING for more information. This project is licensed under the Apache-2.0 License.
+> The AWS Observability Helm See CONTRIBUTING for more
 
 ### README headings
 
@@ -35,18 +37,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> The AWS Observability Helm
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Shell | 297,250 |
-| Go Template | 284,250 |
-| Go | 187,635 |
-| HCL | 47,402 |
+| Shell | 328,027 |
+| Go Template | 292,052 |
+| Go | 202,676 |
+| HCL | 49,085 |
 | Python | 6,423 |
-| Makefile | 3,632 |
+| Makefile | 3,890 |
 
 ## Build and dependency manifest paths
 
@@ -68,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 48
 - Forks at capture: 58
 - Last updated: 2026-11-13T16:16:00Z
-- Last pushed: 2026-11-23T14:36:28Z
+- Last pushed: 2026-11-27T23:04:09Z
 - Topics: Not supplied
 
 ## Required manual review

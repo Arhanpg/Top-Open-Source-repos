@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/abap-file-formats/blob/main/README.md)
 - README blob SHA: 1c931cafad21102dacfee9b27c874388d7ef02e7
+- README bytes captured: 3703
+- README truncated at capture limit: False
 - Repository ID: 339325036
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:26:05+00:00
+- Captured: 2026-11-29T11:12:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This project provides file format definitions of [ABAP repository objects][1]. The project is still in an early phase. We plan to modify and extend this document as our understanding improves. Since the ABAP file formats can still change in the future, we do not recommend using them in a productive environment, yet. ABAP repository objects are stored on development systems and not as regular text files like in many other programming languages including python, C++ and others. The aim of the ABAP file formats is to provide a common and transparent definition of how to store ABAP repository objects in
+> This project provides file
 
 ### README headings
 
@@ -38,13 +40,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Tooling
 - Licensing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Description
+
+> This project provides file
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| ABAP | 620,890 |
+| ABAP | 636,769 |
 | Python | 19,856 |
 | JavaScript | 5,171 |
 
@@ -64,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 114
-- Forks at capture: 97
-- Last updated: 2026-11-18T09:07:52Z
-- Last pushed: 2026-11-20T16:14:47Z
+- Stars at capture: 116
+- Forks at capture: 98
+- Last updated: 2026-11-27T10:55:57Z
+- Last pushed: 2026-11-26T10:41:55Z
 - Topics: abap, abap-file-formats
 
 ## Required manual review

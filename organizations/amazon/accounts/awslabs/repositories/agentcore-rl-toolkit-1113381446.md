@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/agentcore-rl-toolkit/blob/main/README.md)
 - README blob SHA: 8aa909dc920c0625ca2e574b1e85436e0ebcd50c
+- README bytes captured: 13033
+- README truncated at capture limit: False
 - Repository ID: 1113381446
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:02:35+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:24:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> **Scalable, Composable Reinforcement Learning for Real-World Agents.** **AgentCore RL Toolkit (ART)** helps developers improve custom agents with reinforcement learning on **AWS Bedrock AgentCore Runtime**. It brings together scalable, sandboxed rollouts, token-level trajectory capture, training integrations, and examples spanning coding, office automation, and customer service. Bring your agent framework, tools, and environments. Define your reward function and choose either a self-hosted or a managed training backend while keeping most of your production code intact. - **[2026/10]** Day-0 support for Amazon SageMaker Training Sessions: train your agents on AgentCore and SageMaker with no GPU cluster to manage — a GSM8K agent on
+> The core SDK supports %%{init: {"flowchart": {"rankSpacing": 20}}}%% See security issue notifications.
 
 ### README headings
 
@@ -41,6 +44,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: ⚡ Getting Started
+
+> The core SDK supports
+
+### Architecture and design: How It Works
+
+> %%{init: {"flowchart": {"rankSpacing": 20}}}%%
+
+### Limitations and security: Security
+
+> See security issue notifications.
 
 ## GitHub language statistics
 
@@ -60,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - pyproject.toml (capture: captured) — dependency clues: a2a-sdk, agentcore-rl-toolkit, aiobotocore, aiohttp, backoff, bedrock-agentcore, boto3, botocore, flash-attn, flash-linear-attention, httpx, jinja2, mypy, openai, orjson, pre-commit, pydantic, pytest, pytest-asyncio, tinker
 - sandboxd/go.mod (capture: captured)
 - docs/site/package.json (capture: captured) — dependency clues: @astrojs/starlight, astro, sharp
+- examples/biomni_research_agent/Dockerfile (capture: captured)
+- examples/biomni_research_agent/pyproject.toml (capture: captured) — dependency clues: agentcore-rl-toolkit, beautifulsoup4, bedrock-agentcore, biopython, duckdb, graphql-core, jsonschema, pandas, pyarrow, requests
 - examples/openhands_swe_agent/Dockerfile (capture: captured)
-- examples/openhands_swe_agent/pyproject.toml (capture: captured) — dependency clues: aiohttp, aws-opentelemetry-distro, awscli, backoff, openhands-sdk, openhands-tools, pydantic, requests, strands-agents, strands-agents-tools
-- examples/sandbox_e2b/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -73,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 124
+- Stars at capture: 125
 - Forks at capture: 24
-- Last updated: 2026-11-23T18:47:47Z
-- Last pushed: 2026-11-20T01:35:29Z
+- Last updated: 2026-11-24T19:08:18Z
+- Last pushed: 2026-11-26T21:21:24Z
 - Topics: agentcore, agentic-ai, agentic-rl, microvm, rl, sandbox
 
 ## Required manual review

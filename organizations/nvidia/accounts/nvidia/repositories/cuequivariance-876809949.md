@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/cuEquivariance](https://github.com/NVIDIA/cuEquivariance)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/cuEquivariance/blob/main/README.md)
-- README blob SHA: c2b132aa3d2dfbf9e9063ff17cab3a0a1f737935
-- README bytes captured: 2321
+- README blob SHA: 63d17ad1abb7753fdeb4df570bd07ce940a25363
+- README bytes captured: 2313
 - README truncated at capture limit: False
 - Repository ID: 876809949
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T22:00:14+00:00
+- Captured: 2026-11-29T13:50:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Unknown
-- Stars at capture: 452
+- Stars at capture: 455
 - Forks at capture: 52
-- Last updated: 2026-11-17T09:31:56Z
-- Last pushed: 2026-11-21T01:36:00Z
+- Last updated: 2026-11-27T13:33:14Z
+- Last pushed: 2026-11-25T03:44:55Z
 - Topics: Not supplied
 
 ## Required manual review

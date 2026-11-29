@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:30:10+00:00'
-evidence_fingerprint: 72f960d9812ce81a78b75958a59ad9f621fe914b5c186b4cf22ab9dd08dca627
+generated_at: '2026-11-29T14:52:29+00:00'
+evidence_fingerprint: 321378e60936ce9fb1a4b51fff8532065273eabd73337a11acdb97e47b389f30
 repository_metadata:
   company: Amazon
   account: aws-observability
@@ -44,7 +44,14 @@ analysis:
   why_used: AWS Distro for OpenTelemetry Collector (see ADOT Roadmap at https://github.com/orgs/aws-observability/projects/4)
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - Shell
+    - Python
+    - Makefile
+    - PowerShell
+    - Dockerfile
+    - Go Template
     frameworks_and_libraries: []
     dependencies:
     - cloud.google.com/go/auth
@@ -215,7 +222,14 @@ evidence_sources:
   blob_sha: bd96fbeafda90fef5c85e13095f34a95d0923664
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 171190
+    Shell: 48794
+    Python: 16297
+    Makefile: 11353
+    PowerShell: 11222
+    Dockerfile: 2698
+    Go Template: 1120
 - type: Git tree
   status: captured
   sha: 84bbb07943a7f7e6f16692aa9c8feb15f54ebced

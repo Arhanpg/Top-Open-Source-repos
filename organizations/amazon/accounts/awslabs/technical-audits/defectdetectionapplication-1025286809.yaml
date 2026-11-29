@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:38:22+00:00'
-evidence_fingerprint: 5122e0e7a5ab66690cdb15c0b1f6399c52870413d2661878d0d901f1280a5f8e
+generated_at: '2026-11-29T15:00:37+00:00'
+evidence_fingerprint: f6e68634fa1704b6d365834b97bb04bc07fc9c6184f242d52d8829401aa0407f
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -33,7 +33,7 @@ repository_metadata:
   - src/backend/app.py
   repository_tree:
     status: captured
-    sha: 1cb395b66d2b850057df6836048e7abd58a35ba3
+    sha: 0dc357768b5fb57d22f6d634e27322763ceb3f51
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -43,7 +43,24 @@ analysis:
   why_used: Defect Detection Application - A Edge Based Industrial Inspection System - AWS Solution Guidance
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - C++
+    - Jupyter Notebook
+    - Dockerfile
+    - CMake
+    - SWIG
+    - CSS
+    - JavaScript
+    - HTML
+    - PowerShell
+    - C
+    - Mako
+    - Batchfile
+    - SCSS
+    - Makefile
     frameworks_and_libraries: []
     dependencies:
     - '@playwright/test'
@@ -110,10 +127,27 @@ evidence_sources:
   blob_sha: 360be124f704b31bdb7b1f1defa753d6169dd479
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 42298821
+    TypeScript: 10971753
+    Shell: 1240573
+    C++: 1131558
+    Jupyter Notebook: 96367
+    Dockerfile: 53233
+    CMake: 38342
+    SWIG: 22439
+    CSS: 9547
+    JavaScript: 8083
+    HTML: 7138
+    PowerShell: 4069
+    C: 2175
+    Mako: 1270
+    Batchfile: 769
+    SCSS: 766
+    Makefile: 638
 - type: Git tree
   status: captured
-  sha: 1cb395b66d2b850057df6836048e7abd58a35ba3
+  sha: 0dc357768b5fb57d22f6d634e27322763ceb3f51
   truncated: false
 - type: source_file
   path: edge-cv-portal/frontend/src/pages/node-designer/index.ts

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:46:47+00:00'
-evidence_fingerprint: 6d958e28afb55816217216ea5c9528e9824f93cd949e7875b7c546d55c7abb11
+generated_at: '2026-11-29T15:08:52+00:00'
+evidence_fingerprint: 3f8228f5d20216cc71e31e177d3f979cf37c9afae4ac071dacbb555debc6fec7
 repository_metadata:
   company: Baidu
   account: PaddlePaddle
@@ -39,7 +39,13 @@ analysis:
   why_used: PaddlePaddle for Iluvatar GPU
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Cuda
+    - Python
+    - C++
+    - CMake
+    - Shell
+    - C
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -79,7 +85,13 @@ evidence_sources:
   blob_sha: 9a6347748fc61fb208a746ad9f4003bc258ba61a
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Cuda: 1065288
+    Python: 967350
+    C++: 722193
+    CMake: 59868
+    Shell: 23877
+    C: 3724
 - type: Git tree
   status: captured
   sha: 20a8c132168184f1da647b5e1cb4c630ae5e64aa

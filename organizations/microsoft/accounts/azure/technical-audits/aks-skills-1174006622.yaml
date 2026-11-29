@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T14:55:08+00:00'
+evidence_fingerprint: 57feb749eb17f897087b456fd1eff68b5a35472628111af393b8cd66adaef08f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AKS-Skills
+  repository_id: 1174006622
+  url: https://github.com/Azure/AKS-Skills
+  description: 'DEPRECATED: AKS Skills moved to the azure-skills marketplace (aks-skills@azure-skills). Source:
+    microsoft/GitHub-Copilot-for-Azure'
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-12T06:13:39Z'
+  stars: 6
+  readme_url: https://github.com/Azure/AKS-Skills/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7bba218b1ca3f30b8611c9c365993074caedee8c
+  manifest_paths:
+  - evals/package.json
+  source_files_inspected:
+  - evals/holmesgpt-eval/scripts/fetch_fixtures.sh
+  - evals/holmesgpt-eval/scripts/gold_blind.sh
+  - evals/holmesgpt-eval/scripts/gold_split.py
+  - evals/lint-skills.js
+  repository_tree:
+    status: captured
+    sha: 5d32cbbed2ea0f4fce3c606b90a0cb591b04faa9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > **This repository is deprecated and will be archived.** AKS Skills now ships from microsoft/GitHub-Copilot-for-Azure
+    through the azure-skills marketplace. This repository no longer receives updates. > > | Skill here | New home
+    | > | --- | --- | > | aks-troubleshooting, aks-known-issues, aks-network-capture, aks-gpu-inference | Optional
+    aks-skills plugin: aks-skills@azure-skills | > | aks-cluster-setup, aks-automatic-readiness | Base azure plugin:
+    the azure-kubernetes skill (includes AKS Automatic readiness) | > | aks-cost-optimization | azure-cost plugin:
+    cost-optimization and cost-analysis | > > **To switch** in GitHub Copilot CLI or Claude Code: > > text > /plugin
+    uninstall aks@aks-skills > /plugin marketplace remove aks-skills > /plugin marketplace add microsoft/azure-skills
+    > /plugin install aks-skills@azure-skills > > > Azure SRE Agent: add the microsoft/azure-skill'
+  why_used: 'DEPRECATED: AKS Skills moved to the azure-skills marketplace (aks-skills@azure-skills). Source: microsoft/GitHub-Copilot-for-Azure'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - jq
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@microsoft/vally'
+    - '@microsoft/vally-cli'
+    - js-yaml
+    - promptfoo
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evals/holmesgpt-eval/scripts/fetch_fixtures.sh,
+    evals/holmesgpt-eval/scripts/gold_blind.sh, evals/holmesgpt-eval/scripts/gold_split.py, evals/lint-skills.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AKS-Skills/blob/main/README.md
+  path: README.md
+  blob_sha: 7bba218b1ca3f30b8611c9c365993074caedee8c
+  retrieved: true
+- type: manifest
+  path: evals/package.json
+  blob_sha: 6b8452db57143f7fbff4faddcfde5e796c6cd65b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 144049
+    Shell: 97368
+    jq: 6898
+    Python: 5466
+- type: Git tree
+  status: captured
+  sha: 5d32cbbed2ea0f4fce3c606b90a0cb591b04faa9
+  truncated: false
+- type: source_file
+  path: evals/holmesgpt-eval/scripts/fetch_fixtures.sh
+  blob_sha: 06db0ad96fa99f85105a0e38ef1a24fbd74a498b
+  retrieved: true
+- type: source_file
+  path: evals/holmesgpt-eval/scripts/gold_blind.sh
+  blob_sha: c809113056439596c7ecb2c63bc9b37c90742e1d
+  retrieved: true
+- type: source_file
+  path: evals/holmesgpt-eval/scripts/gold_split.py
+  blob_sha: 98231f585478a59d5534a222575f10d7d0d44a63
+  retrieved: true
+- type: source_file
+  path: evals/lint-skills.js
+  blob_sha: e494340f6129f5e216c318662db47ddb755d1434
+  retrieved: true

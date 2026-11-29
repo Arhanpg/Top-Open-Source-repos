@@ -6,8 +6,8 @@
 - Repository: [aws/aws-emulator](https://github.com/aws/aws-emulator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-emulator/blob/main/README.md)
-- README blob SHA: 0cc5bbf5c3ddf7d6d00ea865f1058226382d110c
-- README bytes captured: 8586
+- README blob SHA: a9da2b52b83990d15bc4ecd64f9bf9598f9e2d0a
+- README bytes captured: 8740
 - README truncated at capture limit: False
 - Repository ID: 1366593263
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T23:12:51+00:00
+- Captured: 2026-11-29T14:08:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,6 +48,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Use a configuration file
 - Use the embedded configuration API
 - Reporting issues and contributing
+- Fidelity tests
 - License
 
 ## README section evidence excerpts
@@ -68,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 981,696,536 |
+| Rust | 1,072,310,313 |
 
 ## Build and dependency manifest paths
 
@@ -76,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Cargo.toml (capture: captured)
 - core/embedded/Cargo.toml (capture: captured) — dependency clues: aws-emulator-router, aws-smithy-runtime-api, emulator-server, emulator-telemetry, engine, smithy-server-runtime
-- core/router/Cargo.toml (capture: captured) — dependency clues: automod, aws-credential-types, aws-sigv4, aws-smithy-runtime-api, aws-smithy-types, bytes, emulator-core-build-support, emulator-server, emulator-telemetry, engine, hex, http, reqwest, rustls, rustls-webpki, serde_json, service-com-amazonaws-accessanalyzer-accessanalyzer, service-com-amazonaws-account-account, service-com-amazonaws-accountaccess-awsaccountaccess, service-com-amazonaws-accountaccessruntime-awsaccountaccessruntime
-- services/common/Cargo.toml (capture: captured) — dependency clues: aws-credential-types, aws-lc-rs, aws-sdk-cloudwatchlogs, aws-sdk-dynamodbstreams, aws-sdk-eventbridge, aws-sdk-firehose, aws-sdk-iam, aws-sdk-kinesis, aws-sdk-kms, aws-sdk-organizations, aws-sdk-s3, aws-sdk-sns, aws-sdk-sqs, aws-sdk-ssm, aws-sdk-xray, aws-sigv4, aws-smithy-runtime-api, aws-smithy-schema, aws-smithy-schema-server, aws-smithy-types
-- services/service-com-amazonaws-accessanalyzer-accessanalyzer/Cargo.toml (capture: captured) — dependency clues: aws-sdk-cloudtrail, aws-smithy-runtime-api, aws-smithy-schema, aws-smithy-schema-server, aws-smithy-types, bytes, emulator-core-build-support, emulator-server, emulator-telemetry, engine, hex, http, jsonc-parser, percent-encoding, serde_json, service-com-amazonaws-cloudtrail-cloudtrail-20131101, service-com-amazonaws-iam-awsidentitymanagementv20100508, service-com-amazonaws-s3-amazons3, service-com-amazonaws-sqs-amazonsqs, service-common
-- services/service-com-amazonaws-account-account/Cargo.toml (capture: captured) — dependency clues: aws-smithy-runtime-api, aws-smithy-schema, aws-smithy-schema-server, aws-smithy-types, bytes, emulator-core-build-support, emulator-server, emulator-telemetry, engine, hex, http, rust_iso3166, serde_json, service-common, sha2, smithy-macros, smithy-server-runtime, tokio, tracing
+- core/router/Cargo.toml (capture: captured) — dependency clues: automod, aws-credential-types, aws-sigv4, aws-smithy-runtime-api, aws-smithy-types, bytes, emulator-core-build-support, emulator-server, emulator-telemetry, engine, hex, http, reqwest, rustls, rustls-webpki, serde_json, service-com-amazonaws-abusesignal-abusereportapi, service-com-amazonaws-accessanalyzer-accessanalyzer, service-com-amazonaws-account-account, service-com-amazonaws-accountaccess-awsaccountaccess
+- services/common/Cargo.toml (capture: captured) — dependency clues: aws-credential-types, aws-lc-rs, aws-sdk-cloudwatch, aws-sdk-cloudwatchlogs, aws-sdk-dynamodbstreams, aws-sdk-eventbridge, aws-sdk-firehose, aws-sdk-iam, aws-sdk-kinesis, aws-sdk-kms, aws-sdk-organizations, aws-sdk-s3, aws-sdk-sns, aws-sdk-sqs, aws-sdk-ssm, aws-sdk-sts, aws-sdk-xray, aws-sigv4, aws-smithy-cbor, aws-smithy-eventstream
+- services/python-guest-substrate/Cargo.toml (capture: captured) — dependency clues: automod, malachite-bigint, nix, rustpython-pylib, rustpython-ruff_python_ast, rustpython-ruff_python_parser, rustpython-ruff_python_trivia, rustpython-ruff_source_file, rustpython-ruff_text_size, rustpython-stdlib, rustpython-vm
+- services/service-com-amazonaws-abusesignal-abusereportapi/Cargo.toml (capture: captured) — dependency clues: automod, aws-smithy-runtime-api, aws-smithy-schema, aws-smithy-schema-server, aws-smithy-types, bytes, emulator-core-build-support, emulator-server, emulator-telemetry, engine, hex, http, infer, serde_json, service-common, sha2, smithy-macros, smithy-server-runtime, tokio, tracing
 
 - Manifest scan truncated by GitHub: True
 - Manifest capture state: captured
@@ -90,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC0-1.0
-- Stars at capture: 9984
-- Forks at capture: 494
-- Last updated: 2026-11-23T19:17:45Z
-- Last pushed: 2026-11-23T15:40:06Z
+- Stars at capture: 10239
+- Forks at capture: 519
+- Last updated: 2026-11-29T06:59:11Z
+- Last pushed: 2026-11-29T08:24:48Z
 - Topics: Not supplied
 
 ## Required manual review

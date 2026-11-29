@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:23:51+00:00'
-evidence_fingerprint: 0a1502318b1457afe476e75332f7a7192256aa1e8ffcaafcd60029817d360a31
+generated_at: '2026-11-29T14:46:12+00:00'
+evidence_fingerprint: c70b3f0ad562ed690ec1136412b042cabdaf1b6e2bd7bdc72a620c28e3a490bf
 repository_metadata:
   company: Amazon
   account: firecracker-microvm
@@ -101,7 +101,13 @@ analysis:
     evidence:
     - README.md#Features & Capabilities
   technology_stack:
-    languages: []
+    languages:
+    - Rust
+    - Python
+    - Shell
+    - C
+    - Dockerfile
+    - Go
     frameworks_and_libraries: []
     dependencies:
     - cargo_toml
@@ -192,7 +198,13 @@ evidence_sources:
   blob_sha: 07d7418240e9456ef9b99d2b901c842707df09ea
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Rust: 5343191
+    Python: 1331983
+    Shell: 108528
+    C: 43039
+    Dockerfile: 14678
+    Go: 3759
 - type: Git tree
   status: captured
   sha: b8a07637675969c16d1d9fb594a26ec7e0011c9d

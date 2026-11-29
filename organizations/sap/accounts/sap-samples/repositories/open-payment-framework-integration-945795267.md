@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T03:07:09+00:00
+- Captured: 2026-11-29T12:29:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,9 +86,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 6
-- Forks at capture: 7
+- Forks at capture: 8
 - Last updated: 2026-11-12T10:31:23Z
-- Last pushed: 2026-11-22T04:36:02Z
+- Last pushed: 2026-11-27T06:26:57Z
 - Topics: postman, samples-react-storefront
 
 ## Required manual review

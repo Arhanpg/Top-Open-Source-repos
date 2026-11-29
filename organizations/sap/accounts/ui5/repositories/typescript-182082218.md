@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/UI5/typescript/blob/main/README.md)
 - README blob SHA: 44c6fea8a5ee25efbb0b2582dd415658605e38d4
+- README bytes captured: 4902
+- README truncated at capture limit: False
 - Repository ID: 182082218
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:42:03+00:00
+- Captured: 2026-11-29T12:09:18+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> UI5-TypeScript is an npm [mono-repo][mono-repo] that contains tooling to support [TypeScript][typescript] in SAPUI5 and OpenUI5 Projects. This tooling can enable: - Better IDE integration for UI5 projects (e.g content assist). - Using TypeScript compiler to perform type checks on UI5 application code. - More easily implementing UI5 applications and controls in TypeScript thus enjoying the general benefits of TypeScript. It currently contains two public packages: - @ui5/dts-generator [![npm-ui5-dts-generator][npm-ui5-dts-generator-image]][npm-ui5-dts-generator-url] A generator which transforms the UI5 `api.json` format to TypeScript type definition (`*.d.ts`) format. This is useful to enable the type-safe usage of a UI5 control library written in JavaScript in code
+> To see the suggested
 
 ### README headings
 
@@ -34,6 +36,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Usage
 - Support
 - Contributing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> To see the suggested
 
 ## GitHub language statistics
 
@@ -68,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 213
 - Forks at capture: 35
 - Last updated: 2026-11-10T14:22:52Z
-- Last pushed: 2026-11-23T12:32:24Z
+- Last pushed: 2026-11-29T01:40:47Z
 - Topics: open-source, openui5, sapui5, typescript
 
 ## Required manual review

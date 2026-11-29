@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/kyma-project/compass-manager/blob/main/README.md)
 - README blob SHA: 9f4ca5fd8dfb5d91a8f870039a74b5672ee27ce9
+- README bytes captured: 6135
+- README truncated at capture limit: False
 - Repository ID: 617496276
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:48:53+00:00
+- Captured: 2026-11-29T11:40:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Compass Manager **will be** a new Control Plane component. Build using Kubebuilder framework. It's main responsibilities **will be**: - registering Kyma runtimes in the Compass Director - creating secret on client cluster with the Compass Runtime configuration - Golang - minimum version is 1.20. - Kyma Custom Resource Definition present on cluster. - Access to a k8s cluster. - `kcp-system` namespace on the k8s cluster - k3d to get a local cluster for testing, or run against a remote cluster. - kubectl - kubebuilder 1. Clone the project. git clone https://github.com/kyma-project/compass-manager.git && cd compass-manager/ 2. Set the `compass-manager` image name.
+> Compass Manager **will be** Compass Manager watches for Golang - minimum version
 
 ### README headings
 
@@ -38,6 +40,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> Compass Manager **will be**
+
+### Getting started and usage: Usage
+
+> Compass Manager watches for
+
+### Technology and requirements: Prerequisites
+
+> Golang - minimum version
 
 ## GitHub language statistics
 
@@ -69,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 14
 - Last updated: 2026-10-21T04:50:10Z
-- Last pushed: 2026-11-18T04:35:29Z
+- Last pushed: 2026-11-23T21:53:21Z
 - Topics: Not supplied
 
 ## Required manual review

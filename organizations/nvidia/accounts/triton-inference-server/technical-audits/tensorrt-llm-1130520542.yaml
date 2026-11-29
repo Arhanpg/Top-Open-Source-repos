@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:26:25+00:00'
-evidence_fingerprint: eead14f56c6edd2a3ebba2781140545492821472c65ddfd825bb9e20a993bb33
+generated_at: '2026-11-29T14:48:45+00:00'
+evidence_fingerprint: 9b88eb728adec15ee39897a47d61fa480259e5e7c8455d415bdfdfdf196d2ea2
 repository_metadata:
   company: NVIDIA
   account: triton-inference-server
@@ -36,7 +36,7 @@ repository_metadata:
   - agent-flow/agent_flow/workflows/perf_analyze/cli.py
   repository_tree:
     status: captured
-    sha: ef1c9c4ef1b02e2b2759c91c4e60b2240a4b7a80
+    sha: a5fb56d2fa1791bf8209fbfe798e1dc00db30690
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -46,7 +46,18 @@ analysis:
     components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - Groovy
+    - CMake
+    - Shell
+    - Jinja
+    - C
+    - Makefile
+    - JavaScript
+    - Standard ML
     frameworks_and_libraries: []
     dependencies:
     - PyNvVideoCodec
@@ -179,7 +190,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 030420c9c6ce3b9bb75f6d4dece55cf3544de7df
+  blob_sha: a4b1eda146fe8b10c59f7c8b7a7c908d79dc1b37
   retrieved: true
 - type: manifest
   path: requirements.txt
@@ -202,10 +213,21 @@ evidence_sources:
   blob_sha: 8d3c3cdccb34bcc2410cb256c797cddf10f9bcbf
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 176207698
+    C++: 33247990
+    Cuda: 13555921
+    Groovy: 917236
+    CMake: 416558
+    Shell: 402322
+    Jinja: 73453
+    C: 68106
+    Makefile: 35892
+    JavaScript: 12173
+    Standard ML: 11101
 - type: Git tree
   status: captured
-  sha: ef1c9c4ef1b02e2b2759c91c4e60b2240a4b7a80
+  sha: a5fb56d2fa1791bf8209fbfe798e1dc00db30690
   truncated: false
 - type: source_file
   path: scripts/attribution/sbom/src/trtllm_sbom/cli.py

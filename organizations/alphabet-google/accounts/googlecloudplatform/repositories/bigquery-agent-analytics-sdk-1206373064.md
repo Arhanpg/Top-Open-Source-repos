@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T01:59:30+00:00
+- Captured: 2026-11-29T13:22:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,7 +85,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 10,530,657 |
+| Python | 10,719,785 |
 | JavaScript | 126,517 |
 | Shell | 115,588 |
 | TypeScript | 104,104 |
@@ -100,7 +100,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: bigframes, bigquery-agent-analytics, db-dtypes, google-adk, google-cloud-aiplatform, google-cloud-bigquery, google-genai, isort, jsonschema, langsmith, pandas, plotly, pydantic, pyink, pytest, pytest-asyncio, python-dotenv, pyyaml, rdflib, streamlit
+- pyproject.toml (capture: captured) — dependency clues: bigframes, bigquery-agent-analytics, db-dtypes, google-adk, google-cloud-aiplatform, google-cloud-bigquery, google-cloud-dataplex, google-genai, isort, jsonschema, langsmith, pandas, plotly, pydantic, pyink, pytest, pytest-asyncio, python-dotenv, pyyaml, rdflib
 - producers/pyproject.toml (capture: captured) — dependency clues: claude-agent-sdk, google-cloud-bigquery, google-cloud-bigquery-storage, google-cloud-pubsub, gunicorn, isort, openai-agents, opentelemetry-proto, pyarrow, pyink, pytest, pytest-asyncio, tomli
 - dashboards/legacy_demo/requirements.txt (capture: captured) — dependency clues: db-dtypes, google-cloud-bigquery, pandas, plotly, streamlit
 - dashboards/web/package.json (capture: captured) — dependency clues: @google-cloud/bigquery, @tailwindcss/vite, @tanstack/react-query, @types/node, @vitejs/plugin-react, @xyflow/react, autoprefixer, clsx, date-fns, lucide-react, motion, react, react-dom, react-router, recharts, tailwind-merge, tailwindcss, tsx, typescript, vite
@@ -117,9 +117,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 64
-- Forks at capture: 32
+- Forks at capture: 33
 - Last updated: 2026-11-16T15:44:34Z
-- Last pushed: 2026-11-23T18:46:34Z
+- Last pushed: 2026-11-29T08:06:12Z
 - Topics: adk-python, agent, context-graph, evaluation, observability
 
 ## Required manual review

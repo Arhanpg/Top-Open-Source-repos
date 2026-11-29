@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/UI5/inspector/blob/master/README.md)
 - README blob SHA: fe0eeed41eeca0984e629db1fdf4130b1a0afcb2
+- README bytes captured: 2501
+- README truncated at capture limit: False
 - Repository ID: 42198847
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:37:31+00:00
+- Captured: 2026-11-29T11:13:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> UI5 Inspector is a standard Chrome or Edge extension for debugging and getting to know applications built with OpenUI5, SAPUI5, or UI5 Web Components. It's free and open source: UI5 Inspector is licensed under the Apache License, Version 2.0. See LICENSE.txt for more information. The latest released version can be downloaded and installed as follows: 1. Download zip file from Releases 2. Unpack to a directory 3. In Chrome open as url: `chrome://extensions/`. Alternatively, you can access `edge://extensions/` when in Edge. The extensions page is also reachable via the browser's menu. 4. Check “Developer mode” setting and then choose "Load
+> UI5 Inspector is a
 
 ### README headings
 
@@ -34,13 +36,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Local development and use
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About UI5 Inspector
+
+> UI5 Inspector is a
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 985,572 |
+| JavaScript | 1,017,079 |
 | CSS | 94,406 |
 | Less | 60,019 |
 | HTML | 11,421 |
@@ -63,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 149
+- Stars at capture: 150
 - Forks at capture: 60
-- Last updated: 2026-10-26T15:03:15Z
-- Last pushed: 2026-11-23T12:47:14Z
+- Last updated: 2026-11-25T07:56:49Z
+- Last pushed: 2026-11-25T15:38:29Z
 - Topics: Not supplied
 
 ## Required manual review

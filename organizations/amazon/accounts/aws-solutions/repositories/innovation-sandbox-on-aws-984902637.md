@@ -6,7 +6,9 @@
 - Repository: [aws-solutions/innovation-sandbox-on-aws](https://github.com/aws-solutions/innovation-sandbox-on-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-solutions/innovation-sandbox-on-aws/blob/main/README.md)
-- README blob SHA: 944eedf0d7815b05f513967e94a41646c6299fae
+- README blob SHA: bb592f48d92e4e32e19f7e135a697377c94be600
+- README bytes captured: 17378
+- README truncated at capture limit: False
 - Repository ID: 984902637
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:28:50+00:00
+- Captured: 2026-11-29T11:06:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> **🚀 Solution Landing Page** | **🚧 Feature request** | **🐛 Bug Report** **Note:** If you want to use the solution without building from source, navigate to Solution Landing Page. - Table of Contents - Solution Overview - Architecture - Prerequisites - Environment Variables - Deploy the Solution - Deployment Prerequisites - Deploy from the AWS Console - Deploy from Source - Post Deployment Tasks - Scripts - Running Tests - Unit Tests - Using Private ECR Repository - Uninstalling the Solution - Cost Scaling - File Structure - Pre-Commit - Collection of Operational Metrics - License - Additional Resources Innovation
+> Innovation Sandbox on AWS Before deleting stacks, end For more details, please To build and run
 
 ### README headings
 
@@ -41,9 +43,13 @@ This is repository-owner metadata, not an independently verified technical summa
 - Deploy from Source
 - Post Deployment Tasks
 - Scripts
+- Machine-to-machine (M2M) authentication
+- AWS CLI
+- MCP clients
+- Run the Web UI Locally
 - Running Tests
 - Unit Tests
-- Using Private ECR Repository
+- Using Private ECR Repositories
 - Uninstalling the Solution
 - Cost Scaling
 - File Structure
@@ -54,31 +60,51 @@ This is repository-owner metadata, not an independently verified technical summa
 - License
 - Additional Resources
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Solution Overview
+
+> Innovation Sandbox on AWS
+
+### Getting started and usage: Uninstalling the Solution
+
+> Before deleting stacks, end
+
+### Architecture and design: Architecture
+
+> For more details, please
+
+### Technology and requirements: Prerequisites
+
+> To build and run
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 5,473,282 |
-| Smithy | 129,468 |
-| Shell | 102,575 |
-| JavaScript | 58,382 |
-| Python | 42,283 |
-| SCSS | 4,035 |
-| Dockerfile | 2,877 |
-| HTML | 599 |
+| TypeScript | 10,558,453 |
+| Smithy | 175,641 |
+| Shell | 116,943 |
+| Python | 95,199 |
+| JavaScript | 59,168 |
+| Dockerfile | 9,043 |
+| SCSS | 4,512 |
+| HTML | 694 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @aws-sdk/client-accessanalyzer, @aws-sdk/client-cloudcontrol, @aws-sdk/client-cloudformation, @aws-sdk/client-cloudfront, @aws-sdk/client-cloudwatch, @aws-sdk/client-cognito-identity-provider, @aws-sdk/client-resource-explorer-2, @aws-sdk/client-scheduler, @aws-sdk/client-sfn, @aws-sdk/credential-providers, @smithy/server-apigateway, @trivago/prettier-plugin-sort-imports, @types/aws-lambda, @types/fs-extra, @types/http-errors, @types/js-yaml, @types/luxon, @types/object-hash, @types/supertest, @vitest/coverage-v8
+- package.json (capture: captured) — dependency clues: @aws-sdk/client-scheduler, @smithy/core, @smithy/server-apigateway, @smithy/types, @trivago/prettier-plugin-sort-imports, @types/aws-lambda, @types/fs-extra, @types/http-errors, @types/js-yaml, @types/luxon, @types/object-hash, @types/supertest, @vitest/coverage-v8, aws-sdk-client-mock, fs-extra, js-yaml, object-hash, prettier, prettier-plugin-organize-imports, supertest
+- source/agent-runtime/package.json (capture: captured) — dependency clues: @amzn/innovation-sandbox-layer-dependencies, @aws-crypto/sha256-js, @aws-sdk/client-bedrock-agentcore, @aws-sdk/client-bedrock-runtime, @aws/aws-distro-opentelemetry-node-autoinstrumentation, @opentelemetry/api, @opentelemetry/exporter-metrics-otlp-http, @opentelemetry/exporter-trace-otlp-http, @opentelemetry/resources, @opentelemetry/sdk-metrics, @opentelemetry/sdk-trace-base, @opentelemetry/sdk-trace-node, @smithy/protocol-http, @smithy/signature-v4, @smithy/types, @strands-agents/sdk, aws-xray-sdk-core, bedrock-agentcore, esbuild, zod
 - source/api-client/package.json (capture: captured) — dependency clues: @aws-sdk/core, @aws-sdk/credential-provider-node, @aws-sdk/types, @smithy/core, @smithy/fetch-http-handler, @smithy/node-http-handler, @smithy/types, @tsconfig/node20, @types/node, tslib, typescript
 - source/api-model/build.gradle.kts (capture: captured)
-- source/api-model/package.json (capture: captured) — dependency clues: ajv, ajv-formats
+- source/api-model/package.json (capture: captured) — dependency clues: ajv, ajv-formats, typescript
 - source/api-server/package.json (capture: captured) — dependency clues: @aws-sdk/core, @aws-smithy/server-common, @smithy/core, @smithy/fetch-http-handler, @smithy/node-http-handler, @smithy/types, @tsconfig/node20, @types/node, tslib, typescript
-- source/common/package.json (capture: captured) — dependency clues: @amzn/innovation-sandbox-shared
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -89,10 +115,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 231
+- Stars at capture: 234
 - Forks at capture: 62
-- Last updated: 2026-11-13T00:41:18Z
-- Last pushed: 2026-11-19T17:55:55Z
+- Last updated: 2026-11-26T01:48:00Z
+- Last pushed: 2026-11-24T18:55:08Z
 - Topics: Not supplied
 
 ## Required manual review

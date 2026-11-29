@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:29:20+00:00'
-evidence_fingerprint: 922217a2725e742c855ced704f5a59ba1b150fe2b63687cb8ce3e44292d8ddfd
+generated_at: '2026-11-29T14:51:40+00:00'
+evidence_fingerprint: 59ca29cc0cb47e5bcdacc1ff1b90fedfd6ea12a82a0e7f9ebcc9dc84ca876e86
 repository_metadata:
   company: Amazon
   account: aws
@@ -42,7 +42,12 @@ analysis:
   why_used: The terminal experience for AgentCore!
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    - Dockerfile
+    - Makefile
     frameworks_and_libraries: []
     dependencies:
     - '@aws-cdk/cloudformation-diff'
@@ -163,7 +168,12 @@ evidence_sources:
   blob_sha: 98d340fbba2deb3eaf2dfeb0a77f10cd3e507242
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 6985555
+    Python: 138620
+    JavaScript: 10192
+    Dockerfile: 1616
+    Makefile: 617
 - type: Git tree
   status: captured
   sha: ba9522990f8ba1ad8b8ea9334597675763b1ef8a

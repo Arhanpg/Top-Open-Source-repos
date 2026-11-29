@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:31:53+00:00
+- Captured: 2026-11-29T11:58:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -115,9 +115,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 180
-- Forks at capture: 174
+- Forks at capture: 165
 - Last updated: 2026-11-12T08:59:32Z
-- Last pushed: 2026-11-23T16:22:25Z
+- Last pushed: 2026-11-27T13:01:16Z
 - Topics: business-technology-platform, cap, sample, sample-code, sap-btp, sap-cap, sap-cloud-platform
 
 ## Required manual review

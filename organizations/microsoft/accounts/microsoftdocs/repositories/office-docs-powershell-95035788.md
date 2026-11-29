@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T05:28:59+00:00
+- Captured: 2026-11-29T14:03:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
 - Stars at capture: 663
-- Forks at capture: 1414
-- Last updated: 2026-11-19T20:31:10Z
-- Last pushed: 2026-11-23T17:14:25Z
+- Forks at capture: 1420
+- Last updated: 2026-11-24T08:21:31Z
+- Last pushed: 2026-11-25T04:54:36Z
 - Topics: build, core, lmcdocs, mvldocs, officedocs, powershell, publiconly, pubops
 
 ## Required manual review

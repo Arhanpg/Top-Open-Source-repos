@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T15:03:08+00:00'
+evidence_fingerprint: a135a0d4aa35b51e23d90f364a40695953490eb8ccb0ef45f39fb82ce766100a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/isaac_ros_mapping_and_localization
+  repository_id: 901609274
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_mapping_and_localization
+  description: NVIDIA-accelerated visual-only mapping and global localization
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T06:57:12Z'
+  stars: 23
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_mapping_and_localization/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e160553f5e88f51a75f743924ffdc79b2ad79a17
+  manifest_paths:
+  - isaac_mapping_ros/CMakeLists.txt
+  - isaac_ros_occupancy_grid_localizer/CMakeLists.txt
+  - isaac_ros_pointcloud_utils/CMakeLists.txt
+  - isaac_ros_visual_global_localization/CMakeLists.txt
+  - isaac_mapping_ros/tests/CMakeLists.txt
+  source_files_inspected:
+  - isaac_mapping_ros/src/camera_frame_selection.cpp
+  - isaac_mapping_ros/src/data_converter_utils.cpp
+  - isaac_mapping_ros/src/decode_video.cpp
+  - isaac_mapping_ros/src/mapping_pose_to_rosbag.cpp
+  repository_tree:
+    status: captured
+    sha: 1aaf1bd34c9f21e8582708d67f4a085427ea3c72
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Please visit the Isaac ROS Documentation to learn how to use this repository.
+  why_used: NVIDIA-accelerated visual-only mapping and global localization
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Cuda
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_mapping_ros/src/camera_frame_selection.cpp,
+    isaac_mapping_ros/src/data_converter_utils.cpp, isaac_mapping_ros/src/decode_video.cpp, isaac_mapping_ros/src/mapping_pose_to_rosbag.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_mapping_and_localization/blob/main/README.md
+  path: README.md
+  blob_sha: e160553f5e88f51a75f743924ffdc79b2ad79a17
+  retrieved: true
+- type: manifest
+  path: isaac_mapping_ros/CMakeLists.txt
+  blob_sha: 099cf0dff0c6c0c1235b938eff2670b9b9e54f80
+  retrieved: true
+- type: manifest
+  path: isaac_ros_occupancy_grid_localizer/CMakeLists.txt
+  blob_sha: bb6f796943b6352ceddaa5c6f227f9565b82ceaa
+  retrieved: true
+- type: manifest
+  path: isaac_ros_pointcloud_utils/CMakeLists.txt
+  blob_sha: 57fbf32057588847936d03dd5d70a3bf76a8644b
+  retrieved: true
+- type: manifest
+  path: isaac_ros_visual_global_localization/CMakeLists.txt
+  blob_sha: 062105c4a22b5053c213c94169099dce5a10ecfe
+  retrieved: true
+- type: manifest
+  path: isaac_mapping_ros/tests/CMakeLists.txt
+  blob_sha: df2b2d783eccdfa6e7686af7eebe61c69a532b4d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 364573
+    CMake: 20490
+    Cuda: 10119
+    Shell: 3297
+- type: Git tree
+  status: captured
+  sha: 1aaf1bd34c9f21e8582708d67f4a085427ea3c72
+  truncated: false
+- type: source_file
+  path: isaac_mapping_ros/src/camera_frame_selection.cpp
+  blob_sha: 5a6e55b40cdf2cbf8211b8e656122bcaff530eb9
+  retrieved: true
+- type: source_file
+  path: isaac_mapping_ros/src/data_converter_utils.cpp
+  blob_sha: 1e7a10826cfbd84732dd9e141041824c1c3f1ccc
+  retrieved: true
+- type: source_file
+  path: isaac_mapping_ros/src/decode_video.cpp
+  blob_sha: f784b82659d4906022072a304801feddf0acdd51
+  retrieved: true
+- type: source_file
+  path: isaac_mapping_ros/src/mapping_pose_to_rosbag.cpp
+  blob_sha: c8543b3ce289183649292ecfd6f9acaf6898be1c
+  retrieved: true

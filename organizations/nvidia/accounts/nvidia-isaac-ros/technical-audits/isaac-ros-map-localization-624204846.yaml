@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T14:55:56+00:00'
+evidence_fingerprint: ee180b3762171538d1070d339ae14db71c4bc85ab7b42bc0f1602cc677b8bee2
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/isaac_ros_map_localization
+  repository_id: 624204846
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_map_localization
+  description: NVIDIA-accelerated global localization
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-11T06:15:42Z'
+  stars: 83
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_map_localization/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dc1dc36a28b04ebcdd21c16e283323c662eab5a6
+  manifest_paths:
+  - isaac_ros_occupancy_grid_localizer/CMakeLists.txt
+  - isaac_ros_pointcloud_utils/CMakeLists.txt
+  source_files_inspected:
+  - isaac_ros_occupancy_grid_localizer/src/occupancy_grid_localizer_node.cpp
+  - isaac_ros_pointcloud_utils/src/flatscan_to_laserscan_node.cpp
+  - isaac_ros_pointcloud_utils/src/laserscan_to_flatscan_node.cpp
+  - isaac_ros_pointcloud_utils/src/pointcloud_to_flatscan_node.cpp
+  repository_tree:
+    status: captured
+    sha: 2b78a49acc024c4b514ea10391b74cdd45272b99
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA-accelerated Map localization.
+  why_used: NVIDIA-accelerated global localization
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_occupancy_grid_localizer/src/occupancy_grid_localizer_node.cpp,
+    isaac_ros_pointcloud_utils/src/flatscan_to_laserscan_node.cpp, isaac_ros_pointcloud_utils/src/laserscan_to_flatscan_node.cpp,
+    isaac_ros_pointcloud_utils/src/pointcloud_to_flatscan_node.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_map_localization/blob/main/README.md
+  path: README.md
+  blob_sha: dc1dc36a28b04ebcdd21c16e283323c662eab5a6
+  retrieved: true
+- type: manifest
+  path: isaac_ros_occupancy_grid_localizer/CMakeLists.txt
+  blob_sha: ed7d986894b9f982490a78519e48ed4045b7e7d3
+  retrieved: true
+- type: manifest
+  path: isaac_ros_pointcloud_utils/CMakeLists.txt
+  blob_sha: 24972cdcbeab1ff82491e53240bc20b3b9dd6756
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 44928
+    CMake: 5995
+- type: Git tree
+  status: captured
+  sha: 2b78a49acc024c4b514ea10391b74cdd45272b99
+  truncated: false
+- type: source_file
+  path: isaac_ros_occupancy_grid_localizer/src/occupancy_grid_localizer_node.cpp
+  blob_sha: 9da6e9556f533d8665657ee13947b9b10d169947
+  retrieved: true
+- type: source_file
+  path: isaac_ros_pointcloud_utils/src/flatscan_to_laserscan_node.cpp
+  blob_sha: 30d8bce2da2af8eed099a37de715e1ecef96d3d7
+  retrieved: true
+- type: source_file
+  path: isaac_ros_pointcloud_utils/src/laserscan_to_flatscan_node.cpp
+  blob_sha: bb4e7a802188cc2156edd900ade464f5e2d7da48
+  retrieved: true
+- type: source_file
+  path: isaac_ros_pointcloud_utils/src/pointcloud_to_flatscan_node.cpp
+  blob_sha: 22667b28c2eb4605ca96aa7730eee79fedbb6ed2
+  retrieved: true

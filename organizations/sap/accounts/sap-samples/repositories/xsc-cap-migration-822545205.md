@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/xsc-cap-migration](https://github.com/SAP-samples/xsc-cap-migration)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/xsc-cap-migration/blob/main/README.md)
-- README blob SHA: 78f2d2bc43eb33549e484733552e45858ce8e508
-- README bytes captured: 36015
+- README blob SHA: d50594526507c00f4053729b4ee7289d8aa88ff4
+- README bytes captured: 35862
 - README truncated at capture limit: False
 - Repository ID: 822545205
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T21:16:10+00:00
+- Captured: 2026-11-29T13:05:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,17 +92,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| CAP CDS | 144,226 |
+| Unknown | Not captured |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- hana-shine-cap-final/package.json (capture: captured) — dependency clues: @sap/hdi-deploy
-- hana-shine-cap/package.json (capture: captured) — dependency clues: @sap/hdi-deploy
+- No recognised manifests found or captured
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: captured
+- Manifest capture state: none_found
 
 ## Lifecycle metadata
 
@@ -112,8 +111,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 5
 - Forks at capture: 6
-- Last updated: 2026-09-10T04:12:51Z
-- Last pushed: 2026-11-03T08:49:06Z
+- Last updated: 2026-11-26T06:53:52Z
+- Last pushed: 2026-11-26T05:53:45Z
 - Topics: bas, migration, sample, sap-hana-cloud, xsc, xsc-cap
 
 ## Required manual review

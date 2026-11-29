@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-controllers-k8s/bedrockagentcorecontrol-controller/blob/main/README.md)
 - README blob SHA: 710021992848cc46db4cdba7a610ec8570fc9170
+- README bytes captured: 853
+- README truncated at capture limit: False
 - Repository ID: 1075770606
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,17 +22,26 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:05:15+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:15:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon Bedrock Agent Core Control. Please [log issues][ack-issues] and feedback on the main AWS Controllers for Kubernetes Github project. We welcome community contributions and pull requests. See our contribution guide for more information on how to report issues, set up a development environment, and submit code. We adhere to the [Amazon Open Source Code of Conduct][coc]. You can also learn more about our Governance structure. This project is licensed under the Apache-2.0 License.
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon Bedrock Agent Core Control. Please [log issues][ack-issues] and feedback
 
 ### README headings
 
 - ACK service controller for Amazon Bedrock Agent Core Control
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: ACK service controller for Amazon Bedrock Agent Core Control
+
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon Bedrock Agent Core Control. Please [log issues][ack-issues] and feedback
 
 ## GitHub language statistics
 
@@ -66,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 4
-- Forks at capture: 17
+- Forks at capture: 18
 - Last updated: 2026-11-10T22:41:27Z
-- Last pushed: 2026-11-20T01:03:32Z
+- Last pushed: 2026-11-25T19:18:32Z
 - Topics: Not supplied
 
 ## Required manual review

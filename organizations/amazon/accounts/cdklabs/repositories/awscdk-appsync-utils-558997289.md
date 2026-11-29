@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/awscdk-appsync-utils/blob/main/README.md)
 - README blob SHA: a116e6d0166bdb0c9be7af224af106c107257149
+- README bytes captured: 19604
+- README truncated at capture limit: False
 - Repository ID: 558997289
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:39:06+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:17:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This package contains various utilities for definining GraphQl Apis via AppSync using the aws-cdk. `CodeFirstSchema` offers the ability to generate your schema in a code-first approach. A code-first approach offers a developer workflow with: - **modularity**: organizing schema type definitions into different files - **reusability**: removing boilerplate/repetitive code - **consistency**: resolvers and schema definition will always be synced The code-first approach allows for **dynamic** schema generation. You can generate your schema based on variables and templates to reduce code duplication. import { GraphqlApi } from '@aws-cdk/aws-appsync-alpha'; import { CodeFirstSchema } from 'awscdk-appsync-utils'; const schema = new CodeFirstSchema(); const api =
+> This package contains various utilities for definining GraphQl Apis via AppSync using the aws-cdk.
 
 ### README headings
 
@@ -48,6 +51,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Merge Source API to Merged API Using A Custom Resource
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: AWS CDK AppSync Utilities
+
+> This package contains various utilities for definining GraphQl Apis via AppSync using the aws-cdk.
 
 ## GitHub language statistics
 
@@ -75,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 26
 - Forks at capture: 6
 - Last updated: 2026-11-09T23:08:37Z
-- Last pushed: 2026-11-23T00:27:43Z
+- Last pushed: 2026-11-23T22:19:00Z
 - Topics: Not supplied
 
 ## Required manual review

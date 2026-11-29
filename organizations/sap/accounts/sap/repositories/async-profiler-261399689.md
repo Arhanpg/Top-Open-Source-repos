@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/SAP/async-profiler/blob/master/README.md)
 - README blob SHA: 9eae0aec1602061b29c3ed937c9711cbda5adb61
+- README bytes captured: 4911
+- README truncated at capture limit: False
 - Repository ID: 261399689
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:35:40+00:00
+- Captured: 2026-11-29T12:25:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This project is a low overhead sampling profiler for Java that does not suffer from the Safepoint bias problem. It features HotSpot-specific API to collect stack traces and to track memory allocations. The profiler works with OpenJDK and other Java runtimes based on the HotSpot JVM. Unlike traditional Java profilers, async-profiler monitors non-Java threads (e.g., GC and JIT compiler threads) and shows native and kernel frames in stack traces. What can be profiled: - CPU time - Allocations in Java Heap - Native memory allocations and leaks - Contended locks - Hardware and software performance counters like cache misses, page
+> In a typical use make GCC 7.5.0+ or
 
 ### README headings
 
@@ -45,13 +47,25 @@ This is repository-owner metadata, not an independently verified technical summa
 - Advanced usage
 - Troubleshooting
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Quick start
+
+> In a typical use
+
+### Technology and requirements: Minimum requirements
+
+> make GCC 7.5.0+ or
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C++ | 889,701 |
+| C++ | 889,824 |
 | Java | 457,795 |
 | HTML | 191,699 |
 | C | 56,815 |
@@ -80,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 2
 - Last updated: 2026-11-10T00:17:16Z
-- Last pushed: 2026-11-20T00:17:07Z
+- Last pushed: 2026-11-25T00:17:07Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/aspnetcore/blob/main/README.md)
 - README blob SHA: 9ec85f5c67f1e85be2c44c7604faaebcc784a308
+- README bytes captured: 6797
+- README truncated at capture limit: False
 - Repository ID: 17620347
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:47:10+00:00
+- Captured: 2026-11-29T11:45:06+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> ASP.NET Core ============ ASP.NET Core is an open-source and cross-platform framework for building modern cloud-based internet-connected applications, such as web apps, IoT apps, and mobile backends. ASP.NET Core apps run on .NET, a free, cross-platform, and open-source application runtime. It was architected to provide an optimized development framework for apps that are deployed to the cloud or run on-premises. It consists of modular components with minimal overhead, so you retain flexibility while constructing your solutions. You can develop and run your ASP.NET Core apps cross-platform on Windows, Mac, and Linux. Learn more about ASP.NET Core. Follow the Getting Started instructions.
+> ASP.NET Core ============ ASP.NET Security issues and bugs
 
 ### README headings
 
@@ -36,23 +38,35 @@ This is repository-owner metadata, not an independently verified technical summa
 - Code of conduct
 - Nightly builds
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> ASP.NET Core ============ ASP.NET
+
+### Limitations and security: Reporting security issues and bugs
+
+> Security issues and bugs
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C# | 71,912,992 |
-| HTML | 2,170,059 |
-| TypeScript | 1,540,839 |
+| C# | 71,965,831 |
+| HTML | 2,174,916 |
+| TypeScript | 1,547,111 |
 | C++ | 1,256,586 |
 | Java | 577,324 |
-| PowerShell | 467,980 |
-| JavaScript | 235,817 |
-| Shell | 203,649 |
+| PowerShell | 468,462 |
+| JavaScript | 278,162 |
+| Shell | 205,470 |
 | CSS | 165,402 |
 | C | 124,711 |
-| Batchfile | 26,443 |
+| Batchfile | 26,615 |
 | Python | 20,582 |
 | CMake | 14,295 |
 | F# | 7,278 |
@@ -82,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 38537
-- Forks at capture: 11548
-- Last updated: 2026-11-23T19:27:34Z
-- Last pushed: 2026-11-23T19:46:24Z
+- Stars at capture: 38550
+- Forks at capture: 11434
+- Last updated: 2026-11-29T08:11:44Z
+- Last pushed: 2026-11-28T18:12:19Z
 - Topics: aspnetcore, dotnet, hacktoberfest, help-wanted
 
 ## Required manual review

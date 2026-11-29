@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:22:31+00:00
+- Captured: 2026-11-29T12:54:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 99
 - Forks at capture: 37
 - Last updated: 2026-11-06T01:37:35Z
-- Last pushed: 2026-11-06T01:37:32Z
+- Last pushed: 2026-11-28T03:58:33Z
 - Topics: icons, tdesign
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [dotnet/maui-samples](https://github.com/dotnet/maui-samples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/maui-samples/blob/main/README.md)
-- README blob SHA: da6e49530181575ec2b83c8e18c97c8e5f77f388
-- README bytes captured: 4114
+- README blob SHA: 53fe7a2e5cfeae688a6ce53c5cd62065ae3b8736
+- README bytes captured: 4097
 - README truncated at capture limit: False
 - Repository ID: 255952484
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T23:33:41+00:00
+- Captured: 2026-11-29T14:19:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,13 +54,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 8,678,505 |
-| Objective-C | 38,684 |
-| PowerShell | 32,375 |
-| HTML | 24,860 |
-| CSS | 11,854 |
-| Swift | 7,605 |
-| JavaScript | 4,711 |
+| C# | 17,160,770 |
+| Objective-C | 77,368 |
+| HTML | 49,720 |
+| PowerShell | 36,669 |
+| CSS | 24,283 |
+| Swift | 15,210 |
+| JavaScript | 9,422 |
 
 ## Build and dependency manifest paths
 
@@ -68,10 +68,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - 10.0/Animations/Animations.sln (capture: captured)
 - 10.0/Beginners-Series/BeginnersTask.sln (capture: captured)
+- 11.0/Animations/Animations.sln (capture: captured)
+- 11.0/Beginners-Series/BeginnersTask.sln (capture: captured)
 - 10.0/AgeSignals/AgeSignals/AgeSignals.csproj (capture: captured)
 - 10.0/AgeSignals/DeclaredAgeRangeWrapperBinding.iOS/DeclaredAgeRangeWrapperBinding.iOS.csproj (capture: captured)
-- 10.0/Animations/Animations/Animations.csproj (capture: captured)
-- 10.0/Apps/BugSweeper/BugSweeper.sln (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3663
-- Forks at capture: 1483
-- Last updated: 2026-11-21T07:49:40Z
-- Last pushed: 2026-11-11T01:38:23Z
+- Stars at capture: 3665
+- Forks at capture: 1482
+- Last updated: 2026-11-28T06:16:15Z
+- Last pushed: 2026-11-28T20:33:50Z
 - Topics: android, dotnet, dotnet-maui, dotnetmaui, hacktoberfest, ios, mac-catalyst, macos, windows, winui3
 
 ## Required manual review

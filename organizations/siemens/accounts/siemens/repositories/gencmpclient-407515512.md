@@ -6,8 +6,8 @@
 - Repository: [siemens/gencmpclient](https://github.com/siemens/gencmpclient)
 - Default branch: master
 - README: [Open upstream README](https://github.com/siemens/gencmpclient/blob/master/README.md)
-- README blob SHA: 34bd979c1a7576592b69e71da77045968c69b02f
-- README bytes captured: 27519
+- README blob SHA: 6dc3e40e4ba2d79b7495c10fce5998d395f9403c
+- README bytes captured: 27513
 - README truncated at capture limit: False
 - Repository ID: 407515512
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T07:53:27+00:00
+- Captured: 2026-11-29T12:18:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,10 +88,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 293,736 |
-| Makefile | 64,686 |
+| C | 293,529 |
+| Makefile | 64,757 |
 | Perl | 57,236 |
-| CMake | 32,279 |
+| CMake | 32,593 |
 | Shell | 19,619 |
 
 ## Build and dependency manifest paths
@@ -112,7 +112,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 14
 - Last updated: 2026-11-19T12:52:44Z
-- Last pushed: 2026-11-20T19:39:45Z
+- Last pushed: 2026-11-27T15:20:59Z
 - Topics: client, cmp, openssl
 
 ## Required manual review

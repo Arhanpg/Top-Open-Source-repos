@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:42:06+00:00'
-evidence_fingerprint: 96ce4aabfa6575b9720f6bc0ebb9fc90530de2e035da3cdf4abcd7b9a0347ea2
+generated_at: '2026-11-29T15:04:20+00:00'
+evidence_fingerprint: 26a238545fd50d319439104ecd62e2d99d8f70ae28e50227047e23e5dacb1336
 repository_metadata:
   company: SAP
   account: SAP-cloud-infrastructure
@@ -58,7 +58,12 @@ analysis:
     evidence:
     - README.md#Features
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - Makefile
+    - Dockerfile
+    - Nix
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - github.com/beorn7/perks
@@ -135,7 +140,12 @@ evidence_sources:
   blob_sha: 6df629bc8a3d139d32d0d48d2ab068dbe3d72697
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 284154
+    Makefile: 15538
+    Dockerfile: 3046
+    Nix: 393
+    Shell: 328
 - type: Git tree
   status: captured
   sha: 24cdf15f686d6df94c2b22de8923d08d910ebc38

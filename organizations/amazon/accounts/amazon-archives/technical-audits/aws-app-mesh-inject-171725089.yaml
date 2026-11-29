@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T15:05:48+00:00'
+evidence_fingerprint: c36a7c537aefc4190119d2b4f7569850851a39bcbfab3b2578e750b7ee312a76
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-app-mesh-inject
+  repository_id: 171725089
+  url: https://github.com/amazon-archives/aws-app-mesh-inject
+  description: AWS AppMesh sidecar injector for EKS.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-11T17:29:00Z'
+  stars: 55
+  readme_url: https://github.com/amazon-archives/aws-app-mesh-inject/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 74cae233dcc9ac28025cd780d9949aace58a7863
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/app-mesh-inject/main.go
+  - pkg/config/config.go
+  - pkg/config/constants.go
+  - pkg/config/validation.go
+  repository_tree:
+    status: captured
+    sha: 74ed3843a4c7935fba123d6344defb9009d90b95
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS App Mesh Kubernetes sidecar injecting Admission Controller.
+  why_used: AWS AppMesh sidecar injector for EKS.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go
+    - github.com/davecgh/go-spew
+    - github.com/evanphx/json-patch
+    - github.com/gogo/protobuf
+    - github.com/golang/protobuf
+    - github.com/google/gofuzz
+    - github.com/googleapis/gnostic
+    - github.com/imdario/mergo
+    - github.com/json-iterator/go
+    - github.com/konsorten/go-windows-terminal-sequences
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/spf13/pflag
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/appengine
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog
+    - k8s.io/kube-openapi
+    - k8s.io/kubernetes
+    - k8s.io/utils
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/app-mesh-inject/main.go,
+    pkg/config/config.go, pkg/config/constants.go, pkg/config/validation.go'
+  setup_and_usage:
+  - 'Installation: Please reference the install instructions.'
+  limitations:
+  - 'Security disclosures: If you think you’ve found a potential security issue, please do not post it in the Issues.
+    Instead, please follow the instructions here or email AWS security directly.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-app-mesh-inject/blob/master/README.md
+  path: README.md
+  blob_sha: 74cae233dcc9ac28025cd780d9949aace58a7863
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 30f30f5f7113956856910361e07668534e063779
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 3aba2d0270290734db7272417276ab872f24a488
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 9e60ec7813eedef9020bbce47efeaf4d95bb9159
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 69587
+    Shell: 7583
+    Makefile: 2905
+    Dockerfile: 692
+- type: Git tree
+  status: captured
+  sha: 74ed3843a4c7935fba123d6344defb9009d90b95
+  truncated: false
+- type: source_file
+  path: cmd/app-mesh-inject/main.go
+  blob_sha: 44af8f2aef199acd6a5704a51bbacfa963e81c3e
+  retrieved: true
+- type: source_file
+  path: pkg/config/config.go
+  blob_sha: 797632839b577e23376024977cf662bd331645c3
+  retrieved: true
+- type: source_file
+  path: pkg/config/constants.go
+  blob_sha: 93732e28d90c314a89dcb0c065c4e92b6a31550b
+  retrieved: true
+- type: source_file
+  path: pkg/config/validation.go
+  blob_sha: b4ada99f5ab83b85f303eebc0815813be0557da5
+  retrieved: true

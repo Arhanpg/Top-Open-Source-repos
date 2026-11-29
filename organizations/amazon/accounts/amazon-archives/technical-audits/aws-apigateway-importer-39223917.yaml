@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T14:51:08+00:00'
+evidence_fingerprint: 78b9a2003d08c8b9fcc0554f4c3a7b4566063ba415cb80f197ccf55e0a186d56
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-apigateway-importer
+  repository_id: 39223917
+  url: https://github.com/amazon-archives/aws-apigateway-importer
+  description: Tools to work with Amazon API Gateway, Swagger, and RAML
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-01-04T05:59:49Z'
+  stars: 516
+  readme_url: https://github.com/amazon-archives/aws-apigateway-importer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fbbeac8597ff1dcc5ab03e5189c59fb88107b7f5
+  manifest_paths:
+  - Dockerfile
+  - pom.xml
+  source_files_inspected:
+  - src/com/amazonaws/service/apigateway/importer/ApiImporterMain.java
+  - src/com/amazonaws/service/apigateway/importer/config/ApiImporterDefaultModule.java
+  - src/com/amazonaws/service/apigateway/importer/config/AwsConfig.java
+  - src/com/amazonaws/service/apigateway/importer/impl/ApiGatewayRamlFileImporter.java
+  repository_tree:
+    status: captured
+    sha: 72ccdbe4d2dbdb3edd8b735a539bb70e2fa528f7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **Amazon API Gateway Importer** lets you create or update [Amazon API Gateway][service-page] APIs
+    from a Swagger or RAML API representation.
+  why_used: Tools to work with Amazon API Gateway, Swagger, and RAML
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - RAML
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-apigateway-importer
+    - aws-apigateway-sdk-java
+    - aws-hal-client-java
+    - aws-java-sdk
+    - aws-java-sdk-core
+    - commons-io
+    - commons-lang3
+    - guava
+    - guice
+    - httpclient
+    - jackson-annotations
+    - jackson-core
+    - javax.json
+    - jcommander
+    - junit
+    - log4j
+    - maven-assembly-plugin
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-release-plugin
+    - maven-source-plugin
+    - mockito-all
+    - oss-parent
+    - raml-parser
+    - swagger-compat-spec-parser
+    - swagger-core
+    - swagger-parser
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/com/amazonaws/service/apigateway/importer/ApiImporterMain.java,
+    src/com/amazonaws/service/apigateway/importer/config/ApiImporterDefaultModule.java, src/com/amazonaws/service/apigateway/importer/config/AwsConfig.java,
+    src/com/amazonaws/service/apigateway/importer/impl/ApiGatewayRamlFileImporter.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-apigateway-importer/blob/master/README.md
+  path: README.md
+  blob_sha: fbbeac8597ff1dcc5ab03e5189c59fb88107b7f5
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: e4af8714ad0713412c89ed4275b46a1bd8c6267f
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: b8d44c817d9b9bf291c4805c0810e90c8317eabc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 115121
+    RAML: 8639
+    Shell: 231
+    Batchfile: 91
+- type: Git tree
+  status: captured
+  sha: 72ccdbe4d2dbdb3edd8b735a539bb70e2fa528f7
+  truncated: false
+- type: source_file
+  path: src/com/amazonaws/service/apigateway/importer/ApiImporterMain.java
+  blob_sha: 633decd96dac494e1318a8e37300384ba12595a4
+  retrieved: true
+- type: source_file
+  path: src/com/amazonaws/service/apigateway/importer/config/ApiImporterDefaultModule.java
+  blob_sha: e74c344b9d542f855df822407a198f25edee9bb2
+  retrieved: true
+- type: source_file
+  path: src/com/amazonaws/service/apigateway/importer/config/AwsConfig.java
+  blob_sha: b27e5ef1e2f7233b760c19e263085a7bc1978870
+  retrieved: true
+- type: source_file
+  path: src/com/amazonaws/service/apigateway/importer/impl/ApiGatewayRamlFileImporter.java
+  blob_sha: bffdc4c03e721cd0302e07773ea75fa7356bd064
+  retrieved: true

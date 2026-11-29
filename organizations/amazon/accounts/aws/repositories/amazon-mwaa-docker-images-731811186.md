@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-mwaa-docker-images/blob/main/README.md)
 - README blob SHA: 8748339545d023d949239a5372db5ba754c91c6e
+- README bytes captured: 22594
+- README truncated at capture limit: False
 - Repository ID: 731811186
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:34:59+00:00
+- Captured: 2026-11-29T12:10:18+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains the Docker Images that [Amazon MWAA](https://aws.amazon.com/managed-workflows-for-apache-airflow/) uses to run Airflow. You can also use it locally if you want to run a MWAA-like environment for testing, experimentation, and development purposes. Currently, Airflow v2.9.2 and above are supported. Future versions in parity with Amazon MWAA will be added as well. _Notice, however, that we do not plan to support previous Airflow versions supported by MWAA._ To experiment with the image using a vanilla Docker setup, follow these steps: 0. _(Prerequisites)_ Ensure you have: - Python 3.11 or later. - Docker and Docker Compose 1. Clone this repository. 2.
+> This repository contains the Windows 10/11 with PowerShell See CONTRIBUTING for more
 
 ### README headings
 
@@ -60,13 +62,29 @@ This is repository-owner metadata, not an independently verified technical summa
 - Report
 - What the check can't catch
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> This repository contains the
+
+### Technology and requirements: Prerequisites
+
+> Windows 10/11 with PowerShell
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,247,557 |
+| Python | 5,304,141 |
 | Shell | 306,569 |
 | PowerShell | 134,893 |
 | Jinja | 56,828 |
@@ -95,7 +113,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 111
 - Forks at capture: 74
 - Last updated: 2026-11-06T18:54:47Z
-- Last pushed: 2026-11-23T02:59:39Z
+- Last pushed: 2026-11-27T21:58:39Z
 - Topics: Not supplied
 
 ## Required manual review

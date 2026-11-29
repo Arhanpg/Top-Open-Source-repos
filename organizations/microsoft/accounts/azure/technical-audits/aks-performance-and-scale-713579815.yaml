@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T14:47:31+00:00'
+evidence_fingerprint: 63623e1c115791969e10a4da03ace4d9fbf5945b26a05bc6633eda766f74235d
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AKS-Performance-and-Scale
+  repository_id: 713579815
+  url: https://github.com/Azure/AKS-Performance-and-Scale
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-26T22:21:45Z'
+  stars: 17
+  readme_url: https://github.com/Azure/AKS-Performance-and-Scale/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ee69888a9b3f2a196c605765714f2573a1cb138d
+  manifest_paths: []
+  source_files_inspected:
+  - Perf-Benchmarks/visual.py
+  repository_tree:
+    status: captured
+    sha: 342135489e1e227d9c59e9c1add882726de8b0d2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is offered for the discussion and benchmarking of performance and scale with the Azure
+    Kubernetes Service (AKS). This repository is monitored by the AKS product team in order to engage with our community
+    and discuss questions, customer scenarios, or feature requests.
+  why_used: This repository is offered for the discussion and benchmarking of performance and scale with the Azure
+    Kubernetes Service (AKS). This repository is monitored by the AKS product team in order to engage with our community
+    and discuss questions, customer scenarios, or feature requests.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Perf-Benchmarks/visual.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AKS-Performance-and-Scale/blob/main/README.md
+  path: README.md
+  blob_sha: ee69888a9b3f2a196c605765714f2573a1cb138d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 41727
+    Python: 894
+- type: Git tree
+  status: captured
+  sha: 342135489e1e227d9c59e9c1add882726de8b0d2
+  truncated: false
+- type: source_file
+  path: Perf-Benchmarks/visual.py
+  blob_sha: a1fa9877f1a91c11abdd16ca7211a3585a847c3e
+  retrieved: true

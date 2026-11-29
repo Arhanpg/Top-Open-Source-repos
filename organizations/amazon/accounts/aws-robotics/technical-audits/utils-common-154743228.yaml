@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T14:45:00+00:00'
+evidence_fingerprint: 6adf83b30ad0d6787887cff33017f9a55ae7530ceee1b6b00f5f61e457bb740b
+repository_metadata:
+  company: Amazon
+  account: aws-robotics
+  full_name: aws-robotics/utils-common
+  repository_id: 154743228
+  url: https://github.com/aws-robotics/utils-common
+  description: ROS packages for facilitating the use of AWS cloud services.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-07T18:57:33Z'
+  stars: 8
+  readme_url: https://github.com/aws-robotics/utils-common/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f385c81d14087b895faea9e5d5a733cf35e8239c
+  manifest_paths:
+  - aws_common/CMakeLists.txt
+  - aws_common/awssdk/CMakeLists.txt
+  source_files_inspected:
+  - aws_common/src/fs_utils/wordexp_ros.cpp
+  - aws_common/src/sdk_utils/auth/service_credentials_provider.cpp
+  - aws_common/src/sdk_utils/aws_profile_provider.cpp
+  - aws_common/src/sdk_utils/client_configuration_provider.cpp
+  repository_tree:
+    status: captured
+    sha: 0501561d5f27be404b0d0d8febd7e4847fdb1e7f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the common library for all of AWS RoboMaker packages.
+  why_used: ROS packages for facilitating the use of AWS cloud services.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws_common/src/fs_utils/wordexp_ros.cpp,
+    aws_common/src/sdk_utils/auth/service_credentials_provider.cpp, aws_common/src/sdk_utils/aws_profile_provider.cpp,
+    aws_common/src/sdk_utils/client_configuration_provider.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-robotics/utils-common/blob/master/README.md
+  path: README.md
+  blob_sha: f385c81d14087b895faea9e5d5a733cf35e8239c
+  retrieved: true
+- type: manifest
+  path: aws_common/CMakeLists.txt
+  blob_sha: a32b0aca0f40c76854c1c7d07fbb526f1bdb0583
+  retrieved: true
+- type: manifest
+  path: aws_common/awssdk/CMakeLists.txt
+  blob_sha: 328de829e7d52277b8315b777d10015d48f18f6d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 106548
+    CMake: 10274
+    C: 874
+- type: Git tree
+  status: captured
+  sha: 0501561d5f27be404b0d0d8febd7e4847fdb1e7f
+  truncated: false
+- type: source_file
+  path: aws_common/src/fs_utils/wordexp_ros.cpp
+  blob_sha: 7b1c2b5956636c734e9eac2fe1ed41f8c4e6d210
+  retrieved: true
+- type: source_file
+  path: aws_common/src/sdk_utils/auth/service_credentials_provider.cpp
+  blob_sha: 04ecddac63898b9eff6c974076856bd568e02a46
+  retrieved: true
+- type: source_file
+  path: aws_common/src/sdk_utils/aws_profile_provider.cpp
+  blob_sha: 60cfbb9601097324ee8bd751c5dce5ed730824e5
+  retrieved: true
+- type: source_file
+  path: aws_common/src/sdk_utils/client_configuration_provider.cpp
+  blob_sha: c0cd19ef8a1c5a18c78b5b0f2dd1dac955a7f3d3
+  retrieved: true

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-aws-sagemaker-role-manager/blob/main/README.md)
 - README blob SHA: d458f9bf4d6ea87dd2ad90dc7c0486e512eed447
+- README bytes captured: 8468
+- README truncated at capture limit: False
 - Repository ID: 633534476
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:31:04+00:00
+- Captured: 2026-11-29T12:31:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> import { Stack } from 'aws-cdk-lib'; import { Activity } from '@cdklabs/cdk-aws-sagemaker-role-manager'; const stack = new Stack(app, 'CdkRoleManagerDemo'); const activity = Activity.manageJobs(stack, 'id1', { rolesToPass: [iam.Role.fromRoleName('Enter Name')], subnets: [ec2.Subnet.fromSubnetId('Enter Id')], securityGroups: [ec2.SecurityGroup.fromSecurityGroupId('Enter Id')], dataKeys: [kms.Key.fromKeyArn('Enter Key Arn')], volumeKeys: [kms.Key.fromKeyArn('Enter Key Arn')], }); activity.createRole(stack, 'role id', 'Enter Name'); import { Stack } from 'aws-cdk-lib'; import { Activity } from '@cdklabs/cdk-aws-sagemaker-role-manager'; const stack = new Stack(app, 'CdkRoleManagerDemo'); const activity = Activity.manageJobs(this, 'id1', { rolesToPass: [iam.Role.fromRoleName('Enter Name')], }); activity.createRole(this, 'role id', 'Enter Name', 'Enter Description'); import { Stack } from 'aws-cdk-lib'; import { Activity, Persona } from '@cdklabs/cdk-aws-sagemaker-role-manager'; const stack = new Stack(app,
+> See CONTRIBUTING for more
 
 ### README headings
 
@@ -40,6 +42,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Available ML Activities
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -67,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 1
 - Last updated: 2026-11-02T22:22:38Z
-- Last pushed: 2026-11-20T08:32:26Z
+- Last pushed: 2026-11-25T08:28:40Z
 - Topics: Not supplied
 
 ## Required manual review

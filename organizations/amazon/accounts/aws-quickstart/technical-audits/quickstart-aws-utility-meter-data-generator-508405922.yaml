@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T14:44:52+00:00'
+evidence_fingerprint: dfa8730467ed5b3dcdccd9ebadb89882682dbdb7ea28bc1da3c76be7b1283321
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-aws-utility-meter-data-generator
+  repository_id: 508405922
+  url: https://github.com/aws-quickstart/quickstart-aws-utility-meter-data-generator
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:48:20Z'
+  stars: 4
+  readme_url: https://github.com/aws-quickstart/quickstart-aws-utility-meter-data-generator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c78fcf190274f1aa4ba478953aca607fa6d83d34
+  manifest_paths:
+  - source/lambda/orchestrator_function/Dockerfile
+  - source/lambda/s3_copy_function/Dockerfile
+  - source/lambda/s3_copy_function/requirements.txt
+  - source/lambda/worker_function/Dockerfile
+  source_files_inspected:
+  - scripts/create-stack.sh
+  - scripts/delete-stack.sh
+  - scripts/lambda-package.sh
+  - scripts/s3-sync.sh
+  repository_tree:
+    status: captured
+    sha: 63eca46cae002414fe59936351689ae8b4286000
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cfnresponse
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/create-stack.sh,
+    scripts/delete-stack.sh, scripts/lambda-package.sh, scripts/s3-sync.sh'
+  setup_and_usage:
+  - 'Device Data Generator on AWS Cloud—Quick Start: For architectural details, step-by-step instructions, and customization
+    options, see the deployment guide.'
+  - 'Device Data Generator on AWS Cloud—Quick Start: To post feedback, submit feature ideas, or report bugs, use
+    the **Issues** section of this GitHub repo.'
+  - 'Device Data Generator on AWS Cloud—Quick Start: To submit code for this Quick Start, see the AWS Quick Start
+    Contributor''s Kit.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-aws-utility-meter-data-generator/blob/main/README.md
+  path: README.md
+  blob_sha: c78fcf190274f1aa4ba478953aca607fa6d83d34
+  retrieved: true
+- type: manifest
+  path: source/lambda/orchestrator_function/Dockerfile
+  blob_sha: 4dfb336e466089c658d5d760427a33663564e469
+  retrieved: true
+- type: manifest
+  path: source/lambda/s3_copy_function/Dockerfile
+  blob_sha: 8cd6f685333923401a72f5162248b99e9391c38f
+  retrieved: true
+- type: manifest
+  path: source/lambda/s3_copy_function/requirements.txt
+  blob_sha: 6f6a70560c00a28d830339581b9695b16d1d9069
+  retrieved: true
+- type: manifest
+  path: source/lambda/worker_function/Dockerfile
+  blob_sha: 4dfb336e466089c658d5d760427a33663564e469
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8528
+    Shell: 3237
+    Dockerfile: 746
+- type: Git tree
+  status: captured
+  sha: 63eca46cae002414fe59936351689ae8b4286000
+  truncated: false
+- type: source_file
+  path: scripts/create-stack.sh
+  blob_sha: 39bdae938b5bce50aa97a1a8d5c0c36fe230ad67
+  retrieved: true
+- type: source_file
+  path: scripts/delete-stack.sh
+  blob_sha: 0533f10b611948934c503025611d0e36eca3543d
+  retrieved: true
+- type: source_file
+  path: scripts/lambda-package.sh
+  blob_sha: 552fcfd8b046268c036d69e71ccc6f232a177da7
+  retrieved: true
+- type: source_file
+  path: scripts/s3-sync.sh
+  blob_sha: 85ddc5f939e19697f013a0aeaa8e2b576d4924cc
+  retrieved: true

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/triton-inference-server/fil_backend/blob/main/README.md)
 - README blob SHA: 08f692616bdfaa1cd8d7ffb20ab7fa8b7e8838f5
+- README bytes captured: 10026
+- README truncated at capture limit: False
 - Repository ID: 346460537
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:33:15+00:00
+- Captured: 2026-11-29T11:10:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> --> Triton is a machine learning inference server for easy and highly optimized deployment of models trained in almost any major framework. This backend specifically facilitates use of tree models in Triton (including models trained with XGBoost, **If you want to deploy a tree-based model for optimized real-time or batched inference in production, the FIL backend for Triton will allow you to do just that.** - Installation - [Introductory end-to-end example](https://nbviewer.org/github/triton-inference-server/fil_backend/blob/main/notebooks/categorical-fraud-detection/Fraud_Detection_Example.ipynb) - [FAQ notebook](https://nbviewer.org/github/triton-inference-server/fil_backend/blob/main/notebooks/faq/FAQs.ipynb) with code snippets for many common scenarios - Model Configuration - Explainability and Shapley value support - Scikit-Learn and cuML model support - Model support and
+> Installation [Introductory end-to-end example](https://nbviewer.org/github/triton-inference-server/fil_backend/blob/main/notebooks/categorical-fraud-detection/Fraud_Detection_Example.ipynb)
 
 ### README headings
 
@@ -58,6 +60,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributor Docs
 - Not sure where to start?
 - Quickstart: Deploying a tree model in 3 steps
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage Information
+
+> Installation [Introductory end-to-end example](https://nbviewer.org/github/triton-inference-server/fil_backend/blob/main/notebooks/categorical-fraud-detection/Fraud_Detection_Example.ipynb)
 
 ## GitHub language statistics
 
@@ -96,7 +106,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 94
 - Forks at capture: 44
 - Last updated: 2026-11-03T05:25:11Z
-- Last pushed: 2026-11-03T05:25:28Z
+- Last pushed: 2026-11-25T17:13:01Z
 - Topics: Not supplied
 
 ## Required manual review

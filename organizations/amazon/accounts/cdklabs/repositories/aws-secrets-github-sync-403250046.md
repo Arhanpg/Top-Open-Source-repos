@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/aws-secrets-github-sync/blob/main/README.md)
 - README blob SHA: ff4fab7033f55a3708dcfb25f8c612f5bedda67f
+- README bytes captured: 3811
+- README truncated at capture limit: False
 - Repository ID: 403250046
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:39:04+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:07:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This utility reads a secret from AWS Secrets Manager and stores the keys from this secret to GitHub repository secrets. It is useful to maintain a set of keys across multiple repositories, handle rotation, etc. This tool is published as an npm module, so it can be either installed locally or globally via: npm i -g aws-secrets-github-sync Or any other npm package manager such as yarn, pnpm, etc. * GitHub CLI, logged into your account. * AWS credentials configured in your environment Use the AWS CLI or AWS Console to create a secret in AWS Secrets Manager that includes keys
+> This tool is published GitHub CLI, logged into See Security Issue Notification
 
 ### README headings
 
@@ -39,6 +42,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Install
+
+> This tool is published
+
+### Technology and requirements: Prerequisites
+
+> GitHub CLI, logged into
+
+### Limitations and security: Security
+
+> See Security Issue Notification
 
 ## GitHub language statistics
 
@@ -67,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 25
 - Forks at capture: 0
 - Last updated: 2026-11-02T22:21:39Z
-- Last pushed: 2026-11-23T00:21:35Z
+- Last pushed: 2026-11-23T22:20:20Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/agent-plugins/blob/main/README.md)
 - README blob SHA: 4bfea44ffdd3cbce5ebbc68ba89b48dd426c4aa6
+- README bytes captured: 21268
+- README truncated at capture limit: False
 - Repository ID: 1150865300
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:02:30+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:06:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> _Read this in other languages: 日本語_ Agent Plugins for AWS equip AI coding agents with the skills to help you architect, deploy, and operate on AWS. Agent plugins are currently supported by Claude Code, Codex, and Cursor. AI coding agents are increasingly used in software development, helping developers write, review, and deploy code more efficiently. Agent skills and the broader agent plugin packaging model are emerging as best practices for steering coding agents toward reliable outcomes without bloating model context. Instead of repeatedly pasting long AWS guidance into prompts, developers can now encode that guidance as reusable, versioned capabilities that
+> /plugin install amazon-location-service@agent-plugins-for-aws or Claude Code >=2.1.29 or
 
 ### README headings
 
@@ -59,14 +62,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - databases-on-aws
 - Agent Skill Triggers
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Install a plugin
+
+> /plugin install amazon-location-service@agent-plugins-for-aws or
+
+### Technology and requirements: Requirements
+
+> Claude Code >=2.1.29 or
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 834,292 |
-| Shell | 432,464 |
+| Python | 837,077 |
+| Shell | 432,876 |
 | JavaScript | 15,757 |
 
 ## Build and dependency manifest paths
@@ -84,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 948
-- Forks at capture: 174
-- Last updated: 2026-11-20T18:24:29Z
-- Last pushed: 2026-11-20T21:42:15Z
+- Stars at capture: 953
+- Forks at capture: 176
+- Last updated: 2026-11-29T00:35:32Z
+- Last pushed: 2026-11-26T00:22:30Z
 - Topics: agent-plugins, agent-skills, agents, aws, coding-agent-skills, coding-agents
 
 ## Required manual review

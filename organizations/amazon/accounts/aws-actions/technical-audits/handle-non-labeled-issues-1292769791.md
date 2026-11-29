@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:44:05+00:00
+- Generated: 2026-11-29T15:06:20+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @actions/core, @actions/github, @biomejs/biome, @types/node, @vitest/coverage-v8, esbuild, generate-license-file, markdownlint-cli, typescript, vitest
 - Build/package tools: npm-compatible manifest
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/main.ts
 - Git tree state: captured
-- Evidence fingerprint: 8d03c432f16abcc1e422bf417fa695ea500f6e872028954f6b5129e9a5dacd5d
+- Evidence fingerprint: cdad3d0ed1fe34e22a0e26972d886aa82aec351179abf81dfa24be0cecd1c665
 
 ## Unverified / unknown
 

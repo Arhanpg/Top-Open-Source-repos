@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T15:07:16+00:00'
+evidence_fingerprint: 67b961a5f7177009e128f3393cc1f6dbda7b0ca65471d45ef216ce336385321d
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/DAT301-reinvent-2024
+  repository_id: 871770945
+  url: https://github.com/aws-samples/DAT301-reinvent-2024
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-10T19:28:44Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/DAT301-reinvent-2024/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c972281bab54552b79b8174eaa967cd4f4b305eb
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - Home.py
+  - lambda/index.py
+  - pages/1_Product_Insights.py
+  - pages/2_Product_Recommendations.py
+  repository_tree:
+    status: captured
+    sha: 351eaefb3fd685396a3c0d11c81eeb55120358d7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to DAT301! The integration of embeddings generated from LLMs for Amazon Aurora PostgreSQL-Compatible
+    Edition and Amazon RDS for PostgreSQL presents a powerful and efficient solution for optimizing the product
+    catalog similarity search experience. By using foundation models and vector embeddings, businesses can enhance
+    the accuracy and speed of similarity searches by using Retrieval Augmented Generation (RAG), which ultimately
+    leads to improved user satisfaction and a more personalized experience.
+  why_used: Welcome to DAT301! The integration of embeddings generated from LLMs for Amazon Aurora PostgreSQL-Compatible
+    Edition and Amazon RDS for PostgreSQL presents a powerful and efficient solution for optimizing the product
+    catalog similarity search experience. By using foundation models and vector embeddings, businesses can enhance
+    the accuracy and speed of similarity searches by using Retrieval Augmented Generation (RAG), which ultimately
+    leads to improved user satisfaction and a more personalized experience.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - numpy
+    - pandas
+    - plotly
+    - psycopg
+    - python-dotenv
+    - streamlit
+    - streamlit_pdf_viewer
+    - uuid
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Home.py, lambda/index.py,
+    pages/1_Product_Insights.py, pages/2_Product_Recommendations.py'
+  setup_and_usage:
+  - 'Getting Started: Please follow the lab guide used for the workshop to get started.'
+  limitations:
+  - 'Security Considerations: This workshop environment is designed for learning and should not be used for production
+    workloads. Consider the following security notes:'
+  - 'Security Considerations: - Sample data is used and contains no sensitive information'
+  - 'Security Considerations: - IAM roles are created with workshop-specific permissions'
+  - 'Security Considerations: - All resources should be deleted after workshop completion'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/DAT301-reinvent-2024/blob/main/README.md
+  path: README.md
+  blob_sha: c972281bab54552b79b8174eaa967cd4f4b305eb
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2771858da0d579cfa166878fb256d189c981f53f
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 351eaefb3fd685396a3c0d11c81eeb55120358d7
+  truncated: false
+- type: source_file
+  path: Home.py
+  blob_sha: 187404fb2975f6ed35f47a5ddb1978410da6f3fd
+  retrieved: true
+- type: source_file
+  path: lambda/index.py
+  blob_sha: b0c2cd17da58304d6b01f0fba4af6fe4c88dacb6
+  retrieved: true
+- type: source_file
+  path: pages/1_Product_Insights.py
+  blob_sha: f320cc4bd3c03d969adf89634cd77b9734f39843
+  retrieved: true
+- type: source_file
+  path: pages/2_Product_Recommendations.py
+  blob_sha: 0359f85e2646d0b30d5f5e76d1df0ca5ff0a0b21
+  retrieved: true

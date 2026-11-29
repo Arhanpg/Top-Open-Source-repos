@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:31:13+00:00
+- Generated: 2026-11-29T14:53:32+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Shell, Rust, Makefile, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: grub, kernel-6_1, kernel-6_12, kernel-6_18, kernel-6_18-microvm, kernel-6_18-shared-configs, kernel-next, kmod-6_1-efa, kmod-6_1-nvidia-r580, kmod-6_1-nvidia-r595, kmod-6_12-efa, kmod-6_12-nvidia-r580, kmod-6_12-nvidia-r595, kmod-6_18-efa, kmod-6_18-nvidia-r580, kmod-6_18-nvidia-r595, kmod-next-efa, kmod-next-nvidia-r620, libkcapi, linux-firmware, microcode, nvidia-migmanager, nvlsm, shim
 - Build/package tools: Cargo manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cargo.toml, Makefile, sources/Cargo.toml, kits/bottlerocket-kernel-kit/Cargo.toml, packages/grub/Cargo.toml, packages/kernel-6.1/Cargo.toml
 - Sampled source files: sources/generate-readme/src/lib.rs, sources/nvidia-migmanager/src/main.rs, sources/nvidia-migmanager/src/mig_profile.rs, kits/build.rs
 - Git tree state: captured
-- Evidence fingerprint: 427c6efb906a1e765118da1b278bcb29fa030acbf11315228a08b1629d8aa6b6
+- Evidence fingerprint: 7ee83b1460681059f5adbe3953722ef263a18e0b7aa04ef9c7435f51a02e055d
 
 ## Unverified / unknown
 

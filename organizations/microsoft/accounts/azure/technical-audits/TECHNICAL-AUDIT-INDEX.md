@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-11-29T09:47:22+00:00
+Updated: 2026-11-29T15:09:36+00:00
 
 ## Status counts
 
-- evidence_only: 35
+- evidence_only: 39
 
 ## Repository dossiers
 
@@ -43,5 +43,9 @@ Updated: 2026-11-29T09:47:22+00:00
 | aks-edge-labs-592751472 | evidence_only | [aks-edge-labs-592751472.md](aks-edge-labs-592751472.md) | [aks-edge-labs-592751472.yaml](aks-edge-labs-592751472.yaml) |
 | aks-health-signal-1145547918 | evidence_only | [aks-health-signal-1145547918.md](aks-health-signal-1145547918.md) | [aks-health-signal-1145547918.yaml](aks-health-signal-1145547918.yaml) |
 | aks-landing-zone-accelerator-443453235 | evidence_only | [aks-landing-zone-accelerator-443453235.md](aks-landing-zone-accelerator-443453235.md) | [aks-landing-zone-accelerator-443453235.yaml](aks-landing-zone-accelerator-443453235.yaml) |
+| aks-performance-and-scale-713579815 | evidence_only | [aks-performance-and-scale-713579815.md](aks-performance-and-scale-713579815.md) | [aks-performance-and-scale-713579815.yaml](aks-performance-and-scale-713579815.yaml) |
+| aks-skills-1174006622 | evidence_only | [aks-skills-1174006622.md](aks-skills-1174006622.md) | [aks-skills-1174006622.yaml](aks-skills-1174006622.yaml) |
+| aksflexnode-1082760360 | evidence_only | [aksflexnode-1082760360.md](aksflexnode-1082760360.md) | [aksflexnode-1082760360.yaml](aksflexnode-1082760360.yaml) |
+| aksinvestigator-1322338696 | evidence_only | [aksinvestigator-1322338696.md](aksinvestigator-1322338696.md) | [aksinvestigator-1322338696.yaml](aksinvestigator-1322338696.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

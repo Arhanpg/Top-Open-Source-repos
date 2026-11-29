@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:24:08+00:00'
-evidence_fingerprint: b97848fb3c14c3482440040956eb0a349de32d7ad3a715e10c4360ad3bdb2079
+generated_at: '2026-11-29T14:46:29+00:00'
+evidence_fingerprint: 5b2c7814edfd53ecca6faaa2ee14f7651b848e7995e83c3289b2d314024d8c6a
 repository_metadata:
   company: Amazon
   account: model-checking
@@ -41,7 +41,12 @@ analysis:
   why_used: A model checker for Rust programs.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Rust
+    - Shell
+    - Python
+    - C
+    - C++
     frameworks_and_libraries: []
     dependencies:
     - anyhow
@@ -137,7 +142,12 @@ evidence_sources:
   blob_sha: 584156e5eee45789cc2885e984c4b6c638182438
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Rust: 5678715
+    Shell: 210979
+    Python: 170468
+    C: 8325
+    C++: 1434
 - type: Git tree
   status: captured
   sha: 3ae54fa78d0e7ab1fbaec728ced37cbd59127834

@@ -6,8 +6,8 @@
 - Repository: [siemens/libsecutils](https://github.com/siemens/libsecutils)
 - Default branch: master
 - README: [Open upstream README](https://github.com/siemens/libsecutils/blob/master/README.md)
-- README blob SHA: 5e38dcdd33a641e883d58eb81adfef275f3105d0
-- README bytes captured: 9205
+- README blob SHA: 7a09b423f9f7cedc3e18f4cd0bad5011816c09a2
+- README bytes captured: 9411
 - README truncated at capture limit: False
 - Repository ID: 396832797
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:12:53+00:00
+- Captured: 2026-11-29T12:42:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,9 +70,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 515,967 |
-| CMake | 30,448 |
-| Makefile | 18,267 |
+| C | 516,936 |
+| CMake | 30,847 |
+| Makefile | 18,563 |
 
 ## Build and dependency manifest paths
 
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 7
 - Last updated: 2026-09-18T09:08:52Z
-- Last pushed: 2026-11-20T19:21:29Z
+- Last pushed: 2026-11-27T09:18:21Z
 - Topics: openssl, pkcs12, tls
 
 ## Required manual review

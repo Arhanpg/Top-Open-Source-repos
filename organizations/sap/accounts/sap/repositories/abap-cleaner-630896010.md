@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/abap-cleaner/blob/main/README.md)
 - README blob SHA: a47f8a0d14d486d947f623456e4c4e37f38550fb
+- README bytes captured: 13176
+- README truncated at capture limit: False
 - Repository ID: 630896010
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:26:02+00:00
+- Captured: 2026-11-29T10:59:56+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> While there is no lack of guidelines and rules on what clean ABAP code should look like... - the Clean ABAP Styleguide, - the Clean Code Checks, as implemented in the Code Pal for ABAP project, - team-specific programming guidelines etc. ... these guidelines leave the work of *writing* clean code (or *cleaning* existing code) entirely to you. The ABAP cleaner tool does a lot of this work *for you* by **automating** as many of these rules as possible, while giving you full control over which rules are used and how. With ABAP cleaner, you can clean any amount of
+> In ABAP development tools
 
 ### README headings
 
@@ -48,6 +50,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Upcoming Changes
 - Detailed Documentation
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Limitations and Known Issues
+
+> In ABAP development tools
 
 ## GitHub language statistics
 
@@ -77,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 695
-- Forks at capture: 80
-- Last updated: 2026-11-22T20:34:24Z
-- Last pushed: 2026-11-22T12:44:33Z
+- Stars at capture: 699
+- Forks at capture: 81
+- Last updated: 2026-11-25T12:29:05Z
+- Last pushed: 2026-11-24T11:58:17Z
 - Topics: abap, adt, clean-code, formatter, pretty-printer
 
 ## Required manual review

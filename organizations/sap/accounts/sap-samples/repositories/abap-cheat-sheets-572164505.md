@@ -6,7 +6,9 @@
 - Repository: [SAP-samples/abap-cheat-sheets](https://github.com/SAP-samples/abap-cheat-sheets)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/README.md)
-- README blob SHA: 6e89129882177b9067bde6352267a06a0df7788e
+- README blob SHA: 00c28bdf60492555c20d12db0eb5607bad3efd06
+- README bytes captured: 39826
+- README truncated at capture limit: False
 - Repository ID: 572164505
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:38:21+00:00
+- Captured: 2026-11-29T10:50:15+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Explore ABAP syntax in a nutshell & executable examples · · ABAP cheat sheets[^1] ... - provide a **collection of information on selected ABAP topics** in a nutshell for your reference. - focus on **ABAP syntax** in the restricted ABAP language version ABAP for Cloud Development. - include **code snippets**. - are supported by easy-to-consume **demonstration examples** that you can import into your system using abapGit to run and check out ABAP syntax in action in simple contexts: 1. **ABAP syntax info**: Get info in a nutshell on ABAP syntax and concepts related to various ABAP topics in the ABAP
+> Explore ABAP syntax in The main focus of Regarding possible code check
 
 ### README headings
 
@@ -37,6 +39,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - ⚠️ Disclaimer
 - 📟 Support
 - 📜 License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Explore ABAP syntax in
+
+### Getting started and usage: 🎬 Getting Started with the Examples
+
+> The main focus of
+
+### Limitations and security: ⚡ Known Issues
+
+> Regarding possible code check
 
 ## GitHub language statistics
 
@@ -63,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1855
-- Forks at capture: 495
-- Last updated: 2026-11-22T20:33:55Z
-- Last pushed: 2026-11-23T12:48:17Z
+- Stars at capture: 1862
+- Forks at capture: 497
+- Last updated: 2026-11-28T17:56:18Z
+- Last pushed: 2026-11-26T14:27:36Z
 - Topics: abap, abap-cds, abap-cloud, abap-development, abap-environment, abap-oo, cheat-sheets, f1, rap, sample, sample-code
 
 ## Required manual review

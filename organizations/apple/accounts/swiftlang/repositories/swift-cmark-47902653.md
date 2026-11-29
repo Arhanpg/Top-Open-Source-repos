@@ -7,6 +7,8 @@
 - Default branch: gfm
 - README: [Open upstream README](https://github.com/swiftlang/swift-cmark/blob/gfm/README.md)
 - README blob SHA: 374b1058647f7aa058357578618f7264bc904d89
+- README bytes captured: 7616
+- README truncated at capture limit: False
 - Repository ID: 47902653
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,15 +23,23 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:40:58+00:00
+- Captured: 2026-11-29T11:44:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> cmark-gfm ========= `cmark-gfm` is an extended version of the C reference implementation of repository adds GitHub Flavored Markdown extensions to Changes upstream in `cmark` will be pulled into this `cmark-gfm` project repository as the upstream project evolves. The original `cmark` repository can be found here: The rest of the README is preserved as-is from the upstream source. Note that the library and binaries produced by this fork are suffixed with `-gfm` in order to distinguish them from the upstream. The original `cmark` code is released under a BSD2 license. This same license applies to the Swift code included in this
+> cmark-gfm ========= cmark-gfm is
 
 ### README headings
 
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> cmark-gfm ========= cmark-gfm is
 
 ## GitHub language statistics
 
@@ -72,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: True
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 332
-- Forks at capture: 150
-- Last updated: 2026-11-07T02:19:07Z
-- Last pushed: 2026-11-21T09:56:58Z
+- Stars at capture: 333
+- Forks at capture: 151
+- Last updated: 2026-11-27T16:57:43Z
+- Last pushed: 2026-11-27T14:01:27Z
 - Topics: Not supplied
 
 ## Required manual review

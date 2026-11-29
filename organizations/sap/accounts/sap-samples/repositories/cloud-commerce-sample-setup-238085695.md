@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:46:21+00:00
+- Captured: 2026-11-29T12:04:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 109
 - Forks at capture: 200
 - Last updated: 2026-11-04T09:27:37Z
-- Last pushed: 2026-11-06T15:24:33Z
+- Last pushed: 2026-11-26T13:26:55Z
 - Topics: sample, sample-code, sap-commerce-cloud
 
 ## Required manual review

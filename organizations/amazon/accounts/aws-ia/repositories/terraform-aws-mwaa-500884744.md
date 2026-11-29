@@ -6,8 +6,8 @@
 - Repository: [aws-ia/terraform-aws-mwaa](https://github.com/aws-ia/terraform-aws-mwaa)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-ia/terraform-aws-mwaa/blob/main/README.md)
-- README blob SHA: 7914b4a43c2d10a5c6a6f00e962a6e527ef5801a
-- README bytes captured: 16078
+- README blob SHA: 7a6e0c9bc0670158da888fd4b648732cbfd4f986
+- README bytes captured: 16558
 - README truncated at capture limit: False
 - Repository ID: 500884744
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:41:05+00:00
+- Captured: 2026-11-29T11:15:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 24,245 |
+| HCL | 25,013 |
 | Go | 422 |
 
 ## Build and dependency manifest paths
@@ -80,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 58
-- Forks at capture: 77
+- Forks at capture: 78
 - Last updated: 2026-10-21T14:31:33Z
-- Last pushed: 2026-07-23T19:23:01Z
+- Last pushed: 2026-11-25T17:18:48Z
 - Topics: airflow, apache-airflow, aws, aws-mwaa
 
 ## Required manual review

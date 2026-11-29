@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/UI5/webcomponents/blob/main/README.md)
 - README blob SHA: 5489aced0cdca30126bbab7269c47fd3acccbeab
+- README bytes captured: 12893
+- README truncated at capture limit: False
 - Repository ID: 167405382
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:42:07+00:00
+- Captured: 2026-11-29T12:13:42+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> - A rich set of **enterprise-grade reusable UI elements** driven by a **lightweight framework** (~20K gzipped for the framework part). - Suitable for building anything from **static web sites** to **complex web applications**. - Usable with any current or future **web development framework** (React, Angular, Vue, etc.). - Implement the SAP Fiori design and follow the SAP Fiori Design Guidelines for a consistent UX. - Created and maintained by SAP as part of the UI5 product family. - **Future-proof**: being *web standards*, they are compatible with any version of any web development framework. - **Encapsulated**: the HTML/CSS in the *shadow
+> A rich set of Node.js (**version 21 or None as of 1.24.0
 
 ### README headings
 
@@ -59,16 +61,32 @@ This is repository-owner metadata, not an independently verified technical summa
 - Support
 - Contribute
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Architecture and design: What are [UI5 Web Components](https://ui5.github.io/webcomponents)?
+
+> A rich set of
+
+### Technology and requirements: Requirements
+
+> Node.js (**version 21 or
+
+### Limitations and security: Limitations
+
+> None as of 1.24.0
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 8,825,664 |
-| HTML | 3,650,480 |
-| JavaScript | 1,333,450 |
-| CSS | 1,244,495 |
+| TypeScript | 8,884,133 |
+| HTML | 3,662,751 |
+| JavaScript | 1,333,843 |
+| CSS | 1,250,061 |
 | MDX | 55,860 |
 | Handlebars | 699 |
 | Shell | 597 |
@@ -93,10 +111,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1794
-- Forks at capture: 292
-- Last updated: 2026-11-23T07:31:01Z
-- Last pushed: 2026-11-23T18:34:45Z
+- Stars at capture: 1797
+- Forks at capture: 289
+- Last updated: 2026-11-28T01:09:13Z
+- Last pushed: 2026-11-29T08:11:06Z
 - Topics: open-source, ui5, ui5-webcomponents, web-component, webcomponent
 
 ## Required manual review

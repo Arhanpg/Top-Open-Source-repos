@@ -6,7 +6,9 @@
 - Repository: [SAP/aas-mcp-server](https://github.com/SAP/aas-mcp-server)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/aas-mcp-server/blob/main/README.md)
-- README blob SHA: a5f1645d21cbf958e4b3daf32d232a9b99a2492c
+- README blob SHA: 7019a9976e6e14c05efd11d0bdf71acfdb79bf5c
+- README bytes captured: 32540
+- README truncated at capture limit: False
 - Repository ID: 1237483517
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:25:57+00:00
+- Captured: 2026-11-29T10:49:40+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> An AAS MCP adapter that exposes configured Asset Administration Shell APIs as Model Context Protocol tools, enabling LLM agents to interact with any AAS-compliant backend. 1. **AAS OpenAPI Specifications** - the IDTA Part 2 API specs from the git tags of admin-shell-io/aas-specs-api, bundled into one file per API (needs git, perl and Node.js for `npx`) 2. **AAS Backend Server** - SAP BNAC AAS Server, Eclipse BaSyx, FA³ST Service, etc. 3. **Python 3.12+** OR **Docker** 1. **Get AAS Specifications**: TAG=v3.2.0 SPEC=AssetAdministrationShellRepositoryServiceSpecification/V3.2_SSP-001.yaml git clone -q --depth 1 --branch "$TAG" \ https://github.com/admin-shell-io/aas-specs-api "aas-specs-api-$TAG" find "aas-specs-api-$TAG" -name '*.yaml' -exec perl -pi -e \ 's#https://api\.swaggerhub\.com/domains/Plattform_i40/(Part1-MetaModel-Schemas|Part2-API-Schemas)/V[0-9.]+#../$1/openapi.yaml#g'
+> An AAS MCP adapter pip install -e . The server acts as 1. **AAS OpenAPI Specifications** **Read-only by default** -
 
 ### README headings
 
@@ -54,11 +56,35 @@ This is repository-owner metadata, not an independently verified technical summa
 - How it works
 - Audit Logging
 - OpenTelemetry Tracing
+- Log correlation
+- OpenTelemetry Metrics
 - Supported Components
 - Testing
 - Unit tests only
-- With integration tests (requires backend on port 8081)
-- Support, Feedback, Contributing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About this project
+
+> An AAS MCP adapter
+
+### Getting started and usage: Or install locally
+
+> pip install -e .
+
+### Architecture and design: How it works
+
+> The server acts as
+
+### Technology and requirements: Prerequisites
+
+> 1. **AAS OpenAPI Specifications**
+
+### Limitations and security: Security / Disclosure
+
+> **Read-only by default** -
 
 ## GitHub language statistics
 
@@ -66,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 497,509 |
+| Python | 556,670 |
 | Shell | 19,599 |
 | Dockerfile | 1,704 |
 
@@ -89,7 +115,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 7
 - Last updated: 2026-11-11T09:14:17Z
-- Last pushed: 2026-11-23T07:46:11Z
+- Last pushed: 2026-11-28T00:41:21Z
 - Topics: aas, ai-agent, asset-administration-shell, digital-twin, idta, industry-4-0, llm, mcp, model-context-protocol, openapi, python, sap-bnac
 
 ## Required manual review

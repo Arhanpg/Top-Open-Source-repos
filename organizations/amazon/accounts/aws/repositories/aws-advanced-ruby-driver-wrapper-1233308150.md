@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T08:35:51+00:00
+- Captured: 2026-11-29T13:13:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Ruby | 3,040,428 |
+| Ruby | 3,056,088 |
 | Java | 297,599 |
 | PLpgSQL | 2,167 |
 
@@ -103,8 +103,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 27
 - Forks at capture: 1
-- Last updated: 2026-11-16T11:05:01Z
-- Last pushed: 2026-11-23T10:21:29Z
+- Last updated: 2026-11-26T16:51:35Z
+- Last pushed: 2026-11-27T21:58:30Z
 - Topics: Not supplied
 
 ## Required manual review

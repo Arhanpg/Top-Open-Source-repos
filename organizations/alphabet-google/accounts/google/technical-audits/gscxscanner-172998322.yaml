@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T14:43:00+00:00'
+evidence_fingerprint: 35c3d3783dcddb43d40b465b3fc691e548f09115f049d562ef40e9e1ce66e6da
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/GSCXScanner
+  repository_id: 172998322
+  url: https://github.com/google/GSCXScanner
+  description: iOS Accessibility Scanner
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-10T17:10:02Z'
+  stars: 139
+  readme_url: https://github.com/google/GSCXScanner/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f2c891dea4314d826c53563d1d83ddd7c2c3ecc0
+  manifest_paths: []
+  source_files_inspected:
+  - Sources/GSCXActivitySourceMonitoring.h
+  - Sources/GSCXAdjustableAccessibilityElement.h
+  - Sources/GSCXAdjustableAccessibilityElement.m
+  - Sources/GSCXAnalytics.h
+  repository_tree:
+    status: captured
+    sha: bfed5632b1e546c18e87e1ea03730586d08aded8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Google Scanner for A11y abbreviated GSCX is a developer assistant, as an objective-C library it sits
+    in an iOS app's process scanning it for issues to catch them before the developer even writes a test for them.
+    The scanner comes built-in with checks for catching accessibility issues and supports an extensible plugin framework
+    for adding your own checks.
+  why_used: iOS Accessibility Scanner
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Sources/GSCXActivitySourceMonitoring.h,
+    Sources/GSCXAdjustableAccessibilityElement.h, Sources/GSCXAdjustableAccessibilityElement.m, Sources/GSCXAnalytics.h'
+  setup_and_usage:
+  - 'Getting Started: To install the scanner into your app create a copy of your app target and'
+  - 'Getting Started: add GSCXScanner library as a dependency to it.'
+  - 'Getting Started: Launch this new app target and your will notice a "Perform Scan" button overlaid'
+  - 'Getting Started: on top of the app. Tap it and Scanner will scan you app and tell you if any'
+  - 'Getting Started: **WARNING** You must not add this dependency directly to you app target but'
+  - 'Getting Started: only to a copy of it so as to ensure you never ship your app with accessibility'
+  - 'Getting Started: scanner installed on it.'
+  - 'Getting Started: One additional step needed will be to provide GTXiLib'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/GSCXScanner/blob/master/README.md
+  path: README.md
+  blob_sha: f2c891dea4314d826c53563d1d83ddd7c2c3ecc0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 871449
+    Ruby: 687
+- type: Git tree
+  status: captured
+  sha: bfed5632b1e546c18e87e1ea03730586d08aded8
+  truncated: false
+- type: source_file
+  path: Sources/GSCXActivitySourceMonitoring.h
+  blob_sha: 34be5f04ab5bb44af16a8005a0f4a0282b987ce5
+  retrieved: true
+- type: source_file
+  path: Sources/GSCXAdjustableAccessibilityElement.h
+  blob_sha: f7030361fd06389a10358a76d825e35adf54bbcd
+  retrieved: true
+- type: source_file
+  path: Sources/GSCXAdjustableAccessibilityElement.m
+  blob_sha: 5eda9627abd55818a7735c4174114d21c26613b5
+  retrieved: true
+- type: source_file
+  path: Sources/GSCXAnalytics.h
+  blob_sha: 54a9807b0b19b774703fa7eab990ace775c6c5e3
+  retrieved: true

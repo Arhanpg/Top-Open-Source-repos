@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-enterprise-iac/blob/main/README.md)
 - README blob SHA: 45002ac69ddd9381a6ebe2d2c12d5f88c3da9dbe
+- README bytes captured: 145640
+- README truncated at capture limit: False
 - Repository ID: 522550800
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:39:06+00:00
+- Captured: 2026-11-29T13:26:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. SPDX-License-Identifier: Apache-2.0 --> Utilities for using CDK within enterprise constraints. Typescript npm install @cdklabs/cdk-enterprise-iac Python pip install cdklabs.cdk-enterprise-iac Within large enterprises, builders can come up against enterprise imposed constraints when deploying on AWS. This could be simple things such as "All IAM roles must have a specific Permissions Boundary attached". This could also be more restrictive such as strict separation of duties, only allowing certain teams the ability to deploy specific AWS resources (e.g. Networking team can deploy VPCs, Subnets, and route tables. Security team can deploy IAM resources. Developers can
+> Copyright Amazon.com, Inc. or Typescript npm install @cdklabs/cdk-enterprise-iac
 
 ### README headings
 
@@ -60,6 +62,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - `scope`<sup>Required</sup> <a name="scope" id="@cdklabs/cdk-enterprise-iac.EcsIsoServiceAutoscaler.Initializer.parameter.scope"></a>
 - `id`<sup>Required</sup> <a name="id" id="@cdklabs/cdk-enterprise-iac.EcsIsoServiceAutoscaler.Initializer.parameter.id"></a>
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Copyright Amazon.com, Inc. or
+
+### Getting started and usage: Install
+
+> Typescript npm install @cdklabs/cdk-enterprise-iac
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -90,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 37
 - Forks at capture: 8
 - Last updated: 2026-09-17T14:22:59Z
-- Last pushed: 2026-11-23T18:12:40Z
+- Last pushed: 2026-11-25T07:59:25Z
 - Topics: Not supplied
 
 ## Required manual review

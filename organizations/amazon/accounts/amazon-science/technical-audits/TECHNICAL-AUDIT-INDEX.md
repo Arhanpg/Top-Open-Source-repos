@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-11-29T09:47:24+00:00
+Updated: 2026-11-29T15:09:34+00:00
 
 ## Status counts
 
-- evidence_only: 41
+- evidence_only: 44
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -52,4 +52,7 @@ Updated: 2026-11-29T09:47:24+00:00
 | et-former-953796914 | evidence_only | [et-former-953796914.md](et-former-953796914.md) | [et-former-953796914.yaml](et-former-953796914.yaml) |
 | evoaudit-1430364626 | evidence_only | [evoaudit-1430364626.md](evoaudit-1430364626.md) | [evoaudit-1430364626.yaml](evoaudit-1430364626.yaml) |
 | evomas-1243902430 | evidence_only | [evomas-1243902430.md](evomas-1243902430.md) | [evomas-1243902430.yaml](evomas-1243902430.yaml) |
+| exts-1372194961 | evidence_only | [exts-1372194961.md](exts-1372194961.md) | [exts-1372194961.yaml](exts-1372194961.yaml) |
+| flirt-865637800 | evidence_only | [flirt-865637800.md](flirt-865637800.md) | [flirt-865637800.yaml](flirt-865637800.yaml) |
+| fqgan-908138901 | evidence_only | [fqgan-908138901.md](fqgan-908138901.md) | [fqgan-908138901.yaml](fqgan-908138901.yaml) |
 | github-291827029 | insufficient_evidence | [github-291827029.md](github-291827029.md) | [github-291827029.yaml](github-291827029.yaml) |

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/agent-assist-integrations/blob/main/README.md)
 - README blob SHA: f2b3661f499c8f47c4ec178d6f068eddaa086d40
+- README bytes captured: 23626
+- README truncated at capture limit: False
 - Repository ID: 575506522
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:44:23+00:00
+- Captured: 2026-11-29T12:26:54+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Agent Assist modules are a set of pre-built, customizable UI components that can be embedded in any web application to surface Google Agent Assist suggestions. These are made available as a set of JavaScript Web Components and services hosted on Google's GStatic domain. In addition to the components themselves, a set of reference implementations will also be provided that will demonstrate how the modules can be integrated into select agent desktop platforms. This product is covered by the Pre-GA Offerings Terms of the Google Cloud Terms of Service. Pre-GA products might have limited support, and changes to pre-GA products
+> The Agent Assist modules See API documentation. /** The second approach for
 
 ### README headings
 
@@ -60,22 +62,38 @@ This is repository-owner metadata, not an independently verified technical summa
 - <b>ConversationInitializationRequestedPayload</b>
 - <b>ConversationInitializedPayload</b>
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> The Agent Assist modules
+
+### Features and capabilities: <b>SuggestionFeatureType</b>
+
+> See API documentation. /**
+
+### Architecture and design: Individual components
+
+> The second approach for
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 359,654 |
+| Python | 364,154 |
+| TypeScript | 360,436 |
 | JavaScript | 350,312 |
-| Python | 292,492 |
-| Shell | 52,598 |
+| Shell | 53,338 |
 | HTML | 29,319 |
 | HCL | 25,922 |
 | EJS | 19,141 |
 | CSS | 13,239 |
 | Dockerfile | 11,883 |
-| Makefile | 9,490 |
+| Makefile | 9,529 |
 
 ## Build and dependency manifest paths
 
@@ -99,8 +117,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 23
 - Forks at capture: 30
-- Last updated: 2026-11-04T17:18:57Z
-- Last pushed: 2026-11-20T18:03:05Z
+- Last updated: 2026-11-25T00:44:09Z
+- Last pushed: 2026-11-26T00:59:45Z
 - Topics: Not supplied
 
 ## Required manual review

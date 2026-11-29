@@ -6,8 +6,8 @@
 - Repository: [awslabs/automated-security-helper](https://github.com/awslabs/automated-security-helper)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/automated-security-helper/blob/main/README.md)
-- README blob SHA: edc15df0ac2a9bcd365ed798178dd3d1137a1fb7
-- README bytes captured: 16345
+- README blob SHA: 9e71ef276f4d73845784b6fd9f16f32470ab6b9a
+- README bytes captured: 16468
 - README truncated at capture limit: False
 - Repository ID: 497513024
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T23:33:04+00:00
+- Captured: 2026-11-29T13:10:18+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Use Python 3.10 to Automated Security Helper, the
+> Use Python 3.11 to Automated Security Helper, the
 
 ### README headings
 
@@ -50,7 +50,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Quick start
 
-> Use Python 3.10 to
+> Use Python 3.11 to
 
 ### Limitations and security: Automated Security Helper (ASH)
 
@@ -62,16 +62,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 65,736,730 |
-| TypeScript | 882,192 |
+| Python | 70,833,196 |
+| TypeScript | 882,157 |
 | HTML | 606,272 |
-| Shell | 277,356 |
-| HCL | 221,740 |
-| PowerShell | 139,209 |
-| Dockerfile | 58,392 |
+| Shell | 269,963 |
+| HCL | 222,204 |
+| PowerShell | 151,875 |
+| Dockerfile | 61,085 |
 | Ruby | 46,472 |
 | Jupyter Notebook | 27,242 |
-| Nix | 24,227 |
+| Nix | 24,693 |
 | CSS | 14,545 |
 | JavaScript | 11,741 |
 | Jinja | 4,317 |
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 716
-- Forks at capture: 98
-- Last updated: 2026-11-23T10:30:57Z
-- Last pushed: 2026-11-23T19:22:09Z
+- Stars at capture: 719
+- Forks at capture: 101
+- Last updated: 2026-11-28T06:20:32Z
+- Last pushed: 2026-11-28T14:39:38Z
 - Topics: aws, awslabs, iac, sast, sca, scanner, security
 
 ## Required manual review

@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T15:08:44+00:00'
+evidence_fingerprint: 72cf9e8b2099a2b8778abb21f357ebc347bca693a8c994d12227612374041332
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/bigflow
+  repository_id: 110657073
+  url: https://github.com/baidu/bigflow
+  description: Baidu Bigflow is an interface that allows for writing distributed computing programs and provides
+    lots of simple, flexible, powerful APIs. Using Bigflow, you can easily handle data of any scale. Bigflow processes
+    4P+ data inside Baidu and runs about 10k jobs every day.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-11T20:38:47Z'
+  stars: 1130
+  readme_url: https://github.com/baidu/bigflow/blob/master/README.md
+  readme_path: README.md
+  readme_sha: eaa9d803fe355bab59ba3b0ec00fe840ee2f4fe6
+  manifest_paths:
+  - CMakeLists.txt
+  - bigflow_python/CMakeLists.txt
+  - doc/Makefile
+  - flume/CMakeLists.txt
+  - bigflow_python/proto/CMakeLists.txt
+  - flume/proto/CMakeLists.txt
+  source_files_inspected:
+  - bigflow_python/python/bigflow/core/__init__.py
+  - bigflow_python/python/bigflow/core/entity.py
+  - bigflow_python/python/bigflow/core/example/__init__.py
+  - bigflow_python/python/bigflow/core/example/word_cnt.py
+  repository_tree:
+    status: captured
+    sha: faa9c9e8c695595c5055ad0482a83f8135c6c6bc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Baidu Bigflow** (以下简称 Bigflow)是百度的一套计算框架， 它致力于提供一套简单易用的接口来描述用户的计算任务，并使同一套代码可以运行在不同的执行引擎之上。'
+  why_used: Baidu Bigflow is an interface that allows for writing distributed computing programs and provides lots
+    of simple, flexible, powerful APIs. Using Bigflow, you can easily handle data of any scale. Bigflow processes
+    4P+ data inside Baidu and runs about 10k jobs every day.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Perl
+    - CMake
+    - Scala
+    - Shell
+    - C
+    - Thrift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bigflow_python/python/bigflow/core/__init__.py,
+    bigflow_python/python/bigflow/core/entity.py, bigflow_python/python/bigflow/core/example/__init__.py, bigflow_python/python/bigflow/core/example/word_cnt.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/bigflow/blob/master/README.md
+  path: README.md
+  blob_sha: eaa9d803fe355bab59ba3b0ec00fe840ee2f4fe6
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: cb27dac192c82d4e1d1309e16d5d5aa9f2093fd2
+  retrieved: true
+- type: manifest
+  path: bigflow_python/CMakeLists.txt
+  blob_sha: 972a3059d003749caab17e9beedda0793e3d230e
+  retrieved: true
+- type: manifest
+  path: doc/Makefile
+  blob_sha: 649d6f0fc7e97f030961d5dfa255435897fc9785
+  retrieved: true
+- type: manifest
+  path: flume/CMakeLists.txt
+  blob_sha: bf827a5caf09f4e8e5353cd55e004fb4fb68b610
+  retrieved: true
+- type: manifest
+  path: bigflow_python/proto/CMakeLists.txt
+  blob_sha: e8ce8d8f93140b27558cf8c02ec8b1ac1ca0ed9a
+  retrieved: true
+- type: manifest
+  path: flume/proto/CMakeLists.txt
+  blob_sha: de1016af99b8314d3d8898f966449caee9cb4525
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 2985243
+    Python: 2521378
+    Perl: 172551
+    CMake: 125747
+    Scala: 80350
+    Shell: 26716
+    C: 5999
+    Thrift: 614
+- type: Git tree
+  status: captured
+  sha: faa9c9e8c695595c5055ad0482a83f8135c6c6bc
+  truncated: false
+- type: source_file
+  path: bigflow_python/python/bigflow/core/__init__.py
+  blob_sha: 33101314e64a525ac9403373aada5b40f0ac3d05
+  retrieved: true
+- type: source_file
+  path: bigflow_python/python/bigflow/core/entity.py
+  blob_sha: 73ac6a68deed07752d31157e8e9964011b1273c0
+  retrieved: true
+- type: source_file
+  path: bigflow_python/python/bigflow/core/example/__init__.py
+  blob_sha: 5de779bd1d6739de003b167fc6039e0b581d8028
+  retrieved: true
+- type: source_file
+  path: bigflow_python/python/bigflow/core/example/word_cnt.py
+  blob_sha: a3e032849659a090a4c52fce11fe42efde1ec803
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T07:17:35+00:00
+- Generated: 2026-11-29T15:04:12+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: pom.xml, com.sap.adt.abapcleaner.app/pom.xml, vscode-extension/package.json
 - Sampled source files: com.sap.adt.abapcleaner.gui/src/com/sap/adt/abapcleaner/gui/BackgroundJob.java, com.sap.adt.abapcleaner.gui/src/com/sap/adt/abapcleaner/gui/BackgroundTask.java, com.sap.adt.abapcleaner.gui/src/com/sap/adt/abapcleaner/gui/CodeDisplay.java, com.sap.adt.abapcleaner.gui/src/com/sap/adt/abapcleaner/gui/CodeDisplayColors.java
 - Git tree state: captured
-- Evidence fingerprint: 1437a259eef6c13bab31a452e250fdc4c394d341f0f3efd9f37810cdcf316358
+- Evidence fingerprint: 05edebbc227e4e1e0c533f7848a99797dd96d59c2b4cf5241e6f13c7077ac1ab
 
 ## Unverified / unknown
 

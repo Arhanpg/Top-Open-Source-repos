@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/sap-tutorials/meta-tutorials/blob/main/README.MD)
 - README blob SHA: 851b95e10f203db2d2a20bd2b0d25b2ef9381cd0
+- README bytes captured: 1272
+- README truncated at capture limit: False
 - Repository ID: 491909372
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:49:51+00:00
+- Captured: 2026-11-29T12:13:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository is one of several that contain tutorials about SAP technologies. The tutorials are part of the SAP developer pages and can be found here: <https://developers.sap.com/tutorial-navigator.html>. We invite you to offer feedback in the form of issues in this repo, or to open pull requests if you want to improve an existing tutorial. Every contributor needs to sign a Developer Certificate of Origin provided by SAP. To make this step hassle-free, this repository has activated the CLA assistant. We have a large tutorial pipeline in the works, but in case you have something in mind right away, please create
+> This repository is one
 
 ### README headings
 
 - Tutorials for https://developers.sap.com
 - How to contribute
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Tutorials for https://developers.sap.com
+
+> This repository is one
 
 ## GitHub language statistics
 
@@ -59,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-10T15:19:25Z
-- Last pushed: 2026-11-10T15:19:10Z
+- Last pushed: 2026-11-25T05:01:47Z
 - Topics: Not supplied
 
 ## Required manual review

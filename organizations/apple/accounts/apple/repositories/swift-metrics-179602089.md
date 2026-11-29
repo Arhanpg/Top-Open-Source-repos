@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T21:27:12+00:00
+- Captured: 2026-11-29T12:31:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 796
+- Stars at capture: 797
 - Forks at capture: 84
-- Last updated: 2026-11-23T08:42:07Z
-- Last pushed: 2026-11-23T03:06:56Z
+- Last updated: 2026-11-29T06:24:19Z
+- Last pushed: 2026-11-25T12:07:30Z
 - Topics: metrics, swift-server
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T02:47:45+00:00
+- Captured: 2026-11-29T13:29:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 480
+- Stars at capture: 481
 - Forks at capture: 38
-- Last updated: 2026-11-19T22:29:38Z
-- Last pushed: 2026-11-23T16:06:51Z
+- Last updated: 2026-11-27T00:32:18Z
+- Last pushed: 2026-11-28T23:05:02Z
 - Topics: aws, blue-team, incident-response-tooling, purple-team, red-teaming, security, security-audit
 
 ## Required manual review

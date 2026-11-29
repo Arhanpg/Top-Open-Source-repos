@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:35:27+00:00
+- Captured: 2026-11-29T12:23:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2460
-- Forks at capture: 852
-- Last updated: 2026-11-19T22:07:36Z
-- Last pushed: 2026-11-23T18:13:26Z
+- Stars at capture: 2462
+- Forks at capture: 853
+- Last updated: 2026-11-29T05:49:24Z
+- Last pushed: 2026-11-26T10:23:51Z
 - Topics: cni-plugin, kubernetes, pod-networking
 
 ## Required manual review

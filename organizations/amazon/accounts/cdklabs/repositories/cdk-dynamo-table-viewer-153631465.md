@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-dynamo-table-viewer/blob/main/README.md)
 - README blob SHA: 2e7dda2cd015a79e8f0ac888415dab5b3f04daf3
+- README bytes captured: 1727
+- README truncated at capture limit: False
 - Repository ID: 153631465
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:45:40+00:00
+- Captured: 2026-11-29T13:10:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> An AWS CDK construct which exposes a public HTTP endpoint which displays an HTML page with the contents of a DynamoDB table in your stack. __SECURITY NOTE__: this construct was built for demonstration purposes and using it in production is probably a really bad idea. It exposes the entire contents of a DynamoDB table in your account to the general public. The library is published under the following names: Install via npm: $ npm i cdk-dynamo-table-viewer Add to your CDK stack: declare const cookiesTable: dynamodb.Table; const viewer = new TableViewer(this, 'CookiesViewer', { table: cookiesTable, title: 'Cookie Sales', // optional sortBy:
+> Install via npm: $
 
 ### README headings
 
 - cdk-dynamo-table-viewer
 - Usage (TypeScript/JavaScript)
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage (TypeScript/JavaScript)
+
+> Install via npm: $
 
 ## GitHub language statistics
 
@@ -60,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 125
 - Forks at capture: 28
 - Last updated: 2026-11-09T23:22:50Z
-- Last pushed: 2026-11-23T00:38:49Z
+- Last pushed: 2026-11-23T22:21:45Z
 - Topics: Not supplied
 
 ## Required manual review

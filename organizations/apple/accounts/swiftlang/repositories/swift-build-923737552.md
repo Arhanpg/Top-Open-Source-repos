@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/swiftlang/swift-build/blob/main/README.md)
 - README blob SHA: 67fbbe578e00422f1c13944245544cf3d8579f42
+- README bytes captured: 4948
+- README truncated at capture limit: False
 - Repository ID: 923737552
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:48:05+00:00
+- Captured: 2026-11-29T11:38:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Swift Build ======= Swift Build is a high-level build system based on llbuild with great support for building Swift. It is used by SwiftPM, Xcode, and Swift Playground. Usage Swift Build is the default SwiftPM build system in nightly snapshots of Swift's `main` branches. In Swift 6.2 and 6.3, it can be enabled by passing `--build-system swiftbuild`. When building SwiftPM from source it will be built as a package dependency. When checking out the full set of Swift repositories, `SWIFTCI_USE_LOCAL_DEPS=1 swift build --package-path /path/to/swiftpm` can be used to test local changes to Swift Build and SwiftPM together. The `Utilities` directory
+> Swift Build ======= Swift
 
 ### README headings
 
@@ -33,6 +35,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - With Xcode
 - With xcodebuild
 - Debugging
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Swift Build ======= Swift
 
 ## GitHub language statistics
 
@@ -67,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2253
-- Forks at capture: 251
-- Last updated: 2026-11-23T15:55:00Z
-- Last pushed: 2026-11-23T09:03:32Z
+- Stars at capture: 2254
+- Forks at capture: 252
+- Last updated: 2026-11-28T10:40:32Z
+- Last pushed: 2026-11-27T14:02:36Z
 - Topics: build, build-system, build-tool, build-tools, swift, swift-package-manager
 
 ## Required manual review

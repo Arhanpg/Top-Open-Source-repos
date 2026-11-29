@@ -1,10 +1,10 @@
 # Technical audits — baidu
 
-Updated: 2026-11-29T09:47:26+00:00
+Updated: 2026-11-29T15:09:39+00:00
 
 ## Status counts
 
-- evidence_only: 36
+- evidence_only: 39
 
 ## Repository dossiers
 
@@ -20,6 +20,9 @@ Updated: 2026-11-29T09:47:26+00:00
 | baiducloud-sdk-go-156812558 | evidence_only | [baiducloud-sdk-go-156812558.md](baiducloud-sdk-go-156812558.md) | [baiducloud-sdk-go-156812558.yaml](baiducloud-sdk-go-156812558.yaml) |
 | baikaldb-143436277 | evidence_only | [baikaldb-143436277.md](baikaldb-143436277.md) | [baikaldb-143436277.yaml](baikaldb-143436277.yaml) |
 | bce-fpga-dev-kit-131366448 | evidence_only | [bce-fpga-dev-kit-131366448.md](bce-fpga-dev-kit-131366448.md) | [bce-fpga-dev-kit-131366448.yaml](bce-fpga-dev-kit-131366448.yaml) |
+| bfe-book-362668356 | evidence_only | [bfe-book-362668356.md](bfe-book-362668356.md) | [bfe-book-362668356.yaml](bfe-book-362668356.yaml) |
+| bfs-26562172 | evidence_only | [bfs-26562172.md](bfs-26562172.md) | [bfs-26562172.yaml](bfs-26562172.yaml) |
+| bigflow-110657073 | evidence_only | [bigflow-110657073.md](bigflow-110657073.md) | [bigflow-110657073.yaml](bigflow-110657073.yaml) |
 | biplatform-93741577 | evidence_only | [biplatform-93741577.md](biplatform-93741577.md) | [biplatform-93741577.yaml](biplatform-93741577.yaml) |
 | cafe-4155910 | evidence_only | [cafe-4155910.md](cafe-4155910.md) | [cafe-4155910.yaml](cafe-4155910.yaml) |
 | carbongraph-452175796 | evidence_only | [carbongraph-452175796.md](carbongraph-452175796.md) | [carbongraph-452175796.yaml](carbongraph-452175796.yaml) |

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/triton-inference-server/pytorch_backend/blob/main/README.md)
 - README blob SHA: e832f922322e7b06ccd6baba90b6876fe109b5e5
+- README bytes captured: 32249
+- README truncated at capture limit: False
 - Repository ID: 300743679
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:46:31+00:00
+- Captured: 2026-11-29T11:40:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> --> The Triton backend for is designed to run models using the PyTorch C++ API. All models created in PyTorch using the python API must be traced/scripted to produce a TorchScript model. You can learn more about Triton backends in the repository. Ask questions or report problems using Be sure to read all the information below as well as the available in the Triton Server repository. Use a recent cmake to build. First install the required dependencies. apt-get install rapidjson-dev python3-dev python3-pip pip3 install patchelf==0.18.0 An appropriate PyTorch container from NVIDIA NGC Catalog must be used. For example, to build
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
@@ -60,13 +62,19 @@ This is repository-owner metadata, not an independently verified technical summa
 - Model Configuration
 - Ordinal Base I/O Names
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+No selected README section excerpts were captured.
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C++ | 326,973 |
+| C++ | 328,878 |
 | CMake | 26,881 |
 | Python | 12,350 |
 | Shell | 2,540 |
@@ -87,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 184
+- Stars at capture: 183
 - Forks at capture: 82
-- Last updated: 2026-10-22T16:18:53Z
-- Last pushed: 2026-11-19T17:49:38Z
+- Last updated: 2026-11-28T04:45:48Z
+- Last pushed: 2026-11-25T19:59:48Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/model-checking/verify-rust-std/blob/main/README.md)
 - README blob SHA: 3987760dee80b04d068a29729974622fd402eaae
+- README bytes captured: 11542
+- README truncated at capture limit: False
 - Repository ID: 805582040
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:07:04+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:08:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository is a fork of the official Rust programming language repository, created solely to verify the Rust standard library. It should not be used as an alternative to the official Rust releases. The repository is tool agnostic and welcomes the addition of new tools. The currently accepted tools are Flux, ESBMC, Kani, KMIR, and VeriFast. The goal is to have a verified Rust standard library and prove that it is safe. 1. Contributing to the core mechanism of verifying the rust standard library 2. Creating new techniques to perform scalable verification 3. Apply techniques to verify previously unverified parts
+> See SECURITY for more
 
 ### README headings
 
@@ -41,13 +44,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Rust
 - Introducing a New Tool
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See SECURITY for more
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Rust | 44,100,189 |
+| Rust | 44,110,937 |
 | C | 1,157,335 |
 | Python | 230,360 |
 | Shell | 74,970 |
@@ -75,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: True
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 374
-- Forks at capture: 96
-- Last updated: 2026-11-23T12:22:56Z
-- Last pushed: 2026-11-22T18:20:26Z
+- Stars at capture: 381
+- Forks at capture: 97
+- Last updated: 2026-11-28T17:11:44Z
+- Last pushed: 2026-11-26T16:00:11Z
 - Topics: Not supplied
 
 ## Required manual review

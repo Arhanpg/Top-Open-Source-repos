@@ -6,7 +6,9 @@
 - Repository: [triton-inference-server/TensorRT-LLM](https://github.com/triton-inference-server/TensorRT-LLM)
 - Default branch: main
 - README: [Open upstream README](https://github.com/triton-inference-server/TensorRT-LLM/blob/main/README.md)
-- README blob SHA: 4414e19fc01a00d74a245d8948aec6db7d279778
+- README blob SHA: 547e4fedbcbd2f5fd891446014af7db0f261a9ea
+- README bytes captured: 32055
+- README truncated at capture limit: False
 - Repository ID: 1130520542
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:46:45+00:00
+- Captured: 2026-11-29T11:57:54+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> TensorRT LLM =========================== * [11/17] NVFP4 MLA: Unified 4-bit KV Cache Storage and Attention Compute in TensorRT LLM ✨ ➡️ link * [11/11] Dense DWDP: Extending Distributed Weight Data Parallelism to Dense Weights on Vera Rubin NVL72 ✨ ➡️ link * [11/03] ISER-MoE: In-Switch Expert Replication for Load-Balanced MoE Prefill ✨ ➡️ link * [10/14] KV Cache Compression in TensorRT LLM ✨ ➡️ link * [09/22] GVR V2: Self-Sampling and Multi-Thresholding for Faster Exact Top-K ✨ ➡️ link * [09/02] Accelerating Video Generation with GEMM Quantization, Attention Quantization and Skip Softmax Attention in TensorRT-LLM ✨ ➡️ link * [08/20] Evaluating
+> TensorRT LLM =========================== To get started with Deprecation is used to
 
 ### README headings
 
@@ -38,20 +40,36 @@ This is repository-owner metadata, not an independently verified technical summa
 - Opting Out of Telemetry Data Collection
 - Useful Links
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> TensorRT LLM ===========================
+
+### Getting started and usage: Getting Started
+
+> To get started with
+
+### Limitations and security: Deprecation Policy
+
+> Deprecation is used to
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 162,126,140 |
-| C++ | 33,165,726 |
-| Cuda | 13,551,592 |
-| Groovy | 918,464 |
-| Shell | 403,977 |
-| CMake | 392,131 |
+| Python | 176,207,698 |
+| C++ | 33,247,990 |
+| Cuda | 13,555,921 |
+| Groovy | 917,236 |
+| CMake | 416,558 |
+| Shell | 402,322 |
 | Jinja | 73,453 |
-| C | 66,929 |
+| C | 68,106 |
 | Makefile | 35,892 |
 | JavaScript | 12,173 |
 | Standard ML | 11,101 |
@@ -79,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 1
 - Last updated: 2026-11-12T15:07:06Z
-- Last pushed: 2026-11-23T20:06:49Z
+- Last pushed: 2026-11-29T07:05:39Z
 - Topics: Not supplied
 
 ## Required manual review

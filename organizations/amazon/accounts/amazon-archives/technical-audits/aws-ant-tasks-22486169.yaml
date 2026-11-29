@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T14:43:24+00:00'
+evidence_fingerprint: 85a5debde31e8109091fe0463913c274003606c87d7683335b5d8a7036a058e2
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-ant-tasks
+  repository_id: 22486169
+  url: https://github.com/amazon-archives/aws-ant-tasks
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-03-22T00:19:22Z'
+  stars: 31
+  readme_url: https://github.com/amazon-archives/aws-ant-tasks/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a317a07cfc0226a2a3a99c59ddb06717a956a751
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/ant/AWSAntTask.java
+  - src/main/java/com/amazonaws/ant/cloudformation/CreateStackTask.java
+  - src/main/java/com/amazonaws/ant/cloudformation/DescribeStackTask.java
+  - src/main/java/com/amazonaws/ant/cloudformation/SetStackPolicyTask.java
+  repository_tree:
+    status: captured
+    sha: 06e5e33301ed3177f0fb5682fcbd96c613a381f2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Java Ant Tasks ==================
+  why_used: AWS Java Ant Tasks ==================
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - ant
+    - aws-java-sdk-ant-tasks
+    - aws-java-sdk-cloudformation
+    - aws-java-sdk-core
+    - aws-java-sdk-ec2
+    - aws-java-sdk-elasticbeanstalk
+    - aws-java-sdk-iam
+    - aws-java-sdk-opsworks
+    - aws-java-sdk-s3
+    - commons-io
+    - junit
+    - maven-antrun-plugin
+    - maven-compiler-plugin
+    - maven-jar-plugin
+    - maven-shade-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/ant/AWSAntTask.java,
+    src/main/java/com/amazonaws/ant/cloudformation/CreateStackTask.java, src/main/java/com/amazonaws/ant/cloudformation/DescribeStackTask.java,
+    src/main/java/com/amazonaws/ant/cloudformation/SetStackPolicyTask.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-ant-tasks/blob/master/README.md
+  path: README.md
+  blob_sha: a317a07cfc0226a2a3a99c59ddb06717a956a751
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 4e506bed175eb216d1de6b5d54f0452abbdaf4ec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 258846
+- type: Git tree
+  status: captured
+  sha: 06e5e33301ed3177f0fb5682fcbd96c613a381f2
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/ant/AWSAntTask.java
+  blob_sha: f9c7edff72814d9f3bdcb9f173b29742f01e4fc6
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/ant/cloudformation/CreateStackTask.java
+  blob_sha: 3e43eb627f45d9eee0399be1b2bb96040a87abe0
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/ant/cloudformation/DescribeStackTask.java
+  blob_sha: 492bbfca7dc84a430d4b5b361a6870fbcee34d7a
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/ant/cloudformation/SetStackPolicyTask.java
+  blob_sha: 3417ffac630f8e10f13a4d328a212c0fdd8e5f9f
+  retrieved: true

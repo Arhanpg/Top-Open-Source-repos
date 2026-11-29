@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T21:11:47+00:00
+- Captured: 2026-11-29T12:57:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,23 +79,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 1,148,708 |
-| CAP CDS | 50,232 |
-| HTML | 33,699 |
+| JavaScript | 72,619 |
 | XSLT | 13,190 |
-| CSS | 12,695 |
 | Smarty | 1,060 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- hana-shine-cap/package.json (capture: captured) — dependency clues: @cap-js-community/odata-v2-adapter, @cap-js/sqlite, @sap/cds, @sap/cds-dk, @sap/cds-hana, @sap/jobs-client, @sap/xsenv, @sap/xssec, eslint, exceljs, express, hdb, jszip, passport
 - migration-script/package.json (capture: captured) — dependency clues: @sap/cds, child_process, fs, fs-extra, glob, path, readline, saxon-js, shelljs, xslt3
-- hana-shine-cap/app/package.json (capture: captured) — dependency clues: @sap/approuter
-- hana-shine-cap/db/package.json (capture: captured) — dependency clues: @sap/hdi-deploy
-- hana-shine-cap/user-db/package.json (capture: captured) — dependency clues: @sap/hdi-deploy
-- hana-shine-xsa/core-db/package.json (capture: captured) — dependency clues: @sap/hana-client, @sap/hdi-deploy
+- examples/hdbcds/db/package.json (capture: captured) — dependency clues: @sap/hdi-deploy
+- examples/hdbtable/db/package.json (capture: captured) — dependency clues: @sap/hdi-deploy
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -107,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 10
-- Forks at capture: 7
+- Forks at capture: 6
 - Last updated: 2026-06-03T10:18:05Z
-- Last pushed: 2026-11-23T11:45:19Z
+- Last pushed: 2026-11-26T05:53:36Z
 - Topics: migration, sample, sample-code, sap-cap, sap-hana-cloud, xsa, xsa-cap
 
 ## Required manual review

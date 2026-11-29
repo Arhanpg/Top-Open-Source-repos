@@ -6,7 +6,9 @@
 - Repository: [aws/agentcore-cli](https://github.com/aws/agentcore-cli)
 - Default branch: v1.x
 - README: [Open upstream README](https://github.com/aws/agentcore-cli/blob/v1.x/README.md)
-- README blob SHA: 6a3dba7b7ed18a2ef775826699c2d26518c5fc52
+- README blob SHA: 59aaa8eb450144fadec78c4092f464c976ee2304
+- README bytes captured: 11417
+- README truncated at capture limit: False
 - Repository ID: 1142733186
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:26:49+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:52:40+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> `agentcore` is a command-line tool and interactive terminal UI (TUI) for **Amazon Bedrock AgentCore**, the platform for building and running production AI agents (documentation). It gives you two ways to work, from the same package: - **A scriptable CLI** — flag-driven commands with JSON output (`--json`) for coding agents, scripts, and CI. - **An interactive TUI** — guided flows for creating projects, browsing resources, and chatting with agents. agentcore # launch the interactive TUI agentcore status --json # scriptable, machine-readable output Using the AgentCore APIs directly means calling several services, setting up execution roles, and handling streamed responses. `agentcore` takes
+> You need Node.js 20.12
 
 ### README headings
 
@@ -36,16 +39,24 @@ This is repository-owner metadata, not an independently verified technical summa
 - Extending the CDK app
 - Documentation
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation
+
+> You need Node.js 20.12
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 6,862,166 |
-| Python | 134,671 |
+| TypeScript | 6,985,555 |
+| Python | 138,620 |
 | JavaScript | 10,192 |
-| Dockerfile | 1,380 |
+| Dockerfile | 1,616 |
 | Makefile | 617 |
 
 ## Build and dependency manifest paths
@@ -68,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 337
-- Forks at capture: 126
-- Last updated: 2026-11-21T10:44:36Z
-- Last pushed: 2026-11-23T19:19:36Z
+- Stars at capture: 339
+- Forks at capture: 130
+- Last updated: 2026-11-27T14:18:13Z
+- Last pushed: 2026-11-28T22:24:50Z
 - Topics: Not supplied
 
 ## Required manual review

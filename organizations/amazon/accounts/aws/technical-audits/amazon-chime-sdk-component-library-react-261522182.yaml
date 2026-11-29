@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:43:58+00:00'
-evidence_fingerprint: 3942de5b0302dc22ad50786c31b6148414f28a54ca2260126f137ac7272f1d90
+generated_at: '2026-11-29T15:06:12+00:00'
+evidence_fingerprint: b3f87c18c70c384eb032dcc36538a7ec9a3677abdcd64643bcc3c6d119d80cbb
 repository_metadata:
   company: Amazon
   account: aws
@@ -38,7 +38,12 @@ analysis:
   why_used: Amazon Chime React Component Library with integrations with the Amazon Chime SDK.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - MDX
+    - JavaScript
+    - Shell
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - '@babel/preset-env'
@@ -170,7 +175,12 @@ evidence_sources:
   blob_sha: 3d0cddec428907d7e55bc2f47df6f4efac10b3ec
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 867397
+    MDX: 357255
+    JavaScript: 66076
+    Shell: 452
+    HTML: 351
 - type: Git tree
   status: captured
   sha: b279d2b195af3064dc17a5566b554073222e9ec8

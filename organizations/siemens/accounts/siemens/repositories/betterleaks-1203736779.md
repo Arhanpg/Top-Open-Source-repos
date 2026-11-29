@@ -6,7 +6,9 @@
 - Repository: [siemens/betterleaks](https://github.com/siemens/betterleaks)
 - Default branch: main
 - README: [Open upstream README](https://github.com/siemens/betterleaks/blob/main/README.md)
-- README blob SHA: 79f3b74524542995b9068bb98bef515e71168855
+- README blob SHA: 465873d2c9934dd6e4c6717e04cf5b252563f820
+- README bytes captured: 14123
+- README truncated at capture limit: False
 - Repository ID: 1203736779
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:42:16+00:00
+- Captured: 2026-11-29T11:13:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> + ○ ▾ Betterleaks is a configurable, fast, and thorough secrets scanner. It is maintained by the folks who made Gitleaks, including the original author. Check out this series of blog posts to learn how the detection engine works: 1. Regex is all you need, 2. Rare Not Random, 3. Express YourCELf, 4. Better generic secrets detection. Development is supported by The `main` branch is for v2 development. V1 maintenance and documentation live on the `v1.x` branch. Upgrading from v1? See the v2 migration guide for CLI, config, report, and SDK changes. Until the first stable v2 release, package managers
+> betterleaks github https://github.com/betterleaks/betterleaks/pull/113 The main branch is
 
 ### README headings
 
@@ -58,7 +60,19 @@ This is repository-owner metadata, not an independently verified technical summa
 - Scan Hugging Face models, datasets, Spaces, and buckets
 - Scan a public s3 dataset (Common Crawl).
 - Enumerate and scan every bucket in a Cloudflare R2 account
-- Scan stdin
+- Scan a registry image: every platform, historical layer, and image metadata
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Scan a PR's title, description, and comments
+
+> betterleaks github https://github.com/betterleaks/betterleaks/pull/113
+
+### Getting started and usage: Installation
+
+> The main branch is
 
 ## GitHub language statistics
 
@@ -66,13 +80,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 3,286,678 |
+| Go | 3,581,276 |
+| Rust | 23,601 |
+| JavaScript | 23,082 |
 | HTML | 15,830 |
-| Go Template | 2,687 |
-| Python | 2,611 |
-| Shell | 2,517 |
+| C | 13,282 |
+| Python | 8,588 |
+| Go Template | 3,799 |
+| Shell | 2,823 |
+| Makefile | 2,223 |
 | Dockerfile | 1,027 |
-| Makefile | 862 |
 
 ## Build and dependency manifest paths
 
@@ -81,6 +98,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Dockerfile (capture: captured)
 - go.mod (capture: captured) — dependency clues: dario.cat/mergo, github.com/Microsoft/go-winio, github.com/ProtonMail/go-crypto, github.com/STARRY-S/zip, github.com/alecthomas/kong, github.com/andybalholm/brotli, github.com/betterleaks/go-re2, github.com/bodgit/plumbing, github.com/bodgit/sevenzip, github.com/bodgit/windows, github.com/charlievieth/fastwalk, github.com/cloudflare/circl, github.com/cyphar/filepath-securejoin, github.com/dlclark/regexp2, github.com/docker/cli, github.com/docker/docker-credential-helpers, github.com/dsnet/compress, github.com/dustin/go-humanize, github.com/emirpasic/gods, github.com/expr-lang/expr
 - Makefile (capture: captured)
+- bindings/node/package.json (capture: captured)
+- bindings/rust/Cargo.toml (capture: captured) — dependency clues: betterleaks-sys, serde, serde_json
+- examples/rust/Cargo.toml (capture: captured) — dependency clues: betterleaks
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -94,7 +114,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-10T21:29:28Z
-- Last pushed: 2026-11-10T21:53:52Z
+- Last pushed: 2026-11-25T19:00:11Z
 - Topics: Not supplied
 
 ## Required manual review

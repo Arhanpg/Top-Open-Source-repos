@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/blob/main/README.md)
 - README blob SHA: e803bea2d0abc83ca88081b1a1a40ed68cc6385f
+- README bytes captured: 716
+- README truncated at capture limit: False
 - Repository ID: 63614240
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:46:54+00:00
+- Captured: 2026-11-29T12:20:54+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository houses raw content for the Azure .NET SDK API documentation, hosted on docs.microsoft.com. Content provided here is generated from various NuGet packages that provide tooling to interact and manage Azure services. This project has adopted the Microsoft Open Source Code of Conduct. For more information see the Code of Conduct FAQ or contact opencode@microsoft.com with any additional questions or comments.
+> This repository houses raw
 
 ### README headings
 
 - Documentation for Azure .NET SDK APIs
 - Overview
 - Code of Conduct
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> This repository houses raw
 
 ## GitHub language statistics
 
@@ -59,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 123
 - Forks at capture: 300
 - Last updated: 2026-11-20T09:08:37Z
-- Last pushed: 2026-11-23T20:19:46Z
+- Last pushed: 2026-11-28T18:07:46Z
 - Topics: Not supplied
 
 ## Required manual review

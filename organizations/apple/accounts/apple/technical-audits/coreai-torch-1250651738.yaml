@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T14:54:20+00:00'
+evidence_fingerprint: 055aa5dbe69ec66b50aa6b9e9412b5e545fdd58cba8a8fc12ccdffb6bdaa8539
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/coreai-torch
+  repository_id: 1250651738
+  url: https://github.com/apple/coreai-torch
+  description: Bridges PyTorch and Core AI. Convert existing models to Core AI IR, or author new ones from PyTorch
+    via composite ops, custom op lowerings, and inline Metal GPU kernels.
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T20:57:30Z'
+  stars: 186
+  readme_url: https://github.com/apple/coreai-torch/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c3181488f67eb31a14207199b2baff1c0f62f01c
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - coreai_torch/__init__.py
+  - coreai_torch/__version__.py
+  - coreai_torch/_composite_declaration.py
+  - coreai_torch/_compression/__init__.py
+  repository_tree:
+    status: captured
+    sha: 8ab0969cfa25cc155c46b0514060c5f0efa5ab6d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Core AI PyTorch Extensions (coreai-torch) is a Python package that bridges PyTorch and Core AI. Use it
+    to bring up an existing PyTorch model into Core AI IR, or to author Core AI models directly from PyTorch by
+    composing the built-in composite op library (coreai_torch.composite_ops), authoring new ops via register_torch_lowering,
+    and authoring inline Metal GPU kernels via TorchMetalKernel. The resulting IR can be compiled and executed efficiently
+    by the Core AI inference stack.
+  why_used: Bridges PyTorch and Core AI. Convert existing models to Core AI IR, or author new ones from PyTorch
+    via composite ops, custom op lowerings, and inline Metal GPU kernels.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - coreai-core
+    - ml-dtypes
+    - networkx
+    - numpy
+    - packaging
+    - rich
+    - scipy
+    - strenum
+    - sympy
+    - torch
+    - typing-extensions
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: coreai_torch/__init__.py,
+    coreai_torch/__version__.py, coreai_torch/_composite_declaration.py, coreai_torch/_compression/__init__.py'
+  setup_and_usage:
+  - 'Installation: pip install coreai-torch'
+  - 'Installation: Or from source with uv:'
+  - 'Usage: TorchConverter accepts models in two forms. Pick based on what you have and whether you need externalization:'
+  - 'Usage: | A decomposed ExportedProgram | add_exported_program() |'
+  - 'Usage: | An nn.Module + need externalization | add_pytorch_module() with externalize_modules |'
+  - 'Usage: | An nn.Module, no externalization | Either method — add_exported_program() is more direct |'
+  limitations:
+  - 'Security and code of conduct: Security vulnerability reporting and the Code of Conduct for this project are'
+  - 'Security and code of conduct: governed at the org level via the'
+  - 'Security and code of conduct: Apple Open Source .github repository.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/coreai-torch/blob/main/README.md
+  path: README.md
+  blob_sha: c3181488f67eb31a14207199b2baff1c0f62f01c
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 35720222607fcfc991ad363976b9de4532a97d4a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3150560
+    Shell: 14940
+- type: Git tree
+  status: captured
+  sha: 8ab0969cfa25cc155c46b0514060c5f0efa5ab6d
+  truncated: false
+- type: source_file
+  path: coreai_torch/__init__.py
+  blob_sha: 29e1972d00337aefb3c21f15cc6ec1f97a4905b6
+  retrieved: true
+- type: source_file
+  path: coreai_torch/__version__.py
+  blob_sha: 7757e360b81f638910d2acab76c146f9fd0b2e48
+  retrieved: true
+- type: source_file
+  path: coreai_torch/_composite_declaration.py
+  blob_sha: 2075478eea7a1c50a5d8a72ddbfd31e8f5a41f4b
+  retrieved: true
+- type: source_file
+  path: coreai_torch/_compression/__init__.py
+  blob_sha: 69a6cfc33ed897ec860979471bce28b738d5ad86
+  retrieved: true

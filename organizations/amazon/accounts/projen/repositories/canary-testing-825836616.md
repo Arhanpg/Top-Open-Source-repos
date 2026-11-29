@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/projen/canary-testing/blob/main/README.md)
 - README blob SHA: b2a845ad3c25f10dead478687f3a3a21ba0bb5d0
+- README bytes captured: 528
+- README truncated at capture limit: False
 - Repository ID: 825836616
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,16 +22,25 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:34:44+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:45:27+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> :warning: Do not use! :warning: This package is used to integration test certain projen features that cannot be tested otherwise. For example: - Publishing - Backports - GitHub Workflows When vendoring a projen tarball into this repository, be sure to remove the `@` character from the file name, or you will get the following very confusing error: error Error: ENOTDIR: not a directory, scandir /some/cache/path/projen-0.0.0-<guid>
+> :warning: Do not use! :warning: This package is used to integration test certain projen features that cannot be tested otherwise. For example: Publishing Backports GitHub
 
 ### README headings
 
 - @projen/canary-testing
 - Note on vendoring
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: @projen/canary-testing
+
+> :warning: Do not use! :warning: This package is used to integration test certain projen features that cannot be tested otherwise. For example: Publishing Backports GitHub
 
 ## GitHub language statistics
 
@@ -57,7 +68,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-04-02T13:20:28Z
-- Last pushed: 2026-11-23T00:31:47Z
+- Last pushed: 2026-11-29T00:31:37Z
 - Topics: Not supplied
 
 ## Required manual review

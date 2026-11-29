@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-actions/handle-non-labeled-issues/blob/main/README.md)
 - README blob SHA: ed6bac5b550784215000a06953a01066f8d595f9
+- README bytes captured: 1751
+- README truncated at capture limit: False
 - Repository ID: 1292769791
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:12:48+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:15:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Issues created through the GitHub web interface can have templates applied to them, which allows maintainers to set a label on new issue creation. But there's no way to enforce that a label is applied to an issue when it is created through the API or `gh` CLI. LLM agents especially prefer to use the API to create issues, which can lead to unlabeled issues being created. This action enforces that a label is applied to an issue when it is created. If an issue is created without a label, this action will apply the default labels you configure in
+> Use this example workflow
 
 ### README headings
 
@@ -33,6 +36,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - License
 - Contributing
 - Reporting Issues
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> Use this example workflow
 
 ## GitHub language statistics
 
@@ -60,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 1
 - Last updated: 2026-11-10T04:57:02Z
-- Last pushed: 2026-11-17T04:54:44Z
+- Last pushed: 2026-11-24T04:54:53Z
 - Topics: Not supplied
 
 ## Required manual review

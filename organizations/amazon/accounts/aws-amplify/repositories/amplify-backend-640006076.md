@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-amplify/amplify-backend/blob/main/README.md)
 - README blob SHA: 782788f8362608910f8892a8b04af288761bcda2
+- README bytes captured: 1903
+- README truncated at capture limit: False
 - Repository ID: 640006076
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:39:53+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:53:04+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This next generation of Amplify’s backend building experience lets you author your frontend and backend definition completely with TypeScript, a file convention, and Git branch-based environments. To learn more, visit AWS Amplify Gen 2. To get started with Amplify Gen 2, visit AWS Amplify Gen 2 Quickstart. npm create amplify@latest - NPM, Yarn, and PNPM are officially supported. - NodeJS 20 or later is required for Yarn because of a NodeJS loader bug causing yarn chain loader error. - Yarn PnP is not supported. Run `yarn config set nodeLinker node-modules` to use "node-modules". If you discover a potential security issue
+> To get started with If you discover a
 
 ### README headings
 
@@ -37,13 +40,25 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing Guidelines
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Quickstart
+
+> To get started with
+
+### Limitations and security: Security
+
+> If you discover a
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 7,811,432 |
+| TypeScript | 7,828,127 |
 | JavaScript | 23,681 |
 | HTML | 2,090 |
 | Vue | 1,865 |
@@ -69,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 256
+- Stars at capture: 257
 - Forks at capture: 123
-- Last updated: 2026-11-06T22:21:48Z
-- Last pushed: 2026-11-23T17:01:28Z
+- Last updated: 2026-11-28T08:09:42Z
+- Last pushed: 2026-11-25T13:53:37Z
 - Topics: amplify, aws, backend, fullstack
 
 ## Required manual review

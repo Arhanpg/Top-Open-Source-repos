@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:41:58+00:00
+- Generated: 2026-11-29T14:57:00+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Shell, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: cryptography, fastmcp, httpx2, mcp, oas-patch, py-key-value-aio, pyyaml
 - Build/package tools: Docker build configuration, Python project manifest
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: Dockerfile, pyproject.toml
 - Sampled source files: src/aas_mcp_server/cli.py, src/aas_mcp_server/server.py, src/aas_mcp_server/__init__.py, src/aas_mcp_server/audit.py
 - Git tree state: captured
-- Evidence fingerprint: f9d2c190569e08b77e0178f7c3660ba2de2d6561338225a4d73b51ddd7880dd2
+- Evidence fingerprint: 2f4f12cf66fed5e33b05b1ccf1f29e8b5eca4e32cf81d59a8034751f8b2943e4
 
 ## Unverified / unknown
 

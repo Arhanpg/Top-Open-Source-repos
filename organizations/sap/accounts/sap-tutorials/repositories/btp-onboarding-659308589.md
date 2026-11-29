@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/sap-tutorials/btp-onboarding/blob/main/README.md)
 - README blob SHA: 7575db049b52e0f5fd6fa3559e0e3654e45f9ad5
+- README bytes captured: 1043
+- README truncated at capture limit: False
 - Repository ID: 659308589
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:38:46+00:00
+- Captured: 2026-11-29T11:35:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository is one of several that contain tutorials about SAP technologies. The tutorials are part of the SAP developer pages and can be found here: <https://developers.sap.com/tutorial-navigator.html>. We invite you to offer feedback in the form of issues in this repo, or to open pull requests if you want to improve an existing tutorial. Every contributor needs to sign a Developer Certificate of Origin provided by SAP. To make this step hassle-free, this repository has activated the CLA assistant. We have a large tutorial pipeline in the works, but in case you have something in mind right away, please create
+> This repository is one
 
 ### README headings
 
 - Tutorials for https://developers.sap.com
 - How to contribute
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Tutorials for https://developers.sap.com
+
+> This repository is one
 
 ## GitHub language statistics
 
@@ -59,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 3
 - Last updated: 2026-10-29T15:45:58Z
-- Last pushed: 2026-10-29T16:01:18Z
+- Last pushed: 2026-11-25T05:00:44Z
 - Topics: business, platform, sap, technology
 
 ## Required manual review

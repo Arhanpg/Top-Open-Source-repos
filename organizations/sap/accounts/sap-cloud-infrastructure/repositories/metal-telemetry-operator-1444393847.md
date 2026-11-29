@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-cloud-infrastructure/metal-telemetry-operator/blob/main/README.md)
 - README blob SHA: 5517420d59a7dc26abd76599ecd37fb4d3dc73f6
+- README bytes captured: 15154
+- README truncated at capture limit: False
 - Repository ID: 1444393847
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:38:05+00:00
+- Captured: 2026-11-29T11:35:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A Kubernetes operator that streams hardware telemetry and alert events from Baseboard Management Controllers (BMCs) via the Redfish API and publishes them as Prometheus metrics. The Metal Telemetry Operator (MTO) watches `BMC` resources and maintains persistent Redfish connections to each BMC, collecting two classes of data: **Telemetry** — continuous MetricReport streams delivered either via Server-Sent Events (SSE) for Dell iDRAC and Lenovo XCC3, or via HTTP push webhooks for HPE iLO. Each metric reading is published as a Prometheus gauge labelled with the BMC hostname, metric ID, unit, and origin context. **Alerts** — Redfish event notifications (hardware faults, component state
+> The Metal Telemetry Operator go version v1.24.6+ docker
 
 ### README headings
 
@@ -60,13 +62,25 @@ This is repository-owner metadata, not an independently verified technical summa
 - BMCs that failed to subscribe due to slot exhaustion (push mode)
 - Standard controller-runtime metrics
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Description
+
+> The Metal Telemetry Operator
+
+### Getting started and usage: Getting Started
+
+> go version v1.24.6+ docker
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Go | 405,833 |
+| Go | 406,733 |
 | Makefile | 19,743 |
 | Shell | 4,370 |
 | Starlark | 1,203 |
@@ -94,7 +108,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-12T14:38:51Z
-- Last pushed: 2026-11-21T18:33:39Z
+- Last pushed: 2026-11-27T14:23:38Z
 - Topics: Not supplied
 
 ## Required manual review

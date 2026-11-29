@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-11-29T09:47:26+00:00
+Updated: 2026-11-29T15:09:35+00:00
 
 ## Status counts
 
-- evidence_only: 34
+- evidence_only: 37
 
 ## Repository dossiers
 
@@ -43,4 +43,7 @@ Updated: 2026-11-29T09:47:26+00:00
 | constitutional-chain-demo-909067884 | evidence_only | [constitutional-chain-demo-909067884.md](constitutional-chain-demo-909067884.md) | [constitutional-chain-demo-909067884.yaml](constitutional-chain-demo-909067884.yaml) |
 | convert-apache-access-logs-into-ocsf-schema-866360059 | evidence_only | [convert-apache-access-logs-into-ocsf-schema-866360059.md](convert-apache-access-logs-into-ocsf-schema-866360059.md) | [convert-apache-access-logs-into-ocsf-schema-866360059.yaml](convert-apache-access-logs-into-ocsf-schema-866360059.yaml) |
 | cost-anomaly-detection-resource-insight-891807911 | evidence_only | [cost-anomaly-detection-resource-insight-891807911.md](cost-anomaly-detection-resource-insight-891807911.md) | [cost-anomaly-detection-resource-insight-891807911.yaml](cost-anomaly-detection-resource-insight-891807911.yaml) |
+| creating-s3-tagging-governance-across-aws-organization-917397155 | evidence_only | [creating-s3-tagging-governance-across-aws-organization-917397155.md](creating-s3-tagging-governance-across-aws-organization-917397155.md) | [creating-s3-tagging-governance-across-aws-organization-917397155.yaml](creating-s3-tagging-governance-across-aws-organization-917397155.yaml) |
+| customed-rss-feed-with-amazon-bedrock-892252084 | evidence_only | [customed-rss-feed-with-amazon-bedrock-892252084.md](customed-rss-feed-with-amazon-bedrock-892252084.md) | [customed-rss-feed-with-amazon-bedrock-892252084.yaml](customed-rss-feed-with-amazon-bedrock-892252084.yaml) |
+| dat301-reinvent-2024-871770945 | evidence_only | [dat301-reinvent-2024-871770945.md](dat301-reinvent-2024-871770945.md) | [dat301-reinvent-2024-871770945.yaml](dat301-reinvent-2024-871770945.yaml) |
 | github-171341693 | evidence_only | [github-171341693.md](github-171341693.md) | [github-171341693.yaml](github-171341693.yaml) |

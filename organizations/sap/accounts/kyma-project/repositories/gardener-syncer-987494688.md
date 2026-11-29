@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/kyma-project/gardener-syncer/blob/main/README.md)
 - README blob SHA: a7083a42ae1af7b85a3621fa79a10521dec51b58
+- README bytes captured: 2805
+- README truncated at capture limit: False
 - Repository ID: 987494688
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:41:56+00:00
+- Captured: 2026-11-29T11:52:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Gardener Syncer Job is a Cronjob that regularly synchronizes the Seed data from Gardener System to Kyma Control Plane (KCP). The fetched Gardener Seed data for available cloud providers regions is stored inside a ConfigMap. For more information, see architectural docs. - Gardener Syncer Job is running on KCP. - Gardener Syncer Job is configured to connect to the Gardener System with kubeconfig file. The Gardener Syncer Job is installed and run as an ArgoCD application on KCP. For more information about the Gardener Syncer Job installation and configuration, see the installation and configuration documentation. The Gardener Syncer Job runs
+> Gardener Syncer Job is The Gardener Syncer Job Gardener Syncer Job is
 
 ### README headings
 
@@ -37,6 +39,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> Gardener Syncer Job is
+
+### Getting started and usage: Installation and Configuration
+
+> The Gardener Syncer Job
+
+### Technology and requirements: Prerequisites
+
+> Gardener Syncer Job is
 
 ## GitHub language statistics
 
@@ -68,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 10
 - Last updated: 2026-10-21T12:38:17Z
-- Last pushed: 2026-11-20T21:32:08Z
+- Last pushed: 2026-11-27T12:54:44Z
 - Topics: Not supplied
 
 ## Required manual review

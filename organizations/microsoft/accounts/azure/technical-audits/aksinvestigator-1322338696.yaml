@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T15:09:00+00:00'
+evidence_fingerprint: b3d25812af9e07ca590de22c542e0bc0ce61bfe2771c4c1a20a5818233dbf761
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AKSInvestigator
+  repository_id: 1322338696
+  url: https://github.com/Azure/AKSInvestigator
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-11T23:44:41Z'
+  stars: 0
+  readme_url: https://github.com/Azure/AKSInvestigator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bf56e7946dbeb5818f57e2c78b8a6d8215ce4125
+  manifest_paths:
+  - kubectl-plugin/go.mod
+  - docker/saturn-model/Dockerfile
+  source_files_inspected:
+  - kubectl-plugin/main.go
+  - kubectl-plugin/tools/check-binary/main.go
+  - kubectl-plugin/exec_unix.go
+  - kubectl-plugin/exec_windows.go
+  repository_tree:
+    status: captured
+    sha: 1a1137f6c2350ea50deb87ec75306827e9bbe55e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'AKS Investigator is an AI-powered troubleshooting agent for AKS/Kubernetes clusters: it deploys HolmesGPT
+    — which investigates incidents, analyzes cluster state, and surfaces root causes — into your cluster, bundled
+    with an in-cluster LLM so it works out of the box with no external model or API key required. It packages the
+    upstream HolmesGPT Helm chart (tracked verbatim) and layers an AKS-specific Saturn vLLM add-on on top, so you
+    can helm install and start diagnosing immediately, or bring your own model when you''d rather use an external
+    provider.'
+  why_used: 'AKS Investigator is an AI-powered troubleshooting agent for AKS/Kubernetes clusters: it deploys HolmesGPT
+    — which investigates incidents, analyzes cluster state, and surfaces root causes — into your cluster, bundled
+    with an in-cluster LLM so it works out of the box with no external model or API key required. It packages the
+    upstream HolmesGPT Helm chart (tracked verbatim) and layers an AKS-specific Saturn vLLM add-on on top, so you
+    can helm install and start diagnosing immediately, or bring your own model when you''d rather use an external
+    provider.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Go Template
+    - Go
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: kubectl-plugin/main.go,
+    kubectl-plugin/tools/check-binary/main.go, kubectl-plugin/exec_unix.go, kubectl-plugin/exec_windows.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AKSInvestigator/blob/main/README.md
+  path: README.md
+  blob_sha: bf56e7946dbeb5818f57e2c78b8a6d8215ce4125
+  retrieved: true
+- type: manifest
+  path: kubectl-plugin/go.mod
+  blob_sha: ad66d2950324c01776659e4865a6a9d98f480a2e
+  retrieved: true
+- type: manifest
+  path: docker/saturn-model/Dockerfile
+  blob_sha: aacaa1951c95322dfefd2ef6f6196eaefa9fb98b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 63700
+    Go Template: 51641
+    Go: 18375
+    Shell: 5251
+    Dockerfile: 767
+- type: Git tree
+  status: captured
+  sha: 1a1137f6c2350ea50deb87ec75306827e9bbe55e
+  truncated: false
+- type: source_file
+  path: kubectl-plugin/main.go
+  blob_sha: 8ba7c14af4bd9d05dcce276d741238e2712bb1aa
+  retrieved: true
+- type: source_file
+  path: kubectl-plugin/tools/check-binary/main.go
+  blob_sha: bbc36dcf88c3f6f5bfea58d4e10c5c7d5c6edcb3
+  retrieved: true
+- type: source_file
+  path: kubectl-plugin/exec_unix.go
+  blob_sha: 87fd01b166f52c013af966e5f13cc69c5584a59d
+  retrieved: true
+- type: source_file
+  path: kubectl-plugin/exec_windows.go
+  blob_sha: 6da4faa950fb62f9d48df49c8ff9edf4df188181
+  retrieved: true

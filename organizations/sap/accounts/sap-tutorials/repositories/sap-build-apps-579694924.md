@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/sap-tutorials/sap-build-apps/blob/main/README.md)
 - README blob SHA: 7e74f53a523bf2cdf05007d2678419b4a3a9799c
+- README bytes captured: 2914
+- README truncated at capture limit: False
 - Repository ID: 579694924
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:49:56+00:00
+- Captured: 2026-11-29T12:26:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Default templates for SAP open source repositories, including LICENSE, .reuse/dep5, Code of Conduct, etc... All repositories on github.com/SAP-tutorials will be created based on this template. In case you are the maintainer of a new SAP-toturials open source project, these are the steps to do with the template files: - Check if the default license (Apache 2.0) also applies to your project. A license change should only be required in exceptional cases. If this is the case, please change the license file. - Enter the correct metadata for the REUSE tool. See our wiki page for details how to do it.
+> *Insert a short description Default templates for SAP *Insert a short description
 
 ### README headings
 
@@ -37,6 +39,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Support, Feedback, Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About this project
+
+> *Insert a short description
+
+### Getting started and usage: SAP-Tutorials Repository Template
+
+> Default templates for SAP
+
+### Technology and requirements: Requirements and Setup
+
+> *Insert a short description
 
 ## GitHub language statistics
 
@@ -62,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
 - Stars at capture: 32
-- Forks at capture: 22
+- Forks at capture: 21
 - Last updated: 2026-11-01T15:35:34Z
-- Last pushed: 2026-10-17T20:55:55Z
+- Last pushed: 2026-11-25T05:02:19Z
 - Topics: apps, build, sap
 
 ## Required manual review

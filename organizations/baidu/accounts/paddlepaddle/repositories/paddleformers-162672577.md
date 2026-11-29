@@ -6,8 +6,8 @@
 - Repository: [PaddlePaddle/PaddleFormers](https://github.com/PaddlePaddle/PaddleFormers)
 - Default branch: develop
 - README: [Open upstream README](https://github.com/PaddlePaddle/PaddleFormers/blob/develop/README.md)
-- README blob SHA: 422b66c649d41556fca5cbd9a0c71fcbcf512419
-- README bytes captured: 19641
+- README blob SHA: c8e68efc926a886276031bb39a5717726ac9d57c
+- README bytes captured: 19846
 - README truncated at capture limit: False
 - Repository ID: 162672577
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T08:21:16+00:00
+- Captured: 2026-11-29T11:25:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,8 +61,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 14,639,583 |
-| Shell | 144,955 |
+| Python | 14,903,931 |
+| Shell | 155,037 |
 | Makefile | 2,595 |
 
 ## Build and dependency manifest paths
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 12971
-- Forks at capture: 2180
-- Last updated: 2026-11-21T23:58:40Z
-- Last pushed: 2026-11-17T09:03:07Z
+- Stars at capture: 12966
+- Forks at capture: 2177
+- Last updated: 2026-11-28T13:45:17Z
+- Last pushed: 2026-11-27T11:37:25Z
 - Topics: model
 
 ## Required manual review

@@ -1,10 +1,10 @@
 # Technical audits — aws-solutions
 
-Updated: 2026-11-29T09:47:20+00:00
+Updated: 2026-11-29T15:09:33+00:00
 
 ## Status counts
 
-- evidence_only: 36
+- evidence_only: 38
 
 ## Repository dossiers
 
@@ -45,4 +45,6 @@ Updated: 2026-11-29T09:47:20+00:00
 | dynamic-object-and-rule-extensions-for-anfw-457540158 | evidence_only | [dynamic-object-and-rule-extensions-for-anfw-457540158.md](dynamic-object-and-rule-extensions-for-anfw-457540158.md) | [dynamic-object-and-rule-extensions-for-anfw-457540158.yaml](dynamic-object-and-rule-extensions-for-anfw-457540158.yaml) |
 | efs-backup-102533460 | evidence_only | [efs-backup-102533460.md](efs-backup-102533460.md) | [efs-backup-102533460.yaml](efs-backup-102533460.yaml) |
 | enhanced-document-understanding-on-aws-679286014 | evidence_only | [enhanced-document-understanding-on-aws-679286014.md](enhanced-document-understanding-on-aws-679286014.md) | [enhanced-document-understanding-on-aws-679286014.yaml](enhanced-document-understanding-on-aws-679286014.yaml) |
+| fhir-works-on-aws-582737577 | evidence_only | [fhir-works-on-aws-582737577.md](fhir-works-on-aws-582737577.md) | [fhir-works-on-aws-582737577.yaml](fhir-works-on-aws-582737577.yaml) |
+| generative-ai-application-builder-on-aws-697526683 | evidence_only | [generative-ai-application-builder-on-aws-697526683.md](generative-ai-application-builder-on-aws-697526683.md) | [generative-ai-application-builder-on-aws-697526683.yaml](generative-ai-application-builder-on-aws-697526683.yaml) |
 | github-178254703 | evidence_only | [github-178254703.md](github-178254703.md) | [github-178254703.yaml](github-178254703.yaml) |

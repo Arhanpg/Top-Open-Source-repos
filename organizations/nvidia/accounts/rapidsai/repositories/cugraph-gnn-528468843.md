@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/rapidsai/cugraph-gnn/blob/main/README.md)
 - README blob SHA: d0856ce96c89bcb850bfa3d60dbad194192ce180
+- README bytes captured: 5526
+- README truncated at capture limit: False
 - Repository ID: 528468843
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:46:12+00:00
+- Captured: 2026-11-29T11:19:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> cuGraph-GNN supports the creation and manipulation of graphs followed by the execution of scalable fast graph algorithms. ___WARNING!___ _cuGraph-DGL_ has been removed in release 25.08. We recommend migrating to cuGraph-PyG, which offers the same functionality along with additional features like support for heterogeneous sampling and a unified API. The cuGraph team is not planning any further work in the DGL ecosystem going forward. - Installation - Getting cuGraph Packages - Building from Source - Contributing to cuGraph - General - Latest News - Packages - cugraph-pyg - API Docs - Python - Python Nightly - Python Stable - References -
+> cuGraph-GNN supports the creation
 
 ### README headings
 
@@ -35,6 +37,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - <div align="center"><img src="img/rapids_logo.png" width="265px"/></div> Open GPU Data Science <a name="rapids"></a>
 - Apache Arrow on GPU  <a name="arrow"></a>
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> cuGraph-GNN supports the creation
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -42,10 +52,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Cuda | 831,774 |
-| Python | 719,929 |
+| Python | 720,406 |
 | C++ | 647,473 |
 | Cython | 95,917 |
-| Shell | 71,475 |
+| Shell | 71,515 |
 | C | 59,753 |
 | CMake | 26,580 |
 | HTML | 2,352 |
@@ -60,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - cpp/CMakeLists.txt (capture: captured)
 - cpp/bench/CMakeLists.txt (capture: captured)
 - cpp/tests/CMakeLists.txt (capture: captured)
-- python/cugraph-pyg/pyproject.toml (capture: captured) — dependency clues: cugraph, cupy-cuda13x, numpy, pandas, pylibcugraph, pylibwholegraph, pytest, pytest-cov
+- python/cugraph-pyg/pyproject.toml (capture: captured) — dependency clues: cupy-cuda13x, numpy, pandas, pylibcugraph, pylibwholegraph, pytest, pytest-cov, raft-dask
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -74,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 82
 - Forks at capture: 44
 - Last updated: 2026-11-13T22:08:14Z
-- Last pushed: 2026-11-20T19:03:25Z
+- Last pushed: 2026-11-25T17:44:43Z
 - Topics: Not supplied
 
 ## Required manual review

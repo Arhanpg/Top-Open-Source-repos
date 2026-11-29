@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-11-29T09:47:28+00:00
+Updated: 2026-11-29T15:09:37+00:00
 
 ## Status counts
 
-- evidence_only: 41
+- evidence_only: 45
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -45,6 +45,10 @@ Updated: 2026-11-29T09:47:28+00:00
 | aws-amplify-material-ui-js-demo-215119438 | evidence_only | [aws-amplify-material-ui-js-demo-215119438.md](aws-amplify-material-ui-js-demo-215119438.md) | [aws-amplify-material-ui-js-demo-215119438.yaml](aws-amplify-material-ui-js-demo-215119438.yaml) |
 | aws-amplify-serverless-plugin-149808447 | evidence_only | [aws-amplify-serverless-plugin-149808447.md](aws-amplify-serverless-plugin-149808447.md) | [aws-amplify-serverless-plugin-149808447.yaml](aws-amplify-serverless-plugin-149808447.yaml) |
 | aws-amplify-vue-120018641 | evidence_only | [aws-amplify-vue-120018641.md](aws-amplify-vue-120018641.md) | [aws-amplify-vue-120018641.yaml](aws-amplify-vue-120018641.yaml) |
+| aws-ant-tasks-22486169 | evidence_only | [aws-ant-tasks-22486169.md](aws-ant-tasks-22486169.md) | [aws-ant-tasks-22486169.yaml](aws-ant-tasks-22486169.yaml) |
+| aws-apigateway-importer-39223917 | evidence_only | [aws-apigateway-importer-39223917.md](aws-apigateway-importer-39223917.md) | [aws-apigateway-importer-39223917.yaml](aws-apigateway-importer-39223917.yaml) |
+| aws-app-defined-permissions-demo-110728431 | evidence_only | [aws-app-defined-permissions-demo-110728431.md](aws-app-defined-permissions-demo-110728431.md) | [aws-app-defined-permissions-demo-110728431.yaml](aws-app-defined-permissions-demo-110728431.yaml) |
+| aws-app-mesh-inject-171725089 | evidence_only | [aws-app-mesh-inject-171725089.md](aws-app-mesh-inject-171725089.md) | [aws-app-mesh-inject-171725089.yaml](aws-app-mesh-inject-171725089.yaml) |
 | aws-mimic-iiitoomop-91026662 | evidence_only | [aws-mimic-iiitoomop-91026662.md](aws-mimic-iiitoomop-91026662.md) | [aws-mimic-iiitoomop-91026662.yaml](aws-mimic-iiitoomop-91026662.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |

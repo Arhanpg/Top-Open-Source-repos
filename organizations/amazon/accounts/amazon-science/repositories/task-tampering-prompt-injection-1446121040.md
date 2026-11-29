@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T04:01:47+00:00
+- Captured: 2026-11-29T11:36:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 2
 - Last updated: 2026-11-23T08:52:45Z
-- Last pushed: 2026-11-06T08:45:57Z
+- Last pushed: 2026-11-24T10:48:31Z
 - Topics: ai-agents, benchmark, dataset, indirect-prompt-injection, llm-security, prompt-injection
 
 ## Required manual review

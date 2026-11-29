@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/admission-webhook-runtime/blob/main/README.md)
 - README blob SHA: c41e3229b1ad39de2bc2aed79d168c40d9d7c489
+- README bytes captured: 5624
+- README truncated at capture limit: False
 - Repository ID: 631988239
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:41:51+00:00
+- Captured: 2026-11-29T11:28:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains a generic Kubernetes admission webhook implementation framework. Consumers implement one or all of the following parameterized interfaces: // Validating webhook interface. type ValidatingWebhook[T runtime.Object] interface { ValidateCreate(ctx context.Context, obj T) error ValidateUpdate(ctx context.Context, oldObj T, newObj T) error ValidateDelete(ctx context.Context, obj T) error } // Mutating webhook interface. type MutatingWebhook[T runtime.Object] interface { MutateCreate(ctx context.Context, obj T) error MutateUpdate(ctx context.Context, oldObj T, newObj T) error } Two sorts of webhooks are supported: - **Specific (typed) webhooks** A specific webhook is one which handles exactly one resource type (such as `corev1.Pod`). Using go's new generics concept allows the
+> This repository contains a
 
 ### README headings
 
@@ -35,6 +37,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Support, Feedback, Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About this project
+
+> This repository contains a
 
 ## GitHub language statistics
 
@@ -64,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 2
 - Last updated: 2026-11-10T22:33:10Z
-- Last pushed: 2026-11-23T07:18:25Z
+- Last pushed: 2026-11-26T06:58:20Z
 - Topics: sap-cns, sap-cs-devops
 
 ## Required manual review

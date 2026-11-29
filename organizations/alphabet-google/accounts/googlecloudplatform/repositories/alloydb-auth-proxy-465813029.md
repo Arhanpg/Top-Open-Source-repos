@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:05:35+00:00
+- Captured: 2026-11-29T12:38:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 83
+- Stars at capture: 84
 - Forks at capture: 21
-- Last updated: 2026-11-11T19:26:13Z
-- Last pushed: 2026-11-18T01:51:48Z
+- Last updated: 2026-11-24T07:45:49Z
+- Last pushed: 2026-11-25T21:48:14Z
 - Topics: alloydb, libraries
 
 ## Required manual review

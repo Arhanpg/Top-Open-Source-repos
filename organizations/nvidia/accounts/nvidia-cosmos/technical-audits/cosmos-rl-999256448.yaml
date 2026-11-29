@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:25:59+00:00'
-evidence_fingerprint: 1044e8d423b94fcc64494d02fa01616d9c43eae99febf63f6d3da44b9c71357c
+generated_at: '2026-11-29T14:48:20+00:00'
+evidence_fingerprint: 5dfd9c12d6aacc57409026c7ec6277f0783618b59dc839b00a906b3ccbd03fb5
 repository_metadata:
   company: NVIDIA
   account: nvidia-cosmos
@@ -45,7 +45,12 @@ analysis:
   why_used: Cosmos-RL is a flexible and scalable Reinforcement Learning framework specialized for Physical AI applications.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
+    - HTML
+    - Dockerfile
+    - Jinja
     frameworks_and_libraries: []
     dependencies:
     - StrEnum
@@ -122,7 +127,12 @@ evidence_sources:
   blob_sha: dd0ad34a4cc9a74243527a8c46d9e64331349201
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 11499150
+    Shell: 149545
+    HTML: 11682
+    Dockerfile: 10109
+    Jinja: 3075
 - type: Git tree
   status: captured
   sha: 5e7e001734e278898e1645780cc5825968d37a78

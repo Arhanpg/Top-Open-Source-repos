@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:21:51+00:00
+- Generated: 2026-11-29T14:44:12+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Java, Kotlin, Shell, Python, Ruby
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Gradle Kotlin build file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle.kts, annotations/build.gradle.kts, aws-analytics-pinpoint/build.gradle.kts, aws-api-appsync/build.gradle.kts, aws-api/build.gradle.kts, aws-auth-cognito/build.gradle.kts
 - Sampled source files: annotations/src/main/java/com/amplifyframework/annotations/AmplifyFlutterApi.kt, annotations/src/main/java/com/amplifyframework/annotations/ExperimentalAmplifyApi.kt, annotations/src/main/java/com/amplifyframework/annotations/InternalAmplifyApi.kt, annotations/src/main/java/com/amplifyframework/annotations/InternalApiWarning.kt
 - Git tree state: captured
-- Evidence fingerprint: 1185b77201c764cc8afdfcfcf371f0271e3149b2cf8167df417e624e0a0a0374
+- Evidence fingerprint: 660308b7442405d0fbaa0cb54410f2f36afd38d09d2a974226e0bb3085baaa7a
 
 ## Unverified / unknown
 

@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T15:05:08+00:00'
+evidence_fingerprint: 9178ab7a6da089b68a0be227dc0283e6101df9f440b06dd98cfc16c5adee2942
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/ansible-collection-hardening
+  repository_id: 403624380
+  url: https://github.com/siemens/ansible-collection-hardening
+  description: This Ansible collection provides battle tested hardening for Linux, SSH, nginx, MySQL
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2024-05-09T15:21:14Z'
+  stars: 1
+  readme_url: https://github.com/siemens/ansible-collection-hardening/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ebade98e85b7cd1195fc47f97c1275b1020abf52
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: cd2a802ed922f44e0ccd1bb0de072f21c07664f4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This collection provides battle tested hardening for:'
+  why_used: This Ansible collection provides battle tested hardening for Linux, SSH, nginx, MySQL
+  core_features: []
+  technology_stack:
+    languages:
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - ansible-core
+    - ansible-lint
+    - docker
+    - flake8
+    - jmespath
+    - molecule
+    - molecule-plugins
+    - yamllint
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Installation: Install the collection via ansible-galaxy:'
+  - 'Installation: ansible-galaxy collection install devsec.hardening'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/ansible-collection-hardening/blob/master/README.md
+  path: README.md
+  blob_sha: ebade98e85b7cd1195fc47f97c1275b1020abf52
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 3063bdda57207c8e4cfc1c3eccedc383d8b676b6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jinja: 44723
+- type: Git tree
+  status: captured
+  sha: cd2a802ed922f44e0ccd1bb0de072f21c07664f4
+  truncated: false

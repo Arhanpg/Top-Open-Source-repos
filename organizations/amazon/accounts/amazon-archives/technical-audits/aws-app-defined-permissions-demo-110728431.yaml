@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T14:58:36+00:00'
+evidence_fingerprint: bbceb9c34717d708c2dfe5055d131364f44c6cc023a68e292aea58fbc1f63c55
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-app-defined-permissions-demo
+  repository_id: 110728431
+  url: https://github.com/amazon-archives/aws-app-defined-permissions-demo
+  description: Demonstrates how to create fully application-defined, dynamic and bespoke access controls to AWS
+    resources at scale with Amazon Cognito
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-09-06T08:19:25Z'
+  stars: 6
+  readme_url: https://github.com/amazon-archives/aws-app-defined-permissions-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 13d2cf95967d3f4791adcc9d5a0900a9a2dac662
+  manifest_paths:
+  - scripts/package.json
+  source_files_inspected:
+  - cloudformation/deploy.sh
+  - iot/download-root-cert.sh
+  - lambda-functions/generate-policy.py
+  - lambda-functions/subscribe-topic.py
+  repository_tree:
+    status: captured
+    sha: 19dbfc551f4497e1b29245e67fa4b621e3445f63
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: When you develop applications using Amazon Cognito you can grant end users direct access to AWS resources
+    using temporary credentials based on their group membership. This is a great mechanism to reduce server load,
+    simplify applications, maintain security and deliver solutions quickly. However there are scenarios when a customer
+    may not know the permissions a user is entitled to before hand. A SaaS company for example would like to delegate
+    the security control for resources to their customers.
+  why_used: Demonstrates how to create fully application-defined, dynamic and bespoke access controls to AWS resources
+    at scale with Amazon Cognito
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/runtime'
+    - amazon-cognito-identity-js
+    - async
+    - aws-api-gateway-client
+    - aws-iot-device-sdk
+    - aws-sdk
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloudformation/deploy.sh,
+    iot/download-root-cert.sh, lambda-functions/generate-policy.py, lambda-functions/subscribe-topic.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-app-defined-permissions-demo/blob/master/README.md
+  path: README.md
+  blob_sha: 13d2cf95967d3f4791adcc9d5a0900a9a2dac662
+  retrieved: true
+- type: manifest
+  path: scripts/package.json
+  blob_sha: 6146ab6e9ab6811be655013c661d0895cf16140d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 16008
+    Python: 4984
+    Shell: 939
+- type: Git tree
+  status: captured
+  sha: 19dbfc551f4497e1b29245e67fa4b621e3445f63
+  truncated: false
+- type: source_file
+  path: cloudformation/deploy.sh
+  blob_sha: 7f5065b6edd3618ee05f9c4237e12d31b6529329
+  retrieved: true
+- type: source_file
+  path: iot/download-root-cert.sh
+  blob_sha: e8682c887dfb19cccfb773e795c3343bb7f20659
+  retrieved: true
+- type: source_file
+  path: lambda-functions/generate-policy.py
+  blob_sha: cba641bcdd68801e7c049bc222fd612005914057
+  retrieved: true
+- type: source_file
+  path: lambda-functions/subscribe-topic.py
+  blob_sha: 7ea68d1a8a07d629357b59195c780eef44aed017
+  retrieved: true

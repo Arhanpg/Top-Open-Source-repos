@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-observability/observability-best-practices/blob/main/README.md)
 - README blob SHA: 248399c9599d1e36a3bb8081a38fd980aa615400
+- README bytes captured: 1672
+- README truncated at capture limit: False
 - Repository ID: 565931758
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:30:33+00:00
+- Captured: 2026-11-29T12:00:42+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This is the source for the AWS Observability Best Practices site. Everyone is welcome to contribute here, not just AWS employees! This website is built using Docusaurus, a modern static website generator. You need to install npm as a prerequisite. cd docusaurus $ (yarn | npm ) install Build $ yarn build [or] npm run build Start $ yarn start [or] npm run start japanese i18n server $ yarn start -l ja [or] npm run start -l ja This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart
+> cd docusaurus $ (yarn See CONTRIBUTING for more
 
 ### README headings
 
@@ -38,6 +40,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Deployment
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation
+
+> cd docusaurus $ (yarn
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -80,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 329
+- Stars at capture: 331
 - Forks at capture: 124
-- Last updated: 2026-11-20T23:32:59Z
-- Last pushed: 2026-11-23T17:45:15Z
+- Last updated: 2026-11-28T06:14:40Z
+- Last pushed: 2026-11-24T11:10:28Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:21:10+00:00
+- Generated: 2026-11-29T14:43:32+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Swift, Objective-C
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Ama
 - Manifests: none
 - Sampled source files: AmazonConnectChatIOSTests/Core/Network/APIClientTests.swift, AmazonConnectChatIOSTests/Core/Network/AWSClientTests.swift, AmazonConnectChatIOSTests/Core/Network/MessageReceiptsManagerTests.swift, AmazonConnectChatIOSTests/Core/Network/Mocks/MockAPIClient.swift
 - Git tree state: captured
-- Evidence fingerprint: 7ae0aa9df1237580579313ab6311fac8c70b8ac135d92421fb99e6cf9cff663e
+- Evidence fingerprint: 283da762969338ec7cfde761d6ab1009a7ce5e7194970e9456ecc8406a494e2b
 
 ## Unverified / unknown
 

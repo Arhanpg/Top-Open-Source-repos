@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/awscdk-lambda-dotnet/blob/main/README.md)
 - README blob SHA: acdc4677b5d42032fe2eca45c4f8302873ad6777
+- README bytes captured: 2826
+- README truncated at capture limit: False
 - Repository ID: 724190214
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:08:35+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:50:06+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This library provides constructs for .NET Lambda functions. To use this module you will either need to have `.NET SDK` installed (`.NET 6.0` or later) with the AWS Lambda Tools for .NET or `Docker` installed. Define a `DotNetFunction`: new dotnet.DotNetFunction(this, 'MyFunction', { projectDir: 'src/MyFunction' }); All other properties of `lambda.Function` are supported, see also the AWS Lambda construct library. With this construct it is possible to use a custom runtime by setting the runtime to `PROVIDED_AL2`. This allows you to run unsupported .NET runtime versions like .NET 7.0 or Native AOT. Setting the runtime to `PROVIDED_AL2` will instruct CDK and
+> This library provides constructs for .NET Lambda functions. To use this module you will either need to have .NET SDK installed (.NET 6.0 or later)
 
 ### README headings
 
@@ -32,6 +35,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - .NET Function
 - Custom Runtime and Native AOT
 - Community Extensions
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: AWS Lambda .NET Library
+
+> This library provides constructs for .NET Lambda functions. To use this module you will either need to have .NET SDK installed (.NET 6.0 or later)
 
 ## GitHub language statistics
 
@@ -65,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 4
 - Last updated: 2026-11-09T23:20:22Z
-- Last pushed: 2026-11-23T00:38:38Z
+- Last pushed: 2026-11-23T22:15:43Z
 - Topics: Not supplied
 
 ## Required manual review

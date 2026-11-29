@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-connect/amazon-connect-customer-profiles/blob/main/README.md)
 - README blob SHA: f4092fc48e9c4976e8cf41176835039bac2a46c5
+- README bytes captured: 6659
+- README truncated at capture limit: False
 - Repository ID: 508463431
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:07:56+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:03:47+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Amazon Connect CustomerProfiles JavaScript library (CustomerProfilesJS) gives you the power to build your own CustomerProfiles widget. The library uses Connect authentication token to make API calls to CustomerProfiles service. The client supports all CustomerProfile apis enabled on connect instance. The client supports the following apis - SearchProfiles - CreateProfile - UpdateProfile - AddProfileKey - ListProfileObjects - ListAccountIntegrations For more details on the apis, check out CustomerProfiles available via the AWS CLI. - AmazonConnectCustomerProfiles depends on CCP widget from AmazonConnectStreams - To utilize AmazonConnectCustomerProfiles, start by allow listing your existing web application in the AWS Connect console. To allow list
+> The Amazon Connect CustomerProfiles Install using npm: npm
 
 ### README headings
 
@@ -49,6 +52,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Error message: `Failed to execute ‘postMessage’ on ‘DOMWindow’: The target origin provided`
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Description
+
+> The Amazon Connect CustomerProfiles
+
+### Getting started and usage: Install using NPM
+
+> Install using npm: npm
 
 ## GitHub language statistics
 
@@ -76,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 6
 - Last updated: 2026-10-16T02:24:22Z
-- Last pushed: 2026-11-19T17:58:37Z
+- Last pushed: 2026-11-26T16:43:34Z
 - Topics: Not supplied
 
 ## Required manual review

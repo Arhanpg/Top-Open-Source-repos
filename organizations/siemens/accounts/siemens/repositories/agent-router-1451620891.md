@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/siemens/agent-router/blob/main/README.md)
 - README blob SHA: b045824b39b25f59436dd3a5cd6d5193a6065c0c
+- README bytes captured: 9603
+- README truncated at capture limit: False
 - Repository ID: 1451620891
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:26:20+00:00
+- Captured: 2026-11-29T10:51:04+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> An Agentic AI Foundation project. Formerly <i>Envoy AI Gateway</i>. Agent Router gives application teams one consistent, OpenAI-compatible API for every model and tool, from hosted providers to self-hosted inference and MCP servers. Platform teams keep credentials, routing, quotas, failover, and usage attribution in one place, enforced by Envoy and Envoy Gateway. **Agent Router controls. Envoy carries.** Envoy AI Gateway is now **Agent Router**, an Agentic AI Foundation project. Same code, same maintainers, same release cadence and Apache 2.0 license. Nothing you deploy is renamed: - **CRDs and API group are unchanged**: `AIGatewayRoute`, `AIServiceBackend`, `BackendSecurityPolicy`, and the `aigateway.envoyproxy.io` API group stay
+> An Agentic AI Foundation Run Agent Router as
 
 ### README headings
 
@@ -38,6 +40,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contact
 - Get Involved
 - Background
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> An Agentic AI Foundation
+
+### Getting started and usage: Quick start
+
+> Run Agent Router as
 
 ## GitHub language statistics
 
@@ -79,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-11-09T17:29:36Z
-- Last pushed: 2026-11-20T11:56:31Z
+- Last pushed: 2026-11-27T14:29:39Z
 - Topics: Not supplied
 
 ## Required manual review

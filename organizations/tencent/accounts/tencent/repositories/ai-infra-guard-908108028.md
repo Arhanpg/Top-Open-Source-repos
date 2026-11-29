@@ -6,7 +6,9 @@
 - Repository: [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md)
-- README blob SHA: e34866e9523465ec717e40b3d095529aefcb4972
+- README blob SHA: b1bc9a0132318a78b6cfe61cf2bbe94999d477a2
+- README bytes captured: 21831
+- README truncated at capture limit: False
 - Repository ID: 908108028
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:41:43+00:00
+- Captured: 2026-11-29T10:51:16+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> 🌐 <b>🇬🇧 English</b> · <a href="./readme/README_ZH.md">🇨🇳 中文</a> We are committed to making A.I.G(AI-Infra-Guard) the industry-leading AI red teaming platform. More stars help this project reach a wider audience, attracting more developers to contribute, which accelerates iteration and improvement. Your star is crucial to us! - 🚀 Quick Start - 🧰 Standalone Use - 🖼️ Showcase - 📖 User Guide - 🏗️ Architecture Evolution - 📝 Contribution Guide - 🛡️ About the Team - 🙏 Acknowledgements - 💬 Join the Community - 📖 Citation - 📄 License git clone https://github.com/Tencent/AI-Infra-Guard.git cd AI-Infra-Guard docker-compose -f docker-compose.images.yml up -d Once the service is
+> 🌐 <b>🇬🇧 English</b> · **Method 2: One-Click Install Evaluate a model that
 
 ### README headings
 
@@ -60,18 +62,34 @@ This is repository-owner metadata, not an independently verified technical summa
 - 👥 Thanks to the following teams and developers
 - 🤝 Thanks to the following organizations and teams for using and supporting A.I.G
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> 🌐 <b>🇬🇧 English</b> ·
+
+### Getting started and usage: Other Installation Methods
+
+> **Method 2: One-Click Install
+
+### Limitations and security: LLM Security Assessment / Jailbreak
+
+> Evaluate a model that
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,198,296 |
+| Python | 5,330,770 |
 | TypeScript | 1,140,300 |
-| Go | 898,679 |
+| Go | 912,889 |
 | Jupyter Notebook | 95,729 |
-| HTML | 76,523 |
-| Shell | 15,646 |
+| HTML | 77,100 |
+| Shell | 15,736 |
 | JavaScript | 11,432 |
 | Dockerfile | 6,520 |
 | CSS | 6,394 |
@@ -96,10 +114,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 7622
-- Forks at capture: 790
-- Last updated: 2026-11-23T13:19:14Z
-- Last pushed: 2026-11-23T01:49:39Z
+- Stars at capture: 7795
+- Forks at capture: 806
+- Last updated: 2026-11-29T08:43:33Z
+- Last pushed: 2026-11-27T02:10:12Z
 - Topics: agent, agent-security, agentic-ai, ai-infra, ai-red-teaming, ai-safety, ai-security, llm, llm-evaluation, llm-jailbreak, llm-security, mcp-scan, openclaw-security, prompt-injection, prompt-security, scanner, security, security-tools, skill-scanner, vulnerability
 
 ## Required manual review

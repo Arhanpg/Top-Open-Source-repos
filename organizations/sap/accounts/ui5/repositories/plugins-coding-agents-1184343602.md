@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/UI5/plugins-coding-agents/blob/main/README.md)
 - README blob SHA: 1f358308c4e742b534a89a08ccda41abf81b391c
+- README bytes captured: 3925
+- README truncated at capture limit: False
 - Repository ID: 1184343602
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:49:06+00:00
+- Captured: 2026-11-29T11:47:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> - UI5 plugins for Coding Agents - Features - Plugin Overview - Further Information - Support, Feedback, Contributing - Security / Disclosure - Code of Conduct - Licensing - Helps with the creation of new UI5 projects when working with coding agents - Supports the developer to detect and fix UI5-specific errors - Provides additional UI5-specific information for coding agents - Claude Code Docs This project is open to feature requests/suggestions, bug reports, etc. via GitHub issues. Contribution and feedback are encouraged and always welcome. For more information about how to contribute, the project's structure, as well as additional contribution
+> Helps with the creation If you find any
 
 ### README headings
 
@@ -37,6 +39,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security / Disclosure
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Key Features
+
+> Helps with the creation
+
+### Limitations and security: Security / Disclosure
+
+> If you find any
 
 ## GitHub language statistics
 
@@ -61,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 46
+- Stars at capture: 48
 - Forks at capture: 12
-- Last updated: 2026-11-10T16:49:49Z
-- Last pushed: 2026-11-23T02:24:39Z
+- Last updated: 2026-11-27T07:01:24Z
+- Last pushed: 2026-11-27T15:44:13Z
 - Topics: claude, development, openui5, plugin, sapui5, ui5
 
 ## Required manual review

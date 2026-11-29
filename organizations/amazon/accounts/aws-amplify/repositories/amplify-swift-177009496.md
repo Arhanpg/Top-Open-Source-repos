@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-amplify/amplify-swift/blob/main/README.md)
 - README blob SHA: da067b41cf8d1ce67a88f299e0ccc005c2de7ff1
+- README bytes captured: 12979
+- README truncated at capture limit: False
 - Repository ID: 177009496
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:09:32+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:37:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> AWS Amplify provides a declarative and easy-to-use interface across different categories of cloud operations. Our default implementation works with Amazon Web Services (AWS), but AWS Amplify is designed to be open and pluggable for any custom backend or service. The Amplify Library for Swift is layered on the AWS SDK for Swift. This allows for access to the AWS SDK for Swift for a breadth of service-centric APIs. \* Predictions utilizes a range of Amazon's Machine Learning services, including: Amazon Comprehend, Amazon Polly, Amazon Rekognition, Amazon Textract, and Amazon Translate. The current minimum supported Swift language version is **Swift 6.2**
+> \* Predictions utilizes a Amplify requires Xcode 26.2 We follow semantic versioning
 
 ### README headings
 
@@ -43,13 +46,29 @@ This is repository-owner metadata, not an independently verified technical summa
 - Reporting Bugs/Feature Requests
 - Open Source Contributions
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Features/APIs
+
+> \* Predictions utilizes a
+
+### Getting started and usage: Installation
+
+> Amplify requires Xcode 26.2
+
+### Technology and requirements: Semantic versioning and dependencies update
+
+> We follow semantic versioning
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Swift | 23,602,817 |
+| Swift | 23,646,932 |
 | Python | 579,164 |
 | Shell | 470,011 |
 | C | 383,321 |
@@ -81,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 516
 - Forks at capture: 238
 - Last updated: 2026-11-23T09:13:34Z
-- Last pushed: 2026-11-23T18:45:15Z
+- Last pushed: 2026-11-27T22:23:21Z
 - Topics: aws, aws-amplify, ios, swift
 
 ## Required manual review

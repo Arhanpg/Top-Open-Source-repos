@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/arcade-services/blob/main/README.md)
 - README blob SHA: 75a86bf1625f961d6746be433aa206e4a5ff9b78
+- README bytes captured: 883
+- README truncated at capture limit: False
 - Repository ID: 156456274
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:34:12+00:00
+- Captured: 2026-11-29T11:39:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repo is home of the services that help us construct .NET. Mainly, you can find the **Product Construction Service** (previously *Maestro*) dependency flow system and the Darc CLI tool. The service's main responsibility is opening and managing dependency update pull requests in .NET repositories. It is also responsible for the code flow subscription between product repositories and the VMR. See instructions on how to run the code here. We welcome contributions! Please follow the Code of Conduct. This repo should contain issues that are tied to Maestro and Darc. .NET (including this repo) is licensed under the MIT license.
+> This repo is home
 
 ### README headings
 
@@ -36,15 +38,23 @@ This is repository-owner metadata, not an independently verified technical summa
 - Filing issues
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> This repo is home
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C# | 5,223,291 |
-| PowerShell | 239,077 |
-| HTML | 158,170 |
+| C# | 5,241,967 |
+| PowerShell | 238,141 |
+| HTML | 158,200 |
 | Shell | 157,996 |
 | Bicep | 57,750 |
 | Python | 17,004 |
@@ -73,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 86
-- Forks at capture: 86
-- Last updated: 2026-11-10T11:58:23Z
-- Last pushed: 2026-11-23T16:53:20Z
+- Stars at capture: 87
+- Forks at capture: 87
+- Last updated: 2026-11-28T21:18:06Z
+- Last pushed: 2026-11-26T08:49:43Z
 - Topics: depedency-tracking, dependencies, dotnet, engineering-platforms, infrastructure
 
 ## Required manual review

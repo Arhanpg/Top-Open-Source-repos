@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:40:14+00:00'
-evidence_fingerprint: 8bab5bc1fb9a879bc137f5978e1d03e369f7c424526fcb721b5d55de3bafc977
+generated_at: '2026-11-29T15:02:28+00:00'
+evidence_fingerprint: 4cd8a8340808ca3ab4d26cc638e0e0c8fb499d8285323c13b6add4c8838873e7
 repository_metadata:
   company: Microsoft
   account: dotnet
@@ -43,7 +43,15 @@ analysis:
   why_used: Powerful .NET library for benchmarking
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C#
+    - Shell
+    - JavaScript
+    - R
+    - PowerShell
+    - F#
+    - Batchfile
+    - Visual Basic .NET
     frameworks_and_libraries: []
     dependencies:
     - benchmark
@@ -87,7 +95,15 @@ evidence_sources:
   blob_sha: 91b826966802375e85467d92dffd3b5f3555d27d
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C#: 5004029
+    Shell: 68420
+    JavaScript: 18669
+    R: 7849
+    PowerShell: 3266
+    F#: 3233
+    Batchfile: 3166
+    Visual Basic .NET: 2241
 - type: Git tree
   status: captured
   sha: 8b41a3815c0b651f38553b9c1ea04e47bf8d8da5

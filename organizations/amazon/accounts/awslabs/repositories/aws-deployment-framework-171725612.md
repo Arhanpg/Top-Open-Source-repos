@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:48:04+00:00
+- Captured: 2026-11-29T13:46:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 702
+- Stars at capture: 704
 - Forks at capture: 235
-- Last updated: 2026-11-23T09:47:55Z
-- Last pushed: 2026-11-23T14:10:36Z
+- Last updated: 2026-11-25T11:06:46Z
+- Last pushed: 2026-11-27T08:31:01Z
 - Topics: aws, deployment, devops, multi-account
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:30:56+00:00'
-evidence_fingerprint: 478eeac0ad551e0e7443ee9a7eb7348e25a4d5e6be9de885115e05d56757ce27
+generated_at: '2026-11-29T14:53:16+00:00'
+evidence_fingerprint: e3c4326b4f0a9377e61b0888a7c947324cba9b382a91bbe9e4404d4db6618126
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -42,7 +42,13 @@ analysis:
   why_used: 'Agent-powered iterative optimization: put an AI agent in a verified improvement loop.'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - JavaScript
+    - CSS
+    - Shell
+    - HTML
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - click
@@ -112,7 +118,13 @@ evidence_sources:
   blob_sha: f37d5a6588c43fa3ea2e07b949b943b635b62049
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 1996284
+    JavaScript: 69952
+    CSS: 14093
+    Shell: 5735
+    HTML: 4476
+    Dockerfile: 1155
 - type: Git tree
   status: captured
   sha: a72d5c9c2232533719a50761e03841eea7931edf

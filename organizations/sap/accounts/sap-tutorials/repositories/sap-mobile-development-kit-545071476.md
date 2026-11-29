@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/sap-tutorials/sap-mobile-development-kit/blob/main/README.md)
 - README blob SHA: a682f2a6224334127bebd8c43dad8dbfb0c2761d
+- README bytes captured: 1648
+- README truncated at capture limit: False
 - Repository ID: 545071476
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:42:28+00:00
+- Captured: 2026-11-29T12:42:06+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Default templates for SAP open source repositories, including LICENSE, .reuse/dep5, Code of Conduct, etc... All repositories on github.com/SAP-tutorials will be created based on this template. This repository will contain tutorials designed to assist those working with the SAP Mobile Development Kit This project is open to feature requests/suggestions, bug reports etc. via GitHub issues. Contribution and feedback are encouraged and always welcome. For more information about how to contribute, the project structure, as well as additional contribution information, see our Contribution Guidelines. We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone.
+> This repository will contain Default templates for SAP
 
 ### README headings
 
@@ -34,6 +36,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Support, Feedback, Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About this project
+
+> This repository will contain
+
+### Getting started and usage: SAP-Tutorials Repository Template
+
+> Default templates for SAP
 
 ## GitHub language statistics
 
@@ -61,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 2
 - Last updated: 2026-10-17T20:55:53Z
-- Last pushed: 2026-10-17T20:55:49Z
+- Last pushed: 2026-11-25T05:02:44Z
 - Topics: Not supplied
 
 ## Required manual review

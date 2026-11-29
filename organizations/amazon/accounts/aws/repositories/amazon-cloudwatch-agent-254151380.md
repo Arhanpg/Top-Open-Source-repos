@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-cloudwatch-agent/blob/main/README.md)
 - README blob SHA: 54714cf293dcc928eb8f3ab3454c3dc3d6874602
+- README bytes captured: 7815
+- README truncated at capture limit: False
 - Repository ID: 254151380
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:01:57+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:37:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Amazon CloudWatch Agent is software developed for the CloudWatch Agent The Amazon CloudWatch Agent enables you to do the following: - Collect more system-level metrics from Amazon EC2 instances across operating systems. The metrics can include in-guest metrics, in addition to the metrics for EC2 instances. The additional metrics that can be collected are listed in Metrics Collected by the CloudWatch Agent. - Collect system-level metrics from on-premises servers. These can include servers in a hybrid environment as well as servers not managed by AWS. - Retrieve custom metrics from your applications or services using the StatsD and collectd
+> The Amazon CloudWatch Agent By default, the CloudWatch If you think you’ve
 
 ### README headings
 
@@ -43,15 +46,31 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security disclosures
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> The Amazon CloudWatch Agent
+
+### Getting started and usage: Usage data
+
+> By default, the CloudWatch
+
+### Limitations and security: Security disclosures
+
+> If you think you’ve
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Go | 5,215,667 |
-| Shell | 226,200 |
-| Makefile | 26,215 |
+| Go | 5,312,561 |
+| Shell | 225,841 |
+| Makefile | 26,223 |
 | PowerShell | 25,356 |
 | Dockerfile | 5,607 |
 
@@ -59,7 +78,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute, cloud.google.com/go/compute/metadata, collectd.org, github.com/Azure/azure-sdk-for-go, github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/compute/armcompute/v5, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v4, github.com/Azure/go-autorest/autorest, github.com/Azure/go-autorest/autorest/adal, github.com/Azure/go-ntlmssp, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/BurntSushi/toml, github.com/Code-Hex/go-generics-cache, github.com/DataDog/datadog-agent/pkg/obfuscate, github.com/DataDog/datadog-go/v5, github.com/DataDog/go-sqllexer
+- go.mod (capture: captured) — dependency clues: cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute, cloud.google.com/go/compute/metadata, collectd.org, github.com/Azure/azure-sdk-for-go, github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/compute/armcompute/v8, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v8, github.com/Azure/go-autorest/autorest, github.com/Azure/go-autorest/autorest/adal, github.com/Azure/go-ntlmssp, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/BurntSushi/toml, github.com/Code-Hex/go-generics-cache, github.com/DataDog/datadog-agent/pkg/obfuscate, github.com/DataDog/datadog-go/v5, github.com/DataDog/go-sqllexer
 - Makefile (capture: captured)
 - amazon-cloudwatch-container-insights/cloudwatch-agent-dockerfile/Dockerfile (capture: captured)
 - tool/clean/go.mod (capture: captured) — dependency clues: github.com/aws/aws-sdk-go, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/ini, github.com/aws/aws-sdk-go-v2/service/amp, github.com/aws/aws-sdk-go-v2/service/autoscaling, github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs, github.com/aws/aws-sdk-go-v2/service/ec2, github.com/aws/aws-sdk-go-v2/service/ecs, github.com/aws/aws-sdk-go-v2/service/efs, github.com/aws/aws-sdk-go-v2/service/eks, github.com/aws/aws-sdk-go-v2/service/iam, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url, github.com/aws/aws-sdk-go-v2/service/sso
@@ -76,9 +95,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 555
-- Forks at capture: 284
+- Forks at capture: 285
 - Last updated: 2026-11-23T12:41:25Z
-- Last pushed: 2026-11-18T17:57:54Z
+- Last pushed: 2026-11-27T17:37:56Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:35:50+00:00'
-evidence_fingerprint: 893caba3b5cba4d3c98eca127f4cf45288e718f2a4b0bdbe99d5f9e0ccb9abb5
+generated_at: '2026-11-29T14:58:04+00:00'
+evidence_fingerprint: 0c5a33ced4f9c9e0f4313bae8a7361316e18316c513080f3a31697948c5b04fc
 repository_metadata:
   company: Tencent
   account: Tencent
@@ -57,7 +57,11 @@ analysis:
     evidence:
     - README.md#🌟Key Features
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
+    - Cuda
+    - C++
     frameworks_and_libraries: []
     dependencies:
     - PyYAML
@@ -129,7 +133,11 @@ evidence_sources:
   blob_sha: 969bd1f70af661fddb99f4c8a5f70132a0eeee11
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 4852880
+    Shell: 118219
+    Cuda: 5986
+    C++: 583
 - type: Git tree
   status: captured
   sha: 0b07df24e1210eeba92e95eabdc67ed6903a5304

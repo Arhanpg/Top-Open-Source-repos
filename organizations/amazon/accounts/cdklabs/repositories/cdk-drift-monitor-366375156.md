@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-drift-monitor/blob/main/README.md)
 - README blob SHA: 4f8a577ebc30750371439172ae328e2b2273aca8
+- README bytes captured: 1946
+- README truncated at capture limit: False
 - Repository ID: 366375156
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:45:39+00:00
+- Captured: 2026-11-29T13:06:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Monitors for CloudFormation stack drifts. By default, detects drifts for all stacks: new DriftMonitor(driftDetectStack, 'DriftMonitor'); You can also specify a list of stacks to detect drifts: new DriftMonitor(driftDetectStack, 'DriftMonitor', { stacks: [myStack1, myStack2], }); It can also be initialized by providing stack names: new DriftMonitor(driftDetectStack, 'DriftMonitor', { stackNames: ['myStack1', 'myStack2'], }); By default, the drift detection will run every hour. This can be customized: new DriftMonitor(driftDetectStack, 'DriftMonitor', { runEvery: Duration.hours(24), }); The construct creates an alarm with no actions. Here's an example for adding an alarm action: import * as sns from 'aws-cdk-lib/aws-sns'; import { SnsAction } from 'aws-cdk-lib/aws-cloudwatch-actions'; const
+> See CONTRIBUTING for more
 
 ### README headings
 
@@ -34,6 +36,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Roadmap
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -61,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 54
 - Forks at capture: 5
 - Last updated: 2026-11-09T23:07:58Z
-- Last pushed: 2026-11-23T18:45:14Z
+- Last pushed: 2026-11-23T22:29:37Z
 - Topics: Not supplied
 
 ## Required manual review

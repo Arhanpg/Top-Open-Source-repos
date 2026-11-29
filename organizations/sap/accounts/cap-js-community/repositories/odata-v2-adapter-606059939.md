@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-js-community/odata-v2-adapter/blob/main/README.md)
 - README blob SHA: 22824b8ca3e731447015182e92a8d8c8d310fa7c
+- README bytes captured: 30172
+- README truncated at capture limit: False
 - Repository ID: 606059939
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:36:27+00:00
+- Captured: 2026-11-29T11:11:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Exposes a full-fledged OData V2 service, converting OData V2 requests to CDS OData V4 service calls and responses back. Runs in the context of the SAP Cloud Application Programming Model (CAP) using CDS Node.js module @sap/cds or CDS Java modules - Getting Started - Options - Documentation - Singleton - Before Middlewares - Custom Server - Logging - CDS Annotations - CDS Modeling Restrictions - Cloud Foundry Deployment - Multitenancy, Feature Toggles and Extensibility (MTX) - Build Task - Unit-Tests - SAP Fiori Elements V2 - Compression Support - Contributions - Features - OData V2/V4 Delta - Support, Feedback, Contributing
+> Exposes a full-fledged OData OData V2 adapter for Run npm add @cap-js-community/odata-v2-adapter
 
 ### README headings
 
@@ -60,6 +62,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Custom Feature Toggles
 - Build Task
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About this Project
+
+> Exposes a full-fledged OData
+
+### Features and capabilities: Multitenancy, Feature Toggles and Extensibility (MTX)
+
+> OData V2 adapter for
+
+### Getting started and usage: Getting Started
+
+> Run npm add @cap-js-community/odata-v2-adapter
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -91,9 +109,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 39
-- Forks at capture: 11
+- Forks at capture: 8
 - Last updated: 2026-10-28T15:39:28Z
-- Last pushed: 2026-11-23T19:31:01Z
+- Last pushed: 2026-11-27T14:51:43Z
 - Topics: adapter, cap, cds, cov2ap, middleware, odata, odatav2, odatav4, plugin
 
 ## Required manual review

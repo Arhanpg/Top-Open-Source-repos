@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:35:15+00:00
+- Captured: 2026-11-29T10:52:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 6353
-- Forks at capture: 775
-- Last updated: 2026-11-23T18:07:08Z
-- Last pushed: 2026-10-05T14:25:02Z
+- Stars at capture: 6375
+- Forks at capture: 776
+- Last updated: 2026-11-29T04:32:24Z
+- Last pushed: 2026-11-27T08:21:26Z
 - Topics: artificial-intelligence, forecasting, foundation-models, huggingface, huggingface-transformers, large-language-models, llm, machine-learning, pretrained-models, time-series, time-series-forecasting, timeseries, transformers
 
 ## Required manual review

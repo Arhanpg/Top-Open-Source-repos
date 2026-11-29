@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/accelerated-platforms/blob/main/README.md)
 - README blob SHA: ee8d53f43f26d58ca41a54cb0d4f81f26a863935
+- README bytes captured: 12696
+- README truncated at capture limit: False
 - Repository ID: 820551712
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T21:21:26+00:00
+- Captured: 2026-11-29T12:18:54+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository is a collection of accelerated platform best practices, reference architectures, example use cases, reference implementations, and various other assets on Google Cloud. An accelerated platform utilizes specialized hardware components, or accelerators, such as increase the speed of computationally intensive tasks. These tasks may include data analysis, machine learning, artificial intelligence, and graphics rendering. By offloading demanding workloads from traditional CPUs to dedicated hardware accelerators, which are capable of much faster parallel calculations, the platform optimizes high-performance computing. The GKE Base Platform (reference implementation) is an opinionated, foundational platform built on GKE using modular Terraform (Terraservices) that incorporates security,
+> Standardized, production-grade patterns and
 
 ### README headings
 
@@ -42,17 +44,25 @@ This is repository-owner metadata, not an independently verified technical summa
 - Cloud Workstations (CWS)
 - Contributing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Architecture and design: Inference Reference Architecture
+
+> Standardized, production-grade patterns and
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| HCL | 1,428,009 |
-| Shell | 942,552 |
-| Python | 897,023 |
+| HCL | 1,428,671 |
+| Shell | 946,204 |
+| Python | 890,748 |
 | Go | 56,146 |
-| Dockerfile | 53,863 |
+| Dockerfile | 55,068 |
 | JavaScript | 33,457 |
 | Go Template | 30,649 |
 | HTML | 20,586 |
@@ -82,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 110
 - Forks at capture: 39
 - Last updated: 2026-11-12T04:33:35Z
-- Last pushed: 2026-11-23T17:06:43Z
+- Last pushed: 2026-11-25T18:53:50Z
 - Topics: Not supplied
 
 ## Required manual review

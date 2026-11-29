@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/siemens/cmp-test-suite/blob/main/readme.md)
 - README blob SHA: 1508b0100043384a3655b92853bfb0c53e19255f
+- README bytes captured: 6080
+- README truncated at capture limit: False
 - Repository ID: 954612788
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:35:49+00:00
+- Captured: 2026-11-29T11:22:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> SPDX-FileCopyrightText: Copyright 2024 Siemens AG SPDX-License-Identifier: Apache-2.0 --> The CMP test suite is a tool for verifying implementations of the Certificate Management Protocol (CMP). It generates CMP requests, sends them to the server and checks if responses match expectations. The results are logged in a report, which includes all the transmitted and received messages in base64 and in human-readable form. Test cases are written in a domain-specific language (DSL) tailored for PKI and X509 certificate parsing. The provided test scenarios evaluate *server* implementations of CMP RFC 9810 and the CMP lightweight profile RFC 9483. Several usage scenarios are possible: -
+> SPDX-FileCopyrightText: Copyright 2024 Siemens On a system where
 
 ### README headings
 
@@ -40,14 +42,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - Usage
 - Acknowledgments
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> SPDX-FileCopyrightText: Copyright 2024 Siemens
+
+### Getting started and usage: Quick start with Docker
+
+> On a system where
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,408,443 |
-| RobotFramework | 1,225,822 |
+| Python | 4,306,464 |
+| RobotFramework | 1,215,558 |
 | Makefile | 8,056 |
 | Shell | 1,314 |
 
@@ -70,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 7
 - Last updated: 2026-10-28T09:23:33Z
-- Last pushed: 2026-10-28T09:23:27Z
+- Last pushed: 2026-11-27T15:14:29Z
 - Topics: asn1, certificate-authority, pki, post-quantum-cryptography, pqc, rfc4210, rfc9483, x509
 
 ## Required manual review

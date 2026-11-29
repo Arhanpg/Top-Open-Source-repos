@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/sap-tutorials/sap-build-process-automation/blob/main/README.md)
 - README blob SHA: bff0bf34ba28746f16f7103008de9c7e092280fd
+- README bytes captured: 2004
+- README truncated at capture limit: False
 - Repository ID: 560030055
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:50:00+00:00
+- Captured: 2026-11-29T12:30:07+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The SAP Build Process Automation repository will house tutorials pertaining to the SAP Build Process Automation solution. SAP Build Process Automation is an SAP BTP service that allows citizen developers to adapt, improve, and innovate business processes with low-code/no-code capabilities. If you will be using this repository to publish tutorials, please be sure you fork the tutorial and clone it to your local machine. Before working on any tutorial, remember to execute a `git pull` command to update your local repository. Unless you are the repository administrator, you will need to submit a pull request after you commit your changes.
+> The SAP Build Process If you will be
 
 ### README headings
 
@@ -35,6 +37,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Support, Feedback, Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About this project
+
+> The SAP Build Process
+
+### Technology and requirements: Requirements and Setup
+
+> If you will be
 
 ## GitHub language statistics
 
@@ -62,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 23
 - Forks at capture: 43
 - Last updated: 2026-10-25T21:06:17Z
-- Last pushed: 2026-10-25T21:06:13Z
+- Last pushed: 2026-11-25T05:02:26Z
 - Topics: Not supplied
 
 ## Required manual review

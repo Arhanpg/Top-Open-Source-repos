@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T08:44:51+00:00
+- Captured: 2026-11-29T12:52:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,8 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| MDX | 665,333 |
-| CSS | 1,784 |
+| MDX | 664,551 |
 
 ## Build and dependency manifest paths
 
@@ -71,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 2
 - Last updated: 2026-11-04T17:13:36Z
-- Last pushed: 2026-11-19T20:51:55Z
+- Last pushed: 2026-11-24T18:44:53Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [awslabs/aws-service-eol-data](https://github.com/awslabs/aws-service-eol-data)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/aws-service-eol-data/blob/main/README.md)
-- README blob SHA: 418809550cb79893e8cf8db0d6ee4248205ed2e9
-- README bytes captured: 28955
+- README blob SHA: b15a61a2a843f9857c65486a2fd034c0f4f83361
+- README bytes captured: 33304
 - README truncated at capture limit: False
 - Repository ID: 1372112781
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:10:21+00:00
+- Captured: 2026-11-29T14:09:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -43,7 +43,10 @@ This is repository-owner metadata, not an independently verified technical summa
 - `behavior` (what happens at an event)
 - Status Values
 - Provenance
+- Retired versions
 - Corrected dates
+- Flat exports
+- Release change log
 - Reading dates and status
 - Usage Examples
 - Find versions entering Extended Support within 90 days
@@ -58,9 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - join: eol entry.version == fm modelId  ->  inputModalities / outputModalities / modelLifecycle.status
 - normalize throughput suffixes (:24k/:300k) off the modelId before joining
 - Update Cadence
-- Contributing
-- Important: Validation for Critical Decisions
-- Disclaimer
 
 ## README section evidence excerpts
 
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 30
+- Stars at capture: 31
 - Forks at capture: 2
-- Last updated: 2026-11-20T11:42:35Z
-- Last pushed: 2026-10-24T19:50:55Z
+- Last updated: 2026-11-27T13:40:59Z
+- Last pushed: 2026-11-27T06:00:01Z
 - Topics: aurora, aws, dataset, deprecation, documentdb, eks, elasticache, elasticsearch, end-of-life, end-of-support, eol, json, lambda, lifecycle, msk, opensearch, rds, upgrade-planner
 
 ## Required manual review

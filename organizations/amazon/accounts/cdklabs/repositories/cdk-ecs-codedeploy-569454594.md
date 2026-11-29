@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-ecs-codedeploy/blob/main/README.md)
 - README blob SHA: 0ece52f4ffaff08f143e0c322e22b896e479f122
+- README bytes captured: 5046
+- README truncated at capture limit: False
 - Repository ID: 569454594
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:39:00+00:00
+- Captured: 2026-11-29T13:20:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This project contains CDK constructs to create CodeDeploy ECS deployments. yarn add @cdklabs/cdk-ecs-codedeploy See https://mvnrepository.com/artifact/io.github.cdklabs/cdk-ecs-codedeploy See https://pypi.org/project/cdklabs.ecs-codedeploy/ See https://www.nuget.org/packages/Cdklabs.CdkEcsCodeDeploy/ CodeDeploy for ECS can manage the deployment of new task definitions to ECS services. Only 1 deployment construct can be defined for a given EcsDeploymentGroup. declare const deploymentGroup: codeDeploy.IEcsDeploymentGroup; declare const taskDefinition: ecs.ITaskDefinition; new EcsDeployment({ deploymentGroup, targetService: { taskDefinition, containerName: 'mycontainer', containerPort: 80, }, }); The deployment will use the AutoRollbackConfig for the EcsDeploymentGroup unless it is overridden in the deployment: declare const deploymentGroup: codeDeploy.IEcsDeploymentGroup; declare const taskDefinition: ecs.ITaskDefinition; new EcsDeployment({ deploymentGroup, targetService: { taskDefinition, containerName: 'mycontainer', containerPort: 80, }, autoRollback:
+> yarn add @cdklabs/cdk-ecs-codedeploy See See CONTRIBUTING for more
 
 ### README headings
 
@@ -37,6 +39,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Local Development
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation
+
+> yarn add @cdklabs/cdk-ecs-codedeploy See
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -68,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 40
 - Forks at capture: 10
 - Last updated: 2026-10-26T19:09:33Z
-- Last pushed: 2026-11-23T18:05:49Z
+- Last pushed: 2026-11-25T08:29:35Z
 - Topics: Not supplied
 
 ## Required manual review

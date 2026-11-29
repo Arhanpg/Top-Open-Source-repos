@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/attestation-sdk/blob/main/README.md)
 - README blob SHA: e14f535b159cc0c57664a669d38c3e3316f8ddbc
+- README bytes captured: 5228
+- README truncated at capture limit: False
 - Repository ID: 1045245117
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:25:12+00:00
+- Captured: 2026-11-29T12:02:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> NVAT (**NV**IDIA **At**testation SDK) is an open-source C++ SDK that provides resources for implementing and validating Trusted Computing Solutions on NVIDIA hardware. It focuses on attestation, a crucial aspect of ensuring the integrity and security of confidential computing environments. The core SDK is written in C++. It can be used via a C API, a CLI (nvattest), or Rust bindings. This project is the successor of the Python-based guest tools in nvTrust. NVAT provides utilities suitable for a broader range of environments and use-cases. NVAT provides three components for different use cases: - **CLI (`nvattest`)**: For quick testing, scripts, and
+> 1. Install the NVIDIA NVAT provides three components **For Confidential Computing (CC)
 
 ### README headings
 
@@ -42,20 +44,37 @@ This is repository-owner metadata, not an independently verified technical summa
 - License
 - Support
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation
+
+> 1. Install the NVIDIA
+
+### Architecture and design: Components
+
+> NVAT provides three components
+
+### Technology and requirements: Prerequisites
+
+> **For Confidential Computing (CC)
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C++ | 2,544,498 |
-| C | 342,146 |
-| Rust | 229,239 |
-| CMake | 68,805 |
+| C++ | 2,765,003 |
+| C | 351,182 |
+| Rust | 250,821 |
+| CMake | 71,108 |
+| Open Policy Agent | 26,591 |
+| Python | 19,905 |
 | Shell | 18,254 |
 | Makefile | 16,669 |
-| Open Policy Agent | 16,529 |
-| Python | 16,302 |
+| Standard ML | 15,727 |
 | Dockerfile | 1,302 |
 
 ## Build and dependency manifest paths
@@ -78,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 52
+- Stars at capture: 55
 - Forks at capture: 21
-- Last updated: 2026-11-22T07:24:59Z
-- Last pushed: 2026-10-07T15:33:16Z
+- Last updated: 2026-11-28T17:07:32Z
+- Last pushed: 2026-11-25T23:00:22Z
 - Topics: Not supplied
 
 ## Required manual review

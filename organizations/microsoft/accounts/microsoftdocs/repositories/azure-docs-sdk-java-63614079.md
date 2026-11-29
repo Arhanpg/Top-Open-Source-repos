@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/MicrosoftDocs/azure-docs-sdk-java/blob/main/README.md)
 - README blob SHA: 9d0eb3c4a2b5ca05669284e45dbd9d303cd8688a
+- README bytes captured: 861
+- README truncated at capture limit: False
 - Repository ID: 63614079
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,23 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:46:58+00:00
+- Captured: 2026-11-29T12:24:54+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This project has adopted the Microsoft Open Source Code of Conduct. For more information see the Code of Conduct FAQ or contact opencode@microsoft.com with any additional questions or comments. 1. Clone the Azure sdk for Java 2. Create a code2yaml.json config file to specify your input folder, output folder, exclude paths. you can refer to the template config file 3. Run Code2Yaml.exe to generate YAML files. Or you can run `powershell Scripts/build.ps1`, it would update the YAML files in api folder.
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
 - ☕️ Azure SDK for Java API documentation
 - Microsoft Open Source Code of Conduct
 - How to Update the YAML content in the repo
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -58,9 +66,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
 - Stars at capture: 66
-- Forks at capture: 287
+- Forks at capture: 286
 - Last updated: 2026-11-20T19:28:44Z
-- Last pushed: 2026-11-23T20:13:44Z
+- Last pushed: 2026-11-28T07:52:52Z
 - Topics: ms-x-reference
 
 ## Required manual review

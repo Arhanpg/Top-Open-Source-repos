@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/awscdk-v1-stack-finder/blob/main/README.md)
 - README blob SHA: 01aa696131e1d3e2388db1783c6ca8a20103f953
+- README bytes captured: 4936
+- README truncated at capture limit: False
 - Repository ID: 503621347
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:08:40+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T12:01:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Command line tool to identify stacks that were deployed with AWS CDK V1 (as opposed to V2). You can use this to help with the migration process from V1 to V2. Configure you AWS credentials as normal, and run: npx awscdk-v1-stack-finder To use a profile, run: AWS_SDK_LOAD_CONFIG=1 AWS_PROFILE=<name> npx awscdk-v1-stack-finder By default, this will scan all regions in your account (apart from `us-iso-east-1` and `us-iso-west-1`) and print the stacks that were deployed with AWS CDK V1: ❯ npx awscdk-v1-stack-finder us-east-1: fetching stacks us-east-1: complete eu-west-1: fetching stacks eu-west-1: complete us-west-1: fetching stacks us-west-1: complete ap-southeast-1: fetching stacks ap-southeast-1: complete ap-northeast-1:
+> Configure you AWS credentials See CONTRIBUTING for more
 
 ### README headings
 
@@ -32,6 +35,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Usage
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> Configure you AWS credentials
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -60,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 19
 - Forks at capture: 6
 - Last updated: 2026-11-02T22:15:23Z
-- Last pushed: 2026-11-23T00:28:06Z
+- Last pushed: 2026-11-23T22:13:43Z
 - Topics: Not supplied
 
 ## Required manual review

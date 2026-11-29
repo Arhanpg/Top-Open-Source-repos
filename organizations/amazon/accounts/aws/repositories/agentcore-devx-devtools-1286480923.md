@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/agentcore-devx-devtools/blob/main/README.md)
 - README blob SHA: c4dacd10bd0a62771ed7664819c64a2e4ff2ca84
+- README bytes captured: 1752
+- README truncated at capture limit: False
 - Repository ID: 1286480923
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:26:51+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:04:46+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Shared developer tools for the AgentCore repositories: agentcore-cli, bedrock-agentcore-sdk-python, bedrock-agentcore-sdk-typescript. This repo is the home for all reusable GitHub Actions workflows and composite actions. The `.github/workflows/` directory contains reusable workflows. Each is invoked via `workflow_call` from a caller workflow in a consuming repo. `reusable-pr-ai-review.yml` centralizes AgentCore Harness review mechanics while callers retain their event triggers and repository-specific prompts. `workflow-metrics.yml` emits `WorkflowRunDuration` for a completed `workflow_run`, with `WorkflowName`, `Branch`, `Result`, and `OS` dimensions. Callers provide the namespace, OS, and writer-role secret name, grant `id-token: write`, and pass `WORKFLOW_SECRETS_READER_ROLE_ARN`. Pin the workflow to a full commit SHA. The writer role needs `cloudwatch:PutMetricData`.
+> See CONTRIBUTING for more
 
 ### README headings
 
@@ -32,6 +35,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Reusable workflows
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -59,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 3
 - Last updated: 2026-11-11T18:20:50Z
-- Last pushed: 2026-11-23T19:14:26Z
+- Last pushed: 2026-11-24T00:11:49Z
 - Topics: Not supplied
 
 ## Required manual review

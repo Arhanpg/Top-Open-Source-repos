@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:41:58+00:00'
-evidence_fingerprint: f9d2c190569e08b77e0178f7c3660ba2de2d6561338225a4d73b51ddd7880dd2
+generated_at: '2026-11-29T14:57:00+00:00'
+evidence_fingerprint: 2f4f12cf66fed5e33b05b1ccf1f29e8b5eca4e32cf81d59a8034751f8b2943e4
 repository_metadata:
   company: SAP
   account: SAP
@@ -39,7 +39,10 @@ analysis:
     tools, enabling LLM agents to interact with any AAS-compliant backend.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - cryptography
@@ -90,7 +93,10 @@ evidence_sources:
   blob_sha: 842cd2834d34571ea8a16e4b9b7bc277277bf98d
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 556670
+    Shell: 19599
+    Dockerfile: 1704
 - type: Git tree
   status: captured
   sha: b5171615930a660f5562283a9ee26886f1403aa3

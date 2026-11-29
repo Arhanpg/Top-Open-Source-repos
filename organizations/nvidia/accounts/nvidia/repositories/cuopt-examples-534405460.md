@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/cuopt-examples](https://github.com/NVIDIA/cuopt-examples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/cuopt-examples/blob/main/README.md)
-- README blob SHA: 48d1534066594498a188a7fdc6c43ffe6cb48c68
-- README bytes captured: 3446
+- README blob SHA: 7a882257d6899d71a272eba3c6376bb40bc49619
+- README bytes captured: 3831
 - README truncated at capture limit: False
 - Repository ID: 534405460
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T22:21:26+00:00
+- Captured: 2026-11-29T13:58:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -38,6 +38,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Running the Examples
 - To pin to a specific release: docker pull nvidia/cuopt:26.8.0-cu13
 - To pin to a specific release: docker pull nvidia/cuopt:26.8.0-cu12
+- Run in Google Colab
 - Note
 - Repository Structure
 - Featured Examples
@@ -63,8 +64,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 6,159,635 |
-| Python | 238,671 |
+| Jupyter Notebook | 6,165,190 |
+| Python | 260,900 |
 | Shell | 99,735 |
 | C | 26,759 |
 | Julia | 19,173 |
@@ -92,8 +93,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 473
 - Forks at capture: 91
-- Last updated: 2026-11-17T23:58:49Z
-- Last pushed: 2026-11-20T16:35:56Z
+- Last updated: 2026-11-28T23:44:17Z
+- Last pushed: 2026-11-25T17:26:18Z
 - Topics: combinatorial-optimization, gpu, linear-programming, mixed-integer-programming, operations-research, optimization, optimization-algorithms, route-optimization, traveling-salesman-problem, vehicle-routing-problem
 
 ## Required manual review

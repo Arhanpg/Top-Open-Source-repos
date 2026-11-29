@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T08:49:52+00:00
+- Captured: 2026-11-29T13:24:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,10 +61,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Dockerfile | 421,513 |
-| PowerShell | 183,644 |
-| Shell | 179,915 |
-| Python | 21,402 |
+| Dockerfile | 427,625 |
+| PowerShell | 184,974 |
+| Shell | 181,945 |
+| Python | 17,130 |
 | CMake | 14,295 |
 | C# | 12,158 |
 | Batchfile | 713 |
@@ -90,9 +90,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 88
-- Forks at capture: 119
+- Forks at capture: 118
 - Last updated: 2026-11-16T09:51:53Z
-- Last pushed: 2026-11-23T17:52:22Z
+- Last pushed: 2026-11-27T16:05:32Z
 - Topics: Not supplied
 
 ## Required manual review

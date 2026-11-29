@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-chime-sdk-js/blob/main/README.md)
 - README blob SHA: 694057b60e609db1a8803c691bd1d512f1035b11
+- README bytes captured: 60156
+- README truncated at capture limit: False
 - Repository ID: 216939647
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:01:53+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:30:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Amazon Chime SDK is a set of real-time communications components that developers can use to quickly add messaging, audio, video, and screen sharing capabilities to their web or mobile applications. Developers can build on AWS's global communications infrastructure to deliver engaging experiences in their applications. For example, they can add video to a health application so patients can consult remotely with doctors on health issues, or create customized audio prompts for integration with the public telephone network. The Amazon Chime SDK for JavaScript works by connecting to meeting session resources that you create in your AWS account. The SDK
+> Amazon Chime SDK Samples
 
 ### README headings
 
@@ -59,14 +62,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Video
 - Screen and content share
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Examples
+
+> Amazon Chime SDK Samples
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 4,975,822 |
-| JavaScript | 1,114,009 |
+| TypeScript | 5,015,140 |
+| JavaScript | 1,127,078 |
 | Shell | 7,986 |
 | Ruby | 4,870 |
 
@@ -90,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 765
-- Forks at capture: 474
+- Forks at capture: 473
 - Last updated: 2026-11-19T21:34:42Z
-- Last pushed: 2026-11-23T17:12:40Z
+- Last pushed: 2026-11-27T20:58:58Z
 - Topics: Not supplied
 
 ## Required manual review

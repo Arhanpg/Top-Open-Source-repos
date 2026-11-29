@@ -6,7 +6,9 @@
 - Repository: [cdklabs/cdk-cicd-wrapper](https://github.com/cdklabs/cdk-cicd-wrapper)
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-cicd-wrapper/blob/main/README.md)
-- README blob SHA: 5b7991c05f513e754fd22ebae60ecdcd4a2193c7
+- README blob SHA: 1832a2838038f10e745f162a87ee71b3d332e103
+- README bytes captured: 21072
+- README truncated at capture limit: False
 - Repository ID: 782726198
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:31:10+00:00
+- Captured: 2026-11-29T12:35:42+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The CDK CI/CD Wrapper turns an ordinary AWS CDK app into a multi-account delivery pipeline. You describe the source repository and the stages (each with its account and Regions) in one `cicd.config.ts`. The `cdk-cicd` CLI provisions the pipeline in your pipeline account, and from then on every push builds, checks and deploys the app stage by stage. Your `bin/` stays an ordinary CDK app: the one wrapper import the basic flow needs is the `stageStackName` helper, which names a stack per stage. 1. **`npx cdk-cicd init`** writes `cicd.config.ts` and points `cdk.json` at `cdk-cicd exec`, which runs your app with the
+> The wrapper grew out From a CDK app 1. **npx cdk-cicd init** See CONTRIBUTING for more
 
 ### README headings
 
@@ -44,14 +46,34 @@ This is repository-owner metadata, not an independently verified technical summa
 - Community
 - Contributors
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Features
+
+> The wrapper grew out
+
+### Getting started and usage: Quick start
+
+> From a CDK app
+
+### Architecture and design: How it works
+
+> 1. **npx cdk-cicd init**
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,594,139 |
-| Shell | 231,250 |
+| TypeScript | 1,619,998 |
+| Shell | 242,483 |
 | JavaScript | 22,322 |
 | Python | 3,392 |
 | Dockerfile | 37 |
@@ -79,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 33
 - Forks at capture: 9
 - Last updated: 2026-11-09T07:58:59Z
-- Last pushed: 2026-11-23T11:52:15Z
+- Last pushed: 2026-11-25T20:49:47Z
 - Topics: Not supplied
 
 ## Required manual review

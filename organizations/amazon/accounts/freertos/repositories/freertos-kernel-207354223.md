@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/FreeRTOS/FreeRTOS-Kernel/blob/main/README.md)
 - README blob SHA: fabe5220b68cd16ca69adc0c4f9d0e4db40ab3fd
+- README bytes captured: 7545
+- README truncated at capture limit: False
 - Repository ID: 207354223
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:06:50+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:17:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains FreeRTOS kernel source/header files and kernel ports only. This repository is referenced as a submodule in repository, which contains pre-configured demo application projects under The easiest way to use FreeRTOS is to start with one of the pre-configured demo application projects. That way you will have the correct FreeRTOS source files included, and the correct include paths configured. Once a demo application is building and executing you can remove the demo application files, and start to add in your own application source files. See the for detailed instructions and other useful links. Additionally, for FreeRTOS kernel feature
+> This repository contains FreeRTOS
 
 ### README headings
 
@@ -41,6 +44,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Git History Optimizations
 - Spelling and Formatting
 - Third Party Tools
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Getting started
+
+> This repository contains FreeRTOS
 
 ## GitHub language statistics
 
@@ -74,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 4677
+- Stars at capture: 4691
 - Forks at capture: 1661
-- Last updated: 2026-11-23T18:29:00Z
-- Last pushed: 2026-11-17T17:09:13Z
+- Last updated: 2026-11-28T11:34:46Z
+- Last pushed: 2026-11-25T23:09:09Z
 - Topics: Not supplied
 
 ## Required manual review

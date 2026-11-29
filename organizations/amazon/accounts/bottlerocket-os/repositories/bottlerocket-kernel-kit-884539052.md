@@ -7,6 +7,8 @@
 - Default branch: develop
 - README: [Open upstream README](https://github.com/bottlerocket-os/bottlerocket-kernel-kit/blob/develop/README.md)
 - README blob SHA: 1dd81f483fca49a64e86865df22bf80abd2e7aec
+- README bytes captured: 715
+- README truncated at capture limit: False
 - Repository ID: 884539052
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:36:05+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:55:04+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This is the kernel kit for Bottlerocket. It includes Linux kernels and dependencies for downstream package and variant builds. The kernel kit includes: * multiple versions of the Linux kernel * bootloaders * firmware The Bottlerocket kernel kit is available through Amazon ECR Public. The kernel kit can be built on either an **x86_64** or an **aarch64** host. To do this you can use the following commands. make OR make ARCH=<aarch64, x86_64> See the BUILDING guide for more details.
+> This is the kernel kit for Bottlerocket. It includes Linux kernels and dependencies for downstream package and variant builds.
 
 ### README headings
 
@@ -32,6 +35,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contents
 - Availability
 - Development
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Bottlerocket Kernel Kit
+
+> This is the kernel kit for Bottlerocket. It includes Linux kernels and dependencies for downstream package and variant builds.
 
 ## GitHub language statistics
 
@@ -65,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 14
-- Forks at capture: 43
+- Forks at capture: 42
 - Last updated: 2026-11-11T20:21:12Z
-- Last pushed: 2026-11-18T23:04:05Z
+- Last pushed: 2026-11-27T23:07:59Z
 - Topics: Not supplied
 
 ## Required manual review

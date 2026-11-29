@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:23:10+00:00'
-evidence_fingerprint: 078de13f4f13874715a9bb4340de69277da2c4d5c7a121cb0aa983a1739fa799
+generated_at: '2026-11-29T14:45:32+00:00'
+evidence_fingerprint: b4675aff22ae35b5eeecc828a56d2542d622318b9123d569255d1f88c7cd8fb7
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -38,7 +38,9 @@ analysis:
   why_used: AI-driven toolkit that automates evaluation processes for AI agents
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - deepeval
@@ -90,7 +92,9 @@ evidence_sources:
   blob_sha: e4c3a34dd9fbbb3d5603148cf6e1d764787380dc
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 81478
+    Shell: 21099
 - type: Git tree
   status: captured
   sha: 43afbb137afaf3174c0cfc2307418f36c0e4a6e7

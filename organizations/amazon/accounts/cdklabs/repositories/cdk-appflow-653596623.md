@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-appflow/blob/main/README.md)
 - README blob SHA: ee75c515e6efea37478d0c367054db3261dc1c13
+- README bytes captured: 11259
+- README truncated at capture limit: False
 - Repository ID: 653596623
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:15:00+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T12:19:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Amazon AppFlow is a service that enables creating managed, bi-directional data transfer integrations between various SaaS applications and AWS services. For more information, see the Amazon AppFlow User Guide. This library provides L2 constructs for the following applications and services: - Amazon RDS for PostgreSQL (destination) - Asana (source) - EventBridge (destination) - GitHub (source) - Google Ads (source) - Google Analytics 4 (source) - Google BigQuery (source) - HubSpot (source, destination) - Mailchimp (source) - Marketo (source) - Microsoft Dynamics 365 (source) - Microsoft SharePoint Online (source) - Redshift (destination) - S3 (source, destination) - Salesforce (source, destination) -
+> Amazon AppFlow is a It is *recommended* to
 
 ### README headings
 
@@ -46,6 +49,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - An approach to managing permissions
 - Confused Deputy Problem
 - Upgrading and breaking changes
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Amazon AppFlow is a
+
+### Limitations and security: Security considerations
+
+> It is *recommended* to
 
 ## GitHub language statistics
 
@@ -73,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 6
 - Last updated: 2026-11-02T22:22:59Z
-- Last pushed: 2026-11-20T08:34:19Z
+- Last pushed: 2026-11-25T08:50:39Z
 - Topics: appflow, aws
 
 ## Required manual review

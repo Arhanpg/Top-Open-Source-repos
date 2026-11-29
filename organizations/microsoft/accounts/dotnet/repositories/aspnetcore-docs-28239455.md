@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/AspNetCore.Docs/blob/main/README.md)
 - README blob SHA: 495d9a8946e791ef9ad4fd50ddd83514ae92d2b1
+- README bytes captured: 1559
+- README truncated at capture limit: False
 - Repository ID: 28239455
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,16 +23,24 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:47:13+00:00
+- Captured: 2026-11-29T11:50:54+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains the official ASP.NET Core documentation. See the Contributing Guide and the issues list if you would like to help. For the ASP.NET 4.x documentation, see the `dotnet/AspNetDocs` GitHub repository. If the issue is with an ASP.NET Core article: * Do **not** open a blank issue. * Instead, open the issue using the **Open a documentation issue** link and feedback form at the bottom of the article. Using the **Open a documentation issue** link and form to open an issue adds article metadata for tracking, which indicates the article that you're commenting on and automatically pings the author
+> This repository contains the official ASP.NET Core documentation. See the Contributing Guide and the issues list if you would like to help. For the ASP.NET
 
 ### README headings
 
 - ASP.NET Core docs
 - How to open an issue
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: ASP.NET Core docs
+
+> This repository contains the official ASP.NET Core documentation. See the Contributing Guide and the issues list if you would like to help. For the ASP.NET
 
 ## GitHub language statistics
 
@@ -70,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 13159
-- Forks at capture: 24475
-- Last updated: 2026-11-22T18:45:28Z
-- Last pushed: 2026-11-23T17:32:06Z
+- Stars at capture: 13158
+- Forks at capture: 24465
+- Last updated: 2026-11-29T08:07:01Z
+- Last pushed: 2026-11-26T05:26:03Z
 - Topics: asp, aspnet, aspnet-core, aspnetcore, docs
 
 ## Required manual review

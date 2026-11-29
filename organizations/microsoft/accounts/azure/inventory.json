@@ -127419,12 +127419,141 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Jupyter Notebook": 187870453,
+        "Python": 269627,
+        "JavaScript": 15586,
+        "CSS": 11114,
+        "HTML": 3043,
+        "Dockerfile": 914
+      },
+      "readme_url": "https://github.com/Azure/gen-cv-avatar-L/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "d24dd00e114ca73998f1e1b1f86f9146ac93b51f",
+      "readme_excerpt": "The code within this",
+      "readme_headings": [
+        "Vision AI Solution Accelerator",
+        "Content",
+        "Getting Started",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting Started",
+          "excerpt": "The code within this"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4280,
+      "manifest_paths": [
+        {
+          "path": "requirements.txt",
+          "sha": "71f303402543c49b19dcf4fcd6c64279800be319",
+          "size": 211,
+          "content_status": "captured",
+          "dependency_hints": [
+            "accelerate",
+            "azure-ai-ml",
+            "azure-ai-vision",
+            "azure-identity",
+            "azureml-mlflow",
+            "bokeh",
+            "diffusers",
+            "faiss-cpu",
+            "ftfy",
+            "ipykernel",
+            "ipywidgets",
+            "matplotlib",
+            "mlflow",
+            "openai",
+            "python-dotenv",
+            "scipy",
+            "tenacity",
+            "torch",
+            "torchvision",
+            "tqdm",
+            "transformers"
+          ]
+        },
+        {
+          "path": "guided-content-generation/requirements.txt",
+          "sha": "d9860d254d73ab432d29f8fd6fb935b20e9004f2",
+          "size": 85,
+          "content_status": "captured",
+          "dependency_hints": [
+            "imagehash",
+            "moviepy",
+            "openai",
+            "opencv-python",
+            "python-dotenv",
+            "replicate",
+            "scenedetect",
+            "streamlit"
+          ]
+        },
+        {
+          "path": "video/requirements.txt",
+          "sha": "4ac8a1c4541d47f574b3be12b66ad9d0499a2944",
+          "size": 73,
+          "content_status": "captured",
+          "dependency_hints": [
+            "azure-storage-blob",
+            "ipykernel",
+            "moviepy",
+            "opencv-python",
+            "python-dotenv",
+            "requests"
+          ]
+        },
+        {
+          "path": "avatar/interactive/package.json",
+          "sha": "e015a0d8a777cbfd243f46798943a253d73597ae",
+          "size": 145,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "deploy-stable-diffusion-on-azure-ml/environments/Dockerfile",
+          "sha": "e4a93ecce7534df827b4a161fc7e11f3a57dcd36",
+          "size": 914,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "deploy-stable-diffusion-on-azure-ml/environments/requirements.txt",
+          "sha": "9b09a79cd2151a496c5c9a50bd04d094e89b1169",
+          "size": 283,
+          "content_status": "captured",
+          "dependency_hints": [
+            "MarkupSafe",
+            "azure-ml",
+            "azure-ml-component",
+            "azureml-contrib-services",
+            "azureml-core",
+            "azureml-dataset-runtime",
+            "azureml-defaults",
+            "azureml-mlflow",
+            "debugpy",
+            "ipykernel",
+            "py-spy",
+            "pybind11",
+            "regex",
+            "torch-tb-profiler"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T10:46:40+00:00"
     },
     "Azure/GenAIOps": {
       "id": 848890517,
@@ -127447,12 +127576,26 @@
       "open_issues": 3,
       "topics": [],
       "last_seen_scan_id": "2026-11-23T20:22:21+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "unavailable",
+      "languages_status": "error",
+      "manifest_status": "unavailable",
+      "audit_status": "evidence capture incomplete",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": false
+      "public_in_latest_scan": false,
+      "readme_url": null,
+      "readme_path": null,
+      "readme_sha": null,
+      "readme_excerpt": "",
+      "readme_headings": [],
+      "readme_sections": [],
+      "readme_unavailable_reason": "GitHub returned 404 for a README",
+      "readme_truncated": false,
+      "readme_bytes": 0,
+      "manifest_unavailable_reason": "GitHub returned 404 for the tree",
+      "capture_errors": [
+        "languages: GitHub API HTTP 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#list-repository-languages\",\"status\":\"404\"}"
+      ],
+      "enriched_at": "2026-11-29T10:57:16+00:00"
     },
     "Azure/GenAIOps-project-template": {
       "id": 848891603,
@@ -127475,12 +127618,26 @@
       "open_issues": 8,
       "topics": [],
       "last_seen_scan_id": "2026-11-23T20:22:21+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "unavailable",
+      "languages_status": "error",
+      "manifest_status": "unavailable",
+      "audit_status": "evidence capture incomplete",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": false
+      "public_in_latest_scan": false,
+      "readme_url": null,
+      "readme_path": null,
+      "readme_sha": null,
+      "readme_excerpt": "",
+      "readme_headings": [],
+      "readme_sections": [],
+      "readme_unavailable_reason": "GitHub returned 404 for a README",
+      "readme_truncated": false,
+      "readme_bytes": 0,
+      "manifest_unavailable_reason": "GitHub returned 404 for the tree",
+      "capture_errors": [
+        "languages: GitHub API HTTP 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#list-repository-languages\",\"status\":\"404\"}"
+      ],
+      "enriched_at": "2026-11-29T11:09:29+00:00"
     },
     "Azure/generator-az-iot-gw-module": {
       "id": 85270809,
@@ -127503,12 +127660,59 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 7547
+      },
+      "readme_url": "https://github.com/Azure/generator-az-iot-gw-module/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "7ada8b52e4e9f9b565a9df1dd6d8b5a45c7d2cf5",
+      "readme_excerpt": "$yo az-iot-gw-module *Note that 1. Install latest Node",
+      "readme_headings": [
+        "Contributing",
+        "Azure IoT Edge Module Generator",
+        "Prerequisites",
+        "Usage",
+        "Running module(s) on edge",
+        "Further Steps"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "$yo az-iot-gw-module *Note that"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "1. Install latest Node"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1204,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "1084d7a0f5fef41f5db3c8ff404d0cc5558b45a3",
+          "size": 788,
+          "content_status": "captured",
+          "dependency_hints": [
+            "generator-license",
+            "inquirer-npm-name",
+            "lodash",
+            "yeoman-generator"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:18:41+00:00"
     },
     "Azure/generator-az-terra-module": {
       "id": 113539838,
@@ -127531,12 +127735,83 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 5593,
+        "Shell": 3565,
+        "Go": 1621,
+        "Dockerfile": 1176,
+        "HCL": 1146,
+        "Ruby": 1117,
+        "Smarty": 395
+      },
+      "readme_url": "https://github.com/Azure/generator-az-terra-module/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "0a102750dfca5c21117d44716386484259a5e928",
+      "readme_excerpt": "$ yo az-terra-module ***NOTE:** 1. Install latest Node",
+      "readme_headings": [
+        "Contributing",
+        "Azure Terraform Module Generator",
+        "Prerequisites",
+        "Usage",
+        "Set Service Principal of Azure for Terraform",
+        "Prepare for Native Run",
+        "Prepare for Docker Run",
+        "Build module",
+        "Run module",
+        "Test module"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "$ yo az-terra-module ***NOTE:**"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "1. Install latest Node"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1990,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "e45f9c7237a38425855e7fe9c6404dc59d17de0c",
+          "size": 810,
+          "content_status": "captured",
+          "dependency_hints": [
+            "generator-license",
+            "inquirer-npm-name",
+            "lodash",
+            "yeoman-generator"
+          ]
+        },
+        {
+          "path": "generators/build/templates/Dockerfile",
+          "sha": "256c6329d301d3bdc3400ad9f016c58b76a47d17",
+          "size": 1176,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "generators/build/templates/Gemfile",
+          "sha": "a8ddcb6e557232dc95a22aa4a7480e118cfb8052",
+          "size": 147,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:26:05+00:00"
     },
     "Azure/generator-azure-iot-edge-module": {
       "id": 101014719,
@@ -127559,12 +127834,76 @@
       "open_issues": 13,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 6462
+      },
+      "readme_url": "https://github.com/Azure/generator-azure-iot-edge-module/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "9df88db4467d2a874f208291a2d90ed5ec18bad7",
+      "readme_excerpt": "$ npm i -g",
+      "readme_headings": [
+        "Azure IoT Edge Node.js Module Generator",
+        "Install",
+        "Usage",
+        "Documentation",
+        "Contributing",
+        "Support"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Install",
+          "excerpt": "$ npm i -g"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2654,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "2133042ce3174198b536242afb21d4005153e3f8",
+          "size": 885,
+          "content_status": "captured",
+          "dependency_hints": [
+            "eslint",
+            "mocha",
+            "yeoman-assert",
+            "yeoman-generator",
+            "yeoman-test",
+            "yosay"
+          ]
+        },
+        {
+          "path": "app/templates/package.json",
+          "sha": "99e5d2086808cfde096cbf845c4a3b7d0ea8f7ba",
+          "size": 382,
+          "content_status": "captured",
+          "dependency_hints": [
+            "azure-iot-device",
+            "azure-iot-device-mqtt"
+          ]
+        },
+        {
+          "path": "test/assets/package.json",
+          "sha": "d88d4d40e118bbe2b1bbfbd5193a597fff74bc8b",
+          "size": 164,
+          "content_status": "captured",
+          "dependency_hints": [
+            "azure-iot-device",
+            "azure-iot-device-mqtt"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:32:53+00:00"
     },
     "Azure/generator-azure-node": {
       "id": 81617859,
@@ -127587,12 +127926,59 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 17133,
+        "TypeScript": 520
+      },
+      "readme_url": "https://github.com/Azure/generator-azure-node/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "09dfae1043870a2c97f1b2462b91c68b598a1462",
+      "readme_excerpt": "First, install Yeoman and",
+      "readme_headings": [
+        "generator-azure-node",
+        "Installation",
+        "Getting To Know Yeoman",
+        "License",
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "First, install Yeoman and"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1129,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "85e8971bb0dd3b7e2e9877528b7be44f27f33e54",
+          "size": 1040,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@types/mocha",
+            "@types/node",
+            "chalk",
+            "eslint",
+            "mocha",
+            "yeoman-assert",
+            "yeoman-generator",
+            "yeoman-test",
+            "yosay"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:39:05+00:00"
     },
     "Azure/generator-jhipster-azure-container-apps": {
       "id": 844823080,
@@ -127615,12 +128001,135 @@
       "open_issues": 19,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Bicep": 140966,
+        "EJS": 100162,
+        "HCL": 88473,
+        "TypeScript": 53721,
+        "JavaScript": 23179,
+        "Shell": 3297,
+        "HTML": 1158,
+        "CSS": 917,
+        "Dockerfile": 381
+      },
+      "readme_url": "https://github.com/Azure/generator-jhipster-azure-container-apps/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "b9a51872c8a8b832d1246e6ca28eaec484b59316",
+      "readme_excerpt": "JHipster Azure Container Apps As this is a",
+      "readme_headings": [
+        "Introduction",
+        "Prerequisites",
+        "🚀 Get Started",
+        "🚁 How to run locally",
+        "🎉 How to deploy on Azure with [free grants](<(https://azure.microsoft.com/products/container-apps#Pricing)>)",
+        "Terraform",
+        "Bicep",
+        "Azure Developer CLI(AZD)",
+        "Deploy from artifact, source code, IDE and more",
+        "❤️ Next Steps"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "JHipster Azure Container Apps"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "As this is a"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 6717,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "fc4e711f921ac3c88a907e53014014a5e78ae51f",
+          "size": 1529,
+          "content_status": "captured",
+          "dependency_hints": [
+            "ejs-lint",
+            "eslint",
+            "eslint-config-prettier",
+            "eslint-plugin-prettier",
+            "generator-jhipster",
+            "globals",
+            "husky",
+            "lint-staged",
+            "prettier",
+            "vitest",
+            "yeoman-test"
+          ]
+        },
+        {
+          "path": "generators/createtodoapp/templates/tests/package.json",
+          "sha": "3012a9f8c5d8a09cdd47e98a932831ed6e920b26",
+          "size": 141,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@playwright/test",
+            "@types/uuid",
+            "dotenv",
+            "uuid"
+          ]
+        },
+        {
+          "path": "generators/createtodoapp/templates/src/api/package.json",
+          "sha": "b1607b0764304dca438198c83a7f058a87d741a9",
+          "size": 68,
+          "content_status": "captured",
+          "dependency_hints": [
+            "prettier-plugin-java"
+          ]
+        },
+        {
+          "path": "generators/createtodoapp/templates/src/web/Dockerfile",
+          "sha": "d69824e16ce9c271f05c5483e756bd5bcd96c5d6",
+          "size": 381,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "generators/createtodoapp/templates/src/web/package.json",
+          "sha": "1123b133a740c64df0f24cb4dcb6b07ba550d3ae",
+          "size": 1113,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@babel/plugin-proposal-private-property-in-object",
+            "@fluentui/react",
+            "@microsoft/applicationinsights-react-js",
+            "@microsoft/applicationinsights-web",
+            "@types/react",
+            "@types/react-dom",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@vitejs/plugin-react-swc",
+            "axios",
+            "dotenv",
+            "eslint",
+            "eslint-plugin-react-hooks",
+            "eslint-plugin-react-refresh",
+            "history",
+            "react",
+            "react-dom",
+            "react-router-dom",
+            "typescript",
+            "vite",
+            "web-vitals"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:44:53+00:00"
     },
     "Azure/generator-jhipster-azure-spring-apps": {
       "id": 614719708,
@@ -127643,12 +128152,124 @@
       "open_issues": 10,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 53298,
+        "EJS": 33081,
+        "JavaScript": 15230,
+        "Bicep": 8379,
+        "HTML": 1619,
+        "Shell": 1489,
+        "Dockerfile": 1162,
+        "CSS": 917
+      },
+      "readme_url": "https://github.com/Azure/generator-jhipster-azure-spring-apps/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "e923fb2bd2f127d1db5f03696caa01057e9c9802",
+      "readme_excerpt": "JHipster Azure Spring Apps The following prerequisites are",
+      "readme_headings": [
+        "About",
+        "Prerequisites",
+        "🚀 How to generate a project",
+        "CLI",
+        "JHipster Online",
+        "🚁 How to run locally",
+        "🎉 How to deploy on Azure",
+        "❤️ Next Steps"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "About",
+          "excerpt": "JHipster Azure Spring Apps"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "The following prerequisites are"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4139,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "0d67d9cfaac1eb4e66a84d0056eeaf1b62dd58de",
+          "size": 1632,
+          "content_status": "captured",
+          "dependency_hints": [
+            "chalk",
+            "ejs-lint",
+            "eslint",
+            "eslint-config-airbnb-base",
+            "eslint-config-prettier",
+            "eslint-plugin-import",
+            "eslint-plugin-prettier",
+            "esmocha",
+            "generator-jhipster",
+            "prettier",
+            "prettier-plugin-java",
+            "prettier-plugin-packagejson",
+            "yeoman-test"
+          ]
+        },
+        {
+          "path": "generators/createtodoapp/templates/Dockerfile",
+          "sha": "9ef227444868e0dc7a1d39212c5497ad08cce8b7",
+          "size": 487,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "generators/createtodoapp/templates/client/Dockerfile",
+          "sha": "4424a5c3315a9a48aa96a299d1b9c572560163f4",
+          "size": 675,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "generators/createtodoapp/templates/client/package.json",
+          "sha": "a53d8ba307858204ee942817a1b2a68e8ff05abd",
+          "size": 2315,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@fluentui/react",
+            "@microsoft/applicationinsights-react-js",
+            "@microsoft/applicationinsights-web",
+            "@testing-library/jest-dom",
+            "@testing-library/react",
+            "@testing-library/user-event",
+            "@types/jest",
+            "@types/node",
+            "@types/react",
+            "@types/react-dom",
+            "@types/react-router-dom",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "axios",
+            "dotenv",
+            "eslint",
+            "eslint-config-react-app",
+            "if-node-version",
+            "immer",
+            "react",
+            "react-dom",
+            "react-router-dom",
+            "react-scripts",
+            "typescript",
+            "web-vitals"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:50:41+00:00"
     },
     "Azure/get-adb-access-token": {
       "id": 409719691,
@@ -127671,12 +128292,36 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/Azure/get-adb-access-token/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0",
+      "readme_excerpt": "As the maintainer of this project, please make a few updates: Improving this README.MD file to provide a great experience Updating SUPPORT.MD with content about",
+      "readme_headings": [
+        "Project",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Project",
+          "excerpt": "As the maintainer of this project, please make a few updates: Improving this README.MD file to provide a great experience Updating SUPPORT.MD with content about"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1945,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T11:56:29+00:00"
     },
     "Azure/get-keyvault-secrets": {
       "id": 210790380,
@@ -127699,12 +128344,65 @@
       "open_issues": 10,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 15747,
+        "JavaScript": 14739
+      },
+      "readme_url": "https://github.com/Azure/get-keyvault-secrets/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "cffcc7ec7d01e0da56c628520d9e67c42b59387c",
+      "readme_excerpt": "Authenticate using Azure Login This Action is deprecated.",
+      "readme_headings": [
+        "Deprecation notice",
+        "GitHub Action to fetch secrets from Azure Key Vault",
+        "End-to-End Sample Workflows",
+        "Dependencies on other Github Actions",
+        "Sample workflow to build and deploy a Node.js Web app to Azure using publish profile",
+        "File: .github/workflows/workflow.yml",
+        "Configure Azure credentials:",
+        "Enable permissions to access the Key Vault secrets",
+        "Consuming secrets fetched using the keyvault action in your workflow",
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Technology and requirements",
+          "heading": "Dependencies on other Github Actions",
+          "excerpt": "Authenticate using Azure Login"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Deprecation notice",
+          "excerpt": "This Action is deprecated."
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 5865,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "7d6ea2d7cab60af1848f39795678be67fbed83d9",
+          "size": 607,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@actions/core",
+            "@actions/exec",
+            "@types/node",
+            "azure-actions-webclient",
+            "typescript"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:01:53+00:00"
     },
     "Azure/get-proxy-settings": {
       "id": 120350978,
@@ -127732,12 +128430,69 @@
         "proxy"
       ],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 23411
+      },
+      "readme_url": "https://github.com/Azure/get-proxy-settings/blob/master/Readme.md",
+      "readme_path": "Readme.md",
+      "readme_sha": "46886d37228ecc8f4a509dd38c276f91d70a2ad2",
+      "readme_excerpt": "**Note: This project is npm install --save get-proxy-settings",
+      "readme_headings": [
+        "System Proxy",
+        "Install",
+        "Usage",
+        "Config",
+        "Contributing",
+        "Credits"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "**Note: This project is"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Install",
+          "excerpt": "npm install --save get-proxy-settings"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2981,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "de3ccb340f53b939636a4e92942a5f190463ed70",
+          "size": 1221,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@types/chai",
+            "@types/mocha",
+            "@types/nock",
+            "@types/node",
+            "@types/proxyquire",
+            "chai",
+            "mocha",
+            "nock",
+            "npm-conf",
+            "proxyquire",
+            "ts-node",
+            "tslint",
+            "tslint-no-unused-expression-chai",
+            "typescript"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:06:41+00:00"
     },
     "Azure/git-ape": {
       "id": 1199265476,
@@ -127760,24 +128515,99 @@
       "open_issues": 63,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "evidence stale; recapture required",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_url": "https://github.com/Azure/git-ape/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "00333ca70db0803d5735dbafe7158936e3a85c0b",
+      "readme_excerpt": "Git-Ape ships as a @git-ape is the central A Bash-compatible shell (use",
+      "readme_headings": [
+        "Git-Ape 🐒",
+        "What Git-Ape Does",
+        "Git-Ape in action",
+        "Get Started",
+        "Prerequisites",
+        "1. Install the plugin",
+        "Option A: VS Code Marketplace (one-click)",
+        "Option B: VS Code marketplaces setting (advanced)",
+        "Option C: Copilot CLI plugin",
+        "Option D: Local development install",
+        "2. Configure Azure access",
+        "3. Use the agents",
+        "4. Tear down",
+        "Where To Go Next",
+        "Architecture",
+        "Agent & Skill Orchestration",
+        "Skills",
+        "Deployment Flow",
+        "Execution Modes",
+        "CI/CD Workflows",
+        "Included Components",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "1. Install the plugin",
+          "excerpt": "Git-Ape ships as a"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "Architecture",
+          "excerpt": "@git-ape is the central"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "A Bash-compatible shell (use"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "manifest_paths": [],
+      "readme_bytes": 17087,
+      "languages_bytes": {
+        "JavaScript": 113858,
+        "TypeScript": 44890,
+        "CSS": 35532,
+        "MDX": 24293,
+        "Shell": 14430,
+        "HTML": 6897
+      },
+      "manifest_paths": [
+        {
+          "path": "website/package.json",
+          "sha": "04f48ffaa3066bf547173af1687f29cbe3525037",
+          "size": 1357,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@docusaurus/core",
+            "@docusaurus/faster",
+            "@docusaurus/module-type-aliases",
+            "@docusaurus/preset-classic",
+            "@docusaurus/theme-mermaid",
+            "@docusaurus/tsconfig",
+            "@docusaurus/types",
+            "@mdx-js/react",
+            "@types/react",
+            "clsx",
+            "docusaurus-lunr-search",
+            "gray-matter",
+            "js-yaml",
+            "prism-react-renderer",
+            "react",
+            "react-dom",
+            "typescript"
+          ]
+        }
+      ],
       "manifest_truncated": false,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:11:29+00:00"
     },
     "Azure/git-ops-connector": {
       "id": 388598440,
@@ -127800,12 +128630,36 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/Azure/git-ops-connector/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0",
+      "readme_excerpt": "As the maintainer of this project, please make a few updates: Improving this README.MD file to provide a great experience Updating SUPPORT.MD with content about",
+      "readme_headings": [
+        "Project",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Project",
+          "excerpt": "As the maintainer of this project, please make a few updates: Improving this README.MD file to provide a great experience Updating SUPPORT.MD with content about"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1945,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:15:53+00:00"
     },
     "Azure/git-rest-api": {
       "id": 186878615,
@@ -127834,12 +128688,139 @@
         "service"
       ],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 115191,
+        "JavaScript": 2075,
+        "Dockerfile": 811
+      },
+      "readme_url": "https://github.com/Azure/git-rest-api/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "77977d4aa458b1d8d725aeafe779305904dff950",
+      "readme_excerpt": "Javascript SDK !https://www.npmjs.com/package/git-rest-api-sdk docker run -d -p",
+      "readme_headings": [
+        "Overview",
+        "Quick start",
+        "Deploy with docker",
+        "Use the API",
+        "Develop",
+        "Windows",
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Javascript SDK !https://www.npmjs.com/package/git-rest-api-sdk"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Quick start",
+          "excerpt": "docker run -d -p"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4639,
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "2a71024eb0700bec2d10dddc862dbecb371941b9",
+          "size": 811,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "package.json",
+          "sha": "673cfa3e11af31d720d824f1ffd7d16f1f9359b4",
+          "size": 3466,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@nestjs/common",
+            "@nestjs/core",
+            "@nestjs/platform-express",
+            "@nestjs/swagger",
+            "@types/basic-auth",
+            "@types/cls-hooked",
+            "@types/convict",
+            "@types/helmet",
+            "@types/jest",
+            "@types/node",
+            "@types/node-fetch",
+            "@types/nodegit",
+            "@types/rimraf",
+            "@types/triple-beam",
+            "@types/uuid",
+            "autorest",
+            "basic-auth",
+            "chalk",
+            "class-validator",
+            "cls-hooked",
+            "concurrently",
+            "convict",
+            "copyfiles",
+            "cross-var",
+            "diskusage",
+            "express",
+            "fast-safe-stringify",
+            "helmet",
+            "hot-shots",
+            "jest",
+            "jest-junit",
+            "node-fetch",
+            "nodegit",
+            "prettier",
+            "reflect-metadata",
+            "rimraf",
+            "rxjs",
+            "sqlite3",
+            "swagger-ui-express",
+            "triple-beam",
+            "ts-jest",
+            "tslint",
+            "tslint-config-prettier",
+            "tslint-plugin-prettier",
+            "typeorm",
+            "typescript",
+            "uuid",
+            "winston",
+            "winston-daily-rotate-file"
+          ]
+        },
+        {
+          "path": "sdk/src/typescript/package.json",
+          "sha": "2ab490e2dadc5b0bf6c23aede6358c6aaf8d637a",
+          "size": 1418,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@azure/ms-rest-js",
+            "rollup",
+            "rollup-plugin-node-resolve",
+            "tslib",
+            "typescript",
+            "uglify-js"
+          ]
+        },
+        {
+          "path": "sdk/test/typescript/package.json",
+          "sha": "e9b12133f264801cfcaa91ce65d5739cb8b562fb",
+          "size": 314,
+          "content_status": "captured",
+          "dependency_hints": [
+            "git-rest-api-sdk",
+            "ts-node",
+            "typescript"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:20:17+00:00"
     },
     "Azure/git2grid": {
       "id": 137259130,
@@ -127862,12 +128843,41 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 4987,
+        "Dockerfile": 761,
+        "HTML": 25
+      },
+      "readme_url": "https://github.com/Azure/git2grid/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "f88d52f73515ae9a26d7a03ab73ed6eea076e184",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "Contributing",
+        "Legal Notices"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2052,
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "acb784f6c2829e2cc327cc03181bdb8a89e22824",
+          "size": 761,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:24:17+00:00"
     },
     "Azure/github-actions": {
       "id": 156205075,
@@ -127890,12 +128900,75 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Shell": 31464,
+        "Dockerfile": 6909,
+        "Smarty": 1063
+      },
+      "readme_url": "https://github.com/Azure/github-actions/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "33687ddd214a5f46f92dd540b9e7254072595b39",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "Contributing"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1126,
+      "manifest_paths": [
+        {
+          "path": "aks/Dockerfile",
+          "sha": "f4cf875015f72b23ec5ad1c21522498429c65ebb",
+          "size": 1086,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "arm/Dockerfile",
+          "sha": "674a97db8d8d187f7f4d1d72d2cd5b451150c236",
+          "size": 515,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "boards/Dockerfile",
+          "sha": "ba8d4fadd747bb4aa5db5eea6e76e575e86edaac",
+          "size": 655,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "cli/Dockerfile",
+          "sha": "30081fdc97aa6b16c5b682b68bea5f5bfc470d4d",
+          "size": 437,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "containerwebapp/Dockerfile",
+          "sha": "b7e702bd0ee21c7b731589fe663f7cb12bb705ac",
+          "size": 491,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "dotnetcore-cli/Dockerfile",
+          "sha": "cc13130f3e467a66d52dcda6a8079d222418caa4",
+          "size": 426,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:28:17+00:00"
     },
     "Azure/github-nginx-cache": {
       "id": 188323605,
@@ -127918,12 +128991,85 @@
       "open_issues": 6,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 6278,
+        "Shell": 580,
+        "JavaScript": 454,
+        "Dockerfile": 263
+      },
+      "readme_url": "https://github.com/Azure/github-nginx-cache/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "21a8a27501924d92b1aaf359fc73bf062fb4d364",
+      "readme_excerpt": "docker run -d -p",
+      "readme_headings": [
+        "Github nginx cache",
+        "Quick Start",
+        "CI/CD",
+        "Develop",
+        "Build",
+        "Debug",
+        "Fish",
+        "Bash",
+        "Test",
+        "Implementation details",
+        "Github consistency",
+        "Cache partitioning",
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Quick Start",
+          "excerpt": "docker run -d -p"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4755,
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "82b681accbef11bc346d9fb9e83de4cabae6f5e4",
+          "size": 263,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "test/package.json",
+          "sha": "acf497d3e0316be5b05eab8fdbf244f0f8441db6",
+          "size": 1616,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@octokit/rest",
+            "@types/convict",
+            "@types/convict-format-with-validator",
+            "@types/jest",
+            "@types/node",
+            "@types/node-fetch",
+            "convict",
+            "convict-format-with-validator",
+            "jest",
+            "jest-junit",
+            "node-fetch",
+            "nodegit",
+            "prettier",
+            "ts-jest",
+            "tslint",
+            "tslint-config-prettier",
+            "tslint-plugin-prettier",
+            "typescript"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:32:17+00:00"
     },
     "Azure/gitops-connector": {
       "id": 366182972,
@@ -127946,12 +129092,103 @@
       "open_issues": 7,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 62876,
+        "Go Template": 1838,
+        "Dockerfile": 343
+      },
+      "readme_url": "https://github.com/Azure/gitops-connector/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "14bd2220c9709ab5c5ce78d3b6ef259ac2da4d37",
+      "readme_excerpt": "One of the biggest The thing is that Add *GitOps Connector* repository",
+      "readme_headings": [
+        "GitOps Connector",
+        "Motivation",
+        "So why can't we \"just\" use the existing notification functionality of Argo/Flux events?",
+        "Why can't we enhance ArgoCD/FluxCD notification functionality to achieve the same?",
+        "GitOps operators",
+        "Git Commit Status Update",
+        "Notification on Deployment Completion",
+        "Azure Pipelines",
+        "GitHub Actions",
+        "Installation",
+        "Install GitOps Connector with Helm",
+        "Check GitOps connector is up and running:",
+        "Check the connector logs:",
+        "DEBUG:root:0 subscribers added.",
+        "INFO:timeloop:Starting Timeloop..",
+        "[2021-05-25 00:19:23,595] [timeloop] [INFO] Starting Timeloop..",
+        "[2021-05-25 00:19:23,595] [timeloop] [INFO] Registered job <function pr_polling_thread_worker at 0x7f3df4f30550>",
+        "[2021-05-25 00:19:23,596] [timeloop] [INFO] Timeloop now started. Jobs will run based on the interval set",
+        "INFO:timeloop:Registered job <function pr_polling_thread_worker at 0x7f3df4f30550>",
+        "INFO:timeloop:Timeloop now started. Jobs will run based on the interval set",
+        "INFO:root:Starting commit status thread",
+        "INFO:root:Starting periodic PR cleanup",
+        "INFO:root:Finished PR cleanup, sleeping for 30 seconds...",
+        "Configure FluxCD to send notifications to GitOps connector",
+        "Configure ArgoCD to send notifications to GitOps connector",
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Motivation",
+          "excerpt": "One of the biggest"
+        },
+        {
+          "category": "Features and capabilities",
+          "heading": "So why can't we \"just\" use the existing notification functionality of Argo/Flux events?",
+          "excerpt": "The thing is that"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Install GitOps Connector with Helm",
+          "excerpt": "Add *GitOps Connector* repository"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 17546,
+      "manifest_paths": [
+        {
+          "path": "src/Dockerfile",
+          "sha": "0112a297076fddd04876ef1e33f5d96835e686c7",
+          "size": 343,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "src/requirements.txt",
+          "sha": "446cfbbb309b4048a9ced3078f1444c2492f01e5",
+          "size": 77,
+          "content_status": "captured",
+          "dependency_hints": [
+            "Flask",
+            "gunicorn",
+            "kopf",
+            "kubernetes",
+            "python-dateutil",
+            "requests",
+            "timeloop"
+          ]
+        },
+        {
+          "path": "manifests/helm/Chart.yaml",
+          "sha": "d15b7e82062bb83117d3b27af142de2d9eb947f4",
+          "size": 166,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:36:17+00:00"
     },
     "Azure/gitops-flux2-kustomize-helm-mt": {
       "id": 477804982,
@@ -127974,12 +129211,55 @@
       "open_issues": 8,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Bicep": 4721,
+        "Shell": 2484
+      },
+      "readme_url": "https://github.com/Azure/gitops-flux2-kustomize-helm-mt/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "2d6fc8dfdf171fe749ae15e7f7f2a9b47a1f8cbb",
+      "readme_excerpt": "You will need a",
+      "readme_headings": [
+        "gitops-flux2-kustomize-helm-mt",
+        "Breaking Change Disclaimer ⚠️",
+        "Redhat Openshift Setup",
+        "Original README",
+        "Prerequisites",
+        "Repository structure",
+        "Bootstrap staging and production",
+        "Encrypt Kubernetes secrets",
+        "Add clusters",
+        "Identical environments",
+        "Testing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "You will need a"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 16333,
+      "manifest_paths": [
+        {
+          "path": ".github/actions/tools/Dockerfile",
+          "sha": "89435d5a5435e39b18b22aaea4821e8291058773",
+          "size": 140,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:40:17+00:00"
     },
     "Azure/GNMI-CLI-Converter": {
       "id": 1149399698,
@@ -128002,12 +129282,97 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 1578580,
+        "Rust": 1497993
+      },
+      "readme_url": "https://github.com/Azure/GNMI-CLI-Converter/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "901d2dfdeb3618c143345b8907015ea95c242eb7",
+      "readme_excerpt": "SONiC switches expose telemetry Both implementations follow the See SECURITY.md for Microsoft's",
+      "readme_headings": [
+        "gnmi_cli_lib — gNMI to SONiC CLI Conversion Library",
+        "Purpose",
+        "Implementations",
+        "Supported Command Categories",
+        "Architecture",
+        "License",
+        "Security"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Purpose",
+          "excerpt": "SONiC switches expose telemetry"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "Architecture",
+          "excerpt": "Both implementations follow the"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See SECURITY.md for Microsoft's"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3058,
+      "manifest_paths": [
+        {
+          "path": "python/gnmi_cli_lib/pyproject.toml",
+          "sha": "16f4c5a0c3fb93d758512c1346b373b88c1f0e04",
+          "size": 1922,
+          "content_status": "captured",
+          "dependency_hints": [
+            "natsort",
+            "pytest",
+            "pytest-cov",
+            "tabulate"
+          ]
+        },
+        {
+          "path": "python/gnmi_cli_lib/requirements.txt",
+          "sha": "ec177d83924974d836b38babc8ed71ebc38cac9a",
+          "size": 288,
+          "content_status": "captured",
+          "dependency_hints": [
+            "natsort",
+            "pytest",
+            "pytest-cov",
+            "tabulate"
+          ]
+        },
+        {
+          "path": "rust/gnmi_cli_lib/Cargo.toml",
+          "sha": "e93e84d3f80b331e484faeef97385de06aad4ee4",
+          "size": 907,
+          "content_status": "captured",
+          "dependency_hints": [
+            "clap",
+            "comfy-table",
+            "criterion",
+            "lazy_static",
+            "once_cell",
+            "pretty_assertions",
+            "regex",
+            "serde",
+            "serde_json",
+            "tempfile",
+            "thiserror"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:44:17+00:00"
     },
     "Azure/GNMI-SHOW": {
       "id": 1185598113,
@@ -128030,12 +129395,66 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 18408,
+        "Makefile": 1857,
+        "Shell": 417
+      },
+      "readme_url": "https://github.com/Azure/GNMI-SHOW/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "a777297de030e1024a4fb4d0325eebeae7323738",
+      "readme_excerpt": "**Ubuntu / Debian:** sudo 1. Reads show commands Linux or macOS (Windows",
+      "readme_headings": [
+        "show_cli",
+        "Requirements",
+        "Install prerequisites",
+        "Install",
+        "Usage",
+        "Arguments",
+        "How It Works",
+        "Project Structure",
+        "Updating",
+        "Uninstall",
+        "Troubleshooting"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Install prerequisites",
+          "excerpt": "**Ubuntu / Debian:** sudo"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "How It Works",
+          "excerpt": "1. Reads show commands"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "Linux or macOS (Windows"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4798,
+      "manifest_paths": [
+        {
+          "path": "Makefile",
+          "sha": "89204eab7df345a036c5521e4e892ace4552b3e3",
+          "size": 1857,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:48:17+00:00"
     },
     "Azure/go-amqp": {
       "id": 227262990,
@@ -128058,24 +129477,77 @@
       "open_issues": 23,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "evidence stale; recapture required",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_url": "https://github.com/Azure/go-amqp/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "691c25063547d8e8a4dd12f25c3129f1dfc0e0a0",
+      "readme_excerpt": "go get github.com/Azure/go-amqp Go 1.25 or later",
+      "readme_headings": [
+        "AMQP 1.0 Client Module for Go",
+        "Getting Started",
+        "Prerequisites",
+        "Install the module",
+        "Connect to a broker",
+        "Sending and receiving messages",
+        "Key concepts",
+        "Examples",
+        "Create a message",
+        "Send message",
+        "Receive messages",
+        "Next steps",
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Install the module",
+          "excerpt": "go get github.com/Azure/go-amqp"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "Go 1.25 or later"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "manifest_paths": [],
+      "readme_bytes": 8991,
+      "languages_bytes": {
+        "Go": 725248,
+        "Makefile": 716
+      },
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "1aee20c335ad0abfab65dd804bbb0880517b7f33",
+          "size": 308,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/davecgh/go-spew",
+            "github.com/fortytw2/leaktest",
+            "github.com/google/go-cmp",
+            "github.com/pmezard/go-difflib",
+            "github.com/stretchr/testify",
+            "gopkg.in/yaml.v3"
+          ]
+        },
+        {
+          "path": "Makefile",
+          "sha": "f6ee05dfae0f9e5868d62a0c1845651fb409a589",
+          "size": 716,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:52:05+00:00"
     },
     "Azure/go-ansiterm": {
       "id": 37092874,
@@ -128098,24 +129570,47 @@
       "open_issues": 11,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "evidence stale; recapture required",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_url": "https://github.com/Azure/go-ansiterm/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "261c041e7abaa5e53c74b4a52ff5328b9631f9f7",
+      "readme_excerpt": "This is a cross platform Ansi Terminal Emulation library. It reads a stream of Ansi characters and produces the appropriate function calls. The results of",
+      "readme_headings": [
+        "go-ansiterm"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "go-ansiterm",
+          "excerpt": "This is a cross platform Ansi Terminal Emulation library. It reads a stream of Ansi characters and produces the appropriate function calls. The results of"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "manifest_paths": [],
+      "readme_bytes": 1350,
+      "languages_bytes": {
+        "Go": 82753
+      },
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "6347a6760a166a61acd101c3e6f2a00f6650eded",
+          "size": 81,
+          "content_status": "captured",
+          "dependency_hints": [
+            "golang.org/x/sys"
+          ]
+        }
+      ],
       "manifest_truncated": false,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:55:53+00:00"
     },
     "Azure/go-armbalancer": {
       "id": 587029666,
@@ -128138,12 +129633,54 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 12112
+      },
+      "readme_url": "https://github.com/Azure/go-armbalancer/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "c7d534b24266476718009316f02434f25ce8d480",
+      "readme_excerpt": "armresources.NewClient(\"{{subscriptionID}}\", cred, &arm.ClientOptions{ ClientOptions: Multiple connections are established",
+      "readme_headings": [
+        "ARM Balancer",
+        "Why?",
+        "Design",
+        "Usage",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "armresources.NewClient(\"{{subscriptionID}}\", cred, &arm.ClientOptions{ ClientOptions:"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "Design",
+          "excerpt": "Multiple connections are established"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2962,
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "7f17bab32e372be2ebd9c3b2d5f9e8f339e9aa46",
+          "size": 48,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T12:59:41+00:00"
     },
     "Azure/go-asyncjob": {
       "id": 510929029,
@@ -128173,12 +129710,70 @@
         "workflow"
       ],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 66517
+      },
+      "readme_url": "https://github.com/Azure/go-asyncjob/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "83c86f3feb3033bb7e3ddee579892677a165f524",
+      "readme_excerpt": "AsyncJob aiming to help you organize code in dependencyGraph(DAG), instead of a sequential chain.",
+      "readme_headings": [
+        "AsyncJob",
+        "Concepts",
+        "Usage",
+        "Build and run a asyncjob",
+        "visualize of a job",
+        "collect result from job",
+        "Overhead?"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "AsyncJob",
+          "excerpt": "AsyncJob aiming to help you organize code in dependencyGraph(DAG), instead of a sequential chain."
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 9412,
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "9e49771c6bfc95cbb63762e7326b80f61668d194",
+          "size": 353,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/Azure/go-asyncjob/graph",
+            "github.com/Azure/go-asynctask",
+            "github.com/davecgh/go-spew",
+            "github.com/google/uuid",
+            "github.com/pmezard/go-difflib",
+            "github.com/stretchr/testify",
+            "gopkg.in/yaml.v3"
+          ]
+        },
+        {
+          "path": "graph/go.mod",
+          "sha": "85ad3fd2c78f6b93c8f30161f8416fd7207a5920",
+          "size": 242,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/davecgh/go-spew",
+            "github.com/pmezard/go-difflib",
+            "github.com/stretchr/testify",
+            "gopkg.in/yaml.v3"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:03:29+00:00"
     },
     "Azure/go-asynctask": {
       "id": 244511894,
@@ -128206,12 +129801,53 @@
         "routine"
       ],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 41745
+      },
+      "readme_url": "https://github.com/Azure/go-asynctask/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "efe64d58fcfd9ef14aa184331ea0664efa841425",
+      "readme_excerpt": "Simple mimik of async/await for those come from C# world, so you don't need to dealing with waitGroup/channel in golang. also the result is strongTyped",
+      "readme_headings": [
+        "AsyncTask",
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "AsyncTask",
+          "excerpt": "Simple mimik of async/await for those come from C# world, so you don't need to dealing with waitGroup/channel in golang. also the result is strongTyped"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2237,
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "26fcedcc1fedfbc340fde423d4bebb8f6c726088",
+          "size": 383,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/davecgh/go-spew",
+            "github.com/kr/pretty",
+            "github.com/kr/text",
+            "github.com/pmezard/go-difflib",
+            "github.com/stretchr/testify",
+            "gopkg.in/check.v1",
+            "gopkg.in/yaml.v3"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:07:17+00:00"
     },
     "Azure/go-autorest": {
       "id": 39398382,
@@ -128234,12 +129870,117 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 810205,
+        "Makefile": 174
+      },
+      "readme_url": "https://github.com/Azure/go-autorest/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "002f46dc0910659640fe5c9873a8291a6c179b10",
+      "readme_excerpt": "Package go-autorest implements an go get github.com/Azure/go-autorest/autorest go",
+      "readme_headings": [
+        "NOTE: Support for modules in this repo ended on March 31, 2023. Additional information can be found [here](https://azure.microsoft.com/updates/support-for-azure-sdk-libraries-that-do-not-conform-to-our-current-azure-sdk-guidelines-will-be-retired-as-of-31-march-2023/).",
+        "Migrating to Supported SDKs",
+        "go-autorest",
+        "Overview",
+        "Helpers",
+        "Handling Swagger Dates",
+        "Handling Empty Values",
+        "Install",
+        "Using with Go Modules",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "Package go-autorest implements an"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Install",
+          "excerpt": "go get github.com/Azure/go-autorest/autorest go"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 7287,
+      "manifest_paths": [
+        {
+          "path": "Makefile",
+          "sha": "8eaebead3a2837bbd73ead29b832fbdfc1470ae0",
+          "size": 174,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "autorest/go.mod",
+          "sha": "519c634e53538a563653f5b577d00886be7862a8",
+          "size": 462,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/Azure/go-autorest",
+            "github.com/Azure/go-autorest/autorest/adal",
+            "github.com/Azure/go-autorest/autorest/mocks",
+            "github.com/Azure/go-autorest/logger",
+            "github.com/Azure/go-autorest/tracing",
+            "github.com/golang-jwt/jwt/v4",
+            "golang.org/x/crypto"
+          ]
+        },
+        {
+          "path": "logger/go.mod",
+          "sha": "8651bf2ad68ab864b85b013147d0abadc6490cd5",
+          "size": 186,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/Azure/go-autorest"
+          ]
+        },
+        {
+          "path": "tracing/go.mod",
+          "sha": "b27ea5e0369176fb89ebe59c023f001e68c7466b",
+          "size": 193,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/Azure/go-autorest"
+          ]
+        },
+        {
+          "path": "autorest/adal/go.mod",
+          "sha": "fbcd5ce888151de45f55b8e5b2f3168d03ba1376",
+          "size": 562,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/Azure/go-autorest",
+            "github.com/Azure/go-autorest/autorest/date",
+            "github.com/Azure/go-autorest/autorest/mocks",
+            "github.com/Azure/go-autorest/logger",
+            "github.com/Azure/go-autorest/tracing",
+            "github.com/golang-jwt/jwt/v4",
+            "github.com/stretchr/testify",
+            "golang.org/x/crypto"
+          ]
+        },
+        {
+          "path": "autorest/date/go.mod",
+          "sha": "3925746a044877a21f50fa520301e190834f0fb3",
+          "size": 193,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/Azure/go-autorest"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:11:05+00:00"
     },
     "Azure/go-ntlmssp": {
       "id": 44423760,
@@ -128262,24 +130003,48 @@
       "open_issues": 6,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "evidence stale; recapture required",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_url": "https://github.com/Azure/go-ntlmssp/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "879818390f29be8c8d3f365ab6aceabbf0ca871a",
+      "readme_excerpt": "To install the package,",
+      "readme_headings": [
+        "go-ntlmssp",
+        "Installation",
+        "Usage"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "To install the package,"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "manifest_paths": [],
+      "readme_bytes": 1517,
+      "languages_bytes": {
+        "Go": 135864,
+        "PowerShell": 11532
+      },
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "d156123a79c426569899db0ab35bf46fd09172d4",
+          "size": 120,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:14:17+00:00"
     },
     "Azure/go-pkcs12": {
       "id": 32526879,
@@ -128302,12 +130067,36 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 101
+      },
+      "readme_url": "https://github.com/Azure/go-pkcs12/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "c6c61f666ad19795a11d10db4b7de111fe03d161",
+      "readme_excerpt": "This package was merged into the Go x/crypto repository. Please switch to the implementation there. This repository will be deleted on or after Oct 13,",
+      "readme_headings": [
+        "PACKAGE DEPRECATED"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "PACKAGE DEPRECATED",
+          "excerpt": "This package was merged into the Go x/crypto repository. Please switch to the implementation there. This repository will be deleted on or after Oct 13,"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 223,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:17:29+00:00"
     },
     "Azure/go-shuttle": {
       "id": 304553337,
@@ -128334,12 +130123,155 @@
         "servicebus"
       ],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 194189,
+        "Shell": 8409,
+        "Makefile": 2914,
+        "Dockerfile": 294
+      },
+      "readme_url": "https://github.com/Azure/go-shuttle/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "852c4d86991a85f2f0b2c2fcdca611dc841756c3",
+      "readme_excerpt": "go-shuttle serves as a wrapper around the azure service-bus go SDK to facilitate the implementation of a pub-sub pattern on Azure using service bus.",
+      "readme_headings": [
+        "go-shuttle",
+        "Conventions & Assumptions",
+        "Processor",
+        "Processor Options",
+        "Middlewares:",
+        "SettlementHandler",
+        "ManagedSettlingHandler",
+        "Enable automatic message lock renewal",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "go-shuttle",
+          "excerpt": "go-shuttle serves as a wrapper around the azure service-bus go SDK to facilitate the implementation of a pub-sub pattern on Azure using service bus."
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4388,
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "ce8a5679ae044de7167091e74eb1a1fd8e3111bf",
+          "size": 294,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Makefile",
+          "sha": "0e2fff153dae830df109f537e9bd187a1902c52d",
+          "size": 2914,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "e2e/go.mod",
+          "sha": "c793717bf817a0359368bcf62e5f158f8b08000b",
+          "size": 1811,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/Azure/azure-sdk-for-go/sdk/azcore",
+            "github.com/Azure/azure-sdk-for-go/sdk/internal",
+            "github.com/Azure/azure-sdk-for-go/sdk/messaging/azservicebus",
+            "github.com/Azure/go-amqp",
+            "github.com/Azure/go-shuttle/v2",
+            "github.com/HdrHistogram/hdrhistogram-go",
+            "github.com/beorn7/perks",
+            "github.com/cespare/xxhash/v2",
+            "github.com/davecgh/go-spew",
+            "github.com/devigned/tab",
+            "github.com/go-logr/logr",
+            "github.com/go-logr/stdr",
+            "github.com/google/go-cmp",
+            "github.com/joho/godotenv",
+            "github.com/munnerz/goautoneg",
+            "github.com/opentracing/opentracing-go",
+            "github.com/pkg/errors",
+            "github.com/pmezard/go-difflib",
+            "github.com/prometheus/client_golang",
+            "github.com/prometheus/client_model",
+            "github.com/prometheus/common",
+            "github.com/prometheus/procfs",
+            "github.com/stretchr/testify",
+            "github.com/uber/jaeger-client-go",
+            "github.com/uber/jaeger-lib",
+            "go.opentelemetry.io/auto/sdk",
+            "go.opentelemetry.io/otel",
+            "go.opentelemetry.io/otel/metric",
+            "go.opentelemetry.io/otel/trace",
+            "go.uber.org/atomic",
+            "go.uber.org/multierr",
+            "golang.org/x/net",
+            "golang.org/x/sys",
+            "golang.org/x/text",
+            "google.golang.org/protobuf",
+            "gopkg.in/yaml.v3",
+            "nhooyr.io/websocket"
+          ]
+        },
+        {
+          "path": "v2/go.mod",
+          "sha": "e3381b54dc3fdb953c4c0095dd62052cdf51620d",
+          "size": 1889,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/Azure/azure-sdk-for-go/sdk/azcore",
+            "github.com/Azure/azure-sdk-for-go/sdk/azidentity",
+            "github.com/Azure/azure-sdk-for-go/sdk/internal",
+            "github.com/Azure/azure-sdk-for-go/sdk/messaging/azservicebus",
+            "github.com/Azure/go-amqp",
+            "github.com/AzureAD/microsoft-authentication-library-for-go",
+            "github.com/beorn7/perks",
+            "github.com/cespare/xxhash/v2",
+            "github.com/davecgh/go-spew",
+            "github.com/devigned/tab",
+            "github.com/go-logr/logr",
+            "github.com/go-logr/stdr",
+            "github.com/golang-jwt/jwt/v5",
+            "github.com/google/go-cmp",
+            "github.com/google/uuid",
+            "github.com/kylelemons/godebug",
+            "github.com/munnerz/goautoneg",
+            "github.com/onsi/gomega",
+            "github.com/pkg/browser",
+            "github.com/pmezard/go-difflib",
+            "github.com/prometheus/client_golang",
+            "github.com/prometheus/client_model",
+            "github.com/prometheus/common",
+            "github.com/prometheus/procfs",
+            "github.com/stretchr/testify",
+            "go.opentelemetry.io/auto/sdk",
+            "go.opentelemetry.io/otel",
+            "go.opentelemetry.io/otel/metric",
+            "go.opentelemetry.io/otel/sdk",
+            "go.opentelemetry.io/otel/trace",
+            "go.yaml.in/yaml/v2",
+            "go.yaml.in/yaml/v3",
+            "golang.org/x/crypto",
+            "golang.org/x/net",
+            "golang.org/x/sys",
+            "golang.org/x/text",
+            "google.golang.org/protobuf",
+            "gopkg.in/yaml.v3",
+            "retract"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:20:41+00:00"
     },
     "Azure/go-tls-lint": {
       "id": 710703059,
@@ -128362,12 +130294,61 @@
       "open_issues": 3,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 11642,
+        "Makefile": 1703,
+        "Shell": 400
+      },
+      "readme_url": "https://github.com/Azure/go-tls-lint/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "0922f81305a6dee74afad67a5bfba38142b72a97",
+      "readme_excerpt": "$ go install github.com/Azure/go-tls-lint/cmd/go-tls-lint@latest",
+      "readme_headings": [
+        "go-tls-lint",
+        "Installation",
+        "Usage",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "$ go install github.com/Azure/go-tls-lint/cmd/go-tls-lint@latest"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1681,
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "84a6137b43021a03eb37970070b58fa47f0a65e9",
+          "size": 169,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/alecthomas/kong",
+            "golang.org/x/mod",
+            "golang.org/x/tools"
+          ]
+        },
+        {
+          "path": "Makefile",
+          "sha": "b71f7be49d5832738aae4fa8a2ff095aa40d4eca",
+          "size": 1703,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:23:53+00:00"
     },
     "Azure/go-workflow": {
       "id": 713220323,
@@ -128390,24 +130371,93 @@
       "open_issues": 6,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "evidence stale; recapture required",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_url": "https://github.com/Azure/go-workflow/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "c67c8f82dec1de8a59e9dc7f85789bfc0d50c080",
+      "readme_excerpt": "go get github.com/Azure/go-workflow Requires",
+      "readme_headings": [
+        "go-workflow",
+        "Why",
+        "Install",
+        "How a step ends up",
+        "Wiring the graph",
+        "Workflow knobs",
+        "Sub-workflows",
+        "Passing values through `context.Context`",
+        "Learn more",
+        "Contrib",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Install",
+          "excerpt": "go get github.com/Azure/go-workflow Requires"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "manifest_paths": [],
+      "readme_bytes": 8390,
+      "languages_bytes": {
+        "Go": 319578
+      },
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "9c46774de7266b1f733bc2a6bdc19f11cfbd5861",
+          "size": 540,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/benbjohnson/clock",
+            "github.com/cenkalti/backoff/v4",
+            "github.com/davecgh/go-spew",
+            "github.com/kr/pretty",
+            "github.com/pmezard/go-difflib",
+            "github.com/rogpeppe/go-internal",
+            "github.com/stretchr/objx",
+            "github.com/stretchr/testify",
+            "gopkg.in/check.v1",
+            "gopkg.in/yaml.v3",
+            "retract"
+          ]
+        },
+        {
+          "path": "contrib/otel/go.mod",
+          "sha": "c881dd97a5ea1c0b21c6fbe73cc3cae114ec4463",
+          "size": 903,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/Azure/go-workflow",
+            "github.com/benbjohnson/clock",
+            "github.com/cenkalti/backoff/v4",
+            "github.com/davecgh/go-spew",
+            "github.com/go-logr/logr",
+            "github.com/go-logr/stdr",
+            "github.com/google/uuid",
+            "github.com/pmezard/go-difflib",
+            "github.com/stretchr/testify",
+            "go.opentelemetry.io/auto/sdk",
+            "go.opentelemetry.io/otel",
+            "go.opentelemetry.io/otel/exporters/stdout/stdouttrace",
+            "go.opentelemetry.io/otel/metric",
+            "go.opentelemetry.io/otel/sdk",
+            "go.opentelemetry.io/otel/trace",
+            "golang.org/x/sys",
+            "gopkg.in/yaml.v3"
+          ]
+        }
+      ],
       "manifest_truncated": false,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:27:05+00:00"
     },
     "Azure/gocover": {
       "id": 480623095,
@@ -128430,12 +130480,130 @@
       "open_issues": 15,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 196842
+      },
+      "readme_url": "https://github.com/Azure/gocover/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "04254b283c35aceae4af3913682039189bb63950",
+      "readme_excerpt": "gocover is a go Download the latest Release",
+      "readme_headings": [
+        "gocover",
+        "Overview",
+        "Installation",
+        "Install From Release",
+        "Install From Source",
+        "Usage",
+        "Definition",
+        "Run Coverage Check",
+        "Run unit test and get coverage results in one command",
+        "Set Ignore Annotations",
+        "Ignore files",
+        "Ignore Block",
+        "Advanced Usage",
+        "Commands",
+        "FAQ",
+        "How to run gocover in a multiple module repository",
+        "or",
+        "How to calculate diff coverage",
+        "Package Coverage Rule",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "gocover is a go"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Install From Release",
+          "excerpt": "Download the latest Release"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 10046,
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "4ba170a055df123fa0c26fdb769aa8c61040f79c",
+          "size": 3190,
+          "content_status": "captured",
+          "dependency_hints": [
+            "dario.cat/mergo",
+            "github.com/Azure/azure-kusto-go",
+            "github.com/Azure/azure-pipeline-go",
+            "github.com/Azure/azure-sdk-for-go",
+            "github.com/Azure/azure-sdk-for-go/sdk/azcore",
+            "github.com/Azure/azure-sdk-for-go/sdk/azidentity",
+            "github.com/Azure/azure-sdk-for-go/sdk/internal",
+            "github.com/Azure/azure-sdk-for-go/sdk/storage/azblob",
+            "github.com/Azure/azure-storage-queue-go",
+            "github.com/Azure/go-autorest",
+            "github.com/Azure/go-autorest/autorest",
+            "github.com/Azure/go-autorest/autorest/adal",
+            "github.com/Azure/go-autorest/autorest/date",
+            "github.com/Azure/go-autorest/logger",
+            "github.com/Azure/go-autorest/tracing",
+            "github.com/AzureAD/microsoft-authentication-library-for-go",
+            "github.com/Microsoft/go-winio",
+            "github.com/ProtonMail/go-crypto",
+            "github.com/alecthomas/chroma/v2",
+            "github.com/bmatcuk/doublestar/v4",
+            "github.com/cenkalti/backoff/v4",
+            "github.com/cloudflare/circl",
+            "github.com/cyphar/filepath-securejoin",
+            "github.com/davecgh/go-spew",
+            "github.com/dlclark/regexp2",
+            "github.com/emirpasic/gods",
+            "github.com/go-git/gcfg",
+            "github.com/go-git/go-billy/v5",
+            "github.com/go-git/go-git/v5",
+            "github.com/gofrs/uuid",
+            "github.com/golang-jwt/jwt/v4",
+            "github.com/golang-jwt/jwt/v5",
+            "github.com/golang/groupcache",
+            "github.com/google/uuid",
+            "github.com/inconshreveable/mousetrap",
+            "github.com/jbenet/go-context",
+            "github.com/kevinburke/ssh_config",
+            "github.com/kylelemons/godebug",
+            "github.com/mattn/go-ieproxy",
+            "github.com/pjbgf/sha1cd",
+            "github.com/pkg/browser",
+            "github.com/pmezard/go-difflib",
+            "github.com/samber/lo",
+            "github.com/sergi/go-diff",
+            "github.com/shopspring/decimal",
+            "github.com/sirupsen/logrus",
+            "github.com/skeema/knownhosts",
+            "github.com/spf13/cobra",
+            "github.com/spf13/pflag",
+            "github.com/stretchr/testify",
+            "github.com/xanzy/ssh-agent",
+            "golang.org/x/crypto",
+            "golang.org/x/exp",
+            "golang.org/x/mod",
+            "golang.org/x/net",
+            "golang.org/x/sys",
+            "golang.org/x/text",
+            "golang.org/x/tools",
+            "gopkg.in/warnings.v0",
+            "gopkg.in/yaml.v3"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:30:05+00:00"
     },
     "Azure/golden": {
       "id": 784027358,
@@ -128458,12 +130626,105 @@
       "open_issues": 13,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 153190
+      },
+      "readme_url": "https://github.com/Azure/golden/blob/main/readme.md",
+      "readme_path": "readme.md",
+      "readme_sha": "c3de4e735c493aacb7663e8ffa3e609e3e7d29f4",
+      "readme_excerpt": "Golden is a project implemented in Go language. It is a DSL (Domain Specific Language) engine that uses HCL (HashiCorp Configuration Language) as its base,",
+      "readme_headings": [
+        "Golden"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Golden",
+          "excerpt": "Golden is a project implemented in Go language. It is a DSL (Domain Specific Language) engine that uses HCL (HashiCorp Configuration Language) as its base,"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 820,
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "e4528702ce8f5b0cc322d203a41f865537de1e42",
+          "size": 3468,
+          "content_status": "captured",
+          "dependency_hints": [
+            "codeberg.org/6543/go-yaml2json",
+            "github.com/agext/levenshtein",
+            "github.com/ahmetb/go-linq/v3",
+            "github.com/apparentlymart/go-cidr",
+            "github.com/apparentlymart/go-textseg/v15",
+            "github.com/armon/go-metrics",
+            "github.com/aws/aws-sdk-go",
+            "github.com/bmatcuk/doublestar",
+            "github.com/cenkalti/backoff/v3",
+            "github.com/davecgh/go-spew",
+            "github.com/emirpasic/gods",
+            "github.com/fatih/color",
+            "github.com/gabriel-vasile/mimetype",
+            "github.com/go-jose/go-jose/v4",
+            "github.com/go-playground/locales",
+            "github.com/go-playground/universal-translator",
+            "github.com/go-playground/validator/v10",
+            "github.com/google/go-cmp",
+            "github.com/google/uuid",
+            "github.com/hashicorp/consul/api",
+            "github.com/hashicorp/errwrap",
+            "github.com/hashicorp/go-cleanhttp",
+            "github.com/hashicorp/go-cty-funcs",
+            "github.com/hashicorp/go-hclog",
+            "github.com/hashicorp/go-immutable-radix",
+            "github.com/hashicorp/go-multierror",
+            "github.com/hashicorp/go-retryablehttp",
+            "github.com/hashicorp/go-rootcerts",
+            "github.com/hashicorp/go-secure-stdlib/parseutil",
+            "github.com/hashicorp/go-secure-stdlib/strutil",
+            "github.com/hashicorp/go-sockaddr",
+            "github.com/hashicorp/go-uuid",
+            "github.com/hashicorp/go-version",
+            "github.com/hashicorp/golang-lru",
+            "github.com/hashicorp/hcl",
+            "github.com/hashicorp/hcl/v2",
+            "github.com/hashicorp/packer-plugin-sdk",
+            "github.com/hashicorp/serf",
+            "github.com/hashicorp/vault/api",
+            "github.com/heimdalr/dag",
+            "github.com/jehiah/go-strftime",
+            "github.com/jmespath/go-jmespath",
+            "github.com/leodido/go-urn",
+            "github.com/lonegunmanb/go-defaults",
+            "github.com/lonegunmanb/hclfuncs",
+            "github.com/mattn/go-colorable",
+            "github.com/mattn/go-isatty",
+            "github.com/mitchellh/go-homedir",
+            "github.com/mitchellh/go-wordwrap",
+            "github.com/mitchellh/mapstructure",
+            "github.com/pkg/errors",
+            "github.com/pmezard/go-difflib",
+            "github.com/prashantv/gostub",
+            "github.com/ryanuber/go-glob",
+            "github.com/spf13/afero",
+            "github.com/stretchr/testify",
+            "github.com/timandy/routine",
+            "github.com/zclconf/go-cty",
+            "github.com/zclconf/go-cty-yaml",
+            "golang.org/x/crypto"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:33:05+00:00"
     },
     "Azure/golua": {
       "id": 145167931,
@@ -128486,12 +130747,38 @@
       "open_issues": 40,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 355769,
+        "Lua": 330996,
+        "Shell": 203
+      },
+      "readme_url": "https://github.com/Azure/golua/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "b743a2cf3bd0657c10773290857c95486edc5709",
+      "readme_excerpt": "WARNING! Please expect breaking",
+      "readme_headings": [
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "WARNING! Please expect breaking"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1035,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:35:53+00:00"
     },
     "Azure/GPS-AI-Solution-Accelerators": {
       "id": 867808953,
@@ -128514,12 +130801,47 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/Azure/GPS-AI-Solution-Accelerators/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "36ab0fdbb2a7979c5bef38d0269b00e3b2697fe1",
+      "readme_excerpt": "This is a central hub for solution accelerators for Microsoft SI partners to use for building customer solutions for AI Design Wins",
+      "readme_headings": [
+        "System Integrator Partner - AI Solution Accelerator Repository",
+        "Solution Accelerators",
+        "Chat with your data",
+        "Build your own copilot",
+        "Client Advisor",
+        "Researcher",
+        "Document Generation",
+        "Conversation knowledge mining",
+        "Build your own copilot End to End Solution Accelerator",
+        "Sample Applications",
+        "Build a copilot App in C# and Azure Cosmos DB for NoSQL",
+        "Build a copilot App in Python with Azure Cosmos DB for NoSQL",
+        "Build a Graph RAG application",
+        "Other content"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "System Integrator Partner - AI Solution Accelerator Repository",
+          "excerpt": "This is a central hub for solution accelerators for Microsoft SI partners to use for building customer solutions for AI Design Wins"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 5447,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:38:41+00:00"
     },
     "Azure/gpt-rag-avatar": {
       "id": 938078720,
@@ -128542,12 +130864,72 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 21356,
+        "Python": 18841,
+        "CSS": 8138,
+        "PowerShell": 2303,
+        "HTML": 1938,
+        "Shell": 1763
+      },
+      "readme_url": "https://github.com/Azure/gpt-rag-avatar/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "8c1704e107301f33f30daf81636f32d4abdd68a3",
+      "readme_excerpt": "**Python 3.12** **Azure CLI:**",
+      "readme_headings": [
+        "Enterprise RAG Avatar",
+        "Table of Contents",
+        "Concepts",
+        "Prerequisites",
+        "Deployment to Azure App Service",
+        "1. Choose and Run Your Deployment Script",
+        "2. Configure App Settings in Azure",
+        "Running Locally",
+        "Environment Variables",
+        "General",
+        "Authentication",
+        "Azure Speech API",
+        "Orchestrator",
+        "Azure Key Vault Secrets"
+      ],
+      "readme_sections": [
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "**Python 3.12** **Azure CLI:**"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 7002,
+      "manifest_paths": [
+        {
+          "path": "requirements.txt",
+          "sha": "c49a45617ab5cce5eb26b25bfa836fef4d2f63a3",
+          "size": 135,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aiofiles",
+            "azure-identity",
+            "azure-keyvault-secrets",
+            "fastapi",
+            "httpx",
+            "itsdangerous",
+            "msal",
+            "python-dotenv",
+            "uvicorn"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:41:31+00:00"
     },
     "Azure/gpt-rag-bot": {
       "id": 722548367,
@@ -128570,12 +130952,26 @@
       "open_issues": 3,
       "topics": [],
       "last_seen_scan_id": "2026-11-23T20:22:21+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "unavailable",
+      "languages_status": "error",
+      "manifest_status": "unavailable",
+      "audit_status": "evidence capture incomplete",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": false
+      "public_in_latest_scan": false,
+      "readme_url": null,
+      "readme_path": null,
+      "readme_sha": null,
+      "readme_excerpt": "",
+      "readme_headings": [],
+      "readme_sections": [],
+      "readme_unavailable_reason": "GitHub returned 404 for a README",
+      "readme_truncated": false,
+      "readme_bytes": 0,
+      "manifest_unavailable_reason": "GitHub returned 404 for the tree",
+      "capture_errors": [
+        "languages: GitHub API HTTP 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#list-repository-languages\",\"status\":\"404\"}"
+      ],
+      "enriched_at": "2026-11-29T13:44:24+00:00"
     },
     "Azure/gpt-rag-realtime": {
       "id": 1093457688,
@@ -128598,12 +130994,43 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/Azure/gpt-rag-realtime/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "f9f0d98cdc9b90fce34501de471e3f8887d54dad",
+      "readme_excerpt": "page_type: sample languages: azdeveloper Provision the infrastructure first",
+      "readme_headings": [
+        "GPT-RAG Realtime",
+        "Prerequisites",
+        "How to deploy the realtime service",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "page_type: sample languages: azdeveloper"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "Provision the infrastructure first"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3083,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:47:12+00:00"
     },
     "Azure/gpt-rag-securityhub": {
       "id": 823099921,
@@ -128626,12 +131053,26 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-11-23T20:22:21+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "unavailable",
+      "languages_status": "error",
+      "manifest_status": "unavailable",
+      "audit_status": "evidence capture incomplete",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": false
+      "public_in_latest_scan": false,
+      "readme_url": null,
+      "readme_path": null,
+      "readme_sha": null,
+      "readme_excerpt": "",
+      "readme_headings": [],
+      "readme_sections": [],
+      "readme_unavailable_reason": "GitHub returned 404 for a README",
+      "readme_truncated": false,
+      "readme_bytes": 0,
+      "manifest_unavailable_reason": "GitHub returned 404 for the tree",
+      "capture_errors": [
+        "languages: GitHub API HTTP 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#list-repository-languages\",\"status\":\"404\"}"
+      ],
+      "enriched_at": "2026-11-29T13:50:01+00:00"
     },
     "Azure/gpu-provisioner": {
       "id": 689174731,
@@ -128660,12 +131101,158 @@
         "kubernetes"
       ],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 207606,
+        "Makefile": 11162,
+        "Go Template": 6532,
+        "Shell": 2894,
+        "Dockerfile": 1807
+      },
+      "readme_url": "https://github.com/Azure/gpu-provisioner/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "11ce6b08461365d178043c856b08146a9cc864ac",
+      "readme_excerpt": "Please check the installation An Azure subscription. An",
+      "readme_headings": [
+        "Azure GPU Provisioner",
+        "Prerequisites",
+        "Install gpu-provisioner",
+        "How to test",
+        "Important note",
+        "Source Attribution",
+        "Contributing",
+        "Trademarks",
+        "Code of Conduct",
+        "Contact"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Install gpu-provisioner",
+          "excerpt": "Please check the installation"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "An Azure subscription. An"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4536,
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "fcd0af3270856074beeb9d3d589967b71c16d499",
+          "size": 1807,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "go.mod",
+          "sha": "4520d6080d922d997211169195e645e142bc563c",
+          "size": 5474,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/Azure/azure-sdk-for-go",
+            "github.com/Azure/azure-sdk-for-go-extensions",
+            "github.com/Azure/azure-sdk-for-go/sdk/azcore",
+            "github.com/Azure/azure-sdk-for-go/sdk/azidentity",
+            "github.com/Azure/azure-sdk-for-go/sdk/internal",
+            "github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/containerservice/armcontainerservice/v4",
+            "github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/resources/armresources",
+            "github.com/Azure/go-armbalancer",
+            "github.com/Azure/go-autorest",
+            "github.com/Azure/go-autorest/autorest",
+            "github.com/Azure/go-autorest/autorest/adal",
+            "github.com/Azure/go-autorest/autorest/date",
+            "github.com/Azure/go-autorest/autorest/to",
+            "github.com/Azure/go-autorest/autorest/validation",
+            "github.com/Azure/go-autorest/logger",
+            "github.com/Azure/go-autorest/tracing",
+            "github.com/AzureAD/microsoft-authentication-library-for-go",
+            "github.com/Masterminds/semver/v3",
+            "github.com/Pallinder/go-randomdata",
+            "github.com/avast/retry-go",
+            "github.com/awslabs/operatorpkg",
+            "github.com/beorn7/perks",
+            "github.com/blendle/zapdriver",
+            "github.com/cespare/xxhash/v2",
+            "github.com/davecgh/go-spew",
+            "github.com/emicklei/go-restful/v3",
+            "github.com/evanphx/json-patch/v5",
+            "github.com/fsnotify/fsnotify",
+            "github.com/fxamacker/cbor/v2",
+            "github.com/go-logr/logr",
+            "github.com/go-logr/zapr",
+            "github.com/go-openapi/jsonpointer",
+            "github.com/go-openapi/jsonreference",
+            "github.com/go-openapi/swag",
+            "github.com/go-task/slim-sprig/v3",
+            "github.com/gogo/protobuf",
+            "github.com/golang-jwt/jwt/v4",
+            "github.com/golang-jwt/jwt/v5",
+            "github.com/google/btree",
+            "github.com/google/gnostic-models",
+            "github.com/google/go-cmp",
+            "github.com/google/pprof",
+            "github.com/google/uuid",
+            "github.com/imdario/mergo",
+            "github.com/inconshreveable/mousetrap",
+            "github.com/josharian/intern",
+            "github.com/json-iterator/go",
+            "github.com/kylelemons/godebug",
+            "github.com/mailru/easyjson",
+            "github.com/mitchellh/hashstructure/v2",
+            "github.com/modern-go/concurrent",
+            "github.com/modern-go/reflect2",
+            "github.com/munnerz/goautoneg",
+            "github.com/onsi/ginkgo/v2",
+            "github.com/onsi/gomega",
+            "github.com/patrickmn/go-cache",
+            "github.com/pkg/browser",
+            "github.com/pkg/errors",
+            "github.com/pmezard/go-difflib",
+            "github.com/prometheus/client_golang"
+          ]
+        },
+        {
+          "path": "Makefile",
+          "sha": "54b47fc9c8599ed023cca163d0768591790b4d8a",
+          "size": 11162,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "charts/gpu-provisioner/Chart.yaml",
+          "sha": "d3309bf48855cd6cd05d0a32e175b26ea3e0ab61",
+          "size": 321,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "vendor/go.uber.org/automaxprocs/Makefile",
+          "sha": "1642b71480169a11d298ff43016c2d66c297a9b8",
+          "size": 1086,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "vendor/go.uber.org/multierr/Makefile",
+          "sha": "dcb6fe723c058a3ad1b1fa3c57c839628a546c42",
+          "size": 874,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:52:37+00:00"
     },
     "Azure/graphrag-accelerator": {
       "id": 830381994,
@@ -128688,12 +131275,115 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 246022,
+        "Bicep": 55102,
+        "Jupyter Notebook": 47809,
+        "Shell": 28619,
+        "Smarty": 3945,
+        "CSS": 3091,
+        "Dockerfile": 2677
+      },
+      "readme_url": "https://github.com/Azure/graphrag-accelerator/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "fea08ab0dae676559efa7f733a347d9f373d65ca",
+      "readme_excerpt": "Welcome to the GraphRAG solution accelerator! This accelerator builds on top of the graphrag python package and exposes API endpoints hosted on Azure, which can",
+      "readme_headings": [
+        "GraphRAG Accelerator",
+        "Getting Started with GraphRAG on Azure",
+        "Deployment Guide",
+        "Development Guide",
+        "How to file issues and get help",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "GraphRAG Accelerator",
+          "excerpt": "Welcome to the GraphRAG solution accelerator! This accelerator builds on top of the graphrag python package and exposes API endpoints hosted on Azure, which can"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2877,
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "b32c7603412b42e0def5ad23f94c582a7c717ab6",
+          "size": 2069,
+          "content_status": "captured",
+          "dependency_hints": [
+            "adlfs",
+            "applicationinsights",
+            "attrs",
+            "azure-core",
+            "azure-cosmos",
+            "azure-identity",
+            "azure-search-documents",
+            "azure-storage-blob",
+            "datashaper",
+            "detect-secrets",
+            "devtools",
+            "environs",
+            "fastapi",
+            "fastparquet",
+            "flake8",
+            "fsspec",
+            "graphrag",
+            "graspologic",
+            "httpx",
+            "ipython",
+            "jupyter",
+            "kubernetes",
+            "networkx",
+            "nltk",
+            "opencensus",
+            "opencensus-context",
+            "opencensus-ext-azure",
+            "pandas",
+            "pre-commit",
+            "pyaml-env",
+            "pyarrow",
+            "pydantic",
+            "pytest",
+            "python-dotenv",
+            "python-multipart",
+            "requests",
+            "rich",
+            "ruff",
+            "streamlit",
+            "streamlit-nested-layout",
+            "tiktoken",
+            "urllib3",
+            "uvicorn",
+            "wikipedia"
+          ]
+        },
+        {
+          "path": ".devcontainer/Dockerfile",
+          "sha": "9b4c8d586294e35ab6f3474ed21485b1d471aecb",
+          "size": 2677,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "infra/helm/graphrag/Chart.yaml",
+          "sha": "2b70ad7dd91a743dc52e5c9f3cf630dc5dc51373",
+          "size": 647,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:55:13+00:00"
     },
     "Azure/grept": {
       "id": 702783825,
@@ -128716,12 +131406,135 @@
       "open_issues": 3,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 98426,
+        "HCL": 352
+      },
+      "readme_url": "https://github.com/Azure/grept/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "957db32724b37f1a633d1095839ad244016d31ad",
+      "readme_excerpt": "You can install grept",
+      "readme_headings": [
+        "grept",
+        "Installation",
+        "How to use",
+        "Plan Command",
+        "Apply Command",
+        "Example",
+        "Functions",
+        "Blocks",
+        "Rule Blocks",
+        "Data Blocks",
+        "Fix Blocks",
+        "Locals",
+        "`for_each` support",
+        "`precondition` support",
+        "Contributing",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "You can install grept"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 7688,
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "go.mod",
+          "sha": "f011ac1cc3d9d8519875dd0a3ee222d0da2881cc",
+          "size": 4774,
+          "content_status": "captured",
+          "dependency_hints": [
+            "codeberg.org/6543/go-yaml2json",
+            "github.com/Azure/golden",
+            "github.com/agext/levenshtein",
+            "github.com/ahmetb/go-linq/v3",
+            "github.com/alexellis/go-execute/v2",
+            "github.com/apparentlymart/go-cidr",
+            "github.com/apparentlymart/go-textseg/v15",
+            "github.com/armon/go-metrics",
+            "github.com/aws/aws-sdk-go",
+            "github.com/bgentry/go-netrc",
+            "github.com/bmatcuk/doublestar",
+            "github.com/cenkalti/backoff/v3",
+            "github.com/davecgh/go-spew",
+            "github.com/emirpasic/gods",
+            "github.com/fatih/color",
+            "github.com/gabriel-vasile/mimetype",
+            "github.com/go-jose/go-jose/v4",
+            "github.com/go-openapi/jsonpointer",
+            "github.com/go-openapi/swag",
+            "github.com/go-playground/locales",
+            "github.com/go-playground/universal-translator",
+            "github.com/go-playground/validator/v10",
+            "github.com/google/go-cmp",
+            "github.com/google/uuid",
+            "github.com/hashicorp/consul/api",
+            "github.com/hashicorp/errwrap",
+            "github.com/hashicorp/go-cleanhttp",
+            "github.com/hashicorp/go-cty-funcs",
+            "github.com/hashicorp/go-getter/v2",
+            "github.com/hashicorp/go-hclog",
+            "github.com/hashicorp/go-immutable-radix",
+            "github.com/hashicorp/go-multierror",
+            "github.com/hashicorp/go-retryablehttp",
+            "github.com/hashicorp/go-rootcerts",
+            "github.com/hashicorp/go-safetemp",
+            "github.com/hashicorp/go-secure-stdlib/parseutil",
+            "github.com/hashicorp/go-secure-stdlib/strutil",
+            "github.com/hashicorp/go-sockaddr",
+            "github.com/hashicorp/go-uuid",
+            "github.com/hashicorp/go-version",
+            "github.com/hashicorp/golang-lru",
+            "github.com/hashicorp/hcl",
+            "github.com/hashicorp/hcl/v2",
+            "github.com/hashicorp/packer-plugin-sdk",
+            "github.com/hashicorp/serf",
+            "github.com/hashicorp/vault/api",
+            "github.com/heimdalr/dag",
+            "github.com/inconshreveable/mousetrap",
+            "github.com/jehiah/go-strftime",
+            "github.com/jmespath/go-jmespath",
+            "github.com/josharian/intern",
+            "github.com/klauspost/compress",
+            "github.com/kr/pretty",
+            "github.com/leodido/go-urn",
+            "github.com/lonegunmanb/atomatt-yaml",
+            "github.com/lonegunmanb/go-defaults",
+            "github.com/lonegunmanb/go-yaml-edit",
+            "github.com/lonegunmanb/hclfuncs",
+            "github.com/lonegunmanb/yaml-jsonpointer",
+            "github.com/mailru/easyjson"
+          ]
+        },
+        {
+          "path": "Makefile",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T13:57:49+00:00"
     },
     "Azure/group_concat_sql_server": {
       "id": 76635668,
@@ -128744,12 +131557,36 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "unavailable",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C#": 2248
+      },
+      "readme_url": null,
+      "readme_path": null,
+      "readme_sha": null,
+      "readme_excerpt": "",
+      "readme_headings": [],
+      "readme_sections": [],
+      "readme_unavailable_reason": "GitHub returned 404 for a README",
+      "readme_truncated": false,
+      "readme_bytes": 0,
+      "manifest_paths": [
+        {
+          "path": "MSSQLGroupConcat/MSSQLGroupConcat.sln",
+          "sha": "c01788c11f7d4e26050b5e3fd2188ac7250e96ff",
+          "size": 1158,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:00:17+00:00"
     },
     "Azure/grpc-go-redact": {
       "id": 347195313,
@@ -128772,12 +131609,67 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 15068,
+        "Makefile": 773
+      },
+      "readme_url": "https://github.com/Azure/grpc-go-redact/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "e08b97cd380725b373ae092fad15622ec73172d3",
+      "readme_excerpt": "go get github.com/Azure/grpc-go-redact or",
+      "readme_headings": [
+        "grpc-go-redact",
+        "Why?",
+        "Install",
+        "Usage",
+        "Things to Note"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Install",
+          "excerpt": "go get github.com/Azure/grpc-go-redact or"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 790,
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "0e33841da91dd12b82347352e7916c3240ed3755",
+          "size": 516,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/Azure/redact",
+            "github.com/davecgh/go-spew",
+            "github.com/pmezard/go-difflib",
+            "github.com/samkreter/go-core",
+            "github.com/sirupsen/logrus",
+            "github.com/stretchr/testify",
+            "golang.org/x/sys",
+            "golang.org/x/tools",
+            "google.golang.org/protobuf",
+            "gopkg.in/yaml.v3"
+          ]
+        },
+        {
+          "path": "Makefile",
+          "sha": "f3055e4880d92d991f05fb5f6c12c5291785e843",
+          "size": 773,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:02:34+00:00"
     },
     "Azure/guard": {
       "id": 1243910985,
@@ -128800,24 +131692,154 @@
       "open_issues": 7,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "evidence stale; recapture required",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_url": "https://github.com/Azure/guard/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "8c4caf9a8be2e8b6b4a5bc78bf267e01c1bdad0e",
+      "readme_excerpt": "To install Guard, please",
+      "readme_headings": [
+        "Guard",
+        "Supported Versions",
+        "Installation",
+        "Using Guard",
+        "Contribution guidelines",
+        "Acknowledgement",
+        "Support"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "To install Guard, please"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "manifest_paths": [],
+      "readme_bytes": 2779,
+      "languages_bytes": {
+        "Go": 968636,
+        "Shell": 74293,
+        "JavaScript": 56628,
+        "Makefile": 16209,
+        "Python": 12353,
+        "Dockerfile": 741
+      },
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "5d29eb7e406f540491c7337c7f36ad07b8f93771",
+          "size": 8067,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cloud.google.com/go/auth",
+            "cloud.google.com/go/auth/oauth2adapt",
+            "cloud.google.com/go/compute/metadata",
+            "cloud.google.com/go/storage",
+            "github.com/Azure/azure-sdk-for-go/sdk/azcore",
+            "github.com/Azure/azure-sdk-for-go/sdk/internal",
+            "github.com/Azure/checkaccess-v2-go-sdk",
+            "github.com/Azure/go-autorest",
+            "github.com/Azure/go-autorest/autorest",
+            "github.com/Azure/go-autorest/autorest/adal",
+            "github.com/Azure/go-autorest/autorest/date",
+            "github.com/Azure/go-autorest/logger",
+            "github.com/Azure/go-autorest/tracing",
+            "github.com/Azure/go-ntlmssp",
+            "github.com/Masterminds/semver/v3",
+            "github.com/PuerkitoBio/purell",
+            "github.com/PuerkitoBio/urlesc",
+            "github.com/allegro/bigcache",
+            "github.com/aws/aws-sdk-go",
+            "github.com/beevik/ntp",
+            "github.com/beorn7/perks",
+            "github.com/cespare/xxhash/v2",
+            "github.com/coreos/go-oidc",
+            "github.com/cpuguy83/go-md2man/v2",
+            "github.com/davecgh/go-spew",
+            "github.com/emicklei/go-restful/v3",
+            "github.com/evanphx/json-patch",
+            "github.com/fatih/color",
+            "github.com/fatih/structs",
+            "github.com/felixge/httpsnoop",
+            "github.com/fsnotify/fsnotify",
+            "github.com/go-asn1-ber/asn1-ber",
+            "github.com/go-chi/chi/v5",
+            "github.com/go-errors/errors",
+            "github.com/go-ldap/ldap/v3",
+            "github.com/go-logr/logr",
+            "github.com/go-logr/stdr",
+            "github.com/go-openapi/jsonpointer",
+            "github.com/go-openapi/jsonreference",
+            "github.com/go-openapi/swag",
+            "github.com/go-task/slim-sprig",
+            "github.com/gogo/protobuf",
+            "github.com/golang-jwt/jwt",
+            "github.com/golang-jwt/jwt/v4",
+            "github.com/golang/groupcache",
+            "github.com/golang/protobuf",
+            "github.com/google/btree",
+            "github.com/google/gnostic",
+            "github.com/google/go-cmp",
+            "github.com/google/go-github/v50",
+            "github.com/google/go-querystring",
+            "github.com/google/gofuzz",
+            "github.com/google/pprof",
+            "github.com/google/s2a-go",
+            "github.com/google/shlex",
+            "github.com/google/uuid",
+            "github.com/googleapis/enterprise-certificate-proxy",
+            "github.com/googleapis/gax-go/v2",
+            "github.com/gregjones/httpcache",
+            "github.com/hashicorp/go-cleanhttp"
+          ]
+        },
+        {
+          "path": "Makefile",
+          "sha": "9963392e9ef9bc2d24ff6b416b75fa019781b496",
+          "size": 16209,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "tests/mock-server/Dockerfile",
+          "sha": "8defc82f8d3dbf36d05ba39495311e1f1fdfe9ed",
+          "size": 741,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "vendor/go.opencensus.io/Makefile",
+          "sha": "d896edc996813d748604643f271b0bf0291ed2ce",
+          "size": 2735,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "vendor/go.opentelemetry.io/otel/Makefile",
+          "sha": "de63a5e9bc9439813b0417b4ef47a0e042955486",
+          "size": 11272,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "vendor/go.opentelemetry.io/otel/requirements.txt",
+          "sha": "7c541dee79e3ff047583f9b5006c4ad728d7615e",
+          "size": 17,
+          "content_status": "captured",
+          "dependency_hints": [
+            "codespell"
+          ]
+        }
+      ],
       "manifest_truncated": false,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:04:59+00:00"
     },
     "Azure/guest-agent-test-extension": {
       "id": 281458692,
@@ -128840,12 +131862,52 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 15469,
+        "Shell": 1376,
+        "Makefile": 1182
+      },
+      "readme_url": "https://github.com/Azure/guest-agent-test-extension/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "61225eab62afb1e6851250a5c528b69a42efb822",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "Contributing",
+        "Building the Binaries",
+        "Running the program"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2460,
+      "manifest_paths": [
+        {
+          "path": "go.mod",
+          "sha": "8f06844ca266246eefcf262a8ac19e6a45cc0ec8",
+          "size": 183,
+          "content_status": "captured",
+          "dependency_hints": [
+            "github.com/Azure/azure-extension-foundation",
+            "github.com/pkg/errors"
+          ]
+        },
+        {
+          "path": "Makefile",
+          "sha": "10b1ab93687d2932037390fef951b975dd182c89",
+          "size": 1182,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:07:22+00:00"
     },
     "Azure/Guest-Configuration-Extension": {
       "id": 136389118,
@@ -128873,12 +131935,56 @@
         "policy"
       ],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Go": 73866,
+        "Shell": 12962,
+        "Dockerfile": 1413,
+        "Makefile": 1304
+      },
+      "readme_url": "https://github.com/Azure/Guest-Configuration-Extension/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "97169d3181e59ef70fcec417c42c8b3d0f709e68",
+      "readme_excerpt": "Install does not do",
+      "readme_headings": [
+        "Guest Configuration Extension for Linux",
+        "1. Deployment to a Virtual Machine",
+        "2. Commands Guide",
+        "Install",
+        "Enable",
+        "Update",
+        "Disable",
+        "Uninstall",
+        "3. Troubleshooting",
+        "4. Future Plans"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Install",
+          "excerpt": "Install does not do"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2930,
+      "manifest_paths": [
+        {
+          "path": "Makefile",
+          "sha": "8e1e2db6c3477243e06214d0339d060084167b15",
+          "size": 1304,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:09:46+00:00"
     },
     "Azure/GuestConfiguration": {
       "id": 162737999,
@@ -128901,12 +132007,56 @@
       "open_issues": 13,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "PowerShell": 295411,
+        "Shell": 7267,
+        "Ruby": 53
+      },
+      "readme_url": "https://github.com/Azure/GuestConfiguration/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "9d3eddfbd3062b9af2ea174ef4c8e2e08cb503bb",
+      "readme_excerpt": "The agent binaries are The minimum PowerShell version",
+      "readme_headings": [
+        "PowerShell module for Microsoft Azure Policy's guest configuration",
+        "Branches",
+        "main",
+        "Installation",
+        "Requirements",
+        "Changelog",
+        "Branch naming conventions",
+        "How to Build",
+        "Example of Initial Build",
+        "Common Error Messages",
+        "Contents",
+        "Contributing",
+        "Support",
+        "Disclaimer"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "The agent binaries are"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "The minimum PowerShell version"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 6185,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:12:10+00:00"
     },
     "Azure/GuestProxyAgent": {
       "id": 769353745,
@@ -128929,24 +132079,165 @@
       "open_issues": 6,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "evidence stale; recapture required",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_url": "https://github.com/Azure/GuestProxyAgent/blob/dev/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "8d42ecaa9ca793da47a42a345d095a9182340d21",
+      "readme_excerpt": "This project introduces the eBPF is available in",
+      "readme_headings": [
+        "Microsoft Azure Guest Proxy Agent",
+        "Introduction",
+        "Implementation",
+        "Compatibility",
+        "Architectural Overview",
+        "Development",
+        "Contributing",
+        "Telemetry",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "This project introduces the"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Compatibility",
+          "excerpt": "eBPF is available in"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "manifest_paths": [],
+      "readme_bytes": 6520,
+      "languages_bytes": {
+        "Rust": 1790892,
+        "PowerShell": 191053,
+        "C#": 176607,
+        "Python": 123789,
+        "Shell": 71473,
+        "C": 34110,
+        "JavaScript": 22895,
+        "Batchfile": 16723,
+        "Dockerfile": 2882,
+        "Roff": 2873,
+        "Wolfram Language": 350
+      },
+      "manifest_paths": [
+        {
+          "path": "Cargo.toml",
+          "sha": "5e7c5b7efe1463b1c833f61e45afa645ec98d429",
+          "size": 172,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "e2etest/GuestProxyAgentTest.sln",
+          "sha": "255b3c9471395d323c38cea4bb2ccf755bbefdf4",
+          "size": 1138,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "proxy_agent/Cargo.toml",
+          "sha": "a3b5ea5a7c72dded80dd3bd202822d0410c8a79f",
+          "size": 4614,
+          "content_status": "captured",
+          "dependency_hints": [
+            "base64",
+            "bitflags",
+            "clap",
+            "http",
+            "http-body-util",
+            "hyper",
+            "hyper-util",
+            "libc",
+            "once_cell",
+            "percent-encoding",
+            "proptest",
+            "proxy_agent_shared",
+            "regex",
+            "serde",
+            "serde-xml-rs",
+            "serde_derive",
+            "serde_json",
+            "socket2",
+            "thiserror",
+            "tokio",
+            "tokio-util",
+            "tower",
+            "tower-http",
+            "uuid"
+          ]
+        },
+        {
+          "path": "proxy_agent_extension/Cargo.toml",
+          "sha": "cf0681ee665be714d46c99ddec4df98341dd07c9",
+          "size": 1129,
+          "content_status": "captured",
+          "dependency_hints": [
+            "clap",
+            "ctor",
+            "once_cell",
+            "proxy_agent_shared",
+            "serde",
+            "serde_json",
+            "thiserror",
+            "tokio"
+          ]
+        },
+        {
+          "path": "proxy_agent_setup/Cargo.toml",
+          "sha": "5f06560407bd8d0906a42cc3aed206b045987682",
+          "size": 644,
+          "content_status": "captured",
+          "dependency_hints": [
+            "clap",
+            "proxy_agent_shared",
+            "thiserror",
+            "tokio"
+          ]
+        },
+        {
+          "path": "proxy_agent_shared/Cargo.toml",
+          "sha": "936052cff5e3ee3a25473aa6656e5906b390645c",
+          "size": 2932,
+          "content_status": "captured",
+          "dependency_hints": [
+            "concurrent-queue",
+            "hex",
+            "http",
+            "http-body-util",
+            "hyper",
+            "hyper-util",
+            "itertools",
+            "libc",
+            "log",
+            "once_cell",
+            "regex",
+            "regex-automata",
+            "serde",
+            "serde-xml-rs",
+            "serde_derive",
+            "serde_json",
+            "thiserror",
+            "thread-id",
+            "time",
+            "tokio",
+            "tokio-util",
+            "uuid"
+          ]
+        }
+      ],
       "manifest_truncated": false,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:14:34+00:00"
     },
     "Azure/Guidance-Observability": {
       "id": 472395744,
@@ -128969,12 +132260,36 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/Azure/Guidance-Observability/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0",
+      "readme_excerpt": "As the maintainer of this project, please make a few updates: Improving this README.MD file to provide a great experience Updating SUPPORT.MD with content about",
+      "readme_headings": [
+        "Project",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Project",
+          "excerpt": "As the maintainer of this project, please make a few updates: Improving this README.MD file to provide a great experience Updating SUPPORT.MD with content about"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1945,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:16:58+00:00"
     },
     "Azure/gulp-common": {
       "id": 68018857,
@@ -128997,12 +132312,70 @@
       "open_issues": 4,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 72938
+      },
+      "readme_url": "https://github.com/Azure/gulp-common/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "7eaad7e0f9e10da61bafa44dfa567ed07b75f6c4",
+      "readme_excerpt": "Gulp Common is a Following command will install",
+      "readme_headings": [
+        "Gulp Common",
+        "Introduction",
+        "Including Gulp Toolchain in an application.",
+        "Commands Provided by Gulp",
+        "Installing Tools",
+        "Building Code",
+        "Deploying Code / Binary",
+        "Running Code"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Gulp Common is a"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Installing Tools",
+          "excerpt": "Following command will install"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1582,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "b4f19b2ef2cd5f9fa3b05ac52ee3095edf167654",
+          "size": 636,
+          "content_status": "captured",
+          "dependency_hints": [
+            "ava",
+            "az-iot-bi",
+            "chalk",
+            "eslint",
+            "get-gulp-args",
+            "gulp",
+            "gulp-help",
+            "request",
+            "run-sequence",
+            "scp2",
+            "serialport",
+            "simple-ssh",
+            "unzip"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:19:22+00:00"
     },
     "Azure/gutwise-generate-menu": {
       "id": 1062200669,
@@ -129025,12 +132398,61 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 8491
+      },
+      "readme_url": "https://github.com/Azure/gutwise-generate-menu/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "030abf5119b6a4ec5a1bb7b8b74410f5abd3743a",
+      "readme_excerpt": "Generates menu structures via 1. Clone the repo: Python (3.7+) Azure Functions",
+      "readme_headings": [
+        "Gutwise Generate Menu",
+        "Table of Contents",
+        "Features",
+        "Prerequisites",
+        "Installation"
+      ],
+      "readme_sections": [
+        {
+          "category": "Features and capabilities",
+          "heading": "Features",
+          "excerpt": "Generates menu structures via"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "1. Clone the repo:"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "Python (3.7+) Azure Functions"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 786,
+      "manifest_paths": [
+        {
+          "path": "requirements.txt",
+          "sha": "fa44f4852f971bea0deeaf3c34e7c7fa40b7da8f",
+          "size": 163,
+          "content_status": "captured",
+          "dependency_hints": [
+            "azure-functions",
+            "openai"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:21:46+00:00"
     },
     "Azure/gutwise-mvp": {
       "id": 1062187265,
@@ -129053,12 +132475,101 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 633555,
+        "CSS": 106814,
+        "JavaScript": 1239,
+        "HTML": 355
+      },
+      "readme_url": "https://github.com/Azure/gutwise-mvp/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "b0c7f751cdf2a1ec543de3b4cba112b04c23705f",
+      "readme_excerpt": "**GutWise** helps people with **Frontend**: Figma (no-code app",
+      "readme_headings": [
+        "GutWise – MVP",
+        "🌟 Overview",
+        "🎯 Goals for MVP",
+        "🏗️ Tech Stack"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "🌟 Overview",
+          "excerpt": "**GutWise** helps people with"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "🏗️ Tech Stack",
+          "excerpt": "**Frontend**: Figma (no-code app"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1743,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "019289c22f0619f219a29d9d24d00acdc66494bd",
+          "size": 2393,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@radix-ui/react-accordion",
+            "@radix-ui/react-alert-dialog",
+            "@radix-ui/react-aspect-ratio",
+            "@radix-ui/react-avatar",
+            "@radix-ui/react-checkbox",
+            "@radix-ui/react-collapsible",
+            "@radix-ui/react-context-menu",
+            "@radix-ui/react-dialog",
+            "@radix-ui/react-dropdown-menu",
+            "@radix-ui/react-hover-card",
+            "@radix-ui/react-label",
+            "@radix-ui/react-menubar",
+            "@radix-ui/react-navigation-menu",
+            "@radix-ui/react-popover",
+            "@radix-ui/react-progress",
+            "@radix-ui/react-radio-group",
+            "@radix-ui/react-scroll-area",
+            "@radix-ui/react-select",
+            "@radix-ui/react-separator",
+            "@radix-ui/react-slider",
+            "@radix-ui/react-slot",
+            "@radix-ui/react-switch",
+            "@radix-ui/react-tabs",
+            "@radix-ui/react-toggle",
+            "@radix-ui/react-toggle-group",
+            "@radix-ui/react-tooltip",
+            "@types/node",
+            "@vitejs/plugin-react-swc",
+            "class-variance-authority",
+            "clsx",
+            "cmdk",
+            "embla-carousel-react",
+            "input-otp",
+            "lucide-react",
+            "next-themes",
+            "react",
+            "react-day-picker",
+            "react-dom",
+            "react-hook-form",
+            "react-resizable-panels",
+            "recharts",
+            "sonner",
+            "tailwind-merge",
+            "vaul",
+            "vite"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:24:10+00:00"
     },
     "Azure/ha-nva-fo": {
       "id": 155304179,
@@ -129081,12 +132592,49 @@
       "open_issues": 7,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "PowerShell": 11448
+      },
+      "readme_url": "https://github.com/Azure/ha-nva-fo/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "bceef0c9a14066474f0356d741eba5eed5d1a1cb",
+      "readme_excerpt": "This solution uses two This solution assumes that:",
+      "readme_headings": [
+        "Automated failover for network virtual appliances:",
+        "Supporting high availability with user-defined route tables on Microsoft Azure",
+        "Architecture",
+        "Prerequisites",
+        "Set up Azure resources",
+        "Set up Azure Functions",
+        "Test the function app",
+        "Next steps",
+        "Learn more"
+      ],
+      "readme_sections": [
+        {
+          "category": "Architecture and design",
+          "heading": "Architecture",
+          "excerpt": "This solution uses two"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "This solution assumes that:"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 13997,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:26:26+00:00"
     },
     "Azure/Hadoop-Migrations": {
       "id": 348282374,
@@ -129109,12 +132657,53 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Bicep": 82393,
+        "Shell": 3048
+      },
+      "readme_url": "https://github.com/Azure/Hadoop-Migrations/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "097afd250b9d336217a08f9a2967177b1da2564a",
+      "readme_excerpt": "Hadoop provides a distributed One of the challenges",
+      "readme_headings": [
+        "EHMA - Enabling Hadoop Migration on Azure",
+        "Brief introduction to Apache Hadoop",
+        "EHMA- Enabling Hadoop Migrations on Azure",
+        "End State Reference Architecture",
+        "Target States",
+        "Modernize(Azure Synapse Analytics & Azure Databricks)",
+        "Lift and Shift(HDInsight)",
+        "Lift and Shift(IaaS)",
+        "Glossary of Terms and Acronyms",
+        "Trademarks",
+        "Contributing",
+        "Final Note"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Brief introduction to Apache Hadoop",
+          "excerpt": "Hadoop provides a distributed"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "End State Reference Architecture",
+          "excerpt": "One of the challenges"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 15280,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:28:38+00:00"
     },
     "Azure/hana-large-instances-self-service-scripts": {
       "id": 96984834,
@@ -129137,12 +132726,33 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Perl": 1042011
+      },
+      "readme_url": "https://github.com/Azure/hana-large-instances-self-service-scripts/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "a68fe05d05b7dce6685fa551084763c1d60f7e8c",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "Contributing",
+        "Legal Notices",
+        "Instructions",
+        "Trademarks"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3076,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:30:50+00:00"
     },
     "Azure/Hangman": {
       "id": 91612665,
@@ -129165,12 +132775,56 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Jupyter Notebook": 25376,
+        "HTML": 3474,
+        "Python": 3282,
+        "Batchfile": 3104
+      },
+      "readme_url": "https://github.com/Azure/Hangman/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "7031c98f56a24b6e64d3186b5ea4d33ccfb942c7",
+      "readme_excerpt": "The web app comes You will need: A",
+      "readme_headings": [
+        "Play Hangman with CNTK",
+        "Outline",
+        "Training",
+        "Prerequisites",
+        "Sample code (contained in Jupyter Notebook)",
+        "Operationalization",
+        "Prerequisites",
+        "Deploying an Azure Web App",
+        "Web App Setup",
+        "Install the Python 3.5.4 x64 Extension",
+        "[Configure Local Git Deployment](https://docs.microsoft.com/en-us/azure/app-service-web/app-service-deploy-local-git)",
+        "Playing Hangman",
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Install the Python 3.5.4 x64 Extension",
+          "excerpt": "The web app comes"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "You will need: A"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 10076,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:33:02+00:00"
     },
     "Azure/haproxy": {
       "id": 274400074,
@@ -129193,12 +132847,84 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C": 7486583,
+        "Makefile": 48404,
+        "Shell": 45121,
+        "C++": 16541,
+        "Lua": 14717,
+        "Vim Script": 7709,
+        "Perl": 5554,
+        "Python": 2058
+      },
+      "readme_url": "https://github.com/Azure/haproxy/blob/master/README",
+      "readme_path": "README",
+      "readme_sha": "a2c8b192be922d9d29a830cef9967c7994153c2e",
+      "readme_excerpt": "The HAProxy documentation has",
+      "readme_headings": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "The HAProxy documentation has"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1093,
+      "manifest_paths": [
+        {
+          "path": "Makefile",
+          "sha": "2077ca833045c0dac7686acc5ade917b5a50ddbf",
+          "size": 41396,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "contrib/debug/Makefile",
+          "sha": "74dd6ac713e86ffd2e84c9745dddafa9f437f574",
+          "size": 267,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "contrib/deviceatlas/Makefile",
+          "sha": "8214b9b97e1242bc2e365e4c4e873b7f4e70fead",
+          "size": 271,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "contrib/halog/Makefile",
+          "sha": "bf67c1f13fa4056127dfac5c969471ec33332868",
+          "size": 683,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "contrib/hpack/Makefile",
+          "sha": "1c6448b51c6e8af0595bb04119d5f643bc9097c8",
+          "size": 155,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "contrib/ip6range/Makefile",
+          "sha": "55849b6deb9556b41b4ed0e8ea9ed3c8b3a35eec",
+          "size": 160,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:35:14+00:00"
     },
     "Azure/hardened-webapp": {
       "id": 433744106,
@@ -129221,12 +132947,38 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Bicep": 19743
+      },
+      "readme_url": "https://github.com/Azure/hardened-webapp/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "b3989426dfd08b6758b9dea1a8bf2e87d5271bb4",
+      "readme_excerpt": "This example scenario describes how to set up an Azure Web App within a network environment that enforces strict policies regarding inbound and outbound network",
+      "readme_headings": [
+        "Hardened Web App",
+        "Contributing",
+        "Legal Notices"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Hardened Web App",
+          "excerpt": "This example scenario describes how to set up an Azure Web App within a network environment that enforces strict policies regarding inbound and outbound network"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 9120,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:37:26+00:00"
     },
     "Azure/hbase-utils": {
       "id": 65419732,
@@ -129249,12 +133001,38 @@
       "open_issues": 4,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Shell": 161741,
+        "Python": 4387,
+        "Ruby": 1863
+      },
+      "readme_url": "https://github.com/Azure/hbase-utils/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "22ba34c41904c797662441f01a033db8f5651878",
+      "readme_excerpt": "Utilities to help HBase as a service in HDInsight Azure ./replication Contains script to enable hbase replication between two clusters in most convenient way. ./zeppelin",
+      "readme_headings": [
+        "hbase-utils"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "hbase-utils",
+          "excerpt": "Utilities to help HBase as a service in HDInsight Azure ./replication Contains script to enable hbase replication between two clusters in most convenient way. ./zeppelin"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 284,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:39:38+00:00"
     },
     "Azure/Hci-quickstart-templates": {
       "id": 766790926,
@@ -129277,12 +133055,34 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-11-29T09:14:37+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/Azure/Hci-quickstart-templates/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "f1170de314f2266fcf95ad05e18d4950b6e64dfa",
+      "readme_excerpt": "Please visit the website URL :point_right: for this repository to complete the setup of this repository and configure access controls. here let's go",
+      "readme_headings": [
+        "Repository setup required :wave:"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Repository setup required :wave:",
+          "excerpt": "Please visit the website URL :point_right: for this repository to complete the setup of this repository and configure access controls. here let's go"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 191,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-11-29T14:41:50+00:00"
     },
     "Azure/hciarcasia": {
       "id": 531374780,
@@ -167040,6 +170840,6 @@
   "refresh_in_progress": false,
   "repository_count": 2760,
   "retrieved_at": "2026-11-29T09:16:29+00:00",
-  "enrichment_cursor": "azure/gen-cv",
-  "last_enrichment_run_at": "2026-11-28T20:58:22+00:00"
+  "enrichment_cursor": "azure/hci-quickstart-templates",
+  "last_enrichment_run_at": "2026-11-29T14:41:50+00:00"
 }

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:29:27+00:00'
-evidence_fingerprint: ce7708051586844964f6d4817814929521b32d3e47fc7f3c9f67d4d5a4e59647
+generated_at: '2026-11-29T14:51:48+00:00'
+evidence_fingerprint: 60c45932f6dcc1b5e0c38cf90b66438723769263751baecec659659f311c2c63
 repository_metadata:
   company: Amazon
   account: aws-actions
@@ -36,7 +36,8 @@ analysis:
   why_used: Run automated Mobile Device Testing on AWS Device Farm
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - '@actions/core'
@@ -82,7 +83,8 @@ evidence_sources:
   blob_sha: c39fa87b75e108aac0a4f0d53078f0dad9fc6613
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 86072
 - type: Git tree
   status: captured
   sha: e05052f95b096e439a00b83b038a029eb860742d

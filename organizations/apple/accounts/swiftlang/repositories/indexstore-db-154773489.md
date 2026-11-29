@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/swiftlang/indexstore-db/blob/main/README.md)
 - README blob SHA: 896700a7af9c51ad59cad53bedc7f8ef543b470a
+- README bytes captured: 3053
+- README truncated at capture limit: False
 - Repository ID: 154773489
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:35:15+00:00
+- Captured: 2026-11-29T11:08:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> IndexStoreDB is a source code indexing library. It provides a composable and efficient query API for looking up source code symbols, symbol occurrences, and relations. IndexStoreDB uses the libIndexStore library, which lives in swiftlang/llvm-project, for reading raw index data. Raw index data can be produced by compilers such as Apple Clang and Swift using the `-index-store-path` option. IndexStoreDB enables efficiently querying this data by maintaining acceleration tables in a key-value database built with LMDB. IndexStoreDB's data model is derived from libIndexStore. For more information about libIndexStore, and producing raw indexing data, see the Indexing While Building whitepaper. For a general
+> IndexStoreDB is a source code indexing library. It provides a composable and efficient query API for looking up source code symbols, symbol occurrences, and relations.
 
 ### README headings
 
@@ -35,6 +37,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Some Example Users
 - Contributing to Swift
 - Development
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: IndexStoreDB
+
+> IndexStoreDB is a source code indexing library. It provides a composable and efficient query API for looking up source code symbols, symbol occurrences, and relations.
 
 ## GitHub language statistics
 
@@ -71,9 +81,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 422
-- Forks at capture: 100
+- Forks at capture: 101
 - Last updated: 2026-11-17T06:34:01Z
-- Last pushed: 2026-11-21T09:57:13Z
+- Last pushed: 2026-11-27T14:01:42Z
 - Topics: Not supplied
 
 ## Required manual review

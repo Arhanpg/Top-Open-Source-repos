@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:47:11+00:00
+- Generated: 2026-11-29T15:09:08+00:00
 
 ## Project purpose
 
@@ -31,7 +31,7 @@ Clang bindings for .NET written in C#
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: C#, C++, C, PowerShell, Shell, CMake, Batchfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -59,7 +59,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, sources/CMakeLists.txt, sources/libClangSharp/CMakeLists.txt
 - Sampled source files: build.sh, pack.sh, restore.sh, scripts/build.sh
 - Git tree state: captured
-- Evidence fingerprint: 439fdbc9b7aacdc4632ca546b3ad40d769425bf04efc830a734322503b8a0054
+- Evidence fingerprint: 4e4e797773a229718c892e71682c62abb29ecf23b804b659513aed1164dfa9a7
 
 ## Unverified / unknown
 

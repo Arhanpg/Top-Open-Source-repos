@@ -7,6 +7,8 @@
 - Default branch: kubectl-v37/main
 - README: [Open upstream README](https://github.com/cdklabs/awscdk-asset-kubectl/blob/kubectl-v37/main/README.md)
 - README blob SHA: 19aef6e15c66755699d735bb22ac67a46e82721b
+- README bytes captured: 928
+- README truncated at capture limit: False
 - Repository ID: 536358159
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,15 +22,24 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:39:10+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:31:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This module exports a single class called `KubectlV37Layer` which is a `lambda.LayerVersion` that bundles the `kubectl` and the Usage: // KubectlLayer bundles the 'kubectl' and 'helm' command lines import { KubectlV37Layer } from '@aws-cdk/lambda-layer-kubectl-v37'; import * as lambda from 'aws-cdk-lib/aws-lambda'; declare const fn: lambda.Function; const kubectl = new KubectlV37Layer(this, 'KubectlLayer'); fn.addLayers(kubectl); `kubectl` will be installed under `/opt/kubectl/kubectl`, and `helm` will be installed under `/opt/helm/helm`.
+> This module exports a single class called KubectlV37Layer which is a lambda.LayerVersion that bundles the kubectl and the Usage: // KubectlLayer bundles the 'kubectl' and
 
 ### README headings
 
 - Lambda Layer with KubeCtl v1.37
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Lambda Layer with KubeCtl v1.37
+
+> This module exports a single class called KubectlV37Layer which is a lambda.LayerVersion that bundles the kubectl and the Usage: // KubectlLayer bundles the 'kubectl' and
 
 ## GitHub language statistics
 
@@ -36,7 +47,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 7,998 |
+| TypeScript | 8,285 |
 | Shell | 4,792 |
 | Dockerfile | 876 |
 | Python | 180 |
@@ -60,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 27
 - Forks at capture: 22
 - Last updated: 2026-11-02T22:20:36Z
-- Last pushed: 2026-11-20T08:32:06Z
+- Last pushed: 2026-11-24T16:46:13Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:23:27+00:00'
-evidence_fingerprint: 4eff2f737ece95a9f1856523f6ac367a6caca65824cdddb7222fea686af39c17
+generated_at: '2026-11-29T14:45:48+00:00'
+evidence_fingerprint: 49e73cc9098f652d1a35e9b4da9515d4e2c3a3e4e7e20d0617d952d249d8d64e
 repository_metadata:
   company: Amazon
   account: bottlerocket-os
@@ -42,7 +42,12 @@ analysis:
   why_used: A kit with core software packaged for Bottlerocket
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Rust
+    - Go
+    - Shell
+    - Makefile
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - amazon-ecs-cni-plugins
@@ -190,7 +195,12 @@ evidence_sources:
   blob_sha: a9424d28a56ce2193f4b215983ac451f74c6f66d
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Rust: 2388182
+    Go: 72492
+    Shell: 17581
+    Makefile: 1924
+    JavaScript: 1893
 - type: Git tree
   status: captured
   sha: 52a5a3792e5d929547ef93def6ae91fa1b5d940a

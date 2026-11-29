@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-11-29T09:47:24+00:00
+Updated: 2026-11-29T15:09:39+00:00
 
 ## Status counts
 
-- evidence_only: 39
+- evidence_only: 43
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -50,4 +50,8 @@ Updated: 2026-11-29T09:47:24+00:00
 | cfn-ps-cherwell-682291656 | evidence_only | [cfn-ps-cherwell-682291656.md](cfn-ps-cherwell-682291656.md) | [cfn-ps-cherwell-682291656.yaml](cfn-ps-cherwell-682291656.yaml) |
 | cfn-ps-cisco-asav-ravpn-682261423 | evidence_only | [cfn-ps-cisco-asav-ravpn-682261423.md](cfn-ps-cisco-asav-ravpn-682261423.md) | [cfn-ps-cisco-asav-ravpn-682261423.yaml](cfn-ps-cisco-asav-ravpn-682261423.yaml) |
 | cfn-ps-cisco-duo-network-gateway-682306219 | evidence_only | [cfn-ps-cisco-duo-network-gateway-682306219.md](cfn-ps-cisco-duo-network-gateway-682306219.md) | [cfn-ps-cisco-duo-network-gateway-682306219.yaml](cfn-ps-cisco-duo-network-gateway-682306219.yaml) |
+| cfn-ps-cisco-ise-on-aws-682298013 | evidence_only | [cfn-ps-cisco-ise-on-aws-682298013.md](cfn-ps-cisco-ise-on-aws-682298013.md) | [cfn-ps-cisco-ise-on-aws-682298013.yaml](cfn-ps-cisco-ise-on-aws-682298013.yaml) |
+| cfn-ps-cisco-meraki-vmx-cloudwan-682289040 | evidence_only | [cfn-ps-cisco-meraki-vmx-cloudwan-682289040.md](cfn-ps-cisco-meraki-vmx-cloudwan-682289040.md) | [cfn-ps-cisco-meraki-vmx-cloudwan-682289040.yaml](cfn-ps-cisco-meraki-vmx-cloudwan-682289040.yaml) |
+| cfn-ps-citrix-daas-706807028 | evidence_only | [cfn-ps-citrix-daas-706807028.md](cfn-ps-citrix-daas-706807028.md) | [cfn-ps-citrix-daas-706807028.yaml](cfn-ps-citrix-daas-706807028.yaml) |
+| cfn-ps-clickhouse-cluster-670322085 | evidence_only | [cfn-ps-clickhouse-cluster-670322085.md](cfn-ps-clickhouse-cluster-670322085.md) | [cfn-ps-clickhouse-cluster-670322085.yaml](cfn-ps-clickhouse-cluster-670322085.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

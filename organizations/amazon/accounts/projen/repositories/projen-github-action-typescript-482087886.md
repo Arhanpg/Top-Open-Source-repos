@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/projen/projen-github-action-typescript/blob/main/README.md)
 - README blob SHA: 61d9dae4c8eef0d363d083affda753ef2083f150
+- README bytes captured: 1553
+- README truncated at capture limit: False
 - Repository ID: 482087886
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:34:49+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:08:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Welcome to the home of This is an external `projen` project type that aims to make creating GitHub Actions in TypeScript easier. npx projen new --from projen-github-action-typescript - projen-managed `action.yml` file: write your yaml metadata in `.projenrc.js`, where your code is type-checked and available properties are easy to find. const project = new GitHubActionTypeScriptProject({ name: 'my-project', defaultReleaseBranch: 'main', actionMetadata: { runs: { using: RunsUsing.NODE_12, main: 'dist/index.js', }, inputs: { myInput: { description: 'my first input', }, }, outputs: { myOutput: { description: 'my first output', }, }, }, }); - sensible defaults to JavaScript actions: JavaScript actions come pre-configured with
+> projen-managed action.yml file: write npx projen new --from
 
 ### README headings
 
@@ -34,6 +37,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Future Features
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Features
+
+> projen-managed action.yml file: write
+
+### Getting started and usage: Usage
+
+> npx projen new --from
 
 ## GitHub language statistics
 
@@ -61,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 4
 - Last updated: 2026-04-01T09:14:55Z
-- Last pushed: 2026-11-23T00:06:14Z
+- Last pushed: 2026-11-29T00:06:08Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/UI5/renovate-config/blob/main/README.md)
 - README blob SHA: 8f02cfb8a1d298971edd2b094732b11531819397
+- README bytes captured: 6328
+- README truncated at capture limit: False
 - Repository ID: 958428694
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:49:07+00:00
+- Captured: 2026-11-29T11:53:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> - UI5 Renovate Preset Config - Features - Usage - Usage in TypeScript Projects - Sample - Further Information - Support, Feedback, Contributing - Security / Disclosure - Code of Conduct - Licensing Automatically creates pull requests to your UI5 project whenever a new UI5 version is released. Information on the currently used UI5 version is updated in the following files: - ui5.yaml files - HTML files - `manifest.json` and `CommonDataModel.json` files The UI5 Renovate Preset Config takes into account whether your project uses OpenUI5 or SAPUI5. 1. Set up Renovate for your repository. 2. Create a new file called
+> Automatically creates pull requests 1. Set up Renovate If you find any
 
 ### README headings
 
@@ -42,6 +44,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security / Disclosure
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Features
+
+> Automatically creates pull requests
+
+### Getting started and usage: Usage
+
+> 1. Set up Renovate
+
+### Limitations and security: Security / Disclosure
+
+> If you find any
 
 ## GitHub language statistics
 
@@ -69,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 0
 - Last updated: 2026-11-08T03:25:14Z
-- Last pushed: 2026-11-23T14:11:53Z
+- Last pushed: 2026-11-27T16:04:05Z
 - Topics: openui5, renovate, renovate-config, ui5
 
 ## Required manual review

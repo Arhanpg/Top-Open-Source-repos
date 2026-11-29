@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/doca-platform-scale-sim](https://github.com/NVIDIA/doca-platform-scale-sim)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/doca-platform-scale-sim/blob/main/README.md)
-- README blob SHA: f5598b796533eb761eac181c89e535bdbedccf79
-- README bytes captured: 10020
+- README blob SHA: 50a51ec0f7187063a749eaa49f3f19a798619dd9
+- README bytes captured: 9810
 - README truncated at capture limit: False
 - Repository ID: 1411911563
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T01:36:42+00:00
+- Captured: 2026-11-29T14:31:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,9 +85,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 548,526 |
-| Shell | 215,951 |
-| Makefile | 30,242 |
+| Go | 631,968 |
+| Shell | 215,609 |
+| Makefile | 30,437 |
 | Ruby | 2,365 |
 | Dockerfile | 1,047 |
 | Go Template | 1,047 |
@@ -113,9 +113,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-11-18T20:37:45Z
-- Last pushed: 2026-11-23T16:58:43Z
+- Last pushed: 2026-11-28T09:36:09Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,10 +1,10 @@
 # Technical audits — xuperchain
 
-Updated: 2026-11-29T09:47:27+00:00
+Updated: 2026-11-29T15:09:38+00:00
 
 ## Status counts
 
-- evidence_only: 37
+- evidence_only: 40
 
 ## Repository dossiers
 
@@ -47,3 +47,6 @@ Updated: 2026-11-29T09:47:27+00:00
 | xuperchain-188339686 | evidence_only | [xuperchain-188339686.md](xuperchain-188339686.md) | [xuperchain-188339686.yaml](xuperchain-188339686.yaml) |
 | xuperos-242067895 | evidence_only | [xuperos-242067895.md](xuperos-242067895.md) | [xuperos-242067895.yaml](xuperos-242067895.yaml) |
 | xuperos-docs-228525583 | evidence_only | [xuperos-docs-228525583.md](xuperos-docs-228525583.md) | [xuperos-docs-228525583.yaml](xuperos-docs-228525583.yaml) |
+| xuperscan-402444306 | evidence_only | [xuperscan-402444306.md](xuperscan-402444306.md) | [xuperscan-402444306.yaml](xuperscan-402444306.yaml) |
+| xvm-333105050 | evidence_only | [xvm-333105050.md](xvm-333105050.md) | [xvm-333105050.yaml](xvm-333105050.yaml) |
+| yogurt-chain-718002190 | evidence_only | [yogurt-chain-718002190.md](yogurt-chain-718002190.md) | [yogurt-chain-718002190.yaml](yogurt-chain-718002190.yaml) |

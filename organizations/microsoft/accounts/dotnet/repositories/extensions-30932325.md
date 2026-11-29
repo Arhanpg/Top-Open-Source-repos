@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:06:41+00:00
+- Captured: 2026-11-29T13:50:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3282
-- Forks at capture: 925
-- Last updated: 2026-11-22T22:57:51Z
-- Last pushed: 2026-11-23T05:04:05Z
+- Stars at capture: 3285
+- Forks at capture: 928
+- Last updated: 2026-11-25T04:58:37Z
+- Last pushed: 2026-11-24T18:31:32Z
 - Topics: dotnet
 
 ## Required manual review

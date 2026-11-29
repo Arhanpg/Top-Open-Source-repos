@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T14:55:00+00:00'
+evidence_fingerprint: 768ed02bd1190bc5b2d89a796480eea17c1a55ccd48305bc7463216840bc593a
+repository_metadata:
+  company: Baidu
+  account: xuperchain
+  full_name: xuperchain/xvm
+  repository_id: 333105050
+  url: https://github.com/xuperchain/xvm
+  description: High Performance WebAssembly Virtual Machine
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-09T09:31:28Z'
+  stars: 11
+  readme_url: https://github.com/xuperchain/xvm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d45c49516af4604b5ce40da01770e0586c974cbb
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - compile/wabt/Makefile
+  - example/rust/add/Cargo.toml
+  - example/rust/hello-world/Cargo.toml
+  - example/testdata/go/go.mod
+  source_files_inspected:
+  - cmd/xvm-run/main.go
+  - example/rust/add/src/lib.rs
+  - example/rust/hello-world/src/lib.rs
+  - example/assembly-script/add/testdata/assembly/index.ts
+  repository_tree:
+    status: captured
+    sha: 79ef43858954ed399e70f0da95c4d9f7e9785891
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: XuperVM 是 XuperChain 旗下的高性能 WebAssembly 虚拟机，采用 AOT 编译技术，支持资源审计与资源限制，原生支持 Golang 运行时
+  why_used: High Performance WebAssembly Virtual Machine
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Go
+    - C
+    - JavaScript
+    - Python
+    - Rust
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - console_error_panic_hook
+    - wasm-bindgen
+    - wasm-bindgen-test
+    - wee_alloc
+    build_and_package_tools:
+    - Cargo manifest
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/xvm-run/main.go,
+    example/rust/add/src/lib.rs, example/rust/hello-world/src/lib.rs, example/assembly-script/add/testdata/assembly/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/xuperchain/xvm/blob/main/README.md
+  path: README.md
+  blob_sha: d45c49516af4604b5ce40da01770e0586c974cbb
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: ff68e67e1e43aeffda491623aa0784230d7f6a4d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: ba97dc7b5d10b8abd3679956cfb2347c80d4ffaa
+  retrieved: true
+- type: manifest
+  path: compile/wabt/Makefile
+  blob_sha: fd5376950b2057ed94968a4795b8bead78b257d5
+  retrieved: true
+- type: manifest
+  path: example/rust/add/Cargo.toml
+  blob_sha: 4102d280056c6ee38f557300bed6c1d2c7b775fd
+  retrieved: true
+- type: manifest
+  path: example/rust/hello-world/Cargo.toml
+  blob_sha: 770881137222a11a2edc2b2a5f18099e528a6c0f
+  retrieved: true
+- type: manifest
+  path: example/testdata/go/go.mod
+  blob_sha: 835c5e786515d300cb82917da6168a25474ad604
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1880300
+    Go: 156552
+    C: 33904
+    JavaScript: 10440
+    Python: 2708
+    Rust: 1134
+    Makefile: 496
+- type: Git tree
+  status: captured
+  sha: 79ef43858954ed399e70f0da95c4d9f7e9785891
+  truncated: false
+- type: source_file
+  path: cmd/xvm-run/main.go
+  blob_sha: e45cad119a6683f440de8e1e65a2ae0c1b143826
+  retrieved: true
+- type: source_file
+  path: example/rust/add/src/lib.rs
+  blob_sha: a87020ad06e8290ddd865487ad07094800ee0309
+  retrieved: true
+- type: source_file
+  path: example/rust/hello-world/src/lib.rs
+  blob_sha: afe8992bda71306ee0cf7c44a137460ad7308119
+  retrieved: true
+- type: source_file
+  path: example/assembly-script/add/testdata/assembly/index.ts
+  blob_sha: 66a9aafd88f3ecfc6c70c4d8864ed26390eb7796
+  retrieved: true

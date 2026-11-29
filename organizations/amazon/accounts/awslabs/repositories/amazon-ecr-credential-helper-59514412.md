@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/amazon-ecr-credential-helper/blob/main/README.md)
 - README blob SHA: 51bbb1064e1a01195ddef01ab794cd07bf087981
+- README bytes captured: 17517
+- README truncated at capture limit: False
 - Repository ID: 59514412
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:43:09+00:00
+- Captured: 2026-11-29T11:55:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Amazon ECR Docker Credential Helper is a for the Docker daemon that makes it easier to use * Prerequisites * Installing + Amazon Linux 2023 (AL2023) + Amazon Linux 2 (AL2) + Mac OS + Debian Buster (and future versions) + Ubuntu 19.04 Disco Dingo and newer + Arch Linux + Alpine Linux + Windows + From mise software package manager + From Source * Configuration + Docker + AWS credentials + Amazon ECR Docker Credential Helper * Usage * Troubleshooting * Experimental features * Security disclosures * License You must have at least Docker 1.11 installed on your
+> Features marked as experimental docker pull 123456789012.dkr.ecr.us-west-2.amazonaws.com/my-repository:my-tag docker You must have at If you think you’ve
 
 ### README headings
 
@@ -53,6 +55,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - Experimental features
 - Security disclosures
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Experimental features
+
+> Features marked as experimental
+
+### Getting started and usage: Usage
+
+> docker pull 123456789012.dkr.ecr.us-west-2.amazonaws.com/my-repository:my-tag docker
+
+### Technology and requirements: Prerequisites
+
+> You must have at
+
+### Limitations and security: Security disclosures
+
+> If you think you’ve
 
 ## GitHub language statistics
 
@@ -84,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2731
+- Stars at capture: 2729
 - Forks at capture: 353
-- Last updated: 2026-11-23T16:23:33Z
-- Last pushed: 2026-11-23T16:47:38Z
+- Last updated: 2026-11-29T05:49:40Z
+- Last pushed: 2026-11-27T16:42:56Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,9 @@
 - Repository: [SAP-samples/abap-platform-rap130](https://github.com/SAP-samples/abap-platform-rap130)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/abap-platform-rap130/blob/main/README.md)
-- README blob SHA: 9556650694b1d585b30802e6ca4ebe867e6b2d79
+- README blob SHA: b6bf2258947971af927fc96125c2a75c30f163f5
+- README bytes captured: 10734
+- README truncated at capture limit: False
 - Repository ID: 1242571544
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:42:21+00:00
+- Captured: 2026-11-29T11:01:59+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains the material of the hands-on session **RAP130 - Build apps and web APIs with ABAP Cloud using agentic AI**. It describes how to build a transactional SAP Fiori elements app for travel management using the **ABAP RESTful Application Programming Model (RAP)**. You use **Visual Studio Code** and the **ABAP Development Tools for VS Code (ADT)** extension to access and develop ABAP source code in the ABAP system. ADT contains the integrated **ADT MCP server** that enables to generate a RAP UI service and to enhance your application using the **ADT MCP tools**. For agentic AI-based ABAP development
+> This repository contains the To complete the exercises, You need to interact
 
 ### README headings
 
@@ -42,6 +44,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Further Information
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Description
+
+> This repository contains the
+
+### Technology and requirements: Requirements
+
+> To complete the exercises,
+
+### Limitations and security: Known Issues
+
+> You need to interact
 
 ## GitHub language statistics
 
@@ -69,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 46
 - Forks at capture: 16
 - Last updated: 2026-11-13T11:09:11Z
-- Last pushed: 2026-11-23T15:58:18Z
+- Last pushed: 2026-11-26T13:38:58Z
 - Topics: abap-ai, abap-cloud, abap-rap, joule, mcp, vscode
 
 ## Required manual review

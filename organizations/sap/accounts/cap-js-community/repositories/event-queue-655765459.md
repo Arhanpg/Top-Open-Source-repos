@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-js-community/event-queue/blob/main/README.md)
 - README blob SHA: 4257bef046344eb6eb6188a771c9d988c80f499e
+- README bytes captured: 3996
+- README truncated at capture limit: False
 - Repository ID: 655765459
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:36:20+00:00
+- Captured: 2026-11-29T10:59:20+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Event-Queue is a framework built on top of CAP Node.js, designed specifically for efficient and streamlined asynchronous event processing. With a focus on load balancing, this package ensures optimal event distribution across all available application instances. By providing managed transactions similar to CAP handlers, the Event-Queue framework simplifies event processing, enhancing the overall performance of your application. Additionally, Event-Queue provides support for periodic events, allowing for processing at defined intervals. This feature further extends its capabilities in load balancing and transaction management, ensuring that even regularly occurring tasks are handled efficiently and effectively without overloading any single instance. This
+> Learn more about features Dive right in and
 
 ### README headings
 
@@ -36,6 +38,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Support, Feedback, Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Features
+
+> Learn more about features
+
+### Getting started and usage: Getting Started
+
+> Dive right in and
 
 ## GitHub language statistics
 
@@ -65,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 19
-- Forks at capture: 9
+- Forks at capture: 8
 - Last updated: 2026-10-27T16:42:47Z
-- Last pushed: 2026-11-21T21:37:13Z
+- Last pushed: 2026-11-27T15:20:26Z
 - Topics: cap, cds, eventing, multi-tenancy, plugin, redis
 
 ## Required manual review

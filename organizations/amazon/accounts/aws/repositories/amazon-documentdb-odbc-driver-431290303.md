@@ -7,6 +7,8 @@
 - Default branch: develop
 - README: [Open upstream README](https://github.com/aws/amazon-documentdb-odbc-driver/blob/develop/README.md)
 - README blob SHA: 889325a8464e34460f88c2c8a1f9135aba0016b6
+- README bytes captured: 1329
+- README truncated at capture limit: False
 - Repository ID: 431290303
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:11:08+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:54:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The ODBC driver for the Amazon DocumentDB managed document database provides an SQL-relational interface for developers and BI tool users. See CONTRIBUTING for more information. This project is licensed under the Apache-2.0 License. See the product documentation for more detailed information about this driver, such as setup and configuration. To setup and use the DocumentDB ODBC driver, follow these directions. DRIVER={Amazon DocumentDB};HOSTNAME=<host>:<port>;DATABASE=<database>;USER=<user>;PASSWORD=<password>;<option>=<value>; For more information about connecting to an Amazon DocumentDB database using this ODBC driver, see the connection string documentation for more details. If you discover a potential security issue in this project, please consult our security guidance page.
+> The ODBC driver for To setup and use See CONTRIBUTING for more
 
 ### README headings
 
@@ -36,6 +39,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Setup and Usage
 - Connection String Syntax
 - Security Notice
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> The ODBC driver for
+
+### Getting started and usage: Setup and Usage
+
+> To setup and use
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -72,9 +91,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 6
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2025-06-06T15:00:35Z
-- Last pushed: 2024-09-03T21:37:03Z
+- Last pushed: 2026-11-25T22:49:44Z
 - Topics: Not supplied
 
 ## Required manual review

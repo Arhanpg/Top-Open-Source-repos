@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-observability/aws-otel-js-instrumentation/blob/main/README.md)
 - README blob SHA: 2123a43b5ffd6210652273b66e8e1cf9d3e9845f
+- README bytes captured: 10441
+- README truncated at capture limit: False
 - Repository ID: 824711236
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:07:43+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:31:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This project is a redistribution of the OpenTelemetry Auto-Instrumentation for NodeJS, preconfigured for use with AWS services. Please check out that project too to get a better understanding of the underlying internals. You won't see much code in this repository since we only apply some small configuration changes, and our OpenTelemetry friends takes care of the rest. The exception to this is support for Application Signals. We provided a NodeJS agent that can be attached to any application using a supported NodeJS version and dynamically injects bytecode to capture telemetry from a number of popular libraries and frameworks. The telemetry
+> This project is a The official AWS Documentation If you discover a
 
 ### README headings
 
@@ -42,6 +45,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - NodeJS Version Support
 - Note on Amazon CloudWatch Application Signals
 - Checksum Verification
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> This project is a
+
+### Getting started and usage: Getting Started
+
+> The official AWS Documentation
+
+### Limitations and security: Security issue notifications
+
+> If you discover a
 
 ## GitHub language statistics
 
@@ -80,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 28
 - Last updated: 2026-11-05T23:43:15Z
-- Last pushed: 2026-11-21T20:03:10Z
+- Last pushed: 2026-11-27T23:47:34Z
 - Topics: Not supplied
 
 ## Required manual review

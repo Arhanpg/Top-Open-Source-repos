@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/abap-file-formats-tools/blob/main/README.md)
 - README blob SHA: 92bcd8045075193beed15b0e56e62364d6a93119
+- README bytes captured: 2946
+- README truncated at capture limit: False
 - Repository ID: 459651539
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:26:07+00:00
+- Captured: 2026-11-29T11:21:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> ABAP file formats rely heavily on JSON Schema that are generated out of ABAP types. This repository provides the tooling to generate such JSON Schema. Comments and suggestions for improvements are most welcome. More details are found at Contributing. Please see our LICENSE for copyright and license information. Detailed information including third-party components and their licensing/copyright information is available via the REUSE tool. Pull the source code with abapGit into your ABAP system. The latest abapGit build can be downloaded here. The development of the ABAP file formats tools takes place in the `Z` namespace. Coding policies are stated and
+> ABAP file formats rely Pull the source code
 
 ### README headings
 
@@ -39,13 +41,25 @@ This is repository-owner metadata, not an independently verified technical summa
 - Content Encoding
 - How to Obtain Support
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Description
+
+> ABAP file formats rely
+
+### Getting started and usage: Download & Installation
+
+> Pull the source code
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| ABAP | 704,664 |
+| ABAP | 714,723 |
 | JavaScript | 2,272 |
 
 ## Build and dependency manifest paths
@@ -63,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 31
+- Stars at capture: 32
 - Forks at capture: 7
-- Last updated: 2026-11-12T07:42:15Z
-- Last pushed: 2026-11-19T14:41:37Z
+- Last updated: 2026-11-28T11:47:05Z
+- Last pushed: 2026-11-27T07:36:45Z
 - Topics: abap, abap-file-formats
 
 ## Required manual review

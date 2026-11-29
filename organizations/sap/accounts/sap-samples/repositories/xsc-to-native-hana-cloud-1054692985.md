@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/xsc-to-native-hana-cloud](https://github.com/SAP-samples/xsc-to-native-hana-cloud)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/xsc-to-native-hana-cloud/blob/main/README.md)
-- README blob SHA: 7bc36668c646844a94d4541b7b27ef4e0e4de2c4
-- README bytes captured: 25647
+- README blob SHA: 251ea428c60cc1d29d6e7de94c35e16fa9f5af64
+- README bytes captured: 25483
 - README truncated at capture limit: False
 - Repository ID: 1054692985
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T21:18:22+00:00
+- Captured: 2026-11-29T13:08:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,18 +83,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 855,186 |
-| HTML | 31,003 |
-| CSS | 17,695 |
+| JavaScript | 12,466 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- shine-hana-native/db/package.json (capture: captured) — dependency clues: @sap/hana-client, @sap/hdi-deploy
+- No recognised manifests found or captured
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: captured
+- Manifest capture state: none_found
 
 ## Lifecycle metadata
 
@@ -105,7 +103,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-08-31T08:56:55Z
-- Last pushed: 2026-07-07T06:26:07Z
+- Last pushed: 2026-11-26T05:54:55Z
 - Topics: bas, migration, sample, sap-hana-cloud, xsc, xsc-hana-cloud
 
 ## Required manual review

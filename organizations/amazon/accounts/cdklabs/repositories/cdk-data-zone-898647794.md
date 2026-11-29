@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-data-zone/blob/main/README.md)
 - README blob SHA: 8efd9cad500e9e06683b55d4d9e64c7a04888f98
+- README bytes captured: 4508
+- README truncated at capture limit: False
 - Repository ID: 898647794
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:45:35+00:00
+- Captured: 2026-11-29T13:02:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> **CDK Amazon DataZone** is an AWS CDK construct library that simplifies the creation and management of **Amazon DataZone** resources. This library enables developers to automate data governance, data cataloging, and secure data sharing across domains by using familiar infrastructure-as-code practices with AWS CDK. - Easily create and manage Amazon DataZone components, such as Domains, Projects, and Environments. - Seamless integration with the AWS CDK ecosystem, allowing users to manage DataZone resources alongside other AWS resources. - Support for secure resource configurations like KMS encryption, S3 bucket management, and domain-level blueprinting. To install this library, use the following npm command: npm
+> Easily create and manage To install this library, Please see the SECURITY.md
 
 ### README headings
 
@@ -40,6 +42,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Security policy
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Features
+
+> Easily create and manage
+
+### Getting started and usage: Installation
+
+> To install this library,
+
+### Limitations and security: Security policy
+
+> Please see the SECURITY.md
 
 ## GitHub language statistics
 
@@ -72,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 3
 - Last updated: 2026-02-12T11:25:52Z
-- Last pushed: 2026-11-23T00:34:53Z
+- Last pushed: 2026-11-29T00:35:07Z
 - Topics: Not supplied
 
 ## Required manual review

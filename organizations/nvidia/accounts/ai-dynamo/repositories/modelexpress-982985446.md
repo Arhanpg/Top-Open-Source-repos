@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/ai-dynamo/modelexpress/blob/main/README.md)
 - README blob SHA: ed58461846eec02042c607e53eaee95fb4e3a203
+- README bytes captured: 21118
+- README truncated at capture limit: False
 - Repository ID: 982985446
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:32:59+00:00
+- Captured: 2026-11-29T11:51:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> SPDX-FileCopyrightText: Copyright (c) 2025-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier: Apache-2.0 --> ModelExpress (MX) starts with a simple question: before loading a model, where does a compatible copy of its weights already live? Rather than treating every replica as an independent cold start, ModelExpress discovers available sources and selects the fastest supported path into GPU memory. Deploy it standalone or alongside vLLM, SGLang, NVIDIA Dynamo, and other inference runtimes. At startup, ModelExpress probes the capabilities available in the environment and tries the fixed loading strategy chain documented in Configuration: 1. **Serving peer → GPU** — Transfer post-processed weights
+> SPDX-FileCopyrightText: Copyright (c) 2025-2026 **Cold start reduction** — This Quick Start sets *The ModelExpress server brokers **GDS loader does not
 
 ### README headings
 
@@ -54,14 +56,38 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> SPDX-FileCopyrightText: Copyright (c) 2025-2026
+
+### Features and capabilities: Features
+
+> **Cold start reduction** —
+
+### Getting started and usage: Quick Start
+
+> This Quick Start sets
+
+### Architecture and design: ModelExpress Architecture
+
+> *The ModelExpress server brokers
+
+### Limitations and security: Known Issues
+
+> **GDS loader does not
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,583,258 |
-| Rust | 1,923,033 |
+| Python | 5,742,227 |
+| Rust | 1,920,570 |
 | Shell | 54,994 |
 | Lua | 39,137 |
 | C++ | 20,409 |
@@ -88,10 +114,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 205
-- Forks at capture: 121
-- Last updated: 2026-11-18T17:06:15Z
-- Last pushed: 2026-11-23T18:10:26Z
+- Stars at capture: 208
+- Forks at capture: 122
+- Last updated: 2026-11-27T10:05:09Z
+- Last pushed: 2026-11-27T02:53:58Z
 - Topics: Not supplied
 
 ## Required manual review

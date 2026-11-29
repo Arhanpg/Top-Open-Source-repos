@@ -6,8 +6,8 @@
 - Repository: [awslabs/aws-service-extended-support-pricing](https://github.com/awslabs/aws-service-extended-support-pricing)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/aws-service-extended-support-pricing/blob/main/README.md)
-- README blob SHA: 893a36701a41eded36b9fd16741d276174932898
-- README bytes captured: 16488
+- README blob SHA: 7c9cb3241e9580e8aa5c10ea1517255ff6365ec0
+- README bytes captured: 16728
 - README truncated at capture limit: False
 - Repository ID: 1370832848
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:12:21+00:00
+- Captured: 2026-11-29T14:11:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 4
 - Last updated: 2026-10-26T22:01:32Z
-- Last pushed: 2026-10-26T22:02:10Z
+- Last pushed: 2026-11-27T06:04:01Z
 - Topics: aurora, aws, cost-management, cost-optimization, dataset, documentdb, eks, elasticache, elasticsearch, extended-support, finops, json, opensearch, pricing, rds
 
 ## Required manual review

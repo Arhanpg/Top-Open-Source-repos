@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-observability/aws-otel-python-instrumentation/blob/main/README.md)
 - README blob SHA: 1ca9642c193a973d69505b1c4a3caad12b9c3c20
+- README bytes captured: 11127
+- README truncated at capture limit: False
 - Repository ID: 734796211
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:14:19+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:37:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This project is a redistribution of the OpenTelemetry Distro for Python, preconfigured for use with AWS services. Please check out that project too to get a better understanding of the underlying internals. You won't see much code in this repository since we only apply some small configuration changes, and our OpenTelemetry friends takes care of the rest. The exception to this is support for Application Signals. We provided a Python agent that can be attached to any application using a supported Python version and dynamically injects bytecode to capture telemetry from a number of popular libraries and frameworks. The telemetry
+> This project is a Check out the getting If you discover a
 
 ### README headings
 
@@ -42,13 +45,29 @@ This is repository-owner metadata, not an independently verified technical summa
 - Note on Amazon CloudWatch Application Signals
 - Checksum Verification
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> This project is a
+
+### Getting started and usage: Getting Started
+
+> Check out the getting
+
+### Limitations and security: Security issue notifications
+
+> If you discover a
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,458,318 |
+| Python | 4,464,080 |
 | Java | 70,810 |
 | Dockerfile | 17,970 |
 | Shell | 14,219 |
@@ -76,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 13
-- Forks at capture: 42
-- Last updated: 2026-11-12T01:30:40Z
-- Last pushed: 2026-11-23T18:41:31Z
+- Stars at capture: 14
+- Forks at capture: 43
+- Last updated: 2026-11-29T06:31:27Z
+- Last pushed: 2026-11-24T23:24:52Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:26:47+00:00'
-evidence_fingerprint: f91bb6e8b089bda4783ad23877f3d149b4f30a154576c88861d119efb64b4d3f
+generated_at: '2026-11-29T14:49:08+00:00'
+evidence_fingerprint: 695271c8b937e9b6e484bb1eca6120999591f5f916bef8754a83f67fed4887a6
 repository_metadata:
   company: SAP
   account: cap-js-community
@@ -39,7 +39,9 @@ analysis:
   why_used: CAP Node.js Community Common
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - CAP CDS
     frameworks_and_libraries: []
     dependencies:
     - '@cap-js-community/common'
@@ -105,7 +107,9 @@ evidence_sources:
   blob_sha: 64b10888b0b75b936df8813c943e7cab40d9d545
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 236031
+    CAP CDS: 2907
 - type: Git tree
   status: captured
   sha: 4b45ec879e9ed1bf1761fe4ca9c5d34acf447f02

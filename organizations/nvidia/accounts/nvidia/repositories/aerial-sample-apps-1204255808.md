@@ -6,7 +6,9 @@
 - Repository: [NVIDIA/aerial-sample-apps](https://github.com/NVIDIA/aerial-sample-apps)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/aerial-sample-apps/blob/main/README.md)
-- README blob SHA: f7188a9d5097576bbbcb75aa337f03185659f810
+- README blob SHA: 7f61d9b3f1729147502bc515195b520cfd3454d2
+- README bytes captured: 2416
+- README truncated at capture limit: False
 - Repository ID: 1204255808
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:01:34+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:10:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A collection of example applications and reference implementations for the NVIDIA AI Aerial platform. - **dapps/**: Distributed applications using the E3 interface for real-time RAN data processing and control, validated on Additional sample applications targeting other parts of the AI Aerial platform will be added in future releases. Each component versions independently; per-release changes are listed in its own `CHANGELOG.md`. NVIDIA AI Aerial™ Sample Applications are part of NVIDIA AI Aerial™, a portfolio of accelerated computing platforms, software and tools to build, train, simulate, and deploy AI-native wireless networks. Learn more in AI Aerial™ Documentation. The following AI Aerial™ software
+> Please do not report
 
 ### README headings
 
@@ -35,17 +38,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Security
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> Please do not report
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 204,912 |
-| C++ | 201,545 |
-| Shell | 29,907 |
-| CMake | 7,892 |
-| Dockerfile | 6,615 |
+| Python | 204,949 |
+| C++ | 195,694 |
+| Shell | 66,092 |
+| PowerShell | 57,004 |
+| CMake | 8,026 |
+| Dockerfile | 6,732 |
 
 ## Build and dependency manifest paths
 
@@ -68,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 28
-- Forks at capture: 6
+- Forks at capture: 7
 - Last updated: 2026-11-07T19:53:31Z
-- Last pushed: 2026-10-21T04:48:36Z
+- Last pushed: 2026-11-25T07:07:48Z
 - Topics: Not supplied
 
 ## Required manual review

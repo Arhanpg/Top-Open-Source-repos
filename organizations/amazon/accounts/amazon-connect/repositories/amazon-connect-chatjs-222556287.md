@@ -6,7 +6,9 @@
 - Repository: [amazon-connect/amazon-connect-chatjs](https://github.com/amazon-connect/amazon-connect-chatjs)
 - Default branch: master
 - README: [Open upstream README](https://github.com/amazon-connect/amazon-connect-chatjs/blob/master/README.md)
-- README blob SHA: 0bce9a271057adef4723a234eab6639a32173c35
+- README blob SHA: 8b458df0fe8297742e77c087cbeb579bc2e873e3
+- README bytes captured: 99510
+- README truncated at capture limit: False
 - Repository ID: 222556287
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:07:51+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:52:04+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A browser-based JavaScript library to build custom chat interfaces for Amazon Connect. Includes TypeScript support, fully managed WebSocket connections, and simplified API calls with internal AWS SDK integration. The Amazon Connect Chat javascript library (ChatJS) gives you the power to customize your chat experience and build your own chat widget or agent chat UI. This stand-alone library supports customer chat sessions by default. For agent chat sessions and **Custom Contact Control Panel (CCP)**, please integrate with the Amazon Connect Streams library. - Announcements - Examples - Getting Started - Usage - Customer Session - Agent Session - API Reference -
+> Custom Agent Chat UI Additional features and documentation **HTML Examples** Customer Chat AWS Account Amazon Connect
 
 ### README headings
 
@@ -59,6 +62,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - `connect.ChatSession.create()`
 - `connect.ChatSession.setGlobalConfig()`
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> Custom Agent Chat UI
+
+### Features and capabilities: Features
+
+> Additional features and documentation
+
+### Getting started and usage: Examples
+
+> **HTML Examples** Customer Chat
+
+### Technology and requirements: Prerequisites
+
+> AWS Account Amazon Connect
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -86,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 120
 - Forks at capture: 74
 - Last updated: 2026-10-30T22:00:54Z
-- Last pushed: 2026-11-23T17:31:53Z
+- Last pushed: 2026-11-26T00:06:54Z
 - Topics: Not supplied
 
 ## Required manual review

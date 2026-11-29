@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/asl-ml-immersion](https://github.com/GoogleCloudPlatform/asl-ml-immersion)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/asl-ml-immersion/blob/main/README.md)
-- README blob SHA: 719f9987c3a7b6435995473bfb98774875ccbbcf
-- README bytes captured: 5919
+- README blob SHA: 8da839069bd177f534b3f189db74de74a356d614
+- README bytes captured: 5875
 - README truncated at capture limit: False
 - Repository ID: 271800973
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:25:06+00:00
+- Captured: 2026-11-29T13:12:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,10 +58,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 29,027,672 |
-| Python | 178,735 |
-| Shell | 19,598 |
-| HTML | 4,310 |
+| Jupyter Notebook | 28,585,276 |
+| Python | 176,153 |
+| Shell | 19,400 |
 | Makefile | 3,517 |
 | Dockerfile | 2,087 |
 | JavaScript | 1,347 |
@@ -86,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2618
+- Stars at capture: 2621
 - Forks at capture: 1542
-- Last updated: 2026-11-21T07:46:54Z
-- Last pushed: 2026-11-15T19:45:26Z
+- Last updated: 2026-11-28T18:10:39Z
+- Last pushed: 2026-11-28T14:53:43Z
 - Topics: adk, adk-pyth, agents, generative-ai, google-cloud-platform, machine-learning, tensorflow
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-connect/touchpoint-ios/blob/main/README.md)
 - README blob SHA: f2b7f9ab66308ca483048cdacc5014eee449a883
+- README bytes captured: 33493
+- README truncated at capture limit: False
 - Repository ID: 1412089480
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:30:41+00:00
+- Captured: 2026-11-29T11:30:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> **Status: pre-release.** The public API will change without notice until a 1.0 release is tagged. Native iOS SDK for Amazon Connect Customer Touchpoint: chat, outbound voice, and Live Sync, as separately linkable Swift packages so an app pays only for the modalities it uses. A chat-only consumer never links the WebRTC media stack. `Scripts/check-build-graph.sh` enforces that on every `make check` by walking the transitive product graph of every resolved package, so an upstream dependency pulling Chime in would fail the gate too. iOS 17.0+, Swift 6 language mode, Swift Package Manager. Xcode 26 or newer to build the iOS products;
+> Add the package with iOS 17.0+, Swift 6 To report a potential
 
 ### README headings
 
@@ -48,6 +50,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Developing
 - Security
 - Licence
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation
+
+> Add the package with
+
+### Technology and requirements: Requirements
+
+> iOS 17.0+, Swift 6
+
+### Limitations and security: Security
+
+> To report a potential
 
 ## GitHub language statistics
 
@@ -76,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 4
-- Forks at capture: 1
+- Forks at capture: 0
 - Last updated: 2026-11-12T01:26:14Z
-- Last pushed: 2026-11-11T18:59:03Z
+- Last pushed: 2026-11-24T16:43:23Z
 - Topics: amazon-connect, aws, callkit, chat, contact-center, customer-service, ios, sdk, swift, swift-package-manager, swiftui, webrtc
 
 ## Required manual review

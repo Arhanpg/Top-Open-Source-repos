@@ -6,7 +6,9 @@
 - Repository: [industrial-edge/Bottle-Filling-Demo-FlowCreator](https://github.com/industrial-edge/Bottle-Filling-Demo-FlowCreator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/industrial-edge/Bottle-Filling-Demo-FlowCreator/blob/main/README.md)
-- README blob SHA: d5be4d892cc27f11b6b5a65e08708392c3a58ac0
+- README blob SHA: 12955bea4ae7bcc8cb6bfbc44c1bdeb8ae1567c4
+- README bytes captured: 7891
+- README truncated at capture limit: False
 - Repository ID: 1117563042
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:39:38+00:00
+- Captured: 2026-11-29T10:50:51+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> - 1. Introduction - 2. Prerequisites - 2.1. Environment - 2.2. Required Apps - 2.3. Required Files - 3. Configure Applications - 3.1. Configure Databus - 3.2. Configure FlowCreator - 3.3. Configure IIH Essentials - 4. Result - 5. Contribution - 6. Licence and Legal Information This app is a demonstrator that shows what data you could present via **Industrial Edge** for a bottle filling production system. For this purpose, it emulates the bottle filling station and the data it could provide. - Setting up a working Industrial Edge Hub / Industrial Edge Management / Industrial Edge (Virtual) Device environment
+> This app is a
 
 ### README headings
 
@@ -43,6 +45,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - 4. Result
 - 5. Contribution
 - 6. Licence and Legal Information
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: 1. Introduction
+
+> This app is a
 
 ## GitHub language statistics
 
@@ -70,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-03-20T15:04:46Z
-- Last pushed: 2026-04-07T17:49:51Z
+- Last pushed: 2026-11-24T13:16:06Z
 - Topics: energy-manager, iih-essentials, industrial-edge, performance-insight
 
 ## Required manual review

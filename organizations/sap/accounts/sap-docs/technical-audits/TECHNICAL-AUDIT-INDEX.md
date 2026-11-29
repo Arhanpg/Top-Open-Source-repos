@@ -1,10 +1,10 @@
 # Technical audits — sap-docs
 
-Updated: 2026-11-29T09:47:21+00:00
+Updated: 2026-11-29T15:09:38+00:00
 
 ## Status counts
 
-- evidence_only: 33
+- evidence_only: 34
 
 ## Repository dossiers
 
@@ -43,3 +43,4 @@ Updated: 2026-11-29T09:47:21+00:00
 | github-362398258 | evidence_only | [github-362398258.md](github-362398258.md) | [github-362398258.yaml](github-362398258.yaml) |
 | preview-developer-concur-com-377513162 | evidence_only | [preview-developer-concur-com-377513162.md](preview-developer-concur-com-377513162.md) | [preview-developer-concur-com-377513162.yaml](preview-developer-concur-com-377513162.yaml) |
 | s4hana-cloud-advanced-financial-closing-392702460 | evidence_only | [s4hana-cloud-advanced-financial-closing-392702460.md](s4hana-cloud-advanced-financial-closing-392702460.md) | [s4hana-cloud-advanced-financial-closing-392702460.yaml](s4hana-cloud-advanced-financial-closing-392702460.yaml) |
+| sap-artificial-intelligence-570533010 | evidence_only | [sap-artificial-intelligence-570533010.md](sap-artificial-intelligence-570533010.md) | [sap-artificial-intelligence-570533010.yaml](sap-artificial-intelligence-570533010.yaml) |

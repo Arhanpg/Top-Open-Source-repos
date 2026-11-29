@@ -1,0 +1,249 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T15:07:25+00:00'
+evidence_fingerprint: a7c2dd0826439e07166e293cfdb3351e675bed36d94614214fd6fce914ca048f
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/generative-ai-application-builder-on-aws
+  repository_id: 697526683
+  url: https://github.com/aws-solutions/generative-ai-application-builder-on-aws
+  description: Generative AI Application Builder on AWS facilitates the development, rapid experimentation, and
+    deployment of generative artificial intelligence (AI) applications without requiring deep experience in AI.
+    The solution includes integrations with Amazon Bedrock and its included LLMs, such as Amazon Titan, and pre-built
+    connectors for 3rd-party LLMs.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-09T17:16:28Z'
+  stars: 358
+  readme_url: https://github.com/aws-solutions/generative-ai-application-builder-on-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 18cb66d82badbe2ed22338a8b8e51bbdc8bcef26
+  manifest_paths:
+  - deployment/cdk-solution-helper/package.json
+  - source/infrastructure/package.json
+  - source/ui-chat/package.json
+  - source/ui-deployment/package.json
+  - deployment/ecr/gaab-strands-agent/Dockerfile
+  - deployment/ecr/gaab-strands-agent/pyproject.toml
+  source_files_inspected:
+  - deployment/ecr/gaab-strands-agent/src/main.py
+  - deployment/ecr/gaab-strands-workflow-agent/src/main.py
+  - source/infrastructure/lib/api/model-schema/index.ts
+  - source/ui-chat/src/__tests__/server.ts
+  repository_tree:
+    status: captured
+    sha: b927e5475fab93bf23ca2198f26a6328f2b41088
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > **Retirement notice:** Generative AI Application Builder on AWS will be retired on
+    **February 28, 2027**. > > Since the launch of this solution, AWS has significantly expanded its native generative
+    AI capabilities. You can now build and scale generative AI applications using Bedrock Knowledge Bases, Bedrock
+    Prompt Management, and other built-in service features via Amazon Bedrock and Amazon Bedrock AgentCore. More
+    information is available in the Amazon Bedrock documentation. > > On February 28, 2027, AWS support for Generative
+    AI Application Builder on AWS will end, and this GitHub repository will be archived. You will no longer be able
+    to deploy Generative AI Application Builder on AWS via the CloudFormation template within the AWS Console after
+    this date. > > **Existing deployments will continue to run.** If you have deployed the solution by cloning this
+    GitHub reposit'
+  why_used: Generative AI Application Builder on AWS facilitates the development, rapid experimentation, and deployment
+    of generative artificial intelligence (AI) applications without requiring deep experience in AI. The solution
+    includes integrations with Amazon Bedrock and its included LLMs, such as Amazon Titan, and pre-built connectors
+    for 3rd-party LLMs.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    - Shell
+    - SCSS
+    - Dockerfile
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/core'
+    - '@aws-amplify/ui-react'
+    - '@aws-sdk/util-arn-parser'
+    - '@aws-solutions-constructs/aws-apigateway-lambda'
+    - '@aws-solutions-constructs/aws-apigatewayv2websocket-sqs'
+    - '@aws-solutions-constructs/aws-cloudfront-s3'
+    - '@aws-solutions-constructs/aws-constructs-factories'
+    - '@aws-solutions-constructs/aws-lambda-dynamodb'
+    - '@aws-solutions-constructs/aws-sqs-lambda'
+    - '@aws-solutions-constructs/aws-wafwebacl-apigateway'
+    - '@aws-solutions-constructs/core'
+    - '@cloudscape-design/chat-components'
+    - '@cloudscape-design/code-view'
+    - '@cloudscape-design/components'
+    - '@cloudscape-design/design-tokens'
+    - '@cloudscape-design/global-styles'
+    - '@cloudscape-design/test-utils-core'
+    - '@reduxjs/toolkit'
+    - '@tanstack/react-query'
+    - '@tanstack/react-query-devtools'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/jest'
+    - '@types/lodash'
+    - '@types/mock-fs'
+    - '@types/node'
+    - '@types/npmlog'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-test-renderer'
+    - '@types/sinon'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vitejs/plugin-react'
+    - '@vitejs/plugin-react-swc'
+    - '@vitest/coverage-v8'
+    - ace-builds
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-opentelemetry-distro
+    - bedrock-agentcore
+    - bootstrap
+    - boto3
+    - cdk
+    - cdk-nag
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-header
+    - eslint-plugin-import
+    - eslint-plugin-jsdoc
+    - eslint-plugin-n
+    - eslint-plugin-node
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - file-loader
+    - gaab-strands-common
+    - i18next
+    - i18next-browser-languagedetector
+    - identity-obj-proxy
+    - jest
+    - jsdom
+    - jsonschema
+    - lodash
+    - mcp
+    - mock-fs
+    - msw
+    - node-fetch
+    - npmlog
+    - patch-package
+    - pip
+    - portfinder
+    - prettier
+    - pydantic
+    - react
+    - react-bootstrap
+    - react-dom
+    - react-i18next
+    - react-markdown
+    - react-redux
+    - react-router-dom
+    - react-test-renderer
+    - react-use-websocket
+    - remark-gfm
+    - remark-math
+    - sass
+    - sass-loader
+    - setuptools
+    - source-map-support
+    - strands-agents
+    - strands-agents-tools
+    - ts-jest
+    - ts-node
+    - typescript
+    - uuid
+    - vite
+    - vite-tsconfig-paths
+    - vitest
+    - wheel
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/ecr/gaab-strands-agent/src/main.py,
+    deployment/ecr/gaab-strands-workflow-agent/src/main.py, source/infrastructure/lib/api/model-schema/index.ts,
+    source/ui-chat/src/__tests__/server.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/generative-ai-application-builder-on-aws/blob/main/README.md
+  path: README.md
+  blob_sha: 18cb66d82badbe2ed22338a8b8e51bbdc8bcef26
+  retrieved: true
+- type: manifest
+  path: deployment/cdk-solution-helper/package.json
+  blob_sha: 63d3e0c7ec3fd609fdf62df2aba4085cbd1a33b3
+  retrieved: true
+- type: manifest
+  path: source/infrastructure/package.json
+  blob_sha: 8d29f22708bd46ef0ae8e720bfa4ad884cfe6839
+  retrieved: true
+- type: manifest
+  path: source/ui-chat/package.json
+  blob_sha: f75eee0bd39ef5b13c50ac8be9dbdf94218d156e
+  retrieved: true
+- type: manifest
+  path: source/ui-deployment/package.json
+  blob_sha: 2683acfdc657875d77f18dc7786a774f1e9970cf
+  retrieved: true
+- type: manifest
+  path: deployment/ecr/gaab-strands-agent/Dockerfile
+  blob_sha: 92969fb037a0682eaee786ad7089353e396ac3fa
+  retrieved: true
+- type: manifest
+  path: deployment/ecr/gaab-strands-agent/pyproject.toml
+  blob_sha: b7a97a5b16813597b6094d4bedc1bb6af5088500
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 6708223
+    Python: 2288009
+    JavaScript: 308527
+    Shell: 147869
+    SCSS: 11676
+    Dockerfile: 4501
+    CSS: 1680
+    HTML: 1431
+- type: Git tree
+  status: captured
+  sha: b927e5475fab93bf23ca2198f26a6328f2b41088
+  truncated: false
+- type: source_file
+  path: deployment/ecr/gaab-strands-agent/src/main.py
+  blob_sha: 2a8b48f231fe5f3dd8d24d07662e4ec8fb5ad594
+  retrieved: true
+- type: source_file
+  path: deployment/ecr/gaab-strands-workflow-agent/src/main.py
+  blob_sha: c64502c4418bb9791900695efa6c9cf3c1124373
+  retrieved: true
+- type: source_file
+  path: source/infrastructure/lib/api/model-schema/index.ts
+  blob_sha: 6f449cdb229ff44404b53986905c9a7c5b33a0be
+  retrieved: true
+- type: source_file
+  path: source/ui-chat/src/__tests__/server.ts
+  blob_sha: 7d5a5cf4a759fcc6160a81804721a3768ecd57d1
+  retrieved: true

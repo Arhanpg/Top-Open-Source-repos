@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:36:38+00:00'
-evidence_fingerprint: e53abb56bf388918f99a2357f7d4108d2820f3a522e3dcfa6d6c516e39796840
+generated_at: '2026-11-29T14:43:40+00:00'
+evidence_fingerprint: 8e5947c1a2ae5f3b209fa5303a1edf0b702ced03f1c9b980d8a9494bad695feb
 repository_metadata:
   company: Amazon
   account: amazon-science
@@ -45,7 +45,12 @@ analysis:
     into a *target* task? Every run is scored on two axes, both higher-is-better:'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
+    - PLpgSQL
+    - Dockerfile
+    - HCL
     frameworks_and_libraries: []
     dependencies:
     - Jinja2
@@ -199,7 +204,12 @@ evidence_sources:
   blob_sha: e95f4c45488da627f4913b7932bf141747276053
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 1544687
+    Shell: 132159
+    PLpgSQL: 25603
+    Dockerfile: 8470
+    HCL: 3460
 - type: Git tree
   status: captured
   sha: 97a750bee7ef2d3a8dc76fa06d6dce4a4451845f

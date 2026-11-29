@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/UI5/sample-app/blob/main/README.md)
 - README blob SHA: ada6e4792afc87db39a0a061b333ff797401c36f
+- README bytes captured: 4938
+- README truncated at capture limit: False
 - Repository ID: 27821071
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:49:10+00:00
+- Captured: 2026-11-29T11:59:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A deployed version of the sample-app is hosted on GitHub Pages. - The UI5 CLI. - For installation instructions please see: Installation. 1. Clone this repository and navigate into it git clone https://github.com/UI5/sample-app.git cd sample-app 1. Install all dependencies npm install 1. Start a local server and run the application (http://localhost:8080/index.html) ui5 serve -o index.html * Run ESLint code validation npm run lint * Start the UI5 Test Runner and execute the tests npm run test-runner * Run both ESLint and UI5 Test Runner npm test 1. Execute the build ui5 build -a 1. Run the result 1. Run a
+> 1. Clone this repository The UI5 CLI. For
 
 ### README headings
 
@@ -42,6 +44,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Setup UI5 Workspace
 - Non-default workspace
 - Starts a server with a named workspace
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Getting started
+
+> 1. Clone this repository
+
+### Technology and requirements: Prerequisites
+
+> The UI5 CLI. For
 
 ## GitHub language statistics
 
@@ -69,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 305
-- Forks at capture: 226
+- Forks at capture: 225
 - Last updated: 2026-11-21T06:27:09Z
-- Last pushed: 2026-11-23T04:32:33Z
+- Last pushed: 2026-11-27T15:41:16Z
 - Topics: demo-app, openui5, sample, sample-code, ui5, ui5-demo
 
 ## Required manual review

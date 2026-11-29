@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:28:55+00:00
+- Generated: 2026-11-29T14:51:16+00:00
 
 ## Project purpose
 
@@ -35,7 +35,7 @@ Amazon Connect ChatJS - a browser-based contact center integration API for Chat 
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript, TypeScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @babel/cli, @babel/core, @babel/eslint-parser, @babel/preset-env, babel-loader, copy-webpack-plugin, detect-browser, eslint, eslint-config-prettier, eslint-plugin-jest, eslint-plugin-prettier, jest, jest-environment-jsdom, lodash.throttle, regenerator-runtime, sprintf-js, typescript, webpack, webpack-cli, webpack-dev-server
 - Build/package tools: npm-compatible manifest
@@ -63,7 +63,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/index.js, src/chat.js, src/chat.spec.js, src/client/client.js
 - Git tree state: captured
-- Evidence fingerprint: fed27325e351ae67fb01ecdf5ea2815884962f7176607802c0cb9b34aaa06810
+- Evidence fingerprint: 903f2379c4fdf3e00cac7a98156209746f1eaa9b1f6bce994f34ac9b3859f510
 
 ## Unverified / unknown
 

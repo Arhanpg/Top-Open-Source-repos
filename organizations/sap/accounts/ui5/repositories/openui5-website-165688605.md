@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/UI5/openui5-website/blob/main/README.md)
 - README blob SHA: 40b45cd5bd6fe8de311c0134c60c47bfd01781e2
+- README bytes captured: 807
+- README truncated at capture limit: False
 - Repository ID: 165688605
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,23 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:37:46+00:00
+- Captured: 2026-11-29T11:41:54+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This is the repository for the openui5.org website of the OpenUI5 framework. We welcome contributions to our website. If you have a proposal you want to share with us, follow the contributing instructions. To report a bug on the website, please use the GitHub issue tracker. For other questions you can reach us in `#openui5_website` channel of the OpenUI5 Community Slack.
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
 - OpenUI5 Website
 - Contributing
 - Support
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -57,9 +65,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 31
-- Forks at capture: 31
+- Forks at capture: 29
 - Last updated: 2026-10-30T15:55:48Z
-- Last pushed: 2026-11-16T14:23:03Z
+- Last pushed: 2026-11-27T17:25:55Z
 - Topics: openui5, ui5
 
 ## Required manual review

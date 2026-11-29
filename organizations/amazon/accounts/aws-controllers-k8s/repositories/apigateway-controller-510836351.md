@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-controllers-k8s/apigateway-controller/blob/main/README.md)
 - README blob SHA: 7a072537ab415a88f99c88d9dd18bb1405051db0
+- README bytes captured: 805
+- README truncated at capture limit: False
 - Repository ID: 510836351
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,17 +22,26 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:34:28+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:05:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for . Please [log issues][ack-issues] and feedback on the main AWS Controllers for Kubernetes Github project. We welcome community contributions and pull requests. See our contribution guide for more information on how to report issues, set up a development environment, and submit code. We adhere to the [Amazon Open Source Code of Conduct][coc]. You can also learn more about our Governance structure. This project is licensed under the Apache-2.0 License.
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for . Please [log issues][ack-issues] and feedback on the main AWS
 
 ### README headings
 
 - ACK service controller for Amazon API Gateway
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: ACK service controller for Amazon API Gateway
+
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for . Please [log issues][ack-issues] and feedback on the main AWS
 
 ## GitHub language statistics
 
@@ -65,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 16
 - Last updated: 2026-11-18T05:17:48Z
-- Last pushed: 2026-11-18T04:19:48Z
+- Last pushed: 2026-11-25T19:11:27Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:40:15+00:00
+- Captured: 2026-11-29T12:04:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 140
 - Forks at capture: 47
 - Last updated: 2026-10-29T22:18:24Z
-- Last pushed: 2026-11-23T18:41:45Z
+- Last pushed: 2026-11-24T13:26:27Z
 - Topics: bootloader, swupdate, uefi, watchdog
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:43:02+00:00'
-evidence_fingerprint: 9f361c8f6a8d671f95427a4c915caa008b1b2d74523bf328855786045a2a0ace
+generated_at: '2026-11-29T15:05:16+00:00'
+evidence_fingerprint: 776d328845ac6cb17a098cd3d1b46d551f3b0b4fd92308c03f211cfd92b356d8
 repository_metadata:
   company: Tencent
   account: Tencent
@@ -74,7 +74,10 @@ analysis:
     evidence:
     - README.md#Key Features
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
+    - Makefile
     frameworks_and_libraries: []
     dependencies:
     - accelerate
@@ -147,7 +150,10 @@ evidence_sources:
   blob_sha: 899c4770570768fd3506dad6ad8a686e8a0d2a55
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 4085343
+    Shell: 24318
+    Makefile: 382
 - type: Git tree
   status: captured
   sha: daa4a616ce9ec0ecb7762fa04abbe6cb714559bf

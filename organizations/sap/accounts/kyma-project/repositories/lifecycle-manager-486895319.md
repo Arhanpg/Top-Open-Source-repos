@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:45:15+00:00
+- Captured: 2026-11-29T12:25:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,10 +53,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 2,275,890 |
-| Makefile | 88,662 |
-| Shell | 55,999 |
+| Makefile | 89,214 |
+| Shell | 58,235 |
 | Dockerfile | 1,443 |
-| JavaScript | 1,329 |
 
 ## Build and dependency manifest paths
 
@@ -81,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 34
 - Last updated: 2026-11-12T09:25:00Z
-- Last pushed: 2026-11-23T19:10:10Z
+- Last pushed: 2026-11-29T02:15:36Z
 - Topics: kubernetes, kyma, operator
 
 ## Required manual review

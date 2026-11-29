@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:47:35+00:00
+- Captured: 2026-11-29T11:12:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 1
 - Last updated: 2026-11-12T07:47:25Z
-- Last pushed: 2026-11-18T13:54:44Z
+- Last pushed: 2026-11-25T14:05:58Z
 - Topics: a2a, agent-gateway, agent-interoperability, agent2agent, agentcore, ai, amazon, aws, azure, business-ai-platform, copilot, copilot-studio, gcp, gemini, gemini-enterprise, joule, quick
 
 ## Required manual review

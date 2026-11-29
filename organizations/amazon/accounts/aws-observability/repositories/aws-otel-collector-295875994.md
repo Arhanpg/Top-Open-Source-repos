@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-observability/aws-otel-collector/blob/main/README.md)
 - README blob SHA: 69bd44ce18c851c28e7a0bfed5b161af35dc36c4
+- README bytes captured: 17474
+- README truncated at capture limit: False
 - Repository ID: 295875994
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:07:20+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:53:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> AWS Distro for OpenTelemetry Collector (ADOT Collector) is an AWS supported version of the upstream OpenTelemetry Collector and is distributed by Amazon. It supports the selected components from the OpenTelemetry community. It is fully compatible with AWS computing platforms including EC2, ECS, and EKS. It enables users to send telemetry data to AWS CloudWatch Metrics, Traces, and Logs backends as well as the other supported backends. See the AWS Distro for OpenTelemetry documentation for more information. Additionally, the ADOT Collector is now generally available for metrics. Use the community resources below for getting help with the ADOT Collector. * Open
+> AWS Distro for OpenTelemetry This table represents the To build the ADOT If you discover a
 
 ### README headings
 
@@ -43,6 +46,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - Supported Versions
 - Security issue notifications
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> AWS Distro for OpenTelemetry
+
+### Architecture and design: ADOT Collector Built-in Components
+
+> This table represents the
+
+### Technology and requirements: Prerequisites
+
+> To build the ADOT
+
+### Limitations and security: Security issue notifications
+
+> If you discover a
 
 ## GitHub language statistics
 
@@ -78,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 756
+- Stars at capture: 757
 - Forks at capture: 275
-- Last updated: 2026-11-23T11:38:17Z
-- Last pushed: 2026-11-23T18:45:13Z
+- Last updated: 2026-11-27T11:55:53Z
+- Last pushed: 2026-11-25T18:03:20Z
 - Topics: observability, opensource, opentelemetry, opentelemetry-collector
 
 ## Required manual review

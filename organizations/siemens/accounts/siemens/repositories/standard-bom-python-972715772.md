@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T02:02:30+00:00
+- Captured: 2026-11-29T13:18:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 1
 - Last updated: 2026-11-12T15:15:59Z
-- Last pushed: 2026-11-17T09:33:55Z
+- Last pushed: 2026-11-27T15:30:34Z
 - Topics: bill-of-materials, cyclonedx, cyclonedx-sbom, pypi, python, sbom, sbom-generator, sbom-parser, software, software-bill-of-materials
 
 ## Required manual review

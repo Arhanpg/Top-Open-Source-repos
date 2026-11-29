@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/Agent-EvalKit/blob/main/README.md)
 - README blob SHA: 539377d27e12ecc7ab65125cf722c105a5efb6d9
+- README bytes captured: 5363
+- README truncated at capture limit: False
 - Repository ID: 1093852726
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:31:35+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:54:40+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> - Overview - Requirements - Quick Start - What to Expect - Reference - Acknowledgements **Agent-EvalKit** automates the complex evaluation process for your AI agents. **Key Features:** 1. Create evaluation plan by analyzing agent and user requirements 2. Generate test cases for evaluation 3. Add tracing instrumentation to your agent (Optional) 4. Run your agent and collect execution traces 5. Write and run evaluation code to assess performance 6. Generate report with agent improvement recommendations **System:** Linux/macOS • Python 3.11+ • uv • Git **AI Assistant:** Currently supports Kiro CLI, Claude Code, and Kilo Code. uv tool install evalkit --from
+> **Agent-EvalKit** automates the complex uv tool install evalkit **System:** Linux/macOS • Python
 
 ### README headings
 
@@ -56,6 +59,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - EvalKit Commands (Available after `evalkit init`)
 - Acknowledgements
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> **Agent-EvalKit** automates the complex
+
+### Getting started and usage: Install once and use everywhere
+
+> uv tool install evalkit
+
+### Technology and requirements: Requirements
+
+> **System:** Linux/macOS • Python
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -85,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 42
 - Forks at capture: 7
 - Last updated: 2026-10-27T12:24:27Z
-- Last pushed: 2026-03-10T19:58:10Z
+- Last pushed: 2026-11-25T06:12:15Z
 - Topics: Not supplied
 
 ## Required manual review

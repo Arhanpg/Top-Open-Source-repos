@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:33:54+00:00'
-evidence_fingerprint: 499ec10c4f913e738f6d78e06bd8f2f9aabe8a6cf5d52e00b0a56aa20bc2f790
+generated_at: '2026-11-29T14:56:12+00:00'
+evidence_fingerprint: c4758adfec7bbe31b55be26faab43cb0abe6537ad56dc2a9cad560869674cbd3
 repository_metadata:
   company: NVIDIA
   account: triton-inference-server
@@ -42,7 +42,17 @@ analysis:
   why_used: Triton Python, C++ and Java client libraries, and GRPC-generated client examples for go, java and scala.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C++
+    - Python
+    - Java
+    - Rust
+    - CMake
+    - Go
+    - Shell
+    - Scala
+    - JavaScript
+    - C
     frameworks_and_libraries: []
     dependencies:
     - commons-io
@@ -98,7 +108,17 @@ evidence_sources:
   blob_sha: 42ca2c42a85939d8503a2ce7f692b23d70ae32bb
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C++: 653628
+    Python: 636293
+    Java: 96606
+    Rust: 96549
+    CMake: 65771
+    Go: 9220
+    Shell: 8856
+    Scala: 8330
+    JavaScript: 5249
+    C: 1692
 - type: Git tree
   status: captured
   sha: 057a5c799bd025c5846d78b9d547d5c8be23345b

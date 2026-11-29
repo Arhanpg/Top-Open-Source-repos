@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws/amazon-ecs-agent/blob/master/README.md)
 - README blob SHA: 3e8cc2084c00762c16a0c6988533210bf43b60e2
+- README bytes captured: 34978
+- README truncated at capture limit: False
 - Repository ID: 27551774
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:11:17+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T12:00:18+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Amazon ECS Container Agent is a component of Amazon Elastic Container Service (Amazon ECS) and is responsible for managing containers on behalf of Amazon ECS. This repository comes with ECS-Init, which is a systemd based service to support the Amazon ECS Container Agent and keep it running. It is used for systems that utilize `systemd` as init systems and is packaged as deb or rpm. The source for ECS-Init is available in this repository at `./ecs-init` while the packaging is available at `./packaging`. The best source of information on running this software is the On the Amazon Linux AMI,
+> The best source of If you think you’ve
 
 ### README headings
 
@@ -48,6 +51,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Security disclosures
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> The best source of
+
+### Limitations and security: Security disclosures
+
+> If you think you’ve
 
 ## GitHub language statistics
 
@@ -86,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 2183
-- Forks at capture: 669
+- Forks at capture: 670
 - Last updated: 2026-11-19T19:24:54Z
-- Last pushed: 2026-11-23T00:04:32Z
+- Last pushed: 2026-11-25T04:15:43Z
 - Topics: amazon-ec2, amazon-ecs-agent, amazon-linux-ami, docker-container, go
 
 ## Required manual review

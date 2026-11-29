@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T21:36:59+00:00
+- Captured: 2026-11-29T14:32:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -109,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 26
 - Forks at capture: 15
 - Last updated: 2026-07-17T05:11:29Z
-- Last pushed: 2026-07-10T15:16:13Z
+- Last pushed: 2026-11-27T17:13:13Z
 - Topics: alloydb, app-engine, automation, cloudnetworking, cloudsql, gce, gcp, gcp-automation, google, google-cloud-automation, google-cloud-networking, memory-redis-cluster, network-connectivity-center-automation, terraform
 
 ## Required manual review

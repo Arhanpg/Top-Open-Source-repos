@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/capire/xflights-java/blob/main/README.md)
 - README blob SHA: eb1fd10841b3c263cc9d807a0dab320a9f004145
+- README bytes captured: 1974
+- README truncated at capture limit: False
 - Repository ID: 1071468492
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:41:37+00:00
+- Captured: 2026-11-29T11:11:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This is a CAP Java application that manages master data like Airlines, Airports, and Flights. It provides a reuse package for clients to consume this data. It is used in the xtravels-java application. To start the `xflights` application, run the `Application` class in your preferred IDE. Alternatively, execute `mvn spring-boot:run` on the command line. You can reuse the client package by adding it to your dependencies in your app's `pom.xml`: The reuse package is published to the GitHub Packages registry, which requires you to authenticate to GitHub's Maven repository by adding the following to your `~/.m2/settings.xml`: As password you're using
+> Then you can import
 
 ### README headings
 
@@ -34,6 +36,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Reuse
 - Usage
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> Then you can import
 
 ## GitHub language statistics
 
@@ -67,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-03T08:25:58Z
-- Last pushed: 2026-11-20T12:53:41Z
+- Last pushed: 2026-11-24T20:53:50Z
 - Topics: cap, cds, flights, java, reuse
 
 ## Required manual review

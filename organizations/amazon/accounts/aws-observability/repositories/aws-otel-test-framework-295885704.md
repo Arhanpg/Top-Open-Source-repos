@@ -7,6 +7,8 @@
 - Default branch: terraform
 - README: [Open upstream README](https://github.com/aws-observability/aws-otel-test-framework/blob/terraform/README.md)
 - README blob SHA: 49bbe8d0c98119f449485615bebab09709e31970
+- README bytes captured: 7769
+- README truncated at capture limit: False
 - Repository ID: 295885704
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:14:24+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:43:42+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Before adding a new component into ADOT Collector, we require contributors to add related end-to-end test cases, this project is a testing framework which helps contributors to easily add testing into AWS Otel Collector. * Contributors won't need to run the test locally to provide the testing result, instead, just define it. The test case will be automatically picked by the github workflow in AWS Otel Collector repo to run integration test and soaking test on different platforms. We will notify contributors if a certain test case is failed. * Contributors won't need to build the validation logic for their
+> If you discover a
 
 ### README headings
 
@@ -43,6 +46,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - 5. License
 - Support
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: 4. Security issue notifications
+
+> If you discover a
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -50,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Java | 298,531 |
-| HCL | 243,230 |
+| HCL | 243,585 |
 | Smarty | 98,526 |
 | Go | 63,818 |
 | Mustache | 55,438 |
@@ -81,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 35
+- Stars at capture: 36
 - Forks at capture: 66
-- Last updated: 2026-11-03T12:08:29Z
-- Last pushed: 2026-11-03T12:08:33Z
+- Last updated: 2026-11-25T00:50:42Z
+- Last pushed: 2026-11-26T14:20:06Z
 - Topics: observability, open-source, open-telemetry, testing-tools
 
 ## Required manual review

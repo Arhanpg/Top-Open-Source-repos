@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:06:32+00:00
+- Generated: 2026-11-29T14:45:08+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: greengrass-onnx-asr/inference.py
 - Git tree state: captured
-- Evidence fingerprint: 82ff15e12bd8247a42e5600fbfdd6f9103cf0ba07be982fe46c1eb6a088ac26a
+- Evidence fingerprint: bb44fb4195d8dc7e86befc008b1dc3540fc618c76759b1f92b0bf48b1bbb1757
 
 ## Unverified / unknown
 

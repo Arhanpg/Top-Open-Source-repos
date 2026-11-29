@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-construct-analyzer/blob/main/README.md)
 - README blob SHA: 8dbda397c726ba5616d3d67d9a417e8c32957d26
+- README bytes captured: 8871
+- README truncated at capture limit: False
 - Repository ID: 1067420286
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:31:20+00:00
+- Captured: 2026-11-29T12:51:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> `@cdklabs/cdk-construct-analyzer` is a CLI and library for evaluating the quality of construct libraries. It calculates a single score (0–100) based on three equally weighted aspects: * **Maintenance**: Is the project actively maintained and are owners/maintainers responsive? * **Quality**: Does the project have good docs, tests, linting, and hygiene? * **Popularity**: How widely is the library adopted in the community? Each package is scored on their latest version. Scores are unlikely to change drasically between versions. Usage: cdk-construct-analyzer <package> [options] Arguments: package Name of the construct package to score (Scored on the latest version) Options: --details Show detailed breakdown of signals
+> @cdklabs/cdk-construct-analyzer is a CLI Usage: cdk-construct-analyzer <package> [options]
 
 ### README headings
 
@@ -40,6 +42,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Quality
 - Popularity
 - Scoring Weights
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> @cdklabs/cdk-construct-analyzer is a CLI
+
+### Getting started and usage: CLI Usage
+
+> Usage: cdk-construct-analyzer <package> [options]
 
 ## GitHub language statistics
 
@@ -68,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-11-02T22:19:45Z
-- Last pushed: 2026-11-23T00:16:05Z
+- Last pushed: 2026-11-23T22:21:31Z
 - Topics: Not supplied
 
 ## Required manual review

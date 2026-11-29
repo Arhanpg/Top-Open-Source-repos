@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-observability/aws-application-signals-test-framework/blob/main/README.md)
 - README blob SHA: 31a429ad1992aafcc116ddcd28de9046e8f43a06
+- README bytes captured: 9947
+- README truncated at capture limit: False
 - Repository ID: 749937747
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:38:13+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:43:04+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository uses pre-commit to automatically format Terraform files. Install pre-commit: pip install pre-commit Install the git hooks: pre-commit install Now Terraform files will be automatically formatted when you commit. This guide will give a step by step instruction on how to test changes made to Java/Python E2E testing resources before pushing a PR. The guide will include the following: - Setting up IAM roles and an EKS cluster - Setting up VPC settings and IAM role for EC2 instances - Buliding sample app images/files and putting them into ECRs/S3 buckets - Forking a repository and setting up necessary secrets
+> Finally, install the AWS See CONTRIBUTING for more
 
 ### README headings
 
@@ -53,19 +56,31 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Install AWS Load Balancer Controller Add-on
+
+> Finally, install the AWS
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Mustache | 964,464 |
-| HCL | 606,088 |
+| Mustache | 970,338 |
+| HCL | 606,918 |
 | Python | 293,100 |
-| Java | 222,675 |
+| Java | 222,865 |
 | TypeScript | 50,438 |
 | Shell | 38,657 |
-| C# | 27,121 |
+| C# | 30,430 |
 | JavaScript | 18,013 |
 | Smarty | 15,524 |
 | PowerShell | 12,713 |
@@ -95,7 +110,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 29
 - Last updated: 2026-11-06T18:43:53Z
-- Last pushed: 2026-11-23T19:04:56Z
+- Last pushed: 2026-11-25T22:13:23Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:23:53+00:00
+- Captured: 2026-11-29T11:15:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,9 +58,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 6,439,832 |
+| TypeScript | 6,436,977 |
 | Go | 41,320 |
-| JavaScript | 31,860 |
+| JavaScript | 32,183 |
 | Go Template | 112 |
 | Python | 90 |
 
@@ -68,9 +68,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @aws-sdk/client-cloudcontrol, @aws-sdk/client-cloudformation, @aws-sdk/client-controlcatalog, @aws-sdk/client-iam, @aws-sdk/client-s3, @aws-sdk/client-sts, @aws-sdk/credential-provider-node, @aws-sdk/types, @aws/cloudformation-validate, @base2/pretty-print-object, @eslint/js, @opentelemetry/api, @opentelemetry/exporter-metrics-otlp-http, @opentelemetry/instrumentation-runtime-node, @opentelemetry/resources, @opentelemetry/sdk-metrics, @smithy/util-waiter, @tree-sitter-grammars/tree-sitter-yaml, @types/archiver, @types/js-yaml
+- package.json (capture: captured) — dependency clues: @aws-sdk/client-cloudcontrol, @aws-sdk/client-cloudformation, @aws-sdk/client-controlcatalog, @aws-sdk/client-iam, @aws-sdk/client-s3, @aws-sdk/client-sts, @aws-sdk/credential-provider-node, @aws-sdk/types, @aws/cloudformation-guard, @aws/cloudformation-validate, @base2/pretty-print-object, @eslint/js, @opentelemetry/api, @opentelemetry/exporter-metrics-otlp-http, @opentelemetry/instrumentation-runtime-node, @opentelemetry/resources, @opentelemetry/sdk-metrics, @smithy/util-waiter, @tree-sitter-grammars/tree-sitter-yaml, @types/archiver
 - cfn-init/go.mod (capture: captured) — dependency clues: github.com/davecgh/go-spew, github.com/inconshreveable/mousetrap, github.com/pmezard/go-difflib, github.com/spf13/cobra, github.com/spf13/pflag, github.com/stretchr/testify, gopkg.in/yaml.v3
-- vendor/cfn-guard/package.json (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -84,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 25
 - Forks at capture: 11
 - Last updated: 2026-11-10T21:50:49Z
-- Last pushed: 2026-11-21T10:06:31Z
+- Last pushed: 2026-11-29T02:40:00Z
 - Topics: amazon, aws, aws-cloudformation, cloudformation, language-server, lsp, lsp-server
 
 ## Required manual review

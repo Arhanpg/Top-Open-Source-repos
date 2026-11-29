@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:32:50+00:00
+- Captured: 2026-11-29T12:20:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3679
-- Forks at capture: 441
-- Last updated: 2026-11-19T20:54:49Z
-- Last pushed: 2026-11-23T17:03:44Z
+- Stars at capture: 3681
+- Forks at capture: 440
+- Last updated: 2026-11-29T00:09:13Z
+- Last pushed: 2026-11-28T16:24:53Z
 - Topics: command-line, commandlineparser, completions, dotnet-suggest, parser, parsing, posix, system-commandline, terminal
 
 ## Required manual review

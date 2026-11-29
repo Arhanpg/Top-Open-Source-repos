@@ -1,10 +1,10 @@
 # Technical audits — aws-robotics
 
-Updated: 2026-11-29T09:47:28+00:00
+Updated: 2026-11-29T15:09:34+00:00
 
 ## Status counts
 
-- evidence_only: 40
+- evidence_only: 43
 
 ## Repository dossiers
 
@@ -50,3 +50,6 @@ Updated: 2026-11-29T09:47:28+00:00
 | tts-ros1-157289122 | evidence_only | [tts-ros1-157289122.md](tts-ros1-157289122.md) | [tts-ros1-157289122.yaml](tts-ros1-157289122.yaml) |
 | tts-ros2-168239858 | evidence_only | [tts-ros2-168239858.md](tts-ros2-168239858.md) | [tts-ros2-168239858.yaml](tts-ros2-168239858.yaml) |
 | turtlebot3-description-reduced-mesh-197631730 | evidence_only | [turtlebot3-description-reduced-mesh-197631730.md](turtlebot3-description-reduced-mesh-197631730.md) | [turtlebot3-description-reduced-mesh-197631730.yaml](turtlebot3-description-reduced-mesh-197631730.yaml) |
+| utils-common-154743228 | evidence_only | [utils-common-154743228.md](utils-common-154743228.md) | [utils-common-154743228.yaml](utils-common-154743228.yaml) |
+| utils-ros1-154743353 | evidence_only | [utils-ros1-154743353.md](utils-ros1-154743353.md) | [utils-ros1-154743353.yaml](utils-ros1-154743353.yaml) |
+| utils-ros2-167239204 | evidence_only | [utils-ros2-167239204.md](utils-ros2-167239204.md) | [utils-ros2-167239204.yaml](utils-ros2-167239204.yaml) |

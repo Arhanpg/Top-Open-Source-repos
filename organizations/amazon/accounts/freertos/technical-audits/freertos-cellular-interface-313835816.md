@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:31:38+00:00
+- Generated: 2026-11-29T14:53:56+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: C, Makefile, CMake, Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: CMakeLists.txt, test/CMakeLists.txt, test/unit-test/CMakeLists.txt, test/cbmc/proofs/_Cellular_ComputeSignalBars/Makefile, test/cbmc/proofs/_Cellular_ConvertCsqSignalBer/Makefile, test/cbmc/proofs/_Cellular_ConvertCsqSignalRssi/Makefile
 - Sampled source files: source/cellular_3gpp_urc_handler.c, source/cellular_at_core.c, source/cellular_common.c, source/cellular_common_api.c
 - Git tree state: captured
-- Evidence fingerprint: a96171359c9ad47f2c5317f18003259e89fa8c11ec79ed118ab6d4687d472213
+- Evidence fingerprint: 20ff43aab188c1bd2a9036d2870976c84cf6c6d39858d46ba19174f981bcf253
 
 ## Unverified / unknown
 

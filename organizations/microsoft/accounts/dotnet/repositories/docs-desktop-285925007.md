@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T08:09:40+00:00
+- Captured: 2026-11-29T13:03:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 241
 - Forks at capture: 192
 - Last updated: 2026-11-21T04:23:59Z
-- Last pushed: 2026-11-17T06:22:25Z
+- Last pushed: 2026-11-27T13:07:42Z
 - Topics: csharp, visual-basic, winforms, wpf
 
 ## Required manual review

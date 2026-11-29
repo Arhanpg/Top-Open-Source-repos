@@ -6,8 +6,8 @@
 - Repository: [SAP/e-mobility-charging-stations-simulator](https://github.com/SAP/e-mobility-charging-stations-simulator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/e-mobility-charging-stations-simulator/blob/main/README.md)
-- README blob SHA: 810adf7d7d1490c73225059bafebbe79e8d7fb69
-- README bytes captured: 169449
+- README blob SHA: fe85c4055dc05b1655b5c3913bbb7e138ac097c8
+- README bytes captured: 170433
 - README truncated at capture limit: False
 - Repository ID: 493726338
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:36:30+00:00
+- Captured: 2026-11-29T14:05:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 7,745,864 |
+| TypeScript | 7,766,620 |
 | Python | 221,789 |
 | Vue | 108,332 |
 | CSS | 49,768 |
@@ -113,7 +113,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 231
 - Forks at capture: 102
 - Last updated: 2026-11-12T16:14:09Z
-- Last pushed: 2026-11-23T15:19:11Z
+- Last pushed: 2026-11-29T01:32:43Z
 - Topics: charging-station, load-testing, ocpp, ocpp-j, ocpp16, ocpp20
 
 ## Required manual review

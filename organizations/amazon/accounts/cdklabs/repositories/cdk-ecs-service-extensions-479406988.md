@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-ecs-service-extensions/blob/main/README.md)
 - README blob SHA: ac421daadab12c4e7a826f0cceec9d83afd8b589
+- README bytes captured: 24216
+- README truncated at capture limit: False
 - Repository ID: 479406988
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:39:03+00:00
+- Captured: 2026-11-29T13:23:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This library provides a high level, extensible pattern for constructing services deployed using Amazon ECS. import { AppMeshExtension, CloudwatchAgentExtension, Container, Environment, FireLensExtension, HttpLoadBalancerExtension, Service, ServiceDescription, XRayExtension, } from '@aws-cdk-containers/ecs-service-extensions'; If you are using the `@aws-cdk-containers/ecs-service-extensions` v1 and need to migrate to v2, see the Migration Guide. The `Service` construct provided by this module can be extended with optional `ServiceExtension` classes that add supplemental ECS features including: - AWS X-Ray for tracing your application - Amazon CloudWatch Agent for capturing per task stats - AWS AppMesh for adding your application to a service mesh - Application Load Balancer, for exposing your
+> The ServiceDescription defines what
 
 ### README headings
 
@@ -50,13 +52,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Publish/Subscribe Service Pattern
 - Community Extensions
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Defining your `ServiceDescription`
+
+> The ServiceDescription defines what
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 206,247 |
+| TypeScript | 206,534 |
 | Python | 62,887 |
 | Shell | 548 |
 | Dockerfile | 157 |
@@ -81,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 67
 - Forks at capture: 11
 - Last updated: 2026-11-02T22:19:35Z
-- Last pushed: 2026-11-23T00:05:41Z
+- Last pushed: 2026-11-24T11:34:05Z
 - Topics: Not supplied
 
 ## Required manual review

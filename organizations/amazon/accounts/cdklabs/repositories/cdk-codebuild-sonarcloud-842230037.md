@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-codebuild-sonarcloud/blob/main/README.md)
 - README blob SHA: 5d60f40b9c76720050c6d37b55a2f1e38c7453e2
+- README bytes captured: 1235
+- README truncated at capture limit: False
 - Repository ID: 842230037
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,16 +23,32 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:31:15+00:00
+- Captured: 2026-11-29T12:43:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This CDK construct creates an AWS Codebuild action to perform static code analysis using Sonarcloud. Here is how to include the construct in your CDK code : const sonarcloudScan = new CDKCodeBuildSonarcloud(this, 'SonarcloudBuildAction', { sourceOutput: sourceOutput, sonarOrganizationName: 'my-sonarcloud-organization-name', sonarProjectName: 'my-sonarcloud-project-name', }); Check Here for an example on how to use the construct. A Sonarcloud account is required to use this construct. Create a Sonarcloud token to connect securely to Sonarcloud from AWS CodeBuild. Store this token in your AWS account in AWS Secret Manager, name the secret "sonar-token" and use "SONAR_TOKEN" as the secret key. Please review the AWS Secret
+> This CDK construct creates Here is how to A Sonarcloud account is
 
 ### README headings
 
 - Getting started
 - Security
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> This CDK construct creates
+
+### Getting started and usage: Getting started
+
+> Here is how to
+
+### Limitations and security: Security
+
+> A Sonarcloud account is
 
 ## GitHub language statistics
 
@@ -60,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 0
 - Last updated: 2026-11-02T22:17:50Z
-- Last pushed: 2026-11-20T08:32:32Z
+- Last pushed: 2026-11-25T09:20:24Z
 - Topics: Not supplied
 
 ## Required manual review

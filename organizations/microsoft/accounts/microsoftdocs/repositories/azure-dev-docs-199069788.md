@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/MicrosoftDocs/azure-dev-docs/blob/main/README.md)
 - README blob SHA: 2e846ea22e7d1139e01c0d045ac1ba0bb37550b1
+- README bytes captured: 1536
+- README truncated at capture limit: False
 - Repository ID: 199069788
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:33:48+00:00
+- Captured: 2026-11-29T11:57:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Welcome to the open-source documentation of Microsoft Azure. Please review this README file to understand how you can assist in contributing to the Microsoft Azure documentation. Contributing to open source is more than just providing updates, it's also about letting us know when there is an issue. Read our Contributing guidance to find out more. You've decided to contribute, that's great! To contribute to the documentation, you need a few tools. Contributing to the documentation requires a GitHub account. If you don't have an account, follow the instructions for GitHub account setup from our contributor guide. To install necessary tools,
+> Contributing to open source You've decided to contribute,
 
 ### README headings
 
@@ -37,13 +39,25 @@ This is repository-owner metadata, not an independently verified technical summa
 - License
 - Code of Conduct
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Getting Started
+
+> Contributing to open source
+
+### Technology and requirements: Prerequisites
+
+> You've decided to contribute,
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Markdown | 15,168,641 |
+| Markdown | 15,187,758 |
 | Rust | 10,048 |
 | Mermaid | 7,612 |
 
@@ -63,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 185
-- Forks at capture: 554
-- Last updated: 2026-11-12T01:06:32Z
-- Last pushed: 2026-11-20T18:06:57Z
+- Stars at capture: 186
+- Forks at capture: 555
+- Last updated: 2026-11-24T19:06:29Z
+- Last pushed: 2026-11-27T18:03:47Z
 - Topics: Not supplied
 
 ## Required manual review

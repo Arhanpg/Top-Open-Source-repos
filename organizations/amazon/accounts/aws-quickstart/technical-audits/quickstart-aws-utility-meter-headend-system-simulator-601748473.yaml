@@ -1,0 +1,168 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T14:52:36+00:00'
+evidence_fingerprint: d2dda6b0dd6c33ee040742f0f2fc3a47de100cdc5d47d06d9fadc3311fd4d37c
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-aws-utility-meter-headend-system-simulator
+  repository_id: 601748473
+  url: https://github.com/aws-quickstart/quickstart-aws-utility-meter-headend-system-simulator
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:48:21Z'
+  stars: 0
+  readme_url: https://github.com/aws-quickstart/quickstart-aws-utility-meter-headend-system-simulator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ee7c509f541d0879b18381317f70e9c1d8006d15
+  manifest_paths:
+  - source/lambda/awswrangler_py3_9_layer/Dockerfile
+  - source/lambda/awswrangler_py3_9_layer/requirements.txt
+  - source/lambda/create_secret_function/Dockerfile
+  - source/lambda/create_secret_function/requirements.txt
+  - source/lambda/cryptography_py3_9_layer/Dockerfile
+  - source/lambda/cryptography_py3_9_layer/requirements.txt
+  source_files_inspected:
+  - assets/glue/scripts/timestream_to_s3.py
+  - scripts/create-stack.sh
+  - scripts/delete-stack.sh
+  - scripts/lambda-package.sh
+  repository_tree:
+    status: captured
+    sha: 727c866b8136fdabb7a121ee7ccfc020b4c0264b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyMySQL
+    - aenum
+    - aiohttp
+    - aiosignal
+    - asn1crypto
+    - async_timeout
+    - attrs
+    - awswrangler
+    - backoff
+    - beautifulsoup4
+    - certifi
+    - cffi
+    - cfnresponse
+    - charset_normalizer
+    - cryptography
+    - decorator
+    - et_xmlfile
+    - frozenlist
+    - gremlinpython
+    - idna
+    - isodate
+    - jmespath
+    - jsonpath_ng
+    - lxml
+    - multidict
+    - nest_asyncio
+    - numpy
+    - openpyxl
+    - opensearch_py
+    - packaging
+    - pandas
+    - pg8000
+    - ply
+    - progressbar2
+    - pyarrow
+    - pycparser
+    - pyparsing
+    - python_dateutil
+    - python_utils
+    - pytz
+    - redshift_connector
+    - requests
+    - requests_aws4auth
+    - s3transfer
+    - scramp
+    - six
+    - soupsieve
+    - urllib3
+    - yarl
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: assets/glue/scripts/timestream_to_s3.py,
+    scripts/create-stack.sh, scripts/delete-stack.sh, scripts/lambda-package.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-aws-utility-meter-headend-system-simulator/blob/main/README.md
+  path: README.md
+  blob_sha: ee7c509f541d0879b18381317f70e9c1d8006d15
+  retrieved: true
+- type: manifest
+  path: source/lambda/awswrangler_py3_9_layer/Dockerfile
+  blob_sha: 7b3300fd0bfdc168e961a84785c5f9327ef37623
+  retrieved: true
+- type: manifest
+  path: source/lambda/awswrangler_py3_9_layer/requirements.txt
+  blob_sha: 5b77f05150dc6397a77b38a7a89faaa31223eecd
+  retrieved: true
+- type: manifest
+  path: source/lambda/create_secret_function/Dockerfile
+  blob_sha: 8cd6f685333923401a72f5162248b99e9391c38f
+  retrieved: true
+- type: manifest
+  path: source/lambda/create_secret_function/requirements.txt
+  blob_sha: 6f6a70560c00a28d830339581b9695b16d1d9069
+  retrieved: true
+- type: manifest
+  path: source/lambda/cryptography_py3_9_layer/Dockerfile
+  blob_sha: 9761be802b54bca4b1d8c397a564b75aa6012633
+  retrieved: true
+- type: manifest
+  path: source/lambda/cryptography_py3_9_layer/requirements.txt
+  blob_sha: 6ac6b9e95254cebc6e3c765e456534a24edef96a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 20299
+    Shell: 3259
+    Dockerfile: 2501
+- type: Git tree
+  status: captured
+  sha: 727c866b8136fdabb7a121ee7ccfc020b4c0264b
+  truncated: false
+- type: source_file
+  path: assets/glue/scripts/timestream_to_s3.py
+  blob_sha: f5aea63f2ef0c9474d250144593a64c1dfecfb17
+  retrieved: true
+- type: source_file
+  path: scripts/create-stack.sh
+  blob_sha: 500e7a88087d2533d8b0385899228b8501f12185
+  retrieved: true
+- type: source_file
+  path: scripts/delete-stack.sh
+  blob_sha: 8359409abe854b2251480dd0d6d36b07da5be930
+  retrieved: true
+- type: source_file
+  path: scripts/lambda-package.sh
+  blob_sha: 552fcfd8b046268c036d69e71ccc6f232a177da7
+  retrieved: true

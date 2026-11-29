@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T22:36:38+00:00
+- Captured: 2026-11-29T10:54:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 10464
-- Forks at capture: 5826
-- Last updated: 2026-11-21T18:46:47Z
-- Last pushed: 2026-11-19T23:34:13Z
+- Stars at capture: 10463
+- Forks at capture: 5823
+- Last updated: 2026-11-27T07:03:34Z
+- Last pushed: 2026-11-27T16:15:53Z
 - Topics: aws, cpp, documentation, dotnet, examples, go, java, javascript, php, programming, python, ruby
 
 ## Required manual review

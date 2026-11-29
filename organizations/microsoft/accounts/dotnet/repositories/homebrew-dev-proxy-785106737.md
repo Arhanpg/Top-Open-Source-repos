@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:45:09+00:00
+- Captured: 2026-11-29T13:55:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,7 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Ruby | 2,553 |
+| Ruby | 2,552 |
 
 ## Build and dependency manifest paths
 
@@ -68,7 +68,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 8
 - Last updated: 2026-11-03T15:07:31Z
-- Last pushed: 2026-11-03T15:07:26Z
+- Last pushed: 2026-11-27T15:07:42Z
 - Topics: command-line-tool, dev-proxy, developer-tools, development, http, microsoft-365, microsoft-graph, proxy, rest
 
 ## Required manual review

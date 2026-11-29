@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:37:17+00:00'
-evidence_fingerprint: 6239027794d40031b28b8f34b2c860febdd70f609dedfd447bd279d8ffcbe599
+generated_at: '2026-11-29T14:59:32+00:00'
+evidence_fingerprint: a721b8087c4316726d3bfe8d8053f5b019e46fc82899ebd478bee63155b521c1
 repository_metadata:
   company: Amazon
   account: aws-controllers-k8s
@@ -40,7 +40,12 @@ analysis:
     for .
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - Python
+    - Go Template
+    - Smarty
+    - Makefile
     frameworks_and_libraries: []
     dependencies:
     - acktest
@@ -161,7 +166,12 @@ evidence_sources:
   blob_sha: 94e8125ce104efaaa66f6b42cc5fc1138bc5d507
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 62577
+    Python: 62420
+    Go Template: 5765
+    Smarty: 981
+    Makefile: 565
 - type: Git tree
   status: captured
   sha: f239ba1482d8f5d347ae2f6921c042a7b342c6f0

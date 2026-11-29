@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-connect/touchpoint-android/blob/main/README.md)
 - README blob SHA: bb235cf48384d1a71fce03e9b631b5e57778cde4
+- README bytes captured: 41592
+- README truncated at capture limit: False
 - Repository ID: 1412090582
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:30:39+00:00
+- Captured: 2026-11-29T11:23:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> **Status: developer preview.** The public API may change before 1.0; each release's changes are in Native Android SDK for Amazon Connect Customer Touchpoint: chat, outbound voice, and Live Sync, as separately linkable Gradle modules so an app pays only for the modalities it uses. It is the counterpart of the Touchpoint iOS SDK and follows the same design, and it matches Touchpoint for the web's behaviour and options. A chat-only consumer never links the WebRTC media stack, and a Live-Sync-only consumer links neither external SDK. `Scripts/check-build-graph.sh` enforces that on every `make check` by reading each module's resolved release classpath, which
+> The libraries are on For a host: Android To report a potential
 
 ### README headings
 
@@ -50,6 +52,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Developing
 - Security
 - Licence
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installing
+
+> The libraries are on
+
+### Technology and requirements: Requirements
+
+> For a host: Android
+
+### Limitations and security: Security
+
+> To report a potential
 
 ## GitHub language statistics
 
@@ -85,7 +103,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-11-11T22:07:53Z
-- Last pushed: 2026-11-17T18:25:35Z
+- Last pushed: 2026-11-24T18:25:21Z
 - Topics: Not supplied
 
 ## Required manual review

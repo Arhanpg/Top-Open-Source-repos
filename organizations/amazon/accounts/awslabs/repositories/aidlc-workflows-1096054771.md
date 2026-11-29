@@ -6,7 +6,9 @@
 - Repository: [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/aidlc-workflows/blob/main/README.md)
-- README blob SHA: 9121ba30ba0789351911ec07702f9411b144397b
+- README blob SHA: 3448f9be58744d440330736f9c7b59580d369477
+- README bytes captured: 11253
+- README truncated at capture limit: False
 - Repository ID: 1096054771
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:11:44+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:44:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> AI-DLC (AI-Driven Development Life Cycle) turns AI coding assistants into structured, verifiable software-delivery workflows. One harness-neutral core runs natively in Claude Code, Kiro CLI, Kiro IDE, Codex CLI, Cursor, opencode, and GitHub Copilot. The Quick Start below installs the latest stable AI-DLC release. macOS, Linux, or WSL: curl -fsSL https://github.com/awslabs/aidlc-workflows/releases/latest/download/install.sh | sh Windows PowerShell: irm https://github.com/awslabs/aidlc-workflows/releases/latest/download/install.ps1 | iex The installer sets up everything AI-DLC needs: the native `aidlc` command and every harness runtime. You do not need to install Bun or Node.js; a native install runs its hooks and commands through `aidlc` and does not call `bun`. On Windows, it
+> macOS, Linux, or WSL:
 
 ### README headings
 
@@ -42,13 +45,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Troubleshooting
 - References
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: 1. Install AI-DLC
+
+> macOS, Linux, or WSL:
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 43,780,566 |
+| TypeScript | 44,273,980 |
 | PowerShell | 41,686 |
 | Shell | 22,128 |
 | Python | 7,797 |
@@ -74,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 6218
-- Forks at capture: 1109
-- Last updated: 2026-11-23T18:10:43Z
-- Last pushed: 2026-11-23T17:52:45Z
+- Stars at capture: 6304
+- Forks at capture: 1127
+- Last updated: 2026-11-29T09:02:04Z
+- Last pushed: 2026-11-29T03:31:07Z
 - Topics: Not supplied
 
 ## Required manual review

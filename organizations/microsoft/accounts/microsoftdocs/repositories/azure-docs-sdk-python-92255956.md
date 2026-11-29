@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/MicrosoftDocs/azure-docs-sdk-python/blob/main/README.md)
 - README blob SHA: d3f7c6c25b62027ac253de9cc29f82830b165346
+- README bytes captured: 599
+- README truncated at capture limit: False
 - Repository ID: 92255956
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,16 +23,24 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:47:03+00:00
+- Captured: 2026-11-29T12:32:54+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository is for reference documentation only. Conceptual documentation has moved to https://github.com/microsoftdocs/azure-dev-docs - please file issues and make pull requests there. This project has adopted the Microsoft Open Source Code of Conduct. For more information see the Code of Conduct FAQ or contact opencode@microsoft.com with any additional questions or comments.
+> This repository is for reference documentation only. Conceptual documentation has moved to https://github.com/microsoftdocs/azure-dev-docs - please file issues and make pull requests there.
 
 ### README headings
 
 - Azure Python SDK Documentation
 - Microsoft Open Source Code of Conduct
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Azure Python SDK Documentation
+
+> This repository is for reference documentation only. Conceptual documentation has moved to https://github.com/microsoftdocs/azure-dev-docs - please file issues and make pull requests there.
 
 ## GitHub language statistics
 
@@ -56,9 +66,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
 - Stars at capture: 174
-- Forks at capture: 260
+- Forks at capture: 259
 - Last updated: 2026-11-20T16:57:23Z
-- Last pushed: 2026-11-23T12:03:14Z
+- Last pushed: 2026-11-28T14:14:45Z
 - Topics: ms-x-reference
 
 ## Required manual review

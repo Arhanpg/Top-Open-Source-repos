@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-amazonmq/blob/main/README.md)
 - README blob SHA: b3966241e41bca744cdee2a004d1a7b1c1031e62
+- README bytes captured: 40352
+- README truncated at capture limit: False
 - Repository ID: 820335257
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:14:54+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T12:06:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Features | Stability Higher level constructs for ActiveMQ Brokers | !Experimental Higher level constructs for RabbitMQ Bokers | !Experimental - Introduction - Security - ActiveMQ Brokers - ActiveMQ Broker Deployments - ActiveMQ Broker Endpoints - Allowing Connections to ActiveMQ Brokers - Importing Existing ActiveMq Brokers - ActiveMQ Broker Configurations - ActiveMQ Broker User Management - ActiveMQ Broker Simple Authentication - ActiveMQ Broker LDAP Integration - Monitoring ActiveMQ Brokers - ActiveMQ Broker Integration with AWS Lambda - RabbitMQ Brokers - RabbitMQ Broker Deployments - RabbitMQ Broker Endpoints - Importing Existing RabbitMq Brokers - Importing Dual-Stack RabbitMQ Brokers - Allowing Connections to
+> Amazon MQ is a This section includes additional In order to build
 
 ### README headings
 
@@ -58,6 +61,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Using RabbitMQ Management HTTP API
 - External Examples
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Amazon MQ is a
+
+### Getting started and usage: External Examples
+
+> This section includes additional
+
+### Limitations and security: Security
+
+> In order to build
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -84,7 +103,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 3
 - Last updated: 2026-04-14T15:32:52Z
-- Last pushed: 2026-11-20T08:30:33Z
+- Last pushed: 2026-11-25T08:53:55Z
 - Topics: activemq, cdk, rabbitmq
 
 ## Required manual review

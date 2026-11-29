@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:31:45+00:00'
-evidence_fingerprint: 1f6bc9758d8775688d046cf48681180fdbf1bf95309f1469c3be945be67f1b9f
+generated_at: '2026-11-29T14:54:04+00:00'
+evidence_fingerprint: ce825609d7d7608c04696cdab9f518287eebfdf432dc5d10118dbb4f9703306a
 repository_metadata:
   company: Amazon
   account: model-checking
@@ -59,7 +59,13 @@ analysis:
     evidence:
     - README.md#Features
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - JavaScript
+    - Python
+    - Rust
+    - Shell
+    - Makefile
     frameworks_and_libraries: []
     dependencies:
     - '@types/emscripten'
@@ -130,7 +136,13 @@ evidence_sources:
   blob_sha: faf0c68afc3dc4c0393c302e3dd45b0f9d493b09
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 115263
+    JavaScript: 7205
+    Python: 4759
+    Rust: 3051
+    Shell: 2039
+    Makefile: 252
 - type: Git tree
   status: captured
   sha: 8ffd76b6efe98225a5bc8584cd853f0e93606f83

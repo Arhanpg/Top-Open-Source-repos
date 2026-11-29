@@ -7,6 +7,8 @@
 - Default branch: develop
 - README: [Open upstream README](https://github.com/boto/botocore/blob/develop/README.rst)
 - README blob SHA: 595e93676e8931fa74ca86f2258955ad36666f24
+- README bytes captured: 4430
+- README truncated at capture limit: False
 - Repository ID: 6670942
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,15 +22,24 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:37:07+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:54:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> botocore ======== A low-level interface to a growing number of Amazon Web Services. The botocore package is the foundation for the `AWS CLI <https://github.com/aws/aws-cli>`__ as well as `boto3 <https://github.com/boto/boto3>`__. Botocore is maintained and published by `Amazon Web Services`_. Notices On 2026-04-29, support for Python 3.9 ended for Botocore. This follows the Python Software Foundation `end of support <https://peps.python.org/pep-0596/#lifespan>`__ for the runtime which occurred on 2025-10-31. For more information, see this `blog post <https://aws.amazon.com/blogs/developer/python-support-policy-updates-for-aws-sdks-and-tools/>`__. .. _`Amazon Web Services`: https://aws.amazon.com/what-is-aws/ .. |Python| image:: https://img.shields.io/pypi/pyversions/botocore.svg?style=flat :target: https://pypi.python.org/pypi/botocore/ :alt: Python Versions .. |Version| image:: http://img.shields.io/pypi/v/botocore.svg?style=flat :target: https://pypi.python.org/pypi/botocore/ :alt: Package Version .. |License| image:: http://img.shields.io/pypi/l/botocore.svg?style=flat
+> botocore ======== A low-level
 
 ### README headings
 
 - No headings captured
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> botocore ======== A low-level
 
 ## GitHub language statistics
 
@@ -36,7 +47,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,055,193 |
+| Python | 4,055,194 |
 | Gherkin | 22,556 |
 
 ## Build and dependency manifest paths
@@ -57,10 +68,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1650
-- Forks at capture: 1208
-- Last updated: 2026-11-19T18:52:19Z
-- Last pushed: 2026-11-23T16:19:29Z
+- Stars at capture: 1651
+- Forks at capture: 1209
+- Last updated: 2026-11-28T10:26:09Z
+- Last pushed: 2026-11-27T20:19:36Z
 - Topics: Not supplied
 
 ## Required manual review

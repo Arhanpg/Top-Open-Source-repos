@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/aws-cdk-notices/blob/main/README.md)
 - README blob SHA: aa920ba53506259d9604efecfc218bccf9adc9b0
+- README bytes captured: 6296
+- README truncated at capture limit: False
 - Repository ID: 455195449
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:38:56+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:44:27+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A static website for the distribution of [notices][1] that we want to broadcast to AWS CDK users. This information can be used in different ways. For example, it can be consumed by the CDK CLI to display messages to users on every command, or it can be used by a GitHub workflow to update issues. Notices are declared as JSON objects with the following structure: Issue Number: The issue number must come from the `aws-cdk` repo and is reused as an ID for CDK Notices. If you want to reference an issue in the `aws-cdk-cli` repo, transfer the issue over
+> To combine components using
 
 ### README headings
 
@@ -35,6 +38,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Dynamic Values
 - FAQ
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Architecture and design: Combining components (schemaVersion 2)
+
+> To combine components using
 
 ## GitHub language statistics
 
@@ -62,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 11
 - Forks at capture: 5
 - Last updated: 2026-11-11T15:23:17Z
-- Last pushed: 2026-11-23T00:08:33Z
+- Last pushed: 2026-11-29T00:07:52Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-atmosphere-client/blob/main/README.md)
 - README blob SHA: c42c4ab8b5da1d31b3de547c53b59ab938bdc64f
+- README bytes captured: 24
+- README truncated at capture limit: False
 - Repository ID: 901298170
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,15 +22,22 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:15:06+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T12:23:41+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
 > No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
 - CDK Atmosphere Client
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -56,7 +65,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-11-10T08:27:10Z
-- Last pushed: 2026-11-23T18:23:53Z
+- Last pushed: 2026-11-23T22:26:53Z
 - Topics: Not supplied
 
 ## Required manual review

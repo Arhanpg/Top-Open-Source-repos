@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:24:38+00:00
+- Generated: 2026-11-29T14:47:00+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Swift
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Package.swift, Sources/dealer/Dealer.swift
 - Git tree state: captured
-- Evidence fingerprint: d0c4a9962b630bbea6caa1acf1ef755a32cc9c7ab06a40ed416ee0f10641f9d9
+- Evidence fingerprint: 3e4134db3e2687b156349bee5ab7ae84b50df50875a17dbc25fa70eb7251bd41
 
 ## Unverified / unknown
 

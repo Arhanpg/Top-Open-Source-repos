@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/AI-Factory-Operations-Agent/blob/main/README.md)
 - README blob SHA: 7df62de00e1aca39f6030c2e4242295f916b0a89
+- README bytes captured: 6635
+- README truncated at capture limit: False
 - Repository ID: 1266698124
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:01:43+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:27:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Deploy specialized AI agents to investigate cluster issues and streamline governed AI factory operations. AI Factory Operations Agent is an NVIDIA blueprint for deploying an extensible agentic operations framework built with NemoClaw. Specialized agents gather and correlate evidence across cluster systems, generate clear root cause summaries, and recommend next steps through governed, auditable workflows that teams can adapt to their own AI factory environments. Supported workflows include: - Read-only Kubernetes workload and cluster inspection. - Prometheus and VictoriaMetrics queries and Grafana dashboard creation. - Slurm job root-cause analysis from scheduler and log evidence. - Optional cluster-management integrations. - Sandboxed command
+> AI Factory Operations Agent The documentation site can OpenShell isolates general agent OS/architecture: a Kubernetes environment Vulnerability disclosure: SECURITY.md Do
 
 ### README headings
 
@@ -43,15 +46,39 @@ This is repository-owner metadata, not an independently verified technical summa
 - References
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> AI Factory Operations Agent
+
+### Getting started and usage: Getting Started
+
+> The documentation site can
+
+### Architecture and design: Architecture
+
+> OpenShell isolates general agent
+
+### Technology and requirements: Requirements
+
+> OS/architecture: a Kubernetes environment
+
+### Limitations and security: Security
+
+> Vulnerability disclosure: SECURITY.md Do
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 232,622 |
+| TypeScript | 232,789 |
 | JavaScript | 214,990 |
-| Python | 98,241 |
+| Python | 98,608 |
 | Shell | 30,434 |
 | HTML | 16,950 |
 | Go Template | 8,231 |
@@ -76,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 45
-- Forks at capture: 20
-- Last updated: 2026-11-19T06:36:15Z
-- Last pushed: 2026-11-23T18:53:39Z
+- Stars at capture: 49
+- Forks at capture: 21
+- Last updated: 2026-11-28T10:54:04Z
+- Last pushed: 2026-11-24T21:45:05Z
 - Topics: Not supplied
 
 ## Required manual review

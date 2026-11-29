@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/advanced-compute-images/blob/main/README.md)
 - README blob SHA: 02fce8e5a7c562006cecfe49eab661c6b7e35bb9
+- README bytes captured: 4503
+- README truncated at capture limit: False
 - Repository ID: 1263690938
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:44:13+00:00
+- Captured: 2026-11-29T12:22:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains Packer and Ansible scripts for building modular, multi-layered VM images for AI and HPC workloads on Google Cloud. / ├── cloudbuild.yaml ├── packer/ │ ├── builds/ │ │ └── ubuntu-2204-slurm-gpu-dev.pkrvars.hcl │ ├── main.pkr.hcl │ └── variables.pkr.hcl ├── ansible/ │ ├── playbook.yaml │ ├── roles/ │ │ ├── core/ │ │ │ ├── os_configs/ │ │ │ ├── nvidia_stack/ │ │ │ ├── slurm/ │ │ │ └── ... │ │ └── contrib/ │ │ └── ... │ └── ansible.cfg ├── examples/ │ └── build_custom_image.sh └── README.md * **cloudbuild.yaml**: Google Cloud Build configuration file to trigger Packer builds.
+> role lmod depends on
 
 ### README headings
 
@@ -36,14 +38,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Triggering a Build
 - Updating the NVIDIA driver
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Technology and requirements: Core Role Dependencies
+
+> role lmod depends on
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Shell | 73,421 |
-| HCL | 42,029 |
+| Shell | 74,180 |
+| HCL | 42,136 |
 | Jinja | 7,166 |
 
 ## Build and dependency manifest paths
@@ -64,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-11-03T09:58:06Z
-- Last pushed: 2026-11-20T09:13:34Z
+- Last pushed: 2026-11-24T03:37:13Z
 - Topics: Not supplied
 
 ## Required manual review

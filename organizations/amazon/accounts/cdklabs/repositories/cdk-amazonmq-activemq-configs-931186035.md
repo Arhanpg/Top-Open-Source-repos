@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-amazonmq-activemq-configs/blob/main/README.md)
 - README blob SHA: 0c722c925873017c09258d687a0aa074e03dd979
+- README bytes captured: 2272
+- README truncated at capture limit: False
 - Repository ID: 931186035
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:14:57+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T12:10:54+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Generate type-safe Amazon MQ for ActiveMQ broker configurations using CDK-compatible types. This repository provides JSII-compatible packages for generating XML configurations to be used with @cdklabs/cdk-amazonmq. The configuration definitions are specifically tailored for Amazon MQ for ActiveMQ brokers and implement a subset of ActiveMQ broker configurations supported by the service. The configuration schema follows the XML definitions published in the AWS documentation for Amazon MQ. - ✨ Type-safe configuration generation - 🌍 Multi-language support through JSII - 🔄 Automated XSD-to-code generation - 📦 Version-specific configuration packages Before setting up this project locally, ensure you have: - NodeJS (for TypeScript/JavaScript development) -
+> This repository provides JSII-compatible ✨ Type-safe configuration generation This project is a Before setting up this
 
 ### README headings
 
@@ -36,6 +39,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - Repository Structure
 - 1. xsd2jsii (Private Tool)
 - 2. Configuration Packages
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> This repository provides JSII-compatible
+
+### Features and capabilities: Features
+
+> ✨ Type-safe configuration generation
+
+### Getting started and usage: Getting Started
+
+> This project is a
+
+### Technology and requirements: Prerequisites
+
+> Before setting up this
 
 ## GitHub language statistics
 
@@ -69,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-06-18T01:12:23Z
-- Last pushed: 2026-11-23T03:20:24Z
+- Last pushed: 2026-11-29T00:33:23Z
 - Topics: Not supplied
 
 ## Required manual review

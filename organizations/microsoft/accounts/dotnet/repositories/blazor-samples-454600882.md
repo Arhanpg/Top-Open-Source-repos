@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/blazor-samples/blob/main/README.md)
 - README blob SHA: d42440e0f9a41fd82caf8c48d55e7b3bec8afd4a
+- README bytes captured: 7166
+- README truncated at capture limit: False
 - Repository ID: 454600882
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:40:22+00:00
+- Captured: 2026-11-29T12:11:42+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> description: "Samples to accompany the official Microsoft Blazor documentation." page_type: sample languages: - razor - csharp - cshtml name: "Blazor sample applications" products: - aspnet-core - blazor urlFragment: "/" Samples in this repository accompany the official Microsoft Blazor documentation. To obtain a local copy of the sample apps in this repository, use ***either*** of the following approaches: * Fork this repository and clone it to your local system. * Select the **Code** button. Select **Download ZIP** to save the repository locally. Extract the saved Zip archive (`.zip`) to access the sample apps. To obtain a single sample app and only
+> description: "Samples to accompany **WARNING**: Always follow an
 
 ### README headings
 
@@ -34,14 +36,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - Snippet sample apps for article code examples
 - Community help and support
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> description: "Samples to accompany
+
+### Getting started and usage: Snippet sample apps for article code examples
+
+> **WARNING**: Always follow an
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| HTML | 2,353,427 |
-| C# | 1,019,378 |
+| HTML | 2,361,687 |
+| C# | 1,023,989 |
 | CSS | 593,735 |
 | JavaScript | 102,913 |
 | Batchfile | 1,390 |
@@ -67,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 1121
+- Stars at capture: 1124
 - Forks at capture: 864
-- Last updated: 2026-11-23T01:21:12Z
-- Last pushed: 2026-11-12T17:48:15Z
+- Last updated: 2026-11-28T21:59:36Z
+- Last pushed: 2026-11-26T17:45:15Z
 - Topics: Not supplied
 
 ## Required manual review

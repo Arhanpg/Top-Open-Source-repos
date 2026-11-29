@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-cloudformation/blob/main/README.md)
 - README blob SHA: 72e0a72617dea1715f7dfd878f5ff3313c8721a3
+- README bytes captured: 40988
+- README truncated at capture limit: False
 - Repository ID: 416721356
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:31:14+00:00
+- Captured: 2026-11-29T12:39:42+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This project includes an AWS CDK construct library for every public extension in the [AWS CloudFormation Registry]. Every public extension (module/resource) in the AWS CloudFormation Registry is available in a separate code library in all AWS CDK supported languages. Each library includes generated constructs and data types based on the extension's schema. For example, to use the `TF::Random::String` type in TypeScript: Install the module: npm install @cdk-cloudformation/tf-random-string Import the construct to your code and add it to your app like any other construct: import { CfnString } from '@cdk-cloudformation/tf-random-string'; new CfnString(this, 'MyString', { length: 100, lower: true, upper: true, });
+> Every public extension (module/resource)
 
 ### README headings
 
@@ -35,6 +37,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Release Status
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> Every public extension (module/resource)
 
 ## GitHub language statistics
 
@@ -68,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 66
 - Forks at capture: 5
 - Last updated: 2026-11-10T10:39:44Z
-- Last pushed: 2026-11-23T00:53:05Z
+- Last pushed: 2026-11-23T23:26:56Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-ecr-deployment/blob/main/README.md)
 - README blob SHA: 76c2902348c83ec683ca55db00e7a95a57f89b0b
+- README bytes captured: 5648
+- README truncated at capture limit: False
 - Repository ID: 357544887
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:45:43+00:00
+- Captured: 2026-11-29T13:13:42+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> CDK construct to synchronize single docker image between docker registries. - Copy image or multi-architecture image index from ECR/external registry to (another) ECR/external registry - Copy an archive tarball image from s3 to ECR/external registry import { DockerImageAsset } from 'aws-cdk-lib/aws-ecr-assets'; const image = new DockerImageAsset(this, 'CDKDockerImage', { directory: path.join(__dirname, 'docker'), }); // Copy from cdk docker image asset to another ECR. new ecrdeploy.ECRDeployment(this, 'DeployDockerImage1', { src: new ecrdeploy.DockerImageName(image.imageUri), dest: new ecrdeploy.DockerImageName(`${cdk.Aws.ACCOUNT_ID}.dkr.ecr.us-west-2.amazonaws.com/my-nginx:latest`), }); // Copy from docker registry to ECR. new ecrdeploy.ECRDeployment(this, 'DeployDockerImage2', { src: new ecrdeploy.DockerImageName('nginx:latest'), dest: new ecrdeploy.DockerImageName(`${cdk.Aws.ACCOUNT_ID}.dkr.ecr.us-west-2.amazonaws.com/my-nginx2:latest`), }); // Copy from private docker registry to ECR. //
+> Copy image or multi-architecture import { DockerImageAsset }
 
 ### README headings
 
@@ -36,14 +38,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - [API](./API.md)
 - Tech Details & Contributions
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Features
+
+> Copy image or multi-architecture
+
+### Getting started and usage: Usage
+
+> import { DockerImageAsset }
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Go | 84,653 |
-| TypeScript | 25,630 |
+| Go | 84,964 |
+| TypeScript | 29,880 |
 | Makefile | 1,046 |
 | Shell | 1,041 |
 | Dockerfile | 416 |
@@ -68,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 189
-- Forks at capture: 38
+- Forks at capture: 39
 - Last updated: 2026-11-11T11:50:01Z
-- Last pushed: 2026-11-23T00:37:49Z
+- Last pushed: 2026-11-26T09:08:02Z
 - Topics: aws, cdk, deployment, docker, ecr, transport
 
 ## Required manual review

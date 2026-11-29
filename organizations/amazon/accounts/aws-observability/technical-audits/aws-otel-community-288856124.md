@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:37:33+00:00
+- Generated: 2026-11-29T14:59:48+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Java, Go, Python, JavaScript, C#, Ruby, Mustache, Dockerfile, Shell, Makefile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Gradle build file, Docker build configuration
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: centralized-sampling-tests/build.gradle, centralized-sampling-tests/integration-tests/build.gradle, centralized-sampling-tests/integration-tests/Dockerfile, charts/adot-eks-on-ec2-to-cw/Makefile, sample-apps/dotnet-sample-app/Dockerfile, sample-apps/go-sample-app/Dockerfile
 - Sampled source files: centralized-sampling-tests/sample-apps/spring-boot/src/main/java/com/amazon/sampleapp/Application.java, sample-apps/go-sample-app/main.go, sample-apps/javascript-sample-app/index.js, sample-apps/javascript-sample-app/server.js
 - Git tree state: captured
-- Evidence fingerprint: db5b23acbcd5cab519935f80de3a3faeed7758b96986da4971e73727276f6842
+- Evidence fingerprint: 6bde9424a803118d060470eaeeff387acdf37266f2e77f88155a1d8d1162b58f
 
 ## Unverified / unknown
 

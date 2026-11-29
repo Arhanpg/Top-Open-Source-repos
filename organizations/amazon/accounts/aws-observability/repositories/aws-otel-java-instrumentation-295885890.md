@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-observability/aws-otel-java-instrumentation/blob/main/README.md)
 - README blob SHA: 78178a5ff9c30c68cfda62fa0cdc7e20fceec545
+- README bytes captured: 4594
+- README truncated at capture limit: False
 - Repository ID: 295885890
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:07:37+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:24:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This project is a redistribution of the OpenTelemetry Agent for Java, preconfigured for use with AWS services. Please check out that project too to get a better understanding of the underlying internals. You won't see much code in this repository since we only apply some small configuration changes, and our OpenTelemetry friends takes care of the rest. We provided a Java agent JAR that can be attached to any Java 8+ application and dynamically injects bytecode to capture telemetry from a number of popular libraries and frameworks. The telemetry data can be exported in a variety of formats. In addition,
+> This project is a Check out the getting The OpenTelemetry Java SDK If you discover a
 
 ### README headings
 
@@ -38,6 +41,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - Support
 - Security issue notifications
 - Checksum Verification
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> This project is a
+
+### Getting started and usage: Getting Started
+
+> Check out the getting
+
+### Architecture and design: How it works
+
+> The OpenTelemetry Java SDK
+
+### Limitations and security: Security issue notifications
+
+> If you discover a
 
 ## GitHub language statistics
 
@@ -76,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 104
 - Forks at capture: 78
 - Last updated: 2026-11-10T22:43:14Z
-- Last pushed: 2026-11-23T18:36:04Z
+- Last pushed: 2026-11-25T20:39:25Z
 - Topics: observability, opensource, opentelemetry, opentelemetry-api
 
 ## Required manual review

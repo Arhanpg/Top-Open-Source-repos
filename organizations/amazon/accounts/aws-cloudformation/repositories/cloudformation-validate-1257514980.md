@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:43:10+00:00
+- Captured: 2026-11-29T11:23:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,9 +80,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 5,098,318 |
+| Rust | 5,132,488 |
 | Python | 503,636 |
-| Open Policy Agent | 290,018 |
+| Open Policy Agent | 292,013 |
 | Go | 213,818 |
 | TypeScript | 152,289 |
 | Kotlin | 149,391 |
@@ -111,9 +111,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 12
-- Forks at capture: 7
+- Forks at capture: 8
 - Last updated: 2026-11-18T22:39:09Z
-- Last pushed: 2026-11-21T22:34:54Z
+- Last pushed: 2026-11-28T23:06:24Z
 - Topics: amazon, aws, aws-cloudformation, cloudformation, iac, infrastructure-as-code, lint, template, validate
 
 ## Required manual review

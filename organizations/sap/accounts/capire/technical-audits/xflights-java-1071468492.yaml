@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:41:42+00:00'
-evidence_fingerprint: d0cb8037a66a0d3f5a5f31ee7b167865cbaab3c8171ea53be9802864e3cc9ed9
+generated_at: '2026-11-29T15:03:56+00:00'
+evidence_fingerprint: 18293b023717c41688e272c0470821ca275f72b06f285fbbf35b4dccedff16c7
 repository_metadata:
   company: SAP
   account: capire
@@ -38,7 +38,10 @@ analysis:
   why_used: Master data service for flights, airlines, airports built with CAP Java
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - CAP CDS
+    - JavaScript
+    - Java
     frameworks_and_libraries: []
     dependencies:
     - '@cap-js/sqlite'
@@ -113,7 +116,10 @@ evidence_sources:
   blob_sha: e0b2fbaff8852824de3ca8f9a999f344f1b02842
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    CAP CDS: 4453
+    JavaScript: 3063
+    Java: 303
 - type: Git tree
   status: captured
   sha: f70b8f88d0e356de03a6b6bb86ad78f69ddece71

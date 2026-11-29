@@ -6,8 +6,8 @@
 - Repository: [siemens/tia-portal-ai-extensions](https://github.com/siemens/tia-portal-ai-extensions)
 - Default branch: main
 - README: [Open upstream README](https://github.com/siemens/tia-portal-ai-extensions/blob/main/README.md)
-- README blob SHA: 66cbe98de464dfc2f9d7f2b38cdd7e4dc13d0ff1
-- README bytes captured: 4689
+- README blob SHA: cfb2101279af5c0a5acb7a4f8e8a45d5b876fb10
+- README bytes captured: 5007
 - README truncated at capture limit: False
 - Repository ID: 1387198785
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T02:38:33+00:00
+- Captured: 2026-11-29T13:28:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 26
+- Stars at capture: 28
 - Forks at capture: 5
-- Last updated: 2026-11-17T20:48:34Z
-- Last pushed: 2026-11-11T05:54:09Z
+- Last updated: 2026-11-27T06:51:43Z
+- Last pushed: 2026-11-27T12:12:05Z
 - Topics: ai-plugins, ai-skills, motioncontrol-apc-applications, openness, openness-api, tia-portal, tiaopenness
 
 ## Required manual review

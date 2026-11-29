@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/apireviews/blob/main/README.md)
 - README blob SHA: 5d22b501373bcd4e75a398c63117b7353f1803d7
+- README bytes captured: 400
+- README truncated at capture limit: False
 - Repository ID: 28941958
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,16 +23,24 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:33:59+00:00
+- Captured: 2026-11-29T11:18:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains the notes and API differences that we reviewed. This repo is maintained by the API review team and serves as a way to contribute the notes after the reviews took place. The way you contribute to this is by proposing APIs to be added. To do this, you simply follow the contribution process as
+> This repository contains the notes and API differences that we reviewed.
 
 ### README headings
 
 - API Review Notes
 - Contribution
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: API Review Notes
+
+> This repository contains the notes and API differences that we reviewed.
 
 ## GitHub language statistics
 
@@ -58,7 +68,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 212
 - Forks at capture: 46
 - Last updated: 2026-11-04T17:48:05Z
-- Last pushed: 2026-11-17T22:59:41Z
+- Last pushed: 2026-11-24T18:37:36Z
 - Topics: Not supplied
 
 ## Required manual review

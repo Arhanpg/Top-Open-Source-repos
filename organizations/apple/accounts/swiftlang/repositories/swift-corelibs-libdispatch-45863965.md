@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/swiftlang/swift-corelibs-libdispatch/blob/main/README.md)
 - README blob SHA: ef9ec78d672c9821aae219b680ca35a710d4e9c5
+- README bytes captured: 1543
+- README truncated at capture limit: False
 - Repository ID: 45863965
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:41:05+00:00
+- Captured: 2026-11-29T11:56:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Grand Central Dispatch (GCD or libdispatch) provides comprehensive support for concurrent code execution on multicore hardware. libdispatch is currently available on all Darwin platforms. This project aims to make a modern version of libdispatch available on all other Swift platforms. To do this, we will implement as much of the portable subset of the API as possible, using the existing open source C implementation. libdispatch on Darwin is a combination of logic in the `xnu` kernel alongside the user-space Library. The kernel has the most information available to balance workload across the entire system. As a first step, however, we
+> For detailed instructions on
 
 ### README headings
 
@@ -33,6 +35,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Project Status
 - Build and Install
 - Testing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Build and Install
+
+> For detailed instructions on
 
 ## GitHub language statistics
 
@@ -69,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2608
-- Forks at capture: 507
-- Last updated: 2026-11-20T16:54:39Z
-- Last pushed: 2026-11-21T09:56:53Z
+- Stars at capture: 2609
+- Forks at capture: 508
+- Last updated: 2026-11-26T08:48:53Z
+- Last pushed: 2026-11-27T14:01:23Z
 - Topics: Not supplied
 
 ## Required manual review

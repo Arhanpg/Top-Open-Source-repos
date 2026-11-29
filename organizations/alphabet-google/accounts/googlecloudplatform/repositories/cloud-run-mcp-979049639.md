@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T19:47:45+00:00
+- Captured: 2026-11-29T14:08:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 422,093 |
+| JavaScript | 455,700 |
 | Dockerfile | 1,812 |
 | Go | 1,204 |
 | Java | 557 |
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 640
+- Stars at capture: 641
 - Forks at capture: 126
-- Last updated: 2026-11-19T13:37:17Z
-- Last pushed: 2026-11-23T12:31:03Z
+- Last updated: 2026-11-27T16:21:51Z
+- Last pushed: 2026-11-27T17:26:22Z
 - Topics: google-cloud, google-cloud-run, mcp, mcp-server
 
 ## Required manual review

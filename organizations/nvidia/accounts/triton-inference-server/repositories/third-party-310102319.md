@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/triton-inference-server/third_party/blob/main/README.md)
 - README blob SHA: e338b1f5127b55801c1a286510d9756ad950d05b
+- README bytes captured: 116
+- README truncated at capture limit: False
 - Repository ID: 310102319
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,15 +23,23 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:39:53+00:00
+- Captured: 2026-11-29T12:08:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
 > This repo contains software that Triton must patch or otherwise modify before using.
 
 ### README headings
 
 - Triton Third-Party Packages
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Triton Third-Party Packages
+
+> This repo contains software that Triton must patch or otherwise modify before using.
 
 ## GitHub language statistics
 
@@ -66,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 68
 - Last updated: 2026-10-14T21:50:45Z
-- Last pushed: 2026-11-02T23:27:44Z
+- Last pushed: 2026-11-25T23:25:20Z
 - Topics: Not supplied
 
 ## Required manual review

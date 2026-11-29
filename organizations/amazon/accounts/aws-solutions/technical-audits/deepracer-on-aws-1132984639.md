@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:22:55+00:00
+- Generated: 2026-11-29T14:45:17+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, Python, Smithy, Shell, JavaScript, CSS, Dockerfile, HTML
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-amplify/ui-react, @aws-crypto/sha256-browser, @aws-lambda-powertools/logger, @aws-lambda-powertools/metrics, @aws-lambda-powertools/tracer, @aws-sdk/client-appconfig, @aws-sdk/client-appconfigdata, @aws-sdk/client-cloudwatch-logs, @aws-sdk/client-dynamodb, @aws-sdk/client-kinesis-video, @aws-sdk/client-kinesis-video-archived-media, @aws-sdk/client-kinesis-video-media, @aws-sdk/client-lambda, @aws-sdk/client-s3, @aws-sdk/client-sagemaker, @aws-sdk/client-service-quotas, @aws-sdk/client-sfn, @aws-sdk/client-sqs, @aws-sdk/client-ssm, @aws-sdk/client-sts, @aws-sdk/lib-dynamodb, @aws-sdk/lib-storage, @aws-sdk/signature-v4, @aws-sdk/util-dynamodb, @aws-smithy/server-apigateway, @aws-smithy/server-common, @aws-solutions-constructs/aws-cloudfront-s3, @aws-solutions-constructs/aws-wafwebacl-apigateway, @cloudscape-design/board-components, @cloudscape-design/code-view, @cloudscape-design/collection-hooks, @cloudscape-design/components, @cloudscape-design/design-tokens, @cloudscape-design/global-styles, @deepracer-indy/config, @deepracer-indy/database, @deepracer-indy/typescript-client, @deepracer-indy/typescript-server-client, @deepracer-indy/utils, @hookform/devtools, @hookform/resolvers, @nx/eslint, @nx/eslint-plugin, @nx/js, @nx/react, @nx/storybook, @nx/vite, @nx/vitest, @nx/web, @nx/workspace, @react-three/drei, @react-three/fiber, @reduxjs/toolkit, @smithy/middleware-retry, @smithy/protocol-http, @smithy/types, @storybook/addon-actions, @storybook/addon-console, @storybook/addon-essentials, @storybook/addon-interactions, @storybook/addon-links, @storybook/core-server, @storybook/react, @storybook/react-vite, @storybook/test, @storybook/test-runner, @stylistic/eslint-plugin, @swc-node/register, @swc/core, @swc/helpers, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/aws-lambda, @types/humanize-duration, @types/js-yaml, @types/node, @types/react, @types/react-dom, @types/three, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vitejs/plugin-react-swc, @vitest/coverage-v8, @vitest/ui, ace-builds, avataaars, aws-amplify, aws-cdk, aws-cdk-lib, aws-iot-device-sdk-v2, aws-sdk-client-mock, aws-sdk-client-mock-vitest, constructs, electrodb, esbuild, eslint, eslint-config-prettier, eslint-import-resolver-typescript, eslint-plugin-import, eslint-plugin-jsx-a11y, eslint-plugin-prettier, eslint-plugin-react, eslint-plugin-react-hooks, eslint-plugin-react-refresh, eslint-plugin-storybook, eslint-plugin-testing-library, eslint-plugin-vitest, fractional-indexing, hls.js, humanize-duration, i18n-iso-countries, i18next, i18next-intervalplural-postprocessor, jiti, js-yaml, jsdom, msw, msw-storybook-addon, nanoid
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: source/package.json, deployment/cdk-solution-helper/package.json, source/apps/infra/package.json, source/apps/website/package.json, source/libs/config/package.json, source/libs/database/package.json
 - Sampled source files: source/apps/infra/lib/constructs/ecr-image-downloader/index.ts, source/apps/website/src/components/AppLayout/components/Breadcrumbs/index.ts, source/apps/website/src/components/AppLayout/components/SideNavigation/index.ts, source/apps/website/src/components/AppLayout/components/TopNavigation/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 0401c96c66a0c2eb0547073b86c941b2b74c7587b869577cbae0d4682f009125
+- Evidence fingerprint: da299fcf0b731f20b09ba0e76638a0a7edb47c2ccedf8561c9bd3fa3f4c99226
 
 ## Unverified / unknown
 

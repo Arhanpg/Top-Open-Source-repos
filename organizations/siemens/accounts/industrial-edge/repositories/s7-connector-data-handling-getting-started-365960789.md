@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T08:17:15+00:00
+- Captured: 2026-11-29T11:13:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 4
 - Last updated: 2025-11-28T08:08:05Z
-- Last pushed: 2026-10-27T10:00:14Z
+- Last pushed: 2026-11-25T08:41:37Z
 - Topics: ie-databus, ie-flow-creator, industrial-edge, s7-connector
 
 ## Required manual review

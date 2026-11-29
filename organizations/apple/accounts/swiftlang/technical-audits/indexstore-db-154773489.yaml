@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:39:34+00:00'
-evidence_fingerprint: d6d873748d951695ee99c22465bcfdf773deee54814618d9bc75e22959c144fb
+generated_at: '2026-11-29T15:01:48+00:00'
+evidence_fingerprint: f58ea88b706da1f3eb699085380b4dac7d68c0e6d18cb2ad0890395cd5711d07
 repository_metadata:
   company: Apple
   account: swiftlang
@@ -45,7 +45,14 @@ analysis:
   why_used: Index database library for use with sourcekit-lsp
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C++
+    - Swift
+    - C
+    - Python
+    - CMake
+    - Objective-C++
+    - Objective-C
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -93,7 +100,14 @@ evidence_sources:
   blob_sha: 631ccec8ff359a6aae9eef684f324ffaf1efae2c
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C++: 3154642
+    Swift: 333289
+    C: 79272
+    Python: 10030
+    CMake: 7383
+    Objective-C++: 1196
+    Objective-C: 548
 - type: Git tree
   status: captured
   sha: 1ef5b926d335259d40dfe07178792d248f0aeca0

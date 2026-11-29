@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-cloud-infrastructure/metal-onboarding-operator/blob/main/README.md)
 - README blob SHA: 1f5b075f17c643cb14d209a9d6962827ed35ba94
+- README bytes captured: 3849
+- README truncated at capture limit: False
 - Repository ID: 1394675856
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:38:02+00:00
+- Captured: 2026-11-29T11:28:29+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> // TODO(user): Add simple overview of use/purpose // TODO(user): An in-depth paragraph about your project and overview of use - go version v1.24.6+ - docker version 17.03+. - kubectl version v1.11.3+. - Access to a Kubernetes v1.11.3+ cluster. **Build and push your image to the location specified by `IMG`:** make docker-build docker-push IMG=<some-registry>/metal-onboarding-operator:tag **NOTE:** This image ought to be published in the personal registry you specified. And it is required to have access to pull the image from the working environment. Make sure you have the proper permission to the registry if the above commands don’t work. **Install the CRDs
+> // TODO(user): An in-depth **Delete the instances (CRs) go version v1.24.6+ docker
 
 ### README headings
 
@@ -40,6 +42,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - By providing a Helm Chart
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Description
+
+> // TODO(user): An in-depth
+
+### Getting started and usage: To Uninstall
+
+> **Delete the instances (CRs)
+
+### Technology and requirements: Prerequisites
+
+> go version v1.24.6+ docker
 
 ## GitHub language statistics
 
@@ -76,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-11-11T12:47:23Z
-- Last pushed: 2026-11-23T12:22:25Z
+- Last pushed: 2026-11-27T15:28:21Z
 - Topics: Not supplied
 
 ## Required manual review

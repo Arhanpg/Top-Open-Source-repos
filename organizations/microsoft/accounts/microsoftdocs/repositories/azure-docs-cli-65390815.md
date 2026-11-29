@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/MicrosoftDocs/azure-docs-cli/blob/main/README.md)
 - README blob SHA: 53b866bbbfef971f0a9bad9651cea1b66e501260
+- README bytes captured: 1145
+- README truncated at capture limit: False
 - Repository ID: 65390815
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:46:47+00:00
+- Captured: 2026-11-29T12:07:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository hosts the documentation source for the Azure CLI, published on learn.microsoft.com. We welcome public contributions to the Azure CLI documentation! There are two types of documentation hosted in this repository, with different workflows: * To submit a change for _conceptual_ documentation (content in the `docs-ref-conceptual` directory) make a pull request against this repository. * To submit a change for _reference_ documentation (all other documentation), please make a pull request against the command-line `-h` help. This project has adopted the Microsoft Open Source Code of Conduct. For more information see the Code of Conduct FAQ or contact opencode@microsoft.com with
+> This repository hosts the documentation source for the Azure CLI, published on learn.microsoft.com.
 
 ### README headings
 
 - Azure CLI documentation
 - Public contributions
 - Microsoft Open Source Code of Conduct
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Azure CLI documentation
+
+> This repository hosts the documentation source for the Azure CLI, published on learn.microsoft.com.
 
 ## GitHub language statistics
 
@@ -57,9 +67,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
 - Stars at capture: 247
-- Forks at capture: 541
+- Forks at capture: 540
 - Last updated: 2026-11-12T13:33:32Z
-- Last pushed: 2026-11-23T12:53:12Z
+- Last pushed: 2026-11-27T00:48:51Z
 - Topics: Not supplied
 
 ## Required manual review

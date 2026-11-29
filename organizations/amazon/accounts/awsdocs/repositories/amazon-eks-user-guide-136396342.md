@@ -7,6 +7,8 @@
 - Default branch: mainline
 - README: [Open upstream README](https://github.com/awsdocs/amazon-eks-user-guide/blob/mainline/README.md)
 - README blob SHA: 965fa47a7029074e031f5329bc6b6d1f6d41d534
+- README bytes captured: 1582
+- README truncated at capture limit: False
 - Repository ID: 136396342
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:27:37+00:00
+- Captured: 2026-11-29T10:43:40+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Welcome to the Amazon EKS User Guide repository. This repository contains the open source version of the Amazon EKS User Guide. You can now edit the EKS User Guide source directly. The AsciiDoc markup language meets the needs of the AWS Platform, while also being easy to learn. Use the "Edit this page on GitHub" links in the right sidebar of the EKS User Guide to submit changes. - **AsciiDoc-Powered Documentation**: The docs now use AsciiDoc, an intuitive yet powerful authoring language similar to Markdown that offers: - Advanced formatting capabilities - Robust cross-referencing - Enhanced security controls - Enterprise-grade
+> The documentation is made
 
 ### README headings
 
@@ -33,6 +35,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - New Contribution Experience
 - Stay Tuned
 - License Summary
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: License Summary
+
+> The documentation is made
 
 ## GitHub language statistics
 
@@ -62,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 453
 - Forks at capture: 791
 - Last updated: 2026-11-19T20:58:42Z
-- Last pushed: 2026-09-16T00:06:43Z
+- Last pushed: 2026-11-26T17:47:46Z
 - Topics: Not supplied
 
 ## Required manual review

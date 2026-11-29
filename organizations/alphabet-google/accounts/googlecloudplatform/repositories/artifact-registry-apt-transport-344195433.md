@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:02:17+00:00
+- Captured: 2026-11-29T13:09:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,7 +47,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 41,986 |
+| Go | 45,514 |
 | Makefile | 809 |
 
 ## Build and dependency manifest paths
@@ -68,7 +68,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 23
 - Last updated: 2026-10-23T01:38:17Z
-- Last pushed: 2026-11-19T23:38:24Z
+- Last pushed: 2026-11-25T18:20:15Z
 - Topics: Not supplied
 
 ## Required manual review

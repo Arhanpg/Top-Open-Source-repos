@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/accelerated-compute-tutorials/blob/main/README.md)
 - README blob SHA: db9b4a7e3dd6bf13683e44b9230a0565f216ce48
+- README bytes captured: 12157
+- README truncated at capture limit: False
 - Repository ID: 1316639322
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:31:23+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T10:43:52+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> **🌐 Live Site**: https://awslabs.github.io/accelerated-compute-tutorials/ This site is owned by the **AWS AI Infra GTM Team** (Manager: **Cheryl Abundo**). The `main` branch is protected. All changes must go through **PR → review → approval → merge**. **Workflow:** branch off `main` → commit → push → open PR → Suji or Wayne reviews → merge. The site carries the **full page set in both languages**. Korean is currently the default locale; English is planned to take over (see Roadmap). docs/ ├── ko/ ← Korean (default locale — no /ko/ in URL) ├── en/ ← English (/en/ in URL) ├── images/ ← Images
+> git clone https://github.com/awslabs/accelerated-compute-tutorials.git cd Versions below are the
 
 ### README headings
 
@@ -55,6 +58,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Tech Stack
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Quick Start (Local Development)
+
+> git clone https://github.com/awslabs/accelerated-compute-tutorials.git cd
+
+### Technology and requirements: Tech Stack
+
+> Versions below are the
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -83,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 7
+- Stars at capture: 8
 - Forks at capture: 1
-- Last updated: 2026-11-05T07:15:08Z
-- Last pushed: 2026-11-05T07:15:02Z
+- Last updated: 2026-11-24T04:53:36Z
+- Last pushed: 2026-11-25T08:03:21Z
 - Topics: Not supplied
 
 ## Required manual review

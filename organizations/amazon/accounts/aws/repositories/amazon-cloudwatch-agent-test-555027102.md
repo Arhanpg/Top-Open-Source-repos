@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-cloudwatch-agent-test/blob/main/README.md)
 - README blob SHA: dbd3692463bb66bae18fc0390d37f7aaf6cd51d9
+- README bytes captured: 431
+- README truncated at capture limit: False
 - Repository ID: 555027102
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:02:04+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:48:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains related testing code for the Amazon CloudWatch Agent. See CONTRIBUTING for more information. This library is licensed under the MIT-0 License. See the LICENSE file. 1. Learning Testing Workflow
+> See CONTRIBUTING for more
 
 ### README headings
 
@@ -32,6 +35,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - License
 - Dev Manuals
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -72,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 23
 - Forks at capture: 53
 - Last updated: 2026-11-12T14:46:36Z
-- Last pushed: 2026-11-23T13:56:53Z
+- Last pushed: 2026-11-27T17:37:53Z
 - Topics: Not supplied
 
 ## Required manual review

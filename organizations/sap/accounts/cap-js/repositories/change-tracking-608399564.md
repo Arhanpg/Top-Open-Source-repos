@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-js/change-tracking/blob/main/README.md)
 - README blob SHA: 0a0dd7b2b5ad10c95a7abdbe239c9ea7efaaccc9
+- README bytes captured: 29958
+- README truncated at capture limit: False
 - Repository ID: 608399564
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:48:17+00:00
+- Captured: 2026-11-29T11:40:42+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A CDS plugin for automatic capturing, storing, and viewing of change records for modelled entities. This plugin is implemented as a **CDS plugin** — a Node.js package that hooks into CDS's build pipeline. During the build, it generates **native database triggers** (SQL DDL) directly from the CDS model. Because the triggers run at the database level, they are completely independent of the application runtime: neither CAP Node.js nor CAP Java needs to do anything special at request time to capture changes. The annotations (`@changelog`) are interpreted once at build time by the plugin, and the resulting triggers are then deployed
+> This section describes modelling
 
 ### README headings
 
@@ -60,6 +62,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Disable Children Change Linking
 - Examples
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Examples
+
+> This section describes modelling
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -92,9 +102,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 43
-- Forks at capture: 16
+- Forks at capture: 15
 - Last updated: 2026-11-12T13:48:43Z
-- Last pushed: 2026-11-19T13:34:35Z
+- Last pushed: 2026-11-26T13:34:19Z
 - Topics: btp, cap, cds, change-tracking, nodejs, plugin, sap-btp, sap-cap
 
 ## Required manual review

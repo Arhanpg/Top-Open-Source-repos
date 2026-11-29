@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/bottlerocket-os/bottlerocket-project-website/blob/main/README.md)
 - README blob SHA: 67571434d4f9da514ef2142b614cfd15f1753f74
+- README bytes captured: 1839
+- README truncated at capture limit: False
 - Repository ID: 525824226
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:36:08+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:07:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository is the source to the Bottlerocket project website. It contains the content (as Markdown files), templates (HTML), stylesheets (CSS), and Hugo configurations (mostly TOML, some YAML). The Bottlerocket website is open to contribution and collaboration. See CONTRIBUTING for specific instructions. This site uses Hugo for rendering. You may run `hugo` locally to validate your changes render properly. If `hugo` is installed, you may view the rendered site by running: hugo server -D hugo server If you use `make`, have `docker`, and do not have `hugo` installed, you may also use the following `make` target as a convenience: make
+> Site templates, source code, Hugo is available for See CONTRIBUTING for more
 
 ### README headings
 
@@ -37,6 +40,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Hugo Installation
 - Security
 - License Summary
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: License Summary
+
+> Site templates, source code,
+
+### Getting started and usage: Hugo Installation
+
+> Hugo is available for
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -69,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 13
 - Forks at capture: 23
 - Last updated: 2026-11-02T23:39:17Z
-- Last pushed: 2026-11-16T16:06:20Z
+- Last pushed: 2026-11-25T23:17:26Z
 - Topics: Not supplied
 
 ## Required manual review

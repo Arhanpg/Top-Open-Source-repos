@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/swiftlang/github-workflows/blob/main/README.md)
 - README blob SHA: e95af22ac8fe4386ac1aa07307336eac0e34115e
+- README bytes captured: 7434
+- README truncated at capture limit: False
 - Repository ID: 828025099
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:35:13+00:00
+- Captured: 2026-11-29T10:56:40+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository will contain reusable workflows to minimize redundant workflows across the organization. This effort will also facilitate the standardization of testing processes while empowering repository code owners to customize their testing plans as needed. The repository will contain workflows to support different types of repositories, such as Swift Package and Swift Compiler. For more details on reusable workflows, please refer to the [Reusing workflows](https://docs.github.com/en/actions/using-workflows/reusing-workflows) section in the GitHub Docs. There are different kinds of workflows that this repository offers: The soundness workflows provides a multitude of checks to ensure a repository is following the best practices. By default each
+> This repository will contain reusable workflows to minimize redundant workflows across the organization. This effort will also facilitate the standardization of testing processes while empowering
 
 ### README headings
 
@@ -38,13 +40,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Evolution Proposal Validation
 - Running workflows locally
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: GitHub Actions Workflows
+
+> This repository will contain reusable workflows to minimize redundant workflows across the organization. This effort will also facilitate the standardization of testing processes while empowering
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Shell | 64,110 |
+| Shell | 66,246 |
 | PowerShell | 11,167 |
 | Swift | 6,588 |
 | C | 542 |
@@ -68,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 115
-- Forks at capture: 61
+- Forks at capture: 62
 - Last updated: 2026-11-18T00:20:12Z
-- Last pushed: 2026-11-23T17:51:26Z
+- Last pushed: 2026-11-27T14:57:55Z
 - Topics: Not supplied
 
 ## Required manual review

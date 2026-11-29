@@ -7,6 +7,8 @@
 - Default branch: dev
 - README: [Open upstream README](https://github.com/SAP/architecture-center/blob/dev/README.md)
 - README blob SHA: c975093b4a52d33c536502e595ed3de56b1b1a3e
+- README bytes captured: 5390
+- README truncated at capture limit: False
 - Repository ID: 899225408
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:35:35+00:00
+- Captured: 2026-11-29T12:13:05+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Reference architectures are templates in their simplest form. They generalize specific implementations of software with a common set of components, vocabulary, or configuration. In the SAP context, this means showing how applications, data, and AI operate at the product and service level, and how you can take advantage of repeatable best practices to optimize your SAP cloud and on-premises investments. A reference architecture outlines the interactions between various services, showcasing how they work together seamlessly. It also demonstrates how these services integrate with business applications from SAP, partners, and third-party providers. This holistic view helps organizations understand the components needed
+> npm install Reference architectures are templates **Node.js** >= 22.0 **npm** npm run security:audit #
 
 ### README headings
 
@@ -44,17 +46,37 @@ This is repository-owner metadata, not an independently verified technical summa
 - Code of Conduct
 - Licensing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: 2. Install Dependencies
+
+> npm install
+
+### Architecture and design: [SAP Architecture Center](https://architecture.learning.sap.com)
+
+> Reference architectures are templates
+
+### Technology and requirements: Prerequisites
+
+> **Node.js** >= 22.0 **npm**
+
+### Limitations and security: 6. Security Audit
+
+> npm run security:audit #
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 860,711 |
-| CSS | 262,480 |
-| JavaScript | 176,176 |
+| TypeScript | 857,513 |
+| JavaScript | 308,694 |
+| CSS | 260,317 |
 | MDX | 155,608 |
-| Shell | 41,649 |
+| Shell | 41,647 |
 
 ## Build and dependency manifest paths
 
@@ -73,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 196
-- Forks at capture: 323
-- Last updated: 2026-11-23T09:41:01Z
-- Last pushed: 2026-11-23T12:55:12Z
+- Stars at capture: 198
+- Forks at capture: 324
+- Last updated: 2026-11-28T01:13:13Z
+- Last pushed: 2026-11-27T10:15:41Z
 - Topics: architecture, reference, sap
 
 ## Required manual review

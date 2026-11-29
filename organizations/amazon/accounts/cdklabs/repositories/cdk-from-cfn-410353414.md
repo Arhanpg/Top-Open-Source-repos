@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-from-cfn/blob/main/README.md)
 - README blob SHA: 465e3e1b87e6971e3ebc1619535da7e2bd99addc
+- README bytes captured: 4152
+- README truncated at capture limit: False
 - Repository ID: 410353414
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:39:09+00:00
+- Captured: 2026-11-29T13:32:42+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> `cdk-from-cfn` is a command-line tool that converts AWS CloudFormation templates into AWS CDK code. It supports multiple programming languages including TypeScript, Python, Java, Go, and C#. cargo install cdk-from-cfn cdk-from-cfn [INPUT] [OUTPUT] --language <LANGUAGE> --name <NAME> [--as <stack|construct>] - `INPUT` is the input file path (STDIN by default). - `OUTPUT` is the output file path; if not specified, output will be printed on your command line (STDOUT by default). - `--name` (optional, `-s` for short) sets the name of the generated stack or construct class (`NoctStack` by default). `--stack-name` is a deprecated alias of `--name` and prints a warning. -
+> You can enable experimental cargo install cdk-from-cfn
 
 ### README headings
 
@@ -40,18 +42,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - Implemented
 - Remaining
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Language and Feature support
+
+> You can enable experimental
+
+### Getting started and usage: Installation
+
+> cargo install cdk-from-cfn
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Rust | 731,242 |
-| C# | 203,530 |
-| Java | 185,977 |
-| Go | 157,684 |
-| TypeScript | 140,706 |
-| Python | 135,881 |
+| Rust | 782,300 |
+| C# | 203,924 |
+| Java | 186,425 |
+| Go | 158,780 |
+| TypeScript | 141,164 |
+| Python | 135,887 |
 | Just | 819 |
 
 ## Build and dependency manifest paths
@@ -75,9 +89,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 72
-- Forks at capture: 28
-- Last updated: 2026-11-23T15:54:46Z
-- Last pushed: 2026-11-23T15:45:01Z
+- Forks at capture: 32
+- Last updated: 2026-11-26T09:14:19Z
+- Last pushed: 2026-11-29T00:27:54Z
 - Topics: Not supplied
 
 ## Required manual review

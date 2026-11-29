@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T15:09:16+00:00'
+evidence_fingerprint: dba77595c3d8dde5912d0cf8daf26e9ffe1517dd98a38de586ec5ea2d543f072
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AI-System
+  repository_id: 292170212
+  url: https://github.com/microsoft/AI-System
+  description: System for AI Education Resource.
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-25T05:23:28Z'
+  stars: 4366
+  readme_url: https://github.com/microsoft/AI-System/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6b4a483105861e89b938c42e5542c00164b3e4d0
+  manifest_paths:
+  - Labs/BasicLabs/Lab2/mylinear_cpp_extension/setup.py
+  - Labs/BasicLabs/Lab3/mylinear_cuda_extension/setup.py
+  source_files_inspected:
+  - Labs/AdvancedLabs/Lab8/hpo-answer/main.py
+  - Labs/AdvancedLabs/Lab8/hpo/main.py
+  - Textbook/src/Checker.py
+  - Textbook/src/DataDownload.py
+  repository_tree:
+    status: captured
+    sha: dd1ea2f3b951b7be491f04050a387fe78eaf349a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English
+  why_used: System for AI Education Resource.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Labs/AdvancedLabs/Lab8/hpo-answer/main.py,
+    Labs/AdvancedLabs/Lab8/hpo/main.py, Textbook/src/Checker.py, Textbook/src/DataDownload.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AI-System/blob/main/README.md
+  path: README.md
+  blob_sha: 6b4a483105861e89b938c42e5542c00164b3e4d0
+  retrieved: true
+- type: manifest
+  path: Labs/BasicLabs/Lab2/mylinear_cpp_extension/setup.py
+  blob_sha: adf987a051b4ae7d6fe4dbd1a12c893c86ac7c63
+  retrieved: true
+- type: manifest
+  path: Labs/BasicLabs/Lab3/mylinear_cuda_extension/setup.py
+  blob_sha: 049326ed33b65a2ff3ae57bb1054a3a137627147
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 142845
+    C++: 4727
+    Cuda: 3980
+    Shell: 196
+- type: Git tree
+  status: captured
+  sha: dd1ea2f3b951b7be491f04050a387fe78eaf349a
+  truncated: false
+- type: source_file
+  path: Labs/AdvancedLabs/Lab8/hpo-answer/main.py
+  blob_sha: d46043ed00305c880298a0a4bce74b3aac709ba9
+  retrieved: true
+- type: source_file
+  path: Labs/AdvancedLabs/Lab8/hpo/main.py
+  blob_sha: e4c4e14a8969b6ad068968ca524b52233cbc3a2e
+  retrieved: true
+- type: source_file
+  path: Textbook/src/Checker.py
+  blob_sha: a63a57f928fc9dd0c20e45a8c8ab6b14da75b176
+  retrieved: true
+- type: source_file
+  path: Textbook/src/DataDownload.py
+  blob_sha: a5aadb15c5248e96a495e696d690fb6d5447c028
+  retrieved: true

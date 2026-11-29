@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-java/repository-template/blob/main/README.md)
 - README blob SHA: f5186752308b8d37abffcda3308500e3816a7ace
+- README bytes captured: 3930
+- README truncated at capture limit: False
 - Repository ID: 770389729
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:48:26+00:00
+- Captured: 2026-11-29T10:58:56+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This template is a good start for repositories on github.com/cap-java. In case you are the maintainer of a new SAP open source project, these are the steps to do with the license files, contribution guidelines: - Check if the default license (Apache 2.0) also applies to your project. A license change should only be required in exceptional cases. If this is the case, please change the license file. - Enter the correct metadata for the REUSE tool. See our wiki page for details how to do it. You can find an initial .reuse/dep5 file to build on. Please replace the
+> *Insert a short description *Insert a short description If you find any
 
 ### README headings
 
@@ -40,6 +42,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security / Disclosure
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About this project
+
+> *Insert a short description
+
+### Technology and requirements: Requirements and Setup
+
+> *Insert a short description
+
+### Limitations and security: Security / Disclosure
+
+> If you find any
 
 ## GitHub language statistics
 
@@ -72,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 2
 - Last updated: 2026-08-31T11:49:13Z
-- Last pushed: 2026-11-23T13:54:35Z
+- Last pushed: 2026-11-26T13:53:46Z
 - Topics: Not supplied
 
 ## Required manual review

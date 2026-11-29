@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-chime-sdk-component-library-react/blob/main/README.md)
 - README blob SHA: 49efa989ff792a8b5b2f7f942ef1aa6ef6c0f1bc
+- README bytes captured: 8502
+- README truncated at capture limit: False
 - Repository ID: 261522182
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:26:54+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-11-29T11:14:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Amazon Chime SDK makes it easy to add collaborative audio calling, video calling, and screen share features to web applications by using the same infrastructure services that power millions of Amazon Chime online meetings. The Amazon Chime SDK React Component Library supplies client-side state management and reusable UI components for common web interfaces used in audio and video conferencing applications, including: video tile grids, microphone activity indicators, and call controls. All components come with a simple, modern design, and can be used as-is or restyled with a custom theme. In addition to UI components, the library leverages Reacts' state
+> If you are adding The Amazon Chime SDK git clone https://github.com/aws/amazon-chime-sdk-component-library-react.git npm
 
 ### README headings
 
@@ -42,13 +45,29 @@ This is repository-owner metadata, not an independently verified technical summa
 - Notice
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation and Development
+
+> If you are adding
+
+### Architecture and design: Amazon Chime SDK React Components Library
+
+> The Amazon Chime SDK
+
+### Technology and requirements: To generate dependencies
+
+> git clone https://github.com/aws/amazon-chime-sdk-component-library-react.git npm
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 865,939 |
+| TypeScript | 867,397 |
 | MDX | 357,255 |
 | JavaScript | 66,076 |
 | Shell | 452 |
@@ -72,9 +91,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 280
-- Forks at capture: 168
+- Forks at capture: 167
 - Last updated: 2026-11-04T21:57:16Z
-- Last pushed: 2026-11-23T18:27:35Z
+- Last pushed: 2026-11-25T23:27:22Z
 - Topics: Not supplied
 
 ## Required manual review
