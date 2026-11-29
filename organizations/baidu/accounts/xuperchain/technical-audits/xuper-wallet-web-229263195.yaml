@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:25:02+00:00'
+evidence_fingerprint: 6eaf99803f27bb2cd213716040bdf01591c693f6dee3fd55fde387bd01e1443c
+repository_metadata:
+  company: Baidu
+  account: xuperchain
+  full_name: xuperchain/xuper-wallet-web
+  repository_id: 229263195
+  url: https://github.com/xuperchain/xuper-wallet-web
+  description: A sample wallet using JS SDK
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-31T13:03:58Z'
+  stars: 5
+  readme_url: https://github.com/xuperchain/xuper-wallet-web/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cf2c1cf8bbc8f8796010edc3373e175360e416cc
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/app/conf/index.js
+  - src/app/index.js
+  - src/app/theme/index.js
+  - src/app/App.jsx
+  repository_tree:
+    status: captured
+    sha: 64ad17f31c4abe83284a7f74b435fc2b76bbb754
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A sample wallet using JS SDK
+  why_used: A sample wallet using JS SDK
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/plugin-proposal-class-properties'
+    - '@babel/plugin-proposal-object-rest-spread'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/polyfill'
+    - '@babel/preset-env'
+    - '@babel/runtime'
+    - '@babel/runtime-corejs2'
+    - '@material-ui/core'
+    - '@material-ui/icons'
+    - '@material-ui/lab'
+    - '@misaka.ink/fetch2'
+    - '@svgr/webpack'
+    - '@xuperchain/xuper-sdk'
+    - autoprefixer
+    - babel-jest
+    - babel-loader
+    - bn.js
+    - clean-webpack-plugin
+    - clsx
+    - copy-webpack-plugin
+    - css-loader
+    - file-loader
+    - html-webpack-plugin
+    - html-webpack-template
+    - jest
+    - jest-environment-jsdom-fourteen
+    - less
+    - less-loader
+    - mini-css-extract-plugin
+    - normalize.css
+    - notistack
+    - optimize-css-assets-webpack-plugin
+    - postcss-loader
+    - react
+    - react-dom
+    - react-router-dom
+    - react-transition-group
+    - style-loader
+    - terser-webpack-plugin
+    - url-loader
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    - webpack-merge
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/app/conf/index.js,
+    src/app/index.js, src/app/theme/index.js, src/app/App.jsx'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/xuperchain/xuper-wallet-web/blob/master/README.md
+  path: README.md
+  blob_sha: cf2c1cf8bbc8f8796010edc3373e175360e416cc
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 6345bd42770683517b5129b7f03c697b404b0da3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 110751
+    CSS: 6303
+- type: Git tree
+  status: captured
+  sha: 64ad17f31c4abe83284a7f74b435fc2b76bbb754
+  truncated: false
+- type: source_file
+  path: src/app/conf/index.js
+  blob_sha: 5b9e0ee98760b1484186716b1827a3078fb74185
+  retrieved: true
+- type: source_file
+  path: src/app/index.js
+  blob_sha: 0650c972363ec3cb7e68832c95135a46ed06d8c6
+  retrieved: true
+- type: source_file
+  path: src/app/theme/index.js
+  blob_sha: d4604293ce19a596611614c6f2c44ef4da615cc2
+  retrieved: true
+- type: source_file
+  path: src/app/App.jsx
+  blob_sha: ac3eb67fb006846f7039b9ee671c848f009b9a35
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-11-28T21:25:41+00:00
+Updated: 2026-11-29T09:47:20+00:00
 
 ## Status counts
 
-- evidence_only: 34
+- evidence_only: 38
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -47,3 +47,7 @@ Updated: 2026-11-28T21:25:41+00:00
 | quickstart-autodesk-forge-143324471 | evidence_only | [quickstart-autodesk-forge-143324471.md](quickstart-autodesk-forge-143324471.md) | [quickstart-autodesk-forge-143324471.yaml](quickstart-autodesk-forge-143324471.yaml) |
 | quickstart-aws-acm-certificate-238059514 | evidence_only | [quickstart-aws-acm-certificate-238059514.md](quickstart-aws-acm-certificate-238059514.md) | [quickstart-aws-acm-certificate-238059514.yaml](quickstart-aws-acm-certificate-238059514.yaml) |
 | quickstart-aws-amb-fabric-186050735 | evidence_only | [quickstart-aws-amb-fabric-186050735.md](quickstart-aws-amb-fabric-186050735.md) | [quickstart-aws-amb-fabric-186050735.yaml](quickstart-aws-amb-fabric-186050735.yaml) |
+| quickstart-aws-dms-automation-185270362 | evidence_only | [quickstart-aws-dms-automation-185270362.md](quickstart-aws-dms-automation-185270362.md) | [quickstart-aws-dms-automation-185270362.yaml](quickstart-aws-dms-automation-185270362.yaml) |
+| quickstart-aws-ec2-sitecore-xp-445620149 | evidence_only | [quickstart-aws-ec2-sitecore-xp-445620149.md](quickstart-aws-ec2-sitecore-xp-445620149.md) | [quickstart-aws-ec2-sitecore-xp-445620149.yaml](quickstart-aws-ec2-sitecore-xp-445620149.yaml) |
+| quickstart-aws-sitecore-base-445602288 | evidence_only | [quickstart-aws-sitecore-base-445602288.md](quickstart-aws-sitecore-base-445602288.md) | [quickstart-aws-sitecore-base-445602288.yaml](quickstart-aws-sitecore-base-445602288.yaml) |
+| quickstart-aws-utility-meter-data-analytics-platform-261910041 | evidence_only | [quickstart-aws-utility-meter-data-analytics-platform-261910041.md](quickstart-aws-utility-meter-data-analytics-platform-261910041.md) | [quickstart-aws-utility-meter-data-analytics-platform-261910041.yaml](quickstart-aws-utility-meter-data-analytics-platform-261910041.yaml) |

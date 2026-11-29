@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:05:20+00:00
+- Generated: 2026-11-29T09:36:52+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, JavaScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @actions/core, @aws-sdk/client-sts, @aws-sdk/credential-provider-env, @aws-sdk/credential-provider-node, @biomejs/biome, @smithy/node-http-handler, @smithy/property-provider, @types/node, @vitest/coverage-v8, aws-sdk-client-mock, esbuild, generate-license-file, json-schema, markdownlint-cli, memfs, proxy-agent, standard-version, typescript, vitest
 - Build/package tools: npm-compatible manifest
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json
 - Sampled source files: src/cleanup/index.ts, src/index.ts, src/assumeRole.ts, src/CredentialsClient.ts
 - Git tree state: captured
-- Evidence fingerprint: 727f82364b2f2c92f08612f3f54e3176a8d87dcbd01d1de86958b6115da786eb
+- Evidence fingerprint: 8c408fcac5377b96b749af1ec8cea3f4e0533a5ce5c4dfa45fbadea452f09469
 
 ## Unverified / unknown
 

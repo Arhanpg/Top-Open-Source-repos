@@ -23,23 +23,23 @@
       "forks": 4,
       "open_issues": 0,
       "topics": [],
-      "last_seen_scan_id": "2026-11-23T19:36:11+00:00",
+      "last_seen_scan_id": "2026-11-29T09:11:05+00:00",
       "readme_status": "unavailable",
-      "languages_status": "captured",
-      "manifest_status": "none_found",
-      "audit_status": "evidence captured; manual review pending",
-      "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true,
-      "languages_bytes": {},
       "readme_url": null,
       "readme_path": null,
       "readme_sha": null,
       "readme_excerpt": "",
       "readme_headings": [],
+      "languages_bytes": {},
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
+      "enriched_at": "2026-11-23T19:36:12+00:00",
+      "audit_status": "evidence captured; manual review pending",
+      "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "enriched_at": "2026-11-23T19:36:12+00:00"
+      "public_in_latest_scan": true
     },
     "firecracker-microvm/firecracker": {
       "id": 107505869,
@@ -55,11 +55,11 @@
       "is_template": false,
       "license_spdx": "Apache-2.0",
       "created_at": "2017-10-19T06:18:47Z",
-      "updated_at": "2026-11-23T18:57:02Z",
-      "pushed_at": "2026-11-23T16:57:25Z",
-      "stars": 38190,
-      "forks": 2776,
-      "open_issues": 162,
+      "updated_at": "2026-11-29T08:34:41Z",
+      "pushed_at": "2026-11-27T11:35:00Z",
+      "stars": 38270,
+      "forks": 2787,
+      "open_issues": 168,
       "topics": [
         "containers",
         "minimalist",
@@ -71,126 +71,27 @@
         "virtual-machine",
         "virtualization"
       ],
-      "last_seen_scan_id": "2026-11-23T19:36:11+00:00",
-      "readme_status": "captured",
-      "languages_status": "captured",
-      "manifest_status": "captured",
-      "audit_status": "evidence captured; manual review pending",
-      "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true,
-      "languages_bytes": {
-        "Rust": 5192127,
-        "Python": 1292338,
-        "Shell": 107670,
-        "C": 43039,
-        "Dockerfile": 14678,
-        "Go": 3759
-      },
-      "readme_url": "https://github.com/firecracker-microvm/firecracker/blob/main/README.md",
-      "readme_path": "README.md",
-      "readme_sha": "fc4aa8ee2250e9e953b4cff8bf603bc4e5de80c3",
-      "readme_excerpt": "Our mission is to enable secure, multi-tenant, minimal-overhead execution of container and function workloads. Read more about the Firecracker Charter here. Firecracker is an open source virtualization technology that is purpose-built for creating and managing secure, multi-tenant container and function-based services that provide serverless operational models. Firecracker runs workloads in lightweight virtual machines, called microVMs, which combine the security and isolation properties provided by hardware virtualization technology with the speed and flexibility of containers. The main component of Firecracker is a virtual machine monitor (VMM) that uses the Linux Kernel Virtual Machine (KVM) to create and run microVMs. Firecracker can",
-      "readme_headings": [
-        "What is Firecracker?",
-        "Overview",
-        "Getting Started",
-        "Contributing",
-        "Releases",
-        "Design",
-        "Features & Capabilities",
-        "Tested platforms",
-        "Known issues and Limitations",
-        "Performance",
-        "Policy for Security Disclosures",
-        "FAQ & Contact"
-      ],
-      "manifest_paths": [
-        {
-          "path": "Cargo.toml",
-          "sha": "954fc22736f1b8c72f827c70de6d209fe137295c",
-          "size": 1489,
-          "content_status": "captured",
-          "dependency_hints": []
-        },
-        {
-          "path": "tests/pyproject.toml",
-          "sha": "d2473782e175320eac9038c1c0be0b30b7e9bc52",
-          "size": 2583,
-          "content_status": "captured",
-          "dependency_hints": []
-        },
-        {
-          "path": "src/acpi-tables/Cargo.toml",
-          "sha": "3c49d181ae1e128b8b295a365e84e5c770b0d3e6",
-          "size": 542,
-          "content_status": "captured",
-          "dependency_hints": [
-            "displaydoc",
-            "thiserror",
-            "vm-memory",
-            "zerocopy"
-          ]
-        },
-        {
-          "path": "src/clippy-tracing/Cargo.toml",
-          "sha": "544f449452b05e931bbecf4123dc88f96af22f02",
-          "size": 596,
-          "content_status": "captured",
-          "dependency_hints": [
-            "clap",
-            "itertools",
-            "proc-macro2",
-            "quote",
-            "syn",
-            "uuid",
-            "walkdir"
-          ]
-        },
-        {
-          "path": "src/cpu-template-helper/Cargo.toml",
-          "sha": "517d7e0e638e41872b21306b75905fcb93a79954",
-          "size": 636,
-          "content_status": "captured",
-          "dependency_hints": [
-            "clap",
-            "displaydoc",
-            "libc",
-            "log-instrument",
-            "serde",
-            "serde_json",
-            "thiserror",
-            "vmm",
-            "vmm-sys-util"
-          ]
-        },
-        {
-          "path": "src/firecracker/Cargo.toml",
-          "sha": "07d7418240e9456ef9b99d2b901c842707df09ea",
-          "size": 2033,
-          "content_status": "captured",
-          "dependency_hints": [
-            "cargo_toml",
-            "displaydoc",
-            "event-manager",
-            "libc",
-            "log-instrument",
-            "micro_http",
-            "seccompiler",
-            "semver",
-            "serde",
-            "serde_derive",
-            "serde_json",
-            "thiserror",
-            "userfaultfd",
-            "utils",
-            "vmm",
-            "vmm-sys-util"
-          ]
-        }
-      ],
+      "last_seen_scan_id": "2026-11-29T09:11:05+00:00",
+      "readme_status": "pending",
+      "readme_url": null,
+      "readme_path": null,
+      "readme_sha": null,
+      "readme_excerpt": "",
+      "readme_headings": [],
+      "languages_bytes": {},
+      "languages_status": "pending",
+      "manifest_status": "pending",
+      "manifest_paths": [],
       "manifest_truncated": false,
+      "enriched_at": "2026-11-23T19:36:15+00:00",
+      "audit_status": "evidence stale; recapture required",
+      "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "enriched_at": "2026-11-23T19:36:15+00:00"
+      "readme_sections": [],
+      "readme_truncated": false,
+      "readme_bytes": 0,
+      "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
+      "public_in_latest_scan": true
     },
     "firecracker-microvm/firecracker-containerd": {
       "id": 157781317,
@@ -206,10 +107,10 @@
       "is_template": false,
       "license_spdx": "Apache-2.0",
       "created_at": "2018-11-15T22:36:30Z",
-      "updated_at": "2026-11-19T03:42:11Z",
+      "updated_at": "2026-11-25T04:59:30Z",
       "pushed_at": "2026-11-10T19:55:59Z",
-      "stars": 2984,
-      "forks": 252,
+      "stars": 2985,
+      "forks": 253,
       "open_issues": 102,
       "topics": [
         "aws",
@@ -221,18 +122,8 @@
         "oci",
         "virtualization"
       ],
-      "last_seen_scan_id": "2026-11-23T19:36:11+00:00",
+      "last_seen_scan_id": "2026-11-29T09:11:05+00:00",
       "readme_status": "captured",
-      "languages_status": "captured",
-      "manifest_status": "captured",
-      "audit_status": "evidence captured; manual review pending",
-      "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true,
-      "languages_bytes": {
-        "Go": 653511,
-        "Makefile": 38923,
-        "Shell": 17527
-      },
       "readme_url": "https://github.com/firecracker-microvm/firecracker-containerd/blob/main/README.md",
       "readme_path": "README.md",
       "readme_sha": "7141c0169851b797daf05d23f7fdbdb868f587fb",
@@ -247,6 +138,13 @@
         "Questions?",
         "License"
       ],
+      "languages_bytes": {
+        "Go": 653511,
+        "Makefile": 38923,
+        "Shell": 17527
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
       "manifest_paths": [
         {
           "path": "go.mod",
@@ -359,8 +257,11 @@
         }
       ],
       "manifest_truncated": false,
+      "enriched_at": "2026-11-23T19:36:17+00:00",
+      "audit_status": "evidence captured; manual review pending",
+      "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "enriched_at": "2026-11-23T19:36:17+00:00"
+      "public_in_latest_scan": true
     },
     "firecracker-microvm/firecracker-demo": {
       "id": 158255404,
@@ -382,17 +283,8 @@
       "forks": 59,
       "open_issues": 2,
       "topics": [],
-      "last_seen_scan_id": "2026-11-23T19:36:11+00:00",
+      "last_seen_scan_id": "2026-11-29T09:11:05+00:00",
       "readme_status": "captured",
-      "languages_status": "captured",
-      "manifest_status": "none_found",
-      "audit_status": "evidence captured; manual review pending",
-      "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true,
-      "languages_bytes": {
-        "Shell": 9243,
-        "Python": 3534
-      },
       "readme_url": "https://github.com/firecracker-microvm/firecracker-demo/blob/main/README.md",
       "readme_path": "README.md",
       "readme_sha": "5053e4e1b102d331d94bfd6d580c6633f765903a",
@@ -414,10 +306,19 @@
         "check out the heatmap",
         "Plot the 4000 Firecracker microVMs boot times"
       ],
+      "languages_bytes": {
+        "Shell": 9243,
+        "Python": 3534
+      },
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
+      "enriched_at": "2026-11-23T19:36:19+00:00",
+      "audit_status": "evidence captured; manual review pending",
+      "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "enriched_at": "2026-11-23T19:36:19+00:00"
+      "public_in_latest_scan": true
     },
     "firecracker-microvm/firecracker-go-sdk": {
       "id": 156933116,
@@ -446,19 +347,8 @@
         "sdk",
         "virtual-machine"
       ],
-      "last_seen_scan_id": "2026-11-23T19:36:11+00:00",
+      "last_seen_scan_id": "2026-11-29T09:11:05+00:00",
       "readme_status": "captured",
-      "languages_status": "captured",
-      "manifest_status": "captured",
-      "audit_status": "evidence captured; manual review pending",
-      "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true,
-      "languages_bytes": {
-        "Go": 322317,
-        "Go Template": 9119,
-        "Makefile": 5855,
-        "Shell": 150
-      },
       "readme_url": "https://github.com/firecracker-microvm/firecracker-go-sdk/blob/main/README.md",
       "readme_path": "README.md",
       "readme_sha": "749dd629ae36016f0b8bd4e314f2e4387a810ae9",
@@ -469,6 +359,14 @@
         "Example",
         "Network Setup Limitations"
       ],
+      "languages_bytes": {
+        "Go": 322317,
+        "Go Template": 9119,
+        "Makefile": 5855,
+        "Shell": 150
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
       "manifest_paths": [
         {
           "path": "go.mod",
@@ -592,8 +490,11 @@
         }
       ],
       "manifest_truncated": false,
+      "enriched_at": "2026-11-23T19:36:21+00:00",
+      "audit_status": "evidence captured; manual review pending",
+      "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "enriched_at": "2026-11-23T19:36:21+00:00"
+      "public_in_latest_scan": true
     },
     "firecracker-microvm/firecracker-microvm.github.io": {
       "id": 159268165,
@@ -612,31 +513,31 @@
       "updated_at": "2026-09-24T12:33:39Z",
       "pushed_at": "2026-08-25T16:41:36Z",
       "stars": 7,
-      "forks": 25,
-      "open_issues": 2,
+      "forks": 26,
+      "open_issues": 3,
       "topics": [],
-      "last_seen_scan_id": "2026-11-23T19:36:11+00:00",
+      "last_seen_scan_id": "2026-11-29T09:11:05+00:00",
       "readme_status": "captured",
-      "languages_status": "captured",
-      "manifest_status": "none_found",
-      "audit_status": "evidence captured; manual review pending",
-      "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true,
+      "readme_url": "https://github.com/firecracker-microvm/firecracker-microvm.github.io/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "371bc8328e7572f719781e8fd8a6e5cbff602db0",
+      "readme_excerpt": "This is the presentation website for We take pull request for content and FAQ improvements, as well as additons to the list of Firecracker integrations. When contributing to HTML pages in this repo, please format the entire file with the latest stable Prettier release, using the settings below for the HTML parser. { \"arrowParens\": \"always\", \"bracketSpacing\": true, \"embeddedLanguageFormatting\": \"auto\", \"htmlWhitespaceSensitivity\": \"ignore\", \"insertPragma\": false, \"jsxBracketSameLine\": false, \"jsxSingleQuote\": false, \"printWidth\": 120, \"proseWrap\": \"preserve\", \"quoteProps\": \"as-needed\", \"requirePragma\": false, \"semi\": true, \"singleQuote\": false, \"tabWidth\": 2, \"trailingComma\": \"es5\", \"useTabs\": false, \"vueIndentScriptAndStyle\": false }",
+      "readme_headings": [],
       "languages_bytes": {
         "Less": 56413,
         "CSS": 51768,
         "HTML": 22959,
         "JavaScript": 1996
       },
-      "readme_url": "https://github.com/firecracker-microvm/firecracker-microvm.github.io/blob/main/README.md",
-      "readme_path": "README.md",
-      "readme_sha": "371bc8328e7572f719781e8fd8a6e5cbff602db0",
-      "readme_excerpt": "This is the presentation website for We take pull request for content and FAQ improvements, as well as additons to the list of Firecracker integrations. When contributing to HTML pages in this repo, please format the entire file with the latest stable Prettier release, using the settings below for the HTML parser. { \"arrowParens\": \"always\", \"bracketSpacing\": true, \"embeddedLanguageFormatting\": \"auto\", \"htmlWhitespaceSensitivity\": \"ignore\", \"insertPragma\": false, \"jsxBracketSameLine\": false, \"jsxSingleQuote\": false, \"printWidth\": 120, \"proseWrap\": \"preserve\", \"quoteProps\": \"as-needed\", \"requirePragma\": false, \"semi\": true, \"singleQuote\": false, \"tabWidth\": 2, \"trailingComma\": \"es5\", \"useTabs\": false, \"vueIndentScriptAndStyle\": false }",
-      "readme_headings": [],
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
+      "enriched_at": "2026-11-23T19:36:22+00:00",
+      "audit_status": "evidence captured; manual review pending",
+      "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "enriched_at": "2026-11-23T19:36:22+00:00"
+      "public_in_latest_scan": true
     },
     "firecracker-microvm/firectl": {
       "id": 160432801,
@@ -665,17 +566,8 @@
         "golang",
         "virtual-machine"
       ],
-      "last_seen_scan_id": "2026-11-23T19:36:11+00:00",
+      "last_seen_scan_id": "2026-11-29T09:11:05+00:00",
       "readme_status": "captured",
-      "languages_status": "captured",
-      "manifest_status": "captured",
-      "audit_status": "evidence captured; manual review pending",
-      "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true,
-      "languages_bytes": {
-        "Go": 42307,
-        "Makefile": 1795
-      },
       "readme_url": "https://github.com/firecracker-microvm/firectl/blob/main/README.md",
       "readme_path": "README.md",
       "readme_sha": "c619ff4f3988f853e4c8599d5c591fac4fe2c419",
@@ -683,6 +575,12 @@
       "readme_headings": [
         "As of November 10 2026, this project is no longer maintained."
       ],
+      "languages_bytes": {
+        "Go": 42307,
+        "Makefile": 1795
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
       "manifest_paths": [
         {
           "path": "go.mod",
@@ -736,8 +634,11 @@
         }
       ],
       "manifest_truncated": false,
+      "enriched_at": "2026-11-23T19:36:24+00:00",
+      "audit_status": "evidence captured; manual review pending",
+      "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "enriched_at": "2026-11-23T19:36:24+00:00"
+      "public_in_latest_scan": true
     },
     "firecracker-microvm/kvm-bindings": {
       "id": 259266181,
@@ -759,16 +660,8 @@
       "forks": 19,
       "open_issues": 1,
       "topics": [],
-      "last_seen_scan_id": "2026-11-23T19:36:11+00:00",
+      "last_seen_scan_id": "2026-11-29T09:11:05+00:00",
       "readme_status": "captured",
-      "languages_status": "captured",
-      "manifest_status": "captured",
-      "audit_status": "evidence captured; manual review pending",
-      "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true,
-      "languages_bytes": {
-        "Rust": 688575
-      },
       "readme_url": "https://github.com/firecracker-microvm/kvm-bindings/blob/master/README.md",
       "readme_path": "README.md",
       "readme_sha": "43a607bcfe845dd479c1e4c4f4cad863aef2a760",
@@ -779,6 +672,11 @@
         "Usage",
         "Dependencies"
       ],
+      "languages_bytes": {
+        "Rust": 688575
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
       "manifest_paths": [
         {
           "path": "Cargo.toml",
@@ -793,8 +691,11 @@
         }
       ],
       "manifest_truncated": false,
+      "enriched_at": "2026-11-23T19:36:25+00:00",
+      "audit_status": "evidence captured; manual review pending",
+      "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "enriched_at": "2026-11-23T19:36:25+00:00"
+      "public_in_latest_scan": true
     },
     "firecracker-microvm/kvm-ioctls": {
       "id": 259294756,
@@ -816,16 +717,8 @@
       "forks": 7,
       "open_issues": 0,
       "topics": [],
-      "last_seen_scan_id": "2026-11-23T19:36:11+00:00",
+      "last_seen_scan_id": "2026-11-29T09:11:05+00:00",
       "readme_status": "captured",
-      "languages_status": "captured",
-      "manifest_status": "captured",
-      "audit_status": "evidence captured; manual review pending",
-      "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true,
-      "languages_bytes": {
-        "Rust": 193258
-      },
       "readme_url": "https://github.com/firecracker-microvm/kvm-ioctls/blob/master/README.md",
       "readme_path": "README.md",
       "readme_sha": "eea9022a97bf48c9c23ad1b7da1e2d5f35901d90",
@@ -836,6 +729,11 @@
         "Supported Platforms",
         "Running the tests"
       ],
+      "languages_bytes": {
+        "Rust": 193258
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
       "manifest_paths": [
         {
           "path": "Cargo.toml",
@@ -851,8 +749,11 @@
         }
       ],
       "manifest_truncated": false,
+      "enriched_at": "2026-11-23T19:36:27+00:00",
+      "audit_status": "evidence captured; manual review pending",
+      "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "enriched_at": "2026-11-23T19:36:27+00:00"
+      "public_in_latest_scan": true
     },
     "firecracker-microvm/micro-http": {
       "id": 236465835,
@@ -874,16 +775,8 @@
       "forks": 55,
       "open_issues": 7,
       "topics": [],
-      "last_seen_scan_id": "2026-11-23T19:36:11+00:00",
+      "last_seen_scan_id": "2026-11-29T09:11:05+00:00",
       "readme_status": "captured",
-      "languages_status": "captured",
-      "manifest_status": "captured",
-      "audit_status": "evidence captured; manual review pending",
-      "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true,
-      "languages_bytes": {
-        "Rust": 203709
-      },
       "readme_url": "https://github.com/firecracker-microvm/micro-http/blob/main/README.md",
       "readme_path": "README.md",
       "readme_sha": "68dccd686a5db8372210cd789691787d3d8b730f",
@@ -894,6 +787,11 @@
         "Releases",
         "Policy for Security Disclosures"
       ],
+      "languages_bytes": {
+        "Rust": 203709
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
       "manifest_paths": [
         {
           "path": "Cargo.toml",
@@ -907,8 +805,11 @@
         }
       ],
       "manifest_truncated": false,
+      "enriched_at": "2026-11-23T19:36:28+00:00",
+      "audit_status": "evidence captured; manual review pending",
+      "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "enriched_at": "2026-11-23T19:36:28+00:00"
+      "public_in_latest_scan": true
     },
     "firecracker-microvm/nsdi2020-data": {
       "id": 239760690,
@@ -930,21 +831,8 @@
       "forks": 14,
       "open_issues": 3,
       "topics": [],
-      "last_seen_scan_id": "2026-11-23T19:36:11+00:00",
+      "last_seen_scan_id": "2026-11-29T09:11:05+00:00",
       "readme_status": "captured",
-      "languages_status": "captured",
-      "manifest_status": "captured",
-      "audit_status": "evidence captured; manual review pending",
-      "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true,
-      "languages_bytes": {
-        "Shell": 39170,
-        "Dockerfile": 7958,
-        "Go": 6517,
-        "Makefile": 4385,
-        "Python": 2759,
-        "C": 937
-      },
       "readme_url": "https://github.com/firecracker-microvm/nsdi2020-data/blob/master/README.md",
       "readme_path": "README.md",
       "readme_sha": "735f363979edc2d516811bb48854c27a8be77b1f",
@@ -955,6 +843,16 @@
         "Prepare the host",
         "Running the tests"
       ],
+      "languages_bytes": {
+        "Shell": 39170,
+        "Dockerfile": 7958,
+        "Go": 6517,
+        "Makefile": 4385,
+        "Python": 2759,
+        "C": 937
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
       "manifest_paths": [
         {
           "path": "prep/Makefile",
@@ -1000,8 +898,11 @@
         }
       ],
       "manifest_truncated": false,
+      "enriched_at": "2026-11-23T20:06:23+00:00",
+      "audit_status": "evidence captured; manual review pending",
+      "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "enriched_at": "2026-11-23T20:06:23+00:00"
+      "public_in_latest_scan": true
     },
     "firecracker-microvm/versionize": {
       "id": 259237858,
@@ -1025,16 +926,8 @@
       "topics": [
         "serialization"
       ],
-      "last_seen_scan_id": "2026-11-23T19:36:11+00:00",
+      "last_seen_scan_id": "2026-11-29T09:11:05+00:00",
       "readme_status": "captured",
-      "languages_status": "captured",
-      "manifest_status": "captured",
-      "audit_status": "evidence captured; manual review pending",
-      "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true,
-      "languages_bytes": {
-        "Rust": 100540
-      },
       "readme_url": "https://github.com/firecracker-microvm/versionize/blob/main/README.md",
       "readme_path": "README.md",
       "readme_sha": "31425a1586614bd49a458d1d7a4362d6ff00dc84",
@@ -1043,6 +936,11 @@
         "Important note",
         "Versionize in action"
       ],
+      "languages_bytes": {
+        "Rust": 100540
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
       "manifest_paths": [
         {
           "path": "Cargo.toml",
@@ -1063,8 +961,11 @@
         }
       ],
       "manifest_truncated": false,
+      "enriched_at": "2026-11-23T20:06:25+00:00",
+      "audit_status": "evidence captured; manual review pending",
+      "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "enriched_at": "2026-11-23T20:06:25+00:00"
+      "public_in_latest_scan": true
     },
     "firecracker-microvm/versionize_derive": {
       "id": 259238816,
@@ -1086,16 +987,8 @@
       "forks": 21,
       "open_issues": 5,
       "topics": [],
-      "last_seen_scan_id": "2026-11-23T19:36:11+00:00",
+      "last_seen_scan_id": "2026-11-29T09:11:05+00:00",
       "readme_status": "captured",
-      "languages_status": "captured",
-      "manifest_status": "captured",
-      "audit_status": "evidence captured; manual review pending",
-      "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true,
-      "languages_bytes": {
-        "Rust": 32240
-      },
       "readme_url": "https://github.com/firecracker-microvm/versionize_derive/blob/main/README.md",
       "readme_path": "README.md",
       "readme_sha": "b0b5a224b4db4024a672b4fc5e3994e201527bc5",
@@ -1105,6 +998,11 @@
         "Important note",
         "Versionize in action"
       ],
+      "languages_bytes": {
+        "Rust": 32240
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
       "manifest_paths": [
         {
           "path": "Cargo.toml",
@@ -1119,19 +1017,22 @@
         }
       ],
       "manifest_truncated": false,
+      "enriched_at": "2026-11-23T20:06:27+00:00",
+      "audit_status": "evidence captured; manual review pending",
+      "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "enriched_at": "2026-11-23T20:06:27+00:00"
+      "public_in_latest_scan": true
     }
   },
-  "pages_fetched": 1,
+  "pages_fetched": 2,
   "next_page": null,
   "pagination_complete": true,
   "account_type": "org",
   "mapping_status": "official-directory-listed",
   "source_groups": "united-states-global",
   "pages_this_scan": 1,
-  "scan_id": "2026-11-23T19:36:11+00:00",
+  "scan_id": "2026-11-29T09:11:05+00:00",
   "refresh_in_progress": false,
   "repository_count": 13,
-  "retrieved_at": "2026-11-23T19:36:11+00:00"
+  "retrieved_at": "2026-11-29T09:11:09+00:00"
 }

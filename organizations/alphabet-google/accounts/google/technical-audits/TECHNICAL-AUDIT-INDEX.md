@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-11-28T21:25:41+00:00
+Updated: 2026-11-29T09:47:23+00:00
 
 ## Status counts
 
-- evidence_only: 37
+- evidence_only: 39
 
 ## Repository dossiers
 
@@ -47,3 +47,5 @@ Updated: 2026-11-28T21:25:41+00:00
 | gcp-deployment-scripts-for-pi-core-335070914 | evidence_only | [gcp-deployment-scripts-for-pi-core-335070914.md](gcp-deployment-scripts-for-pi-core-335070914.md) | [gcp-deployment-scripts-for-pi-core-335070914.yaml](gcp-deployment-scripts-for-pi-core-335070914.yaml) |
 | github-170908616 | evidence_only | [github-170908616.md](github-170908616.md) | [github-170908616.yaml](github-170908616.yaml) |
 | gl-shader-validator-5753459 | evidence_only | [gl-shader-validator-5753459.md](gl-shader-validator-5753459.md) | [gl-shader-validator-5753459.yaml](gl-shader-validator-5753459.yaml) |
+| gnm-1189671154 | evidence_only | [gnm-1189671154.md](gnm-1189671154.md) | [gnm-1189671154.yaml](gnm-1189671154.yaml) |
+| gos-conventions-56739562 | evidence_only | [gos-conventions-56739562.md](gos-conventions-56739562.md) | [gos-conventions-56739562.yaml](gos-conventions-56739562.yaml) |

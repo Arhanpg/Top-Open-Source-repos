@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-11-28T21:25:42+00:00
+Updated: 2026-11-29T09:47:25+00:00
 
 ## Status counts
 
-- evidence_only: 32
+- evidence_only: 36
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -41,6 +41,10 @@ Updated: 2026-11-28T21:25:42+00:00
 | amazon-dynamodb-developer-guide-113905003 | evidence_only | [amazon-dynamodb-developer-guide-113905003.md](amazon-dynamodb-developer-guide-113905003.md) | [amazon-dynamodb-developer-guide-113905003.yaml](amazon-dynamodb-developer-guide-113905003.yaml) |
 | amazon-ec2-auto-scaling-user-guide-120047161 | evidence_only | [amazon-ec2-auto-scaling-user-guide-120047161.md](amazon-ec2-auto-scaling-user-guide-120047161.md) | [amazon-ec2-auto-scaling-user-guide-120047161.yaml](amazon-ec2-auto-scaling-user-guide-120047161.yaml) |
 | amazon-ec2-user-guide-119881237 | evidence_only | [amazon-ec2-user-guide-119881237.md](amazon-ec2-user-guide-119881237.md) | [amazon-ec2-user-guide-119881237.yaml](amazon-ec2-user-guide-119881237.yaml) |
+| amazon-ec2-user-guide-windows-119906803 | evidence_only | [amazon-ec2-user-guide-windows-119906803.md](amazon-ec2-user-guide-windows-119906803.md) | [amazon-ec2-user-guide-windows-119906803.yaml](amazon-ec2-user-guide-windows-119906803.yaml) |
+| amazon-ecr-public-user-guide-326784581 | evidence_only | [amazon-ecr-public-user-guide-326784581.md](amazon-ecr-public-user-guide-326784581.md) | [amazon-ecr-public-user-guide-326784581.yaml](amazon-ecr-public-user-guide-326784581.yaml) |
+| amazon-ecr-user-guide-119429594 | evidence_only | [amazon-ecr-user-guide-119429594.md](amazon-ecr-user-guide-119429594.md) | [amazon-ecr-user-guide-119429594.yaml](amazon-ecr-user-guide-119429594.yaml) |
+| amazon-ecs-bestpractices-guide-355293168 | evidence_only | [amazon-ecs-bestpractices-guide-355293168.md](amazon-ecs-bestpractices-guide-355293168.md) | [amazon-ecs-bestpractices-guide-355293168.yaml](amazon-ecs-bestpractices-guide-355293168.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

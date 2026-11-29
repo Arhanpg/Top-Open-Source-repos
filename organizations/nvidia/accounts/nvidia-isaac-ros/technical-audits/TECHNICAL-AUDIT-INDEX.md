@@ -1,10 +1,10 @@
 # Technical audits — nvidia-isaac-ros
 
-Updated: 2026-11-28T21:25:39+00:00
+Updated: 2026-11-29T09:47:25+00:00
 
 ## Status counts
 
-- evidence_only: 33
+- evidence_only: 35
 
 ## Repository dossiers
 
@@ -39,6 +39,8 @@ Updated: 2026-11-28T21:25:39+00:00
 | isaac-ros-image-pipeline-418710869 | evidence_only | [isaac-ros-image-pipeline-418710869.md](isaac-ros-image-pipeline-418710869.md) | [isaac-ros-image-pipeline-418710869.yaml](isaac-ros-image-pipeline-418710869.yaml) |
 | isaac-ros-image-segmentation-424743287 | evidence_only | [isaac-ros-image-segmentation-424743287.md](isaac-ros-image-segmentation-424743287.md) | [isaac-ros-image-segmentation-424743287.yaml](isaac-ros-image-segmentation-424743287.yaml) |
 | isaac-ros-jetson-808389872 | evidence_only | [isaac-ros-jetson-808389872.md](isaac-ros-jetson-808389872.md) | [isaac-ros-jetson-808389872.yaml](isaac-ros-jetson-808389872.yaml) |
+| isaac-ros-learned-policies-1225951578 | evidence_only | [isaac-ros-learned-policies-1225951578.md](isaac-ros-learned-policies-1225951578.md) | [isaac-ros-learned-policies-1225951578.yaml](isaac-ros-learned-policies-1225951578.yaml) |
+| isaac-ros-manipulation-808387074 | evidence_only | [isaac-ros-manipulation-808387074.md](isaac-ros-manipulation-808387074.md) | [isaac-ros-manipulation-808387074.yaml](isaac-ros-manipulation-808387074.yaml) |
 | nvidia-isaac-ros-github-io-699560470 | evidence_only | [nvidia-isaac-ros-github-io-699560470.md](nvidia-isaac-ros-github-io-699560470.md) | [nvidia-isaac-ros-github-io-699560470.yaml](nvidia-isaac-ros-github-io-699560470.yaml) |
 | rmp220-sdk-781570117 | evidence_only | [rmp220-sdk-781570117.md](rmp220-sdk-781570117.md) | [rmp220-sdk-781570117.yaml](rmp220-sdk-781570117.yaml) |
 | universal-robots-client-library-986625231 | evidence_only | [universal-robots-client-library-986625231.md](universal-robots-client-library-986625231.md) | [universal-robots-client-library-986625231.yaml](universal-robots-client-library-986625231.yaml) |

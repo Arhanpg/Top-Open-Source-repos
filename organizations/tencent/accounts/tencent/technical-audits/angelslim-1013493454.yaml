@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-26T07:11:09+00:00'
-evidence_fingerprint: 8d30e1cca44364b8fdfa404ff7cf589c5b33957b3b1240638e8f61e45766fe51
+generated_at: '2026-11-29T09:35:50+00:00'
+evidence_fingerprint: 893caba3b5cba4d3c98eca127f4cf45288e718f2a4b0bdbe99d5f9e0ccb9abb5
 repository_metadata:
   company: Tencent
   account: Tencent
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-23T06:53:57Z'
-  stars: 1812
+  pushed_at: '2026-11-28T02:05:59Z'
+  stars: 1848
   readme_url: https://github.com/Tencent/AngelSlim/blob/main/README.md
   readme_path: README.md
-  readme_sha: 84e77ff969880bb2fa57cf93f0eabe68116083d2
+  readme_sha: e09a3995d188e2dc71ac170fd5ffb103a543dce8
   manifest_paths:
   - setup.py
   - docs/Makefile
@@ -31,7 +31,7 @@ repository_metadata:
   - angelslim/compressor/quant/core/hook.py
   repository_tree:
     status: captured
-    sha: c76521f22c0593f8e16d858e0a853d5da5441762
+    sha: 0b07df24e1210eeba92e95eabdc67ed6903a5304
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -57,11 +57,7 @@ analysis:
     evidence:
     - README.md#🌟Key Features
   technology_stack:
-    languages:
-    - Python
-    - Shell
-    - Cuda
-    - C++
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - PyYAML
@@ -102,9 +98,9 @@ analysis:
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: angelslim/compressor/quant/core/__init__.py,
     angelslim/compressor/quant/core/config.py, angelslim/compressor/quant/core/fp8_analyse_tools.py, angelslim/compressor/quant/core/hook.py'
   setup_and_usage:
-  - 'Single-node quickstart (4 GPUs: 2 inference + 2 training): ./examples/qwen3-8b-single-node/run.sh'
-  - 'Single-node quickstart (4 GPUs: 2 inference + 2 training): For more details, see the technical report, AngelSpec
-    docs, AngelSpec README, and Hugging Face weights.'
+  - 'Single-node quickstart (8 GPUs: 4 inference + 4 training): ./examples/qwen3-8b-dfly/run.sh'
+  - 'Single-node quickstart (8 GPUs: 4 inference + 4 training): For more details, see the AngelSpec and DFly2 technical
+    reports, AngelSpec docs, AngelSpec README, and Hugging Face weights.'
   limitations: []
   unknowns:
   - Semantic feature and architecture interpretation is pending.
@@ -114,7 +110,7 @@ evidence_sources:
 - type: README
   url: https://github.com/Tencent/AngelSlim/blob/main/README.md
   path: README.md
-  blob_sha: 84e77ff969880bb2fa57cf93f0eabe68116083d2
+  blob_sha: e09a3995d188e2dc71ac170fd5ffb103a543dce8
   retrieved: true
 - type: manifest
   path: setup.py
@@ -133,14 +129,10 @@ evidence_sources:
   blob_sha: 969bd1f70af661fddb99f4c8a5f70132a0eeee11
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 4793672
-    Shell: 118219
-    Cuda: 5986
-    C++: 583
+  values: {}
 - type: Git tree
   status: captured
-  sha: c76521f22c0593f8e16d858e0a853d5da5441762
+  sha: 0b07df24e1210eeba92e95eabdc67ed6903a5304
   truncated: false
 - type: source_file
   path: angelslim/compressor/quant/core/__init__.py

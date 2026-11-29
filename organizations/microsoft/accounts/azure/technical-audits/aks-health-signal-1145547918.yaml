@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:40:06+00:00'
+evidence_fingerprint: 76b130b6336d52930fb5a758bd0e9c1efb380ff6b7d6d7e21de08187a6210f1f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AKS-Health-Signal
+  repository_id: 1145547918
+  url: https://github.com/Azure/AKS-Health-Signal
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-18T22:29:13Z'
+  stars: 0
+  readme_url: https://github.com/Azure/AKS-Health-Signal/blob/main/README.md
+  readme_path: README.md
+  readme_sha: da529a2467602109f02d82cd3f932379ae7abff7
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - api/health/v1alpha1/annotations.go
+  - api/health/v1alpha1/constants.go
+  - api/health/v1alpha1/groupversion_info.go
+  - api/health/v1alpha1/healthcheckrequest_types.go
+  repository_tree:
+    status: captured
+    sha: 371f7cc74d025b122489f3ec985158e86970dda7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Kubernetes Custom Resource Definitions (CRDs) that let a monitoring app gate AKS upgrades on its own
+    health verdict.
+  why_used: Kubernetes Custom Resource Definitions (CRDs) that let a monitoring app gate AKS upgrades on its own
+    health verdict.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/go-logr/logr
+    - github.com/gogo/protobuf
+    - github.com/google/gofuzz
+    - github.com/json-iterator/go
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - golang.org/x/net
+    - golang.org/x/text
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/klog/v2
+    - k8s.io/utils
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/json
+    - sigs.k8s.io/structured-merge-diff/v4
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api/health/v1alpha1/annotations.go,
+    api/health/v1alpha1/constants.go, api/health/v1alpha1/groupversion_info.go, api/health/v1alpha1/healthcheckrequest_types.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AKS-Health-Signal/blob/main/README.md
+  path: README.md
+  blob_sha: da529a2467602109f02d82cd3f932379ae7abff7
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 4e7f77c18f9a5e8ab4d5ce7914e0fbda17cb2543
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 34c3e1e41bbe84b2fdd46132d5444c7b4688f1bf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 22643
+    Makefile: 538
+- type: Git tree
+  status: captured
+  sha: 371f7cc74d025b122489f3ec985158e86970dda7
+  truncated: false
+- type: source_file
+  path: api/health/v1alpha1/annotations.go
+  blob_sha: 54518949f1c9f7a2328fd3b6e286ccad1395a3f8
+  retrieved: true
+- type: source_file
+  path: api/health/v1alpha1/constants.go
+  blob_sha: a3f9f54587e25340d7119797ecc8c8b74c6a6fea
+  retrieved: true
+- type: source_file
+  path: api/health/v1alpha1/groupversion_info.go
+  blob_sha: 6812a7a6c51670c503f1c1952062e49c7ad2a11b
+  retrieved: true
+- type: source_file
+  path: api/health/v1alpha1/healthcheckrequest_types.go
+  blob_sha: 95e471e59f1bde3e87d67328bf43d152eddb858b
+  retrieved: true

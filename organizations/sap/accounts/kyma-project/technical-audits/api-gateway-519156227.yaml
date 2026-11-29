@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-25T08:18:01+00:00'
-evidence_fingerprint: bb6b50e7b74b04920cc72c320b433ac3fef4a9657410ab103e37b400a0b3cd7e
+generated_at: '2026-11-29T09:27:03+00:00'
+evidence_fingerprint: 348cc9760a85f8383fabdbeb0a8702e654d600cfe49172e62c1be6d86a8ecc25
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-23T09:03:53Z'
+  pushed_at: '2026-11-28T11:34:18Z'
   stars: 12
   readme_url: https://github.com/kyma-project/api-gateway/blob/main/README.md
   readme_path: README.md
@@ -32,7 +32,7 @@ repository_metadata:
   - apis/gateway/external/v1alpha1/external_gateway_types.go
   repository_tree:
     status: captured
-    sha: 03e6f5e7dc820d6dc99007eefca6cc9f71092306
+    sha: 6268ba6ba7fb6c012de4db589add3aa6ee10bfe7
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -40,14 +40,7 @@ analysis:
   why_used: API Gateway is a Kyma module with which you can expose and secure APIs.
   core_features: []
   technology_stack:
-    languages:
-    - Go
-    - Shell
-    - Gherkin
-    - Makefile
-    - Go Template
-    - JavaScript
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - github.com/Masterminds/semver/v3
@@ -70,7 +63,7 @@ analysis:
     - github.com/gardener/cert-management/pkg/apis
     - github.com/gardener/external-dns-management
     - github.com/gardener/gardener/pkg/apis
-    - github.com/go-jose/go-jose/v3
+    - github.com/go-jose/go-jose/v4
     - github.com/go-logr/logr
     - github.com/go-logr/zapr
     - github.com/go-openapi/jsonpointer
@@ -178,7 +171,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 9eda7a47342aa2c64691cbc4c8db29c972a7b6c0
+  blob_sha: 74a256553e73e54f3f546cc88251d2fa23a27c01
   retrieved: true
 - type: manifest
   path: Makefile
@@ -193,17 +186,10 @@ evidence_sources:
   blob_sha: ed4e10ce1ca40aa84ec5a2cf89647203226c2dcc
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Go: 2284408
-    Shell: 48233
-    Gherkin: 46482
-    Makefile: 22266
-    Go Template: 8354
-    JavaScript: 3768
-    Dockerfile: 1535
+  values: {}
 - type: Git tree
   status: captured
-  sha: 03e6f5e7dc820d6dc99007eefca6cc9f71092306
+  sha: 6268ba6ba7fb6c012de4db589add3aa6ee10bfe7
   truncated: false
 - type: source_file
   path: cmd/main.go

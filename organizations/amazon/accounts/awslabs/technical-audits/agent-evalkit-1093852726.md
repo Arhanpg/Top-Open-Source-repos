@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T03:55:31+00:00
+- Generated: 2026-11-29T09:23:10+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, Shell
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: deepeval, httpx, litellm, opentelemetry-api, opentelemetry-exporter-otlp, opentelemetry-instrumentation, opentelemetry-sdk, platformdirs, readchar, rich, strands-agents, tavily-python, traceloop-sdk, truststore, typer
 - Build/package tools: Python project manifest, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, examples/qa_agent_evaluation/requirements.txt, examples/qa_agent_evaluation/qa_agent/requirements.txt
 - Sampled source files: src/evalkit/__init__.py, .github/workflows/scripts/build-local-dev.sh, .github/workflows/scripts/check-release-exists.sh, .github/workflows/scripts/create-github-release.sh
 - Git tree state: captured
-- Evidence fingerprint: 1cea835aa131d858a597e70412b5fc3257cde8145469bf5d34069af7d40142e2
+- Evidence fingerprint: 078de13f4f13874715a9bb4340de69277da2c4d5c7a121cb0aa983a1739fa799
 
 ## Unverified / unknown
 

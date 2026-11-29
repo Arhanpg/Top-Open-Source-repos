@@ -1,10 +1,10 @@
 # Technical audits — aws-solutions
 
-Updated: 2026-11-28T21:25:37+00:00
+Updated: 2026-11-29T09:47:20+00:00
 
 ## Status counts
 
-- evidence_only: 34
+- evidence_only: 36
 
 ## Repository dossiers
 
@@ -43,4 +43,6 @@ Updated: 2026-11-28T21:25:37+00:00
 | document-understanding-solution-224297893 | evidence_only | [document-understanding-solution-224297893.md](document-understanding-solution-224297893.md) | [document-understanding-solution-224297893.yaml](document-understanding-solution-224297893.yaml) |
 | dynamic-image-transformation-for-amazon-cloudfront-90708405 | evidence_only | [dynamic-image-transformation-for-amazon-cloudfront-90708405.md](dynamic-image-transformation-for-amazon-cloudfront-90708405.md) | [dynamic-image-transformation-for-amazon-cloudfront-90708405.yaml](dynamic-image-transformation-for-amazon-cloudfront-90708405.yaml) |
 | dynamic-object-and-rule-extensions-for-anfw-457540158 | evidence_only | [dynamic-object-and-rule-extensions-for-anfw-457540158.md](dynamic-object-and-rule-extensions-for-anfw-457540158.md) | [dynamic-object-and-rule-extensions-for-anfw-457540158.yaml](dynamic-object-and-rule-extensions-for-anfw-457540158.yaml) |
+| efs-backup-102533460 | evidence_only | [efs-backup-102533460.md](efs-backup-102533460.md) | [efs-backup-102533460.yaml](efs-backup-102533460.yaml) |
+| enhanced-document-understanding-on-aws-679286014 | evidence_only | [enhanced-document-understanding-on-aws-679286014.md](enhanced-document-understanding-on-aws-679286014.md) | [enhanced-document-understanding-on-aws-679286014.yaml](enhanced-document-understanding-on-aws-679286014.yaml) |
 | github-178254703 | evidence_only | [github-178254703.md](github-178254703.md) | [github-178254703.yaml](github-178254703.yaml) |

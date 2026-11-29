@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:46:22+00:00'
+evidence_fingerprint: a56fd592186b9b9d222970d052bf8c5eb8b67aecd202367aa381ef987a98bb55
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/coreai-models
+  repository_id: 1262530182
+  url: https://github.com/apple/coreai-models
+  description: Model export recipes, Python primitives, and Swift runtime utilities for on-device AI
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-22T20:53:05Z'
+  stars: 2389
+  readme_url: https://github.com/apple/coreai-models/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 75ef3e230ced489bc886480f5fc85ca2f2bd97ce
+  manifest_paths:
+  - pyproject.toml
+  - python/pyproject.toml
+  source_files_inspected:
+  - python/src/coreai_models/__init__.py
+  - python/src/coreai_models/_constants.py
+  - python/src/coreai_models/_hf.py
+  - python/src/coreai_models/converter.py
+  repository_tree:
+    status: captured
+    sha: 405027027555f4d79adab74c86c7d6a15d11392c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Model export recipes, Python primitives, and Swift runtime utilities for building on-device AI with Core
+    AI.
+  why_used: Model export recipes, Python primitives, and Swift runtime utilities for on-device AI
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Python
+    - C++
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - coreai-core
+    - coreai-opt
+    - coreai-torch
+    - datasets
+    - diffusers
+    - huggingface-hub
+    - numpy
+    - rich
+    - safetensors
+    - sentencepiece
+    - setuptools
+    - tokenizers
+    - torch
+    - torchao
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/src/coreai_models/__init__.py,
+    python/src/coreai_models/_constants.py, python/src/coreai_models/_hf.py, python/src/coreai_models/converter.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/coreai-models/blob/main/README.md
+  path: README.md
+  blob_sha: 75ef3e230ced489bc886480f5fc85ca2f2bd97ce
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 590390e6937851dba4d6a6a002198a0e810debab
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: 24ed382c814a7ad8b5d480863d17fb923302496a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 4350767
+    Python: 3111972
+    C++: 13966
+    C: 3645
+- type: Git tree
+  status: captured
+  sha: 405027027555f4d79adab74c86c7d6a15d11392c
+  truncated: false
+- type: source_file
+  path: python/src/coreai_models/__init__.py
+  blob_sha: 6e2c49386b37bce72c3e16165df5b58635431ff2
+  retrieved: true
+- type: source_file
+  path: python/src/coreai_models/_constants.py
+  blob_sha: 84240ba2a6c9097aab799c94b73ce417f3963eaf
+  retrieved: true
+- type: source_file
+  path: python/src/coreai_models/_hf.py
+  blob_sha: 83e867a6bd66cf2129d1a3097f08fadc4c52510b
+  retrieved: true
+- type: source_file
+  path: python/src/coreai_models/converter.py
+  blob_sha: 23ce4d9a113ee78ca02049c060d5b1717853f1c2
+  retrieved: true

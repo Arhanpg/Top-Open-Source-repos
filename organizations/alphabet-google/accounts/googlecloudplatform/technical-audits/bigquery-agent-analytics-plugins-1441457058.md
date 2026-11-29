@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T04:01:31+00:00
+- Generated: 2026-11-29T09:28:38+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, Python, Shell, JavaScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: typescript
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: plugins/claude_code_mod/tests/package.json
 - Sampled source files: plugins/claude_code_dist/bigquery-agent-analytics-mod/hooks/lib/allowlist.ts, plugins/claude_code_dist/bigquery-agent-analytics-mod/hooks/lib/bigquery.ts, plugins/claude_code_dist/bigquery-agent-analytics-mod/hooks/lib/config.ts, plugins/claude_code_dist/bigquery-agent-analytics-mod/hooks/lib/deadletter.ts
 - Git tree state: captured
-- Evidence fingerprint: 23a03a50f725c41d4a9dbd770e84c780a1590837b6eb88a366adfd1fd231a5f9
+- Evidence fingerprint: 0465a905e5bc87de03cd22c4aa4c7bee31584b0847096fb88dbb0d6480315760
 
 ## Unverified / unknown
 

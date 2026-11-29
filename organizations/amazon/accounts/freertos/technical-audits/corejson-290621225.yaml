@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:46:07+00:00'
+evidence_fingerprint: 22b932e72184e184073c9140d6de4ad9d25083914c5c89d5999152f7d2327fe6
+repository_metadata:
+  company: Amazon
+  account: freertos
+  full_name: FreeRTOS/coreJSON
+  repository_id: 290621225
+  url: https://github.com/FreeRTOS/coreJSON
+  description: A parser strictly enforcing the ECMA-404 JSON standard, suitable for microcontrollers
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-28T00:58:01Z'
+  stars: 154
+  readme_url: https://github.com/FreeRTOS/coreJSON/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b7ab4d5d825517e46808751f5b4eaadf73339bd7
+  manifest_paths:
+  - CMakeLists.txt
+  - .clusterfuzzlite/Dockerfile
+  - test/CMakeLists.txt
+  - test/unit-test/CMakeLists.txt
+  - test/cbmc/proofs/Makefile
+  - test/cbmc/proofs/arraySearch/Makefile
+  source_files_inspected:
+  - .clusterfuzzlite/build.sh
+  - .clusterfuzzlite/validate_fuzzer.c
+  - source/core_json.c
+  - source/include/core_json.h
+  repository_tree:
+    status: captured
+    sha: ab98a5ecffcd0f57f45a944d2b68ed89af99fb78
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**API Documentation Pages for current and previous releases of this library can be found here**'
+  why_used: A parser strictly enforcing the ECMA-404 JSON standard, suitable for microcontrollers
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    - Python
+    - CMake
+    - C++
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .clusterfuzzlite/build.sh,
+    .clusterfuzzlite/validate_fuzzer.c, source/core_json.c, source/include/core_json.h'
+  setup_and_usage: []
+  limitations:
+  - 'Platform Prerequisites: - For running unit tests'
+  - 'Platform Prerequisites: - C90 compiler like gcc'
+  - 'Platform Prerequisites: - CMake 3.13.0 or later'
+  - 'Platform Prerequisites: - Ruby 2.0.0 or later is additionally required for the Unity test framework'
+  - 'Platform Prerequisites: - For running the coverage target, gcov is additionally required.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/FreeRTOS/coreJSON/blob/main/README.md
+  path: README.md
+  blob_sha: b7ab4d5d825517e46808751f5b4eaadf73339bd7
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: aaa8bcfd41e5890c09f427a4c11abd2c5aae7599
+  retrieved: true
+- type: manifest
+  path: .clusterfuzzlite/Dockerfile
+  blob_sha: 46a8666ab8d89bdd2858f97b8752477cec38f016
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: d0ac78a2ae947753210347bd2720c8b93d8bc1ba
+  retrieved: true
+- type: manifest
+  path: test/unit-test/CMakeLists.txt
+  blob_sha: 3301dadd7074d3836d9059ce8fe1907627e9831f
+  retrieved: true
+- type: manifest
+  path: test/cbmc/proofs/Makefile
+  blob_sha: 4792199247be43f50e657fd1f1d8ddb51fbaf6a7
+  retrieved: true
+- type: manifest
+  path: test/cbmc/proofs/arraySearch/Makefile
+  blob_sha: e5f31ae76a74707da4bdf9841ad34dd6d031a457
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 197559
+    Makefile: 47402
+    Python: 20706
+    CMake: 14190
+    C++: 3031
+    Shell: 240
+    Dockerfile: 200
+- type: Git tree
+  status: captured
+  sha: ab98a5ecffcd0f57f45a944d2b68ed89af99fb78
+  truncated: false
+- type: source_file
+  path: .clusterfuzzlite/build.sh
+  blob_sha: bbdc35ce83b1ddc78a12bbd97f0610b6e2363443
+  retrieved: true
+- type: source_file
+  path: .clusterfuzzlite/validate_fuzzer.c
+  blob_sha: 6f57b74695754fad25a94e27d31b66964d0defdb
+  retrieved: true
+- type: source_file
+  path: source/core_json.c
+  blob_sha: 9a71226c4a3bece591bd621c2d7df782ab4fccc7
+  retrieved: true
+- type: source_file
+  path: source/include/core_json.h
+  blob_sha: 3d8bab5b154de1ace6918cb74d305ef40d3b2778
+  retrieved: true

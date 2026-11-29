@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:29:03+00:00'
+evidence_fingerprint: 1ecf40228d89c3389f84abd1c33e1bf25d593d95a273614525ca075a6dfd95e9
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/ET-Former
+  repository_id: 953796914
+  url: https://github.com/amazon-science/ET-Former
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-26T23:23:43Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/ET-Former/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d1a4a731e4dec4020ad7005016dde9590421dbe7
+  manifest_paths:
+  - requirements.txt
+  - submodules/deform_attn_3d/setup.py
+  source_files_inspected:
+  - main.py
+  - data/data_loader.py
+  repository_tree:
+    status: captured
+    sha: 81f54af8afd7b00e72b4ad840fde8cfa7ecffb12
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[//]: # (> **ET-Former: Efficient Triplane Deformable Attention for 3D Semantic Scene Completion From
+    Monocular Camera**.)'
+  why_used: '[//]: # (> **ET-Former: Efficient Triplane Deformable Attention for 3D Semantic Scene Completion From
+    Monocular Camera**.)'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Cuda
+    - C++
+    frameworks_and_libraries: []
+    dependencies:
+    - cuml-cu11
+    - easydict
+    - einops
+    - empy
+    - fvcore
+    - iopath
+    - jaxtyping
+    - mayavi
+    - numba
+    - numpy
+    - omegaconf
+    - opencv-python
+    - plyfile
+    - pyqt5
+    - pyyaml
+    - scipy
+    - seaborn
+    - submitit
+    - tensorboard
+    - torchmetrics
+    - tqdm
+    - wandb
+    - xformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, __init__.py,
+    data/__init__.py, data/data_loader.py'
+  setup_and_usage:
+  - 'Installation: conda create -n etformer python=3.10'
+  - 'Installation: conda activate etformer'
+  - 'Installation: conda install pytorch==2.0.0 torchvision==0.15.0 pytorch-cuda=11.8 -c pytorch -c nvidia'
+  - 'Installation: pip3 install mmcv-full -f https://download.openmmlab.com/mmcv/dist/cu118/torch2.0/index.html'
+  - 'Installation: pip3 install torch-scatter -f https://data.pyg.org/whl/torch-2.0.0+cu118.html'
+  - 'Installation: pip3 install spconv-cu118'
+  - 'Installation: pip3 install -r requirements.txt'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/ET-Former/blob/main/README.md
+  path: README.md
+  blob_sha: d1a4a731e4dec4020ad7005016dde9590421dbe7
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2d11958985384dad22759b3356eca85f7a5af469
+  retrieved: true
+- type: manifest
+  path: submodules/deform_attn_3d/setup.py
+  blob_sha: fd5dcd4047f466cc1d73f4096aabedaed0e24d51
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 386471
+    Cuda: 61772
+    C++: 3747
+- type: Git tree
+  status: captured
+  sha: 81f54af8afd7b00e72b4ad840fde8cfa7ecffb12
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: a96a22c5953d9eda9c4df78f920a08f11fa1be7b
+  retrieved: true
+- type: source_file
+  path: __init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: data/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: data/data_loader.py
+  blob_sha: dadd1742c9c4678c6bd3bffcbbba590450ed4265
+  retrieved: true

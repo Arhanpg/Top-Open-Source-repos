@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:52:37+00:00
+- Generated: 2026-11-29T09:21:35+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, TypeScript, Shell, HCL, HTML, JavaScript, Go Template, Java, PowerShell, Dockerfile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: annotated-types, anyio, bedrock-agentcore, boto3, botocore, certifi, click, h11, httpcore, httpx, idna, jmespath, langchain-anthropic, langchain-google-genai, langchain-openai, langgraph, marked, pydantic, pydantic-core, python-dateutil, requests, s3transfer, six, starlette, typing-inspection, urllib3, uvicorn, websockets
 - Build/package tools: Docker build configuration, npm-compatible manifest, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: .github/scripts/package.json, plugins/aws-agents/skills/agents-pay/requirements.txt, plugins/aws-startup-advisor/fixtures/bma-scan-agents-independent/repo/requirements.txt, plugins/aws-startup-advisor/fixtures/bma-scan-agents-langgraph/repo/Dockerfile, plugins/aws-startup-advisor/fixtures/bma-scan-agents-langgraph/repo/requirements.txt, plugins/aws-startup-advisor/fixtures/bma-scan-agents-openai/repo/Dockerfile
 - Sampled source files: plugins/aws-agents/skills/agents-pay/packages/openclaw/src/index.ts, plugins/aws-startup-advisor/fixtures/bma-scan-workloads-mixed/repo/app/main.py, plugins/aws-startup-advisor/skills/render-to-aws/fixtures/render-application/src/app.py, plugins/aws-startup-advisor/fixtures/bma-scan-agents-openai/repo/support/app.py
 - Git tree state: captured
-- Evidence fingerprint: 4fbaba0e5edd497c7e7e476d9e29cca3da49cee3d01d4494b2843f7769d39efb
+- Evidence fingerprint: 988f7cb3cda695e3583ad8c9cf95ee4d90eab2228f750e5a4590cde2d7cf3394
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T23:03:06+00:00
+- Generated: 2026-11-29T09:39:34+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C++, Swift, C, Python, CMake, Objective-C++, Objective-C
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/IndexStoreDB/CMakeLists.txt, Sources/IndexStoreDB_CIndexStoreDB/CMakeLists.txt, Sources/IndexStoreDB_Core/CMakeLists.txt
 - Sampled source files: Sources/ISDBTestSupport/INPUTS/RelativeWorkingDir/main.c, Sources/ISDBTestSupport/INPUTS/SingleUnit/main.c, Package.swift, Sources/index-dump/index-dump.swift
 - Git tree state: captured
-- Evidence fingerprint: 6243c59e0f1ac0a30981223bd028178d6884dc5ebaadf8f85b9a406231a1fa79
+- Evidence fingerprint: d6d873748d951695ee99c22465bcfdf773deee54814618d9bc75e22959c144fb
 
 ## Unverified / unknown
 

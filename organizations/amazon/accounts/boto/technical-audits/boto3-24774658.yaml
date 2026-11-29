@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-25T08:05:40+00:00'
-evidence_fingerprint: 6d391b1d8ac6146b2582b30388466d31b8bab7f154e599c7494b21d920c5200c
+generated_at: '2026-11-29T09:23:18+00:00'
+evidence_fingerprint: b1387dd12aa1e4ab08fed3cd4d43be2a0f5674dff13003bfa64ce564c8af6a87
 repository_metadata:
   company: Amazon
   account: boto
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-21T01:31:50Z'
-  stars: 9940
+  pushed_at: '2026-11-27T20:22:08Z'
+  stars: 9943
   readme_url: https://github.com/boto/boto3/blob/develop/README.rst
   readme_path: README.rst
   readme_sha: a2c445151ffc8eab40e26942bf5afeac307832f7
@@ -31,7 +31,7 @@ repository_metadata:
   - boto3/dynamodb/__init__.py
   repository_tree:
     status: captured
-    sha: e5a44194b430bed3e70e3828d980e644a17f9ef7
+    sha: 92a36dbfb2751e2d66ad1220f4745209865f31ec
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -39,8 +39,7 @@ analysis:
   why_used: AWS SDK for Python (Boto3)
   core_features: []
   technology_stack:
-    languages:
-    - Python
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -74,22 +73,21 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: setup.py
-  blob_sha: 772465c92d4a5b102a4600be0cd57b17406a333d
+  blob_sha: 3fbfca18d6bd2aee20a7bf45cddfa90ec82b3f2a
   retrieved: true
 - type: manifest
   path: docs/Makefile
   blob_sha: ea72d10b5089beaf95a11caf784fea91171f51db
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 751068
+  values: {}
 - type: Git tree
   status: captured
-  sha: e5a44194b430bed3e70e3828d980e644a17f9ef7
+  sha: 92a36dbfb2751e2d66ad1220f4745209865f31ec
   truncated: false
 - type: source_file
   path: boto3/__init__.py
-  blob_sha: 6a650a5bd4a9238678d3360ddfc896aa3df67be9
+  blob_sha: 07325badaaf4c725fd740f4ff443e75bdf922675
   retrieved: true
 - type: source_file
   path: boto3/compat.py

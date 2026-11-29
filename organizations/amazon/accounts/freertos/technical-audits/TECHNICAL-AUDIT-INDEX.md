@@ -1,10 +1,10 @@
 # Technical audits — freertos
 
-Updated: 2026-11-28T21:25:42+00:00
+Updated: 2026-11-29T09:47:29+00:00
 
 ## Status counts
 
-- evidence_only: 32
+- evidence_only: 33
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -15,6 +15,7 @@ Updated: 2026-11-28T21:25:42+00:00
 | ci-cd-github-actions-323997802 | evidence_only | [ci-cd-github-actions-323997802.md](ci-cd-github-actions-323997802.md) | [ci-cd-github-actions-323997802.yaml](ci-cd-github-actions-323997802.yaml) |
 | cmsis-packs-413996525 | evidence_only | [cmsis-packs-413996525.md](cmsis-packs-413996525.md) | [cmsis-packs-413996525.yaml](cmsis-packs-413996525.yaml) |
 | corehttp-290592099 | evidence_only | [corehttp-290592099.md](corehttp-290592099.md) | [corehttp-290592099.yaml](corehttp-290592099.yaml) |
+| corejson-290621225 | evidence_only | [corejson-290621225.md](corejson-290621225.md) | [corejson-290621225.yaml](corejson-290621225.yaml) |
 | freertos-206121828 | evidence_only | [freertos-206121828.md](freertos-206121828.md) | [freertos-206121828.yaml](freertos-206121828.yaml) |
 | freertos-cellular-interface-313835816 | evidence_only | [freertos-cellular-interface-313835816.md](freertos-cellular-interface-313835816.md) | [freertos-cellular-interface-313835816.yaml](freertos-cellular-interface-313835816.yaml) |
 | freertos-cellular-interface-community-supported-ports-426703199 | evidence_only | [freertos-cellular-interface-community-supported-ports-426703199.md](freertos-cellular-interface-community-supported-ports-426703199.md) | [freertos-cellular-interface-community-supported-ports-426703199.yaml](freertos-cellular-interface-community-supported-ports-426703199.yaml) |

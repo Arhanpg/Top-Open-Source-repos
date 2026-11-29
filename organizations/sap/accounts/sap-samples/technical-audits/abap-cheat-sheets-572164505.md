@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T08:18:32+00:00
+- Generated: 2026-11-29T09:27:34+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: ABAP, HTML, ABAP CDS
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -55,11 +55,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: non
 ## Evidence and provenance
 
 - README: https://github.com/SAP-samples/abap-cheat-sheets/blob/main/README.md
-- README SHA: 6e89129882177b9067bde6352267a06a0df7788e
+- README SHA: 00c28bdf60492555c20d12db0eb5607bad3efd06
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 16d68e5d8b8814f46eba904a5f7cfe3798509e65fbb7bae3ad7cdd6e86b6e6ce
+- Evidence fingerprint: de3ba50aa29998b8d49e87b29e162f2b623cd5ddf88ba09c8d78a5cca52b87c1
 
 ## Unverified / unknown
 

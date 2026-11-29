@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:38:05+00:00'
+evidence_fingerprint: ce70bb78c91cf31443181ee4b598664bc10fa83b7f17067292ee114fbb18101e
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/efs-backup
+  repository_id: 102533460
+  url: https://github.com/aws-solutions/efs-backup
+  description: 'EFS backup solution performs backup from source EFS to destination EFS. It utilizes fpsync utils
+    (fpart + rysnc) for efficient incremental backups on the file system. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-09-09T17:21:33Z'
+  stars: 96
+  readme_url: https://github.com/aws-solutions/efs-backup/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 893aa31b6832f9386ac014555a0c2b248dc6269b
+  manifest_paths:
+  - source/requirements.txt
+  - source/setup.py
+  source_files_inspected:
+  - source/lib/__init__.py
+  - source/lib/asg.py
+  - source/lib/cloudwatch.py
+  - source/lib/dynamodb.py
+  repository_tree:
+    status: captured
+    sha: b83b986e132df5ab45114703d6357dc837b41b47
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The EFS-to-EFS backup solution leverages Amazon CloudWatch and AWS Lambda to automatically create incremental
+    backups of an Amazon Elastic File System (EFS) file system on a customer- defined schedule. The solution is
+    easy to deploy and provides automated backups for data recovery and protection. For example, an organization
+    can use this backup solution in a production environment to automatically create backups of their file system(s)
+    on daily basis, and keep only a specified number of backups. For customers who do not have a mechanism for backing
+    up their Amazon EFS file systems, this solution provides an easy way to improve data protection and recoverability.
+  why_used: EFS backup solution performs backup from source EFS to destination EFS. It utilizes fpsync utils (fpart
+    + rysnc) for efficient incremental backups on the file system.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - mock
+    - moto
+    - pytest
+    - pytest-mock
+    - pytest-runner
+    - uuid
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/lib/__init__.py,
+    source/lib/asg.py, source/lib/cloudwatch.py, source/lib/dynamodb.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/efs-backup/blob/master/README.md
+  path: README.md
+  blob_sha: 893aa31b6832f9386ac014555a0c2b248dc6269b
+  retrieved: true
+- type: manifest
+  path: source/requirements.txt
+  blob_sha: 0b19d6cf11d4797a82e81f5dd9b56ed55cf6f864
+  retrieved: true
+- type: manifest
+  path: source/setup.py
+  blob_sha: 87220ad439ddccff363a8bb8eba8d4abf62c6fa5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 71603
+    Shell: 38254
+- type: Git tree
+  status: captured
+  sha: b83b986e132df5ab45114703d6357dc837b41b47
+  truncated: false
+- type: source_file
+  path: source/lib/__init__.py
+  blob_sha: b016b0d4a9925d3c96f19bd28806afaaba13f5eb
+  retrieved: true
+- type: source_file
+  path: source/lib/asg.py
+  blob_sha: b9dd42b414b6547c66c80222d02bc5a2edb900be
+  retrieved: true
+- type: source_file
+  path: source/lib/cloudwatch.py
+  blob_sha: df74163db6578adaaf9750ae21d6485c700f4f1f
+  retrieved: true
+- type: source_file
+  path: source/lib/dynamodb.py
+  blob_sha: 84bb14c59de41881e3d9ead62f81ea5974c53d6c
+  retrieved: true

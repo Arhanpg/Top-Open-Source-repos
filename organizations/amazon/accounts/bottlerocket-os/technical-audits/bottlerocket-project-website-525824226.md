@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T23:02:02+00:00
+- Generated: 2026-11-29T09:38:37+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: HTML, SCSS, Shell, Makefile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: autoprefixer, github.com/google/docsy, github.com/google/docsy/dependencies, postcss, postcss-cli
 - Build/package tools: Go module manifest, npm-compatible manifest
@@ -54,7 +54,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: scr
 - Manifests: go.mod, Makefile, package.json
 - Sampled source files: scripts/nvidia-driver-versions/create_data_file_from_cargo.sh, scripts/nvidia-driver-versions/create_markdown.sh, scripts/nvidia-driver-versions/get_cargos.sh, scripts/software-versions-inventory/software-versions-index.sh
 - Git tree state: captured
-- Evidence fingerprint: d1fa931c68db547d2288ef2e0cfaf6c27ab28cc35260f2842bf8c6dba7a3672e
+- Evidence fingerprint: f997149c04047c3652719734e9c3d02475c8a92de7cf42619eed66442c00b025
 
 ## Unverified / unknown
 

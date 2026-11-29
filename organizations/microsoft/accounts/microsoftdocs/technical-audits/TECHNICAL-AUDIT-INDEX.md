@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-11-28T21:25:40+00:00
+Updated: 2026-11-29T09:47:28+00:00
 
 ## Status counts
 
-- evidence_only: 31
+- evidence_only: 34
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -43,4 +43,7 @@ Updated: 2026-11-28T21:25:40+00:00
 | e2e-microsoftdocs-dynamic-95073105 | evidence_only | [e2e-microsoftdocs-dynamic-95073105.md](e2e-microsoftdocs-dynamic-95073105.md) | [e2e-microsoftdocs-dynamic-95073105.yaml](e2e-microsoftdocs-dynamic-95073105.yaml) |
 | e2e-private-microsoftdocs-dynamic-94850861 | evidence_only | [e2e-private-microsoftdocs-dynamic-94850861.md](e2e-private-microsoftdocs-dynamic-94850861.md) | [e2e-private-microsoftdocs-dynamic-94850861.yaml](e2e-private-microsoftdocs-dynamic-94850861.yaml) |
 | e2e-serviceaccount-test-161265595 | evidence_only | [e2e-serviceaccount-test-161265595.md](e2e-serviceaccount-test-161265595.md) | [e2e-serviceaccount-test-161265595.yaml](e2e-serviceaccount-test-161265595.yaml) |
+| e2e-serviceaccount-v3-ppe-177098299 | evidence_only | [e2e-serviceaccount-v3-ppe-177098299.md](e2e-serviceaccount-v3-ppe-177098299.md) | [e2e-serviceaccount-v3-ppe-177098299.yaml](e2e-serviceaccount-v3-ppe-177098299.yaml) |
+| e2e-serviceaccount-v3-prod-177098886 | evidence_only | [e2e-serviceaccount-v3-prod-177098886.md](e2e-serviceaccount-v3-prod-177098886.md) | [e2e-serviceaccount-v3-prod-177098886.yaml](e2e-serviceaccount-v3-prod-177098886.yaml) |
+| e2e-test315-175552849 | evidence_only | [e2e-test315-175552849.md](e2e-test315-175552849.md) | [e2e-test315-175552849.yaml](e2e-test315-175552849.yaml) |
 | github-194900040 | evidence_only | [github-194900040.md](github-194900040.md) | [github-194900040.yaml](github-194900040.yaml) |

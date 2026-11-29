@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:47:02+00:00'
+evidence_fingerprint: 5abfdd1d54010ff6bd05f9bc07d0d8b23550482a9e732f3df89b4563c6bc1d8b
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AKS-Landing-Zone-Accelerator
+  repository_id: 443453235
+  url: https://github.com/Azure/AKS-Landing-Zone-Accelerator
+  description: Official repository for the AKS Landing Zone Accelerator program
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-02T13:05:43Z'
+  stars: 287
+  readme_url: https://github.com/Azure/AKS-Landing-Zone-Accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 892caef50b4d8ff49cd4f075c6e0e24cb49d5008
+  manifest_paths: []
+  source_files_inspected:
+  - .devcontainer/setup.sh
+  - Scenarios/AKS-Secure-Baseline-PrivateCluster/Bicep/07-Workload/script.sh
+  - Scenarios/Testing-Scalability/dotnet/Controllers/RandomNumbersController.cs
+  - Scenarios/Testing-Scalability/dotnet/Program.cs
+  repository_tree:
+    status: captured
+    sha: 931ed31446e26ea59be6625e0a51dd3c70a2de8b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure Landing Zone Accelerators are architectural guidance, reference architecture, reference implementations,
+    and automation packaged to deploy workload platforms on Azure at Scale and aligned with industry-proven practices.
+  why_used: Official repository for the AKS Landing Zone Accelerator program
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    - HCL
+    - PowerShell
+    - C#
+    - Shell
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .devcontainer/setup.sh,
+    Scenarios/AKS-Secure-Baseline-PrivateCluster/Bicep/07-Workload/script.sh, Scenarios/Testing-Scalability/dotnet/Controllers/RandomNumbersController.cs,
+    Scenarios/Testing-Scalability/dotnet/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AKS-Landing-Zone-Accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: 892caef50b4d8ff49cd4f075c6e0e24cb49d5008
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 95522
+    HCL: 82277
+    PowerShell: 8739
+    C#: 2763
+    Shell: 2518
+    Go Template: 1832
+- type: Git tree
+  status: captured
+  sha: 931ed31446e26ea59be6625e0a51dd3c70a2de8b
+  truncated: false
+- type: source_file
+  path: .devcontainer/setup.sh
+  blob_sha: 306b07fcdf66975e29503b7b5c4a284149504664
+  retrieved: true
+- type: source_file
+  path: Scenarios/AKS-Secure-Baseline-PrivateCluster/Bicep/07-Workload/script.sh
+  blob_sha: 5536cb554924ae7c0a4d7e2aacac9d6e5acd5857
+  retrieved: true
+- type: source_file
+  path: Scenarios/Testing-Scalability/dotnet/Controllers/RandomNumbersController.cs
+  blob_sha: 3a756053feb459faae9fe796975be5ab09d9a2be
+  retrieved: true
+- type: source_file
+  path: Scenarios/Testing-Scalability/dotnet/Program.cs
+  blob_sha: 9e27c514ff1cfc3f0ad3866fde23dce5bf0ef211
+  retrieved: true

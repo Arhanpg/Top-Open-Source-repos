@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:30:24+00:00'
+evidence_fingerprint: d5b4872d9ac31ce30e365371f896657d7c869876802b9bbfb59c0625b880c6fe
+repository_metadata:
+  company: Amazon
+  account: aws-robotics
+  full_name: aws-robotics/tts-ros1
+  repository_id: 157289122
+  url: https://github.com/aws-robotics/tts-ros1
+  description: ROS packages for facilitating text-to-speech and the use of Amazon Polly.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-08T17:43:13Z'
+  stars: 18
+  readme_url: https://github.com/aws-robotics/tts-ros1/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1107555e0e61086bd4a391dd6ea2a98e5f571b4d
+  manifest_paths:
+  - tts/CMakeLists.txt
+  - tts/setup.py
+  source_files_inspected:
+  - tts/src/tts/amazonpolly.py
+  - tts/src/tts/synthesizer.py
+  - tts/scripts/polly_node.py
+  repository_tree:
+    status: captured
+    sha: e4beac0fa3042287d34fe1a6f2090b8cc5a18366
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The tts ROS node enables a robot to speak with a human voice by providing a Text-To-Speech service. Out
+    of the box this package listens to a speech topic, submits text to the Amazon Polly cloud service to generate
+    an audio stream file, retrieves the audio stream from Amazon Polly, and plays the audio stream via the default
+    output device. The nodes can be configured to use different voices as well as custom lexicons and SSML tags
+    which enable you to control aspects of speech, such as pronunciation, volume, pitch, speed rate, etc. A [sample
+    ROS application] with this node, and more details on speech customization are available within the [Amazon Polly
+    documentation].
+  why_used: ROS packages for facilitating text-to-speech and the use of Amazon Polly.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tts/src/tts/__init__.py,
+    tts/src/tts/amazonpolly.py, tts/src/tts/synthesizer.py, tts/scripts/polly_node.py'
+  setup_and_usage:
+  - 'Reserved for future usage: - language_code (string, default: None)'
+  - 'Reserved for future usage: A user doesn''t have to provide a language code and this is reserved for future
+    usage.'
+  - 'Reserved for future usage: - lexicon_content (string, default: None)'
+  - 'Reserved for future usage: - lexicon_name (string, default: None)'
+  - 'Reserved for future usage: - lexicon_names (string[], default: empty)'
+  - 'Reserved for future usage: - speech_mark_types (string[], default: empty)'
+  - 'Reserved for future usage: - max_results (uint32, default: None)'
+  - 'Reserved for future usage: - next_token (string, default: None)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-robotics/tts-ros1/blob/master/README.md
+  path: README.md
+  blob_sha: 1107555e0e61086bd4a391dd6ea2a98e5f571b4d
+  retrieved: true
+- type: manifest
+  path: tts/CMakeLists.txt
+  blob_sha: e3e9ea0d3e708b6507c30d0836d2934938b6e1af
+  retrieved: true
+- type: manifest
+  path: tts/setup.py
+  blob_sha: 66098bd7c00d1d9e4173657768159e496ebf4073
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 54846
+    CMake: 2150
+- type: Git tree
+  status: captured
+  sha: e4beac0fa3042287d34fe1a6f2090b8cc5a18366
+  truncated: false
+- type: source_file
+  path: tts/src/tts/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: tts/src/tts/amazonpolly.py
+  blob_sha: d6da9f4acd3435fa4dc9e7a1060f8e31fe18ee76
+  retrieved: true
+- type: source_file
+  path: tts/src/tts/synthesizer.py
+  blob_sha: 91b6e079ae59ec4d34f57c4240165b129da9ad55
+  retrieved: true
+- type: source_file
+  path: tts/scripts/polly_node.py
+  blob_sha: d07dfd357578c495716adb9443d12da4522d04af
+  retrieved: true

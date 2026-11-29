@@ -1,6 +1,6 @@
 # Technical audits — bottlerocket-os
 
-Updated: 2026-11-26T22:57:04+00:00
+Updated: 2026-11-29T09:47:25+00:00
 
 ## Status counts
 

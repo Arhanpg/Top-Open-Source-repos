@@ -9,7 +9,7 @@ Each account is tracked separately. Completion of one account does not prove com
 | [amazon-connect](https://github.com/amazon-connect) | org | official-directory-listed | 36 | True | [Open](accounts/amazon-connect/README.md) |
 | [amazon-science](https://github.com/amazon-science) | org | official-directory-listed | 530 | True | [Open](accounts/amazon-science/README.md) |
 | [amazonlinux](https://github.com/amazonlinux) | org | official-directory-listed | 16 | True | [Open](accounts/amazonlinux/README.md) |
-| [aws](https://github.com/aws) | org | verified | 576 | True | [Open](accounts/aws/README.md) |
+| [aws](https://github.com/aws) | org | verified | 579 | True | [Open](accounts/aws/README.md) |
 | [aws-actions](https://github.com/aws-actions) | org | official-directory-listed | 28 | True | [Open](accounts/aws-actions/README.md) |
 | [aws-amplify](https://github.com/aws-amplify) | org | official-directory-listed | 38 | True | [Open](accounts/aws-amplify/README.md) |
 | [aws-cloudformation](https://github.com/aws-cloudformation) | org | official-directory-listed | 145 | True | [Open](accounts/aws-cloudformation/README.md) |
@@ -19,10 +19,10 @@ Each account is tracked separately. Completion of one account does not prove com
 | [aws-observability](https://github.com/aws-observability) | org | official-directory-listed | 35 | True | [Open](accounts/aws-observability/README.md) |
 | [aws-quickstart](https://github.com/aws-quickstart) | org | official-directory-listed | 173 | True | [Open](accounts/aws-quickstart/README.md) |
 | [aws-robotics](https://github.com/aws-robotics) | org | official-directory-listed | 43 | True | [Open](accounts/aws-robotics/README.md) |
-| [aws-samples](https://github.com/aws-samples) | org | official-directory-listed | 9570 | True | [Open](accounts/aws-samples/README.md) |
+| [aws-samples](https://github.com/aws-samples) | org | official-directory-listed | 9607 | True | [Open](accounts/aws-samples/README.md) |
 | [aws-solutions](https://github.com/aws-solutions) | org | official-directory-listed | 70 | True | [Open](accounts/aws-solutions/README.md) |
 | [awsdocs](https://github.com/awsdocs) | org | official-directory-listed | 269 | True | [Open](accounts/awsdocs/README.md) |
-| [awslabs](https://github.com/awslabs) | org | official-directory-listed | 1053 | True | [Open](accounts/awslabs/README.md) |
+| [awslabs](https://github.com/awslabs) | org | official-directory-listed | 1057 | True | [Open](accounts/awslabs/README.md) |
 | [boto](https://github.com/boto) | org | official-directory-listed | 16 | True | [Open](accounts/boto/README.md) |
 | [bottlerocket-os](https://github.com/bottlerocket-os) | org | official-directory-listed | 15 | True | [Open](accounts/bottlerocket-os/README.md) |
 | [cdklabs](https://github.com/cdklabs) | org | official-directory-listed | 109 | True | [Open](accounts/cdklabs/README.md) |

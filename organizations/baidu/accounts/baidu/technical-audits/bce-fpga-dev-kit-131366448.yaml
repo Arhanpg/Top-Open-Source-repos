@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:46:40+00:00'
+evidence_fingerprint: f2d8f2e1d42bbff672f13aab1ad45d00194c85de6abd9e4d4c45ca77489e9378
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/bce-fpga-dev-kit
+  repository_id: 131366448
+  url: https://github.com/baidu/bce-fpga-dev-kit
+  description: null
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-04-28T03:07:49Z'
+  stars: 10
+  readme_url: https://github.com/baidu/bce-fpga-dev-kit/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 45cf58876369e6edeb0e59b1c33c61eb203b67d6
+  manifest_paths:
+  - hdk/xvc_server/Makefile
+  - sdk/llapi/CMakeLists.txt
+  - sdk/mgmt_tool/CMakeLists.txt
+  - sdk/linux_kernel_driver/driver/Makefile
+  - sdk/linux_kernel_driver/sample/CMakeLists.txt
+  - sdk/linux_kernel_driver/tests/Makefile
+  source_files_inspected:
+  - hdk/baidu_hw_design_toolkit/prj_vectoradd_ram/usr_files/usr_hls_prj/src/example.cpp
+  - hdk/baidu_hw_design_toolkit/prj_vectoradd_ram/usr_files/usr_hls_prj/src/example.h
+  - hdk/baidu_hw_design_toolkit/prj_vectoradd_ram/usr_files/usr_hls_prj/src/example_test.cpp
+  - hdk/baidu_hw_design_toolkit/common_files/template/create_prj.sh
+  repository_tree:
+    status: captured
+    sha: 05fe362f64dca6129ffcfda29ccda2818c5ec049
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 1. 概览 1. 已支持/待开发特性列表 1. ChangeLog 1. HDK简介 1. SDK简介 1. 联系交流
+  why_used: 1. 概览 1. 已支持/待开发特性列表 1. ChangeLog 1. HDK简介 1. SDK简介 1. 联系交流
+  core_features: []
+  technology_stack:
+    languages:
+    - VHDL
+    - SystemVerilog
+    - Verilog
+    - Tcl
+    - C
+    - C++
+    - Shell
+    - Filebench WML
+    - CMake
+    - Makefile
+    - Coq
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hdk/baidu_hw_design_toolkit/prj_vectoradd_ram/usr_files/usr_hls_prj/src/example.cpp,
+    hdk/baidu_hw_design_toolkit/prj_vectoradd_ram/usr_files/usr_hls_prj/src/example.h, hdk/baidu_hw_design_toolkit/prj_vectoradd_ram/usr_files/usr_hls_prj/src/example_test.cpp,
+    hdk/baidu_hw_design_toolkit/common_files/template/create_prj.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/bce-fpga-dev-kit/blob/master/README.md
+  path: README.md
+  blob_sha: 45cf58876369e6edeb0e59b1c33c61eb203b67d6
+  retrieved: true
+- type: manifest
+  path: hdk/xvc_server/Makefile
+  blob_sha: 3578edfb5b7891ffc4de4506a35322c12eb3a7f5
+  retrieved: true
+- type: manifest
+  path: sdk/llapi/CMakeLists.txt
+  blob_sha: 22b144573d964b557bb017f768e3a86c7929c1c4
+  retrieved: true
+- type: manifest
+  path: sdk/mgmt_tool/CMakeLists.txt
+  blob_sha: d678e80699ec4ff06bb001472e43d10589ae7e0f
+  retrieved: true
+- type: manifest
+  path: sdk/linux_kernel_driver/driver/Makefile
+  blob_sha: 1c0ee14ac6a0ea79acdb895548482adc759aa359
+  retrieved: true
+- type: manifest
+  path: sdk/linux_kernel_driver/sample/CMakeLists.txt
+  blob_sha: 9eb00df662ab0dd5c8e7fee7af63bfa908278b2e
+  retrieved: true
+- type: manifest
+  path: sdk/linux_kernel_driver/tests/Makefile
+  blob_sha: 15871fce2957a6cc87e338515dc7596e926f6b28
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    VHDL: 41325207
+    SystemVerilog: 8091203
+    Verilog: 1143061
+    Tcl: 428921
+    C: 388240
+    C++: 113843
+    Shell: 35392
+    Filebench WML: 13680
+    CMake: 4338
+    Makefile: 2441
+    Coq: 865
+- type: Git tree
+  status: captured
+  sha: 05fe362f64dca6129ffcfda29ccda2818c5ec049
+  truncated: false
+- type: source_file
+  path: hdk/baidu_hw_design_toolkit/prj_vectoradd_ram/usr_files/usr_hls_prj/src/example.cpp
+  blob_sha: c67bd2e1f9844ca36346f70d3c17c5fee2ae38cb
+  retrieved: true
+- type: source_file
+  path: hdk/baidu_hw_design_toolkit/prj_vectoradd_ram/usr_files/usr_hls_prj/src/example.h
+  blob_sha: 4088df570ca4d4daba0e7d26431102ef8e139626
+  retrieved: true
+- type: source_file
+  path: hdk/baidu_hw_design_toolkit/prj_vectoradd_ram/usr_files/usr_hls_prj/src/example_test.cpp
+  blob_sha: cbcdf98ab5ca177c8667ec7d0882bd9fa54fe79e
+  retrieved: true
+- type: source_file
+  path: hdk/baidu_hw_design_toolkit/common_files/template/create_prj.sh
+  blob_sha: bf1fd3da24fe29523ebbba19ebfcdfaf6c360722
+  retrieved: true

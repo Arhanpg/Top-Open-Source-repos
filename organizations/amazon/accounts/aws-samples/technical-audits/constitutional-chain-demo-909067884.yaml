@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:30:31+00:00'
+evidence_fingerprint: ddaca15188812e81d25948cfc6cd92a827a7c58cc515f549e1e02fbb7710865c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Constitutional-Chain-Demo
+  repository_id: 909067884
+  url: https://github.com/aws-samples/Constitutional-Chain-Demo
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-22T03:40:15Z'
+  stars: 0
+  readme_url: https://github.com/aws-samples/Constitutional-Chain-Demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b4bfe5fb5d847be10b901f7bc7814ef1d5715f75
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  repository_tree:
+    status: captured
+    sha: c07eafc2ce656c8ca4a172cd94d58bd74bc2bccc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Generate compliant content with Amazon Bedrock and Constitutional Chain
+  why_used: Generate compliant content with Amazon Bedrock and Constitutional Chain
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - langchain
+    - langchain-aws
+    - langgraph
+    - streamlit
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Constitutional-Chain-Demo/blob/main/README.md
+  path: README.md
+  blob_sha: b4bfe5fb5d847be10b901f7bc7814ef1d5715f75
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 4e157cbd3887228f9f8faad2c7d86ca588801542
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: c07eafc2ce656c8ca4a172cd94d58bd74bc2bccc
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 12db44746e14339949cf222707869046a0ffd5fe
+  retrieved: true

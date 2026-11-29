@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-25T08:11:26+00:00'
-evidence_fingerprint: 1560dbe32cb7d05165a54e79e81e1f9b5f0c8c34db1f53ac72be6859d3201b5a
+generated_at: '2026-11-29T09:36:13+00:00'
+evidence_fingerprint: 8dd63923cd16d465f41a90cd5b168fc17f2c6c3b5d4d55f009985479b89e953a
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -16,7 +16,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-23T18:46:34Z'
+  pushed_at: '2026-11-29T08:06:12Z'
   stars: 64
   readme_url: https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/blob/main/README.md
   readme_path: README.md
@@ -35,7 +35,7 @@ repository_metadata:
   - src/bigquery_ontology/cli.py
   repository_tree:
     status: captured
-    sha: fd504d100d0317edc7e285dfaa1840d585d956b8
+    sha: 13db5cd1f6687ed8e3ac4de87a231f7cd886a3ad
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -114,17 +114,7 @@ analysis:
     evidence:
     - README.md#Key Features
   technology_stack:
-    languages:
-    - Python
-    - JavaScript
-    - Shell
-    - TypeScript
-    - HTML
-    - Go Template
-    - CSS
-    - Jupyter Notebook
-    - Dockerfile
-    - Standard ML
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@google-cloud/bigquery'
@@ -189,7 +179,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: dcfb97201f4c1035969faf98966ed353f771ef1f
+  blob_sha: fc6b9a958eff4c3f0fcf6a34e99d394e3d39e3ab
   retrieved: true
 - type: manifest
   path: producers/pyproject.toml
@@ -212,20 +202,10 @@ evidence_sources:
   blob_sha: eb5057f04bdd410761bb5874ce85bdee38046774
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 10530657
-    JavaScript: 126517
-    Shell: 115588
-    TypeScript: 104104
-    HTML: 48392
-    Go Template: 21243
-    CSS: 18765
-    Jupyter Notebook: 4083
-    Dockerfile: 4009
-    Standard ML: 322
+  values: {}
 - type: Git tree
   status: captured
-  sha: fd504d100d0317edc7e285dfaa1840d585d956b8
+  sha: 13db5cd1f6687ed8e3ac4de87a231f7cd886a3ad
   truncated: false
 - type: source_file
   path: producers/src/bigquery_agent_analytics_tracing/otlp/app.py
@@ -241,5 +221,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/bigquery_ontology/cli.py
-  blob_sha: acfd68f10c78cd982e73695bcce1272f8504ddc8
+  blob_sha: d236cddea00316780e59e804f287293b71c6f670
   retrieved: true

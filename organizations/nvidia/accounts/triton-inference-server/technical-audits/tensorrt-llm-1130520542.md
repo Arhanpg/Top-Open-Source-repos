@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T03:50:37+00:00
+- Generated: 2026-11-29T09:26:25+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, C++, Cuda, Groovy, Shell, CMake, Jinja, C, Makefile, JavaScript, Standard ML
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: PyNvVideoCodec, StrEnum, accelerate, aenum, anyio, apache-tvm-ffi, backoff, blake3, blobfile, build, cache-dit, claude-agent-sdk, click, click_option_group, colored, cuda-core, cuda-python, cuda-tile, datasets, diffusers, einops, etcd-sdk-python, evaluate, fastapi, filelock, fla-core, flash-attn-4, flashinfer-python, ftfy, graphviz, grpcio, grpcio-health-checking, h5py, jinja2, jsonschema, lark, lazy_loader, librosa, llguidance, llist, matplotlib, mcp, meson, mistral-common, mooncake-transfer-engine-cuda13, mpi4py, mpmath, msgpack, msgspec, nccl4py, ninja, numexpr, numpy, nvidia-cuda-nvrtc, nvidia-cuda-tileiras, nvidia-cudnn-frontend, nvidia-cutlass-dsl, nvidia-matmul-heuristics, nvidia-ml-py, nvidia-nccl-cu13, nvtx, omegaconf, openai, openai-codex, openai-harmony, optimum, ordered-set, packaging, pandas, partial_json_parser, patchelf, peft, pillow, plotly, polygraphy, prometheus_client, prometheus_fastapi_instrumentator, protobuf, psutil, pulp, pydantic, pydantic-settings, python-multipart, pyyaml, pyzmq, quack-kernels, rich, safetensors, sentencepiece, setuptools, soundfile, starlette, tiktoken, torch, torch-c-dlpack-ext, torchao, torchvision, transformers, triton, uvicorn, uvloop, xgrammar
 - Build/package tools: CMake configuration, Python project manifest, pip requirements file
@@ -48,11 +48,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/triton-inference-server/TensorRT-LLM/blob/main/README.md
-- README SHA: 4414e19fc01a00d74a245d8948aec6db7d279778
+- README SHA: 547e4fedbcbd2f5fd891446014af7db0f261a9ea
 - Manifests: pyproject.toml, requirements.txt, setup.py, 3rdparty/CMakeLists.txt, agent-flow/pyproject.toml, cpp/CMakeLists.txt
 - Sampled source files: scripts/attribution/sbom/src/trtllm_sbom/cli.py, agent-flow/agent_flow/workflows/agent_team/cli.py, agent-flow/agent_flow/workflows/modeling_bringup/cli.py, agent-flow/agent_flow/workflows/perf_analyze/cli.py
 - Git tree state: captured
-- Evidence fingerprint: a12bbfca7ead3af3e9d2f7060e8db64564f188716c2a0e980a567079751e21dd
+- Evidence fingerprint: eead14f56c6edd2a3ebba2781140545492821472c65ddfd825bb9e20a993bb33
 
 ## Unverified / unknown
 

@@ -6,10 +6,10 @@
 
 | Repository | Description | Stars | Languages | Archived | Fork | In latest scan | README state | Dossier |
 |---|---|---:|---|---:|---:|---|---|---|
-| [ApolloAuto/apollo](https://github.com/ApolloAuto/apollo) | An open autonomous driving platform | 26914 | Assembly, Batchfile, C, C++, CMake, CSS, Cuda, Dockerfile, GLSL, Go Template, HTML, Handlebars, JavaScript, Less, MDX, Makefile, Python, SCSS, Shell, Smarty, Starlark, TypeScript, Vim Script | False | False | True | captured | [Open](repositories/apollo-96246170.md) |
+| [ApolloAuto/apollo](https://github.com/ApolloAuto/apollo) | An open autonomous driving platform | 26918 | Assembly, Batchfile, C, C++, CMake, CSS, Cuda, Dockerfile, GLSL, Go Template, HTML, Handlebars, JavaScript, Less, MDX, Makefile, Python, SCSS, Shell, Smarty, Starlark, TypeScript, Vim Script | False | False | True | captured | [Open](repositories/apollo-96246170.md) |
 | [ApolloAuto/Apollo-1000-questions](https://github.com/ApolloAuto/Apollo-1000-questions) | 1,000 questions about Apollo autonomous driving | 42 | Pending | False | False | True | captured | [Open](repositories/apollo-1000-questions-743078559.md) |
 | [ApolloAuto/apollo-claw](https://github.com/ApolloAuto/apollo-claw) | apollo skils | 8 | Python, Shell | False | False | True | captured | [Open](repositories/apollo-claw-1258126634.md) |
-| [ApolloAuto/apollo-contest](https://github.com/ApolloAuto/apollo-contest) | 本仓库系统整理了历年百度 Apollo 仿真赛事的赛题解析与参赛源码，供学习参考。 | 69 | Pending | False | False | True | captured | [Open](repositories/apollo-contest-1059967694.md) |
+| [ApolloAuto/apollo-contest](https://github.com/ApolloAuto/apollo-contest) | 本仓库系统整理了历年百度 Apollo 仿真赛事的赛题解析与参赛源码，供学习参考。 | 70 | Pending | False | False | True | captured | [Open](repositories/apollo-contest-1059967694.md) |
 | [ApolloAuto/apollo-contrib](https://github.com/ApolloAuto/apollo-contrib) | No description | 55 | C, C++, CMake, Makefile, Python, Shell, Starlark | False | False | True | captured | [Open](repositories/apollo-contrib-137266423.md) |
 | [ApolloAuto/apollo-kernel](https://github.com/ApolloAuto/apollo-kernel) | Collections of Apollo Kernels | 410 | Shell | False | False | True | captured | [Open](repositories/apollo-kernel-95910564.md) |
 | [ApolloAuto/apollo-model-centerpoint](https://github.com/ApolloAuto/apollo-model-centerpoint) | No description | 47 | C++, CMake, Cuda, Python, Shell | False | False | True | captured | [Open](repositories/apollo-model-centerpoint-715954472.md) |

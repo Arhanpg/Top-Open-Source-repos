@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-11-28T21:25:41+00:00
+Updated: 2026-11-29T09:47:24+00:00
 
 ## Status counts
 
-- evidence_only: 35
+- evidence_only: 39
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -46,4 +46,8 @@ Updated: 2026-11-28T21:25:41+00:00
 | cfn-ps-boomi-molecule-682316833 | evidence_only | [cfn-ps-boomi-molecule-682316833.md](cfn-ps-boomi-molecule-682316833.md) | [cfn-ps-boomi-molecule-682316833.yaml](cfn-ps-boomi-molecule-682316833.yaml) |
 | cfn-ps-brillio-aws-service-catalog-amazon-sagemaker-682304155 | evidence_only | [cfn-ps-brillio-aws-service-catalog-amazon-sagemaker-682304155.md](cfn-ps-brillio-aws-service-catalog-amazon-sagemaker-682304155.md) | [cfn-ps-brillio-aws-service-catalog-amazon-sagemaker-682304155.yaml](cfn-ps-brillio-aws-service-catalog-amazon-sagemaker-682304155.yaml) |
 | cfn-ps-chainlinklabs-chainlink-node-682322893 | evidence_only | [cfn-ps-chainlinklabs-chainlink-node-682322893.md](cfn-ps-chainlinklabs-chainlink-node-682322893.md) | [cfn-ps-chainlinklabs-chainlink-node-682322893.yaml](cfn-ps-chainlinklabs-chainlink-node-682322893.yaml) |
+| cfn-ps-checkpoint-autoscale-682295508 | evidence_only | [cfn-ps-checkpoint-autoscale-682295508.md](cfn-ps-checkpoint-autoscale-682295508.md) | [cfn-ps-checkpoint-autoscale-682295508.yaml](cfn-ps-checkpoint-autoscale-682295508.yaml) |
+| cfn-ps-cherwell-682291656 | evidence_only | [cfn-ps-cherwell-682291656.md](cfn-ps-cherwell-682291656.md) | [cfn-ps-cherwell-682291656.yaml](cfn-ps-cherwell-682291656.yaml) |
+| cfn-ps-cisco-asav-ravpn-682261423 | evidence_only | [cfn-ps-cisco-asav-ravpn-682261423.md](cfn-ps-cisco-asav-ravpn-682261423.md) | [cfn-ps-cisco-asav-ravpn-682261423.yaml](cfn-ps-cisco-asav-ravpn-682261423.yaml) |
+| cfn-ps-cisco-duo-network-gateway-682306219 | evidence_only | [cfn-ps-cisco-duo-network-gateway-682306219.md](cfn-ps-cisco-duo-network-gateway-682306219.md) | [cfn-ps-cisco-duo-network-gateway-682306219.yaml](cfn-ps-cisco-duo-network-gateway-682306219.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

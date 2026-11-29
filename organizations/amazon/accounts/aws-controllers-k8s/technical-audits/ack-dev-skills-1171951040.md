@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T03:54:19+00:00
+- Generated: 2026-11-29T09:29:51+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Shell
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -53,11 +53,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws-controllers-k8s/ack-dev-skills/blob/main/README.md
-- README SHA: 2bb689f4c15c4fde63e7d9bbde0461c431f05293
+- README SHA: 5a1e81a1923bebb3ccef122b0fefa6f7f3ebba8d
 - Manifests: none
 - Sampled source files: skills/ack-dev/scripts/build-controller.sh, skills/ack-dev/scripts/setup-e2e.sh, skills/ack-dev/scripts/verify-build.sh, skills/resolve-issue/scripts/check-breaking-changes.sh
 - Git tree state: captured
-- Evidence fingerprint: 8df7267c0266c9126d7bb8f571dc0f2efc12e346b21f38396ebc1f8a14c21cca
+- Evidence fingerprint: a7c158f429c90f5919887595444cd4b92064415bbe1b9b8e8dbc12744c1dea52
 
 ## Unverified / unknown
 

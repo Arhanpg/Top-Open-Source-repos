@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-25T08:03:01+00:00'
-evidence_fingerprint: 5d7e8458d23b17d91db79ee05b40f4e72dbd10083b8bf84d3981e22536d48d5f
+generated_at: '2026-11-29T09:20:54+00:00'
+evidence_fingerprint: 4d031d8bdf9489a1aba0c521c555abf53f1660828a33976c2a506200ff8d46b4
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -15,7 +15,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-23T19:49:10Z'
+  pushed_at: '2026-11-29T08:38:31Z'
   stars: 2
   readme_url: https://github.com/GoogleCloudPlatform/BQ-OTEL-Exporter/blob/main/README.md
   readme_path: README.md
@@ -31,7 +31,7 @@ repository_metadata:
   - cmd/bq-quarantine-replay/main.go
   repository_tree:
     status: captured
-    sha: 8745abefc2e36df0f85249d90db77686e5a3fcc9
+    sha: 31c76a95375dcc69779d385e1cf9cb667187af06
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -40,13 +40,7 @@ analysis:
     and metrics at scale via the Storage Write API.
   core_features: []
   technology_stack:
-    languages:
-    - Go
-    - HCL
-    - Shell
-    - Python
-    - Makefile
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - cloud.google.com/go
@@ -55,7 +49,7 @@ analysis:
     - cloud.google.com/go/bigquery
     - cloud.google.com/go/compute/metadata
     - cloud.google.com/go/iam
-    - github.com/apache/arrow/go/v15
+    - github.com/apache/arrow-go/v18
     - github.com/beorn7/perks
     - github.com/cenkalti/backoff/v5
     - github.com/cenkalti/backoff/v7
@@ -197,7 +191,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 46909f98bff344811394d94910c2101dc0acb5a4
+  blob_sha: b24c8e7dd40e2818beaca7d754ee35520aeeab03
   retrieved: true
 - type: manifest
   path: Makefile
@@ -208,16 +202,10 @@ evidence_sources:
   blob_sha: 55914bdad42d9321c0f0a448e0a395592d520745
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Go: 8486749
-    HCL: 209561
-    Shell: 132164
-    Python: 14917
-    Makefile: 8162
-    Dockerfile: 1884
+  values: {}
 - type: Git tree
   status: captured
-  sha: 8745abefc2e36df0f85249d90db77686e5a3fcc9
+  sha: 31c76a95375dcc69779d385e1cf9cb667187af06
   truncated: false
 - type: source_file
   path: cmd/bq-otel-backfill/main.go

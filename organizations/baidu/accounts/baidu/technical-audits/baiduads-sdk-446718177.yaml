@@ -1,0 +1,167 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:32:26+00:00'
+evidence_fingerprint: 881abcd501156b6963d93eb5bcaec50ea04c83908afed39ec0977e2ff6c4a8ef
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/baiduads-sdk
+  repository_id: 446718177
+  url: https://github.com/baidu/baiduads-sdk
+  description: Baidu Ads API SDK
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-01T23:42:55Z'
+  stars: 39
+  readme_url: https://github.com/baidu/baiduads-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 30bc11ddc7b9f65ff9dd5eea8f9443a60e8d7d21
+  manifest_paths:
+  - java/pom.xml
+  - java/baiduads-sdk-auto/build.gradle
+  - java/baiduads-sdk-auto/pom.xml
+  - java/baiduads-sdk-package-maven-plugin/pom.xml
+  - java/baiduads-sdk-samples/pom.xml
+  - java/baiduads-sdk-thirdparty/pom.xml
+  source_files_inspected:
+  - java/baiduads-sdk-auto/src/main/java/com/baidu/dev2/api/sdk/account/api/AccountService.java
+  - java/baiduads-sdk-auto/src/main/java/com/baidu/dev2/api/sdk/account/model/ApiAccountQueryRequest.java
+  - java/baiduads-sdk-auto/src/main/java/com/baidu/dev2/api/sdk/account/model/ApiAccountType.java
+  - java/baiduads-sdk-auto/src/main/java/com/baidu/dev2/api/sdk/account/model/ApiAccountUpdateRequest.java
+  repository_tree:
+    status: captured
+    sha: 6dbdc187fdf6db9cac56943daab45f8c1a170c39
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 该项目为百度商业API SDK的多语言实现。 包含多个模块：
+  why_used: Baidu Ads API SDK
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Java
+    - Shell
+    - Scala
+    frameworks_and_libraries: []
+    dependencies:
+    - baiduads-sdk
+    - baiduads-sdk-auto
+    - baiduads-sdk-package-maven-plugin
+    - baiduads-sdk-parent
+    - baiduads-sdk-samples
+    - baiduads-sdk-thirdparty
+    - build-helper-maven-plugin
+    - commons-codec
+    - commons-logging
+    - gson
+    - httpclient
+    - httpcore
+    - httpmime
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - jackson-datatype-jsr310
+    - jackson-jaxrs-base
+    - jackson-jaxrs-json-provider
+    - jackson-module-jaxb-annotations
+    - jakarta.activation-api
+    - jakarta.annotation-api
+    - jakarta.xml.bind-api
+    - jarjar-maven-plugin
+    - jsr305
+    - junit
+    - log4j-api
+    - log4j-core
+    - log4j-slf4j-impl
+    - maven-compiler-plugin
+    - maven-core
+    - maven-dependency-plugin
+    - maven-deploy-plugin
+    - maven-enforcer-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-plugin-annotations
+    - maven-plugin-api
+    - maven-plugin-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - nexus-staging-maven-plugin
+    - slf4j-api
+    - swagger-annotations
+    build_and_package_tools:
+    - Gradle build file
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: java/baiduads-sdk-auto/src/main/java/com/baidu/dev2/api/sdk/account/api/AccountService.java,
+    java/baiduads-sdk-auto/src/main/java/com/baidu/dev2/api/sdk/account/model/ApiAccountQueryRequest.java, java/baiduads-sdk-auto/src/main/java/com/baidu/dev2/api/sdk/account/model/ApiAccountType.java,
+    java/baiduads-sdk-auto/src/main/java/com/baidu/dev2/api/sdk/account/model/ApiAccountUpdateRequest.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/baiduads-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: 30bc11ddc7b9f65ff9dd5eea8f9443a60e8d7d21
+  retrieved: true
+- type: manifest
+  path: java/pom.xml
+  blob_sha: 33ec08df8d31930bd57362fed55aa6eab9542b26
+  retrieved: true
+- type: manifest
+  path: java/baiduads-sdk-auto/build.gradle
+  blob_sha: 4453c10de6043cdd048d47328fa4eec9ca9b5820
+  retrieved: true
+- type: manifest
+  path: java/baiduads-sdk-auto/pom.xml
+  blob_sha: 311b0aa0abc3cd2b0ea6d1f70324760796648abc
+  retrieved: true
+- type: manifest
+  path: java/baiduads-sdk-package-maven-plugin/pom.xml
+  blob_sha: 527ae34b44c41a9bcc3824841906be36ad17f1eb
+  retrieved: true
+- type: manifest
+  path: java/baiduads-sdk-samples/pom.xml
+  blob_sha: e16fdb9366809f2c4e5fe6bd4f73117496477e1b
+  retrieved: true
+- type: manifest
+  path: java/baiduads-sdk-thirdparty/pom.xml
+  blob_sha: ea68773eb8a4409e4080f1438a297ac90badd2b2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 32075157
+    Java: 18062577
+    Shell: 3845
+    Scala: 7
+- type: Git tree
+  status: captured
+  sha: 6dbdc187fdf6db9cac56943daab45f8c1a170c39
+  truncated: false
+- type: source_file
+  path: java/baiduads-sdk-auto/src/main/java/com/baidu/dev2/api/sdk/account/api/AccountService.java
+  blob_sha: 4372d0856e51dbb684e2261ec840b5c40780c7a5
+  retrieved: true
+- type: source_file
+  path: java/baiduads-sdk-auto/src/main/java/com/baidu/dev2/api/sdk/account/model/ApiAccountQueryRequest.java
+  blob_sha: 0dc24fdaa7138d6f4528f8163e7e4ed4c4a369f9
+  retrieved: true
+- type: source_file
+  path: java/baiduads-sdk-auto/src/main/java/com/baidu/dev2/api/sdk/account/model/ApiAccountType.java
+  blob_sha: 2fa6984a668e95a43a28354a65d57e6a4a34db02
+  retrieved: true
+- type: source_file
+  path: java/baiduads-sdk-auto/src/main/java/com/baidu/dev2/api/sdk/account/model/ApiAccountUpdateRequest.java
+  blob_sha: ced18e23f0491f9a19bf51c619f17a8617118013
+  retrieved: true

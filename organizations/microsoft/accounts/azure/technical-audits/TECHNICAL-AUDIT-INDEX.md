@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-11-28T21:25:42+00:00
+Updated: 2026-11-29T09:47:22+00:00
 
 ## Status counts
 
-- evidence_only: 33
+- evidence_only: 35
 
 ## Repository dossiers
 
@@ -41,5 +41,7 @@ Updated: 2026-11-28T21:25:42+00:00
 | aks-devsecops-workshop-589711177 | evidence_only | [aks-devsecops-workshop-589711177.md](aks-devsecops-workshop-589711177.md) | [aks-devsecops-workshop-589711177.yaml](aks-devsecops-workshop-589711177.yaml) |
 | aks-edge-567309389 | evidence_only | [aks-edge-567309389.md](aks-edge-567309389.md) | [aks-edge-567309389.yaml](aks-edge-567309389.yaml) |
 | aks-edge-labs-592751472 | evidence_only | [aks-edge-labs-592751472.md](aks-edge-labs-592751472.md) | [aks-edge-labs-592751472.yaml](aks-edge-labs-592751472.yaml) |
+| aks-health-signal-1145547918 | evidence_only | [aks-health-signal-1145547918.md](aks-health-signal-1145547918.md) | [aks-health-signal-1145547918.yaml](aks-health-signal-1145547918.yaml) |
+| aks-landing-zone-accelerator-443453235 | evidence_only | [aks-landing-zone-accelerator-443453235.md](aks-landing-zone-accelerator-443453235.md) | [aks-landing-zone-accelerator-443453235.yaml](aks-landing-zone-accelerator-443453235.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

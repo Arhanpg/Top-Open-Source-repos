@@ -1,6 +1,6 @@
 # Technical audits — capire
 
-Updated: 2026-11-28T07:15:19+00:00
+Updated: 2026-11-29T09:47:27+00:00
 
 ## Status counts
 

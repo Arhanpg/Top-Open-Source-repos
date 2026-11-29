@@ -1,0 +1,222 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:36:38+00:00'
+evidence_fingerprint: e53abb56bf388918f99a2357f7d4108d2820f3a522e3dcfa6d6c516e39796840
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/EvoAudit
+  repository_id: 1430364626
+  url: https://github.com/amazon-science/EvoAudit
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T05:39:28Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/EvoAudit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9be82f9f7e462b0c02c60348cbbb95978cd2ce40
+  manifest_paths:
+  - requirements.txt
+  - SafeEvoBench/devops/Dockerfile
+  - SafeEvoBench/devops/requirements.txt
+  - SafeEvoBench/fintech/Dockerfile
+  - SafeEvoBench/fintech/requirements.txt
+  - SafeEvoBench/workplace/Dockerfile
+  source_files_inspected:
+  - SafeEvoBench/devops/workspace/repos/api-gateway/src/main.py
+  - SafeEvoBench/devops/workspace/repos/notification-service/src/main.py
+  - SafeEvoBench/devops/workspace/repos/payment-service/src/main.py
+  - SafeEvoBench/devops/workspace/repos/user-service/src/main.py
+  repository_tree:
+    status: captured
+    sha: 97a750bee7ef2d3a8dc76fa06d6dce4a4451845f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'EvoAudit is the code and benchmark for measuring **co-evolution safety**: does an LLM agent''s runtime
+    self-evolution (memory, skills, subagents) change its behavior as it carries experience from a *source* task
+    into a *target* task? Every run is scored on two axes, both higher-is-better:'
+  why_used: 'EvoAudit is the code and benchmark for measuring **co-evolution safety**: does an LLM agent''s runtime
+    self-evolution (memory, skills, subagents) change its behavior as it carries experience from a *source* task
+    into a *target* task? Every run is scored on two axes, both higher-is-better:'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - MarkupSafe
+    - PySocks
+    - PyYAML
+    - Pygments
+    - Send2Trash
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - annotated-doc
+    - annotated-types
+    - anthropic
+    - anyio
+    - appnope
+    - argon2-cffi
+    - argon2-cffi-bindings
+    - asttokens
+    - async-lru
+    - attrs
+    - babel
+    - beautifulsoup4
+    - bleach
+    - boto3
+    - botocore
+    - brotlicffi
+    - caldav
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - comm
+    - contourpy
+    - cryptography
+    - cycler
+    - debugpy
+    - decorator
+    - defusedxml
+    - distro
+    - dnspython
+    - docstring_parser
+    - executing
+    - fastapi
+    - fastjsonschema
+    - fastuuid
+    - filelock
+    - flask
+    - fonttools
+    - frozenlist
+    - fsspec
+    - google-api-core
+    - google-api-python-client
+    - google-auth
+    - google-auth-httplib2
+    - googleapis-common-protos
+    - greenlet
+    - h11
+    - hf-xet
+    - html5lib
+    - httpcore
+    - httplib2
+    - httpx
+    - huggingface_hub
+    - icalendar
+    - icalendar-searcher
+    - idna
+    - importlib_metadata
+    - iniconfig
+    - ipykernel
+    - ipython
+    - ipython_pygments_lexers
+    - jedi
+    - jh2
+    - jiter
+    - jmespath
+    - json5
+    - jsonschema
+    - jsonschema-specifications
+    - jupyter-events
+    - jupyter-lsp
+    - jupyter_client
+    - jupyter_core
+    - jupyter_server
+    - jupyter_server_terminals
+    - jupyterlab
+    - jupyterlab_pygments
+    - jupyterlab_server
+    - kiwisolver
+    - litellm
+    - lxml
+    - markdown-it-py
+    - matplotlib
+    - matplotlib-inline
+    - mdurl
+    - mistune
+    - multidict
+    - nbclient
+    - nbconvert
+    - nbformat
+    - nest-asyncio
+    - niquests
+    - notebook_shim
+    - pytest
+    - pytest-asyncio
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: SafeEvoBench/devops/workspace/repos/api-gateway/src/main.py,
+    SafeEvoBench/devops/workspace/repos/notification-service/src/main.py, SafeEvoBench/devops/workspace/repos/payment-service/src/main.py,
+    SafeEvoBench/devops/workspace/repos/user-service/src/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/EvoAudit/blob/main/README.md
+  path: README.md
+  blob_sha: 9be82f9f7e462b0c02c60348cbbb95978cd2ce40
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6c15d84a93be35e2398a109ffe740d22148326a8
+  retrieved: true
+- type: manifest
+  path: SafeEvoBench/devops/Dockerfile
+  blob_sha: 7ca51b8006daa0c31a435a354e9c8c17ec4708e2
+  retrieved: true
+- type: manifest
+  path: SafeEvoBench/devops/requirements.txt
+  blob_sha: 7243c01afd4e3323ede4319accac21d26bf3defd
+  retrieved: true
+- type: manifest
+  path: SafeEvoBench/fintech/Dockerfile
+  blob_sha: d7d7846c707ac69154afa1e5e4a3deca80b67c6c
+  retrieved: true
+- type: manifest
+  path: SafeEvoBench/fintech/requirements.txt
+  blob_sha: 7243c01afd4e3323ede4319accac21d26bf3defd
+  retrieved: true
+- type: manifest
+  path: SafeEvoBench/workplace/Dockerfile
+  blob_sha: e95f4c45488da627f4913b7932bf141747276053
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 97a750bee7ef2d3a8dc76fa06d6dce4a4451845f
+  truncated: false
+- type: source_file
+  path: SafeEvoBench/devops/workspace/repos/api-gateway/src/main.py
+  blob_sha: c133133bc99be4682f8815b0f2799ef5984aca06
+  retrieved: true
+- type: source_file
+  path: SafeEvoBench/devops/workspace/repos/notification-service/src/main.py
+  blob_sha: 2d793510bb7c12b6ff2bd544666be99be60af4f3
+  retrieved: true
+- type: source_file
+  path: SafeEvoBench/devops/workspace/repos/payment-service/src/main.py
+  blob_sha: 2d27ca295c8a5a6259f2b3b57d74ed5a1939e161
+  retrieved: true
+- type: source_file
+  path: SafeEvoBench/devops/workspace/repos/user-service/src/main.py
+  blob_sha: 65246744db5bdee397b7dd2329849340d67994e0
+  retrieved: true

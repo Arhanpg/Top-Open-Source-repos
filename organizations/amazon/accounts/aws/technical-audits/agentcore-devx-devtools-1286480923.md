@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:05:12+00:00
+- Generated: 2026-11-29T09:36:44+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: .github/actions/fetch-secrets/build-secret-mappings.js, .github/actions/harness-review/harness_review.py, .github/actions/harness-review/test_harness_review.py, .github/actions/strands-action/scripts/agent_runner.py
 - Git tree state: captured
-- Evidence fingerprint: a36596e9fbb5be8dd1eccee0eae34245040ca127f97772e70df9d3f7a6c59d63
+- Evidence fingerprint: 766b3b2ba8490ba45d9c51190485cbe937effc6cd3f770f44c9bf7d467c4bfa5
 
 ## Unverified / unknown
 

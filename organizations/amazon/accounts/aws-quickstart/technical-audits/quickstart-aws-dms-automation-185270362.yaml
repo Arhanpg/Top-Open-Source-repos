@@ -1,0 +1,80 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:22:30+00:00'
+evidence_fingerprint: 8147b055186aac881b61b2aba8d261505b1a0c25e8e5d4189e98014edc3ebe78
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-aws-dms-automation
+  repository_id: 185270362
+  url: https://github.com/aws-quickstart/quickstart-aws-dms-automation
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:48:14Z'
+  stars: 12
+  readme_url: https://github.com/aws-quickstart/quickstart-aws-dms-automation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cdc80d17858de747c7a0667c21aa8987bafca9e7
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/checkDmsEndpoints.py
+  - scripts/CheckDmsReplicationStatus.py
+  - scripts/testConnection.py
+  repository_tree:
+    status: captured
+    sha: 31b899b4821558fc0ff171784dc2d41d8ab131f1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - PLpgSQL
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/checkDmsEndpoints.py,
+    scripts/CheckDmsReplicationStatus.py, scripts/testConnection.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-aws-dms-automation/blob/main/README.md
+  path: README.md
+  blob_sha: cdc80d17858de747c7a0667c21aa8987bafca9e7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PLpgSQL: 20127
+    Python: 7561
+- type: Git tree
+  status: captured
+  sha: 31b899b4821558fc0ff171784dc2d41d8ab131f1
+  truncated: false
+- type: source_file
+  path: scripts/checkDmsEndpoints.py
+  blob_sha: 8ba3491ede0bbed84451ffe12dfd2df00ae4d208
+  retrieved: true
+- type: source_file
+  path: scripts/CheckDmsReplicationStatus.py
+  blob_sha: 237c1a05903da8ea110cc2b51d09fa752d3226b7
+  retrieved: true
+- type: source_file
+  path: scripts/testConnection.py
+  blob_sha: ad4a57100f718bcd7e2a680fab54bfd9c1076a5f
+  retrieved: true

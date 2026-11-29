@@ -1,25 +1,27 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-25T22:43:04+00:00'
-evidence_fingerprint: e22325f024c8e98a3964ec4b3644a889a7bb303966fe941cd6a97543ba4b64cd
+generated_at: '2026-11-29T09:43:26+00:00'
+evidence_fingerprint: 778ed39aa93ac7a54b291f70173d3b6b9f848a871f324f2e92f3171c32720aa6
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
   full_name: GoogleCloudPlatform/CloudGauge
   repository_id: 1064747588
   url: https://github.com/GoogleCloudPlatform/CloudGauge
-  description: CloudGauge is a web application designed to run a comprehensive set of compliance, security, cost
-    optimization, and best-practice checks against a Google Cloud Organization.
+  description: 'Google Cloud posture scanner: 101 read-only checks across security & identity, cost, reliability
+    and operations for an organization, folder or project — interactive report, one-page Scorecard, CSV and BigQuery
+    export, scheduled scans, Gemini-drafted fixes. Deploys in your own project on Cloud Run behind IAP; nothing
+    leaves it.'
   default_branch: main
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-23T14:32:30Z'
+  pushed_at: '2026-11-27T16:36:29Z'
   stars: 8
   readme_url: https://github.com/GoogleCloudPlatform/CloudGauge/blob/main/README.md
   readme_path: README.md
-  readme_sha: f22d4621c85fa8d5eede07df5798d7215b854118
+  readme_sha: eb77c6050e60a63ea2fd21be6ec4f08cbb90e097
   manifest_paths:
   - Dockerfile
   - requirements.txt
@@ -30,24 +32,19 @@ repository_metadata:
   - app/checks/alerting.py
   repository_tree:
     status: captured
-    sha: 73cef01447ae9a658d259730e04e2847625e86b1
+    sha: 4f4137c1205f3db62daa57c11e760348376be60c
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
   purpose: '**Note:** This is not an officially supported Google product. This project is not eligible for the Google
     Open Source Software Vulnerability Rewards Program.'
-  why_used: CloudGauge is a web application designed to run a comprehensive set of compliance, security, cost optimization,
-    and best-practice checks against a Google Cloud Organization.
+  why_used: 'Google Cloud posture scanner: 101 read-only checks across security & identity, cost, reliability and
+    operations for an organization, folder or project — interactive report, one-page Scorecard, CSV and BigQuery
+    export, scheduled scans, Gemini-drafted fixes. Deploys in your own project on Cloud Run behind IAP; nothing
+    leaves it.'
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - HTML
-    - CSS
-    - JavaScript
-    - HCL
-    - Shell
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - Flask
@@ -82,7 +79,7 @@ evidence_sources:
 - type: README
   url: https://github.com/GoogleCloudPlatform/CloudGauge/blob/main/README.md
   path: README.md
-  blob_sha: f22d4621c85fa8d5eede07df5798d7215b854118
+  blob_sha: eb77c6050e60a63ea2fd21be6ec4f08cbb90e097
   retrieved: true
 - type: manifest
   path: Dockerfile
@@ -90,20 +87,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: requirements.txt
-  blob_sha: a48e5367dc694938a87cbfde1c851c63e4195535
+  blob_sha: 772dc3f2045523e91ec67827483f581f52fb2f6d
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 3114590
-    HTML: 73297
-    CSS: 35875
-    JavaScript: 33495
-    HCL: 28251
-    Shell: 26613
-    Dockerfile: 2127
+  values: {}
 - type: Git tree
   status: captured
-  sha: 73cef01447ae9a658d259730e04e2847625e86b1
+  sha: 4f4137c1205f3db62daa57c11e760348376be60c
   truncated: false
 - type: source_file
   path: app/__init__.py

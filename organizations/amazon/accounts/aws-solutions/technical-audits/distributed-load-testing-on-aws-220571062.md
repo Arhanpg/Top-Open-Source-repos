@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:06:54+00:00
+- Generated: 2026-11-29T09:30:41+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, JavaScript, Shell, Python, Makefile, Dockerfile, CSS, HTML
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @amzn/dlt-common, @aws-lambda-powertools/logger, @aws-sdk/client-cloudformation, @aws-sdk/client-cloudwatch, @aws-sdk/client-cloudwatch-events, @aws-sdk/client-cloudwatch-logs, @aws-sdk/client-cognito-identity, @aws-sdk/client-cognito-identity-provider, @aws-sdk/client-devops-agent, @aws-sdk/client-dynamodb, @aws-sdk/client-ecs, @aws-sdk/client-lambda, @aws-sdk/client-s3, @aws-sdk/client-scheduler, @aws-sdk/client-service-quotas, @aws-sdk/client-sfn, @aws-sdk/credential-providers, @aws-sdk/lib-dynamodb, @babel/preset-env, @babel/preset-typescript, @eslint/js, @rollup/rollup-linux-x64-gnu, @types/archiver, @types/aws-lambda, @types/aws4, @types/jest, @types/luxon, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vitest/coverage-v8, archiver, aws-sdk-client-mock, aws4, axios, axios-mock-adapter, chalk, cognito-srp-helper, commander, cron-parser, esbuild, eslint, eslint-config-prettier, eslint-config-standard, eslint-plugin-cypress, eslint-plugin-header, eslint-plugin-import, eslint-plugin-jsdoc, eslint-plugin-node, eslint-plugin-prettier, eslint-plugin-react, globals, jest, jiti, luxon, memfs, nanoid, open, prettier, solution-utils, syncpack, ts-node, typescript, typescript-eslint, vitest, zod
 - Build/package tools: npm-compatible manifest
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: Makefile, package.json, source/package.json, source/api-services/package.json, source/cli/package.json, source/common/package.json
 - Sampled source files: source/api-services/lib/agent-spaces/index.js, source/api-services/lib/integrations/aidevops/index.js, source/api-services/lib/investigations/index.js, source/api-services/lib/validation/index.ts
 - Git tree state: captured
-- Evidence fingerprint: aa17c9aac1c5ae55ebeaa424e09190fa78081ffc9fcc3cf10dcc665946c8f9cf
+- Evidence fingerprint: f4efc70085770453eed39400054ddb913c221fe577a31ba7d17b67bab3d28a43
 
 ## Unverified / unknown
 

@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:33:36+00:00'
+evidence_fingerprint: ee97d8f2cac3b29a6cdd8a10d4e777532052ae0a906442f1b461dbc93b92d412
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/isaac_ros_learned_policies
+  repository_id: 1225951578
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_learned_policies
+  description: ROS 2 packages providing learned policies for humanoid robot control
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T06:57:10Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_learned_policies/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4eaadea914cad174941c7a9cae9f32e12b1696ec
+  manifest_paths:
+  - isaac_ros_agile_unitree_g1/CMakeLists.txt
+  - isaac_ros_franka_fr3_reach/CMakeLists.txt
+  - isaac_ros_gr00t_unitree_g1_install/CMakeLists.txt
+  source_files_inspected:
+  - isaac_ros_gr00t_unitree_g1_install/asset_scripts/install_gr00t_unitree_g1.sh
+  repository_tree:
+    status: captured
+    sha: 71fc432d599f5b5f028314f60ee0fffcfad5ac66
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Learned policy packages for humanoid robot locomotion and manipulation.
+  why_used: ROS 2 packages providing learned policies for humanoid robot control
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_gr00t_unitree_g1_install/asset_scripts/install_gr00t_unitree_g1.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_learned_policies/blob/main/README.md
+  path: README.md
+  blob_sha: 4eaadea914cad174941c7a9cae9f32e12b1696ec
+  retrieved: true
+- type: manifest
+  path: isaac_ros_agile_unitree_g1/CMakeLists.txt
+  blob_sha: 53f476fb6b834f28e88bb868a7d6f8ce4eb28ea0
+  retrieved: true
+- type: manifest
+  path: isaac_ros_franka_fr3_reach/CMakeLists.txt
+  blob_sha: 9481e8bbe540d7115574a0496e6abc96cc4673b9
+  retrieved: true
+- type: manifest
+  path: isaac_ros_gr00t_unitree_g1_install/CMakeLists.txt
+  blob_sha: 9e5edb40a70d3d4e029076a567e3852f0216ef30
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 7380
+    CMake: 2633
+- type: Git tree
+  status: captured
+  sha: 71fc432d599f5b5f028314f60ee0fffcfad5ac66
+  truncated: false
+- type: source_file
+  path: isaac_ros_gr00t_unitree_g1_install/asset_scripts/install_gr00t_unitree_g1.sh
+  blob_sha: 5026a3533815b468578b4db9afae329878424688
+  retrieved: true

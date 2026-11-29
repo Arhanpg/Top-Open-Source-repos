@@ -12,6 +12,6 @@ Each account is tracked separately. Completion of one account does not prove com
 | [SAP](https://github.com/SAP) | org | verified | 280 | True | [Open](accounts/sap/README.md) |
 | [SAP-cloud-infrastructure](https://github.com/SAP-cloud-infrastructure) | org | official-directory-listed | 20 | True | [Open](accounts/sap-cloud-infrastructure/README.md) |
 | [SAP-docs](https://github.com/SAP-docs) | org | official-directory-listed | 38 | True | [Open](accounts/sap-docs/README.md) |
-| [SAP-samples](https://github.com/SAP-samples) | org | official-directory-listed | 366 | True | [Open](accounts/sap-samples/README.md) |
+| [SAP-samples](https://github.com/SAP-samples) | org | official-directory-listed | 367 | True | [Open](accounts/sap-samples/README.md) |
 | [sap-tutorials](https://github.com/sap-tutorials) | org | official-directory-listed | 27 | True | [Open](accounts/sap-tutorials/README.md) |
 | [UI5](https://github.com/UI5) | org | official-directory-listed | 27 | True | [Open](accounts/ui5/README.md) |

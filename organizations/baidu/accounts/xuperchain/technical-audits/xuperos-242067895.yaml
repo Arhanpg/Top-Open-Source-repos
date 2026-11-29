@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:39:58+00:00'
+evidence_fingerprint: cb9f274228588f362dc8df9a389c497b0f9a46b88c3ffb5d398a9ef918513ce7
+repository_metadata:
+  company: Baidu
+  account: xuperchain
+  full_name: xuperchain/xuperos
+  repository_id: 242067895
+  url: https://github.com/xuperchain/xuperos
+  description: XuperOS is the open blockchain infrastructure network built on XuperChain
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-24T20:32:32Z'
+  stars: 10
+  readme_url: https://github.com/xuperchain/xuperos/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2bc85403b4ee281a762e82cc3dd5be0169d9bac8
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/adapter/main.go
+  - cmd/xuperos/main.go
+  - cmd/adapter/cmd/account.go
+  - cmd/adapter/cmd/account_balance.go
+  repository_tree:
+    status: captured
+    sha: 3954771267fb31f021d5c0614ecd70d8771ec314
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: XuperOS是XuperChain技术体系开源项目之一，是构建超级链开放网络的底层技术。基于XuperCore动态内核实现的，适用于公开网络构建的区块链发行版。您可以使用XuperOS，作为区块链基础设施，构建合规的区块链网络。
+  why_used: XuperOS is the open blockchain infrastructure network built on XuperChain
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/golang/protobuf
+    - github.com/google/gofuzz
+    - github.com/grpc-ecosystem/go-grpc-middleware
+    - github.com/grpc-ecosystem/go-grpc-prometheus
+    - github.com/grpc-ecosystem/grpc-gateway
+    - github.com/hyperledger/burrow
+    - github.com/manifoldco/promptui
+    - github.com/spf13/cobra
+    - github.com/spf13/viper
+    - github.com/xuperchain/crypto
+    - github.com/xuperchain/xupercore
+    - golang.org/x/mod
+    - golang.org/x/net
+    - google.golang.org/genproto
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/adapter/main.go,
+    cmd/xuperos/main.go, cmd/adapter/cmd/account.go, cmd/adapter/cmd/account_balance.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/xuperchain/xuperos/blob/master/README.md
+  path: README.md
+  blob_sha: 2bc85403b4ee281a762e82cc3dd5be0169d9bac8
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: a2bcd4f1ebaa61514a4a586d09d8dd278de4e3ce
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 371757a077ffea13e00a5a2ea43240f2ac6336e2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 282423
+    Shell: 15365
+    Makefile: 903
+- type: Git tree
+  status: captured
+  sha: 3954771267fb31f021d5c0614ecd70d8771ec314
+  truncated: false
+- type: source_file
+  path: cmd/adapter/main.go
+  blob_sha: 7418a9fd866a0745a3e05a03b75f737cd1493cc5
+  retrieved: true
+- type: source_file
+  path: cmd/xuperos/main.go
+  blob_sha: 5e4db3639b0299f6447f66f54735581123560f51
+  retrieved: true
+- type: source_file
+  path: cmd/adapter/cmd/account.go
+  blob_sha: d711a0cda5ff8fd17dfa4a2ca9cb85055a37aedb
+  retrieved: true
+- type: source_file
+  path: cmd/adapter/cmd/account_balance.go
+  blob_sha: ebdc602df7ceb0ced08c533733f6924319176de0
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — aws-robotics
 
-Updated: 2026-11-28T21:25:42+00:00
+Updated: 2026-11-29T09:47:28+00:00
 
 ## Status counts
 
-- evidence_only: 36
+- evidence_only: 40
 
 ## Repository dossiers
 
@@ -46,3 +46,7 @@ Updated: 2026-11-28T21:25:42+00:00
 | ros2-launch-file-migrator-223047938 | evidence_only | [ros2-launch-file-migrator-223047938.md](ros2-launch-file-migrator-223047938.md) | [ros2-launch-file-migrator-223047938.yaml](ros2-launch-file-migrator-223047938.yaml) |
 | ros2-sectest-187255145 | evidence_only | [ros2-sectest-187255145.md](ros2-sectest-187255145.md) | [ros2-sectest-187255145.yaml](ros2-sectest-187255145.yaml) |
 | rosbag-uploader-ros1-221550863 | evidence_only | [rosbag-uploader-ros1-221550863.md](rosbag-uploader-ros1-221550863.md) | [rosbag-uploader-ros1-221550863.yaml](rosbag-uploader-ros1-221550863.yaml) |
+| travis-scripts-170556111 | evidence_only | [travis-scripts-170556111.md](travis-scripts-170556111.md) | [travis-scripts-170556111.yaml](travis-scripts-170556111.yaml) |
+| tts-ros1-157289122 | evidence_only | [tts-ros1-157289122.md](tts-ros1-157289122.md) | [tts-ros1-157289122.yaml](tts-ros1-157289122.yaml) |
+| tts-ros2-168239858 | evidence_only | [tts-ros2-168239858.md](tts-ros2-168239858.md) | [tts-ros2-168239858.yaml](tts-ros2-168239858.yaml) |
+| turtlebot3-description-reduced-mesh-197631730 | evidence_only | [turtlebot3-description-reduced-mesh-197631730.md](turtlebot3-description-reduced-mesh-197631730.md) | [turtlebot3-description-reduced-mesh-197631730.yaml](turtlebot3-description-reduced-mesh-197631730.yaml) |

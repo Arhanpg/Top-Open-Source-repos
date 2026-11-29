@@ -1,10 +1,10 @@
 # Technical audits — xuperchain
 
-Updated: 2026-11-28T21:25:41+00:00
+Updated: 2026-11-29T09:47:27+00:00
 
 ## Status counts
 
-- evidence_only: 33
+- evidence_only: 37
 
 ## Repository dossiers
 
@@ -43,3 +43,7 @@ Updated: 2026-11-28T21:25:41+00:00
 | xuper-sdk-go-example-220878058 | evidence_only | [xuper-sdk-go-example-220878058.md](xuper-sdk-go-example-220878058.md) | [xuper-sdk-go-example-220878058.yaml](xuper-sdk-go-example-220878058.yaml) |
 | xuper-sdk-js-229175769 | evidence_only | [xuper-sdk-js-229175769.md](xuper-sdk-js-229175769.md) | [xuper-sdk-js-229175769.yaml](xuper-sdk-js-229175769.yaml) |
 | xuper-sdk-oc-240541639 | evidence_only | [xuper-sdk-oc-240541639.md](xuper-sdk-oc-240541639.md) | [xuper-sdk-oc-240541639.yaml](xuper-sdk-oc-240541639.yaml) |
+| xuper-wallet-web-229263195 | evidence_only | [xuper-wallet-web-229263195.md](xuper-wallet-web-229263195.md) | [xuper-wallet-web-229263195.yaml](xuper-wallet-web-229263195.yaml) |
+| xuperchain-188339686 | evidence_only | [xuperchain-188339686.md](xuperchain-188339686.md) | [xuperchain-188339686.yaml](xuperchain-188339686.yaml) |
+| xuperos-242067895 | evidence_only | [xuperos-242067895.md](xuperos-242067895.md) | [xuperos-242067895.yaml](xuperos-242067895.yaml) |
+| xuperos-docs-228525583 | evidence_only | [xuperos-docs-228525583.md](xuperos-docs-228525583.md) | [xuperos-docs-228525583.yaml](xuperos-docs-228525583.yaml) |

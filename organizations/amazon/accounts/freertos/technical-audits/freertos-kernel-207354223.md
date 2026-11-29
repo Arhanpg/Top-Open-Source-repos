@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T07:06:54+00:00
+- Generated: 2026-11-29T09:39:02+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C, Assembly, CMake, Python, Batchfile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, include/CMakeLists.txt, portable/CMakeLists.txt, examples/cmake_example/CMakeLists.txt, examples/coverity/CMakeLists.txt, portable/ThirdParty/GCC/RP2040/CMakeLists.txt
 - Sampled source files: .github/scripts/find_replace.sh, .github/scripts/kernel_checker.py, .github/scripts/manifest_updater.py, croutine.c
 - Git tree state: captured
-- Evidence fingerprint: a29ff13d7b3c1fd0ff0f349b91f69a1a3c226bfe9b8df61ba0dc833609e154cc
+- Evidence fingerprint: b41e8177f264fa15ca9f3da5baea8051cc15777e111fdf1a9010bf4f15bac26e
 
 ## Unverified / unknown
 

@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:43:33+00:00'
+evidence_fingerprint: 1c825966832239464025e37edf7eb2488f5fda2a95452f8ca9bbfb4de0a66b85
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-amplify-vue
+  repository_id: 120018641
+  url: https://github.com/amazon-archives/aws-amplify-vue
+  description: A Vue.js starter app integrated with AWS Amplify
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-16T18:52:37Z'
+  stars: 343
+  readme_url: https://github.com/amazon-archives/aws-amplify-vue/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e242884ae778f98a327e765e15c28d294ec921d6
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/components/index.js
+  - src/notes/components/index.js
+  - src/notes/index.js
+  - src/router/index.js
+  repository_tree:
+    status: captured
+    sha: 22c3baf6b2a5ba7e2747835506f1dbffec01be63
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A VueJs starter app integrated with aws-amplify. **Please submit issues to the aws-amplify repository**.
+  why_used: A Vue.js starter app integrated with AWS Amplify
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Vue
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@vue/cli-plugin-unit-jest'
+    - '@vue/cli-service'
+    - '@vue/test-utils'
+    - autoprefixer
+    - aws-amplify
+    - aws-amplify-vue
+    - aws-sdk
+    - babel-core
+    - babel-eslint
+    - babel-helper-vue-jsx-merge-props
+    - babel-loader
+    - babel-plugin-syntax-jsx
+    - babel-plugin-transform-runtime
+    - babel-plugin-transform-vue-jsx
+    - babel-preset-env
+    - babel-preset-stage-2
+    - chalk
+    - copy-webpack-plugin
+    - css-loader
+    - e
+    - eslint
+    - eslint-friendly-formatter
+    - eslint-loader
+    - eslint-plugin-html
+    - eventsource-polyfill
+    - extract-text-webpack-plugin
+    - file-loader
+    - friendly-errors-webpack-plugin
+    - fsts
+    - html-webpack-plugin
+    - node-notifier
+    - optimize-css-assets-webpack-plugin
+    - ora
+    - portfinder
+    - postcss-import
+    - postcss-loader
+    - rimraf
+    - semver
+    - shelljs
+    - uglifyjs-webpack-plugin
+    - url-loader
+    - vue
+    - vue-loader
+    - vue-router
+    - vue-style-loader
+    - vue-template-compiler
+    - vuex
+    - webpack
+    - webpack-bundle-analyzer
+    - webpack-cli
+    - webpack-dev-server
+    - webpack-merge
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/components/index.js,
+    src/notes/components/index.js, src/notes/index.js, src/router/index.js'
+  setup_and_usage:
+  - 'Getting Started: 1. Clone project and install dependencies'
+  - 'Getting Started: $ git clone https://github.com/aws-samples/aws-amplify-vue.git'
+  - 'Getting Started: $ cd aws-amplify-vue-sample'
+  - 'Getting Started: 2. Copy your aws-exports file into the src directory, or intialize a new AWS Amplify CLI project:'
+  - 'Getting Started: $ npm install -g @aws-amplify/cli'
+  - 'Getting Started: $ > Yes, use the default configuration.'
+  - 'Getting Started: $ amplify add storage'
+  - 'Getting Started: $ > Content (Images, audio, video, etc.)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-amplify-vue/blob/master/README.md
+  path: README.md
+  blob_sha: e242884ae778f98a327e765e15c28d294ec921d6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: fcac92c3f34bee83b7c9c3e7d7251c0e390be6e0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 29000
+    Vue: 16832
+    HTML: 284
+- type: Git tree
+  status: captured
+  sha: 22c3baf6b2a5ba7e2747835506f1dbffec01be63
+  truncated: false
+- type: source_file
+  path: src/components/index.js
+  blob_sha: 6276f8102385fff0be6a55c1e92459d8e288d3a6
+  retrieved: true
+- type: source_file
+  path: src/notes/components/index.js
+  blob_sha: 1ab60b7604338b477e2e12058fc4d4eef496c7fa
+  retrieved: true
+- type: source_file
+  path: src/notes/index.js
+  blob_sha: df9cb01dfb134e7a14d489c61c9830f818a27a97
+  retrieved: true
+- type: source_file
+  path: src/router/index.js
+  blob_sha: caf9a9a64d815f04025ec1eadc48f6b14e76917c
+  retrieved: true

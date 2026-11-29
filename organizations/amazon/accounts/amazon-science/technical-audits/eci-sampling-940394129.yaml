@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:21:18+00:00'
+evidence_fingerprint: 2cbf5c869bd4171b58579e9803b0364e7003abdad913507bdf204ef58be85ace
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/ECI-sampling
+  repository_id: 940394129
+  url: https://github.com/amazon-science/ECI-sampling
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-05T22:46:09Z'
+  stars: 10
+  readme_url: https://github.com/amazon-science/ECI-sampling/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c132b9dd99d3d493f62e1782a31a3ba1a72cc41f
+  manifest_paths: []
+  source_files_inspected:
+  - main.py
+  - datasets/__init__.py
+  - datasets/_base.py
+  - datasets/darcy.py
+  repository_tree:
+    status: captured
+    sha: d8f8188c0bc297974d092e6998d8215fcbba400a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: By Chaoran Cheng, Feb 28, 2025
+  why_used: By Chaoran Cheng, Feb 28, 2025
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, datasets/__init__.py,
+    datasets/_base.py, datasets/darcy.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/ECI-sampling/blob/main/README.md
+  path: README.md
+  blob_sha: c132b9dd99d3d493f62e1782a31a3ba1a72cc41f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1142859
+    Python: 127780
+- type: Git tree
+  status: captured
+  sha: d8f8188c0bc297974d092e6998d8215fcbba400a
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 1056eaa3fe4786701c037a884c96acab0b9a9cbc
+  retrieved: true
+- type: source_file
+  path: datasets/__init__.py
+  blob_sha: e39de40bbdfc3e7ae57897f4ce2a031be41cdb19
+  retrieved: true
+- type: source_file
+  path: datasets/_base.py
+  blob_sha: b56352b2ea16713d28f15c53e26765158e8a9c71
+  retrieved: true
+- type: source_file
+  path: datasets/darcy.py
+  blob_sha: 9ea5ef03c07d181f6a7708c6115af1dfcdcc5d2a
+  retrieved: true

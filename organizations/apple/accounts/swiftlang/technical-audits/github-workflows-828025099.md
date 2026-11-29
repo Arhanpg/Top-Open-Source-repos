@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T22:55:05+00:00
+- Generated: 2026-11-29T09:32:17+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Shell, PowerShell, Swift, C, Python, CMake, Java
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: tests/CMakeProject/CMakeLists.txt
 - Sampled source files: .github/actions/install-cmake/install-cmake.sh, .github/matrix-generator/Package.swift, .github/matrix-generator/Sources/generate-matrix/main.swift, .github/matrix-generator/Sources/MatrixGenerator/GenerateMatrix.swift
 - Git tree state: captured
-- Evidence fingerprint: 8fc48ee073398f33a52785c8c60d5af535f1c04afac9d3111e2b9160e111e21e
+- Evidence fingerprint: 510e907565eb42bec071962e99619c64a7c10f13e9fe6c56d2104c753ccfde1c
 
 ## Unverified / unknown
 

@@ -6,5 +6,5 @@ Each account is tracked separately. Completion of one account does not prove com
 |---|---|---|---:|---:|---|
 | [Azure](https://github.com/Azure) | org | official-project-linked | 2760 | True | [Open](accounts/azure/README.md) |
 | [dotnet](https://github.com/dotnet) | org | official-project-linked | 281 | True | [Open](accounts/dotnet/README.md) |
-| [microsoft](https://github.com/microsoft) | org | verified | 8500 | True | [Open](accounts/microsoft/README.md) |
+| [microsoft](https://github.com/microsoft) | org | verified | 8508 | True | [Open](accounts/microsoft/README.md) |
 | [MicrosoftDocs](https://github.com/MicrosoftDocs) | org | official-project-linked | 701 | True | [Open](accounts/microsoftdocs/README.md) |

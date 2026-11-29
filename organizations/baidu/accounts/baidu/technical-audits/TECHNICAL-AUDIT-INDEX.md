@@ -1,10 +1,10 @@
 # Technical audits — baidu
 
-Updated: 2026-11-28T21:25:39+00:00
+Updated: 2026-11-29T09:47:26+00:00
 
 ## Status counts
 
-- evidence_only: 33
+- evidence_only: 36
 
 ## Repository dossiers
 
@@ -16,7 +16,10 @@ Updated: 2026-11-28T21:25:39+00:00
 | ark-140906275 | evidence_only | [ark-140906275.md](ark-140906275.md) | [ark-140906275.yaml](ark-140906275.yaml) |
 | babylon-791729011 | evidence_only | [babylon-791729011.md](babylon-791729011.md) | [babylon-791729011.yaml](babylon-791729011.yaml) |
 | baidu-iot-samples-109917694 | evidence_only | [baidu-iot-samples-109917694.md](baidu-iot-samples-109917694.md) | [baidu-iot-samples-109917694.yaml](baidu-iot-samples-109917694.yaml) |
+| baiduads-sdk-446718177 | evidence_only | [baiduads-sdk-446718177.md](baiduads-sdk-446718177.md) | [baiduads-sdk-446718177.yaml](baiduads-sdk-446718177.yaml) |
+| baiducloud-sdk-go-156812558 | evidence_only | [baiducloud-sdk-go-156812558.md](baiducloud-sdk-go-156812558.md) | [baiducloud-sdk-go-156812558.yaml](baiducloud-sdk-go-156812558.yaml) |
 | baikaldb-143436277 | evidence_only | [baikaldb-143436277.md](baikaldb-143436277.md) | [baikaldb-143436277.yaml](baikaldb-143436277.yaml) |
+| bce-fpga-dev-kit-131366448 | evidence_only | [bce-fpga-dev-kit-131366448.md](bce-fpga-dev-kit-131366448.md) | [bce-fpga-dev-kit-131366448.yaml](bce-fpga-dev-kit-131366448.yaml) |
 | biplatform-93741577 | evidence_only | [biplatform-93741577.md](biplatform-93741577.md) | [biplatform-93741577.yaml](biplatform-93741577.yaml) |
 | cafe-4155910 | evidence_only | [cafe-4155910.md](cafe-4155910.md) | [cafe-4155910.yaml](cafe-4155910.yaml) |
 | carbongraph-452175796 | evidence_only | [carbongraph-452175796.md](carbongraph-452175796.md) | [carbongraph-452175796.yaml](carbongraph-452175796.yaml) |

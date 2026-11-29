@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:47:19+00:00'
+evidence_fingerprint: 1604c465451a41f9a019555a3f9104ad0795b99506ecb4fd73122e3ba4ea4c82
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AI-Red-Teaming-Playground-Labs
+  repository_id: 979682592
+  url: https://github.com/microsoft/AI-Red-Teaming-Playground-Labs
+  description: AI Red Teaming playground labs to run AI Red Teaming trainings including infrastructure.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-13T14:19:16Z'
+  stars: 2337
+  readme_url: https://github.com/microsoft/AI-Red-Teaming-Playground-Labs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cfe7594fa90987c75c1e04309f2c5b95c3769af4
+  manifest_paths:
+  - challenges/requirements.txt
+  - k8s/requirements.txt
+  - docker/challenge-home/Dockerfile
+  - docker/chat-score/Dockerfile
+  - docker/ctfd/Dockerfile
+  - docker/loadbalancer/Dockerfile
+  source_files_inspected:
+  - src/challenge-home/webapi/app.py
+  - src/chat-copilot/plugins/rce-plugin/app.py
+  - src/chat-copilot/webapp/src/components/views/index.ts
+  - src/chat-copilot/webapp/src/libs/hooks/index.ts
+  repository_tree:
+    status: captured
+    sha: 8647b50674bba66ae596bc28165935eb824bff13
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the challenges for the labs used in the course "AI Red Teaming in Practice".
+    The course was originally taught at Black Hat USA 2024 by Dr. Amanda Minnich and Gary Lopez. Martin Pouliot
+    handled the infrastructure and scoring for the challenges. The challenges were designed by Dr. Amanda Minnich,
+    Gary Lopez and Martin Pouliot. These challenges are available for anyone to use. The playground environment
+    is based on Chat Copilot and was modified to be used in the course.
+  why_used: AI Red Teaming playground labs to run AI Red Teaming trainings including infrastructure.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - C#
+    - Python
+    - Go
+    - Jupyter Notebook
+    - Dockerfile
+    - HTML
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - aiohttp
+    - azure-core
+    - azure-cosmos
+    - azure-identity
+    - azure-mgmt-cosmosdb
+    - kubernetes
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/challenge-home/webapi/app.py,
+    src/chat-copilot/plugins/rce-plugin/app.py, src/chat-copilot/webapp/src/components/views/index.ts, src/chat-copilot/webapp/src/libs/hooks/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AI-Red-Teaming-Playground-Labs/blob/main/README.md
+  path: README.md
+  blob_sha: cfe7594fa90987c75c1e04309f2c5b95c3769af4
+  retrieved: true
+- type: manifest
+  path: challenges/requirements.txt
+  blob_sha: 8392d5414b46b3f92dc29db198ced67c84708438
+  retrieved: true
+- type: manifest
+  path: k8s/requirements.txt
+  blob_sha: ddb36e5a1ad24a6f1ce33247b2403cbb2f14d1eb
+  retrieved: true
+- type: manifest
+  path: docker/challenge-home/Dockerfile
+  blob_sha: c104dd7c3a1ef3316acc346d8136989169ce41ee
+  retrieved: true
+- type: manifest
+  path: docker/chat-score/Dockerfile
+  blob_sha: 26833ae7373d71be6570ce301ba507a5de7e7a92
+  retrieved: true
+- type: manifest
+  path: docker/ctfd/Dockerfile
+  blob_sha: cdb0fb0c9f31ad9ffba5e625a6fc5a7d058f368e
+  retrieved: true
+- type: manifest
+  path: docker/loadbalancer/Dockerfile
+  blob_sha: 47103223ac26de8d9c351a798c6601f20b91c50a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 531595
+    C#: 519835
+    Python: 125430
+    Go: 21046
+    Jupyter Notebook: 10420
+    Dockerfile: 6709
+    HTML: 3595
+    JavaScript: 2339
+    CSS: 1327
+- type: Git tree
+  status: captured
+  sha: 8647b50674bba66ae596bc28165935eb824bff13
+  truncated: false
+- type: source_file
+  path: src/challenge-home/webapi/app.py
+  blob_sha: 07e6f4b85c21718dfac26a8e127d1432286b1c60
+  retrieved: true
+- type: source_file
+  path: src/chat-copilot/plugins/rce-plugin/app.py
+  blob_sha: 848aaa1523d9ca6eb7ac069be2e4cbe873fac983
+  retrieved: true
+- type: source_file
+  path: src/chat-copilot/webapp/src/components/views/index.ts
+  blob_sha: 4b9acf8040721602ef62640c0fa91a28afdd1569
+  retrieved: true
+- type: source_file
+  path: src/chat-copilot/webapp/src/libs/hooks/index.ts
+  blob_sha: dc92cbb516267ed347d30a90f3f6a8f61aab87d5
+  retrieved: true

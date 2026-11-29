@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:33:05+00:00'
+evidence_fingerprint: bf855a652c57348449bac4f0e3f9715d6b0d557b4c0fb2c8b2ecc683cd52f56b
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AI-Immersion-Workshop
+  repository_id: 88499076
+  url: https://github.com/microsoft/AI-Immersion-Workshop
+  description: Workshop materials from the AI Immersion Workshop, for attendees to access and use
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-09-26T22:54:46Z'
+  stars: 71
+  readme_url: https://github.com/microsoft/AI-Immersion-Workshop/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9a5bca112526609f0ee89f58c8055e50b6800270
+  manifest_paths: []
+  source_files_inspected:
+  - Applied Machine Learning for Developers/R server Tools for scaling R using Azure/scripts/DSVM_Customization_Script.sh
+  - Deep Learning and the Microsoft Cognitive Toolkit/CNTK Hands-on in GPU DSVMs/CNTK_103D_distributed.py
+  - Deep Learning and the Microsoft Cognitive Toolkit/CNTK Hands-on in GPU DSVMs/download_MNIST_chainer.py
+  - Deep Learning and the Microsoft Cognitive Toolkit/CNTK Hands-on in GPU DSVMs/download_MNIST_DIGITS.sh
+  repository_tree:
+    status: captured
+    sha: 8526249c99b02d64daf454bc5f4c66d6cb03adc5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains source code and other resources for the AI Immersion workshop held in Seattle
+    on May 9th. The slides for presentations can be found in this repo.
+  why_used: Workshop materials from the AI Immersion Workshop, for attendees to access and use
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - R
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Applied Machine Learning
+    for Developers/R server Tools for scaling R using Azure/scripts/DSVM_Customization_Script.sh, Deep Learning
+    and the Microsoft Cognitive Toolkit/CNTK Hands-on in GPU DSVMs/CNTK_103D_distributed.py, Deep Learning and the
+    Microsoft Cognitive Toolkit/CNTK Hands-on in GPU DSVMs/download_MNIST_chainer.py, Deep Learning and the Microsoft
+    Cognitive Toolkit/CNTK Hands-on in GPU DSVMs/download_MNIST_DIGITS.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AI-Immersion-Workshop/blob/master/README.md
+  path: README.md
+  blob_sha: 9a5bca112526609f0ee89f58c8055e50b6800270
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 3500127
+    R: 13418
+    Python: 10860
+    Shell: 9609
+- type: Git tree
+  status: captured
+  sha: 8526249c99b02d64daf454bc5f4c66d6cb03adc5
+  truncated: false
+- type: source_file
+  path: Applied Machine Learning for Developers/R server Tools for scaling R using Azure/scripts/DSVM_Customization_Script.sh
+  blob_sha: 711cb0be6ba444b98c9436dcca43a40e3f4849c7
+  retrieved: true
+- type: source_file
+  path: Deep Learning and the Microsoft Cognitive Toolkit/CNTK Hands-on in GPU DSVMs/CNTK_103D_distributed.py
+  blob_sha: 53c4124ae9d7ccb43d9652154dff861c26e1d4c1
+  retrieved: true
+- type: source_file
+  path: Deep Learning and the Microsoft Cognitive Toolkit/CNTK Hands-on in GPU DSVMs/download_MNIST_chainer.py
+  blob_sha: e2c4c04c51921809ea1d94d00b50c95a3d643014
+  retrieved: true
+- type: source_file
+  path: Deep Learning and the Microsoft Cognitive Toolkit/CNTK Hands-on in GPU DSVMs/download_MNIST_DIGITS.sh
+  blob_sha: 5383e71d276a623cc85ddba7d45265ebc0b1d615
+  retrieved: true

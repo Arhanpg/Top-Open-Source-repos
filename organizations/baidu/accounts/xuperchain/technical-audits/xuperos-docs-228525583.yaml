@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:46:54+00:00'
+evidence_fingerprint: 00fbc83d62be3d980531d516403168f19d0a883928e7f19f2cd3f2429756e956
+repository_metadata:
+  company: Baidu
+  account: xuperchain
+  full_name: xuperchain/xuperos-docs
+  repository_id: 228525583
+  url: https://github.com/xuperchain/xuperos-docs
+  description: Document of xuperos
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-20T07:42:45Z'
+  stars: 1
+  readme_url: https://github.com/xuperchain/xuperos-docs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d3880a00193efb98906ddb73658bde785d7091dc
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - source/_static/stat.js
+  - source/conf.py
+  repository_tree:
+    status: captured
+    sha: a8246431f07ac5f2acb9c09a4e46fcedef4dc58d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: documents of xuperos
+  why_used: Document of xuperos
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - CSS
+    - Batchfile
+    - Makefile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/_static/stat.js,
+    source/conf.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/xuperchain/xuperos-docs/blob/master/README.md
+  path: README.md
+  blob_sha: d3880a00193efb98906ddb73658bde785d7091dc
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 69fe55ecfa9aade66e1412aef0ee7d04a9bcde86
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5287
+    CSS: 1315
+    Batchfile: 791
+    Makefile: 584
+    JavaScript: 253
+- type: Git tree
+  status: captured
+  sha: a8246431f07ac5f2acb9c09a4e46fcedef4dc58d
+  truncated: false
+- type: source_file
+  path: source/_static/stat.js
+  blob_sha: 49b67005026ae0e91598f8b225a8257ff822f6fe
+  retrieved: true
+- type: source_file
+  path: source/conf.py
+  blob_sha: 55f8a7b0b521b6a36a391a7e3e19aa0b18324b4a
+  retrieved: true

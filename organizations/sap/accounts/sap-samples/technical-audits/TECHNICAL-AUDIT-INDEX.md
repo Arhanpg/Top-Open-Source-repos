@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-11-28T21:25:37+00:00
+Updated: 2026-11-29T09:47:29+00:00
 
 ## Status counts
 
-- evidence_only: 31
+- evidence_only: 32
 
 ## Repository dossiers
 
@@ -39,5 +39,6 @@ Updated: 2026-11-28T21:25:37+00:00
 | abap-platform-rap630-720179899 | evidence_only | [abap-platform-rap630-720179899.md](abap-platform-rap630-720179899.md) | [abap-platform-rap630-720179899.yaml](abap-platform-rap630-720179899.yaml) |
 | abap-platform-rap630-ext-720939962 | evidence_only | [abap-platform-rap630-ext-720939962.md](abap-platform-rap630-ext-720939962.md) | [abap-platform-rap630-ext-720939962.yaml](abap-platform-rap630-ext-720939962.yaml) |
 | abap-platform-rap640-792399521 | evidence_only | [abap-platform-rap640-792399521.md](abap-platform-rap640-792399521.md) | [abap-platform-rap640-792399521.yaml](abap-platform-rap640-792399521.yaml) |
+| abap-platform-refscen-flight-150579398 | evidence_only | [abap-platform-refscen-flight-150579398.md](abap-platform-refscen-flight-150579398.md) | [abap-platform-refscen-flight-150579398.yaml](abap-platform-refscen-flight-150579398.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

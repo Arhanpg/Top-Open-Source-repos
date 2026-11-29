@@ -1,0 +1,168 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:42:54+00:00'
+evidence_fingerprint: 1a456076708ffbe53e81aa2d63d81ac1fac1f418f0e27eca2a721b85b874d8ec
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/angular-builders
+  repository_id: 758458938
+  url: https://github.com/siemens/angular-builders
+  description: 'Angular build facade extensions (Jest and custom webpack configuration) '
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2024-11-11T10:30:09Z'
+  stars: 0
+  readme_url: https://github.com/siemens/angular-builders/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 69e111734b684d72426ae4d7261d625722d80bbd
+  manifest_paths:
+  - package.json
+  - examples/bazel/package.json
+  - examples/timestamp/package.json
+  - packages/bazel/package.json
+  - packages/common/package.json
+  - packages/custom-esbuild/package.json
+  source_files_inspected:
+  - packages/bazel/src/index.ts
+  - packages/common/src/index.ts
+  - packages/custom-esbuild/src/application/index.ts
+  - packages/custom-esbuild/src/dev-server/index.ts
+  repository_tree:
+    status: captured
+    sha: 07acf9d32342cb3e94629ffa7d8001e802ca926e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The purpose of this repository is to consolidate all the community builders for Angular build facade.
+  why_used: Angular build facade extensions (Jest and custom webpack configuration)
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular-builders/bazel'
+    - '@angular-builders/common'
+    - '@angular-builders/timestamp'
+    - '@angular-devkit/architect'
+    - '@angular-devkit/build-angular'
+    - '@angular-devkit/core'
+    - '@angular/animations'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/language-service'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@bazel/bazelisk'
+    - '@bazel/ibazel'
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@cypress/schematic'
+    - '@lerna-lite/cli'
+    - '@lerna-lite/publish'
+    - '@types/jasmine'
+    - '@types/lodash'
+    - '@types/node'
+    - cpy-cli
+    - cypress
+    - esbuild
+    - husky
+    - jasmine-core
+    - jest
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage-istanbul-reporter
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - lint-staged
+    - lodash
+    - prettier
+    - quicktype
+    - rimraf
+    - rxjs
+    - ts-jest
+    - ts-node
+    - tsconfig-paths
+    - tslib
+    - typescript
+    - zone.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/bazel/src/index.ts,
+    packages/common/src/index.ts, packages/custom-esbuild/src/application/index.ts, packages/custom-esbuild/src/dev-server/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/angular-builders/blob/master/README.md
+  path: README.md
+  blob_sha: 69e111734b684d72426ae4d7261d625722d80bbd
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5fd106048eaf44cfd12010b403077648cca7706d
+  retrieved: true
+- type: manifest
+  path: examples/bazel/package.json
+  blob_sha: 7796fee6990001d6670776bbc64cc3b74f43b5c7
+  retrieved: true
+- type: manifest
+  path: examples/timestamp/package.json
+  blob_sha: 711742a346124cba8f84152dd25227e0e361a9da
+  retrieved: true
+- type: manifest
+  path: packages/bazel/package.json
+  blob_sha: 53c9df14528b602166a55a1d02bfc6947ce9493f
+  retrieved: true
+- type: manifest
+  path: packages/common/package.json
+  blob_sha: 671ec476d272bc39c01a8dff1142a8a3d000e96d
+  retrieved: true
+- type: manifest
+  path: packages/custom-esbuild/package.json
+  blob_sha: 29b41fa618f31660e9328eadbe275acbfd41c3d0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 77935
+    Shell: 7665
+    JavaScript: 4443
+- type: Git tree
+  status: captured
+  sha: 07acf9d32342cb3e94629ffa7d8001e802ca926e
+  truncated: false
+- type: source_file
+  path: packages/bazel/src/index.ts
+  blob_sha: d835fe00f9f0e67ac014f4a94c7d907d5b409f8a
+  retrieved: true
+- type: source_file
+  path: packages/common/src/index.ts
+  blob_sha: b1e8c31f29e0ae4b534404e1c00000e66f275fc7
+  retrieved: true
+- type: source_file
+  path: packages/custom-esbuild/src/application/index.ts
+  blob_sha: 385b7abaca88f85ab280573c39cac78cf3a5964a
+  retrieved: true
+- type: source_file
+  path: packages/custom-esbuild/src/dev-server/index.ts
+  blob_sha: 74693a75e5525d73bdf24f021c9ea49950801596
+  retrieved: true

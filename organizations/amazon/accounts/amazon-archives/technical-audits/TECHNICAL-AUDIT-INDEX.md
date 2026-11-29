@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-11-28T21:25:41+00:00
+Updated: 2026-11-29T09:47:28+00:00
 
 ## Status counts
 
-- evidence_only: 37
+- evidence_only: 41
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -41,6 +41,10 @@ Updated: 2026-11-28T21:25:41+00:00
 | athena-adobe-datafeed-splitter-145253343 | evidence_only | [athena-adobe-datafeed-splitter-145253343.md](athena-adobe-datafeed-splitter-145253343.md) | [athena-adobe-datafeed-splitter-145253343.yaml](athena-adobe-datafeed-splitter-145253343.yaml) |
 | automating-governance-sample-74610337 | evidence_only | [automating-governance-sample-74610337.md](automating-governance-sample-74610337.md) | [automating-governance-sample-74610337.yaml](automating-governance-sample-74610337.yaml) |
 | aws-ai-tracking-bot-92872366 | evidence_only | [aws-ai-tracking-bot-92872366.md](aws-ai-tracking-bot-92872366.md) | [aws-ai-tracking-bot-92872366.yaml](aws-ai-tracking-bot-92872366.yaml) |
+| aws-amplify-ionic-sample-120375851 | evidence_only | [aws-amplify-ionic-sample-120375851.md](aws-amplify-ionic-sample-120375851.md) | [aws-amplify-ionic-sample-120375851.yaml](aws-amplify-ionic-sample-120375851.yaml) |
+| aws-amplify-material-ui-js-demo-215119438 | evidence_only | [aws-amplify-material-ui-js-demo-215119438.md](aws-amplify-material-ui-js-demo-215119438.md) | [aws-amplify-material-ui-js-demo-215119438.yaml](aws-amplify-material-ui-js-demo-215119438.yaml) |
+| aws-amplify-serverless-plugin-149808447 | evidence_only | [aws-amplify-serverless-plugin-149808447.md](aws-amplify-serverless-plugin-149808447.md) | [aws-amplify-serverless-plugin-149808447.yaml](aws-amplify-serverless-plugin-149808447.yaml) |
+| aws-amplify-vue-120018641 | evidence_only | [aws-amplify-vue-120018641.md](aws-amplify-vue-120018641.md) | [aws-amplify-vue-120018641.yaml](aws-amplify-vue-120018641.yaml) |
 | aws-mimic-iiitoomop-91026662 | evidence_only | [aws-mimic-iiitoomop-91026662.md](aws-mimic-iiitoomop-91026662.md) | [aws-mimic-iiitoomop-91026662.yaml](aws-mimic-iiitoomop-91026662.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |

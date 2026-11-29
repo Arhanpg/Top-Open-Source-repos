@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:44:54+00:00'
+evidence_fingerprint: e837a1cecb3f76b7871d5c167605ce565aa18a25b6cd4c0457570b037515ecc9
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-aws-utility-meter-data-analytics-platform
+  repository_id: 261910041
+  url: https://github.com/aws-quickstart/quickstart-aws-utility-meter-data-analytics-platform
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:48:18Z'
+  stars: 23
+  readme_url: https://github.com/aws-quickstart/quickstart-aws-utility-meter-data-analytics-platform/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4cd9d82e999867b8220a80b2c46e4a9f1567aac1
+  manifest_paths:
+  - assets/functions/get_anomaly/requirements.txt
+  - assets/functions/meter_forecast/requirements.txt
+  - assets/functions/outage_info/package.json
+  - assets/functions/adapter/mrasco/requirements.txt
+  - assets/functions/ml_pipeline/batch_anomaly_detection/requirements.txt
+  - assets/functions/ml_pipeline/check_initial_pipeline_run/requirements.txt
+  source_files_inspected:
+  - assets/functions/adapter/mrasco/app.py
+  - assets/functions/get_anomaly/app.py
+  - assets/functions/meter_forecast/app.py
+  - assets/functions/ml_pipeline/batch_anomaly_detection/app.py
+  repository_tree:
+    status: captured
+    sha: a1a7f4bde8d8206d3c5110abe806e2a1a5086a45
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - PyAthena
+    - athena-express
+    - bluebird
+    - boto3
+    - csvtojson
+    - is-utf8
+    - lodash
+    - numpy
+    - pandas
+    - strip-bom
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: assets/functions/adapter/mrasco/app.py,
+    assets/functions/get_anomaly/app.py, assets/functions/meter_forecast/app.py, assets/functions/ml_pipeline/batch_anomaly_detection/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-aws-utility-meter-data-analytics-platform/blob/main/README.md
+  path: README.md
+  blob_sha: 4cd9d82e999867b8220a80b2c46e4a9f1567aac1
+  retrieved: true
+- type: manifest
+  path: assets/functions/get_anomaly/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: assets/functions/meter_forecast/requirements.txt
+  blob_sha: 288b82ba0a57f3767931900569540833745bd2cf
+  retrieved: true
+- type: manifest
+  path: assets/functions/outage_info/package.json
+  blob_sha: 4375ae065ba6be45fa94cb83456c5c54730cbd88
+  retrieved: true
+- type: manifest
+  path: assets/functions/adapter/mrasco/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: assets/functions/ml_pipeline/batch_anomaly_detection/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: assets/functions/ml_pipeline/check_initial_pipeline_run/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 184510
+    Python: 92416
+    Shell: 3803
+    JavaScript: 3030
+- type: Git tree
+  status: captured
+  sha: a1a7f4bde8d8206d3c5110abe806e2a1a5086a45
+  truncated: false
+- type: source_file
+  path: assets/functions/adapter/mrasco/app.py
+  blob_sha: 30898cc41dda149dbcb2418450991d576e183787
+  retrieved: true
+- type: source_file
+  path: assets/functions/get_anomaly/app.py
+  blob_sha: d9922757a38b3d03a6dbae99cca0e2e51ac1d459
+  retrieved: true
+- type: source_file
+  path: assets/functions/meter_forecast/app.py
+  blob_sha: 44a581990b8e0a98155f9c03dec16d1ad6679594
+  retrieved: true
+- type: source_file
+  path: assets/functions/ml_pipeline/batch_anomaly_detection/app.py
+  blob_sha: 2bda75c7e0283d53c913c59711f12daa1f69c67d
+  retrieved: true

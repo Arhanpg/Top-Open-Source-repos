@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-11-28T21:25:37+00:00
+Updated: 2026-11-29T09:47:30+00:00
 
 ## Status counts
 
-- evidence_only: 32
+- evidence_only: 36
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -36,6 +36,10 @@ Updated: 2026-11-28T21:25:37+00:00
 | ccs-pysecuretransport-64889672 | evidence_only | [ccs-pysecuretransport-64889672.md](ccs-pysecuretransport-64889672.md) | [ccs-pysecuretransport-64889672.yaml](ccs-pysecuretransport-64889672.yaml) |
 | ccs-twistedextensions-64889673 | evidence_only | [ccs-twistedextensions-64889673.md](ccs-twistedextensions-64889673.md) | [ccs-twistedextensions-64889673.yaml](ccs-twistedextensions-64889673.yaml) |
 | container-993475914 | evidence_only | [container-993475914.md](container-993475914.md) | [container-993475914.yaml](container-993475914.yaml) |
+| container-builder-shim-992068415 | evidence_only | [container-builder-shim-992068415.md](container-builder-shim-992068415.md) | [container-builder-shim-992068415.yaml](container-builder-shim-992068415.yaml) |
+| container-examples-1431409878 | evidence_only | [container-examples-1431409878.md](container-examples-1431409878.md) | [container-examples-1431409878.yaml](container-examples-1431409878.yaml) |
+| containerization-992765044 | evidence_only | [containerization-992765044.md](containerization-992765044.md) | [containerization-992765044.yaml](containerization-992765044.yaml) |
+| coreai-models-1262530182 | evidence_only | [coreai-models-1262530182.md](coreai-models-1262530182.md) | [coreai-models-1262530182.yaml](coreai-models-1262530182.yaml) |
 | fhirmodels-274484771 | evidence_only | [fhirmodels-274484771.md](fhirmodels-274484771.md) | [fhirmodels-274484771.yaml](fhirmodels-274484771.yaml) |
 | gcgc-423990530 | evidence_only | [gcgc-423990530.md](gcgc-423990530.md) | [gcgc-423990530.yaml](gcgc-423990530.yaml) |
 | github-590165204 | insufficient_evidence | [github-590165204.md](github-590165204.md) | [github-590165204.yaml](github-590165204.yaml) |

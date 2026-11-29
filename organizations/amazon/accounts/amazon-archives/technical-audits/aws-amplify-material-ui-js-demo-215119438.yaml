@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-29T09:28:47+00:00'
+evidence_fingerprint: 3c0824a2612bf3eff8272aa8f7a98dced3da2166beaee9691520f03a4d692ec0
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-amplify-material-ui-js-demo
+  repository_id: 215119438
+  url: https://github.com/amazon-archives/aws-amplify-material-ui-js-demo
+  description: AWS Amplify, Material UI
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-29T13:39:52Z'
+  stars: 16
+  readme_url: https://github.com/amazon-archives/aws-amplify-material-ui-js-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d75b0470be9c526fbb0a0c4cafa8ecbd9ed1c35d
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/App.js
+  - src/index.js
+  - src/API.js
+  - src/App.test.js
+  repository_tree:
+    status: captured
+    sha: 16c5ecc43bf6b9e0f28995e594861a1273eeb340
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Amplify is the fastest and easiest way to build mobile applications on AWS. Amplify allows you quickly
+    set up authentication, analytics, and offline data sync for your mobile applications with a few commands and
+    integrate them into your application with a few lines of code.
+  why_used: AWS Amplify, Material UI
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@material-ui/core'
+    - '@material-ui/icons'
+    - aws-amplify
+    - aws-amplify-react
+    - axios
+    - clsx
+    - prop-types
+    - react
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - typeface-roboto
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/App.js, src/index.js,
+    src/API.js, src/App.test.js'
+  setup_and_usage:
+  - 'Getting started: 1. install the dependencies, type npm install in terminal'
+  - 'Getting started: 1. Create the backend using Amplify CLI. The amplify configuration file has been created in
+    ./amplify folder'
+  - 'Getting started: it contains a Cognito User Pool which used for authentication.'
+  - 'Getting started: 1. create file src/api-config.js'
+  - 'Getting started: "orderAPIUrl": "http:// ",'
+  - 'Getting started: "stageAPIUrl": "https:// "'
+  - 'Getting started: export default config;'
+  - 'Getting started: 1. Run command npm start to run the web application locally.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-amplify-material-ui-js-demo/blob/master/README.md
+  path: README.md
+  blob_sha: d75b0470be9c526fbb0a0c4cafa8ecbd9ed1c35d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e31677aad868363a607bc539f2e10329f6e06514
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 18980
+    HTML: 1738
+    CSS: 858
+- type: Git tree
+  status: captured
+  sha: 16c5ecc43bf6b9e0f28995e594861a1273eeb340
+  truncated: false
+- type: source_file
+  path: src/App.js
+  blob_sha: 284d18a5272ddaa24de0c8d36dd56be92282405a
+  retrieved: true
+- type: source_file
+  path: src/index.js
+  blob_sha: 87d1be551891a8eccfe648e1b5a49b5751e5cad5
+  retrieved: true
+- type: source_file
+  path: src/API.js
+  blob_sha: 0ccef0e59028ef9ee404f49d95905bde8bc5d472
+  retrieved: true
+- type: source_file
+  path: src/App.test.js
+  blob_sha: a754b201bf9c6caf5271293588189fb4210f99d1
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-11-28T21:25:39+00:00
+Updated: 2026-11-29T09:47:24+00:00
 
 ## Status counts
 
-- evidence_only: 37
+- evidence_only: 41
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -48,4 +48,8 @@ Updated: 2026-11-28T21:25:39+00:00
 | diverseagententropy-1051098895 | evidence_only | [diverseagententropy-1051098895.md](diverseagententropy-1051098895.md) | [diverseagententropy-1051098895.yaml](diverseagententropy-1051098895.yaml) |
 | diversityofthoughts-940771195 | evidence_only | [diversityofthoughts-940771195.md](diversityofthoughts-940771195.md) | [diversityofthoughts-940771195.yaml](diversityofthoughts-940771195.yaml) |
 | dossier-842732998 | evidence_only | [dossier-842732998.md](dossier-842732998.md) | [dossier-842732998.yaml](dossier-842732998.yaml) |
+| eci-sampling-940394129 | evidence_only | [eci-sampling-940394129.md](eci-sampling-940394129.md) | [eci-sampling-940394129.yaml](eci-sampling-940394129.yaml) |
+| et-former-953796914 | evidence_only | [et-former-953796914.md](et-former-953796914.md) | [et-former-953796914.yaml](et-former-953796914.yaml) |
+| evoaudit-1430364626 | evidence_only | [evoaudit-1430364626.md](evoaudit-1430364626.md) | [evoaudit-1430364626.yaml](evoaudit-1430364626.yaml) |
+| evomas-1243902430 | evidence_only | [evomas-1243902430.md](evomas-1243902430.md) | [evomas-1243902430.yaml](evomas-1243902430.yaml) |
 | github-291827029 | insufficient_evidence | [github-291827029.md](github-291827029.md) | [github-291827029.yaml](github-291827029.yaml) |

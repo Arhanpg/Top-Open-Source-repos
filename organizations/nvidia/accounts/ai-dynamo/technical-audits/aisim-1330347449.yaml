@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-25T08:16:46+00:00'
-evidence_fingerprint: 5845692fb56e0475f6ab553c16ec93cda8068635114e67ec0383bf4cfcab3254
+generated_at: '2026-11-29T09:33:22+00:00'
+evidence_fingerprint: b189815081f5e3234102bcef5646dd69e3c4214ead97bbb3e701b2c2c23a9571
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-23T19:50:58Z'
-  stars: 141
+  pushed_at: '2026-11-29T01:55:36Z'
+  stars: 149
   readme_url: https://github.com/ai-dynamo/aisim/blob/main/README.md
   readme_path: README.md
   readme_sha: 7eea415b204214924ff18c57f8d6c4fa0b55b684
@@ -34,7 +34,7 @@ repository_metadata:
   - crates/core/src/engine/kv_manager/mod.rs
   repository_tree:
     status: captured
-    sha: 6bb511141ee10f983aaf7689951082c6d91f7f0f
+    sha: 086c81f6bffff4ba04e2bbbda6cc61dfa17ac8e8
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,16 +44,7 @@ analysis:
     bringing up a GPU serving cluster
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Rust
-    - JavaScript
-    - HTML
-    - Shell
-    - Jinja
-    - CSS
-    - Jupyter Notebook
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - anyhow
@@ -161,7 +152,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: scripts/pyproject.toml
-  blob_sha: f61d313a1a20970cc2f7fdf57ef2c05e30c6fdb1
+  blob_sha: 4bf4c224117d41d97304da6a6db444cf0bde1448
   retrieved: true
 - type: manifest
   path: .github/ci-image/Dockerfile
@@ -173,26 +164,17 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: python/aisim/pyproject.toml
-  blob_sha: 0dc913904e430c79e33dc5266aa3d6090c249ea9
+  blob_sha: 74f38dbfcda020b7ce94b85cd1031d7fbe4e35c1
   retrieved: true
 - type: manifest
   path: scripts/ci/requirements.txt
-  blob_sha: f9aeec2eb611c67cda00017a63c536ebca44902c
+  blob_sha: 0dfc1e26e161ccd316ba4c47f7cc9355f558a884
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 28347035
-    Rust: 12411822
-    JavaScript: 389231
-    HTML: 366233
-    Shell: 264433
-    Jinja: 176407
-    CSS: 69662
-    Jupyter Notebook: 60066
-    Dockerfile: 7018
+  values: {}
 - type: Git tree
   status: captured
-  sha: 6bb511141ee10f983aaf7689951082c6d91f7f0f
+  sha: 086c81f6bffff4ba04e2bbbda6cc61dfa17ac8e8
   truncated: false
 - type: source_file
   path: crates/core/src/engine/cache/mod.rs
