@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T21:19:10+00:00
+- Captured: 2026-11-29T23:11:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 167
 - Forks at capture: 21
 - Last updated: 2026-11-06T19:00:24Z
-- Last pushed: 2026-11-06T19:24:49Z
+- Last pushed: 2026-11-24T15:42:49Z
 - Topics: aws, cloud-computing, ec2, macos
 
 ## Required manual review

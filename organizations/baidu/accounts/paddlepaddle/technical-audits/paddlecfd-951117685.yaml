@@ -1,0 +1,172 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:18:26+00:00'
+evidence_fingerprint: da284e2a33a12c6cf5300f54b8fa28d2973f7cf5bfb6e3c6661ab869ab993585
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleCFD
+  repository_id: 951117685
+  url: https://github.com/PaddlePaddle/PaddleCFD
+  description: PaddleCFD is a deep learning toolkit for surrogate modeling, equation discovery, shape optimization
+    and flow-control strategy discovery in the field of fluid mechanics.
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T02:16:48Z'
+  stars: 64
+  readme_url: https://github.com/PaddlePaddle/PaddleCFD/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 22cf3bef570f85ecfb0f1c0da8566f1253737e67
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - source/ppfno_op/CMakeLists.txt
+  - source/ppfno_op/setup.py
+  - examples/aerodynamics/ppkan/requirements.txt
+  source_files_inspected:
+  - source/ppfno_op/csrc/src/module.cpp
+  - source/ppfno_op/csrc/src/select.cpp
+  - ppcfd/__init__.py
+  - ppcfd/data/__init__.py
+  repository_tree:
+    status: captured
+    sha: d768935f6de46783fed84913730d353c9b0751f7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: PaddleCFD is a deep learning toolkit for surrogate modeling, equation discovery, shape optimization and
+    flow-control strategy discovery in the field of fluid mechanics. Currently, it mainly supports surrogate modeling,
+    including models based on Fourier Neural Operator (FNO), Transformer, Diffusion Model (DM), Kolmogorov-Arnold
+    Networks (KAN) and DeepONet.
+  why_used: PaddleCFD is a deep learning toolkit for surrogate modeling, equation discovery, shape optimization
+    and flow-control strategy discovery in the field of fluid mechanics.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - CMake
+    - Cuda
+    - C++
+    frameworks_and_libraries: []
+    dependencies:
+    - airfrans
+    - colorlog
+    - configmypy
+    - einops
+    - fastapi
+    - geomdl
+    - gmsh
+    - h5py
+    - hydra-core
+    - imageio
+    - matplotlib
+    - meshio
+    - numexpr
+    - numpy
+    - numpy-stl
+    - omegaconf
+    - openpyxl
+    - opt-einsum
+    - paddlepaddle_gpu
+    - pandas
+    - pydantic
+    - pyevtk
+    - pymeshlab
+    - pynvml
+    - pyvista
+    - pyyaml
+    - requests
+    - ruamel.yaml
+    - scienceplots
+    - scikit-learn
+    - scikit-optimize
+    - scipy
+    - seaborn
+    - sympy
+    - tabulate
+    - timeout-decorator
+    - tqdm
+    - typing-extensions
+    - uvicorn
+    - vtk
+    - wget
+    - xarray
+    - xskillscore
+    - zarr
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/ppfno_op/csrc/src/module.cpp,
+    source/ppfno_op/csrc/src/select.cpp, ppcfd/__init__.py, ppcfd/data/__init__.py'
+  setup_and_usage:
+  - 'Quick start: Following the guidelines of MetaX to run PaddleCFD on MetaX machine.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleCFD/blob/develop/README.md
+  path: README.md
+  blob_sha: 22cf3bef570f85ecfb0f1c0da8566f1253737e67
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 060d32fea498f729929dfa440e6d87fc1f60586d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 5ecb49617ad9f15ec7530f286e68dc131c42c629
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 5768ac29e6af81a9833ca973c51cd3757891d40f
+  retrieved: true
+- type: manifest
+  path: source/ppfno_op/CMakeLists.txt
+  blob_sha: 975e4f41266a11a74dba957cdb6eba77319943bb
+  retrieved: true
+- type: manifest
+  path: source/ppfno_op/setup.py
+  blob_sha: ba80fe502ddca38d055c4cea04baa7cd2b1eeefa
+  retrieved: true
+- type: manifest
+  path: examples/aerodynamics/ppkan/requirements.txt
+  blob_sha: 6c2b2b50df9b77a3d9d20e7b57530e1858132795
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2190064
+    CMake: 13513
+    Cuda: 12634
+    C++: 11387
+- type: Git tree
+  status: captured
+  sha: d768935f6de46783fed84913730d353c9b0751f7
+  truncated: false
+- type: source_file
+  path: source/ppfno_op/csrc/src/module.cpp
+  blob_sha: 668e9ca1f7d2947ac4ddda0a951f2adf25d934b7
+  retrieved: true
+- type: source_file
+  path: source/ppfno_op/csrc/src/select.cpp
+  blob_sha: 774355336d4421e33d37162c70243d4c46fd6ef4
+  retrieved: true
+- type: source_file
+  path: ppcfd/__init__.py
+  blob_sha: bd5ee88272a08f5b30157490fbd61e68de60dc46
+  retrieved: true
+- type: source_file
+  path: ppcfd/data/__init__.py
+  blob_sha: 55cddd9911555d9147e8c48dc3ba08a655f18f73
+  retrieved: true

@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T01:53:59+00:00'
+evidence_fingerprint: c64b0192ea44d908c2d4058a231bc53f83c477e33fb798c446eec85da34143cf
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/improving-forecast-accuracy-with-machine-learning
+  repository_id: 283061914
+  url: https://github.com/aws-solutions/improving-forecast-accuracy-with-machine-learning
+  description: The Improving Forecast Accuracy with Machine Learning solution generates, tests, compares, and iterates
+    on Amazon Forecast forecasts. The solution automatically produces forecasts and generates visualization dashboards
+    for Amazon QuickSight or Amazon SageMaker Jupyter Notebooks—providing a quick, easy, drag-and-drop interface
+    that displays time series input and forecasted output.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-04T22:54:50Z'
+  stars: 43
+  readme_url: https://github.com/aws-solutions/improving-forecast-accuracy-with-machine-learning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fd6f883e19a2b4035815e4acb5e588076bd4c90e
+  manifest_paths:
+  - source/forecast-shared/setup.py
+  - source/infrastructure/setup.py
+  - source/cdk_solution_helper_py/helpers_cdk/setup.py
+  - source/cdk_solution_helper_py/helpers_common/setup.py
+  - source/lambdas/lambda_datasetutils/requirements.txt
+  - source/lambdas/lambda_dependencies/requirements.txt
+  source_files_inspected:
+  - source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/__init__.py
+  - source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/custom_resources/__init__.py
+  - source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/custom_resources/hash.py
+  - source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_name/src/__init__.py
+  repository_tree:
+    status: captured
+    sha: 425b5717f130d0a36c04a77428f465a731021617
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: As of 01/01/2024, Improving Forecast Accuracy with Machine Learning has been deprecated and will not
+    be receiving any additional features or updates.
+  why_used: The Improving Forecast Accuracy with Machine Learning solution generates, tests, compares, and iterates
+    on Amazon Forecast forecasts. The solution automatically produces forecasts and generates visualization dashboards
+    for Amazon QuickSight or Amazon SageMaker Jupyter Notebooks—providing a quick, easy, drag-and-drop interface
+    that displays time series input and forecasted output.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - boto3
+    - packaging
+    - tenacity
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/__init__.py,
+    source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/custom_resources/__init__.py,
+    source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/custom_resources/hash.py,
+    source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_name/src/__init__.py'
+  setup_and_usage:
+  - 'Getting Started: You can launch this solution with one click from AWS Solutions Implementations.'
+  - 'Getting Started: To customize the solution, or to contribute to the solution, follow the steps below:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/improving-forecast-accuracy-with-machine-learning/blob/main/README.md
+  path: README.md
+  blob_sha: fd6f883e19a2b4035815e4acb5e588076bd4c90e
+  retrieved: true
+- type: manifest
+  path: source/forecast-shared/setup.py
+  blob_sha: 8f17734ddeb873c1b933ce55e1142975f7470a92
+  retrieved: true
+- type: manifest
+  path: source/infrastructure/setup.py
+  blob_sha: 596407cb1bd392db14ddb6a9604b0d86af7ad781
+  retrieved: true
+- type: manifest
+  path: source/cdk_solution_helper_py/helpers_cdk/setup.py
+  blob_sha: 59d3f9a928eb3e604af791ed416ce0ff283b54cf
+  retrieved: true
+- type: manifest
+  path: source/cdk_solution_helper_py/helpers_common/setup.py
+  blob_sha: 99d7f0c58846eb4fed34f52e2c1e24688f30bf7a
+  retrieved: true
+- type: manifest
+  path: source/lambdas/lambda_datasetutils/requirements.txt
+  blob_sha: 18bd840933d1036408fa343b9be1ad9caef88654
+  retrieved: true
+- type: manifest
+  path: source/lambdas/lambda_dependencies/requirements.txt
+  blob_sha: e0b89d1ecf19b2701d2f33ee3b84a387c03d0200
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 924050
+    Jupyter Notebook: 5548
+    Shell: 2092
+- type: Git tree
+  status: captured
+  sha: 425b5717f130d0a36c04a77428f465a731021617
+  truncated: false
+- type: source_file
+  path: source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/__init__.py
+  blob_sha: 330623f88ea6a0bd9b999758bbbe7ec669bc267e
+  retrieved: true
+- type: source_file
+  path: source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/custom_resources/__init__.py
+  blob_sha: 330623f88ea6a0bd9b999758bbbe7ec669bc267e
+  retrieved: true
+- type: source_file
+  path: source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/custom_resources/hash.py
+  blob_sha: 1afe5210e0eac7b0699b15acb8382a873bdf06ec
+  retrieved: true
+- type: source_file
+  path: source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_name/src/__init__.py
+  blob_sha: 330623f88ea6a0bd9b999758bbbe7ec669bc267e
+  retrieved: true

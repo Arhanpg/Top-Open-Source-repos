@@ -1,10 +1,10 @@
 # Technical audits — freertos
 
-Updated: 2026-11-29T15:09:38+00:00
+Updated: 2026-11-30T02:18:44+00:00
 
 ## Status counts
 
-- evidence_only: 34
+- evidence_only: 39
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -17,6 +17,10 @@ Updated: 2026-11-29T15:09:38+00:00
 | corehttp-290592099 | evidence_only | [corehttp-290592099.md](corehttp-290592099.md) | [corehttp-290592099.yaml](corehttp-290592099.yaml) |
 | corejson-290621225 | evidence_only | [corejson-290621225.md](corejson-290621225.md) | [corejson-290621225.yaml](corejson-290621225.yaml) |
 | coremqtt-290620959 | evidence_only | [coremqtt-290620959.md](coremqtt-290620959.md) | [coremqtt-290620959.yaml](coremqtt-290620959.yaml) |
+| coremqtt-agent-344300940 | evidence_only | [coremqtt-agent-344300940.md](coremqtt-agent-344300940.md) | [coremqtt-agent-344300940.yaml](coremqtt-agent-344300940.yaml) |
+| coremqtt-agent-demos-315757277 | evidence_only | [coremqtt-agent-demos-315757277.md](coremqtt-agent-demos-315757277.md) | [coremqtt-agent-demos-315757277.yaml](coremqtt-agent-demos-315757277.yaml) |
+| corepkcs11-292363452 | evidence_only | [corepkcs11-292363452.md](corepkcs11-292363452.md) | [corepkcs11-292363452.yaml](corepkcs11-292363452.yaml) |
+| coresntp-351600546 | evidence_only | [coresntp-351600546.md](coresntp-351600546.md) | [coresntp-351600546.yaml](coresntp-351600546.yaml) |
 | freertos-206121828 | evidence_only | [freertos-206121828.md](freertos-206121828.md) | [freertos-206121828.yaml](freertos-206121828.yaml) |
 | freertos-cellular-interface-313835816 | evidence_only | [freertos-cellular-interface-313835816.md](freertos-cellular-interface-313835816.md) | [freertos-cellular-interface-313835816.yaml](freertos-cellular-interface-313835816.yaml) |
 | freertos-cellular-interface-community-supported-ports-426703199 | evidence_only | [freertos-cellular-interface-community-supported-ports-426703199.md](freertos-cellular-interface-community-supported-ports-426703199.md) | [freertos-cellular-interface-community-supported-ports-426703199.yaml](freertos-cellular-interface-community-supported-ports-426703199.yaml) |
@@ -24,6 +28,7 @@ Updated: 2026-11-29T15:09:38+00:00
 | freertos-cellular-interface-reference-sierra-wireless-hl7802-543381014 | evidence_only | [freertos-cellular-interface-reference-sierra-wireless-hl7802-543381014.md](freertos-cellular-interface-reference-sierra-wireless-hl7802-543381014.md) | [freertos-cellular-interface-reference-sierra-wireless-hl7802-543381014.yaml](freertos-cellular-interface-reference-sierra-wireless-hl7802-543381014.yaml) |
 | freertos-cellular-interface-reference-ublox-sara-r4-543733104 | evidence_only | [freertos-cellular-interface-reference-ublox-sara-r4-543733104.md](freertos-cellular-interface-reference-ublox-sara-r4-543733104.md) | [freertos-cellular-interface-reference-ublox-sara-r4-543733104.yaml](freertos-cellular-interface-reference-ublox-sara-r4-543733104.yaml) |
 | freertos-community-supported-demos-375532893 | evidence_only | [freertos-community-supported-demos-375532893.md](freertos-community-supported-demos-375532893.md) | [freertos-community-supported-demos-375532893.yaml](freertos-community-supported-demos-375532893.yaml) |
+| freertos-gdb-543743766 | evidence_only | [freertos-gdb-543743766.md](freertos-gdb-543743766.md) | [freertos-gdb-543743766.yaml](freertos-gdb-543743766.yaml) |
 | freertos-kernel-207354223 | evidence_only | [freertos-kernel-207354223.md](freertos-kernel-207354223.md) | [freertos-kernel-207354223.yaml](freertos-kernel-207354223.yaml) |
 | freertos-kernel-book-696234469 | evidence_only | [freertos-kernel-book-696234469.md](freertos-kernel-book-696234469.md) | [freertos-kernel-book-696234469.yaml](freertos-kernel-book-696234469.yaml) |
 | freertos-kernel-community-supported-ports-375532652 | evidence_only | [freertos-kernel-community-supported-ports-375532652.md](freertos-kernel-community-supported-ports-375532652.md) | [freertos-kernel-community-supported-ports-375532652.yaml](freertos-kernel-community-supported-ports-375532652.yaml) |

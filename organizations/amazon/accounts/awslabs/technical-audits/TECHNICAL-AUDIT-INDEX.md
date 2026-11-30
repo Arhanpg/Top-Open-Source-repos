@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-11-29T15:09:37+00:00
+Updated: 2026-11-30T02:18:45+00:00
 
 ## Status counts
 
-- evidence_only: 29
+- evidence_only: 31
 
 ## Repository dossiers
 
@@ -39,3 +39,5 @@ Updated: 2026-11-29T15:09:37+00:00
 | mxnet2coreml-ios-sample-app-102652582 | evidence_only | [mxnet2coreml-ios-sample-app-102652582.md](mxnet2coreml-ios-sample-app-102652582.md) | [mxnet2coreml-ios-sample-app-102652582.yaml](mxnet2coreml-ios-sample-app-102652582.yaml) |
 | protod-936325693 | evidence_only | [protod-936325693.md](protod-936325693.md) | [protod-936325693.yaml](protod-936325693.yaml) |
 | recoe-892826633 | evidence_only | [recoe-892826633.md](recoe-892826633.md) | [recoe-892826633.yaml](recoe-892826633.yaml) |
+| renate-557743180 | evidence_only | [renate-557743180.md](renate-557743180.md) | [renate-557743180.yaml](renate-557743180.yaml) |
+| sparql-cdts-747831697 | evidence_only | [sparql-cdts-747831697.md](sparql-cdts-747831697.md) | [sparql-cdts-747831697.yaml](sparql-cdts-747831697.yaml) |

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:08:57+00:00
+- Generated: 2026-11-30T01:56:04+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: cuBLASLt/CMakeLists.txt, cuBLASMp/CMakeLists.txt, cuEST/pyproject.toml, cuPQC/Makefile, cuSOLVERMp/CMakeLists.txt, cuSOLVERSp2cuDSS/CMakeLists.txt
 - Sampled source files: cuBLASLt/LtBlk128x128Fp8gemmGroupedSimple/main.cpp, cuBLASLt/LtBlk128x128Fp8Matmul/main.cpp, cuBLASLt/LtDgemmEmulated/main.cpp, cuBLASLt/LtDgemmPresetAlgo/main.cpp
 - Git tree state: captured
-- Evidence fingerprint: c7a466c0086c4d7e5b883e4a187eb4f426e385d8be39b0ac67fec4ca54f0fd73
+- Evidence fingerprint: 2feba37e0a82a947fdae0f17d7de3337e6b2ca6043a143b2b666a85265b6371e
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T03:19:50+00:00
+- Captured: 2026-11-30T00:48:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -103,8 +103,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 14
 - Forks at capture: 7
-- Last updated: 2026-11-19T10:37:08Z
-- Last pushed: 2026-11-23T16:33:07Z
+- Last updated: 2026-11-25T02:56:18Z
+- Last pushed: 2026-11-26T01:24:51Z
 - Topics: foundation-models, in-context-learning, machine-learning, nvidia-nim, predictive-analytics, python, relational-databases, tabular-data
 
 ## Required manual review

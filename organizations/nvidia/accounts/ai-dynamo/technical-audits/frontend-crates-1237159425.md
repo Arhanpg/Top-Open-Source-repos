@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T07:08:30+00:00
+- Generated: 2026-11-30T02:02:10+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Rust, HTML, Python, JavaScript, CSS, Shell
+- Languages: HTML, Rust, Python, JavaScript, CSS, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aho-corasick, anyhow, async-openai, base64, blake3, chrono, derive_builder, dynamo-parsers, dynamo-parsers-v2, dynamo-protocols, dynamo-renderer, dynamo-tokenizers, either, futures, gif, image, indexmap, ipnet, jsonschema, matroska-demuxer, memchr, minijinja, minijinja-contrib, png, rayon, reqwest, rubato, rustfft, serde, serde_json, serde_yaml, sha2, symphonia, tempfile, thiserror, tokio, tokio-test, tracing, turbojpeg, url, utoipa, uuid, xxhash-rust
 - Build/package tools: Cargo manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cargo.toml, conformance/Cargo.toml, decisions/Cargo.toml, multimodal/Cargo.toml, protocols/Cargo.toml, renderer/Cargo.toml
 - Sampled source files: conformance/publisher/src/lib.rs, conformance/publisher/src/main.rs, conformance/src/lib.rs, decisions/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: 8a8a7672777ade1857c96eaee273266d70c3054a02483d55f8b813a441f86836
+- Evidence fingerprint: ea39a0cec47c31005271b66f9ab1a8349f61bccc65b1c8df87a7c850a5e17293
 
 ## Unverified / unknown
 

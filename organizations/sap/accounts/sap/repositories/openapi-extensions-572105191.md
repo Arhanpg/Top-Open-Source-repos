@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T01:40:29+00:00
+- Captured: 2026-11-29T22:19:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 6
 - Last updated: 2026-10-16T13:37:38Z
-- Last pushed: 2026-11-23T16:46:01Z
+- Last pushed: 2026-11-26T13:45:40Z
 - Topics: api, documentation, extension, openapi
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:16:08+00:00
+- Generated: 2026-11-30T02:14:02+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No setup information established.
 - Manifests: CMakeLists.txt, pyproject.toml, tests/requirements.txt
 - Sampled source files: src/openvino.cc, src/openvino_utils.cc, src/openvino_utils.h, tools/gen_openvino_dockerfile.py
 - Git tree state: captured
-- Evidence fingerprint: a6c36a6d118766b45d43118a4764435bb2a874048a7de59f781a41314ae300af
+- Evidence fingerprint: 8e87082687f29f11f6359fc779aed9d74ddf66f9fe356bb9cd9dc323af3c2a9a
 
 ## Unverified / unknown
 

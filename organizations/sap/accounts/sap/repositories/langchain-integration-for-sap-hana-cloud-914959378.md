@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:08:53+00:00
+- Captured: 2026-11-29T21:59:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 244,691 |
+| Python | 435,406 |
 | Makefile | 3,487 |
 | Shell | 497 |
 
@@ -82,7 +82,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
-- pyproject.toml (capture: captured) — dependency clues: agentevals, hdbcli, langchain, langchain-classic, langchain-core, mdformat, mypy, nbstripout, numpy, pytest, pytest-asyncio, pytest-socket, pytest-watcher, rdflib, ruff, sap-ai-sdk-gen, types-PyYAML, types-Pygments, types-colorama, types-defusedxml
+- pyproject.toml (capture: captured) — dependency clues: agentevals, hdbcli, langchain, langchain-classic, langchain-core, langgraph-checkpoint-conformance, mdformat, mypy, nbstripout, numpy, pytest, pytest-asyncio, pytest-socket, pytest-watcher, rdflib, ruff, sap-ai-sdk-gen, types-PyYAML, types-Pygments, types-colorama
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 19
 - Forks at capture: 10
 - Last updated: 2026-09-21T10:59:40Z
-- Last pushed: 2026-11-20T15:48:34Z
+- Last pushed: 2026-11-27T14:38:36Z
 - Topics: hana, langchain, sap, sap-hana-cloud
 
 ## Required manual review

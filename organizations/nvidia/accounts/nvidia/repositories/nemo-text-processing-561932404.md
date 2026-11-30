@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T22:24:35+00:00
+- Captured: 2026-11-29T23:28:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 518
 - Forks at capture: 199
 - Last updated: 2026-11-07T16:31:29Z
-- Last pushed: 2026-11-23T04:16:27Z
+- Last pushed: 2026-11-25T07:51:53Z
 - Topics: inverse-text-n, text-normalization
 
 ## Required manual review

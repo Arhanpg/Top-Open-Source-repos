@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:17:49+00:00
+- Generated: 2026-11-30T02:04:18+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cargo.toml, package.json, apps/extension/package.json, crates/bsk-cli/Cargo.toml, crates/bsk-protocol/Cargo.toml, packages/dsh-plugin-browserskill/package.json
 - Sampled source files: apps/extension/src/tools/vom/semantic-graph/index.ts, crates/bsk-cli/src/cli/mcp/mod.rs, crates/bsk-cli/src/cli/mod.rs, crates/bsk-cli/src/daemon/local_auth/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: 4f57ec47a71439eda3ada9b751ceecf3847d74dda7a0be8c244ef603c3ef8239
+- Evidence fingerprint: fd8d0b530533714a8d4313657a316fc4afb87816a968186beba9b7868556c3c8
 
 ## Unverified / unknown
 

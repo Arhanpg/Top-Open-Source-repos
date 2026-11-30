@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T06:08:51+00:00
+- Captured: 2026-11-29T23:16:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-11-11T16:26:02Z
-- Last pushed: 2026-11-11T15:25:59Z
+- Last pushed: 2026-11-27T07:21:51Z
 - Topics: module, opentofu, terraform
 
 ## Required manual review

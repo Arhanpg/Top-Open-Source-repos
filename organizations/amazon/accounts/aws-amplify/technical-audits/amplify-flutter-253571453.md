@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T06:56:36+00:00
+- Generated: 2026-11-30T01:53:04+00:00
 
 ## Project purpose
 
@@ -22,9 +22,9 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Dart, Swift, Kotlin, TypeScript, Shell, JavaScript, C++, CMake, HTML, Java, Python, Objective-C, Smithy, Ruby, PowerShell, C, Makefile, CSS, Dockerfile
+- Languages: Dart, Swift, Kotlin, TypeScript, Shell, JavaScript, Python, C++, CMake, HTML, Java, Objective-C, Smithy, Ruby, PowerShell, C, Makefile, CSS, Dockerfile
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @actions/core, @actions/exec, @actions/github, @actions/http-client, @actions/tool-cache, @aws-amplify/backend, @aws-amplify/backend-cli, @aws-crypto/client-node, @aws-sdk/client-amplify, @aws-sdk/client-cognito-identity-provider, @aws-sdk/client-s3, @types/aws-lambda, @types/babel__traverse, @types/jest, @types/node, @vercel/ncc, aws-amplify, aws-cdk, aws-cdk-lib, constructs, esbuild, infra-common, jest, node-fetch, source-map-support, ts-jest, ts-node, tsx, typescript
+- Dependency names: @actions/core, @actions/exec, @actions/github, @actions/http-client, @actions/tool-cache, @aws-amplify/backend, @aws-amplify/backend-cli, @aws-crypto/client-node, @aws-sdk/client-amplify, @aws-sdk/client-cognito-identity-provider, @aws-sdk/client-dynamodb, @aws-sdk/client-rekognition, @aws-sdk/client-s3, @types/aws-lambda, @types/babel__traverse, @types/jest, @types/node, @vercel/ncc, aws-amplify, aws-cdk, aws-cdk-lib, constructs, esbuild, infra-common, jest, node-fetch, source-map-support, ts-jest, ts-node, tsx, typescript
 - Build/package tools: Gradle build file, Docker build configuration, npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: can
 - Manifests: .devcontainer/Dockerfile, actions/package.json, infra-gen2/package.json, infra/package.json, canaries/android/build.gradle, infra-gen2/infra-common/package.json
 - Sampled source files: canaries/amplify/backend/function/canaries741cf74ePreSignup/src/index.js, infra-gen2/infra-common/src/index.ts, packages/amplify/amplify_flutter/example/windows/runner/main.cpp, packages/analytics/amplify_analytics_pinpoint/example/windows/runner/main.cpp
 - Git tree state: captured
-- Evidence fingerprint: ea03683fb2ec3b4a38e9d2c3362883968d8feaf0db1d3dc6e235aac217df7d1e
+- Evidence fingerprint: 9b98b1da7bf18124caf28b2dea7ff782064fb9fd96fee05ed6404587d4874969
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T07:46:09+00:00
+- Captured: 2026-11-29T22:21:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -107,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 124
 - Forks at capture: 54
 - Last updated: 2026-11-22T14:50:22Z
-- Last pushed: 2026-11-23T18:14:54Z
+- Last pushed: 2026-11-23T23:37:19Z
 - Topics: Not supplied
 
 ## Required manual review

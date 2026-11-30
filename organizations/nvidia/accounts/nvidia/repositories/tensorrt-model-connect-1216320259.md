@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:04:43+00:00
+- Captured: 2026-11-30T00:56:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,12 +63,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 38,117,067 |
-| C++ | 28,134,947 |
+| Python | 38,419,920 |
+| C++ | 28,480,205 |
 | C | 1,025,502 |
-| CMake | 723,589 |
-| Cuda | 440,064 |
-| JavaScript | 87,274 |
+| CMake | 733,791 |
+| Cuda | 440,748 |
+| JavaScript | 87,421 |
 | CSS | 5,429 |
 | Dockerfile | 3,887 |
 | Shell | 1,567 |
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 299
-- Forks at capture: 85
-- Last updated: 2026-11-21T23:18:23Z
-- Last pushed: 2026-11-23T18:38:15Z
+- Stars at capture: 303
+- Forks at capture: 87
+- Last updated: 2026-11-27T20:24:18Z
+- Last pushed: 2026-11-28T01:53:17Z
 - Topics: ai-agents, ai-native, cpp, huggingface, inference, pytorch
 
 ## Required manual review

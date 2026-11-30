@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T03:24:09+00:00
+- Captured: 2026-11-29T22:47:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-12T04:22:26Z
-- Last pushed: 2026-11-23T19:23:38Z
+- Last pushed: 2026-11-24T10:49:32Z
 - Topics: configuration, diagnostics, joule, readiness, sap-fiori, sap-flp-plugin, sap-rap, sap-s4hana, sapui5
 
 ## Required manual review

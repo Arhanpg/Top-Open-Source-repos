@@ -6,7 +6,7 @@
 - Repository: [awslabs/knfsd-file-cache](https://github.com/awslabs/knfsd-file-cache)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/knfsd-file-cache/blob/main/README.md)
-- README blob SHA: aa2e89f85b34e1c458c387fbbb3b2c4b94f35319
+- README blob SHA: 20658882bfa970419ed0d909fc6b7c5c6dcafdee
 - README bytes captured: 7543
 - README truncated at capture limit: False
 - Repository ID: 981950961
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T03:43:06+00:00
+- Captured: 2026-11-29T22:30:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,13 +52,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 386,714 |
-| Shell | 279,349 |
-| HCL | 213,718 |
-| Python | 40,081 |
-| CSS | 28,306 |
-| Dockerfile | 20,932 |
-| Makefile | 15,186 |
+| Go | 388,619 |
+| Shell | 283,607 |
+| HCL | 214,020 |
+| Python | 56,011 |
+| CSS | 28,296 |
+| Dockerfile | 21,090 |
+| Makefile | 16,143 |
 | JavaScript | 4,948 |
 
 ## Build and dependency manifest paths
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 29
 - Forks at capture: 4
 - Last updated: 2026-11-17T19:52:55Z
-- Last pushed: 2026-10-27T16:45:42Z
+- Last pushed: 2026-11-27T20:22:46Z
 - Topics: bash, bats, cache-storage, docker, golang, nfs, nfs-client, nfs-server, packer, python, terraform
 
 ## Required manual review

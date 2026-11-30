@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T06:56:00+00:00
+- Generated: 2026-11-30T02:05:06+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 - Manifests: go.mod, Makefile, amazon-cloudwatch-container-insights/cloudwatch-agent-dockerfile/Dockerfile, tool/clean/go.mod, amazon-cloudwatch-container-insights/cloudwatch-agent-dockerfile/localal2/Dockerfile, amazon-cloudwatch-container-insights/cloudwatch-agent-dockerfile/localbin/Dockerfile
 - Sampled source files: cmd/amazon-cloudwatch-agent-config-wizard/wizard.go, cmd/amazon-cloudwatch-agent/amazon-cloudwatch-agent.go, cmd/amazon-cloudwatch-agent/amazon-cloudwatch-agent_test.go, cmd/amazon-cloudwatch-agent/featuregates.go
 - Git tree state: captured
-- Evidence fingerprint: 5fef216ad60c09856b7513f6c5dfcc03e29f66f8b689c018aebd27192c04badf
+- Evidence fingerprint: 31e8dd240472f4654a4f727bcdd72f6195884cc7a847983b004a61ed67871362
 
 ## Unverified / unknown
 

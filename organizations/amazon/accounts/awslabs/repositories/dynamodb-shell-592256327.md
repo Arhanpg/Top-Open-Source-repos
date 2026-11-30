@@ -6,7 +6,7 @@
 - Repository: [awslabs/dynamodb-shell](https://github.com/awslabs/dynamodb-shell)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/dynamodb-shell/blob/main/README.md)
-- README blob SHA: e5f45e5c26a2f4d110aa8e43e12148b69c9e7690
+- README blob SHA: dfde5bcb619ebab0c3fff0198ead9c17388cd490
 - README bytes captured: 6332
 - README truncated at capture limit: False
 - Repository ID: 592256327
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T19:45:51+00:00
+- Captured: 2026-11-29T21:54:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,15 +53,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 1,717,560 |
-| JavaScript | 233,636 |
+| C++ | 1,770,644 |
+| JavaScript | 257,409 |
 | Shell | 139,591 |
-| Python | 98,765 |
+| Python | 100,724 |
 | Yacc | 83,726 |
-| CMake | 52,144 |
-| HTML | 22,421 |
+| CMake | 52,181 |
+| HTML | 24,631 |
 | Lex | 15,730 |
-| CSS | 9,590 |
+| CSS | 10,455 |
 
 ## Build and dependency manifest paths
 
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 166
+- Stars at capture: 167
 - Forks at capture: 13
-- Last updated: 2026-11-22T19:49:09Z
-- Last pushed: 2026-11-23T14:26:07Z
+- Last updated: 2026-11-25T14:46:41Z
+- Last pushed: 2026-11-27T14:09:51Z
 - Topics: Not supplied
 
 ## Required manual review

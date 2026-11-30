@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:20:04+00:00
+- Generated: 2026-11-30T02:00:06+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: pymysql
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: requirements.txt
 - Sampled source files: db_manager.py, lambda_function.py, secret_policy_manager.py, secret_rotation_manager.py
 - Git tree state: captured
-- Evidence fingerprint: 0f283a653fe7bcad20ffc69864bea7b718e77381862056d4ac08c0fa5816c1e3
+- Evidence fingerprint: 1ecfabd4da983cb52bf537abd5677c113b707137cd377da972a5541cf0c01b24
 
 ## Unverified / unknown
 

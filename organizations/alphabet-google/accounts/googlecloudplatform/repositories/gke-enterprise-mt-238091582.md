@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:52:43+00:00
+- Captured: 2026-11-29T23:02:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 28
 - Forks at capture: 14
 - Last updated: 2026-10-13T23:27:52Z
-- Last pushed: 2026-11-23T19:47:14Z
+- Last pushed: 2026-11-25T22:51:20Z
 - Topics: gcp, google, kubernetes, multi-tenancy
 
 ## Required manual review

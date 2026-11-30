@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T22:06:39+00:00
+- Captured: 2026-11-29T22:10:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,8 +52,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,542,270 |
-| MDX | 438,071 |
+| Python | 5,555,954 |
+| MDX | 438,177 |
 | Shell | 36,407 |
 | TypeScript | 5,052 |
 | JavaScript | 4,844 |
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 469
+- Stars at capture: 471
 - Forks at capture: 114
-- Last updated: 2026-11-23T06:39:22Z
-- Last pushed: 2026-11-23T15:27:02Z
+- Last updated: 2026-11-29T01:33:54Z
+- Last pushed: 2026-11-28T00:51:00Z
 - Topics: amazon-neptune, amazon-opensearch-serverless, graph-database, graphrag, llama-index, mcp, postgresql
 
 ## Required manual review

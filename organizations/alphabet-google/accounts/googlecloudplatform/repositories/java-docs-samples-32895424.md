@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T19:48:08+00:00
+- Captured: 2026-11-29T23:34:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,9 +87,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1906
-- Forks at capture: 2876
-- Last updated: 2026-11-19T19:31:38Z
-- Last pushed: 2026-11-23T20:02:12Z
+- Forks at capture: 2873
+- Last updated: 2026-11-28T08:33:13Z
+- Last pushed: 2026-11-26T16:50:48Z
 - Topics: appengine, auth, automl, cdn, java, kotlin, samples, translate, video, vision
 
 ## Required manual review

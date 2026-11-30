@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T04:56:32+00:00
+- Captured: 2026-11-30T00:26:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 233
+- Stars at capture: 232
 - Forks at capture: 113
-- Last updated: 2026-11-18T08:21:04Z
-- Last pushed: 2026-11-23T20:23:19Z
+- Last updated: 2026-11-26T18:00:22Z
+- Last pushed: 2026-11-28T07:06:45Z
 - Topics: gcp, golang, kubernetes, prometheus
 
 ## Required manual review

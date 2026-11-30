@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-11-29T15:09:37+00:00
+Updated: 2026-11-30T02:18:46+00:00
 
 ## Status counts
 
-- evidence_only: 42
+- evidence_only: 47
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -55,3 +55,8 @@ Updated: 2026-11-29T15:09:37+00:00
 | quickstart-aws-utility-meter-headend-system-simulator-601748473 | evidence_only | [quickstart-aws-utility-meter-headend-system-simulator-601748473.md](quickstart-aws-utility-meter-headend-system-simulator-601748473.md) | [quickstart-aws-utility-meter-headend-system-simulator-601748473.yaml](quickstart-aws-utility-meter-headend-system-simulator-601748473.yaml) |
 | quickstart-aws-vpc-57407552 | evidence_only | [quickstart-aws-vpc-57407552.md](quickstart-aws-vpc-57407552.md) | [quickstart-aws-vpc-57407552.yaml](quickstart-aws-vpc-57407552.yaml) |
 | quickstart-bim360-integration-186478901 | evidence_only | [quickstart-bim360-integration-186478901.md](quickstart-bim360-integration-186478901.md) | [quickstart-bim360-integration-186478901.yaml](quickstart-bim360-integration-186478901.yaml) |
+| quickstart-boomi-atom-152804021 | evidence_only | [quickstart-boomi-atom-152804021.md](quickstart-boomi-atom-152804021.md) | [quickstart-boomi-atom-152804021.yaml](quickstart-boomi-atom-152804021.yaml) |
+| quickstart-boomi-molecule-200247219 | evidence_only | [quickstart-boomi-molecule-200247219.md](quickstart-boomi-molecule-200247219.md) | [quickstart-boomi-molecule-200247219.yaml](quickstart-boomi-molecule-200247219.yaml) |
+| quickstart-brillio-aws-service-catalog-amazon-sagemaker-245515550 | evidence_only | [quickstart-brillio-aws-service-catalog-amazon-sagemaker-245515550.md](quickstart-brillio-aws-service-catalog-amazon-sagemaker-245515550.md) | [quickstart-brillio-aws-service-catalog-amazon-sagemaker-245515550.yaml](quickstart-brillio-aws-service-catalog-amazon-sagemaker-245515550.yaml) |
+| quickstart-chainlinklabs-chainlink-node-373246832 | evidence_only | [quickstart-chainlinklabs-chainlink-node-373246832.md](quickstart-chainlinklabs-chainlink-node-373246832.md) | [quickstart-chainlinklabs-chainlink-node-373246832.yaml](quickstart-chainlinklabs-chainlink-node-373246832.yaml) |
+| quickstart-checkpoint-autoscale-108343722 | evidence_only | [quickstart-checkpoint-autoscale-108343722.md](quickstart-checkpoint-autoscale-108343722.md) | [quickstart-checkpoint-autoscale-108343722.yaml](quickstart-checkpoint-autoscale-108343722.yaml) |

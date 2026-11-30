@@ -6,7 +6,7 @@
 - Repository: [aws/aws-node-termination-handler](https://github.com/aws/aws-node-termination-handler)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-node-termination-handler/blob/main/README.md)
-- README blob SHA: 2cd76b649513e376c58fd351c41e75eea12da15e
+- README blob SHA: 7e469299a187783d3a8596106354faad8525e964
 - README bytes captured: 43591
 - README truncated at capture limit: False
 - Repository ID: 216631734
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:42:43+00:00
+- Captured: 2026-11-29T22:00:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -120,10 +120,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1764
-- Forks at capture: 290
-- Last updated: 2026-11-21T11:27:55Z
-- Last pushed: 2026-11-12T21:10:33Z
+- Stars at capture: 1765
+- Forks at capture: 291
+- Last updated: 2026-11-26T21:05:24Z
+- Last pushed: 2026-11-27T21:52:43Z
 - Topics: aws-ec2, eks, golang, kubernetes, maintenance-events, spot-instances
 
 ## Required manual review

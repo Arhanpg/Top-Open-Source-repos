@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:15:29+00:00'
+evidence_fingerprint: 61c23e46658f9adbafc671933cf7b3ae0d5f26af050d6186291f4a278ac22ee2
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/DVQA
+  repository_id: 245102723
+  url: https://github.com/Tencent/DVQA
+  description: Deep learning-based Video Quality Assessment
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-08T09:40:21Z'
+  stars: 483
+  readme_url: https://github.com/Tencent/DVQA/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4bb6d380ffca9a199014509108f4052f7bd602b5
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - dataset/CSIQ/prep_csiq_score.py
+  - dataset/dataset.py
+  - dataset/LIVE/prep_live_score.py
+  - dataset/NFLX/NFLX_dataset_public.py
+  repository_tree:
+    status: captured
+    sha: 38a5ec84eaa28b689fd59670d4cd02e3145e7328
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DVQA - Deep learning-based Video Quality Assessment
+  why_used: Deep learning-based Video Quality Assessment
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Markdown
+    - Werkzeug
+    - absl-py
+    - cachetools
+    - certifi
+    - chardet
+    - cycler
+    - google-auth
+    - google-auth-oauthlib
+    - grpcio
+    - idna
+    - kiwisolver
+    - matplotlib
+    - numpy
+    - oauthlib
+    - protobuf
+    - pyasn1
+    - pyasn1-modules
+    - pyparsing
+    - python-dateutil
+    - requests
+    - requests-oauthlib
+    - rsa
+    - scipy
+    - six
+    - tensorboard
+    - tensorboard-plugin-wit
+    - torch
+    - tqdm
+    - urllib3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dataset/CSIQ/prep_csiq_score.py,
+    dataset/dataset.py, dataset/LIVE/prep_live_score.py, dataset/NFLX/NFLX_dataset_public.py'
+  setup_and_usage:
+  - 'Installation: We recommend to run the code with virtualenv. The code is developed with Python3.'
+  - 'Installation: Please install other prerequisites with the following command after invoking a virtual env.'
+  - 'Installation: pip install -r requirements.txt'
+  - 'Installation: All packages are required to run the code.'
+  limitations:
+  - 'Known issues: The pretrained model was trained on 720P PGC videos compressed with H.264/AVC. It runs well with
+    video of a resolution 1920x1080 and below.'
+  - 'Known issues: We are not sure about the performance when the code is run with the following scenario,'
+  - 'Known issues: 1. PGC with other distortion types, especially time-related distortions.'
+  - 'Known issues: 2. PGC with post-processing filters, like de-nosing, super-resolution, artifacts reduction, etc.'
+  - 'Known issues: 3. UGC videos with pre-processing filter.'
+  - 'Known issues: 4. UGC videos compressed with common codecs.'
+  - 'Known issues: We will try to answer above questions. Stay tuned.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/DVQA/blob/master/README.md
+  path: README.md
+  blob_sha: 4bb6d380ffca9a199014509108f4052f7bd602b5
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: fe9d50268efc37057eb98872da88750bb015f222
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 44047
+    Shell: 773
+- type: Git tree
+  status: captured
+  sha: 38a5ec84eaa28b689fd59670d4cd02e3145e7328
+  truncated: false
+- type: source_file
+  path: dataset/CSIQ/prep_csiq_score.py
+  blob_sha: 1414d7b99addf10269378a6eb46ea411c0ed7bc4
+  retrieved: true
+- type: source_file
+  path: dataset/dataset.py
+  blob_sha: cd950bc5ac9cf043c50d496427ee5ac3e9fe8ee9
+  retrieved: true
+- type: source_file
+  path: dataset/LIVE/prep_live_score.py
+  blob_sha: c52184ee0c2ed01136e33b5757779bd520e52472
+  retrieved: true
+- type: source_file
+  path: dataset/NFLX/NFLX_dataset_public.py
+  blob_sha: 676c0712623c7acbe65c21365dcfb75999086104
+  retrieved: true

@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T01:54:48+00:00'
+evidence_fingerprint: 222bfbd7751f06324fc9e70203f05786310a07c18676685343e299951ee08fc3
+repository_metadata:
+  company: Amazon
+  account: freertos
+  full_name: FreeRTOS/coreMQTT-Agent
+  repository_id: 344300940
+  url: https://github.com/FreeRTOS/coreMQTT-Agent
+  description: Implements an MQTT agent (or daemon) task for simple MQTT connection sharing among different threads
+    of execution.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-12T18:12:21Z'
+  stars: 46
+  readme_url: https://github.com/FreeRTOS/coreMQTT-Agent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4701ae463e96de55ab9ead28d57da1ba99784907
+  manifest_paths:
+  - test/CMakeLists.txt
+  - test/unit-test/CMakeLists.txt
+  - test/cbmc/proofs/MQTTAgent_CancelAll/Makefile
+  - test/cbmc/proofs/MQTTAgent_CommandLoop/Makefile
+  - test/cbmc/proofs/MQTTAgent_Connect/Makefile
+  - test/cbmc/proofs/MQTTAgent_Disconnect/Makefile
+  source_files_inspected:
+  - source/core_mqtt_agent.c
+  - source/core_mqtt_agent_command_functions.c
+  - source/include/core_mqtt_agent.h
+  - source/include/core_mqtt_agent_command_functions.h
+  repository_tree:
+    status: captured
+    sha: f295761bdcff8d837f409e48cedb77dcc2159f3c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The coreMQTT Agent library is a high level API that adds thread safety to the coreMQTT library. The library
+    provides thread safe equivalents to the coreMQTT's APIs, greatly simplifying its use in multi-threaded environments.
+    The coreMQTT Agent library manages the MQTT connection by serializing the access to the coreMQTT library and
+    reducing implementation overhead (e.g., removing the need for the application to repeatedly call to MQTT_ProcessLoop).
+    This allows your multi-threaded applications to share the same MQTT connection, and enables you to design an
+    embedded application without having to worry about coreMQTT thread safety.
+  why_used: Implements an MQTT agent (or daemon) task for simple MQTT connection sharing among different threads
+    of execution.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    - CMake
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/core_mqtt_agent.c,
+    source/core_mqtt_agent_command_functions.c, source/include/core_mqtt_agent.h, source/include/core_mqtt_agent_command_functions.h'
+  setup_and_usage: []
+  limitations:
+  - 'Unit Test Platform Prerequisites: - For running unit tests'
+  - 'Unit Test Platform Prerequisites: - **C90 compiler** like gcc'
+  - 'Unit Test Platform Prerequisites: - **CMake 3.13.0 or later**'
+  - 'Unit Test Platform Prerequisites: - **Ruby 2.0.0 or later** is additionally required for the CMock test framework
+    (that we use).'
+  - 'Unit Test Platform Prerequisites: - For running the coverage target, **gcov** and **lcov** are additionally
+    required.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/FreeRTOS/coreMQTT-Agent/blob/main/README.md
+  path: README.md
+  blob_sha: 4701ae463e96de55ab9ead28d57da1ba99784907
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: 8d2ddcb16efef429ea5cb76e8e63c5b8f849b00a
+  retrieved: true
+- type: manifest
+  path: test/unit-test/CMakeLists.txt
+  blob_sha: 1582d6a02e8330b272d86ba7628ae5411c3bc2e1
+  retrieved: true
+- type: manifest
+  path: test/cbmc/proofs/MQTTAgent_CancelAll/Makefile
+  blob_sha: 9d5006cbef3af6e3713c7d72c80ed2a402654bec
+  retrieved: true
+- type: manifest
+  path: test/cbmc/proofs/MQTTAgent_CommandLoop/Makefile
+  blob_sha: 636e511ce69f9bace8d4e0abdb6bb1dc141565a2
+  retrieved: true
+- type: manifest
+  path: test/cbmc/proofs/MQTTAgent_Connect/Makefile
+  blob_sha: 3a61aed25340e310392315a8e20260ae5ed46d34
+  retrieved: true
+- type: manifest
+  path: test/cbmc/proofs/MQTTAgent_Disconnect/Makefile
+  blob_sha: d2dbb2a3c2d63d63b4219a0ef6a4429ac2d0ac24
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 341382
+    Makefile: 60279
+    CMake: 20849
+    Python: 19901
+- type: Git tree
+  status: captured
+  sha: f295761bdcff8d837f409e48cedb77dcc2159f3c
+  truncated: false
+- type: source_file
+  path: source/core_mqtt_agent.c
+  blob_sha: 13262cf371ac54ffc32697004fe3a3d63db22024
+  retrieved: true
+- type: source_file
+  path: source/core_mqtt_agent_command_functions.c
+  blob_sha: 607f73f72c66fc6f6d4d79ab216d7304a47cfc27
+  retrieved: true
+- type: source_file
+  path: source/include/core_mqtt_agent.h
+  blob_sha: 3166c427a3682a015c0c093d59350fcadc35b0ba
+  retrieved: true
+- type: source_file
+  path: source/include/core_mqtt_agent_command_functions.h
+  blob_sha: 1fb31c3be8b300ab04cfb9d23747cab028fad0e0
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T20:52:47+00:00
+- Captured: 2026-11-29T23:07:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1211
-- Forks at capture: 594
-- Last updated: 2026-11-22T19:13:40Z
-- Last pushed: 2026-11-23T19:15:36Z
+- Stars at capture: 1210
+- Forks at capture: 592
+- Last updated: 2026-11-27T01:09:11Z
+- Last pushed: 2026-11-29T03:57:27Z
 - Topics: ai, aws, ml
 
 ## Required manual review

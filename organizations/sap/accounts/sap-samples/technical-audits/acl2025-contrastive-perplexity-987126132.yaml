@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:14:50+00:00'
+evidence_fingerprint: e8a8335251f7c62ccbd9b258b7d58c88229531ca816b197466b980a6240449d3
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/acl2025-contrastive-perplexity
+  repository_id: 987126132
+  url: https://github.com/SAP-samples/acl2025-contrastive-perplexity
+  description: 'This reposity contains the source code of the ACL''25 paper "Contrastive Perplexity for Controlled
+    Generation: An Application in Detoxifying Large Language Models".  Paper abstract:  "The generation of undesirable
+    and factually incorrect content of large language models poses a significant challenge and remains largely an
+    unsolved issue. This pap...'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-12T08:46:24Z'
+  stars: 1
+  readme_url: https://github.com/SAP-samples/acl2025-contrastive-perplexity/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 498ad96e0c6db7dfbf6f7c1f1ede30e2de4ddd2f
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - models/modeling_llama_modified.py
+  - models/patch_utils.py
+  - run_simpo.py
+  - scripts/clean_data.py
+  repository_tree:
+    status: captured
+    sha: 06352815d66cc99e6f3dfa7bf915715ec9ec1ae1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the source code for the ACL2 025 paper: **Contrastive Perplexity for Controlled
+    Generation: An Application in Detoxifying Large Language Models**'
+  why_used: 'This reposity contains the source code of the ACL''25 paper "Contrastive Perplexity for Controlled
+    Generation: An Application in Detoxifying Large Language Models".  Paper abstract:  "The generation of undesirable
+    and factually incorrect content of large language models poses a significant challenge and remains largely an
+    unsolved issue. This pap...'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - auto-gptq
+    - bitsandbytes
+    - datasets
+    - einops
+    - peft
+    - protobuf
+    - rouge-score
+    - scikit-learn
+    - scipy
+    - sentencepiece
+    - torch
+    - tqdm
+    - transformers
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: models/modeling_llama_modified.py,
+    models/patch_utils.py, run_simpo.py, scripts/clean_data.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/acl2025-contrastive-perplexity/blob/main/README.md
+  path: README.md
+  blob_sha: 498ad96e0c6db7dfbf6f7c1f1ede30e2de4ddd2f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 716c2dfa9eb58c157b14af91ae3501b88ab3bdfe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 259812
+    Shell: 2410
+- type: Git tree
+  status: captured
+  sha: 06352815d66cc99e6f3dfa7bf915715ec9ec1ae1
+  truncated: false
+- type: source_file
+  path: models/modeling_llama_modified.py
+  blob_sha: 96dc72ad6e6ecc1eb66e298e517f99e613282cf8
+  retrieved: true
+- type: source_file
+  path: models/patch_utils.py
+  blob_sha: ceac0f25d819789b7be64ae4841a20a4dfaaf5d4
+  retrieved: true
+- type: source_file
+  path: run_simpo.py
+  blob_sha: 55d5cf3bf23a2261d31bf49056d393ad7cbcb5da
+  retrieved: true
+- type: source_file
+  path: scripts/clean_data.py
+  blob_sha: c7cd9256ffda332886832025020e841de13bb8ee
+  retrieved: true

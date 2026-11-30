@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:02:55+00:00
+- Captured: 2026-11-29T22:48:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -102,9 +102,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 448
-- Forks at capture: 92
-- Last updated: 2026-11-19T22:08:03Z
-- Last pushed: 2026-11-23T18:16:30Z
+- Forks at capture: 93
+- Last updated: 2026-11-25T21:06:55Z
+- Last pushed: 2026-11-27T23:48:28Z
 - Topics: aws, csi-driver, filesystem, fuse, kubernetes, s3
 
 ## Required manual review

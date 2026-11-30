@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-11-29T15:09:34+00:00
+Updated: 2026-11-30T02:18:44+00:00
 
 ## Status counts
 
-- evidence_only: 44
+- evidence_only: 49
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -53,6 +53,11 @@ Updated: 2026-11-29T15:09:34+00:00
 | evoaudit-1430364626 | evidence_only | [evoaudit-1430364626.md](evoaudit-1430364626.md) | [evoaudit-1430364626.yaml](evoaudit-1430364626.yaml) |
 | evomas-1243902430 | evidence_only | [evomas-1243902430.md](evomas-1243902430.md) | [evomas-1243902430.yaml](evomas-1243902430.yaml) |
 | exts-1372194961 | evidence_only | [exts-1372194961.md](exts-1372194961.md) | [exts-1372194961.yaml](exts-1372194961.yaml) |
+| fairgen-1058454473 | evidence_only | [fairgen-1058454473.md](fairgen-1058454473.md) | [fairgen-1058454473.yaml](fairgen-1058454473.yaml) |
+| featgraph-304761402 | evidence_only | [featgraph-304761402.md](featgraph-304761402.md) | [featgraph-304761402.yaml](featgraph-304761402.yaml) |
 | flirt-865637800 | evidence_only | [flirt-865637800.md](flirt-865637800.md) | [flirt-865637800.yaml](flirt-865637800.yaml) |
 | fqgan-908138901 | evidence_only | [fqgan-908138901.md](fqgan-908138901.md) | [fqgan-908138901.yaml](fqgan-908138901.yaml) |
+| frameselect-1438002956 | evidence_only | [frameselect-1438002956.md](frameselect-1438002956.md) | [frameselect-1438002956.yaml](frameselect-1438002956.yaml) |
+| freeevolve-1443504588 | evidence_only | [freeevolve-1443504588.md](freeevolve-1443504588.md) | [freeevolve-1443504588.yaml](freeevolve-1443504588.yaml) |
+| gift-1080939393 | evidence_only | [gift-1080939393.md](gift-1080939393.md) | [gift-1080939393.yaml](gift-1080939393.yaml) |
 | github-291827029 | insufficient_evidence | [github-291827029.md](github-291827029.md) | [github-291827029.yaml](github-291827029.yaml) |

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-26T06:56:36+00:00'
-evidence_fingerprint: ea03683fb2ec3b4a38e9d2c3362883968d8feaf0db1d3dc6e235aac217df7d1e
+generated_at: '2026-11-30T01:53:04+00:00'
+evidence_fingerprint: 9b98b1da7bf18124caf28b2dea7ff782064fb9fd96fee05ed6404587d4874969
 repository_metadata:
   company: Amazon
   account: aws-amplify
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-23T16:51:48Z'
+  pushed_at: '2026-11-27T12:46:51Z'
   stars: 1357
   readme_url: https://github.com/aws-amplify/amplify-flutter/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - packages/analytics/amplify_analytics_pinpoint/example/windows/runner/main.cpp
   repository_tree:
     status: captured
-    sha: 08d45c4c32d0620563211305aa94ec3efa960b3f
+    sha: de04738b6b570113bd866ade6bc28f6ffb1f3886
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -50,11 +50,11 @@ analysis:
     - TypeScript
     - Shell
     - JavaScript
+    - Python
     - C++
     - CMake
     - HTML
     - Java
-    - Python
     - Objective-C
     - Smithy
     - Ruby
@@ -75,6 +75,8 @@ analysis:
     - '@aws-crypto/client-node'
     - '@aws-sdk/client-amplify'
     - '@aws-sdk/client-cognito-identity-provider'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-rekognition'
     - '@aws-sdk/client-s3'
     - '@types/aws-lambda'
     - '@types/babel__traverse'
@@ -144,7 +146,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: infra-gen2/package.json
-  blob_sha: ce49675e4a6ed0985d1b4022771c46da4cd2168e
+  blob_sha: 800ee17891671d2160507a61ce51834e67865ba2
   retrieved: true
 - type: manifest
   path: infra/package.json
@@ -160,28 +162,28 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Dart: 7903535
-    Swift: 2122618
-    Kotlin: 404304
-    TypeScript: 167031
-    Shell: 79138
+    Dart: 7945771
+    Swift: 2137677
+    Kotlin: 421183
+    TypeScript: 173191
+    Shell: 80516
     JavaScript: 38137
+    Python: 36239
     C++: 25950
     CMake: 25406
     HTML: 22354
     Java: 21021
-    Python: 19818
     Objective-C: 19149
     Smithy: 18928
     Ruby: 12770
     PowerShell: 8720
     C: 3495
-    Makefile: 2493
+    Makefile: 2688
     CSS: 2472
     Dockerfile: 1572
 - type: Git tree
   status: captured
-  sha: 08d45c4c32d0620563211305aa94ec3efa960b3f
+  sha: de04738b6b570113bd866ade6bc28f6ffb1f3886
   truncated: false
 - type: source_file
   path: canaries/amplify/backend/function/canaries741cf74ePreSignup/src/index.js

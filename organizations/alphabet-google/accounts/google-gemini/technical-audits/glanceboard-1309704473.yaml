@@ -1,0 +1,190 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:10:10+00:00'
+evidence_fingerprint: 677354bad746435bb5b4ed8c4dd80f3120c6832b6672adc41aa9014c9a9f71c9
+repository_metadata:
+  company: Alphabet (Google)
+  account: google-gemini
+  full_name: google-gemini/glanceboard
+  repository_id: 1309704473
+  url: https://github.com/google-gemini/glanceboard
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-24T06:01:08Z'
+  stars: 217
+  readme_url: https://github.com/google-gemini/glanceboard/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c99e773e4fd602d2aec53f9ca82293cc82447a90
+  manifest_paths:
+  - functions/requirements.txt
+  - server/requirements.txt
+  - web/package.json
+  source_files_inspected:
+  - web/src/config.example.js
+  - web/src/main.js
+  - pi/display_update.py
+  - pi/install.sh
+  repository_tree:
+    status: captured
+    sha: c9682dcd53abd52dd84be01d35ab991f3d7545c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2026 Google LLC
+  why_used: Copyright 2026 Google LLC
+  core_features:
+  - name: '**Daily Nano Banana art** — Your calendar events become illustrated daily planners'
+    description: '**Daily Nano Banana art** — Your calendar events become illustrated daily planners'
+    evidence:
+    - README.md#Features
+  - name: '**6 art styles** — Pen-and-ink, fashion sketch, watercolour, pixel art, comic book, and Japanese sumi-e'
+    description: '**6 art styles** — Pen-and-ink, fashion sketch, watercolour, pixel art, comic book, and Japanese
+      sumi-e'
+    evidence:
+    - README.md#Features
+  - name: '**Custom characters** — Add people and pets with reference photos for consistency'
+    description: '**Custom characters** — Add people and pets with reference photos for consistency'
+    evidence:
+    - README.md#Features
+  - name: '**Drag-and-drop widgets** — Add sports scores, stock tickers, news, daily quotes, email digest, weather,
+      and more to your display layout'
+    description: '**Drag-and-drop widgets** — Add sports scores, stock tickers, news, daily quotes, email digest,
+      weather, and more to your display layout'
+    evidence:
+    - README.md#Features
+  - name: '**Google Calendar** — Connect via iCal URL (any calendar that exports iCal works)'
+    description: '**Google Calendar** — Connect via iCal URL (any calendar that exports iCal works)'
+    evidence:
+    - README.md#Features
+  - name: '**Weather-aware** — Shows weather on the display; characters dress for the actual conditions'
+    description: '**Weather-aware** — Shows weather on the display; characters dress for the actual conditions'
+    evidence:
+    - README.md#Features
+  - name: '**Location-aware** — Uses your location to generate regionally accurate scenes (no snow in Sydney!)'
+    description: '**Location-aware** — Uses your location to generate regionally accurate scenes (no snow in Sydney!)'
+    evidence:
+    - README.md#Features
+  - name: '**Smart countdowns** — AI scans your calendar for birthdays, trips, and holidays to count down to'
+    description: '**Smart countdowns** — AI scans your calendar for birthdays, trips, and holidays to count down
+      to'
+    evidence:
+    - README.md#Features
+  - name: '**Gemini-powered event rewriting** — Turns "9am Tavi Library Bag" into "Tavi — remember library bag!"'
+    description: '**Gemini-powered event rewriting** — Turns "9am Tavi Library Bag" into "Tavi — remember library
+      bag!"'
+    evidence:
+    - README.md#Features
+  - name: '**E-ink ready** — Floyd-Steinberg dithered for 6-colour Spectra panels'
+    description: '**E-ink ready** — Floyd-Steinberg dithered for 6-colour Spectra panels'
+    evidence:
+    - README.md#Features
+  - name: '**Smart scheduling** — Auto-generates at your chosen times, only when your calendar or weather changes'
+    description: '**Smart scheduling** — Auto-generates at your chosen times, only when your calendar or weather
+      changes'
+    evidence:
+    - README.md#Features
+  - name: '**Custom prompts** — Edit the image generation prompt template'
+    description: '**Custom prompts** — Edit the image generation prompt template'
+    evidence:
+    - README.md#Features
+  - name: '**Email digest** — Optional Gmail integration shows unread email summaries (setup required)'
+    description: '**Email digest** — Optional Gmail integration shows unread email summaries (setup required)'
+    evidence:
+    - README.md#Features
+  - name: '**Fully local** — Runs on your own machine, no cloud account required'
+    description: '**Fully local** — Runs on your own machine, no cloud account required'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - JavaScript
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - apscheduler
+    - fastapi
+    - firebase
+    - firebase-admin
+    - firebase-functions
+    - google-api-python-client
+    - google-auth
+    - google-auth-oauthlib
+    - google-cloud-secret-manager
+    - google-genai
+    - icalendar
+    - numpy
+    - python-multipart
+    - pytz
+    - recurring-ical-events
+    - requests
+    - tzdata
+    - uvicorn
+    - vite
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: web/src/config.example.js,
+    web/src/main.js, pi/display_update.py, pi/install.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google-gemini/glanceboard/blob/main/README.md
+  path: README.md
+  blob_sha: c99e773e4fd602d2aec53f9ca82293cc82447a90
+  retrieved: true
+- type: manifest
+  path: functions/requirements.txt
+  blob_sha: cc11d590d59ad4a06914968f0ad6060770e8df3c
+  retrieved: true
+- type: manifest
+  path: server/requirements.txt
+  blob_sha: bdf6047d1431a9590599308a23d255abd6fadce2
+  retrieved: true
+- type: manifest
+  path: web/package.json
+  blob_sha: a025c1212a6a018e25442810a2393b8726ec4b4a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 244683
+    HTML: 160999
+    JavaScript: 89988
+    CSS: 51285
+    Shell: 16029
+- type: Git tree
+  status: captured
+  sha: c9682dcd53abd52dd84be01d35ab991f3d7545c5
+  truncated: false
+- type: source_file
+  path: web/src/config.example.js
+  blob_sha: 92ff422b685228c097f79db025a2acb90bba7167
+  retrieved: true
+- type: source_file
+  path: web/src/main.js
+  blob_sha: 7c2a406410bcc724ecd2765b03f141d06684edff
+  retrieved: true
+- type: source_file
+  path: pi/display_update.py
+  blob_sha: d8f0d29e2ffc40892f5e92ce2fab27881d578d75
+  retrieved: true
+- type: source_file
+  path: pi/install.sh
+  blob_sha: 332d0118be9fe58c7b1a30d8ed843abc85abcf49
+  retrieved: true

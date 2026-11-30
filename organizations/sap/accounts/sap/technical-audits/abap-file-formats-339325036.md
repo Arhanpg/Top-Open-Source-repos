@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:36:29+00:00
+- Generated: 2026-11-30T02:03:13+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: compatibility-check/package.json, generate/package.json
 - Sampled source files: compatibility-check/json-schema-diff.js, json-validator.py, scripts/check_abap_doc_casing.py
 - Git tree state: captured
-- Evidence fingerprint: d313653f227f1de8e168bd4f870079314ace6edf48d4cf5bea4ded8e92228341
+- Evidence fingerprint: b79d15f1d5dd406e0e9a19f87babe1345e82f1ca8128a8041d2c61c190802f57
 
 ## Unverified / unknown
 

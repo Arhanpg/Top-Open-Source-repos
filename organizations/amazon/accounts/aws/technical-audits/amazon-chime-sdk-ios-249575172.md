@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:24:49+00:00
+- Generated: 2026-11-30T01:52:54+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: AmazonChimeSDK/AmazonChimeSDK/AmazonChimeSDK.h, AmazonChimeSDK/AmazonChimeSDK/analytics/DefaultEventAnalyticsController.swift, AmazonChimeSDK/AmazonChimeSDK/analytics/EventAnalyticsController.swift, AmazonChimeSDK/AmazonChimeSDK/analytics/EventAnalyticsFacade.swift
 - Git tree state: captured
-- Evidence fingerprint: 9df343132d6499e178814017cce41f1916802119adc48dea7d72460a871c3c02
+- Evidence fingerprint: 425f74feab1be2383a259564f269dc679b1b7078a0cb374e1d0c7b4de52a24cc
 
 ## Unverified / unknown
 

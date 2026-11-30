@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T05:36:00+00:00
+- Captured: 2026-11-30T00:00:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 2272
-- Forks at capture: 1327
+- Forks at capture: 1330
 - Last updated: 2026-11-19T20:42:34Z
-- Last pushed: 2026-11-19T14:43:58Z
+- Last pushed: 2026-11-25T08:36:35Z
 - Topics: aws, huggingface, machine-learning, mxnet, python, pytorch, sagemaker, tensorflow
 
 ## Required manual review

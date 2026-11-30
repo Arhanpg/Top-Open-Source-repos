@@ -1,10 +1,10 @@
 # Technical audits — google-gemini
 
-Updated: 2026-11-29T15:09:36+00:00
+Updated: 2026-11-30T02:18:44+00:00
 
 ## Status counts
 
-- evidence_only: 38
+- evidence_only: 41
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -48,5 +48,8 @@ Updated: 2026-11-29T15:09:36+00:00
 | gemini-managed-agents-workshop-1451767224 | evidence_only | [gemini-managed-agents-workshop-1451767224.md](gemini-managed-agents-workshop-1451767224.md) | [gemini-managed-agents-workshop-1451767224.yaml](gemini-managed-agents-workshop-1451767224.yaml) |
 | gemini-skills-1151113612 | evidence_only | [gemini-skills-1151113612.md](gemini-skills-1151113612.md) | [gemini-skills-1151113612.yaml](gemini-skills-1151113612.yaml) |
 | gemma-cookbook-1215598499 | evidence_only | [gemma-cookbook-1215598499.md](gemma-cookbook-1215598499.md) | [gemma-cookbook-1215598499.yaml](gemma-cookbook-1215598499.yaml) |
+| genai-processors-975045036 | evidence_only | [genai-processors-975045036.md](genai-processors-975045036.md) | [genai-processors-975045036.yaml](genai-processors-975045036.yaml) |
 | github-765449529 | insufficient_evidence | [github-765449529.md](github-765449529.md) | [github-765449529.yaml](github-765449529.yaml) |
+| glanceboard-1309704473 | evidence_only | [glanceboard-1309704473.md](glanceboard-1309704473.md) | [glanceboard-1309704473.yaml](glanceboard-1309704473.yaml) |
+| go-dreaming-of-adventure-sample-793897179 | evidence_only | [go-dreaming-of-adventure-sample-793897179.md](go-dreaming-of-adventure-sample-793897179.md) | [go-dreaming-of-adventure-sample-793897179.yaml](go-dreaming-of-adventure-sample-793897179.yaml) |
 | journal-with-gemini-798431387 | evidence_only | [journal-with-gemini-798431387.md](journal-with-gemini-798431387.md) | [journal-with-gemini-798431387.yaml](journal-with-gemini-798431387.yaml) |

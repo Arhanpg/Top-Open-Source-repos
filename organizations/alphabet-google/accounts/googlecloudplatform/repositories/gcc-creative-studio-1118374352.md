@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T03:02:54+00:00
+- Captured: 2026-11-29T22:36:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -110,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 164
-- Forks at capture: 419
-- Last updated: 2026-11-22T17:23:45Z
-- Last pushed: 2026-11-23T20:00:38Z
+- Stars at capture: 166
+- Forks at capture: 420
+- Last updated: 2026-11-27T23:53:45Z
+- Last pushed: 2026-11-27T22:14:02Z
 - Topics: chirp, gemini, google-cloud, google-cloud-platform, lyria, nano-banana, veo-3-1, vertex-ai
 
 ## Required manual review

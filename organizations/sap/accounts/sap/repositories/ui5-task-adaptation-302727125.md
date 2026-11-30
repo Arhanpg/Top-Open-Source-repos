@@ -6,8 +6,8 @@
 - Repository: [SAP/ui5-task-adaptation](https://github.com/SAP/ui5-task-adaptation)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/ui5-task-adaptation/blob/main/README.md)
-- README blob SHA: 29f82340b9a852c2d6cf4c227c77452b3f485abf
-- README bytes captured: 3408
+- README blob SHA: 80fb32298a44784559075977dc979c5a5dae2bd9
+- README bytes captured: 4283
 - README truncated at capture limit: False
 - Repository ID: 302727125
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T07:01:34+00:00
+- Captured: 2026-11-29T23:39:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Description
 - Configuration
 - Connection
+- Debugging annotations
 - Branch Structure
 - How to obtain support
 - License
@@ -55,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 671,862 |
+| TypeScript | 694,597 |
 | JavaScript | 29,430 |
 
 ## Build and dependency manifest paths
@@ -81,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 5
 - Last updated: 2026-11-11T09:22:25Z
-- Last pushed: 2026-11-11T08:22:44Z
+- Last pushed: 2026-11-26T13:27:18Z
 - Topics: Not supplied
 
 ## Required manual review

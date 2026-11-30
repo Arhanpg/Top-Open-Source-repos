@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:09:58+00:00
+- Captured: 2026-11-29T23:38:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -109,8 +109,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 30
 - Forks at capture: 26
-- Last updated: 2026-11-16T13:33:08Z
-- Last pushed: 2026-11-23T05:09:55Z
+- Last updated: 2026-11-27T16:26:19Z
+- Last pushed: 2026-11-29T05:11:21Z
 - Topics: aws, cdk, constructs, jsii, jsii-rosetta, transpiler, typescript
 
 ## Required manual review

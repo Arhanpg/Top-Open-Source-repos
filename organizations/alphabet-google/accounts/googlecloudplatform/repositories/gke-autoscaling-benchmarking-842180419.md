@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:38:42+00:00
+- Captured: 2026-11-29T23:00:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - stage03-workload/workload/Dockerfile (capture: captured)
-- stage03-workload/workload/requirements.txt (capture: captured) — dependency clues: Flask, Jinja2, MarkupSafe, Werkzeug, blinker, click, gunicorn, itsdangerous, numpy, packaging, pandas, python-dateutil, pytz, six, tzdata
+- stage03-workload/workload/requirements.txt (capture: captured) — dependency clues: Flask, Jinja2, MarkupSafe, Werkzeug, blinker, click, gunicorn, itsdangerous, packaging
 - stage04-benchmarking/locust/Dockerfile (capture: captured)
 - stage04-benchmarking/locust/requirements.txt (capture: captured) — dependency clues: Brotli, ConfigArgParse, Flask, Flask-Cors, Flask-Login, Jinja2, MarkupSafe, Werkzeug, blinker, certifi, charset-normalizer, click, gevent, geventhttpclient, greenlet, idna, itsdangerous, locust, msgpack, psutil
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 2
 - Last updated: 2026-03-11T05:05:50Z
-- Last pushed: 2026-06-23T20:22:32Z
+- Last pushed: 2026-11-27T20:22:12Z
 - Topics: Not supplied
 
 ## Required manual review

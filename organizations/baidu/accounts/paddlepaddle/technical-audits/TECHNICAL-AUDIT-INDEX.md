@@ -1,10 +1,10 @@
 # Technical audits — paddlepaddle
 
-Updated: 2026-11-29T15:09:35+00:00
+Updated: 2026-11-30T02:18:45+00:00
 
 ## Status counts
 
-- evidence_only: 33
+- evidence_only: 38
 
 ## Repository dossiers
 
@@ -34,9 +34,14 @@ Updated: 2026-11-29T15:09:35+00:00
 | paddle-bot-259220361 | evidence_only | [paddle-bot-259220361.md](paddle-bot-259220361.md) | [paddle-bot-259220361.yaml](paddle-bot-259220361.yaml) |
 | paddle-iluvatar-1150456403 | evidence_only | [paddle-iluvatar-1150456403.md](paddle-iluvatar-1150456403.md) | [paddle-iluvatar-1150456403.yaml](paddle-iluvatar-1150456403.yaml) |
 | paddle-inference-demo-261698998 | evidence_only | [paddle-inference-demo-261698998.md](paddle-inference-demo-261698998.md) | [paddle-inference-demo-261698998.yaml](paddle-inference-demo-261698998.yaml) |
+| paddle-js-250154445 | evidence_only | [paddle-js-250154445.md](paddle-js-250154445.md) | [paddle-js-250154445.yaml](paddle-js-250154445.yaml) |
 | paddle-lite-104208128 | evidence_only | [paddle-lite-104208128.md](paddle-lite-104208128.md) | [paddle-lite-104208128.yaml](paddle-lite-104208128.yaml) |
 | paddle-lite-demo-203514079 | evidence_only | [paddle-lite-demo-203514079.md](paddle-lite-demo-203514079.md) | [paddle-lite-demo-203514079.yaml](paddle-lite-demo-203514079.yaml) |
 | paddle-metax-1238495667 | evidence_only | [paddle-metax-1238495667.md](paddle-metax-1238495667.md) | [paddle-metax-1238495667.yaml](paddle-metax-1238495667.yaml) |
+| paddle2onnx-127058653 | evidence_only | [paddle2onnx-127058653.md](paddle2onnx-127058653.md) | [paddle2onnx-127058653.yaml](paddle2onnx-127058653.yaml) |
+| paddle3d-513813137 | evidence_only | [paddle3d-513813137.md](paddle3d-513813137.md) | [paddle3d-513813137.yaml](paddle3d-513813137.yaml) |
+| paddleapex-803635138 | evidence_only | [paddleapex-803635138.md](paddleapex-803635138.md) | [paddleapex-803635138.yaml](paddleapex-803635138.yaml) |
+| paddlecfd-951117685 | evidence_only | [paddlecfd-951117685.md](paddlecfd-951117685.md) | [paddlecfd-951117685.yaml](paddlecfd-951117685.yaml) |
 | padiff-583199561 | evidence_only | [padiff-583199561.md](padiff-583199561.md) | [padiff-583199561.yaml](padiff-583199561.yaml) |
 | palm-210520127 | evidence_only | [palm-210520127.md](palm-210520127.md) | [palm-210520127.yaml](palm-210520127.yaml) |
 | parl-131044128 | evidence_only | [parl-131044128.md](parl-131044128.md) | [parl-131044128.yaml](parl-131044128.yaml) |

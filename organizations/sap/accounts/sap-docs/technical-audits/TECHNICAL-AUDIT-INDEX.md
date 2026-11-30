@@ -1,10 +1,10 @@
 # Technical audits — sap-docs
 
-Updated: 2026-11-29T15:09:38+00:00
+Updated: 2026-11-30T02:18:45+00:00
 
 ## Status counts
 
-- evidence_only: 34
+- evidence_only: 38
 
 ## Repository dossiers
 
@@ -44,3 +44,7 @@ Updated: 2026-11-29T15:09:38+00:00
 | preview-developer-concur-com-377513162 | evidence_only | [preview-developer-concur-com-377513162.md](preview-developer-concur-com-377513162.md) | [preview-developer-concur-com-377513162.yaml](preview-developer-concur-com-377513162.yaml) |
 | s4hana-cloud-advanced-financial-closing-392702460 | evidence_only | [s4hana-cloud-advanced-financial-closing-392702460.md](s4hana-cloud-advanced-financial-closing-392702460.md) | [s4hana-cloud-advanced-financial-closing-392702460.yaml](s4hana-cloud-advanced-financial-closing-392702460.yaml) |
 | sap-artificial-intelligence-570533010 | evidence_only | [sap-artificial-intelligence-570533010.md](sap-artificial-intelligence-570533010.md) | [sap-artificial-intelligence-570533010.yaml](sap-artificial-intelligence-570533010.yaml) |
+| sap-datasphere-588067308 | evidence_only | [sap-datasphere-588067308.md](sap-datasphere-588067308.md) | [sap-datasphere-588067308.yaml](sap-datasphere-588067308.yaml) |
+| sap-hana-cloud-data-intelligence-659091789 | evidence_only | [sap-hana-cloud-data-intelligence-659091789.md](sap-hana-cloud-data-intelligence-659091789.md) | [sap-hana-cloud-data-intelligence-659091789.yaml](sap-hana-cloud-data-intelligence-659091789.yaml) |
+| sapui5-495275398 | evidence_only | [sapui5-495275398.md](sapui5-495275398.md) | [sapui5-495275398.yaml](sapui5-495275398.yaml) |
+| terraform-landingpage-for-btp-986862802 | evidence_only | [terraform-landingpage-for-btp-986862802.md](terraform-landingpage-for-btp-986862802.md) | [terraform-landingpage-for-btp-986862802.yaml](terraform-landingpage-for-btp-986862802.yaml) |

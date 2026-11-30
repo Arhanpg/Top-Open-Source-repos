@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:04:33+00:00'
+evidence_fingerprint: fcf238ae2cd5974e7b36e3a50ee8f673ba4236f1e0a433adc4ebdc4402c86c08
+repository_metadata:
+  company: Alphabet (Google)
+  account: google-gemini
+  full_name: google-gemini/genai-processors
+  repository_id: 975045036
+  url: https://github.com/google-gemini/genai-processors
+  description: GenAI Processors is a lightweight Python library that enables efficient, parallel content processing.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T21:57:31Z'
+  stars: 2126
+  readme_url: https://github.com/google-gemini/genai-processors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6eb3004ae9059189f1b04190962f0c19800f6fee
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - genai_processors/core/__init__.py
+  - genai_processors/core/adk.py
+  - genai_processors/core/audio.py
+  - genai_processors/core/audio_io.py
+  repository_tree:
+    status: captured
+    sha: 3102dff63d778e8fdb46fccf1e78b0df61ca2a5e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Build Modular, Asynchronous, and Composable AI Pipelines for Generative AI.**'
+  why_used: GenAI Processors is a lightweight Python library that enables efficient, parallel content processing.
+  core_features:
+  - name: '**Modular**: Breaks down complex tasks into reusable Processor and'
+    description: '**Modular**: Breaks down complex tasks into reusable Processor and'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Integrated with GenAI API**: Includes ready-to-use processors like'
+    description: '**Integrated with GenAI API**: Includes ready-to-use processors like'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Extensible**: Lets you create custom processors by inheriting from base'
+    description: '**Extensible**: Lets you create custom processors by inheriting from base'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Rich Content Handling**:'
+    description: '**Rich Content Handling**:'
+    evidence:
+    - README.md#✨ Key Features
+  - name: 'ProcessorPart: A wrapper around genai.types.Part enriched with'
+    description: 'ProcessorPart: A wrapper around genai.types.Part enriched with'
+    evidence:
+    - README.md#✨ Key Features
+  - name: Supports various content types (text, images, audio, custom JSON).
+    description: Supports various content types (text, images, audio, custom JSON).
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Asynchronous & Concurrent**: Built on Python''s familiar asyncio'
+    description: '**Asynchronous & Concurrent**: Built on Python''s familiar asyncio'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Stream Management**: Has utilities for splitting, concatenating, and'
+    description: '**Stream Management**: Has utilities for splitting, concatenating, and'
+    evidence:
+    - README.md#✨ Key Features
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - absl-py
+    - aiofiles
+    - bs4
+    - cachetools
+    - dataclasses-json
+    - docstring-parser
+    - google-api-python-client
+    - google-cloud-speech
+    - google-cloud-texttospeech
+    - google-genai
+    - httpx
+    - jinja2
+    - mcp
+    - numpy
+    - opencv-python
+    - pdfrw
+    - pypdfium2
+    - shortuuid
+    - sqlalchemy
+    - termcolor
+    - webrtcvad
+    - xxhash
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: genai_processors/core/__init__.py,
+    genai_processors/core/adk.py, genai_processors/core/audio.py, genai_processors/core/audio_io.py'
+  setup_and_usage:
+  - '📦 Installation: The GenAI Processors library requires Python 3.10+.'
+  - '📦 Installation: pip install genai-processors'
+  - '🚀 Getting Started: We recommend to start with the'
+  - '🚀 Getting Started: documentation microsite'
+  - '🚀 Getting Started: which covers the core concepts, development guides, and architecture.'
+  - '🚀 Getting Started: You can also check the following colabs to get familiar with GenAI processors'
+  - '🚀 Getting Started: (we recommend following them in order):'
+  - '🚀 Getting Started: * Content API Colab -'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google-gemini/genai-processors/blob/main/README.md
+  path: README.md
+  blob_sha: 6eb3004ae9059189f1b04190962f0c19800f6fee
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 630e74fdd12e202544487aaf5a2ecdfa4a5c325a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 982665
+    Jupyter Notebook: 176304
+    HTML: 103689
+- type: Git tree
+  status: captured
+  sha: 3102dff63d778e8fdb46fccf1e78b0df61ca2a5e
+  truncated: false
+- type: source_file
+  path: genai_processors/core/__init__.py
+  blob_sha: 6aa76c5063a8fea8406e8e9db8604d69bfc03716
+  retrieved: true
+- type: source_file
+  path: genai_processors/core/adk.py
+  blob_sha: 3c21c43486c481dec9a20ec276c7363b161b9915
+  retrieved: true
+- type: source_file
+  path: genai_processors/core/audio.py
+  blob_sha: 19852cfd4ea64b1dd095205b56eae3b6b2dfed42
+  retrieved: true
+- type: source_file
+  path: genai_processors/core/audio_io.py
+  blob_sha: f61002495647ef3e09fdce772ac06fe3dcc86eda
+  retrieved: true

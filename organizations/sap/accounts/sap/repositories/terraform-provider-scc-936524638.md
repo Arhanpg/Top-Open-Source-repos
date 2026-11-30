@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T06:22:52+00:00
+- Captured: 2026-11-29T23:25:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 5
 - Last updated: 2026-11-12T07:12:13Z
-- Last pushed: 2026-11-23T16:13:49Z
+- Last pushed: 2026-11-27T16:13:34Z
 - Topics: automation, cloud-native, sap, terraform
 
 ## Required manual review

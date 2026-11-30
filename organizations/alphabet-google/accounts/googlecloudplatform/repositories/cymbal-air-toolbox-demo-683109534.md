@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T04:57:35+00:00
+- Captured: 2026-11-29T22:10:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 350
-- Forks at capture: 124
-- Last updated: 2026-11-19T23:02:59Z
-- Last pushed: 2026-11-20T21:52:29Z
+- Stars at capture: 351
+- Forks at capture: 125
+- Last updated: 2026-11-28T06:22:52Z
+- Last pushed: 2026-11-27T11:58:58Z
 - Topics: agent, agents, ai, alloydb, bigquery, databases, genai, google-cloud-ai, langgraph, llm, mcp, mcp-tools, postgresql, pythonai, rag, spanner, toolbox, vertex-ai
 
 ## Required manual review

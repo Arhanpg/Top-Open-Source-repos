@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:46:37+00:00
+- Generated: 2026-11-30T01:53:36+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: app
 - Manifests: build.gradle.kts, Dockerfile, awsagentprovider/build.gradle.kts, awspropagator/build.gradle.kts, buildSrc/build.gradle.kts, cloudwatch-plugin-otel/build.gradle.kts
 - Sampled source files: appsignals-tests/images/grpc/grpc-client/src/main/java/software/amazon/opentelemetry/Main.java, appsignals-tests/images/http-clients/spring-mvc-client/src/main/java/com/amazon/sampleapp/Application.java, appsignals-tests/images/jdbc/src/main/java/software/amazon/opentelemetry/Application.java, cloudwatch-plugin-otel/contract-tests/mock-collector/src/main/java/software/amazon/opentelemetry/cloudwatch/spanmetrics/e2e/mockcollector/Main.java
 - Git tree state: captured
-- Evidence fingerprint: bc728e147cc5a22260d56c71355e32b55e525ba5c7e43483f846234bcd92a566
+- Evidence fingerprint: 839f28f9d6079e00921686996b0d751a8be270502000025b3cfe1a27c31d33ec
 
 ## Unverified / unknown
 

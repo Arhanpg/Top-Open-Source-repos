@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:50:00+00:00
+- Captured: 2026-11-29T23:47:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 32
 - Forks at capture: 17
 - Last updated: 2026-11-13T12:40:40Z
-- Last pushed: 2026-11-23T17:44:32Z
+- Last pushed: 2026-11-24T18:41:13Z
 - Topics: agent, aws, flow, monitor, network
 
 ## Required manual review

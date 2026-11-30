@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:04:49+00:00'
+evidence_fingerprint: bbb5b9bfd4f025a1ca51b1a1e8487b24f39f2f2c14c0cf7ee2c9b270f340228f
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-appsync-chat-starter-react
+  repository_id: 154901265
+  url: https://github.com/amazon-archives/aws-appsync-chat-starter-react
+  description: GraphQL starter progressive web application (PWA) with Realtime, Offline and AI/ML functionality
+    using AWS AppSync
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-05-29T13:23:19Z'
+  stars: 163
+  readme_url: https://github.com/amazon-archives/aws-appsync-chat-starter-react/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e0d7cff1ad28f69a3a02fb85ebdbfdf254c01e0d
+  manifest_paths:
+  - package.json
+  - backend/chuckbot-lambda/package.json
+  - backend/moviebot-lambda/package.json
+  source_files_inspected:
+  - src/App.js
+  - src/index.js
+  - backend/ai-lambda/index.js
+  - backend/chuckbot-lambda/index.js
+  repository_tree:
+    status: captured
+    sha: c2371416b8191a60cd9df3027e6d55e7aa80aade
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is a Starter React Progressive Web Application (PWA) that uses AWS AppSync to implement offline
+    and real-time capabilities in a chat application with AI/ML features such as image recognition, text-to-speech,
+    language translation, sentiment analysis as well as conversational chatbots developed as part of the re:Invent
+    session Bridging the Gap Between Real Time/Offline and AI/ML Capabilities in Modern Serverless Apps. In the
+    chat app, users can search for users and messages, have conversations with other users, upload images and exchange
+    messages. The application demonstrates GraphQL Mutations, Queries and Subscriptions with AWS AppSync integrating
+    with other AWS Services:'
+  why_used: GraphQL starter progressive web application (PWA) with Realtime, Offline and AI/ML functionality using
+    AWS AppSync
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-amplify
+    - aws-amplify-react
+    - aws-appsync
+    - aws-appsync-react
+    - axios
+    - babel-core
+    - babel-eslint
+    - babel-runtime
+    - bootstrap
+    - chai
+    - downshift
+    - eslint-config-prettier
+    - eslint-config-standard
+    - eslint-plugin-import
+    - eslint-plugin-node
+    - eslint-plugin-promise
+    - eslint-plugin-standard
+    - graphql-tag
+    - lodash.clonedeep
+    - lodash.debounce
+    - lodash.get
+    - mocha
+    - moment
+    - node-sass-chokidar
+    - npm-run-all
+    - prettier-eslint
+    - react
+    - react-apollo
+    - react-click-n-hold
+    - react-custom-scrollbars
+    - react-d3-cloud
+    - react-dom
+    - react-scripts
+    - react-sizeme
+    - react-sound
+    - react-speech-recognition
+    - react-spinners
+    - react-tiny-popover
+    - reactstrap
+    - rxjs
+    - standard
+    - tmdbv3
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/App.js, src/index.js,
+    backend/ai-lambda/index.js, backend/chuckbot-lambda/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-appsync-chat-starter-react/blob/master/README.md
+  path: README.md
+  blob_sha: e0d7cff1ad28f69a3a02fb85ebdbfdf254c01e0d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 35a970995a50f93109699758f2c4233c03fabac4
+  retrieved: true
+- type: manifest
+  path: backend/chuckbot-lambda/package.json
+  blob_sha: bd9f357a5cb3bfeb046c3f4e4f19e6c41848e17b
+  retrieved: true
+- type: manifest
+  path: backend/moviebot-lambda/package.json
+  blob_sha: dded17501a7211cb2592de3876761c88f052430c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 179983
+    JavaScript: 114219
+    HTML: 2332
+- type: Git tree
+  status: captured
+  sha: c2371416b8191a60cd9df3027e6d55e7aa80aade
+  truncated: false
+- type: source_file
+  path: src/App.js
+  blob_sha: 9e76e6d0ae5782c7694b8b7753a47191fcc2ecd4
+  retrieved: true
+- type: source_file
+  path: src/index.js
+  blob_sha: fae3e3500cf003c76f0065ffd12df759c9ccb6aa
+  retrieved: true
+- type: source_file
+  path: backend/ai-lambda/index.js
+  blob_sha: ccce3b3edb16f9ae588e01de986d39a2d0a35164
+  retrieved: true
+- type: source_file
+  path: backend/chuckbot-lambda/index.js
+  blob_sha: aba640403711c018957cd3037eda4ff509bf9981
+  retrieved: true

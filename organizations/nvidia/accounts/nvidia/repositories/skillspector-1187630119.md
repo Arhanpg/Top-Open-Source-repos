@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/SkillSpector/blob/main/README.md)
-- README blob SHA: febba042e0fa81ab905494ea64de9f25161c1d30
-- README bytes captured: 76689
+- README blob SHA: 8f77af406fd00b7dbef1d69fb44f96685c2fcd2a
+- README bytes captured: 78465
 - README truncated at capture limit: False
 - Repository ID: 1187630119
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T22:02:39+00:00
+- Captured: 2026-11-30T00:40:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -44,6 +44,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - or: python3.13 -m venv .venv && source .venv/bin/activate
 - Install for production use
 - Python installation notes
+- Windows Application Control (WDAC)
 - Docker (no Python required)
 - or: docker build -t skillspector .
 - Basic Usage
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Recursive Collection Scanning
 - Batch Scanning
 - Comparing MCP Registry snapshots
-- Suppressing False Positives (baseline)
 
 ## README section evidence excerpts
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 12,025,930 |
+| Python | 12,149,123 |
 | TypeScript | 62,788 |
 | JavaScript | 22,248 |
 | YARA | 19,550 |
@@ -118,10 +118,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 27413
-- Forks at capture: 2442
-- Last updated: 2026-11-23T19:25:09Z
-- Last pushed: 2026-11-22T18:53:50Z
+- Stars at capture: 28113
+- Forks at capture: 2526
+- Last updated: 2026-11-29T08:56:12Z
+- Last pushed: 2026-11-28T13:38:43Z
 - Topics: agent-security, agent-skills, agentic-ai, ai-security, claude-code, mcp, prompt-injection, security-scanner, security-tools, security-workflow, supply-chain-security
 
 ## Required manual review

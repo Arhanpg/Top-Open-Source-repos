@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-11-29T15:09:34+00:00
+Updated: 2026-11-30T02:18:42+00:00
 
 ## Status counts
 
-- evidence_only: 43
+- evidence_only: 48
 
 ## Repository dossiers
 
@@ -46,9 +46,14 @@ Updated: 2026-11-29T15:09:34+00:00
 | fluidnet-74393827 | evidence_only | [fluidnet-74393827.md](fluidnet-74393827.md) | [fluidnet-74393827.yaml](fluidnet-74393827.yaml) |
 | gcp-deployment-scripts-for-pi-core-335070914 | evidence_only | [gcp-deployment-scripts-for-pi-core-335070914.md](gcp-deployment-scripts-for-pi-core-335070914.md) | [gcp-deployment-scripts-for-pi-core-335070914.yaml](gcp-deployment-scripts-for-pi-core-335070914.yaml) |
 | geoexperimentsresearch-85719344 | evidence_only | [geoexperimentsresearch-85719344.md](geoexperimentsresearch-85719344.md) | [geoexperimentsresearch-85719344.yaml](geoexperimentsresearch-85719344.yaml) |
+| giftstick-154346214 | evidence_only | [giftstick-154346214.md](giftstick-154346214.md) | [giftstick-154346214.yaml](giftstick-154346214.yaml) |
 | github-170908616 | evidence_only | [github-170908616.md](github-170908616.md) | [github-170908616.yaml](github-170908616.yaml) |
 | gl-shader-validator-5753459 | evidence_only | [gl-shader-validator-5753459.md](gl-shader-validator-5753459.md) | [gl-shader-validator-5753459.yaml](gl-shader-validator-5753459.yaml) |
 | gnm-1189671154 | evidence_only | [gnm-1189671154.md](gnm-1189671154.md) | [gnm-1189671154.yaml](gnm-1189671154.yaml) |
+| googleappmeasurement-330424992 | evidence_only | [googleappmeasurement-330424992.md](googleappmeasurement-330424992.md) | [googleappmeasurement-330424992.yaml](googleappmeasurement-330424992.yaml) |
+| googledatatransport-330423998 | evidence_only | [googledatatransport-330423998.md](googledatatransport-330423998.md) | [googledatatransport-330423998.yaml](googledatatransport-330423998.yaml) |
+| googlesignin-ios-351159356 | evidence_only | [googlesignin-ios-351159356.md](googlesignin-ios-351159356.md) | [googlesignin-ios-351159356.yaml](googlesignin-ios-351159356.yaml) |
+| googleutilities-329394147 | evidence_only | [googleutilities-329394147.md](googleutilities-329394147.md) | [googleutilities-329394147.yaml](googleutilities-329394147.yaml) |
 | gos-conventions-56739562 | evidence_only | [gos-conventions-56739562.md](gos-conventions-56739562.md) | [gos-conventions-56739562.yaml](gos-conventions-56739562.yaml) |
 | gscxscanner-172998322 | evidence_only | [gscxscanner-172998322.md](gscxscanner-172998322.md) | [gscxscanner-172998322.yaml](gscxscanner-172998322.yaml) |
 | gtmappauth-65241557 | evidence_only | [gtmappauth-65241557.md](gtmappauth-65241557.md) | [gtmappauth-65241557.yaml](gtmappauth-65241557.yaml) |

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:13:20+00:00
+- Generated: 2026-11-30T01:53:50+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: crhelper, sceptre
 - Build/package tools: pip requirements file
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, scripts/crossclusterconn/requirements.txt
 - Sampled source files: scripts/crossclusterconn/index.py
 - Git tree state: captured
-- Evidence fingerprint: 72a0d17f5e95b2dd02cad7ff523a033be21aee802c756ddaad4d0f43e351c9ea
+- Evidence fingerprint: b8d8c25b4e990f887eb82b83a838727f13a85cb34369c4e30916302f56a933d7
 
 ## Unverified / unknown
 

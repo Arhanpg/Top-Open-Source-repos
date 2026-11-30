@@ -1,10 +1,10 @@
 # Technical audits — aws-controllers-k8s
 
-Updated: 2026-11-29T15:09:36+00:00
+Updated: 2026-11-30T02:18:46+00:00
 
 ## Status counts
 
-- evidence_only: 36
+- evidence_only: 37
 
 ## Repository dossiers
 
@@ -45,4 +45,5 @@ Updated: 2026-11-29T15:09:36+00:00
 | docs-1105592935 | evidence_only | [docs-1105592935.md](docs-1105592935.md) | [docs-1105592935.yaml](docs-1105592935.yaml) |
 | documentdb-controller-745814928 | evidence_only | [documentdb-controller-745814928.md](documentdb-controller-745814928.md) | [documentdb-controller-745814928.yaml](documentdb-controller-745814928.yaml) |
 | drs-controller-718979874 | evidence_only | [drs-controller-718979874.md](drs-controller-718979874.md) | [drs-controller-718979874.yaml](drs-controller-718979874.yaml) |
+| dsql-controller-1162820572 | evidence_only | [dsql-controller-1162820572.md](dsql-controller-1162820572.md) | [dsql-controller-1162820572.yaml](dsql-controller-1162820572.yaml) |
 | github-397711626 | evidence_only | [github-397711626.md](github-397711626.md) | [github-397711626.yaml](github-397711626.yaml) |

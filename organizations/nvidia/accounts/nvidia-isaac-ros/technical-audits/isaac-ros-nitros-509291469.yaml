@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T01:56:11+00:00'
+evidence_fingerprint: 3fe78e714237489e6a5d4ac34e2c5ebf7d19f9378d3c3c762e56af6eb9fbe033
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/isaac_ros_nitros
+  repository_id: 509291469
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nitros
+  description: NVIDIA Isaac Transport for ROS package for hardware-acceleration friendly movement of messages
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T06:57:13Z'
+  stars: 224
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nitros/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1929723dc9ce71b7420387bdbda43252d72d67b3
+  manifest_paths:
+  - cuapriltags_vendor/CMakeLists.txt
+  - cumotion_vendor/CMakeLists.txt
+  - cuvslam_vendor/CMakeLists.txt
+  - isaac_ros_nitros_bridge/isaac_ros_nitros_bridge_ros2/CMakeLists.txt
+  source_files_inspected:
+  - isaac_ros_nitros_bridge/isaac_ros_nitros_bridge_ros2/src/image_converter_node.cpp
+  - isaac_ros_nitros_bridge/isaac_ros_nitros_bridge_ros2/src/tensor_list_converter_node.cpp
+  - cuapriltags_vendor/cuapriltags/cuAprilTags.h
+  - cumotion_vendor/aarch64_jetpack70/include/cumotion/collision_free_ik_solver.h
+  repository_tree:
+    status: captured
+    sha: 81d693d89b66b53371890dc4586623aed50d0c01
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA Isaac Transport for ROS package for hardware-acceleration friendly movement of messages.
+  why_used: NVIDIA Isaac Transport for ROS package for hardware-acceleration friendly movement of messages
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_nitros_bridge/isaac_ros_nitros_bridge_ros2/src/image_converter_node.cpp,
+    isaac_ros_nitros_bridge/isaac_ros_nitros_bridge_ros2/src/tensor_list_converter_node.cpp, cuapriltags_vendor/cuapriltags/cuAprilTags.h,
+    cumotion_vendor/aarch64_jetpack70/include/cumotion/collision_free_ik_solver.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nitros/blob/main/README.md
+  path: README.md
+  blob_sha: 1929723dc9ce71b7420387bdbda43252d72d67b3
+  retrieved: true
+- type: manifest
+  path: cuapriltags_vendor/CMakeLists.txt
+  blob_sha: 26efa1a3e5930d8aef60e69d01e43092b702ca5a
+  retrieved: true
+- type: manifest
+  path: cumotion_vendor/CMakeLists.txt
+  blob_sha: 7afc5b7e620f7b15ffce79f4d48f2cb10a218107
+  retrieved: true
+- type: manifest
+  path: cuvslam_vendor/CMakeLists.txt
+  blob_sha: f577e0d99d9d2448843aa557f4816dcad514ca85
+  retrieved: true
+- type: manifest
+  path: isaac_ros_nitros_bridge/isaac_ros_nitros_bridge_ros2/CMakeLists.txt
+  blob_sha: 8731bbe2db872fc6ce8c268a0683cc7e621c64a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 802705
+    CMake: 24465
+    C: 7214
+    Shell: 494
+- type: Git tree
+  status: captured
+  sha: 81d693d89b66b53371890dc4586623aed50d0c01
+  truncated: false
+- type: source_file
+  path: isaac_ros_nitros_bridge/isaac_ros_nitros_bridge_ros2/src/image_converter_node.cpp
+  blob_sha: d5e397addfef503429a812ecf88f83689ff55805
+  retrieved: true
+- type: source_file
+  path: isaac_ros_nitros_bridge/isaac_ros_nitros_bridge_ros2/src/tensor_list_converter_node.cpp
+  blob_sha: 7749191d91a609502f904e36d83acd3344259e29
+  retrieved: true
+- type: source_file
+  path: cuapriltags_vendor/cuapriltags/cuAprilTags.h
+  blob_sha: fc0364d01485c60170a7f15235cb120920e69541
+  retrieved: true
+- type: source_file
+  path: cumotion_vendor/aarch64_jetpack70/include/cumotion/collision_free_ik_solver.h
+  blob_sha: 1906d700b29798c7912320774f7860ec55c96de4
+  retrieved: true

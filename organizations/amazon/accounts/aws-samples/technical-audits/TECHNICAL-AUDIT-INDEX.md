@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-11-29T15:09:35+00:00
+Updated: 2026-11-30T02:18:43+00:00
 
 ## Status counts
 
-- evidence_only: 37
+- evidence_only: 39
 
 ## Repository dossiers
 
@@ -46,4 +46,6 @@ Updated: 2026-11-29T15:09:35+00:00
 | creating-s3-tagging-governance-across-aws-organization-917397155 | evidence_only | [creating-s3-tagging-governance-across-aws-organization-917397155.md](creating-s3-tagging-governance-across-aws-organization-917397155.md) | [creating-s3-tagging-governance-across-aws-organization-917397155.yaml](creating-s3-tagging-governance-across-aws-organization-917397155.yaml) |
 | customed-rss-feed-with-amazon-bedrock-892252084 | evidence_only | [customed-rss-feed-with-amazon-bedrock-892252084.md](customed-rss-feed-with-amazon-bedrock-892252084.md) | [customed-rss-feed-with-amazon-bedrock-892252084.yaml](customed-rss-feed-with-amazon-bedrock-892252084.yaml) |
 | dat301-reinvent-2024-871770945 | evidence_only | [dat301-reinvent-2024-871770945.md](dat301-reinvent-2024-871770945.md) | [dat301-reinvent-2024-871770945.yaml](dat301-reinvent-2024-871770945.yaml) |
+| deepar-coldproduct-pattern-836904720 | evidence_only | [deepar-coldproduct-pattern-836904720.md](deepar-coldproduct-pattern-836904720.md) | [deepar-coldproduct-pattern-836904720.yaml](deepar-coldproduct-pattern-836904720.yaml) |
+| deploy-and-manage-application-configurations-with-awsappconfig-923935409 | evidence_only | [deploy-and-manage-application-configurations-with-awsappconfig-923935409.md](deploy-and-manage-application-configurations-with-awsappconfig-923935409.md) | [deploy-and-manage-application-configurations-with-awsappconfig-923935409.yaml](deploy-and-manage-application-configurations-with-awsappconfig-923935409.yaml) |
 | github-171341693 | evidence_only | [github-171341693.md](github-171341693.md) | [github-171341693.yaml](github-171341693.yaml) |

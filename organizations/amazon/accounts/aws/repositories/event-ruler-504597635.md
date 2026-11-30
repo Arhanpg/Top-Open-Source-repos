@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T22:07:22+00:00
+- Captured: 2026-11-29T23:25:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 618
-- Forks at capture: 83
-- Last updated: 2026-11-19T22:36:38Z
-- Last pushed: 2026-11-16T07:31:43Z
+- Stars at capture: 619
+- Forks at capture: 86
+- Last updated: 2026-11-28T20:10:37Z
+- Last pushed: 2026-11-27T22:50:01Z
 - Topics: event-driven, events, filtering, java, json, matching, rule, rules
 
 ## Required manual review

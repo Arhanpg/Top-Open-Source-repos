@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:02:16+00:00
+- Generated: 2026-11-30T02:10:42+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 - Manifests: Dockerfile, go.mod, Makefile, cmd/amazon-cloudwatch-agent-target-allocator/Dockerfile
 - Sampled source files: cmd/amazon-cloudwatch-agent-target-allocator/main.go, integration-tests/java-profiling/cmd/main.go, internal/config/main.go, internal/naming/main.go
 - Git tree state: captured
-- Evidence fingerprint: 62c31bf6a5b7e3f8738677878498d72d185c606aefffc889890dc0d8965df329
+- Evidence fingerprint: b4bb78e124537ae924deeb20e140a153c4edf910781080d428cd627aa2d5dd60
 
 ## Unverified / unknown
 

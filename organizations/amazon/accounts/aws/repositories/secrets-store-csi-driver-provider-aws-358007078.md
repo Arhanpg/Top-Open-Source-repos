@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T06:04:59+00:00
+- Captured: 2026-11-30T00:02:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -108,9 +108,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 598
-- Forks at capture: 177
+- Forks at capture: 178
 - Last updated: 2026-11-21T04:50:57Z
-- Last pushed: 2026-11-22T23:04:47Z
+- Last pushed: 2026-11-29T03:48:33Z
 - Topics: aws, aws-secrets-manager, csi-driver, golang, kubernetes, secret
 
 ## Required manual review

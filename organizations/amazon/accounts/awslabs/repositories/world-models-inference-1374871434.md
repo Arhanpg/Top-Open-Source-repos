@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T21:37:44+00:00
+- Captured: 2026-11-29T23:38:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 14
+- Stars at capture: 15
 - Forks at capture: 4
-- Last updated: 2026-11-03T02:47:03Z
-- Last pushed: 2026-11-18T19:28:32Z
+- Last updated: 2026-11-24T06:07:41Z
+- Last pushed: 2026-11-25T20:38:59Z
 - Topics: aws, ec2, generative-ai, inference, physical-ai, sagemaker, world-models
 
 ## Required manual review

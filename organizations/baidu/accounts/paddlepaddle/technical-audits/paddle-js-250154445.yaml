@@ -1,0 +1,183 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T01:55:20+00:00'
+evidence_fingerprint: a1c281b1b087ef25041f5f6b6038ee7e54b3f1c546c744777bcf29dee24e8a30
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/Paddle.js
+  repository_id: 250154445
+  url: https://github.com/PaddlePaddle/Paddle.js
+  description: Paddle.js is a web project for Baidu PaddlePaddle, which is an open source deep learning framework
+    running in the browser. Paddle.js can either load a pre-trained model, or transforming a model from paddle-hub
+    with model transforming tools provided by Paddle.js. It could run in every browser with WebGL/WebGPU/WebAssembly
+    supported. It could also run in Baidu Smartprogram and WX miniprogram.
+  default_branch: release/v2.2.5
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-03T03:25:39Z'
+  stars: 1102
+  readme_url: https://github.com/PaddlePaddle/Paddle.js/blob/release/v2.2.5/README.md
+  readme_path: README.md
+  readme_sha: 5b297ab6aefd57ae9cacc31724e3bb86dbaca7ee
+  manifest_paths:
+  - package.json
+  - packages/paddlejs-backend-cpu/package.json
+  - packages/paddlejs-backend-nodegl/package.json
+  - packages/paddlejs-backend-wasm/package.json
+  - packages/paddlejs-backend-webgl/package.json
+  - packages/paddlejs-backend-webgpu/package.json
+  source_files_inspected:
+  - packages/paddlejs-backend-cpu/src/index.ts
+  - packages/paddlejs-backend-cpu/src/ops/index.ts
+  - packages/paddlejs-backend-nodegl/src/index.ts
+  - packages/paddlejs-backend-wasm/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 75aff23f2ed633ab4bd8289d8f38bb6e3ec70628
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 中文版
+  why_used: Paddle.js is a web project for Baidu PaddlePaddle, which is an open source deep learning framework running
+    in the browser. Paddle.js can either load a pre-trained model, or transforming a model from paddle-hub with
+    model transforming tools provided by Paddle.js. It could run in every browser with WebGL/WebGPU/WebAssembly
+    supported. It could also run in Baidu Smartprogram and WX miniprogram.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - Python
+    - HTML
+    - Vue
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@assemblyscript/loader'
+    - '@babel/preset-env'
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@paddlejs/paddlejs-backend-webgl'
+    - '@paddlejs/paddlejs-core'
+    - '@types/expect-puppeteer'
+    - '@types/jest'
+    - '@types/jest-environment-puppeteer'
+    - '@types/puppeteer'
+    - '@types/webpack-env'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@webgpu/glslang'
+    - '@webgpu/types'
+    - babel-jest
+    - base64-img
+    - clean-webpack-plugin
+    - conventional-changelog-cli
+    - crypto-browserify
+    - eslint
+    - eslint-config-standard
+    - eslint-config-standard-vue-ts
+    - eslint-plugin-import
+    - eslint-plugin-node
+    - eslint-plugin-promise
+    - eslint-plugin-standard
+    - express
+    - gl
+    - html-webpack-plugin
+    - husky
+    - jest
+    - jest-fetch-mock
+    - jest-puppeteer
+    - lerna
+    - lint-staged
+    - nodemon
+    - path-browserify
+    - raw-loader
+    - stream-browserify
+    - ts-jest
+    - ts-loader
+    - ts-node
+    - typescript
+    - wasm-ffi
+    - webpack
+    - webpack-cli
+    - webpack-dev-middleware
+    - webpack-dev-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/paddlejs-backend-cpu/src/index.ts,
+    packages/paddlejs-backend-cpu/src/ops/index.ts, packages/paddlejs-backend-nodegl/src/index.ts, packages/paddlejs-backend-wasm/src/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Browser/Platforms Coverage: * PC: Chrome, Safari, Firefox'
+  - 'Browser/Platforms Coverage: * Phone: Baidu App , Chrome , UC and QQ Browser'
+  - 'Browser/Platforms Coverage: * Smartprogram: Baidu Smartprogram, WX miniprogram'
+  - 'Browser/Platforms Coverage: * Platform: macOS, Windows'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/Paddle.js/blob/release/v2.2.5/README.md
+  path: README.md
+  blob_sha: 5b297ab6aefd57ae9cacc31724e3bb86dbaca7ee
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 65fe58033bf6d25c286532cabf7ae90e6fd8fd3f
+  retrieved: true
+- type: manifest
+  path: packages/paddlejs-backend-cpu/package.json
+  blob_sha: 900d1320e693b854ab0e8940d0bb3ca915bde8f0
+  retrieved: true
+- type: manifest
+  path: packages/paddlejs-backend-nodegl/package.json
+  blob_sha: 8dd9085f15d56ac1a2cb0e41af40dfbc4df198ed
+  retrieved: true
+- type: manifest
+  path: packages/paddlejs-backend-wasm/package.json
+  blob_sha: 39dad1f441dcc9a64c7ece39c46d1e89b11eab27
+  retrieved: true
+- type: manifest
+  path: packages/paddlejs-backend-webgl/package.json
+  blob_sha: 85f7a1cb11298c66f233a20a813f04a3545a5a64
+  retrieved: true
+- type: manifest
+  path: packages/paddlejs-backend-webgpu/package.json
+  blob_sha: cff90d2a606e5823b4659f6ccc4c7069381987e9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1368539
+    TypeScript: 545382
+    Python: 51170
+    HTML: 50694
+    Vue: 17712
+    Shell: 1037
+- type: Git tree
+  status: captured
+  sha: 75aff23f2ed633ab4bd8289d8f38bb6e3ec70628
+  truncated: false
+- type: source_file
+  path: packages/paddlejs-backend-cpu/src/index.ts
+  blob_sha: 33a7aebad5fda5cf36f4b63902d2c183de60b4ca
+  retrieved: true
+- type: source_file
+  path: packages/paddlejs-backend-cpu/src/ops/index.ts
+  blob_sha: bfad87c4ee6d7c84922312be5fff60c7ae3f0654
+  retrieved: true
+- type: source_file
+  path: packages/paddlejs-backend-nodegl/src/index.ts
+  blob_sha: d6cd4299f311ba8537c24e748e8c4d078a5772cf
+  retrieved: true
+- type: source_file
+  path: packages/paddlejs-backend-wasm/src/index.ts
+  blob_sha: 153afb1b55efc02151a35947bb23dd432e2007a0
+  retrieved: true

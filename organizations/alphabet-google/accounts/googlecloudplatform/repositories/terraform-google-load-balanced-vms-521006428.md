@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:51:55+00:00
+- Captured: 2026-11-30T00:52:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 64
 - Forks at capture: 95
 - Last updated: 2026-10-05T00:19:09Z
-- Last pushed: 2026-11-20T00:39:58Z
+- Last pushed: 2026-11-25T00:39:42Z
 - Topics: cft-terraform, networking
 
 ## Required manual review

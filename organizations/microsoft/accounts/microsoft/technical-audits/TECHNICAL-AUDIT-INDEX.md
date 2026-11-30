@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-11-29T15:09:39+00:00
+Updated: 2026-11-30T02:18:43+00:00
 
 ## Status counts
 
-- evidence_only: 40
+- evidence_only: 44
 
 ## Repository dossiers
 
@@ -40,13 +40,17 @@ Updated: 2026-11-29T15:09:39+00:00
 | ai-developer-plugin-for-eclipse-704975441 | evidence_only | [ai-developer-plugin-for-eclipse-704975441.md](ai-developer-plugin-for-eclipse-704975441.md) | [ai-developer-plugin-for-eclipse-704975441.yaml](ai-developer-plugin-for-eclipse-704975441.yaml) |
 | ai-engineering-coach-1231291764 | evidence_only | [ai-engineering-coach-1231291764.md](ai-engineering-coach-1231291764.md) | [ai-engineering-coach-1231291764.yaml](ai-engineering-coach-1231291764.yaml) |
 | ai-for-beginners-344190478 | evidence_only | [ai-for-beginners-344190478.md](ai-for-beginners-344190478.md) | [ai-for-beginners-344190478.yaml](ai-for-beginners-344190478.yaml) |
+| ai-for-operations-framework-897890479 | evidence_only | [ai-for-operations-framework-897890479.md](ai-for-operations-framework-897890479.md) | [ai-for-operations-framework-897890479.yaml](ai-for-operations-framework-897890479.yaml) |
 | ai-immersion-workshop-88499076 | evidence_only | [ai-immersion-workshop-88499076.md](ai-immersion-workshop-88499076.md) | [ai-immersion-workshop-88499076.yaml](ai-immersion-workshop-88499076.yaml) |
+| ai-in-one-dashboard-1078212908 | evidence_only | [ai-in-one-dashboard-1078212908.md](ai-in-one-dashboard-1078212908.md) | [ai-in-one-dashboard-1078212908.yaml](ai-in-one-dashboard-1078212908.yaml) |
+| ai-in-one-dashboard-extended-1166823365 | evidence_only | [ai-in-one-dashboard-extended-1166823365.md](ai-in-one-dashboard-extended-1166823365.md) | [ai-in-one-dashboard-extended-1166823365.yaml](ai-in-one-dashboard-extended-1166823365.yaml) |
 | ai-pex-for-sdc-894345932 | evidence_only | [ai-pex-for-sdc-894345932.md](ai-pex-for-sdc-894345932.md) | [ai-pex-for-sdc-894345932.yaml](ai-pex-for-sdc-894345932.yaml) |
 | ai-red-teaming-playground-labs-979682592 | evidence_only | [ai-red-teaming-playground-labs-979682592.md](ai-red-teaming-playground-labs-979682592.md) | [ai-red-teaming-playground-labs-979682592.yaml](ai-red-teaming-playground-labs-979682592.yaml) |
 | ai-robot-challenge-lab-146635422 | evidence_only | [ai-robot-challenge-lab-146635422.md](ai-robot-challenge-lab-146635422.md) | [ai-robot-challenge-lab-146635422.yaml](ai-robot-challenge-lab-146635422.yaml) |
 | ai-solution-review-1361828208 | evidence_only | [ai-solution-review-1361828208.md](ai-solution-review-1361828208.md) | [ai-solution-review-1361828208.yaml](ai-solution-review-1361828208.yaml) |
 | ai-solutions-intelligence-dashboard-1212819251 | evidence_only | [ai-solutions-intelligence-dashboard-1212819251.md](ai-solutions-intelligence-dashboard-1212819251.md) | [ai-solutions-intelligence-dashboard-1212819251.yaml](ai-solutions-intelligence-dashboard-1212819251.yaml) |
 | ai-system-292170212 | evidence_only | [ai-system-292170212.md](ai-system-292170212.md) | [ai-system-292170212.yaml](ai-system-292170212.yaml) |
+| ai2bmd-564322471 | evidence_only | [ai2bmd-564322471.md](ai2bmd-564322471.md) | [ai2bmd-564322471.yaml](ai2bmd-564322471.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

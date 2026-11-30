@@ -1,10 +1,10 @@
 # Technical audits — industrial-edge
 
-Updated: 2026-11-29T15:09:39+00:00
+Updated: 2026-11-30T02:18:41+00:00
 
 ## Status counts
 
-- evidence_only: 34
+- evidence_only: 38
 
 ## Repository dossiers
 
@@ -37,6 +37,10 @@ Updated: 2026-11-29T15:09:39+00:00
 | ied-logging-and-monitoring-616871203 | evidence_only | [ied-logging-and-monitoring-616871203.md](ied-logging-and-monitoring-616871203.md) | [ied-logging-and-monitoring-616871203.yaml](ied-logging-and-monitoring-616871203.yaml) |
 | iem-pro-azure-aks-1206677428 | evidence_only | [iem-pro-azure-aks-1206677428.md](iem-pro-azure-aks-1206677428.md) | [iem-pro-azure-aks-1206677428.yaml](iem-pro-azure-aks-1206677428.yaml) |
 | iem-pro-on-k3s-659778021 | evidence_only | [iem-pro-on-k3s-659778021.md](iem-pro-on-k3s-659778021.md) | [iem-pro-on-k3s-659778021.yaml](iem-pro-on-k3s-659778021.yaml) |
+| iih-essentials-development-kit-380260228 | evidence_only | [iih-essentials-development-kit-380260228.md](iih-essentials-development-kit-380260228.md) | [iih-essentials-development-kit-380260228.yaml](iih-essentials-development-kit-380260228.yaml) |
+| iih-essentials-development-kit-getting-started-369177047 | evidence_only | [iih-essentials-development-kit-getting-started-369177047.md](iih-essentials-development-kit-getting-started-369177047.md) | [iih-essentials-development-kit-getting-started-369177047.yaml](iih-essentials-development-kit-getting-started-369177047.yaml) |
+| iih-essentials-getting-started-320359144 | evidence_only | [iih-essentials-getting-started-320359144.md](iih-essentials-getting-started-320359144.md) | [iih-essentials-getting-started-320359144.yaml](iih-essentials-getting-started-320359144.yaml) |
+| iih-semantics-getting-started-541509613 | evidence_only | [iih-semantics-getting-started-541509613.md](iih-semantics-getting-started-541509613.md) | [iih-semantics-getting-started-541509613.yaml](iih-semantics-getting-started-541509613.yaml) |
 | ledgebuffer-getting-started-375333797 | evidence_only | [ledgebuffer-getting-started-375333797.md](ledgebuffer-getting-started-375333797.md) | [ledgebuffer-getting-started-375333797.yaml](ledgebuffer-getting-started-375333797.yaml) |
 | performance-analytics-408793816 | evidence_only | [performance-analytics-408793816.md](performance-analytics-408793816.md) | [performance-analytics-408793816.yaml](performance-analytics-408793816.yaml) |
 | performance-insight-oee-dashboard-374545237 | evidence_only | [performance-insight-oee-dashboard-374545237.md](performance-insight-oee-dashboard-374545237.md) | [performance-insight-oee-dashboard-374545237.yaml](performance-insight-oee-dashboard-374545237.yaml) |

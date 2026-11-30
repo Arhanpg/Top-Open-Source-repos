@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:26:42+00:00
+- Captured: 2026-11-29T21:58:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 88
 - Forks at capture: 53
 - Last updated: 2026-11-23T07:10:28Z
-- Last pushed: 2026-11-23T19:05:49Z
+- Last pushed: 2026-11-24T18:29:40Z
 - Topics: enclaves, nitro, nitro-enclaves
 
 ## Required manual review

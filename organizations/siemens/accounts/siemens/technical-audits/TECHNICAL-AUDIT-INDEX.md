@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-11-29T15:09:34+00:00
+Updated: 2026-11-30T02:18:44+00:00
 
 ## Status counts
 
-- evidence_only: 31
+- evidence_only: 34
 
 ## Repository dossiers
 
@@ -18,8 +18,11 @@ Updated: 2026-11-29T15:09:34+00:00
 | angular-407153197 | evidence_only | [angular-407153197.md](angular-407153197.md) | [angular-407153197.yaml](angular-407153197.yaml) |
 | angular-builders-758458938 | evidence_only | [angular-builders-758458938.md](angular-builders-758458938.md) | [angular-builders-758458938.yaml](angular-builders-758458938.yaml) |
 | ansible-collection-hardening-403624380 | evidence_only | [ansible-collection-hardening-403624380.md](ansible-collection-hardening-403624380.md) | [ansible-collection-hardening-403624380.yaml](ansible-collection-hardening-403624380.yaml) |
+| argo-cd-1456286998 | evidence_only | [argo-cd-1456286998.md](argo-cd-1456286998.md) | [argo-cd-1456286998.yaml](argo-cd-1456286998.yaml) |
 | aslanppconnector-10500137 | evidence_only | [aslanppconnector-10500137.md](aslanppconnector-10500137.md) | [aslanppconnector-10500137.yaml](aslanppconnector-10500137.yaml) |
+| asn1-conv-817669207 | evidence_only | [asn1-conv-817669207.md](asn1-conv-817669207.md) | [asn1-conv-817669207.yaml](asn1-conv-817669207.yaml) |
 | azuread-oauth-codeexamples-330718683 | evidence_only | [azuread-oauth-codeexamples-330718683.md](azuread-oauth-codeexamples-330718683.md) | [azuread-oauth-codeexamples-330718683.yaml](azuread-oauth-codeexamples-330718683.yaml) |
+| betterleaks-1203736779 | evidence_only | [betterleaks-1203736779.md](betterleaks-1203736779.md) | [betterleaks-1203736779.yaml](betterleaks-1203736779.yaml) |
 | ctrlppcheck-577744078 | evidence_only | [ctrlppcheck-577744078.md](ctrlppcheck-577744078.md) | [ctrlppcheck-577744078.yaml](ctrlppcheck-577744078.yaml) |
 | debian12-cis-932117375 | evidence_only | [debian12-cis-932117375.md](debian12-cis-932117375.md) | [debian12-cis-932117375.yaml](debian12-cis-932117375.yaml) |
 | debian13-cis-1265182729 | evidence_only | [debian13-cis-1265182729.md](debian13-cis-1265182729.md) | [debian13-cis-1265182729.yaml](debian13-cis-1265182729.yaml) |

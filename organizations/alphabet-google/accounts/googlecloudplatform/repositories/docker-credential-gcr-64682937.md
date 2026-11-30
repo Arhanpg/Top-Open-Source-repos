@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T20:09:27+00:00
+- Captured: 2026-11-29T22:26:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 318
 - Forks at capture: 94
 - Last updated: 2026-11-19T20:05:21Z
-- Last pushed: 2026-11-20T18:07:51Z
+- Last pushed: 2026-11-25T06:24:11Z
 - Topics: compute-engine, docker, docker-client, docker-image-registry, docker-images, docker-registry, gcloud, gcloud-sdk
 
 ## Required manual review

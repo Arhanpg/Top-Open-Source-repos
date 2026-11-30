@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:47:40+00:00
+- Captured: 2026-11-29T22:16:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 6745
-- Forks at capture: 1265
-- Last updated: 2026-11-22T08:36:56Z
-- Last pushed: 2026-11-23T09:39:23Z
+- Stars at capture: 6744
+- Forks at capture: 1266
+- Last updated: 2026-11-26T05:15:01Z
+- Last pushed: 2026-11-27T09:41:53Z
 - Topics: api-gateway, aws, docker, lambda, python, sam, serverless, serverlessapplicationmodel
 
 ## Required manual review

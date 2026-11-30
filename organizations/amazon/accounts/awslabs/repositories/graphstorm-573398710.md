@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T22:09:51+00:00
+- Captured: 2026-11-29T22:12:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 459
+- Stars at capture: 460
 - Forks at capture: 76
-- Last updated: 2026-11-22T14:40:48Z
-- Last pushed: 2026-06-30T18:31:55Z
+- Last updated: 2026-11-24T23:18:04Z
+- Last pushed: 2026-11-24T22:07:10Z
 - Topics: graph, graphneuralnetwork, machine-learning, pytorch
 
 ## Required manual review

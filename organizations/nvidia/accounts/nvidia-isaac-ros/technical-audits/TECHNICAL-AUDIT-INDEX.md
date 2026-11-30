@@ -1,10 +1,10 @@
 # Technical audits — nvidia-isaac-ros
 
-Updated: 2026-11-29T15:09:33+00:00
+Updated: 2026-11-30T02:18:46+00:00
 
 ## Status counts
 
-- evidence_only: 37
+- evidence_only: 41
 
 ## Repository dossiers
 
@@ -43,6 +43,10 @@ Updated: 2026-11-29T15:09:33+00:00
 | isaac-ros-manipulation-808387074 | evidence_only | [isaac-ros-manipulation-808387074.md](isaac-ros-manipulation-808387074.md) | [isaac-ros-manipulation-808387074.yaml](isaac-ros-manipulation-808387074.yaml) |
 | isaac-ros-map-localization-624204846 | evidence_only | [isaac-ros-map-localization-624204846.md](isaac-ros-map-localization-624204846.md) | [isaac-ros-map-localization-624204846.yaml](isaac-ros-map-localization-624204846.yaml) |
 | isaac-ros-mapping-and-localization-901609274 | evidence_only | [isaac-ros-mapping-and-localization-901609274.md](isaac-ros-mapping-and-localization-901609274.md) | [isaac-ros-mapping-and-localization-901609274.yaml](isaac-ros-mapping-and-localization-901609274.yaml) |
+| isaac-ros-nitros-509291469 | evidence_only | [isaac-ros-nitros-509291469.md](isaac-ros-nitros-509291469.md) | [isaac-ros-nitros-509291469.yaml](isaac-ros-nitros-509291469.yaml) |
+| isaac-ros-nitros-bridge-706993496 | evidence_only | [isaac-ros-nitros-bridge-706993496.md](isaac-ros-nitros-bridge-706993496.md) | [isaac-ros-nitros-bridge-706993496.yaml](isaac-ros-nitros-bridge-706993496.yaml) |
+| isaac-ros-noetic-interfaces-706993342 | evidence_only | [isaac-ros-noetic-interfaces-706993342.md](isaac-ros-noetic-interfaces-706993342.md) | [isaac-ros-noetic-interfaces-706993342.yaml](isaac-ros-noetic-interfaces-706993342.yaml) |
+| isaac-ros-nova-706954596 | evidence_only | [isaac-ros-nova-706954596.md](isaac-ros-nova-706954596.md) | [isaac-ros-nova-706954596.yaml](isaac-ros-nova-706954596.yaml) |
 | nvidia-isaac-ros-github-io-699560470 | evidence_only | [nvidia-isaac-ros-github-io-699560470.md](nvidia-isaac-ros-github-io-699560470.md) | [nvidia-isaac-ros-github-io-699560470.yaml](nvidia-isaac-ros-github-io-699560470.yaml) |
 | rmp220-sdk-781570117 | evidence_only | [rmp220-sdk-781570117.md](rmp220-sdk-781570117.md) | [rmp220-sdk-781570117.yaml](rmp220-sdk-781570117.yaml) |
 | universal-robots-client-library-986625231 | evidence_only | [universal-robots-client-library-986625231.md](universal-robots-client-library-986625231.md) | [universal-robots-client-library-986625231.yaml](universal-robots-client-library-986625231.yaml) |

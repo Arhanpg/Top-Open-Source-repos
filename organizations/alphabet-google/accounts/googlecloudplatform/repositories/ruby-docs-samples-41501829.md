@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T06:09:31+00:00
+- Captured: 2026-11-30T00:32:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 235
 - Forks at capture: 212
 - Last updated: 2026-10-28T00:35:17Z
-- Last pushed: 2026-10-28T00:35:11Z
+- Last pushed: 2026-11-25T03:49:12Z
 - Topics: google-cloud, rails, ruby, samples
 
 ## Required manual review

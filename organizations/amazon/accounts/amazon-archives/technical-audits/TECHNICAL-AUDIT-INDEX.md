@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-11-29T15:09:37+00:00
+Updated: 2026-11-30T02:18:43+00:00
 
 ## Status counts
 
-- evidence_only: 45
+- evidence_only: 50
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -49,6 +49,11 @@ Updated: 2026-11-29T15:09:37+00:00
 | aws-apigateway-importer-39223917 | evidence_only | [aws-apigateway-importer-39223917.md](aws-apigateway-importer-39223917.md) | [aws-apigateway-importer-39223917.yaml](aws-apigateway-importer-39223917.yaml) |
 | aws-app-defined-permissions-demo-110728431 | evidence_only | [aws-app-defined-permissions-demo-110728431.md](aws-app-defined-permissions-demo-110728431.md) | [aws-app-defined-permissions-demo-110728431.yaml](aws-app-defined-permissions-demo-110728431.yaml) |
 | aws-app-mesh-inject-171725089 | evidence_only | [aws-app-mesh-inject-171725089.md](aws-app-mesh-inject-171725089.md) | [aws-app-mesh-inject-171725089.yaml](aws-app-mesh-inject-171725089.yaml) |
+| aws-appsync-alternative-data-sources-197840871 | evidence_only | [aws-appsync-alternative-data-sources-197840871.md](aws-appsync-alternative-data-sources-197840871.md) | [aws-appsync-alternative-data-sources-197840871.yaml](aws-appsync-alternative-data-sources-197840871.yaml) |
+| aws-appsync-chat-167450644 | evidence_only | [aws-appsync-chat-167450644.md](aws-appsync-chat-167450644.md) | [aws-appsync-chat-167450644.yaml](aws-appsync-chat-167450644.yaml) |
+| aws-appsync-chat-starter-react-154901265 | evidence_only | [aws-appsync-chat-starter-react-154901265.md](aws-appsync-chat-starter-react-154901265.md) | [aws-appsync-chat-starter-react-154901265.yaml](aws-appsync-chat-starter-react-154901265.yaml) |
+| aws-appsync-codegen-108321771 | evidence_only | [aws-appsync-codegen-108321771.md](aws-appsync-codegen-108321771.md) | [aws-appsync-codegen-108321771.yaml](aws-appsync-codegen-108321771.yaml) |
+| aws-appsync-gatsby-sample-151609318 | evidence_only | [aws-appsync-gatsby-sample-151609318.md](aws-appsync-gatsby-sample-151609318.md) | [aws-appsync-gatsby-sample-151609318.yaml](aws-appsync-gatsby-sample-151609318.yaml) |
 | aws-mimic-iiitoomop-91026662 | evidence_only | [aws-mimic-iiitoomop-91026662.md](aws-mimic-iiitoomop-91026662.md) | [aws-mimic-iiitoomop-91026662.yaml](aws-mimic-iiitoomop-91026662.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |

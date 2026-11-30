@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T06:38:54+00:00
+- Captured: 2026-11-29T23:13:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -108,7 +108,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 36
 - Forks at capture: 3
 - Last updated: 2026-11-19T22:54:15Z
-- Last pushed: 2026-11-19T00:19:49Z
+- Last pushed: 2026-11-23T21:59:50Z
 - Topics: antigravity, claude-code, codex, error-diagnosis, gcs, gcs-bucket-creation, gcs-fus, gcs-fuse, gemini-cli, gemini-cli-extension, google, google-cloud, google-cloud-storage, google-skills, secure-storage, skills
 
 ## Required manual review

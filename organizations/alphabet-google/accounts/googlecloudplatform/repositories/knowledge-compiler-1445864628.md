@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Compile decks, PDFs, docs, and coding-agent sessions into a verified, local-first OKF v0.3 knowledge graph with a 60 FPS 3D WebGL workbench and linter.
+Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T20:51:43+00:00
+- Captured: 2026-11-29T23:45:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -106,11 +106,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 8
+- Stars at capture: 18
 - Forks at capture: 0
-- Last updated: 2026-11-23T16:52:05Z
-- Last pushed: 2026-11-19T17:57:47Z
-- Topics: agent-skills, ai-agents, antigravity, gemini-cli, knowledge-base, knowledge-graph, llm-wiki, markdown, obsidian, okf, open-knowledge-format, python, webgl, wikiskill
+- Last updated: 2026-11-26T23:32:54Z
+- Last pushed: 2026-11-25T00:41:10Z
+- Topics: agent-memory, agent-skills, ai-agents, antigravity, gemini-cli, knowledge-base, knowledge-graph, llm-wiki, markdown, obsidian, okf, open-knowledge-format, python, webgl, wikiskill
 
 ## Required manual review
 

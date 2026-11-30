@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-11-29T15:09:36+00:00
+Updated: 2026-11-30T02:18:43+00:00
 
 ## Status counts
 
-- evidence_only: 39
+- evidence_only: 44
 
 ## Repository dossiers
 
@@ -37,6 +37,7 @@ Updated: 2026-11-29T15:09:36+00:00
 | ai-predictivemaintenance-117167227 | evidence_only | [ai-predictivemaintenance-117167227.md](ai-predictivemaintenance-117167227.md) | [ai-predictivemaintenance-117167227.yaml](ai-predictivemaintenance-117167227.yaml) |
 | ai-security-risk-assessment-434393980 | evidence_only | [ai-security-risk-assessment-434393980.md](ai-security-risk-assessment-434393980.md) | [ai-security-risk-assessment-434393980.yaml](ai-security-risk-assessment-434393980.yaml) |
 | aks-108296269 | evidence_only | [aks-108296269.md](aks-108296269.md) | [aks-108296269.yaml](aks-108296269.yaml) |
+| aks-caf-solutionfactory-280221526 | evidence_only | [aks-caf-solutionfactory-280221526.md](aks-caf-solutionfactory-280221526.md) | [aks-caf-solutionfactory-280221526.yaml](aks-caf-solutionfactory-280221526.yaml) |
 | aks-construction-379248577 | evidence_only | [aks-construction-379248577.md](aks-construction-379248577.md) | [aks-construction-379248577.yaml](aks-construction-379248577.yaml) |
 | aks-devsecops-workshop-589711177 | evidence_only | [aks-devsecops-workshop-589711177.md](aks-devsecops-workshop-589711177.md) | [aks-devsecops-workshop-589711177.yaml](aks-devsecops-workshop-589711177.yaml) |
 | aks-edge-567309389 | evidence_only | [aks-edge-567309389.md](aks-edge-567309389.md) | [aks-edge-567309389.yaml](aks-edge-567309389.yaml) |
@@ -47,5 +48,9 @@ Updated: 2026-11-29T15:09:36+00:00
 | aks-skills-1174006622 | evidence_only | [aks-skills-1174006622.md](aks-skills-1174006622.md) | [aks-skills-1174006622.yaml](aks-skills-1174006622.yaml) |
 | aksflexnode-1082760360 | evidence_only | [aksflexnode-1082760360.md](aksflexnode-1082760360.md) | [aksflexnode-1082760360.yaml](aksflexnode-1082760360.yaml) |
 | aksinvestigator-1322338696 | evidence_only | [aksinvestigator-1322338696.md](aksinvestigator-1322338696.md) | [aksinvestigator-1322338696.yaml](aksinvestigator-1322338696.yaml) |
+| alar-588689439 | evidence_only | [alar-588689439.md](alar-588689439.md) | [alar-588689439.yaml](alar-588689439.yaml) |
+| alz-bicep-396743838 | evidence_only | [alz-bicep-396743838.md](alz-bicep-396743838.md) | [alz-bicep-396743838.yaml](alz-bicep-396743838.yaml) |
+| alz-powershell-module-608612485 | evidence_only | [alz-powershell-module-608612485.md](alz-powershell-module-608612485.md) | [alz-powershell-module-608612485.yaml](alz-powershell-module-608612485.yaml) |
+| aml-airfield-134615809 | evidence_only | [aml-airfield-134615809.md](aml-airfield-134615809.md) | [aml-airfield-134615809.yaml](aml-airfield-134615809.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

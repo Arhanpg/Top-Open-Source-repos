@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T04:49:31+00:00
+- Captured: 2026-11-30T00:22:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -98,7 +98,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3090
 - Forks at capture: 1472
 - Last updated: 2026-11-19T20:28:18Z
-- Last pushed: 2026-11-23T18:49:15Z
+- Last pushed: 2026-11-24T22:24:37Z
 - Topics: bigquery, examples, gke, google-cloud-compute, google-cloud-dataflow, google-cloud-ml, google-cloud-platform, solutions, tools
 
 ## Required manual review

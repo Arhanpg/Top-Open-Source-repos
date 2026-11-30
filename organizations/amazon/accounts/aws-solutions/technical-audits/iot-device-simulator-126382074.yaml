@@ -1,0 +1,175 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:11:46+00:00'
+evidence_fingerprint: 38de0ebfc4474cba2f9ea3a85ec09f5c5197b11606b3bc71b5fdeb3d1b6547ac
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/iot-device-simulator
+  repository_id: 126382074
+  url: https://github.com/aws-solutions/iot-device-simulator
+  description: The IoT Device Simulator solution is a Graphical User Interface (GUI) based engine designed to enable
+    customers to get started quickly assessing AWS IoT services without an existing pool of devices. The IoT Device
+    Simulator helps effortlessly create and simulate thousands of connected devices that are defined by the customer.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-30T20:24:54Z'
+  stars: 182
+  readme_url: https://github.com/aws-solutions/iot-device-simulator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f20f2a8984068fbe55d1b1a120d5495811f5e831
+  manifest_paths:
+  - source/console/package.json
+  - source/custom-resource/package.json
+  - source/infrastructure/package.json
+  - source/microservices/package.json
+  - source/simulator/package.json
+  source_files_inspected:
+  - source/simulator/lib/device/index.js
+  - source/simulator/lib/engine/index.js
+  - source/custom-resource/index.ts
+  - source/microservices/index.js
+  repository_tree:
+    status: captured
+    sha: 16e995c7c54837702cee6cda644a5fe3d0881a77
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: As of 01/29/2025, The IoT Device Simulator solution has been deprecated and will not be receiving any
+    additional features or updates. You can explore other Solutions in the AWS Solutions Library.
+  why_used: The IoT Device Simulator solution is a Graphical User Interface (GUI) based engine designed to enable
+    customers to get started quickly assessing AWS IoT services without an existing pool of devices. The IoT Device
+    Simulator helps effortlessly create and simulate thousands of connected devices that are defined by the customer.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/api'
+    - '@aws-amplify/auth'
+    - '@aws-amplify/core'
+    - '@aws-amplify/geo'
+    - '@aws-amplify/interactions'
+    - '@aws-amplify/storage'
+    - '@aws-amplify/ui-react'
+    - '@aws-cdk/aws-servicecatalogappregistry-alpha'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-iot'
+    - '@aws-sdk/client-iot-data-plane'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-sfn'
+    - '@aws-sdk/lib-dynamodb'
+    - '@aws-sdk/util-dynamodb'
+    - '@aws-solutions-constructs/aws-cloudfront-s3'
+    - '@aws-solutions-constructs/aws-lambda-stepfunctions'
+    - '@smithy/util-stream'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-router-dom'
+    - '@types/uuid'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-sdk-client-mock
+    - aws-sdk-client-mock-jest
+    - axios
+    - bootstrap
+    - bootstrap-icons
+    - cdk-nag
+    - constructs
+    - expect
+    - faker
+    - jest
+    - maplibre-gl-js-amplify
+    - moment
+    - nanoid
+    - random-location
+    - react
+    - react-bootstrap
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - ts-jest
+    - ts-node
+    - typescript
+    - uuid
+    - web-vitals
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/simulator/lib/device/index.js,
+    source/simulator/lib/engine/index.js, source/custom-resource/index.ts, source/microservices/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/iot-device-simulator/blob/main/README.md
+  path: README.md
+  blob_sha: f20f2a8984068fbe55d1b1a120d5495811f5e831
+  retrieved: true
+- type: manifest
+  path: source/console/package.json
+  blob_sha: 94f222eeb5117a9c0b7acc486ff009749b7efe1a
+  retrieved: true
+- type: manifest
+  path: source/custom-resource/package.json
+  blob_sha: 640f46f37548a046dca1730408af948ea57ef8dc
+  retrieved: true
+- type: manifest
+  path: source/infrastructure/package.json
+  blob_sha: 7bfee0bf2919a0428da63e33c637a9af5adad8fa
+  retrieved: true
+- type: manifest
+  path: source/microservices/package.json
+  blob_sha: 92e67395b44ecf26d3d1d7d1bcb73b7075d94d25
+  retrieved: true
+- type: manifest
+  path: source/simulator/package.json
+  blob_sha: 27a7159858d0752a51b998735bb9001d70dfd982
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 253528
+    JavaScript: 139024
+    Shell: 6882
+    CSS: 5217
+    HTML: 1129
+- type: Git tree
+  status: captured
+  sha: 16e995c7c54837702cee6cda644a5fe3d0881a77
+  truncated: false
+- type: source_file
+  path: source/simulator/lib/device/index.js
+  blob_sha: 9d8c1b3d1d072120f34dbc8e90c3136020ed2a23
+  retrieved: true
+- type: source_file
+  path: source/simulator/lib/engine/index.js
+  blob_sha: 9c292ba61a661355def28d95931be96545a5ee73
+  retrieved: true
+- type: source_file
+  path: source/custom-resource/index.ts
+  blob_sha: e7e080c493d57f9fdd9b639985d3d6080b23d193
+  retrieved: true
+- type: source_file
+  path: source/microservices/index.js
+  blob_sha: bead58580a43c41dd3b186f147ab54ba5a148da0
+  retrieved: true

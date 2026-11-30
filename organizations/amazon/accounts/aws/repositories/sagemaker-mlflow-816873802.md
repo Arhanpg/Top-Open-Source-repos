@@ -6,8 +6,8 @@
 - Repository: [aws/sagemaker-mlflow](https://github.com/aws/sagemaker-mlflow)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/sagemaker-mlflow/blob/main/README.md)
-- README blob SHA: fd903421ee4343b09775f9639b43b98a75b2deb5
-- README bytes captured: 4912
+- README blob SHA: 18c34136f03dc8edb8d6b6852cc72660997e782d
+- README bytes captured: 7807
 - README truncated at capture limit: False
 - Repository ID: 816873802
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T05:29:59+00:00
+- Captured: 2026-11-29T23:58:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Custom AWS session
 - Presigned S3 artifact uploads
 - Warning: trace logging is not supported with presigned uploads
+- Access control admin client
+- Register an IAM role as an MLflow user and promote it to Platform Admin.
+- Inherited RBAC surface: create a role and assign it.
 - Development details
 - setup.py
 - Running tests
@@ -61,7 +64,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 186,446 |
+| Python | 211,240 |
 
 ## Build and dependency manifest paths
 
@@ -82,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 27
 - Forks at capture: 21
 - Last updated: 2026-11-14T11:10:31Z
-- Last pushed: 2026-10-27T18:48:38Z
+- Last pushed: 2026-11-27T05:52:21Z
 - Topics: Not supplied
 
 ## Required manual review

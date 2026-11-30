@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:16:29+00:00
+- Captured: 2026-11-29T22:01:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -110,7 +110,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-10T04:34:32Z
-- Last pushed: 2026-11-23T05:12:07Z
+- Last pushed: 2026-11-24T10:46:34Z
 - Topics: hana-cloud, langchain, langchain-python, langgraph
 
 ## Required manual review

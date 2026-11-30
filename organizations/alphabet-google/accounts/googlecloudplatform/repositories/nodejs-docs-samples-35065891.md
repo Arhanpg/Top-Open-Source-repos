@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T03:24:30+00:00
+- Captured: 2026-11-30T00:04:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2996
-- Forks at capture: 2029
-- Last updated: 2026-11-19T19:34:12Z
-- Last pushed: 2026-11-20T20:00:28Z
+- Stars at capture: 2997
+- Forks at capture: 2028
+- Last updated: 2026-11-25T23:54:14Z
+- Last pushed: 2026-11-27T16:42:47Z
 - Topics: api, cloud, examples, google-cloud, javascript, nodejs, sample, samples
 
 ## Required manual review

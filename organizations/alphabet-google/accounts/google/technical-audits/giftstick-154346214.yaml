@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T01:52:07+00:00'
+evidence_fingerprint: 7eadcd51d24425336435deb3493fed3bc2edd6b2d0bce188c6d4def5aa2a3899
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/GiftStick
+  repository_id: 154346214
+  url: https://github.com/google/GiftStick
+  description: 1-Click push forensics evidence to the cloud
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-18T16:13:09Z'
+  stars: 143
+  readme_url: https://github.com/google/GiftStick/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 43c5b52b89e30edd2e6bad4b648136fdbfc90ccc
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - auto_forensicate/ux/cli.py
+  - auto_forensicate/__init__.py
+  - auto_forensicate/auto_acquire.py
+  - auto_forensicate/errors.py
+  repository_tree:
+    status: captured
+    sha: 1accddce7e992dd6dca985affeb60cd08b7c7dee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains code which allows an inexperienced user to easily (one click) upload forensics
+    evidence (such as some information about the system, a full disk image as well as the system's firmware, if
+    supported) from a target device (that will boot on an external device containing the code) to Google Cloud Storage.
+  why_used: 1-Click push forensics evidence to the cloud
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto
+    - cachetools
+    - gcs-oauth2-boto-plugin
+    - google-cloud-logging
+    - google-cloud-storage
+    - mock
+    - progress
+    - pyOpenSSL
+    - six
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: auto_forensicate/ux/cli.py,
+    auto_forensicate/__init__.py, auto_forensicate/auto_acquire.py, auto_forensicate/errors.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/GiftStick/blob/main/README.md
+  path: README.md
+  blob_sha: 43c5b52b89e30edd2e6bad4b648136fdbfc90ccc
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 120103203d24cf7f6aae169ea93e64c405fbb2b5
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 1f993bb92f173cde5441f252f4ccca4dee9f22c5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 153978
+    Shell: 50955
+- type: Git tree
+  status: captured
+  sha: 1accddce7e992dd6dca985affeb60cd08b7c7dee
+  truncated: false
+- type: source_file
+  path: auto_forensicate/ux/cli.py
+  blob_sha: d1eb4f922fa906d277f6646401ad713e38dac4fe
+  retrieved: true
+- type: source_file
+  path: auto_forensicate/__init__.py
+  blob_sha: b0c7da3d7725b221298f8a38dadf11d4802dce0d
+  retrieved: true
+- type: source_file
+  path: auto_forensicate/auto_acquire.py
+  blob_sha: 19b77b5b860f0d31215554029804587517418793
+  retrieved: true
+- type: source_file
+  path: auto_forensicate/errors.py
+  blob_sha: aab674991fb48818f1b5fcf8e33a28174359a25a
+  retrieved: true

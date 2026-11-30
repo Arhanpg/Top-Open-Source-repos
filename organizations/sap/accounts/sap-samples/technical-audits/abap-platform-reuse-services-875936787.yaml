@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:03:36+00:00'
+evidence_fingerprint: bd7a26a24f7bc26b07c9a9e3dad408bb43739cc2d43f1c222aa6e8fb360f1eec
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/abap-platform-reuse-services
+  repository_id: 875936787
+  url: https://github.com/SAP-samples/abap-platform-reuse-services
+  description: This repository contains a sample application based on the ABAP RESTful Application Programming Model
+    that makes use of several reuse services such as Number Ranges, Change Documents, Mail and SAP Adobe Forms Service.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-25T08:13:45Z'
+  stars: 8
+  readme_url: https://github.com/SAP-samples/abap-platform-reuse-services/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6a5db386b4208ac0be36d8866c5c3a515c17f828
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 88ee963c66eebe2d6ff61ed2dc2c8c34fbc9ad30
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'In this repository you will find sample code that shows how to work with the following reuse services:'
+  why_used: This repository contains a sample application based on the ABAP RESTful Application Programming Model
+    that makes use of several reuse services such as Number Ranges, Change Documents, Mail and SAP Adobe Forms Service.
+  core_features: []
+  technology_stack:
+    languages:
+    - ABAP
+    - ABAP CDS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Download and Installation: Create a package, e.g. **''ZREUSE_SERVICES_002''** and link this package with the
+    URL of this repository.'
+  limitations:
+  - 'Known Issues: The import of the change document object ''ZREUSE_SO_002'' currently fails. As a result you have
+    to create the same after the import of the repository manually.'
+  - 'Known Issues: 1. Right click on the package where you have imported this repository.'
+  - 'Known Issues: 2. Choose **New --> Other repository object** from the context menue.'
+  - 'Known Issues: 3. Search for **Change** and select **Change Document Object**.'
+  - 'Known Issues: 5. Enter the following values:'
+  - 'Known Issues: - **Name**: ''ZREUSE_SO_002''.'
+  - 'Known Issues: - **Description**: ''Change Documents''.'
+  - 'Known Issues: 7. Select or create a transport request.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/abap-platform-reuse-services/blob/main/README.md
+  path: README.md
+  blob_sha: 6a5db386b4208ac0be36d8866c5c3a515c17f828
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    ABAP: 95188
+    ABAP CDS: 22796
+- type: Git tree
+  status: captured
+  sha: 88ee963c66eebe2d6ff61ed2dc2c8c34fbc9ad30
+  truncated: false

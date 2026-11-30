@@ -6,8 +6,8 @@
 - Repository: [awslabs/prometheus-cloudwatch-database-insights-exporter](https://github.com/awslabs/prometheus-cloudwatch-database-insights-exporter)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/prometheus-cloudwatch-database-insights-exporter/blob/main/README.md)
-- README blob SHA: 980787754c88da33f8a006ab4f7f5e1b39d26ea4
-- README bytes captured: 30613
+- README blob SHA: f4fe0f326e6dbd802fede67daa5aa22f14743669
+- README bytes captured: 36753
 - README truncated at capture limit: False
 - Repository ID: 1089025725
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T06:40:30+00:00
+- Captured: 2026-11-29T23:08:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,17 +50,17 @@ This is repository-owner metadata, not an independently verified technical summa
 - Configuration Reference
 - `discovery` section
 - `export` section
+- Dimension Breakdowns
+- Why grouped series get their own metric name
+- Entries with identical labels
+- Cost
+- Cardinality
 - Metric Data Caching Recommendations
 - When NOT to Configure Metric Data Cache
 - When to Configure Metric Data Cache
 - Critical Caching Behavior
 - Configuration Recommendations
 - Best Practices
-- Understanding Cache Expiration
-- Minimal Configuration Example
-- Enhanced Map-Based Filtering Configuration
-- Filtering Logic
-- **AND Logic Across Fields**
 
 ## README section evidence excerpts
 
@@ -92,15 +92,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 404,475 |
+| Go | 457,313 |
 | Makefile | 1,737 |
+| Go Template | 1,642 |
+| Dockerfile | 822 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- Dockerfile (capture: captured)
 - go.mod (capture: captured) — dependency clues: github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/ini, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url, github.com/aws/aws-sdk-go-v2/service/pi, github.com/aws/aws-sdk-go-v2/service/rds, github.com/aws/aws-sdk-go-v2/service/sso, github.com/aws/aws-sdk-go-v2/service/ssooidc, github.com/aws/aws-sdk-go-v2/service/sts, github.com/aws/smithy-go, github.com/beorn7/perks, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/golang/protobuf, github.com/google/go-cmp
 - Makefile (capture: captured)
+- charts/prometheus-cloudwatch-database-insights-exporter/Chart.yaml (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -114,7 +118,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 11
 - Forks at capture: 2
 - Last updated: 2026-10-21T09:27:54Z
-- Last pushed: 2026-10-02T17:36:42Z
+- Last pushed: 2026-11-27T18:33:32Z
 - Topics: Not supplied
 
 ## Required manual review

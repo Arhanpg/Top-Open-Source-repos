@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-11-29T15:09:37+00:00
+Updated: 2026-11-30T02:18:43+00:00
 
 ## Status counts
 
-- evidence_only: 30
+- evidence_only: 32
 
 ## Repository dossiers
 
@@ -39,4 +39,6 @@ Updated: 2026-11-29T15:09:37+00:00
 | cuarewardbench-1244147963 | evidence_only | [cuarewardbench-1244147963.md](cuarewardbench-1244147963.md) | [cuarewardbench-1244147963.yaml](cuarewardbench-1244147963.yaml) |
 | dcache-177738321 | evidence_only | [dcache-177738321.md](dcache-177738321.md) | [dcache-177738321.yaml](dcache-177738321.yaml) |
 | dogr-1033058239 | evidence_only | [dogr-1033058239.md](dogr-1033058239.md) | [dogr-1033058239.yaml](dogr-1033058239.yaml) |
+| dspine-1420739973 | evidence_only | [dspine-1420739973.md](dspine-1420739973.md) | [dspine-1420739973.yaml](dspine-1420739973.yaml) |
+| dvqa-245102723 | evidence_only | [dvqa-245102723.md](dvqa-245102723.md) | [dvqa-245102723.yaml](dvqa-245102723.yaml) |
 | github-1010860903 | evidence_only | [github-1010860903.md](github-1010860903.md) | [github-1010860903.yaml](github-1010860903.yaml) |

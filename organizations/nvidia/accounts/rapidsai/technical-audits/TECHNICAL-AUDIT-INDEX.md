@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-11-29T15:09:36+00:00
+Updated: 2026-11-30T02:18:42+00:00
 
 ## Status counts
 
-- evidence_only: 32
+- evidence_only: 35
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -42,5 +42,8 @@ Updated: 2026-11-29T15:09:36+00:00
 | cuspatial-199666905 | evidence_only | [cuspatial-199666905.md](cuspatial-199666905.md) | [cuspatial-199666905.yaml](cuspatial-199666905.yaml) |
 | custrings-167052263 | evidence_only | [custrings-167052263.md](custrings-167052263.md) | [custrings-167052263.yaml](custrings-167052263.yaml) |
 | cuxfilter-161231707 | evidence_only | [cuxfilter-161231707.md](cuxfilter-161231707.md) | [cuxfilter-161231707.yaml](cuxfilter-161231707.yaml) |
+| dask-build-environment-389666970 | evidence_only | [dask-build-environment-389666970.md](dask-build-environment-389666970.md) | [dask-build-environment-389666970.yaml](dask-build-environment-389666970.yaml) |
+| dask-cuda-165926977 | evidence_only | [dask-cuda-165926977.md](dask-cuda-165926977.md) | [dask-cuda-165926977.yaml](dask-cuda-165926977.yaml) |
+| dask-cuda-benchmarks-554250722 | evidence_only | [dask-cuda-benchmarks-554250722.md](dask-cuda-benchmarks-554250722.md) | [dask-cuda-benchmarks-554250722.yaml](dask-cuda-benchmarks-554250722.yaml) |
 | gaas-483302477 | evidence_only | [gaas-483302477.md](gaas-483302477.md) | [gaas-483302477.yaml](gaas-483302477.yaml) |
 | github-506698882 | insufficient_evidence | [github-506698882.md](github-506698882.md) | [github-506698882.yaml](github-506698882.yaml) |

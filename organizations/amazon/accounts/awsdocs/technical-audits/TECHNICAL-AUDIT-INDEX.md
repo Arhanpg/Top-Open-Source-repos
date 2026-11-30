@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-11-29T15:09:39+00:00
+Updated: 2026-11-30T02:18:44+00:00
 
 ## Status counts
 
-- evidence_only: 40
+- evidence_only: 45
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -49,6 +49,11 @@ Updated: 2026-11-29T15:09:39+00:00
 | amazon-efs-user-guide-113606464 | evidence_only | [amazon-efs-user-guide-113606464.md](amazon-efs-user-guide-113606464.md) | [amazon-efs-user-guide-113606464.yaml](amazon-efs-user-guide-113606464.yaml) |
 | amazon-eks-user-guide-136396342 | evidence_only | [amazon-eks-user-guide-136396342.md](amazon-eks-user-guide-136396342.md) | [amazon-eks-user-guide-136396342.yaml](amazon-eks-user-guide-136396342.yaml) |
 | amazon-elasticache-docs-116859769 | evidence_only | [amazon-elasticache-docs-116859769.md](amazon-elasticache-docs-116859769.md) | [amazon-elasticache-docs-116859769.yaml](amazon-elasticache-docs-116859769.yaml) |
+| amazon-emr-management-guide-123342726 | evidence_only | [amazon-emr-management-guide-123342726.md](amazon-emr-management-guide-123342726.md) | [amazon-emr-management-guide-123342726.yaml](amazon-emr-management-guide-123342726.yaml) |
+| amazon-emr-release-guide-123342967 | evidence_only | [amazon-emr-release-guide-123342967.md](amazon-emr-release-guide-123342967.md) | [amazon-emr-release-guide-123342967.yaml](amazon-emr-release-guide-123342967.yaml) |
+| amazon-eventbridge-user-guide-198904410 | evidence_only | [amazon-eventbridge-user-guide-198904410.md](amazon-eventbridge-user-guide-198904410.md) | [amazon-eventbridge-user-guide-198904410.yaml](amazon-eventbridge-user-guide-198904410.yaml) |
+| amazon-file-cache-user-guide-551117515 | evidence_only | [amazon-file-cache-user-guide-551117515.md](amazon-file-cache-user-guide-551117515.md) | [amazon-file-cache-user-guide-551117515.yaml](amazon-file-cache-user-guide-551117515.yaml) |
+| amazon-forecast-developer-guide-217391945 | evidence_only | [amazon-forecast-developer-guide-217391945.md](amazon-forecast-developer-guide-217391945.md) | [amazon-forecast-developer-guide-217391945.yaml](amazon-forecast-developer-guide-217391945.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

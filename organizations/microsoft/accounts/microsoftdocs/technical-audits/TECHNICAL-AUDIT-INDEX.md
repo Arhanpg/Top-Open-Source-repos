@@ -1,11 +1,11 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-11-29T15:09:33+00:00
+Updated: 2026-11-30T02:18:41+00:00
 
 ## Status counts
 
-- evidence_only: 38
-- insufficient_evidence: 2
+- evidence_only: 41
+- insufficient_evidence: 3
 
 ## Repository dossiers
 
@@ -50,4 +50,8 @@ Updated: 2026-11-29T15:09:33+00:00
 | e2e-test315-175552849 | evidence_only | [e2e-test315-175552849.md](e2e-test315-175552849.md) | [e2e-test315-175552849.yaml](e2e-test315-175552849.yaml) |
 | edge-enterprise-pr-pt-br-290371806 | evidence_only | [edge-enterprise-pr-pt-br-290371806.md](edge-enterprise-pr-pt-br-290371806.md) | [edge-enterprise-pr-pt-br-290371806.yaml](edge-enterprise-pr-pt-br-290371806.yaml) |
 | emdocs-50697969 | evidence_only | [emdocs-50697969.md](emdocs-50697969.md) | [emdocs-50697969.yaml](emdocs-50697969.yaml) |
+| exec-docs-716372826 | insufficient_evidence | [exec-docs-716372826.md](exec-docs-716372826.md) | [exec-docs-716372826.yaml](exec-docs-716372826.yaml) |
+| fasttrackblogrepo-865992180 | evidence_only | [fasttrackblogrepo-865992180.md](fasttrackblogrepo-865992180.md) | [fasttrackblogrepo-865992180.yaml](fasttrackblogrepo-865992180.yaml) |
 | github-194900040 | evidence_only | [github-194900040.md](github-194900040.md) | [github-194900040.yaml](github-194900040.yaml) |
+| hhosokaitest1-pr-298164346 | evidence_only | [hhosokaitest1-pr-298164346.md](hhosokaitest1-pr-298164346.md) | [hhosokaitest1-pr-298164346.yaml](hhosokaitest1-pr-298164346.yaml) |
+| hhosokaitest3-pr-298409044 | evidence_only | [hhosokaitest3-pr-298409044.md](hhosokaitest3-pr-298409044.md) | [hhosokaitest3-pr-298409044.yaml](hhosokaitest3-pr-298409044.yaml) |

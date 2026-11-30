@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:13:46+00:00'
+evidence_fingerprint: 2e764efdd3ca56470fb8671c74b6daf6ecb656f9fd361d69033ea05139c0a21c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/isaac_ros_nova
+  repository_id: 706954596
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nova
+  description: ROS 2 support packages for Nova.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-01T02:31:49Z'
+  stars: 16
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nova/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b7b581da182e36d720a1fd27cd494e507fd7b862
+  manifest_paths:
+  - hawk_description/CMakeLists.txt
+  - isaac_ros_correlated_timestamp_driver/CMakeLists.txt
+  - isaac_ros_data_recorder/CMakeLists.txt
+  - isaac_ros_data_replayer/CMakeLists.txt
+  - isaac_ros_data_validation/requirements.txt
+  - isaac_ros_data_validation/setup.py
+  source_files_inspected:
+  - isaac_ros_correlated_timestamp_driver/src/correlated_timestamp_driver_node.cpp
+  - isaac_ros_data_recorder/src/event_recorder_node.py
+  - isaac_ros_data_recorder/src/rosbag2_node.py
+  - isaac_ros_data_replayer/src/compressed_image_to_compressed_video_node.cpp
+  repository_tree:
+    status: captured
+    sha: f6d890f8b0b0ddc31e0408ed7883f65e72060df6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Optimized Isaac ROS packages for Isaac Nova Orin.
+  why_used: ROS 2 support packages for Nova.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - matplotlib
+    - numpy
+    - pandas
+    - rosbags
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_correlated_timestamp_driver/src/correlated_timestamp_driver_node.cpp,
+    isaac_ros_data_recorder/src/event_recorder_node.py, isaac_ros_data_recorder/src/rosbag2_node.py, isaac_ros_data_replayer/src/compressed_image_to_compressed_video_node.cpp'
+  setup_and_usage:
+  - 'Quickstart: It is recommended to use Nova through the Isaac ROS Nova meta-package. This package will launch
+    all the sensor drivers for your defined Nova system. Guidelines and instructions on its use can be found here.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nova/blob/main/README.md
+  path: README.md
+  blob_sha: b7b581da182e36d720a1fd27cd494e507fd7b862
+  retrieved: true
+- type: manifest
+  path: hawk_description/CMakeLists.txt
+  blob_sha: 9aefadc7ff3de2b79add34bfeb361a8d9e9d2a73
+  retrieved: true
+- type: manifest
+  path: isaac_ros_correlated_timestamp_driver/CMakeLists.txt
+  blob_sha: 4a5bb07e8944d4b3781f223c02ce5ee338fedc8b
+  retrieved: true
+- type: manifest
+  path: isaac_ros_data_recorder/CMakeLists.txt
+  blob_sha: 82825e5952bc4a07cba24c6826ef4a035110061a
+  retrieved: true
+- type: manifest
+  path: isaac_ros_data_replayer/CMakeLists.txt
+  blob_sha: acee08ad283043dda6c095876438c55d1bda3f6e
+  retrieved: true
+- type: manifest
+  path: isaac_ros_data_validation/requirements.txt
+  blob_sha: 5ee82a443bc6d3985eda6df9d3e0ff0b9365d322
+  retrieved: true
+- type: manifest
+  path: isaac_ros_data_validation/setup.py
+  blob_sha: 61caec87f662dfd632b5efdb5a5a5812d5b91476
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 335168
+    C++: 103825
+    CMake: 37778
+    Shell: 6784
+- type: Git tree
+  status: captured
+  sha: f6d890f8b0b0ddc31e0408ed7883f65e72060df6
+  truncated: false
+- type: source_file
+  path: isaac_ros_correlated_timestamp_driver/src/correlated_timestamp_driver_node.cpp
+  blob_sha: 3b2fc2084de10c1df7925a118e4f32591f427b8c
+  retrieved: true
+- type: source_file
+  path: isaac_ros_data_recorder/src/event_recorder_node.py
+  blob_sha: ba549c164b099fae06e3c7759eaec6174fc04188
+  retrieved: true
+- type: source_file
+  path: isaac_ros_data_recorder/src/rosbag2_node.py
+  blob_sha: 8cd2379da911da6a77ddf82683e16154d77efae1
+  retrieved: true
+- type: source_file
+  path: isaac_ros_data_replayer/src/compressed_image_to_compressed_video_node.cpp
+  blob_sha: d269839a005067d42f71f8379755c13264ccfb48
+  retrieved: true

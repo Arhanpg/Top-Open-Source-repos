@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T20:35:10+00:00
+- Captured: 2026-11-29T23:02:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 20
+- Stars at capture: 27
 - Forks at capture: 0
-- Last updated: 2026-11-23T19:21:19Z
-- Last pushed: 2026-11-20T21:03:18Z
+- Last updated: 2026-11-27T21:18:19Z
+- Last pushed: 2026-11-24T11:10:57Z
 - Topics: aws, credentials, rust
 
 ## Required manual review

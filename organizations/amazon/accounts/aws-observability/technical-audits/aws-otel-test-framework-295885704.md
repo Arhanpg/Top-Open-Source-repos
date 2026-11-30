@@ -6,7 +6,7 @@
 - Default branch: terraform
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T06:50:33+00:00
+- Generated: 2026-11-30T02:11:22+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: build.gradle, Makefile, cdk_infra/Makefile, cdk_infra/package.json, load-generator/build.gradle, terraform/Makefile
 - Sampled source files: cdk_infra/lib/app.ts, cmd/aotutil/main.go, mocked_servers/grpc_metrics/main.go, mocked_servers/grpc_trace/main.go
 - Git tree state: captured
-- Evidence fingerprint: 8f66cb275c703c9c42da23762c38908a2a9ded993100d118eb492477b611f9a9
+- Evidence fingerprint: e78bbd87d1973feaf73a212dc64c5dd68e850376e3e815db6312bf915a8ced6d
 
 ## Unverified / unknown
 

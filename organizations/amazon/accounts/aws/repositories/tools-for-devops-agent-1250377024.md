@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T18:45:15+00:00
+- Captured: 2026-11-30T00:08:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 147
-- Forks at capture: 146
-- Last updated: 2026-11-23T14:19:16Z
-- Last pushed: 2026-11-22T20:31:28Z
+- Stars at capture: 152
+- Forks at capture: 153
+- Last updated: 2026-11-28T21:38:52Z
+- Last pushed: 2026-11-28T18:02:15Z
 - Topics: agent-skills, agentic-ai, agents, ai-agents, aiops, aws, aws-devops-agent, cloud-operations, custom-agents, devops, devops-agent-skills, frontier-agent, incident-response, operational-excellence, root-cause-analysis, skills, sre, support
 
 ## Required manual review

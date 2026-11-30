@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:04:25+00:00'
+evidence_fingerprint: 55c8cde7241ff77d8579d8428daee9b4307aaca8e53496e1e935de5b65221fbd
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/GoogleDataTransport
+  repository_id: 330423998
+  url: https://github.com/google/GoogleDataTransport
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T17:59:27Z'
+  stars: 61
+  readme_url: https://github.com/google/GoogleDataTransport/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 067dafa898fe9def659b2eeb1fefba02b6bd5dee
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - GoogleDataTransport/GDTCCTLibrary/GDTCCTCompressionHelper.m
+  - GoogleDataTransport/GDTCCTLibrary/GDTCCTNanopbHelpers.m
+  - GoogleDataTransport/GDTCCTLibrary/GDTCCTUploader.m
+  - GoogleDataTransport/GDTCCTLibrary/GDTCCTUploadOperation.m
+  repository_tree:
+    status: captured
+    sha: 3d1efbf640d94a7b86da41464f50d14e0e6a79c3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library is for internal Google use only. It allows the logging of data and telemetry from Google
+    SDKs.
+  why_used: This library is for internal Google use only. It allows the logging of data and telemetry from Google
+    SDKs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    - Swift
+    - C
+    - Python
+    - Ruby
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: GoogleDataTransport/GDTCCTLibrary/GDTCCTCompressionHelper.m,
+    GoogleDataTransport/GDTCCTLibrary/GDTCCTNanopbHelpers.m, GoogleDataTransport/GDTCCTLibrary/GDTCCTUploader.m,
+    GoogleDataTransport/GDTCCTLibrary/GDTCCTUploadOperation.m'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/GoogleDataTransport/blob/main/README.md
+  path: README.md
+  blob_sha: 067dafa898fe9def659b2eeb1fefba02b6bd5dee
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 7dfba34c01d272e4c2b2eda4222a1b25e96e33ec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 698369
+    Swift: 63905
+    C: 50131
+    Python: 15884
+    Ruby: 10305
+    Shell: 3750
+- type: Git tree
+  status: captured
+  sha: 3d1efbf640d94a7b86da41464f50d14e0e6a79c3
+  truncated: false
+- type: source_file
+  path: GoogleDataTransport/GDTCCTLibrary/GDTCCTCompressionHelper.m
+  blob_sha: 11d849e1a3d605a3f592a3820056dce6f4b87d02
+  retrieved: true
+- type: source_file
+  path: GoogleDataTransport/GDTCCTLibrary/GDTCCTNanopbHelpers.m
+  blob_sha: 84a9326482b3e7dd785d63b60d9a5ce7c487e209
+  retrieved: true
+- type: source_file
+  path: GoogleDataTransport/GDTCCTLibrary/GDTCCTUploader.m
+  blob_sha: 1c778908b8737480d55ff680dfa2e4caa3ef61b9
+  retrieved: true
+- type: source_file
+  path: GoogleDataTransport/GDTCCTLibrary/GDTCCTUploadOperation.m
+  blob_sha: 909919700bfc677c38b2879b4e1ed24a104cd433
+  retrieved: true

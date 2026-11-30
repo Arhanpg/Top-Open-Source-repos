@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T21:11:20+00:00
+- Captured: 2026-11-29T23:33:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,10 +66,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 18,042,236 |
+| Python | 18,051,828 |
 | TypeScript | 481,212 |
 | CSS | 59,333 |
-| JavaScript | 21,368 |
+| JavaScript | 21,657 |
 | Dockerfile | 8,433 |
 | Shell | 1,650 |
 | HTML | 578 |
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 39
-- Forks at capture: 14
-- Last updated: 2026-11-12T12:50:48Z
-- Last pushed: 2026-11-23T19:07:52Z
+- Stars at capture: 41
+- Forks at capture: 15
+- Last updated: 2026-11-28T08:05:05Z
+- Last pushed: 2026-11-29T08:42:05Z
 - Topics: amazon-bedrock, amazon-neptune, amazon-opensearch, aws, generative-ai, graphrag, hexagonal-architecture, hipporag, incremental-indexing, knowledge-graph, lightrag, llm, multilingual, ontology, python, rag, raptor, retrieval-augmented-generation
 
 ## Required manual review

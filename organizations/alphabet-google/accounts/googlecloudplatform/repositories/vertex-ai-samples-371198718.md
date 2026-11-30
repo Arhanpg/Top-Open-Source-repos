@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T20:49:58+00:00
+- Captured: 2026-11-30T01:00:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 800
+- Stars at capture: 802
 - Forks at capture: 325
-- Last updated: 2026-11-23T15:36:17Z
-- Last pushed: 2026-11-19T21:47:00Z
+- Last updated: 2026-11-26T16:19:15Z
+- Last pushed: 2026-11-24T06:23:26Z
 - Topics: automl, colab, colab-enterprise, gemini, gemini-api, genai, generative-ai, google-cloud-platform, ml, mlops, model, model-garden, notebook, pipeline, predictions, samples, vertex-ai, vertexai, workbench
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:13:31+00:00
+- Captured: 2026-11-29T22:56:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 51,366,721 |
+| Jupyter Notebook | 51,367,156 |
 | Python | 6,656,272 |
 | HTML | 1,936,276 |
 | JavaScript | 1,455,330 |
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 17987
-- Forks at capture: 4531
-- Last updated: 2026-11-23T16:32:55Z
-- Last pushed: 2026-11-23T15:31:05Z
+- Stars at capture: 18009
+- Forks at capture: 4543
+- Last updated: 2026-11-29T04:27:15Z
+- Last pushed: 2026-11-27T17:19:16Z
 - Topics: agents, gcp, gemini, gemini-api, gemini-platform, gen-ai, generative-ai, google, google-cloud, google-gemini, langchain, large-language-models, llm, vertex-ai, vertex-ai-gemini-api, vertexai
 
 ## Required manual review

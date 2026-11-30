@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:01:06+00:00'
+evidence_fingerprint: 3e63f76ac28cb6155d023ab0c75051e09c74cd80084e425bc92611f99faf4656
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/creator-studio-doc-format
+  repository_id: 1460315090
+  url: https://github.com/apple/creator-studio-doc-format
+  description: A Python library for reading, creating, and editing Apple Creator Studio documents, starting with
+    Keynote.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T21:17:29Z'
+  stars: 292
+  readme_url: https://github.com/apple/creator-studio-doc-format/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 10366977c882d235ae1758d25a42f1cecfa9f249
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/creator_studio_doc_format/__init__.py
+  - src/creator_studio_doc_format/_slide_layout_refs.py
+  - src/creator_studio_doc_format/authoring/__init__.py
+  - src/creator_studio_doc_format/authoring/_slide_layouts.py
+  repository_tree:
+    status: captured
+    sha: dfbcd14cf83156b35c069dc90369ced95dcc2555
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Python library for reading, creating, and editing Apple Creator Studio documents, starting with Keynote.
+  why_used: A Python library for reading, creating, and editing Apple Creator Studio documents, starting with Keynote.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - pydantic
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/creator_studio_doc_format/__init__.py,
+    src/creator_studio_doc_format/_slide_layout_refs.py, src/creator_studio_doc_format/authoring/__init__.py, src/creator_studio_doc_format/authoring/_slide_layouts.py'
+  setup_and_usage:
+  - 'Installation: The library needs Python 3.13 or later. Install the package with pip:'
+  - 'Installation: % pip install creator-studio-doc-format'
+  - 'Quick start: Build a Presentation with a slide that holds a text box, wrap it in a KeyxDocument, and save'
+  - 'Quick start: it as hello.keyx, which you can open in Keynote:'
+  limitations:
+  - 'Security: If you discover a security vulnerability, follow the security policy. Don''t open a public issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/creator-studio-doc-format/blob/main/README.md
+  path: README.md
+  blob_sha: 10366977c882d235ae1758d25a42f1cecfa9f249
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: d54f84ebf29239e1f6485bd0494353d245f0e969
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 873686
+- type: Git tree
+  status: captured
+  sha: dfbcd14cf83156b35c069dc90369ced95dcc2555
+  truncated: false
+- type: source_file
+  path: src/creator_studio_doc_format/__init__.py
+  blob_sha: 2f365388d774903c21912a42e1d039557ae7b50a
+  retrieved: true
+- type: source_file
+  path: src/creator_studio_doc_format/_slide_layout_refs.py
+  blob_sha: 26788f95d1079ac5e28df2e951ec67b41c69c86e
+  retrieved: true
+- type: source_file
+  path: src/creator_studio_doc_format/authoring/__init__.py
+  blob_sha: c2779729b4b42b87daca7797e9f06ef24623f507
+  retrieved: true
+- type: source_file
+  path: src/creator_studio_doc_format/authoring/_slide_layouts.py
+  blob_sha: 1440b082d416ffcea14055a00f02cb7d394ec226
+  retrieved: true

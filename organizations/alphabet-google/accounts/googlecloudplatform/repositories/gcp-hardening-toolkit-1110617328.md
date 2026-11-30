@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T03:31:30+00:00
+- Captured: 2026-11-29T22:40:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 44
-- Forks at capture: 11
+- Forks at capture: 12
 - Last updated: 2026-11-08T22:50:03Z
-- Last pushed: 2026-11-13T18:23:01Z
+- Last pushed: 2026-11-27T16:27:59Z
 - Topics: compliance-as-code, gcp, gemini-cli-extension, google-cloud-platform, policy-as-code, security-hardening, terraform
 
 ## Required manual review

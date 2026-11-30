@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T02:23:41+00:00
+- Captured: 2026-11-29T22:27:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 8
+- Stars at capture: 9
 - Forks at capture: 1
-- Last updated: 2026-11-17T07:51:26Z
-- Last pushed: 2026-11-23T11:05:27Z
+- Last updated: 2026-11-28T07:37:14Z
+- Last pushed: 2026-11-28T17:30:14Z
 - Topics: a2a, agents, ai, ai-safety, ai-security, guardrails, input-sanitization, llm, pii, prompt-injection, python
 
 ## Required manual review

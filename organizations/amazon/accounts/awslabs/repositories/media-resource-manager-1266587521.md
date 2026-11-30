@@ -6,8 +6,8 @@
 - Repository: [awslabs/media-resource-manager](https://github.com/awslabs/media-resource-manager)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/media-resource-manager/blob/main/README.md)
-- README blob SHA: d32e08d7f6d5e7a3a4e0e3bba51a8cc0f6226fa0
-- README bytes captured: 59182
+- README blob SHA: ed649744186bd16bcbe3604ce6639b17e0070d59
+- README bytes captured: 59338
 - README truncated at capture limit: False
 - Repository ID: 1266587521
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:34:55+00:00
+- Captured: 2026-11-29T22:44:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,10 +96,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,159,076 |
+| TypeScript | 3,178,706 |
 | JavaScript | 1,436,398 |
 | Python | 378,612 |
-| Shell | 237,834 |
+| Shell | 240,741 |
 | PowerShell | 99,346 |
 | CSS | 2,269 |
 | HTML | 802 |
@@ -128,7 +128,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 3
 - Last updated: 2026-11-22T05:07:47Z
-- Last pushed: 2026-11-23T19:30:04Z
+- Last pushed: 2026-11-27T20:34:04Z
 - Topics: amazon-dcv, aws, aws-cdk, fsx-ontap, fsx-windows, media-and-entertainment, post-production, remote-editing, typescript, vfx, virtual-workstations
 
 ## Required manual review

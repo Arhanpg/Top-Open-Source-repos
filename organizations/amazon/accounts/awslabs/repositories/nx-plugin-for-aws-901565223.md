@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:29:31+00:00
+- Captured: 2026-11-29T22:55:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,8 +61,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 6,282,058 |
-| Python | 45,466 |
+| TypeScript | 6,405,377 |
+| Python | 48,591 |
 | Shell | 11,126 |
 | JavaScript | 3,091 |
 
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @a2a-js/sdk, @apidevtools/swagger-parser, @astral-sh/ruff-wasm-nodejs, @astrojs/react, @astrojs/starlight, @astrojs/starlight-tailwind, @aws-lambda-powertools/logger, @aws-lambda-powertools/metrics, @aws-lambda-powertools/parser, @aws-lambda-powertools/tracer, @aws-sdk/client-bedrock-agentcore, @aws-sdk/client-bedrock-runtime, @aws-sdk/client-cloudformation, @aws-sdk/client-cloudwatch-logs, @aws-sdk/client-cognito-identity-provider, @aws-sdk/client-ec2, @aws-sdk/client-ecs, @aws-sdk/client-lambda, @aws-sdk/client-secrets-manager, @aws-sdk/credential-provider-node
+- package.json (capture: captured) — dependency clues: @a2a-js/sdk, @apidevtools/swagger-parser, @astral-sh/ruff-wasm-nodejs, @astrojs/react, @astrojs/starlight, @astrojs/starlight-tailwind, @aws-lambda-powertools/logger, @aws-lambda-powertools/metrics, @aws-lambda-powertools/parser, @aws-lambda-powertools/tracer, @aws-sdk/client-bedrock-agentcore, @aws-sdk/client-bedrock-runtime, @aws-sdk/client-cloudformation, @aws-sdk/client-cloudwatch-logs, @aws-sdk/client-cognito-identity-provider, @aws-sdk/client-ec2, @aws-sdk/client-ecs, @aws-sdk/client-elastic-load-balancing-v2, @aws-sdk/client-lambda, @aws-sdk/client-secrets-manager
 - packages/create-nx-workspace/package.json (capture: captured)
 - packages/nx-plugin-mcp/package.json (capture: captured)
 - packages/nx-plugin/package.json (capture: captured) — dependency clues: @apidevtools/swagger-parser, @astral-sh/ruff-wasm-nodejs, @biomejs/js-api, @biomejs/wasm-nodejs, @getgrit/gritql, @iarna/toml, @modelcontextprotocol/sdk, @nx/devkit, @nx/js, @nx/react, @nx/vite, @nxlv/python, @phenomnomnominal/tsquery, @types/estree, @types/js-yaml, @types/mdast, @types/semver, enquirer, fast-glob, jiti
@@ -85,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 155
-- Forks at capture: 37
+- Forks at capture: 38
 - Last updated: 2026-11-21T06:31:53Z
-- Last pushed: 2026-11-23T18:24:50Z
+- Last pushed: 2026-11-28T02:33:43Z
 - Topics: aws, aws-cdk, cloudfront, cloudscape, fastapi, lambda, mcp, nx, productivity, python, react, tanstack, trpc, typescript
 
 ## Required manual review

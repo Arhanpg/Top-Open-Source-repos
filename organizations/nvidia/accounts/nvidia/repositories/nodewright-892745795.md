@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:07:11+00:00
+- Captured: 2026-11-29T23:35:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -117,9 +117,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 79
-- Forks at capture: 44
-- Last updated: 2026-11-21T06:29:00Z
-- Last pushed: 2026-11-23T17:04:10Z
+- Forks at capture: 46
+- Last updated: 2026-11-25T00:41:07Z
+- Last pushed: 2026-11-27T05:04:43Z
 - Topics: kubernetes, linux, os, package-manager
 
 ## Required manual review

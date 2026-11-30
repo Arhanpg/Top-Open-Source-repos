@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T06:24:47+00:00
+- Captured: 2026-11-30T00:07:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 18
 - Forks at capture: 5
 - Last updated: 2026-11-21T16:25:40Z
-- Last pushed: 2026-11-19T16:29:22Z
+- Last pushed: 2026-11-26T16:26:36Z
 - Topics: agent-memory, ai-agents, amazon-dynamodb, aws, python, semantic-search, storage, strands-agents, typescript, vector-search
 
 ## Required manual review

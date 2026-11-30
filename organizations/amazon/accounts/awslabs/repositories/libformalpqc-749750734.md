@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:01:18+00:00
+- Captured: 2026-11-29T22:32:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,11 +49,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Ada | 598,792 |
-| C | 76,280 |
-| Python | 49,959 |
-| Rust | 33,544 |
-| Makefile | 11,238 |
+| Ada | 605,057 |
+| Rust | 155,728 |
+| C | 89,272 |
+| Python | 53,249 |
+| Makefile | 19,244 |
 | C++ | 1,309 |
 | Batchfile | 483 |
 
@@ -63,9 +63,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - HQC/spark_ada/Makefile (capture: captured)
 - lemire/rust/Cargo.toml (capture: captured) — dependency clues: vstd
+- SLH/rust_verus/Cargo.toml (capture: captured) — dependency clues: sha3, vstd
+- SLH/rust_verus/Makefile (capture: captured)
 - MLKEM/rust/ref/Makefile (capture: captured)
 - SLH/spark_ada/tests/Makefile (capture: captured)
-- MLKEM/rust/verus/mlkem/Cargo.toml (capture: captured) — dependency clues: cpucycles, vstd
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -79,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 25
 - Forks at capture: 4
 - Last updated: 2026-10-22T11:54:29Z
-- Last pushed: 2026-10-22T11:54:25Z
+- Last pushed: 2026-11-27T13:53:49Z
 - Topics: Not supplied
 
 ## Required manual review

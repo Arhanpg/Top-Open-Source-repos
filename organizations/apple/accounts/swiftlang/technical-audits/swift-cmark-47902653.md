@@ -6,7 +6,7 @@
 - Default branch: gfm
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:27:14+00:00
+- Generated: 2026-11-30T02:12:34+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Makefile, api_test/CMakeLists.txt, extensions/CMakeLists.txt, fuzz/CMakeLists.txt, man/CMakeLists.txt
 - Sampled source files: api_test/main.c, bin/main.c, src/arena.c, src/blocks.c
 - Git tree state: captured
-- Evidence fingerprint: ad44194ca36ed54e3eeb381ba153fd4855975b3d859d859649f38f55e4dec87b
+- Evidence fingerprint: 69976a44dccd9390881f57f13ee29f12b1dd0f62962da6e99b4f8cfc804388c1
 
 ## Unverified / unknown
 

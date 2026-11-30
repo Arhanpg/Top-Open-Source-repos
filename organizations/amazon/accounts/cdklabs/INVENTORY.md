@@ -113,5 +113,5 @@
 | [cdklabs/node-backpack](https://github.com/cdklabs/node-backpack) | No description | 4 | JavaScript, TypeScript | False | False | True | captured | [Open](repositories/node-backpack-479962550.md) |
 | [cdklabs/node-sscaff](https://github.com/cdklabs/node-sscaff) | Stupid scaffolding: copies an entire directory with variable substitution | 20 | JavaScript, TypeScript | False | False | True | captured | [Open](repositories/node-sscaff-243504587.md) |
 | [cdklabs/pr-linter-exemption-labeler](https://github.com/cdklabs/pr-linter-exemption-labeler) | No description | 1 | TypeScript | False | False | True | captured | [Open](repositories/pr-linter-exemption-labeler-764309405.md) |
-| [cdklabs/pr-triage-manager](https://github.com/cdklabs/pr-triage-manager) | No description | 3 | Pending | False | False | True | pending | [Open](repositories/pr-triage-manager-764310148.md) |
+| [cdklabs/pr-triage-manager](https://github.com/cdklabs/pr-triage-manager) | No description | 3 | TypeScript | False | False | True | captured | [Open](repositories/pr-triage-manager-764310148.md) |
 | [cdklabs/publib](https://github.com/cdklabs/publib) | A unified toolchain for publishing libraries to popular package managers (formally jsii-release) | 61 | Go, JavaScript, Shell, TypeScript | False | False | True | captured | [Open](repositories/publib-240862686.md) |

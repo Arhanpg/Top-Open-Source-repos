@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:10:25+00:00'
+evidence_fingerprint: d3319b210b656bea25e8d3216ace095998c42ec335b963e6d2f660c888ff7ef2
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-appsync-codegen
+  repository_id: 108321771
+  url: https://github.com/amazon-archives/aws-appsync-codegen
+  description: Code Generator utility for AWS Appsync
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-10-02T01:14:35Z'
+  stars: 80
+  readme_url: https://github.com/amazon-archives/aws-appsync-codegen/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9a129525173a528c18e8e79ae82b337a6498adbd
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/compiler/index.ts
+  - src/flow-modern/index.ts
+  - src/flow/index.js
+  - src/index.ts
+  repository_tree:
+    status: captured
+    sha: 73ba4ec36f296511975cd51bc3215e242737a7b1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: -- AWS team (October 1st, 2018)
+  why_used: Code Generator utility for AWS Appsync
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/generator'
+    - '@babel/types'
+    - '@types/babel-generator'
+    - '@types/babylon'
+    - '@types/common-tags'
+    - '@types/glob'
+    - '@types/graphql'
+    - '@types/inflected'
+    - '@types/jest'
+    - '@types/mkdirp'
+    - '@types/node-fetch'
+    - '@types/rimraf'
+    - '@types/yargs'
+    - ansi-regex
+    - babel-generator
+    - babylon
+    - change-case
+    - common-tags
+    - core-js
+    - glob
+    - graphql
+    - graphql-config
+    - inflected
+    - jest
+    - jest-cli
+    - jest-matcher-utils
+    - mkdirp
+    - node-fetch
+    - npm
+    - rimraf
+    - source-map-support
+    - ts-jest
+    - typescript
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/compiler/index.ts,
+    src/flow-modern/index.ts, src/flow/index.js, src/index.ts'
+  setup_and_usage:
+  - 'Usage with AWS AppSync: A complete tutorial can be found in the AWS AppSync documentation which is recommended
+    for you to review first.'
+  - 'General Usage: If you want to experiment with the tool, you can install the aws-appsync-codegen command globally:'
+  - 'General Usage: npm install -g aws-appsync-codegen'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-appsync-codegen/blob/master/README.md
+  path: README.md
+  blob_sha: 9a129525173a528c18e8e79ae82b337a6498adbd
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 75ed81949da6b6cac818aa79321ca312aba0326f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 217533
+    JavaScript: 112691
+- type: Git tree
+  status: captured
+  sha: 73ba4ec36f296511975cd51bc3215e242737a7b1
+  truncated: false
+- type: source_file
+  path: src/compiler/index.ts
+  blob_sha: 51fcaeacca148c0418d60f3299821c26ea1d8774
+  retrieved: true
+- type: source_file
+  path: src/flow-modern/index.ts
+  blob_sha: ce3df3895f0d3962463fd273399b0a34cff2470d
+  retrieved: true
+- type: source_file
+  path: src/flow/index.js
+  blob_sha: ce3df3895f0d3962463fd273399b0a34cff2470d
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: 42801fb91de8488ac0e1536fb90955a47ec6c9c9
+  retrieved: true

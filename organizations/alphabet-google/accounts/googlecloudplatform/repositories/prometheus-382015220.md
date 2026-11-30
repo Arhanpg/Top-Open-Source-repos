@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T04:53:31+00:00
+- Captured: 2026-11-30T00:25:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 53
 - Forks at capture: 22
 - Last updated: 2026-10-27T04:05:09Z
-- Last pushed: 2026-11-23T20:23:06Z
+- Last pushed: 2026-11-24T16:21:33Z
 - Topics: alerting, gcp, graphing, metrics, monitoring, prometheus, time-series
 
 ## Required manual review

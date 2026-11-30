@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-11-29T15:09:39+00:00
+Updated: 2026-11-30T02:18:43+00:00
 
 ## Status counts
 
-- evidence_only: 43
+- evidence_only: 48
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -54,4 +54,9 @@ Updated: 2026-11-29T15:09:39+00:00
 | cfn-ps-cisco-meraki-vmx-cloudwan-682289040 | evidence_only | [cfn-ps-cisco-meraki-vmx-cloudwan-682289040.md](cfn-ps-cisco-meraki-vmx-cloudwan-682289040.md) | [cfn-ps-cisco-meraki-vmx-cloudwan-682289040.yaml](cfn-ps-cisco-meraki-vmx-cloudwan-682289040.yaml) |
 | cfn-ps-citrix-daas-706807028 | evidence_only | [cfn-ps-citrix-daas-706807028.md](cfn-ps-citrix-daas-706807028.md) | [cfn-ps-citrix-daas-706807028.yaml](cfn-ps-citrix-daas-706807028.yaml) |
 | cfn-ps-clickhouse-cluster-670322085 | evidence_only | [cfn-ps-clickhouse-cluster-670322085.md](cfn-ps-clickhouse-cluster-670322085.md) | [cfn-ps-clickhouse-cluster-670322085.yaml](cfn-ps-clickhouse-cluster-670322085.yaml) |
+| cfn-ps-cloud-storage-security-antivirus-for-s3-673041423 | evidence_only | [cfn-ps-cloud-storage-security-antivirus-for-s3-673041423.md](cfn-ps-cloud-storage-security-antivirus-for-s3-673041423.md) | [cfn-ps-cloud-storage-security-antivirus-for-s3-673041423.yaml](cfn-ps-cloud-storage-security-antivirus-for-s3-673041423.yaml) |
+| cfn-ps-cmmc-microsoft-activedirectory-682329058 | evidence_only | [cfn-ps-cmmc-microsoft-activedirectory-682329058.md](cfn-ps-cmmc-microsoft-activedirectory-682329058.md) | [cfn-ps-cmmc-microsoft-activedirectory-682329058.yaml](cfn-ps-cmmc-microsoft-activedirectory-682329058.yaml) |
+| cfn-ps-codepipeline-bluegreen-deployment-670322165 | evidence_only | [cfn-ps-codepipeline-bluegreen-deployment-670322165.md](cfn-ps-codepipeline-bluegreen-deployment-670322165.md) | [cfn-ps-codepipeline-bluegreen-deployment-670322165.yaml](cfn-ps-codepipeline-bluegreen-deployment-670322165.yaml) |
+| cfn-ps-compliance-pci-fsbp-remediation-682655098 | evidence_only | [cfn-ps-compliance-pci-fsbp-remediation-682655098.md](cfn-ps-compliance-pci-fsbp-remediation-682655098.md) | [cfn-ps-compliance-pci-fsbp-remediation-682655098.yaml](cfn-ps-compliance-pci-fsbp-remediation-682655098.yaml) |
+| cfn-ps-connect-integration-aspect-wfm-682310490 | evidence_only | [cfn-ps-connect-integration-aspect-wfm-682310490.md](cfn-ps-connect-integration-aspect-wfm-682310490.md) | [cfn-ps-connect-integration-aspect-wfm-682310490.yaml](cfn-ps-connect-integration-aspect-wfm-682310490.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

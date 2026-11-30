@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T20:01:43+00:00
+- Captured: 2026-11-29T23:22:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -113,7 +113,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 11
 - Forks at capture: 20
 - Last updated: 2026-11-21T15:44:51Z
-- Last pushed: 2026-11-23T19:28:46Z
+- Last pushed: 2026-11-27T17:38:16Z
 - Topics: ai-agents, amazon-bedrock, aws, bedrock-agentcore, chatbot, generative-ai, terraform, whatsapp
 
 ## Required manual review

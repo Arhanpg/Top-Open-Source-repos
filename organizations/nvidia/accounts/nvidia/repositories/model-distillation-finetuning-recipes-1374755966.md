@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/model-distillation-finetuning-recipes](https://github.com/NVIDIA/model-distillation-finetuning-recipes)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/model-distillation-finetuning-recipes/blob/main/README.md)
-- README blob SHA: ac7329cdc0e44553691530bd81d0ac5fb306ccc9
-- README bytes captured: 7476
+- README blob SHA: a83cf285678dad05f9bc7e408b89b27984225d41
+- README bytes captured: 7527
 - README truncated at capture limit: False
 - Repository ID: 1374755966
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T21:24:34+00:00
+- Captured: 2026-11-29T22:59:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,16 +57,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 304,029 |
+| Python | 413,404 |
 | Shell | 3,259 |
 | Jinja | 1,852 |
-| Dockerfile | 1,614 |
+| Dockerfile | 1,627 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: accelerate, causal-conv1d, datasets, flash-attn, mamba-ssm, ninja, peft, pytest, ruff, safetensors, torch, transformers, wandb
+- pyproject.toml (capture: captured) — dependency clues: accelerate, causal-conv1d, datasets, flash-attn, mamba-ssm, ninja, peft, pytest, ruff, safetensors, scipy, torch, transformers, wandb
 - docker/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 6
-- Forks at capture: 2
-- Last updated: 2026-11-23T18:25:27Z
-- Last pushed: 2026-11-16T23:28:17Z
+- Stars at capture: 7
+- Forks at capture: 3
+- Last updated: 2026-11-25T16:17:16Z
+- Last pushed: 2026-11-27T18:03:41Z
 - Topics: Not supplied
 
 ## Required manual review

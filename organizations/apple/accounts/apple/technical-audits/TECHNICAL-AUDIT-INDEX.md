@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-11-29T15:09:38+00:00
+Updated: 2026-11-30T02:18:45+00:00
 
 ## Status counts
 
-- evidence_only: 40
+- evidence_only: 45
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -44,6 +44,11 @@ Updated: 2026-11-29T15:09:38+00:00
 | coreai-torch-1250651738 | evidence_only | [coreai-torch-1250651738.md](coreai-torch-1250651738.md) | [coreai-torch-1250651738.yaml](coreai-torch-1250651738.yaml) |
 | corecrypto-1246797971 | evidence_only | [corecrypto-1246797971.md](corecrypto-1246797971.md) | [corecrypto-1246797971.yaml](corecrypto-1246797971.yaml) |
 | coremltools-95862535 | evidence_only | [coremltools-95862535.md](coremltools-95862535.md) | [coremltools-95862535.yaml](coremltools-95862535.yaml) |
+| corenet-788562361 | evidence_only | [corenet-788562361.md](corenet-788562361.md) | [corenet-788562361.yaml](corenet-788562361.yaml) |
+| creator-studio-doc-format-1460315090 | evidence_only | [creator-studio-doc-format-1460315090.md](creator-studio-doc-format-1460315090.md) | [creator-studio-doc-format-1460315090.yaml](creator-studio-doc-format-1460315090.yaml) |
+| cups-44137852 | evidence_only | [cups-44137852.md](cups-44137852.md) | [cups-44137852.yaml](cups-44137852.yaml) |
+| darwin-libplatform-93205526 | evidence_only | [darwin-libplatform-93205526.md](darwin-libplatform-93205526.md) | [darwin-libplatform-93205526.yaml](darwin-libplatform-93205526.yaml) |
+| darwin-libpthread-93205500 | evidence_only | [darwin-libpthread-93205500.md](darwin-libpthread-93205500.md) | [darwin-libpthread-93205500.yaml](darwin-libpthread-93205500.yaml) |
 | fhirmodels-274484771 | evidence_only | [fhirmodels-274484771.md](fhirmodels-274484771.md) | [fhirmodels-274484771.yaml](fhirmodels-274484771.yaml) |
 | gcgc-423990530 | evidence_only | [gcgc-423990530.md](gcgc-423990530.md) | [gcgc-423990530.yaml](gcgc-423990530.yaml) |
 | github-590165204 | insufficient_evidence | [github-590165204.md](github-590165204.md) | [github-590165204.yaml](github-590165204.yaml) |

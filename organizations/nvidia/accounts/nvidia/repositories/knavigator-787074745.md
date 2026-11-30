@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/knavigator](https://github.com/NVIDIA/knavigator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/knavigator/blob/main/README.md)
-- README blob SHA: 0e264ea86cfb846a2786ebaa24743413c1e7004a
-- README bytes captured: 3384
+- README blob SHA: fc2ca3aa9f807b774008fb36a951a04b2f48253e
+- README bytes captured: 4751
 - README truncated at capture limit: False
 - Repository ID: 787074745
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T19:20:32+00:00
+- Captured: 2026-11-29T22:37:45+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Knavigator is a project **K8S control plane**: a
+> Knavigator is a project Knavigator builds from source **K8S control plane**: a
 
 ### README headings
 
@@ -37,6 +37,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Components
 - Workflow
 - Documentation
+- Install
+- Support
 
 ## README section evidence excerpts
 
@@ -45,6 +47,10 @@ Short excerpts are selected from matching upstream README sections. They are sou
 ### Project overview: Overview
 
 > Knavigator is a project
+
+### Getting started and usage: Install
+
+> Knavigator builds from source
 
 ### Architecture and design: Components
 
@@ -56,11 +62,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 507,509 |
-| Shell | 40,639 |
+| Go | 572,957 |
+| Shell | 54,700 |
 | Go Template | 3,774 |
-| Makefile | 2,044 |
-| Dockerfile | 289 |
+| Makefile | 2,320 |
+| Dockerfile | 973 |
 
 ## Build and dependency manifest paths
 
@@ -81,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 87
+- Stars at capture: 88
 - Forks at capture: 27
-- Last updated: 2026-11-13T06:11:55Z
-- Last pushed: 2026-11-23T19:25:09Z
+- Last updated: 2026-11-24T09:05:42Z
+- Last pushed: 2026-11-26T18:02:21Z
 - Topics: Not supplied
 
 ## Required manual review

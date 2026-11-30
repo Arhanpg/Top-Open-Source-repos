@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T01:58:22+00:00'
+evidence_fingerprint: e7fe361ce0102f34a173ede532ca2e69389f949e2408d67e097ee55dfa5a21ad
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/GoogleAppMeasurement
+  repository_id: 330424992
+  url: https://github.com/google/GoogleAppMeasurement
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-05T19:18:02Z'
+  stars: 38
+  readme_url: https://github.com/google/GoogleAppMeasurement/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bbec69962d33b7039bc2929f8640f82ccdfe72c9
+  manifest_paths: []
+  source_files_inspected:
+  - GoogleAppMeasurementCoreWrapper/dummy.m
+  - GoogleAppMeasurementCoreWrapper/include/dummy.h
+  - GoogleAppMeasurementIdentitySupportWrapper/dummy.m
+  - GoogleAppMeasurementIdentitySupportWrapper/include/dummy.h
+  repository_tree:
+    status: captured
+    sha: 207141a97ef4fdda1d804966c205c01bd83ad912
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo hosts the GoogleAppMeasurement Swift Package Manager distribution.
+  why_used: This repo hosts the GoogleAppMeasurement Swift Package Manager distribution.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C
+    - Objective-C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: GoogleAppMeasurementCoreWrapper/dummy.m,
+    GoogleAppMeasurementCoreWrapper/include/dummy.h, GoogleAppMeasurementIdentitySupportWrapper/dummy.m, GoogleAppMeasurementIdentitySupportWrapper/include/dummy.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/GoogleAppMeasurement/blob/main/README.md
+  path: README.md
+  blob_sha: bbec69962d33b7039bc2929f8640f82ccdfe72c9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 5392
+    C: 2196
+    Objective-C: 1959
+- type: Git tree
+  status: captured
+  sha: 207141a97ef4fdda1d804966c205c01bd83ad912
+  truncated: false
+- type: source_file
+  path: GoogleAppMeasurementCoreWrapper/dummy.m
+  blob_sha: f340cb75e0476d0d483d04b580af01a84b6f6625
+  retrieved: true
+- type: source_file
+  path: GoogleAppMeasurementCoreWrapper/include/dummy.h
+  blob_sha: 4fe40eb40cd2ad9332f803ba3a25c033cc456566
+  retrieved: true
+- type: source_file
+  path: GoogleAppMeasurementIdentitySupportWrapper/dummy.m
+  blob_sha: f340cb75e0476d0d483d04b580af01a84b6f6625
+  retrieved: true
+- type: source_file
+  path: GoogleAppMeasurementIdentitySupportWrapper/include/dummy.h
+  blob_sha: 4fe40eb40cd2ad9332f803ba3a25c033cc456566
+  retrieved: true

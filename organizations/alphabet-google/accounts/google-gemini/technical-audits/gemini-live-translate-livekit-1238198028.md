@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T20:59:21+00:00
+- Generated: 2026-11-30T01:58:31+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, package.json
 - Sampled source files: src/app/api/auth/status/route.ts, src/app/api/sessions/[sessionId]/route.ts, src/app/api/sessions/route.ts, src/app/api/token/route.ts
 - Git tree state: captured
-- Evidence fingerprint: 488ecd0b314fa96b06b26370f51a2a0d3a73e1d617c66b48d643cb13e9209478
+- Evidence fingerprint: ed1890753974d252d85f9c747ba789e3679956d410fdb58afcfe12bb44530bcf
 
 ## Unverified / unknown
 

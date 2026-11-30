@@ -1,10 +1,10 @@
 # Technical audits — aws-solutions
 
-Updated: 2026-11-29T15:09:33+00:00
+Updated: 2026-11-30T02:18:46+00:00
 
 ## Status counts
 
-- evidence_only: 38
+- evidence_only: 43
 
 ## Repository dossiers
 
@@ -48,3 +48,8 @@ Updated: 2026-11-29T15:09:33+00:00
 | fhir-works-on-aws-582737577 | evidence_only | [fhir-works-on-aws-582737577.md](fhir-works-on-aws-582737577.md) | [fhir-works-on-aws-582737577.yaml](fhir-works-on-aws-582737577.yaml) |
 | generative-ai-application-builder-on-aws-697526683 | evidence_only | [generative-ai-application-builder-on-aws-697526683.md](generative-ai-application-builder-on-aws-697526683.md) | [generative-ai-application-builder-on-aws-697526683.yaml](generative-ai-application-builder-on-aws-697526683.yaml) |
 | github-178254703 | evidence_only | [github-178254703.md](github-178254703.md) | [github-178254703.yaml](github-178254703.yaml) |
+| improving-forecast-accuracy-with-machine-learning-283061914 | evidence_only | [improving-forecast-accuracy-with-machine-learning-283061914.md](improving-forecast-accuracy-with-machine-learning-283061914.md) | [improving-forecast-accuracy-with-machine-learning-283061914.yaml](improving-forecast-accuracy-with-machine-learning-283061914.yaml) |
+| innovation-sandbox-on-aws-984902637 | evidence_only | [innovation-sandbox-on-aws-984902637.md](innovation-sandbox-on-aws-984902637.md) | [innovation-sandbox-on-aws-984902637.yaml](innovation-sandbox-on-aws-984902637.yaml) |
+| instance-scheduler-on-aws-108458330 | evidence_only | [instance-scheduler-on-aws-108458330.md](instance-scheduler-on-aws-108458330.md) | [instance-scheduler-on-aws-108458330.yaml](instance-scheduler-on-aws-108458330.yaml) |
+| iot-device-simulator-126382074 | evidence_only | [iot-device-simulator-126382074.md](iot-device-simulator-126382074.md) | [iot-device-simulator-126382074.yaml](iot-device-simulator-126382074.yaml) |
+| konductor-620361449 | evidence_only | [konductor-620361449.md](konductor-620361449.md) | [konductor-620361449.yaml](konductor-620361449.yaml) |

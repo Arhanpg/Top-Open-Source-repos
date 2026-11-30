@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-11-29T15:09:36+00:00
+Updated: 2026-11-30T02:18:46+00:00
 
 ## Status counts
 
-- evidence_only: 33
+- evidence_only: 37
 
 ## Repository dossiers
 
@@ -41,5 +41,9 @@ Updated: 2026-11-29T15:09:36+00:00
 | abap-platform-rap640-792399521 | evidence_only | [abap-platform-rap640-792399521.md](abap-platform-rap640-792399521.md) | [abap-platform-rap640-792399521.yaml](abap-platform-rap640-792399521.yaml) |
 | abap-platform-refscen-flight-150579398 | evidence_only | [abap-platform-refscen-flight-150579398.md](abap-platform-refscen-flight-150579398.md) | [abap-platform-refscen-flight-150579398.yaml](abap-platform-refscen-flight-150579398.yaml) |
 | abap-platform-refscen-flight-soap-client-1041264638 | evidence_only | [abap-platform-refscen-flight-soap-client-1041264638.md](abap-platform-refscen-flight-soap-client-1041264638.md) | [abap-platform-refscen-flight-soap-client-1041264638.yaml](abap-platform-refscen-flight-soap-client-1041264638.yaml) |
+| abap-platform-refscen-flight-soap-server-1040633275 | evidence_only | [abap-platform-refscen-flight-soap-server-1040633275.md](abap-platform-refscen-flight-soap-server-1040633275.md) | [abap-platform-refscen-flight-soap-server-1040633275.yaml](abap-platform-refscen-flight-soap-server-1040633275.yaml) |
+| abap-platform-reuse-services-875936787 | evidence_only | [abap-platform-reuse-services-875936787.md](abap-platform-reuse-services-875936787.md) | [abap-platform-reuse-services-875936787.yaml](abap-platform-reuse-services-875936787.yaml) |
+| abap-platform-yy-172287826 | evidence_only | [abap-platform-yy-172287826.md](abap-platform-yy-172287826.md) | [abap-platform-yy-172287826.yaml](abap-platform-yy-172287826.yaml) |
+| acl2025-contrastive-perplexity-987126132 | evidence_only | [acl2025-contrastive-perplexity-987126132.md](acl2025-contrastive-perplexity-987126132.md) | [acl2025-contrastive-perplexity-987126132.yaml](acl2025-contrastive-perplexity-987126132.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

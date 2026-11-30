@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:12:19+00:00'
+evidence_fingerprint: 613ab285ad51e0a9d6182436102bb562c2a412d5ebebc93cc47c83ead400eb61
+repository_metadata:
+  company: Amazon
+  account: freertos
+  full_name: FreeRTOS/coreSNTP
+  repository_id: 351600546
+  url: https://github.com/FreeRTOS/coreSNTP
+  description: SNTPv4 client designed for embedded devices.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-10T00:32:01Z'
+  stars: 28
+  readme_url: https://github.com/FreeRTOS/coreSNTP/blob/main/README.md
+  readme_path: README.md
+  readme_sha: be4bac6b7fa0a78bd5e86b32bcfdc126eba174f9
+  manifest_paths:
+  - CMakeLists.txt
+  - test/CMakeLists.txt
+  - test/unit-test/CMakeLists.txt
+  - test/cbmc/proofs/Sntp_CalculatePollInterval/Makefile
+  - test/cbmc/proofs/Sntp_ConvertToUnixTime/Makefile
+  - test/cbmc/proofs/Sntp_DeserializeResponse/Makefile
+  source_files_inspected:
+  - source/core_sntp_client.c
+  - source/core_sntp_serializer.c
+  - source/include/core_sntp_client.h
+  - source/include/core_sntp_config_defaults.h
+  repository_tree:
+    status: captured
+    sha: 0cbfe8299f9ca57895bf930f8ed498153c15226f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**API Documentation Pages for current and previous releases of this library can be found here**'
+  why_used: SNTPv4 client designed for embedded devices.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    - CMake
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/core_sntp_client.c,
+    source/core_sntp_serializer.c, source/include/core_sntp_client.h, source/include/core_sntp_config_defaults.h'
+  setup_and_usage: []
+  limitations:
+  - 'Unit Test Platform Prerequisites: - For running unit tests'
+  - 'Unit Test Platform Prerequisites: - **C90 compiler** like gcc'
+  - 'Unit Test Platform Prerequisites: - **CMake 3.13.0 or later**'
+  - 'Unit Test Platform Prerequisites: - **Ruby 2.0.0 or later** is additionally required for the CMock test'
+  - 'Unit Test Platform Prerequisites: framework (that we use).'
+  - 'Unit Test Platform Prerequisites: - For running the coverage target, **gcov** and **lcov** are additionally'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/FreeRTOS/coreSNTP/blob/main/README.md
+  path: README.md
+  blob_sha: be4bac6b7fa0a78bd5e86b32bcfdc126eba174f9
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: d8db2b55b5711c880e5879f81b2be2410808cf55
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: af28f60449017a3657f51080024980debc28ba37
+  retrieved: true
+- type: manifest
+  path: test/unit-test/CMakeLists.txt
+  blob_sha: 845dec12beb599023aee2b1224d27fd05947fe18
+  retrieved: true
+- type: manifest
+  path: test/cbmc/proofs/Sntp_CalculatePollInterval/Makefile
+  blob_sha: ade0febd762774241a95e248d320a2859f3ac585
+  retrieved: true
+- type: manifest
+  path: test/cbmc/proofs/Sntp_ConvertToUnixTime/Makefile
+  blob_sha: 05cd07a6f413ee0ea05101252127ff14ee4727f0
+  retrieved: true
+- type: manifest
+  path: test/cbmc/proofs/Sntp_DeserializeResponse/Makefile
+  blob_sha: ff7233a7f9eb472762f2664c411d20ace32c51a3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 308749
+    Makefile: 46513
+    CMake: 22186
+    Python: 19901
+- type: Git tree
+  status: captured
+  sha: 0cbfe8299f9ca57895bf930f8ed498153c15226f
+  truncated: false
+- type: source_file
+  path: source/core_sntp_client.c
+  blob_sha: 6c649a3613e91cc5854e4614265af8138213b945
+  retrieved: true
+- type: source_file
+  path: source/core_sntp_serializer.c
+  blob_sha: c4c3a05e8b4dd039a6ddc724c76e1c9256f3483f
+  retrieved: true
+- type: source_file
+  path: source/include/core_sntp_client.h
+  blob_sha: bbe91e8768a2deafe9903608fe9a740d566b9a71
+  retrieved: true
+- type: source_file
+  path: source/include/core_sntp_config_defaults.h
+  blob_sha: 62d3364dc6b41a20c0e7a31da093e44e2fd30ff4
+  retrieved: true

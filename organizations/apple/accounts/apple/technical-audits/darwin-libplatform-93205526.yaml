@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:12:25+00:00'
+evidence_fingerprint: f972a45692b91f62af1870524cb6d588b6457c78cb7e3dd28418af38b2db6348
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/darwin-libplatform
+  repository_id: 93205526
+  url: https://github.com/apple/darwin-libplatform
+  description: Legacy mirror of  Darwin Platform Library. Replaced by https://github.com/apple-oss-distributions/libplatform
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-02T04:14:08Z'
+  stars: 128
+  readme_url: null
+  readme_path: null
+  readme_sha: null
+  manifest_paths: []
+  source_files_inspected:
+  - src/atomics/arm64/OSAtomic.c
+  - src/atomics/common/MKGetTimeBaseInfo.c
+  - src/atomics/init.c
+  - src/atomics/OSAtomicFifo.h
+  repository_tree:
+    status: captured
+    sha: e3e42b81f3e9c0d1da4437834046f46aa7af51c3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Legacy mirror of  Darwin Platform Library. Replaced by https://github.com/apple-oss-distributions/libplatform
+  why_used: Legacy mirror of  Darwin Platform Library. Replaced by https://github.com/apple-oss-distributions/libplatform
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Assembly
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/atomics/arm64/OSAtomic.c,
+    src/atomics/common/MKGetTimeBaseInfo.c, src/atomics/init.c, src/atomics/OSAtomicFifo.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: null
+  path: null
+  blob_sha: null
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    C: 253274
+    Assembly: 99823
+    C++: 84957
+- type: Git tree
+  status: captured
+  sha: e3e42b81f3e9c0d1da4437834046f46aa7af51c3
+  truncated: false
+- type: source_file
+  path: src/atomics/arm64/OSAtomic.c
+  blob_sha: 9a730fa1e03091840619d3a8d79d79b84933fb9a
+  retrieved: true
+- type: source_file
+  path: src/atomics/common/MKGetTimeBaseInfo.c
+  blob_sha: 21393649c9ffff11ba7bb8b0cd87918ef0e4000e
+  retrieved: true
+- type: source_file
+  path: src/atomics/init.c
+  blob_sha: 7bc13004fc4adc501e31a979caa071ee0367c65f
+  retrieved: true
+- type: source_file
+  path: src/atomics/OSAtomicFifo.h
+  blob_sha: 02d6f1abae5f6f722c5af934e34ca51aac87d8be
+  retrieved: true

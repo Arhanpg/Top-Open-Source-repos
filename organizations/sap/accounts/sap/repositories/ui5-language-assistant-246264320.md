@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T06:48:09+00:00
+- Captured: 2026-11-29T23:32:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 58
-- Forks at capture: 26
+- Forks at capture: 27
 - Last updated: 2026-11-12T21:41:49Z
-- Last pushed: 2026-11-10T10:21:47Z
+- Last pushed: 2026-11-24T06:58:09Z
 - Topics: language-server, openui5, sapui5, ui5, vscode-extension
 
 ## Required manual review

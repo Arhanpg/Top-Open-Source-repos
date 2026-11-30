@@ -6,8 +6,8 @@
 - Repository: [aws/aws-sdk-java-v2](https://github.com/aws/aws-sdk-java-v2)
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws/aws-sdk-java-v2/blob/master/README.md)
-- README blob SHA: 56b6856ba0a6c6ab90b9a2ca0387aaa47b8a2f05
-- README bytes captured: 52972
+- README blob SHA: 5867aeff098ed44352c22177b4ddac4dd72c898f
+- README bytes captured: 52976
 - README truncated at capture limit: False
 - Repository ID: 95247959
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T06:12:53+00:00
+- Captured: 2026-11-29T22:22:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 38,900,483 |
+| Java | 38,996,723 |
 | Python | 63,038 |
 | Gherkin | 22,313 |
 | Shell | 10,763 |
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2632
-- Forks at capture: 1050
-- Last updated: 2026-11-23T18:33:03Z
-- Last pushed: 2026-11-23T19:10:45Z
+- Stars at capture: 2633
+- Forks at capture: 1053
+- Last updated: 2026-11-25T10:32:22Z
+- Last pushed: 2026-11-27T22:08:12Z
 - Topics: amazon, aws, aws-sdk, hacktoberfest, java
 
 ## Required manual review

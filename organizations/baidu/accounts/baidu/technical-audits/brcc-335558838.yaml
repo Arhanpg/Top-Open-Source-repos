@@ -1,0 +1,173 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:18:18+00:00'
+evidence_fingerprint: fea4087fba8e6b62187ba4b32284d147c6809ed63f37cc53de990752996aa3df
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/brcc
+  repository_id: 335558838
+  url: https://github.com/baidu/brcc
+  description: BRCC（better remote config center）是一个分布式配置中心，用于统一管理应用服务的配置信息，避免各类资源散落在各个项目中，简化资源配置的维护成本。作为一种轻量级的解决方案，部署简单，同时支持多环境、多版本、多角色的资源管理，可以在不改变应用源码的情况下无缝切换和实时生效配置信息。
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-30T09:39:31Z'
+  stars: 399
+  readme_url: https://github.com/baidu/brcc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5facb3d53b12cd16583ce4476b23a01f58c6de1c
+  manifest_paths:
+  - Dockerfile
+  - pom.xml
+  - brcc-api/pom.xml
+  - brcc-cache/pom.xml
+  - brcc-console/pom.xml
+  - brcc-core/pom.xml
+  source_files_inspected:
+  - brcc-example/src/main/java/com/baidu/brcc/example/Application.java
+  - brcc-api/src/main/java/com/baidu/brcc/controller/ApiAuthController.java
+  - brcc-api/src/main/java/com/baidu/brcc/controller/ApiConfigItemController.java
+  - brcc-api/src/main/java/com/baidu/brcc/controller/ApiEnvironmentController.java
+  repository_tree:
+    status: captured
+    sha: e039fc580e4e32417a37380d24ea0c6fc3e6a8c9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---------------------------------------- English | 简体中文'
+  why_used: BRCC（better remote config center）是一个分布式配置中心，用于统一管理应用服务的配置信息，避免各类资源散落在各个项目中，简化资源配置的维护成本。作为一种轻量级的解决方案，部署简单，同时支持多环境、多版本、多角色的资源管理，可以在不改变应用源码的情况下无缝切换和实时生效配置信息。
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Go
+    - Shell
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aspectjrt
+    - aspectjweaver
+    - brcc
+    - brcc-api
+    - brcc-cache
+    - brcc-console
+    - brcc-core
+    - cglib
+    - cobertura-maven-plugin
+    - commons-lang3
+    - disruptor
+    - gson
+    - guava
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - jacoco-maven-plugin
+    - jedis
+    - junit
+    - log4j-api
+    - log4j-core
+    - log4j-slf4j-impl
+    - lombok
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-resources-plugin
+    - maven-source-plugin
+    - mybatis-spring-boot-starter
+    - mysql-connector-java
+    - slf4j-api
+    - spring-aop
+    - spring-beans
+    - spring-boot-maven-plugin
+    - spring-boot-starter
+    - spring-boot-starter-actuator
+    - spring-boot-starter-aop
+    - spring-boot-starter-data-redis
+    - spring-boot-starter-log4j2
+    - spring-boot-starter-logging
+    - spring-boot-starter-test
+    - spring-boot-starter-tomcat
+    - spring-boot-starter-undertow
+    - spring-boot-starter-web
+    - spring-context
+    - spring-expression
+    - springfox-swagger-ui
+    - springfox-swagger2
+    - swagger-models
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: brcc-example/src/main/java/com/baidu/brcc/example/Application.java,
+    brcc-api/src/main/java/com/baidu/brcc/controller/ApiAuthController.java, brcc-api/src/main/java/com/baidu/brcc/controller/ApiConfigItemController.java,
+    brcc-api/src/main/java/com/baidu/brcc/controller/ApiEnvironmentController.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/brcc/blob/main/README.md
+  path: README.md
+  blob_sha: 5facb3d53b12cd16583ce4476b23a01f58c6de1c
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 8f68a341a116fcb5c920da3d625b6ae204b30af1
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 51abbd08e732e8aea6a24ad3d2fd5ae65a3018f9
+  retrieved: true
+- type: manifest
+  path: brcc-api/pom.xml
+  blob_sha: e6cf5978d837ec10d4a23e6a852154e2b0b61057
+  retrieved: true
+- type: manifest
+  path: brcc-cache/pom.xml
+  blob_sha: fb240a4a6da8daa66b67c0697471c1f7df4ae818
+  retrieved: true
+- type: manifest
+  path: brcc-console/pom.xml
+  blob_sha: 8620931b9c7f66fee410c3d7d054ead0f9286770
+  retrieved: true
+- type: manifest
+  path: brcc-core/pom.xml
+  blob_sha: 0f95e99ba4cd446aba39a3f38a1c8065c8875852
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 4737291
+    Go: 40381
+    Shell: 4125
+    HTML: 3096
+    Dockerfile: 763
+- type: Git tree
+  status: captured
+  sha: e039fc580e4e32417a37380d24ea0c6fc3e6a8c9
+  truncated: false
+- type: source_file
+  path: brcc-example/src/main/java/com/baidu/brcc/example/Application.java
+  blob_sha: 290e86c8c79355306e62bbd05b03377bc2a7676c
+  retrieved: true
+- type: source_file
+  path: brcc-api/src/main/java/com/baidu/brcc/controller/ApiAuthController.java
+  blob_sha: 3163d4efc824e57ddf12575b5cb963abc187b590
+  retrieved: true
+- type: source_file
+  path: brcc-api/src/main/java/com/baidu/brcc/controller/ApiConfigItemController.java
+  blob_sha: fd2f361fc7c255c50cebfc280e9d32811fd27ef0
+  retrieved: true
+- type: source_file
+  path: brcc-api/src/main/java/com/baidu/brcc/controller/ApiEnvironmentController.java
+  blob_sha: f6db3535357c2cf539dcf81a2cf5fe58c8ffb750
+  retrieved: true

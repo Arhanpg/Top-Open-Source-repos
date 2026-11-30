@@ -6,8 +6,8 @@
 - Repository: [aws/jsii-compiler](https://github.com/aws/jsii-compiler)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/jsii-compiler/blob/main/README.md)
-- README blob SHA: 2907bf1a805e1605f292e6cf7fd9b8cfcd85592c
-- README bytes captured: 11486
+- README blob SHA: 803d0b053700d11f12ec2b3791181ce1a9076171
+- README bytes captured: 12178
 - README truncated at capture limit: False
 - Repository ID: 598507649
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:07:58+00:00
+- Captured: 2026-11-29T23:36:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,6 +49,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Validate ./tsconfig.json against the strict rule set (the default)
 - Validate a specific file
 - Validate against a different rule set (--rule-set, alias -R)
+- Base configurations
 - :mute: Silencing Warnings
 - By full JSII code
 - By number only
@@ -74,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 953,169 |
+| TypeScript | 1,294,994 |
 | Shell | 932 |
 | JavaScript | 274 |
 | Batchfile | 30 |
@@ -83,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @actions/core, @actions/github, @jsii/check-node, @jsii/spec, @types/clone, @types/deep-equal, @types/glob, @types/jest, @types/lockfile, @types/node, @types/semver, @types/tar, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, case, chalk, clone, constructs, eslint, eslint-config-prettier
+- package.json (capture: captured) — dependency clues: @actions/core, @actions/github, @jsii/check-node, @jsii/spec, @swc/core, @swc/jest, @types/clone, @types/deep-equal, @types/glob, @types/jest, @types/lockfile, @types/node, @types/semver, @types/tar, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, case, chalk, clone, constructs
 - fixtures/jsii-calc/package.json (capture: captured) — dependency clues: @fixtures/jsii-calc-bundled, @scope/jsii-calc-base, @scope/jsii-calc-lib
 - fixtures/@fixtures/jsii-calc-bundled/package.json (capture: captured)
 - fixtures/@fixtures/jsii-composite/package.json (capture: captured)
@@ -100,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 49
-- Forks at capture: 29
-- Last updated: 2026-11-17T10:29:51Z
-- Last pushed: 2026-11-23T05:12:31Z
+- Forks at capture: 43
+- Last updated: 2026-11-28T09:20:56Z
+- Last pushed: 2026-11-29T05:13:15Z
 - Topics: aws, cdk, compiler, typescript
 
 ## Required manual review

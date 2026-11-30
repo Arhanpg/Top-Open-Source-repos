@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T03:01:42+00:00
+- Captured: 2026-11-29T22:16:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -113,10 +113,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 506
-- Forks at capture: 61
-- Last updated: 2026-11-18T18:01:10Z
-- Last pushed: 2026-11-23T15:20:17Z
+- Stars at capture: 509
+- Forks at capture: 62
+- Last updated: 2026-11-27T15:18:49Z
+- Last pushed: 2026-11-29T08:08:15Z
 - Topics: aws, aws-iam, aws-iam-policies, aws-security, cli, cloud-security, code-analysis, iam, iam-policy, mcp, mcp-server, policy-generation, policy-generator, static-code-analysis
 
 ## Required manual review

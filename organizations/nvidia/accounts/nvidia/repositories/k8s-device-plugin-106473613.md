@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/k8s-device-plugin](https://github.com/NVIDIA/k8s-device-plugin)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/k8s-device-plugin/blob/main/README.md)
-- README blob SHA: 2d1fb216f25aef76287430111ed01fa301152cc9
-- README bytes captured: 46513
+- README blob SHA: c40cfd31e75e765eb48f52fc0896579d0a7078f8
+- README bytes captured: 47149
 - README truncated at capture limit: False
 - Repository ID: 106473613
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T18:56:33+00:00
+- Captured: 2026-11-29T22:25:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,7 +60,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Setting other helm chart values
 - Deploying with gpu-feature-discovery for automatic node labels
 - Deploying gpu-feature-discovery in standalone mode
-- Deploying via `helm install` with a direct URL to the `helm` package
+- Setting NVIDIA_VISIBLE_DEVICES on the device plugin and MPS containers
 
 ## README section evidence excerpts
 
@@ -88,7 +88,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 602,604 |
+| Go | 610,086 |
 | Shell | 32,085 |
 | Makefile | 16,180 |
 | Mustache | 9,004 |
@@ -114,10 +114,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3928
-- Forks at capture: 890
-- Last updated: 2026-11-22T11:37:29Z
-- Last pushed: 2026-11-23T07:44:42Z
+- Stars at capture: 3930
+- Forks at capture: 889
+- Last updated: 2026-11-28T18:20:21Z
+- Last pushed: 2026-11-29T07:42:45Z
 - Topics: kubernetes
 
 ## Required manual review

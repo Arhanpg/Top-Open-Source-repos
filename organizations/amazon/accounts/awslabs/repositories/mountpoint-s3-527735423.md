@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:01:31+00:00
+- Captured: 2026-11-29T22:46:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 5800
+- Stars at capture: 5804
 - Forks at capture: 255
-- Last updated: 2026-11-22T11:19:28Z
-- Last pushed: 2026-11-23T19:18:02Z
+- Last updated: 2026-11-28T07:46:17Z
+- Last pushed: 2026-11-27T15:18:24Z
 - Topics: aws, filesystem, fuse, object-storage, s3
 
 ## Required manual review

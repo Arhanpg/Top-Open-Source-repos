@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:10:34+00:00'
+evidence_fingerprint: b678b37a4feea2e8d1a0fe6f452caacdcce842cebaf6e51413109f300847c3f1
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/FreeEvolve
+  repository_id: 1443504588
+  url: https://github.com/amazon-science/FreeEvolve
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T20:59:02Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/FreeEvolve/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a4406ddf3dd06e50ef4a47ce457c58cb396cb954
+  manifest_paths:
+  - freeevolve/envs/tb2_da/requirements.txt
+  - freeevolve/envs/frontier_cs/adapter/pyproject.toml
+  - freeevolve/envs/frontier_cs/adapter/src/frontier_cs_algorithm/task-template/environment/Dockerfile
+  source_files_inspected:
+  - freeevolve/envs/frontier_cs/adapter/src/frontier_cs_algorithm/main.py
+  - freeevolve/envs/frontier_cs/adapter/src/frontier_cs_algorithm/__init__.py
+  - freeevolve/envs/frontier_cs/adapter/src/frontier_cs_algorithm/adapter.py
+  - freeevolve/envs/frontier_cs/adapter/src/frontier_cs_algorithm/agent_constants.py
+  repository_tree:
+    status: captured
+    sha: 9353cd49de6c994d02a184612d5db217df8e6670
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Learning to Evolve Beyond Fixed Loops**'
+  why_used: '**Learning to Evolve Beyond Fixed Loops**'
+  core_features:
+  - name: '**Strong agent evolution.** Across tau3, ARC-AGI-2, ARC-AGI-3, and'
+    description: '**Strong agent evolution.** Across tau3, ARC-AGI-2, ARC-AGI-3, and'
+    evidence:
+    - README.md#Paper Highlights
+  - name: '**Competitive with hand-designed evolvers.** FreeEvolve matches or exceeds'
+    description: '**Competitive with hand-designed evolvers.** FreeEvolve matches or exceeds'
+    evidence:
+    - README.md#Paper Highlights
+  - name: '**Meta-evolution learns better campaign control.** On fresh workers, the'
+    description: '**Meta-evolution learns better campaign control.** On fresh workers, the'
+    evidence:
+    - README.md#Paper Highlights
+  - name: '**The learned skill transfers.** Skills transfer across agent environments'
+    description: '**The learned skill transfers.** Skills transfer across agent environments'
+    evidence:
+    - README.md#Paper Highlights
+  - name: '**Improvement remains efficient after transfer.** On ARC-AGI-3, a transferred'
+    description: '**Improvement remains efficient after transfer.** On ARC-AGI-3, a transferred'
+    evidence:
+    - README.md#Paper Highlights
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    - deepagents
+    - harbor
+    - langchain
+    - langchain-aws
+    - langchain-core
+    - langgraph
+    - langgraph-checkpoint
+    - langgraph-prebuilt
+    - pyyaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: freeevolve/envs/frontier_cs/adapter/src/frontier_cs_algorithm/main.py,
+    freeevolve/envs/frontier_cs/adapter/src/frontier_cs_algorithm/__init__.py, freeevolve/envs/frontier_cs/adapter/src/frontier_cs_algorithm/adapter.py,
+    freeevolve/envs/frontier_cs/adapter/src/frontier_cs_algorithm/agent_constants.py'
+  setup_and_usage:
+  - 'Quickstart: FreeEvolve ships as a Claude Code plugin. Clone the repository and load the'
+  - 'Quickstart: git clone https://github.com/amazon-science/FreeEvolve.git'
+  - 'Quickstart: claude --plugin-dir .'
+  - 'Quickstart: Then start the guided launcher from Claude Code:'
+  - 'Quickstart: The launcher introduces the available environments and evolution skills, checks'
+  - 'Quickstart: their prerequisites, selects the Claude provider and model, and prepares a run'
+  - 'Quickstart: directory. It can launch worker evolution, launch meta-evolution, or adapt a'
+  - 'Quickstart: user-provided agent and evaluator to FreeEvolve. It also inspects both the local'
+  limitations:
+  - 'Security: See CONTRIBUTING for reporting'
+  - 'Security: security issues. FreeEvolve executes agent-written code and benchmark harnesses;'
+  - 'Security: run it only in appropriately isolated environments.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/FreeEvolve/blob/main/README.md
+  path: README.md
+  blob_sha: a4406ddf3dd06e50ef4a47ce457c58cb396cb954
+  retrieved: true
+- type: manifest
+  path: freeevolve/envs/tb2_da/requirements.txt
+  blob_sha: 43ef1c1734568fc554151c347ea6a26b3a877cf2
+  retrieved: true
+- type: manifest
+  path: freeevolve/envs/frontier_cs/adapter/pyproject.toml
+  blob_sha: db40049c5de0db8fdf997029256118a7eacd92a0
+  retrieved: true
+- type: manifest
+  path: freeevolve/envs/frontier_cs/adapter/src/frontier_cs_algorithm/task-template/environment/Dockerfile
+  blob_sha: 193c54b06492f4256462c11618ec225c4007ee0f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4425253
+    Shell: 308751
+    Dockerfile: 837
+- type: Git tree
+  status: captured
+  sha: 9353cd49de6c994d02a184612d5db217df8e6670
+  truncated: false
+- type: source_file
+  path: freeevolve/envs/frontier_cs/adapter/src/frontier_cs_algorithm/main.py
+  blob_sha: 2661c66ce4c3d3c873e25d0a8423750fd273f532
+  retrieved: true
+- type: source_file
+  path: freeevolve/envs/frontier_cs/adapter/src/frontier_cs_algorithm/__init__.py
+  blob_sha: 61144fb341b6f378d5b364caca9ba503f14b76ec
+  retrieved: true
+- type: source_file
+  path: freeevolve/envs/frontier_cs/adapter/src/frontier_cs_algorithm/adapter.py
+  blob_sha: 2d8ce8d753e3c8f6b631efec26f92f043dd4d883
+  retrieved: true
+- type: source_file
+  path: freeevolve/envs/frontier_cs/adapter/src/frontier_cs_algorithm/agent_constants.py
+  blob_sha: 9b9b114e309607088b59e555cec363f63ada4825
+  retrieved: true

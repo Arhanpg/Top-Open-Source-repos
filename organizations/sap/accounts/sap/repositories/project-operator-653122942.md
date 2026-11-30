@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T02:41:45+00:00
+- Captured: 2026-11-29T22:31:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 70,341 |
-| Makefile | 4,841 |
+| Makefile | 4,922 |
 | Shell | 2,195 |
 | Dockerfile | 1,074 |
 
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 2
 - Last updated: 2026-11-10T23:42:17Z
-- Last pushed: 2026-11-23T07:19:09Z
+- Last pushed: 2026-11-28T14:58:11Z
 - Topics: sap-cns, sap-cs-devops
 
 ## Required manual review

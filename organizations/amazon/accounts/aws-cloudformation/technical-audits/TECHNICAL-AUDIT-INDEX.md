@@ -1,10 +1,10 @@
 # Technical audits — aws-cloudformation
 
-Updated: 2026-11-29T15:09:35+00:00
+Updated: 2026-11-30T02:18:46+00:00
 
 ## Status counts
 
-- evidence_only: 44
+- evidence_only: 49
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -55,4 +55,9 @@ Updated: 2026-11-29T15:09:35+00:00
 | aws-cloudformation-resource-providers-ec2-prefix-list-238046291 | evidence_only | [aws-cloudformation-resource-providers-ec2-prefix-list-238046291.md](aws-cloudformation-resource-providers-ec2-prefix-list-238046291.md) | [aws-cloudformation-resource-providers-ec2-prefix-list-238046291.yaml](aws-cloudformation-resource-providers-ec2-prefix-list-238046291.yaml) |
 | aws-cloudformation-resource-providers-ecr-193948759 | evidence_only | [aws-cloudformation-resource-providers-ecr-193948759.md](aws-cloudformation-resource-providers-ecr-193948759.md) | [aws-cloudformation-resource-providers-ecr-193948759.yaml](aws-cloudformation-resource-providers-ecr-193948759.yaml) |
 | aws-cloudformation-resource-providers-emrcontainers-321453421 | evidence_only | [aws-cloudformation-resource-providers-emrcontainers-321453421.md](aws-cloudformation-resource-providers-emrcontainers-321453421.md) | [aws-cloudformation-resource-providers-emrcontainers-321453421.yaml](aws-cloudformation-resource-providers-emrcontainers-321453421.yaml) |
+| aws-cloudformation-resource-providers-emrserverless-486661648 | evidence_only | [aws-cloudformation-resource-providers-emrserverless-486661648.md](aws-cloudformation-resource-providers-emrserverless-486661648.md) | [aws-cloudformation-resource-providers-emrserverless-486661648.yaml](aws-cloudformation-resource-providers-emrserverless-486661648.yaml) |
+| aws-cloudformation-resource-providers-emrwal-626008083 | evidence_only | [aws-cloudformation-resource-providers-emrwal-626008083.md](aws-cloudformation-resource-providers-emrwal-626008083.md) | [aws-cloudformation-resource-providers-emrwal-626008083.yaml](aws-cloudformation-resource-providers-emrwal-626008083.yaml) |
+| aws-cloudformation-resource-providers-entity-resolution-635985223 | evidence_only | [aws-cloudformation-resource-providers-entity-resolution-635985223.md](aws-cloudformation-resource-providers-entity-resolution-635985223.md) | [aws-cloudformation-resource-providers-entity-resolution-635985223.yaml](aws-cloudformation-resource-providers-entity-resolution-635985223.yaml) |
+| aws-cloudformation-resource-providers-events-193951369 | evidence_only | [aws-cloudformation-resource-providers-events-193951369.md](aws-cloudformation-resource-providers-events-193951369.md) | [aws-cloudformation-resource-providers-events-193951369.yaml](aws-cloudformation-resource-providers-events-193951369.yaml) |
+| aws-cloudformation-resource-providers-eventschemas-252040491 | evidence_only | [aws-cloudformation-resource-providers-eventschemas-252040491.md](aws-cloudformation-resource-providers-eventschemas-252040491.md) | [aws-cloudformation-resource-providers-eventschemas-252040491.yaml](aws-cloudformation-resource-providers-eventschemas-252040491.yaml) |
 | github-171341618 | insufficient_evidence | [github-171341618.md](github-171341618.md) | [github-171341618.yaml](github-171341618.yaml) |

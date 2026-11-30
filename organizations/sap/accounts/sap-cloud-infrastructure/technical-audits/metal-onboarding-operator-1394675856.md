@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T22:49:52+00:00
+- Generated: 2026-11-30T02:03:22+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, dev/fake-redfish/Dockerfile
 - Sampled source files: cmd/main.go, dev/fake-redfish/main.go, .devcontainer/post-install.sh, api/v1alpha1/groupversion_info.go
 - Git tree state: captured
-- Evidence fingerprint: 3eeaf89bce89a4982c7e3a20f50a821efeeba9f7142aada282483f83cd17e4ac
+- Evidence fingerprint: 9e0773700fed7b643bacdd24c0ff4fe2a0ea447ce0b6655b6bb665640cf2a40f
 
 ## Unverified / unknown
 

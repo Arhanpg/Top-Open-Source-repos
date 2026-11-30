@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:29:54+00:00
+- Captured: 2026-11-30T00:58:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,9 +76,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jupyter Notebook | 38,229,896 |
-| Python | 2,746,387 |
-| Cuda | 907,507 |
-| C++ | 241,175 |
+| Python | 2,747,102 |
+| Cuda | 976,629 |
+| C++ | 241,278 |
 | C | 7,377 |
 | Dockerfile | 2,609 |
 | Shell | 2,528 |
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 729
+- Stars at capture: 733
 - Forks at capture: 78
-- Last updated: 2026-11-12T10:37:08Z
-- Last pushed: 2026-11-23T15:54:01Z
+- Last updated: 2026-11-26T09:55:00Z
+- Last pushed: 2026-11-27T06:32:03Z
 - Topics: machine-learning, pytorch, signal-processing, sphere
 
 ## Required manual review

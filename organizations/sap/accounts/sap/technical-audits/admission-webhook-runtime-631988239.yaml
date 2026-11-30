@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-27T07:16:40+00:00'
-evidence_fingerprint: 88ef8d15617a8dec13a118a36ababdc9c4524f7d1f8d75febc13bb56f6312043
+generated_at: '2026-11-30T02:14:25+00:00'
+evidence_fingerprint: 274ba61009cc1e4d0d52e1f754c7fbe62deab108f8448a909b5ebc35bc2bfddc
 repository_metadata:
   company: SAP
   account: SAP
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-23T07:18:25Z'
+  pushed_at: '2026-11-26T06:58:20Z'
   stars: 7
   readme_url: https://github.com/SAP/admission-webhook-runtime/blob/main/README.md
   readme_path: README.md
@@ -29,7 +29,7 @@ repository_metadata:
   - pkg/admission/router.go
   repository_tree:
     status: captured
-    sha: c0795c6c5b5823a0c4ced580b93429b553e6c8ec
+    sha: 80b956afbaa295425c43470f47d97d403b5f1f1e
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -82,6 +82,7 @@ analysis:
     - github.com/prometheus/client_model
     - github.com/prometheus/common
     - github.com/prometheus/procfs
+    - github.com/spf13/afero
     - github.com/spf13/pflag
     - github.com/x448/float16
     - go.uber.org/multierr
@@ -109,6 +110,7 @@ analysis:
     - k8s.io/kube-openapi
     - k8s.io/utils
     - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/controller-runtime/tools/setup-envtest
     - sigs.k8s.io/json
     - sigs.k8s.io/randfill
     - sigs.k8s.io/structured-merge-diff/v6
@@ -135,11 +137,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 4e17c21edfea3e8866b89355c832e278960ba44b
+  blob_sha: af0c18c1f81c6102c93003ab410884b67f675e91
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: 7a792f1a58fbcc80eeed298d7266a87288c2b929
+  blob_sha: 51b6e958a03d78668e9aef07d4b237e0428fa317
   retrieved: true
 - type: GitHub Languages API
   values:
@@ -147,7 +149,7 @@ evidence_sources:
     Makefile: 1495
 - type: Git tree
   status: captured
-  sha: c0795c6c5b5823a0c4ced580b93429b553e6c8ec
+  sha: 80b956afbaa295425c43470f47d97d403b5f1f1e
   truncated: false
 - type: source_file
   path: pkg/admission/admission_suite_test.go

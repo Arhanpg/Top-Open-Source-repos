@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:37:06+00:00
+- Generated: 2026-11-30T01:58:40+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: applications/sentinel/Dockerfile, applications/sentinel/pyproject.toml, applications/open-agentic-science-engine/tools/pyproject.toml, applications/open-agentic-science-engine/tools/requirements.txt, applications/pharma-on-gemini-enterprise/argus-on-gemini-enterprise/Dockerfile, applications/pharma-on-gemini-enterprise/argus-on-gemini-enterprise/pyproject.toml
 - Sampled source files: applications/protein-structure-prediction/src/foldrun-analysis-job/foldrun_analysis/main.py, applications/protein-structure-prediction/src/foldrun-viewer/app.py, applications/sentinel/frontend/src/types/index.ts, applications/open-agentic-science-engine/eval/__main__.py
 - Git tree state: captured
-- Evidence fingerprint: f5ac50db6aba8d563d95f1aeec0d31f171a808cdec41fd76c13dfdec475d3a5d
+- Evidence fingerprint: 49e708157368d00d25b5e567f0a5142cd424868271c0c4cb36a662e7a28d5997
 
 ## Unverified / unknown
 

@@ -1,0 +1,188 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:00:16+00:00'
+evidence_fingerprint: 8c5a13510546d5ca81a8d140ff2e304cbc7b52c3ddc432cde82a127d9811a90c
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/innovation-sandbox-on-aws
+  repository_id: 984902637
+  url: https://github.com/aws-solutions/innovation-sandbox-on-aws
+  description: Innovation Sandbox on AWS enables cloud administrators to automate the management of temporary sandbox
+    environments by implementing service control policies, spend controls, and account recycling mechanisms.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T18:55:08Z'
+  stars: 234
+  readme_url: https://github.com/aws-solutions/innovation-sandbox-on-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bb592f48d92e4e32e19f7e135a697377c94be600
+  manifest_paths:
+  - package.json
+  - source/agent-runtime/package.json
+  - source/api-client/package.json
+  - source/api-model/build.gradle.kts
+  - source/api-model/package.json
+  - source/api-server/package.json
+  source_files_inspected:
+  - source/frontend/src/domains/blueprints/components/forms/index.ts
+  - source/frontend/src/mocks/handlers/index.ts
+  - source/frontend/src/mocks/server.ts
+  - source/lambdas/account-cleanup/durable-cleanup-orchestration/src/steps/index.ts
+  repository_tree:
+    status: captured
+    sha: c40d22aa79b381571fa967bd3ffa465696c69fe8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**🚀 Solution Landing Page** | **🚧 Feature request** | **🐛 Bug Report**'
+  why_used: Innovation Sandbox on AWS enables cloud administrators to automate the management of temporary sandbox
+    environments by implementing service control policies, spend controls, and account recycling mechanisms.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Smithy
+    - Shell
+    - Python
+    - JavaScript
+    - Dockerfile
+    - SCSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@amzn/innovation-sandbox-layer-dependencies'
+    - '@aws-crypto/sha256-js'
+    - '@aws-sdk/client-bedrock-agentcore'
+    - '@aws-sdk/client-bedrock-runtime'
+    - '@aws-sdk/client-scheduler'
+    - '@aws-sdk/core'
+    - '@aws-sdk/credential-provider-node'
+    - '@aws-sdk/types'
+    - '@aws-smithy/server-common'
+    - '@aws/aws-distro-opentelemetry-node-autoinstrumentation'
+    - '@opentelemetry/api'
+    - '@opentelemetry/exporter-metrics-otlp-http'
+    - '@opentelemetry/exporter-trace-otlp-http'
+    - '@opentelemetry/resources'
+    - '@opentelemetry/sdk-metrics'
+    - '@opentelemetry/sdk-trace-base'
+    - '@opentelemetry/sdk-trace-node'
+    - '@smithy/core'
+    - '@smithy/fetch-http-handler'
+    - '@smithy/node-http-handler'
+    - '@smithy/protocol-http'
+    - '@smithy/server-apigateway'
+    - '@smithy/signature-v4'
+    - '@smithy/types'
+    - '@strands-agents/sdk'
+    - '@trivago/prettier-plugin-sort-imports'
+    - '@tsconfig/node20'
+    - '@types/aws-lambda'
+    - '@types/fs-extra'
+    - '@types/http-errors'
+    - '@types/js-yaml'
+    - '@types/luxon'
+    - '@types/node'
+    - '@types/object-hash'
+    - '@types/supertest'
+    - '@vitest/coverage-v8'
+    - ajv
+    - ajv-formats
+    - aws-sdk-client-mock
+    - aws-xray-sdk-core
+    - bedrock-agentcore
+    - esbuild
+    - fs-extra
+    - js-yaml
+    - object-hash
+    - prettier
+    - prettier-plugin-organize-imports
+    - supertest
+    - ts-retry
+    - tsconfig-paths
+    - tslib
+    - tsx
+    - typescript
+    - vitest
+    - vitest-mock-extended
+    - zocker
+    - zod
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/frontend/src/domains/blueprints/components/forms/index.ts,
+    source/frontend/src/mocks/handlers/index.ts, source/frontend/src/mocks/server.ts, source/lambdas/account-cleanup/durable-cleanup-orchestration/src/steps/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/innovation-sandbox-on-aws/blob/main/README.md
+  path: README.md
+  blob_sha: bb592f48d92e4e32e19f7e135a697377c94be600
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 21fdb016d89d6ebda67e7dba582f89c9dc2bf68e
+  retrieved: true
+- type: manifest
+  path: source/agent-runtime/package.json
+  blob_sha: 42253306d10ef5a5a2a7826a93b3cd3a4b38e94f
+  retrieved: true
+- type: manifest
+  path: source/api-client/package.json
+  blob_sha: 16e6be8695b6be09f7a4634e390bec6b13455144
+  retrieved: true
+- type: manifest
+  path: source/api-model/build.gradle.kts
+  blob_sha: 2473f6192ccf4ccb6c777ee867ef2ee4e41946ad
+  retrieved: true
+- type: manifest
+  path: source/api-model/package.json
+  blob_sha: 96fd2296bbc64d1faae23263b60e77348a05fa35
+  retrieved: true
+- type: manifest
+  path: source/api-server/package.json
+  blob_sha: 9fb026ee268b8bc869f54b375fcea636494d318b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 10558453
+    Smithy: 175641
+    Shell: 116943
+    Python: 95199
+    JavaScript: 59168
+    Dockerfile: 9043
+    SCSS: 4512
+    HTML: 694
+- type: Git tree
+  status: captured
+  sha: c40d22aa79b381571fa967bd3ffa465696c69fe8
+  truncated: false
+- type: source_file
+  path: source/frontend/src/domains/blueprints/components/forms/index.ts
+  blob_sha: b8fc11aba627d46dde469c21d62ee7d5e21a4f09
+  retrieved: true
+- type: source_file
+  path: source/frontend/src/mocks/handlers/index.ts
+  blob_sha: a4b1693efb4976dbcb0659e63cca1c5d014f723e
+  retrieved: true
+- type: source_file
+  path: source/frontend/src/mocks/server.ts
+  blob_sha: 01e844371e2d4ac4907842ffe580c8e4365d541e
+  retrieved: true
+- type: source_file
+  path: source/lambdas/account-cleanup/durable-cleanup-orchestration/src/steps/index.ts
+  blob_sha: 7e0ad5a2bc24f9d256b711e62b86be4d499efba0
+  retrieved: true

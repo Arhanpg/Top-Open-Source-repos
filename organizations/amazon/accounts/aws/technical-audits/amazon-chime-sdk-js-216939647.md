@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:44:02+00:00
+- Generated: 2026-11-30T01:59:11+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, integration/package.json, demos/browser/package.json, demos/serverless/package.json, demos/serverless/src/package.json
 - Sampled source files: src/index.ts, demos/browser/app/meeting/app/DemoMeetingApp.ts, demos/browser/app/meeting/app/pageElements.ts, demos/browser/app/meeting/app/SessionEvents.ts
 - Git tree state: captured
-- Evidence fingerprint: 91ba3625bcc5dcfd49f12c1ea6a85b70b4519d0743a21e5d0ee91d606fc9a1b6
+- Evidence fingerprint: 7fb0b34179960cbd8424c36f94155188cf6db7f4814e00f451cd2736568cad13
 
 ## Unverified / unknown
 

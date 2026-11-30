@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T21:33:44+00:00
+- Captured: 2026-11-29T23:51:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 978
-- Forks at capture: 2606
-- Last updated: 2026-11-21T04:47:49Z
-- Last pushed: 2026-11-23T20:38:46Z
+- Stars at capture: 979
+- Forks at capture: 2607
+- Last updated: 2026-11-25T21:59:24Z
+- Last pushed: 2026-11-25T21:31:56Z
 - Topics: gcp, go, golang, google-cloud, googlecloud, googlecloudplatform, magic-modules, terraform
 
 ## Required manual review

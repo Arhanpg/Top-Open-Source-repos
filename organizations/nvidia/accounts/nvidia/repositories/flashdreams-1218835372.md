@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:21:55+00:00
+- Captured: 2026-11-29T21:57:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,7 +64,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 13,260,628 |
+| Python | 13,313,350 |
 | Cuda | 1,695,256 |
 | C++ | 1,066,949 |
 | JavaScript | 78,286 |
@@ -97,9 +97,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 548
-- Forks at capture: 73
-- Last updated: 2026-11-20T15:40:44Z
-- Last pushed: 2026-11-21T02:18:58Z
+- Forks at capture: 72
+- Last updated: 2026-11-28T11:51:06Z
+- Last pushed: 2026-11-26T06:45:01Z
 - Topics: efficiency, interactive, video-models, world-models
 
 ## Required manual review

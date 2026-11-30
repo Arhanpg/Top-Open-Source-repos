@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:26:47+00:00
+- Captured: 2026-11-29T23:09:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 13
 - Forks at capture: 2
 - Last updated: 2026-11-21T08:36:51Z
-- Last pushed: 2026-11-22T21:59:43Z
+- Last pushed: 2026-11-24T14:57:20Z
 - Topics: ci-cd, code-coverage, developer-tools, git-diff, gradle-plugin, jacoco, java, junit5, maven-plugin, regression-testing, rts, test-optimization, test-selection
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/gdc-solutions](https://github.com/GoogleCloudPlatform/gdc-solutions)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/gdc-solutions/blob/main/README.md)
-- README blob SHA: bef97dd70cc32daf04bde6d4d595935b3488590f
-- README bytes captured: 1746
+- README blob SHA: 7d159fb013680a1ed6e080cfc98a8b689d4c08f1
+- README bytes captured: 2153
 - README truncated at capture limit: False
 - Repository ID: 329675650
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:00:54+00:00
+- Captured: 2026-11-29T22:51:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,6 +34,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Google Distributed Cloud (GDC) Solutions
 - Jupyter Notebooks
 - SFT Model Serving
+- Hybrid Cloud AI Agents
 - ARCHIVED Solutions
 - Development Setup
 - Contributing
@@ -51,10 +52,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
+| Shell | 417,060 |
 | HCL | 330,867 |
-| Shell | 181,771 |
-| Python | 20,448 |
-| Dockerfile | 3,911 |
+| Python | 142,701 |
+| JavaScript | 27,306 |
+| Dockerfile | 9,633 |
 
 ## Build and dependency manifest paths
 
@@ -65,6 +67,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - .devcontainer/dependencies/requirements.txt (capture: captured) — dependency clues: black, isort
 - test/cicd/container_images/cicd_runner/Dockerfile (capture: captured)
 - test/cicd/container_images/docker_builder/Dockerfile (capture: captured)
+- software-only/bare-metal/hybridcloud-agents/agents/adk-ops-orchestrator/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -78,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 18
 - Forks at capture: 9
 - Last updated: 2026-10-28T15:22:58Z
-- Last pushed: 2026-11-23T20:06:37Z
+- Last pushed: 2026-11-28T23:14:35Z
 - Topics: Not supplied
 
 ## Required manual review

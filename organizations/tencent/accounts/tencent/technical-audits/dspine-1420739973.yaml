@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T02:09:54+00:00'
+evidence_fingerprint: 2bb239022386f464581da269e84492f49e16a81745b4ce549650de7c39178f01
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/DSpine
+  repository_id: 1420739973
+  url: https://github.com/Tencent/DSpine
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T07:57:36Z'
+  stars: 335
+  readme_url: https://github.com/Tencent/DSpine/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 30dbf64f128edc4c183dab4d29cf6252da8eae94
+  manifest_paths:
+  - pyproject.toml
+  - dspine_mlx/pyproject.toml
+  source_files_inspected:
+  - dspine_mlx/dspine_mlx/__init__.py
+  - dspine_mlx/dspine_mlx/bridge.py
+  - dspine_mlx/dspine_mlx/config.py
+  - dspine_mlx/dspine_mlx/generate.py
+  repository_tree:
+    status: captured
+    sha: 1d903c5e1b9ae3df92e6fe3e1e8fc5befb675e1e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DSpine is a parallel drafter for speculative decoding. Each draft layer passes the predicted feature
+    of each position to the next, allowing token dependencies to be modeled during parallel drafting.
+  why_used: DSpine is a parallel drafter for speculative decoding. Each draft layer passes the predicted feature
+    of each position to the next, allowing token dependencies to be modeled during parallel drafting.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - flashinfer-python
+    - huggingface_hub
+    - mlx
+    - mlx-lm
+    - ninja
+    - sglang
+    - torch
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dspine_mlx/dspine_mlx/__init__.py,
+    dspine_mlx/dspine_mlx/bridge.py, dspine_mlx/dspine_mlx/config.py, dspine_mlx/dspine_mlx/generate.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/DSpine/blob/main/README.md
+  path: README.md
+  blob_sha: 30dbf64f128edc4c183dab4d29cf6252da8eae94
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f4a945a7c13bb3fa0e09d8bf61a56d0e4bbac8c7
+  retrieved: true
+- type: manifest
+  path: dspine_mlx/pyproject.toml
+  blob_sha: 497d80ff2c228bbd0c5acc0b0ab403464be8e974
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 954729
+- type: Git tree
+  status: captured
+  sha: 1d903c5e1b9ae3df92e6fe3e1e8fc5befb675e1e
+  truncated: false
+- type: source_file
+  path: dspine_mlx/dspine_mlx/__init__.py
+  blob_sha: dc552c116490a06f37a10e4770bbe3d9eabc2070
+  retrieved: true
+- type: source_file
+  path: dspine_mlx/dspine_mlx/bridge.py
+  blob_sha: bcfbd56af687206e0d33915b5ba6fbb05c7b3c0c
+  retrieved: true
+- type: source_file
+  path: dspine_mlx/dspine_mlx/config.py
+  blob_sha: e8023c48f13b3901d451f942fc8be5364f688915
+  retrieved: true
+- type: source_file
+  path: dspine_mlx/dspine_mlx/generate.py
+  blob_sha: f16c608d1b19c31fdfe09a0f72ad83f11a902785
+  retrieved: true

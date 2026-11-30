@@ -6,7 +6,7 @@
 - Default branch: sapmachine
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:34:46+00:00
+- Generated: 2026-11-30T01:57:11+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Java, C++, C, Assembly, Objective-C, HTML, XSLT, M4, Shell, Python, CMake, JavaScript, Cuda, TypeScript, Noir, Wolfram Language, Makefile, DTrace, Metal, Awk, CSS, Perl, GDB, AppleScript, PowerShell, Pawn, Batchfile, Raku, sed, BitBake, AMPL, Red
 - Frameworks/libraries: Unknown / not established
 - Dependency names: IdealGraphVisualizer-parent, LogCompilation, jmh-core, jmh-generator-annprocess, junit, maven-antrun-plugin, maven-compiler-plugin, maven-deploy-plugin, maven-enforcer-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-release-plugin, maven-shade-plugin, maven-surefire-plugin, micros-javac, nbm-maven-plugin
 - Build/package tools: Maven project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, make/devkit/Makefile, src/utils/IdealGraphVisualizer/pom.xml, src/utils/LogCompilation/Makefile, src/utils/LogCompilation/pom.xml, test/benchmarks/micros-javac/pom.xml
 - Sampled source files: src/hotspot/share/adlc/main.cpp, src/java.base/share/native/launcher/main.c, src/java.desktop/macosx/classes/com/apple/eawt/Application.java, src/jdk.compiler/share/classes/com/sun/tools/javac/Main.java
 - Git tree state: captured
-- Evidence fingerprint: af0c6487a964e913b3b3831cbb1520ee1023c006bd3c07fd4849b88417034e51
+- Evidence fingerprint: 8085bba6bd1f219052312f3303452b1ad04f0603a085b2e4ff7490fc8f4d0ee4
 
 ## Unverified / unknown
 

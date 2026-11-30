@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:59:06+00:00
+- Captured: 2026-11-29T22:21:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,9 +65,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Unknown
 - Stars at capture: 1739
-- Forks at capture: 399
+- Forks at capture: 398
 - Last updated: 2026-10-27T10:34:00Z
-- Last pushed: 2026-11-23T05:47:29Z
+- Last pushed: 2026-11-28T05:22:09Z
 - Topics: dotnet, dotnet-template
 
 ## Required manual review

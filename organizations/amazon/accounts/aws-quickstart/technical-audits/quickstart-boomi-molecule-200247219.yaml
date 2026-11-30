@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T01:59:58+00:00'
+evidence_fingerprint: bed9d420891851bc86691a3ce9a1166f8bc8770b6a7fa08be21d3f42c1540546
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-boomi-molecule
+  repository_id: 200247219
+  url: https://github.com/aws-quickstart/quickstart-boomi-molecule
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:48:30Z'
+  stars: 15
+  readme_url: https://github.com/aws-quickstart/quickstart-boomi-molecule/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2ded7f8bfd0ccdaa11a9083df1e220a201957c62
+  manifest_paths:
+  - functions/source/LicenseVerificationAndTokenGenerator/requirements.txt
+  source_files_inspected:
+  - functions/source/LicenseVerificationAndTokenGenerator/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: ee5e520e6c762421a6ff855f770d952248a25710
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - crhelper
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: functions/source/LicenseVerificationAndTokenGenerator/__init__.py,
+    functions/source/LicenseVerificationAndTokenGenerator/lambda_function.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-boomi-molecule/blob/main/README.md
+  path: README.md
+  blob_sha: 2ded7f8bfd0ccdaa11a9083df1e220a201957c62
+  retrieved: true
+- type: manifest
+  path: functions/source/LicenseVerificationAndTokenGenerator/requirements.txt
+  blob_sha: 832072fd1092bb7d8e7cc2604bd0f65752bf3379
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11259
+- type: Git tree
+  status: captured
+  sha: ee5e520e6c762421a6ff855f770d952248a25710
+  truncated: false
+- type: source_file
+  path: functions/source/LicenseVerificationAndTokenGenerator/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: functions/source/LicenseVerificationAndTokenGenerator/lambda_function.py
+  blob_sha: da76620e99271be2bb17b48df4a4622706b2907d
+  retrieved: true

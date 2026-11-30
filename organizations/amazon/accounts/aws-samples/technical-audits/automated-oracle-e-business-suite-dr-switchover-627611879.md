@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:26:09+00:00
+- Generated: 2026-11-30T02:06:01+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Shell, Batchfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-cdk-lib, boto3, constructs
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt
 - Sampled source files: app.py, atsobject/ats_obj_stack.py, atsobject/lambda/ATS-EBS-ELBSwitch/lambda_function.py, atsobject/lambda/ATS-EBS-FetchPrimaryDb/lambda_function.py
 - Git tree state: captured
-- Evidence fingerprint: 9f86ce31138a3de8cb9db6c69bb772e438b99f6be9079fbad7343309d2482b5e
+- Evidence fingerprint: 11ccf9f105ecfec188008614d32f7d851ed0a354c12ba1f96d87b82c968d4a27
 
 ## Unverified / unknown
 

@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T01:55:11+00:00'
+evidence_fingerprint: d3bae2018bd305a7c1502c729d8aff729b34f78654d201a56136755e8b56f0cc
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/boteye
+  repository_id: 109113339
+  url: https://github.com/baidu/boteye
+  description: null
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-04-10T12:46:17Z'
+  stars: 209
+  readme_url: https://github.com/baidu/boteye/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bb077647377406cf1aee1a838596c3671b0304c6
+  manifest_paths:
+  - apps/CMakeLists.txt
+  - apps/app_tracking/CMakeLists.txt
+  - apps/cam_calibration/CMakeLists.txt
+  - apps/xp_sensor_logger/CMakeLists.txt
+  source_files_inspected:
+  - apps/app_tracking/app_guide_receiver.cpp
+  - apps/app_tracking/app_pose_receiver.cpp
+  - apps/app_tracking/app_tracking.cpp
+  - apps/app_tracking/plotting_utils.cpp
+  repository_tree:
+    status: captured
+    sha: 3867434336e6577671219aba79f55130a96accef
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For details, please refer to BotEye Wiki or 机器人视觉平台介绍.
+  why_used: For details, please refer to BotEye Wiki or 机器人视觉平台介绍.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Python
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apps/app_tracking/app_guide_receiver.cpp,
+    apps/app_tracking/app_pose_receiver.cpp, apps/app_tracking/app_tracking.cpp, apps/app_tracking/plotting_utils.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/boteye/blob/master/README.md
+  path: README.md
+  blob_sha: bb077647377406cf1aee1a838596c3671b0304c6
+  retrieved: true
+- type: manifest
+  path: apps/CMakeLists.txt
+  blob_sha: a2e41cdade1721205b9f22a68a5128646bb7d004
+  retrieved: true
+- type: manifest
+  path: apps/app_tracking/CMakeLists.txt
+  blob_sha: c31478b72fe174c3787129376bfc3292418962d2
+  retrieved: true
+- type: manifest
+  path: apps/cam_calibration/CMakeLists.txt
+  blob_sha: 1ca4f212a216868d6388e9bba63e2747251fb529
+  retrieved: true
+- type: manifest
+  path: apps/xp_sensor_logger/CMakeLists.txt
+  blob_sha: 44c4dc4429e603a5f86729098ccbc3ae1bfb1b32
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 508324
+    CMake: 8660
+    Python: 5999
+    Shell: 4455
+    C: 2258
+- type: Git tree
+  status: captured
+  sha: 3867434336e6577671219aba79f55130a96accef
+  truncated: false
+- type: source_file
+  path: apps/app_tracking/app_guide_receiver.cpp
+  blob_sha: fa0f9fc4c49ecdaf51b71a2d98bb5f384c9c6b37
+  retrieved: true
+- type: source_file
+  path: apps/app_tracking/app_pose_receiver.cpp
+  blob_sha: dcef5a943e6a283aafc454ecd7da86905d04941e
+  retrieved: true
+- type: source_file
+  path: apps/app_tracking/app_tracking.cpp
+  blob_sha: bf317fa5102141fc78727312597b01706b53cfdf
+  retrieved: true
+- type: source_file
+  path: apps/app_tracking/plotting_utils.cpp
+  blob_sha: c151899e96ba9ca8f9c48ee97ebbe256f4f7d973
+  retrieved: true

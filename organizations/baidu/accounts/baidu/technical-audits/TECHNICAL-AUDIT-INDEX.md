@@ -1,10 +1,10 @@
 # Technical audits — baidu
 
-Updated: 2026-11-29T15:09:39+00:00
+Updated: 2026-11-30T02:18:45+00:00
 
 ## Status counts
 
-- evidence_only: 39
+- evidence_only: 44
 
 ## Repository dossiers
 
@@ -24,6 +24,11 @@ Updated: 2026-11-29T15:09:39+00:00
 | bfs-26562172 | evidence_only | [bfs-26562172.md](bfs-26562172.md) | [bfs-26562172.yaml](bfs-26562172.yaml) |
 | bigflow-110657073 | evidence_only | [bigflow-110657073.md](bigflow-110657073.md) | [bigflow-110657073.yaml](bigflow-110657073.yaml) |
 | biplatform-93741577 | evidence_only | [biplatform-93741577.md](biplatform-93741577.md) | [biplatform-93741577.yaml](biplatform-93741577.yaml) |
+| boteye-109113339 | evidence_only | [boteye-109113339.md](boteye-109113339.md) | [boteye-109113339.yaml](boteye-109113339.yaml) |
+| boteye-driver-117533306 | evidence_only | [boteye-driver-117533306.md](boteye-driver-117533306.md) | [boteye-driver-117533306.yaml](boteye-driver-117533306.yaml) |
+| boteye-sensor-110835370 | evidence_only | [boteye-sensor-110835370.md](boteye-sensor-110835370.md) | [boteye-sensor-110835370.yaml](boteye-sensor-110835370.yaml) |
+| braft-120606279 | evidence_only | [braft-120606279.md](braft-120606279.md) | [braft-120606279.yaml](braft-120606279.yaml) |
+| brcc-335558838 | evidence_only | [brcc-335558838.md](brcc-335558838.md) | [brcc-335558838.yaml](brcc-335558838.yaml) |
 | cafe-4155910 | evidence_only | [cafe-4155910.md](cafe-4155910.md) | [cafe-4155910.yaml](cafe-4155910.yaml) |
 | carbongraph-452175796 | evidence_only | [carbongraph-452175796.md](carbongraph-452175796.md) | [carbongraph-452175796.yaml](carbongraph-452175796.yaml) |
 | cup-31452813 | evidence_only | [cup-31452813.md](cup-31452813.md) | [cup-31452813.yaml](cup-31452813.yaml) |

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T05:36:31+00:00
+- Captured: 2026-11-30T00:28:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -118,10 +118,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 244
-- Forks at capture: 86
-- Last updated: 2026-11-20T06:31:19Z
-- Last pushed: 2026-11-23T06:59:05Z
+- Stars at capture: 245
+- Forks at capture: 87
+- Last updated: 2026-11-26T17:30:23Z
+- Last pushed: 2026-11-27T17:29:57Z
 - Topics: agent-development-kit, ai-agents, angular, cloud-run, gemini, golang, google-cloud, multi-agent-systems, python, reference-architecture, threejs
 
 ## Required manual review

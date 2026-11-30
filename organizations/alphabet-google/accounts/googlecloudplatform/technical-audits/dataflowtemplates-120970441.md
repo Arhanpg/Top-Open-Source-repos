@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:38:05+00:00
+- Generated: 2026-11-30T01:52:24+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml, cicd/go.mod, it/pom.xml, lt/pom.xml, metadata/pom.xml, plaintext-logging/pom.xml
 - Sampled source files: cicd/cmd/run-build/main.go, cicd/cmd/run-checkstyle/main.go, cicd/cmd/run-failure-injection-tests/main.go, cicd/cmd/run-it-smoke-tests/main.go
 - Git tree state: captured
-- Evidence fingerprint: 5438fdc4e47459d9fa6b374503f5083b4be26634681d9c67008be8a84bd17a32
+- Evidence fingerprint: b66fe8507da6aaf52a336e65b493fc24206f67ee6dedf89477c939dd7a4d9bc7
 
 ## Unverified / unknown
 

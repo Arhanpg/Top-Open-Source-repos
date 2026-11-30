@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T22:57:53+00:00
+- Generated: 2026-11-30T02:08:58+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, dashboards/go.mod
 - Sampled source files: cmd/main.go, dashboards/bmc-alerts/main.go, dashboards/bmc-detail/main.go, dashboards/bmc-telemetry/main.go
 - Git tree state: captured
-- Evidence fingerprint: 41a89ebf1c2d904d9614fd5d9db495fbd3dfc0c85c827fafea7bc56597c89ad6
+- Evidence fingerprint: 1f6cc36fa55c9df39fe57570baa3a3746297859d4166ec57d965236e50103372
 
 ## Unverified / unknown
 

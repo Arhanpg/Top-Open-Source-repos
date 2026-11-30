@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:07:55+00:00
+- Captured: 2026-11-29T22:55:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 186
-- Forks at capture: 38
-- Last updated: 2026-11-21T10:39:37Z
-- Last pushed: 2026-11-21T12:48:28Z
+- Stars at capture: 191
+- Forks at capture: 40
+- Last updated: 2026-11-28T10:53:08Z
+- Last pushed: 2026-11-26T18:17:28Z
 - Topics: ai, cloud-platform, gcp, generative-ai, google-cloud, google-cloud-platform, infrastructure-as-code, platform, security, terraform
 
 ## Required manual review

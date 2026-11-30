@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T22:25:23+00:00
+- Captured: 2026-11-29T23:29:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 492
-- Forks at capture: 115
-- Last updated: 2026-11-19T22:43:50Z
-- Last pushed: 2026-11-23T19:14:06Z
+- Stars at capture: 495
+- Forks at capture: 116
+- Last updated: 2026-11-27T20:30:55Z
+- Last pushed: 2026-11-27T19:04:46Z
 - Topics: amazon-neptune, apache-tinkerpop, graph, graph-database, graph-visualization, opencypher, rdf
 
 ## Required manual review

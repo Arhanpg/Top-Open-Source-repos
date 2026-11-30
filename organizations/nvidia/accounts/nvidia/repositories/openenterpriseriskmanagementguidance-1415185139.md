@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/OpenEnterpriseRiskManagementGuidance](https://github.com/NVIDIA/OpenEnterpriseRiskManagementGuidance)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/OpenEnterpriseRiskManagementGuidance/blob/main/README.md)
-- README blob SHA: 9f8772dc94589ca2e15c95c7d6f71f6fa0ef97c2
-- README bytes captured: 3217
+- README blob SHA: 412d512453aace0adfaafc2ac604affe715a60ca
+- README bytes captured: 4052
 - README truncated at capture limit: False
 - Repository ID: 1415185139
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T18:55:26+00:00
+- Captured: 2026-11-30T00:12:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Taxonomy
 - Evaluations
 - Mitigations
+- Endorsers and Contributors
 - Contributing
 - Maintainership
 - Citing this work
@@ -69,11 +70,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Archived: False
 - Fork: False
 - Disabled: False
-- Licence SPDX: NOASSERTION
-- Stars at capture: 10
+- Licence SPDX: CC-BY-4.0
+- Stars at capture: 12
 - Forks at capture: 2
-- Last updated: 2026-11-11T09:32:00Z
-- Last pushed: 2026-11-13T14:22:37Z
+- Last updated: 2026-11-25T12:29:33Z
+- Last pushed: 2026-11-28T19:11:18Z
 - Topics: enterprise, enterprise-ai, evaluation, evaluation-framework, evaluation-metrics, evaluations, iso, models, nist, nist-ai-rmf, open-source, red-team, risk, risk-management
 
 ## Required manual review
