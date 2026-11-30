@@ -1,10 +1,10 @@
 # Technical audits — aws-cloudformation
 
-Updated: 2026-11-30T02:18:46+00:00
+Updated: 2026-11-30T16:20:54+00:00
 
 ## Status counts
 
-- evidence_only: 49
+- evidence_only: 54
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -60,4 +60,9 @@ Updated: 2026-11-30T02:18:46+00:00
 | aws-cloudformation-resource-providers-entity-resolution-635985223 | evidence_only | [aws-cloudformation-resource-providers-entity-resolution-635985223.md](aws-cloudformation-resource-providers-entity-resolution-635985223.md) | [aws-cloudformation-resource-providers-entity-resolution-635985223.yaml](aws-cloudformation-resource-providers-entity-resolution-635985223.yaml) |
 | aws-cloudformation-resource-providers-events-193951369 | evidence_only | [aws-cloudformation-resource-providers-events-193951369.md](aws-cloudformation-resource-providers-events-193951369.md) | [aws-cloudformation-resource-providers-events-193951369.yaml](aws-cloudformation-resource-providers-events-193951369.yaml) |
 | aws-cloudformation-resource-providers-eventschemas-252040491 | evidence_only | [aws-cloudformation-resource-providers-eventschemas-252040491.md](aws-cloudformation-resource-providers-eventschemas-252040491.md) | [aws-cloudformation-resource-providers-eventschemas-252040491.yaml](aws-cloudformation-resource-providers-eventschemas-252040491.yaml) |
+| aws-cloudformation-resource-providers-fms-226996958 | evidence_only | [aws-cloudformation-resource-providers-fms-226996958.md](aws-cloudformation-resource-providers-fms-226996958.md) | [aws-cloudformation-resource-providers-fms-226996958.yaml](aws-cloudformation-resource-providers-fms-226996958.yaml) |
+| aws-cloudformation-resource-providers-frauddetector-291154674 | evidence_only | [aws-cloudformation-resource-providers-frauddetector-291154674.md](aws-cloudformation-resource-providers-frauddetector-291154674.md) | [aws-cloudformation-resource-providers-frauddetector-291154674.yaml](aws-cloudformation-resource-providers-frauddetector-291154674.yaml) |
+| aws-cloudformation-resource-providers-fsx-332825845 | evidence_only | [aws-cloudformation-resource-providers-fsx-332825845.md](aws-cloudformation-resource-providers-fsx-332825845.md) | [aws-cloudformation-resource-providers-fsx-332825845.yaml](aws-cloudformation-resource-providers-fsx-332825845.yaml) |
+| aws-cloudformation-resource-providers-globalaccelerator-244498522 | evidence_only | [aws-cloudformation-resource-providers-globalaccelerator-244498522.md](aws-cloudformation-resource-providers-globalaccelerator-244498522.md) | [aws-cloudformation-resource-providers-globalaccelerator-244498522.yaml](aws-cloudformation-resource-providers-globalaccelerator-244498522.yaml) |
+| aws-cloudformation-resource-providers-glue-193951430 | evidence_only | [aws-cloudformation-resource-providers-glue-193951430.md](aws-cloudformation-resource-providers-glue-193951430.md) | [aws-cloudformation-resource-providers-glue-193951430.yaml](aws-cloudformation-resource-providers-glue-193951430.yaml) |
 | github-171341618 | insufficient_evidence | [github-171341618.md](github-171341618.md) | [github-171341618.yaml](github-171341618.yaml) |

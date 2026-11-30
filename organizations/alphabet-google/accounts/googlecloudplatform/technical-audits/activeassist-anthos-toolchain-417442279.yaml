@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:20:34+00:00'
+evidence_fingerprint: 60c0c3dfcec7f36fe54729d28a220dace17b7927f7737ef8a402c7ffcfc392c3
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/activeassist-anthos-toolchain
+  repository_id: 417442279
+  url: https://github.com/GoogleCloudPlatform/activeassist-anthos-toolchain
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-15T09:31:01Z'
+  stars: 1
+  readme_url: https://github.com/GoogleCloudPlatform/activeassist-anthos-toolchain/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 99ae183ec9d8ec50e159a93e1ee5baee0f4593f9
+  manifest_paths:
+  - recommender-kpt-function/Dockerfile
+  - recommender-kpt-function/package.json
+  source_files_inspected:
+  - recommender-kpt-function/src/activeassist.ts
+  - recommender-kpt-function/src/activeassist_run.ts
+  - recommender-kpt-function/src/activeassist_test.ts
+  - recommender-kpt-function/src/compute_instance.ts
+  repository_tree:
+    status: captured
+    sha: 9ddc92c20cfbc1b6d822be64b62895bacb541b66
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code that shows you how you can use the Anthos toolchain to retrieve and parse
+    Active Assist recommendations using Kpt. It demonstrates a workflow where you use a Cloud Build trigger to hydrate
+    Config Connector KRM templates in a DRY repository using Kpt setters, this trigger pushes hydrated resources
+    to one or more hydrated repositories.This workflow assumes your Anthos environment is managed using Anthos Config
+    Management.
+  why_used: This repository contains code that shows you how you can use the Anthos toolchain to retrieve and parse
+    Active Assist recommendations using Kpt. It demonstrates a workflow where you use a Cloud Build trigger to hydrate
+    Config Connector KRM templates in a DRY repository using Kpt setters, this trigger pushes hydrated resources
+    to one or more hydrated repositories.This workflow assumes your Anthos environment is managed using Anthos Config
+    Management.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jasmine'
+    - '@types/node'
+    - '@types/request-promise'
+    - create-kpt-functions
+    - googleapis
+    - jasmine
+    - kpt-functions
+    - npm
+    - pkg
+    - request
+    - request-promise
+    - tslint
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: recommender-kpt-function/src/activeassist.ts,
+    recommender-kpt-function/src/activeassist_run.ts, recommender-kpt-function/src/activeassist_test.ts, recommender-kpt-function/src/compute_instance.ts'
+  setup_and_usage:
+  - 'Quickstart: Clone this repository'
+  - 'Quickstart: git clone https://github.com/GoogleCloudPlatform/activeassist-anthos-toolchain.git'
+  - 'Quickstart: Follow the walkthrough in the tutorial associated with the example for'
+  - 'Quickstart: configuration details of Cloud platform products used by this pipeline.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/activeassist-anthos-toolchain/blob/main/README.md
+  path: README.md
+  blob_sha: 99ae183ec9d8ec50e159a93e1ee5baee0f4593f9
+  retrieved: true
+- type: manifest
+  path: recommender-kpt-function/Dockerfile
+  blob_sha: 05fc0cce315419037251315649b25786871b934c
+  retrieved: true
+- type: manifest
+  path: recommender-kpt-function/package.json
+  blob_sha: 7492ac78aa0aee3c15c7a82499b2c22e0e8c7a66
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 572658
+    Dockerfile: 2263
+- type: Git tree
+  status: captured
+  sha: 9ddc92c20cfbc1b6d822be64b62895bacb541b66
+  truncated: false
+- type: source_file
+  path: recommender-kpt-function/src/activeassist.ts
+  blob_sha: b4c7767268ebdeaae3972a3a85108b6a191c04c3
+  retrieved: true
+- type: source_file
+  path: recommender-kpt-function/src/activeassist_run.ts
+  blob_sha: aba1cfe91b80ddac1051d0c711d8453198cb1c65
+  retrieved: true
+- type: source_file
+  path: recommender-kpt-function/src/activeassist_test.ts
+  blob_sha: 4b26f38fe4b8c4559bd6f760f3768950924c1a2f
+  retrieved: true
+- type: source_file
+  path: recommender-kpt-function/src/compute_instance.ts
+  blob_sha: f55a73b185630320964f80e3f1ab4a5197ab4445
+  retrieved: true

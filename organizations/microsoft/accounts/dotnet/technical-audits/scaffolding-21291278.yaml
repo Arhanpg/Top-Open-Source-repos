@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:08:02+00:00'
+evidence_fingerprint: 5c11668f09ff6f58b6820cbd3b14a99eaa9edd9ba716a595fe202c551a8363fb
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/Scaffolding
+  repository_id: 21291278
+  url: https://github.com/dotnet/Scaffolding
+  description: Code generators to speed up development.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T05:02:28Z'
+  stars: 818
+  readme_url: https://github.com/dotnet/Scaffolding/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 47b90fcb762d7d1fd164696efe1453fa53a8961e
+  manifest_paths:
+  - src/Scaffolding/VS.Web.CG.Mvc/Templates/Identity/Bootstrap4/package.json
+  - src/Scaffolding/VS.Web.CG.Mvc/Templates/Identity/Bootstrap5/package.json
+  source_files_inspected:
+  - src/dotnet-scaffolding/dotnet-scaffold/Aspire/AspireCommandService.cs
+  - src/dotnet-scaffolding/dotnet-scaffold/Aspire/Command/AspireOptions.cs
+  - src/dotnet-scaffolding/dotnet-scaffold/Aspire/Command/CliStrings.cs
+  - src/dotnet-scaffolding/dotnet-scaffold/Aspire/CommandSettings.cs
+  repository_tree:
+    status: captured
+    sha: a616df3870c5a274c6bd691009110137150ec33b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code for the following features.
+  why_used: Code generators to speed up development.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - PowerShell
+    - Shell
+    - CSS
+    - Rich Text Format
+    - JavaScript
+    - Smalltalk
+    - Python
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - bootstrap
+    - jquery
+    - jquery-validation
+    - jquery-validation-unobtrusive
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dotnet-scaffolding/dotnet-scaffold/Aspire/AspireCommandService.cs,
+    src/dotnet-scaffolding/dotnet-scaffold/Aspire/Command/AspireOptions.cs, src/dotnet-scaffolding/dotnet-scaffold/Aspire/Command/CliStrings.cs,
+    src/dotnet-scaffolding/dotnet-scaffold/Aspire/CommandSettings.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Reporting security issues and bugs: Security issues and bugs should be reported privately, via email, to the
+    Microsoft Security Response Center (MSRC) secure@microsoft.com. You should receive a response within 24 hours.
+    If for some reason you do not, please follow up via email to ensure we received your original message. Further
+    information, including the MSRC PGP key, can be found i'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/Scaffolding/blob/main/README.md
+  path: README.md
+  blob_sha: 47b90fcb762d7d1fd164696efe1453fa53a8961e
+  retrieved: true
+- type: manifest
+  path: src/Scaffolding/VS.Web.CG.Mvc/Templates/Identity/Bootstrap4/package.json
+  blob_sha: 700447c5eff3013ab917c6fd13193cbe66fa95c2
+  retrieved: true
+- type: manifest
+  path: src/Scaffolding/VS.Web.CG.Mvc/Templates/Identity/Bootstrap5/package.json
+  blob_sha: 6b299925a5f5179348cad08e391e438be9e155db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 14436438
+    HTML: 1324789
+    PowerShell: 190807
+    Shell: 156902
+    CSS: 129584
+    Rich Text Format: 86384
+    JavaScript: 53198
+    Smalltalk: 29126
+    Python: 17004
+    CMake: 15510
+    Batchfile: 5062
+- type: Git tree
+  status: captured
+  sha: a616df3870c5a274c6bd691009110137150ec33b
+  truncated: false
+- type: source_file
+  path: src/dotnet-scaffolding/dotnet-scaffold/Aspire/AspireCommandService.cs
+  blob_sha: 51960c86235431e084dff3c45d9de1847503727f
+  retrieved: true
+- type: source_file
+  path: src/dotnet-scaffolding/dotnet-scaffold/Aspire/Command/AspireOptions.cs
+  blob_sha: 8444649c5e067ff76a6c0fea3e3d6845677151e7
+  retrieved: true
+- type: source_file
+  path: src/dotnet-scaffolding/dotnet-scaffold/Aspire/Command/CliStrings.cs
+  blob_sha: c9ea2d964062cd8d43cf515683b9113640b8385b
+  retrieved: true
+- type: source_file
+  path: src/dotnet-scaffolding/dotnet-scaffold/Aspire/CommandSettings.cs
+  blob_sha: 049eb6a36677867e99e22f89696b82bfb4e904c5
+  retrieved: true

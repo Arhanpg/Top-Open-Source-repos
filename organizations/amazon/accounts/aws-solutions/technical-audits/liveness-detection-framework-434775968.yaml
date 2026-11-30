@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T15:55:59+00:00'
+evidence_fingerprint: e3d572b183d09258e511328c5e225e377e5645ed20c2c389a7e34bc6b5195f83
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/liveness-detection-framework
+  repository_id: 434775968
+  url: https://github.com/aws-solutions/liveness-detection-framework
+  description: A framework that helps you implement liveness detection mechanisms into your applications by means
+    of an extensible architecture on AWS.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-06T13:37:21Z'
+  stars: 46
+  readme_url: https://github.com/aws-solutions/liveness-detection-framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d950a17b7ff66b1d89ba18c69e4fb1083baa830b
+  manifest_paths:
+  - source/backend/requirements.txt
+  - source/client/package.json
+  source_files_inspected:
+  - source/backend/app.py
+  - source/client/src/index.tsx
+  - source/client/src/liveness/components/ErrorMessage.tsx
+  - source/client/src/liveness/components/ResultMessage.tsx
+  repository_tree:
+    status: captured
+    sha: b0722ee8d6a32f6d6f7a3529d89375536e4a3eb7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '***Deprecation Notice*** - This AWS Solution has been archived and is no longer maintained by AWS. To
+    discover other solutions, please visit the AWS Solutions Library.'
+  why_used: A framework that helps you implement liveness detection mechanisms into your applications by means of
+    an extensible architecture on AWS.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Shell
+    - CSS
+    - HTML
+    - SCSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/ui-react'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - PyJWT
+    - aws-amplify
+    - aws-lambda-powertools
+    - bootstrap
+    - boto3
+    - botocore
+    - chalice
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - eslint-plugin-react
+    - face-api.js
+    - numpy
+    - prettier
+    - react
+    - react-dom
+    - react-lottie
+    - react-scripts
+    - sass
+    - typescript
+    - web-vitals
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/backend/app.py,
+    source/client/src/index.tsx, source/client/src/liveness/components/ErrorMessage.tsx, source/client/src/liveness/components/ResultMessage.tsx'
+  setup_and_usage:
+  - 'Getting Started: You can launch this solution with one click'
+  - 'Getting Started: from AWS Solutions Implementations.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/liveness-detection-framework/blob/main/README.md
+  path: README.md
+  blob_sha: d950a17b7ff66b1d89ba18c69e4fb1083baa830b
+  retrieved: true
+- type: manifest
+  path: source/backend/requirements.txt
+  blob_sha: 7e1101289eb02652d86fa0aa761722e4d7f8bbae
+  retrieved: true
+- type: manifest
+  path: source/client/package.json
+  blob_sha: 0d6c594e852197c38650e5e9b1c435fe8397e418
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 58791
+    Python: 29874
+    Shell: 6712
+    CSS: 3971
+    HTML: 1662
+    SCSS: 1171
+    JavaScript: 748
+- type: Git tree
+  status: captured
+  sha: b0722ee8d6a32f6d6f7a3529d89375536e4a3eb7
+  truncated: false
+- type: source_file
+  path: source/backend/app.py
+  blob_sha: 31cd3189f06b7bcf5ff459087f7b5231a8ed7f6e
+  retrieved: true
+- type: source_file
+  path: source/client/src/index.tsx
+  blob_sha: 83cf182cc5db02e5e23675374c91799d9a8167e9
+  retrieved: true
+- type: source_file
+  path: source/client/src/liveness/components/ErrorMessage.tsx
+  blob_sha: 3aefffab1f23c0b5b4335723ebf65978e2d12e07
+  retrieved: true
+- type: source_file
+  path: source/client/src/liveness/components/ResultMessage.tsx
+  blob_sha: 8a4702dbfb5be3bd7b3244ff7797d2197d87c37f
+  retrieved: true

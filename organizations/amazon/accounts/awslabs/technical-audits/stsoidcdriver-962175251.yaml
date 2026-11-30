@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T15:56:15+00:00'
+evidence_fingerprint: 1101439c3664915c6dec88ec764be7acdc29e5b524f4a3057ad3aaa7cf3c155f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/StsOidcDriver
+  repository_id: 962175251
+  url: https://github.com/awslabs/StsOidcDriver
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-27T23:28:49Z'
+  stars: 37
+  readme_url: https://github.com/awslabs/StsOidcDriver/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5d66171426dcaf578f0bbb2a31fe24195d226a5e
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - setup.py
+  - stsoidcdriver.py
+  repository_tree:
+    status: captured
+    sha: a18d82396839425e22cca6c99af07b6137051b3a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The STS OIDC Driver (stsoidcdriver) is a Python-based tool that enables you to request temporary AWS
+    security credentials for an IAM role, using ID tokens, from your OpenID Connect(OIDC) provider (OpenID provider,
+    in their parlance).
+  why_used: The STS OIDC Driver (stsoidcdriver) is a Python-based tool that enables you to request temporary AWS
+    security credentials for an IAM role, using ID tokens, from your OpenID Connect(OIDC) provider (OpenID provider,
+    in their parlance).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - bottle
+    - pyjwt
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: setup.py, stsoidcdriver.py'
+  setup_and_usage:
+  - 'Installation: You can clone directly from this repo and install using pip:'
+  - 'Usage: You can invoke this script with environment variables set, or pass arguments to the script.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/StsOidcDriver/blob/main/README.md
+  path: README.md
+  blob_sha: 5d66171426dcaf578f0bbb2a31fe24195d226a5e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 617d566022ca0170838feab402856baaa9f409df
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: e5d7f27d408dcdba2e6c448a003064db099d218e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 31901
+- type: Git tree
+  status: captured
+  sha: a18d82396839425e22cca6c99af07b6137051b3a
+  truncated: false
+- type: source_file
+  path: setup.py
+  blob_sha: e5d7f27d408dcdba2e6c448a003064db099d218e
+  retrieved: true
+- type: source_file
+  path: stsoidcdriver.py
+  blob_sha: 905984c550cd2a1777603392d05f457673b07e3b
+  retrieved: true

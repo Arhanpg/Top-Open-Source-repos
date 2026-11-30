@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:10:23+00:00
+- Generated: 2026-11-30T16:07:30+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: demo-gdb-symbol-server.py, demo-windows-symbol-server.py, index-elf-files.py, Package.swift
 - Git tree state: captured
-- Evidence fingerprint: 2ffc57c744b6a3044ca71b3922b8d80ef1477144909292db60ae298c781f8a8e
+- Evidence fingerprint: 38ec6ed839006a0cc5d83d71ea8d670c9a5bf729090ec6a8a8685586315571de
 
 ## Unverified / unknown
 

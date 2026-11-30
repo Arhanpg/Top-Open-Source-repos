@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:02:02+00:00'
+evidence_fingerprint: 436c97fa73e2a073058885e851fd8ce5d0f604bd68f3b18659cb847935c991df
+repository_metadata:
+  company: Amazon
+  account: freertos
+  full_name: FreeRTOS/iot-reference-esp32
+  repository_id: 438747809
+  url: https://github.com/FreeRTOS/iot-reference-esp32
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-07T00:32:44Z'
+  stars: 107
+  readme_url: https://github.com/FreeRTOS/iot-reference-esp32/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bb4cfab1a311b83f9b8586b5a74949bf10dab390
+  manifest_paths:
+  - CMakeLists.txt
+  - main/CMakeLists.txt
+  - components/FreeRTOS-Libraries-Integration-Tests/CMakeLists.txt
+  - components/qrcode/CMakeLists.txt
+  source_files_inspected:
+  - main/main.c
+  - components/qrcode/src/qrcode.c
+  - components/qrcode/src/qrcodegen.c
+  - components/qrcode/src/qrcodegen.h
+  repository_tree:
+    status: captured
+    sha: 66be673f318f7dc118ac5f64e9a6121943c28e66
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a project that demonstrates how to integrate FreeRTOS modular software libraries
+    with the hardware capabilities of Espressif SoCs and the enhanced security capabilities. The project contains
+    reference implementations that demonstrate IoT application tasks that run concurrently and communicate with
+    enhanced security with AWS IoT. The implementation also shows how to perform over-the-air firmware updates that
+    use the AWS IoT OTA service and the secure bootloader capabilities of Secure Boot V2.
+  why_used: This repository contains a project that demonstrates how to integrate FreeRTOS modular software libraries
+    with the hardware capabilities of Espressif SoCs and the enhanced security capabilities. The project contains
+    reference implementations that demonstrate IoT application tasks that run concurrently and communicate with
+    enhanced security with AWS IoT. The implementation also shows how to perform over-the-air firmware updates that
+    use the AWS IoT OTA service and the secure bootloader capabilities of Secure Boot V2.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main/main.c, components/qrcode/src/qrcode.c,
+    components/qrcode/src/qrcodegen.c, components/qrcode/src/qrcodegen.h'
+  setup_and_usage:
+  - 'Getting started with the demos: To get started and run the demos, follow the Getting Started Guide.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/FreeRTOS/iot-reference-esp32/blob/main/README.md
+  path: README.md
+  blob_sha: bb4cfab1a311b83f9b8586b5a74949bf10dab390
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: ac0e04cccdc9a62c9796cfd5410a9f39e6d6b82e
+  retrieved: true
+- type: manifest
+  path: main/CMakeLists.txt
+  blob_sha: a2e2016c5f1a44518ef3837033639e681bd74783
+  retrieved: true
+- type: manifest
+  path: components/FreeRTOS-Libraries-Integration-Tests/CMakeLists.txt
+  blob_sha: 9c218a1b9b1dd8808300a195f43b3b5d1f082393
+  retrieved: true
+- type: manifest
+  path: components/qrcode/CMakeLists.txt
+  blob_sha: 8c50a1a992ec1c352b85ef23c7cd20d2652cd92b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 353095
+    CMake: 4448
+    Makefile: 96
+- type: Git tree
+  status: captured
+  sha: 66be673f318f7dc118ac5f64e9a6121943c28e66
+  truncated: false
+- type: source_file
+  path: main/main.c
+  blob_sha: e7cf8938347fcdb633ee506d27a7079777e1ae7a
+  retrieved: true
+- type: source_file
+  path: components/qrcode/src/qrcode.c
+  blob_sha: dc8791a79d3ce93d87c7b57ca78dea37b14b4da0
+  retrieved: true
+- type: source_file
+  path: components/qrcode/src/qrcodegen.c
+  blob_sha: 0acff75bf26b8b2352889e12af4856e649925078
+  retrieved: true
+- type: source_file
+  path: components/qrcode/src/qrcodegen.h
+  blob_sha: 9940df6ae3a2726a5ee4c54ef7e29e856626b9af
+  retrieved: true

@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:18:49+00:00'
+evidence_fingerprint: bb7a2227503e1bddd62ddd21f748c2ce5549b4a4b229e5d33be7e096a4be6b2d
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/dask-upstream-testing
+  repository_id: 885519532
+  url: https://github.com/rapidsai/dask-upstream-testing
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T21:39:36Z'
+  stars: 2
+  readme_url: https://github.com/rapidsai/dask-upstream-testing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 24f49eaf494449988166dc47b5f0f988838d2c32
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/check-version.py
+  - scripts/install.sh
+  - scripts/run.sh
+  - scripts/setup.sh
+  repository_tree:
+    status: captured
+    sha: 6827e3eb9407773b7c0558f90bc4db9ea6f73665
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the scripts to run Dask's gpu-marked tests on a schedule and dask-dependent
+    tests from some downstream libraries.
+  why_used: This repository contains the scripts to run Dask's gpu-marked tests on a schedule and dask-dependent
+    tests from some downstream libraries.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/check-version.py,
+    scripts/install.sh, scripts/run.sh, scripts/setup.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/dask-upstream-testing/blob/main/README.md
+  path: README.md
+  blob_sha: 24f49eaf494449988166dc47b5f0f988838d2c32
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 10571
+    Python: 932
+- type: Git tree
+  status: captured
+  sha: 6827e3eb9407773b7c0558f90bc4db9ea6f73665
+  truncated: false
+- type: source_file
+  path: scripts/check-version.py
+  blob_sha: aa0aeb4547bd5919d4095422cf0bf79c2758fa11
+  retrieved: true
+- type: source_file
+  path: scripts/install.sh
+  blob_sha: 91ecb4a3cd86b831d485e25182634a8148d8d30f
+  retrieved: true
+- type: source_file
+  path: scripts/run.sh
+  blob_sha: 87facf8dfe0fe7f4fd05f709e0703bb026e70de0
+  retrieved: true
+- type: source_file
+  path: scripts/setup.sh
+  blob_sha: fa249f2d6b912370c1e9e56f11fe65cf6d1e4174
+  retrieved: true

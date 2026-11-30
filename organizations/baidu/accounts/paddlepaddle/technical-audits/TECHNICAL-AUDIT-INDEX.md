@@ -1,10 +1,10 @@
 # Technical audits — paddlepaddle
 
-Updated: 2026-11-30T02:18:45+00:00
+Updated: 2026-11-30T16:20:54+00:00
 
 ## Status counts
 
-- evidence_only: 38
+- evidence_only: 43
 
 ## Repository dossiers
 
@@ -42,6 +42,11 @@ Updated: 2026-11-30T02:18:45+00:00
 | paddle3d-513813137 | evidence_only | [paddle3d-513813137.md](paddle3d-513813137.md) | [paddle3d-513813137.yaml](paddle3d-513813137.yaml) |
 | paddleapex-803635138 | evidence_only | [paddleapex-803635138.md](paddleapex-803635138.md) | [paddleapex-803635138.yaml](paddleapex-803635138.yaml) |
 | paddlecfd-951117685 | evidence_only | [paddlecfd-951117685.md](paddlecfd-951117685.md) | [paddlecfd-951117685.yaml](paddlecfd-951117685.yaml) |
+| paddleclas-251201169 | evidence_only | [paddleclas-251201169.md](paddleclas-251201169.md) | [paddleclas-251201169.yaml](paddleclas-251201169.yaml) |
+| paddlecloud-89484677 | evidence_only | [paddlecloud-89484677.md](paddlecloud-89484677.md) | [paddlecloud-89484677.yaml](paddlecloud-89484677.yaml) |
+| paddlecraft-224622052 | evidence_only | [paddlecraft-224622052.md](paddlecraft-224622052.md) | [paddlecraft-224622052.yaml](paddlecraft-224622052.yaml) |
+| paddlecustomdevice-475341715 | evidence_only | [paddlecustomdevice-475341715.md](paddlecustomdevice-475341715.md) | [paddlecustomdevice-475341715.yaml](paddlecustomdevice-475341715.yaml) |
+| paddledtx-427252454 | evidence_only | [paddledtx-427252454.md](paddledtx-427252454.md) | [paddledtx-427252454.yaml](paddledtx-427252454.yaml) |
 | padiff-583199561 | evidence_only | [padiff-583199561.md](padiff-583199561.md) | [padiff-583199561.yaml](padiff-583199561.yaml) |
 | palm-210520127 | evidence_only | [palm-210520127.md](palm-210520127.md) | [palm-210520127.yaml](palm-210520127.yaml) |
 | parl-131044128 | evidence_only | [parl-131044128.md](parl-131044128.md) | [parl-131044128.yaml](parl-131044128.yaml) |

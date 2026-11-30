@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-11-30T02:18:42+00:00
+Updated: 2026-11-30T16:20:55+00:00
 
 ## Status counts
 
-- evidence_only: 48
+- evidence_only: 54
 
 ## Repository dossiers
 
@@ -58,3 +58,9 @@ Updated: 2026-11-30T02:18:42+00:00
 | gscxscanner-172998322 | evidence_only | [gscxscanner-172998322.md](gscxscanner-172998322.md) | [gscxscanner-172998322.yaml](gscxscanner-172998322.yaml) |
 | gtmappauth-65241557 | evidence_only | [gtmappauth-65241557.md](gtmappauth-65241557.md) | [gtmappauth-65241557.yaml](gtmappauth-65241557.yaml) |
 | gtxilib-126082613 | evidence_only | [gtxilib-126082613.md](gtxilib-126082613.md) | [gtxilib-126082613.yaml](gtxilib-126082613.yaml) |
+| hardwareprototypingtoolkit-262369109 | evidence_only | [hardwareprototypingtoolkit-262369109.md](hardwareprototypingtoolkit-262369109.md) | [hardwareprototypingtoolkit-262369109.yaml](hardwareprototypingtoolkit-262369109.yaml) |
+| hypercompressbench-615528369 | evidence_only | [hypercompressbench-615528369.md](hypercompressbench-615528369.md) | [hypercompressbench-615528369.yaml](hypercompressbench-615528369.yaml) |
+| hyperprotobench-390883344 | evidence_only | [hyperprotobench-390883344.md](hyperprotobench-390883344.md) | [hyperprotobench-390883344.yaml](hyperprotobench-390883344.yaml) |
+| idlewakeups-444133310 | evidence_only | [idlewakeups-444133310.md](idlewakeups-444133310.md) | [idlewakeups-444133310.yaml](idlewakeups-444133310.yaml) |
+| idris-dev-23174117 | evidence_only | [idris-dev-23174117.md](idris-dev-23174117.md) | [idris-dev-23174117.yaml](idris-dev-23174117.yaml) |
+| inspire-1331017034 | evidence_only | [inspire-1331017034.md](inspire-1331017034.md) | [inspire-1331017034.yaml](inspire-1331017034.yaml) |

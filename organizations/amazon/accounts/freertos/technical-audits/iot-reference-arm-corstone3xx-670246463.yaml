@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T15:56:32+00:00'
+evidence_fingerprint: 347c98fe292c7e6029cf04a2edd42d691a988c61fe276c93f5747d607169d40b
+repository_metadata:
+  company: Amazon
+  account: freertos
+  full_name: FreeRTOS/iot-reference-arm-corstone3xx
+  repository_id: 670246463
+  url: https://github.com/FreeRTOS/iot-reference-arm-corstone3xx
+  description: Featured FreeRTOS IoT Integration targeting an Arm Corstone-3xx platform based on Arm Cortex-M MCU.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-23T19:08:43Z'
+  stars: 27
+  readme_url: https://github.com/FreeRTOS/iot-reference-arm-corstone3xx/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cf50bd83b1202c193d78a36dcb0f4bd04b9d5855
+  manifest_paths:
+  - CMakeLists.txt
+  - .devcontainer/Dockerfile
+  - bsp/CMakeLists.txt
+  - components/CMakeLists.txt
+  - applications/blinky/CMakeLists.txt
+  - applications/freertos_iot_libraries_tests/CMakeLists.txt
+  source_files_inspected:
+  - applications/blinky/main.c
+  - applications/freertos_iot_libraries_tests/main.c
+  - applications/keyword_detection/main.c
+  - applications/object_detection/main.c
+  repository_tree:
+    status: captured
+    sha: f3997ad7b0fc808266c6ecd00bc9d3857b91a438
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This reference integration demonstrates how to develop cloud connected applications and update them securely
+    by integrating modular FreeRTOS kernel and libraries and utilizing hardware enforced security based on Arm TrustZone
+    (Armv8-M).
+  why_used: Featured FreeRTOS IoT Integration targeting an Arm Corstone-3xx platform based on Arm Cortex-M MCU.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Python
+    - C++
+    - CMake
+    - Linker Script
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: applications/blinky/main.c,
+    applications/freertos_iot_libraries_tests/main.c, applications/keyword_detection/main.c, applications/object_detection/main.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/FreeRTOS/iot-reference-arm-corstone3xx/blob/main/README.md
+  path: README.md
+  blob_sha: cf50bd83b1202c193d78a36dcb0f4bd04b9d5855
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: fafd54472fbf8d238743852215866bee643b6cbd
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 2093b0176a008caacd9dab92af4cee2772f648aa
+  retrieved: true
+- type: manifest
+  path: bsp/CMakeLists.txt
+  blob_sha: c1d4fbbecf398209787a331b7b0be84e839fdf30
+  retrieved: true
+- type: manifest
+  path: components/CMakeLists.txt
+  blob_sha: 78e778d10dbcbc03376e8be68729609f77b7803c
+  retrieved: true
+- type: manifest
+  path: applications/blinky/CMakeLists.txt
+  blob_sha: 3e6704a32ac7488ea23d5f195480f9056d49fbf2
+  retrieved: true
+- type: manifest
+  path: applications/freertos_iot_libraries_tests/CMakeLists.txt
+  blob_sha: 7a5bd94b1f63cd3a235282127be936ba98220c05
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 2060615
+    Python: 212830
+    C++: 171552
+    CMake: 170583
+    Linker Script: 53596
+    Shell: 19255
+    Dockerfile: 8262
+- type: Git tree
+  status: captured
+  sha: f3997ad7b0fc808266c6ecd00bc9d3857b91a438
+  truncated: false
+- type: source_file
+  path: applications/blinky/main.c
+  blob_sha: 248925e90d3a57e2fb17b250015f421d31917bb4
+  retrieved: true
+- type: source_file
+  path: applications/freertos_iot_libraries_tests/main.c
+  blob_sha: 8838d8ec85c4a60ea498434b296b2616232e12c8
+  retrieved: true
+- type: source_file
+  path: applications/keyword_detection/main.c
+  blob_sha: b7079eb2b056bd8cf7f1d6cc09d2e4f5dd3e16d7
+  retrieved: true
+- type: source_file
+  path: applications/object_detection/main.c
+  blob_sha: 34e3d30466075f3f0c8520fd3e06069c4053abfa
+  retrieved: true

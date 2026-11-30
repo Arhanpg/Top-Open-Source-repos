@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T15:57:05+00:00'
+evidence_fingerprint: 9cc40d9be822d15a68cb4b52e0c9dcd3f8f7b0767ae9046e2685705a27776c11
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleClas
+  repository_id: 251201169
+  url: https://github.com/PaddlePaddle/PaddleClas
+  description: A treasure chest for visual classification and recognition powered by PaddlePaddle
+  default_branch: release/2.6
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-12T06:19:36Z'
+  stars: 5863
+  readme_url: https://github.com/PaddlePaddle/PaddleClas/blob/release/2.6/README.md
+  readme_path: README.md
+  readme_sha: 44885f554afdc7e00188fae2987e7fbbb4278fcc
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  - docs/requirements.txt
+  - deploy/cpp/CMakeLists.txt
+  source_files_inspected:
+  - deploy/cpp/src/main.cpp
+  - deploy/cpp_shitu/src/main.cpp
+  - deploy/shitu_index_manager/server.py
+  - deploy/cpp/src/cls.cpp
+  repository_tree:
+    status: captured
+    sha: de0f503c24b05bbd7576dfbd34e82bfaa370caf8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: README_ch.md
+  why_used: A treasure chest for visual classification and recognition powered by PaddlePaddle
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    - Java
+    - CMake
+    - Makefile
+    - C
+    - C#
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - Sphinx
+    - easydict
+    - faiss-cpu
+    - gast
+    - numpy
+    - opencv-python
+    - pillow
+    - prettytable
+    - recommonmark
+    - scikit-learn
+    - scipy
+    - sphinx-markdown-tables
+    - sphinx-rtd-theme
+    - tqdm
+    - ujson
+    - visualdl
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deploy/cpp/src/main.cpp,
+    deploy/cpp_shitu/src/main.cpp, deploy/shitu_index_manager/server.py, deploy/cpp/src/cls.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleClas/blob/release/2.6/README.md
+  path: README.md
+  blob_sha: 44885f554afdc7e00188fae2987e7fbbb4278fcc
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e4be175f4d2db9111aa805b2d075b76382faa472
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: c6af9cc1548dac2f8d1b0c6778500b8cbaa66911
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 1131c35eceb016dcb89d387f6cfdb217b68da3b7
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: a33c56963155211f1c8e02d5a79e694346461a86
+  retrieved: true
+- type: manifest
+  path: deploy/cpp/CMakeLists.txt
+  blob_sha: 74c1c72f170c7fbab2137429af21646aeb26b3e7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2537062
+    C++: 316719
+    Shell: 190899
+    Java: 121372
+    CMake: 30742
+    Makefile: 8086
+    C: 5846
+    C#: 2299
+- type: Git tree
+  status: captured
+  sha: de0f503c24b05bbd7576dfbd34e82bfaa370caf8
+  truncated: false
+- type: source_file
+  path: deploy/cpp/src/main.cpp
+  blob_sha: 120c4a4614c7f9449a2773af58b4e188ce75e7d0
+  retrieved: true
+- type: source_file
+  path: deploy/cpp_shitu/src/main.cpp
+  blob_sha: b4c384d50342cb76ea9e63e88f17757c83819264
+  retrieved: true
+- type: source_file
+  path: deploy/shitu_index_manager/server.py
+  blob_sha: 8d1d88fac0085bdc5eee799c953964cdd0fb791f
+  retrieved: true
+- type: source_file
+  path: deploy/cpp/src/cls.cpp
+  blob_sha: 63d8c5f7d59c053a01a91a60545e6085e922ddca
+  retrieved: true

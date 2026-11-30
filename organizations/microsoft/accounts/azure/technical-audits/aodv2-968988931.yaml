@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:12:58+00:00'
+evidence_fingerprint: 39667be81ed134e3e5454634d8af3742c972f6a719390942806741762f581324
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AODv2
+  repository_id: 968988931
+  url: https://github.com/Azure/AODv2
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-28T11:38:12Z'
+  stars: 0
+  readme_url: https://github.com/Azure/AODv2/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 29bdb6d9ce9aaf26cb4b22bf0b6e4081a26a5071
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - src/AnomalyWatcher.py
+  - src/base/AnomalyHandlerBase.py
+  - src/base/QuickAction.py
+  - src/ConfigManager.py
+  repository_tree:
+    status: captured
+    sha: 06abeef0977626145de9f35dc75b748f3d77306d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Real-time monitoring and automated diagnostics collection system for Linux environments using eBPF tools
+    to detect anomalies and collect diagnostic data.
+  why_used: Real-time monitoring and automated diagnostics collection system for Linux environments using eBPF tools
+    to detect anomalies and collect diagnostic data.
+  core_features:
+  - name: '**Real-time Anomaly Detection**: Sub-second detection of latency spikes and error patterns'
+    description: '**Real-time Anomaly Detection**: Sub-second detection of latency spikes and error patterns'
+    evidence:
+    - README.md#🎯 Key Features
+  - name: '**Automated Diagnostics**: Instant collection of relevant system data when anomalies occur'
+    description: '**Automated Diagnostics**: Instant collection of relevant system data when anomalies occur'
+    evidence:
+    - README.md#🎯 Key Features
+  - name: '**Low Overhead Monitoring**: eBPF-based tools with minimal performance impact'
+    description: '**Low Overhead Monitoring**: eBPF-based tools with minimal performance impact'
+    evidence:
+    - README.md#🎯 Key Features
+  - name: '**Configurable Thresholds**: Customizable detection parameters for different environments'
+    description: '**Configurable Thresholds**: Customizable detection parameters for different environments'
+    evidence:
+    - README.md#🎯 Key Features
+  - name: '**Intelligent Cleanup**: Automatic disk space management'
+    description: '**Intelligent Cleanup**: Automatic disk space management'
+    evidence:
+    - README.md#🎯 Key Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - matplotlib
+    - numpy
+    - pandas
+    - zstandard
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AnomalyWatcher.py,
+    src/base/AnomalyHandlerBase.py, src/base/QuickAction.py, src/ConfigManager.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AODv2/blob/main/README.md
+  path: README.md
+  blob_sha: 29bdb6d9ce9aaf26cb4b22bf0b6e4081a26a5071
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 70dab4c8bd6acc9d9f17c6609fc39529b19db8ad
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 0a3db34191b6e4b7f7bbba4e912ea648d6587186
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: c1f77c933bf41b0e7ee8b3289dfc7ade4749efb0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 94158
+    Shell: 1388
+    Makefile: 1110
+- type: Git tree
+  status: captured
+  sha: 06abeef0977626145de9f35dc75b748f3d77306d
+  truncated: false
+- type: source_file
+  path: src/AnomalyWatcher.py
+  blob_sha: c2ef0888b775c00a19102434f08ed7c258b0e703
+  retrieved: true
+- type: source_file
+  path: src/base/AnomalyHandlerBase.py
+  blob_sha: bf037025cd5fb304b862f64db4685336e4f210d9
+  retrieved: true
+- type: source_file
+  path: src/base/QuickAction.py
+  blob_sha: 95760481b669c2408736f28d55e59f50c92acf2c
+  retrieved: true
+- type: source_file
+  path: src/ConfigManager.py
+  blob_sha: a89a3cb025b291d9e954b71853645cfd7de9d20b
+  retrieved: true

@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:08:50+00:00'
+evidence_fingerprint: 615d0d4c2a2a844bbeb5e3f3f46b3d5f33f0aa31a8c90992726b05f98bff0919
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/dask-cuml
+  repository_id: 174427832
+  url: https://github.com/rapidsai/dask-cuml
+  description: '[ARCHIVED] Dask support for multi-GPU machine learning algorithms --> Moved to cuml'
+  default_branch: branch-0.9
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-07-30T14:05:17Z'
+  stars: 16
+  readme_url: https://github.com/rapidsai/dask-cuml/blob/branch-0.9/README.md
+  readme_path: README.md
+  readme_sha: 9eb7aa4fce280185f995fd9cacce1d4fbfa9e6ad
+  manifest_paths:
+  - setup.py
+  - docs/Makefile
+  source_files_inspected:
+  - ci/checks/changelog.sh
+  - ci/checks/style.sh
+  - ci/cpu/build.sh
+  - ci/cpu/dask-cuml/build_dask_cuml.sh
+  repository_tree:
+    status: captured
+    sha: ac3778fd325adefb40ad22c2ae3b068a0fdc6bc3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Dask cuML contains parallel machine learning algorithms that can make use of multiple GPUs on a single
+    host. It is able to play nicely with other projects in the Dask ecosystem, as well as other RAPIDS projects,
+    such as Dask cuDF.
+  why_used: '[ARCHIVED] Dask support for multi-GPU machine learning algorithms --> Moved to cuml'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/checks/changelog.sh,
+    ci/checks/style.sh, ci/cpu/build.sh, ci/cpu/dask-cuml/build_dask_cuml.sh'
+  setup_and_usage:
+  - 'Installation: Dask cuML relies on cuML to be installed. Refer to cuML on Github for more information.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/dask-cuml/blob/branch-0.9/README.md
+  path: README.md
+  blob_sha: 9eb7aa4fce280185f995fd9cacce1d4fbfa9e6ad
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 1997d5bea7fdfc4469ee3c51569d9f430bee44c1
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 5d7f01337da71f3f28059ec803c006b6cad4b065
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 137832
+    Shell: 13420
+- type: Git tree
+  status: captured
+  sha: ac3778fd325adefb40ad22c2ae3b068a0fdc6bc3
+  truncated: false
+- type: source_file
+  path: ci/checks/changelog.sh
+  blob_sha: 41cb6d6bd8c47c9234cd21b2bbab94397b50392c
+  retrieved: true
+- type: source_file
+  path: ci/checks/style.sh
+  blob_sha: eda004d523a7c7cfed56c648a1220fe7b246bfcd
+  retrieved: true
+- type: source_file
+  path: ci/cpu/build.sh
+  blob_sha: 9d34f68d30353e84406d58f86ff93c27d2a669bc
+  retrieved: true
+- type: source_file
+  path: ci/cpu/dask-cuml/build_dask_cuml.sh
+  blob_sha: e585fbbc7dead5eb10c7d48bdcb2bf0715e99341
+  retrieved: true

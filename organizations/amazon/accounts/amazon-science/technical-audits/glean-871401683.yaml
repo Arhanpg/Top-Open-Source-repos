@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:10:50+00:00'
+evidence_fingerprint: b24ae393dc38f1ab58c12800b7e923334fb70750d2ec838103ebf573ab5b20bc
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/Glean
+  repository_id: 871401683
+  url: https://github.com/amazon-science/Glean
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-02T03:20:46Z'
+  stars: 8
+  readme_url: https://github.com/amazon-science/Glean/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cd68d6bf66439ce1ef63297f07721e3b8e7cf8fa
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - dataloader.py
+  - GCDLLMs.py
+  - init_parameter.py
+  - kill_gpu_processes.sh
+  repository_tree:
+    status: captured
+    sha: 88a2de9ac48c8e5cba6a1a213ec13359fef2b6a1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the implementation of the paper: > **GLEAN: Generalized Category Discovery
+    with Diverse and Quality-Enhanced LLM Feedback** > [[Paper]](https://arxiv.org/abs/2502.18414) > Henry Peng
+    Zou, Siffi Singh, Yi Nian, Jianfeng He, Jason Cai, Saab Mansour, Hang Su'
+  why_used: 'This repository contains the implementation of the paper: > **GLEAN: Generalized Category Discovery
+    with Diverse and Quality-Enhanced LLM Feedback** > [[Paper]](https://arxiv.org/abs/2502.18414) > Henry Peng
+    Zou, Siffi Singh, Yi Nian, Jianfeng He, Jason Cai, Saab Mansour, Hang Su'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - huggingface_hub
+    - matplotlib
+    - numpy
+    - openai
+    - pandas
+    - scikit_learn
+    - scipy
+    - seaborn
+    - sentence_transformers
+    - together
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dataloader.py, GCDLLMs.py,
+    init_parameter.py, kill_gpu_processes.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/Glean/blob/main/README.md
+  path: README.md
+  blob_sha: cd68d6bf66439ce1ef63297f07721e3b8e7cf8fa
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 09a9850b78794db0efd7d26364591eb390c994ac
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 115525
+    Shell: 2828
+- type: Git tree
+  status: captured
+  sha: 88a2de9ac48c8e5cba6a1a213ec13359fef2b6a1
+  truncated: false
+- type: source_file
+  path: dataloader.py
+  blob_sha: 977d00ea63a1761cf88c34af5a447f584e41aa68
+  retrieved: true
+- type: source_file
+  path: GCDLLMs.py
+  blob_sha: 77d3c8e7abce521703c37715a26c689741cb5947
+  retrieved: true
+- type: source_file
+  path: init_parameter.py
+  blob_sha: 2977fad8c1a39707238e4ec2f8c04411b22753b7
+  retrieved: true
+- type: source_file
+  path: kill_gpu_processes.sh
+  blob_sha: 630002fe3c074ecdf59562e909aebfcae045e9d4
+  retrieved: true

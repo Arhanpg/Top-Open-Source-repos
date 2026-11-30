@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-11-30T02:18:42+00:00
+Updated: 2026-11-30T16:20:52+00:00
 
 ## Status counts
 
-- evidence_only: 35
+- evidence_only: 40
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -45,5 +45,10 @@ Updated: 2026-11-30T02:18:42+00:00
 | dask-build-environment-389666970 | evidence_only | [dask-build-environment-389666970.md](dask-build-environment-389666970.md) | [dask-build-environment-389666970.yaml](dask-build-environment-389666970.yaml) |
 | dask-cuda-165926977 | evidence_only | [dask-cuda-165926977.md](dask-cuda-165926977.md) | [dask-cuda-165926977.yaml](dask-cuda-165926977.yaml) |
 | dask-cuda-benchmarks-554250722 | evidence_only | [dask-cuda-benchmarks-554250722.md](dask-cuda-benchmarks-554250722.md) | [dask-cuda-benchmarks-554250722.yaml](dask-cuda-benchmarks-554250722.yaml) |
+| dask-cudf-92100851 | evidence_only | [dask-cudf-92100851.md](dask-cudf-92100851.md) | [dask-cudf-92100851.yaml](dask-cudf-92100851.yaml) |
+| dask-cugraph-189077224 | evidence_only | [dask-cugraph-189077224.md](dask-cugraph-189077224.md) | [dask-cugraph-189077224.yaml](dask-cugraph-189077224.yaml) |
+| dask-cuml-174427832 | evidence_only | [dask-cuml-174427832.md](dask-cuml-174427832.md) | [dask-cuml-174427832.yaml](dask-cuml-174427832.yaml) |
+| dask-sql-409322542 | evidence_only | [dask-sql-409322542.md](dask-sql-409322542.md) | [dask-sql-409322542.yaml](dask-sql-409322542.yaml) |
+| dask-upstream-testing-885519532 | evidence_only | [dask-upstream-testing-885519532.md](dask-upstream-testing-885519532.md) | [dask-upstream-testing-885519532.yaml](dask-upstream-testing-885519532.yaml) |
 | gaas-483302477 | evidence_only | [gaas-483302477.md](gaas-483302477.md) | [gaas-483302477.yaml](gaas-483302477.yaml) |
 | github-506698882 | insufficient_evidence | [github-506698882.md](github-506698882.md) | [github-506698882.yaml](github-506698882.yaml) |

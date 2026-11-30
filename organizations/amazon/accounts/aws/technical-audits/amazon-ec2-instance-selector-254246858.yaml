@@ -1,0 +1,186 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:16:02+00:00'
+evidence_fingerprint: 8da2f4ab23e0610ab105700d45f0c04b582b82107e28b84ac7d9351d40ec10a4
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-ec2-instance-selector
+  repository_id: 254246858
+  url: https://github.com/aws/amazon-ec2-instance-selector
+  description: A CLI tool and go library which recommends instance types based on resource criteria like vcpus and
+    memory
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-22T15:45:18Z'
+  stars: 934
+  readme_url: https://github.com/aws/amazon-ec2-instance-selector/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 442951eb61b22b89b6c9111f263ade8e9e17cf10
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - test/license-test/Dockerfile
+  source_files_inspected:
+  - cmd/main.go
+  - pkg/awsapi/selectorec2.go
+  - pkg/bytequantity/bytequantity.go
+  - pkg/bytequantity/bytequantity_test.go
+  repository_tree:
+    status: captured
+    sha: 67a443d688acba72755a77c545399f66acc68445
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: There are over 800 different instance types available on EC2 which can make the process of selecting
+    appropriate instance types difficult. Instance Selector helps you select compatible instance types for your
+    application to run on. The command line interface can be passed resource criteria like vcpus, memory, network
+    performance, and much more and then return the available, matching instance types.
+  why_used: A CLI tool and go library which recommends instance types based on resource criteria like vcpus and
+    memory
+  core_features:
+  - name: Filter AWS Instance Types using declarative resource criteria like vcpus, memory, network performance,
+      and much more!
+    description: Filter AWS Instance Types using declarative resource criteria like vcpus, memory, network performance,
+      and much more!
+    evidence:
+    - README.md#Major Features
+  - name: Aggregate filters allow for more opinionated instance selections like --base-instance-type and --flexible
+    description: Aggregate filters allow for more opinionated instance selections like --base-instance-type and
+      --flexible
+    evidence:
+    - README.md#Major Features
+  - name: Consumable as a go library or CLI
+    description: Consumable as a go library or CLI
+    evidence:
+    - README.md#Major Features
+  - name: Interactive TUI w/ --output interactive
+    description: Interactive TUI w/ --output interactive
+    evidence:
+    - README.md#Major Features
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Dockerfile
+    - HCL
+    frameworks_and_libraries: []
+    dependencies:
+    - dario.cat/mergo
+    - github.com/atotto/clipboard
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/ec2
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/pricing
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/aymanbagabas/go-osc52/v2
+    - github.com/blang/semver/v4
+    - github.com/charmbracelet/bubbles
+    - github.com/charmbracelet/bubbletea
+    - github.com/charmbracelet/colorprofile
+    - github.com/charmbracelet/lipgloss
+    - github.com/charmbracelet/x/ansi
+    - github.com/charmbracelet/x/cellbuf
+    - github.com/charmbracelet/x/term
+    - github.com/erikgeiser/coninput
+    - github.com/evertras/bubble-table
+    - github.com/inconshreveable/mousetrap
+    - github.com/lucasb-eyer/go-colorful
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-localereader
+    - github.com/mattn/go-runewidth
+    - github.com/mitchellh/go-homedir
+    - github.com/muesli/ansi
+    - github.com/muesli/cancelreader
+    - github.com/muesli/reflow
+    - github.com/muesli/termenv
+    - github.com/oliveagle/jsonpath
+    - github.com/patrickmn/go-cache
+    - github.com/rivo/uniseg
+    - github.com/sahilm/fuzzy
+    - github.com/samber/lo
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/xo/terminfo
+    - go.uber.org/multierr
+    - golang.org/x/sys
+    - golang.org/x/text
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/main.go, pkg/awsapi/selectorec2.go,
+    pkg/bytequantity/bytequantity.go, pkg/bytequantity/bytequantity_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-ec2-instance-selector/blob/main/README.md
+  path: README.md
+  blob_sha: 442951eb61b22b89b6c9111f263ade8e9e17cf10
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: eba392cbff05d794053617a70ef70d0b49e50ec5
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 7bdddd94edd0a85840666c51b1a60dabd61efa7f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 6af8ca16db2320c552a93c6ceb74ed061f8b9b84
+  retrieved: true
+- type: manifest
+  path: test/license-test/Dockerfile
+  blob_sha: 08ed3f92a00c460c47d8714db42d83aa0cf1e717
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 352364
+    Shell: 39294
+    Makefile: 4335
+    Dockerfile: 1025
+    HCL: 407
+- type: Git tree
+  status: captured
+  sha: 67a443d688acba72755a77c545399f66acc68445
+  truncated: false
+- type: source_file
+  path: cmd/main.go
+  blob_sha: 82ae98c7f6539f19adb04023a2a3ed5c260904ed
+  retrieved: true
+- type: source_file
+  path: pkg/awsapi/selectorec2.go
+  blob_sha: ea8d681b6105e2d0a637b84092c124d4eebe3d76
+  retrieved: true
+- type: source_file
+  path: pkg/bytequantity/bytequantity.go
+  blob_sha: b907ae12bb9d8984f9f51a657afb7da04420707d
+  retrieved: true
+- type: source_file
+  path: pkg/bytequantity/bytequantity_test.go
+  blob_sha: ce5230ab2e27a19153da7f662e5f9263c019aba5
+  retrieved: true

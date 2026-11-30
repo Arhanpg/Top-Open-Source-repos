@@ -1,10 +1,10 @@
 # Technical audits — aws-amplify
 
-Updated: 2026-11-30T02:18:45+00:00
+Updated: 2026-11-30T16:20:55+00:00
 
 ## Status counts
 
-- evidence_only: 36
+- evidence_only: 37
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -48,3 +48,4 @@ Updated: 2026-11-30T02:18:45+00:00
 | learn-181988412 | evidence_only | [learn-181988412.md](learn-181988412.md) | [learn-181988412.yaml](learn-181988412.yaml) |
 | maplibre-gl-draw-circle-460199980 | evidence_only | [maplibre-gl-draw-circle-460199980.md](maplibre-gl-draw-circle-460199980.md) | [maplibre-gl-draw-circle-460199980.yaml](maplibre-gl-draw-circle-460199980.yaml) |
 | maplibre-gl-js-amplify-371171507 | evidence_only | [maplibre-gl-js-amplify-371171507.md](maplibre-gl-js-amplify-371171507.md) | [maplibre-gl-js-amplify-371171507.yaml](maplibre-gl-js-amplify-371171507.yaml) |
+| pkg-fetch-615052957 | evidence_only | [pkg-fetch-615052957.md](pkg-fetch-615052957.md) | [pkg-fetch-615052957.yaml](pkg-fetch-615052957.yaml) |

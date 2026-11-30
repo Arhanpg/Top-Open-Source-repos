@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-11-30T02:18:43+00:00
+Updated: 2026-11-30T16:20:51+00:00
 
 ## Status counts
 
-- evidence_only: 44
+- evidence_only: 49
 
 ## Repository dossiers
 
@@ -51,6 +51,11 @@ Updated: 2026-11-30T02:18:43+00:00
 | ai-solutions-intelligence-dashboard-1212819251 | evidence_only | [ai-solutions-intelligence-dashboard-1212819251.md](ai-solutions-intelligence-dashboard-1212819251.md) | [ai-solutions-intelligence-dashboard-1212819251.yaml](ai-solutions-intelligence-dashboard-1212819251.yaml) |
 | ai-system-292170212 | evidence_only | [ai-system-292170212.md](ai-system-292170212.md) | [ai-system-292170212.yaml](ai-system-292170212.yaml) |
 | ai2bmd-564322471 | evidence_only | [ai2bmd-564322471.md](ai2bmd-564322471.md) | [ai2bmd-564322471.yaml](ai2bmd-564322471.yaml) |
+| ai4fluidsimulations-520658379 | evidence_only | [ai4fluidsimulations-520658379.md](ai4fluidsimulations-520658379.md) | [ai4fluidsimulations-520658379.yaml](ai4fluidsimulations-520658379.yaml) |
+| aiagentsforitops-1218446685 | evidence_only | [aiagentsforitops-1218446685.md](aiagentsforitops-1218446685.md) | [aiagentsforitops-1218446685.yaml](aiagentsforitops-1218446685.yaml) |
+| aicentral-707932684 | evidence_only | [aicentral-707932684.md](aicentral-707932684.md) | [aicentral-707932684.yaml](aicentral-707932684.yaml) |
+| aidocintelligence-804444482 | evidence_only | [aidocintelligence-804444482.md](aidocintelligence-804444482.md) | [aidocintelligence-804444482.yaml](aidocintelligence-804444482.yaml) |
+| aifluency-791527479 | evidence_only | [aifluency-791527479.md](aifluency-791527479.md) | [aifluency-791527479.yaml](aifluency-791527479.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

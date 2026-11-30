@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:00:17+00:00
+- Generated: 2026-11-30T15:56:25+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/@aws-cdk/aws-service-spec/package.json, packages/@aws-cdk/service-spec-importers/package.json, packages/@aws-cdk/service-spec-types/package.json, packages/@cdklabs/tskb/package.json, packages/@cdklabs/typewriter/package.json
 - Sampled source files: packages/@aws-cdk/aws-service-spec/src/index.ts, packages/@aws-cdk/service-spec-importers/src/index.ts, packages/@aws-cdk/service-spec-importers/src/loaders/index.ts, packages/@aws-cdk/service-spec-importers/src/patches/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 0996c99b0e11c021102bf5e500ba42d8b993a6c3118dca8114e0f59368a8b499
+- Evidence fingerprint: 4a111da0ad94965871f91d14812cb74a085f0f1a53bbfb941459b2cf64859866
 
 ## Unverified / unknown
 

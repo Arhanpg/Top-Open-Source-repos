@@ -1,10 +1,10 @@
 # Technical audits — google-gemini
 
-Updated: 2026-11-30T02:18:44+00:00
+Updated: 2026-11-30T16:20:54+00:00
 
 ## Status counts
 
-- evidence_only: 41
+- evidence_only: 47
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -52,4 +52,10 @@ Updated: 2026-11-30T02:18:44+00:00
 | github-765449529 | insufficient_evidence | [github-765449529.md](github-765449529.md) | [github-765449529.yaml](github-765449529.yaml) |
 | glanceboard-1309704473 | evidence_only | [glanceboard-1309704473.md](glanceboard-1309704473.md) | [glanceboard-1309704473.yaml](glanceboard-1309704473.yaml) |
 | go-dreaming-of-adventure-sample-793897179 | evidence_only | [go-dreaming-of-adventure-sample-793897179.md](go-dreaming-of-adventure-sample-793897179.md) | [go-dreaming-of-adventure-sample-793897179.yaml](go-dreaming-of-adventure-sample-793897179.yaml) |
+| hermes-gemini-api-plugin-1402053125 | evidence_only | [hermes-gemini-api-plugin-1402053125.md](hermes-gemini-api-plugin-1402053125.md) | [hermes-gemini-api-plugin-1402053125.yaml](hermes-gemini-api-plugin-1402053125.yaml) |
+| jot-gemini-transcribe-macos-1340012909 | evidence_only | [jot-gemini-transcribe-macos-1340012909.md](jot-gemini-transcribe-macos-1340012909.md) | [jot-gemini-transcribe-macos-1340012909.yaml](jot-gemini-transcribe-macos-1340012909.yaml) |
 | journal-with-gemini-798431387 | evidence_only | [journal-with-gemini-798431387.md](journal-with-gemini-798431387.md) | [journal-with-gemini-798431387.yaml](journal-with-gemini-798431387.yaml) |
+| live-api-web-console-900908903 | evidence_only | [live-api-web-console-900908903.md](live-api-web-console-900908903.md) | [live-api-web-console-900908903.yaml](live-api-web-console-900908903.yaml) |
+| nano-banana-hackathon-kit-1050394782 | evidence_only | [nano-banana-hackathon-kit-1050394782.md](nano-banana-hackathon-kit-1050394782.md) | [nano-banana-hackathon-kit-1050394782.yaml](nano-banana-hackathon-kit-1050394782.yaml) |
+| proxy-to-gemini-853173107 | evidence_only | [proxy-to-gemini-853173107.md](proxy-to-gemini-853173107.md) | [proxy-to-gemini-853173107.yaml](proxy-to-gemini-853173107.yaml) |
+| robotics-pointing-sample-1097916793 | evidence_only | [robotics-pointing-sample-1097916793.md](robotics-pointing-sample-1097916793.md) | [robotics-pointing-sample-1097916793.yaml](robotics-pointing-sample-1097916793.yaml) |

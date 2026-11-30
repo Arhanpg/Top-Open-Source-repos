@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:15:06+00:00'
+evidence_fingerprint: 8c8ff54f8c1667291f7853c550caee97912dac4afbd918df71e05e551084eec8
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/certtostore
+  repository_id: 520920900
+  url: https://github.com/siemens/certtostore
+  description: Hardware Backed Keys and Certificate Store Management on Windows
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2022-09-19T13:50:03Z'
+  stars: 1
+  readme_url: https://github.com/siemens/certtostore/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d82536ae8122b96d4f3beda4ab98c4c2b90ebe65
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - certtostore.go
+  - certtostore_test.go
+  - certtostore_windows.go
+  - certtostore_windows_test.go
+  repository_tree:
+    status: captured
+    sha: 55190dcb0d09402420d55ee5f602bbb3414e3724
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CertToStore is a multi-platform package that allows you to work with x509 certificates on Linux and the
+    certificate store on Windows.
+  why_used: Hardware Backed Keys and Certificate Store Management on Windows
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/StackExchange/wmi
+    - github.com/go-ole/go-ole
+    - github.com/google/logger
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - golang.org/x/crypto
+    - golang.org/x/sys
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: certtostore.go, certtostore_test.go,
+    certtostore_windows.go, certtostore_windows_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/certtostore/blob/master/README.md
+  path: README.md
+  blob_sha: d82536ae8122b96d4f3beda4ab98c4c2b90ebe65
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 0ffbfb43675eee04272a60a8dbc667e52a5eedcd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 72561
+- type: Git tree
+  status: captured
+  sha: 55190dcb0d09402420d55ee5f602bbb3414e3724
+  truncated: false
+- type: source_file
+  path: certtostore.go
+  blob_sha: 0a5a993e03b9ad5e4abd884a28cf19d14ae99cab
+  retrieved: true
+- type: source_file
+  path: certtostore_test.go
+  blob_sha: b6e8b21a8368c3175ca2c0d10b00fdaf5b06c27e
+  retrieved: true
+- type: source_file
+  path: certtostore_windows.go
+  blob_sha: f6a3ec05680a27a879e9bd03528093d76326fe9f
+  retrieved: true
+- type: source_file
+  path: certtostore_windows_test.go
+  blob_sha: 776859a13bc99bbc53d044ac85bff5b6391c106b
+  retrieved: true

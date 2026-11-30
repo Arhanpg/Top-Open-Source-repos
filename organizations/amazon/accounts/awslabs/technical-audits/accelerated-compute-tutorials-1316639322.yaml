@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:17:06+00:00'
+evidence_fingerprint: db07b86dc9490a25262b0092dfc78900b97648092c61d055700a08a2d34acc8b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/accelerated-compute-tutorials
+  repository_id: 1316639322
+  url: https://github.com/awslabs/accelerated-compute-tutorials
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T08:03:21Z'
+  stars: 8
+  readme_url: https://github.com/awslabs/accelerated-compute-tutorials/blob/main/README.md
+  readme_path: README.md
+  readme_sha: db9b4a7e3dd6bf13683e44b9230a0565f216ce48
+  manifest_paths:
+  - requirements.txt
+  - docs/en/open-agents/crypto-trading-agent/code-executor-mcp/Dockerfile
+  - docs/en/open-agents/crypto-trading-agent/code-executor-mcp/requirements.txt
+  - docs/en/open-agents/crypto-trading-agent/trading-agent/Dockerfile
+  - docs/en/open-agents/crypto-trading-agent/trading-agent/requirements.txt
+  - docs/en/open-agents/crypto-trading-agent/trading-mcp-server/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 16b5dd8eb952a6bdc7641e14bf895dde6fb5f294
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> Practical guides for running large-scale AI/ML workloads on AWS accelerated computing infrastructure'
+  why_used: '> Practical guides for running large-scale AI/ML workloads on AWS accelerated computing infrastructure'
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - k8s-agent-sandbox
+    - mcp
+    - mkdocs
+    - mkdocs-git-revision-date-localized-plugin
+    - mkdocs-material
+    - mkdocs-static-i18n
+    - openai
+    - pygments
+    - pymdown-extensions
+    - requests
+    - strands-agents
+    - streamlit
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Quick Start (Local Development): git clone https://github.com/awslabs/accelerated-compute-tutorials.git'
+  - 'Quick Start (Local Development): cd accelerated-compute-tutorials'
+  - 'Quick Start (Local Development): source .venv/bin/activate'
+  - 'Quick Start (Local Development): pip install -r requirements.txt'
+  - 'Quick Start (Local Development): Open http://127.0.0.1:8000 in your browser.'
+  - 'Quick Start (Local Development): Before opening a PR, verify the build the same way CI does:'
+  - 'Quick Start (Local Development): mkdocs build --strict'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/accelerated-compute-tutorials/blob/main/README.md
+  path: README.md
+  blob_sha: db9b4a7e3dd6bf13683e44b9230a0565f216ce48
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e9734643ac062c3bc89f75a437e6c42d97574eea
+  retrieved: true
+- type: manifest
+  path: docs/en/open-agents/crypto-trading-agent/code-executor-mcp/Dockerfile
+  blob_sha: 999f0f4e1599a8b95240f03cbafc60cc7c2fa30a
+  retrieved: true
+- type: manifest
+  path: docs/en/open-agents/crypto-trading-agent/code-executor-mcp/requirements.txt
+  blob_sha: f85afa20bb9a1e3bfc9f4161ae23644667103c35
+  retrieved: true
+- type: manifest
+  path: docs/en/open-agents/crypto-trading-agent/trading-agent/Dockerfile
+  blob_sha: 69c4221537fc78d5ed158249d73fef9ad7f400ff
+  retrieved: true
+- type: manifest
+  path: docs/en/open-agents/crypto-trading-agent/trading-agent/requirements.txt
+  blob_sha: 6cb16338bac389f6fd8ccbc7bfcce56a66859e99
+  retrieved: true
+- type: manifest
+  path: docs/en/open-agents/crypto-trading-agent/trading-mcp-server/Dockerfile
+  blob_sha: 01c6f5a70286a4c3c7e7d70d8fb0d67142ac1aad
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 9077
+- type: Git tree
+  status: captured
+  sha: 16b5dd8eb952a6bdc7641e14bf895dde6fb5f294
+  truncated: false

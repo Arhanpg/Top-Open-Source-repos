@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-11-30T02:18:45+00:00
+Updated: 2026-11-30T16:20:51+00:00
 
 ## Status counts
 
-- evidence_only: 45
+- evidence_only: 50
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -49,6 +49,11 @@ Updated: 2026-11-30T02:18:45+00:00
 | cups-44137852 | evidence_only | [cups-44137852.md](cups-44137852.md) | [cups-44137852.yaml](cups-44137852.yaml) |
 | darwin-libplatform-93205526 | evidence_only | [darwin-libplatform-93205526.md](darwin-libplatform-93205526.md) | [darwin-libplatform-93205526.yaml](darwin-libplatform-93205526.yaml) |
 | darwin-libpthread-93205500 | evidence_only | [darwin-libpthread-93205500.md](darwin-libpthread-93205500.md) | [darwin-libpthread-93205500.yaml](darwin-libpthread-93205500.yaml) |
+| darwin-xnu-93205465 | evidence_only | [darwin-xnu-93205465.md](darwin-xnu-93205465.md) | [darwin-xnu-93205465.yaml](darwin-xnu-93205465.yaml) |
+| device-management-494585544 | evidence_only | [device-management-494585544.md](device-management-494585544.md) | [device-management-494585544.yaml](device-management-494585544.yaml) |
+| dnikit-634081620 | evidence_only | [dnikit-634081620.md](dnikit-634081620.md) | [dnikit-634081620.yaml](dnikit-634081620.yaml) |
+| eidas-179286984 | evidence_only | [eidas-179286984.md](eidas-179286984.md) | [eidas-179286984.yaml](eidas-179286984.yaml) |
+| embedding-atlas-979078354 | evidence_only | [embedding-atlas-979078354.md](embedding-atlas-979078354.md) | [embedding-atlas-979078354.yaml](embedding-atlas-979078354.yaml) |
 | fhirmodels-274484771 | evidence_only | [fhirmodels-274484771.md](fhirmodels-274484771.md) | [fhirmodels-274484771.yaml](fhirmodels-274484771.yaml) |
 | gcgc-423990530 | evidence_only | [gcgc-423990530.md](gcgc-423990530.md) | [gcgc-423990530.yaml](gcgc-423990530.yaml) |
 | github-590165204 | insufficient_evidence | [github-590165204.md](github-590165204.md) | [github-590165204.yaml](github-590165204.yaml) |

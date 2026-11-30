@@ -1,0 +1,223 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:00:03+00:00'
+evidence_fingerprint: 5b35fa6b37ee7ae3cdc4039c120450aebd779fe38d107ad4fe9474e2c92c93cd
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/accelerated-platforms
+  repository_id: 820551712
+  url: https://github.com/GoogleCloudPlatform/accelerated-platforms
+  description: This repository is a collection of accelerated platform best practices, reference architectures,
+    example use cases, reference implementations, and various other assets on Google Cloud.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T18:53:50Z'
+  stars: 110
+  readme_url: https://github.com/GoogleCloudPlatform/accelerated-platforms/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ee8d53f43f26d58ca41a54cb0d4f81f26a863935
+  manifest_paths:
+  - requirements.txt
+  - .devcontainer/Dockerfile
+  - .devcontainer/dependencies/package.json
+  - .devcontainer/dependencies/requirements.txt
+  - projects/workflow-api/Dockerfile
+  - projects/workflow-api/go.mod
+  source_files_inspected:
+  - container-images/cpu/async-load-generator/src/app.py
+  - container-images/cpu/async-pubsub-subscriber/src/app.py
+  - container-images/cpu/offline-batch-dataset-downloader/src/app.py
+  - container-images/cpu/offline-batch-worker/src/app.py
+  repository_tree:
+    status: captured
+    sha: c9a4dd61638cec9d6bb01d1c20add973952fab46
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is a collection of accelerated platform best practices, reference architectures, example
+    use cases, reference implementations, and various other assets on Google Cloud.
+  why_used: This repository is a collection of accelerated platform best practices, reference architectures, example
+    use cases, reference implementations, and various other assets on Google Cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Python
+    - Go
+    - Dockerfile
+    - JavaScript
+    - Go Template
+    - HTML
+    - CSS
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies:
+    - black
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - fsspec
+    - gcsfs
+    - github.com/KyleBanks/depth
+    - github.com/bytedance/sonic
+    - github.com/bytedance/sonic/loader
+    - github.com/cloudwego/base64x
+    - github.com/davecgh/go-spew
+    - github.com/felixge/httpsnoop
+    - github.com/gabriel-vasile/mimetype
+    - github.com/gin-contrib/sse
+    - github.com/gin-gonic/gin
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/spec
+    - github.com/go-openapi/swag
+    - github.com/go-playground/locales
+    - github.com/go-playground/universal-translator
+    - github.com/go-playground/validator/v10
+    - github.com/goccy/go-json
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/gorilla/websocket
+    - github.com/joho/godotenv
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/klauspost/cpuid/v2
+    - github.com/leodido/go-urn
+    - github.com/mailru/easyjson
+    - github.com/mattn/go-isatty
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/pelletier/go-toml/v2
+    - github.com/pmezard/go-difflib
+    - github.com/stretchr/testify
+    - github.com/swaggo/files
+    - github.com/swaggo/gin-swagger
+    - github.com/swaggo/swag
+    - github.com/twitchyliquid64/golang-asm
+    - github.com/ugorji/go/codec
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - golang.org/x/arch
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/tools
+    - google-cloud-storage
+    - google.golang.org/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v3
+    - isort
+    - jsonpickle
+    - pandas
+    - preshed
+    - prettier
+    - pyyaml
+    - ray
+    - spacy
+    - thejsonlogger
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: container-images/cpu/async-load-generator/src/app.py,
+    container-images/cpu/async-pubsub-subscriber/src/app.py, container-images/cpu/offline-batch-dataset-downloader/src/app.py,
+    container-images/cpu/offline-batch-worker/src/app.py'
+  setup_and_usage: []
+  limitations:
+  - 'Google Cloud Accelerated Platforms: This repository is a collection of accelerated platform best practices,'
+  - 'Google Cloud Accelerated Platforms: reference architectures, example use cases, reference implementations,
+    and'
+  - 'Google Cloud Accelerated Platforms: various other assets on Google Cloud.'
+  - 'Google Cloud Accelerated Platforms: An accelerated platform utilizes specialized hardware components, or'
+  - 'Google Cloud Accelerated Platforms: accelerators, such as'
+  - 'Google Cloud Accelerated Platforms: GPUs (Graphics Processing Units) and'
+  - 'Google Cloud Accelerated Platforms: TPUs (Tensor Processing Units), to significantly'
+  - 'Google Cloud Accelerated Platforms: increase the speed of computationally intensive tasks. These tasks may
+    include'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/accelerated-platforms/blob/main/README.md
+  path: README.md
+  blob_sha: ee8d53f43f26d58ca41a54cb0d4f81f26a863935
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8dc5a31e455f6fa5c86b8a6c7decaae9bdaee3ca
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: bb7aef62da998459764cbb01152645e4a24ae040
+  retrieved: true
+- type: manifest
+  path: .devcontainer/dependencies/package.json
+  blob_sha: 2aa5f4fd1df72653b51f946c7b1704402632c65d
+  retrieved: true
+- type: manifest
+  path: .devcontainer/dependencies/requirements.txt
+  blob_sha: 83d91a0b2b42dc3089a19910dac2a35cd98becf2
+  retrieved: true
+- type: manifest
+  path: projects/workflow-api/Dockerfile
+  blob_sha: b691cde99a492ecd325e795e2a9e2447994d136f
+  retrieved: true
+- type: manifest
+  path: projects/workflow-api/go.mod
+  blob_sha: 723579c4609bc3d20c5db9a4cabe6dd2d03c95c7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 1428671
+    Shell: 946204
+    Python: 890748
+    Go: 56146
+    Dockerfile: 55068
+    JavaScript: 33457
+    Go Template: 30649
+    HTML: 20586
+    CSS: 13332
+    Smarty: 2386
+- type: Git tree
+  status: captured
+  sha: c9a4dd61638cec9d6bb01d1c20add973952fab46
+  truncated: false
+- type: source_file
+  path: container-images/cpu/async-load-generator/src/app.py
+  blob_sha: d561a154da3caf2fdee7023c68be184a81b891b0
+  retrieved: true
+- type: source_file
+  path: container-images/cpu/async-pubsub-subscriber/src/app.py
+  blob_sha: a7a2dfe6359307f138d8924b18f47331a3975558
+  retrieved: true
+- type: source_file
+  path: container-images/cpu/offline-batch-dataset-downloader/src/app.py
+  blob_sha: 06ed69f23aa444fcad900b7f7356abbcaab09630
+  retrieved: true
+- type: source_file
+  path: container-images/cpu/offline-batch-worker/src/app.py
+  blob_sha: ece31e95e9679722c034d4c802230208e1f20161
+  retrieved: true

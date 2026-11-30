@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-11-30T02:18:43+00:00
+Updated: 2026-11-30T16:20:52+00:00
 
 ## Status counts
 
-- evidence_only: 50
+- evidence_only: 56
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -54,6 +54,12 @@ Updated: 2026-11-30T02:18:43+00:00
 | aws-appsync-chat-starter-react-154901265 | evidence_only | [aws-appsync-chat-starter-react-154901265.md](aws-appsync-chat-starter-react-154901265.md) | [aws-appsync-chat-starter-react-154901265.yaml](aws-appsync-chat-starter-react-154901265.yaml) |
 | aws-appsync-codegen-108321771 | evidence_only | [aws-appsync-codegen-108321771.md](aws-appsync-codegen-108321771.md) | [aws-appsync-codegen-108321771.yaml](aws-appsync-codegen-108321771.yaml) |
 | aws-appsync-gatsby-sample-151609318 | evidence_only | [aws-appsync-gatsby-sample-151609318.md](aws-appsync-gatsby-sample-151609318.md) | [aws-appsync-gatsby-sample-151609318.yaml](aws-appsync-gatsby-sample-151609318.yaml) |
+| aws-appsync-long-query-179733885 | evidence_only | [aws-appsync-long-query-179733885.md](aws-appsync-long-query-179733885.md) | [aws-appsync-long-query-179733885.yaml](aws-appsync-long-query-179733885.yaml) |
+| aws-appsync-qldb-data-source-257345327 | evidence_only | [aws-appsync-qldb-data-source-257345327.md](aws-appsync-qldb-data-source-257345327.md) | [aws-appsync-qldb-data-source-257345327.yaml](aws-appsync-qldb-data-source-257345327.yaml) |
+| aws-appsync-rds-aurora-sample-144206078 | evidence_only | [aws-appsync-rds-aurora-sample-144206078.md](aws-appsync-rds-aurora-sample-144206078.md) | [aws-appsync-rds-aurora-sample-144206078.yaml](aws-appsync-rds-aurora-sample-144206078.yaml) |
+| aws-appsync-refarch-microservices-230346805 | evidence_only | [aws-appsync-refarch-microservices-230346805.md](aws-appsync-refarch-microservices-230346805.md) | [aws-appsync-refarch-microservices-230346805.yaml](aws-appsync-refarch-microservices-230346805.yaml) |
+| aws-appsync-refarch-offline-261593844 | evidence_only | [aws-appsync-refarch-offline-261593844.md](aws-appsync-refarch-offline-261593844.md) | [aws-appsync-refarch-offline-261593844.yaml](aws-appsync-refarch-offline-261593844.yaml) |
+| aws-appsync-relay-151639295 | evidence_only | [aws-appsync-relay-151639295.md](aws-appsync-relay-151639295.md) | [aws-appsync-relay-151639295.yaml](aws-appsync-relay-151639295.yaml) |
 | aws-mimic-iiitoomop-91026662 | evidence_only | [aws-mimic-iiitoomop-91026662.md](aws-mimic-iiitoomop-91026662.md) | [aws-mimic-iiitoomop-91026662.yaml](aws-mimic-iiitoomop-91026662.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |

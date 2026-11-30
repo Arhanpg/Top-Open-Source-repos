@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T07:18:14+00:00
+- Generated: 2026-11-30T16:04:41+00:00
 
 ## Project purpose
 
@@ -60,7 +60,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: .hu
 - Manifests: package.json
 - Sampled source files: .husky/skip.js
 - Git tree state: captured
-- Evidence fingerprint: 40116d4c10ad284f83d557e4183719126a42009cd993343045e070f7144d369b
+- Evidence fingerprint: 5a0eca4f25e05081f60d577ce1e75ac2515cf3a3edfcb024e64809cd48733acc
 
 ## Unverified / unknown
 

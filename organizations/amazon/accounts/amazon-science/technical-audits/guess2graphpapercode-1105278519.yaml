@@ -1,0 +1,190 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:15:54+00:00'
+evidence_fingerprint: f01b0811b7f22aee57b2297fb661c23fec3d2f7347267ac350d3d9d9da83bd7b
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/Guess2GraphPaperCode
+  repository_id: 1105278519
+  url: https://github.com/amazon-science/Guess2GraphPaperCode
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-20T22:10:27Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/Guess2GraphPaperCode/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 608a8c7843759da46af57315767bd3366c4126fa
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/causality_paper_guess_to_graph/__init__.py
+  - src/causality_paper_guess_to_graph/data_generation.py
+  - src/causality_paper_guess_to_graph/methods.py
+  - src/causality_paper_guess_to_graph/metrics.py
+  repository_tree:
+    status: captured
+    sha: 1d4970d46188ef97ccb167e246c171ecabb70c9c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository provides code for the **Guess2Graph** framework, causal discovery methods, and experimental
+    setup developed in the paper:'
+  why_used: 'This repository provides code for the **Guess2Graph** framework, causal discovery methods, and experimental
+    setup developed in the paper:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Jinja2
+    - MarkupSafe
+    - Pillow
+    - Pygments
+    - Werkzeug
+    - backcall
+    - bnlearn
+    - boto3
+    - botocore
+    - causal-learn
+    - certifi
+    - charset-normalizer
+    - click
+    - comm
+    - coverage
+    - cycler
+    - datazets
+    - decorator
+    - df2onehot
+    - exceptiongroup
+    - fonttools
+    - fsspec
+    - funcsigs
+    - graphviz
+    - idna
+    - importlib-metadata
+    - importlib-resources
+    - iniconfig
+    - ipython
+    - ipywidgets
+    - ismember
+    - itsdangerous
+    - jedi
+    - jmespath
+    - joblib
+    - jsonpickle
+    - jupyterlab_widgets
+    - kiwisolver
+    - matplotlib
+    - matplotlib-inline
+    - momentchi2
+    - networkx
+    - numpy
+    - nvidia-cublas-cu11
+    - nvidia-cuda-nvrtc-cu11
+    - nvidia-cuda-runtime-cu11
+    - nvidia-cudnn-cu11
+    - opt-einsum
+    - packaging
+    - pandas
+    - parso
+    - patsy
+    - pexpect
+    - pgmpy
+    - pickleshare
+    - pluggy
+    - prompt_toolkit
+    - ptyprocess
+    - pydot
+    - pyparsing
+    - pypickle
+    - pyro-api
+    - pyro-ppl
+    - pytest
+    - pytest-cov
+    - python-dateutil
+    - pytz
+    - pyvis
+    - requests
+    - s3transfer
+    - scikit-learn
+    - scipy
+    - seaborn
+    - six
+    - statsmodels
+    - tabulate
+    - threadpoolctl
+    - tomli
+    - torch
+    - tqdm
+    - traitlets
+    - typing_extensions
+    - urllib3
+    - wcwidth
+    - widgetsnbextension
+    - zipp
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/causality_paper_guess_to_graph/__init__.py,
+    src/causality_paper_guess_to_graph/data_generation.py, src/causality_paper_guess_to_graph/methods.py, src/causality_paper_guess_to_graph/metrics.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/Guess2GraphPaperCode/blob/main/README.md
+  path: README.md
+  blob_sha: 608a8c7843759da46af57315767bd3366c4126fa
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3069edd4fad0ed9860daad25530a2e64efdbdf1a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 18157129eaa03e7a6a3b18cbfdcbd9b4a9f53de4
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 30b818aca1d17889b8dc61953e39991c33e0e9bc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 537840
+- type: Git tree
+  status: captured
+  sha: 1d4970d46188ef97ccb167e246c171ecabb70c9c
+  truncated: false
+- type: source_file
+  path: src/causality_paper_guess_to_graph/__init__.py
+  blob_sha: 006396623a5cea812920864b85b251570ba8e2ae
+  retrieved: true
+- type: source_file
+  path: src/causality_paper_guess_to_graph/data_generation.py
+  blob_sha: 0a2d3de2c539b5a660af1e4c1fe57a91f3c9de7b
+  retrieved: true
+- type: source_file
+  path: src/causality_paper_guess_to_graph/methods.py
+  blob_sha: ee0e262e1b5f6f4bc09da083bcd5797953815282
+  retrieved: true
+- type: source_file
+  path: src/causality_paper_guess_to_graph/metrics.py
+  blob_sha: 369ffbc7c28d03558b6b0a0af79b03f36a5a2567
+  retrieved: true

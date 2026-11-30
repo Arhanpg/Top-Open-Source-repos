@@ -1,10 +1,10 @@
 # Technical audits — aws-solutions
 
-Updated: 2026-11-30T02:18:46+00:00
+Updated: 2026-11-30T16:20:53+00:00
 
 ## Status counts
 
-- evidence_only: 43
+- evidence_only: 48
 
 ## Repository dossiers
 
@@ -53,3 +53,8 @@ Updated: 2026-11-30T02:18:46+00:00
 | instance-scheduler-on-aws-108458330 | evidence_only | [instance-scheduler-on-aws-108458330.md](instance-scheduler-on-aws-108458330.md) | [instance-scheduler-on-aws-108458330.yaml](instance-scheduler-on-aws-108458330.yaml) |
 | iot-device-simulator-126382074 | evidence_only | [iot-device-simulator-126382074.md](iot-device-simulator-126382074.md) | [iot-device-simulator-126382074.yaml](iot-device-simulator-126382074.yaml) |
 | konductor-620361449 | evidence_only | [konductor-620361449.md](konductor-620361449.md) | [konductor-620361449.yaml](konductor-620361449.yaml) |
+| liveness-detection-framework-434775968 | evidence_only | [liveness-detection-framework-434775968.md](liveness-detection-framework-434775968.md) | [liveness-detection-framework-434775968.yaml](liveness-detection-framework-434775968.yaml) |
+| machine-downtime-monitor-on-aws-362550984 | evidence_only | [machine-downtime-monitor-on-aws-362550984.md](machine-downtime-monitor-on-aws-362550984.md) | [machine-downtime-monitor-on-aws-362550984.yaml](machine-downtime-monitor-on-aws-362550984.yaml) |
+| machine-to-cloud-connectivity-framework-201102309 | evidence_only | [machine-to-cloud-connectivity-framework-201102309.md](machine-to-cloud-connectivity-framework-201102309.md) | [machine-to-cloud-connectivity-framework-201102309.yaml](machine-to-cloud-connectivity-framework-201102309.yaml) |
+| maintaining-personalized-experiences-with-machine-learning-409427545 | evidence_only | [maintaining-personalized-experiences-with-machine-learning-409427545.md](maintaining-personalized-experiences-with-machine-learning-409427545.md) | [maintaining-personalized-experiences-with-machine-learning-409427545.yaml](maintaining-personalized-experiences-with-machine-learning-409427545.yaml) |
+| media-exchange-on-aws-294754722 | evidence_only | [media-exchange-on-aws-294754722.md](media-exchange-on-aws-294754722.md) | [media-exchange-on-aws-294754722.yaml](media-exchange-on-aws-294754722.yaml) |

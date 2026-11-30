@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:03:31+00:00'
+evidence_fingerprint: 8ba79e40476abaa0979871a57be0ea7607b6cc898f070c60bb5a164051fc830d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/isaac_ros_object_detection
+  repository_id: 472931232
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_object_detection
+  description: NVIDIA-accelerated, deep learned model support for image space object detection
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T06:57:16Z'
+  stars: 207
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_object_detection/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e64e84fae148ae056f7ab86374368308fff5ad8c
+  manifest_paths:
+  - isaac_ros_detectnet/CMakeLists.txt
+  - isaac_ros_grounding_dino/CMakeLists.txt
+  - isaac_ros_grounding_dino_interfaces/CMakeLists.txt
+  - isaac_ros_grounding_dino_models_install/CMakeLists.txt
+  - isaac_ros_peoplenet_models_install/CMakeLists.txt
+  - isaac_ros_rtdetr/CMakeLists.txt
+  source_files_inspected:
+  - isaac_ros_detectnet/src/detectnet_decoder_node.cpp
+  - isaac_ros_grounding_dino/src/grounding_dino_decoder_node.cpp
+  - isaac_ros_grounding_dino/src/grounding_dino_preprocessor_node.cpp
+  - isaac_ros_rtdetr/src/rtdetr_decoder_node.cpp
+  repository_tree:
+    status: captured
+    sha: 62887e1a86a60c4a1b4fa32311179d0ba4b53e77
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA-accelerated, deep learned model support for object detection including DetectNet.
+  why_used: NVIDIA-accelerated, deep learned model support for image space object detection
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_detectnet/src/detectnet_decoder_node.cpp,
+    isaac_ros_grounding_dino/src/grounding_dino_decoder_node.cpp, isaac_ros_grounding_dino/src/grounding_dino_preprocessor_node.cpp,
+    isaac_ros_rtdetr/src/rtdetr_decoder_node.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_object_detection/blob/main/README.md
+  path: README.md
+  blob_sha: e64e84fae148ae056f7ab86374368308fff5ad8c
+  retrieved: true
+- type: manifest
+  path: isaac_ros_detectnet/CMakeLists.txt
+  blob_sha: 61e0505cddda18ada3519042ab1428ec05fe4484
+  retrieved: true
+- type: manifest
+  path: isaac_ros_grounding_dino/CMakeLists.txt
+  blob_sha: bb3785d32b437cb0a2ad7ff1b3fac9f0668cb033
+  retrieved: true
+- type: manifest
+  path: isaac_ros_grounding_dino_interfaces/CMakeLists.txt
+  blob_sha: 697e5d664a28ba0982316502a3b27b6829a6539a
+  retrieved: true
+- type: manifest
+  path: isaac_ros_grounding_dino_models_install/CMakeLists.txt
+  blob_sha: dcb9ac780f1fce9855272e6d88c81c70c0e84bff
+  retrieved: true
+- type: manifest
+  path: isaac_ros_peoplenet_models_install/CMakeLists.txt
+  blob_sha: ef1ed350cd3f603c1f0bff37867fcb61b29f81ca
+  retrieved: true
+- type: manifest
+  path: isaac_ros_rtdetr/CMakeLists.txt
+  blob_sha: ae56038912a2cd3d0aa7635e84a000c0e1c7839d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 160457
+    C: 21357
+    CMake: 18800
+    Shell: 15115
+- type: Git tree
+  status: captured
+  sha: 62887e1a86a60c4a1b4fa32311179d0ba4b53e77
+  truncated: false
+- type: source_file
+  path: isaac_ros_detectnet/src/detectnet_decoder_node.cpp
+  blob_sha: 452ebe7f82762a52c0078ece34bafa5961694508
+  retrieved: true
+- type: source_file
+  path: isaac_ros_grounding_dino/src/grounding_dino_decoder_node.cpp
+  blob_sha: 74984e6052906da394801df836ed435c5f551021
+  retrieved: true
+- type: source_file
+  path: isaac_ros_grounding_dino/src/grounding_dino_preprocessor_node.cpp
+  blob_sha: 6e816ec911bc8d7b70eae41c77b3e4c6f0b8fcc4
+  retrieved: true
+- type: source_file
+  path: isaac_ros_rtdetr/src/rtdetr_decoder_node.cpp
+  blob_sha: 59fdedd0e7d146ed09fe32c16551a583bee944f2
+  retrieved: true

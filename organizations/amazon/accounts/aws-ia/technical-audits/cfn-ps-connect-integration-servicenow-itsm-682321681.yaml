@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:11:22+00:00'
+evidence_fingerprint: a3e5627859b7f505a403e73d9f5ce81c50e9446dde36fb4d44b7e3f77a1b3936
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cfn-ps-connect-integration-servicenow-itsm
+  repository_id: 682321681
+  url: https://github.com/aws-ia/cfn-ps-connect-integration-servicenow-itsm
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:53:47Z'
+  stars: 3
+  readme_url: https://github.com/aws-ia/cfn-ps-connect-integration-servicenow-itsm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2af7028b67fdc2493b617495fbadbc06ea0dee13
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - functions/source/CreateIncident/index.js
+  - functions/source/CreateIncidentByPhone/index.js
+  - functions/source/GetIncidentByPhone/index.js
+  - functions/source/GetIncidentState/index.js
+  repository_tree:
+    status: captured
+    sha: cc21237be6beb7ad26b9e0c7c079bb178180985e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - JavaScript
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: functions/source/CreateIncident/index.js,
+    functions/source/CreateIncidentByPhone/index.js, functions/source/GetIncidentByPhone/index.js, functions/source/GetIncidentState/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cfn-ps-connect-integration-servicenow-itsm/blob/main/README.md
+  path: README.md
+  blob_sha: 2af7028b67fdc2493b617495fbadbc06ea0dee13
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 6ed770737f66fce33a512b38308ad61bfd87e5dc
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 5294774881be1b9eb3680dd8d8e63b5575487172
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: bf8f5df07afba4a616b18e473866c947266c7c92
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 58491
+    JavaScript: 19572
+    Shell: 8007
+    Python: 1978
+    Dockerfile: 778
+- type: Git tree
+  status: captured
+  sha: cc21237be6beb7ad26b9e0c7c079bb178180985e
+  truncated: false
+- type: source_file
+  path: functions/source/CreateIncident/index.js
+  blob_sha: 591aec3c4bd70d2a7060a7f395c9e6d702c4a7f0
+  retrieved: true
+- type: source_file
+  path: functions/source/CreateIncidentByPhone/index.js
+  blob_sha: cafabed8dcbc984e20d8e2be633c00dd4200a72b
+  retrieved: true
+- type: source_file
+  path: functions/source/GetIncidentByPhone/index.js
+  blob_sha: 2994aefa4d1971fcf68ac2f0b202a3de1b784dc4
+  retrieved: true
+- type: source_file
+  path: functions/source/GetIncidentState/index.js
+  blob_sha: 2a1bcc39c8ed4f5896901aad6e10ba389b573c8d
+  retrieved: true

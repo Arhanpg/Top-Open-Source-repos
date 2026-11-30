@@ -1,10 +1,10 @@
 # Technical audits — industrial-edge
 
-Updated: 2026-11-30T02:18:41+00:00
+Updated: 2026-11-30T16:20:55+00:00
 
 ## Status counts
 
-- evidence_only: 38
+- evidence_only: 43
 
 ## Repository dossiers
 
@@ -41,6 +41,11 @@ Updated: 2026-11-30T02:18:41+00:00
 | iih-essentials-development-kit-getting-started-369177047 | evidence_only | [iih-essentials-development-kit-getting-started-369177047.md](iih-essentials-development-kit-getting-started-369177047.md) | [iih-essentials-development-kit-getting-started-369177047.yaml](iih-essentials-development-kit-getting-started-369177047.yaml) |
 | iih-essentials-getting-started-320359144 | evidence_only | [iih-essentials-getting-started-320359144.md](iih-essentials-getting-started-320359144.md) | [iih-essentials-getting-started-320359144.yaml](iih-essentials-getting-started-320359144.yaml) |
 | iih-semantics-getting-started-541509613 | evidence_only | [iih-semantics-getting-started-541509613.md](iih-semantics-getting-started-541509613.md) | [iih-semantics-getting-started-541509613.yaml](iih-semantics-getting-started-541509613.yaml) |
+| iih2iih-connectivity-819806115 | evidence_only | [iih2iih-connectivity-819806115.md](iih2iih-connectivity-819806115.md) | [iih2iih-connectivity-819806115.yaml](iih2iih-connectivity-819806115.yaml) |
+| industrial-ai-vision-blueprint-1000770078 | evidence_only | [industrial-ai-vision-blueprint-1000770078.md](industrial-ai-vision-blueprint-1000770078.md) | [industrial-ai-vision-blueprint-1000770078.yaml](industrial-ai-vision-blueprint-1000770078.yaml) |
+| industrial-jitterdebugger-1150562475 | evidence_only | [industrial-jitterdebugger-1150562475.md](industrial-jitterdebugger-1150562475.md) | [industrial-jitterdebugger-1150562475.yaml](industrial-jitterdebugger-1150562475.yaml) |
+| interconnectivity-solution-with-iih-819790042 | evidence_only | [interconnectivity-solution-with-iih-819790042.md](interconnectivity-solution-with-iih-819790042.md) | [interconnectivity-solution-with-iih-819790042.yaml](interconnectivity-solution-with-iih-819790042.yaml) |
+| inventory-getting-started-344043855 | evidence_only | [inventory-getting-started-344043855.md](inventory-getting-started-344043855.md) | [inventory-getting-started-344043855.yaml](inventory-getting-started-344043855.yaml) |
 | ledgebuffer-getting-started-375333797 | evidence_only | [ledgebuffer-getting-started-375333797.md](ledgebuffer-getting-started-375333797.md) | [ledgebuffer-getting-started-375333797.yaml](ledgebuffer-getting-started-375333797.yaml) |
 | performance-analytics-408793816 | evidence_only | [performance-analytics-408793816.md](performance-analytics-408793816.md) | [performance-analytics-408793816.yaml](performance-analytics-408793816.yaml) |
 | performance-insight-oee-dashboard-374545237 | evidence_only | [performance-insight-oee-dashboard-374545237.md](performance-insight-oee-dashboard-374545237.md) | [performance-insight-oee-dashboard-374545237.yaml](performance-insight-oee-dashboard-374545237.yaml) |

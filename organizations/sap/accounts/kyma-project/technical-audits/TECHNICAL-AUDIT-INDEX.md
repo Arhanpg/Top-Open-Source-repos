@@ -1,10 +1,10 @@
 # Technical audits — kyma-project
 
-Updated: 2026-11-30T02:18:45+00:00
+Updated: 2026-11-30T16:20:53+00:00
 
 ## Status counts
 
-- evidence_only: 32
+- evidence_only: 35
 
 ## Repository dossiers
 
@@ -42,3 +42,6 @@ Updated: 2026-11-30T02:18:45+00:00
 | gpu-driver-924059196 | evidence_only | [gpu-driver-924059196.md](gpu-driver-924059196.md) | [gpu-driver-924059196.yaml](gpu-driver-924059196.yaml) |
 | hydroform-206016049 | evidence_only | [hydroform-206016049.md](hydroform-206016049.md) | [hydroform-206016049.yaml](hydroform-206016049.yaml) |
 | interactive-tutorials-609095898 | evidence_only | [interactive-tutorials-609095898.md](interactive-tutorials-609095898.md) | [interactive-tutorials-609095898.yaml](interactive-tutorials-609095898.yaml) |
+| ip-auth-774841109 | evidence_only | [ip-auth-774841109.md](ip-auth-774841109.md) | [ip-auth-774841109.yaml](ip-auth-774841109.yaml) |
+| istio-489274556 | evidence_only | [istio-489274556.md](istio-489274556.md) | [istio-489274556.yaml](istio-489274556.yaml) |
+| k8s-prow-680101892 | evidence_only | [k8s-prow-680101892.md](k8s-prow-680101892.md) | [k8s-prow-680101892.yaml](k8s-prow-680101892.yaml) |

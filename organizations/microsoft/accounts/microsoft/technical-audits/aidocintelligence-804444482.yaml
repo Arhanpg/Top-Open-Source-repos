@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:13:14+00:00'
+evidence_fingerprint: ed548e377c69be8d0be61b0bad92e551166eb31c63d0e403e022779d50eec3dd
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AIDocIntelligence
+  repository_id: 804444482
+  url: https://github.com/microsoft/AIDocIntelligence
+  description: AI Document Intelligence is an AI service that applies advanced machine learning to extract text,
+    key-value pairs, tables, and structures from documents automatically and accurately
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-30T00:49:38Z'
+  stars: 19
+  readme_url: https://github.com/microsoft/AIDocIntelligence/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9d37cef7b16fdfa4717c0f9966048c667f5c9d58
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - analyze_results.py
+  - companylookup.py
+  - docintelligence.py
+  - function_app.py
+  repository_tree:
+    status: captured
+    sha: e945d2a737bd98a6f7cf805509bc5ad3c33d2179
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The use of Azure Document Intelligence and its pre-built models is a well-established method to crack
+    unstructured documents. Nevertheless, there are always documents that it is unable to perform reilable extraction
+    with. This process attempts to extract required data points for an invoice. If those elements are not found
+    then we fall back to other means.
+  why_used: AI Document Intelligence is an AI service that applies advanced machine learning to extract text, key-value
+    pairs, tables, and structures from documents automatically and accurately
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-ai-documentintelligence
+    - azure-functions
+    - azure-monitor-opentelemetry
+    - azure-storage-blob
+    - fuzzywuzzy
+    - openai
+    - pandas
+    - pillow
+    - pymupdf
+    - python-Levenshtein
+    - python-dotenv
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: analyze_results.py,
+    companylookup.py, docintelligence.py, function_app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AIDocIntelligence/blob/main/README.md
+  path: README.md
+  blob_sha: 9d37cef7b16fdfa4717c0f9966048c667f5c9d58
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: d185150e42f3e392f6c425787e125b16012572bf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 27705
+- type: Git tree
+  status: captured
+  sha: e945d2a737bd98a6f7cf805509bc5ad3c33d2179
+  truncated: false
+- type: source_file
+  path: analyze_results.py
+  blob_sha: d747f7d5f061a5910291c402227ef8f3aab34ab8
+  retrieved: true
+- type: source_file
+  path: companylookup.py
+  blob_sha: 1d8ee58657230b8858acd3729212f017991a2787
+  retrieved: true
+- type: source_file
+  path: docintelligence.py
+  blob_sha: 744aa811153db1f2c33f6b03d757041f8a581f5f
+  retrieved: true
+- type: source_file
+  path: function_app.py
+  blob_sha: 34f812db276a4bd85cc90c2744deeb1a00caaa19
+  retrieved: true

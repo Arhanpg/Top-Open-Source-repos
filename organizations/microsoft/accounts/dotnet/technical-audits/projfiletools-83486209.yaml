@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T15:57:19+00:00'
+evidence_fingerprint: 3d5ffccebe2f020f949e84fdf734421df62635b771db423efb5e3f9eb3e40ea9
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/ProjFileTools
+  repository_id: 83486209
+  url: https://github.com/dotnet/ProjFileTools
+  description: Tools for enhanced editing of MSBuild proj files in Visual Studio 2017 and 2019
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-17T17:30:53Z'
+  stars: 96
+  readme_url: https://github.com/dotnet/ProjFileTools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a7b5ca4eb5f18ef36649ee85385770e1def77cd6
+  manifest_paths: []
+  source_files_inspected:
+  - src/ProjectFileTools.MSBuild/Definition.cs
+  - src/ProjectFileTools.MSBuild/IWorkspace.cs
+  - src/ProjectFileTools.MSBuild/IWorkspaceManager.cs
+  - src/ProjectFileTools.MSBuild/SyntaxNames.cs
+  repository_tree:
+    status: captured
+    sha: fbadc9ed1f35ee0b9dd60ecbe0712c830d9d551f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project was an experiment for older versions of Visual Studio that we have not carried forward in
+    the same manner.
+  why_used: Tools for enhanced editing of MSBuild proj files in Visual Studio 2017 and 2019
+  core_features:
+  - name: Intellisense for NuGet package name and version
+    description: Intellisense for NuGet package name and version
+    evidence:
+    - README.md#Features
+  - name: Hover tooltips for NuGet packages
+    description: Hover tooltips for NuGet packages
+    evidence:
+    - README.md#Features
+  - name: Go To Definition (F12) for MSBuild imports
+    description: Go To Definition (F12) for MSBuild imports
+    evidence:
+    - README.md#Features
+  - name: Go To Definition (F12) for MSBuild properties
+    description: Go To Definition (F12) for MSBuild properties
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C#
+    - Batchfile
+    - Groovy
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ProjectFileTools.MSBuild/Definition.cs,
+    src/ProjectFileTools.MSBuild/IWorkspace.cs, src/ProjectFileTools.MSBuild/IWorkspaceManager.cs, src/ProjectFileTools.MSBuild/SyntaxNames.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/ProjFileTools/blob/main/README.md
+  path: README.md
+  blob_sha: a7b5ca4eb5f18ef36649ee85385770e1def77cd6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 200179
+    Batchfile: 5059
+    Groovy: 1757
+- type: Git tree
+  status: captured
+  sha: fbadc9ed1f35ee0b9dd60ecbe0712c830d9d551f
+  truncated: false
+- type: source_file
+  path: src/ProjectFileTools.MSBuild/Definition.cs
+  blob_sha: a23f9ed5c15b6bb90e4d2e21c2bd0460f1c59d79
+  retrieved: true
+- type: source_file
+  path: src/ProjectFileTools.MSBuild/IWorkspace.cs
+  blob_sha: 59da9c5e565c4a52a8adb94c9fc46f38f95afe9f
+  retrieved: true
+- type: source_file
+  path: src/ProjectFileTools.MSBuild/IWorkspaceManager.cs
+  blob_sha: 3cce57b860e538ded36ec745dd1119cb328bd1bc
+  retrieved: true
+- type: source_file
+  path: src/ProjectFileTools.MSBuild/SyntaxNames.cs
+  blob_sha: 8b9d38d251e3b6f18a2b0d2121ad7642c0310694
+  retrieved: true

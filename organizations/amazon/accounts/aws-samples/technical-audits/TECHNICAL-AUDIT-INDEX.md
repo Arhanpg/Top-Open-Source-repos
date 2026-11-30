@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-11-30T02:18:43+00:00
+Updated: 2026-11-30T16:20:51+00:00
 
 ## Status counts
 
-- evidence_only: 39
+- evidence_only: 44
 
 ## Repository dossiers
 
@@ -48,4 +48,9 @@ Updated: 2026-11-30T02:18:43+00:00
 | dat301-reinvent-2024-871770945 | evidence_only | [dat301-reinvent-2024-871770945.md](dat301-reinvent-2024-871770945.md) | [dat301-reinvent-2024-871770945.yaml](dat301-reinvent-2024-871770945.yaml) |
 | deepar-coldproduct-pattern-836904720 | evidence_only | [deepar-coldproduct-pattern-836904720.md](deepar-coldproduct-pattern-836904720.md) | [deepar-coldproduct-pattern-836904720.yaml](deepar-coldproduct-pattern-836904720.yaml) |
 | deploy-and-manage-application-configurations-with-awsappconfig-923935409 | evidence_only | [deploy-and-manage-application-configurations-with-awsappconfig-923935409.md](deploy-and-manage-application-configurations-with-awsappconfig-923935409.md) | [deploy-and-manage-application-configurations-with-awsappconfig-923935409.yaml](deploy-and-manage-application-configurations-with-awsappconfig-923935409.yaml) |
+| digidhan-genai-fsi-lendingsolution-india-858911775 | evidence_only | [digidhan-genai-fsi-lendingsolution-india-858911775.md](digidhan-genai-fsi-lendingsolution-india-858911775.md) | [digidhan-genai-fsi-lendingsolution-india-858911775.yaml](digidhan-genai-fsi-lendingsolution-india-858911775.yaml) |
+| dynamic-data-masking-in-amazon-rds-for-postgresql-amazon-aurora-postgresql-and-babelfish-for-aurora-895020628 | evidence_only | [dynamic-data-masking-in-amazon-rds-for-postgresql-amazon-aurora-postgresql-and-babelfish-for-aurora-895020628.md](dynamic-data-masking-in-amazon-rds-for-postgresql-amazon-aurora-postgresql-and-babelfish-for-aurora-895020628.md) | [dynamic-data-masking-in-amazon-rds-for-postgresql-amazon-aurora-postgresql-and-babelfish-for-aurora-895020628.yaml](dynamic-data-masking-in-amazon-rds-for-postgresql-amazon-aurora-postgresql-and-babelfish-for-aurora-895020628.yaml) |
+| easy-fintune-llm-using-sagemaker-with-llama-factory-814422048 | evidence_only | [easy-fintune-llm-using-sagemaker-with-llama-factory-814422048.md](easy-fintune-llm-using-sagemaker-with-llama-factory-814422048.md) | [easy-fintune-llm-using-sagemaker-with-llama-factory-814422048.yaml](easy-fintune-llm-using-sagemaker-with-llama-factory-814422048.yaml) |
+| end-to-end-tls-encryption-for-client-server-webapps-with-amazon-vpc-lattice-tls-passthrough-804293648 | evidence_only | [end-to-end-tls-encryption-for-client-server-webapps-with-amazon-vpc-lattice-tls-passthrough-804293648.md](end-to-end-tls-encryption-for-client-server-webapps-with-amazon-vpc-lattice-tls-passthrough-804293648.md) | [end-to-end-tls-encryption-for-client-server-webapps-with-amazon-vpc-lattice-tls-passthrough-804293648.yaml](end-to-end-tls-encryption-for-client-server-webapps-with-amazon-vpc-lattice-tls-passthrough-804293648.yaml) |
+| engagement-database-and-analytics-sample-for-end-user-messaging-and-ses-913488929 | evidence_only | [engagement-database-and-analytics-sample-for-end-user-messaging-and-ses-913488929.md](engagement-database-and-analytics-sample-for-end-user-messaging-and-ses-913488929.md) | [engagement-database-and-analytics-sample-for-end-user-messaging-and-ses-913488929.yaml](engagement-database-and-analytics-sample-for-end-user-messaging-and-ses-913488929.yaml) |
 | github-171341693 | evidence_only | [github-171341693.md](github-171341693.md) | [github-171341693.yaml](github-171341693.yaml) |

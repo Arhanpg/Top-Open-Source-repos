@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-11-30T02:18:44+00:00
+Updated: 2026-11-30T16:20:54+00:00
 
 ## Status counts
 
-- evidence_only: 45
+- evidence_only: 50
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -54,6 +54,11 @@ Updated: 2026-11-30T02:18:44+00:00
 | amazon-eventbridge-user-guide-198904410 | evidence_only | [amazon-eventbridge-user-guide-198904410.md](amazon-eventbridge-user-guide-198904410.md) | [amazon-eventbridge-user-guide-198904410.yaml](amazon-eventbridge-user-guide-198904410.yaml) |
 | amazon-file-cache-user-guide-551117515 | evidence_only | [amazon-file-cache-user-guide-551117515.md](amazon-file-cache-user-guide-551117515.md) | [amazon-file-cache-user-guide-551117515.yaml](amazon-file-cache-user-guide-551117515.yaml) |
 | amazon-forecast-developer-guide-217391945 | evidence_only | [amazon-forecast-developer-guide-217391945.md](amazon-forecast-developer-guide-217391945.md) | [amazon-forecast-developer-guide-217391945.yaml](amazon-forecast-developer-guide-217391945.yaml) |
+| amazon-fsx-file-gateway-user-guide-406402832 | evidence_only | [amazon-fsx-file-gateway-user-guide-406402832.md](amazon-fsx-file-gateway-user-guide-406402832.md) | [amazon-fsx-file-gateway-user-guide-406402832.yaml](amazon-fsx-file-gateway-user-guide-406402832.yaml) |
+| amazon-fsx-lustre-user-guide-161851062 | evidence_only | [amazon-fsx-lustre-user-guide-161851062.md](amazon-fsx-lustre-user-guide-161851062.md) | [amazon-fsx-lustre-user-guide-161851062.yaml](amazon-fsx-lustre-user-guide-161851062.yaml) |
+| amazon-fsx-ontap-user-guide-551121167 | evidence_only | [amazon-fsx-ontap-user-guide-551121167.md](amazon-fsx-ontap-user-guide-551121167.md) | [amazon-fsx-ontap-user-guide-551121167.yaml](amazon-fsx-ontap-user-guide-551121167.yaml) |
+| amazon-fsx-openzfs-user-guide-551119349 | evidence_only | [amazon-fsx-openzfs-user-guide-551119349.md](amazon-fsx-openzfs-user-guide-551119349.md) | [amazon-fsx-openzfs-user-guide-551119349.yaml](amazon-fsx-openzfs-user-guide-551119349.yaml) |
+| amazon-fsx-windows-user-guide-162500748 | evidence_only | [amazon-fsx-windows-user-guide-162500748.md](amazon-fsx-windows-user-guide-162500748.md) | [amazon-fsx-windows-user-guide-162500748.yaml](amazon-fsx-windows-user-guide-162500748.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

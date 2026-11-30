@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-11-30T02:18:46+00:00
+Updated: 2026-11-30T16:20:54+00:00
 
 ## Status counts
 
-- evidence_only: 37
+- evidence_only: 42
 
 ## Repository dossiers
 
@@ -45,5 +45,10 @@ Updated: 2026-11-30T02:18:46+00:00
 | abap-platform-reuse-services-875936787 | evidence_only | [abap-platform-reuse-services-875936787.md](abap-platform-reuse-services-875936787.md) | [abap-platform-reuse-services-875936787.yaml](abap-platform-reuse-services-875936787.yaml) |
 | abap-platform-yy-172287826 | evidence_only | [abap-platform-yy-172287826.md](abap-platform-yy-172287826.md) | [abap-platform-yy-172287826.yaml](abap-platform-yy-172287826.yaml) |
 | acl2025-contrastive-perplexity-987126132 | evidence_only | [acl2025-contrastive-perplexity-987126132.md](acl2025-contrastive-perplexity-987126132.md) | [acl2025-contrastive-perplexity-987126132.yaml](acl2025-contrastive-perplexity-987126132.yaml) |
+| agent-consistency-rsd-1433103287 | evidence_only | [agent-consistency-rsd-1433103287.md](agent-consistency-rsd-1433103287.md) | [agent-consistency-rsd-1433103287.yaml](agent-consistency-rsd-1433103287.yaml) |
+| agent-interoperability-1421964508 | evidence_only | [agent-interoperability-1421964508.md](agent-interoperability-1421964508.md) | [agent-interoperability-1421964508.yaml](agent-interoperability-1421964508.yaml) |
+| ai-enabled-integrations-codejam-1281443311 | evidence_only | [ai-enabled-integrations-codejam-1281443311.md](ai-enabled-integrations-codejam-1281443311.md) | [ai-enabled-integrations-codejam-1281443311.yaml](ai-enabled-integrations-codejam-1281443311.yaml) |
+| aicore-genai-samples-993072596 | evidence_only | [aicore-genai-samples-993072596.md](aicore-genai-samples-993072596.md) | [aicore-genai-samples-993072596.yaml](aicore-genai-samples-993072596.yaml) |
+| aicore-multioutput-regression-restaurant-inspections-636624939 | evidence_only | [aicore-multioutput-regression-restaurant-inspections-636624939.md](aicore-multioutput-regression-restaurant-inspections-636624939.md) | [aicore-multioutput-regression-restaurant-inspections-636624939.yaml](aicore-multioutput-regression-restaurant-inspections-636624939.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

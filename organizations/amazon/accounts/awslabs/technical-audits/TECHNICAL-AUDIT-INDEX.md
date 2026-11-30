@@ -1,15 +1,17 @@
 # Technical audits — awslabs
 
-Updated: 2026-11-30T02:18:45+00:00
+Updated: 2026-11-30T16:20:55+00:00
 
 ## Status counts
 
-- evidence_only: 31
+- evidence_only: 36
 
 ## Repository dossiers
 
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
+| a2a-agent-registry-on-aws-1075669196 | evidence_only | [a2a-agent-registry-on-aws-1075669196.md](a2a-agent-registry-on-aws-1075669196.md) | [a2a-agent-registry-on-aws-1075669196.yaml](a2a-agent-registry-on-aws-1075669196.yaml) |
+| accelerated-compute-tutorials-1316639322 | evidence_only | [accelerated-compute-tutorials-1316639322.md](accelerated-compute-tutorials-1316639322.md) | [accelerated-compute-tutorials-1316639322.yaml](accelerated-compute-tutorials-1316639322.yaml) |
 | agent-evalkit-1093852726 | evidence_only | [agent-evalkit-1093852726.md](agent-evalkit-1093852726.md) | [agent-evalkit-1093852726.yaml](agent-evalkit-1093852726.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
@@ -41,3 +43,6 @@ Updated: 2026-11-30T02:18:45+00:00
 | recoe-892826633 | evidence_only | [recoe-892826633.md](recoe-892826633.md) | [recoe-892826633.yaml](recoe-892826633.yaml) |
 | renate-557743180 | evidence_only | [renate-557743180.md](renate-557743180.md) | [renate-557743180.yaml](renate-557743180.yaml) |
 | sparql-cdts-747831697 | evidence_only | [sparql-cdts-747831697.md](sparql-cdts-747831697.md) | [sparql-cdts-747831697.yaml](sparql-cdts-747831697.yaml) |
+| stsoidcdriver-962175251 | evidence_only | [stsoidcdriver-962175251.md](stsoidcdriver-962175251.md) | [stsoidcdriver-962175251.yaml](stsoidcdriver-962175251.yaml) |
+| stssamldriver-927993509 | evidence_only | [stssamldriver-927993509.md](stssamldriver-927993509.md) | [stssamldriver-927993509.yaml](stssamldriver-927993509.yaml) |
+| traceforge-982448811 | evidence_only | [traceforge-982448811.md](traceforge-982448811.md) | [traceforge-982448811.yaml](traceforge-982448811.yaml) |

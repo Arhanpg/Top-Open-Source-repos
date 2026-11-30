@@ -1,0 +1,194 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T15:54:47+00:00'
+evidence_fingerprint: e82bd007b9a81b24d8103d6d2cc66695ec279361d235397146e450811ab8e583
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/GNP
+  repository_id: 927406277
+  url: https://github.com/amazon-science/GNP
+  description: Code for AAAI'24 paper "Graph Neural Prompting with Large Language Models".
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-29T15:51:28Z'
+  stars: 38
+  readme_url: https://github.com/amazon-science/GNP/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cabe3d636a070a6432ee299fbbbfeb90876a5c64
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - data_preprocess/anli_preprocess.py
+  - data_preprocess/arc_preprocess.py
+  - data_preprocess/bioasq_preprocess.py
+  - data_preprocess/cosmosqa_preprocess.py
+  repository_tree:
+    status: captured
+    sha: f0fc987a32be968f78d501c2fd26305ee5fc9bbb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo provides the source code & data for AAAI 2024 paper "Graph Neural Prompting with Large Language
+    Models".
+  why_used: Code for AAAI'24 paper "Graph Neural Prompting with Large Language Models".
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - GitPython
+    - Jinja2
+    - MarkupSafe
+    - PasteDeploy
+    - Pillow
+    - PySocks
+    - PyYAML
+    - Pygments
+    - SQLAlchemy
+    - WTForms
+    - WebOb
+    - accelerate
+    - aiohttp
+    - aioitertools
+    - aiosignal
+    - anykeystore
+    - apex
+    - appdirs
+    - asttokens
+    - async-timeout
+    - attrs
+    - backcall
+    - backports.functools-lru-cache
+    - bitsandbytes
+    - blis
+    - boto3
+    - botocore
+    - brotlipy
+    - catalogue
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - cloudpickle
+    - cmake
+    - confection
+    - conllu
+    - contextlib2
+    - contourpy
+    - cryptacular
+    - cryptography
+    - cycler
+    - cymem
+    - datasets
+    - debugpy
+    - decorator
+    - defusedxml
+    - dgl
+    - dill
+    - docker-pycreds
+    - einops
+    - entrypoints
+    - executing
+    - filelock
+    - fonttools
+    - frozenlist
+    - fsspec
+    - gitdb
+    - gmpy2
+    - google-pasta
+    - graphviz
+    - greenlet
+    - huggingface-hub
+    - hupper
+    - idna
+    - importlib-metadata
+    - ipykernel
+    - ipython
+    - jedi
+    - jmespath
+    - joblib
+    - jsonschema
+    - jupyter-client
+    - jupyter_core
+    - kiwisolver
+    - langcodes
+    - lit
+    - matplotlib
+    - matplotlib-inline
+    - mpmath
+    - multidict
+    - multiprocess
+    - murmurhash
+    - nest-asyncio
+    - networkx
+    - nltk
+    - nmslib
+    - numpy
+    - oauthlib
+    - packaging
+    - pandas
+    - parso
+    - pathos
+    - pathtools
+    - pathy
+    - pbkdf2
+    - peft
+    - pexpect
+    - pickleshare
+    - pip
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data_preprocess/anli_preprocess.py,
+    data_preprocess/arc_preprocess.py, data_preprocess/bioasq_preprocess.py, data_preprocess/cosmosqa_preprocess.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/GNP/blob/main/README.md
+  path: README.md
+  blob_sha: cabe3d636a070a6432ee299fbbbfeb90876a5c64
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 0b6ebb4b10351bff31f1137005b74280c6b2cc90
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 456780
+    Shell: 454561
+    Jupyter Notebook: 2745
+- type: Git tree
+  status: captured
+  sha: f0fc987a32be968f78d501c2fd26305ee5fc9bbb
+  truncated: false
+- type: source_file
+  path: data_preprocess/anli_preprocess.py
+  blob_sha: 8e4f2b088f843e036bc0694540d485d469165f82
+  retrieved: true
+- type: source_file
+  path: data_preprocess/arc_preprocess.py
+  blob_sha: 28f663e61fa3baaff8aa596f1abd1529bb74153b
+  retrieved: true
+- type: source_file
+  path: data_preprocess/bioasq_preprocess.py
+  blob_sha: 0e5691fa0d82905545b33efa25c5723ef48583ee
+  retrieved: true
+- type: source_file
+  path: data_preprocess/cosmosqa_preprocess.py
+  blob_sha: 8dfbd2f2f4bcc0eacc077e1c167a26ecce5403c8
+  retrieved: true

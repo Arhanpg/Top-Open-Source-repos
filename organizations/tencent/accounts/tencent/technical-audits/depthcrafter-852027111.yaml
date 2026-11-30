@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T15:59:38+00:00'
+evidence_fingerprint: 6a3b8e6add53707e08e5a829cc00758153f45170debfc56984b67f51ee66e8fc
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/DepthCrafter
+  repository_id: 852027111
+  url: https://github.com/Tencent/DepthCrafter
+  description: '[CVPR 2025 Highlight] DepthCrafter: Generating Consistent Long Depth Sequences for Open-world Videos'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-30T17:38:09Z'
+  stars: 1602
+  readme_url: https://github.com/Tencent/DepthCrafter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 91e9e353942ca0ea4a10dadb80bfdc4cf1dd0d57
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - app.py
+  - benchmark/dataset_extract/dataset_extract_bonn.py
+  - benchmark/dataset_extract/dataset_extract_kitti.py
+  repository_tree:
+    status: captured
+    sha: c3812c1e98893069f330e68797c54d5f065dcb5c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: _**Wenbo Hu 1* &dagger; , Xiangjun Gao 2* , Xiaoyu Li 1* &dagger; , Sijie Zhao 1 , Xiaodong Cun 1 , Yong
+    Zhang 1 , Long Quan 2 , Ying Shan 3, 1 **_
+  why_used: '[CVPR 2025 Highlight] DepthCrafter: Generating Consistent Long Depth Sequences for Open-world Videos'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - decord
+    - diffusers
+    - fire
+    - gradio
+    - huggingface-hub
+    - matplotlib
+    - mediapy
+    - pytest
+    - torch
+    - torchaudio
+    - torchvision
+    - transformers
+    - xformers
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, benchmark/__init__.py,
+    benchmark/dataset_extract/dataset_extract_bonn.py, benchmark/dataset_extract/dataset_extract_kitti.py'
+  setup_and_usage:
+  - '🛠️ Installation: git clone https://github.com/Tencent/DepthCrafter.git'
+  - '🛠️ Installation: 2. Install dependencies:'
+  - '🛠️ Installation: source .venv/bin/activate'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/DepthCrafter/blob/main/README.md
+  path: README.md
+  blob_sha: 91e9e353942ca0ea4a10dadb80bfdc4cf1dd0d57
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 1df945728e60ea5584d34acfa5accab7cfd00e5d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 102900
+    Shell: 3671
+- type: Git tree
+  status: captured
+  sha: c3812c1e98893069f330e68797c54d5f065dcb5c
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: 977f5456914020a74f0527b615112af1fcb6d37f
+  retrieved: true
+- type: source_file
+  path: benchmark/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: benchmark/dataset_extract/dataset_extract_bonn.py
+  blob_sha: a62abaafa807506dc67e3c94017f5a716794234c
+  retrieved: true
+- type: source_file
+  path: benchmark/dataset_extract/dataset_extract_kitti.py
+  blob_sha: 6df251187a18c700b36778155754ba3397d4f1b4
+  retrieved: true

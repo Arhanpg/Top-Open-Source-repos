@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-11-30T02:18:41+00:00
+Updated: 2026-11-30T16:20:51+00:00
 
 ## Status counts
 
-- evidence_only: 41
+- evidence_only: 46
 - insufficient_evidence: 3
 
 ## Repository dossiers
@@ -53,5 +53,10 @@ Updated: 2026-11-30T02:18:41+00:00
 | exec-docs-716372826 | insufficient_evidence | [exec-docs-716372826.md](exec-docs-716372826.md) | [exec-docs-716372826.yaml](exec-docs-716372826.yaml) |
 | fasttrackblogrepo-865992180 | evidence_only | [fasttrackblogrepo-865992180.md](fasttrackblogrepo-865992180.md) | [fasttrackblogrepo-865992180.yaml](fasttrackblogrepo-865992180.yaml) |
 | github-194900040 | evidence_only | [github-194900040.md](github-194900040.md) | [github-194900040.yaml](github-194900040.yaml) |
+| hemant-test6-6-190575859 | evidence_only | [hemant-test6-6-190575859.md](hemant-test6-6-190575859.md) | [hemant-test6-6-190575859.yaml](hemant-test6-6-190575859.yaml) |
 | hhosokaitest1-pr-298164346 | evidence_only | [hhosokaitest1-pr-298164346.md](hhosokaitest1-pr-298164346.md) | [hhosokaitest1-pr-298164346.yaml](hhosokaitest1-pr-298164346.yaml) |
 | hhosokaitest3-pr-298409044 | evidence_only | [hhosokaitest3-pr-298409044.md](hhosokaitest3-pr-298409044.md) | [hhosokaitest3-pr-298409044.yaml](hhosokaitest3-pr-298409044.yaml) |
+| hhosokaitest4-pr-298410331 | evidence_only | [hhosokaitest4-pr-298410331.md](hhosokaitest4-pr-298410331.md) | [hhosokaitest4-pr-298410331.yaml](hhosokaitest4-pr-298410331.yaml) |
+| intune-and-entra-rhel-private-preview-804457329 | evidence_only | [intune-and-entra-rhel-private-preview-804457329.md](intune-and-entra-rhel-private-preview-804457329.md) | [intune-and-entra-rhel-private-preview-804457329.yaml](intune-and-entra-rhel-private-preview-804457329.yaml) |
+| linux-compliance-private-preview-439057669 | evidence_only | [linux-compliance-private-preview-439057669.md](linux-compliance-private-preview-439057669.md) | [linux-compliance-private-preview-439057669.yaml](linux-compliance-private-preview-439057669.yaml) |
+| loganalyticsexamples-99692528 | evidence_only | [loganalyticsexamples-99692528.md](loganalyticsexamples-99692528.md) | [loganalyticsexamples-99692528.yaml](loganalyticsexamples-99692528.yaml) |

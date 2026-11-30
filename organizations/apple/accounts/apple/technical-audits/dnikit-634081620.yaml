@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:07:22+00:00'
+evidence_fingerprint: 76e8f3dd2b1232a90c0e3098f45d3bf5a52f601ba0fabdc1adc0670d09de85ef
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/dnikit
+  repository_id: 634081620
+  url: https://github.com/apple/dnikit
+  description: A Python toolkit for analyzing machine learning models and datasets.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-25T17:38:34Z'
+  stars: 79
+  readme_url: https://github.com/apple/dnikit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 505cf42f94d180e6106acfd4a2d2f676ae2e8ab6
+  manifest_paths:
+  - Makefile
+  - docs/Makefile
+  - src/dnikit/pyproject.toml
+  - src/dnikit_tensorflow/pyproject.toml
+  - src/dnikit_torch/pyproject.toml
+  source_files_inspected:
+  - src/dnikit/dnikit/__init__.py
+  - src/dnikit/dnikit/_availability.py
+  - src/dnikit/dnikit/_dict_utils.py
+  - src/dnikit/dnikit/_logging.py
+  repository_tree:
+    status: captured
+    sha: fd5b3a75301e12b0976c1b7bf2df0f7f893bb9fd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Python toolkit for introspection of machine learning models and datasets.
+  why_used: A Python toolkit for analyzing machine learning models and datasets.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dnikit/dnikit/__init__.py,
+    src/dnikit/dnikit/_availability.py, src/dnikit/dnikit/_dict_utils.py, src/dnikit/dnikit/_logging.py'
+  setup_and_usage:
+  - 'Installation: Standard PyPi installation. For installation from a specific branch, see Contributor''s Guide.'
+  - 'Installation: To run the notebook examples, try this instead:'
+  - 'Installation: pip install "dnikit[notebook]"'
+  - 'Installation: More installation options can be found in the docs.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/dnikit/blob/main/README.md
+  path: README.md
+  blob_sha: 505cf42f94d180e6106acfd4a2d2f676ae2e8ab6
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: b7619b0518249a9ab52a2486e42d5f598139470c
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: c9597b6981c326edcdee06969ef811359cd9c3ce
+  retrieved: true
+- type: manifest
+  path: src/dnikit/pyproject.toml
+  blob_sha: 900f949447fa061c46fd12fdc67f0ba2f6fc2e31
+  retrieved: true
+- type: manifest
+  path: src/dnikit_tensorflow/pyproject.toml
+  blob_sha: 099b6745fcc1af4bd7fe75dcd294f74c9e12ac3c
+  retrieved: true
+- type: manifest
+  path: src/dnikit_torch/pyproject.toml
+  blob_sha: 63f09229199a20d4a47a38db279b272649a2192c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 765915
+    Jupyter Notebook: 110246
+    Makefile: 1999
+- type: Git tree
+  status: captured
+  sha: fd5b3a75301e12b0976c1b7bf2df0f7f893bb9fd
+  truncated: false
+- type: source_file
+  path: src/dnikit/dnikit/__init__.py
+  blob_sha: 79c51119beed05185324ebd2d344dbdcd4b20915
+  retrieved: true
+- type: source_file
+  path: src/dnikit/dnikit/_availability.py
+  blob_sha: e3e992800499d809c1de8569ee446c5a3a7542ce
+  retrieved: true
+- type: source_file
+  path: src/dnikit/dnikit/_dict_utils.py
+  blob_sha: 1dc360ddfffb352f4bb468ea76fc0d79ad1b2dfe
+  retrieved: true
+- type: source_file
+  path: src/dnikit/dnikit/_logging.py
+  blob_sha: 49544f21a8b3e94a60eac358a459d2b1c4c26518
+  retrieved: true

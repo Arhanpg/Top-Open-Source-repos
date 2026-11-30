@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:29:13+00:00
+- Generated: 2026-11-30T16:04:10+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: videos/supplier-confirmation/package.json
 - Sampled source files: scripts/package-jwd-skill.sh, scripts/package-jwd-zip.sh, skills/ai-native-architecture-advisor/assets/marked.umd.js, worker/download-proxy.js
 - Git tree state: captured
-- Evidence fingerprint: b37f496c73b3a2845cdf2b0a322255948b129d1e3ae5f7ef8cfe383a47762a53
+- Evidence fingerprint: a9a124ad45d13dd66af7434a061d552b9108c0b3c72a1451b6f52824a270800c
 
 ## Unverified / unknown
 

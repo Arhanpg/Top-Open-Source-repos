@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:18:42+00:00'
+evidence_fingerprint: 29497deb2904dede41ae5fb3fb62a3e6cd1892461c4b7029172e7643fdcb8d9c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/isaac_ros_robots
+  repository_id: 1225087390
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_robots
+  description: Support packages for robots
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T06:57:20Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_robots/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cdddc385527901031209858806d882d6d26fda32
+  manifest_paths:
+  - isaac_ros_robots_tools/CMakeLists.txt
+  - unitree_g1/unitree_g1_bringup/CMakeLists.txt
+  - unitree_g1/unitree_g1_description/CMakeLists.txt
+  - unitree_hg/unitree_hg_ros2_control/CMakeLists.txt
+  source_files_inspected:
+  - unitree_hg/unitree_hg_ros2_control/src/channel_factory_guard.cpp
+  - unitree_hg/unitree_hg_ros2_control/src/joint_index_tables.cpp
+  - unitree_hg/unitree_hg_ros2_control/src/sdk_index_map.cpp
+  - unitree_hg/unitree_hg_ros2_control/src/unitree_dex3_system_interface.cpp
+  repository_tree:
+    status: captured
+    sha: 8b689f213292a91e1c21f4c4b1fdcd868b9d4ae2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ROS 2 packages for supported humanoid robots, including robot descriptions, ROS 2 control plugins, and
+    hardware bridge packages.
+  why_used: Support packages for robots
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: unitree_hg/unitree_hg_ros2_control/src/channel_factory_guard.cpp,
+    unitree_hg/unitree_hg_ros2_control/src/joint_index_tables.cpp, unitree_hg/unitree_hg_ros2_control/src/sdk_index_map.cpp,
+    unitree_hg/unitree_hg_ros2_control/src/unitree_dex3_system_interface.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_robots/blob/main/README.md
+  path: README.md
+  blob_sha: cdddc385527901031209858806d882d6d26fda32
+  retrieved: true
+- type: manifest
+  path: isaac_ros_robots_tools/CMakeLists.txt
+  blob_sha: e0bf347e2c3d70acb0e80b6647a7db32a27418c8
+  retrieved: true
+- type: manifest
+  path: unitree_g1/unitree_g1_bringup/CMakeLists.txt
+  blob_sha: d20a5f317e095a896a6a00fbadda8d87e900a214
+  retrieved: true
+- type: manifest
+  path: unitree_g1/unitree_g1_description/CMakeLists.txt
+  blob_sha: a9646b0f652fecb5c662930f068b27640a559259
+  retrieved: true
+- type: manifest
+  path: unitree_hg/unitree_hg_ros2_control/CMakeLists.txt
+  blob_sha: b3aa04782cdafd91d64e0e900bb8262c1310c20a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 117562
+    Python: 105756
+    CMake: 15986
+- type: Git tree
+  status: captured
+  sha: 8b689f213292a91e1c21f4c4b1fdcd868b9d4ae2
+  truncated: false
+- type: source_file
+  path: unitree_hg/unitree_hg_ros2_control/src/channel_factory_guard.cpp
+  blob_sha: e8f6b348bf3b07decf31f0713c2920b29af909df
+  retrieved: true
+- type: source_file
+  path: unitree_hg/unitree_hg_ros2_control/src/joint_index_tables.cpp
+  blob_sha: 5b9115bfee226a2fa612c5c088ca68e5de786d7a
+  retrieved: true
+- type: source_file
+  path: unitree_hg/unitree_hg_ros2_control/src/sdk_index_map.cpp
+  blob_sha: 65784ca995301ff2cf1dd3f38008213d56a4e1a6
+  retrieved: true
+- type: source_file
+  path: unitree_hg/unitree_hg_ros2_control/src/unitree_dex3_system_interface.cpp
+  blob_sha: 2c844611001e8d8e8a3138c96f437e928619fbed
+  retrieved: true

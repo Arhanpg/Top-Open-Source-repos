@@ -1,0 +1,186 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:05:38+00:00'
+evidence_fingerprint: bf6e6c1664b5e913b570cd7470e5152b5d1e250142233d4d6afc4cee4fd54040
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-appsync-rds-aurora-sample
+  repository_id: 144206078
+  url: https://github.com/amazon-archives/aws-appsync-rds-aurora-sample
+  description: An AWS AppSync Serverless resolver for the Amazon Aurora relational database.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-06T20:23:34Z'
+  stars: 131
+  readme_url: https://github.com/amazon-archives/aws-appsync-rds-aurora-sample/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3dabcdcd4e20229258912374d06524931da762dc
+  manifest_paths:
+  - src/lamdaresolver/node_modules/mysql/package.json
+  - src/lamdaresolver/node_modules/mysql/node_modules/bignumber.js/package.json
+  - src/lamdaresolver/node_modules/mysql/node_modules/readable-stream/package.json
+  - src/lamdaresolver/node_modules/mysql/node_modules/safe-buffer/package.json
+  - src/lamdaresolver/node_modules/mysql/node_modules/sqlstring/package.json
+  - src/lamdaresolver/node_modules/mysql/node_modules/readable-stream/node_modules/core-util-is/package.json
+  source_files_inspected:
+  - src/lamdaresolver/index.js
+  repository_tree:
+    status: captured
+    sha: f994cde40b0d7a688b8fa7f33ec571501d1a407f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'As of 11/20/2018, AWS AppSync supports Aurora Serverless as a native data source. More information is
+    available here: Relational database data sources'
+  why_used: An AWS AppSync Serverless resolver for the Amazon Aurora relational database.
+  core_features:
+  - name: GraphQL Mutations
+    description: GraphQL Mutations
+    evidence:
+    - README.md#Features
+  - name: Create new posts
+    description: Create new posts
+    evidence:
+    - README.md#Features
+  - name: Create comments on existing posts
+    description: Create comments on existing posts
+    evidence:
+    - README.md#Features
+  - name: Increment view counts on existing posts
+    description: Increment view counts on existing posts
+    evidence:
+    - README.md#Features
+  - name: Upvote comments on existing posts
+    description: Upvote comments on existing posts
+    evidence:
+    - README.md#Features
+  - name: Downvote comments on existing posts
+    description: Downvote comments on existing posts
+    evidence:
+    - README.md#Features
+  - name: GraphQL Queries
+    description: GraphQL Queries
+    evidence:
+    - README.md#Features
+  - name: Get all posts by an author
+    description: Get all posts by an author
+    evidence:
+    - README.md#Features
+  - name: Get all of the comments on a post
+    description: Get all of the comments on a post
+    evidence:
+    - README.md#Features
+  - name: Get the number of comments on a post
+    description: Get the number of comments on a post
+    evidence:
+    - README.md#Features
+  - name: Get all comments by an author
+    description: Get all comments by an author
+    evidence:
+    - README.md#Features
+  - name: GraphQL Subscriptions
+    description: GraphQL Subscriptions
+    evidence:
+    - README.md#Features
+  - name: Real time updates for comments added to a post
+    description: Real time updates for comments added to a post
+    evidence:
+    - README.md#Features
+  - name: Real time updates for comments added by an author
+    description: Real time updates for comments added by an author
+    evidence:
+    - README.md#Features
+  - name: Real time updates for posts added by an author
+    description: Real time updates for posts added by an author
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - after
+    - assert
+    - babel-polyfill
+    - beautify-benchmark
+    - benchmark
+    - bignumber.js
+    - buffer
+    - core-util-is
+    - eslint
+    - eslint-plugin-markdown
+    - inherits
+    - isarray
+    - lolex
+    - nyc
+    - process-nextick-args
+    - readable-stream
+    - safe-buffer
+    - seedrandom
+    - sqlstring
+    - standard
+    - string_decoder
+    - tap
+    - tape
+    - timezone-mock
+    - urun
+    - utest
+    - util-deprecate
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lamdaresolver/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-appsync-rds-aurora-sample/blob/master/README.md
+  path: README.md
+  blob_sha: 3dabcdcd4e20229258912374d06524931da762dc
+  retrieved: true
+- type: manifest
+  path: src/lamdaresolver/node_modules/mysql/package.json
+  blob_sha: 2a2523a8914692d019a3ed61cdf61968eca4ff62
+  retrieved: true
+- type: manifest
+  path: src/lamdaresolver/node_modules/mysql/node_modules/bignumber.js/package.json
+  blob_sha: 9abd5ad53e7a783c7a2009177d9058a24bac4d89
+  retrieved: true
+- type: manifest
+  path: src/lamdaresolver/node_modules/mysql/node_modules/readable-stream/package.json
+  blob_sha: 7cd41f9dd0b00d9ce1c93331e17433809ef90bfe
+  retrieved: true
+- type: manifest
+  path: src/lamdaresolver/node_modules/mysql/node_modules/safe-buffer/package.json
+  blob_sha: ed43a5e86e79486c18597456ccb9af2911814a5a
+  retrieved: true
+- type: manifest
+  path: src/lamdaresolver/node_modules/mysql/node_modules/sqlstring/package.json
+  blob_sha: a2741dc806c2bb249b7fdc73d5fa22724c56568f
+  retrieved: true
+- type: manifest
+  path: src/lamdaresolver/node_modules/mysql/node_modules/readable-stream/node_modules/core-util-is/package.json
+  blob_sha: 19fb85922bc0356c7059bd92d874f6cedbaf95e0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 3506
+- type: Git tree
+  status: captured
+  sha: f994cde40b0d7a688b8fa7f33ec571501d1a407f
+  truncated: false
+- type: source_file
+  path: src/lamdaresolver/index.js
+  blob_sha: cf6f37ae60292f20b5e1262718181eb5eaaaf1ac
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:23:24+00:00
+- Generated: 2026-11-30T16:04:18+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod
 - Sampled source files: main.go, sci/andromeda.go, sci/archer.go, sci/config.go
 - Git tree state: captured
-- Evidence fingerprint: 30b9d2def141874017c41aa619a632aa3e3ce39f8c46cf8287b7a6000debd9c4
+- Evidence fingerprint: 7e063d003b9c797c069694269f5306f1f5ff58d0e39c11ab0b57b697dba2fb0c
 
 ## Unverified / unknown
 

@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:07:38+00:00'
+evidence_fingerprint: 4546e23c29f71b68352cb02b64726cecc575de390b80d125469eca5159a56d9b
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/cluster-api-provider-baiducloud
+  repository_id: 155509282
+  url: https://github.com/baidu/cluster-api-provider-baiducloud
+  description: Kubernetes cluster-api for Baidu Cloud
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2018-12-13T08:00:08Z'
+  stars: 14
+  readme_url: https://github.com/baidu/cluster-api-provider-baiducloud/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f659363f22b20595b4965636c64fe82ac9e8ea48
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  source_files_inspected:
+  - cmd/clusterctl/main.go
+  - cmd/manager/main.go
+  - pkg/apis/addtoscheme_cceproviderconfig_v1alpha1.go
+  - pkg/apis/apis.go
+  repository_tree:
+    status: captured
+    sha: d35006c93dec387bb7b82e48ff5e7c020ea909a1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: We can dockerize the binaries and use helm/charts to deploy these three controllers into the cluster
+    later.
+  why_used: Kubernetes cluster-api for Baidu Cloud
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/clusterctl/main.go,
+    cmd/manager/main.go, pkg/apis/addtoscheme_cceproviderconfig_v1alpha1.go, pkg/apis/apis.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/cluster-api-provider-baiducloud/blob/master/README.md
+  path: README.md
+  blob_sha: f659363f22b20595b4965636c64fe82ac9e8ea48
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 1b24f80d8a7018c1ceec16f3f6331a167c49260c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: fecc5c4d14b94d02126b3b5e42a1ae2f0669c73d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 47953
+    Makefile: 1296
+    Dockerfile: 327
+    Shell: 186
+- type: Git tree
+  status: captured
+  sha: d35006c93dec387bb7b82e48ff5e7c020ea909a1
+  truncated: false
+- type: source_file
+  path: cmd/clusterctl/main.go
+  blob_sha: a59ae40f0fda81a01da2ccecb09396234ade1d78
+  retrieved: true
+- type: source_file
+  path: cmd/manager/main.go
+  blob_sha: 002cd14eef8a6681a08bff0d58a6d600f2e69e51
+  retrieved: true
+- type: source_file
+  path: pkg/apis/addtoscheme_cceproviderconfig_v1alpha1.go
+  blob_sha: 17eb34c1133b0e37f3346597b8740a7e798fc84e
+  retrieved: true
+- type: source_file
+  path: pkg/apis/apis.go
+  blob_sha: cc8034a1cdc4436bbb22451f7ebfdaa7f539d233
+  retrieved: true

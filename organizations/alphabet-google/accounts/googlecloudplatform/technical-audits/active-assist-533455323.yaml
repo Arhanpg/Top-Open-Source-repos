@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:15:38+00:00'
+evidence_fingerprint: 288ae831f6443d0a85d48b7fc9281ac8d086260fca4de871f9eb1049b84938c3
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/active-assist
+  repository_id: 533455323
+  url: https://github.com/GoogleCloudPlatform/active-assist
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-27T19:10:43Z'
+  stars: 25
+  readme_url: https://github.com/GoogleCloudPlatform/active-assist/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 45572d217cff550f1502ef4e57b08d028cdae500
+  manifest_paths:
+  - remora-project-cleaner/terraform/modules/project-cleanup/functions/jira/requirements.txt
+  - remora-project-cleaner/terraform/modules/project-cleanup/functions/sendgrid/requirements.txt
+  source_files_inspected:
+  - remora-project-cleaner/terraform/modules/project-cleanup/functions/jira/main.py
+  - remora-project-cleaner/terraform/modules/project-cleanup/functions/sendgrid/main.py
+  repository_tree:
+    status: captured
+    sha: 74c065cb8f9886258854a2b6a2cbef8273f52653
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains open-source projects from the Active Assist team.
+  why_used: This repository contains open-source projects from the Active Assist team.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - JIRA
+    - sendgrid
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: remora-project-cleaner/terraform/modules/project-cleanup/functions/jira/main.py,
+    remora-project-cleaner/terraform/modules/project-cleanup/functions/sendgrid/main.py'
+  setup_and_usage:
+  - 'Usage: Every project has its own README. Pick a folder in the tree to explore.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/active-assist/blob/main/README.md
+  path: README.md
+  blob_sha: 45572d217cff550f1502ef4e57b08d028cdae500
+  retrieved: true
+- type: manifest
+  path: remora-project-cleaner/terraform/modules/project-cleanup/functions/jira/requirements.txt
+  blob_sha: 325e9388d9e732d8b7694f4c967105d8a2e4b3ff
+  retrieved: true
+- type: manifest
+  path: remora-project-cleaner/terraform/modules/project-cleanup/functions/sendgrid/requirements.txt
+  blob_sha: 20764b0a3d27fa7c3ce8ea0e5bafb6ce34b0b159
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 43024
+    Python: 10242
+- type: Git tree
+  status: captured
+  sha: 74c065cb8f9886258854a2b6a2cbef8273f52653
+  truncated: false
+- type: source_file
+  path: remora-project-cleaner/terraform/modules/project-cleanup/functions/jira/main.py
+  blob_sha: 0431ec52b04c19ca91d75b99871fa9ab3a7ebaf9
+  retrieved: true
+- type: source_file
+  path: remora-project-cleaner/terraform/modules/project-cleanup/functions/sendgrid/main.py
+  blob_sha: 7c3f6c83b90d4c7be16275b59b8bd31ddf8552cb
+  retrieved: true

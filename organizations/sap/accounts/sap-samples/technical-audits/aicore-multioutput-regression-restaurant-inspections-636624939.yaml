@@ -1,0 +1,159 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:19:30+00:00'
+evidence_fingerprint: f1fb3be37c4d425fe8a0d855e19258bf85fed76a81bf00be2c577eb26f953e58
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/aicore-multioutput-regression-restaurant-inspections
+  repository_id: 636624939
+  url: https://github.com/SAP-samples/aicore-multioutput-regression-restaurant-inspections
+  description: A machine learning service that leverages the capabilities of SAP Business Technology Platform (SAP
+    AI Core and SAP AI Launchpad) for criticality assessments.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-15T11:41:48Z'
+  stars: 5
+  readme_url: https://github.com/SAP-samples/aicore-multioutput-regression-restaurant-inspections/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c15c38e7e8be78d6d37b68d06083d4424e2bb72a
+  manifest_paths:
+  - requirements.txt
+  - src/serve/Dockerfile
+  - src/serve/requirements.txt
+  - src/train/Dockerfile
+  - src/train/requirements.txt
+  source_files_inspected:
+  - src/serve/serve.py
+  - src/train/train.py
+  repository_tree:
+    status: captured
+    sha: 94c060ba277932470699008166b5b405e1170b9a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Assessing risk or criticality often requires manual input from experts and rarely benefits from past
+    assessments. This makes the overall process time-consuming and potentially leads to inconsistency over time.
+    To digitize the computation of the criticality, we propose a machine learning (ML) service for criticality assessments
+    in this mission. The assessments that are used throughout this mission are exemplary and based on restaurant
+    inspections where a health inspector, the expert, screens a restaurant and protocols violations. In the end
+    the inspector comes up with a suitable score for the restaurant. The provided data comes from a publicly available
+    dataset (Restaurant Scores - LIVES Standard in San Francisco published by Public Health) which has been restructured
+    to fit the ML approach of multi-output-regression. Since the SAP Data Attribute Recommendation service (DAR)
+    does not supp
+  why_used: A machine learning service that leverages the capabilities of SAP Business Technology Platform (SAP
+    AI Core and SAP AI Launchpad) for criticality assessments.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - PyYAML
+    - Pygments
+    - ai-api-client-sdk
+    - asttokens
+    - backcall
+    - certifi
+    - charset-normalizer
+    - debugpy
+    - decorator
+    - entrypoints
+    - executing
+    - gunicorn
+    - idna
+    - ipykernel
+    - ipython
+    - jedi
+    - joblib
+    - jupyter-client
+    - jupyter-core
+    - lightgbm
+    - matplotlib-inline
+    - nest-asyncio
+    - packaging
+    - pandas
+    - parso
+    - pexpect
+    - pickleshare
+    - prompt-toolkit
+    - psutil
+    - ptyprocess
+    - pure-eval
+    - pyhumps
+    - pyparsing
+    - python-dateutil
+    - pyzmq
+    - requests
+    - scikit_learn
+    - sentence_transformers
+    - six
+    - stack-data
+    - tornado
+    - traitlets
+    - urllib3
+    - wcwidth
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/serve/serve.py,
+    src/train/train.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/aicore-multioutput-regression-restaurant-inspections/blob/main/README.md
+  path: README.md
+  blob_sha: c15c38e7e8be78d6d37b68d06083d4424e2bb72a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 951fc554439117f7f7c9f048f966838dbc2bd036
+  retrieved: true
+- type: manifest
+  path: src/serve/Dockerfile
+  blob_sha: 4ed6470efbd005c0656f4d80d943be9a23d13bd9
+  retrieved: true
+- type: manifest
+  path: src/serve/requirements.txt
+  blob_sha: ebc31c1b6e911e53355d2e0b2e49194bbc95e551
+  retrieved: true
+- type: manifest
+  path: src/train/Dockerfile
+  blob_sha: 7718f2f16ac801a60c519630d24e0fae97241167
+  retrieved: true
+- type: manifest
+  path: src/train/requirements.txt
+  blob_sha: 4e651e6ba29111affab29be97086794e2d05eeea
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 61385
+    Python: 7581
+    Dockerfile: 1481
+- type: Git tree
+  status: captured
+  sha: 94c060ba277932470699008166b5b405e1170b9a
+  truncated: false
+- type: source_file
+  path: src/serve/serve.py
+  blob_sha: 3a0d4b99a7421569a447eda548d3c7a749e07a27
+  retrieved: true
+- type: source_file
+  path: src/train/train.py
+  blob_sha: 0c5d90cd302d42f44b6c2823068b4e0756ec8048
+  retrieved: true

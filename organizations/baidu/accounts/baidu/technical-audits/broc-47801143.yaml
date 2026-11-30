@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:02:26+00:00'
+evidence_fingerprint: 7fdb990569354125dc32b023890a2c392013d549c807f0d2bee14e024542ad01
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/broc
+  repository_id: 47801143
+  url: https://github.com/baidu/broc
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-12-29T09:18:59Z'
+  stars: 100
+  readme_url: https://github.com/baidu/broc/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c09c4004282b9adafa94fd9b2c24db7918a16fbe
+  manifest_paths: []
+  source_files_inspected:
+  - client/Options.py
+  - client/Scratch.py
+  - client/TaskMaster.py
+  - client/TaskWorker.py
+  repository_tree:
+    status: captured
+    sha: 164ddedb3fe9428cd58f4dd6dcc9668f0df6b80b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: broc是一款面向c/c++语言的构建工具，提供了编译、分支依赖、依赖模块下载等功能。不同于make, cmake等以库文件链接的编译方式，broc将依赖库源代码与程序源代码一并同时进行编译，这种方式可以避免程序源代码与依赖库编译选项或平台不一致导致的软件兼容性问题；broc支持编译结束后自动运行单元测试用例；借助Jenkins
+    broc还能完成软件的持续集成
+  why_used: broc是一款面向c/c++语言的构建工具，提供了编译、分支依赖、依赖模块下载等功能。不同于make, cmake等以库文件链接的编译方式，broc将依赖库源代码与程序源代码一并同时进行编译，这种方式可以避免程序源代码与依赖库编译选项或平台不一致导致的软件兼容性问题；broc支持编译结束后自动运行单元测试用例；借助Jenkins
+    broc还能完成软件的持续集成
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: client/Options.py,
+    client/Scratch.py, client/TaskMaster.py, client/TaskWorker.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/broc/blob/master/README.md
+  path: README.md
+  blob_sha: c09c4004282b9adafa94fd9b2c24db7918a16fbe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 270693
+    C++: 3079
+    Shell: 461
+- type: Git tree
+  status: captured
+  sha: 164ddedb3fe9428cd58f4dd6dcc9668f0df6b80b
+  truncated: false
+- type: source_file
+  path: client/Options.py
+  blob_sha: 19f381a7d4d931acf76534c1caef26df6445c985
+  retrieved: true
+- type: source_file
+  path: client/Scratch.py
+  blob_sha: 666b8b6e6bd73555a9893f9f56486802e593e196
+  retrieved: true
+- type: source_file
+  path: client/TaskMaster.py
+  blob_sha: e5825c56cd7311ee6e732383eb8c97f93161d559
+  retrieved: true
+- type: source_file
+  path: client/TaskWorker.py
+  blob_sha: 7964db0d609157b472107099c3d6f82f7b279adc
+  retrieved: true

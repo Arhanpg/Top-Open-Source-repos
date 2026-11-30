@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:20:50+00:00'
+evidence_fingerprint: 0ca9073d0cdf9dfdd4796a964510ad1c19d68b49971d5812dba196b3b9f1f135
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/HypAgent
+  repository_id: 1422723003
+  url: https://github.com/amazon-science/HypAgent
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-19T22:59:58Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/HypAgent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0d60417e9fdd0faf8a5ef933bf69fa33b3e5e924
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - src/hyp_agent/cli.py
+  - src/generate.py
+  - src/hyp_agent/__init__.py
+  - src/hyp_agent/agent.py
+  repository_tree:
+    status: captured
+    sha: 023c484a8d126c2ebc1de078bf7d535b3b799ef3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Code for [Searching for What Matters: Open-Ended Discovery of Multiple Hypotheses with Agentic Data
+    Exploration](https://arxiv.org/abs/2610.17874).'
+  why_used: 'Code for [Searching for What Matters: Open-Ended Discovery of Multiple Hypotheses with Agentic Data
+    Exploration](https://arxiv.org/abs/2610.17874).'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - numpy
+    - pandas
+    - pyarrow
+    - scikit-learn
+    - scipy
+    - statsmodels
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/hyp_agent/cli.py,
+    src/generate.py, src/hyp_agent/__init__.py, src/hyp_agent/agent.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/HypAgent/blob/main/README.md
+  path: README.md
+  blob_sha: 0d60417e9fdd0faf8a5ef933bf69fa33b3e5e924
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f62a2b74b7ee5321d923e210ca0e5df3c90f29dd
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6de1114dd1aa851d95fcde7eecd7a76155d543bb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 184976
+- type: Git tree
+  status: captured
+  sha: 023c484a8d126c2ebc1de078bf7d535b3b799ef3
+  truncated: false
+- type: source_file
+  path: src/hyp_agent/cli.py
+  blob_sha: fea17d62b258d9913d0265172bd0823dc6794482
+  retrieved: true
+- type: source_file
+  path: src/generate.py
+  blob_sha: 933805c74a86c50b37b75c4599a7ca0e8f2a7b53
+  retrieved: true
+- type: source_file
+  path: src/hyp_agent/__init__.py
+  blob_sha: 0e9235d32d26dc1ee0a0cfb177a493331a8f6544
+  retrieved: true
+- type: source_file
+  path: src/hyp_agent/agent.py
+  blob_sha: b59bf3273ca0addf1e8e358407068a2670c54901
+  retrieved: true

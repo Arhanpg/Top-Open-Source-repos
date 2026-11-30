@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-11-30T02:18:43+00:00
+Updated: 2026-11-30T16:20:53+00:00
 
 ## Status counts
 
-- evidence_only: 44
+- evidence_only: 49
 
 ## Repository dossiers
 
@@ -52,5 +52,10 @@ Updated: 2026-11-30T02:18:43+00:00
 | alz-bicep-396743838 | evidence_only | [alz-bicep-396743838.md](alz-bicep-396743838.md) | [alz-bicep-396743838.yaml](alz-bicep-396743838.yaml) |
 | alz-powershell-module-608612485 | evidence_only | [alz-powershell-module-608612485.md](alz-powershell-module-608612485.md) | [alz-powershell-module-608612485.yaml](alz-powershell-module-608612485.yaml) |
 | aml-airfield-134615809 | evidence_only | [aml-airfield-134615809.md](aml-airfield-134615809.md) | [aml-airfield-134615809.yaml](aml-airfield-134615809.yaml) |
+| aml-kubernetes-269026129 | evidence_only | [aml-kubernetes-269026129.md](aml-kubernetes-269026129.md) | [aml-kubernetes-269026129.yaml](aml-kubernetes-269026129.yaml) |
+| ams-migration-459453376 | evidence_only | [ams-migration-459453376.md](ams-migration-459453376.md) | [ams-migration-459453376.yaml](ams-migration-459453376.yaml) |
+| aoai-workshop-695482240 | evidence_only | [aoai-workshop-695482240.md](aoai-workshop-695482240.md) | [aoai-workshop-695482240.yaml](aoai-workshop-695482240.yaml) |
+| aodv2-968988931 | evidence_only | [aodv2-968988931.md](aodv2-968988931.md) | [aodv2-968988931.yaml](aodv2-968988931.yaml) |
+| ap5gc-vendor-tools-603199656 | evidence_only | [ap5gc-vendor-tools-603199656.md](ap5gc-vendor-tools-603199656.md) | [ap5gc-vendor-tools-603199656.yaml](ap5gc-vendor-tools-603199656.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

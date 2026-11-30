@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:11:47+00:00'
+evidence_fingerprint: a5c164dafd77469d88c3941732683cc420a1ffee97af5396debc285e468be60d
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/maintaining-personalized-experiences-with-machine-learning
+  repository_id: 409427545
+  url: https://github.com/aws-solutions/maintaining-personalized-experiences-with-machine-learning
+  description: The Maintaining Personalized Experiences with Machine Learning solution provides an automated pipeline
+    to maintain resources in Amazon Personalize. This pipeline allows you to keep up to date with your user’s most
+    recent activity while sustaining and improving the relevance of recommendations
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-10T18:43:27Z'
+  stars: 28
+  readme_url: https://github.com/aws-solutions/maintaining-personalized-experiences-with-machine-learning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5ad398db508c8ba3ce301e28af9438cf6462807a
+  manifest_paths:
+  - source/infrastructure/setup.py
+  - source/cdk_solution_helper_py/helpers_cdk/setup.py
+  - source/cdk_solution_helper_py/helpers_common/setup.py
+  - source/scheduler/cdk/setup.py
+  - source/scheduler/common/setup.py
+  - source/tests/cdk_solution_helper/aws_lambda/python/fixtures/pyproject.toml
+  source_files_inspected:
+  - source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/__init__.py
+  - source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/custom_resources/__init__.py
+  - source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/custom_resources/hash.py
+  - source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_name/src/__init__.py
+  repository_tree:
+    status: captured
+    sha: 3488ea7fd7dda4c574e4dff3d8cab76befc6b3fd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '⚠️🚨⚠️ __Important: Maintaining Personalized Experiences with Machine Learning has been deprecated and
+    will not be receiving any additional features or updates. We encourage customers to explore Amazon Personalize
+    to deliver hyper-personalized user experiences in real-time at scale, improving user engagement, customer loyalty,
+    and business results.__ ⚠️🚨⚠️'
+  why_used: The Maintaining Personalized Experiences with Machine Learning solution provides an automated pipeline
+    to maintain resources in Amazon Personalize. This pipeline allows you to keep up to date with your user’s most
+    recent activity while sustaining and improving the relevance of recommendations
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - minimal
+    - pytest
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/__init__.py,
+    source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/custom_resources/__init__.py,
+    source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/custom_resources/hash.py,
+    source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_name/src/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/maintaining-personalized-experiences-with-machine-learning/blob/main/README.md
+  path: README.md
+  blob_sha: 5ad398db508c8ba3ce301e28af9438cf6462807a
+  retrieved: true
+- type: manifest
+  path: source/infrastructure/setup.py
+  blob_sha: 1ee02ab8588afdff484268f99c545e8c58a58513
+  retrieved: true
+- type: manifest
+  path: source/cdk_solution_helper_py/helpers_cdk/setup.py
+  blob_sha: 9136728ec36825c7b0436d9187fbb43e13c8e630
+  retrieved: true
+- type: manifest
+  path: source/cdk_solution_helper_py/helpers_common/setup.py
+  blob_sha: 400139c0dcf5185fa4186c87393840a0d20cf334
+  retrieved: true
+- type: manifest
+  path: source/scheduler/cdk/setup.py
+  blob_sha: ff464800e38fa5aaf17cafd6f73c0875d8dbe7a9
+  retrieved: true
+- type: manifest
+  path: source/scheduler/common/setup.py
+  blob_sha: 7957746982dbdc999bff75e8e96596bc817e42b8
+  retrieved: true
+- type: manifest
+  path: source/tests/cdk_solution_helper/aws_lambda/python/fixtures/pyproject.toml
+  blob_sha: fbd77835462faaa11cbe83ee2d47b6749bac7443
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 641961
+    Java: 6641
+    Shell: 2284
+- type: Git tree
+  status: captured
+  sha: 3488ea7fd7dda4c574e4dff3d8cab76befc6b3fd
+  truncated: false
+- type: source_file
+  path: source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/__init__.py
+  blob_sha: 04f8b7b7668285eb867a67ab787dd82a55cf1625
+  retrieved: true
+- type: source_file
+  path: source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/custom_resources/__init__.py
+  blob_sha: 04f8b7b7668285eb867a67ab787dd82a55cf1625
+  retrieved: true
+- type: source_file
+  path: source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_hash/src/custom_resources/hash.py
+  blob_sha: 3c44f6eab04ac488953e53af1f13ea48a7753790
+  retrieved: true
+- type: source_file
+  path: source/cdk_solution_helper_py/helpers_cdk/aws_solutions/cdk/aws_lambda/cfn_custom_resources/resource_name/src/__init__.py
+  blob_sha: 04f8b7b7668285eb867a67ab787dd82a55cf1625
+  retrieved: true

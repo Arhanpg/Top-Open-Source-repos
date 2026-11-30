@@ -1,10 +1,10 @@
 # Technical audits — baidu
 
-Updated: 2026-11-30T02:18:45+00:00
+Updated: 2026-11-30T16:20:52+00:00
 
 ## Status counts
 
-- evidence_only: 44
+- evidence_only: 49
 
 ## Repository dossiers
 
@@ -29,8 +29,13 @@ Updated: 2026-11-30T02:18:45+00:00
 | boteye-sensor-110835370 | evidence_only | [boteye-sensor-110835370.md](boteye-sensor-110835370.md) | [boteye-sensor-110835370.yaml](boteye-sensor-110835370.yaml) |
 | braft-120606279 | evidence_only | [braft-120606279.md](braft-120606279.md) | [braft-120606279.yaml](braft-120606279.yaml) |
 | brcc-335558838 | evidence_only | [brcc-335558838.md](brcc-335558838.md) | [brcc-335558838.yaml](brcc-335558838.yaml) |
+| brcc-go-sdk-411162520 | evidence_only | [brcc-go-sdk-411162520.md](brcc-go-sdk-411162520.md) | [brcc-go-sdk-411162520.yaml](brcc-go-sdk-411162520.yaml) |
+| broc-47801143 | evidence_only | [broc-47801143.md](broc-47801143.md) | [broc-47801143.yaml](broc-47801143.yaml) |
 | cafe-4155910 | evidence_only | [cafe-4155910.md](cafe-4155910.md) | [cafe-4155910.yaml](cafe-4155910.yaml) |
 | carbongraph-452175796 | evidence_only | [carbongraph-452175796.md](carbongraph-452175796.md) | [carbongraph-452175796.yaml](carbongraph-452175796.yaml) |
+| cluster-api-provider-baiducloud-155509282 | evidence_only | [cluster-api-provider-baiducloud-155509282.md](cluster-api-provider-baiducloud-155509282.md) | [cluster-api-provider-baiducloud-155509282.yaml](cluster-api-provider-baiducloud-155509282.yaml) |
+| common-39899715 | evidence_only | [common-39899715.md](common-39899715.md) | [common-39899715.yaml](common-39899715.yaml) |
+| cosui-1117230886 | evidence_only | [cosui-1117230886.md](cosui-1117230886.md) | [cosui-1117230886.yaml](cosui-1117230886.yaml) |
 | cup-31452813 | evidence_only | [cup-31452813.md](cup-31452813.md) | [cup-31452813.yaml](cup-31452813.yaml) |
 | curve-107930664 | evidence_only | [curve-107930664.md](curve-107930664.md) | [curve-107930664.yaml](curve-107930664.yaml) |
 | ddparser-284605403 | evidence_only | [ddparser-284605403.md](ddparser-284605403.md) | [ddparser-284605403.yaml](ddparser-284605403.yaml) |

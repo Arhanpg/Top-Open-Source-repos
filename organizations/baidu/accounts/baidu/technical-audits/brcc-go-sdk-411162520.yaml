@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T15:56:55+00:00'
+evidence_fingerprint: 0fd356d99fc8ab367007d054fa9388cae3929e25c6f486490678636e28e75ef5
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/brcc-go-sdk
+  repository_id: 411162520
+  url: https://github.com/baidu/brcc-go-sdk
+  description: golang sdk for BRCC (https://github.com/baidu/brcc)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-14T08:31:42Z'
+  stars: 6
+  readme_url: https://github.com/baidu/brcc-go-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 509741208de9103019239e58c36b7f87c6e60968
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - base_test.go
+  - binding.go
+  - binding_test.go
+  - cache.go
+  repository_tree:
+    status: captured
+    sha: 4123e9769b3e654796c09df43274d0f647e18e78
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: -->
+  why_used: golang sdk for BRCC (https://github.com/baidu/brcc)
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/BurntSushi/toml
+    - github.com/agiledragon/gomonkey/v2
+    - github.com/pkg/errors
+    - github.com/smartystreets/goconvey
+    - github.com/stretchr/testify
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: base_test.go, binding.go,
+    binding_test.go, cache.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/brcc-go-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: 509741208de9103019239e58c36b7f87c6e60968
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 8a61675f2717d668644c886b3a49cd7f5ab0b379
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 40451
+- type: Git tree
+  status: captured
+  sha: 4123e9769b3e654796c09df43274d0f647e18e78
+  truncated: false
+- type: source_file
+  path: base_test.go
+  blob_sha: 7af73f218256c586f89ce4d567d808afcb183d2a
+  retrieved: true
+- type: source_file
+  path: binding.go
+  blob_sha: 0c66e4fc5b3220ebaa3dcde0c2f485add514c8ae
+  retrieved: true
+- type: source_file
+  path: binding_test.go
+  blob_sha: c0693ea5c6e6f597ce1284953ae6635351749771
+  retrieved: true
+- type: source_file
+  path: cache.go
+  blob_sha: 7092551b6783e6b5921281c4ac93f3e754dad325
+  retrieved: true

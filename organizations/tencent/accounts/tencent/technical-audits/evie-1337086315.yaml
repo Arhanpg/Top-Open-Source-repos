@@ -1,0 +1,176 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:20:10+00:00'
+evidence_fingerprint: 0cfde015e706bd18624bc7abdc75aac04da21b9d0356baeb67a93e64b6b73ff7
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/EVIE
+  repository_id: 1337086315
+  url: https://github.com/Tencent/EVIE
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-09T12:22:12Z'
+  stars: 58
+  readme_url: https://github.com/Tencent/EVIE/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c5a8d3a6c38011536a470329fc6400e78213b966
+  manifest_paths:
+  - requirements.txt
+  - colpali/pyproject.toml
+  source_files_inspected:
+  - code/compress/cluster.py
+  - code/compress/common.py
+  - code/compress/dump.py
+  - code/compress/eval_index.py
+  repository_tree:
+    status: captured
+    sha: c94fc9d0e1c1803c230d6a52fd8331b679ccc7e7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- license: apache-2.0 library_name: colpali-engine pipeline_tag: visual-document-retrieval base_model:
+    tencent/EVIE-Preview-4.5B tags: datasets: ---'
+  why_used: '--- license: apache-2.0 library_name: colpali-engine pipeline_tag: visual-document-retrieval base_model:
+    tencent/EVIE-Preview-4.5B tags: datasets: ---'
+  core_features:
+  - name: '**Top-Tier Benchmark Performance**: **66.75** on ViDoRe V3 for **EVIE-8B** and **66.02** for **EVIE-4.5B**
+      with single-projection Prefix-MRL.'
+    description: '**Top-Tier Benchmark Performance**: **66.75** on ViDoRe V3 for **EVIE-8B** and **66.02** for **EVIE-4.5B**
+      with single-projection Prefix-MRL.'
+    evidence:
+    - README.md#🌟 Highlights
+  - name: '**⚡ Prefix-MRL Elasticity**: Single 2048D linear projection. Freely truncate at runtime into $\{64, 128,
+      256, 512, 1024, 2048\}$ dimensions without separate mod'
+    description: '**⚡ Prefix-MRL Elasticity**: Single 2048D linear projection. Freely truncate at runtime into $\{64,
+      128, 256, 512, 1024, 2048\}$ dimensions without separate models.'
+    evidence:
+    - README.md#🌟 Highlights
+  - name: '**📦 Ultra-Compact Index (HAC)**: Training-free Hierarchical Agglomerative Clustering compresses token
+      counts from ~750 down to **32 vectors/page**, slashing ind'
+    description: '**📦 Ultra-Compact Index (HAC)**: Training-free Hierarchical Agglomerative Clustering compresses
+      token counts from ~750 down to **32 vectors/page**, slashing index storage to **3.81 GiB per million pages**.'
+    evidence:
+    - README.md#🌟 Highlights
+  - name: '**🌐 138 Multilingual Tasks Evaluated**: Thoroughly evaluated across ViDoRe V1, V2, V3, and JinaVDR across
+      4 metric families (nDCG, Recall, MAP, MRR @1/5/10).'
+    description: '**🌐 138 Multilingual Tasks Evaluated**: Thoroughly evaluated across ViDoRe V1, V2, V3, and JinaVDR
+      across 4 metric families (nDCG, Recall, MAP, MRR @1/5/10).'
+    evidence:
+    - README.md#🌟 Highlights
+  - name: '**🔬 ARD Distillation Recipe**: Anchor-preserving, capacity-aware relation distillation reproducing full
+      student training from the 8B teacher.'
+    description: '**🔬 ARD Distillation Recipe**: Anchor-preserving, capacity-aware relation distillation reproducing
+      full student training from the 8B teacher.'
+    evidence:
+    - README.md#🌟 Highlights
+  - name: '**Late-Interaction Multi-Vector Paradigm**: Unlike dense single-vector retrieval that collapses high-resolution
+      document pages into a single point, EVIE preserv'
+    description: '**Late-Interaction Multi-Vector Paradigm**: Unlike dense single-vector retrieval that collapses
+      high-resolution document pages into a single point, EVIE preserves fine-grained visual details (complex tables,
+      layout structures, charts, and small typography) through token-level representations, scoring relevance via
+      late-interaction MaxSim:'
+    evidence:
+    - README.md#🧠 Architecture & Technical Highlights
+  - name: '**Prefix-MRL (Single-Head Elastic Representation)**: EVIE-4.5B introduces single-projection Prefix-MRL.
+      A single 2048D linear projection natively supports runti'
+    description: '**Prefix-MRL (Single-Head Elastic Representation)**: EVIE-4.5B introduces single-projection Prefix-MRL.
+      A single 2048D linear projection natively supports runtime truncation down to {64, 128, 256, 512, 1024, 2048}
+      dimensions without maintaining multiple heads or separate checkpoints.'
+    evidence:
+    - README.md#🧠 Architecture & Technical Highlights
+  - name: '**ARD (Anchor-preserving Relation Distillation)**: The 4.5B student is distilled from the 8B teacher
+      using token-relation topological geometry, hard-negative ma'
+    description: '**ARD (Anchor-preserving Relation Distillation)**: The 4.5B student is distilled from the 8B teacher
+      using token-relation topological geometry, hard-negative margin calibration, and anchor-preserving alignment,
+      maintaining peak retrieval accuracy even under low-dimensional prefixes.'
+    evidence:
+    - README.md#🧠 Architecture & Technical Highlights
+  - name: '**HAC Token Compression (Hierarchical Agglomerative Clustering)**: A plug-and-play, training-free token
+      reduction algorithm that aggregates visual patch tokens '
+    description: '**HAC Token Compression (Hierarchical Agglomerative Clustering)**: A plug-and-play, training-free
+      token reduction algorithm that aggregates visual patch tokens into 32 or 64 semantic centroids in joint feature-spatial
+      space, reducing 1M-page index footprints to as little as **3.81 GiB**.'
+    evidence:
+    - README.md#🧠 Architecture & Technical Highlights
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - datasets
+    - numpy
+    - peft
+    - pillow
+    - pyarrow
+    - requests
+    - safetensors
+    - scikit-learn
+    - scipy
+    - torch
+    - torchvision
+    - transformers
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/compress/cluster.py,
+    code/compress/common.py, code/compress/dump.py, code/compress/eval_index.py'
+  setup_and_usage:
+  - 'Installation: git clone https://github.com/Tencent/EVIE.git'
+  - 'Installation: pip install -r requirements.txt'
+  - 'Installation: export PYTHONPATH="$(pwd)/colpali${PYTHONPATH:+:$PYTHONPATH}"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/EVIE/blob/main/README.md
+  path: README.md
+  blob_sha: c5a8d3a6c38011536a470329fc6400e78213b966
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e66ae3d82efcb8a852c8c1a3f0e4d7e7754bc914
+  retrieved: true
+- type: manifest
+  path: colpali/pyproject.toml
+  blob_sha: be6beb63c58a10c3798f3adefd82cad3092103b9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 313029
+    Shell: 44212
+    Jinja: 7756
+- type: Git tree
+  status: captured
+  sha: c94fc9d0e1c1803c230d6a52fd8331b679ccc7e7
+  truncated: false
+- type: source_file
+  path: code/compress/cluster.py
+  blob_sha: f162475275bb258149d9acb31f8fb58450f0281d
+  retrieved: true
+- type: source_file
+  path: code/compress/common.py
+  blob_sha: 8b47c7491de4b20de5c457ea8233a8357f9fbea9
+  retrieved: true
+- type: source_file
+  path: code/compress/dump.py
+  blob_sha: 9f4380af274776f7741b912ce2059692c02f3d2a
+  retrieved: true
+- type: source_file
+  path: code/compress/eval_index.py
+  blob_sha: 20155fea6a349b9475d426d0a0665683cf8c3826
+  retrieved: true

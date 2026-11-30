@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-11-30T02:18:43+00:00
+Updated: 2026-11-30T16:20:54+00:00
 
 ## Status counts
 
-- evidence_only: 48
+- evidence_only: 53
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -59,4 +59,9 @@ Updated: 2026-11-30T02:18:43+00:00
 | cfn-ps-codepipeline-bluegreen-deployment-670322165 | evidence_only | [cfn-ps-codepipeline-bluegreen-deployment-670322165.md](cfn-ps-codepipeline-bluegreen-deployment-670322165.md) | [cfn-ps-codepipeline-bluegreen-deployment-670322165.yaml](cfn-ps-codepipeline-bluegreen-deployment-670322165.yaml) |
 | cfn-ps-compliance-pci-fsbp-remediation-682655098 | evidence_only | [cfn-ps-compliance-pci-fsbp-remediation-682655098.md](cfn-ps-compliance-pci-fsbp-remediation-682655098.md) | [cfn-ps-compliance-pci-fsbp-remediation-682655098.yaml](cfn-ps-compliance-pci-fsbp-remediation-682655098.yaml) |
 | cfn-ps-connect-integration-aspect-wfm-682310490 | evidence_only | [cfn-ps-connect-integration-aspect-wfm-682310490.md](cfn-ps-connect-integration-aspect-wfm-682310490.md) | [cfn-ps-connect-integration-aspect-wfm-682310490.yaml](cfn-ps-connect-integration-aspect-wfm-682310490.yaml) |
+| cfn-ps-connect-integration-deloitte-truevoice-682317920 | evidence_only | [cfn-ps-connect-integration-deloitte-truevoice-682317920.md](cfn-ps-connect-integration-deloitte-truevoice-682317920.md) | [cfn-ps-connect-integration-deloitte-truevoice-682317920.yaml](cfn-ps-connect-integration-deloitte-truevoice-682317920.yaml) |
+| cfn-ps-connect-integration-dialogtech-682330945 | evidence_only | [cfn-ps-connect-integration-dialogtech-682330945.md](cfn-ps-connect-integration-dialogtech-682330945.md) | [cfn-ps-connect-integration-dialogtech-682330945.yaml](cfn-ps-connect-integration-dialogtech-682330945.yaml) |
+| cfn-ps-connect-integration-perficient-msdynamics-682244429 | evidence_only | [cfn-ps-connect-integration-perficient-msdynamics-682244429.md](cfn-ps-connect-integration-perficient-msdynamics-682244429.md) | [cfn-ps-connect-integration-perficient-msdynamics-682244429.yaml](cfn-ps-connect-integration-perficient-msdynamics-682244429.yaml) |
+| cfn-ps-connect-integration-servicenow-itsm-682321681 | evidence_only | [cfn-ps-connect-integration-servicenow-itsm-682321681.md](cfn-ps-connect-integration-servicenow-itsm-682321681.md) | [cfn-ps-connect-integration-servicenow-itsm-682321681.yaml](cfn-ps-connect-integration-servicenow-itsm-682321681.yaml) |
+| cfn-ps-crest-infosolutions-cloudmeet-682655064 | evidence_only | [cfn-ps-crest-infosolutions-cloudmeet-682655064.md](cfn-ps-crest-infosolutions-cloudmeet-682655064.md) | [cfn-ps-crest-infosolutions-cloudmeet-682655064.yaml](cfn-ps-crest-infosolutions-cloudmeet-682655064.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

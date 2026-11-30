@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:04:26+00:00'
+evidence_fingerprint: c62e8f54cbb5b2c1268daee09f77e9259e360121f6ff9be3e9ea02a4e1ebba75
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/agent-interoperability
+  repository_id: 1421964508
+  url: https://github.com/SAP-samples/agent-interoperability
+  description: Implementation and configuration guides with sample code for connecting third-party AI platforms
+    — Amazon Quick, Microsoft Copilot, and Google Gemini Enterprise - to agents on the SAP Business AI Platform
+    via the A2A protocol and SAP Agent Gateway.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T14:05:58Z'
+  stars: 0
+  readme_url: https://github.com/SAP-samples/agent-interoperability/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9d1357fadc05ad6856c6cea0f8f1a20ba3da467f
+  manifest_paths:
+  - 01-aws-integration/code/requirements.txt
+  - 02-gcp-integration/code/gcp-agent-bridge/Dockerfile
+  - 02-gcp-integration/code/gcp-agent-bridge/pyproject.toml
+  source_files_inspected:
+  - 02-gcp-integration/code/gcp-agent-bridge/app/__init__.py
+  - 02-gcp-integration/code/gcp-agent-bridge/app/agent.py
+  - 02-gcp-integration/code/gcp-agent-bridge/app/app_utils/a2a.py
+  - 02-gcp-integration/code/gcp-agent-bridge/app/app_utils/reasoning_engine_adapter.py
+  repository_tree:
+    status: captured
+    sha: 1a33df7dd2d53a5b68d26d5c201d89a5c99ab139
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: -->
+  why_used: Implementation and configuration guides with sample code for connecting third-party AI platforms — Amazon
+    Quick, Microsoft Copilot, and Google Gemini Enterprise - to agents on the SAP Business AI Platform via the A2A
+    protocol and SAP Agent Gateway.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C#
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyJWT
+    - a2a-sdk
+    - aiohttp
+    - boto3
+    - gcsfs
+    - google-adk
+    - google-api-python-client
+    - google-cloud-agentplatform
+    - google-cloud-aiplatform
+    - google-cloud-logging
+    - mcp
+    - opentelemetry-resourcedetector-gcp
+    - protobuf
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 02-gcp-integration/code/gcp-agent-bridge/app/__init__.py,
+    02-gcp-integration/code/gcp-agent-bridge/app/agent.py, 02-gcp-integration/code/gcp-agent-bridge/app/app_utils/a2a.py,
+    02-gcp-integration/code/gcp-agent-bridge/app/app_utils/reasoning_engine_adapter.py'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: See the detailed cookbook for known issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/agent-interoperability/blob/main/README.md
+  path: README.md
+  blob_sha: 9d1357fadc05ad6856c6cea0f8f1a20ba3da467f
+  retrieved: true
+- type: manifest
+  path: 01-aws-integration/code/requirements.txt
+  blob_sha: 0e846f951cad744d596929c6d1b18bc775c036ea
+  retrieved: true
+- type: manifest
+  path: 02-gcp-integration/code/gcp-agent-bridge/Dockerfile
+  blob_sha: b3c0031067fceed1a77b8ec5cec60d2eb2a3e812
+  retrieved: true
+- type: manifest
+  path: 02-gcp-integration/code/gcp-agent-bridge/pyproject.toml
+  blob_sha: 9225d9e37eef354a2412180c1c287f4d2b3f3a50
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 86374
+    C#: 13834
+    Shell: 10348
+    Dockerfile: 937
+- type: Git tree
+  status: captured
+  sha: 1a33df7dd2d53a5b68d26d5c201d89a5c99ab139
+  truncated: false
+- type: source_file
+  path: 02-gcp-integration/code/gcp-agent-bridge/app/__init__.py
+  blob_sha: d9725093e8b20d4908fad6718348441b361f83d9
+  retrieved: true
+- type: source_file
+  path: 02-gcp-integration/code/gcp-agent-bridge/app/agent.py
+  blob_sha: 32d8bf771effd8fdfd195b8fc759de318725bdf5
+  retrieved: true
+- type: source_file
+  path: 02-gcp-integration/code/gcp-agent-bridge/app/app_utils/a2a.py
+  blob_sha: 419f3d45f06a258cdba267b796e2475ca403a559
+  retrieved: true
+- type: source_file
+  path: 02-gcp-integration/code/gcp-agent-bridge/app/app_utils/reasoning_engine_adapter.py
+  blob_sha: 871f85e8ffd44927f415b2075891422e4eb180c6
+  retrieved: true

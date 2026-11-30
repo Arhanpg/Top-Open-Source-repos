@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:10:10+00:00'
+evidence_fingerprint: 52581590e0af33fac85fd9851e55a2d2f8f9fc1bd317fd568927084315fd61a1
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/DynaHelix
+  repository_id: 1416642962
+  url: https://github.com/Tencent/DynaHelix
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-16T07:32:40Z'
+  stars: 3
+  readme_url: https://github.com/Tencent/DynaHelix/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 71882a2d1e28b3ab1d86bd0dde4ad24783383487
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - benchmark.sh
+  - configs/configs_base.py
+  - configs/configs_data.py
+  repository_tree:
+    status: captured
+    sha: c0f09160297d989a1c116baed942f3af60984569
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Accurately identifying key intermolecular binding sites is a critical and persistent challenge, as it
+    is a prerequisite for generating high-precision structures with modern prediction models. To address this, we
+    introduce DynaHelix, a deep learning system that identifies these critical binding sites within a comparable
+    computational timeframe. DynaHelix leverages intermediate pair-wise features through a novel sampling strategy,
+    which gathers critical binding patches to generate diverse interfaces for both the receptor and the binder,
+    thereby avoiding local minima traps. Furthermore, DynaHelix provides mechanistic insights that guide structural
+    modeling to focus sampling on the most critical binding sites when computational resources are limited. By amortizing
+    the cost of generation against the requirement for accuracy, DynaHelix demonstrates a novel pathway to generating
+    binding modes b
+  why_used: Accurately identifying key intermolecular binding sites is a critical and persistent challenge, as it
+    is a prerequisite for generating high-precision structures with modern prediction models. To address this, we
+    introduce DynaHelix, a deep learning system that identifies these critical binding sites within a comparable
+    computational timeframe. DynaHelix leverages intermediate pair-wise features through a novel sampling strategy,
+    which gathers critical binding patches to generate diverse interfaces for both the receptor and the binder,
+    thereby avoiding local minima traps. Furthermore, DynaHelix provides mechanistic insights that guide structural
+    modeling to focus sampling on the most critical binding sites when computational resources are limited. By amortizing
+    the cost of generation against the requirement for accuracy, DynaHelix demonstrates a novel pathway to generating
+    binding modes b
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Cuda
+    - C++
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - biopython
+    - biotite
+    - click
+    - deepspeed
+    - dm-tree
+    - fair-esm
+    - gemmi
+    - matplotlib
+    - ml_collections
+    - numpy
+    - optree
+    - pandas
+    - rdkit
+    - scikit-image
+    - scikit-learn
+    - scikit-learn-extra
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmark.sh, configs/__init__.py,
+    configs/configs_base.py, configs/configs_data.py'
+  setup_and_usage:
+  - 'Installation: From the repository root, run the one-step installer (CUDA 12.6 by default):'
+  - 'Installation: For a CPU-only environment, run:'
+  - 'Installation: bash install.sh --cpu'
+  - 'Installation: After installation, activate the environment:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/DynaHelix/blob/main/README.md
+  path: README.md
+  blob_sha: 71882a2d1e28b3ab1d86bd0dde4ad24783383487
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: bd248e8af6e69af16d76b5a893ef9f7f04ac1057
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 71c70cd47df64ad017e2db69864f0995c70591a3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 6883244
+    Python: 1933999
+    Cuda: 34099
+    C++: 22911
+    Shell: 5869
+    C: 1374
+- type: Git tree
+  status: captured
+  sha: c0f09160297d989a1c116baed942f3af60984569
+  truncated: false
+- type: source_file
+  path: benchmark.sh
+  blob_sha: 0405ce72e9a0980f6175fc6905479d5858ac20eb
+  retrieved: true
+- type: source_file
+  path: configs/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: configs/configs_base.py
+  blob_sha: f96e341b6d0c0c16856e6f3ba03c6672b6494b0d
+  retrieved: true
+- type: source_file
+  path: configs/configs_data.py
+  blob_sha: c57bbbcb7750f3271e900de9f235c0f7cb9ac0f1
+  retrieved: true

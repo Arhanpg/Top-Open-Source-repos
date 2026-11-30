@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:09:14+00:00'
+evidence_fingerprint: bff5ebca9cdb3e499d9f2e53fc200d8d9d71a185830a5300b0d52f41e0d807dd
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/ip-auth
+  repository_id: 774841109
+  url: https://github.com/kyma-project/ip-auth
+  description: External authorizer for istio that performs check based on client IP
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-02T11:42:47Z'
+  stars: 0
+  readme_url: https://github.com/kyma-project/ip-auth/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f18a5bbcba9810a73aea8ce690114a5b88723c0e
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  source_files_inspected:
+  - main.go
+  - main_test.go
+  repository_tree:
+    status: captured
+    sha: e0d1f3f2357fc21f6303ca6ffdef11e498bd7cd5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **This repository contains an early prototype, and is not meant to be used in the production use case.
+    Feel free to try it out, leave feedback, and report issues.**'
+  why_used: External authorizer for istio that performs check based on client IP
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/golang/protobuf
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - google.golang.org/appengine
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, main_test.go'
+  setup_and_usage:
+  - 'Installation: Enable ip-auth in the istio module by adding the following configuration to the istio CR:'
+  - 'Installation: service: ip-auth.ip-auth.svc.cluster.local'
+  - 'Installation: - x-envoy-external-address'
+  - 'Installation: You can edit the istio CR by running the following command:'
+  - 'Installation: kubectl edit istio -n kyma-system default'
+  - 'Installation: If you run your cluster on Google Cloud Platform or Microsoft Azure, you need to enable externalTrafficPolicy:
+    Local in the istio-ingressgateway service. You can do this by running the following command:'
+  - 'Installation: kubectl patch svc istio-ingressgateway -n istio-system -p ''{"spec":{"externalTrafficPolicy":"Local"}}'''
+  - 'Installation: Now create ip-auth namespace where the service with the configuration will be deployed.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/ip-auth/blob/main/README.md
+  path: README.md
+  blob_sha: f18a5bbcba9810a73aea8ce690114a5b88723c0e
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: c88eb393356cd517f84b31d6cc3e2c7a61cdcd3d
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 9099e8e1595dee9fc78f630aa53698ba7aa47880
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 6946
+    Dockerfile: 1224
+- type: Git tree
+  status: captured
+  sha: e0d1f3f2357fc21f6303ca6ffdef11e498bd7cd5
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: c4e73c0c5b78cfa9ee721ad866a27babd629ce0b
+  retrieved: true
+- type: source_file
+  path: main_test.go
+  blob_sha: 618689df53a2261d50fe7f2a5f2518e35c84bf1f
+  retrieved: true

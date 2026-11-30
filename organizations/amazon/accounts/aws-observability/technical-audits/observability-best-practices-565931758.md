@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:11:46+00:00
+- Generated: 2026-11-30T16:01:07+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: doc
 - Manifests: docusaurus/package.json, sandbox/CWMetricStreamExporter/Dockerfile, sandbox/CWMetricStreamExporter/Makefile, sandbox/CWMetricStreamExporter/package.json, sandbox/grafana_subnet_ip_monitoring/package.json, sandbox/ho11y/Dockerfile
 - Sampled source files: docusaurus/i18n/hi/docusaurus-plugin-content-docs/current/ai/genai/recipes/code/app/main.py, docusaurus/i18n/ja/docusaurus-plugin-content-docs/current/ai/genai/recipes/code/app/main.py, docusaurus/i18n/ko/docusaurus-plugin-content-docs/current/ai/genai/recipes/code/app/main.py, docusaurus/i18n/ta/docusaurus-plugin-content-docs/current/ai/genai/recipes/code/app/main.py
 - Git tree state: captured
-- Evidence fingerprint: 164b94762218b8e07152c65ee3dba0d5849cfcac3ff91d6c642bc5b632c51929
+- Evidence fingerprint: 1cca0e3f9324ce052d041e6957f7c1827edcf458ff8eab0ea8323e484c443bce
 
 ## Unverified / unknown
 

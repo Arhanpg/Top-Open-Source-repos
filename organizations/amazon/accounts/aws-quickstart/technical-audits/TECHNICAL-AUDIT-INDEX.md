@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-11-30T02:18:46+00:00
+Updated: 2026-11-30T16:20:50+00:00
 
 ## Status counts
 
-- evidence_only: 47
+- evidence_only: 52
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -60,3 +60,8 @@ Updated: 2026-11-30T02:18:46+00:00
 | quickstart-brillio-aws-service-catalog-amazon-sagemaker-245515550 | evidence_only | [quickstart-brillio-aws-service-catalog-amazon-sagemaker-245515550.md](quickstart-brillio-aws-service-catalog-amazon-sagemaker-245515550.md) | [quickstart-brillio-aws-service-catalog-amazon-sagemaker-245515550.yaml](quickstart-brillio-aws-service-catalog-amazon-sagemaker-245515550.yaml) |
 | quickstart-chainlinklabs-chainlink-node-373246832 | evidence_only | [quickstart-chainlinklabs-chainlink-node-373246832.md](quickstart-chainlinklabs-chainlink-node-373246832.md) | [quickstart-chainlinklabs-chainlink-node-373246832.yaml](quickstart-chainlinklabs-chainlink-node-373246832.yaml) |
 | quickstart-checkpoint-autoscale-108343722 | evidence_only | [quickstart-checkpoint-autoscale-108343722.md](quickstart-checkpoint-autoscale-108343722.md) | [quickstart-checkpoint-autoscale-108343722.yaml](quickstart-checkpoint-autoscale-108343722.yaml) |
+| quickstart-cherwell-147590081 | evidence_only | [quickstart-cherwell-147590081.md](quickstart-cherwell-147590081.md) | [quickstart-cherwell-147590081.yaml](quickstart-cherwell-147590081.yaml) |
+| quickstart-cisco-asav-ravpn-252551645 | evidence_only | [quickstart-cisco-asav-ravpn-252551645.md](quickstart-cisco-asav-ravpn-252551645.md) | [quickstart-cisco-asav-ravpn-252551645.yaml](quickstart-cisco-asav-ravpn-252551645.yaml) |
+| quickstart-cisco-duo-network-gateway-254157598 | evidence_only | [quickstart-cisco-duo-network-gateway-254157598.md](quickstart-cisco-duo-network-gateway-254157598.md) | [quickstart-cisco-duo-network-gateway-254157598.yaml](quickstart-cisco-duo-network-gateway-254157598.yaml) |
+| quickstart-cisco-ise-on-aws-455392689 | evidence_only | [quickstart-cisco-ise-on-aws-455392689.md](quickstart-cisco-ise-on-aws-455392689.md) | [quickstart-cisco-ise-on-aws-455392689.yaml](quickstart-cisco-ise-on-aws-455392689.yaml) |
+| quickstart-cisco-meraki-sd-wan-vmx-375085445 | evidence_only | [quickstart-cisco-meraki-sd-wan-vmx-375085445.md](quickstart-cisco-meraki-sd-wan-vmx-375085445.md) | [quickstart-cisco-meraki-sd-wan-vmx-375085445.yaml](quickstart-cisco-meraki-sd-wan-vmx-375085445.yaml) |

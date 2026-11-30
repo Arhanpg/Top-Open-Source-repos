@@ -1,0 +1,178 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:12:02+00:00'
+evidence_fingerprint: c6346500ab0bd7b88ed10573c912fda78ac914e6433c2a5b4f0c680823fa69b0
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/a2a-agent-registry-on-aws
+  repository_id: 1075669196
+  url: https://github.com/awslabs/a2a-agent-registry-on-aws
+  description: Scalable agent registry for AI agents using A2A protocol AgentCard with semantic search. AWS serverless
+    (Lambda, S3 Vectors, Bedrock). Python SDK & React Web UI.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-19T11:21:58Z'
+  stars: 30
+  readme_url: https://github.com/awslabs/a2a-agent-registry-on-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ea9279070de9523ac3469c4a28882b11fef43435
+  manifest_paths:
+  - client/pyproject.toml
+  - infrastructure/package.json
+  - integration_test/pyproject.toml
+  - lambda/requirements.txt
+  - web-ui/Dockerfile
+  - web-ui/package.json
+  source_files_inspected:
+  - infrastructure/bin/app.ts
+  - client/src/agent_registry_client/__init__.py
+  - client/src/agent_registry_client/client.py
+  - client/src/agent_registry_client/exceptions.py
+  repository_tree:
+    status: captured
+    sha: 35cdeccf7f777a978d5403f01d02fccc5122278c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: Scalable agent registry for AI agents using A2A protocol AgentCard with semantic search. AWS serverless
+    (Lambda, S3 Vectors, Bedrock). Python SDK & React Web UI.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Dockerfile
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@a2a-js/sdk'
+    - '@anthropic-ai/sdk'
+    - '@aws-amplify/auth'
+    - '@aws-amplify/core'
+    - '@aws-cdk/aws-lambda-python-alpha'
+    - '@aws-crypto/sha256-js'
+    - '@aws-sdk/client-apigatewaymanagementapi'
+    - '@aws-sdk/credential-providers'
+    - '@aws-sdk/protocol-http'
+    - '@aws-sdk/signature-v4'
+    - '@cdklabs/generative-ai-cdk-constructs'
+    - '@cloudscape-design/components'
+    - '@cloudscape-design/global-styles'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - a2a-sdk
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - boto3
+    - cdk-nag
+    - concurrently
+    - constructs
+    - cors
+    - eslint
+    - express
+    - jest
+    - js-cookie
+    - node-fetch
+    - react
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - requests
+    - requests-aws4auth
+    - serve
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    - web-vitals
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: infrastructure/bin/app.ts,
+    client/src/agent_registry_client/__init__.py, client/src/agent_registry_client/client.py, client/src/agent_registry_client/exceptions.py'
+  setup_and_usage: []
+  limitations:
+  - '🔒 Security Model: The registry has no fine-grained access control. Every authenticated user (Cognito Web UI
+    user or IAM principal with execute-api:Invoke) acts as an admin and can create, update, update health of, and
+    delete any agent. Agents are not scoped to the user who registered them.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/a2a-agent-registry-on-aws/blob/main/README.md
+  path: README.md
+  blob_sha: ea9279070de9523ac3469c4a28882b11fef43435
+  retrieved: true
+- type: manifest
+  path: client/pyproject.toml
+  blob_sha: 53f18fed9e3e3c1df77877f9067b639b1740d80a
+  retrieved: true
+- type: manifest
+  path: infrastructure/package.json
+  blob_sha: 3ba7226c3a06549491e67d22cf2f91def178214c
+  retrieved: true
+- type: manifest
+  path: integration_test/pyproject.toml
+  blob_sha: 7628261e61d558f7b9f946fa3963b64f383392eb
+  retrieved: true
+- type: manifest
+  path: lambda/requirements.txt
+  blob_sha: 33c1b82eaa2af881e5804a1b067d3ba7c7228e7d
+  retrieved: true
+- type: manifest
+  path: web-ui/Dockerfile
+  blob_sha: 5e3ec4d241e24bceceff4d4a0d66f26e5cc62a08
+  retrieved: true
+- type: manifest
+  path: web-ui/package.json
+  blob_sha: 89d3262cbfaf14185cd7edff1e4864f390c59a9c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 373804
+    TypeScript: 165341
+    Dockerfile: 2042
+    Shell: 1934
+    HTML: 600
+- type: Git tree
+  status: captured
+  sha: 35cdeccf7f777a978d5403f01d02fccc5122278c
+  truncated: false
+- type: source_file
+  path: infrastructure/bin/app.ts
+  blob_sha: d270ac2535c685b9c5eff78e74aabdcbd6d74596
+  retrieved: true
+- type: source_file
+  path: client/src/agent_registry_client/__init__.py
+  blob_sha: 389efc4bf4d9aae0d8ae339d446b240fce550bd7
+  retrieved: true
+- type: source_file
+  path: client/src/agent_registry_client/client.py
+  blob_sha: 32fc432bd4b0e35cf3c66f891e3ec3a7814a559d
+  retrieved: true
+- type: source_file
+  path: client/src/agent_registry_client/exceptions.py
+  blob_sha: bf290a4bb838037231378c322327b69729594ce4
+  retrieved: true

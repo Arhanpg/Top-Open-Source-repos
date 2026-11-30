@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:02:58+00:00'
+evidence_fingerprint: 7acd20aab75d277ae0f5e8b006db512344d48fa164bbd0307d629b3db177a4db
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AIAgentsforITOps
+  repository_id: 1218446685
+  url: https://github.com/microsoft/AIAgentsforITOps
+  description: Workshop for IT/Ops teams to learn how to manage AI agents on Microsoft Azure.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-22T21:48:55Z'
+  stars: 88
+  readme_url: https://github.com/microsoft/AIAgentsforITOps/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 07bff772d0006848dab16383161fd6abc82c6ff0
+  manifest_paths:
+  - src/path1/agent-webapp/Dockerfile
+  - src/path2/agent-webapp/Dockerfile
+  source_files_inspected:
+  - src/path1/agent-webapp/Controllers/ChatController.cs
+  - src/path1/agent-webapp/Models/ChatModels.cs
+  - src/path1/agent-webapp/Program.cs
+  - src/path1/agent-webapp/Services/AgentService.cs
+  repository_tree:
+    status: captured
+    sha: c0f936b97d87f6f16a07ed422e7814e0fd01b77b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This workshop teaches developers and IT/Ops professionals how to manage AI agents on Azure infrastructure.
+    The focus is on **infrastructure management**, not agent development.
+  why_used: Workshop for IT/Ops teams to learn how to manage AI agents on Microsoft Azure.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - C#
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/path1/agent-webapp/Controllers/ChatController.cs,
+    src/path1/agent-webapp/Models/ChatModels.cs, src/path1/agent-webapp/Program.cs, src/path1/agent-webapp/Services/AgentService.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AIAgentsforITOps/blob/main/README.md
+  path: README.md
+  blob_sha: 07bff772d0006848dab16383161fd6abc82c6ff0
+  retrieved: true
+- type: manifest
+  path: src/path1/agent-webapp/Dockerfile
+  blob_sha: 041ffc1e33de2dea5618d48573257ef9b916bc93
+  retrieved: true
+- type: manifest
+  path: src/path2/agent-webapp/Dockerfile
+  blob_sha: 041ffc1e33de2dea5618d48573257ef9b916bc93
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 169876
+    C#: 41507
+    HTML: 28466
+    Dockerfile: 2556
+- type: Git tree
+  status: captured
+  sha: c0f936b97d87f6f16a07ed422e7814e0fd01b77b
+  truncated: false
+- type: source_file
+  path: src/path1/agent-webapp/Controllers/ChatController.cs
+  blob_sha: f62b03a42335c528cbcffefc0c108d10056c5d76
+  retrieved: true
+- type: source_file
+  path: src/path1/agent-webapp/Models/ChatModels.cs
+  blob_sha: d76c75168c6fa553e050e9f68c6063e85ad65bf7
+  retrieved: true
+- type: source_file
+  path: src/path1/agent-webapp/Program.cs
+  blob_sha: 27087c6a4c9a3b2762c9df65f5ab2e6ea0a2d050
+  retrieved: true
+- type: source_file
+  path: src/path1/agent-webapp/Services/AgentService.cs
+  blob_sha: 377eba0ad4a218840e56138c1ec940b5e0c527e4
+  retrieved: true

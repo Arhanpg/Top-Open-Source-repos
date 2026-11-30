@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T15:55:51+00:00'
+evidence_fingerprint: b735278a42ad0ec654076ea28029bb608f023f5e8c5879b5de328810c6d1cd78
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/DigiDhan-GenAI-FSI-LendingSolution-India
+  repository_id: 858911775
+  url: https://github.com/aws-samples/DigiDhan-GenAI-FSI-LendingSolution-India
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-31T11:23:26Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/DigiDhan-GenAI-FSI-LendingSolution-India/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9d59dc16bf5dbff7e42cb9397a29bff1b5916083
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/workflow-orchestration-bedrock-agent-chaining-stack.ts
+  - actions/create_loan_enquiry/index.py
+  - bin/workflow-orchestration-bedrock-agent-chaining.ts
+  - jest.config.js
+  repository_tree:
+    status: captured
+    sha: 40e07813daf146fe8722a57fe765cab5e21f208b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is built using the AWS Cloud Development Kit (CDK).
+  why_used: This project is built using the AWS Cloud Development Kit (CDK).
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-lambda-python-alpha'
+    - '@cdklabs/generative-ai-cdk-constructs'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - jest
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/workflow-orchestration-bedrock-agent-chaining-stack.ts,
+    actions/create_loan_enquiry/index.py, bin/workflow-orchestration-bedrock-agent-chaining.ts, jest.config.js'
+  setup_and_usage: []
+  limitations:
+  - 'Content Security Legal Disclaimer: The sample code, software libraries, command line tools, proofs of concept,
+    templates, or other related technology (including any of the foregoing that are provided by our personnel) is
+    provided to you as AWS Content under the AWS Customer Agreement, or the relevant written agreement between you
+    and AWS (whichever applies). You should not use this '
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/DigiDhan-GenAI-FSI-LendingSolution-India/blob/main/README.md
+  path: README.md
+  blob_sha: 9d59dc16bf5dbff7e42cb9397a29bff1b5916083
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ec7ee8df7a4ae2f64f78d86f80d2423505f32694
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 40e07813daf146fe8722a57fe765cab5e21f208b
+  truncated: false
+- type: source_file
+  path: lib/workflow-orchestration-bedrock-agent-chaining-stack.ts
+  blob_sha: e0c331e8813b079075f4a42c7fcad73c7989adb2
+  retrieved: true
+- type: source_file
+  path: actions/create_loan_enquiry/index.py
+  blob_sha: f4267939da586fa80f3acd5ee8170fb44ebaae45
+  retrieved: true
+- type: source_file
+  path: bin/workflow-orchestration-bedrock-agent-chaining.ts
+  blob_sha: 3920741dbd62565ba0ada09dbd3945bf4c68b6b7
+  retrieved: true
+- type: source_file
+  path: jest.config.js
+  blob_sha: 08263b8954a4237f482c48466fa39295f5ac347b
+  retrieved: true

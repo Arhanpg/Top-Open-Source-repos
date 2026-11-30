@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:13:54+00:00'
+evidence_fingerprint: dc53e74fd4bcd340b426daa76b9e6223179e089fa8689fe3294b20d36290622d
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/dask-sql
+  repository_id: 409322542
+  url: https://github.com/rapidsai/dask-sql
+  description: Distributed SQL Engine in Python using Dask
+  default_branch: branch-22.02
+  license_spdx: MIT
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2022-01-05T19:25:48Z'
+  stars: 0
+  readme_url: https://github.com/rapidsai/dask-sql/blob/branch-22.02/README.md
+  readme_path: README.md
+  readme_sha: 02dc2c206125d714a6e34629b5ebdafa9b7d7987
+  manifest_paths:
+  - setup.py
+  - docs/Makefile
+  - planner/pom.xml
+  source_files_inspected:
+  - dask_sql/server/app.py
+  - dask_sql/physical/rex/core/__init__.py
+  - dask_sql/physical/rex/core/call.py
+  - dask_sql/physical/rex/core/input_ref.py
+  repository_tree:
+    status: captured
+    sha: 33554c4ff51766af79a51080e43d3ffa8933fc83
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: dask-sql is a distributed SQL query engine in Python. It allows you to query and transform your data
+    using a mixture of common SQL operations and Python code and also scale up the calculation easily if you need
+    it.
+  why_used: Distributed SQL Engine in Python using Dask
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Java
+    - Jupyter Notebook
+    - FreeMarker
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - build-helper-maven-plugin
+    - calcite-core
+    - dask-sql-application
+    - fmpp-maven-plugin
+    - freemarker
+    - guava
+    - javacc
+    - javacc-maven-plugin
+    - log4j
+    - maven-dependency-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-resources-plugin
+    - maven-shade-plugin
+    - slf4j-api
+    - slf4j-log4j12
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dask_sql/server/app.py,
+    dask_sql/physical/rex/core/__init__.py, dask_sql/physical/rex/core/call.py, dask_sql/physical/rex/core/input_ref.py'
+  setup_and_usage:
+  - 'Quickstart: Have a look into the documentation or start the example notebook on binder.'
+  - 'Quickstart: > dask-sql is currently under development and does so far not understand all SQL commands (but
+    a large fraction).'
+  - 'Quickstart: We are actively looking for feedback, improvements and contributors!'
+  - 'Installation: dask-sql can be installed via conda (preferred) or pip - or in a development environment.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/dask-sql/blob/branch-22.02/README.md
+  path: README.md
+  blob_sha: 02dc2c206125d714a6e34629b5ebdafa9b7d7987
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: fedd128d606d46ea356286f33202ef7ae8d6cb16
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: manifest
+  path: planner/pom.xml
+  blob_sha: f94f3f4a87eeb55e1a0c0059ef172609d2ffa1b4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 502728
+    Java: 93794
+    Jupyter Notebook: 20939
+    FreeMarker: 11346
+    Shell: 1766
+    Dockerfile: 1514
+- type: Git tree
+  status: captured
+  sha: 33554c4ff51766af79a51080e43d3ffa8933fc83
+  truncated: false
+- type: source_file
+  path: dask_sql/server/app.py
+  blob_sha: 619edf2b5f01b42ccca77b499846cbeba16b8eb9
+  retrieved: true
+- type: source_file
+  path: dask_sql/physical/rex/core/__init__.py
+  blob_sha: 9c34373eb70431516aac77b90a8a36a80c1f06ff
+  retrieved: true
+- type: source_file
+  path: dask_sql/physical/rex/core/call.py
+  blob_sha: af7b7995cd50dd86ac949bc7bc38102ffa542545
+  retrieved: true
+- type: source_file
+  path: dask_sql/physical/rex/core/input_ref.py
+  blob_sha: ffd7e06d1ad6d645a9011b4f77ab7d3672de794b
+  retrieved: true

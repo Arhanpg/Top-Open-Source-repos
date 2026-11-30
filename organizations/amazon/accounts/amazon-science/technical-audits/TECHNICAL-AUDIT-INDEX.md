@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-11-30T02:18:44+00:00
+Updated: 2026-11-30T16:20:53+00:00
 
 ## Status counts
 
-- evidence_only: 49
+- evidence_only: 55
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -59,5 +59,11 @@ Updated: 2026-11-30T02:18:44+00:00
 | fqgan-908138901 | evidence_only | [fqgan-908138901.md](fqgan-908138901.md) | [fqgan-908138901.yaml](fqgan-908138901.yaml) |
 | frameselect-1438002956 | evidence_only | [frameselect-1438002956.md](frameselect-1438002956.md) | [frameselect-1438002956.yaml](frameselect-1438002956.yaml) |
 | freeevolve-1443504588 | evidence_only | [freeevolve-1443504588.md](freeevolve-1443504588.md) | [freeevolve-1443504588.yaml](freeevolve-1443504588.yaml) |
+| garage-996002768 | evidence_only | [garage-996002768.md](garage-996002768.md) | [garage-996002768.yaml](garage-996002768.yaml) |
+| generative-vs-discriminative-classifiers-1060515788 | evidence_only | [generative-vs-discriminative-classifiers-1060515788.md](generative-vs-discriminative-classifiers-1060515788.md) | [generative-vs-discriminative-classifiers-1060515788.yaml](generative-vs-discriminative-classifiers-1060515788.yaml) |
 | gift-1080939393 | evidence_only | [gift-1080939393.md](gift-1080939393.md) | [gift-1080939393.yaml](gift-1080939393.yaml) |
 | github-291827029 | insufficient_evidence | [github-291827029.md](github-291827029.md) | [github-291827029.yaml](github-291827029.yaml) |
+| glean-871401683 | evidence_only | [glean-871401683.md](glean-871401683.md) | [glean-871401683.yaml](glean-871401683.yaml) |
+| gnp-927406277 | evidence_only | [gnp-927406277.md](gnp-927406277.md) | [gnp-927406277.yaml](gnp-927406277.yaml) |
+| guess2graphpapercode-1105278519 | evidence_only | [guess2graphpapercode-1105278519.md](guess2graphpapercode-1105278519.md) | [guess2graphpapercode-1105278519.yaml](guess2graphpapercode-1105278519.yaml) |
+| hypagent-1422723003 | evidence_only | [hypagent-1422723003.md](hypagent-1422723003.md) | [hypagent-1422723003.yaml](hypagent-1422723003.yaml) |

@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:07:15+00:00'
+evidence_fingerprint: 882e2dd837f079217c84bea7bece27f81ab3eb143cf2a5b4f64ffa738e265d86
+repository_metadata:
+  company: Amazon
+  account: freertos
+  full_name: FreeRTOS/iot-reference-nxp-rt1060
+  repository_id: 434762521
+  url: https://github.com/FreeRTOS/iot-reference-nxp-rt1060
+  description: Reference IoT project which integrates NXP IMXRT 1060 platform with FreeRTOS LTS libraries
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-01T14:13:52Z'
+  stars: 25
+  readme_url: https://github.com/FreeRTOS/iot-reference-nxp-rt1060/blob/main/README.md
+  readme_path: README.md
+  readme_sha: beeb98e0f3b1d2d8c4537bb7e755186e6d3f20ec
+  manifest_paths:
+  - Middleware/NXP/hostLib/CMakeLists.txt
+  - Middleware/NXP/sss/CMakeLists.txt
+  - Middleware/NXP/hostLib/a71ch/CMakeLists.txt
+  - Middleware/NXP/hostLib/accessManager/CMakeLists.txt
+  - Middleware/NXP/hostLib/api/CMakeLists.txt
+  - Middleware/NXP/hostLib/embSeEngine/CMakeLists.txt
+  source_files_inspected:
+  - Middleware/FreeRTOS/lwip_osal/src/sys_arch.c
+  - Middleware/NXP/hostLib/a71ch/app/configCli.c
+  - Middleware/NXP/hostLib/a71ch/app/configCli.h
+  - Middleware/NXP/hostLib/a71ch/app/configCliApdu.c
+  repository_tree:
+    status: captured
+    sha: 6401524ec118517aa5f997f16b7c04465825f678
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The project demonstrates how to integrate FreeRTOS modular software libraries with the hardware capabilities
+    of the i.MX RT1060 Arm® Cortex®-M7 MCU and the enhanced security features of the Edgelock® SE050 secure element.
+    The project contains reference implementations that show different IoT application tasks that run concurrently
+    and securely communicate with AWS IoT. The implementation also shows how to perform over-the-air firmware updates
+    that leverage the AWS IoT OTA service and secure bootloader capabilities from MCUBoot. The reference implementation
+    runs on the i.MX RT1060-EVKB evaluation board and OM-SE050ARD secure element kit. For more details on the feature,
+    see the NXP Featured IoT Reference Integration page on FreeRTOS.org.
+  why_used: Reference IoT project which integrates NXP IMXRT 1060 platform with FreeRTOS LTS libraries
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Python
+    - CMake
+    - C++
+    - Batchfile
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Middleware/FreeRTOS/lwip_osal/src/sys_arch.c,
+    Middleware/NXP/hostLib/a71ch/app/configCli.c, Middleware/NXP/hostLib/a71ch/app/configCli.h, Middleware/NXP/hostLib/a71ch/app/configCliApdu.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/FreeRTOS/iot-reference-nxp-rt1060/blob/main/README.md
+  path: README.md
+  blob_sha: beeb98e0f3b1d2d8c4537bb7e755186e6d3f20ec
+  retrieved: true
+- type: manifest
+  path: Middleware/NXP/hostLib/CMakeLists.txt
+  blob_sha: 876328d46cbc96b4ded969ec5a5f61810bdf9be7
+  retrieved: true
+- type: manifest
+  path: Middleware/NXP/sss/CMakeLists.txt
+  blob_sha: 94eb42292c000f5f44d1953a4868d6ec213cd59b
+  retrieved: true
+- type: manifest
+  path: Middleware/NXP/hostLib/a71ch/CMakeLists.txt
+  blob_sha: 20e8e4cbcb9fcf58e4ef614bf857cb4aad812ad9
+  retrieved: true
+- type: manifest
+  path: Middleware/NXP/hostLib/accessManager/CMakeLists.txt
+  blob_sha: 20f9dfb31647cd50d874c59196ea08392ac35c25
+  retrieved: true
+- type: manifest
+  path: Middleware/NXP/hostLib/api/CMakeLists.txt
+  blob_sha: 8313c607314ddb4dcd7f14d695be3b0141a2d422
+  retrieved: true
+- type: manifest
+  path: Middleware/NXP/hostLib/embSeEngine/CMakeLists.txt
+  blob_sha: b6d2a9235eba77f7b2e40b84750ae77b56f8ecab
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 7438756
+    Python: 183659
+    CMake: 53848
+    C++: 39037
+    Batchfile: 27463
+    Shell: 5843
+    Makefile: 5717
+- type: Git tree
+  status: captured
+  sha: 6401524ec118517aa5f997f16b7c04465825f678
+  truncated: false
+- type: source_file
+  path: Middleware/FreeRTOS/lwip_osal/src/sys_arch.c
+  blob_sha: aabeb1e0d4fb0cb378488198f41cc9e8f6f1467d
+  retrieved: true
+- type: source_file
+  path: Middleware/NXP/hostLib/a71ch/app/configCli.c
+  blob_sha: 6b422d6bb8f013b5ec8d8be033fc21554112fdea
+  retrieved: true
+- type: source_file
+  path: Middleware/NXP/hostLib/a71ch/app/configCli.h
+  blob_sha: f413fd9e76b90dd31798d8d01cfbaef876c798b2
+  retrieved: true
+- type: source_file
+  path: Middleware/NXP/hostLib/a71ch/app/configCliApdu.c
+  blob_sha: cbaf458a06cebab86d3156180682be7c3b90d10b
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-11-30T02:18:42+00:00
+Updated: 2026-11-30T16:20:51+00:00
 
 ## Status counts
 
-- evidence_only: 31
+- evidence_only: 36
 - insufficient_evidence: 1
 - manual_reviewed: 1
 
@@ -33,6 +33,11 @@ Updated: 2026-11-30T02:18:42+00:00
 | amazon-codeguru-profiler-python-agent-319991518 | evidence_only | [amazon-codeguru-profiler-python-agent-319991518.md](amazon-codeguru-profiler-python-agent-319991518.md) | [amazon-codeguru-profiler-python-agent-319991518.yaml](amazon-codeguru-profiler-python-agent-319991518.yaml) |
 | amazon-cognito-dotnet-39026916 | evidence_only | [amazon-cognito-dotnet-39026916.md](amazon-cognito-dotnet-39026916.md) | [amazon-cognito-dotnet-39026916.yaml](amazon-cognito-dotnet-39026916.yaml) |
 | amazon-cognito-identity-js-56260598 | evidence_only | [amazon-cognito-identity-js-56260598.md](amazon-cognito-identity-js-56260598.md) | [amazon-cognito-identity-js-56260598.yaml](amazon-cognito-identity-js-56260598.yaml) |
+| amazon-cognito-sync-manager-net-217637253 | evidence_only | [amazon-cognito-sync-manager-net-217637253.md](amazon-cognito-sync-manager-net-217637253.md) | [amazon-cognito-sync-manager-net-217637253.yaml](amazon-cognito-sync-manager-net-217637253.yaml) |
+| amazon-documentdb-jdbc-driver-364741693 | evidence_only | [amazon-documentdb-jdbc-driver-364741693.md](amazon-documentdb-jdbc-driver-364741693.md) | [amazon-documentdb-jdbc-driver-364741693.yaml](amazon-documentdb-jdbc-driver-364741693.yaml) |
+| amazon-documentdb-odbc-driver-431290303 | evidence_only | [amazon-documentdb-odbc-driver-431290303.md](amazon-documentdb-odbc-driver-431290303.md) | [amazon-documentdb-odbc-driver-431290303.yaml](amazon-documentdb-odbc-driver-431290303.yaml) |
+| amazon-ec2-hibinit-agent-298054050 | evidence_only | [amazon-ec2-hibinit-agent-298054050.md](amazon-ec2-hibinit-agent-298054050.md) | [amazon-ec2-hibinit-agent-298054050.yaml](amazon-ec2-hibinit-agent-298054050.yaml) |
+| amazon-ec2-instance-selector-254246858 | evidence_only | [amazon-ec2-instance-selector-254246858.md](amazon-ec2-instance-selector-254246858.md) | [amazon-ec2-instance-selector-254246858.yaml](amazon-ec2-instance-selector-254246858.yaml) |
 | audit-plugin-for-mysql-491703714 | manual_reviewed | [audit-plugin-for-mysql-491703714.md](audit-plugin-for-mysql-491703714.md) | [audit-plugin-for-mysql-491703714.yaml](audit-plugin-for-mysql-491703714.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |

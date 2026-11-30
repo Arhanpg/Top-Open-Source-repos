@@ -1,0 +1,191 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:06:43+00:00'
+evidence_fingerprint: 8508a3fd9561f03a18c1a0d8c639e75dabbd12ed09b424cef9b0b8d57c40852a
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/machine-to-cloud-connectivity-framework
+  repository_id: 201102309
+  url: https://github.com/aws-solutions/machine-to-cloud-connectivity-framework
+  description: Machine to Cloud Connectivity Framework is a reference implementation that enables connectivity between
+    equipment supporting Open Protocol Communication Data Access (OPC DA), Open Protocol Communication Unified Architecture
+    (OPC UA), OSI Pi, and Modbus TCP protocol.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-09T19:36:39Z'
+  stars: 16
+  readme_url: https://github.com/aws-solutions/machine-to-cloud-connectivity-framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c6c006a691ca5a3a8468d52f3bececf7ca685942
+  manifest_paths:
+  - source/package.json
+  - source/infrastructure/package.json
+  - source/ui/package.json
+  - source/utils/requirements.txt
+  - source/lambda/connection-builder/package.json
+  - source/lambda/custom-resource/package.json
+  source_files_inspected:
+  - source/lambda/lib/types/index.ts
+  - source/lambda/connection-builder/index.ts
+  - source/lambda/custom-resource/general-custom-resources/index.ts
+  - source/lambda/custom-resource/greengrass-custom-resources/index.ts
+  repository_tree:
+    status: captured
+    sha: 7da855a2db063e717a6625047c681596988ca18f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Machine to Cloud Connectivity Framework** | **🚧 Feature request** | **🐛 Bug Report** | **❓ General
+    Question**'
+  why_used: Machine to Cloud Connectivity Framework is a reference implementation that enables connectivity between
+    equipment supporting Open Protocol Communication Data Access (OPC DA), Open Protocol Communication Unified Architecture
+    (OPC UA), OSI Pi, and Modbus TCP protocol.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Shell
+    - PowerShell
+    - JavaScript
+    - SCSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/api'
+    - '@aws-amplify/auth'
+    - '@aws-amplify/core'
+    - '@aws-amplify/storage'
+    - '@aws-amplify/ui-react'
+    - '@aws-cdk/assertions'
+    - '@aws-cdk/aws-servicecatalogappregistry-alpha'
+    - '@aws-solutions-constructs/aws-cloudfront-s3'
+    - '@aws-solutions-constructs/aws-iot-sqs'
+    - '@aws-solutions-constructs/aws-kinesisstreams-kinesisfirehose-s3'
+    - '@aws-solutions-constructs/aws-kinesisstreams-lambda'
+    - '@aws-solutions-constructs/aws-lambda-dynamodb'
+    - '@aws-solutions-constructs/aws-sqs-lambda'
+    - '@paralleldrive/cuid2'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react-dom'
+    - '@types/react-router-bootstrap'
+    - '@types/react-router-dom'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-sdk
+    - axios
+    - bootstrap
+    - bootstrap-icons
+    - boto3
+    - cdk-nag
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-config-react-app
+    - eslint-plugin-header
+    - eslint-plugin-import
+    - eslint-plugin-jsdoc
+    - eslint-plugin-node
+    - eslint-plugin-prettier
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - jest
+    - prettier
+    - react
+    - react-bootstrap
+    - react-dom
+    - react-router-bootstrap
+    - react-router-dom
+    - react-scripts
+    - sass
+    - ts-jest
+    - ts-node
+    - typescript
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/lambda/lib/types/index.ts,
+    source/lambda/connection-builder/index.ts, source/lambda/custom-resource/general-custom-resources/index.ts,
+    source/lambda/custom-resource/greengrass-custom-resources/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/machine-to-cloud-connectivity-framework/blob/main/README.md
+  path: README.md
+  blob_sha: c6c006a691ca5a3a8468d52f3bececf7ca685942
+  retrieved: true
+- type: manifest
+  path: source/package.json
+  blob_sha: f93a93f017bae2b74d1f289dfabb85d6fb54392b
+  retrieved: true
+- type: manifest
+  path: source/infrastructure/package.json
+  blob_sha: 24f522095dc25c8f39d53e3567a15066b5c48a71
+  retrieved: true
+- type: manifest
+  path: source/ui/package.json
+  blob_sha: cc5abbdad72259ded310a1db670f558f89561657
+  retrieved: true
+- type: manifest
+  path: source/utils/requirements.txt
+  blob_sha: 0a9a29023ddb2004ed8d7df7246440e1a5b8218a
+  retrieved: true
+- type: manifest
+  path: source/lambda/connection-builder/package.json
+  blob_sha: 5ce761843cb2e3076cb235b9ece365e2a73191b5
+  retrieved: true
+- type: manifest
+  path: source/lambda/custom-resource/package.json
+  blob_sha: 23e35fe572d7157f13151eb0a87189a615486bfe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1126895
+    Python: 315299
+    Shell: 29528
+    PowerShell: 25384
+    JavaScript: 6349
+    SCSS: 1099
+    HTML: 910
+- type: Git tree
+  status: captured
+  sha: 7da855a2db063e717a6625047c681596988ca18f
+  truncated: false
+- type: source_file
+  path: source/lambda/lib/types/index.ts
+  blob_sha: f0715f9633f8106e60b79fb90fe40ca50f74b112
+  retrieved: true
+- type: source_file
+  path: source/lambda/connection-builder/index.ts
+  blob_sha: 1dadec222dc943f6a7d1e2747ad206ac6b7d1ccb
+  retrieved: true
+- type: source_file
+  path: source/lambda/custom-resource/general-custom-resources/index.ts
+  blob_sha: 2c146b8f3d7592d557934a397d0b08a806c57306
+  retrieved: true
+- type: source_file
+  path: source/lambda/custom-resource/greengrass-custom-resources/index.ts
+  blob_sha: de97856215d8ad08c648b8681b4b45382dd21bb9
+  retrieved: true

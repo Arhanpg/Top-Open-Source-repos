@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:12:42+00:00'
+evidence_fingerprint: fade9bc6115017275d2b2fa689855a81c87be929d76aa5f7cccf639a61c0881c
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/common
+  repository_id: 39899715
+  url: https://github.com/baidu/common
+  description: Common library
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-06-29T02:13:03Z'
+  stars: 133
+  readme_url: https://github.com/baidu/common/blob/master/README.md
+  readme_path: README.md
+  readme_sha: be10c55d0ec18acb7ddffb1475952aa67de6624b
+  manifest_paths:
+  - Makefile
+  - test/Makefile
+  source_files_inspected:
+  - src/cache.cc
+  - src/hash.cc
+  - src/logging.cc
+  - src/tprinter.cc
+  repository_tree:
+    status: captured
+    sha: 51834151544117a078117ed0c8173fdea5b43300
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Baidu common library
+  why_used: Common library
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cache.cc, src/hash.cc,
+    src/logging.cc, src/tprinter.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/common/blob/master/README.md
+  path: README.md
+  blob_sha: be10c55d0ec18acb7ddffb1475952aa67de6624b
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 474cdbae3902927d35028468f5b9704edade4800
+  retrieved: true
+- type: manifest
+  path: test/Makefile
+  blob_sha: 6c6091f79f4e4cec08d761b534084c50b962413a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 82871
+    Makefile: 2054
+    Shell: 501
+- type: Git tree
+  status: captured
+  sha: 51834151544117a078117ed0c8173fdea5b43300
+  truncated: false
+- type: source_file
+  path: src/cache.cc
+  blob_sha: 3f5592c7b896f92e37b3e911f0bde5f9ab9ebf5e
+  retrieved: true
+- type: source_file
+  path: src/hash.cc
+  blob_sha: 8057eb957cb3ac5669eba2dbc0ffc0b34707c625
+  retrieved: true
+- type: source_file
+  path: src/logging.cc
+  blob_sha: 33a12191e478fda76f0ef3668b15b3e0cb78fcf3
+  retrieved: true
+- type: source_file
+  path: src/tprinter.cc
+  blob_sha: b1fc92b9dc1f858b7ed37fce5a38f73d6c33597e
+  retrieved: true

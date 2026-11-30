@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T15:57:11+00:00'
+evidence_fingerprint: 46f3a8c949bc23f8e97fbbadf7b5e383aa1985fba6af67f9b6e5da966f173823
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AML-Kubernetes
+  repository_id: 269026129
+  url: https://github.com/Azure/AML-Kubernetes
+  description: AzureML customer managed k8s compute samples
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-14T17:38:36Z'
+  stars: 82
+  readme_url: https://github.com/Azure/AML-Kubernetes/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 45ba6fc842eaf9b895921366f25390884fc51e56
+  manifest_paths: []
+  source_files_inspected:
+  - .github/amlarc-tool.sh
+  - .github/convert.py
+  - .github/run_pipeline.py
+  - files/deploy-amlarc.sh
+  repository_tree:
+    status: captured
+    sha: e9dae7b601d40cd8320d553dcf85fe77dfdf2c79
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: As part of Azure Machine Learning (AzureML) service capabilities, AzureML Kubernetes extends AzureML
+    service capabilities seamlessly from Azure cloud setting to any infrastructure across on-premises, multicloud,
+    and the edge. With a simple AzureML extension deployment, you can instantly onboard your teams of ML professionals
+    with productivity tools for full ML lifecycle, and have access to both Azure managed compute and customer managed
+    Kubernetes anywhere. Your teams of ML professionals are flexible to build, train, and deploy models wherever
+    and whenever business requires so and get consistent ML experience across different infrastructures.
+  why_used: AzureML customer managed k8s compute samples
+  core_features:
+  - name: Run training or inference workload with custom instance types for resource efficiency
+    description: Run training or inference workload with custom instance types for resource efficiency
+    evidence:
+    - README.md#Supported AzureML built-in features and unique features for Kubernetes
+  - name: Train model with PV/PVC storage mount
+    description: Train model with PV/PVC storage mount
+    evidence:
+    - README.md#Supported AzureML built-in features and unique features for Kubernetes
+  - name: Assign managed identity to the compute
+    description: Assign managed identity to the compute
+    evidence:
+    - README.md#Supported AzureML built-in features and unique features for Kubernetes
+  - name: Use managed identity for your endpoint
+    description: Use managed identity for your endpoint
+    evidence:
+    - README.md#Supported AzureML built-in features and unique features for Kubernetes
+  - name: Custom container registry support
+    description: Custom container registry support
+    evidence:
+    - README.md#Supported AzureML built-in features and unique features for Kubernetes
+  - name: Multiple AzureML workspaces share the same Kubernetes cluster
+    description: Multiple AzureML workspaces share the same Kubernetes cluster
+    evidence:
+    - README.md#Supported AzureML built-in features and unique features for Kubernetes
+  - name: Deploy model using custom container with built-in model or entry script. In this case, the model and the
+      entry scripts will stay on-premises localy and not uplo
+    description: Deploy model using custom container with built-in model or entry script. In this case, the model
+      and the entry scripts will stay on-premises localy and not uploaded to Azure cloud.
+    evidence:
+    - README.md#Supported AzureML built-in features and unique features for Kubernetes
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/amlarc-tool.sh,
+    .github/convert.py, .github/run_pipeline.py, files/deploy-amlarc.sh'
+  setup_and_usage:
+  - 'Getting started: Getting started with AzureML anywhere is easy with following steps:'
+  - 'Getting started: 1. Deploy AzureML extension'
+  - 'Getting started: 1. Attach Kubernetes cluster to AzureML workspace and create a compute target'
+  - 'Getting started: 1. Train image classification model with AzureML CLI v2'
+  - 'Getting started: 1. Deploy a trained image classification model'
+  - 'Getting started: 1. Troubleshooting guide'
+  limitations:
+  - 'Limitations and known issues: deploy-safe-rollout-kubernetes-online-endpoints.sh|[](https://github.com/Azure/azureml-examples/actions/workflows/cli-scripts-deploy-safe-rollout-kubernetes-online-endpoints.yml)'
+  - 'Limitations and known issues: |kubernetes-online-endpoints-safe-rollout|[](https://github.com/Azure/azureml-examples/actions/workflows/sdk-endpoints-online-kubernetes-kubernetes-online-endpoints-safe-rollout.yml)|'
+  - 'Limitations and known issues: |kubernetes-online-endpoints-simple-deployment|[](https://github.com/Azure/azureml-examples/actions/workflows/sdk-endpoints-online-kubernetes-kubernetes-online-endpoints-simple-deployment.yml)|
+    -->'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AML-Kubernetes/blob/master/README.md
+  path: README.md
+  blob_sha: 45ba6fc842eaf9b895921366f25390884fc51e56
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 12284
+    Shell: 2732
+    HCL: 2251
+- type: Git tree
+  status: captured
+  sha: e9dae7b601d40cd8320d553dcf85fe77dfdf2c79
+  truncated: false
+- type: source_file
+  path: .github/amlarc-tool.sh
+  blob_sha: 17001266d0396d2ae76d526f279bd1e4a16078f5
+  retrieved: true
+- type: source_file
+  path: .github/convert.py
+  blob_sha: 98effb464a8be2da112309b3b84e80fdab793467
+  retrieved: true
+- type: source_file
+  path: .github/run_pipeline.py
+  blob_sha: 1ea35571d1e8a5b8cf29f3fc762c37a2bb20eb66
+  retrieved: true
+- type: source_file
+  path: files/deploy-amlarc.sh
+  blob_sha: 430e67ae7f1c9c0f11f3fda5a248e89ac781a361
+  retrieved: true

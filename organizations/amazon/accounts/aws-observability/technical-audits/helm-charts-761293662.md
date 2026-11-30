@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:00:49+00:00
+- Generated: 2026-11-30T15:55:35+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: int
 - Manifests: go.mod, Makefile
 - Sampled source files: integration-tests/amazon-cloudwatch-observability/util/k8sclient.go, integration-tests/amazon-cloudwatch-observability/validations/eks/java_profiling_e2e.sh, integration-tests/amazon-cloudwatch-observability/validations/eks/resource_counts_linuxonly.go, integration-tests/amazon-cloudwatch-observability/validations/eks/resource_counts_windowslinux.go
 - Git tree state: captured
-- Evidence fingerprint: d26e87c0e7c9fca3da9688d05bb72043fc1487cad036372d82c038d14612b8b2
+- Evidence fingerprint: c30a6c65243a108f26fc5016d001d6eaa9d1a37676c38b61f5ca584af72b962e
 
 ## Unverified / unknown
 

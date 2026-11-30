@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:06:58+00:00'
+evidence_fingerprint: bb3659e333deedddd4049962f88c2b58ecdd715cd33969dfc4a7e3ef5a4c58c1
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/TraceForge
+  repository_id: 982448811
+  url: https://github.com/awslabs/TraceForge
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-28T18:55:23Z'
+  stars: 13
+  readme_url: https://github.com/awslabs/TraceForge/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a1c9a24a3d42d7fdcfdb0e019e9bc771faa0cc4b
+  manifest_paths:
+  - Cargo.toml
+  - traceforge-macros/Cargo.toml
+  - traceforge/Cargo.toml
+  source_files_inspected:
+  - traceforge-macros/src/lib.rs
+  - traceforge/src/future/mod.rs
+  - traceforge/src/lib.rs
+  - traceforge/src/monitors/mod.rs
+  repository_tree:
+    status: captured
+    sha: 63bfcff490482451cfadde5012e5b0d6be79e261
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: TraceForge is a library to perform systematic exploration of the space of concurrent message interleavings
+    in distributed systems and their specifications directly in Rust. A TraceForge test models a distributed system
+    by spawning a set of threads (representing processes in a distributed system) that communicate via message passing
+    using TraceForge's API. TraceForge implements a specialized runtime to control the scheduling of messages and
+    to perform systematic exploration of possible message interleavings. By default, TraceForge looks for assertion
+    violations in the code, but one can also write more complex specifications given as state machines or those
+    that check a property on termination.
+  why_used: TraceForge is a library to perform systematic exploration of the space of concurrent message interleavings
+    in distributed systems and their specifications directly in Rust. A TraceForge test models a distributed system
+    by spawning a set of threads (representing processes in a distributed system) that communicate via message passing
+    using TraceForge's API. TraceForge implements a specialized runtime to control the scheduling of messages and
+    to perform systematic exploration of possible message interleavings. By default, TraceForge looks for assertion
+    violations in the code, but one can also write more complex specifications given as state machines or those
+    that check a property on termination.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - bitvec
+    - bytes
+    - convert_case
+    - dyn-clone
+    - dyn-eq
+    - dyn-hash
+    - exitcode
+    - futures
+    - generator
+    - indexmap
+    - lazy_static
+    - log
+    - merging-iterator
+    - num-integer
+    - num_cpus
+    - paste
+    - proc-macro2
+    - quote
+    - rand
+    - rand_pcg
+    - rayon
+    - scoped-tls
+    - serde
+    - serde_json
+    - serial_test
+    - simplelog
+    - smallvec
+    - syn
+    - tokio
+    - traceforge-macros
+    - z3
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: traceforge-macros/src/lib.rs,
+    traceforge/src/future/mod.rs, traceforge/src/lib.rs, traceforge/src/monitors/mod.rs'
+  setup_and_usage:
+  - 'Getting started: Consider the following message passing implementation:'
+  - 'Getting started: use traceforge::thread;'
+  - 'Getting started: #[derive(Clone, Debug, PartialEq)]'
+  - 'Getting started: let t1 = thread::spawn(move || {'
+  - 'Getting started: let mut ready = true;'
+  - 'Getting started: let m = traceforge::recv_msg_block();'
+  - 'Getting started: Msg::Work => assert!(ready),'
+  - 'Getting started: Msg::Terminate => ready = false,'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/TraceForge/blob/main/README.md
+  path: README.md
+  blob_sha: a1c9a24a3d42d7fdcfdb0e019e9bc771faa0cc4b
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: b22855404826cdebf5c7b615ae696c3dbefb45fa
+  retrieved: true
+- type: manifest
+  path: traceforge-macros/Cargo.toml
+  blob_sha: 167bf9b46d5f62767621b83e2af736a6ca9ba401
+  retrieved: true
+- type: manifest
+  path: traceforge/Cargo.toml
+  blob_sha: 98024e43101acb2a0456d12fe7187719d5c8b82c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 1343265
+- type: Git tree
+  status: captured
+  sha: 63bfcff490482451cfadde5012e5b0d6be79e261
+  truncated: false
+- type: source_file
+  path: traceforge-macros/src/lib.rs
+  blob_sha: 3e3ab560ec2483e16263a58ae8cff0958b2d1896
+  retrieved: true
+- type: source_file
+  path: traceforge/src/future/mod.rs
+  blob_sha: 9d95f2f5289b8db40a77735b711f0b5591e3fc37
+  retrieved: true
+- type: source_file
+  path: traceforge/src/lib.rs
+  blob_sha: d83b93a44ccfd20a5fc0d1482ce1adb9128000c3
+  retrieved: true
+- type: source_file
+  path: traceforge/src/monitors/mod.rs
+  blob_sha: 4baa83bb51feaefd04bf15dbbe5c71e9a98a8a92
+  retrieved: true

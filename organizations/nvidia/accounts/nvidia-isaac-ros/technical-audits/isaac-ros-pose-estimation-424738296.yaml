@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:13:46+00:00'
+evidence_fingerprint: 83bdcb941482539c2978d1a7f4bb407f4d86db15bb7d24f9d8406adf1f5d067f
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation
+  repository_id: 424738296
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation
+  description: Deep learned, NVIDIA-accelerated 3D object pose estimation
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T06:57:19Z'
+  stars: 522
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6da263deea6435b4816e1f9d8f78a18c5ef145b0
+  manifest_paths:
+  - isaac_ros_centerpose/CMakeLists.txt
+  - isaac_ros_dope/CMakeLists.txt
+  - isaac_ros_foundationpose/CMakeLists.txt
+  - isaac_ros_foundationpose_models_install/CMakeLists.txt
+  - isaac_ros_pose_proc/CMakeLists.txt
+  source_files_inspected:
+  - isaac_ros_centerpose/src/centerpose_decoder_node.cpp
+  - isaac_ros_centerpose/src/centerpose_visualizer_node.cpp
+  - isaac_ros_centerpose/src/cuboid3d.cpp
+  - isaac_ros_centerpose/src/cuboid_pnp_solver.cpp
+  repository_tree:
+    status: captured
+    sha: ce0c7bbfbf819da6717bec01bafe5f655d395f1f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Deep learned, NVIDIA-accelerated 3D object pose estimation
+  why_used: Deep learned, NVIDIA-accelerated 3D object pose estimation
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - CMake
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_centerpose/src/centerpose_decoder_node.cpp,
+    isaac_ros_centerpose/src/centerpose_visualizer_node.cpp, isaac_ros_centerpose/src/cuboid3d.cpp, isaac_ros_centerpose/src/cuboid_pnp_solver.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation/blob/main/README.md
+  path: README.md
+  blob_sha: 6da263deea6435b4816e1f9d8f78a18c5ef145b0
+  retrieved: true
+- type: manifest
+  path: isaac_ros_centerpose/CMakeLists.txt
+  blob_sha: eef3f8169445ffad6fa11849bc67b802dee31859
+  retrieved: true
+- type: manifest
+  path: isaac_ros_dope/CMakeLists.txt
+  blob_sha: 449537d8de1ab3f568c1e2a30cec693bcbf82be8
+  retrieved: true
+- type: manifest
+  path: isaac_ros_foundationpose/CMakeLists.txt
+  blob_sha: 25cebf9c85addf3f598b8dd456538d04a601e0a8
+  retrieved: true
+- type: manifest
+  path: isaac_ros_foundationpose_models_install/CMakeLists.txt
+  blob_sha: b3cd236104670885c3c447225390928b5f796038
+  retrieved: true
+- type: manifest
+  path: isaac_ros_pose_proc/CMakeLists.txt
+  blob_sha: ca2ecde7a7a34fa9f0aecec463bfec922d09c420
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 454069
+    Cuda: 47467
+    CMake: 20897
+    C: 9775
+    Shell: 3855
+- type: Git tree
+  status: captured
+  sha: ce0c7bbfbf819da6717bec01bafe5f655d395f1f
+  truncated: false
+- type: source_file
+  path: isaac_ros_centerpose/src/centerpose_decoder_node.cpp
+  blob_sha: 634cf907d1640a7f17232767ef2f4dc0ef04268b
+  retrieved: true
+- type: source_file
+  path: isaac_ros_centerpose/src/centerpose_visualizer_node.cpp
+  blob_sha: dc903c3608963aef469e4321e0d571c4a8ef1efb
+  retrieved: true
+- type: source_file
+  path: isaac_ros_centerpose/src/cuboid3d.cpp
+  blob_sha: bd803f140ec52dfc5dadbf044593f226d3835c6f
+  retrieved: true
+- type: source_file
+  path: isaac_ros_centerpose/src/cuboid_pnp_solver.cpp
+  blob_sha: 1c4e0e8f7ef230eb9cc5b636a2c35549cdfc5d93
+  retrieved: true

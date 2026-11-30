@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:14:33+00:00
+- Generated: 2026-11-30T16:14:02+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml
 - Sampled source files: src/instance_state.h, src/io_binding_info.cc, src/io_binding_info.h, src/loader.cc
 - Git tree state: captured
-- Evidence fingerprint: aaa9af18ca3cda370fbcde25d697ad2cd7941321949e67d3f5650c7f5579ec2b
+- Evidence fingerprint: 450996b3840ac07f68adfff4f59deb08f288e1b516bc76a814becb8618bfd829
 
 ## Unverified / unknown
 

@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-11-30T02:18:42+00:00
+Updated: 2026-11-30T16:20:52+00:00
 
 ## Status counts
 
-- evidence_only: 29
+- evidence_only: 35
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -14,6 +14,12 @@ Updated: 2026-11-30T02:18:42+00:00
 | aactl-614624914 | evidence_only | [aactl-614624914.md](aactl-614624914.md) | [aactl-614624914.yaml](aactl-614624914.yaml) |
 | abap-sdk-bigquery-toolkit-samples-815368772 | evidence_only | [abap-sdk-bigquery-toolkit-samples-815368772.md](abap-sdk-bigquery-toolkit-samples-815368772.md) | [abap-sdk-bigquery-toolkit-samples-815368772.yaml](abap-sdk-bigquery-toolkit-samples-815368772.yaml) |
 | abap-sdk-sample-archivelink-content-repository-800629124 | evidence_only | [abap-sdk-sample-archivelink-content-repository-800629124.md](abap-sdk-sample-archivelink-content-repository-800629124.md) | [abap-sdk-sample-archivelink-content-repository-800629124.yaml](abap-sdk-sample-archivelink-content-repository-800629124.yaml) |
+| abapsdk-btp-samples-763547616 | evidence_only | [abapsdk-btp-samples-763547616.md](abapsdk-btp-samples-763547616.md) | [abapsdk-btp-samples-763547616.yaml](abapsdk-btp-samples-763547616.yaml) |
+| accelerated-platforms-820551712 | evidence_only | [accelerated-platforms-820551712.md](accelerated-platforms-820551712.md) | [accelerated-platforms-820551712.yaml](accelerated-platforms-820551712.yaml) |
+| acm-essentials-426005185 | evidence_only | [acm-essentials-426005185.md](acm-essentials-426005185.md) | [acm-essentials-426005185.yaml](acm-essentials-426005185.yaml) |
+| activation-model-scanner-1189815147 | evidence_only | [activation-model-scanner-1189815147.md](activation-model-scanner-1189815147.md) | [activation-model-scanner-1189815147.yaml](activation-model-scanner-1189815147.yaml) |
+| active-assist-533455323 | evidence_only | [active-assist-533455323.md](active-assist-533455323.md) | [active-assist-533455323.yaml](active-assist-533455323.yaml) |
+| activeassist-anthos-toolchain-417442279 | evidence_only | [activeassist-anthos-toolchain-417442279.md](activeassist-anthos-toolchain-417442279.md) | [activeassist-anthos-toolchain-417442279.yaml](activeassist-anthos-toolchain-417442279.yaml) |
 | allstar-557646473 | evidence_only | [allstar-557646473.md](allstar-557646473.md) | [allstar-557646473.yaml](allstar-557646473.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |

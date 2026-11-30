@@ -1,0 +1,263 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:19:15+00:00'
+evidence_fingerprint: d6f15c6d7a9db60f208fe8fa61f3b8811aaaf12249eed2325268b58cece6a4d6
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/k8s-prow
+  repository_id: 680101892
+  url: https://github.com/kyma-project/k8s-prow
+  description: Used for prow maintenance, fixes and features that may not be merged into upstream
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2024-04-15T13:54:38Z'
+  stars: 0
+  readme_url: https://github.com/kyma-project/k8s-prow/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6095f9a37fd3e682bbba164c8feaafab4f185c28
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - package.json
+  - experiment/Makefile
+  - gencred/Dockerfile
+  - gopherage/Makefile
+  source_files_inspected:
+  - gencred/cmd/gencred/main.go
+  - logexporter/cmd/main.go
+  - pkg/benchmarkjunit/main.go
+  - prow/cmd/admission/main.go
+  repository_tree:
+    status: captured
+    sha: fa820333cc9093d08a188302d3760cea9fd7ac3d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains tools and configuration files for the testing and automation needs of the Kubernetes
+    project.
+  why_used: Used for prow maintenance, fixes and features that may not be merged into upstream
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Shell
+    - TypeScript
+    - HTML
+    - Jsonnet
+    - Smarty
+    - JavaScript
+    - Makefile
+    - Dockerfile
+    - CSS
+    - Jinja
+    - HCL
+    - Mermaid
+    frameworks_and_libraries: []
+    dependencies:
+    - '@bazel/bazelisk'
+    - '@bazel/jasmine'
+    - '@bazel/rollup'
+    - '@bazel/terser'
+    - '@bazel/typescript'
+    - '@rollup/plugin-commonjs'
+    - '@rollup/plugin-json'
+    - '@rollup/plugin-node-resolve'
+    - '@types/color'
+    - '@types/google.visualization'
+    - '@types/gtag.js'
+    - '@types/jasmine'
+    - '@types/pako'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - bitbucket.org/creachadair/stringset
+    - cloud.google.com/go
+    - cloud.google.com/go/automl
+    - cloud.google.com/go/cloudbuild
+    - cloud.google.com/go/compute
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/longrunning
+    - cloud.google.com/go/pubsub
+    - cloud.google.com/go/secretmanager
+    - cloud.google.com/go/storage
+    - code-prettify
+    - color
+    - contrib.go.opencensus.io/exporter/ocagent
+    - contrib.go.opencensus.io/exporter/prometheus
+    - dialog-polyfill
+    - eslint
+    - eslint-plugin-jsdoc
+    - eslint-plugin-prefer-arrow
+    - github.com/Azure/azure-pipeline-go
+    - github.com/Azure/azure-sdk-for-go
+    - github.com/Azure/azure-storage-blob-go
+    - github.com/Azure/go-autorest
+    - github.com/Azure/go-autorest/autorest
+    - github.com/Azure/go-autorest/autorest/adal
+    - github.com/Azure/go-autorest/autorest/date
+    - github.com/Azure/go-autorest/autorest/to
+    - github.com/Azure/go-autorest/autorest/validation
+    - github.com/Azure/go-autorest/logger
+    - github.com/Azure/go-autorest/tracing
+    - github.com/GoogleCloudPlatform/testgrid
+    - github.com/Microsoft/go-winio
+    - github.com/NYTimes/gziphandler
+    - github.com/ProtonMail/go-crypto
+    - github.com/acomagu/bufpipe
+    - github.com/andygrunwald/go-gerrit
+    - github.com/andygrunwald/go-jira
+    - github.com/aws/aws-sdk-go
+    - github.com/bazelbuild/buildtools
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/blendle/zapdriver
+    - github.com/bwmarrin/snowflake
+    - github.com/census-instrumentation/opencensus-proto
+    - github.com/cespare/xxhash/v2
+    - github.com/cjwagner/httpcache
+    - github.com/clarketm/json
+    - github.com/client9/misspell
+    - github.com/cloudflare/circl
+    - github.com/danwakefield/fnmatch
+    - github.com/davecgh/go-spew
+    - github.com/denormal/go-gitignore
+    - github.com/dgrijalva/jwt-go/v4
+    - github.com/djherbis/atime
+    - github.com/emicklei/go-restful/v3
+    - github.com/emirpasic/gods
+    - github.com/evanphx/json-patch
+    - github.com/evanphx/json-patch/v5
+    - github.com/fatih/color
+    - github.com/fatih/structs
+    - github.com/felixge/fgprof
+    - github.com/fsnotify/fsnotify
+    - github.com/fsouza/fake-gcs-server
+    - github.com/fvbommel/sortorder
+    - github.com/go-bindata/go-bindata/v3
+    - github.com/go-git/gcfg
+    - github.com/go-git/go-billy/v5
+    - github.com/go-git/go-git/v5
+    - github.com/go-kit/log
+    - github.com/go-logfmt/logfmt
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/spec
+    - github.com/go-openapi/swag
+    - github.com/go-test/deep
+    - github.com/gobuffalo/flect
+    - github.com/gofrs/uuid
+    - github.com/gogo/protobuf
+    - github.com/golang-jwt/jwt
+    - github.com/golang-jwt/jwt/v4
+    - github.com/golang/glog
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/gomodule/redigo
+    - github.com/google/btree
+    - github.com/google/gnostic
+    - github.com/google/go-cmp
+    - github.com/google/go-containerregistry
+    - github.com/google/go-github
+    - github.com/google/go-querystring
+    - github.com/google/gofuzz
+    - github.com/google/pprof
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/google/wire
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go
+    - github.com/googleapis/gax-go/v2
+    - github.com/gorilla/csrf
+    - github.com/gorilla/handlers
+    - github.com/gorilla/mux
+    - github.com/gorilla/securecookie
+    - github.com/gorilla/sessions
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gencred/cmd/gencred/main.go,
+    logexporter/cmd/main.go, pkg/benchmarkjunit/main.go, prow/cmd/admission/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/k8s-prow/blob/main/README.md
+  path: README.md
+  blob_sha: 6095f9a37fd3e682bbba164c8feaafab4f185c28
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 0901580bcecbee33f9606dee52301d25c90f6d5b
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d5698753d0898b7cf408b29a6a0c065e1ff36078
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 597c7539098b314204fc230993c623bcb68c392a
+  retrieved: true
+- type: manifest
+  path: experiment/Makefile
+  blob_sha: aca22a507cc010e47fbdf4efa9fcb7dde4962115
+  retrieved: true
+- type: manifest
+  path: gencred/Dockerfile
+  blob_sha: fa1a75db9f62cf823701cecc718f2f2eade5f8db
+  retrieved: true
+- type: manifest
+  path: gopherage/Makefile
+  blob_sha: e0dad6d4d1b798bfe577b64f0c549f10bf33b78d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 9377440
+    Python: 720104
+    Shell: 395463
+    TypeScript: 224227
+    HTML: 82504
+    Jsonnet: 77381
+    Smarty: 72240
+    JavaScript: 57334
+    Makefile: 46457
+    Dockerfile: 43860
+    CSS: 39728
+    Jinja: 9895
+    HCL: 3593
+    Mermaid: 1882
+- type: Git tree
+  status: captured
+  sha: fa820333cc9093d08a188302d3760cea9fd7ac3d
+  truncated: false
+- type: source_file
+  path: gencred/cmd/gencred/main.go
+  blob_sha: ba239557bec15edefac677597897ff1c45fb58d1
+  retrieved: true
+- type: source_file
+  path: logexporter/cmd/main.go
+  blob_sha: f526cd153b79f2c52714b471085d648319a6f38b
+  retrieved: true
+- type: source_file
+  path: pkg/benchmarkjunit/main.go
+  blob_sha: aa59b5e634b8b7f73f6190c95f30caf1116924d3
+  retrieved: true
+- type: source_file
+  path: prow/cmd/admission/main.go
+  blob_sha: e8f45a4f844cd739c0a7301194ef1cf43b48f37e
+  retrieved: true

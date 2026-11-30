@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-11-30T02:18:42+00:00
+Updated: 2026-11-30T16:20:51+00:00
 
 ## Status counts
 
-- evidence_only: 33
+- evidence_only: 38
 
 ## Repository dossiers
 
@@ -43,3 +43,8 @@ Updated: 2026-11-30T02:18:42+00:00
 | nerdbank-streams-43795655 | evidence_only | [nerdbank-streams-43795655.md](nerdbank-streams-43795655.md) | [nerdbank-streams-43795655.yaml](nerdbank-streams-43795655.yaml) |
 | nuget-buildtasks-47655011 | evidence_only | [nuget-buildtasks-47655011.md](nuget-buildtasks-47655011.md) | [nuget-buildtasks-47655011.yaml](nuget-buildtasks-47655011.yaml) |
 | open-xml-sdk-20532052 | evidence_only | [open-xml-sdk-20532052.md](open-xml-sdk-20532052.md) | [open-xml-sdk-20532052.yaml](open-xml-sdk-20532052.yaml) |
+| projfiletools-83486209 | evidence_only | [projfiletools-83486209.md](projfiletools-83486209.md) | [projfiletools-83486209.yaml](projfiletools-83486209.yaml) |
+| resxresourcemanager-60344691 | evidence_only | [resxresourcemanager-60344691.md](resxresourcemanager-60344691.md) | [resxresourcemanager-60344691.yaml](resxresourcemanager-60344691.yaml) |
+| scaffolding-21291278 | evidence_only | [scaffolding-21291278.md](scaffolding-21291278.md) | [scaffolding-21291278.yaml](scaffolding-21291278.yaml) |
+| silk-net-191232240 | evidence_only | [silk-net-191232240.md](silk-net-191232240.md) | [silk-net-191232240.yaml](silk-net-191232240.yaml) |
+| sourcebrowser-70542262 | evidence_only | [sourcebrowser-70542262.md](sourcebrowser-70542262.md) | [sourcebrowser-70542262.yaml](sourcebrowser-70542262.yaml) |

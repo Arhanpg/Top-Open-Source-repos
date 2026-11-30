@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-11-30T02:18:44+00:00
+Updated: 2026-11-30T16:20:54+00:00
 
 ## Status counts
 
-- evidence_only: 34
+- evidence_only: 38
 
 ## Repository dossiers
 
@@ -23,6 +23,10 @@ Updated: 2026-11-30T02:18:44+00:00
 | asn1-conv-817669207 | evidence_only | [asn1-conv-817669207.md](asn1-conv-817669207.md) | [asn1-conv-817669207.yaml](asn1-conv-817669207.yaml) |
 | azuread-oauth-codeexamples-330718683 | evidence_only | [azuread-oauth-codeexamples-330718683.md](azuread-oauth-codeexamples-330718683.md) | [azuread-oauth-codeexamples-330718683.yaml](azuread-oauth-codeexamples-330718683.yaml) |
 | betterleaks-1203736779 | evidence_only | [betterleaks-1203736779.md](betterleaks-1203736779.md) | [betterleaks-1203736779.yaml](betterleaks-1203736779.yaml) |
+| bitbake-21902450 | evidence_only | [bitbake-21902450.md](bitbake-21902450.md) | [bitbake-21902450.yaml](bitbake-21902450.yaml) |
+| bt2-ftrace-to-ctf-1098930143 | evidence_only | [bt2-ftrace-to-ctf-1098930143.md](bt2-ftrace-to-ctf-1098930143.md) | [bt2-ftrace-to-ctf-1098930143.yaml](bt2-ftrace-to-ctf-1098930143.yaml) |
+| certtostore-520920900 | evidence_only | [certtostore-520920900.md](certtostore-520920900.md) | [certtostore-520920900.yaml](certtostore-520920900.yaml) |
+| charts-416687718 | evidence_only | [charts-416687718.md](charts-416687718.md) | [charts-416687718.yaml](charts-416687718.yaml) |
 | ctrlppcheck-577744078 | evidence_only | [ctrlppcheck-577744078.md](ctrlppcheck-577744078.md) | [ctrlppcheck-577744078.yaml](ctrlppcheck-577744078.yaml) |
 | debian12-cis-932117375 | evidence_only | [debian12-cis-932117375.md](debian12-cis-932117375.md) | [debian12-cis-932117375.yaml](debian12-cis-932117375.yaml) |
 | debian13-cis-1265182729 | evidence_only | [debian13-cis-1265182729.md](debian13-cis-1265182729.md) | [debian13-cis-1265182729.yaml](debian13-cis-1265182729.yaml) |

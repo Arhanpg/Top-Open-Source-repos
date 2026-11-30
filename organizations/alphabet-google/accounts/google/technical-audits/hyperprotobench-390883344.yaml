@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:05:15+00:00'
+evidence_fingerprint: 11f0b9f8d6a15ed86e7360c3274dbc102af70ebf64f69c83ff015ce78cd5b8e0
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/HyperProtoBench
+  repository_id: 390883344
+  url: https://github.com/google/HyperProtoBench
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-07-20T17:59:07Z'
+  stars: 18
+  readme_url: https://github.com/google/HyperProtoBench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ab15f05fbb768c9adee98a1c5dbe5fe33eb1b58a
+  manifest_paths:
+  - bench0/Makefile
+  - bench1/Makefile
+  - bench2/Makefile
+  - bench3/Makefile
+  - bench4/Makefile
+  - bench5/Makefile
+  source_files_inspected:
+  - bench0/benchmark.cc
+  - bench1/benchmark.cc
+  - bench2/benchmark.cc
+  - bench3/benchmark.cc
+  repository_tree:
+    status: captured
+    sha: 6d353839174a8d4d16d296cb10c71e4f5727d30a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**IMPORTANT: Please use Fleetbench''s proto benchmarks going forward. This project is kept for posterity,
+    and will not be updated or maintained going forward.**'
+  why_used: '**IMPORTANT: Please use Fleetbench''s proto benchmarks going forward. This project is kept for posterity,
+    and will not be updated or maintained going forward.**'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bench0/benchmark.cc,
+    bench1/benchmark.cc, bench2/benchmark.cc, bench3/benchmark.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/HyperProtoBench/blob/main/README.md
+  path: README.md
+  blob_sha: ab15f05fbb768c9adee98a1c5dbe5fe33eb1b58a
+  retrieved: true
+- type: manifest
+  path: bench0/Makefile
+  blob_sha: 29826f8fc44a81667f8b6c55276a7911a34f2252
+  retrieved: true
+- type: manifest
+  path: bench1/Makefile
+  blob_sha: 29826f8fc44a81667f8b6c55276a7911a34f2252
+  retrieved: true
+- type: manifest
+  path: bench2/Makefile
+  blob_sha: 29826f8fc44a81667f8b6c55276a7911a34f2252
+  retrieved: true
+- type: manifest
+  path: bench3/Makefile
+  blob_sha: 29826f8fc44a81667f8b6c55276a7911a34f2252
+  retrieved: true
+- type: manifest
+  path: bench4/Makefile
+  blob_sha: 29826f8fc44a81667f8b6c55276a7911a34f2252
+  retrieved: true
+- type: manifest
+  path: bench5/Makefile
+  blob_sha: 29826f8fc44a81667f8b6c55276a7911a34f2252
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 12338755
+    Makefile: 3612
+- type: Git tree
+  status: captured
+  sha: 6d353839174a8d4d16d296cb10c71e4f5727d30a
+  truncated: false
+- type: source_file
+  path: bench0/benchmark.cc
+  blob_sha: e7946057933bc36dba283ed28f40747cf337fb9e
+  retrieved: true
+- type: source_file
+  path: bench1/benchmark.cc
+  blob_sha: e7946057933bc36dba283ed28f40747cf337fb9e
+  retrieved: true
+- type: source_file
+  path: bench2/benchmark.cc
+  blob_sha: e7946057933bc36dba283ed28f40747cf337fb9e
+  retrieved: true
+- type: source_file
+  path: bench3/benchmark.cc
+  blob_sha: e7946057933bc36dba283ed28f40747cf337fb9e
+  retrieved: true

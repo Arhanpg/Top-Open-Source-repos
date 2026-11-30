@@ -1,0 +1,164 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:18:02+00:00'
+evidence_fingerprint: b3fa0e53b8c4ad9e9bd7bef8dcf5af3b5960629cc6f1a661e700f94739b86f44
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/SourceBrowser
+  repository_id: 70542262
+  url: https://github.com/dotnet/SourceBrowser
+  description: Source browser website generator that powers http://referencesource.microsoft.com and http://source.roslyn.io
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2021-01-07T18:54:48Z'
+  stars: 19
+  readme_url: https://github.com/dotnet/SourceBrowser/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2e2eb18577870cfca8b7478468d812ccdd784fe7
+  manifest_paths: []
+  source_files_inspected:
+  - src/BuildLogParser/CompilerInvocation.cs
+  - src/BuildLogParser/LogAnalyzer.cs
+  - src/Common/AssemblyNameExtractor.cs
+  - src/Common/AssertTraceListener.cs
+  repository_tree:
+    status: captured
+    sha: 5bd1bd3f3c5531df82c54756b751bdbc55a126cc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Source browser website generator that powers https://referencesource.microsoft.com, http://source.roslyn.io,
+    https://source.dot.net, and others.
+  why_used: Source browser website generator that powers http://referencesource.microsoft.com and http://source.roslyn.io
+  core_features:
+  - name: Solution Explorer - contents of projects merged into single tree on the left
+    description: Solution Explorer - contents of projects merged into single tree on the left
+    evidence:
+    - README.md#Features
+  - name: coloring for C#, VB, MSBuild, XAML and TypeScript
+    description: coloring for C#, VB, MSBuild, XAML and TypeScript
+    evidence:
+    - README.md#Features
+  - name: Go To Definition (click on a reference)
+    description: Go To Definition (click on a reference)
+    evidence:
+    - README.md#Features
+  - name: Find All Reference (click on a definition)
+    description: Find All Reference (click on a definition)
+    evidence:
+    - README.md#Features
+  - name: Project Explorer - in any document click on the Project link at the bottom
+    description: Project Explorer - in any document click on the Project link at the bottom
+    evidence:
+    - README.md#Features
+  - name: Namespace explorer - for a project view all types and members nested in namespace hierarchy
+    description: Namespace explorer - for a project view all types and members nested in namespace hierarchy
+    evidence:
+    - README.md#Features
+  - name: Document Outline - for a document click on the button in top right to display types and members in the
+      current file
+    description: Document Outline - for a document click on the button in top right to display types and members
+      in the current file
+    evidence:
+    - README.md#Features
+  - name: http://\ /i.txt for the entire solution and /AssemblyName/i.txt (for an assembly) displays source code
+      stats, lines of code, etc
+    description: http://\ /i.txt for the entire solution and /AssemblyName/i.txt (for an assembly) displays source
+      code stats, lines of code, etc
+    evidence:
+    - README.md#Features
+  - name: http://\ /#EmptyArrayAllocation finds all allocations of empty arrays (this feature is one-off and hardcoded
+      and not extensible)
+    description: http://\ /#EmptyArrayAllocation finds all allocations of empty arrays (this feature is one-off
+      and hardcoded and not extensible)
+    evidence:
+    - README.md#Features
+  - name: Clicking on the partial keyword will display a list of all files where this type is declared
+    description: Clicking on the partial keyword will display a list of all files where this type is declared
+    evidence:
+    - README.md#Features
+  - name: MSBuild files (.csproj etc) have hyperlinks
+    description: MSBuild files (.csproj etc) have hyperlinks
+    evidence:
+    - README.md#Features
+  - name: TypeScript files (*.ts) are indexed if they're part of a C# project. Work underway to allow an arbitrary
+      array of TypeScript files.
+    description: TypeScript files (*.ts) are indexed if they're part of a C# project. Work underway to allow an
+      arbitrary array of TypeScript files.
+    evidence:
+    - README.md#Features
+  - name: Search for GUIDs in C#/VB string literals is supported
+    description: Search for GUIDs in C#/VB string literals is supported
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C#
+    - TypeScript
+    - JavaScript
+    - CSS
+    - HTML
+    - Visual Basic .NET
+    - Batchfile
+    - Smalltalk
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/BuildLogParser/CompilerInvocation.cs,
+    src/BuildLogParser/LogAnalyzer.cs, src/Common/AssemblyNameExtractor.cs, src/Common/AssertTraceListener.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations and known issues: 1. Indexing more than one project with the same assembly name is currently unsupported.
+    Only the first project wins. This is due to a fundamental design decision to only reference an assembly by short
+    name. Customizers should add a means to filter "victim" projects out in their forks to pick the best single
+    project for inclusion in the index.'
+  - 'Limitations and known issues: 2. The generated website can only be hosted in the root of the domain. Making
+    it run from a subdirectory is non-trivial and unlikely to be supported.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/SourceBrowser/blob/master/README.md
+  path: README.md
+  blob_sha: 2e2eb18577870cfca8b7478468d812ccdd784fe7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 667289
+    TypeScript: 102382
+    JavaScript: 41179
+    CSS: 19548
+    HTML: 9983
+    Visual Basic .NET: 857
+    Batchfile: 246
+    Smalltalk: 3
+- type: Git tree
+  status: captured
+  sha: 5bd1bd3f3c5531df82c54756b751bdbc55a126cc
+  truncated: false
+- type: source_file
+  path: src/BuildLogParser/CompilerInvocation.cs
+  blob_sha: e671ffceb9bb7740b3aabf6a5b3fad2a1ed0373a
+  retrieved: true
+- type: source_file
+  path: src/BuildLogParser/LogAnalyzer.cs
+  blob_sha: 6e25863f4ed2c75c249db0c4da057f97b406a0fd
+  retrieved: true
+- type: source_file
+  path: src/Common/AssemblyNameExtractor.cs
+  blob_sha: b94c7e9c8e823a412f030b2b8cb961fe3adbcfa9
+  retrieved: true
+- type: source_file
+  path: src/Common/AssertTraceListener.cs
+  blob_sha: 35122fb27fa7835b065d1ad68fd53a99bb86b11b
+  retrieved: true

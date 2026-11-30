@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:24:58+00:00
+- Generated: 2026-11-30T16:18:59+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, cnmem/CMakeLists.txt, cnmem/cnmem/CMakeLists.txt, libevhtp/libevhtp/CMakeLists.txt, libevhtp/libevhtp/examples/CMakeLists.txt
 - Sampled source files: cnmem/cnmem/src/cnmem.cpp, cnmem/cnmem/include/cnmem.h, libevhtp/libevhtp/.ycm_extra_conf.py, libevhtp/libevhtp/include/evhtp.h
 - Git tree state: captured
-- Evidence fingerprint: 0f01dde6e34827c4ce3f0ff3c80dce9dfa1e63b9b7e680acd6b3bc2d9fb32ccb
+- Evidence fingerprint: 91977f701a02d0deed9a969182a515d9dfa77ac19834ef242ffe27d52662a04f
 
 ## Unverified / unknown
 

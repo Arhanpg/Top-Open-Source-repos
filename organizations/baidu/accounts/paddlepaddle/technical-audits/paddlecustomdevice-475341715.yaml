@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:12:51+00:00'
+evidence_fingerprint: efa4c3ac663341ec70e72d05553e096e5f43854fb12fda248aea9b4eb2fb110a
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleCustomDevice
+  repository_id: 475341715
+  url: https://github.com/PaddlePaddle/PaddleCustomDevice
+  description: PaddlePaddle custom device implementaion. (『飞桨』自定义硬件接入实现)
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-20T00:02:31Z'
+  stars: 109
+  readme_url: https://github.com/PaddlePaddle/PaddleCustomDevice/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: a8ba929b3582ee02fc773fc0f20a1b32a182e5a7
+  manifest_paths:
+  - backends/biren_gpu/CMakeLists.txt
+  - backends/custom_cpu/CMakeLists.txt
+  - backends/gcu/CMakeLists.txt
+  - backends/iluvatar_gpu/CMakeLists.txt
+  - backends/intel_gpu/CMakeLists.txt
+  - backends/intel_hpu/CMakeLists.txt
+  source_files_inspected:
+  - backends/intel_hpu/custom_ops/src/fake_gpu_kernels.cc
+  - backends/intel_hpu/custom_ops/src/fused_index_select.cc
+  - backends/intel_hpu/custom_ops/src/fused_moe.cc
+  - backends/intel_hpu/custom_ops/src/index_copy.cc
+  repository_tree:
+    status: captured
+    sha: 00feae628e78bbf7f4a781ea95acd4b9e714849a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 简体中文 | English | 日本語
+  why_used: PaddlePaddle custom device implementaion. (『飞桨』自定义硬件接入实现)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - CMake
+    - Shell
+    - C
+    - Objective-C++
+    - Vim Script
+    - Linker Script
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backends/intel_hpu/custom_ops/src/fake_gpu_kernels.cc,
+    backends/intel_hpu/custom_ops/src/fused_index_select.cc, backends/intel_hpu/custom_ops/src/fused_moe.cc, backends/intel_hpu/custom_ops/src/index_copy.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleCustomDevice/blob/develop/README.md
+  path: README.md
+  blob_sha: a8ba929b3582ee02fc773fc0f20a1b32a182e5a7
+  retrieved: true
+- type: manifest
+  path: backends/biren_gpu/CMakeLists.txt
+  blob_sha: 2dee6b1efc57aeda9b9c53c83dc7262d141e4ea3
+  retrieved: true
+- type: manifest
+  path: backends/custom_cpu/CMakeLists.txt
+  blob_sha: 53cd4b6c67fa6135656ca7c40ff22f46d9c78f9b
+  retrieved: true
+- type: manifest
+  path: backends/gcu/CMakeLists.txt
+  blob_sha: 8c75a6dd94fa1a2047bf91295e49808ccc232483
+  retrieved: true
+- type: manifest
+  path: backends/iluvatar_gpu/CMakeLists.txt
+  blob_sha: 06512de6d669e102071282b2148af889236b8262
+  retrieved: true
+- type: manifest
+  path: backends/intel_gpu/CMakeLists.txt
+  blob_sha: 6000c10dd1406e924c2bfe2d23730ce9c1b8140a
+  retrieved: true
+- type: manifest
+  path: backends/intel_hpu/CMakeLists.txt
+  blob_sha: 9c3fbeefaf2ca3a15d854bab6e4c4de695e9e94e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11373798
+    C++: 11241121
+    Cuda: 2200330
+    CMake: 370536
+    Shell: 265652
+    C: 53487
+    Objective-C++: 25048
+    Vim Script: 1766
+    Linker Script: 89
+- type: Git tree
+  status: captured
+  sha: 00feae628e78bbf7f4a781ea95acd4b9e714849a
+  truncated: false
+- type: source_file
+  path: backends/intel_hpu/custom_ops/src/fake_gpu_kernels.cc
+  blob_sha: 802827506834fecc92c5874e494b442d65ea887e
+  retrieved: true
+- type: source_file
+  path: backends/intel_hpu/custom_ops/src/fused_index_select.cc
+  blob_sha: 0727dcc448ace8da6c6ca49530ec4aece7cabbd3
+  retrieved: true
+- type: source_file
+  path: backends/intel_hpu/custom_ops/src/fused_moe.cc
+  blob_sha: 3c26f41947887ac9097bd1856365155f96b98a2b
+  retrieved: true
+- type: source_file
+  path: backends/intel_hpu/custom_ops/src/index_copy.cc
+  blob_sha: fd84b47abd075b834314f9233196ff1eb346e965
+  retrieved: true

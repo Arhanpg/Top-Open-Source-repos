@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T15:54:23+00:00'
+evidence_fingerprint: b418ce8efa4a02a7679914d74be03f348bc0a2f1775b180297dbe0dd3f755993
+repository_metadata:
+  company: Alphabet (Google)
+  account: google-gemini
+  full_name: google-gemini/hermes-gemini-api-plugin
+  repository_id: 1402053125
+  url: https://github.com/google-gemini/hermes-gemini-api-plugin
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T08:52:09Z'
+  stars: 8
+  readme_url: https://github.com/google-gemini/hermes-gemini-api-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bcc0d6c1a286d673dd6d76e3880769ececc200af
+  manifest_paths: []
+  source_files_inspected:
+  - __init__.py
+  repository_tree:
+    status: captured
+    sha: d717bd71a588c1019266f2891a8da03e6bdd3683
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Native Google AI Studio Gemini (**Nano Banana**) image generation and editing backend plugin for Hermes
+    Agent.
+  why_used: Native Google AI Studio Gemini (**Nano Banana**) image generation and editing backend plugin for Hermes
+    Agent.
+  core_features:
+  - name: '**Multi-reference image editing**: Pass image_url and/or reference_image_urls (up to 14 reference images
+      across HTTP(S) URLs, data: URIs, or local file paths) t'
+    description: '**Multi-reference image editing**: Pass image_url and/or reference_image_urls (up to 14 reference
+      images across HTTP(S) URLs, data: URIs, or local file paths) to edit, restyle, or combine images.'
+    evidence:
+    - README.md#Features
+  - name: '**Safety & size guards**: Uses Hermes''s SSRF-safe HTTP client for remote URLs, blocks local credential
+      store reads via raise_if_read_blocked, sniffs magic bytes'
+    description: '**Safety & size guards**: Uses Hermes''s SSRF-safe HTTP client for remote URLs, blocks local credential
+      store reads via raise_if_read_blocked, sniffs magic bytes (PNG, JPEG, WebP, GIF) before upload, and enforces
+      a 25 MB per-image cap plus an 80 MB total inline payload ceiling.'
+    evidence:
+    - README.md#Features
+  - name: '**Session token accounting**: Reports promptTokenCount, candidatesTokenCount, thoughtsTokenCount, and
+      cachedContentTokenCount to Hermes''s record_token_usage.'
+    description: '**Session token accounting**: Reports promptTokenCount, candidatesTokenCount, thoughtsTokenCount,
+      and cachedContentTokenCount to Hermes''s record_token_usage.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py'
+  setup_and_usage:
+  - 'Installation: Install from the Hermes Plugin Catalog:'
+  - 'Installation: hermes plugins install gemini-image'
+  - 'Installation: Or install directly from GitHub:'
+  - 'Installation: hermes plugins install https://github.com/google-gemini/hermes-gemini-api-plugin'
+  limitations:
+  - 'Security & Privacy Disclosure: - **External network calls**: Sends text prompts and optional inline reference
+    images over HTTPS to https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent (or a custom
+    image_gen.gemini.base_url) authenticated via GEMINI_API_KEY. Remote http(s):// reference image URLs passed to
+    image_generate are fetched through Hermes''s SSR'
+  - 'Security & Privacy Disclosure: - **Filesystem access**: Reads local reference image paths explicitly passed
+    by the caller (guarded by agent.file_safety.raise_if_read_blocked) and writes generated output images to $HERMES_HOME/cache/generated/images/.'
+  - 'Security & Privacy Disclosure: - **No background processes or telemetry**: Spawns no shell commands or background
+    workers and collects no telemetry.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google-gemini/hermes-gemini-api-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: bcc0d6c1a286d673dd6d76e3880769ececc200af
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 50410
+- type: Git tree
+  status: captured
+  sha: d717bd71a588c1019266f2891a8da03e6bdd3683
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: 3d8dea1b870d09dbc9a4d9c1eaa23969a0c4ad30
+  retrieved: true

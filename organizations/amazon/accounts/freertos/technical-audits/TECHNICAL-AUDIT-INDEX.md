@@ -1,10 +1,10 @@
 # Technical audits — freertos
 
-Updated: 2026-11-30T02:18:44+00:00
+Updated: 2026-11-30T16:20:54+00:00
 
 ## Status counts
 
-- evidence_only: 39
+- evidence_only: 43
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -42,6 +42,10 @@ Updated: 2026-11-30T02:18:44+00:00
 | freertos-smp-demos-337543553 | evidence_only | [freertos-smp-demos-337543553.md](freertos-smp-demos-337543553.md) | [freertos-smp-demos-337543553.yaml](freertos-smp-demos-337543553.yaml) |
 | freertos-website-content-1346401741 | evidence_only | [freertos-website-content-1346401741.md](freertos-website-content-1346401741.md) | [freertos-website-content-1346401741.yaml](freertos-website-content-1346401741.yaml) |
 | github-744757911 | insufficient_evidence | [github-744757911.md](github-744757911.md) | [github-744757911.yaml](github-744757911.yaml) |
+| iot-reference-arm-corstone3xx-670246463 | evidence_only | [iot-reference-arm-corstone3xx-670246463.md](iot-reference-arm-corstone3xx-670246463.md) | [iot-reference-arm-corstone3xx-670246463.yaml](iot-reference-arm-corstone3xx-670246463.yaml) |
+| iot-reference-esp32-438747809 | evidence_only | [iot-reference-esp32-438747809.md](iot-reference-esp32-438747809.md) | [iot-reference-esp32-438747809.yaml](iot-reference-esp32-438747809.yaml) |
+| iot-reference-nxp-rt1060-434762521 | evidence_only | [iot-reference-nxp-rt1060-434762521.md](iot-reference-nxp-rt1060-434762521.md) | [iot-reference-nxp-rt1060-434762521.yaml](iot-reference-nxp-rt1060-434762521.yaml) |
+| iot-reference-stm32u5-385347525 | evidence_only | [iot-reference-stm32u5-385347525.md](iot-reference-stm32u5-385347525.md) | [iot-reference-stm32u5-385347525.yaml](iot-reference-stm32u5-385347525.yaml) |
 | lab-project-cmsis-packs-demos-504617363 | evidence_only | [lab-project-cmsis-packs-demos-504617363.md](lab-project-cmsis-packs-demos-504617363.md) | [lab-project-cmsis-packs-demos-504617363.yaml](lab-project-cmsis-packs-demos-504617363.yaml) |
 | lab-project-espressif-demos-438439516 | evidence_only | [lab-project-espressif-demos-438439516.md](lab-project-espressif-demos-438439516.md) | [lab-project-espressif-demos-438439516.yaml](lab-project-espressif-demos-438439516.yaml) |
 | lab-project-freertos-cellular-demo-313838657 | evidence_only | [lab-project-freertos-cellular-demo-313838657.md](lab-project-freertos-cellular-demo-313838657.md) | [lab-project-freertos-cellular-demo-313838657.yaml](lab-project-freertos-cellular-demo-313838657.yaml) |

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:22:41+00:00
+- Generated: 2026-11-30T15:58:39+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: pr-
 - Manifests: pr-review/package.json, pr-summary/package.json
 - Sampled source files: pr-review/src/index.ts, pr-summary/src/index.ts, pr-review/src/ai-core-client.ts, pr-review/src/config.ts
 - Git tree state: captured
-- Evidence fingerprint: 61e6fe4370adf613a403cb608570e9519e3bdd6bfa657e97aeedffd0917d697c
+- Evidence fingerprint: 0ecd4c9bb65818391932bd861817aa768b58c8131fa661b4ff8a863e8769bc6c
 
 ## Unverified / unknown
 

@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T15:54:39+00:00'
+evidence_fingerprint: c19717e808ca33ca2d294c0a556b439e09d5a98a618f5f99c99009cbf13387f2
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-appsync-long-query
+  repository_id: 179733885
+  url: https://github.com/amazon-archives/aws-appsync-long-query
+  description: Invoke AWS services directly from AWS AppSync via extended HTTP data source support.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-12T16:07:56Z'
+  stars: 25
+  readme_url: https://github.com/amazon-archives/aws-appsync-long-query/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f279311411e58d832f614e745f50193355d2b8cc
+  manifest_paths:
+  - client/package.json
+  - result/package.json
+  source_files_inspected:
+  - result/index.js
+  - client/src/aws-config.js
+  - client/src/main.js
+  - client/babel.config.js
+  repository_tree:
+    status: captured
+    sha: 3d1af42d0da0f248ce0a76ab0aae45d9a35a0ac7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> Invoke AWS services directly from AWS AppSync via extended HTTP data source support.'
+  why_used: Invoke AWS services directly from AWS AppSync via extended HTTP data source support.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Vue
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@vue/cli-plugin-babel'
+    - '@vue/cli-plugin-eslint'
+    - '@vue/cli-service'
+    - aws-amplify
+    - aws-amplify-vue
+    - axios
+    - babel-eslint
+    - eslint
+    - eslint-plugin-vue
+    - vue
+    - vue-template-compiler
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: result/index.js, client/src/aws-config.js,
+    client/src/main.js, client/babel.config.js'
+  setup_and_usage:
+  - 'Getting Started: To get started, clone this repository. The repository contains an AWS SAM Template template,
+    sample client application, and source code to deploy and run the sample.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-appsync-long-query/blob/master/README.md
+  path: README.md
+  blob_sha: f279311411e58d832f614e745f50193355d2b8cc
+  retrieved: true
+- type: manifest
+  path: client/package.json
+  blob_sha: 2feede001339c42d0044d3de9e15056882399cb9
+  retrieved: true
+- type: manifest
+  path: result/package.json
+  blob_sha: ac8ccf8bc1a1d5b80b66a7ada4cf87f751c6b0d3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 2109
+    Vue: 1941
+    HTML: 565
+- type: Git tree
+  status: captured
+  sha: 3d1af42d0da0f248ce0a76ab0aae45d9a35a0ac7
+  truncated: false
+- type: source_file
+  path: result/index.js
+  blob_sha: 85aeba832a59ad80cd0a87136a2aba114dfea532
+  retrieved: true
+- type: source_file
+  path: client/src/aws-config.js
+  blob_sha: c74364558ce803d85d2b61c9522c860cfa775a4c
+  retrieved: true
+- type: source_file
+  path: client/src/main.js
+  blob_sha: 22316c5b2f21e61ab3accdd0c8eb5d88e22a9447
+  retrieved: true
+- type: source_file
+  path: client/babel.config.js
+  blob_sha: ba179669a123909a9728283fd9c004c65adb90c5
+  retrieved: true

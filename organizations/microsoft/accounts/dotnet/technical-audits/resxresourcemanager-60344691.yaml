@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-11-30T16:02:50+00:00'
+evidence_fingerprint: c00ae4d63e6dc6496374cc30d96e805eac617517b5e7f8d1ec80f0fdcd22a34a
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/ResXResourceManager
+  repository_id: 60344691
+  url: https://github.com/dotnet/ResXResourceManager
+  description: Manage localization of all ResX-Based resources in one central place.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T13:51:34Z'
+  stars: 1462
+  readme_url: https://github.com/dotnet/ResXResourceManager/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2fcdb56ad4ab7610b6f2473c619ed9ae876af65b
+  manifest_paths:
+  - src/ResXManager.Tests/WebExporterOutput/package.json
+  source_files_inspected:
+  - src/ResXManager.Tests/WebExporterOutput/src/index.ts
+  - src/Nullable.cs
+  - src/ResXManager.Infrastructure/CultureHelper.cs
+  - src/ResXManager.Infrastructure/CultureKey.cs
+  repository_tree:
+    status: captured
+    sha: 1b1b23cd68fbce18008726f5f05d7d9d6c20ea61
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The most popular tool to manage localization of all kind of applications with resx-based resources; one
+    of the highest rated extensions on the Visual Studio Marketplace.
+  why_used: Manage localization of all ResX-Based resources in one central place.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - TypeScript
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ResXManager.Tests/WebExporterOutput/src/index.ts,
+    src/Nullable.cs, src/ResXManager.Infrastructure/CultureHelper.cs, src/ResXManager.Infrastructure/CultureKey.cs'
+  setup_and_usage:
+  - 'Installation: ResXResourceManager is available as VS2019-2022 extension and as a standalone executable to support
+    VS2017 and older or users without Visual Studio at all.'
+  - 'Installation: A scripting module is available as well, so you can easily automate resource tasks, e.g. export
+    untranslated string during build.'
+  - 'Installation: All versions can be downloaded from the releases page.'
+  - 'Installation: The Visual Studio Extension is also available at the Visual Studio Marketplace, or by searching
+    for RESX in the Visual Studio extension manager.'
+  - 'Installation: The latest build of the Visual Studio Extension is available at the Open VsixGallery'
+  - 'Installation: The standalone version can be installed as click-once application here.'
+  - 'Installation: ----------------------------------------------------------------------------------------------'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/ResXResourceManager/blob/master/README.md
+  path: README.md
+  blob_sha: 2fcdb56ad4ab7610b6f2473c619ed9ae876af65b
+  retrieved: true
+- type: manifest
+  path: src/ResXManager.Tests/WebExporterOutput/package.json
+  blob_sha: 2206b9fe9d785c78f461b97565a49085261f8db3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 777075
+    PowerShell: 4292
+    TypeScript: 2221
+    Batchfile: 451
+- type: Git tree
+  status: captured
+  sha: 1b1b23cd68fbce18008726f5f05d7d9d6c20ea61
+  truncated: false
+- type: source_file
+  path: src/ResXManager.Tests/WebExporterOutput/src/index.ts
+  blob_sha: 9f68be4496a1de5a8020e3f078c9559cf34844ec
+  retrieved: true
+- type: source_file
+  path: src/Nullable.cs
+  blob_sha: 4f0e6ca9033e1152062a8cf33def7630ad4294e1
+  retrieved: true
+- type: source_file
+  path: src/ResXManager.Infrastructure/CultureHelper.cs
+  blob_sha: 241ca9def7a294c99a793d32b8b28fbad3e0355d
+  retrieved: true
+- type: source_file
+  path: src/ResXManager.Infrastructure/CultureKey.cs
+  blob_sha: 81ee0c8aac926283f8cfed5d41bdeeb4f3d69519
+  retrieved: true
