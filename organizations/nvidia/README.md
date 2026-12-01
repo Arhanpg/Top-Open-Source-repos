@@ -4,7 +4,7 @@
 - **Company mapping:** the primary NVIDIA organization is directly verified; NVIDIA's official open-source hub also links separate project accounts documented in [Account Discovery](ACCOUNT-DISCOVERY.md).
 - **Source group:** United States & Global
 - **Directory status:** primary account initialized; five additional official project-linked accounts are separately mapped; company-wide inventory remains incomplete
-- **Detailed README records:** 13
+- **Detailed README records:** 16
 
 ## Reviewed projects
 
@@ -62,3 +62,15 @@ See [NVIDIA Account Discovery](ACCOUNT-DISCOVERY.md) for the evidence table, rep
 ## Additional README-reviewed projects — 24 November 2026
 
 Five additional NVIDIA project pages have been reviewed from the newly discovered official project-linked accounts: Isaac ROS Visual SLAM, Cosmos-Predict2.5, cuGraph, Dynamo and Triton Inference Server. The entries include explicit lifecycle and licensing distinctions, especially the Cosmos-Predict2.5 limited-maintenance notice and the separate source/model licences. See the [repository index](repositories/README.md) and [account discovery register](ACCOUNT-DISCOVERY.md).
+
+## Additional technical briefs — 1 December 2026
+
+Three additional NVIDIA project dossiers have been added:
+
+| Project | Focus | Technical stack |
+|---|---|---|
+| [CUTLASS](repositories/cutlass.md) | CUDA linear algebra and GEMM kernels | C++, CUDA, Python CuTe DSL, CMake |
+| [PhysicsNeMo](repositories/physicsnemo.md) | Physics and scientific ML | Python, PyTorch, Warp, NumPy, Hydra, uv, CUDA extras |
+| [NVBench](repositories/nvbench.md) | CUDA kernel benchmarking | C++17, CUDA 12+, CMake, optional NVML/CUPTI |
+
+The CUTLASS dossier preserves the licensing distinction between the GitHub metadata and the inspected CMake SPDX header. See the [repository catalogue](repositories/README.md).
