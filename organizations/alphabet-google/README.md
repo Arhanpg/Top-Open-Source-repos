@@ -4,7 +4,7 @@
 - **Company mapping:** the primary google GitHub organization is directly verified. Google Cloud samples are listed under GoogleCloudPlatform, and the Gemini API Cookbook is linked under the separate google-gemini account; each is inventoried independently.
 - **Source group:** United States & Global
 - **Directory status:** initialized; public repository inventory not exhaustive
-- **Detailed README records:** 15
+- **Detailed README records:** 18
 
 ## Reviewed projects
 
@@ -58,3 +58,15 @@ Google Cloud's official documentation links code samples hosted in the separate 
 Seven additional README-based technical dossiers have been added: Online Boutique, Generative AI on Google Cloud samples, Terraformer, kubectl-ai, Agent Starter Pack, Agents CLI and the Gemini API Cookbook.
 
 Lifecycle distinctions are important: Terraformer and Agent Starter Pack are archived; Agent Starter Pack points to Agents CLI as its successor. The Google Cloud samples and Gemini API Cookbook remain separate repository/account records. See the [repository index](repositories/README.md) and [account discovery register](ACCOUNT-DISCOVERY.md).
+
+## Additional technical briefs — 1 December 2026
+
+Three further Google-account projects now have individual technical briefs:
+
+| Project | Focus | Technical stack |
+|---|---|---|
+| [Gson](repositories/google-gson.md) | Java JSON serialization/deserialization | Java, Maven, Gson API, JUnit/Truth test ecosystem |
+| [Google Benchmark](repositories/google-benchmark.md) | C++ microbenchmarking | C++17, CMake, optional GoogleTest/libpfm |
+| [Filament](repositories/filament.md) | Real-time physically based rendering | C/C++, Java/JNI, JavaScript, CMake, OpenGL/Vulkan/Metal/WebGPU |
+
+See the [repository catalogue](repositories/README.md) for the full reviewed subset and evidence links.
