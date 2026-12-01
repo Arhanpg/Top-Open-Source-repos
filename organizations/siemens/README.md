@@ -3,7 +3,7 @@
 - **Source group(s):** europe
 - **Verified primary GitHub account:** [Siemens](https://github.com/Siemens)
 - **Account mapping:** verified
-- **Detailed README records:** 2
+- **Detailed README records:** 5
 - **Repository inventory status:** Not yet exhaustively enumerated
 - **README audit status:** Individual project records are linked below; projects without a detailed record remain unaudited.
 
@@ -26,3 +26,15 @@ See [Siemens Account Discovery](ACCOUNT-DISCOVERY.md). Their project-linked stat
 ## README-reviewed projects — 24 November 2026
 
 Two project dossiers are now available: MindConnect NodeJS and the Industrial Edge hands-on app guide. The documentation preserves the version 3/4 gateway compatibility split and identifies the Industrial Edge guide as a tutorial/sample rather than a turnkey production deployment.
+
+## Additional Industrial Edge technical briefs — 1 December 2026
+
+Three project-specific repositories from Siemens's [industrial-edge](https://github.com/industrial-edge) account now have technical dossiers:
+
+| Project | Focus | Technical stack |
+|---|---|---|
+| [Industrial Edge AI SDK](repositories/industrial-edge-ai-sdk.md) | Python inference-pipeline authoring, packaging and testing | Python, Jupyter notebook templates, AI Inference Server |
+| [Connectivity Tester](repositories/connectivity-tester.md) | Edge device network diagnostics | Python/Flask, JavaScript/React, Docker, OPC UA/HTTP/DNS/NTP |
+| [Archiving & Visualization Demo](repositories/archiving-and-visualization.md) | PLC telemetry to time-series dashboards | OPC UA, MQTT Databus, InfluxDB, Docker Compose |
+
+These repositories are published under the product-specific `industrial-edge` account, not under the primary `Siemens` account. Their presence here follows the separate account mapping and does not imply that every repository in that account is authored or owned by Siemens.
