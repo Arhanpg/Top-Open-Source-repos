@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-01T09:14:49+00:00
+Updated: 2026-12-01T19:04:45+00:00
 
 ## Status counts
 
-- evidence_only: 50
+- evidence_only: 55
 
 ## Repository dossiers
 
@@ -60,3 +60,8 @@ Updated: 2026-12-01T09:14:49+00:00
 | htcondorbaseline-897618028 | evidence_only | [htcondorbaseline-897618028.md](htcondorbaseline-897618028.md) | [htcondorbaseline-897618028.yaml](htcondorbaseline-897618028.yaml) |
 | implementing-custom-domain-names-for-amazon-api-gateway-private-endpoints-573174034 | evidence_only | [implementing-custom-domain-names-for-amazon-api-gateway-private-endpoints-573174034.md](implementing-custom-domain-names-for-amazon-api-gateway-private-endpoints-573174034.md) | [implementing-custom-domain-names-for-amazon-api-gateway-private-endpoints-573174034.yaml](implementing-custom-domain-names-for-amazon-api-gateway-private-endpoints-573174034.yaml) |
 | integrate-natural-language-processing-and-generative-ai-with-relational-databases-920802865 | evidence_only | [integrate-natural-language-processing-and-generative-ai-with-relational-databases-920802865.md](integrate-natural-language-processing-and-generative-ai-with-relational-databases-920802865.md) | [integrate-natural-language-processing-and-generative-ai-with-relational-databases-920802865.yaml](integrate-natural-language-processing-and-generative-ai-with-relational-databases-920802865.yaml) |
+| internet-experience-insight-871104380 | evidence_only | [internet-experience-insight-871104380.md](internet-experience-insight-871104380.md) | [internet-experience-insight-871104380.yaml](internet-experience-insight-871104380.yaml) |
+| invoice-agent-bedrock-agent-kb-799152547 | evidence_only | [invoice-agent-bedrock-agent-kb-799152547.md](invoice-agent-bedrock-agent-kb-799152547.md) | [invoice-agent-bedrock-agent-kb-799152547.yaml](invoice-agent-bedrock-agent-kb-799152547.yaml) |
+| k8sresourceresizer-946808819 | evidence_only | [k8sresourceresizer-946808819.md](k8sresourceresizer-946808819.md) | [k8sresourceresizer-946808819.yaml](k8sresourceresizer-946808819.yaml) |
+| load-testing-your-workload-running-on-amazon-eks-with-locust-437713330 | evidence_only | [load-testing-your-workload-running-on-amazon-eks-with-locust-437713330.md](load-testing-your-workload-running-on-amazon-eks-with-locust-437713330.md) | [load-testing-your-workload-running-on-amazon-eks-with-locust-437713330.yaml](load-testing-your-workload-running-on-amazon-eks-with-locust-437713330.yaml) |
+| msk-monitoring-cloudwatch-816997347 | evidence_only | [msk-monitoring-cloudwatch-816997347.md](msk-monitoring-cloudwatch-816997347.md) | [msk-monitoring-cloudwatch-816997347.yaml](msk-monitoring-cloudwatch-816997347.yaml) |

@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T19:04:29+00:00'
+evidence_fingerprint: f8f156270eec0c112f933abbbdbe2fca28a5bb6ee95e164e9e52dd50b5f5de96
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/MSK-monitoring-CloudWatch
+  repository_id: 816997347
+  url: https://github.com/aws-samples/MSK-monitoring-CloudWatch
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-29T21:40:57Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/MSK-monitoring-CloudWatch/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 83191ddc1a279365598f97e8c5a0f08ccb1b2299
+  manifest_paths: []
+  source_files_inspected:
+  - aws_msk_metrics_yaml_generator.py
+  repository_tree:
+    status: captured
+    sha: b663049633714b43c4c84e82f097dbd4270a5926
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'When running Amazon MSK, there are questions which should be addressed:'
+  why_used: 'When running Amazon MSK, there are questions which should be addressed:'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws_msk_metrics_yaml_generator.py'
+  setup_and_usage:
+  - 'Quickstart: 1. Download _aws_msk_metrics_yaml_generator.py_ and _monitoring-dashboard-amazon-msk_source.yaml_
+    from this repo and save it in your local directory.'
+  - 'Quickstart: 2. Execute _aws_msk_metrics_yaml_generator.py_ on your local machine and respond to following prompts
+    to provide inputs'
+  - 'Quickstart: - MSK provisioned cluster name: _Your cluster name_'
+  - 'Quickstart: - MSK provisioned cluster region: _Your MSK cluster region_'
+  - 'Quickstart: - CloudWatch dashboard name: _Name of the CloudWatch dashboard_'
+  - 'Quickstart: - Number of brokers: _Number of brokers in the cluster to be monitored_'
+  - 'Quickstart: - Topics (comma seperated values): Comma seperated list of Topic names'
+  - 'Quickstart: python3 aws_msk_metrics_yaml_generator.py'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/MSK-monitoring-CloudWatch/blob/main/README.md
+  path: README.md
+  blob_sha: 83191ddc1a279365598f97e8c5a0f08ccb1b2299
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: b663049633714b43c4c84e82f097dbd4270a5926
+  truncated: false
+- type: source_file
+  path: aws_msk_metrics_yaml_generator.py
+  blob_sha: bb5c9970aa74ee6d61b71203bba929c2193e2401
+  retrieved: true

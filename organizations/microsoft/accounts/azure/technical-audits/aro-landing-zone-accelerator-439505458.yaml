@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:44:35+00:00'
+evidence_fingerprint: a209faa95c593725206d6e37bb3a60368507334da0b71e79e232888478b007a7
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ARO-Landing-Zone-Accelerator
+  repository_id: 439505458
+  url: https://github.com/Azure/ARO-Landing-Zone-Accelerator
+  description: ARO Landing Zone Accelerator Reference Implementation Repo
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-09T09:50:20Z'
+  stars: 59
+  readme_url: https://github.com/Azure/ARO-Landing-Zone-Accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4bb09c989bb2e19420f74feceeae1d3c9728a879
+  manifest_paths: []
+  source_files_inspected:
+  - Scenarios/Secure-Baseline/bicep/06-Sample-App/app_deployment.sh
+  - Scenarios/Secure-Baseline/bicep/deploy.sh
+  - Scenarios/Secure-Baseline/bicep/vm-scripts/linux/install_packages.sh
+  - Scenarios/Secure-Baseline/script.sh
+  repository_tree:
+    status: captured
+    sha: b36cb47fc1612ab082eeac6e211e1d0faca09c45
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure Landing Zone Accelerators are architectural guidance, reference architecture, reference implementations
+    and automation packaged to deploy workload platforms on Azure at Scale and aligned with industry proven practices.
+  why_used: ARO Landing Zone Accelerator Reference Implementation Repo
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    - HCL
+    - Shell
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Scenarios/Secure-Baseline/bicep/06-Sample-App/app_deployment.sh,
+    Scenarios/Secure-Baseline/bicep/deploy.sh, Scenarios/Secure-Baseline/bicep/vm-scripts/linux/install_packages.sh,
+    Scenarios/Secure-Baseline/script.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ARO-Landing-Zone-Accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: 4bb09c989bb2e19420f74feceeae1d3c9728a879
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 98968
+    HCL: 51061
+    Shell: 32807
+    PowerShell: 26795
+- type: Git tree
+  status: captured
+  sha: b36cb47fc1612ab082eeac6e211e1d0faca09c45
+  truncated: false
+- type: source_file
+  path: Scenarios/Secure-Baseline/bicep/06-Sample-App/app_deployment.sh
+  blob_sha: fe09fdd9e48b061bd09d0938bb907c64665787ff
+  retrieved: true
+- type: source_file
+  path: Scenarios/Secure-Baseline/bicep/deploy.sh
+  blob_sha: e851d076ab7fcfae98c99e99a9a5b00d4aec4d31
+  retrieved: true
+- type: source_file
+  path: Scenarios/Secure-Baseline/bicep/vm-scripts/linux/install_packages.sh
+  blob_sha: 81cb5d9a235f255df5a36b3ee9cff4874c7ffd06
+  retrieved: true
+- type: source_file
+  path: Scenarios/Secure-Baseline/script.sh
+  blob_sha: b146e4947c2f6baffbe20be57acfb2705207ad52
+  retrieved: true

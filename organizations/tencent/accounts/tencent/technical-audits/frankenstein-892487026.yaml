@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T19:03:09+00:00'
+evidence_fingerprint: ffc0f277106a92efce9f672777df0f379896237b38d9c324518b63e28a7b6209
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Frankenstein
+  repository_id: 892487026
+  url: https://github.com/Tencent/Frankenstein
+  description: '[SIGGRAPH ASIA 2024] Frankenstein: Generating Semantic-Compositional 3D Scenes in One Tri-Plane'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-25T03:55:00Z'
+  stars: 20
+  readme_url: https://github.com/Tencent/Frankenstein/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e3e13627d9cdda61bbff5c48482fc0c3cf28cdd2
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - diffusers/__init__.py
+  - diffusers/configuration_utils.py
+  - diffusers/models/__init__.py
+  - diffusers/models/activations.py
+  repository_tree:
+    status: captured
+    sha: 9ad8825ea196edf8bccaf2eb4fb41989d7df9c80
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: bash conda create -n frankenstein python=3.9 -y conda activate frankenstein pip install torch==2.0.1
+    torchvision==0.15.2 pip install -r requirements.txt
+  why_used: '[SIGGRAPH ASIA 2024] Frankenstein: Generating Semantic-Compositional 3D Scenes in One Tri-Plane'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - einops
+    - huggingface_hub
+    - matplotlib
+    - numpy
+    - omegaconf
+    - open3d
+    - pytorch_lightning
+    - rdp
+    - safetensors
+    - scikit-image
+    - tqdm
+    - transformers
+    - triangulator
+    - xformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: diffusers/__init__.py,
+    diffusers/configuration_utils.py, diffusers/models/__init__.py, diffusers/models/activations.py'
+  setup_and_usage:
+  - 'Installation: conda create -n frankenstein python=3.9 -y'
+  - 'Installation: conda activate frankenstein'
+  - 'Installation: pip install torch==2.0.1 torchvision==0.15.2'
+  - 'Installation: pip install -r requirements.txt'
+  - 'Installation: We slightly modify the diffusers:'
+  - 'Installation: - add "num_layers_mid" to UNet2DModel in diffusers/models/unet_2d.py'
+  - 'Installation: - add pipeline_ddpm_triplane.py in diffusers/pipelines/ddpm/'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Frankenstein/blob/main/README.md
+  path: README.md
+  blob_sha: e3e13627d9cdda61bbff5c48482fc0c3cf28cdd2
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a5bbfe8196669f34509ccf7f48f4cbc689136fcb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 912937
+- type: Git tree
+  status: captured
+  sha: 9ad8825ea196edf8bccaf2eb4fb41989d7df9c80
+  truncated: false
+- type: source_file
+  path: diffusers/__init__.py
+  blob_sha: f1dc96bd525f5e01615568ea38139a58107ca3de
+  retrieved: true
+- type: source_file
+  path: diffusers/configuration_utils.py
+  blob_sha: 9bc25155a0b60e09a36a103154cd7ea4e729ddf7
+  retrieved: true
+- type: source_file
+  path: diffusers/models/__init__.py
+  blob_sha: a5d0066d5c40e32039ac76cd7efb8978a15875c3
+  retrieved: true
+- type: source_file
+  path: diffusers/models/activations.py
+  blob_sha: 46da899096c2d1b535bd761831e90df036e2d7cc
+  retrieved: true

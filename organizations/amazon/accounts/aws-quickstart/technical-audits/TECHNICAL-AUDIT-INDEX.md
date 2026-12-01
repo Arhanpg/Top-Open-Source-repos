@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-01T09:14:49+00:00
+Updated: 2026-12-01T19:04:48+00:00
 
 ## Status counts
 
-- evidence_only: 58
+- evidence_only: 65
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -71,3 +71,10 @@ Updated: 2026-12-01T09:14:49+00:00
 | quickstart-cmmc-microsoft-activedirectory-310669347 | evidence_only | [quickstart-cmmc-microsoft-activedirectory-310669347.md](quickstart-cmmc-microsoft-activedirectory-310669347.md) | [quickstart-cmmc-microsoft-activedirectory-310669347.yaml](quickstart-cmmc-microsoft-activedirectory-310669347.yaml) |
 | quickstart-codepipeline-bluegreen-deployment-120396042 | evidence_only | [quickstart-codepipeline-bluegreen-deployment-120396042.md](quickstart-codepipeline-bluegreen-deployment-120396042.md) | [quickstart-codepipeline-bluegreen-deployment-120396042.yaml](quickstart-codepipeline-bluegreen-deployment-120396042.yaml) |
 | quickstart-compliance-common-68950882 | evidence_only | [quickstart-compliance-common-68950882.md](quickstart-compliance-common-68950882.md) | [quickstart-compliance-common-68950882.yaml](quickstart-compliance-common-68950882.yaml) |
+| quickstart-compliance-pci-fsbp-remediation-322076373 | evidence_only | [quickstart-compliance-pci-fsbp-remediation-322076373.md](quickstart-compliance-pci-fsbp-remediation-322076373.md) | [quickstart-compliance-pci-fsbp-remediation-322076373.yaml](quickstart-compliance-pci-fsbp-remediation-322076373.yaml) |
+| quickstart-crest-infosolutions-cloudmeet-430857998 | evidence_only | [quickstart-crest-infosolutions-cloudmeet-430857998.md](quickstart-crest-infosolutions-cloudmeet-430857998.md) | [quickstart-crest-infosolutions-cloudmeet-430857998.yaml](quickstart-crest-infosolutions-cloudmeet-430857998.yaml) |
+| quickstart-cribl-cloudtrail-494113746 | evidence_only | [quickstart-cribl-cloudtrail-494113746.md](quickstart-cribl-cloudtrail-494113746.md) | [quickstart-cribl-cloudtrail-494113746.yaml](quickstart-cribl-cloudtrail-494113746.yaml) |
+| quickstart-cribl-logstream-360649557 | evidence_only | [quickstart-cribl-logstream-360649557.md](quickstart-cribl-logstream-360649557.md) | [quickstart-cribl-logstream-360649557.yaml](quickstart-cribl-logstream-360649557.yaml) |
+| quickstart-cribl-stream-privatelink-ami-495932534 | evidence_only | [quickstart-cribl-stream-privatelink-ami-495932534.md](quickstart-cribl-stream-privatelink-ami-495932534.md) | [quickstart-cribl-stream-privatelink-ami-495932534.yaml](quickstart-cribl-stream-privatelink-ami-495932534.yaml) |
+| quickstart-ct-newrelic-one-338138279 | evidence_only | [quickstart-ct-newrelic-one-338138279.md](quickstart-ct-newrelic-one-338138279.md) | [quickstart-ct-newrelic-one-338138279.yaml](quickstart-ct-newrelic-one-338138279.yaml) |
+| quickstart-ct-trend-micro-cloud-one-conformity-338440282 | evidence_only | [quickstart-ct-trend-micro-cloud-one-conformity-338440282.md](quickstart-ct-trend-micro-cloud-one-conformity-338440282.md) | [quickstart-ct-trend-micro-cloud-one-conformity-338440282.yaml](quickstart-ct-trend-micro-cloud-one-conformity-338440282.yaml) |

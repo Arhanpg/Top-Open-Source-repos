@@ -1,0 +1,115 @@
+# Azure/terraform-azurerm-avm-ptn-aks-economy
+
+- Company: Microsoft
+- GitHub account: [https://github.com/Azure](https://github.com/Azure)
+- Mapping status: official-project-linked
+- Repository: [Azure/terraform-azurerm-avm-ptn-aks-economy](https://github.com/Azure/terraform-azurerm-avm-ptn-aks-economy)
+- Default branch: main
+- README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-ptn-aks-economy/blob/main/README.md)
+- README blob SHA: a61141aaf7160475a494e25a9aa946333d55ed26
+- README bytes captured: 10866
+- README truncated at capture limit: False
+- Repository ID: 814918860
+- Evidence state: evidence captured; manual review pending
+- Manual review: manual technical interpretation pending
+
+## Upstream description
+
+Terraform Azure Verified Pattern Module for AKS economy
+
+This is repository-owner metadata, not an independently verified technical summary.
+
+## README capture
+
+- Status: captured
+- Unavailable reason: Not applicable
+- Captured: 2026-12-01T14:44:59+00:00
+
+### Short excerpt (up to 300 words)
+
+> The following requirements are
+
+### README headings
+
+- terraform-azurerm-avm-ptn-aks-economy
+- NOTE: This module follows the semantic versioning and versions prior to 1.0.0 should be consider pre-release versions.
+- Deployment Steps
+- Requirements
+- Resources
+- Required Inputs
+- <a name="input_location"></a> [location](#input\_location)
+- <a name="input_name"></a> [name](#input\_name)
+- <a name="input_resource_group_name"></a> [resource\_group\_name](#input\_resource\_group\_name)
+- Optional Inputs
+- <a name="input_agents_tags"></a> [agents\_tags](#input\_agents\_tags)
+- <a name="input_container_registry_name"></a> [container\_registry\_name](#input\_container\_registry\_name)
+- <a name="input_enable_telemetry"></a> [enable\_telemetry](#input\_enable\_telemetry)
+- <a name="input_kubernetes_version"></a> [kubernetes\_version](#input\_kubernetes\_version)
+- <a name="input_lock"></a> [lock](#input\_lock)
+- <a name="input_node_cidr"></a> [node\_cidr](#input\_node\_cidr)
+- <a name="input_orchestrator_version"></a> [orchestrator\_version](#input\_orchestrator\_version)
+- <a name="input_pod_cidr"></a> [pod\_cidr](#input\_pod\_cidr)
+- <a name="input_rbac_aad_admin_group_object_ids"></a> [rbac\_aad\_admin\_group\_object\_ids](#input\_rbac\_aad\_admin\_group\_object\_ids)
+- <a name="input_rbac_aad_azure_rbac_enabled"></a> [rbac\_aad\_azure\_rbac\_enabled](#input\_rbac\_aad\_azure\_rbac\_enabled)
+- <a name="input_rbac_aad_tenant_id"></a> [rbac\_aad\_tenant\_id](#input\_rbac\_aad\_tenant\_id)
+- <a name="input_tags"></a> [tags](#input\_tags)
+- <a name="input_user_assigned_identity_name"></a> [user\_assigned\_identity\_name](#input\_user\_assigned\_identity\_name)
+- <a name="input_user_assigned_managed_identity_resource_ids"></a> [user\_assigned\_managed\_identity\_resource\_ids](#input\_user\_assigned\_managed\_identity\_resource\_ids)
+- Outputs
+- <a name="output_resource"></a> [resource](#output\_resource)
+- <a name="output_resource_id"></a> [resource\_id](#output\_resource\_id)
+- Modules
+- <a name="module_avm_res_network_virtualnetwork"></a> [avm\_res\_network\_virtualnetwork](#module\_avm\_res\_network\_virtualnetwork)
+- Data Collection
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Technology and requirements: Requirements
+
+> The following requirements are
+
+## GitHub language statistics
+
+GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
+
+| Language | Bytes |
+|---|---:|
+| HCL | 14,235 |
+
+## Build and dependency manifest paths
+
+These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
+
+- No recognised manifests found or captured
+
+- Manifest scan truncated by GitHub: False
+- Manifest capture state: none_found
+
+## Lifecycle metadata
+
+- Archived: False
+- Fork: False
+- Disabled: False
+- Licence SPDX: MIT
+- Stars at capture: 2
+- Forks at capture: 8
+- Last updated: 2026-11-10T16:45:19Z
+- Last pushed: 2026-11-27T17:09:22Z
+- Topics: avm, azure-verified-modules
+
+## Required manual review
+
+Interpret the README's purpose and capabilities; confirm framework/library claims against manifests and relevant source; inspect architecture, tests, licence, security guidance, platform constraints and maintenance status. Only then change the manual review state to README reviewed.
+
+## Upstream links
+
+- [Repository](https://github.com/Azure/terraform-azurerm-avm-ptn-aks-economy)
+- [README](https://github.com/Azure/terraform-azurerm-avm-ptn-aks-economy/blob/main/README.md)
+- [Issues](https://github.com/Azure/terraform-azurerm-avm-ptn-aks-economy/issues)
+- [Releases](https://github.com/Azure/terraform-azurerm-avm-ptn-aks-economy/releases)
+
+Capture errors: None
+
+*Generated evidence capture only. This page is not labelled README reviewed until a human has interpreted and checked the upstream material.*

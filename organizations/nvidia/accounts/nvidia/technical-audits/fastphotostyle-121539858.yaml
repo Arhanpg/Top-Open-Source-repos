@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:45:08+00:00'
+evidence_fingerprint: 8b270ca45fa4c094ab21cce2c3d4bc89d0ab399c8ba61721f4c37073aa2a80db
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/FastPhotoStyle
+  repository_id: 121539858
+  url: https://github.com/NVIDIA/FastPhotoStyle
+  description: Style transfer, deep learning, feature transform
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-07T07:40:31Z'
+  stars: 11175
+  readme_url: https://github.com/NVIDIA/FastPhotoStyle/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 810cdd3fc010357c6b5dfc7a27bf553247ff7ebc
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - converter.py
+  - demo.py
+  - demo_example1.sh
+  - demo_example1_fast.sh
+  repository_tree:
+    status: captured
+    sha: b148c50f8bf4b82277dd7440eb2810666d18b37b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright (C) 2018 NVIDIA Corporation. All rights reserved. Licensed under the CC BY-NC-SA 4.0 license
+    (https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode).
+  why_used: Style transfer, deep learning, feature transform
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: converter.py, demo.py,
+    demo_example1.sh, demo_example1_fast.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/FastPhotoStyle/blob/master/README.md
+  path: README.md
+  blob_sha: 810cdd3fc010357c6b5dfc7a27bf553247ff7ebc
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: bbdb22ce6a80005e92011f2d8ab2c86a97613fc8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 66861
+    Shell: 1743
+    Dockerfile: 1039
+- type: Git tree
+  status: captured
+  sha: b148c50f8bf4b82277dd7440eb2810666d18b37b
+  truncated: false
+- type: source_file
+  path: converter.py
+  blob_sha: a152e8222a61ce17d65f88ed25557e416e533b8b
+  retrieved: true
+- type: source_file
+  path: demo.py
+  blob_sha: 6239f7547d2efd54919ba40026930cc87992ff5d
+  retrieved: true
+- type: source_file
+  path: demo_example1.sh
+  blob_sha: 3ec597567f8ac5d9c57f1b08596936748d1d9f54
+  retrieved: true
+- type: source_file
+  path: demo_example1_fast.sh
+  blob_sha: 5f0b0023944ef31e4583caf2131140c9f73becea
+  retrieved: true

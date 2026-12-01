@@ -1,0 +1,178 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T19:00:41+00:00'
+evidence_fingerprint: 26282dccbc05adad3812150b79cfd3a95e1ad325f064399a53860ada9520644d
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/agentic-data-automation-manager
+  repository_id: 1435045448
+  url: https://github.com/awslabs/agentic-data-automation-manager
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-22T22:29:54Z'
+  stars: 6
+  readme_url: https://github.com/awslabs/agentic-data-automation-manager/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cd83a407c0a5dcfcc00947038b437a31dfc19efd
+  manifest_paths:
+  - backend/requirements.txt
+  - frontend/requirements.txt
+  - backend/src/pyproject.toml
+  - frontend/src/adam_ui/package.json
+  - backend/src/adam/agent_provider/agent_runtime/Dockerfile
+  - backend/src/adam/agent_provider/agent_runtime/requirements.txt
+  source_files_inspected:
+  - backend/app.py
+  - frontend/app.py
+  repository_tree:
+    status: captured
+    sha: 7b7ace7b57a7b516109cedce1fd48385e517ad39
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'One MCP service, behind Amazon Bedrock AgentCore Gateway, that lets an agent search the schemas of every
+    data source a user has connected and run statements against them as that user. The sample includes providers
+    for Oracle (including Oracle Database@AWS), PostgreSQL and MySQL (Aurora or RDS), MariaDB, and Amazon Redshift.
+    The sample documents Amazon Quick as the MCP client. API tools are also supported: ingest the schemas of your
+    desired APIs and your users'' agents can work with them, securely using the users'' credentials (agents never
+    see credentials or manage connections).'
+  why_used: 'One MCP service, behind Amazon Bedrock AgentCore Gateway, that lets an agent search the schemas of
+    every data source a user has connected and run statements against them as that user. The sample includes providers
+    for Oracle (including Oracle Database@AWS), PostgreSQL and MySQL (Aurora or RDS), MariaDB, and Amazon Redshift.
+    The sample documents Amazon Quick as the MCP client. API tools are also supported: ingest the schemas of your
+    desired APIs and your users'' agents can work with them, securely using the users'' credentials (agents never
+    see credentials or manage connections).'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - JavaScript
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@mantine/core'
+    - '@mantine/hooks'
+    - '@mantine/notifications'
+    - '@tabler/icons-react'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - ag-grid-community
+    - ag-grid-react
+    - aws-amplify
+    - aws-cdk-lib
+    - aws-opentelemetry-distro
+    - bedrock-agentcore
+    - boto3
+    - cdk-nag
+    - constructs
+    - cryptography
+    - echarts
+    - echarts-for-react
+    - eslint
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - eslint-plugin-security
+    - globals
+    - postcss
+    - postcss-preset-mantine
+    - postcss-simple-vars
+    - pyjwt
+    - react
+    - react-dom
+    - react-markdown
+    - strands-agents
+    - typescript
+    - typescript-eslint
+    - vite
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backend/app.py, frontend/app.py,
+    backend/src/adam/__init__.py, backend/src/adam/agent_provider/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Lint and security scan: .pre-commit-config.yaml runs ruff and ESLint on commit, and Automated Security Helper
+    (ASH) on push. ASH''s configuration and its suppressions, each with a reason, are in .ash/.ash.yaml.'
+  - 'Lint and security scan: pre-commit install --hook-type pre-commit --hook-type pre-push'
+  - 'Lint and security scan: pre-commit run --all-files # ruff, ESLint'
+  - 'Lint and security scan: pre-commit run ash-simple-scan --all-files --hook-stage pre-push'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/agentic-data-automation-manager/blob/main/README.md
+  path: README.md
+  blob_sha: cd83a407c0a5dcfcc00947038b437a31dfc19efd
+  retrieved: true
+- type: manifest
+  path: backend/requirements.txt
+  blob_sha: e4d6871221c22eedd818b2dd95b28d5206d9326c
+  retrieved: true
+- type: manifest
+  path: frontend/requirements.txt
+  blob_sha: d8f02b7b8cfda05e188796e8b7d926dfb046e543
+  retrieved: true
+- type: manifest
+  path: backend/src/pyproject.toml
+  blob_sha: f8df231ebc18f32c6bdb0bbaed0faac98afb2678
+  retrieved: true
+- type: manifest
+  path: frontend/src/adam_ui/package.json
+  blob_sha: d8d8be06a77bbebcc3d8e06fdd44947f0f1c4f42
+  retrieved: true
+- type: manifest
+  path: backend/src/adam/agent_provider/agent_runtime/Dockerfile
+  blob_sha: 0d6d78eb4c2db58e756e99c22f795f9bc7e2d3ff
+  retrieved: true
+- type: manifest
+  path: backend/src/adam/agent_provider/agent_runtime/requirements.txt
+  blob_sha: 91e591038e23b05c860632399c4d01798377762d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1205982
+    TypeScript: 106342
+    Shell: 15640
+    JavaScript: 3312
+    Dockerfile: 1403
+    HTML: 387
+- type: Git tree
+  status: captured
+  sha: 7b7ace7b57a7b516109cedce1fd48385e517ad39
+  truncated: false
+- type: source_file
+  path: backend/app.py
+  blob_sha: 677846a11ddf3d0252be6fc6a7ae1c68428dadd9
+  retrieved: true
+- type: source_file
+  path: frontend/app.py
+  blob_sha: 19865fbd4c4455fb6d26489ef70273abfe65c836
+  retrieved: true
+- type: source_file
+  path: backend/src/adam/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: backend/src/adam/agent_provider/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-01T09:14:48+00:00
+Updated: 2026-12-01T19:04:41+00:00
 
 ## Status counts
 
-- evidence_only: 41
+- evidence_only: 48
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -26,6 +26,13 @@ Updated: 2026-12-01T09:14:48+00:00
 | aef-data-model-819076508 | evidence_only | [aef-data-model-819076508.md](aef-data-model-819076508.md) | [aef-data-model-819076508.yaml](aef-data-model-819076508.yaml) |
 | aef-data-orchestration-819074298 | evidence_only | [aef-data-orchestration-819074298.md](aef-data-orchestration-819074298.md) | [aef-data-orchestration-819074298.yaml](aef-data-orchestration-819074298.yaml) |
 | aef-data-transformation-819078220 | evidence_only | [aef-data-transformation-819078220.md](aef-data-transformation-819078220.md) | [aef-data-transformation-819078220.yaml](aef-data-transformation-819078220.yaml) |
+| aef-orchestration-framework-819071328 | evidence_only | [aef-orchestration-framework-819071328.md](aef-orchestration-framework-819071328.md) | [aef-orchestration-framework-819071328.yaml](aef-orchestration-framework-819071328.yaml) |
+| aether-1042931775 | evidence_only | [aether-1042931775.md](aether-1042931775.md) | [aether-1042931775.yaml](aether-1042931775.yaml) |
+| agent-assist-integrations-575506522 | evidence_only | [agent-assist-integrations-575506522.md](agent-assist-integrations-575506522.md) | [agent-assist-integrations-575506522.yaml](agent-assist-integrations-575506522.yaml) |
+| agent-platform-model-tuning-1354087611 | evidence_only | [agent-platform-model-tuning-1354087611.md](agent-platform-model-tuning-1354087611.md) | [agent-platform-model-tuning-1354087611.yaml](agent-platform-model-tuning-1354087611.yaml) |
+| agent-starter-pack-925298844 | evidence_only | [agent-starter-pack-925298844.md](agent-starter-pack-925298844.md) | [agent-starter-pack-925298844.yaml](agent-starter-pack-925298844.yaml) |
+| agent-substrate-demos-1466089251 | evidence_only | [agent-substrate-demos-1466089251.md](agent-substrate-demos-1466089251.md) | [agent-substrate-demos-1466089251.yaml](agent-substrate-demos-1466089251.yaml) |
+| agent-substrate-workshop-1448710150 | evidence_only | [agent-substrate-workshop-1448710150.md](agent-substrate-workshop-1448710150.md) | [agent-substrate-workshop-1448710150.yaml](agent-substrate-workshop-1448710150.yaml) |
 | allstar-557646473 | evidence_only | [allstar-557646473.md](allstar-557646473.md) | [allstar-557646473.yaml](allstar-557646473.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |

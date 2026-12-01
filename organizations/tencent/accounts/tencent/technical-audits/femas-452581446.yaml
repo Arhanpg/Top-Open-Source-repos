@@ -1,0 +1,205 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:50:37+00:00'
+evidence_fingerprint: 2d1058a967b68ad38ffe485abfe0fc6c39f8e34785e2674be8e65740ebcf882b
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Femas
+  repository_id: 452581446
+  url: https://github.com/Tencent/Femas
+  description: Cloud native multi-runtime microservice framework
+  default_branch: develop
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-03-06T07:19:21Z'
+  stars: 21
+  readme_url: https://github.com/Tencent/Femas/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 1958160b1dc2e0d1705f872ae53d660b38eefdda
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - pom.xml
+  - femas-adaptor/pom.xml
+  - femas-api/pom.xml
+  - femas-benchmark/pom.xml
+  source_files_inspected:
+  - femas-adaptor/femas-adaptor-opensource-admin/src/main/java/com/tencent/tsf/femas/adaptor/paas/common/FemasConstant.java
+  - femas-adaptor/femas-adaptor-opensource-admin/src/main/java/com/tencent/tsf/femas/adaptor/paas/config/FemasConfigHttpClientManager.java
+  - femas-adaptor/femas-adaptor-opensource-admin/src/main/java/com/tencent/tsf/femas/adaptor/paas/config/FemasPaasConfigManager.java
+  - femas-adaptor/femas-adaptor-opensource-admin/src/main/java/com/tencent/tsf/femas/adaptor/paas/governance/auth/AuthRule.java
+  repository_tree:
+    status: captured
+    sha: 714dd7eb79bca0a26e369d8462ca385f5a6bdadf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**English | 简体中文**'
+  why_used: Cloud native multi-runtime microservice framework
+  core_features:
+  - name: Provide SDKs for Java and Go to help users realize **multi-language** unified management on the same Paas
+      platform.
+    description: Provide SDKs for Java and Go to help users realize **multi-language** unified management on the
+      same Paas platform.
+    evidence:
+    - README.md#Feature
+  - name: Femas standardizes and encapsulates microservice capabilities and provides unified access to the Layer
+      layer of irrelevant protocols, which facilitates the inte
+    description: Femas standardizes and encapsulates microservice capabilities and provides unified access to the
+      Layer layer of irrelevant protocols, which facilitates the integration of a full set of capabilities into
+      any protocol, and realizes the unified management of **multi-protocol**.
+    evidence:
+    - README.md#Feature
+  - name: Femas abstracts the capabilities that a microservice application may need to use in the running process
+      into standard API components, which are convenient for e
+    description: Femas abstracts the capabilities that a microservice application may need to use in the running
+      process into standard API components, which are convenient for expansion and compatible with other open source
+      component ecosystems.
+    evidence:
+    - README.md#Feature
+  - name: Femas does not bind any other components, which is convenient for users at all levels to learn, use and
+      secondary development.
+    description: Femas does not bind any other components, which is convenient for users at all levels to learn,
+      use and secondary development.
+    evidence:
+    - README.md#Feature
+  - name: Femas's low-level capabilities are **plug-in, easy to expand**, and users can flexibly combine and match
+      the microservice capability matrix according to their n
+    description: Femas's low-level capabilities are **plug-in, easy to expand**, and users can flexibly combine
+      and match the microservice capability matrix according to their needs.
+    evidence:
+    - README.md#Feature
+  - name: '**Sink-type non-intrusive access, zero cost for user transformation**.'
+    description: '**Sink-type non-intrusive access, zero cost for user transformation**.'
+    evidence:
+    - README.md#Feature
+  - name: 'Femas hopes to summarize Tencent''s microservice product center''s understanding of microservices into
+      a platform to help users quickly build an enterprise-level '
+    description: Femas hopes to summarize Tencent's microservice product center's understanding of microservices
+      into a platform to help users quickly build an enterprise-level microservice ecosystem.
+    evidence:
+    - README.md#Feature
+  - name: Femas supports Tencent's internal ecosystem of billions of users.
+    description: Femas supports Tencent's internal ecosystem of billions of users.
+    evidence:
+    - README.md#Feature
+  technology_stack:
+    languages:
+    - Java
+    - Smarty
+    - Makefile
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - assertj-core
+    - commons-collections
+    - commons-lang3
+    - femas-adaptor
+    - femas-api
+    - femas-benchmark
+    - femas-common
+    - femas-dependencies-bom
+    - femas-governance-impl
+    - femas-parent
+    - femas-registry
+    - flatten-maven-plugin
+    - gson
+    - guava
+    - httpasyncclient
+    - jackson-databind
+    - jacoco-maven-plugin
+    - jmh-core
+    - jmh-generator-annprocess
+    - junit
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-shade-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - protostuff-core
+    - protostuff-runtime
+    - ribbon-loadbalancer
+    - slf4j-api
+    - snakeyaml
+    - spring-boot-maven-plugin
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: femas-adaptor/femas-adaptor-opensource-admin/src/main/java/com/tencent/tsf/femas/adaptor/paas/common/FemasConstant.java,
+    femas-adaptor/femas-adaptor-opensource-admin/src/main/java/com/tencent/tsf/femas/adaptor/paas/config/FemasConfigHttpClientManager.java,
+    femas-adaptor/femas-adaptor-opensource-admin/src/main/java/com/tencent/tsf/femas/adaptor/paas/config/FemasPaasConfigManager.java,
+    femas-adaptor/femas-adaptor-opensource-admin/src/main/java/com/tencent/tsf/femas/adaptor/paas/governance/auth/AuthRule.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Femas/blob/develop/README.md
+  path: README.md
+  blob_sha: 1958160b1dc2e0d1705f872ae53d660b38eefdda
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 3a60218627bd34dffa673378279c57c893681db3
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d63528cc67f0fdd9f19621d6c04f0f3aa77e8b9b
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 087352e6340a2d5150ab4c75f9e262a6bc9cf3c6
+  retrieved: true
+- type: manifest
+  path: femas-adaptor/pom.xml
+  blob_sha: 42f50585921c303c800d07f72e614516545e4a59
+  retrieved: true
+- type: manifest
+  path: femas-api/pom.xml
+  blob_sha: f99120c02902f437291c2b4304ddeb62610d9eee
+  retrieved: true
+- type: manifest
+  path: femas-benchmark/pom.xml
+  blob_sha: 111c945d0128c9404ca4af668dc3c30b243635e2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1525259
+    Smarty: 1812
+    Makefile: 682
+    Dockerfile: 566
+    Shell: 196
+- type: Git tree
+  status: captured
+  sha: 714dd7eb79bca0a26e369d8462ca385f5a6bdadf
+  truncated: false
+- type: source_file
+  path: femas-adaptor/femas-adaptor-opensource-admin/src/main/java/com/tencent/tsf/femas/adaptor/paas/common/FemasConstant.java
+  blob_sha: 44bb751809bd307e2e77fdd6b288fa91af1c5780
+  retrieved: true
+- type: source_file
+  path: femas-adaptor/femas-adaptor-opensource-admin/src/main/java/com/tencent/tsf/femas/adaptor/paas/config/FemasConfigHttpClientManager.java
+  blob_sha: 7f1a82e9c3804838349d03d01499fba9fd1411a7
+  retrieved: true
+- type: source_file
+  path: femas-adaptor/femas-adaptor-opensource-admin/src/main/java/com/tencent/tsf/femas/adaptor/paas/config/FemasPaasConfigManager.java
+  blob_sha: 3f8bae862bf1d5937fc30bf13639acfb552a9b9d
+  retrieved: true
+- type: source_file
+  path: femas-adaptor/femas-adaptor-opensource-admin/src/main/java/com/tencent/tsf/femas/adaptor/paas/governance/auth/AuthRule.java
+  blob_sha: 639f59f51046dae5e626685b20a59bfd7b084f40
+  retrieved: true

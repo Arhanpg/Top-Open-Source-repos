@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:46:52+00:00'
+evidence_fingerprint: eb8508498e641fe8d9fad84ad850d333d6185071546a3a07abac0475e2249999
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/LLMQuantileRegressionPricing
+  repository_id: 1171194246
+  url: https://github.com/amazon-science/LLMQuantileRegressionPricing
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-03T01:10:30Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/LLMQuantileRegressionPricing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6fd2e028861674a868381fc3008522228864a408
+  manifest_paths: []
+  source_files_inspected:
+  - __init__.py
+  - impl/pytorch/losses.py
+  repository_tree:
+    status: captured
+    sha: 035d649c0343292f1baaa77e94480f0707eed876
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the source code for our Findings of ACL 2025 paper: Quantile Regression with
+    Large Language Models for Price Prediction'
+  why_used: 'This repository contains the source code for our Findings of ACL 2025 paper: Quantile Regression with
+    Large Language Models for Price Prediction'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, impl/__init__.py,
+    impl/pytorch/__init__.py, impl/pytorch/losses.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/LLMQuantileRegressionPricing/blob/main/README.md
+  path: README.md
+  blob_sha: 6fd2e028861674a868381fc3008522228864a408
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 32454
+- type: Git tree
+  status: captured
+  sha: 035d649c0343292f1baaa77e94480f0707eed876
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: 1a9a146baf58d266204450e922942ff348bead33
+  retrieved: true
+- type: source_file
+  path: impl/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: impl/pytorch/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: impl/pytorch/losses.py
+  blob_sha: b302282f155b22792ba41f8978015eacc18ecb5c
+  retrieved: true

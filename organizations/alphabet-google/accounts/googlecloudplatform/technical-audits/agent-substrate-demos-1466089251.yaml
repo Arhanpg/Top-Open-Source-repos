@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:59:11+00:00'
+evidence_fingerprint: 661e158bdbc9dc6400bc9202246145fb1f7e50d5ecaf1c6302a4aa5413b7aecc
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/agent-substrate-demos
+  repository_id: 1466089251
+  url: https://github.com/GoogleCloudPlatform/agent-substrate-demos
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-21T16:08:11Z'
+  stars: 0
+  readme_url: https://github.com/GoogleCloudPlatform/agent-substrate-demos/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7794b98dfa5dfa47e851cb1c6962dd78d16121c5
+  manifest_paths: []
+  source_files_inspected:
+  - hack/check-hygiene.sh
+  - hack/scaffold-demo.sh
+  repository_tree:
+    status: captured
+    sha: 6b2236c7357185a206c897f3152289a62bf3bb3f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Reference architectures, interactive showcases, and end-to-end sample applications demonstrating how
+    to build, checkpoint, govern, and scale stateful AI agents and distributed systems on **Google Kubernetes Engine
+    (GKE)** with **Agent Substrate** (ate.dev), **Agent Executor (google/ax)**, and **Gemini platform**.
+  why_used: Reference architectures, interactive showcases, and end-to-end sample applications demonstrating how
+    to build, checkpoint, govern, and scale stateful AI agents and distributed systems on **Google Kubernetes Engine
+    (GKE)** with **Agent Substrate** (ate.dev), **Agent Executor (google/ax)**, and **Gemini platform**.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hack/check-hygiene.sh,
+    hack/scaffold-demo.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/agent-substrate-demos/blob/main/README.md
+  path: README.md
+  blob_sha: 7794b98dfa5dfa47e851cb1c6962dd78d16121c5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 19475
+- type: Git tree
+  status: captured
+  sha: 6b2236c7357185a206c897f3152289a62bf3bb3f
+  truncated: false
+- type: source_file
+  path: hack/check-hygiene.sh
+  blob_sha: 2bad6ee5eb609a41d702f852c7330bc46aca9785
+  retrieved: true
+- type: source_file
+  path: hack/scaffold-demo.sh
+  blob_sha: 1cd9003cfeb9b8c0447b1d4028560ba5b139e913
+  retrieved: true

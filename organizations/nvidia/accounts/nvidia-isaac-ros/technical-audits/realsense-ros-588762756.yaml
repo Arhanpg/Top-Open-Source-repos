@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:53:54+00:00'
+evidence_fingerprint: faa29055403714d58a54a043d549e51c3cfadff980f4f4d5907a36dfac04427f
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/realsense-ros
+  repository_id: 588762756
+  url: https://github.com/NVIDIA-ISAAC-ROS/realsense-ros
+  description: Intel(R) RealSense(TM) ROS Wrapper for D400 series, SR300 Camera and T265 Tracking Module
+  default_branch: ros2-development
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2024-09-16T22:23:28Z'
+  stars: 6
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/realsense-ros/blob/ros2-development/README.md
+  readme_path: README.md
+  readme_sha: 3d89df1fed985abc804ae94d8502a571a33f31ec
+  manifest_paths:
+  - realsense2_camera/CMakeLists.txt
+  - realsense2_camera_msgs/CMakeLists.txt
+  - realsense2_description/CMakeLists.txt
+  source_files_inspected:
+  - realsense2_camera/src/base_realsense_node.cpp
+  - realsense2_camera/src/dynamic_params.cpp
+  - realsense2_camera/src/image_publisher.cpp
+  - realsense2_camera/src/named_filter.cpp
+  repository_tree:
+    status: captured
+    sha: b9ece92150cbdeb0261d1277d8f659fd635a7628
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: These are packages for using Intel RealSense cameras (D400 and L500 series, SR300 camera and T265 Tracking
+    Module) with ROS2.
+  why_used: Intel(R) RealSense(TM) ROS Wrapper for D400 series, SR300 Camera and T265 Tracking Module
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: realsense2_camera/src/base_realsense_node.cpp,
+    realsense2_camera/src/dynamic_params.cpp, realsense2_camera/src/image_publisher.cpp, realsense2_camera/src/named_filter.cpp'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: * Node components are currently not supported on RCLPY'
+  - 'Limitations: * Transformations: /static_tf topic will be disabled'
+  - 'Limitations: * To get the transformations published:'
+  - 'Limitations: * Set tf_publish_rate to 1.0 in the launch file (or on the command-line, using -p tf_publish_rate:=1.0)'
+  - 'Limitations: * Activate and read /tf and /extrinsic/ _to_ topics'
+  - 'Limitations: * To echo the /extrinsic/ _to_ topic you will need to change the default CLI QoS to match the
+    new QoS that the intra-process flow uses. E.g.:'
+  - 'Limitations: ros2 topic echo /extrinsics/depth_to_color --qos-durability=volatile --qos-reliability=reliable'
+  - 'Limitations: * Compressed images using image_transport will be disabled as this isn''t supported with intra-process
+    communication'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/realsense-ros/blob/ros2-development/README.md
+  path: README.md
+  blob_sha: 3d89df1fed985abc804ae94d8502a571a33f31ec
+  retrieved: true
+- type: manifest
+  path: realsense2_camera/CMakeLists.txt
+  blob_sha: 84de9fd5dc7d1bf93959b6f2374ffd11fe7803f3
+  retrieved: true
+- type: manifest
+  path: realsense2_camera_msgs/CMakeLists.txt
+  blob_sha: 505e9f61ae51501e723f4bdadd4ab51dbb0f81c6
+  retrieved: true
+- type: manifest
+  path: realsense2_description/CMakeLists.txt
+  blob_sha: 1fd88370c8e64547f493608698233dc87c0ca72f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 209172
+    Python: 115401
+    CMake: 9100
+    Shell: 5336
+- type: Git tree
+  status: captured
+  sha: b9ece92150cbdeb0261d1277d8f659fd635a7628
+  truncated: false
+- type: source_file
+  path: realsense2_camera/src/base_realsense_node.cpp
+  blob_sha: 328eb534f4c06c58607137b381161b4db8504c87
+  retrieved: true
+- type: source_file
+  path: realsense2_camera/src/dynamic_params.cpp
+  blob_sha: 7622f54aad792aeaa43d30ae7b56d8f07f6fdf33
+  retrieved: true
+- type: source_file
+  path: realsense2_camera/src/image_publisher.cpp
+  blob_sha: e6dc8408b54d95ec76f8a7cf057b1a96f7cad3ac
+  retrieved: true
+- type: source_file
+  path: realsense2_camera/src/named_filter.cpp
+  blob_sha: 59efaa9d65adbdc4e9a179816571471ba0d020f8
+  retrieved: true

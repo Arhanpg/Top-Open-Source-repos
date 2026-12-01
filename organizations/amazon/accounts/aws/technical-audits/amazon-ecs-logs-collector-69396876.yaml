@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:46:59+00:00'
+evidence_fingerprint: 805f6f9266d367970c1129d16a8c4d9812be47f4eab1ffafa2bf30279b05a844
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-ecs-logs-collector
+  repository_id: 69396876
+  url: https://github.com/aws/amazon-ecs-logs-collector
+  description: 'The script will be used to collect general os logs as well as Docker and ecs-agent logs, it also
+    support to enable debug mode for docker and ecs-agent in Amazon Linux. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-08T22:41:31Z'
+  stars: 191
+  readme_url: https://github.com/aws/amazon-ecs-logs-collector/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 815886328ca0ac155471491467ba0fd0070feb1d
+  manifest_paths: []
+  source_files_inspected:
+  - ecs-logs-collector.sh
+  repository_tree:
+    status: captured
+    sha: fc0cd12ca8fff34313a36753b1f909e9a9e831dc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project was created to collect Amazon ECS log files and Operating System log files for troubleshooting
+    Amazon ECS customer support cases.
+  why_used: The script will be used to collect general os logs as well as Docker and ecs-agent logs, it also support
+    to enable debug mode for docker and ecs-agent in Amazon Linux.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ecs-logs-collector.sh'
+  setup_and_usage:
+  - 'Usage: Run this project as the root user:'
+  - 'Usage: curl -O https://raw.githubusercontent.com/aws/amazon-ecs-logs-collector/master/ecs-logs-collector.sh'
+  - 'Usage: bash ecs-logs-collector.sh'
+  - 'Usage: Confirm if the tarball file was successfully created (it can be .tgz or .tar.gz)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-ecs-logs-collector/blob/master/README.md
+  path: README.md
+  blob_sha: 815886328ca0ac155471491467ba0fd0070feb1d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 26777
+- type: Git tree
+  status: captured
+  sha: fc0cd12ca8fff34313a36753b1f909e9a9e831dc
+  truncated: false
+- type: source_file
+  path: ecs-logs-collector.sh
+  blob_sha: 8bef1f42d32283c2c055a1f5fec079299b460196
+  retrieved: true

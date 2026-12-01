@@ -1,0 +1,194 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:45:41+00:00'
+evidence_fingerprint: e490015bfc910d1f943c7d9e58b76affd5b1feb3eb00b9cbf25d086f4c6b3aa6
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/automated-usage-tracking-tool
+  repository_id: 811947615
+  url: https://github.com/SAP/automated-usage-tracking-tool
+  description: Automated usage tracking tool is a user-centric data collection tool, using a Customer Data Cloud
+    tenant, that tracks the usage of CX IAS's automation tools.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-09T09:01:22Z'
+  stars: 1
+  readme_url: https://github.com/SAP/automated-usage-tracking-tool/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dd65b6f527882f1dc3a4037d192298036c8fcc28
+  manifest_paths:
+  - package.json
+  - examples/javascript-cli-client/package.json
+  - examples/javascript-web-client/package.json
+  - examples/typescript-cli-client/package.json
+  - examples/typescript-web-client/package.json
+  source_files_inspected:
+  - src/cli/index.ts
+  - src/web/index.ts
+  - src/aoa/aoaClient.test.ts
+  - src/aoa/aoaClient.ts
+  repository_tree:
+    status: captured
+    sha: 0bc629c862203cb33bbceed546cc40a53253da90
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Automated Usage Tracking Tool is designed to help developers track user interactions within their
+    JavaScript and TypeScript applications using SAP Customer Data Cloud.
+  why_used: Automated usage tracking tool is a user-centric data collection tool, using a Customer Data Cloud tenant,
+    that tracks the usage of CX IAS's automation tools.
+  core_features:
+  - name: '**Consent Management**: The tool provides built-in methods to request user consent for tracking, ensuring
+      compliance with privacy regulations.'
+    description: '**Consent Management**: The tool provides built-in methods to request user consent for tracking,
+      ensuring compliance with privacy regulations.'
+    evidence:
+    - README.md#Key features
+  - name: '**Feature Usage Tracking**: Easily track how often specific features of your application are used.'
+    description: '**Feature Usage Tracking**: Easily track how often specific features of your application are used.'
+    evidence:
+    - README.md#Key features
+  - name: '**Customizable Storage**: Optionally specify a custom storage name for tracking data.'
+    description: '**Customizable Storage**: Optionally specify a custom storage name for tracking data.'
+    evidence:
+    - README.md#Key features
+  - name: '**Web and CLI Support**: The tool supports both web and command-line interface (CLI) applications.'
+    description: '**Web and CLI Support**: The tool supports both web and command-line interface (CLI) applications.'
+    evidence:
+    - README.md#Key features
+  - name: '**Theme Support**: For web applications, you can apply the sap_horizon theme to the consent dialog for
+      a consistent look and feel.'
+    description: '**Theme Support**: For web applications, you can apply the sap_horizon theme to the consent dialog
+      for a consistent look and feel.'
+    evidence:
+    - README.md#Key features
+  technology_stack:
+    languages:
+    - TypeScript
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular-devkit/build-angular'
+    - '@angular/animations'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@babel/cli'
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@sap_oss/automated-usage-tracking-tool'
+    - '@types/jasmine'
+    - '@types/node'
+    - '@types/node-fetch'
+    - '@types/uuid'
+    - '@vitest/coverage-v8'
+    - core-js
+    - dotenv
+    - eslint
+    - globals
+    - jasmine-core
+    - jsdom
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - mock-stdin
+    - prettier
+    - rxjs
+    - ts-node
+    - tslib
+    - typescript
+    - uuid
+    - vitest
+    - webpack
+    - webpack-cli
+    - zone.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cli/index.ts,
+    src/web/index.ts, src/aoa/aoaClient.test.ts, src/aoa/aoaClient.ts'
+  setup_and_usage:
+  - 'Track Usages: Track usages of your application features.'
+  - 'Track Usages: **Note**: If the consent was not granted, the usage will not be tracked (no extra validations
+    needed).'
+  - 'Track Usages: await trackingTool.trackUsage({'
+  - 'Track Usages: toolName: [toolName],'
+  - 'Track Usages: featureName: [featureName], // Optional'
+  - 'Track Usages: actualEffortReduction: [days], // Optional - overrides the registry default'
+  - 'Usage Examples: In the /examples folder there are available examples of Javascript and Typescript Web and CLI
+    client apps using the tool.'
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/automated-usage-tracking-tool/blob/main/README.md
+  path: README.md
+  blob_sha: dd65b6f527882f1dc3a4037d192298036c8fcc28
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: abdbfd89f6ca1a3a18baffab1dbbe11278bf7d88
+  retrieved: true
+- type: manifest
+  path: examples/javascript-cli-client/package.json
+  blob_sha: a57c7e06f8736aef755f84f850633a6e5dd2dcee
+  retrieved: true
+- type: manifest
+  path: examples/javascript-web-client/package.json
+  blob_sha: d2d4a0ac459a40691c61d9e150dced6c873122bf
+  retrieved: true
+- type: manifest
+  path: examples/typescript-cli-client/package.json
+  blob_sha: 5dc6f1b8e275d72f03d064d9644948684af5e996
+  retrieved: true
+- type: manifest
+  path: examples/typescript-web-client/package.json
+  blob_sha: 54b08660236c2a88563cd8f5c1b748458a40bd83
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 70045
+    CSS: 1955
+    JavaScript: 236
+- type: Git tree
+  status: captured
+  sha: 0bc629c862203cb33bbceed546cc40a53253da90
+  truncated: false
+- type: source_file
+  path: src/cli/index.ts
+  blob_sha: 8ea8493a2cd6554366cb3c91b47fd00015ebba8f
+  retrieved: true
+- type: source_file
+  path: src/web/index.ts
+  blob_sha: 53b37fd18367c126c1848a969b5861ab7cc88d3f
+  retrieved: true
+- type: source_file
+  path: src/aoa/aoaClient.test.ts
+  blob_sha: 873b8ade465eed39eccdf7dcdcbf79a892e03ee7
+  retrieved: true
+- type: source_file
+  path: src/aoa/aoaClient.ts
+  blob_sha: ac6c2856711ae95d074e5b953f1c3a5791971317
+  retrieved: true

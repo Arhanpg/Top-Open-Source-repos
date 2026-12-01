@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:47:48+00:00'
+evidence_fingerprint: 360ce364a0862c3ff455a6847a1ca49257c0048f81338e07aa446551614e2964
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/quota-monitor-for-aws
+  repository_id: 58246818
+  url: https://github.com/aws-solutions/quota-monitor-for-aws
+  description: This solution leverages AWS Trusted Advisor and Service Quotas to monitor AWS resource usage and
+    raise alerts.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-20T19:28:21Z'
+  stars: 495
+  readme_url: https://github.com/aws-solutions/quota-monitor-for-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 08f8adeaab60d1f0d3f3b8bd116fdadb3cc81e48
+  manifest_paths:
+  - package.json
+  - deployment/cdk-solution-helper/package.json
+  - source/resources/package.json
+  - source/lambda/utilsLayer/package.json
+  - source/lambda/services/cwPoller/package.json
+  - source/lambda/services/deploymentManager/package.json
+  source_files_inspected:
+  - source/lambda/utilsLayer/lib/index.ts
+  - deployment/cdk-solution-helper/index.js
+  - source/lambda/services/cwPoller/index.ts
+  - source/lambda/services/deploymentManager/index.ts
+  repository_tree:
+    status: captured
+    sha: 626de8d7c44dfc62556f9983b40074060bb73f6c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Important: This solution will retire in December 2026. Deployments (via CloudFormation or GitHub)
+    will remain operational, but customers will assume responsibility for maintenance and API-related updates post-retirement.**'
+  why_used: This solution leverages AWS Trusted Advisor and Service Quotas to monitor AWS resource usage and raise
+    alerts.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-servicecatalogappregistry-alpha'
+    - '@aws-sdk/client-cloudformation'
+    - '@aws-sdk/client-cloudwatch'
+    - '@aws-sdk/client-cloudwatch-events'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-dynamodb-streams'
+    - '@aws-sdk/client-ec2'
+    - '@aws-sdk/client-organizations'
+    - '@aws-sdk/client-service-quotas'
+    - '@aws-sdk/client-sns'
+    - '@aws-sdk/client-sqs'
+    - '@aws-sdk/client-ssm'
+    - '@aws-sdk/client-support'
+    - '@aws-sdk/lib-dynamodb'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-sdk-client-mock
+    - aws-sdk-client-mock-jest
+    - cdk-nag
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - jest
+    - prettier
+    - ts-jest
+    - ts-node
+    - typescript
+    - winston
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/lambda/utilsLayer/lib/index.ts,
+    deployment/cdk-solution-helper/index.js, source/lambda/services/cwPoller/index.ts, source/lambda/services/deploymentManager/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/quota-monitor-for-aws/blob/main/README.md
+  path: README.md
+  blob_sha: 08f8adeaab60d1f0d3f3b8bd116fdadb3cc81e48
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8207d1b4b8c63a97317110a4f1e78562620cb943
+  retrieved: true
+- type: manifest
+  path: deployment/cdk-solution-helper/package.json
+  blob_sha: 2b895d7d1a471991a374d78b3eee5b72072b73c5
+  retrieved: true
+- type: manifest
+  path: source/resources/package.json
+  blob_sha: 0eed8c480301b8e943353cedd2da3a44b0b332a3
+  retrieved: true
+- type: manifest
+  path: source/lambda/utilsLayer/package.json
+  blob_sha: cd6c5623f400c2038236d21258452a9eb8ab2888
+  retrieved: true
+- type: manifest
+  path: source/lambda/services/cwPoller/package.json
+  blob_sha: 99a40976b7726f7fca29fe9a0a6810e3fd847e87
+  retrieved: true
+- type: manifest
+  path: source/lambda/services/deploymentManager/package.json
+  blob_sha: fb395efacdea84b902f9c82c8cde27b56b832988
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 459547
+    Shell: 6507
+    JavaScript: 2461
+- type: Git tree
+  status: captured
+  sha: 626de8d7c44dfc62556f9983b40074060bb73f6c
+  truncated: false
+- type: source_file
+  path: source/lambda/utilsLayer/lib/index.ts
+  blob_sha: a45e7ca8802a5189308a90274f7108e58d3c1cbb
+  retrieved: true
+- type: source_file
+  path: deployment/cdk-solution-helper/index.js
+  blob_sha: cb5ea3438b5d570afab777efc9ce5ec59cbc0e5d
+  retrieved: true
+- type: source_file
+  path: source/lambda/services/cwPoller/index.ts
+  blob_sha: 0cd5a4b517a8dea37ec1294a8daac04348b4cb01
+  retrieved: true
+- type: source_file
+  path: source/lambda/services/deploymentManager/index.ts
+  blob_sha: 5a25cdb3ec24695cc9f28117d363f18659c4e6e2
+  retrieved: true

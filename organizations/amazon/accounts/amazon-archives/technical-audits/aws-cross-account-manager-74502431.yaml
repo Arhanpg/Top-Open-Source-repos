@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:38:11+00:00'
+evidence_fingerprint: 1c25bc1af334e372d147f8001dc1f4defe12c4cc4ed5c6f61327ea1873fc1493
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-cross-account-manager
+  repository_id: 74502431
+  url: https://github.com/amazon-archives/aws-cross-account-manager
+  description: An automated reference implementation that assists with setting up corss account roles for easy federation
+    of users from one AWS master account to multiple AWS sub-accounts.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-03-28T21:41:05Z'
+  stars: 55
+  readme_url: https://github.com/amazon-archives/aws-cross-account-manager/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 420ceb9e7cc24e26c94cba69ab2046b143cc350f
+  manifest_paths:
+  - code/cross-account-handler/package.json
+  source_files_inspected:
+  - code/cross-account-handler/index.js
+  - code/cross-account-handler/lib/accessLinks_handler.js
+  - code/cross-account-handler/lib/account_init.js
+  - code/cross-account-handler/lib/ddb_helper.js
+  repository_tree:
+    status: captured
+    sha: fc280d1d3248c903fbf548d91acd8c37a28664d5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Source code for the AWS solution Cross Account Manager.
+  why_used: An automated reference implementation that assists with setting up corss account roles for easy federation
+    of users from one AWS master account to multiple AWS sub-accounts.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - js-yaml
+    - nodeunit
+    - promise
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/cross-account-handler/index.js,
+    code/cross-account-handler/lib/accessLinks_handler.js, code/cross-account-handler/lib/account_init.js, code/cross-account-handler/lib/ddb_helper.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-cross-account-manager/blob/master/README.md
+  path: README.md
+  blob_sha: 420ceb9e7cc24e26c94cba69ab2046b143cc350f
+  retrieved: true
+- type: manifest
+  path: code/cross-account-handler/package.json
+  blob_sha: 9de179f54c33b8f04fb969d1ffeb6a06340921ff
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 51648
+- type: Git tree
+  status: captured
+  sha: fc280d1d3248c903fbf548d91acd8c37a28664d5
+  truncated: false
+- type: source_file
+  path: code/cross-account-handler/index.js
+  blob_sha: af7cb4a2003decdbd025e70a8c588f971a54862c
+  retrieved: true
+- type: source_file
+  path: code/cross-account-handler/lib/accessLinks_handler.js
+  blob_sha: 7b144302a6dfc4fa8c31967e7cb3446b04fd3392
+  retrieved: true
+- type: source_file
+  path: code/cross-account-handler/lib/account_init.js
+  blob_sha: 5396a501512aadbcbf0ffc66d70964480f096a71
+  retrieved: true
+- type: source_file
+  path: code/cross-account-handler/lib/ddb_helper.js
+  blob_sha: a214269042d588645d79f7a247066d9e145538f8
+  retrieved: true

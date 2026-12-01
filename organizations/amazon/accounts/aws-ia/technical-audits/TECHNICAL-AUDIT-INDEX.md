@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-01T09:14:50+00:00
+Updated: 2026-12-01T19:04:40+00:00
 
 ## Status counts
 
-- evidence_only: 59
+- evidence_only: 66
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -70,4 +70,11 @@ Updated: 2026-12-01T09:14:50+00:00
 | cfn-ps-ct-newrelic-one-682289018 | evidence_only | [cfn-ps-ct-newrelic-one-682289018.md](cfn-ps-ct-newrelic-one-682289018.md) | [cfn-ps-ct-newrelic-one-682289018.yaml](cfn-ps-ct-newrelic-one-682289018.yaml) |
 | cfn-ps-ct-trend-micro-cloud-one-conformity-682316753 | evidence_only | [cfn-ps-ct-trend-micro-cloud-one-conformity-682316753.md](cfn-ps-ct-trend-micro-cloud-one-conformity-682316753.md) | [cfn-ps-ct-trend-micro-cloud-one-conformity-682316753.yaml](cfn-ps-ct-trend-micro-cloud-one-conformity-682316753.yaml) |
 | cfn-ps-darktrace-vsensor-682291760 | evidence_only | [cfn-ps-darktrace-vsensor-682291760.md](cfn-ps-darktrace-vsensor-682291760.md) | [cfn-ps-darktrace-vsensor-682291760.yaml](cfn-ps-darktrace-vsensor-682291760.yaml) |
+| cfn-ps-databricks-unified-data-analytics-platform-670322271 | evidence_only | [cfn-ps-databricks-unified-data-analytics-platform-670322271.md](cfn-ps-databricks-unified-data-analytics-platform-670322271.md) | [cfn-ps-databricks-unified-data-analytics-platform-670322271.yaml](cfn-ps-databricks-unified-data-analytics-platform-670322271.yaml) |
+| cfn-ps-datalake-foundation-682264091 | evidence_only | [cfn-ps-datalake-foundation-682264091.md](cfn-ps-datalake-foundation-682264091.md) | [cfn-ps-datalake-foundation-682264091.yaml](cfn-ps-datalake-foundation-682264091.yaml) |
+| cfn-ps-datastax-oss-682288995 | evidence_only | [cfn-ps-datastax-oss-682288995.md](cfn-ps-datastax-oss-682288995.md) | [cfn-ps-datastax-oss-682288995.yaml](cfn-ps-datastax-oss-682288995.yaml) |
+| cfn-ps-docker-682298003 | evidence_only | [cfn-ps-docker-682298003.md](cfn-ps-docker-682298003.md) | [cfn-ps-docker-682298003.yaml](cfn-ps-docker-682298003.yaml) |
+| cfn-ps-dotnet-devenvironment-setup-678480902 | evidence_only | [cfn-ps-dotnet-devenvironment-setup-678480902.md](cfn-ps-dotnet-devenvironment-setup-678480902.md) | [cfn-ps-dotnet-devenvironment-setup-678480902.yaml](cfn-ps-dotnet-devenvironment-setup-678480902.yaml) |
+| cfn-ps-dotnet-lambda-cicd-670322382 | evidence_only | [cfn-ps-dotnet-lambda-cicd-670322382.md](cfn-ps-dotnet-lambda-cicd-670322382.md) | [cfn-ps-dotnet-lambda-cicd-670322382.yaml](cfn-ps-dotnet-lambda-cicd-670322382.yaml) |
+| cfn-ps-dotnet-serverless-cicd-678480945 | evidence_only | [cfn-ps-dotnet-serverless-cicd-678480945.md](cfn-ps-dotnet-serverless-cicd-678480945.md) | [cfn-ps-dotnet-serverless-cicd-678480945.yaml](cfn-ps-dotnet-serverless-cicd-678480945.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

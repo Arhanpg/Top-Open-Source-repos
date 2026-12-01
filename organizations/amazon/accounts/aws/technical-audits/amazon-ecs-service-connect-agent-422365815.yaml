@@ -1,0 +1,189 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:51:18+00:00'
+evidence_fingerprint: cd2e711ab451050be3303ad033acf152669878ef93da97e8ff2e918984a8e2f2
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-ecs-service-connect-agent
+  repository_id: 422365815
+  url: https://github.com/aws/amazon-ecs-service-connect-agent
+  description: Amazon ECS Service Connect Agent
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T19:01:26Z'
+  stars: 43
+  readme_url: https://github.com/aws/amazon-ecs-service-connect-agent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cd0a8c904e3ca73b4d55df07d67d0c251010ab23
+  manifest_paths:
+  - agent/go.mod
+  - agent/Makefile
+  - agent/vendor/github.com/aws/smithy-go/Makefile
+  - agent/vendor/github.com/gorilla/mux/Makefile
+  - agent/vendor/github.com/hashicorp/go-retryablehttp/Makefile
+  - agent/vendor/github.com/jmespath/go-jmespath/Makefile
+  source_files_inspected:
+  - agent/server/agent_http_server.go
+  - agent/agent.go
+  - agent/agent_test.go
+  - agent/client/agent_http_client.go
+  repository_tree:
+    status: captured
+    sha: 044ce6bce831d51e77f517e9fb48d96dcf8acb22
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon ECS Service Connect Agent is a primary component of Amazon ECS Service Connect and AWS App
+    Mesh. It monitors the Envoy proxy and provides a management interface. This management interface serves as a
+    safe endpoint to interact with the Envoy proxy and provides several APIs for health checks, telemetry data and
+    summarizes the operating condition of the proxy. It is used in both ECS Service Connect proxy and App Mesh Envoy
+    Docker Image.
+  why_used: Amazon ECS Service Connect Agent
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/aws-xray-sdk-go
+    - github.com/aws/smithy-go
+    - github.com/beorn7/perks
+    - github.com/census-instrumentation/opencensus-proto
+    - github.com/cespare/xxhash/v2
+    - github.com/cncf/xds/go
+    - github.com/davecgh/go-spew
+    - github.com/envoyproxy/go-control-plane
+    - github.com/envoyproxy/protoc-gen-validate
+    - github.com/fsnotify/fsnotify
+    - github.com/ghodss/yaml
+    - github.com/golang/protobuf
+    - github.com/gorilla/mux
+    - github.com/hashicorp/go-cleanhttp
+    - github.com/hashicorp/go-retryablehttp
+    - github.com/jmespath/go-jmespath
+    - github.com/kr/text
+    - github.com/munnerz/goautoneg
+    - github.com/nsf/jsondiff
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/sirupsen/logrus
+    - github.com/stoewer/go-strcase
+    - github.com/stretchr/testify
+    - github.com/tidwall/gjson
+    - github.com/tidwall/match
+    - github.com/tidwall/pretty
+    - golang.org/x/sys
+    - golang.org/x/time
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - kernel.org/pub/linux/libs/security/libcap/cap
+    - kernel.org/pub/linux/libs/security/libcap/psx
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agent/server/agent_http_server.go,
+    agent/agent.go, agent/agent_test.go, agent/client/agent_http_client.go'
+  setup_and_usage:
+  - 'Advanced Usage: The Amazon ECS Service Connect Agent supports using a few environment variables to alter some
+    aspects of the Envoy''s behavior. These variables are outlined below, and documented in the AWS App Mesh User
+    Guide. These environment variables can be configured when used with AWS App Mesh, and they are not configurable
+    when used with ECS Service Connect.'
+  - 'Advanced Usage: **Required Variables**'
+  - 'Advanced Usage: |Environment Key |Example Value(s) |Description |Default Value |'
+  - 'Advanced Usage: |--- |--- |--- |--- |'
+  - 'Advanced Usage: |APPMESH_RESOURCE_ARN | |When you add the Envoy container to a task group, set this environment
+    variable to the ARN of the virtual node or the virtual gateway that the task group represents | |'
+  - 'Advanced Usage: **Envoy Bootstrap Environment Variables**'
+  - 'Advanced Usage: These environment variables offer controls for the bootstrap config generation for Envoy when
+    it''s started.'
+  - 'Advanced Usage: |Environment Key |Example Value(s) |Description |Default Value |'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-ecs-service-connect-agent/blob/main/README.md
+  path: README.md
+  blob_sha: cd0a8c904e3ca73b4d55df07d67d0c251010ab23
+  retrieved: true
+- type: manifest
+  path: agent/go.mod
+  blob_sha: 11080459c744f38a4e69a3c2acd5befabc2aa5e3
+  retrieved: true
+- type: manifest
+  path: agent/Makefile
+  blob_sha: 73004bf504289d2e51f56839fd0d3f8d3adcf89a
+  retrieved: true
+- type: manifest
+  path: agent/vendor/github.com/aws/smithy-go/Makefile
+  blob_sha: e66fa8caceb1a205088d2e83a11a520e2f1b598e
+  retrieved: true
+- type: manifest
+  path: agent/vendor/github.com/gorilla/mux/Makefile
+  blob_sha: 98f5ab75f9d7ccbf249cd7271c44303ed719ebd3
+  retrieved: true
+- type: manifest
+  path: agent/vendor/github.com/hashicorp/go-retryablehttp/Makefile
+  blob_sha: 5255241961eb372443d498c33175c51056d6b136
+  retrieved: true
+- type: manifest
+  path: agent/vendor/github.com/jmespath/go-jmespath/Makefile
+  blob_sha: fb38ec2760e19fda194ce6b95441e9a9c5a41e83
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 445467
+    Makefile: 2194
+    Shell: 525
+- type: Git tree
+  status: captured
+  sha: 044ce6bce831d51e77f517e9fb48d96dcf8acb22
+  truncated: false
+- type: source_file
+  path: agent/server/agent_http_server.go
+  blob_sha: 4d761c0058a65db3f3e1eae17d0ac349bf53ff4b
+  retrieved: true
+- type: source_file
+  path: agent/agent.go
+  blob_sha: 9cdbb51d7c4f52e807ced83d8bcc82f0e61da99c
+  retrieved: true
+- type: source_file
+  path: agent/agent_test.go
+  blob_sha: fdd692266643920fce5e1270a78efcd9015dac4d
+  retrieved: true
+- type: source_file
+  path: agent/client/agent_http_client.go
+  blob_sha: 0caa3392ef01ffda53e0f7eb428716e0c15503d0
+  retrieved: true

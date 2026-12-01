@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:41:58+00:00'
+evidence_fingerprint: 4c1d681dbfd667ea0e09d6ca045a36d8eca47b6c8ecf9f6f2f094d046781af95
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/androit_kernel_samsung_manta
+  repository_id: 41370181
+  url: https://github.com/siemens/androit_kernel_samsung_manta
+  description: 'Androit: Real-time kernel for Google Nexus 10'
+  default_branch: cm-10.2-preempt-rt
+  license_spdx: NOASSERTION
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2015-08-26T08:12:15Z'
+  stars: 0
+  readme_url: https://github.com/siemens/androit_kernel_samsung_manta/blob/cm-10.2-preempt-rt/README
+  readme_path: README
+  readme_sha: 0d5a7ddbe3ee8d108bf7079909ddcec30dfb4560
+  manifest_paths:
+  - Makefile
+  - block/Makefile
+  - crypto/Makefile
+  - Documentation/Makefile
+  - drivers/Makefile
+  - firmware/Makefile
+  source_files_inspected:
+  - arch/alpha/boot/main.c
+  - arch/powerpc/boot/main.c
+  - arch/um/os-Linux/main.c
+  - arch/x86/boot/main.c
+  repository_tree:
+    status: captured
+    sha: fd198bd76469699a41135e888c7a42c2b2ce5315
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Linux kernel release 3.x
+  why_used: 'Androit: Real-time kernel for Google Nexus 10'
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Assembly
+    - C++
+    - Makefile
+    - Objective-C
+    - Perl
+    - Shell
+    - Yacc
+    - Lex
+    - Groff
+    - Scilab
+    - UnrealScript
+    - Python
+    - Awk
+    - SourcePawn
+    - ASP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: arch/alpha/boot/main.c,
+    arch/powerpc/boot/main.c, arch/um/os-Linux/main.c, arch/x86/boot/main.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/androit_kernel_samsung_manta/blob/cm-10.2-preempt-rt/README
+  path: README
+  blob_sha: 0d5a7ddbe3ee8d108bf7079909ddcec30dfb4560
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 5de9b43bc868c982cca38cdf47ea897508694e59
+  retrieved: true
+- type: manifest
+  path: block/Makefile
+  blob_sha: 39b76ba66ffd5e3a5bdca0fcda2f5fbf0f4b9b55
+  retrieved: true
+- type: manifest
+  path: crypto/Makefile
+  blob_sha: 30f33d675330e4adfe680a343e98448a82a6171d
+  retrieved: true
+- type: manifest
+  path: Documentation/Makefile
+  blob_sha: 30b656ece7aaed21076daa92d865ad472f607e22
+  retrieved: true
+- type: manifest
+  path: drivers/Makefile
+  blob_sha: 2f13629445dc01ff173704eca7a1a95e362506df
+  retrieved: true
+- type: manifest
+  path: firmware/Makefile
+  blob_sha: 0d15a3d113a2c77bb119913f6fa2229a7c0605fa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 402578776
+    Assembly: 8908508
+    C++: 3090404
+    Makefile: 1183158
+    Objective-C: 656768
+    Perl: 344361
+    Shell: 120379
+    Yacc: 78740
+    Lex: 39370
+    Groff: 22788
+    Scilab: 21433
+    UnrealScript: 20838
+    Python: 19073
+    Awk: 18610
+    SourcePawn: 4856
+    ASP: 4528
+- type: Git tree
+  status: captured
+  sha: fd198bd76469699a41135e888c7a42c2b2ce5315
+  truncated: false
+- type: source_file
+  path: arch/alpha/boot/main.c
+  blob_sha: 3baf2d1e908df5760f1304bab309ae70877eee03
+  retrieved: true
+- type: source_file
+  path: arch/powerpc/boot/main.c
+  blob_sha: a28f02165e97032c8eda569e97b06a4dc81fb0f9
+  retrieved: true
+- type: source_file
+  path: arch/um/os-Linux/main.c
+  blob_sha: 7a86dd516eb185476232df8581bee12b38bed196
+  retrieved: true
+- type: source_file
+  path: arch/x86/boot/main.c
+  blob_sha: 40358c8905befe2cdf8c8ef6055300e00e08a3a0
+  retrieved: true

@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:52:56+00:00'
+evidence_fingerprint: d40e885b927a8d278d59da9b5208c593fdda162aa06eb5e85b6e7d30b4bd4aa4
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/galaxy
+  repository_id: 28955570
+  url: https://github.com/baidu/galaxy
+  description: Galaxy is a cluster management system.
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-08-22T01:14:54Z'
+  stars: 328
+  readme_url: https://github.com/baidu/galaxy/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 99e779da98e38a3b807ed31f3e4c5eed21249ca0
+  manifest_paths: []
+  source_files_inspected:
+  - src/agent/agent_flags.cc
+  - src/agent/agent_impl.cc
+  - src/agent/agent_impl.h
+  - src/agent/agent_main.cc
+  repository_tree:
+    status: captured
+    sha: 9f619bfad7a43002d6d902f5ab777bad8d546b01
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2015, Baidu, Inc. Galaxy是一个数据中心操作系统，目标是最大化资源的利用率与降低应用部署运维代价。
+  why_used: Galaxy is a cluster management system.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Protocol Buffer
+    - Python
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/agent/agent_flags.cc,
+    src/agent/agent_impl.cc, src/agent/agent_impl.h, src/agent/agent_main.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/galaxy/blob/master/README.md
+  path: README.md
+  blob_sha: 99e779da98e38a3b807ed31f3e4c5eed21249ca0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1142912
+    Protocol Buffer: 32741
+    Python: 16255
+    Shell: 13391
+    C: 177
+- type: Git tree
+  status: captured
+  sha: 9f619bfad7a43002d6d902f5ab777bad8d546b01
+  truncated: false
+- type: source_file
+  path: src/agent/agent_flags.cc
+  blob_sha: f589120057a9b0be76b371a8fcf9896883d62c34
+  retrieved: true
+- type: source_file
+  path: src/agent/agent_impl.cc
+  blob_sha: 9b740480ee9a60318dfd9176c8956ab330a006cb
+  retrieved: true
+- type: source_file
+  path: src/agent/agent_impl.h
+  blob_sha: 34b5392a76e45abeb9567f5133118e8a38cad1a7
+  retrieved: true
+- type: source_file
+  path: src/agent/agent_main.cc
+  blob_sha: d6aa1c37a14ac58666fbf236e65b3c5d0ccdaa6f
+  retrieved: true

@@ -1,0 +1,200 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T19:04:06+00:00'
+evidence_fingerprint: 6596d4478dea6bc1e8c53f426ee659f8f3f0c1a6412312cb28ab4483529b3595
+repository_metadata:
+  company: Amazon
+  account: aws-controllers-k8s
+  full_name: aws-controllers-k8s/fsx-controller
+  repository_id: 1347828522
+  url: https://github.com/aws-controllers-k8s/fsx-controller
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T01:02:34Z'
+  stars: 0
+  readme_url: https://github.com/aws-controllers-k8s/fsx-controller/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 41a74337f53b68be0cb54fbc03a4342682abc700
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - test/e2e/requirements.txt
+  source_files_inspected:
+  - cmd/controller/main.go
+  - pkg/resource/backup/delta.go
+  - pkg/resource/backup/descriptor.go
+  - pkg/resource/backup/hooks.go
+  repository_tree:
+    status: captured
+    sha: b2d65156413a8c64e9afdfd3d13030291a5771ab
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller
+    for Amazon FSx.
+  why_used: This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller
+    for Amazon FSx.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Smarty
+    - Go Template
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - acktest
+    - github.com/aws-controllers-k8s/ec2-controller
+    - github.com/aws-controllers-k8s/kms-controller
+    - github.com/aws-controllers-k8s/runtime
+    - github.com/aws-controllers-k8s/secretsmanager-controller
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/fsx
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/beorn7/perks
+    - github.com/cenkalti/backoff/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/google/btree
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/itchyny/gojq
+    - github.com/itchyny/timefmt-go
+    - github.com/jaypipes/envutil
+    - github.com/json-iterator/go
+    - github.com/micahhausler/aws-iam-policy
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/spf13/pflag
+    - github.com/x448/float16
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/json
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v6
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/controller/main.go,
+    pkg/resource/backup/delta.go, pkg/resource/backup/descriptor.go, pkg/resource/backup/hooks.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-controllers-k8s/fsx-controller/blob/main/README.md
+  path: README.md
+  blob_sha: 41a74337f53b68be0cb54fbc03a4342682abc700
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 298c61eab05a409bdf24e90d287bcd8b3bc5a22e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 0953c01ad02c122fc28ef5ec126b33903b82b652
+  retrieved: true
+- type: manifest
+  path: test/e2e/requirements.txt
+  blob_sha: 6c57394c1cd4e253f8a90786c11811ca56ce1d14
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 195398
+    Python: 81011
+    Smarty: 4581
+    Go Template: 4452
+    Makefile: 565
+- type: Git tree
+  status: captured
+  sha: b2d65156413a8c64e9afdfd3d13030291a5771ab
+  truncated: false
+- type: source_file
+  path: cmd/controller/main.go
+  blob_sha: c75e238175303ea7a27c82cca1b891fe38effeea
+  retrieved: true
+- type: source_file
+  path: pkg/resource/backup/delta.go
+  blob_sha: 0dfe8a6d24ab92f933da40573c763eb2075ca78f
+  retrieved: true
+- type: source_file
+  path: pkg/resource/backup/descriptor.go
+  blob_sha: 6bd598857856577a4bfa3fff4d5ae67fe49c8405
+  retrieved: true
+- type: source_file
+  path: pkg/resource/backup/hooks.go
+  blob_sha: a28dcfb16671f54fe252a2f8cd3d0d1fc77f2c61
+  retrieved: true

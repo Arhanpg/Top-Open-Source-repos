@@ -1,10 +1,10 @@
 # Technical audits — paddlepaddle
 
-Updated: 2026-12-01T09:14:46+00:00
+Updated: 2026-12-01T19:04:46+00:00
 
 ## Status counts
 
-- evidence_only: 49
+- evidence_only: 55
 
 ## Repository dossiers
 
@@ -53,6 +53,12 @@ Updated: 2026-12-01T09:14:46+00:00
 | paddlefleetx-161509700 | evidence_only | [paddlefleetx-161509700.md](paddlefleetx-161509700.md) | [paddlefleetx-161509700.yaml](paddlefleetx-161509700.yaml) |
 | paddleflow-436903861 | evidence_only | [paddleflow-436903861.md](paddleflow-436903861.md) | [paddleflow-436903861.yaml](paddleflow-436903861.yaml) |
 | paddleformers-162672577 | evidence_only | [paddleformers-162672577.md](paddleformers-162672577.md) | [paddleformers-162672577.yaml](paddleformers-162672577.yaml) |
+| paddlegan-273214029 | evidence_only | [paddlegan-273214029.md](paddlegan-273214029.md) | [paddlegan-273214029.yaml](paddlegan-273214029.yaml) |
+| paddlehelix-314704349 | evidence_only | [paddlehelix-314704349.md](paddlehelix-314704349.md) | [paddlehelix-314704349.yaml](paddlehelix-314704349.yaml) |
+| paddlehub-1008378465 | evidence_only | [paddlehub-1008378465.md](paddlehub-1008378465.md) | [paddlehub-1008378465.yaml](paddlehub-1008378465.yaml) |
+| paddlematerials-839343883 | evidence_only | [paddlematerials-839343883.md](paddlematerials-839343883.md) | [paddlematerials-839343883.yaml](paddlematerials-839343883.yaml) |
+| paddlemix-662392605 | evidence_only | [paddlemix-662392605.md](paddlemix-662392605.md) | [paddlemix-662392605.yaml](paddlemix-662392605.yaml) |
+| paddlenlp-336274588 | evidence_only | [paddlenlp-336274588.md](paddlenlp-336274588.md) | [paddlenlp-336274588.yaml](paddlenlp-336274588.yaml) |
 | padiff-583199561 | evidence_only | [padiff-583199561.md](padiff-583199561.md) | [padiff-583199561.yaml](padiff-583199561.yaml) |
 | palm-210520127 | evidence_only | [palm-210520127.md](palm-210520127.md) | [palm-210520127.yaml](palm-210520127.yaml) |
 | parl-131044128 | evidence_only | [parl-131044128.md](parl-131044128.md) | [parl-131044128.yaml](parl-131044128.yaml) |

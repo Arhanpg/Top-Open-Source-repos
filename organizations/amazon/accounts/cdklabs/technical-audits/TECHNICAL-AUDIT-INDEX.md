@@ -1,10 +1,10 @@
 # Technical audits — cdklabs
 
-Updated: 2026-12-01T09:14:49+00:00
+Updated: 2026-12-01T19:04:40+00:00
 
 ## Status counts
 
-- evidence_only: 35
+- evidence_only: 41
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -46,4 +46,10 @@ Updated: 2026-12-01T09:14:49+00:00
 | cdk-cdk8s-reinvent-2021-418185053 | evidence_only | [cdk-cdk8s-reinvent-2021-418185053.md](cdk-cdk8s-reinvent-2021-418185053.md) | [cdk-cdk8s-reinvent-2021-418185053.yaml](cdk-cdk8s-reinvent-2021-418185053.yaml) |
 | cdk-cicd-wrapper-782726198 | evidence_only | [cdk-cicd-wrapper-782726198.md](cdk-cicd-wrapper-782726198.md) | [cdk-cicd-wrapper-782726198.yaml](cdk-cicd-wrapper-782726198.yaml) |
 | cdk-cloudformation-416721356 | evidence_only | [cdk-cloudformation-416721356.md](cdk-cloudformation-416721356.md) | [cdk-cloudformation-416721356.yaml](cdk-cloudformation-416721356.yaml) |
+| cdk-codebuild-sonarcloud-842230037 | evidence_only | [cdk-codebuild-sonarcloud-842230037.md](cdk-codebuild-sonarcloud-842230037.md) | [cdk-codebuild-sonarcloud-842230037.yaml](cdk-codebuild-sonarcloud-842230037.yaml) |
+| cdk-codepipeline-extensions-563218191 | evidence_only | [cdk-codepipeline-extensions-563218191.md](cdk-codepipeline-extensions-563218191.md) | [cdk-codepipeline-extensions-563218191.yaml](cdk-codepipeline-extensions-563218191.yaml) |
+| cdk-codepipeline-extensions-go-564539974 | evidence_only | [cdk-codepipeline-extensions-go-564539974.md](cdk-codepipeline-extensions-go-564539974.md) | [cdk-codepipeline-extensions-go-564539974.yaml](cdk-codepipeline-extensions-go-564539974.yaml) |
+| cdk-construct-analyzer-1067420286 | evidence_only | [cdk-construct-analyzer-1067420286.md](cdk-construct-analyzer-1067420286.md) | [cdk-construct-analyzer-1067420286.yaml](cdk-construct-analyzer-1067420286.yaml) |
+| cdk-construct-connect-datalake-1166921404 | evidence_only | [cdk-construct-connect-datalake-1166921404.md](cdk-construct-connect-datalake-1166921404.md) | [cdk-construct-connect-datalake-1166921404.yaml](cdk-construct-connect-datalake-1166921404.yaml) |
+| cdk-construct-connect-datalake-go-1167106686 | evidence_only | [cdk-construct-connect-datalake-go-1167106686.md](cdk-construct-connect-datalake-go-1167106686.md) | [cdk-construct-connect-datalake-go-1167106686.yaml](cdk-construct-connect-datalake-go-1167106686.yaml) |
 | github-744758625 | insufficient_evidence | [github-744758625.md](github-744758625.md) | [github-744758625.yaml](github-744758625.yaml) |

@@ -1,10 +1,10 @@
 # Technical audits — swiftlang
 
-Updated: 2026-12-01T09:14:46+00:00
+Updated: 2026-12-01T19:04:47+00:00
 
 ## Status counts
 
-- evidence_only: 38
+- evidence_only: 44
 
 ## Repository dossiers
 
@@ -48,3 +48,9 @@ Updated: 2026-12-01T09:14:46+00:00
 | swift-embedded-examples-725883431 | evidence_only | [swift-embedded-examples-725883431.md](swift-embedded-examples-725883431.md) | [swift-embedded-examples-725883431.yaml](swift-embedded-examples-725883431.yaml) |
 | swift-evolution-45497910 | evidence_only | [swift-evolution-45497910.md](swift-evolution-45497910.md) | [swift-evolution-45497910.yaml](swift-evolution-45497910.yaml) |
 | swift-evolution-metadata-extractor-750141860 | evidence_only | [swift-evolution-metadata-extractor-750141860.md](swift-evolution-metadata-extractor-750141860.md) | [swift-evolution-metadata-extractor-750141860.yaml](swift-evolution-metadata-extractor-750141860.yaml) |
+| swift-evolution-staging-238085771 | evidence_only | [swift-evolution-staging-238085771.md](swift-evolution-staging-238085771.md) | [swift-evolution-staging-238085771.yaml](swift-evolution-staging-238085771.yaml) |
+| swift-experimental-string-processing-410140421 | evidence_only | [swift-experimental-string-processing-410140421.md](swift-experimental-string-processing-410140421.md) | [swift-experimental-string-processing-410140421.yaml](swift-experimental-string-processing-410140421.yaml) |
+| swift-for-wasm-examples-765356082 | evidence_only | [swift-for-wasm-examples-765356082.md](swift-for-wasm-examples-765356082.md) | [swift-for-wasm-examples-765356082.yaml](swift-for-wasm-examples-765356082.yaml) |
+| swift-format-196084046 | evidence_only | [swift-format-196084046.md](swift-format-196084046.md) | [swift-format-196084046.yaml](swift-format-196084046.yaml) |
+| swift-foundation-591033035 | evidence_only | [swift-foundation-591033035.md](swift-foundation-591033035.md) | [swift-foundation-591033035.yaml](swift-foundation-591033035.yaml) |
+| swift-foundation-icu-591033271 | evidence_only | [swift-foundation-icu-591033271.md](swift-foundation-icu-591033271.md) | [swift-foundation-icu-591033271.yaml](swift-foundation-icu-591033271.yaml) |

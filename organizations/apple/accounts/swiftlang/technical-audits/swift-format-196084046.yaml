@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:52:49+00:00'
+evidence_fingerprint: 4f48d25eb2cd3d54b9e28b820d8836dfb14cf6733d514d55ed8eb82c2b1bb105
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-format
+  repository_id: 196084046
+  url: https://github.com/swiftlang/swift-format
+  description: Formatting technology for Swift source code
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T14:02:28Z'
+  stars: 2972
+  readme_url: https://github.com/swiftlang/swift-format/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 77342ff5c7eb818932af8e469cc5861e0b189e6d
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - Sources/_SwiftFormatInstructionCounter/CMakeLists.txt
+  - Sources/swift-format/CMakeLists.txt
+  - Sources/SwiftFormat/CMakeLists.txt
+  source_files_inspected:
+  - Sources/_SwiftFormatInstructionCounter/src/InstructionsExecuted.c
+  - Sources/SwiftFormat/Core/Attributes+Convenience.swift
+  - Sources/SwiftFormat/Core/Context.swift
+  - Sources/SwiftFormat/Core/DocumentationComment.swift
+  repository_tree:
+    status: captured
+    sha: 4da48562693b59bb601750230fe6ac6ee5bc5dec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: swift-format provides the formatting technology for SourceKit-LSP and the building blocks for doing code
+    formatting transformations.
+  why_used: Formatting technology for Swift source code
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - CMake
+    - Python
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Sources/_SwiftFormatInstructionCounter/src/InstructionsExecuted.c,
+    Sources/SwiftFormat/Core/Attributes+Convenience.swift, Sources/SwiftFormat/Core/Context.swift, Sources/SwiftFormat/Core/DocumentationComment.swift'
+  setup_and_usage:
+  - 'Command Line Usage: The general invocation syntax for swift-format is as follows:'
+  - 'Command Line Usage: swift-format [SUBCOMMAND] [OPTIONS...] [FILES...]'
+  - 'Command Line Usage: The tool supports a number of subcommands, each of which has its own options'
+  - 'Command Line Usage: and are described below. Descriptions of the subcommands that are available'
+  - 'Command Line Usage: can also be obtained by running swift-format --help, and the description of'
+  - 'Command Line Usage: a specific subcommand can be obtained by using the --help flag after the'
+  - 'Command Line Usage: subcommand name; for example, swift-format lint --help.'
+  - 'API Usage: swift-format can be easily integrated into other tools written in Swift.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-format/blob/main/README.md
+  path: README.md
+  blob_sha: 77342ff5c7eb818932af8e469cc5861e0b189e6d
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 1741ac803e81c67296f17ffdbfdd2c96ab0bfb49
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 32fdad63e96e489186a7c2b4acc32b905614f958
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: 195e3625c3ae32c58520c31160f6556492d0a2b4
+  retrieved: true
+- type: manifest
+  path: Sources/_SwiftFormatInstructionCounter/CMakeLists.txt
+  blob_sha: 77f863786fb7e1554ac79082782d9a0cbd32ab75
+  retrieved: true
+- type: manifest
+  path: Sources/swift-format/CMakeLists.txt
+  blob_sha: 09590be4225d80189b95f2db9840461a132a8307
+  retrieved: true
+- type: manifest
+  path: Sources/SwiftFormat/CMakeLists.txt
+  blob_sha: d7cfe55a39a65e022f6509248c24e66d35e73ccb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 2070289
+    CMake: 14367
+    Python: 10995
+    C: 1743
+    Shell: 1507
+- type: Git tree
+  status: captured
+  sha: 4da48562693b59bb601750230fe6ac6ee5bc5dec
+  truncated: false
+- type: source_file
+  path: Sources/_SwiftFormatInstructionCounter/src/InstructionsExecuted.c
+  blob_sha: 4df6fa632f23d93e8e926cf10239e5b0cef1a153
+  retrieved: true
+- type: source_file
+  path: Sources/SwiftFormat/Core/Attributes+Convenience.swift
+  blob_sha: 12b38ce8641b33a9126fdc5a2945eb98e65936f0
+  retrieved: true
+- type: source_file
+  path: Sources/SwiftFormat/Core/Context.swift
+  blob_sha: 14531915df2f597d98050caa15a3cc1b9ec4d31c
+  retrieved: true
+- type: source_file
+  path: Sources/SwiftFormat/Core/DocumentationComment.swift
+  blob_sha: d89b4c1c65ac0f154946aebb8a749f0454c93759
+  retrieved: true

@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:49:25+00:00'
+evidence_fingerprint: 8be75f295052991e7608d100199e48cb925250faa3199cb17058e051dcf5f261
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/FasterTransformer
+  repository_id: 354138793
+  url: https://github.com/NVIDIA/FasterTransformer
+  description: Transformer related optimization, including BERT, GPT
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-27T11:25:30Z'
+  stars: 6461
+  readme_url: https://github.com/NVIDIA/FasterTransformer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8dd9bb15380a32e356a212da5529326b4f642c74
+  manifest_paths:
+  - CMakeLists.txt
+  - 3rdparty/CMakeLists.txt
+  - examples/CMakeLists.txt
+  - src/CMakeLists.txt
+  - tests/CMakeLists.txt
+  - 3rdparty/common/CMakeLists.txt
+  source_files_inspected:
+  - src/fastertransformer/cutlass_extensions/include/cutlass_extensions/arch/mma.h
+  - src/fastertransformer/cutlass_extensions/include/cutlass_extensions/compute_occupancy.h
+  - src/fastertransformer/cutlass_extensions/include/cutlass_extensions/epilogue/epilogue_quant_helper.h
+  - src/fastertransformer/cutlass_extensions/include/cutlass_extensions/epilogue/thread/ft_fused_activations.h
+  repository_tree:
+    status: captured
+    sha: 77197338d99bf23eddbd5e4f50cb5e2d2c9a20e8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Note: FasterTransformer development has transitioned to TensorRT-LLM. All developers are encouraged
+    to leverage TensorRT-LLM to get the latest improvements on LLM Inference. The NVIDIA/FasterTransformer repo
+    will stay up, but will not have further development.**'
+  why_used: Transformer related optimization, including BERT, GPT
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - CMake
+    - Python
+    - Shell
+    - Makefile
+    - C
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/fastertransformer/cutlass_extensions/include/cutlass_extensions/arch/mma.h,
+    src/fastertransformer/cutlass_extensions/include/cutlass_extensions/compute_occupancy.h, src/fastertransformer/cutlass_extensions/include/cutlass_extensions/epilogue/epilogue_quant_helper.h,
+    src/fastertransformer/cutlass_extensions/include/cutlass_extensions/epilogue/thread/ft_fused_activations.h'
+  setup_and_usage: []
+  limitations:
+  - 'Known issues: - Cannot compile on tensorflow 2.10 due to undefined symbol issue.'
+  - 'Known issues: - Undefined symbol errors when import the extension'
+  - 'Known issues: - Please import torch first. If this has been done, it is due to the incompatible C++ ABI. You
+    may need to check the PyTorch used during compilation and execution are the same, or you need to check how your
+    PyTorch is compiled, or the version of your GCC, etc.'
+  - 'Known issues: - Results of TensorFlow and OP would be different in decoding. This problem is caused by the
+    accumulated log probability, and we do not avoid this problem.'
+  - 'Known issues: - If encounter some problem in the custom environment, try to use the gcc/g++ 4.8 to build the
+    project of TensorFlow op, especially for TensorFlow 1.14.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/FasterTransformer/blob/main/README.md
+  path: README.md
+  blob_sha: 8dd9bb15380a32e356a212da5529326b4f642c74
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 870e67f0a2d48367313b8349b77353ea8c9764c9
+  retrieved: true
+- type: manifest
+  path: 3rdparty/CMakeLists.txt
+  blob_sha: 03976e77ba24ca71bf1c07c8afdcc9711952e6ef
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: d2fd51ada3dd216e9c2facb69551131a5d90a91d
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 5474bbe37140e6f73fc15260b93a47f541ffcb1b
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 37d971daed3080ad75606075ce684ca2eec9b8b2
+  retrieved: true
+- type: manifest
+  path: 3rdparty/common/CMakeLists.txt
+  blob_sha: 5905d4bfddd0269578d44b71b0bd8cf7e162246d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 5795282
+    Cuda: 2527477
+    CMake: 159450
+    Python: 113912
+    Shell: 46974
+    Makefile: 2892
+    C: 2444
+    HCL: 1567
+- type: Git tree
+  status: captured
+  sha: 77197338d99bf23eddbd5e4f50cb5e2d2c9a20e8
+  truncated: false
+- type: source_file
+  path: src/fastertransformer/cutlass_extensions/include/cutlass_extensions/arch/mma.h
+  blob_sha: f4331bb68a0bfacdc8372ae55d8355e5e160b209
+  retrieved: true
+- type: source_file
+  path: src/fastertransformer/cutlass_extensions/include/cutlass_extensions/compute_occupancy.h
+  blob_sha: 932a00af3757a3244c9c1dd4f483984b96f3adb8
+  retrieved: true
+- type: source_file
+  path: src/fastertransformer/cutlass_extensions/include/cutlass_extensions/epilogue/epilogue_quant_helper.h
+  blob_sha: 3697b6748eea34ca50924c524079d38061e8d8dd
+  retrieved: true
+- type: source_file
+  path: src/fastertransformer/cutlass_extensions/include/cutlass_extensions/epilogue/thread/ft_fused_activations.h
+  blob_sha: bd4fafbfb95c2f148a90a7eb3126c5486cdf6c51
+  retrieved: true

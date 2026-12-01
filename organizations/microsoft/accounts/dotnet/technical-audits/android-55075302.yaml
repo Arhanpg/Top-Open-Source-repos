@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:53:22+00:00'
+evidence_fingerprint: 67d5e36589ebc4bd37e19b85e16d3d89dd81dcbb4b1f67c50692ca58feaca801
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/android
+  repository_id: 55075302
+  url: https://github.com/dotnet/android
+  description: .NET for Android provides open-source bindings of the Android SDK for use with .NET managed languages
+    such as C#
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-29T01:37:28Z'
+  stars: 2151
+  readme_url: https://github.com/dotnet/android/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bcc273189c7e1dfb21d21a1bff63aded5a86529c
+  manifest_paths:
+  - Makefile
+  - build-tools/api-xml-adjuster/Makefile
+  - build-tools/enumification-helpers/Makefile
+  - src/bundletool/build.gradle
+  - src/java-source-utils/build.gradle
+  - src/manifestmerger/build.gradle
+  source_files_inspected:
+  - src/manifestmerger/src/com/xamarin/manifestmerger/Main.java
+  - src/class-parse/Program.cs
+  - src/generator/ApiVersionsProvider.cs
+  - src/generator/ApiVersionsSupport.cs
+  repository_tree:
+    status: captured
+    sha: 4db034cfef7358b965b3b2baa0a36580d7ede8d0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: .NET for Android ===============
+  why_used: .NET for Android provides open-source bindings of the Android SDK for use with .NET managed languages
+    such as C#
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - C++
+    - PowerShell
+    - Shell
+    - Java
+    - CMake
+    - C
+    - Makefile
+    - Python
+    - Kotlin
+    - Batchfile
+    - Groovy
+    - F#
+    - XSLT
+    - AIDL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/manifestmerger/src/com/xamarin/manifestmerger/Main.java,
+    src/class-parse/Program.cs, src/generator/ApiVersionsProvider.cs, src/generator/ApiVersionsSupport.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/android/blob/main/README.md
+  path: README.md
+  blob_sha: bcc273189c7e1dfb21d21a1bff63aded5a86529c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 8a574788caa42e1ef9e6b1520c269cae68e76d32
+  retrieved: true
+- type: manifest
+  path: build-tools/api-xml-adjuster/Makefile
+  blob_sha: 7c614cbb3312c67679fed0060705bdd291763317
+  retrieved: true
+- type: manifest
+  path: build-tools/enumification-helpers/Makefile
+  blob_sha: cb612c7c24c502a1d9d0d3d53e2fcb6549092da4
+  retrieved: true
+- type: manifest
+  path: src/bundletool/build.gradle
+  blob_sha: 9ccc50bc70f95fb2be7b7a82e6d49d1357bb43fc
+  retrieved: true
+- type: manifest
+  path: src/java-source-utils/build.gradle
+  blob_sha: fee3b93060224f6d6d23f14cf519f5f0d665944b
+  retrieved: true
+- type: manifest
+  path: src/manifestmerger/build.gradle
+  blob_sha: 722ac0791452fd9f8bd033c21f573f7e7c2cad3a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 12426536
+    C++: 199664
+    PowerShell: 165997
+    Shell: 160291
+    Java: 141678
+    CMake: 37200
+    C: 33229
+    Makefile: 18359
+    Python: 17130
+    Kotlin: 14348
+    Batchfile: 3123
+    Groovy: 2932
+    F#: 1522
+    XSLT: 1395
+    AIDL: 95
+- type: Git tree
+  status: captured
+  sha: 4db034cfef7358b965b3b2baa0a36580d7ede8d0
+  truncated: false
+- type: source_file
+  path: src/manifestmerger/src/com/xamarin/manifestmerger/Main.java
+  blob_sha: e3fe13060a2b5616cab93b03c56b2906badc1aea
+  retrieved: true
+- type: source_file
+  path: src/class-parse/Program.cs
+  blob_sha: 89335bf35c8dbfeda8d88499c0d00261cf0f838f
+  retrieved: true
+- type: source_file
+  path: src/generator/ApiVersionsProvider.cs
+  blob_sha: 4aed7bd5095abc60b7868da922fc4470ac8e837f
+  retrieved: true
+- type: source_file
+  path: src/generator/ApiVersionsSupport.cs
+  blob_sha: d512a40270a1f8f3d953b1cb94b6243907b8a439
+  retrieved: true

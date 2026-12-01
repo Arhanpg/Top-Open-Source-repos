@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:40:12+00:00'
+evidence_fingerprint: f2a9af9de8d3d388b03dfc05ceebb09641d186f3a99d31ed2f8ae958cac94ea7
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleGAN
+  repository_id: 273214029
+  url: https://github.com/PaddlePaddle/PaddleGAN
+  description: PaddlePaddle GAN library, including lots of interesting applications like First-Order motion transfer,  Wav2Lip,
+    picture repair, image editing, photo2cartoon, image style transfer, GPEN, and so on.
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-03T15:05:24Z'
+  stars: 8038
+  readme_url: https://github.com/PaddlePaddle/PaddleGAN/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 761de84454c38af1691e72a838148bd2a3634307
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - paddlegan-wechaty-demo/requirements.txt
+  - deploy/cpp_infer/CMakeLists.txt
+  - ppgan/utils/setup.py
+  source_files_inspected:
+  - tools/main.py
+  - deploy/cpp_infer/src/main.cc
+  - deploy/cpp_infer/src/process_op.cc
+  - deploy/cpp_infer/src/vsr.cc
+  repository_tree:
+    status: captured
+    sha: bad6671e3e89391867906fa5e5b1bd6b7cd611bb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文
+  why_used: PaddlePaddle GAN library, including lots of interesting applications like First-Order motion transfer,  Wav2Lip,
+    picture repair, image editing, photo2cartoon, image style transfer, GPEN, and so on.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - easydict
+    - imageio
+    - imageio-ffmpeg
+    - librosa
+    - matplotlib
+    - munch
+    - natsort
+    - numba
+    - opencv-python
+    - paddlepaddle
+    - ppgan
+    - scikit-image
+    - scipy
+    - tqdm
+    - wechaty
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/main.py, deploy/cpp_infer/src/main.cc,
+    deploy/cpp_infer/src/process_op.cc, deploy/cpp_infer/src/vsr.cc'
+  setup_and_usage:
+  - '**Installation**: * Environment dependence:'
+  - '**Installation**: - PaddlePaddle >= 2.1.0'
+  - '**Installation**: * Full installation tutorial'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleGAN/blob/develop/README.md
+  path: README.md
+  blob_sha: 761de84454c38af1691e72a838148bd2a3634307
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 4df4b5b2a3f3e64aca2261850813eeff55b3c77f
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 50bdb31eb583ca1ff0b8ce8628cc163ac9299a6d
+  retrieved: true
+- type: manifest
+  path: paddlegan-wechaty-demo/requirements.txt
+  blob_sha: af9ec4d750fd7a27ef4db63966c6e873be645661
+  retrieved: true
+- type: manifest
+  path: deploy/cpp_infer/CMakeLists.txt
+  blob_sha: 57312c616bf7a33ae03f5deb36f9299070eecb5a
+  retrieved: true
+- type: manifest
+  path: ppgan/utils/setup.py
+  blob_sha: 3e17cb7636f814daf5b4b71d683163157f575e3c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1948977
+    Shell: 51714
+    C++: 9677
+    CMake: 8523
+- type: Git tree
+  status: captured
+  sha: bad6671e3e89391867906fa5e5b1bd6b7cd611bb
+  truncated: false
+- type: source_file
+  path: tools/main.py
+  blob_sha: b7e2b82607401d87fa6b2309528e776d2f0f2f92
+  retrieved: true
+- type: source_file
+  path: deploy/cpp_infer/src/main.cc
+  blob_sha: eb3b68ad05f2da3bd2f6aeb2967038f21c84b329
+  retrieved: true
+- type: source_file
+  path: deploy/cpp_infer/src/process_op.cc
+  blob_sha: 2b1cba35ee105eb5b36a07f3f39a3c3990c31aaf
+  retrieved: true
+- type: source_file
+  path: deploy/cpp_infer/src/vsr.cc
+  blob_sha: a4999fe28fdd943d1b8895836f0af4cde142330f
+  retrieved: true

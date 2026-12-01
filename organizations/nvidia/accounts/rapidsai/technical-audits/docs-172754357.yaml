@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T19:02:22+00:00'
+evidence_fingerprint: 156f08d398ad844e0c577504af696d8646bb1e9f75e095f210dbed516d4b0fff
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/docs
+  repository_id: 172754357
+  url: https://github.com/rapidsai/docs
+  description: RAPIDS Documentation Site
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T18:14:55Z'
+  stars: 54
+  readme_url: https://github.com/rapidsai/docs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1297450ce4953a06e3f5576a2f8295432a956a69
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  source_files_inspected:
+  - assets/js/custom.js
+  - ci/check_style.sh
+  - ci/customization/customize_doc.py
+  - ci/customization/customize_docs_in_folder.sh
+  repository_tree:
+    status: captured
+    sha: 5c79c03828b8c224ed89648d5e38cb88f143e63e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the source for the NVIDIA CUDA-X libraries for data science documentation site.
+    The site is built with Sphinx and the NVIDIA Sphinx theme.
+  why_used: RAPIDS Documentation Site
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - CSS
+    - Shell
+    - JavaScript
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - beautifulsoup4
+    - boto3
+    - html5lib
+    - jinja2
+    - myst-parser
+    - nvidia-sphinx-theme
+    - python-dateutil
+    - python-frontmatter
+    - pyyaml
+    - sphinx
+    - sphinx-copybutton
+    - sphinx-design
+    - sphinx-notfound-page
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: assets/js/custom.js,
+    ci/check_style.sh, ci/customization/customize_doc.py, ci/customization/customize_docs_in_folder.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility site: docs.rapids.ai continues to host unmigrated API documentation and redirect'
+  - 'Compatibility site: migrated content. The compat job in the deploy workflow'
+  - 'Compatibility site: imports the remaining API docs from S3 and publishes them to Netlify, and runs'
+  - 'Compatibility site: only after the portal publish to docs.nvidia.com has succeeded.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/docs/blob/main/README.md
+  path: README.md
+  blob_sha: 1297450ce4953a06e3f5576a2f8295432a956a69
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: dc2c053f77d5de302e080ab1d2d5349b57400568
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 7ad85ffe4d26ccfb275241969d1dd5fb82f1d6b6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 330197
+    Python: 81559
+    CSS: 16210
+    Shell: 8025
+    JavaScript: 4136
+    Makefile: 719
+- type: Git tree
+  status: captured
+  sha: 5c79c03828b8c224ed89648d5e38cb88f143e63e
+  truncated: false
+- type: source_file
+  path: assets/js/custom.js
+  blob_sha: 313fd032d925577f9684fa1023be752a15141927
+  retrieved: true
+- type: source_file
+  path: ci/check_style.sh
+  blob_sha: 4cd72468c148b931469a2393e5f1a4a0fb0f71b2
+  retrieved: true
+- type: source_file
+  path: ci/customization/customize_doc.py
+  blob_sha: 5156f19db6fc934d481d29812874e41c0072cd28
+  retrieved: true
+- type: source_file
+  path: ci/customization/customize_docs_in_folder.sh
+  blob_sha: a850c4dd5afbc499a8d8efc2d71f7ea8ac6f43d0
+  retrieved: true

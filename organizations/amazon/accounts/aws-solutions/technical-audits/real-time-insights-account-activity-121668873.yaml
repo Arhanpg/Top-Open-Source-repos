@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:52:06+00:00'
+evidence_fingerprint: 56d002a9d7cb3bea9e53ea08e549e1bdd35cf1c89e24f28df2e4643f245cfc3d
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/real-time-insights-account-activity
+  repository_id: 121668873
+  url: https://github.com/aws-solutions/real-time-insights-account-activity
+  description: An application and real-time dashboard providing insights into AWS account activity.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-08T18:56:16Z'
+  stars: 42
+  readme_url: https://github.com/aws-solutions/real-time-insights-account-activity/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8a4272e637e11044bb4897022bb1eb85836e7fa7
+  manifest_paths:
+  - deployment/manifest-generator/package.json
+  - source/helper/package.json
+  source_files_inspected:
+  - deployment/manifest-generator/app.js
+  - source/helper/index.js
+  - source/helper/lib/kinesisapp-helper.js
+  - source/helper/lib/metrics-helper.js
+  repository_tree:
+    status: captured
+    sha: bcaa8a29bb90e72b8c28c76f7499b8f07f230f2e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This AWS Solution leverages AWS CloudTrail, AWS Kinesis Analytics, Amazon DynamoDB, AWS Lambda, Amazon
+    S3, Amazon Cognito, and Chart.js to provide real-time insights into AWS account activity.
+  why_used: An application and real-time dashboard providing insights into AWS account activity.
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - JavaScript
+    - HTML
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    - aws-sdk-mock
+    - chai
+    - minimist
+    - mocha
+    - moment
+    - node-uuid
+    - npm-run-all
+    - password-generator
+    - sinon
+    - sinon-chai
+    - underscore
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/manifest-generator/app.js,
+    source/helper/index.js, source/helper/lib/kinesisapp-helper.js, source/helper/lib/metrics-helper.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/real-time-insights-account-activity/blob/master/README.md
+  path: README.md
+  blob_sha: 8a4272e637e11044bb4897022bb1eb85836e7fa7
+  retrieved: true
+- type: manifest
+  path: deployment/manifest-generator/package.json
+  blob_sha: 38c4e5409772adf943de2307702ad4e389cf71d5
+  retrieved: true
+- type: manifest
+  path: source/helper/package.json
+  blob_sha: 5bb2b2f3d0f79500d432534f3c6cbffb44c6a5b1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 84535
+    JavaScript: 68692
+    HTML: 19992
+    Python: 9429
+    Shell: 4252
+- type: Git tree
+  status: captured
+  sha: bcaa8a29bb90e72b8c28c76f7499b8f07f230f2e
+  truncated: false
+- type: source_file
+  path: deployment/manifest-generator/app.js
+  blob_sha: 3e11fdbab6abad5e18e23c61579ed647bfbce51f
+  retrieved: true
+- type: source_file
+  path: source/helper/index.js
+  blob_sha: 3ffd67ac46fe701d9d8e4391677f3da73be3dbe9
+  retrieved: true
+- type: source_file
+  path: source/helper/lib/kinesisapp-helper.js
+  blob_sha: c1fbb15168d741bf6f1302a2d85a39141bf50318
+  retrieved: true
+- type: source_file
+  path: source/helper/lib/metrics-helper.js
+  blob_sha: 042a8cdcda37d041b080d5d21c193d31c7b9938a
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-01T09:14:48+00:00
+Updated: 2026-12-01T19:04:42+00:00
 
 ## Status counts
 
-- evidence_only: 60
+- evidence_only: 67
 
 ## Repository dossiers
 
@@ -70,3 +70,10 @@ Updated: 2026-12-01T09:14:48+00:00
 | legilimency-105667838 | evidence_only | [legilimency-105667838.md](legilimency-105667838.md) | [legilimency-105667838.yaml](legilimency-105667838.yaml) |
 | liquidfunpaint-20580961 | evidence_only | [liquidfunpaint-20580961.md](liquidfunpaint-20580961.md) | [liquidfunpaint-20580961.yaml](liquidfunpaint-20580961.yaml) |
 | llpatch-397345350 | evidence_only | [llpatch-397345350.md](llpatch-397345350.md) | [llpatch-397345350.yaml](llpatch-397345350.yaml) |
+| logiclm-795648666 | evidence_only | [logiclm-795648666.md](logiclm-795648666.md) | [logiclm-795648666.yaml](logiclm-795648666.yaml) |
+| mab-100524301 | evidence_only | [mab-100524301.md](mab-100524301.md) | [mab-100524301.yaml](mab-100524301.yaml) |
+| moe-35358657 | evidence_only | [moe-35358657.md](moe-35358657.md) | [moe-35358657.yaml](moe-35358657.yaml) |
+| moe-py-35566473 | evidence_only | [moe-py-35566473.md](moe-py-35566473.md) | [moe-py-35566473.yaml](moe-py-35566473.yaml) |
+| neuroner-cspmc-241836544 | evidence_only | [neuroner-cspmc-241836544.md](neuroner-cspmc-241836544.md) | [neuroner-cspmc-241836544.yaml](neuroner-cspmc-241836544.yaml) |
+| nlsdata-21959406 | evidence_only | [nlsdata-21959406.md](nlsdata-21959406.md) | [nlsdata-21959406.yaml](nlsdata-21959406.yaml) |
+| orfconverter-48065366 | evidence_only | [orfconverter-48065366.md](orfconverter-48065366.md) | [orfconverter-48065366.yaml](orfconverter-48065366.yaml) |

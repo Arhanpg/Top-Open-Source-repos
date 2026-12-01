@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:41:23+00:00'
+evidence_fingerprint: f2ba1723aafb3fa00221994a0c23934aaf63047be8b7f2f93227c814aebea79e
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/asyncapi-extensions
+  repository_id: 1001442843
+  url: https://github.com/SAP/asyncapi-extensions
+  description: The AsyncAPI specification for SAP ecosystem describes events that comply with the CloudEvents specification
+    for SAP ecosystem. The goal of this specification is to describe a standardized event catalog format that enables
+    a central and uniform event publication and event discovery. This will be used e.g. by the SAP Business Accelerator
+    Hub.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T13:45:35Z'
+  stars: 1
+  readme_url: https://github.com/SAP/asyncapi-extensions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 170d85f0b63f77ba2482505bef326df0363526d9
+  manifest_paths:
+  - package.json
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 3a41e0d9735ea6717625de4b251e47b29f76d03e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The document describes events that comply with the _CloudEvents specification for SAP ecosystem_ and
+    additional SAP-specific extensions.
+  why_used: The AsyncAPI specification for SAP ecosystem describes events that comply with the CloudEvents specification
+    for SAP ecosystem. The goal of this specification is to describe a standardized event catalog format that enables
+    a central and uniform event publication and event discovery. This will be used e.g. by the SAP Business Accelerator
+    Hub.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - markdown-link-check
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Event Catalog Compatibility, Versioning and Lifecycle: Event catalog documents MUST be treated with the same
+    compatibility, versioning, and lifecycle requirements as API descriptions in general.'
+  - 'Compatibility and Versioning: The version of the event catalog document MUST be incremented according to the
+    semantic versioning changes of the events it includes. The following rules apply:'
+  - 'Compatibility and Versioning: |Event Change|Impacts on the event catalog document|'
+  - 'Compatibility and Versioning: |Patch version increment|Patch version increment|'
+  - 'Compatibility and Versioning: |Minor version increment|Minor version increment|'
+  - 'Compatibility and Versioning: |Major version increment (new event)|Minor version increment (+ new event in
+    the catalog)|'
+  - 'Compatibility and Versioning: |Event deprecated|Minor version increment|'
+  - 'Compatibility and Versioning: |Event decommissioned|Major version increment|'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/asyncapi-extensions/blob/main/README.md
+  path: README.md
+  blob_sha: 170d85f0b63f77ba2482505bef326df0363526d9
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 96a47a8bf39ee3347cc9f2c591d58c841062e8d4
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 3a41e0d9735ea6717625de4b251e47b29f76d03e
+  truncated: false

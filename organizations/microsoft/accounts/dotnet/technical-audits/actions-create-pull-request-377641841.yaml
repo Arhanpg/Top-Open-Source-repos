@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:44:44+00:00'
+evidence_fingerprint: d92425aa97d7ce7023846c6b21a9e773f8cecb96a1fde7be9ba223010e4621af
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/actions-create-pull-request
+  repository_id: 377641841
+  url: https://github.com/dotnet/actions-create-pull-request
+  description: A GitHub action to create a pull request for changes to your repository in the actions workspace
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2025-03-28T18:53:05Z'
+  stars: 1
+  readme_url: https://github.com/dotnet/actions-create-pull-request/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 325c0180851aed44bfebff687cabe7ed342bcace
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/create-or-update-branch.ts
+  - src/create-pull-request.ts
+  - src/git-auth-helper.ts
+  - src/git-command-manager.ts
+  repository_tree:
+    status: captured
+    sha: f434d949ebb2e2d9a3e005abbb0c5e68138c726f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A GitHub action to create a pull request for changes to your repository in the actions workspace.
+  why_used: A GitHub action to create a pull request for changes to your repository in the actions workspace
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@actions/exec'
+    - '@octokit/core'
+    - '@octokit/plugin-paginate-rest'
+    - '@octokit/plugin-rest-endpoint-methods'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/parser'
+    - '@vercel/ncc'
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-github
+    - eslint-plugin-import
+    - eslint-plugin-jest
+    - jest
+    - jest-circus
+    - jest-environment-jsdom
+    - js-yaml
+    - prettier
+    - proxy-agent
+    - ts-jest
+    - typescript
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/create-or-update-branch.ts,
+    src/create-pull-request.ts, src/git-auth-helper.ts, src/git-command-manager.ts'
+  setup_and_usage:
+  - 'Usage: - uses: actions/checkout@v3'
+  - 'Usage: # Make changes to pull request here'
+  - 'Usage: - name: Create Pull Request'
+  - 'Usage: uses: peter-evans/create-pull-request@v4'
+  - 'Usage: You can also pin to a specific release version in the format @v4.x.x'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/actions-create-pull-request/blob/main/README.md
+  path: README.md
+  blob_sha: 325c0180851aed44bfebff687cabe7ed342bcace
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: a2356adf04bde07e58fb4f6cfecdfbc145886dfd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 110662
+    Shell: 1644
+    JavaScript: 236
+- type: Git tree
+  status: captured
+  sha: f434d949ebb2e2d9a3e005abbb0c5e68138c726f
+  truncated: false
+- type: source_file
+  path: src/create-or-update-branch.ts
+  blob_sha: ebdef12cdac3d6a79fc323a794aafc29d08e73d4
+  retrieved: true
+- type: source_file
+  path: src/create-pull-request.ts
+  blob_sha: 3fa3ec218af29d9a1899be50f066dd6f4b918556
+  retrieved: true
+- type: source_file
+  path: src/git-auth-helper.ts
+  blob_sha: c714a189e419240bba0bd9f403db18802e57e2fe
+  retrieved: true
+- type: source_file
+  path: src/git-command-manager.ts
+  blob_sha: 87a6dd9d7959faf06bc50bf15964b08d36eac85a
+  retrieved: true

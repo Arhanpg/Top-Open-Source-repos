@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T19:02:13+00:00'
+evidence_fingerprint: 82e0cde930dcfdd62a432001f4c4a696bc00554bd27dad526324cb4cf8152224
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/reprepro-updater
+  repository_id: 682728388
+  url: https://github.com/NVIDIA-ISAAC-ROS/reprepro-updater
+  description: null
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2023-10-02T18:12:39Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/reprepro-updater/blob/master/README
+  readme_path: README
+  readme_sha: ff4f9e951ae8dd9a844a7046217de429ed5b443c
+  manifest_paths: []
+  source_files_inspected:
+  - src/reprepro_updater/changes_parsing.py
+  - src/reprepro_updater/conf.py
+  - src/reprepro_updater/helpers.py
+  repository_tree:
+    status: captured
+    sha: 3c7e63f23331d0b0cca9bb8102e13c878aac4c4e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a set of scripts intended to create/update a debian repository.
+  why_used: This is a set of scripts intended to create/update a debian repository.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/reprepro_updater/__init__.py,
+    src/reprepro_updater/changes_parsing.py, src/reprepro_updater/conf.py, src/reprepro_updater/helpers.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/reprepro-updater/blob/master/README
+  path: README
+  blob_sha: ff4f9e951ae8dd9a844a7046217de429ed5b443c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 54164
+    Shell: 9223
+- type: Git tree
+  status: captured
+  sha: 3c7e63f23331d0b0cca9bb8102e13c878aac4c4e
+  truncated: false
+- type: source_file
+  path: src/reprepro_updater/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/reprepro_updater/changes_parsing.py
+  blob_sha: e7a3761570a857fbf3519fea6b4268609cd551b0
+  retrieved: true
+- type: source_file
+  path: src/reprepro_updater/conf.py
+  blob_sha: 7ef0f327acb81a346d464ee0388288c9939f0b63
+  retrieved: true
+- type: source_file
+  path: src/reprepro_updater/helpers.py
+  blob_sha: 05873413b1417270fca9c0ee48209c090d2b98e8
+  retrieved: true

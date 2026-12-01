@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:42:04+00:00'
+evidence_fingerprint: e1aeae9ac70f86c45cbb5d881279811b00c7adc1d1b7a3eb40672562676e03a8
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Fanvas
+  repository_id: 49562423
+  url: https://github.com/Tencent/Fanvas
+  description: Fanvas，一键把swf转为html5 canvas动画。 Fanvas is a tool which can turn flash into canvas animation with just
+    one key!
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-10-24T03:48:59Z'
+  stars: 551
+  readme_url: https://github.com/Tencent/Fanvas/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7e8f87bb22cc66cab4cee35d67ffd372474c0c4f
+  manifest_paths: []
+  source_files_inspected:
+  - bin/fanvas3-min.js
+  - bin/fanvas3-no-filter-min.js
+  - bin/fanvas3-no-filter.js
+  - runtime_src/display/Container.js
+  repository_tree:
+    status: captured
+    sha: 3ccd7f2e74b7f0175e119ac57ed605f8bec2c9a6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 项目目前是存档状态，感谢您对腾讯开源项目的关注！您可以继续fork后更新迭代，感谢理解和支持；如果您有其他疑问，建议请发送邮件：tencentopen@tencent.com 与我们联系
+  why_used: Fanvas，一键把swf转为html5 canvas动画。 Fanvas is a tool which can turn flash into canvas animation with just
+    one key!
+  core_features: []
+  technology_stack:
+    languages:
+    - ActionScript
+    - JavaScript
+    - AngelScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bin/fanvas3-min.js,
+    bin/fanvas3-no-filter-min.js, bin/fanvas3-no-filter.js, runtime_src/display/Container.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Fanvas/blob/master/README.md
+  path: README.md
+  blob_sha: 7e8f87bb22cc66cab4cee35d67ffd372474c0c4f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    ActionScript: 589893
+    JavaScript: 362947
+    AngelScript: 77888
+    HTML: 7108
+- type: Git tree
+  status: captured
+  sha: 3ccd7f2e74b7f0175e119ac57ed605f8bec2c9a6
+  truncated: false
+- type: source_file
+  path: bin/fanvas3-min.js
+  blob_sha: 37b8dba8f2080d520c02706455427600b1fa924d
+  retrieved: true
+- type: source_file
+  path: bin/fanvas3-no-filter-min.js
+  blob_sha: 3e91e0a092904efadb50a3437e0e030e6c105bd8
+  retrieved: true
+- type: source_file
+  path: bin/fanvas3-no-filter.js
+  blob_sha: 06e6b65a20068dbcfbda68b220861374d4975d2b
+  retrieved: true
+- type: source_file
+  path: runtime_src/display/Container.js
+  blob_sha: 15528ead524a5b91999645739a1f69880568044b
+  retrieved: true

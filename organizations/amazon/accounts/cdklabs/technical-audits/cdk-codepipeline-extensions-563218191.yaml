@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:43:56+00:00'
+evidence_fingerprint: b355bd56f8ddac67c8f141a36c360aae0e1edd91e73672d4a34cde6b8e1ddbd2
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-codepipeline-extensions
+  repository_id: 563218191
+  url: https://github.com/cdklabs/cdk-codepipeline-extensions
+  description: 'This project is for use in the workshop DOP 402: Get better at building AWS CDK constructs'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T22:22:50Z'
+  stars: 9
+  readme_url: https://github.com/cdklabs/cdk-codepipeline-extensions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cfe9e3971e6fb16a15681a317557a617dbc4eb13
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/autorollback/autorollback-function.ts
+  - src/autorollback/autorollback.lambda.ts
+  - src/autorollback/autorollback.ts
+  repository_tree:
+    status: captured
+    sha: dcb393241866b63d4c6e8b422a20c920726c494d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This project is for use in the workshop DOP 402: Get better at building AWS CDK constructs.'
+  why_used: 'This project is for use in the workshop DOP 402: Get better at building AWS CDK constructs'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@aws-sdk/client-cloudwatch'
+    - '@aws-sdk/client-codepipeline'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-ssm'
+    - '@aws-sdk/credential-providers'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - prettier
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/autorollback/autorollback-function.ts,
+    src/autorollback/autorollback.lambda.ts, src/autorollback/autorollback.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-codepipeline-extensions/blob/main/README.md
+  path: README.md
+  blob_sha: cfe9e3971e6fb16a15681a317557a617dbc4eb13
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ab610c5aea3c8fa6cbea66e401b6b05322610500
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 39873
+    Ruby: 820
+- type: Git tree
+  status: captured
+  sha: dcb393241866b63d4c6e8b422a20c920726c494d
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 779268f36e972be62c8336d310ba5fd1f177f66b
+  retrieved: true
+- type: source_file
+  path: src/autorollback/autorollback-function.ts
+  blob_sha: 4201a928b8fea7586131eb7d6c0f6260a18bab9a
+  retrieved: true
+- type: source_file
+  path: src/autorollback/autorollback.lambda.ts
+  blob_sha: 37ddcc236d7b64ceae348bf177f4c0518164f56c
+  retrieved: true
+- type: source_file
+  path: src/autorollback/autorollback.ts
+  blob_sha: 63f8cbd5e4368f44f7806c29ce113ce54b0ffe08
+  retrieved: true

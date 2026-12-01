@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:49:56+00:00'
+evidence_fingerprint: f96954179118e998ccc95fb84a1e23093a049d6727da488d51792a2fd79edea1
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/automation-pilot-agent-skills
+  repository_id: 1228792641
+  url: https://github.com/SAP/automation-pilot-agent-skills
+  description: AI agent skills for SAP Automation Pilot content development, enabling automated code generation
+    and review workflows.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T12:19:42Z'
+  stars: 15
+  readme_url: https://github.com/SAP/automation-pilot-agent-skills/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cf994ffdd4cc54c5ca596f98d78cf2799732c539
+  manifest_paths:
+  - cli/go.mod
+  - cli/Makefile
+  - ci/plugin/package.json
+  - ci/evals/skills-e2e/go.mod
+  source_files_inspected:
+  - ci/cli/buildmeta/main.go
+  - ci/cli/contracts/helpdocs/main.go
+  - ci/cli/contracts/snapshot/main.go
+  - ci/contracts/main.go
+  repository_tree:
+    status: captured
+    sha: 88b3728e549e3f62105f40dc353a5ca17bd44683
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides agent skills and a bundled CLI for SAP Automation Pilot. Using Claude Code,
+    you can author reusable Commands through natural conversation, with guidance for JSON schemas, dynamic expressions,
+    and service contracts. Review definitions, deploy to your tenant, trigger Executions, and troubleshoot failures
+    from your IDE or terminal.
+  why_used: AI agent skills for SAP Automation Pilot content development, enabling automated code generation and
+    review workflows.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - PowerShell
+    - Makefile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@anthropic-ai/claude-code'
+    build_and_package_tools:
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/cli/buildmeta/main.go,
+    ci/cli/contracts/helpdocs/main.go, ci/cli/contracts/snapshot/main.go, ci/contracts/main.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: If you discover a security vulnerability, please follow our security policy on how to report it.
+    Please do not create GitHub issues for security-related doubts or problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/automation-pilot-agent-skills/blob/main/README.md
+  path: README.md
+  blob_sha: cf994ffdd4cc54c5ca596f98d78cf2799732c539
+  retrieved: true
+- type: manifest
+  path: cli/go.mod
+  blob_sha: 99e964609a34ff32319e7f9ca5c1e76ced58fbc1
+  retrieved: true
+- type: manifest
+  path: cli/Makefile
+  blob_sha: d7d89809b1bb0df1d884a431763d5948a8fccc97
+  retrieved: true
+- type: manifest
+  path: ci/plugin/package.json
+  blob_sha: c7667267557b1b0ccdd59aec3f558518a44bd99e
+  retrieved: true
+- type: manifest
+  path: ci/evals/skills-e2e/go.mod
+  blob_sha: 7a0eca6611d6348decb1cfdacca363ed25667fd0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 499764
+    Shell: 8662
+    PowerShell: 1545
+    Makefile: 669
+    Batchfile: 569
+- type: Git tree
+  status: captured
+  sha: 88b3728e549e3f62105f40dc353a5ca17bd44683
+  truncated: false
+- type: source_file
+  path: ci/cli/buildmeta/main.go
+  blob_sha: f3a06d246c03b81528ed49ea3d407e4548313fcb
+  retrieved: true
+- type: source_file
+  path: ci/cli/contracts/helpdocs/main.go
+  blob_sha: efc7773bca85d20f03572a8190dc6f931d2cce8e
+  retrieved: true
+- type: source_file
+  path: ci/cli/contracts/snapshot/main.go
+  blob_sha: cc0b5a1f93c3bc70440e2cf7b87481348aae8c10
+  retrieved: true
+- type: source_file
+  path: ci/contracts/main.go
+  blob_sha: e4bd59a954311f0b436450cc956d0bf10732cb96
+  retrieved: true

@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T19:00:49+00:00'
+evidence_fingerprint: c91bddb6860c7c76308d9285a92517dbca89fb8a66690840a1267fea2057a41f
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-construct-connect-datalake-go
+  repository_id: 1167106686
+  url: https://github.com/cdklabs/cdk-construct-connect-datalake-go
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T18:31:25Z'
+  stars: 0
+  readme_url: https://github.com/cdklabs/cdk-construct-connect-datalake-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 847260ca5152a8bc296dc62b079cd4828de63e8a
+  manifest_paths:
+  - cdklabscdkconstructconnectdatalake/go.mod
+  source_files_inspected:
+  - cdklabscdkconstructconnectdatalake/main.go
+  - cdklabscdkconstructconnectdatalake/DataLakeAccess.go
+  - cdklabscdkconstructconnectdatalake/DataLakeAccess__checks.go
+  - cdklabscdkconstructconnectdatalake/DataLakeAccess__no_checks.go
+  repository_tree:
+    status: captured
+    sha: 1db0792dc45966da4966d6747dcea722ffdee980
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'TODO: Fill this README out!'
+  why_used: 'TODO: Fill this README out!'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-cdk-go/awscdk/v2
+    - github.com/aws/constructs-go/constructs/v10
+    - github.com/aws/jsii-runtime-go
+    - github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2
+    - github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2
+    - github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v54
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdklabscdkconstructconnectdatalake/main.go,
+    cdklabscdkconstructconnectdatalake/DataLakeAccess.go, cdklabscdkconstructconnectdatalake/DataLakeAccess__checks.go,
+    cdklabscdkconstructconnectdatalake/DataLakeAccess__no_checks.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-construct-connect-datalake-go/blob/main/README.md
+  path: README.md
+  blob_sha: 847260ca5152a8bc296dc62b079cd4828de63e8a
+  retrieved: true
+- type: manifest
+  path: cdklabscdkconstructconnectdatalake/go.mod
+  blob_sha: 41d93e97c1b92966a9e1bc50fce5146f2745102c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 14799
+- type: Git tree
+  status: captured
+  sha: 1db0792dc45966da4966d6747dcea722ffdee980
+  truncated: false
+- type: source_file
+  path: cdklabscdkconstructconnectdatalake/main.go
+  blob_sha: 1d12c4c5bba445d529b498f8e2b2e6e3049e6f17
+  retrieved: true
+- type: source_file
+  path: cdklabscdkconstructconnectdatalake/DataLakeAccess.go
+  blob_sha: 3c9db7dd64ca4b9d2e3a2d1b8ff8d786ddc27db5
+  retrieved: true
+- type: source_file
+  path: cdklabscdkconstructconnectdatalake/DataLakeAccess__checks.go
+  blob_sha: 39c807ca5b590add3c4cd6764474db52a559d12a
+  retrieved: true
+- type: source_file
+  path: cdklabscdkconstructconnectdatalake/DataLakeAccess__no_checks.go
+  blob_sha: e429d1aa5e17cd1d2bd95fa6091d8913f89792c1
+  retrieved: true

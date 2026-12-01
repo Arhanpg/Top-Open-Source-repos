@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:38:04+00:00'
+evidence_fingerprint: c4d988c68ba47f8fc26a17616a05d8a4d894b11e87ed127613db987d2eb5d236
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/aef-orchestration-framework
+  repository_id: 819071328
+  url: https://github.com/GoogleCloudPlatform/aef-orchestration-framework
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-07T17:27:56Z'
+  stars: 6
+  readme_url: https://github.com/GoogleCloudPlatform/aef-orchestration-framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 52a3b8c573839f8b437090fafdee9b9efb1682af
+  manifest_paths:
+  - functions/data-processing-engines/bq-saved-query-executor/requirements.txt
+  - functions/data-processing-engines/dataflow-flextemplate-job-executor/requirements.txt
+  - functions/data-processing-engines/dataform-tag-executor/requirements.txt
+  - functions/data-processing-engines/dataproc-serverless-job-executor/requirements.txt
+  - functions/orchestration-helpers/intermediate/requirements.txt
+  - functions/orchestration-helpers/pipeline-executor/requirements.txt
+  source_files_inspected:
+  - functions/data-processing-engines/bq-saved-query-executor/main.py
+  - functions/data-processing-engines/dataflow-flextemplate-job-executor/main.py
+  - functions/data-processing-engines/dataform-tag-executor/main.py
+  - functions/data-processing-engines/dataproc-serverless-job-executor/main.py
+  repository_tree:
+    status: captured
+    sha: f9c82004c068bf073cd82188ff055fc4cdde1573
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '***Note:*** For a comprehensive installation guide of all the AEF repositories together, please look
+    here.'
+  why_used: '***Note:*** For a comprehensive installation guide of all the AEF repositories together, please look
+    here.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - HCL
+    frameworks_and_libraries: []
+    dependencies:
+    - functions-framework
+    - google-api-python-client
+    - google-auth
+    - google-cloud-bigquery
+    - google-cloud-dataform
+    - google-cloud-error-reporting
+    - google-cloud-logging
+    - google-cloud-resource-manager
+    - google-cloud-secret-manager
+    - google-cloud-storage
+    - google-cloud-workflows
+    - grpcio
+    - grpcio-tools
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: functions/data-processing-engines/bq-saved-query-executor/main.py,
+    functions/data-processing-engines/dataflow-flextemplate-job-executor/main.py, functions/data-processing-engines/dataform-tag-executor/main.py,
+    functions/data-processing-engines/dataproc-serverless-job-executor/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/aef-orchestration-framework/blob/main/README.md
+  path: README.md
+  blob_sha: 52a3b8c573839f8b437090fafdee9b9efb1682af
+  retrieved: true
+- type: manifest
+  path: functions/data-processing-engines/bq-saved-query-executor/requirements.txt
+  blob_sha: bf2992705d23b86055f77677f480a825b86b4b18
+  retrieved: true
+- type: manifest
+  path: functions/data-processing-engines/dataflow-flextemplate-job-executor/requirements.txt
+  blob_sha: 48a232f23435d91ff333629b4a5abad3a1057d02
+  retrieved: true
+- type: manifest
+  path: functions/data-processing-engines/dataform-tag-executor/requirements.txt
+  blob_sha: aaacd6605426512a2947f728f4e642cb730a62ce
+  retrieved: true
+- type: manifest
+  path: functions/data-processing-engines/dataproc-serverless-job-executor/requirements.txt
+  blob_sha: 43acde87ba745a6c168b6ed200c1a8ff4966366c
+  retrieved: true
+- type: manifest
+  path: functions/orchestration-helpers/intermediate/requirements.txt
+  blob_sha: 986303ce2d6a60da08ede31f698ce039378a9e16
+  retrieved: true
+- type: manifest
+  path: functions/orchestration-helpers/pipeline-executor/requirements.txt
+  blob_sha: a3c96df14712070a41c3efd1e03068bf9e4591dd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 67596
+    Shell: 46241
+    HCL: 14445
+- type: Git tree
+  status: captured
+  sha: f9c82004c068bf073cd82188ff055fc4cdde1573
+  truncated: false
+- type: source_file
+  path: functions/data-processing-engines/bq-saved-query-executor/main.py
+  blob_sha: cbc0bae9af37bb9058fc2e640e3da9d679b43a52
+  retrieved: true
+- type: source_file
+  path: functions/data-processing-engines/dataflow-flextemplate-job-executor/main.py
+  blob_sha: 25e17cf79b40a135935ffdca9b42d49467e31b83
+  retrieved: true
+- type: source_file
+  path: functions/data-processing-engines/dataform-tag-executor/main.py
+  blob_sha: d74bfb69495cc4ee30c69e76574f0c11b97f3e1c
+  retrieved: true
+- type: source_file
+  path: functions/data-processing-engines/dataproc-serverless-job-executor/main.py
+  blob_sha: 939d833b8bf7c8bc34002470341015b633930936
+  retrieved: true

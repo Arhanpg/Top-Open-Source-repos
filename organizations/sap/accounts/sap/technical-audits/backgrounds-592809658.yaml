@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:54:16+00:00'
+evidence_fingerprint: 031aab8a1a5614c7b76c2445e05bca81269176aaf44c58d81dd4baef997dfdea
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/backgrounds
+  repository_id: 592809658
+  url: https://github.com/SAP/backgrounds
+  description: Backgrounds is an application that allows users to create their own custom background (wallpaper)
+    for their Mac desktop. They can choose between two gradient types - linear and radial - and embed a logo. Each
+    pixel of the background is calculated and optimized for the size of the connected screens.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T11:02:38Z'
+  stars: 48
+  readme_url: https://github.com/SAP/backgrounds/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c80b3ffe1f3196bd4ce461832b954a3ddc29ba80
+  manifest_paths: []
+  source_files_inspected:
+  - source/Backgrounds/AppDelegate.h
+  - source/Backgrounds/AppDelegate.m
+  - source/Backgrounds/Classes/MTBackgroundCollection.h
+  - source/Backgrounds/Classes/MTBackgroundCollection.m
+  repository_tree:
+    status: captured
+    sha: 51d340d813b201abb84157a0e1899406361e9fe3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**The easiest way to customize your desktop background!**'
+  why_used: Backgrounds is an application that allows users to create their own custom background (wallpaper) for
+    their Mac desktop. They can choose between two gradient types - linear and radial - and embed a logo. Each pixel
+    of the background is calculated and optimized for the size of the connected screens.
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    - C
+    - Rich Text Format
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/Backgrounds/AppDelegate.h,
+    source/Backgrounds/AppDelegate.m, source/Backgrounds/Classes/MTBackgroundCollection.h, source/Backgrounds/Classes/MTBackgroundCollection.m'
+  setup_and_usage: []
+  limitations:
+  - 'Security: Found a security-related issue or vulnerability and want to notify us? Please see here for how to
+    report it.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/backgrounds/blob/main/README.md
+  path: README.md
+  blob_sha: c80b3ffe1f3196bd4ce461832b954a3ddc29ba80
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 196346
+    C: 3041
+    Rich Text Format: 1641
+- type: Git tree
+  status: captured
+  sha: 51d340d813b201abb84157a0e1899406361e9fe3
+  truncated: false
+- type: source_file
+  path: source/Backgrounds/AppDelegate.h
+  blob_sha: 5f584d424632be0e28654b9304f1356fc6634dea
+  retrieved: true
+- type: source_file
+  path: source/Backgrounds/AppDelegate.m
+  blob_sha: 149072270f136389cef4b35541878f88072bfe9d
+  retrieved: true
+- type: source_file
+  path: source/Backgrounds/Classes/MTBackgroundCollection.h
+  blob_sha: 0ffda5dd267a2f474d018d1b2c6fcf4ad76eb09f
+  retrieved: true
+- type: source_file
+  path: source/Backgrounds/Classes/MTBackgroundCollection.m
+  blob_sha: 83ab6694584488823fea4a5908188908d5414feb
+  retrieved: true

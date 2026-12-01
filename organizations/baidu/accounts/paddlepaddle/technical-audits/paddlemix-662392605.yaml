@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:53:05+00:00'
+evidence_fingerprint: cb2e5cac89338473a6015a9b4c38c79b41ec76c2c529996ae3a0988300298b40
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleMIX
+  repository_id: 662392605
+  url: https://github.com/PaddlePaddle/PaddleMIX
+  description: Paddle Multimodal Integration and eXploration, supporting mainstream multi-modal tasks, including
+    end-to-end large-scale multi-modal pretrain models and diffusion model toolbox. Equipped with high performance
+    and flexibility.
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-06T05:56:34Z'
+  stars: 721
+  readme_url: https://github.com/PaddlePaddle/PaddleMIX/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 21ca6dcc096d9a641e770d7e340db0dd63ed41e7
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - ppdiffusers/Makefile
+  - ppdiffusers/requirements.txt
+  - ppdiffusers/setup.py
+  source_files_inspected:
+  - applications/MULLM/app.py
+  - paddlemix/datacopilot/core/__init__.py
+  - paddlemix/datacopilot/core/dataset.py
+  - paddlemix/datacopilot/core/register.py
+  repository_tree:
+    status: captured
+    sha: 81f6d50555badb6db80fa0571e405c5ba35642d3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 简体中文 | English
+  why_used: Paddle Multimodal Integration and eXploration, supporting mainstream multi-modal tasks, including end-to-end
+    large-scale multi-modal pretrain models and diffusion model toolbox. Equipped with high performance and flexibility.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    - Cuda
+    - C++
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - aistudio-sdk
+    - av
+    - brisque
+    - decord
+    - einops
+    - ftfy
+    - h5py
+    - hf_transfer
+    - huggingface_hub
+    - imageio
+    - jsonschema
+    - librosa
+    - ligo-segments
+    - note_seq
+    - numpy
+    - omegaconf
+    - opencv-python
+    - paddlenlp
+    - paddlesde
+    - parameterized
+    - pycocoevalcap
+    - referencing
+    - regex
+    - requests_mock
+    - safetensors
+    - soundfile
+    - tensorboardX
+    - urllib3
+    - wandb
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: applications/MULLM/app.py,
+    paddlemix/datacopilot/core/__init__.py, paddlemix/datacopilot/core/dataset.py, paddlemix/datacopilot/core/register.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleMIX/blob/develop/README.md
+  path: README.md
+  blob_sha: 21ca6dcc096d9a641e770d7e340db0dd63ed41e7
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 4b868b99b22f9fdefb4c5ef5af8a4081bd7ac1be
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 9da45af9f8ad337e81b4399614037c1cf8acdf02
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 0074ba09ce033d78c7dfcc28a56018a7639342c3
+  retrieved: true
+- type: manifest
+  path: ppdiffusers/Makefile
+  blob_sha: 160de104e005b97faba8f766a87ed20e013578a9
+  retrieved: true
+- type: manifest
+  path: ppdiffusers/requirements.txt
+  blob_sha: 43a9128e7c119fe614abbad9d7b42d8c4b9a4e73
+  retrieved: true
+- type: manifest
+  path: ppdiffusers/setup.py
+  blob_sha: a5d0f3cf3b5e9a09df8028aa0805f2d38252a720
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 28287231
+    Jupyter Notebook: 4031953
+    Shell: 441573
+    Cuda: 55705
+    C++: 4323
+    Makefile: 636
+- type: Git tree
+  status: captured
+  sha: 81f6d50555badb6db80fa0571e405c5ba35642d3
+  truncated: false
+- type: source_file
+  path: applications/MULLM/app.py
+  blob_sha: d9573f1592d1af0370a5cc19bf0f38b5ef201c67
+  retrieved: true
+- type: source_file
+  path: paddlemix/datacopilot/core/__init__.py
+  blob_sha: f56e7802f1fb4495043c57db33ab42c9f9d4958d
+  retrieved: true
+- type: source_file
+  path: paddlemix/datacopilot/core/dataset.py
+  blob_sha: 5e9759e0d317c9294d61d82313fe7c54c393dd6e
+  retrieved: true
+- type: source_file
+  path: paddlemix/datacopilot/core/register.py
+  blob_sha: c795b42cef7283ceb8dc0db0b8aee7a3858ec716
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-01T09:14:50+00:00
+Updated: 2026-12-01T19:04:45+00:00
 
 ## Status counts
 
-- evidence_only: 43
+- evidence_only: 49
 
 ## Repository dossiers
 
@@ -53,3 +53,9 @@ Updated: 2026-12-01T09:14:50+00:00
 | dreamdojo-1153657100 | evidence_only | [dreamdojo-1153657100.md](dreamdojo-1153657100.md) | [dreamdojo-1153657100.yaml](dreamdojo-1153657100.yaml) |
 | eigensolver-gpu-92551715 | evidence_only | [eigensolver-gpu-92551715.md](eigensolver-gpu-92551715.md) | [eigensolver-gpu-92551715.yaml](eigensolver-gpu-92551715.yaml) |
 | fabric-manager-client-943478182 | evidence_only | [fabric-manager-client-943478182.md](fabric-manager-client-943478182.md) | [fabric-manager-client-943478182.yaml](fabric-manager-client-943478182.yaml) |
+| falcor-64880686 | evidence_only | [falcor-64880686.md](falcor-64880686.md) | [falcor-64880686.yaml](falcor-64880686.yaml) |
+| fastertransformer-354138793 | evidence_only | [fastertransformer-354138793.md](fastertransformer-354138793.md) | [fastertransformer-354138793.yaml](fastertransformer-354138793.yaml) |
+| fastphotostyle-121539858 | evidence_only | [fastphotostyle-121539858.md](fastphotostyle-121539858.md) | [fastphotostyle-121539858.yaml](fastphotostyle-121539858.yaml) |
+| forma-64423949 | evidence_only | [forma-64423949.md](forma-64423949.md) | [forma-64423949.yaml](forma-64423949.yaml) |
+| fuser-612216943 | evidence_only | [fuser-612216943.md](fuser-612216943.md) | [fuser-612216943.yaml](fuser-612216943.yaml) |
+| g-assist-917854168 | evidence_only | [g-assist-917854168.md](g-assist-917854168.md) | [g-assist-917854168.yaml](g-assist-917854168.yaml) |

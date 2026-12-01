@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:51:00+00:00'
+evidence_fingerprint: efe440ea107739e5ffb1f4a7570ac98982ebad78a16cc54bcd8f48174a98cc5b
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-dynamodb-mars-json-demo
+  repository_id: 24917019
+  url: https://github.com/amazon-archives/aws-dynamodb-mars-json-demo
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-12-15T20:39:53Z'
+  stars: 51
+  readme_url: https://github.com/amazon-archives/aws-dynamodb-mars-json-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c075c4ee91b7364c90dd8d794ad975fdca3273d7
+  manifest_paths:
+  - ingester/pom.xml
+  - viewer/package.json
+  source_files_inspected:
+  - viewer/app/scripts/app.js
+  - ingester/src/main/java/com/amazonaws/services/dynamodbv2/json/converter/impl/JacksonConverterImpl.java
+  - ingester/src/main/java/com/amazonaws/services/dynamodbv2/json/converter/impl/JacksonStreamReaderImpl.java
+  - ingester/src/main/java/com/amazonaws/services/dynamodbv2/json/converter/impl/package-info.java
+  repository_tree:
+    status: captured
+    sha: cb2ca4853ceb3af7bc46d3926aeaefd40190d54b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository has been archived and may be deleted at any time. You have been warned.
+  why_used: This repository has been archived and may be deleted at any time. You have been warned.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - JavaScript
+    - SCSS
+    - CoffeeScript
+    - Pug
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-dynamodb-mars-json-demo
+    - aws-java-sdk
+    - aws-sdk
+    - coffee-script
+    - commons-cli
+    - dynamodb-doc
+    - easymock
+    - exec-maven-plugin
+    - grunt
+    - grunt-autoprefixer
+    - grunt-bg-shell
+    - grunt-concurrent
+    - grunt-connect-proxy
+    - grunt-contrib-clean
+    - grunt-contrib-compass
+    - grunt-contrib-concat
+    - grunt-contrib-connect
+    - grunt-contrib-copy
+    - grunt-contrib-cssmin
+    - grunt-contrib-htmlmin
+    - grunt-contrib-imagemin
+    - grunt-contrib-jade
+    - grunt-contrib-jshint
+    - grunt-contrib-uglify
+    - grunt-contrib-watch
+    - grunt-curl
+    - grunt-filerev
+    - grunt-google-cdn
+    - grunt-if-missing
+    - grunt-karma
+    - grunt-newer
+    - grunt-ng-annotate
+    - grunt-ng-constant
+    - grunt-svgmin
+    - grunt-tar.gz
+    - grunt-usemin
+    - grunt-wiredep
+    - jshint-stylish
+    - junit
+    - karma
+    - karma-jasmine
+    - karma-ng-html2js-preprocessor
+    - karma-phantomjs-launcher
+    - load-grunt-tasks
+    - maven-compiler-plugin
+    - maven-surefire-plugin
+    - nconf
+    - powermock-api-easymock
+    - powermock-module-junit4
+    - time-grunt
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: viewer/app/scripts/app.js,
+    ingester/src/main/java/com/amazonaws/services/dynamodbv2/json/converter/impl/JacksonConverterImpl.java, ingester/src/main/java/com/amazonaws/services/dynamodbv2/json/converter/impl/JacksonStreamReaderImpl.java,
+    ingester/src/main/java/com/amazonaws/services/dynamodbv2/json/converter/impl/package-info.java'
+  setup_and_usage:
+  - 'Getting Started: To run the demo locally with DynamoDB Local with a small subset of metadata, please run the
+    following commands'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-dynamodb-mars-json-demo/blob/master/README.md
+  path: README.md
+  blob_sha: c075c4ee91b7364c90dd8d794ad975fdca3273d7
+  retrieved: true
+- type: manifest
+  path: ingester/pom.xml
+  blob_sha: 12441eeb2fa5244745602ea8e4108f9db83b0bb1
+  retrieved: true
+- type: manifest
+  path: viewer/package.json
+  blob_sha: 1b52c103bd44dae3b941cb98ee10b11c9d2d6d7c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 188218
+    JavaScript: 64589
+    SCSS: 8467
+    CoffeeScript: 7322
+    Pug: 5885
+    HTML: 3529
+- type: Git tree
+  status: captured
+  sha: cb2ca4853ceb3af7bc46d3926aeaefd40190d54b
+  truncated: false
+- type: source_file
+  path: viewer/app/scripts/app.js
+  blob_sha: 05c32f349aa9a3d7cc04d0cb0e7a72120cfbccf2
+  retrieved: true
+- type: source_file
+  path: ingester/src/main/java/com/amazonaws/services/dynamodbv2/json/converter/impl/JacksonConverterImpl.java
+  blob_sha: e9f7276d5daef066d749f655b85551a7fa3b7bbb
+  retrieved: true
+- type: source_file
+  path: ingester/src/main/java/com/amazonaws/services/dynamodbv2/json/converter/impl/JacksonStreamReaderImpl.java
+  blob_sha: 96e1add1c676d7e453efd8579792051f5324d357
+  retrieved: true
+- type: source_file
+  path: ingester/src/main/java/com/amazonaws/services/dynamodbv2/json/converter/impl/package-info.java
+  blob_sha: 46b76e9e1d364404a3e1083eafc87387aa5d68d2
+  retrieved: true

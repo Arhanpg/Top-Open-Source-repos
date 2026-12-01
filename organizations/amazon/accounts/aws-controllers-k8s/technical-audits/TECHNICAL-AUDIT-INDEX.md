@@ -1,10 +1,10 @@
 # Technical audits — aws-controllers-k8s
 
-Updated: 2026-12-01T09:14:47+00:00
+Updated: 2026-12-01T19:04:49+00:00
 
 ## Status counts
 
-- evidence_only: 48
+- evidence_only: 55
 
 ## Repository dossiers
 
@@ -57,4 +57,11 @@ Updated: 2026-12-01T09:14:47+00:00
 | elasticache-controller-333632977 | evidence_only | [elasticache-controller-333632977.md](elasticache-controller-333632977.md) | [elasticache-controller-333632977.yaml](elasticache-controller-333632977.yaml) |
 | elasticsearchservice-controller-350729237 | evidence_only | [elasticsearchservice-controller-350729237.md](elasticsearchservice-controller-350729237.md) | [elasticsearchservice-controller-350729237.yaml](elasticsearchservice-controller-350729237.yaml) |
 | elbv2-controller-624195443 | evidence_only | [elbv2-controller-624195443.md](elbv2-controller-624195443.md) | [elbv2-controller-624195443.yaml](elbv2-controller-624195443.yaml) |
+| emr-controller-1346392425 | evidence_only | [emr-controller-1346392425.md](emr-controller-1346392425.md) | [emr-controller-1346392425.yaml](emr-controller-1346392425.yaml) |
+| emrcontainers-controller-488259311 | evidence_only | [emrcontainers-controller-488259311.md](emrcontainers-controller-488259311.md) | [emrcontainers-controller-488259311.yaml](emrcontainers-controller-488259311.yaml) |
+| emrserverless-controller-1166069787 | evidence_only | [emrserverless-controller-1166069787.md](emrserverless-controller-1166069787.md) | [emrserverless-controller-1166069787.yaml](emrserverless-controller-1166069787.yaml) |
+| eventbridge-controller-524222540 | evidence_only | [eventbridge-controller-524222540.md](eventbridge-controller-524222540.md) | [eventbridge-controller-524222540.yaml](eventbridge-controller-524222540.yaml) |
+| examples-416767075 | evidence_only | [examples-416767075.md](examples-416767075.md) | [examples-416767075.yaml](examples-416767075.yaml) |
+| firehose-controller-640057888 | evidence_only | [firehose-controller-640057888.md](firehose-controller-640057888.md) | [firehose-controller-640057888.yaml](firehose-controller-640057888.yaml) |
+| fsx-controller-1347828522 | evidence_only | [fsx-controller-1347828522.md](fsx-controller-1347828522.md) | [fsx-controller-1347828522.yaml](fsx-controller-1347828522.yaml) |
 | github-397711626 | evidence_only | [github-397711626.md](github-397711626.md) | [github-397711626.yaml](github-397711626.yaml) |

@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T19:00:24+00:00'
+evidence_fingerprint: 6d7c2511972d29a87a3540b56243ed43cf6da804f0474e79ba8b9656a88b108d
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/real-time-web-analytics-with-kinesis
+  repository_id: 125243082
+  url: https://github.com/aws-solutions/real-time-web-analytics-with-kinesis
+  description: AWS Solution with a CloudFormation template used to deploy an Kinesis Analytics application, optional
+    web server for generating web usage data, and Cognito authenticated dashboard for viewing web analytics in real-time.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-26T16:57:35Z'
+  stars: 69
+  readme_url: https://github.com/aws-solutions/real-time-web-analytics-with-kinesis/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4e056b40cd7f1bacc3261933eb58ba25240b3545
+  manifest_paths:
+  - source/custom-resource/package.json
+  - source/wasa/package.json
+  source_files_inspected:
+  - source/custom-resource/index.js
+  - source/wasa/index.js
+  - source/custom-resource/lib/ami-helper.js
+  - source/custom-resource/lib/ami-helper.spec.js
+  repository_tree:
+    status: captured
+    sha: b9258bbc02e178577ebab85fdb4a0a7e394d7cda
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This AWS Solution has been archived and is no longer maintained by AWS. To discover other solutions,
+    please visit the AWS Solutions Library.
+  why_used: AWS Solution with a CloudFormation template used to deploy an Kinesis Analytics application, optional
+    web server for generating web usage data, and Cognito authenticated dashboard for viewing web analytics in real-time.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - HTML
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-cognito-identity-js
+    - async
+    - aws-sdk
+    - aws-sdk-mock
+    - chai
+    - mocha
+    - moment
+    - node-uuid
+    - npm-run-all
+    - password-generator
+    - sinon
+    - sinon-chai
+    - underscore
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/custom-resource/index.js,
+    source/wasa/index.js, source/custom-resource/lib/ami-helper.js, source/custom-resource/lib/ami-helper.spec.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/real-time-web-analytics-with-kinesis/blob/main/README.md
+  path: README.md
+  blob_sha: 4e056b40cd7f1bacc3261933eb58ba25240b3545
+  retrieved: true
+- type: manifest
+  path: source/custom-resource/package.json
+  blob_sha: 1f707363a2a570201169e63545b4a1b15e8d31dd
+  retrieved: true
+- type: manifest
+  path: source/wasa/package.json
+  blob_sha: 13975c23d593cbd0073ed79965e31dd72d483e76
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 202544
+    CSS: 91171
+    HTML: 19645
+    Python: 6480
+    Shell: 4779
+- type: Git tree
+  status: captured
+  sha: b9258bbc02e178577ebab85fdb4a0a7e394d7cda
+  truncated: false
+- type: source_file
+  path: source/custom-resource/index.js
+  blob_sha: 14324b12f2ee728531070ec59b01de0ac829258e
+  retrieved: true
+- type: source_file
+  path: source/wasa/index.js
+  blob_sha: c56b32151a233eb23ece06731590b1318f7f426c
+  retrieved: true
+- type: source_file
+  path: source/custom-resource/lib/ami-helper.js
+  blob_sha: 8aeb76b1d56f530b2fe874c8894a82af94a4022e
+  retrieved: true
+- type: source_file
+  path: source/custom-resource/lib/ami-helper.spec.js
+  blob_sha: dbfc224803985ed667e647e247c2986dc64497f4
+  retrieved: true

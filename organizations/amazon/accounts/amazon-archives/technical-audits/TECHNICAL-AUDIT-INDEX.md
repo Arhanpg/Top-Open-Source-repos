@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-01T09:14:46+00:00
+Updated: 2026-12-01T19:04:50+00:00
 
 ## Status counts
 
-- evidence_only: 62
+- evidence_only: 69
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -66,6 +66,13 @@ Updated: 2026-12-01T09:14:46+00:00
 | aws-cloudtrail-alexa-64876585 | evidence_only | [aws-cloudtrail-alexa-64876585.md](aws-cloudtrail-alexa-64876585.md) | [aws-cloudtrail-alexa-64876585.yaml](aws-cloudtrail-alexa-64876585.yaml) |
 | aws-codepipeline-block-production-74646905 | evidence_only | [aws-codepipeline-block-production-74646905.md](aws-codepipeline-block-production-74646905.md) | [aws-codepipeline-block-production-74646905.yaml](aws-codepipeline-block-production-74646905.yaml) |
 | aws-cognito-angular-quickstart-60629432 | evidence_only | [aws-cognito-angular-quickstart-60629432.md](aws-cognito-angular-quickstart-60629432.md) | [aws-cognito-angular-quickstart-60629432.yaml](aws-cognito-angular-quickstart-60629432.yaml) |
+| aws-cross-account-manager-74502431 | evidence_only | [aws-cross-account-manager-74502431.md](aws-cross-account-manager-74502431.md) | [aws-cross-account-manager-74502431.yaml](aws-cross-account-manager-74502431.yaml) |
+| aws-database-migration-tools-70747783 | evidence_only | [aws-database-migration-tools-70747783.md](aws-database-migration-tools-70747783.md) | [aws-database-migration-tools-70747783.yaml](aws-database-migration-tools-70747783.yaml) |
+| aws-developer-workshop-121475177 | evidence_only | [aws-developer-workshop-121475177.md](aws-developer-workshop-121475177.md) | [aws-developer-workshop-121475177.yaml](aws-developer-workshop-121475177.yaml) |
+| aws-dynamodb-mars-json-demo-24917019 | evidence_only | [aws-dynamodb-mars-json-demo-24917019.md](aws-dynamodb-mars-json-demo-24917019.md) | [aws-dynamodb-mars-json-demo-24917019.yaml](aws-dynamodb-mars-json-demo-24917019.yaml) |
+| aws-dynamodb-session-tomcat-11982870 | evidence_only | [aws-dynamodb-session-tomcat-11982870.md](aws-dynamodb-session-tomcat-11982870.md) | [aws-dynamodb-session-tomcat-11982870.yaml](aws-dynamodb-session-tomcat-11982870.yaml) |
+| aws-dynamodb-stream-eventbridge-fanout-212222838 | evidence_only | [aws-dynamodb-stream-eventbridge-fanout-212222838.md](aws-dynamodb-stream-eventbridge-fanout-212222838.md) | [aws-dynamodb-stream-eventbridge-fanout-212222838.yaml](aws-dynamodb-stream-eventbridge-fanout-212222838.yaml) |
+| aws-educate-scripts-47297165 | evidence_only | [aws-educate-scripts-47297165.md](aws-educate-scripts-47297165.md) | [aws-educate-scripts-47297165.yaml](aws-educate-scripts-47297165.yaml) |
 | aws-mimic-iiitoomop-91026662 | evidence_only | [aws-mimic-iiitoomop-91026662.md](aws-mimic-iiitoomop-91026662.md) | [aws-mimic-iiitoomop-91026662.yaml](aws-mimic-iiitoomop-91026662.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |

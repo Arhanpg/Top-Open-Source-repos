@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:39:47+00:00'
+evidence_fingerprint: 6a4a25b21b4bddb5ff1276abb18c5dfbc788d1ab786d7ca269c6956b8738bca6
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/highlightjs-pkl
+  repository_id: 1110259822
+  url: https://github.com/apple/highlightjs-pkl
+  description: Highlight.js syntax highlighting for Pkl
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T20:32:28Z'
+  stars: 10
+  readme_url: https://github.com/apple/highlightjs-pkl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 14c81542b1f36197be93056f6091fd4b904b67c2
+  manifest_paths:
+  - Makefile
+  - package.json
+  source_files_inspected:
+  - src/languages/pkl.js
+  - types/index.d.ts
+  repository_tree:
+    status: captured
+    sha: 5fa3577119bf5f4dc2c4d00bc446eed1282c19b7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository hosts a Highlight.js library for the Pkl programming language.
+  why_used: Highlight.js syntax highlighting for Pkl
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/eslintrc'
+    - '@eslint/js'
+    - '@typescript-eslint/eslint-plugin'
+    - eslint
+    - globals
+    - highlight.js
+    - prettier
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/languages/pkl.js,
+    types/index.d.ts'
+  setup_and_usage:
+  - 'Simple Usage: Simply include the Highlight.js library as an asset in your HTML:'
+  - 'Alternative usage patterns.: There''s a lot more ways to use highlight.js.'
+  - 'Alternative usage patterns.: For more information, see their README.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/highlightjs-pkl/blob/main/README.md
+  path: README.md
+  blob_sha: 14c81542b1f36197be93056f6091fd4b904b67c2
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: b999214191e6ca55dee89a4194a876f537b01734
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b10865a50f5635b039d8c404111273abd753be98
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 9083
+    Makefile: 922
+- type: Git tree
+  status: captured
+  sha: 5fa3577119bf5f4dc2c4d00bc446eed1282c19b7
+  truncated: false
+- type: source_file
+  path: src/languages/pkl.js
+  blob_sha: 0296951e9c6c6544cc5be3582d6e0b813ce35daf
+  retrieved: true
+- type: source_file
+  path: types/index.d.ts
+  blob_sha: feebd7d149eabbc81cdc01377a6f8ae4aba4dba6
+  retrieved: true

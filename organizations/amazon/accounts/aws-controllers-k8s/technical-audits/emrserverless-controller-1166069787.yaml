@@ -1,0 +1,191 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:47:16+00:00'
+evidence_fingerprint: aaf6b9c83ce72b4f0dbcb9c1ae05951794a16ac25a6260ef015e5a11fd8e10b8
+repository_metadata:
+  company: Amazon
+  account: aws-controllers-k8s
+  full_name: aws-controllers-k8s/emrserverless-controller
+  repository_id: 1166069787
+  url: https://github.com/aws-controllers-k8s/emrserverless-controller
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T21:45:40Z'
+  stars: 0
+  readme_url: https://github.com/aws-controllers-k8s/emrserverless-controller/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3886d62d6f21618414c2af93c802d25e2a7af5e1
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - test/e2e/requirements.txt
+  source_files_inspected:
+  - cmd/controller/main.go
+  - pkg/resource/application/delta.go
+  - pkg/resource/application/descriptor.go
+  - pkg/resource/application/hooks.go
+  repository_tree:
+    status: captured
+    sha: 07d8698af7968d6a35550fbd02d9c83b93b12199
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller
+    for .
+  why_used: This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller
+    for .
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Go
+    - Go Template
+    - Makefile
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies:
+    - acktest
+    - github.com/aws-controllers-k8s/ec2-controller
+    - github.com/aws-controllers-k8s/kms-controller
+    - github.com/aws-controllers-k8s/runtime
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/emrserverless
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/beorn7/perks
+    - github.com/cenkalti/backoff/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/google/btree
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/itchyny/gojq
+    - github.com/itchyny/timefmt-go
+    - github.com/jaypipes/envutil
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/mailru/easyjson
+    - github.com/micahhausler/aws-iam-policy
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/spf13/pflag
+    - github.com/x448/float16
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/json
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v6
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/controller/main.go,
+    pkg/resource/application/delta.go, pkg/resource/application/descriptor.go, pkg/resource/application/hooks.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-controllers-k8s/emrserverless-controller/blob/main/README.md
+  path: README.md
+  blob_sha: 3886d62d6f21618414c2af93c802d25e2a7af5e1
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 5eeaff571b37074a83982da78c3c284a31466b3e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 0953c01ad02c122fc28ef5ec126b33903b82b652
+  retrieved: true
+- type: manifest
+  path: test/e2e/requirements.txt
+  blob_sha: a80e461b95abaf7aead4f9b18f02d0cb5dc5d566
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 25528
+    Go: 4326
+    Go Template: 4200
+    Makefile: 565
+    Smarty: 428
+- type: Git tree
+  status: captured
+  sha: 07d8698af7968d6a35550fbd02d9c83b93b12199
+  truncated: false
+- type: source_file
+  path: cmd/controller/main.go
+  blob_sha: 633b5f9f748870308248cf37566d832ce21d89f2
+  retrieved: true
+- type: source_file
+  path: pkg/resource/application/delta.go
+  blob_sha: bfc255cbd03c6094425e718185624473591a5f67
+  retrieved: true
+- type: source_file
+  path: pkg/resource/application/descriptor.go
+  blob_sha: 9773b0852598e794ecb458e1fb0110a83519d0de
+  retrieved: true
+- type: source_file
+  path: pkg/resource/application/hooks.go
+  blob_sha: fccb3a5534b8a7508e8afac1a38f4def6c817e44
+  retrieved: true

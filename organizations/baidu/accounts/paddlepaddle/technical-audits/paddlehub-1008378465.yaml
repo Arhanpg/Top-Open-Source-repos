@@ -1,0 +1,167 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:48:45+00:00'
+evidence_fingerprint: 3ae686639c4e009d552a5d8237f0be4ef6c8e72ac4d809e85ef074351e01e2e8
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleHub
+  repository_id: 1008378465
+  url: https://github.com/PaddlePaddle/PaddleHub
+  description: '400+ AI Models: Rich, high-quality AI models, including CV, NLP, Speech, Video and Cross-Modal.
+    Easy to Use: 3 lines of code to predict 400+ AI models.'
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-26T14:09:37Z'
+  stars: 84
+  readme_url: https://github.com/PaddlePaddle/PaddleHub/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 8855c16a04276bb1adb5878a75cdadbd474d4af6
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - docker/Dockerfile
+  - docs/Makefile
+  - docs/requirements.txt
+  - docs/docs_ch/Makefile
+  source_files_inspected:
+  - paddlehub/server/server.py
+  - paddlehub/server/__init__.py
+  - paddlehub/server/git_source.py
+  - paddlehub/server/server_source.py
+  repository_tree:
+    status: captured
+    sha: 3cf9bc9d4f83b69c83a35d5481ca77b699eca9be
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文
+  why_used: '400+ AI Models: Rich, high-quality AI models, including CV, NLP, Speech, Video and Cross-Modal. Easy
+    to Use: 3 lines of code to predict 400+ AI models.'
+  core_features:
+  - name: '**📦400+ AI Models**: Rich, high-quality AI models, including CV, NLP, Speech, Video and Cross-Modal.'
+    description: '**📦400+ AI Models**: Rich, high-quality AI models, including CV, NLP, Speech, Video and Cross-Modal.'
+    evidence:
+    - README.md#⭐Features
+  - name: '**🧒Easy to Use**: 3 lines of code to predict 400+ AI models.'
+    description: '**🧒Easy to Use**: 3 lines of code to predict 400+ AI models.'
+    evidence:
+    - README.md#⭐Features
+  - name: '**💁Model As Service**: Easy to serve model with only one line of command.'
+    description: '**💁Model As Service**: Easy to serve model with only one line of command.'
+    evidence:
+    - README.md#⭐Features
+  - name: '**💻Cross-platform**: Support Linux, Windows and MacOS.'
+    description: '**💻Cross-platform**: Support Linux, Windows and MacOS.'
+    evidence:
+    - README.md#⭐Features
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - colorama
+    - colorlog
+    - easydict
+    - filelock
+    - flask
+    - gradio
+    - gunicorn
+    - matplotlib
+    - numpy
+    - opencv-python
+    - packaging
+    - paddle2onnx
+    - paddlenlp
+    - pyyaml
+    - pyzmq
+    - rarfile
+    - recommonmark
+    - sphinx
+    - sphinx-markdown-tables
+    - sphinx-serve
+    - sphinx_materialdesign_theme
+    - sphinxcontrib-applehelp
+    - sphinxcontrib-devhelp
+    - sphinxcontrib-htmlhelp
+    - sphinxcontrib-jsmath
+    - sphinxcontrib-qthelp
+    - sphinxcontrib-serializinghtml
+    - tqdm
+    - visualdl
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: paddlehub/server/server.py,
+    paddlehub/server/__init__.py, paddlehub/server/git_source.py, paddlehub/server/server_source.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleHub/blob/develop/README.md
+  path: README.md
+  blob_sha: 8855c16a04276bb1adb5878a75cdadbd474d4af6
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 29e16e42c9d0a9aa0bd1a6ad9f5f38beadc9c27f
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 8f286fe7c0de66f713a9bee24969499099117cd6
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: f5d1301e3b907343bd483f98cb838376298a32be
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: aaacff41e2971c36496c63c2fd79a4ee4eff568e
+  retrieved: true
+- type: manifest
+  path: docs/docs_ch/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 9976978
+    Dockerfile: 5047
+    Shell: 1205
+- type: Git tree
+  status: captured
+  sha: 3cf9bc9d4f83b69c83a35d5481ca77b699eca9be
+  truncated: false
+- type: source_file
+  path: paddlehub/server/server.py
+  blob_sha: 840549c24c62e3438b1fc37ffa4fe1c198f7a4dc
+  retrieved: true
+- type: source_file
+  path: paddlehub/server/__init__.py
+  blob_sha: 5ef3d8282628168f92bfc64e106e354a73095f62
+  retrieved: true
+- type: source_file
+  path: paddlehub/server/git_source.py
+  blob_sha: dbd46e19559febf25cf7fa32ab8dbd50d90316db
+  retrieved: true
+- type: source_file
+  path: paddlehub/server/server_source.py
+  blob_sha: 3050470990f99c300ae54e4302b0734b219d9a23
+  retrieved: true

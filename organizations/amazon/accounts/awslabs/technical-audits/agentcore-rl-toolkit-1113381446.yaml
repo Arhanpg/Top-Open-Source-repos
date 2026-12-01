@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:52:23+00:00'
+evidence_fingerprint: 746ec9c52407fb524ed40f64a904f1b83f2860158dc2994e169bcc235ebef600
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/agentcore-rl-toolkit
+  repository_id: 1113381446
+  url: https://github.com/awslabs/agentcore-rl-toolkit
+  description: Scalable, Composable Reinforcement Learning for Real-World Agents with Bedrock AgentCore.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T21:21:24Z'
+  stars: 125
+  readme_url: https://github.com/awslabs/agentcore-rl-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8aa909dc920c0625ca2e574b1e85436e0ebcd50c
+  manifest_paths:
+  - pyproject.toml
+  - sandboxd/go.mod
+  - docs/site/package.json
+  - examples/biomni_research_agent/Dockerfile
+  - examples/biomni_research_agent/pyproject.toml
+  - examples/openhands_swe_agent/Dockerfile
+  source_files_inspected:
+  - src/agentcore_rl_toolkit/app.py
+  - src/agentcore_rl_toolkit/rollout_gateway/server.py
+  - src/agentcore_rl_toolkit/runtime/app.py
+  - sandboxd/main.go
+  repository_tree:
+    status: captured
+    sha: d0b6b22f60c6ea7cbf52bcecb8e6fcaf0198a106
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Scalable, Composable Reinforcement Learning for Real-World Agents.**'
+  why_used: Scalable, Composable Reinforcement Learning for Real-World Agents with Bedrock AgentCore.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Go
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@astrojs/starlight'
+    - agentcore-rl-toolkit
+    - astro
+    - beautifulsoup4
+    - bedrock-agentcore
+    - biopython
+    - duckdb
+    - graphql-core
+    - jsonschema
+    - pandas
+    - pyarrow
+    - requests
+    - sharp
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/agentcore_rl_toolkit/app.py,
+    src/agentcore_rl_toolkit/rollout_gateway/server.py, src/agentcore_rl_toolkit/runtime/app.py, sandboxd/main.go'
+  setup_and_usage:
+  - '⚡ Getting Started: The core SDK supports Python 3.11+. Training environments such as Megatron and'
+  - '⚡ Getting Started: the SkyRL service require Python 3.12; follow their setup guides.'
+  - '⚡ Getting Started: Install the core SDK:'
+  - '⚡ Getting Started: pip install ''agentcore-rl-toolkit[core]'''
+  - '⚡ Getting Started: Or use uv add ''agentcore-rl-toolkit[core]''. The core SDK includes agent apps and'
+  - '⚡ Getting Started: rollout clients. See the'
+  - '⚡ Getting Started: for component-specific dependencies and the deployment CLI.'
+  - '⚡ Getting Started: 1. **Start with an agent.** Try the math agent'
+  limitations:
+  - 'Security: See security issue notifications.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/agentcore-rl-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: 8aa909dc920c0625ca2e574b1e85436e0ebcd50c
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 4375169f52d92f06802eab767db2ae94f3c19446
+  retrieved: true
+- type: manifest
+  path: sandboxd/go.mod
+  blob_sha: d6164add7bcdc7cc3f5b7ea021ee4a7e100611ab
+  retrieved: true
+- type: manifest
+  path: docs/site/package.json
+  blob_sha: 356944ca603ef849f08f66cd1997042f125f9d61
+  retrieved: true
+- type: manifest
+  path: examples/biomni_research_agent/Dockerfile
+  blob_sha: afcb9af4e93b077de55579d9a705fdfe717041a6
+  retrieved: true
+- type: manifest
+  path: examples/biomni_research_agent/pyproject.toml
+  blob_sha: 9fcb3374f737520b96049854b4d758138f7c0c15
+  retrieved: true
+- type: manifest
+  path: examples/openhands_swe_agent/Dockerfile
+  blob_sha: f497dad01dca04ce63d578aab52e5956f0392409
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1306837
+    Go: 38738
+    Shell: 36102
+    Dockerfile: 256
+- type: Git tree
+  status: captured
+  sha: d0b6b22f60c6ea7cbf52bcecb8e6fcaf0198a106
+  truncated: false
+- type: source_file
+  path: src/agentcore_rl_toolkit/app.py
+  blob_sha: 1df9148595873475ca3ead0a26971b311a45a417
+  retrieved: true
+- type: source_file
+  path: src/agentcore_rl_toolkit/rollout_gateway/server.py
+  blob_sha: 3b7292feed75411f29b9d70b745e0e77aa1d792b
+  retrieved: true
+- type: source_file
+  path: src/agentcore_rl_toolkit/runtime/app.py
+  blob_sha: 8448adfeed17a1b601ae06f09229ceea96316197
+  retrieved: true
+- type: source_file
+  path: sandboxd/main.go
+  blob_sha: 61a074ffe2200bdf977826eb728dcc4a844ae5eb
+  retrieved: true

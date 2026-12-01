@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-01T09:14:47+00:00
+Updated: 2026-12-01T19:04:42+00:00
 
 ## Status counts
 
-- evidence_only: 56
+- evidence_only: 62
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -65,6 +65,12 @@ Updated: 2026-12-01T09:14:47+00:00
 | amazon-healthlake-dev-guide-390138111 | evidence_only | [amazon-healthlake-dev-guide-390138111.md](amazon-healthlake-dev-guide-390138111.md) | [amazon-healthlake-dev-guide-390138111.yaml](amazon-healthlake-dev-guide-390138111.yaml) |
 | amazon-inspector-user-guide-113485609 | evidence_only | [amazon-inspector-user-guide-113485609.md](amazon-inspector-user-guide-113485609.md) | [amazon-inspector-user-guide-113485609.yaml](amazon-inspector-user-guide-113485609.yaml) |
 | amazon-kendra-developer-guide-264275527 | evidence_only | [amazon-kendra-developer-guide-264275527.md](amazon-kendra-developer-guide-264275527.md) | [amazon-kendra-developer-guide-264275527.yaml](amazon-kendra-developer-guide-264275527.yaml) |
+| amazon-kinesis-data-analytics-developer-guide-116873530 | evidence_only | [amazon-kinesis-data-analytics-developer-guide-116873530.md](amazon-kinesis-data-analytics-developer-guide-116873530.md) | [amazon-kinesis-data-analytics-developer-guide-116873530.yaml](amazon-kinesis-data-analytics-developer-guide-116873530.yaml) |
+| amazon-kinesis-data-firehose-developer-guide-114793971 | evidence_only | [amazon-kinesis-data-firehose-developer-guide-114793971.md](amazon-kinesis-data-firehose-developer-guide-114793971.md) | [amazon-kinesis-data-firehose-developer-guide-114793971.yaml](amazon-kinesis-data-firehose-developer-guide-114793971.yaml) |
+| amazon-kinesis-data-streams-developer-guide-114798677 | evidence_only | [amazon-kinesis-data-streams-developer-guide-114798677.md](amazon-kinesis-data-streams-developer-guide-114798677.md) | [amazon-kinesis-data-streams-developer-guide-114798677.yaml](amazon-kinesis-data-streams-developer-guide-114798677.yaml) |
+| amazon-lex-developer-guide-113606879 | evidence_only | [amazon-lex-developer-guide-113606879.md](amazon-lex-developer-guide-113606879.md) | [amazon-lex-developer-guide-113606879.yaml](amazon-lex-developer-guide-113606879.yaml) |
+| amazon-lexv2-developer-guide-342036208 | evidence_only | [amazon-lexv2-developer-guide-342036208.md](amazon-lexv2-developer-guide-342036208.md) | [amazon-lexv2-developer-guide-342036208.yaml](amazon-lexv2-developer-guide-342036208.yaml) |
+| amazon-lightsail-developer-guide-182310705 | evidence_only | [amazon-lightsail-developer-guide-182310705.md](amazon-lightsail-developer-guide-182310705.md) | [amazon-lightsail-developer-guide-182310705.yaml](amazon-lightsail-developer-guide-182310705.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

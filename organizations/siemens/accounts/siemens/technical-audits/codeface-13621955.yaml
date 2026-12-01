@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:46:12+00:00'
+evidence_fingerprint: 022ea4fd06b880451418b32dba7bfb83e4b225783aa6086a7512fb2d1923d797
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/codeface
+  repository_id: 13621955
+  url: https://github.com/siemens/codeface
+  description: Codeface is a framework for analysing technical and social aspects of software development
+  default_branch: master
+  license_spdx: GPL-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-07-13T10:56:12Z'
+  stars: 68
+  readme_url: https://github.com/siemens/codeface/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ab965561e5ab04a0e5e593de432b2885e6157ef9
+  manifest_paths:
+  - setup.py
+  - id_service/package.json
+  source_files_inspected:
+  - codeface/cli.py
+  - analysis_example.sh
+  - codeface/__init__.py
+  - codeface/cluster/__init__.py
+  repository_tree:
+    status: captured
+    sha: 0c2872e27c082e1a0b02825ea30b14e0c324816e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The recommended way to set up a Codeface instance is via vagrant. Clone the repository and run
+  why_used: Codeface is a framework for analysing technical and social aspects of software development
+  core_features: []
+  technology_stack:
+    languages:
+    - R
+    - Python
+    - JavaScript
+    - Shell
+    - Perl
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - addressparser
+    - body-parser
+    - express
+    - js-yaml
+    - mysql
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: codeface/cli.py, analysis_example.sh,
+    codeface/__init__.py, codeface/cluster/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/codeface/blob/master/README.md
+  path: README.md
+  blob_sha: ab965561e5ab04a0e5e593de432b2885e6157ef9
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 224eac20195981ec02a551f787f3768831183986
+  retrieved: true
+- type: manifest
+  path: id_service/package.json
+  blob_sha: 265bcc4cc068320c5cd0802fed5729b626f86737
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 735132
+    Python: 435050
+    JavaScript: 54366
+    Shell: 11226
+    Perl: 5896
+    CSS: 3078
+    HTML: 1984
+- type: Git tree
+  status: captured
+  sha: 0c2872e27c082e1a0b02825ea30b14e0c324816e
+  truncated: false
+- type: source_file
+  path: codeface/cli.py
+  blob_sha: 9f5fef166a066c49b4cd0aa18da00d2376d99c02
+  retrieved: true
+- type: source_file
+  path: analysis_example.sh
+  blob_sha: 3ba5a071349f8dd4c19452842e5b75074e91378d
+  retrieved: true
+- type: source_file
+  path: codeface/__init__.py
+  blob_sha: ddcbb1a6936869817cdd0b5a8a81015210a4f6fb
+  retrieved: true
+- type: source_file
+  path: codeface/cluster/__init__.py
+  blob_sha: a1b187d9746e6cb91aa25ce55f3b86a3ed580f5f
+  retrieved: true

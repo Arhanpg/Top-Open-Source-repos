@@ -1,0 +1,138 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T19:00:57+00:00'
+evidence_fingerprint: 6b8d3f640b4ac201ab5076e4220a897b1f912b5e9a62c79f7a0195495b76bda0
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/mapkit-loader
+  repository_id: 1078529095
+  url: https://github.com/apple/mapkit-loader
+  description: Loads Apple MapKit JS script dynamically from Apple MapKit CDN.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-08T18:56:18Z'
+  stars: 23
+  readme_url: https://github.com/apple/mapkit-loader/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 17e89f792a0cb08e32a6a7363a58fbe54e60b193
+  manifest_paths:
+  - package.json
+  - examples/react/package.json
+  - examples/svelte/package.json
+  - examples/vanilla/package.json
+  - examples/vue/package.json
+  source_files_inspected:
+  - src/index.ts
+  - playwright.config.ts
+  - vite.config.ts
+  repository_tree:
+    status: captured
+    sha: 60f140ea0a5cd0dcf0f856c04a9e7ee325399c58
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Loads Apple MapKit JS script dynamically from Apple MapKit CDN. This package exposes the returned mapkit
+    object with type definitions.
+  why_used: Loads Apple MapKit JS script dynamically from Apple MapKit CDN.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@apple/mapkit-loader'
+    - '@eslint/js'
+    - '@playwright/test'
+    - '@sveltejs/vite-plugin-svelte'
+    - '@tsconfig/svelte'
+    - '@types/apple-mapkit'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - '@vitejs/plugin-vue'
+    - '@vue/tsconfig'
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - lint-staged
+    - prettier
+    - react
+    - react-dom
+    - simple-git-hooks
+    - svelte
+    - svelte-check
+    - typescript
+    - typescript-eslint
+    - vite
+    - vue
+    - vue-tsc
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, playwright.config.ts,
+    vite.config.ts'
+  setup_and_usage:
+  - 'Installation: Available via npm as the package @apple/mapkit-loader.'
+  - 'Installation: npm i @apple/mapkit-loader'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/mapkit-loader/blob/main/README.md
+  path: README.md
+  blob_sha: 17e89f792a0cb08e32a6a7363a58fbe54e60b193
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ea28fadeb1af43b6c98488c3f1842ebb3d1687d5
+  retrieved: true
+- type: manifest
+  path: examples/react/package.json
+  blob_sha: cfcd7bedf4f311e7b45a4e5bfe5d80f9bac71345
+  retrieved: true
+- type: manifest
+  path: examples/svelte/package.json
+  blob_sha: db2ee5936d35e6407118f22000c2876d9b468f87
+  retrieved: true
+- type: manifest
+  path: examples/vanilla/package.json
+  blob_sha: e89a736a533c733f320c2feac7893bac27a54642
+  retrieved: true
+- type: manifest
+  path: examples/vue/package.json
+  blob_sha: 6296f7a0299ecaf98402a6b29863b40d3f33fe13
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 22638
+    HTML: 1791
+    JavaScript: 1164
+- type: Git tree
+  status: captured
+  sha: 60f140ea0a5cd0dcf0f856c04a9e7ee325399c58
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: d88e025994c9c935812d233d2c002efd4b5a40f0
+  retrieved: true
+- type: source_file
+  path: playwright.config.ts
+  blob_sha: 4ebcd4a9b00da23829f1b5f0a5d492c5dd5709df
+  retrieved: true
+- type: source_file
+  path: vite.config.ts
+  blob_sha: 032da62307e22f43aba9219f321594068d1f488c
+  retrieved: true

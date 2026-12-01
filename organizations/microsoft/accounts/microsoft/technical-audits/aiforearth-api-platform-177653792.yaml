@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:57:37+00:00'
+evidence_fingerprint: 7d10da309302cb562bf93cc4c9167274ace47cd5aaf0e14c596b9aaa7918264d
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AIforEarth-API-Platform
+  repository_id: 177653792
+  url: https://github.com/microsoft/AIforEarth-API-Platform
+  description: The AI for Earth API Platform is a distributed infrastructure designed to provide a secure, scalable,
+    and customizable API hosting, designed to handle the needs of long-running/asynchronous machine learning model
+    inference. It is to be used with the AI For Earth API Framework (https://github.com/microsoft/AIforEarth-API-Development).
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-01T20:32:19Z'
+  stars: 49
+  readme_url: https://github.com/microsoft/AIforEarth-API-Platform/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bb1740c6efdc29f9ac19b6ddf89a1868fb98bde6
+  manifest_paths:
+  - Containers/Dockerfile
+  - ProcessManager/BackendQueueProcessor/Dockerfile
+  - ProcessManager/BackendWebhook/Dockerfile
+  - ProcessManager/CacheManager/Dockerfile
+  - ProcessManager/RequestReporter/Dockerfile
+  - ProcessManager/TaskProcessLogger/Dockerfile
+  source_files_inspected:
+  - APIManagement/api_management_customizer.py
+  - APIManagement/create_async_api_management_api.sh
+  - APIManagement/create_sync_api_management_api.sh
+  - APIs/1.0/base-py/ai4e_service.py
+  repository_tree:
+    status: captured
+    sha: 3407fd2e034acff5202bb2e4064bce0c0a4d6d6e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: After developing an algorithm or machine learning model, researchers face the problem of deploying their
+    model for others to consume, integrating it with data sources, securing its access, and keeping it current.
+    Due to these complexities, the vast majority of this work is confined to the researcher’s private device, limiting
+    the model’s application. Microsoft's AI for Earth team has built tools to democratize a researcher’s product
+    through the use of containerized APIs that allow scientists to “drop in” their models and deploy to the cloud
+    for world-wide consumption. Further, AI for Earth’s API Platform is a portable, distributed serving system that
+    provides a scalable and extensible way to integrate the model with Azure resources, which unlocks composition
+    of discrete APIs via pipelining.
+  why_used: The AI for Earth API Platform is a distributed infrastructure designed to provide a secure, scalable,
+    and customizable API hosting, designed to handle the needs of long-running/asynchronous machine learning model
+    inference. It is to be used with the AI For Earth API Framework (https://github.com/microsoft/AIforEarth-API-Development).
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - C#
+    - Python
+    - Dockerfile
+    - Mustache
+    - R
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: APIManagement/api_management_customizer.py,
+    APIManagement/create_async_api_management_api.sh, APIManagement/create_sync_api_management_api.sh, APIs/1.0/base-py/ai4e_service.py'
+  setup_and_usage: []
+  limitations:
+  - 'AI for Earth API Platform: The API Platform, comprised of a number of Azure components, provides a long-running,
+    scalable, secure, and extensible hosting environment for model inference. The core system is backed by Istio-routed
+    Kubernetes clusters. Azure API Management is used as a gateway and provides security, documentation, product
+    grouping, and custom processing. Azure '
+  - 'AI for Earth API Platform: The API Platform has been built to directly accept any containers built with the
+    API Framework. Production-ready versions of the framework images replace the default task library with a distributed
+    task library and publishes the container into the production platform.'
+  - 'Platform Elements and Costs: The AI for Earth Platform is constructed using a number of Azure services. Using
+    such a microservice architecture lets one take advantage of the Azure service SLAs. This is opposed to implementing
+    custom larger services that must be maintained in a larger extent than the building block approach. In this
+    section, we list the Azure services that are '
+  - 'Platform Deployment: The platform may be deployed using scripts provided in the InfrastructureDeployment directory.
+    Please follow the instructions in that directory to deploy the API Platform to Azure.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AIforEarth-API-Platform/blob/master/README.md
+  path: README.md
+  blob_sha: bb1740c6efdc29f9ac19b6ddf89a1868fb98bde6
+  retrieved: true
+- type: manifest
+  path: Containers/Dockerfile
+  blob_sha: ce197f7ddc2919b860b4ac71c6d6c88fdd5e881b
+  retrieved: true
+- type: manifest
+  path: ProcessManager/BackendQueueProcessor/Dockerfile
+  blob_sha: 2784634eeca9a8c3583d9ebe873e32fbbaa7b4c2
+  retrieved: true
+- type: manifest
+  path: ProcessManager/BackendWebhook/Dockerfile
+  blob_sha: 716c8c14ad850134d39af7ff3d3033183483267b
+  retrieved: true
+- type: manifest
+  path: ProcessManager/CacheManager/Dockerfile
+  blob_sha: 06ab688903d1a5cc345b904986b2975e07b7c3ce
+  retrieved: true
+- type: manifest
+  path: ProcessManager/RequestReporter/Dockerfile
+  blob_sha: 08441bf33ad67be8326b9496b8288d20f3de72f5
+  retrieved: true
+- type: manifest
+  path: ProcessManager/TaskProcessLogger/Dockerfile
+  blob_sha: 43b7bf43ba1d6550213fe871ed5569dfe01a3c9f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 69738
+    C#: 52228
+    Python: 23520
+    Dockerfile: 5801
+    Mustache: 4808
+    R: 4577
+- type: Git tree
+  status: captured
+  sha: 3407fd2e034acff5202bb2e4064bce0c0a4d6d6e
+  truncated: false
+- type: source_file
+  path: APIManagement/api_management_customizer.py
+  blob_sha: dd8662cb99cee9a82f6e6d3f1b43d88d1acbacce
+  retrieved: true
+- type: source_file
+  path: APIManagement/create_async_api_management_api.sh
+  blob_sha: c2416f1c8005d6efc25ead914487eebba3ed546f
+  retrieved: true
+- type: source_file
+  path: APIManagement/create_sync_api_management_api.sh
+  blob_sha: bf2065c5e93afc29e3374918cedbdd03222f2dfe
+  retrieved: true
+- type: source_file
+  path: APIs/1.0/base-py/ai4e_service.py
+  blob_sha: 1a88b24ef60c22fc95a8a7e895e90ec013dbee06
+  retrieved: true

@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:55:19+00:00'
+evidence_fingerprint: 710ec0c61bde7123f2a25a00078c53fda45d2f8e80369fa3a9d3f0e7ed30405b
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/LatticeAlgorithms.jl
+  repository_id: 659866302
+  url: https://github.com/amazon-science/LatticeAlgorithms.jl
+  description: Algorithms to solve lattice problems in Julia
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T07:02:08Z'
+  stars: 11
+  readme_url: https://github.com/amazon-science/LatticeAlgorithms.jl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: df78db1dba8ec9bfaa1668e9f3c486fff52fd665
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: f817130ffaa174c1d60f6ce5d946d1f9dc4da851
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package contains lattice algorithms that were used in the paper Closest lattice point decoding for
+    multimode Gottesman-Kitaev-Preskill codes. The package contains several lattice reduction algorithms, such as
+    Lenstra-Lenstra-Lovász and Korkine-Zolotarev algorithms, and a search algorithm for solving the closest point
+    problem) and the shortest vector problem). For the Gottesman-Kitaev-Preskill (GKP) codes, the package includes
+    the $D_n$ lattice and two types of repetition-GKP codes, which can be decoded efficiently from a lattice perspective.
+    The data and code for the paper can be found in the folder examples/papers/Closest_lattice_point_decoding_for_multimode_GKP_codes.
+  why_used: Algorithms to solve lattice problems in Julia
+  core_features: []
+  technology_stack:
+    languages:
+    - Julia
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/LatticeAlgorithms.jl/blob/main/README.md
+  path: README.md
+  blob_sha: df78db1dba8ec9bfaa1668e9f3c486fff52fd665
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Julia: 263561
+- type: Git tree
+  status: captured
+  sha: f817130ffaa174c1d60f6ce5d946d1f9dc4da851
+  truncated: false

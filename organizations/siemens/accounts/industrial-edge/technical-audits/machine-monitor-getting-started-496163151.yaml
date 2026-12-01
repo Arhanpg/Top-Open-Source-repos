@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:54:31+00:00'
+evidence_fingerprint: f3d73d9f9384b621f005dec2a0b85f6cd2bca04336b5a1e72d71edd1f4a767cf
+repository_metadata:
+  company: Siemens
+  account: industrial-edge
+  full_name: industrial-edge/machine-monitor-getting-started
+  repository_id: 496163151
+  url: https://github.com/industrial-edge/machine-monitor-getting-started
+  description: Guide how to use the app Machine Monitor to provide transparency of the maintenance status of connected
+    machines.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T14:03:18Z'
+  stars: 4
+  readme_url: https://github.com/industrial-edge/machine-monitor-getting-started/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d55cbfa9c4df4d159dc012923469387e3701fa5b
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 6d2d843c90b3e4a02305c9d713e791eea0930e36
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This example shows how to use the Industrial Edge app "Machine Monitor".
+  why_used: Guide how to use the app Machine Monitor to provide transparency of the maintenance status of connected
+    machines.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: Once the Machine Monitor application is successfully configured and deployed, service staff and machine
+    operators can leverage the features provided by the Machine Monitor to manage the state of the machine and ensure
+    the completion of all maintenance routines. In the figure below, the Machine Monitor app is used to configure
+    a monitoring rules cal'
+  - 'Usage: The mentioned rule consists of two triggers or conditions. When the trigger threshold is reached or
+    met, the rule is activated, and the service staff is required to perform the corresponding maintenance routine
+    instructed by the machine manufacturers. The following triggers are configured for this rule:'
+  - 'Usage: - Number of produced bottles'
+  - 'Usage: Once the number of produced bottles surpasses a certain value ("305 Bottles") or 30 calendar days have
+    passed since the deployment of the rule, the service staff receives a notification indicating that the threshold
+    value has been reached, and the maintenance routine defined in the Machine Monitor app must be carried out.
+    The figure below displays '
+  - 'Usage: After running the Tank Filling example simulation for a period of time, the rule is activated through
+    the first trigger. The number of produced bottles has exceeded the threshold value, and the service staff is
+    notified through the app. The figure below highlights the activation of the rule and provides the user with
+    the status of the other trigger'
+  - 'Usage: The service staff shall perform the corresponding maintenance routine and confirm this in the Machine
+    Monitor app. After completing the maintenance task, the service staff shall log the details of the performed
+    maintenance in the Machine Monitor app. The figure below illustrates the logging process, ensuring accurate
+    and up-to-date records of the m'
+  - 'Usage: The Machine Monitor app will reset the rule that was triggered after the maintenance task is completed
+    and the rule is no longer activated. The figure below introduces the state of the rule after carrying out the
+    maintenance routine.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/industrial-edge/machine-monitor-getting-started/blob/main/README.md
+  path: README.md
+  blob_sha: d55cbfa9c4df4d159dc012923469387e3701fa5b
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 6d2d843c90b3e4a02305c9d713e791eea0930e36
+  truncated: false

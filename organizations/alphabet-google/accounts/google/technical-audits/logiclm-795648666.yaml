@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:37:55+00:00'
+evidence_fingerprint: 0d505a10abac7d1406e676f1a75de83cc0a2196c757700694737248e7c89fd6d
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/LogicLM
+  repository_id: 795648666
+  url: https://github.com/google/LogicLM
+  description: Natural language OLAP engine and analytics system.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-26T13:37:27Z'
+  stars: 37
+  readme_url: https://github.com/google/LogicLM/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 13c987c07c8d70e094c4a5d5a7d9d35a9630983b
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - server.py
+  - ai.py
+  - logiclm.py
+  - olap.py
+  repository_tree:
+    status: captured
+    sha: d6a760590c59d370c43d8884d1ec9409da36e642
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: -->
+  why_used: Natural language OLAP engine and analytics system.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - jsonschema
+    - logica
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: server.py, ai.py,
+    logiclm.py, olap.py'
+  setup_and_usage:
+  - 'Installation: To run LogicLM clone repo and install requirements.'
+  - 'Installation: git clone https://github.com/google/logiclm'
+  - 'Installation: python3 -m pip install -r requirements.txt'
+  - 'Installation: You will also need to install an LLM API that you would like to use, e.g. to install Google Generative
+    AI run'
+  - 'Installation: python3 -m pip install google-generativeai'
+  - 'Installation: If you want to use BigQuery then you will need Python SDK.'
+  - 'Programmatic usage: You can call logiclm.py script from command line. For example to build SQL for a natural
+    language question use understand_and_sql command. If you have Google Cloud configured you can pipe the SQL to
+    bq tool to query the result.'
+  - 'Programmatic usage: $ python3 logiclm.py examples/baby_names/baby_names.json understand_and_sql "What are top
+    popular names on westcoast?" | bq query --nouse_legacy_sql'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/LogicLM/blob/main/README.md
+  path: README.md
+  blob_sha: 13c987c07c8d70e094c4a5d5a7d9d35a9630983b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: b8c84e325c64f12c2966fd25836a49031c39b0bf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 78569
+    Python: 43056
+- type: Git tree
+  status: captured
+  sha: d6a760590c59d370c43d8884d1ec9409da36e642
+  truncated: false
+- type: source_file
+  path: server.py
+  blob_sha: 1668b2528c155403199fecac566a3e3f3bc8a769
+  retrieved: true
+- type: source_file
+  path: ai.py
+  blob_sha: 3aea4260de9242c1b9fe2ad1b11ef3465260b395
+  retrieved: true
+- type: source_file
+  path: logiclm.py
+  blob_sha: fefa3697cc20e8774ccb819228f3b39247d10cc6
+  retrieved: true
+- type: source_file
+  path: olap.py
+  blob_sha: 9644c86b5bc78d6edff0f2650886c53857f2ba19
+  retrieved: true

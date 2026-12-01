@@ -1,0 +1,171 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:55:29+00:00'
+evidence_fingerprint: 7d46765f6aad860ef747121372280c1a5edf9707745a653697958ee5eeabb52f
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-eks-connector
+  repository_id: 424747406
+  url: https://github.com/aws/amazon-eks-connector
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-15T17:31:57Z'
+  stars: 62
+  readme_url: https://github.com/aws/amazon-eks-connector/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 78a5aa16a025a2cc69496354e26f551e4f36c0d6
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - configuration/Dockerfile
+  - vendor/gopkg.in/ini.v1/Makefile
+  - vendor/github.com/hashicorp/hcl/Makefile
+  - vendor/github.com/jmespath/go-jmespath/Makefile
+  source_files_inspected:
+  - cmd/init.go
+  - cmd/root.go
+  - cmd/server.go
+  - pkg/agent/auth.go
+  repository_tree:
+    status: captured
+    sha: 24d9624eaba719fed350df0f7fefeeec35ec6c0d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: EKS Connector is a client-side agent that connects any Kubernetes cluster to AWS.
+  why_used: EKS Connector is a client-side agent that connects any Kubernetes cluster to AWS.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go
+    - github.com/davecgh/go-spew
+    - github.com/evanphx/json-patch
+    - github.com/fsnotify/fsnotify
+    - github.com/go-logr/logr
+    - github.com/gogo/protobuf
+    - github.com/golang/protobuf
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/uuid
+    - github.com/googleapis/gnostic
+    - github.com/hashicorp/hcl
+    - github.com/inconshreveable/mousetrap
+    - github.com/jmespath/go-jmespath
+    - github.com/json-iterator/go
+    - github.com/magiconair/properties
+    - github.com/mitchellh/mapstructure
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/pelletier/go-toml
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/spf13/afero
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/jwalterweatherman
+    - github.com/spf13/pflag
+    - github.com/spf13/viper
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - github.com/subosito/gotenv
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/appengine
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/ini.v1
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/structured-merge-diff/v4
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/init.go, cmd/root.go,
+    cmd/server.go, pkg/agent/auth.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-eks-connector/blob/main/README.md
+  path: README.md
+  blob_sha: 78a5aa16a025a2cc69496354e26f551e4f36c0d6
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 23cd3703c0bbf45423db9f35291179a2b5620576
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 1c095dceca75b0129c791dbee97528b91709b914
+  retrieved: true
+- type: manifest
+  path: configuration/Dockerfile
+  blob_sha: 8176aaf1bb3ad44885c9cfe4aaf9ff375771a0d1
+  retrieved: true
+- type: manifest
+  path: vendor/gopkg.in/ini.v1/Makefile
+  blob_sha: f3b0dae2d298d1c32ef67471c3ce84d3f782f1c7
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/hashicorp/hcl/Makefile
+  blob_sha: 84fd743f5cc28a747e8004be2adad093e5ca65cf
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/jmespath/go-jmespath/Makefile
+  blob_sha: fb38ec2760e19fda194ce6b95441e9a9c5a41e83
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 80367
+    Makefile: 2101
+    Dockerfile: 569
+- type: Git tree
+  status: captured
+  sha: 24d9624eaba719fed350df0f7fefeeec35ec6c0d
+  truncated: false
+- type: source_file
+  path: cmd/init.go
+  blob_sha: 355a738878233f328c694a7821354e88d6985177
+  retrieved: true
+- type: source_file
+  path: cmd/root.go
+  blob_sha: e65ff8bff58ecb8439122f94a1511d8380300474
+  retrieved: true
+- type: source_file
+  path: cmd/server.go
+  blob_sha: 62e40b65fef544695a834a38cfd25cad32a11d70
+  retrieved: true
+- type: source_file
+  path: pkg/agent/auth.go
+  blob_sha: 3d0d644db50a9a671c3390ccfeab07ef730f9d3c
+  retrieved: true

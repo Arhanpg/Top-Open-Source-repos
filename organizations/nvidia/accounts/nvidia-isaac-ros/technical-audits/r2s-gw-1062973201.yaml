@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:45:16+00:00'
+evidence_fingerprint: 2403fc49eca157550f0db9f4b08288f0071f5518cdece2ff1a090160c1ee2b98
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/r2s_gw
+  repository_id: 1062973201
+  url: https://github.com/NVIDIA-ISAAC-ROS/r2s_gw
+  description: Fork of r2s to work with greenwave_monitor
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-20T19:21:00Z'
+  stars: 4
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/r2s_gw/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b6ee03aeaa40bb845dc4aac28f9ec49b9d643b42
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - r2s_gw/main.py
+  - r2s_gw/modals/__init__.py
+  - r2s_gw/modals/help_modal.py
+  repository_tree:
+    status: captured
+    sha: 46ef796ae6f45e398a8cb4baab7e793071c31ad0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Note: This is a fork of r2s designed to work with the Greenwave Monitor system. It has been renamed
+    to r2s_gw to allow users to install it alongside the standard r2s package.**'
+  why_used: Fork of r2s to work with greenwave_monitor
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - distro
+    - lark-parser
+    - numpy
+    - psutil
+    - rich
+    - textual
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: r2s_gw/main.py, r2s_gw/__init__.py,
+    r2s_gw/modals/__init__.py, r2s_gw/modals/help_modal.py'
+  setup_and_usage:
+  - 'Installation: This package is distributed separately from Greenwave Monitor to keep dependencies minimal.'
+  - 'Usage: Launch the r2s_gw dashboard (automatically starts greenwave_monitor):'
+  - 'Usage: ros2 run r2s_gw r2s_gw_dashboard'
+  - 'Usage: Or launch with demo publishers:'
+  - 'Usage: ros2 run r2s_gw r2s_gw_dashboard -- --demo'
+  - 'Usage: For more usage details, see the Greenwave Monitor README.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/r2s_gw/blob/main/README.md
+  path: README.md
+  blob_sha: b6ee03aeaa40bb845dc4aac28f9ec49b9d643b42
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 99d6c993bfdbc036427a15cd7f5244b576e1f3cc
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 5f45ec38a63786dc55840836269dd1c2dd9de411
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 51193
+    Shell: 3627
+- type: Git tree
+  status: captured
+  sha: 46ef796ae6f45e398a8cb4baab7e793071c31ad0
+  truncated: false
+- type: source_file
+  path: r2s_gw/main.py
+  blob_sha: 573ae2faa866c6088a40440af6af54e4bc659f11
+  retrieved: true
+- type: source_file
+  path: r2s_gw/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: r2s_gw/modals/__init__.py
+  blob_sha: f4aa70bfdd0098558b335baffe3f224a85c3cb5a
+  retrieved: true
+- type: source_file
+  path: r2s_gw/modals/help_modal.py
+  blob_sha: ca07b5d78f36048543925761c018a214b1e72b72
+  retrieved: true

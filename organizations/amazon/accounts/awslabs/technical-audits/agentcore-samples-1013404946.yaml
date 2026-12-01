@@ -1,0 +1,194 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:56:33+00:00'
+evidence_fingerprint: 76162ac8858ac35e0b56a935437db374e582651d552f10a857fefd04decf35c9
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/agentcore-samples
+  repository_id: 1013404946
+  url: https://github.com/awslabs/agentcore-samples
+  description: Amazon Bedrock Agentcore accelerates AI agents into production with the scale, reliability, and security,
+    critical to real-world deployment.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T23:58:37Z'
+  stars: 3560
+  readme_url: https://github.com/awslabs/agentcore-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 083cd5ac82e19b7c7b8423bb2bb25971e31fd7b5
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - 01-features/01-harness/requirements.txt
+  - 03-integrations/AgentOps-Langfuse/Dockerfile
+  - 03-integrations/AgentOps-Langfuse/requirements.txt
+  - 03-integrations/bedrock-agent/requirements.txt
+  source_files_inspected:
+  - 00-getting-started/app/agent/main.py
+  - 01-features/02-host-your-agent/01-runtime/03-advanced/03-bidirectional-streaming/04-pipecat-sonic-ws/client/src/app.js
+  - 01-features/02-host-your-agent/01-runtime/03-advanced/03-bidirectional-streaming/05-bidirectional-streaming-webrtc/server/server.py
+  - 01-features/02-host-your-agent/01-runtime/03-advanced/12-egress-coding-execution/broker/src/main.py
+  repository_tree:
+    status: captured
+    sha: c85bfdd56a6887c6be9a1e5e2b509e6f9f748de6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Bedrock AgentCore Samples
+  why_used: Amazon Bedrock Agentcore accelerates AI agents into production with the scale, reliability, and security,
+    critical to real-world deployment.
+  core_features:
+  - name: '**Runtime** — Secure, serverless runtime for deploying agents and tools at scale'
+    description: '**Runtime** — Secure, serverless runtime for deploying agents and tools at scale'
+    evidence:
+    - README.md#🧩 features/
+  - name: '**Gateway** — Convert APIs, Lambda functions, and services into MCP-compatible tools'
+    description: '**Gateway** — Convert APIs, Lambda functions, and services into MCP-compatible tools'
+    evidence:
+    - README.md#🧩 features/
+  - name: '**Identity** — Agent identity and access management across AWS and third-party apps'
+    description: '**Identity** — Agent identity and access management across AWS and third-party apps'
+    evidence:
+    - README.md#🧩 features/
+  - name: '**Memory** — Managed memory infrastructure for personalized agent experiences'
+    description: '**Memory** — Managed memory infrastructure for personalized agent experiences'
+    evidence:
+    - README.md#🧩 features/
+  - name: '**Tools** — Built-in Code Interpreter, Browser Tool, Web Search Tool'
+    description: '**Tools** — Built-in Code Interpreter, Browser Tool, Web Search Tool'
+    evidence:
+    - README.md#🧩 features/
+  - name: '**Observability** — Trace, debug, and monitor agent performance with OpenTelemetry'
+    description: '**Observability** — Trace, debug, and monitor agent performance with OpenTelemetry'
+    evidence:
+    - README.md#🧩 features/
+  - name: '**Evaluation** — Built-in and custom evaluators for on-demand and online evaluation'
+    description: '**Evaluation** — Built-in and custom evaluators for on-demand and online evaluation'
+    evidence:
+    - README.md#🧩 features/
+  - name: '**Policy** — Fine-grained access control with Cedar policies'
+    description: '**Policy** — Fine-grained access control with Cedar policies'
+    evidence:
+    - README.md#🧩 features/
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - Jupyter Notebook
+    - HTML
+    - JavaScript
+    - HCL
+    - CSS
+    - Dockerfile
+    - Java
+    - Makefile
+    - Swift
+    - Go Template
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    - ipykernel
+    - jupyter
+    - jupyterlab
+    - langfuse
+    - notebook
+    - requests
+    - urllib3
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 00-getting-started/app/agent/main.py,
+    01-features/02-host-your-agent/01-runtime/03-advanced/03-bidirectional-streaming/04-pipecat-sonic-ws/client/src/app.js,
+    01-features/02-host-your-agent/01-runtime/03-advanced/03-bidirectional-streaming/05-bidirectional-streaming-webrtc/server/server.py,
+    01-features/02-host-your-agent/01-runtime/03-advanced/12-egress-coding-execution/broker/src/main.py'
+  setup_and_usage:
+  - 'Quick start with the AgentCore CLI: Follow Build a customer-support agent for one complete path: install the
+    tested CLI version without replacing your global installation, run the offline tests, try the agent locally,
+    deploy it in a sandbox, and clean up. Local model calls and deployed resources can incur charges. Check the
+    sample’s prerequisites and verify the account before deploym'
+  - 'Quick start with the AgentCore CLI: Already using CDK, CloudFormation, Terraform or direct service APIs? Use
+    the setup that matches your chosen sample. A working infrastructure-as-code example does not need an additional
+    CLI project.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/agentcore-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 083cd5ac82e19b7c7b8423bb2bb25971e31fd7b5
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: dd2ff035d52ba8f32b8eb37531e8f4e849a50bc5
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: fc7505294ea7f2afda5d526452ed8d46d3afa938
+  retrieved: true
+- type: manifest
+  path: 01-features/01-harness/requirements.txt
+  blob_sha: 19655ec4fa8a5d963e66da566bc2d9f9ad509127
+  retrieved: true
+- type: manifest
+  path: 03-integrations/AgentOps-Langfuse/Dockerfile
+  blob_sha: 2eb585d813b2acda0c833df216135a258d3e7553
+  retrieved: true
+- type: manifest
+  path: 03-integrations/AgentOps-Langfuse/requirements.txt
+  blob_sha: 30674b0e129438ea2e1b13f78220a1999bb4ee91
+  retrieved: true
+- type: manifest
+  path: 03-integrations/bedrock-agent/requirements.txt
+  blob_sha: a0072edc22441744c9217e935fb2b0671515da70
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 17523544
+    TypeScript: 3450118
+    Shell: 1290353
+    Jupyter Notebook: 722856
+    HTML: 517124
+    JavaScript: 516413
+    HCL: 296984
+    CSS: 202775
+    Dockerfile: 88481
+    Java: 25659
+    Makefile: 19680
+    Swift: 2254
+    Go Template: 1922
+    Batchfile: 437
+- type: Git tree
+  status: captured
+  sha: c85bfdd56a6887c6be9a1e5e2b509e6f9f748de6
+  truncated: false
+- type: source_file
+  path: 00-getting-started/app/agent/main.py
+  blob_sha: 07cc79abd66acccc2db390bd994f41501496eb6c
+  retrieved: true
+- type: source_file
+  path: 01-features/02-host-your-agent/01-runtime/03-advanced/03-bidirectional-streaming/04-pipecat-sonic-ws/client/src/app.js
+  blob_sha: 8f0511c7cef3256382eb93de07c28d25f504dfca
+  retrieved: true
+- type: source_file
+  path: 01-features/02-host-your-agent/01-runtime/03-advanced/03-bidirectional-streaming/05-bidirectional-streaming-webrtc/server/server.py
+  blob_sha: 3f81bf07bd5816ec860ff4e8ee6889107258197b
+  retrieved: true
+- type: source_file
+  path: 01-features/02-host-your-agent/01-runtime/03-advanced/12-egress-coding-execution/broker/src/main.py
+  blob_sha: ec5c4077360f7651014f897eb79d23270eeea515
+  retrieved: true

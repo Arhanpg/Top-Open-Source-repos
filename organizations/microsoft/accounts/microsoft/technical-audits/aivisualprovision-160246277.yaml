@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:40:35+00:00'
+evidence_fingerprint: d8cee2a9e93e5ada026dc23338d7be5701ef7ec96785825db708ac94f777cd36
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AIVisualProvision
+  repository_id: 160246277
+  url: https://github.com/microsoft/AIVisualProvision
+  description: 'Connect(); 2018 - AI Visual Provision Sample App '
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-21T18:21:13Z'
+  stars: 131
+  readme_url: https://github.com/microsoft/AIVisualProvision/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 197af2172c2daa9da6d315a8ff30ce2c3bb2e7df
+  manifest_paths: []
+  source_files_inspected:
+  - Source/VisualProvision.Android/appcenter-post-build.sh
+  - Source/VisualProvision.Android/Effects/DisplayPlaceholderAsTextEffect.cs
+  - Source/VisualProvision.Android/Effects/StatusBarEffect.cs
+  - Source/VisualProvision.Android/MainActivity.cs
+  repository_tree:
+    status: captured
+    sha: e14cc685bc1b411465d8e96d43ab8424b6a619c7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: As part of Connect(); 2018 we released the AI Vision Provision. This sample app leverages the power of
+    Azure Cognitive Services (Computer Vision and Custom Vision) to analyze Azure Service logos and handwriting
+    in order to identify potential services and then deploy them to Azure all from the comfort of your phone.
+  why_used: Connect(); 2018 - AI Visual Provision Sample App
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Source/VisualProvision.Android/appcenter-post-build.sh,
+    Source/VisualProvision.Android/Effects/DisplayPlaceholderAsTextEffect.cs, Source/VisualProvision.Android/Effects/StatusBarEffect.cs,
+    Source/VisualProvision.Android/MainActivity.cs'
+  setup_and_usage:
+  - 'Getting Started: The mobile application uses Cognitive Services to detect Azure services using the phone camera.
+    In order to use the application, you will need a pre-existing Azure subscription, a Custom Vision project for
+    the Azure logo identification and a Computer Vision service for the optical character recognition.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AIVisualProvision/blob/master/README.md
+  path: README.md
+  blob_sha: 197af2172c2daa9da6d315a8ff30ce2c3bb2e7df
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 180745
+    Shell: 4896
+- type: Git tree
+  status: captured
+  sha: e14cc685bc1b411465d8e96d43ab8424b6a619c7
+  truncated: false
+- type: source_file
+  path: Source/VisualProvision.Android/appcenter-post-build.sh
+  blob_sha: 641743c6267c9218041717d1124ffc39ae0fbe74
+  retrieved: true
+- type: source_file
+  path: Source/VisualProvision.Android/Effects/DisplayPlaceholderAsTextEffect.cs
+  blob_sha: 3f788281cdf1a836ce76e4babc13239bf2d441e8
+  retrieved: true
+- type: source_file
+  path: Source/VisualProvision.Android/Effects/StatusBarEffect.cs
+  blob_sha: f42b9a834c6571c638ad0fe40910890611b039fa
+  retrieved: true
+- type: source_file
+  path: Source/VisualProvision.Android/MainActivity.cs
+  blob_sha: b8c26a04c66a2924de586ad16fa31b6f989634f2
+  retrieved: true

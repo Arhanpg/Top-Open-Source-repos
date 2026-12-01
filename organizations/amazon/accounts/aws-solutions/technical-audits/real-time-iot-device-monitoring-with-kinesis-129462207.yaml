@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:56:16+00:00'
+evidence_fingerprint: eb64856a8c14129a0c98662c3c1c76e665eac7d25d9662c5c0e480e76cf65d11
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/real-time-iot-device-monitoring-with-kinesis
+  repository_id: 129462207
+  url: https://github.com/aws-solutions/real-time-iot-device-monitoring-with-kinesis
+  description: AWS Solution with a CloudFormation template for an ingestion mechanism for analytics about device
+    connectivity and activity (i.e. sensor readings), as well as a dashboard for visualizing this data.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-29T14:51:05Z'
+  stars: 66
+  readme_url: https://github.com/aws-solutions/real-time-iot-device-monitoring-with-kinesis/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cfc8be0d64a16f3cd3201ca44d5f4485de135e61
+  manifest_paths:
+  - deployment/manifest-generator/package.json
+  - source/custom-resource/package.json
+  source_files_inspected:
+  - deployment/manifest-generator/app.js
+  - source/custom-resource/index.js
+  - source/custom-resource/lib/kinesis-helper.js
+  - source/custom-resource/lib/metrics-helper.js
+  repository_tree:
+    status: captured
+    sha: 72d52c8555b28363150f35b6425339d4e79fb42e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This AWS Solution has been archived and is no longer maintained by AWS. To discover other solutions,
+    please visit the AWS Solutions Library.
+  why_used: AWS Solution with a CloudFormation template for an ingestion mechanism for analytics about device connectivity
+    and activity (i.e. sensor readings), as well as a dashboard for visualizing this data.
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - JavaScript
+    - HTML
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-cognito-identity-js
+    - aws-sdk
+    - aws-sdk-mock
+    - chai
+    - minimist
+    - mocha
+    - moment
+    - node-uuid
+    - npm-run-all
+    - sinon
+    - sinon-chai
+    - underscore
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/manifest-generator/app.js,
+    source/custom-resource/index.js, source/custom-resource/lib/kinesis-helper.js, source/custom-resource/lib/metrics-helper.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/real-time-iot-device-monitoring-with-kinesis/blob/main/README.md
+  path: README.md
+  blob_sha: cfc8be0d64a16f3cd3201ca44d5f4485de135e61
+  retrieved: true
+- type: manifest
+  path: deployment/manifest-generator/package.json
+  blob_sha: 2a1ca404f6f437b427270d8bc062f901744f4de5
+  retrieved: true
+- type: manifest
+  path: source/custom-resource/package.json
+  blob_sha: 4b882a1a9691324248d0bfe55c9f7a1c9b3a8701
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 91171
+    JavaScript: 64023
+    HTML: 15501
+    Python: 8750
+    Shell: 6073
+- type: Git tree
+  status: captured
+  sha: 72d52c8555b28363150f35b6425339d4e79fb42e
+  truncated: false
+- type: source_file
+  path: deployment/manifest-generator/app.js
+  blob_sha: 40b56f2cf05b9200657ab62ca5d6303f73c959bd
+  retrieved: true
+- type: source_file
+  path: source/custom-resource/index.js
+  blob_sha: 2c82cba207a1925b824ab197737a56a1cd9133cd
+  retrieved: true
+- type: source_file
+  path: source/custom-resource/lib/kinesis-helper.js
+  blob_sha: 667ba11f5aa7b88ed2a26bc065a35cbee8961bf7
+  retrieved: true
+- type: source_file
+  path: source/custom-resource/lib/metrics-helper.js
+  blob_sha: d2a5fbf18a3023ffbf0fc4a4d9554c6be791c01d
+  retrieved: true

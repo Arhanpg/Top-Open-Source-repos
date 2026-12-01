@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:57:28+00:00'
+evidence_fingerprint: e1e90a1ac3c0eff051286306b71c137755c46727575fb95af19cc2f9e1fc0abc
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/android-api-docs
+  repository_id: 696825170
+  url: https://github.com/dotnet/android-api-docs
+  description: .NET for Android reference documentation.
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-29T09:03:05Z'
+  stars: 3
+  readme_url: https://github.com/dotnet/android-api-docs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fcbbb0e793aa055854478ffa31361567a278e99b
+  manifest_paths: []
+  source_files_inspected:
+  - tools/regenerate_android_app_docs.py
+  repository_tree:
+    status: captured
+    sha: d4cd125f797e3ae46f9c233c37c4a529b732dbaf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the API documentation for .NET for Android. It's published at the .NET API browser.
+  why_used: .NET for Android reference documentation.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/regenerate_android_app_docs.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/android-api-docs/blob/main/README.md
+  path: README.md
+  blob_sha: fcbbb0e793aa055854478ffa31361567a278e99b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 2531921
+    HTML: 109879
+    Python: 52725
+- type: Git tree
+  status: captured
+  sha: d4cd125f797e3ae46f9c233c37c4a529b732dbaf
+  truncated: false
+- type: source_file
+  path: tools/regenerate_android_app_docs.py
+  blob_sha: d9decd02dc04f2514f25b5ab6137a85cd4c13809
+  retrieved: true

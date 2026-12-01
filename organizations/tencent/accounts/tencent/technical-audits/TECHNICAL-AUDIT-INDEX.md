@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-01T09:14:48+00:00
+Updated: 2026-12-01T19:04:39+00:00
 
 ## Status counts
 
-- evidence_only: 42
+- evidence_only: 48
 
 ## Repository dossiers
 
@@ -50,5 +50,11 @@ Updated: 2026-12-01T09:14:48+00:00
 | ex-omni-1263669698 | evidence_only | [ex-omni-1263669698.md](ex-omni-1263669698.md) | [ex-omni-1263669698.yaml](ex-omni-1263669698.yaml) |
 | face2facetranslator-133626483 | evidence_only | [face2facetranslator-133626483.md](face2facetranslator-133626483.md) | [face2facetranslator-133626483.yaml](face2facetranslator-133626483.yaml) |
 | facedetection-dsfd-162380526 | evidence_only | [facedetection-dsfd-162380526.md](facedetection-dsfd-162380526.md) | [facedetection-dsfd-162380526.yaml](facedetection-dsfd-162380526.yaml) |
+| fanvas-49562423 | evidence_only | [fanvas-49562423.md](fanvas-49562423.md) | [fanvas-49562423.yaml](fanvas-49562423.yaml) |
 | fautotest-150223589 | evidence_only | [fautotest-150223589.md](fautotest-150223589.md) | [fautotest-150223589.yaml](fautotest-150223589.yaml) |
+| feathercnn-131234205 | evidence_only | [feathercnn-131234205.md](feathercnn-131234205.md) | [feathercnn-131234205.yaml](feathercnn-131234205.yaml) |
+| femas-452581446 | evidence_only | [femas-452581446.md](femas-452581446.md) | [femas-452581446.yaml](femas-452581446.yaml) |
+| firestorm-422433996 | evidence_only | [firestorm-422433996.md](firestorm-422433996.md) | [firestorm-422433996.yaml](firestorm-422433996.yaml) |
+| forward-346556304 | evidence_only | [forward-346556304.md](forward-346556304.md) | [forward-346556304.yaml](forward-346556304.yaml) |
+| frankenstein-892487026 | evidence_only | [frankenstein-892487026.md](frankenstein-892487026.md) | [frankenstein-892487026.yaml](frankenstein-892487026.yaml) |
 | github-1010860903 | evidence_only | [github-1010860903.md](github-1010860903.md) | [github-1010860903.yaml](github-1010860903.yaml) |

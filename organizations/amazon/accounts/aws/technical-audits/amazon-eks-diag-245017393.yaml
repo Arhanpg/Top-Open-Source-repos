@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:59:35+00:00'
+evidence_fingerprint: a9384239a9177d80b4bcf960bf1a53b636d6b72e7b513ea76df2b84472c68192
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-eks-diag
+  repository_id: 245017393
+  url: https://github.com/aws/amazon-eks-diag
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-13T15:42:44Z'
+  stars: 9
+  readme_url: https://github.com/aws/amazon-eks-diag/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 94c4c312753dda7d46eb2dc8f39216134c572c7c
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 4b1cab5a69ccfabebba00880716de00b9f717c8e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: amazon-eks-diag is a PowerShell module to help Amazon EKS users gather diagnostic information from their
+    Amazon EC2 Windows worker nodes. The module is executed in a local PowerShell session on each worker node. The
+    module will gather the local diagnostic information for this node only, and compresses the information into
+    an archive. For security, the archive is left on the local file system for the system administrator to choose
+    an apropriate mechanism for retrieving the archive.
+  why_used: amazon-eks-diag is a PowerShell module to help Amazon EKS users gather diagnostic information from their
+    Amazon EC2 Windows worker nodes. The module is executed in a local PowerShell session on each worker node. The
+    module will gather the local diagnostic information for this node only, and compresses the information into
+    an archive. For security, the archive is left on the local file system for the system administrator to choose
+    an apropriate mechanism for retrieving the archive.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: The module needs to be run on an EC2 Windows worker node. There are many ways of distributing the module
+    to a node. The most straight forward is using the AWS.Tools.S3 SDK to upload the module to S3, and then download
+    it on the node. Example:'
+  - 'Usage: 1. Compress the amazon-eks-diag module directory, and write the archive to S3'
+  - 'Usage: Compress-Archive -Path .\amazon-eks-diag\ -DestinationPath .\amazon-eks-diag.zip'
+  - 'Usage: Write-S3Object -BucketName my-bucket -Key modules/amazon-eks-diag.zip -File .\amazon-eks-diag.zip'
+  - 'Usage: 2. On your node, download the archive and extract it'
+  - 'Usage: Read-S3Object -BucketName my-bucket -Key modules/amazon-eks-diag.zip -File .\amazon-eks-diag.zip'
+  - 'Usage: Expand-Archive -Path .\amazon-eks-diag.zip -DestinationPath .\'
+  - 'Usage: 3. Open a powershell session with the appropriate elevation, import the module, and execute the diagnostic
+    tool'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-eks-diag/blob/master/README.md
+  path: README.md
+  blob_sha: 94c4c312753dda7d46eb2dc8f39216134c572c7c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 35381
+- type: Git tree
+  status: captured
+  sha: 4b1cab5a69ccfabebba00880716de00b9f717c8e
+  truncated: false

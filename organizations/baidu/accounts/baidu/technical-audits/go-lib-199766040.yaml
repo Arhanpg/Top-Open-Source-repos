@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:57:04+00:00'
+evidence_fingerprint: 79f3bda87833eace83494a7b44114efa7bcf060e5997a76711d4062139342484
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/go-lib
+  repository_id: 199766040
+  url: https://github.com/baidu/go-lib
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-15T08:41:19Z'
+  stars: 128
+  readme_url: https://github.com/baidu/go-lib/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0b4311a082f797f8422c06dc8054fb22dd72ea58
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - gotrack/gotrack.go
+  - gotrack/gotrack_test.go
+  - gotrack/stack.go
+  - log/log.go
+  repository_tree:
+    status: captured
+    sha: 24292bb652de15079e6879a138f1a1ba5b2db126
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: go get -u github.com/baidu/go-lib
+  why_used: go get -u github.com/baidu/go-lib
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gotrack/gotrack.go,
+    gotrack/gotrack_test.go, gotrack/stack.go, log/log.go'
+  setup_and_usage:
+  - 'Installation: go get -u github.com/baidu/go-lib'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/go-lib/blob/master/README.md
+  path: README.md
+  blob_sha: 0b4311a082f797f8422c06dc8054fb22dd72ea58
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 51c8e938fb15c38267c13ad8e851af2248ba247e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 244405
+- type: Git tree
+  status: captured
+  sha: 24292bb652de15079e6879a138f1a1ba5b2db126
+  truncated: false
+- type: source_file
+  path: gotrack/gotrack.go
+  blob_sha: 94c83beb3285bc8be264ce8891f57bf193aa888e
+  retrieved: true
+- type: source_file
+  path: gotrack/gotrack_test.go
+  blob_sha: 3a7b736f19c4d42660f3c75f5fba3542ba2b967e
+  retrieved: true
+- type: source_file
+  path: gotrack/stack.go
+  blob_sha: f2bd46dce24f4476aafac5e66e530241b82fe438
+  retrieved: true
+- type: source_file
+  path: log/log.go
+  blob_sha: 8e457ac71c60e866ea4036e6c2601a5108230d1f
+  retrieved: true

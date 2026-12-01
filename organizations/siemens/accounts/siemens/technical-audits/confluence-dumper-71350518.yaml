@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:54:40+00:00'
+evidence_fingerprint: 482d7c865418c6a373743e814587004cc65eea8a701719b46893531120460cb4
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/confluence-dumper
+  repository_id: 71350518
+  url: https://github.com/siemens/confluence-dumper
+  description: Tool to export Confluence spaces and pages recursively via its API
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-12T22:50:39Z'
+  stars: 212
+  readme_url: https://github.com/siemens/confluence-dumper/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: 412653dc4c4130924a50a7bb6f0f964d37fbc671
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - confluence_dumper.py
+  - settings.sample.py
+  - utils.py
+  repository_tree:
+    status: captured
+    sha: 94f44c947dae1ec0e51731a8a47c3415121aff8b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '============== How to install ============== *************************** Configure virtualenvwrapper
+    *************************** For convenience you should use virtualenvwrapper _::'
+  why_used: Tool to export Confluence spaces and pages recursively via its API
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - lxml
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: confluence_dumper.py,
+    settings.sample.py, utils.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/confluence-dumper/blob/master/README.rst
+  path: README.rst
+  blob_sha: 412653dc4c4130924a50a7bb6f0f964d37fbc671
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 000674e0ddb83e668f9a34b522480d3e6a993e2e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 31841
+    HTML: 182
+- type: Git tree
+  status: captured
+  sha: 94f44c947dae1ec0e51731a8a47c3415121aff8b
+  truncated: false
+- type: source_file
+  path: confluence_dumper.py
+  blob_sha: d9acd680382039f1f2eaed526bc2d312f2b6a5bf
+  retrieved: true
+- type: source_file
+  path: settings.sample.py
+  blob_sha: 805651e78db3a856dc20cba6dae0f89e3137c39a
+  retrieved: true
+- type: source_file
+  path: utils.py
+  blob_sha: 07c6073dc19ac2c332e3924e40ac9d0216cb2b4b
+  retrieved: true

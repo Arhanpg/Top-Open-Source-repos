@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:58:00+00:00'
+evidence_fingerprint: 919d00f388582d248174d817dee1639ab6a248e6882aab826206abd7a5a7d522
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/rep
+  repository_id: 993513625
+  url: https://github.com/NVIDIA-ISAAC-ROS/rep
+  description: ROS Enhancement Proposals
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2025-08-08T23:39:20Z'
+  stars: 1
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/rep/blob/master/README.txt
+  readme_path: README.txt
+  readme_sha: cd952a725fb60582eaea966aec8cc2ef31e11f45
+  manifest_paths:
+  - Makefile
+  - doc/Makefile
+  source_files_inspected:
+  - docutils_readers_rep.py
+  - docutils_transforms_reps.py
+  - docutils_writers_rep/__init__.py
+  - genrepindex.py
+  repository_tree:
+    status: captured
+    sha: bfbd2de45e790a261da66cd6b48a588d858b5a70
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: reStructuredText for REPs =========================
+  why_used: ROS Enhancement Proposals
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - CSS
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: docutils_readers_rep.py,
+    docutils_transforms_reps.py, docutils_writers_rep/__init__.py, genrepindex.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/rep/blob/master/README.txt
+  path: README.txt
+  blob_sha: cd952a725fb60582eaea966aec8cc2ef31e11f45
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 2e70234a118094d42d1d875f47c78454f4386de2
+  retrieved: true
+- type: manifest
+  path: doc/Makefile
+  blob_sha: 0ab0e06c120c43f3c7d1d5664dbbdeed2b5876ce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1502287
+    Python: 57821
+    CSS: 37081
+    Makefile: 624
+- type: Git tree
+  status: captured
+  sha: bfbd2de45e790a261da66cd6b48a588d858b5a70
+  truncated: false
+- type: source_file
+  path: docutils_readers_rep.py
+  blob_sha: 096a2c200f14c6e69b4407ada39d57bec8bcf409
+  retrieved: true
+- type: source_file
+  path: docutils_transforms_reps.py
+  blob_sha: 22f6fbd42781327c6f09f5fb6e3d22e4f4a39be4
+  retrieved: true
+- type: source_file
+  path: docutils_writers_rep/__init__.py
+  blob_sha: 25a04a5742364296b99298398d3199189c9863ec
+  retrieved: true
+- type: source_file
+  path: genrepindex.py
+  blob_sha: e57cf79107ce7b107ff6249dbd8ceaed34514c81
+  retrieved: true

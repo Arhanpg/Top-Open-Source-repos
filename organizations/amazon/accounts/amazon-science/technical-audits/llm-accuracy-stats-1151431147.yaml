@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:42:35+00:00'
+evidence_fingerprint: e97c43524bdaac5d4723b4f4fbb55cf284f6ec148d63d0589abb84d13ee286b8
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/LLM-Accuracy-Stats
+  repository_id: 1151431147
+  url: https://github.com/amazon-science/LLM-Accuracy-Stats
+  description: Test optimized LLMs for degraded accuracy
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-12T05:47:50Z'
+  stars: 5
+  readme_url: https://github.com/amazon-science/LLM-Accuracy-Stats/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 601cce94cc3c9376df8e802de4ab6033898a31f6
+  manifest_paths: []
+  source_files_inspected:
+  - aggregation_script.py
+  - continuous_aggregation_script.py
+  - dataset_selection/mmlu_dataset_ablation_temp0.3.sh
+  - dataset_selection/mmlu_dataset_ablation_true_model_kv_8.sh
+  repository_tree:
+    status: captured
+    sha: 542a744601e8263d2862718b2844ab0ee7f71533
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code for reproducing experiments from our ICLR 2026 paper on statistical
+    detection of LLM model degradations using McNemar's test. We provide tools to detect whether accuracy changes
+    in optimized models are due to actual degradation or evaluation noise.
+  why_used: Test optimized LLMs for degraded accuracy
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aggregation_script.py,
+    continuous_aggregation_script.py, dataset_selection/mmlu_dataset_ablation_temp0.3.sh, dataset_selection/mmlu_dataset_ablation_true_model_kv_8.sh'
+  setup_and_usage:
+  - 'Installation: We recommend using uv: https://docs.astral.sh/uv/getting-started/installation/'
+  - 'Installation: uv venv ~/venv_accuracy_paper --python 3.12 --seed'
+  - 'Installation: source ~/venv_accuracy_paper/bin/activate'
+  - 'Installation: pip install vllm==0.10.0 lm-eval[math,ifeval,sentencepiece]==0.4.8'
+  - 'General Usage: We generally recommend to use our permutation-based tests, see Appendix D. For binary data those
+    provide equivalent results to the direct McNemar tests, but generalize to non-binary data and multiple reruns.'
+  - 'General Usage: > If you run the same samples multiple times through the model (say with non-zero temperature),
+    first average the score for each example!'
+  - 'General Usage: Then organize the per-sample scores in csv files. One file per task+model.'
+  - 'General Usage: Then run the script with the following arguments:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/LLM-Accuracy-Stats/blob/main/README.md
+  path: README.md
+  blob_sha: 601cce94cc3c9376df8e802de4ab6033898a31f6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 106849
+    Shell: 24080
+- type: Git tree
+  status: captured
+  sha: 542a744601e8263d2862718b2844ab0ee7f71533
+  truncated: false
+- type: source_file
+  path: aggregation_script.py
+  blob_sha: 0dda3944009e47cf31e04301df38977aeaf604ab
+  retrieved: true
+- type: source_file
+  path: continuous_aggregation_script.py
+  blob_sha: 91ae3c6cde3cca9ddf1573813257f2f501586801
+  retrieved: true
+- type: source_file
+  path: dataset_selection/mmlu_dataset_ablation_temp0.3.sh
+  blob_sha: 10d31e56f519b83990954207d5f59a53cbddf0d5
+  retrieved: true
+- type: source_file
+  path: dataset_selection/mmlu_dataset_ablation_true_model_kv_8.sh
+  blob_sha: 1c5c2cc9a667f68e90e494a9ece10792d52212b6
+  retrieved: true

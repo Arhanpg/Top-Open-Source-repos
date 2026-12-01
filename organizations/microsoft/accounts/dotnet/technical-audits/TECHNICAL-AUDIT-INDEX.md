@@ -1,15 +1,20 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-01T09:14:50+00:00
+Updated: 2026-12-01T19:04:45+00:00
 
 ## Status counts
 
-- evidence_only: 44
+- evidence_only: 50
 
 ## Repository dossiers
 
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
+| actions-create-pull-request-377641841 | evidence_only | [actions-create-pull-request-377641841.md](actions-create-pull-request-377641841.md) | [actions-create-pull-request-377641841.yaml](actions-create-pull-request-377641841.yaml) |
+| ai-samples-757172787 | evidence_only | [ai-samples-757172787.md](ai-samples-757172787.md) | [ai-samples-757172787.yaml](ai-samples-757172787.yaml) |
+| android-55075302 | evidence_only | [android-55075302.md](android-55075302.md) | [android-55075302.yaml](android-55075302.yaml) |
+| android-api-docs-696825170 | evidence_only | [android-api-docs-696825170.md](android-api-docs-696825170.md) | [android-api-docs-696825170.yaml](android-api-docs-696825170.yaml) |
+| android-libraries-222508781 | evidence_only | [android-libraries-222508781.md](android-libraries-222508781.md) | [android-libraries-222508781.yaml](android-libraries-222508781.yaml) |
 | aspnetapidocs-44024822 | evidence_only | [aspnetapidocs-44024822.md](aspnetapidocs-44024822.md) | [aspnetapidocs-44024822.yaml](aspnetapidocs-44024822.yaml) |
 | aspnetcore-docs-28239455 | evidence_only | [aspnetcore-docs-28239455.md](aspnetcore-docs-28239455.md) | [aspnetcore-docs-28239455.yaml](aspnetcore-docs-28239455.yaml) |
 | aspnetcore-docs-automation-1380224983 | evidence_only | [aspnetcore-docs-automation-1380224983.md](aspnetcore-docs-automation-1380224983.md) | [aspnetcore-docs-automation-1380224983.yaml](aspnetcore-docs-automation-1380224983.yaml) |
@@ -54,3 +59,4 @@ Updated: 2026-12-01T09:14:50+00:00
 | torchsharpexamples-414263802 | evidence_only | [torchsharpexamples-414263802.md](torchsharpexamples-414263802.md) | [torchsharpexamples-414263802.yaml](torchsharpexamples-414263802.yaml) |
 | watsontcp-72965948 | evidence_only | [watsontcp-72965948.md](watsontcp-72965948.md) | [watsontcp-72965948.yaml](watsontcp-72965948.yaml) |
 | watsonwebserver-65032440 | evidence_only | [watsonwebserver-65032440.md](watsonwebserver-65032440.md) | [watsonwebserver-65032440.yaml](watsonwebserver-65032440.yaml) |
+| xamlstudio-1077130857 | evidence_only | [xamlstudio-1077130857.md](xamlstudio-1077130857.md) | [xamlstudio-1077130857.yaml](xamlstudio-1077130857.yaml) |

@@ -1,0 +1,62 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:45:23+00:00'
+evidence_fingerprint: 1bb3b11dc9a9200cd9cd5b7d5024069c5b2dfaa27003e3f7613f7cc94d20da6b
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/dgl-cugraph-build-environment
+  repository_id: 522607780
+  url: https://github.com/rapidsai/dgl-cugraph-build-environment
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-26T16:40:56Z'
+  stars: 2
+  readme_url: https://github.com/rapidsai/dgl-cugraph-build-environment/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 58c08c36c6a28e95fd79948a59c1959e80496c3c
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 0eb9dcdfc577ecffe8b72f7b1b7b74b54970f689
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo is responsible for building stable docker images that will be consumed by DGL for their CI.
+  why_used: This repo is responsible for building stable docker images that will be consumed by DGL for their CI.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/dgl-cugraph-build-environment/blob/main/README.md
+  path: README.md
+  blob_sha: 58c08c36c6a28e95fd79948a59c1959e80496c3c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 957
+- type: Git tree
+  status: captured
+  sha: 0eb9dcdfc577ecffe8b72f7b1b7b74b54970f689
+  truncated: false

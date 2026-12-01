@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-01T09:14:49+00:00
+Updated: 2026-12-01T19:04:49+00:00
 
 ## Status counts
 
-- evidence_only: 42
+- evidence_only: 48
 
 ## Repository dossiers
 
@@ -14,6 +14,7 @@ Updated: 2026-12-01T09:14:49+00:00
 | amazon2023-cis-734020906 | evidence_only | [amazon2023-cis-734020906.md](amazon2023-cis-734020906.md) | [amazon2023-cis-734020906.yaml](amazon2023-cis-734020906.yaml) |
 | android-x86-siemens-6140215 | evidence_only | [android-x86-siemens-6140215.md](android-x86-siemens-6140215.md) | [android-x86-siemens-6140215.yaml](android-x86-siemens-6140215.yaml) |
 | androit-external-iproute2-41416555 | evidence_only | [androit-external-iproute2-41416555.md](androit-external-iproute2-41416555.md) | [androit-external-iproute2-41416555.yaml](androit-external-iproute2-41416555.yaml) |
+| androit-kernel-samsung-manta-41370181 | evidence_only | [androit-kernel-samsung-manta-41370181.md](androit-kernel-samsung-manta-41370181.md) | [androit-kernel-samsung-manta-41370181.yaml](androit-kernel-samsung-manta-41370181.yaml) |
 | androit-shmem-41414269 | evidence_only | [androit-shmem-41414269.md](androit-shmem-41414269.md) | [androit-shmem-41414269.yaml](androit-shmem-41414269.yaml) |
 | angular-407153197 | evidence_only | [angular-407153197.md](angular-407153197.md) | [angular-407153197.yaml](angular-407153197.yaml) |
 | angular-builders-758458938 | evidence_only | [angular-builders-758458938.md](angular-builders-758458938.md) | [angular-builders-758458938.yaml](angular-builders-758458938.yaml) |
@@ -31,6 +32,11 @@ Updated: 2026-12-01T09:14:49+00:00
 | cli-experimental-355152173 | evidence_only | [cli-experimental-355152173.md](cli-experimental-355152173.md) | [cli-experimental-355152173.yaml](cli-experimental-355152173.yaml) |
 | cmp-ra-component-525267988 | evidence_only | [cmp-ra-component-525267988.md](cmp-ra-component-525267988.md) | [cmp-ra-component-525267988.yaml](cmp-ra-component-525267988.yaml) |
 | cmp-test-suite-954612788 | evidence_only | [cmp-test-suite-954612788.md](cmp-test-suite-954612788.md) | [cmp-test-suite-954612788.yaml](cmp-test-suite-954612788.yaml) |
+| codeface-13621955 | evidence_only | [codeface-13621955.md](codeface-13621955.md) | [codeface-13621955.yaml](codeface-13621955.yaml) |
+| components-455602454 | evidence_only | [components-455602454.md](components-455602454.md) | [components-455602454.yaml](components-455602454.yaml) |
+| confluence-dumper-71350518 | evidence_only | [confluence-dumper-71350518.md](confluence-dumper-71350518.md) | [confluence-dumper-71350518.yaml](confluence-dumper-71350518.yaml) |
+| continue-930274401 | evidence_only | [continue-930274401.md](continue-930274401.md) | [continue-930274401.yaml](continue-930274401.yaml) |
+| continuous-clearing-599993480 | evidence_only | [continuous-clearing-599993480.md](continuous-clearing-599993480.md) | [continuous-clearing-599993480.yaml](continuous-clearing-599993480.yaml) |
 | ctrlppcheck-577744078 | evidence_only | [ctrlppcheck-577744078.md](ctrlppcheck-577744078.md) | [ctrlppcheck-577744078.yaml](ctrlppcheck-577744078.yaml) |
 | debian12-cis-932117375 | evidence_only | [debian12-cis-932117375.md](debian12-cis-932117375.md) | [debian12-cis-932117375.yaml](debian12-cis-932117375.yaml) |
 | debian13-cis-1265182729 | evidence_only | [debian13-cis-1265182729.md](debian13-cis-1265182729.md) | [debian13-cis-1265182729.yaml](debian13-cis-1265182729.yaml) |

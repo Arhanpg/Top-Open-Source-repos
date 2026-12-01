@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:55:04+00:00'
+evidence_fingerprint: d7efa251e514e385200da1531a1d7aec5b9abf634697c558e6597ef16c98ae76
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/agent-starter-pack
+  repository_id: 925298844
+  url: https://github.com/GoogleCloudPlatform/agent-starter-pack
+  description: Ship AI Agents to Google Cloud in minutes, not months. Production-ready templates with built-in CI/CD,
+    evaluation, and observability.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-15T15:12:27Z'
+  stars: 6579
+  readme_url: https://github.com/GoogleCloudPlatform/agent-starter-pack/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ed9f6acf1fd88bf6c659de02f3487a5b12a4d08e
+  manifest_paths:
+  - pyproject.toml
+  - docs/package.json
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 4cda56eb8a3df9cc4bf3b940455252946becb8e9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Agent Starter Pack has been replaced by Agents CLI.
+  why_used: Ship AI Agents to Google Cloud in minutes, not months. Production-ready templates with built-in CI/CD,
+    evaluation, and observability.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - google-agents-cli
+    - vitepress
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/agent-starter-pack/blob/main/README.md
+  path: README.md
+  blob_sha: ed9f6acf1fd88bf6c659de02f3487a5b12a4d08e
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: a9fbd5dfbfc5f15b5f737991102befabe76c5bdd
+  retrieved: true
+- type: manifest
+  path: docs/package.json
+  blob_sha: a17166ab8b9500fdf0b68bf810e87e11e0a5cecc
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 4cda56eb8a3df9cc4bf3b940455252946becb8e9
+  truncated: false

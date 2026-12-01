@@ -1,10 +1,10 @@
 # Technical audits — aws-solutions
 
-Updated: 2026-12-01T09:14:51+00:00
+Updated: 2026-12-01T19:04:44+00:00
 
 ## Status counts
 
-- evidence_only: 54
+- evidence_only: 61
 
 ## Repository dossiers
 
@@ -64,3 +64,10 @@ Updated: 2026-12-01T09:14:51+00:00
 | mlops-workload-orchestrator-304158171 | evidence_only | [mlops-workload-orchestrator-304158171.md](mlops-workload-orchestrator-304158171.md) | [mlops-workload-orchestrator-304158171.yaml](mlops-workload-orchestrator-304158171.yaml) |
 | modular-cloud-studio-on-aws-third-party-modules-listing-976783059 | evidence_only | [modular-cloud-studio-on-aws-third-party-modules-listing-976783059.md](modular-cloud-studio-on-aws-third-party-modules-listing-976783059.md) | [modular-cloud-studio-on-aws-third-party-modules-listing-976783059.yaml](modular-cloud-studio-on-aws-third-party-modules-listing-976783059.yaml) |
 | multi-region-application-architecture-223489446 | evidence_only | [multi-region-application-architecture-223489446.md](multi-region-application-architecture-223489446.md) | [multi-region-application-architecture-223489446.yaml](multi-region-application-architecture-223489446.yaml) |
+| operations-conductor-224018570 | evidence_only | [operations-conductor-224018570.md](operations-conductor-224018570.md) | [operations-conductor-224018570.yaml](operations-conductor-224018570.yaml) |
+| performance-dashboard-on-aws-294533616 | evidence_only | [performance-dashboard-on-aws-294533616.md](performance-dashboard-on-aws-294533616.md) | [performance-dashboard-on-aws-294533616.yaml](performance-dashboard-on-aws-294533616.yaml) |
+| quota-monitor-for-aws-58246818 | evidence_only | [quota-monitor-for-aws-58246818.md](quota-monitor-for-aws-58246818.md) | [quota-monitor-for-aws-58246818.yaml](quota-monitor-for-aws-58246818.yaml) |
+| real-time-insights-account-activity-121668873 | evidence_only | [real-time-insights-account-activity-121668873.md](real-time-insights-account-activity-121668873.md) | [real-time-insights-account-activity-121668873.yaml](real-time-insights-account-activity-121668873.yaml) |
+| real-time-iot-device-monitoring-with-kinesis-129462207 | evidence_only | [real-time-iot-device-monitoring-with-kinesis-129462207.md](real-time-iot-device-monitoring-with-kinesis-129462207.md) | [real-time-iot-device-monitoring-with-kinesis-129462207.yaml](real-time-iot-device-monitoring-with-kinesis-129462207.yaml) |
+| real-time-web-analytics-with-kinesis-125243082 | evidence_only | [real-time-web-analytics-with-kinesis-125243082.md](real-time-web-analytics-with-kinesis-125243082.md) | [real-time-web-analytics-with-kinesis-125243082.yaml](real-time-web-analytics-with-kinesis-125243082.yaml) |
+| research-service-workbench-on-aws-481759059 | evidence_only | [research-service-workbench-on-aws-481759059.md](research-service-workbench-on-aws-481759059.md) | [research-service-workbench-on-aws-481759059.yaml](research-service-workbench-on-aws-481759059.yaml) |

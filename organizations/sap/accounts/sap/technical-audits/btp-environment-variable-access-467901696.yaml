@@ -1,0 +1,166 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:58:25+00:00'
+evidence_fingerprint: 8d7686e048ba9a518835615814f49f272a4fea34000d243c5c1431fc286e1fd4
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/btp-environment-variable-access
+  repository_id: 467901696
+  url: https://github.com/SAP/btp-environment-variable-access
+  description: Utility for easily reading application configurations for bound services in the SAP Business Technology
+    Platform Cloud Foundry and Kubernetes (K8S) environment.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T06:03:04Z'
+  stars: 26
+  readme_url: https://github.com/SAP/btp-environment-variable-access/blob/main/README.md
+  readme_path: README.md
+  readme_sha: febe263f1796114bb5d796af22e0a833313fd754
+  manifest_paths:
+  - pom.xml
+  - api-parent/pom.xml
+  - bom/pom.xml
+  - modules-bom/pom.xml
+  - sap-service-operator/pom.xml
+  - sap-spring-properties/pom.xml
+  source_files_inspected:
+  - api-parent/access-api/src/main/java/com/sap/cloud/environment/servicebinding/api/DefaultServiceBindingAccessor.java
+  - api-parent/access-api/src/main/java/com/sap/cloud/environment/servicebinding/api/exception/ServiceBindingAccessException.java
+  - api-parent/access-api/src/main/java/com/sap/cloud/environment/servicebinding/api/ServiceBindingAccessor.java
+  - api-parent/access-api/src/main/java/com/sap/cloud/environment/servicebinding/api/ServiceBindingMerger.java
+  repository_tree:
+    status: captured
+    sha: 8a8ffb8b20ac98f88f593881eac28b1ae6c81342
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Utility for easily reading application configurations for bound services in the SAP Business Technology
+    Platform Cloud Foundry and Kubernetes (K8S) environment.
+  why_used: Utility for easily reading application configurations for bound services in the SAP Business Technology
+    Platform Cloud Foundry and Kubernetes (K8S) environment.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - assertj-core
+    - central-publishing-maven-plugin
+    - commons-logging
+    - dependency-check-maven
+    - formatter-maven-plugin
+    - impsort-maven-plugin
+    - java-access-api
+    - java-api-parent
+    - java-bom
+    - java-consumption-api
+    - java-core-api
+    - java-modules-bom
+    - java-parent
+    - java-sap-service-operator
+    - java-sap-spring-properties
+    - java-sap-vcap-services
+    - jcl-over-slf4j
+    - json
+    - jsr305
+    - junit-jupiter
+    - junit-jupiter-api
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-deploy-plugin
+    - maven-enforcer-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-resources-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - slf4j-api
+    - slf4j-simple
+    - sortpom-maven-plugin
+    - spring-boot
+    - spring-core
+    - spring-test
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api-parent/access-api/src/main/java/com/sap/cloud/environment/servicebinding/api/DefaultServiceBindingAccessor.java,
+    api-parent/access-api/src/main/java/com/sap/cloud/environment/servicebinding/api/exception/ServiceBindingAccessException.java,
+    api-parent/access-api/src/main/java/com/sap/cloud/environment/servicebinding/api/ServiceBindingAccessor.java,
+    api-parent/access-api/src/main/java/com/sap/cloud/environment/servicebinding/api/ServiceBindingMerger.java'
+  setup_and_usage:
+  - 'Quick Start: You can use following code to conveniently access and filter all available service bindings:'
+  - 'Quick Start: // read all service bindings'
+  - 'Quick Start: List allServiceBindings = DefaultServiceBindingAccessor.getInstance().getServiceBindings();'
+  - 'Quick Start: // filter for a specific binding'
+  - 'Quick Start: ServiceBinding xsuaaBinding = allServiceBindings.stream()'
+  - 'Quick Start: .filter(binding -> "xsuaa".equalsIgnoreCase(binding.getServiceName().orElse(null)))'
+  - 'Quick Start: .filter(binding -> "lite".equalsIgnoreCase(binding.getServicePlan().orElse(null)))'
+  - 'Quick Start: .filter(binding -> binding.getTags().contains("tag"))'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/btp-environment-variable-access/blob/main/README.md
+  path: README.md
+  blob_sha: febe263f1796114bb5d796af22e0a833313fd754
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: aefa581f33964b610690a092a02847a27cb2d03a
+  retrieved: true
+- type: manifest
+  path: api-parent/pom.xml
+  blob_sha: 821419805a67123d4cc436d32d4d48f94ad0a85f
+  retrieved: true
+- type: manifest
+  path: bom/pom.xml
+  blob_sha: cf09b4c387cac3321310146f958419b848e98b1c
+  retrieved: true
+- type: manifest
+  path: modules-bom/pom.xml
+  blob_sha: 8484f5d9725e16c177777ab2357af464a04b5246
+  retrieved: true
+- type: manifest
+  path: sap-service-operator/pom.xml
+  blob_sha: ac88420d681fbb9a9c956ff28feda172f41f40fc
+  retrieved: true
+- type: manifest
+  path: sap-spring-properties/pom.xml
+  blob_sha: 44f6c46eee3df772ae3daba36fa514872c8795d3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 254222
+    Python: 54678
+- type: Git tree
+  status: captured
+  sha: 8a8ffb8b20ac98f88f593881eac28b1ae6c81342
+  truncated: false
+- type: source_file
+  path: api-parent/access-api/src/main/java/com/sap/cloud/environment/servicebinding/api/DefaultServiceBindingAccessor.java
+  blob_sha: 450fdf63148c821057e260e917b0e655cca825cf
+  retrieved: true
+- type: source_file
+  path: api-parent/access-api/src/main/java/com/sap/cloud/environment/servicebinding/api/exception/ServiceBindingAccessException.java
+  blob_sha: 19986e18d81ca935b4f75af0262de4d0a4679470
+  retrieved: true
+- type: source_file
+  path: api-parent/access-api/src/main/java/com/sap/cloud/environment/servicebinding/api/ServiceBindingAccessor.java
+  blob_sha: ba796648ccfdeda035249570f498b4f712cf6b17
+  retrieved: true
+- type: source_file
+  path: api-parent/access-api/src/main/java/com/sap/cloud/environment/servicebinding/api/ServiceBindingMerger.java
+  blob_sha: 422d2af8c9fe79c2ba2761443851707280cd95e6
+  retrieved: true

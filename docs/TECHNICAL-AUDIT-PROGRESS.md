@@ -1,19 +1,19 @@
 # Repository technical-audit progress
 
-Updated: 2026-12-01T09:15:02+00:00
+Updated: 2026-12-01T19:05:08+00:00
 
 ## Latest run
 
-- Processed: 199
-- Errors: 1
+- Processed: 200
+- Errors: 0
 - Semantic model configured: no
 
 ## Catalogue coverage
 
 - Inventory records: 33583
-- YAML audit records: 2337
-- Markdown dossiers expected: 2337
-- evidence_only: 2293
+- YAML audit records: 2532
+- Markdown dossiers expected: 2532
+- evidence_only: 2488
 - insufficient_evidence: 41
 - manual_reviewed: 3
 

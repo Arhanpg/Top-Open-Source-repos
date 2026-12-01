@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:49:33+00:00'
+evidence_fingerprint: b09cce01e5fd1c68495a8064d0e6784d3c6195068c0fbff9bab0e0497f424ff6
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/range_libc
+  repository_id: 712124814
+  url: https://github.com/NVIDIA-ISAAC-ROS/range_libc
+  description: A collection of optimized ray cast methods for 2D occupancy grids including the CDDT algorithm. Written
+    in C++ and CUDA with Python wrappers.
+  default_branch: foxy-devel
+  license_spdx: NOASSERTION
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2023-11-01T18:56:32Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/range_libc/blob/foxy-devel/README.md
+  readme_path: README.md
+  readme_sha: 22524be346db21ae858650a46745b0ca5267847b
+  manifest_paths:
+  - CMakeLists.txt
+  - pywrapper/setup.py
+  - vendor/gflags/CMakeLists.txt
+  - vendor/gflags/test/CMakeLists.txt
+  - vendor/gflags/test/config/CMakeLists.txt
+  - vendor/gflags/test/nc/CMakeLists.txt
+  source_files_inspected:
+  - main.cpp
+  - generate_serialized.sh
+  - includes/CudaRangeLib.h
+  - includes/lru_cache.h
+  repository_tree:
+    status: captured
+    sha: 0b58991f887c6a6ced64c07d1cfc803d5172533f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library provides for different implementations of 2D raycasting for 2D occupancy grids, including
+    the Compressed Directional Distance Transform (CDDT) algorithm as proposed in this publication. The code is
+    written and optimized in C++, and Python wrappers are also provided.
+  why_used: A collection of optimized ray cast methods for 2D occupancy grids including the CDDT algorithm. Written
+    in C++ and CUDA with Python wrappers.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cython
+    - Cuda
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.cpp, generate_serialized.sh,
+    includes/CudaRangeLib.h, includes/lru_cache.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/range_libc/blob/foxy-devel/README.md
+  path: README.md
+  blob_sha: 22524be346db21ae858650a46745b0ca5267847b
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 8dcdb0827422e3bcde4bc52f5b35e4afdc4d5e54
+  retrieved: true
+- type: manifest
+  path: pywrapper/setup.py
+  blob_sha: d400a429ec8e17976e91acfdf4ab85289a54590c
+  retrieved: true
+- type: manifest
+  path: vendor/gflags/CMakeLists.txt
+  blob_sha: 40d8d77290e14171b896181c1aeff807633a26ca
+  retrieved: true
+- type: manifest
+  path: vendor/gflags/test/CMakeLists.txt
+  blob_sha: 4cd1e69702a3b6e44659faf969280e6f1806f93a
+  retrieved: true
+- type: manifest
+  path: vendor/gflags/test/config/CMakeLists.txt
+  blob_sha: c54f54b71cef31d66408edfe9646fe7cb3402c3a
+  retrieved: true
+- type: manifest
+  path: vendor/gflags/test/nc/CMakeLists.txt
+  blob_sha: d00b07d07dc5dec7c71adc3465d8124c94ba2c68
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 94028
+    Python: 24776
+    Cython: 20284
+    Cuda: 11555
+    CMake: 2293
+    Shell: 1397
+- type: Git tree
+  status: captured
+  sha: 0b58991f887c6a6ced64c07d1cfc803d5172533f
+  truncated: false
+- type: source_file
+  path: main.cpp
+  blob_sha: 30bce0a7a7220e09407765f4d489e787aebaf471
+  retrieved: true
+- type: source_file
+  path: generate_serialized.sh
+  blob_sha: 844a39349f4934b4802d2821b5ae88874426b394
+  retrieved: true
+- type: source_file
+  path: includes/CudaRangeLib.h
+  blob_sha: 94fcab547d83b814cf6f4dcd435ed192073d2374
+  retrieved: true
+- type: source_file
+  path: includes/lru_cache.h
+  blob_sha: 1c935aa037bcd312f4939c8d6b2e886abac1502d
+  retrieved: true

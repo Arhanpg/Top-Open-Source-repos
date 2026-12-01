@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:42:28+00:00'
+evidence_fingerprint: d34f08a817181c8c032a19cd87ee2116f46b8dc6ef391dece7329a73b0657d3c
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-database-migration-tools
+  repository_id: 70747783
+  url: https://github.com/amazon-archives/aws-database-migration-tools
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-13T23:58:54Z'
+  stars: 48
+  readme_url: https://github.com/amazon-archives/aws-database-migration-tools/blob/master/ASE-Sybase/README.md
+  readme_path: ASE-Sybase/README.md
+  readme_sha: 8b137891791fe96927ad78e64b0aad7bded08bdc
+  manifest_paths:
+  - Blogs/aws-dms-cdc-sample-kinesis/consumekinesis/pom.xml
+  - Blogs/aws-dms-cdc-sample-kinesis/s32kinesis/pom.xml
+  - Blogs/aws-dms-cdc-sample-kinesis/consumekinesis/target/classes/META-INF/maven/com.amazonaws.lambda/demo/pom.xml
+  - Blogs/aws-dms-cdc-sample-kinesis/s32kinesis/target/classes/META-INF/maven/com.amazonaws.lambda/demo/pom.xml
+  source_files_inspected:
+  - Blogs/aws-dms-cdc-sample-kinesis/consumekinesis/src/main/java/com/amazonaws/lambda/demo/LambdaFunctionHandler.java
+  - Blogs/aws-dms-cdc-sample-kinesis/s32kinesis/src/main/java/com/amazonaws/lambda/demo/LambdaFunctionHandler.java
+  - Blogs/Automate table mappings JSON creation/Create_JSON.py
+  - Blogs/awsdmsora2pg-master/data-loading/scripts/load_tables.sh
+  repository_tree:
+    status: captured
+    sha: ae83bc0867bcc0aee15a0bc1ec53263e3a4dba56
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Unknown from inspected evidence
+  why_used: Unknown from inspected evidence
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - TSQL
+    - Python
+    - PLpgSQL
+    - Java
+    - SQLPL
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk-bom
+    - aws-java-sdk-s3
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - demo
+    - junit
+    - maven-compiler-plugin
+    - maven-shade-plugin
+    - mockito-core
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Blogs/aws-dms-cdc-sample-kinesis/consumekinesis/src/main/java/com/amazonaws/lambda/demo/LambdaFunctionHandler.java,
+    Blogs/aws-dms-cdc-sample-kinesis/s32kinesis/src/main/java/com/amazonaws/lambda/demo/LambdaFunctionHandler.java,
+    Blogs/Automate table mappings JSON creation/Create_JSON.py, Blogs/awsdmsora2pg-master/data-loading/scripts/load_tables.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-database-migration-tools/blob/master/ASE-Sybase/README.md
+  path: ASE-Sybase/README.md
+  blob_sha: 8b137891791fe96927ad78e64b0aad7bded08bdc
+  retrieved: true
+- type: manifest
+  path: Blogs/aws-dms-cdc-sample-kinesis/consumekinesis/pom.xml
+  blob_sha: 4138d4ef52a4b0ed06908ebccdb8a8a9cf461b65
+  retrieved: true
+- type: manifest
+  path: Blogs/aws-dms-cdc-sample-kinesis/s32kinesis/pom.xml
+  blob_sha: f5c5f41eb9469cfe915fa956f5b36ed3b921865e
+  retrieved: true
+- type: manifest
+  path: Blogs/aws-dms-cdc-sample-kinesis/consumekinesis/target/classes/META-INF/maven/com.amazonaws.lambda/demo/pom.xml
+  blob_sha: 4138d4ef52a4b0ed06908ebccdb8a8a9cf461b65
+  retrieved: true
+- type: manifest
+  path: Blogs/aws-dms-cdc-sample-kinesis/s32kinesis/target/classes/META-INF/maven/com.amazonaws.lambda/demo/pom.xml
+  blob_sha: f5c5f41eb9469cfe915fa956f5b36ed3b921865e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 28002
+    TSQL: 22517
+    Python: 22250
+    PLpgSQL: 8591
+    Java: 5316
+    SQLPL: 1669
+- type: Git tree
+  status: captured
+  sha: ae83bc0867bcc0aee15a0bc1ec53263e3a4dba56
+  truncated: false
+- type: source_file
+  path: Blogs/aws-dms-cdc-sample-kinesis/consumekinesis/src/main/java/com/amazonaws/lambda/demo/LambdaFunctionHandler.java
+  blob_sha: e7151472b88c8f494843e8c9a3401e6a284bda9a
+  retrieved: true
+- type: source_file
+  path: Blogs/aws-dms-cdc-sample-kinesis/s32kinesis/src/main/java/com/amazonaws/lambda/demo/LambdaFunctionHandler.java
+  blob_sha: 809ee99bb98e1a183d939bb622733553b4a20306
+  retrieved: true
+- type: source_file
+  path: Blogs/Automate table mappings JSON creation/Create_JSON.py
+  blob_sha: 1d0a33a6f3a05c3c57bcd109bd1331137ac931d0
+  retrieved: true
+- type: source_file
+  path: Blogs/awsdmsora2pg-master/data-loading/scripts/load_tables.sh
+  blob_sha: ad992a908c3a19e16447093863bcd313beb9c2b0
+  retrieved: true

@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:44:19+00:00'
+evidence_fingerprint: 8fb2b7b408a82283eba2c92c5850931f481a1bd5c059df821794e2c9f349a8a5
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/duedge-recipes
+  repository_id: 167345170
+  url: https://github.com/baidu/duedge-recipes
+  description: DuEdge百度边缘网络计算样例代码
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-13T10:53:01Z'
+  stars: 27
+  readme_url: https://github.com/baidu/duedge-recipes/blob/master/README.md
+  readme_path: README.md
+  readme_sha: da37f338e06ace9830aef551889ab3a45f3c0af3
+  manifest_paths: []
+  source_files_inspected:
+  - About_Log/nodejs/index.js
+  - Aggregating_Multiple_Requests/nodejs/index.js
+  - Hello_World/nodejs/index.js
+  - Hot-link_Protection/nodejs/index.js
+  repository_tree:
+    status: captured
+    sha: e800782d0c6ddec656d76b4cc81eb406f7c61f13
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: duedge 为租户提供 FaaS(Serverless) 服务, 租户可以将功能函数运行在 Edge 端 (cdn 节点), 实现边缘计算应用场景.
+  why_used: DuEdge百度边缘网络计算样例代码
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - Lua
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: About_Log/nodejs/index.js,
+    Aggregating_Multiple_Requests/nodejs/index.js, Hello_World/nodejs/index.js, Hot-link_Protection/nodejs/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/duedge-recipes/blob/master/README.md
+  path: README.md
+  blob_sha: da37f338e06ace9830aef551889ab3a45f3c0af3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 29067
+    Python: 28602
+    Lua: 21049
+- type: Git tree
+  status: captured
+  sha: e800782d0c6ddec656d76b4cc81eb406f7c61f13
+  truncated: false
+- type: source_file
+  path: About_Log/nodejs/index.js
+  blob_sha: f9cb36094f8958e95d3052bbe07c44d7e481f3f6
+  retrieved: true
+- type: source_file
+  path: Aggregating_Multiple_Requests/nodejs/index.js
+  blob_sha: 35cbdb3951bd6b3d3f1f073bd9f3aaf132cf608b
+  retrieved: true
+- type: source_file
+  path: Hello_World/nodejs/index.js
+  blob_sha: c49e1ac8bafdcfb629869f281a9ed3f4ce63dbc3
+  retrieved: true
+- type: source_file
+  path: Hot-link_Protection/nodejs/index.js
+  blob_sha: 9a923caa6bc17085dccb69bee1fcafeab29cfd36
+  retrieved: true

@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:44:28+00:00'
+evidence_fingerprint: f4707f48085b86cd7d06ca8622ab7c4dea0f5cdda0f3c5553bbddb111bdad75a
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleHelix
+  repository_id: 314704349
+  url: https://github.com/PaddlePaddle/PaddleHelix
+  description: Bio-Computing Platform Featuring Large-Scale Representation Learning and Multi-Task Deep Learning
+    “螺旋桨”生物计算工具集
+  default_branch: dev
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-31T05:01:26Z'
+  stars: 1121
+  readme_url: https://github.com/PaddlePaddle/PaddleHelix/blob/dev/README.md
+  readme_path: README.md
+  readme_sha: 18a94b2d02aa21bb39ab5f1e5b2c8440dcd6ee33
+  manifest_paths:
+  - CMakeLists.txt
+  - setup.py
+  - docs/Makefile
+  - docs/requirements.txt
+  - apps/helixprotx/requirements.txt
+  - apps/molecular_docking/helixdock/requirements.txt
+  source_files_inspected:
+  - competition/kddcup2021-PCQM4M-LSC/src/main.py
+  - apps/cancer_drug_response/STR/main.py
+  - apps/drug_drug_synergy/DTSyn/main.py
+  - apps/fewshot_molecular_property/main.py
+  repository_tree:
+    status: captured
+    sha: 4f6ae960d370584abb501344473476806a4118d5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文
+  why_used: Bio-Computing Platform Featuring Large-Scale Representation Learning and Multi-Task Deep Learning “螺旋桨”生物计算工具集
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - C++
+    - Shell
+    - Cython
+    - C
+    - CMake
+    frameworks_and_libraries: []
+    dependencies:
+    - biopython
+    - biotite
+    - dataclasses
+    - ml-collections
+    - nltk
+    - numpy
+    - paddle2onnx
+    - paddlefsl
+    - paddlenlp
+    - paddlepaddle
+    - paddlepaddle-gpu
+    - pandas
+    - pgl
+    - rdkit-pypi
+    - rouge-score
+    - scikit-learn
+    - sphinx
+    - sphinxcontrib-httpdomain
+    - tensorboardX
+    - tqdm
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: competition/kddcup2021-PCQM4M-LSC/src/main.py,
+    apps/cancer_drug_response/STR/main.py, apps/drug_drug_synergy/DTSyn/main.py, apps/fewshot_molecular_property/main.py'
+  setup_and_usage:
+  - 'Installation Guide: PaddleHelix is a bio-computing repository based on PaddlePaddle, a high-performance Parallelized
+    Deep Learning Platform. The installation prerequisites and guide can be found here.'
+  limitations:
+  - 'Application Platform: **PaddleHelix platform** provides the AI + biochemistry abilities for the scenarios of
+    drug discovery, vaccine design and precision medicine.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleHelix/blob/dev/README.md
+  path: README.md
+  blob_sha: 18a94b2d02aa21bb39ab5f1e5b2c8440dcd6ee33
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 681fbbf84df2fd1635a117a50a69235708ec3254
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: f9b3fc77a55906315a2d26edc1243a74b376be69
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 6db2f2aab548352a77665a760b3f06f8a549b9f0
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 3409eaa208338e5fa02a01fe6509d304f5e72a0b
+  retrieved: true
+- type: manifest
+  path: apps/helixprotx/requirements.txt
+  blob_sha: 83408b86692e56918365c8936023978a588a04d3
+  retrieved: true
+- type: manifest
+  path: apps/molecular_docking/helixdock/requirements.txt
+  blob_sha: ad66cea9ce2816cc00e709bd80ce94235e62cc23
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7924086
+    Jupyter Notebook: 980574
+    C++: 635270
+    Shell: 93849
+    Cython: 3532
+    C: 2975
+    CMake: 647
+- type: Git tree
+  status: captured
+  sha: 4f6ae960d370584abb501344473476806a4118d5
+  truncated: false
+- type: source_file
+  path: competition/kddcup2021-PCQM4M-LSC/src/main.py
+  blob_sha: e2bef3bb271de22cc7988a1b4463e280efe98654
+  retrieved: true
+- type: source_file
+  path: apps/cancer_drug_response/STR/main.py
+  blob_sha: 8437a0714ff5cba59d27663f5e62a4098cf0c0b6
+  retrieved: true
+- type: source_file
+  path: apps/drug_drug_synergy/DTSyn/main.py
+  blob_sha: cbc931b6807e0ccacf7f56b6befcd7630a971caa
+  retrieved: true
+- type: source_file
+  path: apps/fewshot_molecular_property/main.py
+  blob_sha: 6a70af6f63599f7d9a494080eedebc8ab92db6bc
+  retrieved: true

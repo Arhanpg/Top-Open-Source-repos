@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:57:54+00:00'
+evidence_fingerprint: a10bc9744667f61cefc9fa18466a0af3110876d9ff9dd61ba2ffdc5cd850cd65
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Fuser
+  repository_id: 612216943
+  url: https://github.com/NVIDIA/Fuser
+  description: A Fusion Code Generator for NVIDIA GPUs (commonly known as "nvFuser")
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-31T01:55:27Z'
+  stars: 409
+  readme_url: https://github.com/NVIDIA/Fuser/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4d45d5b2c66a630e0c8df1d3ebd58b06cc79d7ae
+  manifest_paths:
+  - CMakeLists.txt
+  - requirements.txt
+  - cutlass/CMakeLists.txt
+  - python/pyproject.toml
+  - python/setup.py
+  - benchmarks/python/requirements.txt
+  source_files_inspected:
+  - lib/dynamic_type/benchmark/main.cpp
+  - lib/dynamic_type/compilation-time/main.cpp
+  - benchmarks/cpp/main.cpp
+  - lib/dynamic_type/benchmark/knn.cpp
+  repository_tree:
+    status: captured
+    sha: 6393e6a299828ff22d591832577062cf2ab5c00a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: -->
+  why_used: A Fusion Code Generator for NVIDIA GPUs (commonly known as "nvFuser")
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cuda
+    - CMake
+    - Shell
+    - HTML
+    - JavaScript
+    - C
+    - Jinja
+    - Meson
+    frameworks_and_libraries: []
+    dependencies:
+    - cupti-python
+    - cxxfilt
+    - ninja
+    - nvidia-matmul-heuristics
+    - pybind11
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/dynamic_type/benchmark/main.cpp,
+    lib/dynamic_type/compilation-time/main.cpp, benchmarks/cpp/main.cpp, lib/dynamic_type/benchmark/knn.cpp'
+  setup_and_usage:
+  - 'PyPI Installation: **PyPI:** https://pypi.org/project/nvfuser'
+  - 'PyPI Installation: nvFuser provides pre-built wheels for Python 3.10 and 3.12, available through'
+  - 'PyPI Installation: multiple channels depending on your PyTorch version requirements.'
+  - 'Verifying the Installation: Test your installation with a simple fusion:'
+  - 'Verifying the Installation: python -c "import nvfuser; print(''nvFuser successfully imported from:'', nvfuser.__file__)"'
+  - 'Verifying the Installation: Run the Python test suite:'
+  - 'Verifying the Installation: Run C++ tests (if built):'
+  - 'Verifying the Installation: ./build/bin/test_nvfuser'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Fuser/blob/main/README.md
+  path: README.md
+  blob_sha: 4d45d5b2c66a630e0c8df1d3ebd58b06cc79d7ae
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 5b9241d253ce8aa700bf623ff4cb2e8e8035bd2a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f3e8ee3b6a98cf80744df36dcef0241ca7e62acc
+  retrieved: true
+- type: manifest
+  path: cutlass/CMakeLists.txt
+  blob_sha: fd21d79f7fb6e5b0c96f896b3c34323be8ec8798
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: d7813c1ed06e0743eb9e2bac88ea1d05688aad97
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: c7fe063afa7cbf39e5559a8ffb6ea1445a867cdc
+  retrieved: true
+- type: manifest
+  path: benchmarks/python/requirements.txt
+  blob_sha: 0e16ea72a2ac22dc64ce5544beee86c3b3d092b6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 12867091
+    Python: 1541991
+    Cuda: 554555
+    CMake: 85608
+    Shell: 43196
+    HTML: 25985
+    JavaScript: 12482
+    C: 5062
+    Jinja: 1506
+    Meson: 1504
+- type: Git tree
+  status: captured
+  sha: 6393e6a299828ff22d591832577062cf2ab5c00a
+  truncated: false
+- type: source_file
+  path: lib/dynamic_type/benchmark/main.cpp
+  blob_sha: 56d1ef5a712f12e510d2964fb4d683bc335aa376
+  retrieved: true
+- type: source_file
+  path: lib/dynamic_type/compilation-time/main.cpp
+  blob_sha: 2848289cb150a98591ac16dc02ae9a7bf8f0bec2
+  retrieved: true
+- type: source_file
+  path: benchmarks/cpp/main.cpp
+  blob_sha: 85226845187d1b28f08a1d2f626723cb7339470b
+  retrieved: true
+- type: source_file
+  path: lib/dynamic_type/benchmark/knn.cpp
+  blob_sha: 2f39fe29ee885da6a83c7a73bea0470b20070612
+  retrieved: true

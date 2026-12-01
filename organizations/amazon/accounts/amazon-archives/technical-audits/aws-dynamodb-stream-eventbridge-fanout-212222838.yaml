@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:59:20+00:00'
+evidence_fingerprint: 5e7df70b0e4bb3b755fafdfaace249d81b160072d6df2bb9517a0060e111c8a3
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-dynamodb-stream-eventbridge-fanout
+  repository_id: 212222838
+  url: https://github.com/amazon-archives/aws-dynamodb-stream-eventbridge-fanout
+  description: 'This is a serverless application that forwards events from a DynamoDB stream to an Amazon EventBridge
+    event bus. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-13T23:58:47Z'
+  stars: 64
+  readme_url: https://github.com/amazon-archives/aws-dynamodb-stream-eventbridge-fanout/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d7e6ffabde427dc3d031681683b9dabf029dd035
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/dynamodb/stream/fanout/dagger/FanoutComponent.java
+  - src/main/java/com/amazonaws/dynamodb/stream/fanout/dagger/FanoutModule.java
+  - src/main/java/com/amazonaws/dynamodb/stream/fanout/lambda/Env.java
+  - src/main/java/com/amazonaws/dynamodb/stream/fanout/lambda/FanoutHandler.java
+  repository_tree:
+    status: captured
+    sha: 87bfbebc6218fd2a0706e85bd65c63a05f840170
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a serverless app that forwards events from a DynamoDB stream to an Amazon EventBridge
+    event bus.
+  why_used: This is a serverless application that forwards events from a DynamoDB stream to an Amazon EventBridge
+    event bus.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - assertj-core
+    - aws-dynamodb-stream-eventbridge-fanout
+    - aws-java-sdk-dynamodb
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - aws-lambda-java-log4j
+    - bom
+    - coveralls-maven-plugin
+    - dagger
+    - dagger-compiler
+    - dynamodb
+    - eventbridge
+    - exec-maven-plugin
+    - jackson-annotations
+    - jackson-databind
+    - jacoco-maven-plugin
+    - junit
+    - log4j-api
+    - log4j-core
+    - log4j-slf4j-impl
+    - lombok
+    - maven-antrun-plugin
+    - maven-failsafe-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - slf4j-api
+    - slf4j-log4j12
+    - sqs
+    - url-connection-client
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/dynamodb/stream/fanout/dagger/FanoutComponent.java,
+    src/main/java/com/amazonaws/dynamodb/stream/fanout/dagger/FanoutModule.java, src/main/java/com/amazonaws/dynamodb/stream/fanout/lambda/Env.java,
+    src/main/java/com/amazonaws/dynamodb/stream/fanout/lambda/FanoutHandler.java'
+  setup_and_usage:
+  - 'Installation Steps: This app is published as a serverless application in the AWS Serverless Application Repository.
+    You can install it using the following steps:'
+  - 'Installation Steps: 1. Create an AWS account if you do not already have one and login'
+  - 'Installation Steps: 1. Go to this app''s page on the Serverless Application Repository'
+  - 'Installation Steps: 1. Provide the required parameters and click "Deploy"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-dynamodb-stream-eventbridge-fanout/blob/master/README.md
+  path: README.md
+  blob_sha: d7e6ffabde427dc3d031681683b9dabf029dd035
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: ffcda996c8064140054bafd6afbd5676ad743c05
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 24131
+- type: Git tree
+  status: captured
+  sha: 87bfbebc6218fd2a0706e85bd65c63a05f840170
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/dynamodb/stream/fanout/dagger/FanoutComponent.java
+  blob_sha: 40893fefa8352441d2a2c928b03b29782f862b5e
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/dynamodb/stream/fanout/dagger/FanoutModule.java
+  blob_sha: b09b1274e2fd41db0997bbcc669c8b964ae7dcc5
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/dynamodb/stream/fanout/lambda/Env.java
+  blob_sha: 471058e9df8b616f87c5bf73749a16ef3afa96ff
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/dynamodb/stream/fanout/lambda/FanoutHandler.java
+  blob_sha: 18a0a143fb1769ee17b511a1a80315fadc73a10e
+  retrieved: true

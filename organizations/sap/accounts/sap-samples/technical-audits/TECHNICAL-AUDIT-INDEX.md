@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-01T09:14:47+00:00
+Updated: 2026-12-01T19:04:48+00:00
 
 ## Status counts
 
-- evidence_only: 48
+- evidence_only: 54
 
 ## Repository dossiers
 
@@ -56,5 +56,11 @@ Updated: 2026-12-01T09:14:47+00:00
 | analytics-cloud-datasphere-community-content-667740317 | evidence_only | [analytics-cloud-datasphere-community-content-667740317.md](analytics-cloud-datasphere-community-content-667740317.md) | [analytics-cloud-datasphere-community-content-667740317.yaml](analytics-cloud-datasphere-community-content-667740317.yaml) |
 | analytics-cloud-rpt15-prediction-demo-1324844330 | evidence_only | [analytics-cloud-rpt15-prediction-demo-1324844330.md](analytics-cloud-rpt15-prediction-demo-1324844330.md) | [analytics-cloud-rpt15-prediction-demo-1324844330.yaml](analytics-cloud-rpt15-prediction-demo-1324844330.yaml) |
 | apm-migration-tools-901699553 | evidence_only | [apm-migration-tools-901699553.md](apm-migration-tools-901699553.md) | [apm-migration-tools-901699553.yaml](apm-migration-tools-901699553.yaml) |
+| application-vulnerability-report-scan-user-automation-1138243447 | evidence_only | [application-vulnerability-report-scan-user-automation-1138243447.md](application-vulnerability-report-scan-user-automation-1138243447.md) | [application-vulnerability-report-scan-user-automation-1138243447.yaml](application-vulnerability-report-scan-user-automation-1138243447.yaml) |
+| asug-handson-1228917070 | evidence_only | [asug-handson-1228917070.md](asug-handson-1228917070.md) | [asug-handson-1228917070.yaml](asug-handson-1228917070.yaml) |
+| automation-pilot-examples-588496859 | evidence_only | [automation-pilot-examples-588496859.md](automation-pilot-examples-588496859.md) | [automation-pilot-examples-588496859.yaml](automation-pilot-examples-588496859.yaml) |
+| btp-a2a-dispute-resolution-990469771 | evidence_only | [btp-a2a-dispute-resolution-990469771.md](btp-a2a-dispute-resolution-990469771.md) | [btp-a2a-dispute-resolution-990469771.yaml](btp-a2a-dispute-resolution-990469771.yaml) |
+| btp-abap-cna-457051340 | evidence_only | [btp-abap-cna-457051340.md](btp-abap-cna-457051340.md) | [btp-abap-cna-457051340.yaml](btp-abap-cna-457051340.yaml) |
+| btp-admin-guide-samples-947762598 | evidence_only | [btp-admin-guide-samples-947762598.md](btp-admin-guide-samples-947762598.md) | [btp-admin-guide-samples-947762598.yaml](btp-admin-guide-samples-947762598.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

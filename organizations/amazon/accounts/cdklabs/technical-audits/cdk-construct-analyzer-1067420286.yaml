@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:52:30+00:00'
+evidence_fingerprint: f30b3a58977fff7c27d31163c7bb059455f66cb1d5f27d95eafe11c19f3bc091
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-construct-analyzer
+  repository_id: 1067420286
+  url: https://github.com/cdklabs/cdk-construct-analyzer
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T22:21:31Z'
+  stars: 1
+  readme_url: https://github.com/cdklabs/cdk-construct-analyzer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8dbda397c726ba5616d3d67d9a417e8c32957d26
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/library/data/index.ts
+  - src/library/index.ts
+  - src/library/utils/index.ts
+  - src/cli/cli.ts
+  repository_tree:
+    status: captured
+    sha: 05da87a6484ba7f4cc571540d18037b39e0311cb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> The APIs in this module are experimental and under active development. > They are subject to non-backward
+    compatible changes or removal in any future version. These are > not subject to the Semantic Versioning model
+    and breaking changes will be > announced in the release notes. This means that while you may use them, you may
+    need to update > your source code when upgrading to a newer version of this package.'
+  why_used: '> The APIs in this module are experimental and under active development. > They are subject to non-backward
+    compatible changes or removal in any future version. These are > not subject to the Semantic Versioning model
+    and breaking changes will be > announced in the release notes. This means that while you may use them, you may
+    need to update > your source code when upgrading to a newer version of this package.'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - cdklabs-projen-project-types
+    - chalk
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/library/data/index.ts,
+    src/library/index.ts, src/library/utils/index.ts, src/cli/cli.ts'
+  setup_and_usage:
+  - 'CLI Usage: > cdk-construct-analyzer --help'
+  - 'CLI Usage: Usage: cdk-construct-analyzer [options]'
+  - 'CLI Usage: package Name of the construct package to score (Scored on the latest version)'
+  - 'CLI Usage: --details Show detailed breakdown of signals'
+  - 'CLI Usage: --help Show this help message'
+  - 'CLI Usage: You can run it locally on any library published to npm by providing its package name:'
+  - 'CLI Usage: > cdk-construct-analyzer cdk-ecr-deployment'
+  - 'CLI Usage: LIBRARY: cdk-ecr-deployment'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-construct-analyzer/blob/main/README.md
+  path: README.md
+  blob_sha: 8dbda397c726ba5616d3d67d9a417e8c32957d26
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: a360c324316abdc684dffb30902f679c996465ae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 120115
+    JavaScript: 156
+- type: Git tree
+  status: captured
+  sha: 05da87a6484ba7f4cc571540d18037b39e0311cb
+  truncated: false
+- type: source_file
+  path: src/library/data/index.ts
+  blob_sha: c76696564aa50a3c56c8d387a04940c718fc97ab
+  retrieved: true
+- type: source_file
+  path: src/library/index.ts
+  blob_sha: befb7b108f070e0744a869df3df860cd389de3fc
+  retrieved: true
+- type: source_file
+  path: src/library/utils/index.ts
+  blob_sha: ac66f470978a6b65431b93710adbb0ed46fe9c27
+  retrieved: true
+- type: source_file
+  path: src/cli/cli.ts
+  blob_sha: 636b93ed13ec42013d164606660b728eeaa14881
+  retrieved: true

@@ -1,0 +1,264 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:43:32+00:00'
+evidence_fingerprint: 61f8a344a97c9729b2cd68909c6e39ba92080998469d39fd412bc7ebcc5aa896
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/performance-dashboard-on-aws
+  repository_id: 294533616
+  url: https://github.com/aws-solutions/performance-dashboard-on-aws
+  description: A simple cost-effective web application to build and publish dashboards.
+  default_branch: mainline
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-22T18:35:37Z'
+  stars: 175
+  readme_url: https://github.com/aws-solutions/performance-dashboard-on-aws/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: 830313f190bfb07a26a5dd65fdd7ed51137343d7
+  manifest_paths:
+  - package.json
+  - backend/package.json
+  - cdk/package.json
+  - e2e-tests/package.json
+  - examples/package.json
+  - frontend/package.json
+  source_files_inspected:
+  - backend/src/lib/api/index.ts
+  - backend/src/lib/errors/index.ts
+  - backend/src/local/server.ts
+  - cdk/lib/envconfig/index.ts
+  repository_tree:
+    status: captured
+    sha: 2612ddd6fce4f53070830d8f1ec32d3361641f49
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: A simple cost-effective web application to build and publish dashboards.
+  core_features:
+  - name: 'Users can configure dashboards to visualize data in easy-to-understand ways through the use of charts
+      and tables. The pairing of modern data visualizations and '
+    description: Users can configure dashboards to visualize data in easy-to-understand ways through the use of
+      charts and tables. The pairing of modern data visualizations and text features help governments share their
+      data-driven findings.
+    evidence:
+    - README.md#Key Features
+  - name: A supportive workflow guides users through dashboard creation step-by-step, from creating an initial draft
+      to archiving a published dashboard.
+    description: A supportive workflow guides users through dashboard creation step-by-step, from creating an initial
+      draft to archiving a published dashboard.
+    evidence:
+    - README.md#Key Features
+  - name: Built with AWS serverless technology, the system is designed to keep costs at a minimum by only incurring
+      costs when your dashboard is actively being used.
+    description: Built with AWS serverless technology, the system is designed to keep costs at a minimum by only
+      incurring costs when your dashboard is actively being used.
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - SCSS
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/api'
+    - '@aws-amplify/auth'
+    - '@aws-amplify/core'
+    - '@aws-amplify/interactions'
+    - '@aws-amplify/storage'
+    - '@aws-amplify/ui-components'
+    - '@aws-amplify/ui-react'
+    - '@aws-cdk/aws-servicecatalogappregistry-alpha'
+    - '@aws-sdk/client-cognito-identity-provider'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-dynamodb-streams'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/lib-dynamodb'
+    - '@aws-sdk/util-dynamodb'
+    - '@babel/plugin-proposal-private-property-in-object'
+    - '@cloudscape-design/components'
+    - '@cloudscape-design/global-styles'
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@fortawesome/fontawesome-svg-core'
+    - '@fortawesome/free-solid-svg-icons'
+    - '@fortawesome/react-fontawesome'
+    - '@hookform/resolvers'
+    - '@reach/menu-button'
+    - '@testing-library/cypress'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/aws-lambda'
+    - '@types/aws-serverless-express'
+    - '@types/chance'
+    - '@types/cookie-parser'
+    - '@types/cors'
+    - '@types/d3-scale'
+    - '@types/d3-shape'
+    - '@types/escape-html'
+    - '@types/express'
+    - '@types/fs-extra'
+    - '@types/http-errors'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/papaparse'
+    - '@types/pino'
+    - '@types/prompt'
+    - '@types/prompts'
+    - '@types/react'
+    - '@types/react-beautiful-dnd'
+    - '@types/react-csv'
+    - '@types/react-datepicker'
+    - '@types/react-dom'
+    - '@types/react-helmet'
+    - '@types/react-modal'
+    - '@types/react-router-dom'
+    - '@types/react-router-hash-link'
+    - '@types/react-table'
+    - '@types/recharts'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-sdk-client-mock
+    - aws-serverless-express
+    - aws-xray-sdk
+    - cdk-nag
+    - chance
+    - commitizen
+    - constructs
+    - cookie-parser
+    - cors
+    - csrf-csrf
+    - cypress
+    - cypress-file-upload
+    - cz-conventional-changelog
+    - d3-interpolate
+    - d3-scale
+    - dayjs
+    - envalid
+    - eslint
+    - eslint-config-airbnb-base
+    - eslint-config-prettier
+    - eslint-config-standard-with-typescript
+    - eslint-plugin-import
+    - eslint-plugin-n
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - eslint-plugin-react
+    - express
+    - fs-extra
+    - husky
+    - i18next
+    - jest
+    - jsonschema
+    - license-checker
+    - license-report
+    - lint-staged
+    - mutationobserver-shim
+    - papaparse
+    - performance-dashboard-backend
+    - pino
+    - prettier
+    - prompts
+    - react
+    - react-beautiful-dnd
+    - react-csv
+    - react-datepicker
+    - react-dom
+    - react-ga
+    - react-helmet
+    - react-hook-form
+    - react-horizontal-scrolling-menu
+    - react-i18next
+    - react-markdown
+    - react-modal
+    - react-router-dom
+    - react-router-hash-link
+    - react-scripts
+    - react-table
+    - react-tooltip
+    - react-waypoint
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backend/src/lib/api/index.ts,
+    backend/src/lib/errors/index.ts, backend/src/local/server.ts, cdk/lib/envconfig/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/performance-dashboard-on-aws/blob/mainline/README.md
+  path: README.md
+  blob_sha: 830313f190bfb07a26a5dd65fdd7ed51137343d7
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f903ef970e8caa3ebf435a04207888c18c76555e
+  retrieved: true
+- type: manifest
+  path: backend/package.json
+  blob_sha: 9252790ef2f5afb769bb99887600d2c98fed4df2
+  retrieved: true
+- type: manifest
+  path: cdk/package.json
+  blob_sha: 2dd1eb3e6722f53001cf867622d71b877d79a76c
+  retrieved: true
+- type: manifest
+  path: e2e-tests/package.json
+  blob_sha: 6d767f147c815888452daa79388217281d4516ab
+  retrieved: true
+- type: manifest
+  path: examples/package.json
+  blob_sha: aabedf1bb30cf02d9da2c4be8ede9d75d1cb7afc
+  retrieved: true
+- type: manifest
+  path: frontend/package.json
+  blob_sha: 69bedc5fa4f394520f7def380c038529203cca78
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2164736
+    Shell: 25000
+    SCSS: 18899
+    JavaScript: 16619
+    HTML: 7552
+    CSS: 3557
+- type: Git tree
+  status: captured
+  sha: 2612ddd6fce4f53070830d8f1ec32d3361641f49
+  truncated: false
+- type: source_file
+  path: backend/src/lib/api/index.ts
+  blob_sha: ae3fe107cd07a15f7f8cbf03ad03607e788012a4
+  retrieved: true
+- type: source_file
+  path: backend/src/lib/errors/index.ts
+  blob_sha: eae53806c58c91b6b02d20b53a3d21c775e30f1b
+  retrieved: true
+- type: source_file
+  path: backend/src/local/server.ts
+  blob_sha: 80779082200c6ac4ec5e0a8bddf0214cd65c866d
+  retrieved: true
+- type: source_file
+  path: cdk/lib/envconfig/index.ts
+  blob_sha: c5a952610ce32b6e0ff5bfa26d9cefe8967e471b
+  retrieved: true

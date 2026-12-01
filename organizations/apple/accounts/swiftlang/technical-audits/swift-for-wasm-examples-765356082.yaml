@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:48:28+00:00'
+evidence_fingerprint: 0dba11e5f526a36e5d064c78af61e2e4bb2836c3affecf3de921e7c0f467ac52
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-for-wasm-examples
+  repository_id: 765356082
+  url: https://github.com/swiftlang/swift-for-wasm-examples
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-28T23:05:57Z'
+  stars: 228
+  readme_url: https://github.com/swiftlang/swift-for-wasm-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 06e093b0832297495819fef8ea2d0a372dcca176
+  manifest_paths: []
+  source_files_inspected:
+  - AudioWorkstation/Guest/Sources/JavaScript/index.js
+  - DOMRefTypes/index.js
+  - AudioWorkstation/Guest/Sources/dlmalloc/src/abort.c
+  - AudioWorkstation/Guest/Sources/dlmalloc/src/dlmalloc.c
+  repository_tree:
+    status: captured
+    sha: f78f453183fc3ff3bf27bca83447ee8c6cd2642b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'A collection of example projects using Swift''s support for WebAssembly. To learn more, see:'
+  why_used: 'A collection of example projects using Swift''s support for WebAssembly. To learn more, see:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - JavaScript
+    - C
+    - WGSL
+    - HTML
+    - WebAssembly
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AudioWorkstation/Guest/Sources/JavaScript/index.js,
+    DOMRefTypes/index.js, AudioWorkstation/Guest/Sources/dlmalloc/src/abort.c, AudioWorkstation/Guest/Sources/dlmalloc/src/dlmalloc.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-for-wasm-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 06e093b0832297495819fef8ea2d0a372dcca176
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 81382
+    JavaScript: 8058
+    C: 5795
+    WGSL: 5004
+    HTML: 4126
+    WebAssembly: 1336
+    Shell: 839
+- type: Git tree
+  status: captured
+  sha: f78f453183fc3ff3bf27bca83447ee8c6cd2642b
+  truncated: false
+- type: source_file
+  path: AudioWorkstation/Guest/Sources/JavaScript/index.js
+  blob_sha: 104d383ba24c29f2303bc6e253c4cbae8e3277df
+  retrieved: true
+- type: source_file
+  path: DOMRefTypes/index.js
+  blob_sha: c029a73f5f91303f39f9cf4d0cbfa607a0c477ce
+  retrieved: true
+- type: source_file
+  path: AudioWorkstation/Guest/Sources/dlmalloc/src/abort.c
+  blob_sha: d3bdc00f5c4a6bfce1938beaa996ca3749c39135
+  retrieved: true
+- type: source_file
+  path: AudioWorkstation/Guest/Sources/dlmalloc/src/dlmalloc.c
+  blob_sha: 1676a64592afc1503c3c747aca9e1bf3a99f39e9
+  retrieved: true

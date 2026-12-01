@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-01T09:14:52+00:00
+Updated: 2026-12-01T19:04:39+00:00
 
 ## Status counts
 
-- evidence_only: 61
+- evidence_only: 68
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -73,3 +73,10 @@ Updated: 2026-12-01T09:14:52+00:00
 | jaws-bench-1292871367 | evidence_only | [jaws-bench-1292871367.md](jaws-bench-1292871367.md) | [jaws-bench-1292871367.yaml](jaws-bench-1292871367.yaml) |
 | juls-1045472444 | evidence_only | [juls-1045472444.md](juls-1045472444.md) | [juls-1045472444.yaml](juls-1045472444.yaml) |
 | larcq-1036991056 | evidence_only | [larcq-1036991056.md](larcq-1036991056.md) | [larcq-1036991056.yaml](larcq-1036991056.yaml) |
+| latticealgorithms-jl-659866302 | evidence_only | [latticealgorithms-jl-659866302.md](latticealgorithms-jl-659866302.md) | [latticealgorithms-jl-659866302.yaml](latticealgorithms-jl-659866302.yaml) |
+| lc-plm-911354783 | evidence_only | [lc-plm-911354783.md](lc-plm-911354783.md) | [lc-plm-911354783.yaml](lc-plm-911354783.yaml) |
+| libevolutioneval-1117891286 | evidence_only | [libevolutioneval-1117891286.md](libevolutioneval-1117891286.md) | [libevolutioneval-1117891286.yaml](libevolutioneval-1117891286.yaml) |
+| listqa-eval-1416212186 | evidence_only | [listqa-eval-1416212186.md](listqa-eval-1416212186.md) | [listqa-eval-1416212186.yaml](listqa-eval-1416212186.yaml) |
+| llm-accuracy-stats-1151431147 | evidence_only | [llm-accuracy-stats-1151431147.md](llm-accuracy-stats-1151431147.md) | [llm-accuracy-stats-1151431147.yaml](llm-accuracy-stats-1151431147.yaml) |
+| llmquantileregressionpricing-1171194246 | evidence_only | [llmquantileregressionpricing-1171194246.md](llmquantileregressionpricing-1171194246.md) | [llmquantileregressionpricing-1171194246.yaml](llmquantileregressionpricing-1171194246.yaml) |
+| llmzero-1372198032 | evidence_only | [llmzero-1372198032.md](llmzero-1372198032.md) | [llmzero-1372198032.yaml](llmzero-1372198032.yaml) |

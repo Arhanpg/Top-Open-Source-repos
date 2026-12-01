@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:54:24+00:00'
+evidence_fingerprint: 33ba9e9c1e95850bd9f90d5cdf525cbc57dc0e739ba3a91061e5a15dfec925fd
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-a2a-dispute-resolution
+  repository_id: 990469771
+  url: https://github.com/SAP-samples/btp-a2a-dispute-resolution
+  description: This repository demonstrates an end-to-end scenario where multiple organizations collaborate through
+    domain-specific agents (discovered via ORD and communicating via A2A) to resolve a customer dispute.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-15T11:50:15Z'
+  stars: 27
+  readme_url: https://github.com/SAP-samples/btp-a2a-dispute-resolution/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 10d0e2a8a6b92a41f764b7cb81e1210c4155d29b
+  manifest_paths:
+  - agent-catalog/package.json
+  - agents/azure-ai-foundry-a2a/requirements.txt
+  - agents/gcp-adk-a2a/Dockerfile
+  - agents/gcp-adk-a2a/requirements.txt
+  - agents/sap-agent-builder-a2a/agent-builder-a2a-agent-connector/package.json
+  source_files_inspected:
+  - agents/azure-ai-foundry-a2a/main.py
+  - agents/gcp-adk-a2a/main.py
+  - agents/sap-agent-builder-a2a/agent-builder-a2a-agent-connector/srv/server.ts
+  - agent-catalog/srv/a2a-router.ts
+  repository_tree:
+    status: captured
+    sha: 010776bf595c67b31eaa745327697b1276a5b716
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > **Experimental**: The current source code and architecture are experimental, intended for
+    research and proof-of-concept purposes, and are subject to change.'
+  why_used: This repository demonstrates an end-to-end scenario where multiple organizations collaborate through
+    domain-specific agents (discovered via ORD and communicating via A2A) to resolve a customer dispute.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - CAP CDS
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@a2a-js/sdk'
+    - '@cap-js/cds-typer'
+    - '@cap-js/cds-types'
+    - '@cap-js/ord'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@types/node'
+    - a2a-sdk
+    - axios
+    - bcrypt
+    - click
+    - cors
+    - express
+    - fastapi
+    - google_adk
+    - httpx
+    - langchain
+    - langchain-core
+    - langchain-openai
+    - langgraph
+    - prettier
+    - pydantic
+    - python-dotenv
+    - tsx
+    - typescript
+    - uvicorn
+    - zod
+    - zod-to-json-schema
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agents/azure-ai-foundry-a2a/main.py,
+    agents/gcp-adk-a2a/main.py, agents/sap-agent-builder-a2a/agent-builder-a2a-agent-connector/srv/server.ts, agent-catalog/srv/a2a-router.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-a2a-dispute-resolution/blob/main/README.md
+  path: README.md
+  blob_sha: 10d0e2a8a6b92a41f764b7cb81e1210c4155d29b
+  retrieved: true
+- type: manifest
+  path: agent-catalog/package.json
+  blob_sha: ad9f9e916aec12b54f16da8eb4096e69752788b8
+  retrieved: true
+- type: manifest
+  path: agents/azure-ai-foundry-a2a/requirements.txt
+  blob_sha: b4404438e1ad4676267845daa7fc91c23590fba4
+  retrieved: true
+- type: manifest
+  path: agents/gcp-adk-a2a/Dockerfile
+  blob_sha: bccaae8b34c159de22d9c1b557d3af37bb368ae4
+  retrieved: true
+- type: manifest
+  path: agents/gcp-adk-a2a/requirements.txt
+  blob_sha: 883360b1a5790198b6b2597ae3d82affa9f771c1
+  retrieved: true
+- type: manifest
+  path: agents/sap-agent-builder-a2a/agent-builder-a2a-agent-connector/package.json
+  blob_sha: fbf29b24e0524c446573dbe8a07af06663098d2f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 38707
+    TypeScript: 25453
+    CAP CDS: 2319
+    Dockerfile: 318
+    JavaScript: 166
+- type: Git tree
+  status: captured
+  sha: 010776bf595c67b31eaa745327697b1276a5b716
+  truncated: false
+- type: source_file
+  path: agents/azure-ai-foundry-a2a/main.py
+  blob_sha: 297d4626b4b4756345b9810b40d71cef810e3ba6
+  retrieved: true
+- type: source_file
+  path: agents/gcp-adk-a2a/main.py
+  blob_sha: 5c795d2e544d4573bb54acf764c5701e86edc54d
+  retrieved: true
+- type: source_file
+  path: agents/sap-agent-builder-a2a/agent-builder-a2a-agent-connector/srv/server.ts
+  blob_sha: 6660ced85ff7b06b5de1c5a3d5936b9fd712f6f2
+  retrieved: true
+- type: source_file
+  path: agent-catalog/srv/a2a-router.ts
+  blob_sha: 0cd3c24a123e1a214bfe6925029ae7d01c9f4b75
+  retrieved: true

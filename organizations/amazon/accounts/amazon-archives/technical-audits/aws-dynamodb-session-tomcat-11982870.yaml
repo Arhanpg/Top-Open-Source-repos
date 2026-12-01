@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:55:12+00:00'
+evidence_fingerprint: ac37b895940dfd77621f794600dbd5e31b4a1d45d95dffea2ee98060f6add59f
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-dynamodb-session-tomcat
+  repository_id: 11982870
+  url: https://github.com/amazon-archives/aws-dynamodb-session-tomcat
+  description: 'ARCHIVED: Amazon DynamoDB based session store for Apache Tomcat'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-02-06T21:45:56Z'
+  stars: 98
+  readme_url: https://github.com/amazon-archives/aws-dynamodb-session-tomcat/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cf32f8278d34c7be7ec2fa9c1afe8fef7f6ab8f1
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/services/dynamodb/sessionmanager/converters/DefaultDynamoSessionItemConverter.java
+  - src/main/java/com/amazonaws/services/dynamodb/sessionmanager/converters/DefaultTomcatSessionConverter.java
+  - src/main/java/com/amazonaws/services/dynamodb/sessionmanager/converters/DynamoSessionItemConverter.java
+  - src/main/java/com/amazonaws/services/dynamodb/sessionmanager/converters/SessionConversionException.java
+  repository_tree:
+    status: captured
+    sha: 529c2b744a8c9dc80b2573490a0a981ff42ed9ee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This project has been archived.**'
+  why_used: 'ARCHIVED: Amazon DynamoDB based session store for Apache Tomcat'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-dynamodb-session-tomcat
+    - aws-java-sdk-dynamodb
+    - aws-java-sdk-test-utils
+    - hamcrest-all
+    - junit
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-shade-plugin
+    - mockito-core
+    - nexus-staging-maven-plugin
+    - tomcat-catalina
+    - tomcat-embed-core
+    - tomcat-embed-jasper
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/services/dynamodb/sessionmanager/converters/DefaultDynamoSessionItemConverter.java,
+    src/main/java/com/amazonaws/services/dynamodb/sessionmanager/converters/DefaultTomcatSessionConverter.java,
+    src/main/java/com/amazonaws/services/dynamodb/sessionmanager/converters/DynamoSessionItemConverter.java, src/main/java/com/amazonaws/services/dynamodb/sessionmanager/converters/SessionConversionException.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-dynamodb-session-tomcat/blob/master/README.md
+  path: README.md
+  blob_sha: cf32f8278d34c7be7ec2fa9c1afe8fef7f6ab8f1
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: bfb84d68c2c28081f249ae6780627241c0dfcf14
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 74338
+- type: Git tree
+  status: captured
+  sha: 529c2b744a8c9dc80b2573490a0a981ff42ed9ee
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodb/sessionmanager/converters/DefaultDynamoSessionItemConverter.java
+  blob_sha: 913aea38ceb6f485fd9fffe095b5af740f872114
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodb/sessionmanager/converters/DefaultTomcatSessionConverter.java
+  blob_sha: b16e09588caf466321da82db0199c74b67673698
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodb/sessionmanager/converters/DynamoSessionItemConverter.java
+  blob_sha: 28d485563f6311b94fad0b1bc554ace84e933cdc
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/dynamodb/sessionmanager/converters/SessionConversionException.java
+  blob_sha: 9545c648d5207ccf3ece8302f477525018876e5c
+  retrieved: true

@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:43:48+00:00'
+evidence_fingerprint: 0e06089f2d7263215ea2692e71326f519e599c73e21cbbf0145a213b000b0870
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/agent-tokenomics-framework
+  repository_id: 1470746342
+  url: https://github.com/awslabs/agent-tokenomics-framework
+  description: 'Reference implementation for optimizing, governing and observing the token cost of multi-agent AI
+    applications on Amazon Bedrock AgentCore and Strands Agents: prompt caching, context management, model routing,
+    usage plans, dollarized analytics and A/B benchmarks.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T00:32:07Z'
+  stars: 0
+  readme_url: https://github.com/awslabs/agent-tokenomics-framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 61949fc63745720c3ca666b12922e9c04d3ce173
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - infra/requirements.txt
+  - src/app-plane/Dockerfile
+  - src/app-plane/requirements.txt
+  - src/control-plane/requirements.txt
+  source_files_inspected:
+  - infra/app.py
+  - src/app-plane/agents/__init__.py
+  repository_tree:
+    status: captured
+    sha: 4b98b9de17d4f0c1784bb4910fbcb7305f92d9d4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Optimize, govern and explain the token cost of agentic AI workloads on Amazon Bedrock AgentCore.**'
+  why_used: 'Reference implementation for optimizing, governing and observing the token cost of multi-agent AI applications
+    on Amazon Bedrock AgentCore and Strands Agents: prompt caching, context management, model routing, usage plans,
+    dollarized analytics and A/B benchmarks.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - Dockerfile
+    - CSS
+    - JavaScript
+    - Makefile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - PyJWT
+    - aws-cdk-lib
+    - aws-opentelemetry-distro
+    - bedrock-agentcore
+    - boto3
+    - constructs
+    - mypy
+    - ruff
+    - strands-agents
+    - strands-agents-tools
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: infra/app.py, src/app-plane/__init__.py,
+    src/app-plane/agents/__init__.py, src/app-plane/agents/knowledge/__init__.py'
+  setup_and_usage:
+  - 'Usage: The framework is built to run as a continuous loop. You can enter at any step:'
+  - 'Usage: 1. **Fix it.** Enable patterns on the **Feature flags** page (or build them in with the Agent'
+  - 'Usage: Skill), then run a **Benchmark** against a baseline to confirm the cost benefit.'
+  - 'Usage: 2. **See it.** Chat as bob or eva in the Chat UI, then watch cost by agent, user and window on'
+  - 'Usage: **Analytics**. Ask the **Advisor** what to improve next.'
+  - 'Usage: 3. **Control it.** Set usage plans on **Governance** and watch limits fire in the enforcement'
+  - 'Usage: event log as traffic grows. Then repeat.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/agent-tokenomics-framework/blob/main/README.md
+  path: README.md
+  blob_sha: 61949fc63745720c3ca666b12922e9c04d3ce173
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 87afc5642840cd206faf80c47d98ef3dbf778b74
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: d51c45c14a16a5730d0a68110a5d004778aac1b8
+  retrieved: true
+- type: manifest
+  path: infra/requirements.txt
+  blob_sha: ab5d2a2f684829404e30fcccdc3c4aae858b33e9
+  retrieved: true
+- type: manifest
+  path: src/app-plane/Dockerfile
+  blob_sha: 1b157696c3101b642e97351992f0bb35bcd6bac5
+  retrieved: true
+- type: manifest
+  path: src/app-plane/requirements.txt
+  blob_sha: 53d6cbdb3d1ad1866eda601bbf0f095bfe82c2e8
+  retrieved: true
+- type: manifest
+  path: src/control-plane/requirements.txt
+  blob_sha: 010db25dc8abbb34a4327ad2cf9186d1c7b70e2c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 883936
+    TypeScript: 190185
+    Shell: 41924
+    Dockerfile: 3456
+    CSS: 2706
+    JavaScript: 2327
+    Makefile: 2095
+    HTML: 610
+- type: Git tree
+  status: captured
+  sha: 4b98b9de17d4f0c1784bb4910fbcb7305f92d9d4
+  truncated: false
+- type: source_file
+  path: infra/app.py
+  blob_sha: c0c4d6295d9310e509e9d40ebe5cfc816ceed813
+  retrieved: true
+- type: source_file
+  path: src/app-plane/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/app-plane/agents/__init__.py
+  blob_sha: 4b4c8c3e69da9a27b9a598967a3d015429e75e7d
+  retrieved: true
+- type: source_file
+  path: src/app-plane/agents/knowledge/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:56:40+00:00'
+evidence_fingerprint: 7b5d62091aaf78018bf35bec7d9a215956a24c9f18de229a3eb194c92ff6e76d
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-construct-connect-datalake
+  repository_id: 1166921404
+  url: https://github.com/cdklabs/cdk-construct-connect-datalake
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T23:40:52Z'
+  stars: 2
+  readme_url: https://github.com/cdklabs/cdk-construct-connect-datalake/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7ea41d671b81595e30788d8f0d923240cc3be9c5
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/handler/index.ts
+  - src/index.ts
+  - src/data-types.ts
+  - src/handler/config/constants.ts
+  repository_tree:
+    status: captured
+    sha: c82557d212cedb1a741a1a4980180e9a4bdd7ecb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. SPDX-License-Identifier: Apache-2.0
+    -->'
+  why_used: 'Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. SPDX-License-Identifier: Apache-2.0
+    -->'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@aws-sdk/client-cloudformation'
+    - '@aws-sdk/client-connect'
+    - '@aws-sdk/client-glue'
+    - '@aws-sdk/client-lakeformation'
+    - '@aws-sdk/client-ram'
+    - '@aws-sdk/client-sts'
+    - '@aws-sdk/types'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - aws-lambda
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - prettier
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/handler/index.ts,
+    src/index.ts, src/data-types.ts, src/handler/config/constants.ts'
+  setup_and_usage:
+  - 'Installation: Install the construct library in your CDK project directory:'
+  - 'Installation: TypeScript/JavaScript'
+  - 'Installation: npm install @cdklabs/cdk-construct-connect-datalake'
+  - 'Installation: pip install cdklabs.cdk-construct-connect-datalake'
+  - 'Installation: Add the following dependency to your pom.xml:'
+  - 'Installation: cdk-construct-connect-datalake'
+  - 'Installation: dotnet add package Cdklabs.CdkConstructConnectDatalake'
+  - 'Installation: go get github.com/cdklabs/cdk-construct-connect-datalake-go/cdkconstructconnectdatalake'
+  limitations:
+  - 'Limitations: - **Table Naming**: Resource link tables created by this construct are named using the format
+    {datasetId}_{dataCatalogId}'
+  - 'Limitations: - **Region Support**: The construct must be deployed in the same AWS region and account as the
+    Amazon Connect instance. For cross-account configurations, resources are created in the target account within
+    the same region'
+  - 'Limitations: - **Shared Database**: The connect_datalake_database Glue database is shared across all deployments
+    of this construct in an account'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-construct-connect-datalake/blob/main/README.md
+  path: README.md
+  blob_sha: 7ea41d671b81595e30788d8f0d923240cc3be9c5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 280c826a0163195276c5d384eebe4fc076e961fa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 153289
+- type: Git tree
+  status: captured
+  sha: c82557d212cedb1a741a1a4980180e9a4bdd7ecb
+  truncated: false
+- type: source_file
+  path: src/handler/index.ts
+  blob_sha: 43f927d9c54f1f89e6c83dc5d2ddc86dcda42bcc
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: 606002bfbcf6b7af651fd12509bc740a37583043
+  retrieved: true
+- type: source_file
+  path: src/data-types.ts
+  blob_sha: c7a109a03efceb4344ad271293fa41df28334a8c
+  retrieved: true
+- type: source_file
+  path: src/handler/config/constants.ts
+  blob_sha: 122abeffdc62bbaed7a88a61cf8ef2f6f43bb3cc
+  retrieved: true

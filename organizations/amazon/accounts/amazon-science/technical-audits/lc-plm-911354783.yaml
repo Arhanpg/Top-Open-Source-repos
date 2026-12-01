@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:38:19+00:00'
+evidence_fingerprint: 5a98fd2915077c5873c61cfaf92a05f62068d2e6f72cf445cba55f1f7c74b530
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/LC-PLM
+  repository_id: 911354783
+  url: https://github.com/amazon-science/LC-PLM
+  description: 'LC-PLM: long-context protein language model based on BiMamba-S architecture'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-02T21:35:11Z'
+  stars: 25
+  readme_url: https://github.com/amazon-science/LC-PLM/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 124d543d4ae86c9b171afffcb57cd89ca37ca55c
+  manifest_paths: []
+  source_files_inspected:
+  - configuration_lcplm.py
+  - layer_norm.py
+  - modeling_lcplm.py
+  repository_tree:
+    status: captured
+    sha: c9abb06bc22347f0e0fad8245d1236f71b9e7bc3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- license: cc-by-nc-4.0 tags: ---'
+  why_used: 'LC-PLM: long-context protein language model based on BiMamba-S architecture'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: configuration_lcplm.py,
+    layer_norm.py, modeling_lcplm.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/LC-PLM/blob/main/README.md
+  path: README.md
+  blob_sha: 124d543d4ae86c9b171afffcb57cd89ca37ca55c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 62045
+- type: Git tree
+  status: captured
+  sha: c9abb06bc22347f0e0fad8245d1236f71b9e7bc3
+  truncated: false
+- type: source_file
+  path: configuration_lcplm.py
+  blob_sha: e2aaf700adbded6553be90e98accf39ba75d24af
+  retrieved: true
+- type: source_file
+  path: layer_norm.py
+  blob_sha: 25b7bd369112cd4ef23ebee9cafa8202b1e7c9d7
+  retrieved: true
+- type: source_file
+  path: modeling_lcplm.py
+  blob_sha: aa334ff876a7f20cea9f4c14e020354c8ad726a6
+  retrieved: true

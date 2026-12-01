@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-01T09:14:48+00:00
+Updated: 2026-12-01T19:04:43+00:00
 
 ## Status counts
 
-- evidence_only: 55
+- evidence_only: 61
 
 ## Repository dossiers
 
@@ -63,5 +63,11 @@ Updated: 2026-12-01T09:14:48+00:00
 | apimanagement-authorizations-493445325 | evidence_only | [apimanagement-authorizations-493445325.md](apimanagement-authorizations-493445325.md) | [apimanagement-authorizations-493445325.yaml](apimanagement-authorizations-493445325.yaml) |
 | arm-private-deployment-383427875 | evidence_only | [arm-private-deployment-383427875.md](arm-private-deployment-383427875.md) | [arm-private-deployment-383427875.yaml](arm-private-deployment-383427875.yaml) |
 | armtemplates-238561155 | evidence_only | [armtemplates-238561155.md](armtemplates-238561155.md) | [armtemplates-238561155.yaml](armtemplates-238561155.yaml) |
+| aro-hcp-753101648 | evidence_only | [aro-hcp-753101648.md](aro-hcp-753101648.md) | [aro-hcp-753101648.yaml](aro-hcp-753101648.yaml) |
+| aro-landing-zone-accelerator-439505458 | evidence_only | [aro-landing-zone-accelerator-439505458.md](aro-landing-zone-accelerator-439505458.md) | [aro-landing-zone-accelerator-439505458.yaml](aro-landing-zone-accelerator-439505458.yaml) |
+| aro-rp-224878780 | evidence_only | [aro-rp-224878780.md](aro-rp-224878780.md) | [aro-rp-224878780.yaml](aro-rp-224878780.yaml) |
+| aro-tools-899771273 | evidence_only | [aro-tools-899771273.md](aro-tools-899771273.md) | [aro-tools-899771273.yaml](aro-tools-899771273.yaml) |
+| aropbmmpubsec-421061849 | evidence_only | [aropbmmpubsec-421061849.md](aropbmmpubsec-421061849.md) | [aropbmmpubsec-421061849.yaml](aropbmmpubsec-421061849.yaml) |
+| asc-go-libs-408366494 | evidence_only | [asc-go-libs-408366494.md](asc-go-libs-408366494.md) | [asc-go-libs-408366494.yaml](asc-go-libs-408366494.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

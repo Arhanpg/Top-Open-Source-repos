@@ -1,0 +1,183 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:47:40+00:00'
+evidence_fingerprint: 7ef0f1c64643ede006cce1989eb468f261a943a4badbc0aafd56a9375106b82f
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Internet-Experience-Insight
+  repository_id: 871104380
+  url: https://github.com/aws-samples/Internet-Experience-Insight
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-11T06:13:31Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/Internet-Experience-Insight/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b5de3e2b505218060e9e1faa4d15aefee2ab7a07
+  manifest_paths:
+  - 2D-Histogram/requirements.txt
+  source_files_inspected:
+  - 2D-Histogram/timeframe_histogram.py
+  - 2D-Histogram/utils/logger.py
+  - 2D-Histogram/utils/util.py
+  repository_tree:
+    status: captured
+    sha: 8d2db344b80421970030ada35c8f3dfea263c43e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 在您通过亚马逊云科技提供互联网服务的旅程中，用户的访问体验对您的应用至关重要，但来自互联网的不可预知性会对用户访问的体验产生不确定性。互联网性能观测是我们运营互联网服务的一个重要的组成部分，通过收集来自客户端和服务端以及第三方的数据，描绘出用户通过互联网访问云上应用的网络层感受群体画像，最终寻找到优化的方案。
+  why_used: 在您通过亚马逊云科技提供互联网服务的旅程中，用户的访问体验对您的应用至关重要，但来自互联网的不可预知性会对用户访问的体验产生不确定性。互联网性能观测是我们运营互联网服务的一个重要的组成部分，通过收集来自客户端和服务端以及第三方的数据，描绘出用户通过互联网访问云上应用的网络层感受群体画像，最终寻找到优化的方案。
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - MarkupSafe
+    - PyYAML
+    - Pygments
+    - SQLAlchemy
+    - Send2Trash
+    - anyio
+    - appnope
+    - argon2-cffi
+    - argon2-cffi-bindings
+    - arrow
+    - asttokens
+    - async-lru
+    - attrs
+    - babel
+    - backcall
+    - beautifulsoup4
+    - bleach
+    - certifi
+    - cffi
+    - charset-normalizer
+    - colorlog
+    - comm
+    - contourpy
+    - cycler
+    - debugpy
+    - decorator
+    - defusedxml
+    - docopt
+    - executing
+    - fastjsonschema
+    - fonttools
+    - fqdn
+    - h11
+    - httpcore
+    - httpx
+    - idna
+    - ipykernel
+    - ipython
+    - ipywidgets
+    - isoduration
+    - jedi
+    - json5
+    - jsonpointer
+    - jsonschema
+    - jsonschema-specifications
+    - jupyter
+    - jupyter-console
+    - jupyter-events
+    - jupyter-lsp
+    - jupyter_client
+    - jupyter_core
+    - jupyter_server
+    - jupyter_server_terminals
+    - jupyterlab
+    - jupyterlab_pygments
+    - jupyterlab_server
+    - jupyterlab_widgets
+    - kiwisolver
+    - matplotlib
+    - matplotlib-inline
+    - mistune
+    - nbclient
+    - nbconvert
+    - nbformat
+    - nest-asyncio
+    - notebook
+    - notebook_shim
+    - numpy
+    - overrides
+    - packaging
+    - pandas
+    - pandasql
+    - pandocfilters
+    - parso
+    - pexpect
+    - pickleshare
+    - pillow
+    - pipreqs
+    - platformdirs
+    - prometheus_client
+    - prompt_toolkit
+    - psutil
+    - ptyprocess
+    - pure_eval
+    - pycparser
+    - pyparsing
+    - python-dateutil
+    - python-json-logger
+    - pytz
+    - pyzmq
+    - referencing
+    - requests
+    - rfc3339-validator
+    - rfc3986-validator
+    - rpds-py
+    - scipy
+    - setuptools
+    - six
+    - sniffio
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 2D-Histogram/timeframe_histogram.py,
+    2D-Histogram/utils/logger.py, 2D-Histogram/utils/util.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Internet-Experience-Insight/blob/main/README.md
+  path: README.md
+  blob_sha: b5de3e2b505218060e9e1faa4d15aefee2ab7a07
+  retrieved: true
+- type: manifest
+  path: 2D-Histogram/requirements.txt
+  blob_sha: d07f32cff4274b0d44c8348e5dc58884f1abc319
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 8d2db344b80421970030ada35c8f3dfea263c43e
+  truncated: false
+- type: source_file
+  path: 2D-Histogram/timeframe_histogram.py
+  blob_sha: e2e5b5936d8db923eac54d611d9322b3b71047e9
+  retrieved: true
+- type: source_file
+  path: 2D-Histogram/utils/logger.py
+  blob_sha: b7ffc24507e526489c8fead3a97ff8dc7999c51c
+  retrieved: true
+- type: source_file
+  path: 2D-Histogram/utils/util.py
+  blob_sha: 618c7f5d00e11ecc7c78662c1c37690d16701468
+  retrieved: true

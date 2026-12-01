@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:53:45+00:00'
+evidence_fingerprint: bd44fbe8dd03a6c6b8b41e645a6c2d1c667d5ebb4ba4f3f4e781546553824b43
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Forma
+  repository_id: 64423949
+  url: https://github.com/NVIDIA/Forma
+  description: DSL for stencils and image processing
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-08-11T20:08:22Z'
+  stars: 14
+  readme_url: https://github.com/NVIDIA/Forma/blob/master/README
+  readme_path: README
+  readme_sha: 5f350de5afaaee1ae85dc8e31026e26210bba7e4
+  manifest_paths:
+  - CMakeLists.txt
+  - ctests/CMakeLists.txt
+  - experiments/CMakeLists.txt
+  - include/CMakeLists.txt
+  - src/CMakeLists.txt
+  - experiments/blur/CMakeLists.txt
+  source_files_inspected:
+  - src/main.cpp
+  - src/AST/data_types.cpp
+  - src/AST/domain.cpp
+  - src/AST/fn_defn.cpp
+  repository_tree:
+    status: captured
+    sha: 650ff66d3f53d35dfaacbd4558cfc27eb8b2d72b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Forma is a DSL for image processing developed in the CUDA Compiler Team, NVIDIA.
+  why_used: DSL for stencils and image processing
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Yacc
+    - Shell
+    - C
+    - Lex
+    - Cuda
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.cpp, src/AST/data_types.cpp,
+    src/AST/domain.cpp, src/AST/fn_defn.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Forma/blob/master/README
+  path: README
+  blob_sha: 5f350de5afaaee1ae85dc8e31026e26210bba7e4
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: a909d893caeb95b76ff3ef9933821aaf903a1cd1
+  retrieved: true
+- type: manifest
+  path: ctests/CMakeLists.txt
+  blob_sha: e5dfc542c3796bebcaa1b090569c13d1b8f997c4
+  retrieved: true
+- type: manifest
+  path: experiments/CMakeLists.txt
+  blob_sha: 462aa52df38d333f767dc340fa1978a37d0bb7fa
+  retrieved: true
+- type: manifest
+  path: include/CMakeLists.txt
+  blob_sha: 121dd5f332126b34b3d86784c6cb19c0f277a2c9
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: a1945f5488954a81f01659de25ae5f961130e06f
+  retrieved: true
+- type: manifest
+  path: experiments/blur/CMakeLists.txt
+  blob_sha: 7b9890c5ded4b663699b1ce84a0ac4791c4b262c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1029178
+    CMake: 38898
+    Yacc: 28091
+    Shell: 15740
+    C: 5961
+    Lex: 4565
+    Cuda: 2706
+- type: Git tree
+  status: captured
+  sha: 650ff66d3f53d35dfaacbd4558cfc27eb8b2d72b
+  truncated: false
+- type: source_file
+  path: src/main.cpp
+  blob_sha: bb37c051e5d7ca8b8a6d8bea47027aae3e892182
+  retrieved: true
+- type: source_file
+  path: src/AST/data_types.cpp
+  blob_sha: bf2beb9baccc7c56c580817c44df6ed0f84e5de5
+  retrieved: true
+- type: source_file
+  path: src/AST/domain.cpp
+  blob_sha: b7958d2cf1e1eccf58eaa1a4ecb4497f7fcb3737
+  retrieved: true
+- type: source_file
+  path: src/AST/fn_defn.cpp
+  blob_sha: 0a3d93c100a0503bc2357485a446f5ca23f7bbf1
+  retrieved: true

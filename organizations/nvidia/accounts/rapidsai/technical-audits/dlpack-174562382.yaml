@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:54:00+00:00'
+evidence_fingerprint: e2953a33227b010c908f6a751348fa68fa222f1dcbd0505b94678601968fe3ed
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/dlpack
+  repository_id: 174562382
+  url: https://github.com/rapidsai/dlpack
+  description: RFC for common in-memory tensor structure and operator interface for deep learning system
+  default_branch: cudf
+  license_spdx: Apache-2.0
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2019-03-08T15:34:43Z'
+  stars: 0
+  readme_url: https://github.com/rapidsai/dlpack/blob/cudf/README.md
+  readme_path: README.md
+  readme_sha: 865504524f8c0f1ab1c12a5b515dcbeab1f64d56
+  manifest_paths:
+  - CMakeLists.txt
+  - Makefile
+  - docs/CMakeLists.txt
+  source_files_inspected:
+  - contrib/dlpack/dlpackcpp.h
+  - contrib/mock_c.c
+  - contrib/mock_main.cc
+  - include/dlpack/dlpack.h
+  repository_tree:
+    status: captured
+    sha: de2b675ac043f49b01de586044691ed8fef5b3d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DLPack is an open in-memory tensor structure to for sharing tensor among frameworks. DLPack enables
+  why_used: RFC for common in-memory tensor structure and operator interface for deep learning system
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    - C++
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: contrib/dlpack/dlpackcpp.h,
+    contrib/mock_c.c, contrib/mock_main.cc, include/dlpack/dlpack.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/dlpack/blob/cudf/README.md
+  path: README.md
+  blob_sha: 865504524f8c0f1ab1c12a5b515dcbeab1f64d56
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 656244ee91941d139372c8022b511c632215e4ed
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 2bf8ae7f7d44159effc237803d89b31f8fb3e894
+  retrieved: true
+- type: manifest
+  path: docs/CMakeLists.txt
+  blob_sha: d791c62b686608440f72173047140192d4b60d7e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 4731
+    CMake: 3732
+    C++: 1748
+    Shell: 1203
+    Makefile: 827
+- type: Git tree
+  status: captured
+  sha: de2b675ac043f49b01de586044691ed8fef5b3d9
+  truncated: false
+- type: source_file
+  path: contrib/dlpack/dlpackcpp.h
+  blob_sha: 3f123997be67b89c39c73be34faac90b72682319
+  retrieved: true
+- type: source_file
+  path: contrib/mock_c.c
+  blob_sha: 57c5b71b9b9455fc8ce3a2df745517304bcd36a5
+  retrieved: true
+- type: source_file
+  path: contrib/mock_main.cc
+  blob_sha: 03798ce43931b106c6322afa3e0005af66fc582e
+  retrieved: true
+- type: source_file
+  path: include/dlpack/dlpack.h
+  blob_sha: c755326c4d5e6c3cc1372d29d97cc479b93d705e
+  retrieved: true

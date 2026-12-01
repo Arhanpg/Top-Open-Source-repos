@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:39:15+00:00'
+evidence_fingerprint: dad9a1f8a3cbdc4caa1448a8ab68bdb6dbc5852ce61f085706580df8e46b7e28
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/operations-conductor
+  repository_id: 224018570
+  url: https://github.com/aws-solutions/operations-conductor
+  description: '[Deprecated] This solution helps customers reduce operational complexity and enables administrators
+    to quickly create manual, event-based or time-based triggers for managing resources.'
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-08T19:45:55Z'
+  stars: 14
+  readme_url: https://github.com/aws-solutions/operations-conductor/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 75b92ba3f3f0dbe689b97b30383553781c3557a3
+  manifest_paths:
+  - source/console/package.json
+  - source/services/package.json
+  source_files_inspected:
+  - source/console/src/__tests__/mocks/server.ts
+  - source/services/actions/app.ts
+  - source/services/actions/index.ts
+  - source/services/custom-resource/index.ts
+  repository_tree:
+    status: captured
+    sha: c1e2094c6b5a4fd6725006987f32615937dbb533
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: As of 03/03/2023, Operations Conductor on AWS has been deprecated and will not be receiving any additional
+    features or updates. We encourage customers to explore using Amazon EventBridge Rules to create, run, and manage
+    tasks from one central, managed service.
+  why_used: '[Deprecated] This solution helps customers reduce operational complexity and enables administrators
+    to quickly create manual, event-based or time-based triggers for managing resources.'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    - SCSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/api'
+    - '@aws-amplify/auth'
+    - '@aws-amplify/core'
+    - '@aws-amplify/ui-react'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/aws-lambda'
+    - '@types/aws-serverless-express'
+    - '@types/cors'
+    - '@types/express'
+    - '@types/jest'
+    - '@types/jwt-decode'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-bootstrap'
+    - '@types/react-dom'
+    - '@types/react-router-bootstrap'
+    - '@types/react-router-dom'
+    - '@types/request-promise'
+    - '@types/uuid'
+    - aws-lambda
+    - aws-sdk
+    - aws-serverless-express
+    - body-parser
+    - bootstrap
+    - cors
+    - eslint-plugin-jest-dom
+    - express
+    - jest
+    - jwt-decode
+    - moment
+    - msw
+    - react
+    - react-bootstrap
+    - react-dom
+    - react-router-bootstrap
+    - react-router-dom
+    - react-scripts
+    - request
+    - request-promise
+    - ts-jest
+    - ts-node
+    - typescript
+    - typescript-logging
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/console/src/__tests__/mocks/server.ts,
+    source/services/actions/app.ts, source/services/actions/index.ts, source/services/custom-resource/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/operations-conductor/blob/develop/README.md
+  path: README.md
+  blob_sha: 75b92ba3f3f0dbe689b97b30383553781c3557a3
+  retrieved: true
+- type: manifest
+  path: source/console/package.json
+  blob_sha: 70e4c369932daa734a11395f19ed70b8c14a6148
+  retrieved: true
+- type: manifest
+  path: source/services/package.json
+  blob_sha: 7188927b2450a4d9cbc64764d9509217742c4c17
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 565027
+    Shell: 5664
+    JavaScript: 1269
+    SCSS: 821
+    HTML: 721
+- type: Git tree
+  status: captured
+  sha: c1e2094c6b5a4fd6725006987f32615937dbb533
+  truncated: false
+- type: source_file
+  path: source/console/src/__tests__/mocks/server.ts
+  blob_sha: 1fa08f44c64f005b3b34ecc350153f6ca0e8555c
+  retrieved: true
+- type: source_file
+  path: source/services/actions/app.ts
+  blob_sha: ca9469e17bed42676a51b1362ed59ee89cad73aa
+  retrieved: true
+- type: source_file
+  path: source/services/actions/index.ts
+  blob_sha: a91b031e179ae9a7dac7e2da6b5709884d851c09
+  retrieved: true
+- type: source_file
+  path: source/services/custom-resource/index.ts
+  blob_sha: 94ee38435f3af87e0c841e3537df1d9229d7651c
+  retrieved: true

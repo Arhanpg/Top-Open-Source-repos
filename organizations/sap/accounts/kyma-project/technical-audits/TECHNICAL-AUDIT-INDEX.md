@@ -1,10 +1,10 @@
 # Technical audits — kyma-project
 
-Updated: 2026-12-01T09:14:47+00:00
+Updated: 2026-12-01T19:04:47+00:00
 
 ## Status counts
 
-- evidence_only: 41
+- evidence_only: 47
 
 ## Repository dossiers
 
@@ -51,3 +51,9 @@ Updated: 2026-12-01T09:14:47+00:00
 | kyma-companion-804236872 | evidence_only | [kyma-companion-804236872.md](kyma-companion-804236872.md) | [kyma-companion-804236872.yaml](kyma-companion-804236872.yaml) |
 | kyma-companion-manager-824046237 | evidence_only | [kyma-companion-manager-824046237.md](kyma-companion-manager-824046237.md) | [kyma-companion-manager-824046237.yaml](kyma-companion-manager-824046237.yaml) |
 | kyma-dashboard-557748850 | evidence_only | [kyma-dashboard-557748850.md](kyma-dashboard-557748850.md) | [kyma-dashboard-557748850.yaml](kyma-dashboard-557748850.yaml) |
+| kyma-environment-broker-604124197 | evidence_only | [kyma-environment-broker-604124197.md](kyma-environment-broker-604124197.md) | [kyma-environment-broker-604124197.yaml](kyma-environment-broker-604124197.yaml) |
+| kyma-infrastructure-manager-687089325 | evidence_only | [kyma-infrastructure-manager-687089325.md](kyma-infrastructure-manager-687089325.md) | [kyma-infrastructure-manager-687089325.yaml](kyma-infrastructure-manager-687089325.yaml) |
+| kyma-metrics-collector-761793330 | evidence_only | [kyma-metrics-collector-761793330.md](kyma-metrics-collector-761793330.md) | [kyma-metrics-collector-761793330.yaml](kyma-metrics-collector-761793330.yaml) |
+| lifecycle-manager-486895319 | evidence_only | [lifecycle-manager-486895319.md](lifecycle-manager-486895319.md) | [lifecycle-manager-486895319.yaml](lifecycle-manager-486895319.yaml) |
+| manager-toolkit-1105852291 | evidence_only | [manager-toolkit-1105852291.md](manager-toolkit-1105852291.md) | [manager-toolkit-1105852291.yaml](manager-toolkit-1105852291.yaml) |
+| md-check-link-747682615 | evidence_only | [md-check-link-747682615.md](md-check-link-747682615.md) | [md-check-link-747682615.yaml](md-check-link-747682615.yaml) |

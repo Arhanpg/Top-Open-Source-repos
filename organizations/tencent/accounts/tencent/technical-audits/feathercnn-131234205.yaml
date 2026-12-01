@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:46:20+00:00'
+evidence_fingerprint: c4fc74683f8a58bdaf768b95ae21f44a2c488059403e711ec58511195af1de80
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/FeatherCNN
+  repository_id: 131234205
+  url: https://github.com/Tencent/FeatherCNN
+  description: FeatherCNN is a high performance inference engine for convolutional neural networks.
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-09-24T06:34:01Z'
+  stars: 1227
+  readme_url: https://github.com/Tencent/FeatherCNN/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 84b12204974ff2493342561a236aadd88566a582
+  manifest_paths:
+  - CMakeLists.txt
+  - src/CMakeLists.txt
+  - src/booster/CMakeLists.txt
+  - src/booster/arm/CMakeLists.txt
+  - src/booster/avx/CMakeLists.txt
+  source_files_inspected:
+  - src/blob.cpp
+  - src/blob.h
+  - src/booster/arm/booster.cpp
+  - src/booster/arm/caffe_interp.cpp
+  repository_tree:
+    status: captured
+    sha: 3e8dbf9c50c5f6b11d38a078f4317b373b361794
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'FeatherCNN is a high-performance lightweight CNN inference library, developed by Tencent AI Platform
+    Department. FeatureCNN origins from our game AI project for King of Glory (Chinese: 王者荣耀), in which we aim to
+    build a neural model for MOBA game AI and run it on mobile devices. FeatherCNN currently targets at ARM CPUs.
+    We will extend it to cover other architecutures in the near future.'
+  why_used: FeatherCNN is a high performance inference engine for convolutional neural networks.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/blob.cpp, src/blob.h,
+    src/booster/arm/booster.cpp, src/booster/arm/caffe_interp.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/FeatherCNN/blob/master/README.md
+  path: README.md
+  blob_sha: 84b12204974ff2493342561a236aadd88566a582
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: fcf2497e91d858d42dddb73b6db1754981ea0362
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: f18552ea68dd8dad5f91b63a95f5087efa3d9ab6
+  retrieved: true
+- type: manifest
+  path: src/booster/CMakeLists.txt
+  blob_sha: 6f7bd029802f07c5a5014fc9e1b6304e9c024001
+  retrieved: true
+- type: manifest
+  path: src/booster/arm/CMakeLists.txt
+  blob_sha: 70f892f8aecf5a86826f4e4793342f534dc1259f
+  retrieved: true
+- type: manifest
+  path: src/booster/avx/CMakeLists.txt
+  blob_sha: e0787788f1e4091e02f1b430df43c97eb075757c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 846412
+    CMake: 13341
+    C: 12705
+    Shell: 5114
+- type: Git tree
+  status: captured
+  sha: 3e8dbf9c50c5f6b11d38a078f4317b373b361794
+  truncated: false
+- type: source_file
+  path: src/blob.cpp
+  blob_sha: 22b37c08cf62cfca9044fa8963c1126d7acfff6a
+  retrieved: true
+- type: source_file
+  path: src/blob.h
+  blob_sha: 7cafe9f3979ac052254141f737826716ad6d026f
+  retrieved: true
+- type: source_file
+  path: src/booster/arm/booster.cpp
+  blob_sha: 103ee19145283643444854e21e9f01db3c6e1702
+  retrieved: true
+- type: source_file
+  path: src/booster/arm/caffe_interp.cpp
+  blob_sha: a709363889eb7faa6ce801b24b6fba7496df9baa
+  retrieved: true

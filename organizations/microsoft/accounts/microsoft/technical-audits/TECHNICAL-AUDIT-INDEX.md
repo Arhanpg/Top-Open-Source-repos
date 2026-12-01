@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-01T09:14:49+00:00
+Updated: 2026-12-01T19:04:41+00:00
 
 ## Status counts
 
-- evidence_only: 55
+- evidence_only: 61
 
 ## Repository dossiers
 
@@ -36,6 +36,7 @@ Updated: 2026-12-01T09:14:49+00:00
 | agic-installer-assistant-527419290 | evidence_only | [agic-installer-assistant-527419290.md](agic-installer-assistant-527419290.md) | [agic-installer-assistant-527419290.yaml](agic-installer-assistant-527419290.yaml) |
 | ahs-appservicedotnet-169285878 | evidence_only | [ahs-appservicedotnet-169285878.md](ahs-appservicedotnet-169285878.md) | [ahs-appservicedotnet-169285878.yaml](ahs-appservicedotnet-169285878.yaml) |
 | ai-206429675 | evidence_only | [ai-206429675.md](ai-206429675.md) | [ai-206429675.yaml](ai-206429675.yaml) |
+| ai-agents-hackathon-938921425 | evidence_only | [ai-agents-hackathon-938921425.md](ai-agents-hackathon-938921425.md) | [ai-agents-hackathon-938921425.yaml](ai-agents-hackathon-938921425.yaml) |
 | ai-chat-app-hack-731707118 | evidence_only | [ai-chat-app-hack-731707118.md](ai-chat-app-hack-731707118.md) | [ai-chat-app-hack-731707118.yaml](ai-chat-app-hack-731707118.yaml) |
 | ai-developer-plugin-for-eclipse-704975441 | evidence_only | [ai-developer-plugin-for-eclipse-704975441.md](ai-developer-plugin-for-eclipse-704975441.md) | [ai-developer-plugin-for-eclipse-704975441.yaml](ai-developer-plugin-for-eclipse-704975441.yaml) |
 | ai-engineering-coach-1231291764 | evidence_only | [ai-engineering-coach-1231291764.md](ai-engineering-coach-1231291764.md) | [ai-engineering-coach-1231291764.yaml](ai-engineering-coach-1231291764.yaml) |
@@ -53,15 +54,20 @@ Updated: 2026-12-01T09:14:49+00:00
 | ai2bmd-564322471 | evidence_only | [ai2bmd-564322471.md](ai2bmd-564322471.md) | [ai2bmd-564322471.yaml](ai2bmd-564322471.yaml) |
 | ai4fluidsimulations-520658379 | evidence_only | [ai4fluidsimulations-520658379.md](ai4fluidsimulations-520658379.md) | [ai4fluidsimulations-520658379.yaml](ai4fluidsimulations-520658379.yaml) |
 | aiagentsforitops-1218446685 | evidence_only | [aiagentsforitops-1218446685.md](aiagentsforitops-1218446685.md) | [aiagentsforitops-1218446685.yaml](aiagentsforitops-1218446685.yaml) |
+| aiandjs-654172166 | evidence_only | [aiandjs-654172166.md](aiandjs-654172166.md) | [aiandjs-654172166.yaml](aiandjs-654172166.yaml) |
 | aicentral-707932684 | evidence_only | [aicentral-707932684.md](aicentral-707932684.md) | [aicentral-707932684.yaml](aicentral-707932684.yaml) |
 | aidocintelligence-804444482 | evidence_only | [aidocintelligence-804444482.md](aidocintelligence-804444482.md) | [aidocintelligence-804444482.yaml](aidocintelligence-804444482.yaml) |
 | aifluency-791527479 | evidence_only | [aifluency-791527479.md](aifluency-791527479.md) | [aifluency-791527479.yaml](aifluency-791527479.yaml) |
+| aiforearth-api-development-152152148 | evidence_only | [aiforearth-api-development-152152148.md](aiforearth-api-development-152152148.md) | [aiforearth-api-development-152152148.yaml](aiforearth-api-development-152152148.yaml) |
+| aiforearth-api-platform-177653792 | evidence_only | [aiforearth-api-platform-177653792.md](aiforearth-api-platform-177653792.md) | [aiforearth-api-platform-177653792.yaml](aiforearth-api-platform-177653792.yaml) |
+| aiforearthdatasets-340102168 | evidence_only | [aiforearthdatasets-340102168.md](aiforearthdatasets-340102168.md) | [aiforearthdatasets-340102168.yaml](aiforearthdatasets-340102168.yaml) |
 | aiinstitute-157650344 | evidence_only | [aiinstitute-157650344.md](aiinstitute-157650344.md) | [aiinstitute-157650344.yaml](aiinstitute-157650344.yaml) |
 | aimfgignited-970313893 | evidence_only | [aimfgignited-970313893.md](aimfgignited-970313893.md) | [aimfgignited-970313893.yaml](aimfgignited-970313893.yaml) |
 | aiopslab-870943356 | evidence_only | [aiopslab-870943356.md](aiopslab-870943356.md) | [aiopslab-870943356.yaml](aiopslab-870943356.yaml) |
 | aireferencearchitectures-178553369 | evidence_only | [aireferencearchitectures-178553369.md](aireferencearchitectures-178553369.md) | [aireferencearchitectures-178553369.yaml](aireferencearchitectures-178553369.yaml) |
 | aischooltutorials-150475350 | evidence_only | [aischooltutorials-150475350.md](aischooltutorials-150475350.md) | [aischooltutorials-150475350.yaml](aischooltutorials-150475350.yaml) |
 | aiskillsforwindows-165723723 | evidence_only | [aiskillsforwindows-165723723.md](aiskillsforwindows-165723723.md) | [aiskillsforwindows-165723723.yaml](aiskillsforwindows-165723723.yaml) |
+| aivisualprovision-160246277 | evidence_only | [aivisualprovision-160246277.md](aivisualprovision-160246277.md) | [aivisualprovision-160246277.yaml](aivisualprovision-160246277.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

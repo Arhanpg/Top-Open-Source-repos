@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:55:44+00:00'
+evidence_fingerprint: b2c52413a54626d4fffa089b4d06ca829b1bc54c65b326dea968f107bef39918
+repository_metadata:
+  company: Amazon
+  account: aws-controllers-k8s
+  full_name: aws-controllers-k8s/examples
+  repository_id: 416767075
+  url: https://github.com/aws-controllers-k8s/examples
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-08T00:09:38Z'
+  stars: 8
+  readme_url: https://github.com/aws-controllers-k8s/examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3718cb5dbcafe2e8fb7ed877664c2d17d14d6190
+  manifest_paths: []
+  source_files_inspected:
+  - casestudies/ec2-ack-load-testing/sg_with_rules.go
+  - scripts/terraform/ack_controller_install.sh
+  - scripts/terraform/cleanup.sh
+  - usecases/event-driven-pipeline/spark-scripts-data/pyspark-taxi-trip.py
+  repository_tree:
+    status: captured
+    sha: bc1931722dbf6a33c2478818d015c8fbee5f103d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains example scripts and resource definitions that can be directly applied to your
+    cluster, making it faster to get started with an ACK controller.
+  why_used: This repository contains example scripts and resource definitions that can be directly applied to your
+    cluster, making it faster to get started with an ACK controller.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Go
+    - Smarty
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: casestudies/ec2-ack-load-testing/sg_with_rules.go,
+    scripts/terraform/ack_controller_install.sh, scripts/terraform/cleanup.sh, usecases/event-driven-pipeline/spark-scripts-data/pyspark-taxi-trip.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-controllers-k8s/examples/blob/main/README.md
+  path: README.md
+  blob_sha: 3718cb5dbcafe2e8fb7ed877664c2d17d14d6190
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 26875
+    Shell: 9761
+    Go: 4114
+    Smarty: 2938
+    Python: 1833
+- type: Git tree
+  status: captured
+  sha: bc1931722dbf6a33c2478818d015c8fbee5f103d
+  truncated: false
+- type: source_file
+  path: casestudies/ec2-ack-load-testing/sg_with_rules.go
+  blob_sha: 6e9d982faf109228a316a1255228440ea908d74a
+  retrieved: true
+- type: source_file
+  path: scripts/terraform/ack_controller_install.sh
+  blob_sha: 9ef19508a7c4fe43a829e53c38c7488d19613079
+  retrieved: true
+- type: source_file
+  path: scripts/terraform/cleanup.sh
+  blob_sha: a851195134e04152c90396c04a9a25adf660b47d
+  retrieved: true
+- type: source_file
+  path: usecases/event-driven-pipeline/spark-scripts-data/pyspark-taxi-trip.py
+  blob_sha: 4a0cf0e0541033ea40cca6b6eea214c374c236fb
+  retrieved: true

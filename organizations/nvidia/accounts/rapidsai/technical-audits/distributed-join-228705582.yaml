@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:49:40+00:00'
+evidence_fingerprint: 894c726a156f49ee05ce39d4b92ace35e266652558ec1c2ed9c965ca4099598e
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/distributed-join
+  repository_id: 228705582
+  url: https://github.com/rapidsai/distributed-join
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-17T21:33:47Z'
+  stars: 23
+  readme_url: https://github.com/rapidsai/distributed-join/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0cdbcab2bdc5d92a2939e1083e0d90ba825d0aaf
+  manifest_paths:
+  - CMakeLists.txt
+  - Dockerfile
+  - benchmark/CMakeLists.txt
+  - src/CMakeLists.txt
+  - test/CMakeLists.txt
+  source_files_inspected:
+  - src/all_to_all_comm.cpp
+  - src/all_to_all_comm.hpp
+  - src/communicator.cpp
+  - src/communicator.hpp
+  repository_tree:
+    status: captured
+    sha: 26344d25571e629286bbdba77503126ecfbe6b51
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This proof-of-concept repo implements the distributed repartitioned join algorithm. The algorithm consists
+    of three steps: 1. Hash partition: reorder input tables into partitions based on the hash values of the key
+    columns. 2. All-to-all communication: send each partition to the corresponding MPI rank so that rows with the
+    same hash values end up in the same rank. 3. Local join: each MPI rank performs local join independently.'
+  why_used: 'This proof-of-concept repo implements the distributed repartitioned join algorithm. The algorithm consists
+    of three steps: 1. Hash partition: reorder input tables into partitions based on the hash values of the key
+    columns. 2. All-to-all communication: send each partition to the corresponding MPI rank so that rows with the
+    same hash values end up in the same rank. 3. Local join: each MPI rank performs local join independently.'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - CMake
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/all_to_all_comm.cpp,
+    src/all_to_all_comm.hpp, src/communicator.cpp, src/communicator.hpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/distributed-join/blob/main/README.md
+  path: README.md
+  blob_sha: 0cdbcab2bdc5d92a2939e1083e0d90ba825d0aaf
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: fd751dfbc1f6d5ff7cb828950275ed13a818bd67
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: c577076b7b1277799462f7af7a4828d1fa827993
+  retrieved: true
+- type: manifest
+  path: benchmark/CMakeLists.txt
+  blob_sha: c22db87a21f084b7a923204c5c93897520e6e458
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 156bfb3d35728be787ea96c224a5ba0089641133
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: c22db87a21f084b7a923204c5c93897520e6e458
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 199712
+    Cuda: 73764
+    CMake: 10877
+    Python: 5279
+    Shell: 2666
+    Dockerfile: 2662
+- type: Git tree
+  status: captured
+  sha: 26344d25571e629286bbdba77503126ecfbe6b51
+  truncated: false
+- type: source_file
+  path: src/all_to_all_comm.cpp
+  blob_sha: b69b4e6be21d46866fafac58c9d8fc3b54ada1a1
+  retrieved: true
+- type: source_file
+  path: src/all_to_all_comm.hpp
+  blob_sha: a62f75beb78f9c9263097efa925b3e8aa17404aa
+  retrieved: true
+- type: source_file
+  path: src/communicator.cpp
+  blob_sha: ca063c58fc579b5c797f7c297d6ed1268212e7f8
+  retrieved: true
+- type: source_file
+  path: src/communicator.hpp
+  blob_sha: 096b673ad14b77c6e912c22d9ae64fefa67a9d34
+  retrieved: true

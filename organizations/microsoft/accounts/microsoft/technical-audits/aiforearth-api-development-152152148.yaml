@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:53:29+00:00'
+evidence_fingerprint: 048285761a249b8090737b8824fe3e81adb60a500800fc0629e53a6a3963d220
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AIforEarth-API-Development
+  repository_id: 152152148
+  url: https://github.com/microsoft/AIforEarth-API-Development
+  description: This is an API Framework for AI models to be hosted locally or on the AI for Earth API Platform (https://github.com/microsoft/AIforEarth-API-Platform).
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-01-03T15:27:42Z'
+  stars: 77
+  readme_url: https://github.com/microsoft/AIforEarth-API-Development/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7f9f6fcfc6b24a24ace7c5372f7b87a5c758bdd2
+  manifest_paths:
+  - Containers/base-py/Dockerfile
+  - Containers/base-py/requirements.txt
+  - Containers/base-r/Dockerfile
+  - Containers/base-r/requirements.txt
+  - Containers/blob-py/Dockerfile
+  - Containers/blob-r/Dockerfile
+  source_files_inspected:
+  - Containers/base-py/ai4e_api_tools/ai4e_app_insights.py
+  - Containers/base-py/ai4e_api_tools/ai4e_app_insights_context.py
+  - Containers/base-py/ai4e_api_tools/ai4e_app_insights_wrapper.py
+  - Containers/base-py/ai4e_api_tools/ai4e_service.py
+  repository_tree:
+    status: captured
+    sha: aeff8b094cadbf74804ff50913fe18b8099658df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'These images and examples are meant to illustrate how to build containers for use in the AI for Earth
+    API system. The following images and tags (versions/images) are available on Dockerhub:'
+  why_used: This is an API Framework for AI models to be hosted locally or on the AI for Earth API Platform (https://github.com/microsoft/AIforEarth-API-Platform).
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - R
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Flask-RESTful
+    - azure-identity
+    - azure-mgmt-storage
+    - azure-storage-blob
+    - gunicorn
+    - opencensus-ext-azure
+    - opencensus-ext-flask
+    - opencensus-ext-logging
+    - setuptools
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Containers/base-py/ai4e_api_tools/ai4e_app_insights.py,
+    Containers/base-py/ai4e_api_tools/ai4e_app_insights_context.py, Containers/base-py/ai4e_api_tools/ai4e_app_insights_wrapper.py,
+    Containers/base-py/ai4e_api_tools/ai4e_service.py'
+  setup_and_usage:
+  - 'Quickstart Tutorial: This quickstart will walk you through turning a model into an API. Starting with a trained
+    model, we will containerize it, deploy it on Azure, and expose an endpoint to call the API. We will leverage
+    Docker containers, Azure Application Insights, Azure Container Registry, and Azure Container Instances.'
+  - 'Quickstart Tutorial: We are assuming that you have a trained model that you want to expose as an API. To begin,
+    download or clone this repository to your local machine.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AIforEarth-API-Development/blob/master/README.md
+  path: README.md
+  blob_sha: 7f9f6fcfc6b24a24ace7c5372f7b87a5c758bdd2
+  retrieved: true
+- type: manifest
+  path: Containers/base-py/Dockerfile
+  blob_sha: c7b315f512be377ada211fee9b5bfa0929a70ff6
+  retrieved: true
+- type: manifest
+  path: Containers/base-py/requirements.txt
+  blob_sha: 86bc8cc52fcb02ecf3ac06194050a2229a18306d
+  retrieved: true
+- type: manifest
+  path: Containers/base-r/Dockerfile
+  blob_sha: b5351de71d1ed39b1a7d2d7140b429e6838f6f9b
+  retrieved: true
+- type: manifest
+  path: Containers/base-r/requirements.txt
+  blob_sha: 6348cd694c9860fc05ecc311a026c5ed0473f3fc
+  retrieved: true
+- type: manifest
+  path: Containers/blob-py/Dockerfile
+  blob_sha: 086c14866b0cc378b4fe62a294d85b6e456d5a8c
+  retrieved: true
+- type: manifest
+  path: Containers/blob-r/Dockerfile
+  blob_sha: a8054007854cc36b7aed141dc8b5c079aa00d1bb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 208249
+    Python: 53265
+    R: 6371
+    Dockerfile: 5182
+    Shell: 130
+- type: Git tree
+  status: captured
+  sha: aeff8b094cadbf74804ff50913fe18b8099658df
+  truncated: false
+- type: source_file
+  path: Containers/base-py/ai4e_api_tools/ai4e_app_insights.py
+  blob_sha: 5f8b5eb3b9e529b064e92df106fe4d8b3017bf1d
+  retrieved: true
+- type: source_file
+  path: Containers/base-py/ai4e_api_tools/ai4e_app_insights_context.py
+  blob_sha: 87cfb040872849c05ced1d784023549934cbef9c
+  retrieved: true
+- type: source_file
+  path: Containers/base-py/ai4e_api_tools/ai4e_app_insights_wrapper.py
+  blob_sha: 1402c39307f410965f3ff94fb32024ae7ec1d778
+  retrieved: true
+- type: source_file
+  path: Containers/base-py/ai4e_api_tools/ai4e_service.py
+  blob_sha: c7505736f34983106ccc6f91f4bef36a1867c897
+  retrieved: true

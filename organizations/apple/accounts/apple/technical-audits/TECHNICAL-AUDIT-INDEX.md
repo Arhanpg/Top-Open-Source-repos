@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-12-01T09:14:50+00:00
+Updated: 2026-12-01T19:04:47+00:00
 
 ## Status counts
 
-- evidence_only: 56
+- evidence_only: 62
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -63,7 +63,13 @@ Updated: 2026-12-01T09:14:50+00:00
 | game-porting-toolkit-1263007947 | evidence_only | [game-porting-toolkit-1263007947.md](game-porting-toolkit-1263007947.md) | [game-porting-toolkit-1263007947.yaml](game-porting-toolkit-1263007947.yaml) |
 | gcgc-423990530 | evidence_only | [gcgc-423990530.md](gcgc-423990530.md) | [gcgc-423990530.yaml](gcgc-423990530.yaml) |
 | github-590165204 | insufficient_evidence | [github-590165204.md](github-590165204.md) | [github-590165204.yaml](github-590165204.yaml) |
+| highlightjs-pkl-1110259822 | evidence_only | [highlightjs-pkl-1110259822.md](highlightjs-pkl-1110259822.md) | [highlightjs-pkl-1110259822.yaml](highlightjs-pkl-1110259822.yaml) |
+| homebrew-apple-642152507 | evidence_only | [homebrew-apple-642152507.md](homebrew-apple-642152507.md) | [homebrew-apple-642152507.yaml](homebrew-apple-642152507.yaml) |
 | homekitadk-227424495 | evidence_only | [homekitadk-227424495.md](homekitadk-227424495.md) | [homekitadk-227424495.yaml](homekitadk-227424495.yaml) |
+| llvm-monorepo-root-196085199 | evidence_only | [llvm-monorepo-root-196085199.md](llvm-monorepo-root-196085199.md) | [llvm-monorepo-root-196085199.yaml](llvm-monorepo-root-196085199.yaml) |
+| llvm-project-v5-215682169 | evidence_only | [llvm-project-v5-215682169.md](llvm-project-v5-215682169.md) | [llvm-project-v5-215682169.yaml](llvm-project-v5-215682169.yaml) |
+| llvm-project-v5-split-215682441 | evidence_only | [llvm-project-v5-split-215682441.md](llvm-project-v5-split-215682441.md) | [llvm-project-v5-split-215682441.yaml](llvm-project-v5-split-215682441.yaml) |
+| mapkit-loader-1078529095 | evidence_only | [mapkit-loader-1078529095.md](mapkit-loader-1078529095.md) | [mapkit-loader-1078529095.yaml](mapkit-loader-1078529095.yaml) |
 | streamingsession-1159427075 | evidence_only | [streamingsession-1159427075.md](streamingsession-1159427075.md) | [streamingsession-1159427075.yaml](streamingsession-1159427075.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |

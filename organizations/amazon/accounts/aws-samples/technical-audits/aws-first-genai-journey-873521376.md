@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T06:57:40+00:00
+- Generated: 2026-12-01T18:43:25+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook, Python, JavaScript, Shell, HTML, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aioboto3, datasets, matplotlib, numpy, palettable, pandas, pymupdf, ragas, reportlab
 - Build/package tools: pip requirements file
@@ -54,7 +54,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: ama
 - Manifests: Amazon-Bedrock-Alt-Text-Generator/requirements.txt, Amazon-Bedrock-Claude3-Image-Analysis/requirements.txt, Amazon-Bedrock-Model-Evaluator/requirements.txt, AWS-Agent-Evaluator/requirements.txt, AWS-Agentic-Assistant-with-Strands/requirements.txt, AWS-AI-Powered-Translation-Assistant/requirements.txt
 - Sampled source files: amazon-nova-samples/multimodal-understanding/sample-apps/02-bedrock-notebook-lm/src/app.py, Amazon-Bedrock-Alt-Text-Generator/app.py, Amazon-Bedrock-Claude3-Image-Analysis/app.py, Amazon-Bedrock-Model-Evaluator/app.py
 - Git tree state: captured
-- Evidence fingerprint: eb6692ce0870abbea9d8df7965da74cdcbefae4195d8802f0222d42de12451f6
+- Evidence fingerprint: 9c57371b2157e1c1cd1aee922c013ec8513d2c9673e6111528284c2b44bcf543
 
 ## Unverified / unknown
 

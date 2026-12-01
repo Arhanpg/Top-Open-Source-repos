@@ -1,10 +1,10 @@
 # Technical audits — aws-cloudformation
 
-Updated: 2026-12-01T09:14:49+00:00
+Updated: 2026-12-01T19:04:44+00:00
 
 ## Status counts
 
-- evidence_only: 60
+- evidence_only: 67
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -71,4 +71,11 @@ Updated: 2026-12-01T09:14:49+00:00
 | aws-cloudformation-resource-providers-iot-193951989 | evidence_only | [aws-cloudformation-resource-providers-iot-193951989.md](aws-cloudformation-resource-providers-iot-193951989.md) | [aws-cloudformation-resource-providers-iot-193951989.yaml](aws-cloudformation-resource-providers-iot-193951989.yaml) |
 | aws-cloudformation-resource-providers-iotanalytics-193952021 | evidence_only | [aws-cloudformation-resource-providers-iotanalytics-193952021.md](aws-cloudformation-resource-providers-iotanalytics-193952021.md) | [aws-cloudformation-resource-providers-iotanalytics-193952021.yaml](aws-cloudformation-resource-providers-iotanalytics-193952021.yaml) |
 | aws-cloudformation-resource-providers-iotfleethub-345839288 | evidence_only | [aws-cloudformation-resource-providers-iotfleethub-345839288.md](aws-cloudformation-resource-providers-iotfleethub-345839288.md) | [aws-cloudformation-resource-providers-iotfleethub-345839288.yaml](aws-cloudformation-resource-providers-iotfleethub-345839288.yaml) |
+| aws-cloudformation-resource-providers-iotfleetindexing-356411788 | evidence_only | [aws-cloudformation-resource-providers-iotfleetindexing-356411788.md](aws-cloudformation-resource-providers-iotfleetindexing-356411788.md) | [aws-cloudformation-resource-providers-iotfleetindexing-356411788.yaml](aws-cloudformation-resource-providers-iotfleetindexing-356411788.yaml) |
+| aws-cloudformation-resource-providers-iotwireless-323469061 | evidence_only | [aws-cloudformation-resource-providers-iotwireless-323469061.md](aws-cloudformation-resource-providers-iotwireless-323469061.md) | [aws-cloudformation-resource-providers-iotwireless-323469061.yaml](aws-cloudformation-resource-providers-iotwireless-323469061.yaml) |
+| aws-cloudformation-resource-providers-kafkaconnect-337848787 | evidence_only | [aws-cloudformation-resource-providers-kafkaconnect-337848787.md](aws-cloudformation-resource-providers-kafkaconnect-337848787.md) | [aws-cloudformation-resource-providers-kafkaconnect-337848787.yaml](aws-cloudformation-resource-providers-kafkaconnect-337848787.yaml) |
+| aws-cloudformation-resource-providers-kendra-271647913 | evidence_only | [aws-cloudformation-resource-providers-kendra-271647913.md](aws-cloudformation-resource-providers-kendra-271647913.md) | [aws-cloudformation-resource-providers-kendra-271647913.yaml](aws-cloudformation-resource-providers-kendra-271647913.yaml) |
+| aws-cloudformation-resource-providers-kendra-ranking-564878045 | evidence_only | [aws-cloudformation-resource-providers-kendra-ranking-564878045.md](aws-cloudformation-resource-providers-kendra-ranking-564878045.md) | [aws-cloudformation-resource-providers-kendra-ranking-564878045.yaml](aws-cloudformation-resource-providers-kendra-ranking-564878045.yaml) |
+| aws-cloudformation-resource-providers-kinesisfirehose-193952070 | evidence_only | [aws-cloudformation-resource-providers-kinesisfirehose-193952070.md](aws-cloudformation-resource-providers-kinesisfirehose-193952070.md) | [aws-cloudformation-resource-providers-kinesisfirehose-193952070.yaml](aws-cloudformation-resource-providers-kinesisfirehose-193952070.yaml) |
+| aws-cloudformation-resource-providers-kms-240138448 | evidence_only | [aws-cloudformation-resource-providers-kms-240138448.md](aws-cloudformation-resource-providers-kms-240138448.md) | [aws-cloudformation-resource-providers-kms-240138448.yaml](aws-cloudformation-resource-providers-kms-240138448.yaml) |
 | github-171341618 | insufficient_evidence | [github-171341618.md](github-171341618.md) | [github-171341618.yaml](github-171341618.yaml) |

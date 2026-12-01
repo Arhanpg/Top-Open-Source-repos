@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:40:22+00:00'
+evidence_fingerprint: d51b0a075059a6e3f26694ec245facd530c7f98756048d35455f6db275a321df
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ARO-HCP
+  repository_id: 753101648
+  url: https://github.com/Azure/ARO-HCP
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-28T00:18:17Z'
+  stars: 42
+  readme_url: https://github.com/Azure/ARO-HCP/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bd0007c68191a853f65cce9a1682727e58017c90
+  manifest_paths:
+  - Makefile
+  - .bingo/go.mod
+  - admin/Dockerfile
+  - admin/Makefile
+  - api/Makefile
+  - api/package.json
+  source_files_inspected:
+  - admin/server/main.go
+  - tooling/e2e-cost/cmd/e2e-cost-gather/main.go
+  - tooling/e2e-cost/cmd/e2e-cost-render/main.go
+  - tooling/e2e-cost/cmd/subscription-cost-gather/main.go
+  repository_tree:
+    status: captured
+    sha: dfe78384379f42d4fe597c7bf6c86eb8cf497acb
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code, configuration, and deployment pipelines for Red Hat OpenShift on Azure
+    (ARO) using the Hosted Control Planes (HCP) architecture. It includes the ARM Resource Provider (frontend/backend),
+    Cluster Service integration, management cluster controllers, and all Azure infrastructure as code.
+  why_used: This repository contains the code, configuration, and deployment pipelines for Red Hat OpenShift on
+    Azure (ARO) using the Hosted Control Planes (HCP) architecture. It includes the ARM Resource Provider (frontend/backend),
+    Cluster Service integration, management cluster controllers, and all Azure infrastructure as code.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - '@autorest/core'
+    - '@azure-tools/typespec-autorest'
+    - '@azure-tools/typespec-azure-core'
+    - '@azure-tools/typespec-azure-resource-manager'
+    - '@azure-tools/typespec-azure-rulesets'
+    - '@azure-tools/typespec-client-generator-core'
+    - '@azure-tools/typespec-go'
+    - '@microsoft.azure/openapi-validator'
+    - '@microsoft.azure/openapi-validator-rulesets'
+    - '@stoplight/spectral-cli'
+    - '@typespec/compiler'
+    - '@typespec/http'
+    - '@typespec/openapi'
+    - '@typespec/openapi3'
+    - '@typespec/rest'
+    - '@typespec/versioning'
+    - autorest
+    - oav
+    - prettier
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: admin/server/main.go,
+    tooling/e2e-cost/cmd/e2e-cost-gather/main.go, tooling/e2e-cost/cmd/e2e-cost-render/main.go, tooling/e2e-cost/cmd/subscription-cost-gather/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ARO-HCP/blob/main/README.md
+  path: README.md
+  blob_sha: bd0007c68191a853f65cce9a1682727e58017c90
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 97a7edfff7c92a670107b1550773db7e04a57f87
+  retrieved: true
+- type: manifest
+  path: .bingo/go.mod
+  blob_sha: 610249af0b0b077c970adff88ba5ad1d9af7aaaf
+  retrieved: true
+- type: manifest
+  path: admin/Dockerfile
+  blob_sha: d022620405e73ba79da52b5b48f1bb6039d59132
+  retrieved: true
+- type: manifest
+  path: admin/Makefile
+  blob_sha: 4aac4350f2e6915e0d2fff166f5db4e0c0ca9f4f
+  retrieved: true
+- type: manifest
+  path: api/Makefile
+  blob_sha: fd26695de076adbfefb5c5a204075654d99a8202
+  retrieved: true
+- type: manifest
+  path: api/package.json
+  blob_sha: b448d150037c67bba530271a0151d384e46938b3
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: dfe78384379f42d4fe597c7bf6c86eb8cf497acb
+  truncated: true
+- type: source_file
+  path: admin/server/main.go
+  blob_sha: 451807853a17809c3b017c8a65804a11ec50cfca
+  retrieved: true
+- type: source_file
+  path: tooling/e2e-cost/cmd/e2e-cost-gather/main.go
+  blob_sha: 924497705ef179642d3744ebde7d64f77544b63f
+  retrieved: true
+- type: source_file
+  path: tooling/e2e-cost/cmd/e2e-cost-render/main.go
+  blob_sha: 86c6490f589b7cb818b8463d5437faf3cc525ae5
+  retrieved: true
+- type: source_file
+  path: tooling/e2e-cost/cmd/subscription-cost-gather/main.go
+  blob_sha: 9d8fc69cc625865325b8b2d99c233f07438f8478
+  retrieved: true

@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:58:09+00:00'
+evidence_fingerprint: 8bb3819f8a27b624c6fa2907c8a7c94f57c603c4d70754f79b1791203e495b19
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/docker
+  repository_id: 169118314
+  url: https://github.com/rapidsai/docker
+  description: Dockerfile templates for creating RAPIDS Docker Images
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T22:16:00Z'
+  stars: 87
+  readme_url: https://github.com/rapidsai/docker/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 743fdb3294382144166366ee560c7e16eb85b12e
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - cuvs-bench/cpu/Dockerfile
+  - cuvs-bench/gpu/Dockerfile
+  source_files_inspected:
+  - ci/common.sh
+  - ci/compute-build-args.sh
+  - ci/compute-matrix.sh
+  - ci/create-cuvs-multiarch-manifest.sh
+  repository_tree:
+    status: captured
+    sha: fca5e9f9cf06adeaf67aba9b478d131706b2fecc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the end-user docker images for RAPIDS.
+  why_used: Dockerfile templates for creating RAPIDS Docker Images
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    - Python
+    - jq
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/common.sh, ci/compute-build-args.sh,
+    ci/compute-matrix.sh, ci/create-cuvs-multiarch-manifest.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/docker/blob/main/README.md
+  path: README.md
+  blob_sha: 743fdb3294382144166366ee560c7e16eb85b12e
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: e90239f3707edf430c189208e58c6cb8fef8d652
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 60305275e9801b560b33c0da060fe0bf05f281d1
+  retrieved: true
+- type: manifest
+  path: cuvs-bench/cpu/Dockerfile
+  blob_sha: 21bc774b649d534a7c09ad0ba999f8a11017814b
+  retrieved: true
+- type: manifest
+  path: cuvs-bench/gpu/Dockerfile
+  blob_sha: 5fb53baa00e27dd16ace05d1b0fb6638f93acbf6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 22131
+    Dockerfile: 14226
+    Python: 6911
+    jq: 1767
+- type: Git tree
+  status: captured
+  sha: fca5e9f9cf06adeaf67aba9b478d131706b2fecc
+  truncated: false
+- type: source_file
+  path: ci/common.sh
+  blob_sha: d630c7b1be266bed9fdd10f412c696e926d655c0
+  retrieved: true
+- type: source_file
+  path: ci/compute-build-args.sh
+  blob_sha: 38ffb60c2d0ca2246d6833766b02e6aab035c16f
+  retrieved: true
+- type: source_file
+  path: ci/compute-matrix.sh
+  blob_sha: 2a6d07c2cd3e67eb7ace3eeb854460df1978f94a
+  retrieved: true
+- type: source_file
+  path: ci/create-cuvs-multiarch-manifest.sh
+  blob_sha: 11eef6dc6c8050ac4b992138bd89e9e26ab9f9f9
+  retrieved: true

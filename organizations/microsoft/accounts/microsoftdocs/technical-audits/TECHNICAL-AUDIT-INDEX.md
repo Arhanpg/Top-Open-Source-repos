@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-01T09:14:50+00:00
+Updated: 2026-12-01T19:04:44+00:00
 
 ## Status counts
 
-- evidence_only: 51
+- evidence_only: 57
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -63,6 +63,12 @@ Updated: 2026-12-01T09:14:50+00:00
 | microsoft-mpi-146494052 | evidence_only | [microsoft-mpi-146494052.md](microsoft-mpi-146494052.md) | [microsoft-mpi-146494052.yaml](microsoft-mpi-146494052.yaml) |
 | microsoft-teams-docs-97030049 | evidence_only | [microsoft-teams-docs-97030049.md](microsoft-teams-docs-97030049.md) | [microsoft-teams-docs-97030049.yaml](microsoft-teams-docs-97030049.yaml) |
 | microsoftcollaborateportal-102034637 | evidence_only | [microsoftcollaborateportal-102034637.md](microsoftcollaborateportal-102034637.md) | [microsoftcollaborateportal-102034637.yaml](microsoftcollaborateportal-102034637.yaml) |
+| migrationplaybookcontent-82099139 | evidence_only | [migrationplaybookcontent-82099139.md](migrationplaybookcontent-82099139.md) | [migrationplaybookcontent-82099139.yaml](migrationplaybookcontent-82099139.yaml) |
 | ms-appcontrol-appmanifests-729258668 | evidence_only | [ms-appcontrol-appmanifests-729258668.md](ms-appcontrol-appmanifests-729258668.md) | [ms-appcontrol-appmanifests-729258668.yaml](ms-appcontrol-appmanifests-729258668.yaml) |
 | msgraph-reference-es-es-173086761 | insufficient_evidence | [msgraph-reference-es-es-173086761.md](msgraph-reference-es-es-173086761.md) | [msgraph-reference-es-es-173086761.yaml](msgraph-reference-es-es-173086761.yaml) |
 | mslearn-csharpfirstapplication-197829465 | evidence_only | [mslearn-csharpfirstapplication-197829465.md](mslearn-csharpfirstapplication-197829465.md) | [mslearn-csharpfirstapplication-197829465.yaml](mslearn-csharpfirstapplication-197829465.yaml) |
+| objectivec-ref-template-115095508 | evidence_only | [objectivec-ref-template-115095508.md](objectivec-ref-template-115095508.md) | [objectivec-ref-template-115095508.yaml](objectivec-ref-template-115095508.yaml) |
+| odata-docs-168217431 | evidence_only | [odata-docs-168217431.md](odata-docs-168217431.md) | [odata-docs-168217431.yaml](odata-docs-168217431.yaml) |
+| office365dsc-185458381 | evidence_only | [office365dsc-185458381.md](office365dsc-185458381.md) | [office365dsc-185458381.yaml](office365dsc-185458381.yaml) |
+| officedocs-exchange-test-pr-de-de-131181198 | evidence_only | [officedocs-exchange-test-pr-de-de-131181198.md](officedocs-exchange-test-pr-de-de-131181198.md) | [officedocs-exchange-test-pr-de-de-131181198.yaml](officedocs-exchange-test-pr-de-de-131181198.yaml) |
+| officedocs-exchange-test-pr-es-es-132021117 | evidence_only | [officedocs-exchange-test-pr-es-es-132021117.md](officedocs-exchange-test-pr-es-es-132021117.md) | [officedocs-exchange-test-pr-es-es-132021117.yaml](officedocs-exchange-test-pr-es-es-132021117.yaml) |

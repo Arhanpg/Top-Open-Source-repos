@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T19:04:21+00:00'
+evidence_fingerprint: f44d0d4b584aab75135e20b9e683c96f374569b30c7f602ecaac01f453a12a12
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-ct-trend-micro-cloud-one-conformity
+  repository_id: 338440282
+  url: https://github.com/aws-quickstart/quickstart-ct-trend-micro-cloud-one-conformity
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:49:22Z'
+  stars: 2
+  readme_url: https://github.com/aws-quickstart/quickstart-ct-trend-micro-cloud-one-conformity/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6cf22da7cb5f70722d84f668a4791f43b2955b8a
+  manifest_paths: []
+  source_files_inspected:
+  - functions/package.sh
+  - functions/source/c1c_controltower_lifecycle.py
+  - functions/source/c1cconnectorapi.py
+  - functions/source/c1cresources.py
+  repository_tree:
+    status: captured
+    sha: 3123212929a0639c8f7397b21d259354473edd8d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: functions/package.sh,
+    functions/source/c1c_controltower_lifecycle.py, functions/source/c1cconnectorapi.py, functions/source/c1cresources.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-ct-trend-micro-cloud-one-conformity/blob/main/README.md
+  path: README.md
+  blob_sha: 6cf22da7cb5f70722d84f668a4791f43b2955b8a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 23894
+    Shell: 385
+- type: Git tree
+  status: captured
+  sha: 3123212929a0639c8f7397b21d259354473edd8d
+  truncated: false
+- type: source_file
+  path: functions/package.sh
+  blob_sha: 704d38705e90ae2c5f667574686c1f1ae46d24a8
+  retrieved: true
+- type: source_file
+  path: functions/source/c1c_controltower_lifecycle.py
+  blob_sha: ecee021895b30641e6a3a53167a6badc1e371fcb
+  retrieved: true
+- type: source_file
+  path: functions/source/c1cconnectorapi.py
+  blob_sha: 6d1c347e7bb2055ac3e149e5b01c58321f8e8288
+  retrieved: true
+- type: source_file
+  path: functions/source/c1cresources.py
+  blob_sha: a6a5396d8b53037ed46d289d1f21d692a9629035
+  retrieved: true

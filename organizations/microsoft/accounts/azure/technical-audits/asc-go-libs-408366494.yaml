@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T19:01:34+00:00'
+evidence_fingerprint: 6668b1385a3a50eb0a48e0c679bbd44d69eb76683c6cfbc3364e664695438ddb
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ASC-go-libs
+  repository_id: 408366494
+  url: https://github.com/Azure/ASC-go-libs
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-17T11:40:29Z'
+  stars: 2
+  readme_url: https://github.com/Azure/ASC-go-libs/blob/master/docs/README.md
+  readme_path: docs/README.md
+  readme_sha: aef691c03b0dba798c05ce05c056c78e61ed28c4
+  manifest_paths:
+  - pkg/common/go.mod
+  - pkg/config/go.mod
+  - pkg/instrumentation/go.mod
+  - pkg/config/docs/examples/go.mod
+  - pkg/instrumentation/docs/examples/go.mod
+  source_files_inspected:
+  - pkg/common/rolling_file_writer.go
+  - pkg/common/rolling_file_writer_test.go
+  - pkg/common/test_runner.go
+  - pkg/config/config.go
+  repository_tree:
+    status: captured
+    sha: 84c5237227fe6320d96ddf6dbf08e3d25f5e51ea
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Unknown from inspected evidence
+  why_used: Unknown from inspected evidence
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Azure/ASC-go-libs/pkg/common
+    - github.com/Azure/ASC-go-libs/pkg/config
+    - github.com/Azure/ASC-go-libs/pkg/instrumentation
+    - github.com/Azure/go-autorest/autorest/azure/auth
+    - github.com/BurntSushi/toml
+    - github.com/modern-go/reflect2
+    - github.com/pkg/errors
+    - github.com/sirupsen/logrus
+    - github.com/spf13/viper
+    - github.com/stretchr/testify
+    - github.com/tdewolff/minify
+    - github.com/tdewolff/parse
+    - github.com/tdewolff/test
+    - gopkg.in/natefinch/lumberjack.v2
+    - gopkg.in/yaml.v2
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pkg/common/rolling_file_writer.go,
+    pkg/common/rolling_file_writer_test.go, pkg/common/test_runner.go, pkg/config/config.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ASC-go-libs/blob/master/docs/README.md
+  path: docs/README.md
+  blob_sha: aef691c03b0dba798c05ce05c056c78e61ed28c4
+  retrieved: true
+- type: manifest
+  path: pkg/common/go.mod
+  blob_sha: d9e192dd01ac3c6eb93d636d68d84d8c49867778
+  retrieved: true
+- type: manifest
+  path: pkg/config/go.mod
+  blob_sha: a30d801608797699c9ecd37d3f6460adbb77e10c
+  retrieved: true
+- type: manifest
+  path: pkg/instrumentation/go.mod
+  blob_sha: 909bbef10c091ca8ad23047d7bdd46e7b8b0390b
+  retrieved: true
+- type: manifest
+  path: pkg/config/docs/examples/go.mod
+  blob_sha: bec34d707a528e236059461f5c008845a1d22825
+  retrieved: true
+- type: manifest
+  path: pkg/instrumentation/docs/examples/go.mod
+  blob_sha: a78556962c4d34dba77e25e9815ed6d93adf774a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 45571
+- type: Git tree
+  status: captured
+  sha: 84c5237227fe6320d96ddf6dbf08e3d25f5e51ea
+  truncated: false
+- type: source_file
+  path: pkg/common/rolling_file_writer.go
+  blob_sha: ff01d8629702b576d6514f8457386a1236528e1e
+  retrieved: true
+- type: source_file
+  path: pkg/common/rolling_file_writer_test.go
+  blob_sha: fc2201c28ab577ac28ddaccb517b2ef9782ecce3
+  retrieved: true
+- type: source_file
+  path: pkg/common/test_runner.go
+  blob_sha: 8ead72e6839da7471e72962dbc782397de6f240e
+  retrieved: true
+- type: source_file
+  path: pkg/config/config.go
+  blob_sha: 792817fd3dd85858be0cd6fba7646a2d3d7f607d
+  retrieved: true

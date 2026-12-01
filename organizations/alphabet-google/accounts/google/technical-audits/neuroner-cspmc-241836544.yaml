@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:59:04+00:00'
+evidence_fingerprint: c86d318ee01b165d4a455cf3b95ecdc4d0e860e39fe1a94a673c9cc077959820
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/NeuroNER-CSPMC
+  repository_id: 241836544
+  url: https://github.com/google/NeuroNER-CSPMC
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-02-20T09:19:25Z'
+  stars: 13
+  readme_url: https://github.com/google/NeuroNER-CSPMC/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9a0d8e1891967dbba820b49633571d48abdfdc63
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - neuroner/__main__.py
+  - .travis_install_ubuntu.sh
+  - neuroner/brat_to_conll.py
+  repository_tree:
+    status: captured
+    sha: 3018a99ce3e3b6914e84a33fc6e25b225fd53019
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'In the paper *Customization Scenarios for De-identification of Clinical Notes* by Hartman et al. from
+    Google LLC, we used a text de-identification system that''s very similar to this code. This code is based on
+    NeuroNER, an open source program that performs named-entity recognition (NER). Website: neuroner.com.'
+  why_used: 'In the paper *Customization Scenarios for De-identification of Clinical Notes* by Hartman et al. from
+    Google LLC, we used a text de-identification system that''s very similar to this code. This code is based on
+    NeuroNER, an open source program that performs named-entity recognition (NER). Website: neuroner.com.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Perl
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - absl-py
+    - ipython
+    - matplotlib
+    - more_itertools
+    - networkx
+    - numpy
+    - pandas
+    - plumbum
+    - pycorenlp
+    - scikit-learn
+    - scipy
+    - spacy
+    - tensorflow
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: neuroner/__main__.py,
+    .travis_install_ubuntu.sh, neuroner/__init__.py, neuroner/brat_to_conll.py'
+  setup_and_usage:
+  - 'Installation: For GPU support, GPU requirements for Tensorflow must be satisfied. If your system does not meet
+    these requirements, you should use the CPU version. To install neuroner:'
+  limitations:
+  - 'Installing Perl (platform dependent): Perl is required because the official CoNLL-2003 evaluation script is
+    written in this language: http://strawberryperl.com. For Unix and Mac OSX systems, Perl should already be installed.
+    For Windows systems, you may need to install it.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/NeuroNER-CSPMC/blob/master/README.md
+  path: README.md
+  blob_sha: 9a0d8e1891967dbba820b49633571d48abdfdc63
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e28ad21b5becbe1575059fb319142ed6115947cd
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 8fbd632dea42c5f3ce330412c414153497d83d36
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 200152
+    Perl: 12728
+    Shell: 303
+- type: Git tree
+  status: captured
+  sha: 3018a99ce3e3b6914e84a33fc6e25b225fd53019
+  truncated: false
+- type: source_file
+  path: neuroner/__main__.py
+  blob_sha: df556bad3dc2b901d282652432af4a5736c14a33
+  retrieved: true
+- type: source_file
+  path: .travis_install_ubuntu.sh
+  blob_sha: 7fc90273c79009c8b4cfe9a087d3b645deab74aa
+  retrieved: true
+- type: source_file
+  path: neuroner/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: neuroner/brat_to_conll.py
+  blob_sha: 4b0d83434d41835e1885a54004c4276a9497bbc1
+  retrieved: true

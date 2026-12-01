@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:42:20+00:00'
+evidence_fingerprint: b45fc3c526d550656d7223f511c7c3530124454e8cc27cd01e68a0d7be8d8409
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/aether
+  repository_id: 1042931775
+  url: https://github.com/GoogleCloudPlatform/aether
+  description: Aether is a modern systems programming language with LLM-first design principles
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-07T19:28:59Z'
+  stars: 21
+  readme_url: https://github.com/GoogleCloudPlatform/aether/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d3f9262331f1106aadcea0c13dedd20388c4042c
+  manifest_paths:
+  - Cargo.toml
+  - runtime/Cargo.toml
+  - examples/arithmetic_operations/Makefile
+  - examples/arrays/Makefile
+  - examples/arrays_simple/Makefile
+  - examples/blog_http_simple/Makefile
+  source_files_inspected:
+  - runtime/src/lib.rs
+  - src/ast/mod.rs
+  - src/codegen/mod.rs
+  - src/concurrency/mod.rs
+  repository_tree:
+    status: captured
+    sha: 04470166a8b3ac1ed07dce391e3f75d20a240207
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**🛑 Project Status: Archived** This demo repository is archived and will no longer receive updates.'
+  why_used: Aether is a modern systems programming language with LLM-first design principles
+  core_features:
+  - name: '**🛡️ Memory Safety**: Ownership system with move, borrow, and shared semantics'
+    description: '**🛡️ Memory Safety**: Ownership system with move, borrow, and shared semantics'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**🤖 LLM-First Design**: Explicit intent annotations and structured syntax for AI comprehension'
+    description: '**🤖 LLM-First Design**: Explicit intent annotations and structured syntax for AI comprehension'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**⚡ Performance**: Zero-cost abstractions with LLVM backend'
+    description: '**⚡ Performance**: Zero-cost abstractions with LLVM backend'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**🌐 Web Ready**: Built-in HTTP server capabilities and FFI networking'
+    description: '**🌐 Web Ready**: Built-in HTTP server capabilities and FFI networking'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**🔒 Verification**: Contract-based programming with preconditions and postconditions'
+    description: '**🔒 Verification**: Contract-based programming with preconditions and postconditions'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**📝 S-Expression Syntax**: Consistent, parseable structure for metaprogramming'
+    description: '**📝 S-Expression Syntax**: Consistent, parseable structure for metaprogramming'
+    evidence:
+    - README.md#✨ Key Features
+  technology_stack:
+    languages:
+    - Rust
+    - Makefile
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - backtrace
+    - broadcast
+    - chrono
+    - clap
+    - criterion
+    - inkwell
+    - lazy_static
+    - libc
+    - num_cpus
+    - proptest
+    - rayon
+    - reqwest
+    - serde
+    - serde_json
+    - sha2
+    - tempfile
+    - thiserror
+    - tokio
+    - unicode-segmentation
+    - zip
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: runtime/src/lib.rs,
+    src/ast/mod.rs, src/codegen/mod.rs, src/concurrency/mod.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/aether/blob/main/README.md
+  path: README.md
+  blob_sha: d3f9262331f1106aadcea0c13dedd20388c4042c
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: a578b477873a274da508da86d3ba243b9a93e939
+  retrieved: true
+- type: manifest
+  path: runtime/Cargo.toml
+  blob_sha: 4ef078ff023139ce46df904cfbfa095c285342b4
+  retrieved: true
+- type: manifest
+  path: examples/arithmetic_operations/Makefile
+  blob_sha: f92bc1903db537a9d8e482d393e9a0c5fac4d389
+  retrieved: true
+- type: manifest
+  path: examples/arrays/Makefile
+  blob_sha: b5e1eac1831cf641fab4d5a2e7bdd3e0751c35d4
+  retrieved: true
+- type: manifest
+  path: examples/arrays_simple/Makefile
+  blob_sha: 8744ed199e26d6e3b4cd9efeecf28830213824de
+  retrieved: true
+- type: manifest
+  path: examples/blog_http_simple/Makefile
+  blob_sha: c7e269dc3aed7bad84d553ae03bb8ed09aa24320
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 3181522
+    Makefile: 121654
+    Shell: 27357
+    C: 8993
+- type: Git tree
+  status: captured
+  sha: 04470166a8b3ac1ed07dce391e3f75d20a240207
+  truncated: false
+- type: source_file
+  path: runtime/src/lib.rs
+  blob_sha: c49a2c707a48663a217ab9afb1d56ce80d6fd8ea
+  retrieved: true
+- type: source_file
+  path: src/ast/mod.rs
+  blob_sha: 06b93ad24eba3cc3e481794747de6a4c4e3bd14d
+  retrieved: true
+- type: source_file
+  path: src/codegen/mod.rs
+  blob_sha: 9d9fb3f99c562319c050f5c1ad2a302b41efdef8
+  retrieved: true
+- type: source_file
+  path: src/concurrency/mod.rs
+  blob_sha: ca4e40a882d172460e26aa42bcad19cb251f9c33
+  retrieved: true

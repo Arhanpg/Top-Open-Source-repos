@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:51:08+00:00'
+evidence_fingerprint: 761d42f4e518d8c4da0c564703ff0e275961b9f14daaf72898ab7a9f93f6db15
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/LLMZero
+  repository_id: 1372198032
+  url: https://github.com/amazon-science/LLMZero
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T05:24:55Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/LLMZero/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2551d62c5b9d3cb1779ffe70a0ce0c47bf7125dd
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/autogluon/llmzero/cli/app.py
+  - src/autogluon/llmzero/__init__.py
+  - src/autogluon/llmzero/agents/__init__.py
+  - src/autogluon/llmzero/agents/base_agent.py
+  repository_tree:
+    status: captured
+    sha: df59bfe6eadf15c0f3f66517479d1453dfef6d0c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Agentic test-time scaling for LLM post-training: let LLM agents discover the training strategy for
+    you.**'
+  why_used: '**Agentic test-time scaling for LLM post-training: let LLM agents discover the training strategy for
+    you.**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aiohttp
+    - boto3
+    - chardet
+    - fastmcp
+    - flask
+    - fsspec
+    - hydra-core
+    - importlib-resources
+    - joblib
+    - langchain
+    - langchain-anthropic
+    - langchain_aws
+    - langchain_openai
+    - langgraph
+    - matplotlib
+    - mcp
+    - opencv-python
+    - pandas
+    - peft
+    - psutil
+    - pydantic
+    - python-calamine
+    - reportlab
+    - requests
+    - rich
+    - s3fs
+    - streamlit
+    - streamlit-aggrid
+    - streamlit-extras
+    - tenacity
+    - torch
+    - torchaudio
+    - torchvision
+    - typer
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/autogluon/llmzero/cli/app.py,
+    src/autogluon/llmzero/__init__.py, src/autogluon/llmzero/agents/__init__.py, src/autogluon/llmzero/agents/base_agent.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/LLMZero/blob/main/README.md
+  path: README.md
+  blob_sha: 2551d62c5b9d3cb1779ffe70a0ce0c47bf7125dd
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3b800e9b7dfaaef89eba9c55272a1ad0bb172fe6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 735734
+    Shell: 18415
+- type: Git tree
+  status: captured
+  sha: df59bfe6eadf15c0f3f66517479d1453dfef6d0c
+  truncated: false
+- type: source_file
+  path: src/autogluon/llmzero/cli/app.py
+  blob_sha: 7485b1842a86ecafc422fbedae396b86bab43c9c
+  retrieved: true
+- type: source_file
+  path: src/autogluon/llmzero/__init__.py
+  blob_sha: 32a797735b0f50101df89249b2513411ca580a54
+  retrieved: true
+- type: source_file
+  path: src/autogluon/llmzero/agents/__init__.py
+  blob_sha: 3e9e21fc78f95d69605f099d75ecc3b22b2c413c
+  retrieved: true
+- type: source_file
+  path: src/autogluon/llmzero/agents/base_agent.py
+  blob_sha: ab2c83278d4d96f17e7c334ffbf487b22e401c8e
+  retrieved: true

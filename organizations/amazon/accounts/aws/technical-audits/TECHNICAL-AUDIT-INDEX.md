@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-01T09:14:46+00:00
+Updated: 2026-12-01T19:04:50+00:00
 
 ## Status counts
 
-- evidence_only: 42
+- evidence_only: 49
 - insufficient_evidence: 1
 - manual_reviewed: 1
 
@@ -44,6 +44,13 @@ Updated: 2026-12-01T09:14:46+00:00
 | amazon-ecs-ami-416118048 | evidence_only | [amazon-ecs-ami-416118048.md](amazon-ecs-ami-416118048.md) | [amazon-ecs-ami-416118048.yaml](amazon-ecs-ami-416118048.yaml) |
 | amazon-ecs-cli-43446846 | evidence_only | [amazon-ecs-cli-43446846.md](amazon-ecs-cli-43446846.md) | [amazon-ecs-cli-43446846.yaml](amazon-ecs-cli-43446846.yaml) |
 | amazon-ecs-cluster-state-service-100396349 | evidence_only | [amazon-ecs-cluster-state-service-100396349.md](amazon-ecs-cluster-state-service-100396349.md) | [amazon-ecs-cluster-state-service-100396349.yaml](amazon-ecs-cluster-state-service-100396349.yaml) |
+| amazon-ecs-cni-plugins-82356037 | evidence_only | [amazon-ecs-cni-plugins-82356037.md](amazon-ecs-cni-plugins-82356037.md) | [amazon-ecs-cni-plugins-82356037.yaml](amazon-ecs-cni-plugins-82356037.yaml) |
+| amazon-ecs-init-27732828 | evidence_only | [amazon-ecs-init-27732828.md](amazon-ecs-init-27732828.md) | [amazon-ecs-init-27732828.yaml](amazon-ecs-init-27732828.yaml) |
+| amazon-ecs-logs-collector-69396876 | evidence_only | [amazon-ecs-logs-collector-69396876.md](amazon-ecs-logs-collector-69396876.md) | [amazon-ecs-logs-collector-69396876.yaml](amazon-ecs-logs-collector-69396876.yaml) |
+| amazon-ecs-service-connect-agent-422365815 | evidence_only | [amazon-ecs-service-connect-agent-422365815.md](amazon-ecs-service-connect-agent-422365815.md) | [amazon-ecs-service-connect-agent-422365815.yaml](amazon-ecs-service-connect-agent-422365815.yaml) |
+| amazon-eks-connector-424747406 | evidence_only | [amazon-eks-connector-424747406.md](amazon-eks-connector-424747406.md) | [amazon-eks-connector-424747406.yaml](amazon-eks-connector-424747406.yaml) |
+| amazon-eks-diag-245017393 | evidence_only | [amazon-eks-diag-245017393.md](amazon-eks-diag-245017393.md) | [amazon-eks-diag-245017393.yaml](amazon-eks-diag-245017393.yaml) |
+| amazon-eks-pod-identity-webhook-191973776 | evidence_only | [amazon-eks-pod-identity-webhook-191973776.md](amazon-eks-pod-identity-webhook-191973776.md) | [amazon-eks-pod-identity-webhook-191973776.yaml](amazon-eks-pod-identity-webhook-191973776.yaml) |
 | audit-plugin-for-mysql-491703714 | manual_reviewed | [audit-plugin-for-mysql-491703714.md](audit-plugin-for-mysql-491703714.md) | [audit-plugin-for-mysql-491703714.yaml](audit-plugin-for-mysql-491703714.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |

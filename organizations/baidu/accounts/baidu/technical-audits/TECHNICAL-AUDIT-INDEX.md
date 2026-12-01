@@ -1,10 +1,10 @@
 # Technical audits — baidu
 
-Updated: 2026-12-01T09:14:51+00:00
+Updated: 2026-12-01T19:04:42+00:00
 
 ## Status counts
 
-- evidence_only: 55
+- evidence_only: 61
 
 ## Repository dossiers
 
@@ -46,13 +46,19 @@ Updated: 2026-12-01T09:14:51+00:00
 | dm-kit-php-162942258 | evidence_only | [dm-kit-php-162942258.md](dm-kit-php-162942258.md) | [dm-kit-php-162942258.yaml](dm-kit-php-162942258.yaml) |
 | dperf-440436833 | evidence_only | [dperf-440436833.md](dperf-440436833.md) | [dperf-440436833.yaml](dperf-440436833.yaml) |
 | du1906-esp-358282764 | evidence_only | [du1906-esp-358282764.md](du1906-esp-358282764.md) | [du1906-esp-358282764.yaml](du1906-esp-358282764.yaml) |
+| duedge-cli-208684810 | evidence_only | [duedge-cli-208684810.md](duedge-cli-208684810.md) | [duedge-cli-208684810.yaml](duedge-cli-208684810.yaml) |
+| duedge-recipes-167345170 | evidence_only | [duedge-recipes-167345170.md](duedge-recipes-167345170.md) | [duedge-recipes-167345170.yaml](duedge-recipes-167345170.yaml) |
 | dureader-110076861 | evidence_only | [dureader-110076861.md](dureader-110076861.md) | [dureader-110076861.yaml](dureader-110076861.yaml) |
 | easyfaas-355200354 | evidence_only | [easyfaas-355200354.md](easyfaas-355200354.md) | [easyfaas-355200354.yaml](easyfaas-355200354.yaml) |
 | elasticsearch-100230325 | evidence_only | [elasticsearch-100230325.md](elasticsearch-100230325.md) | [elasticsearch-100230325.yaml](elasticsearch-100230325.yaml) |
 | ernie-image-1210026347 | evidence_only | [ernie-image-1210026347.md](ernie-image-1210026347.md) | [ernie-image-1210026347.yaml](ernie-image-1210026347.yaml) |
 | familia-94299010 | evidence_only | [familia-94299010.md](familia-94299010.md) | [familia-94299010.yaml](familia-94299010.yaml) |
+| fast-rgf-66996997 | evidence_only | [fast-rgf-66996997.md](fast-rgf-66996997.md) | [fast-rgf-66996997.yaml](fast-rgf-66996997.yaml) |
+| galaxy-28955570 | evidence_only | [galaxy-28955570.md](galaxy-28955570.md) | [galaxy-28955570.yaml](galaxy-28955570.yaml) |
 | github-1009597798 | evidence_only | [github-1009597798.md](github-1009597798.md) | [github-1009597798.yaml](github-1009597798.yaml) |
+| go-lib-199766040 | evidence_only | [go-lib-199766040.md](go-lib-199766040.md) | [go-lib-199766040.yaml](go-lib-199766040.yaml) |
 | gpt-118391641 | evidence_only | [gpt-118391641.md](gpt-118391641.md) | [gpt-118391641.yaml](gpt-118391641.yaml) |
+| grafana-tsdb-datasource-155193213 | evidence_only | [grafana-tsdb-datasource-155193213.md](grafana-tsdb-datasource-155193213.md) | [grafana-tsdb-datasource-155193213.yaml](grafana-tsdb-datasource-155193213.yaml) |
 | ice-ba-125794263 | evidence_only | [ice-ba-125794263.md](ice-ba-125794263.md) | [ice-ba-125794263.yaml](ice-ba-125794263.yaml) |
 | itest-14324719 | evidence_only | [itest-14324719.md](itest-14324719.md) | [itest-14324719.yaml](itest-14324719.yaml) |
 | jprotobuf-rpc-socket-26525663 | evidence_only | [jprotobuf-rpc-socket-26525663.md](jprotobuf-rpc-socket-26525663.md) | [jprotobuf-rpc-socket-26525663.yaml](jprotobuf-rpc-socket-26525663.yaml) |

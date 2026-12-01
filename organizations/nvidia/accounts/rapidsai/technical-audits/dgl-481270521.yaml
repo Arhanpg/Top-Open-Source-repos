@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:41:09+00:00'
+evidence_fingerprint: d54aed85b977dff8965ca31a447cde918bd12e574e12fb0465f26ca16ae116d9
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/dgl
+  repository_id: 481270521
+  url: https://github.com/rapidsai/dgl
+  description: Python package built to ease deep learning on graph, on top of existing DL frameworks.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2023-01-10T20:54:57Z'
+  stars: 3
+  readme_url: https://github.com/rapidsai/dgl/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d85d18c0e27853609eefa4ec6bbe3cb7f851746c
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - dgl_sparse/CMakeLists.txt
+  - dglgo/setup.py
+  - docs/Makefile
+  - featgraph/CMakeLists.txt
+  source_files_inspected:
+  - dglgo/dglgo/cli/cli.py
+  - dgl_sparse/src/elemenwise_op.cc
+  - dgl_sparse/src/matmul.cc
+  - dgl_sparse/src/matmul.h
+  repository_tree:
+    status: captured
+    sha: e17520ef6d66ffec4a3781d66a0604669c7a0053
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Website | A Blitz Introduction to DGL | Documentation (Latest | Stable) | Official Examples | Discussion
+    Forum | Slack Channel
+  why_used: Python package built to ease deep learning on graph, on top of existing DL frameworks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - CMake
+    - C
+    - Cython
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dglgo/dglgo/cli/cli.py,
+    dgl_sparse/src/elemenwise_op.cc, dgl_sparse/src/matmul.cc, dgl_sparse/src/matmul.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/dgl/blob/master/README.md
+  path: README.md
+  blob_sha: d85d18c0e27853609eefa4ec6bbe3cb7f851746c
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 049b12706e9e221159301d3eeffec97d75d73001
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2cba48472eb9d602bc236c79ac5423ba6ef8c038
+  retrieved: true
+- type: manifest
+  path: dgl_sparse/CMakeLists.txt
+  blob_sha: ccc5f12bc97e36a9c0ecdeaf956dea0722c15e30
+  retrieved: true
+- type: manifest
+  path: dglgo/setup.py
+  blob_sha: c64d85a8093d1256ecc7e36d2a33c8b947a13f69
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 502a98a8b6d72d2e9ecda6a0ae0c0c6ee2bd33f6
+  retrieved: true
+- type: manifest
+  path: featgraph/CMakeLists.txt
+  blob_sha: 4afac373f5e6d06d73a3363e302ea49b3b52b46d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5107085
+    C++: 2040750
+    Cuda: 561133
+    CMake: 56631
+    C: 27933
+    Cython: 21287
+    Shell: 17029
+    Batchfile: 4469
+- type: Git tree
+  status: captured
+  sha: e17520ef6d66ffec4a3781d66a0604669c7a0053
+  truncated: false
+- type: source_file
+  path: dglgo/dglgo/cli/cli.py
+  blob_sha: dc6ebf523bc2a9b4f432a46dc2f18c3710770636
+  retrieved: true
+- type: source_file
+  path: dgl_sparse/src/elemenwise_op.cc
+  blob_sha: e25ca790f68aac133b3a5684656bb1dc152a30a9
+  retrieved: true
+- type: source_file
+  path: dgl_sparse/src/matmul.cc
+  blob_sha: 1823ae4612c5bb373237ecdb7469fb79a5638c7b
+  retrieved: true
+- type: source_file
+  path: dgl_sparse/src/matmul.h
+  blob_sha: 851c5818557630d637f08a068fa633df38057d5d
+  retrieved: true

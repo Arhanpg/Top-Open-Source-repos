@@ -1,0 +1,221 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:54:49+00:00'
+evidence_fingerprint: 43a12d2b2f326036067d4d49b6e88884b13256880803145cace1ccafdf02f495
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Firestorm
+  repository_id: 422433996
+  url: https://github.com/Tencent/Firestorm
+  description: Firestorm is a Remote Shuffle Service, and provides the capability for Apache Spark and Apache Hadoop
+    MapReduce applications to store shuffle data on remote servers
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-07T11:25:24Z'
+  stars: 255
+  readme_url: https://github.com/Tencent/Firestorm/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8979719fbbf5b186de9815e4bb2cf85074d2e32d
+  manifest_paths:
+  - pom.xml
+  - client-mr/pom.xml
+  - client/pom.xml
+  - common/pom.xml
+  - coordinator/pom.xml
+  - internal-client/pom.xml
+  source_files_inspected:
+  - client-mr/src/main/java/org/apache/hadoop/mapred/RssMapOutputCollector.java
+  - client-mr/src/main/java/org/apache/hadoop/mapred/SortWriteBuffer.java
+  - client-mr/src/main/java/org/apache/hadoop/mapred/SortWriteBufferManager.java
+  - client-mr/src/main/java/org/apache/hadoop/mapreduce/MRIdHelper.java
+  repository_tree:
+    status: captured
+    sha: 52d1f2ffcf69c677020e1dc4c9e7960da4ec5ed5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Firestorm is now moved to ASF and renamed to Apache Uniffle (incubating). For the latest content, please
+    visit Apache Uniffle mailing lists, site and repository:'
+  why_used: Firestorm is a Remote Shuffle Service, and provides the capability for Apache Spark and Apache Hadoop
+    MapReduce applications to store shuffle data on remote servers
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '*'
+    - RoaringBitmap
+    - apache
+    - apache-rat-plugin
+    - asm
+    - build-helper-maven-plugin
+    - checkstyle
+    - client-mr
+    - commons-beanutils-core
+    - commons-codec
+    - commons-lang3
+    - commons-logging
+    - coordinator
+    - error_prone_annotations
+    - grpc-netty-shaded
+    - grpc-protobuf
+    - grpc-stub
+    - grpc-testing
+    - gson
+    - guava
+    - hadoop-client
+    - hadoop-common
+    - hadoop-mapreduce-client-app
+    - hadoop-mapreduce-client-core
+    - hadoop-mapreduce-examples
+    - hadoop-minicluster
+    - jackson-core
+    - jackson-databind
+    - jackson-jaxrs
+    - jackson-mapper-asl
+    - jackson-xc
+    - jacoco-maven-plugin
+    - jets3t
+    - jetty-webapp
+    - jol-core
+    - jsr305
+    - jsr311-api
+    - junit
+    - junit-jupiter
+    - junit-platform-launcher
+    - leveldbjni-all
+    - license-maven-plugin
+    - log4j-core
+    - lz4
+    - maven-antrun-plugin
+    - maven-assembly-plugin
+    - maven-bundle-plugin
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-deploy-plugin
+    - maven-enforcer-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-remote-resources-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - metrics-core
+    - mockito-all
+    - mockito-core
+    - mockito-inline
+    - netty
+    - netty-all
+    - nimbus-jose-jwt
+    - os-maven-plugin
+    - picocli
+    - protobuf-java
+    - protobuf-java-util
+    - protobuf-maven-plugin
+    - rss-client
+    - rss-client-mr
+    - rss-client-spark-common
+    - rss-client-spark2
+    - rss-client-spark3
+    - rss-common
+    - rss-integration-common-test
+    - rss-integration-spark-common-test
+    - rss-internal-client
+    - rss-main
+    - rss-proto
+    - scala-maven-plugin
+    - servlet-api
+    - servlet-api-2.5
+    - shuffle-server
+    - shuffle-storage
+    - simpleclient
+    - simpleclient_hotspot
+    - simpleclient_httpserver
+    - simpleclient_jetty
+    - simpleclient_servlet
+    - slf4j-api
+    - slf4j-log4j12
+    - spark-core_${scala.binary.version}
+    - spark-sql_${scala.binary.version}
+    - spotbugs
+    - spotbugs-maven-plugin
+    - system-rules
+    - system-stubs-jupiter
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: client-mr/src/main/java/org/apache/hadoop/mapred/RssMapOutputCollector.java,
+    client-mr/src/main/java/org/apache/hadoop/mapred/SortWriteBuffer.java, client-mr/src/main/java/org/apache/hadoop/mapred/SortWriteBufferManager.java,
+    client-mr/src/main/java/org/apache/hadoop/mapreduce/MRIdHelper.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Firestorm/blob/master/README.md
+  path: README.md
+  blob_sha: 8979719fbbf5b186de9815e4bb2cf85074d2e32d
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 2f412f6988645572a02575dd34c5ca28d6af824c
+  retrieved: true
+- type: manifest
+  path: client-mr/pom.xml
+  blob_sha: 650a771b6eda4eed34d9bcb6aee01aebee67e17c
+  retrieved: true
+- type: manifest
+  path: client/pom.xml
+  blob_sha: 1b4e3d75459eac7fab5f16c4039f2416aacfd119
+  retrieved: true
+- type: manifest
+  path: common/pom.xml
+  blob_sha: 9d6b2df05aa605fcfafbeca3686fe4df1fda71cb
+  retrieved: true
+- type: manifest
+  path: coordinator/pom.xml
+  blob_sha: 28b5b5c39ae55c0d2c422f2094dfb15cd81e0bb5
+  retrieved: true
+- type: manifest
+  path: internal-client/pom.xml
+  blob_sha: 42e697f60e4a729bad7095132b17d05df122f580
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1927732
+    Shell: 19560
+    Python: 2898
+- type: Git tree
+  status: captured
+  sha: 52d1f2ffcf69c677020e1dc4c9e7960da4ec5ed5
+  truncated: false
+- type: source_file
+  path: client-mr/src/main/java/org/apache/hadoop/mapred/RssMapOutputCollector.java
+  blob_sha: f8892015c48ad0cb29cc92f194dad38cd18ce697
+  retrieved: true
+- type: source_file
+  path: client-mr/src/main/java/org/apache/hadoop/mapred/SortWriteBuffer.java
+  blob_sha: 4f17e082445932e3836bae0156d883953e32cba6
+  retrieved: true
+- type: source_file
+  path: client-mr/src/main/java/org/apache/hadoop/mapred/SortWriteBufferManager.java
+  blob_sha: cba9107c3d4f8003073769e5e1cedd1ea964b6c6
+  retrieved: true
+- type: source_file
+  path: client-mr/src/main/java/org/apache/hadoop/mapreduce/MRIdHelper.java
+  blob_sha: 139cbd73651fc27f709f0196894aeef375c307f2
+  retrieved: true

@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T19:03:58+00:00'
+evidence_fingerprint: 1c7f9a7b93665bd73efb784d59c1646e52dc75dd5d7a45d294d9527a79322975
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/aws-cloudformation-resource-providers-kms
+  repository_id: 240138448
+  url: https://github.com/aws-cloudformation/aws-cloudformation-resource-providers-kms
+  description: AWS Key Management Service (KMS) makes it easy for you to create and manage cryptographic keys and
+    control their use across a wide range of AWS services and in your applications. AWS KMS is a secure and resilient
+    service that uses hardware security modules that have been validated under FIPS 140-2, or are in the process
+    of being validated, to protect your keys. AWS KMS is integrated with AWS CloudTrail to provide you with logs
+    of all key usage to help meet your regulatory and compliance needs.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-26T21:37:33Z'
+  stars: 15
+  readme_url: https://github.com/aws-cloudformation/aws-cloudformation-resource-providers-kms/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9d0dde906c2eaf31f56a3b8e5f521fda1ab5958c
+  manifest_paths:
+  - pom.xml
+  - alias/pom.xml
+  - common/pom.xml
+  - key/pom.xml
+  - replicakey/pom.xml
+  source_files_inspected:
+  - alias/src/main/java/software/amazon/kms/alias/AliasApiHelper.java
+  - alias/src/main/java/software/amazon/kms/alias/BaseHandlerStd.java
+  - alias/src/main/java/software/amazon/kms/alias/CallbackContext.java
+  - alias/src/main/java/software/amazon/kms/alias/Configuration.java
+  repository_tree:
+    status: captured
+    sha: 3df6c51c0268e1a90eda4d27b02692c5af946162
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains AWS-owned resource providers for the AWS::KMS::* namespace.
+  why_used: AWS Key Management Service (KMS) makes it easy for you to create and manage cryptographic keys and control
+    their use across a wide range of AWS services and in your applications. AWS KMS is a secure and resilient service
+    that uses hardware security modules that have been validated under FIPS 140-2, or are in the process of being
+    validated, to protect your keys. AWS KMS is integrated with AWS CloudTrail to provide you with logs of all key
+    usage to help meet your regulatory and compliance needs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - assertj-core
+    - aws-cloudformation-rpdk-java-plugin
+    - aws-kms-alias-handler
+    - aws-kms-cloudformation
+    - aws-kms-common
+    - aws-kms-key-handler
+    - aws-kms-replicakey-handler
+    - build-helper-maven-plugin
+    - exec-maven-plugin
+    - jacoco-maven-plugin
+    - junit-jupiter
+    - kms
+    - lombok
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-jar-plugin
+    - maven-project-info-reports-plugin
+    - maven-resources-plugin
+    - maven-shade-plugin
+    - maven-site-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - mockito-junit-jupiter
+    - sdk-core
+    - utils
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: alias/src/main/java/software/amazon/kms/alias/AliasApiHelper.java,
+    alias/src/main/java/software/amazon/kms/alias/BaseHandlerStd.java, alias/src/main/java/software/amazon/kms/alias/CallbackContext.java,
+    alias/src/main/java/software/amazon/kms/alias/Configuration.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/aws-cloudformation-resource-providers-kms/blob/master/README.md
+  path: README.md
+  blob_sha: 9d0dde906c2eaf31f56a3b8e5f521fda1ab5958c
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: caf4728a47aa909aa36b75d349896b39c06b0611
+  retrieved: true
+- type: manifest
+  path: alias/pom.xml
+  blob_sha: 9c3e83c84712aab5883961df39b03efb13dd9b20
+  retrieved: true
+- type: manifest
+  path: common/pom.xml
+  blob_sha: e79cfa66d0885e57f3c76251ff9ae661aef62342
+  retrieved: true
+- type: manifest
+  path: key/pom.xml
+  blob_sha: ebe1d9c99321222584e49434812dc2d44d1ed358
+  retrieved: true
+- type: manifest
+  path: replicakey/pom.xml
+  blob_sha: 57ee2ede2573eddbba692ad6fd21d4e41141d8d8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 393206
+- type: Git tree
+  status: captured
+  sha: 3df6c51c0268e1a90eda4d27b02692c5af946162
+  truncated: false
+- type: source_file
+  path: alias/src/main/java/software/amazon/kms/alias/AliasApiHelper.java
+  blob_sha: 97b875fc2073276ca9a3a3035f3b856fb60892e6
+  retrieved: true
+- type: source_file
+  path: alias/src/main/java/software/amazon/kms/alias/BaseHandlerStd.java
+  blob_sha: 3e6a78151abea5a42151361391d41b9f729f4d24
+  retrieved: true
+- type: source_file
+  path: alias/src/main/java/software/amazon/kms/alias/CallbackContext.java
+  blob_sha: 9f38f7faf2dc18fe752d5efd84ac22ca2f37beed
+  retrieved: true
+- type: source_file
+  path: alias/src/main/java/software/amazon/kms/alias/Configuration.java
+  blob_sha: f832fe23307a1f68e2143b9ef34d7f91a9722016
+  retrieved: true

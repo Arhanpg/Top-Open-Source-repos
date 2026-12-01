@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:57:12+00:00'
+evidence_fingerprint: 443f9c4eb4a10b3f716bb290a7ea61df0eb61c58fe2bcbf8a0c37ca986986f13
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleMaterials
+  repository_id: 839343883
+  url: https://github.com/PaddlePaddle/PaddleMaterials
+  description: An End-to-End Deep Learning Toolkit for Materials Science
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T04:12:14Z'
+  stars: 131
+  readme_url: https://github.com/PaddlePaddle/PaddleMaterials/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 8e8f4531e7c35981a19be305c8f783c95ca0cb4f
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - ppmatSim/main.py
+  - .github/scripts/traffic_metrics.py
+  - benchmark/cinn/benchmark_registered.py
+  - benchmark/cinn/compare_backends.py
+  repository_tree:
+    status: captured
+    sha: 1890dfea544a4f52290fe5e9b6282706a2ad1942
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**PaddleMaterials** is an end-to-end AI4Materials toolkit built on the **PaddlePaddle** deep learning
+    framework. Designed as a data-mechanism dual-driven platform for developing and deploying foundation models
+    in materials science, **PPMat** enables researchers to efficiently build AI models and accelerate material discovery
+    using pretrained models.'
+  why_used: An End-to-End Deep Learning Toolkit for Materials Science
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - Cython
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Cython
+    - Pillow
+    - Requests
+    - SMACT
+    - ase
+    - colorlog
+    - cvve
+    - einops
+    - hydra-core
+    - imageio
+    - importlib_metadata
+    - jarvis_tools
+    - kaleido
+    - lmdb
+    - lz4
+    - matminer
+    - numpy
+    - omegaconf
+    - p_tqdm
+    - packaging
+    - pandas
+    - pgl
+    - pyarrow
+    - pymatgen
+    - pymatgen_analysis_defects
+    - pymatgen_analysis_diffusion
+    - pyparsing
+    - pytest
+    - rdkit
+    - scikit_learn
+    - scipy
+    - setuptools
+    - setuptools-scm
+    - sympy
+    - tensorboardX
+    - tqdm
+    - typing_extensions
+    - visualdl
+    - wandb
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ppmatSim/main.py,
+    .github/scripts/traffic_metrics.py, benchmark/cinn/benchmark_registered.py, benchmark/cinn/compare_backends.py'
+  setup_and_usage:
+  - '🔧 Installation: Please refer to the installation document for your hardware environment. See SupportedHardwareList
+    for more multi-hardware adaptation information.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleMaterials/blob/develop/README.md
+  path: README.md
+  blob_sha: 8e8f4531e7c35981a19be305c8f783c95ca0cb4f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: fa362077ff695b4c8260a3efbf35b47eea78af18
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8c04e34e4672c20950f4ccf70aefde39c46d5185
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: fc648ec9cbe2607717af6e9cc498f662e265fcf5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2567583
+    JavaScript: 6140
+    Cython: 3099
+    Shell: 1137
+- type: Git tree
+  status: captured
+  sha: 1890dfea544a4f52290fe5e9b6282706a2ad1942
+  truncated: false
+- type: source_file
+  path: ppmatSim/main.py
+  blob_sha: dac5abfb6f8045b8054901bbdcc481621fb70f3c
+  retrieved: true
+- type: source_file
+  path: .github/scripts/traffic_metrics.py
+  blob_sha: 3f4fea078ad93c8cf5ff75896a274ace864ca899
+  retrieved: true
+- type: source_file
+  path: benchmark/cinn/benchmark_registered.py
+  blob_sha: af9f13bfd31e78752a631d14dc1898010a7c00c8
+  retrieved: true
+- type: source_file
+  path: benchmark/cinn/compare_backends.py
+  blob_sha: 0d025a8dffa0d69c9548c3c6fd8b4b097daad7d1
+  retrieved: true

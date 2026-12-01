@@ -1,0 +1,157 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T19:03:42+00:00'
+evidence_fingerprint: 681b5b0f868891335db1e809070a03adff98addc81d3628c677523726425c000
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/ListQA-Eval
+  repository_id: 1416212186
+  url: https://github.com/amazon-science/ListQA-Eval
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-15T02:31:54Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/ListQA-Eval/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ab57f188def8b7425fb24a305efe7a5dece1c2b2
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - src/listqa_eval/__init__.py
+  - src/listqa_eval/aggregator.py
+  - src/listqa_eval/data.py
+  - src/listqa_eval/llm_judge.py
+  repository_tree:
+    status: captured
+    sha: 2c63b286447c6bd4472206b9e4c13d3b2b900ea8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Official evaluation code for ListQA: A Benchmark for Evaluating List-Formatted Factual Knowledge Retrieval
+    in Large Language Models (NeurIPS 2026, Evaluations and Datasets Track).**'
+  why_used: '**Official evaluation code for ListQA: A Benchmark for Evaluating List-Formatted Factual Knowledge
+    Retrieval in Large Language Models (NeurIPS 2026, Evaluations and Datasets Track).**'
+  core_features:
+  - name: '**Zero proprietary dependencies** — completely standalone, no ties to any internal evaluation framework'
+    description: '**Zero proprietary dependencies** — completely standalone, no ties to any internal evaluation
+      framework'
+    evidence:
+    - README.md#Features
+  - name: '**Local LLM-as-a-Judge** via HuggingFace transformers.AutoModelForCausalLM — runs on CPU or GPU, no API
+      keys or cloud services required'
+    description: '**Local LLM-as-a-Judge** via HuggingFace transformers.AutoModelForCausalLM — runs on CPU or GPU,
+      no API keys or cloud services required'
+    evidence:
+    - README.md#Features
+  - name: '**Multiple metric types**:'
+    description: '**Multiple metric types**:'
+    evidence:
+    - README.md#Features
+  - name: Relaxed exact-match precision & recall (substring containment)
+    description: Relaxed exact-match precision & recall (substring containment)
+    evidence:
+    - README.md#Features
+  - name: ROUGE-based list element matching with optimal Hungarian assignment
+    description: ROUGE-based list element matching with optimal Hungarian assignment
+    evidence:
+    - README.md#Features
+  - name: List format compliance checking (single-faceted vs multi-faceted)
+    description: List format compliance checking (single-faceted vs multi-faceted)
+    evidence:
+    - README.md#Features
+  - name: LLM-as-a-Judge element-level grading with aggregated P/R/F1
+    description: LLM-as-a-Judge element-level grading with aggregated P/R/F1
+    evidence:
+    - README.md#Features
+  - name: '**Flexible data loading** — local JSONL files or HuggingFace Hub datasets'
+    description: '**Flexible data loading** — local JSONL files or HuggingFace Hub datasets'
+    evidence:
+    - README.md#Features
+  - name: '**Metadata-sliced breakdowns** by country, category, and year range'
+    description: '**Metadata-sliced breakdowns** by country, category, and year range'
+    evidence:
+    - README.md#Features
+  - name: '**CLI and Python API** for easy integration into research workflows'
+    description: '**CLI and Python API** for easy integration into research workflows'
+    evidence:
+    - README.md#Features
+  - name: '**Comprehensive test suite** — 56 tests with real dataset samples and mocked judge'
+    description: '**Comprehensive test suite** — 56 tests with real dataset samples and mocked judge'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - black
+    - datasets
+    - evaluate
+    - jinja2
+    - pytest
+    - pytest-cov
+    - rouge-score
+    - ruff
+    - scipy
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/listqa_eval/__init__.py,
+    src/listqa_eval/aggregator.py, src/listqa_eval/data.py, src/listqa_eval/llm_judge.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/ListQA-Eval/blob/main/README.md
+  path: README.md
+  blob_sha: ab57f188def8b7425fb24a305efe7a5dece1c2b2
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 69d1622605406b3e1766a07fad06e89e5f48610d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 19db28806652f937561c78aef4906a69776a74be
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 74472
+- type: Git tree
+  status: captured
+  sha: 2c63b286447c6bd4472206b9e4c13d3b2b900ea8
+  truncated: false
+- type: source_file
+  path: src/listqa_eval/__init__.py
+  blob_sha: 91cdc740ae2a2a7b7211d637e09c10bb522403e3
+  retrieved: true
+- type: source_file
+  path: src/listqa_eval/aggregator.py
+  blob_sha: 5c3f6e9de7e8d849ee252774a24583e52df31963
+  retrieved: true
+- type: source_file
+  path: src/listqa_eval/data.py
+  blob_sha: 3f8c3f787c8cbd9e4c1dbf6af657aa01234a0d6e
+  retrieved: true
+- type: source_file
+  path: src/listqa_eval/llm_judge.py
+  blob_sha: dd1e9923437eeaf2fd02b1a987931ebead2554d5
+  retrieved: true

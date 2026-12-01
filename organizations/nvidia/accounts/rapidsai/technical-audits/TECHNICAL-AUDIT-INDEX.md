@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-12-01T09:14:48+00:00
+Updated: 2026-12-01T19:04:41+00:00
 
 ## Status counts
 
-- evidence_only: 46
+- evidence_only: 52
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -56,5 +56,11 @@ Updated: 2026-12-01T09:14:48+00:00
 | deployment-480870625 | evidence_only | [deployment-480870625.md](deployment-480870625.md) | [deployment-480870625.yaml](deployment-480870625.yaml) |
 | detect-weak-linking-704115999 | evidence_only | [detect-weak-linking-704115999.md](detect-weak-linking-704115999.md) | [detect-weak-linking-704115999.yaml](detect-weak-linking-704115999.yaml) |
 | devcontainers-593323059 | evidence_only | [devcontainers-593323059.md](devcontainers-593323059.md) | [devcontainers-593323059.yaml](devcontainers-593323059.yaml) |
+| dgl-481270521 | evidence_only | [dgl-481270521.md](dgl-481270521.md) | [dgl-481270521.yaml](dgl-481270521.yaml) |
+| dgl-cugraph-build-environment-522607780 | evidence_only | [dgl-cugraph-build-environment-522607780.md](dgl-cugraph-build-environment-522607780.md) | [dgl-cugraph-build-environment-522607780.yaml](dgl-cugraph-build-environment-522607780.yaml) |
+| distributed-join-228705582 | evidence_only | [distributed-join-228705582.md](distributed-join-228705582.md) | [distributed-join-228705582.yaml](distributed-join-228705582.yaml) |
+| dlpack-174562382 | evidence_only | [dlpack-174562382.md](dlpack-174562382.md) | [dlpack-174562382.yaml](dlpack-174562382.yaml) |
+| docker-169118314 | evidence_only | [docker-169118314.md](docker-169118314.md) | [docker-169118314.yaml](docker-169118314.yaml) |
+| docs-172754357 | evidence_only | [docs-172754357.md](docs-172754357.md) | [docs-172754357.yaml](docs-172754357.yaml) |
 | gaas-483302477 | evidence_only | [gaas-483302477.md](gaas-483302477.md) | [gaas-483302477.yaml](gaas-483302477.yaml) |
 | github-506698882 | insufficient_evidence | [github-506698882.md](github-506698882.md) | [github-506698882.yaml](github-506698882.yaml) |

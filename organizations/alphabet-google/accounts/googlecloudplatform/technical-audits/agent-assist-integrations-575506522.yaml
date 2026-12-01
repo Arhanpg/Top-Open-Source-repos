@@ -1,0 +1,203 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:46:36+00:00'
+evidence_fingerprint: 5bcc6fef8babcf60c57780395e0ab95d95805633511666f43746986d4468ba2e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/agent-assist-integrations
+  repository_id: 575506522
+  url: https://github.com/GoogleCloudPlatform/agent-assist-integrations
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T00:59:45Z'
+  stars: 23
+  readme_url: https://github.com/GoogleCloudPlatform/agent-assist-integrations/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f2b3661f499c8f47c4ec178d6f068eddaa086d40
+  manifest_paths:
+  - twilioflex/package.json
+  - aa-integration-backend/cloud-pubsub-interceptor/Dockerfile
+  - aa-integration-backend/cloud-pubsub-interceptor/requirements.txt
+  - aa-integration-backend/ui-connector/Dockerfile
+  - aa-integration-backend/ui-connector/requirements.txt
+  - genesyscloud/frontend/Dockerfile
+  source_files_inspected:
+  - liveperson/proxy-server/src/app.ts
+  - liveperson/proxy-server/src/helpers/index.ts
+  - liveperson/proxy-server/src/routers/auth/index.ts
+  - liveperson/proxy-server/src/routers/v2beta1/index.ts
+  repository_tree:
+    status: captured
+    sha: f3bd7fff1806b222ea996831475eb92ade944425
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Agent Assist modules are a set of pre-built, customizable UI components that can be embedded in any
+    web application to surface Google Agent Assist suggestions. These are made available as a set of JavaScript
+    Web Components and services hosted on Google's GStatic domain. In addition to the components themselves, a set
+    of reference implementations will also be provided that will demonstrate how the modules can be integrated into
+    select agent desktop platforms.
+  why_used: The Agent Assist modules are a set of pre-built, customizable UI components that can be embedded in
+    any web application to surface Google Agent Assist suggestions. These are made available as a set of JavaScript
+    Web Components and services hosted on Google's GStatic domain. In addition to the components themselves, a set
+    of reference implementations will also be provided that will demonstrate how the modules can be integrated into
+    select agent desktop platforms.
+  core_features:
+  - name: Payload for snackbar notification actions. Allows users to configure snackbar
+    description: Payload for snackbar notification actions. Allows users to configure snackbar
+    evidence:
+    - README.md#SuggestionFeatureType
+  - name: message, dismiss button text, and dismiss callback.
+    description: message, dismiss button text, and dismiss callback.
+    evidence:
+    - README.md#SuggestionFeatureType
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - JavaScript
+    - Shell
+    - HTML
+    - HCL
+    - EJS
+    - CSS
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Flask-Cors
+    - Flask-SocketIO
+    - Jinja2
+    - MarkupSafe
+    - PyJWT
+    - Werkzeug
+    - aiohttp
+    - async-timeout
+    - attrs
+    - axios
+    - bidict
+    - cachetools
+    - certifi
+    - chardet
+    - charset-normalizer
+    - click
+    - eslint
+    - google-api-core
+    - google-auth
+    - google-cloud-dialogflow
+    - google-cloud-secret-manager
+    - googleapis-common-protos
+    - grpcio
+    - gunicorn
+    - h11
+    - idna
+    - itsdangerous
+    - json5
+    - lodash
+    - multidict
+    - npm-run-all2
+    - packaging
+    - prompt
+    - proto-plus
+    - protobuf
+    - pyasn1
+    - pyasn1-modules
+    - pyparsing
+    - python-engineio
+    - python-socketio
+    - redis
+    - requests
+    - rsa
+    - semver
+    - shelljs
+    - simple-websocket
+    - six
+    - twilio-cli
+    - typing-extensions
+    - urllib3
+    - wsproto
+    - yarl
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: liveperson/proxy-server/src/app.ts,
+    liveperson/proxy-server/src/helpers/index.ts, liveperson/proxy-server/src/routers/auth/index.ts, liveperson/proxy-server/src/routers/v2beta1/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/agent-assist-integrations/blob/main/README.md
+  path: README.md
+  blob_sha: f2b3661f499c8f47c4ec178d6f068eddaa086d40
+  retrieved: true
+- type: manifest
+  path: twilioflex/package.json
+  blob_sha: 41d03dfff0e7d384c68dca31fce7528f70879021
+  retrieved: true
+- type: manifest
+  path: aa-integration-backend/cloud-pubsub-interceptor/Dockerfile
+  blob_sha: b5e8aab53753aaeecd93cac973b9dda6b69b6c63
+  retrieved: true
+- type: manifest
+  path: aa-integration-backend/cloud-pubsub-interceptor/requirements.txt
+  blob_sha: 1ebf2eda1bd33966ba25ab33ac51062c0561a0d4
+  retrieved: true
+- type: manifest
+  path: aa-integration-backend/ui-connector/Dockerfile
+  blob_sha: b49dfe6dd84c23f713b986cb0a63913636f6dcdf
+  retrieved: true
+- type: manifest
+  path: aa-integration-backend/ui-connector/requirements.txt
+  blob_sha: 20ef79a3b2b7f1e6f6ee2ce7fcce4ed2e4201dde
+  retrieved: true
+- type: manifest
+  path: genesyscloud/frontend/Dockerfile
+  blob_sha: 8a866446a63ecb64708cf912dbfb5edf9c7c976f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 364154
+    TypeScript: 360436
+    JavaScript: 350312
+    Shell: 53338
+    HTML: 29319
+    HCL: 25922
+    EJS: 19141
+    CSS: 13239
+    Dockerfile: 11883
+    Makefile: 9529
+- type: Git tree
+  status: captured
+  sha: f3bd7fff1806b222ea996831475eb92ade944425
+  truncated: false
+- type: source_file
+  path: liveperson/proxy-server/src/app.ts
+  blob_sha: 623bbf2543613d6e02e5c471d08342d597b9a622
+  retrieved: true
+- type: source_file
+  path: liveperson/proxy-server/src/helpers/index.ts
+  blob_sha: 872a58f3d6f4c0525d8a2d4b0ae54f8917fdc98f
+  retrieved: true
+- type: source_file
+  path: liveperson/proxy-server/src/routers/auth/index.ts
+  blob_sha: c2190989da300a38d6694cfdc47eea76cf591d16
+  retrieved: true
+- type: source_file
+  path: liveperson/proxy-server/src/routers/v2beta1/index.ts
+  blob_sha: a23a8e8bbdd1c652d39e95ee3e517b2ff00b5aa6
+  retrieved: true

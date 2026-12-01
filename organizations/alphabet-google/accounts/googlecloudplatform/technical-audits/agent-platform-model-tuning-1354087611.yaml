@@ -1,0 +1,222 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:50:52+00:00'
+evidence_fingerprint: 1d6fd56374cd38563d15a2ab01478b52564518bc7a7111264d900cf774e0aeee
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/agent-platform-model-tuning
+  repository_id: 1354087611
+  url: https://github.com/GoogleCloudPlatform/agent-platform-model-tuning
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T00:04:04Z'
+  stars: 0
+  readme_url: https://github.com/GoogleCloudPlatform/agent-platform-model-tuning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cc0cee8169eb89c4baafe6f522c7463f3b2abe49
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - src/example_recipe/word_puzzle/agent_solver/minisweagent/Dockerfile
+  source_files_inspected:
+  - src/backends/_proto_utils.py
+  - src/backends/backend_config.py
+  - src/backends/factory.py
+  - src/backends/gemini_api_endpoint.py
+  repository_tree:
+    status: captured
+    sha: 39611d012de524677ef15e1e04f6abf0026d66b9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A client library and example recipes for multi-step reinforcement learning (MSRL) fine-tuning on Vertex
+    AI. The client drives rollouts against a tuning job, collects trajectories in the open ATIF trajectory format,
+    computes rewards, and submits training steps.
+  why_used: A client library and example recipes for multi-step reinforcement learning (MSRL) fine-tuning on Vertex
+    AI. The client drives rollouts against a tuning job, collects trajectories in the open ATIF trajectory format,
+    computes rewards, and submits training steps.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - MarkupSafe
+    - PyYAML
+    - Pygments
+    - annotated-doc
+    - annotated-types
+    - anyio
+    - attrs
+    - certifi
+    - cffi
+    - charset-normalizer
+    - chz
+    - click
+    - contourpy
+    - coverage
+    - cryptography
+    - cycler
+    - distro
+    - filelock
+    - fonttools
+    - fsspec
+    - google-api-core
+    - google-auth
+    - google-cloud-aiplatform
+    - google-cloud-core
+    - google-cloud-monitoring
+    - google-cloud-spanner
+    - google-cloud-storage
+    - googleapis-common-protos
+    - grpc-google-iam-v1
+    - grpc-interceptor
+    - grpcio
+    - grpcio-status
+    - grpcio-tools
+    - h11
+    - h2
+    - harbor
+    - hf-xet
+    - hpack
+    - httpcore
+    - httpx
+    - huggingface_hub
+    - hyperframe
+    - idna
+    - immutabledict
+    - importlab
+    - importlib_metadata
+    - iniconfig
+    - kiwisolver
+    - libcst
+    - markdown-it-py
+    - matplotlib
+    - mdurl
+    - mmh3
+    - msgspec
+    - networkx
+    - ninja
+    - numpy
+    - opentelemetry-api
+    - opentelemetry-resourcedetector-gcp
+    - opentelemetry-sdk
+    - opentelemetry-semantic-conventions
+    - packaging
+    - pillow
+    - pluggy
+    - proto-plus
+    - protobuf
+    - py-spy
+    - pyasn1
+    - pyasn1_modules
+    - pycnite
+    - pycparser
+    - pydantic
+    - pydantic_core
+    - pydot
+    - pyparsing
+    - pytest
+    - pytest-asyncio
+    - pytest-cov
+    - python-dateutil
+    - pytype
+    - regex
+    - requests
+    - rich
+    - safetensors
+    - shellingham
+    - six
+    - sniffio
+    - sqlparse
+    - tabulate
+    - tokenizers
+    - toml
+    - tqdm
+    - transformers
+    - typer
+    - typing-inspection
+    - typing_extensions
+    - urllib3
+    - zipp
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/backends/_proto_utils.py,
+    src/backends/backend_config.py, src/backends/factory.py, src/backends/gemini_api_endpoint.py'
+  setup_and_usage:
+  - 'Quickstart: Setup (uv): a fresh clone runs on any machine with uv'
+  - 'Quickstart: installed — no manual venv. uv run auto-creates .venv/ from the lockfile on'
+  - 'Quickstart: first use. Python is pinned to 3.12 via .python-version.'
+  - 'Quickstart: Dependencies are resolved from PyPI and pinned in the'
+  - 'Quickstart: See Running an experiment for the launcher and the'
+  - 'Quickstart: uv run --extra test python -m pytest'
+  limitations:
+  - 'Agent Platform Model Tuning: A client library and example recipes for multi-step reinforcement learning'
+  - 'Agent Platform Model Tuning: (MSRL) fine-tuning on Vertex AI. The client drives rollouts against a tuning'
+  - 'Agent Platform Model Tuning: job, collects trajectories in the open'
+  - 'Agent Platform Model Tuning: ATIF trajectory format,'
+  - 'Agent Platform Model Tuning: computes rewards, and submits training steps.'
+  - 'Agent Platform Model Tuning: One example recipe is included:'
+  - 'Agent Platform Model Tuning: - **word_puzzle** — a task where the model recovers an original word from a'
+  - 'Agent Platform Model Tuning: transformed form. It ships in both a single-step form and a multi-step,'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/agent-platform-model-tuning/blob/main/README.md
+  path: README.md
+  blob_sha: cc0cee8169eb89c4baafe6f522c7463f3b2abe49
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: c6b9551a0637adaaedcce8956fb10c4ff0c772a0
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: d1541af8df3a6944e0ce2fb0d18954dafd205942
+  retrieved: true
+- type: manifest
+  path: src/example_recipe/word_puzzle/agent_solver/minisweagent/Dockerfile
+  blob_sha: 0f7ac942dec24547e9de420d54f9fec8dd5a2879
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3052370
+    Shell: 40884
+    Dockerfile: 4346
+- type: Git tree
+  status: captured
+  sha: 39611d012de524677ef15e1e04f6abf0026d66b9
+  truncated: false
+- type: source_file
+  path: src/backends/_proto_utils.py
+  blob_sha: 5204ababd81b46206842d59aeb70ea9f1dce5e82
+  retrieved: true
+- type: source_file
+  path: src/backends/backend_config.py
+  blob_sha: 145f8a747ddbf3a663d01e3e7ed223a9c5c71030
+  retrieved: true
+- type: source_file
+  path: src/backends/factory.py
+  blob_sha: a0ff080620cd3af22842c25b7d9023e46b562c7c
+  retrieved: true
+- type: source_file
+  path: src/backends/gemini_api_endpoint.py
+  blob_sha: e3c20afe4d263c04e4f4645fee6d19ab75fb79bc
+  retrieved: true

@@ -1,0 +1,210 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:52:43+00:00'
+evidence_fingerprint: 8190042e409f57aa03444078a216d201aeed3eb0463f04799ceb19f9d1c4d04f
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/llvm-project-v5
+  repository_id: 215682169
+  url: https://github.com/apple/llvm-project-v5
+  description: null
+  default_branch: apple/master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-10-22T15:43:07Z'
+  stars: 8
+  readme_url: https://github.com/apple/llvm-project-v5/blob/apple/master/README.md
+  readme_path: README.md
+  readme_sha: 4a7fc9481fc4af52b7d6d0135816cd5573b1e859
+  manifest_paths:
+  - clang-tools-extra/CMakeLists.txt
+  - clang/CMakeLists.txt
+  - compiler-rt/CMakeLists.txt
+  - debuginfo-tests/CMakeLists.txt
+  - libclc/CMakeLists.txt
+  - libcxx/CMakeLists.txt
+  source_files_inspected:
+  - llgo/cmd/cc-wrapper/main.go
+  - llvm/lib/TableGen/Main.cpp
+  - clang-tools-extra/clang-doc/assets/index.js
+  - lldb/scripts/swig_bot_lib/server.py
+  repository_tree:
+    status: captured
+    sha: 57414f72202a793a776e447ff6ccfb4201d490fc
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The llvm-monorepo-root, llvm-project-v4, llvm-project-v4-split, llvm-project-v3, llvm-project-v3-split,
+    llvm-project-v2, and llvm-project-v2-split repositories are WIP repositories that are used for development and
+    prototyping of an llvm-project monorepo that will be used for Apple's compiler releases and for the open source
+    Swift project. Please see this forum post for more details.
+  why_used: The llvm-monorepo-root, llvm-project-v4, llvm-project-v4-split, llvm-project-v3, llvm-project-v3-split,
+    llvm-project-v2, and llvm-project-v2-split repositories are WIP repositories that are used for development and
+    prototyping of an llvm-project monorepo that will be used for Apple's compiler releases and for the open source
+    Swift project. Please see this forum post for more details.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - LLVM
+    - C
+    - Assembly
+    - Python
+    - Objective-C
+    - HTML
+    - CMake
+    - Objective-C++
+    - Shell
+    - Cuda
+    - Go
+    - OCaml
+    - Perl
+    - Makefile
+    - Awk
+    - M4
+    - JavaScript
+    - TeX
+    - CSS
+    - MATLAB
+    - Roff
+    - Emacs Lisp
+    - Batchfile
+    - Smalltalk
+    - Pawn
+    - C#
+    - Cool
+    - Vim Script
+    - PHP
+    - Fortran
+    - Dockerfile
+    - Mathematica
+    - M
+    - SuperCollider
+    - Common Lisp
+    - AppleScript
+    - Mercury
+    - Pascal
+    - Forth
+    - RenderScript
+    - R
+    - DTrace
+    - Swift
+    - Rust
+    - Logos
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: llgo/cmd/cc-wrapper/main.go,
+    llvm/lib/TableGen/Main.cpp, clang-tools-extra/clang-doc/assets/index.js, lldb/scripts/swig_bot_lib/server.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/llvm-project-v5/blob/apple/master/README.md
+  path: README.md
+  blob_sha: 4a7fc9481fc4af52b7d6d0135816cd5573b1e859
+  retrieved: true
+- type: manifest
+  path: clang-tools-extra/CMakeLists.txt
+  blob_sha: 57bb970575608af859315cddfc01271ada13e500
+  retrieved: true
+- type: manifest
+  path: clang/CMakeLists.txt
+  blob_sha: 45d2431a7462881e258ae349c04a3c59c65a273c
+  retrieved: true
+- type: manifest
+  path: compiler-rt/CMakeLists.txt
+  blob_sha: 50d0eb0ed9034b7fb5364dc1c4f41d1e9e78a781
+  retrieved: true
+- type: manifest
+  path: debuginfo-tests/CMakeLists.txt
+  blob_sha: fbab61c527da08d38f2c01c1aef430497c9993ab
+  retrieved: true
+- type: manifest
+  path: libclc/CMakeLists.txt
+  blob_sha: 440eab0765095736ecf286e82570aefcf69e0e94
+  retrieved: true
+- type: manifest
+  path: libcxx/CMakeLists.txt
+  blob_sha: 21d0c925fab37a0f3b4d1e7a4c6b166eda06fd7f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 242723945
+    LLVM: 142719534
+    C: 56789540
+    Assembly: 56745704
+    Python: 7329239
+    Objective-C: 4037055
+    HTML: 1883214
+    CMake: 1791092
+    Objective-C++: 1124203
+    Shell: 924115
+    Cuda: 567657
+    Go: 501884
+    OCaml: 415707
+    Perl: 361159
+    Makefile: 278304
+    Awk: 122090
+    M4: 116798
+    JavaScript: 112599
+    TeX: 104495
+    CSS: 69988
+    MATLAB: 69162
+    Roff: 61008
+    Emacs Lisp: 50276
+    Batchfile: 46035
+    Smalltalk: 34684
+    Pawn: 33375
+    C#: 27472
+    Cool: 26684
+    Vim Script: 25931
+    PHP: 8542
+    Fortran: 8180
+    Dockerfile: 7967
+    Mathematica: 5584
+    M: 4660
+    SuperCollider: 3314
+    Common Lisp: 2325
+    AppleScript: 1429
+    Mercury: 1193
+    Pascal: 963
+    Forth: 925
+    RenderScript: 741
+    R: 392
+    DTrace: 334
+    Swift: 271
+    Rust: 200
+    Logos: 28
+- type: Git tree
+  status: captured
+  sha: 57414f72202a793a776e447ff6ccfb4201d490fc
+  truncated: true
+- type: source_file
+  path: llgo/cmd/cc-wrapper/main.go
+  blob_sha: b01ee634b2e7c3f82d7b837fe5ea9c97addffc29
+  retrieved: true
+- type: source_file
+  path: llvm/lib/TableGen/Main.cpp
+  blob_sha: 48ded6c45a460440fa95257f07575509d51d3023
+  retrieved: true
+- type: source_file
+  path: clang-tools-extra/clang-doc/assets/index.js
+  blob_sha: 32f6556f13e71f9b95ce27332b62de31bc25c3a4
+  retrieved: true
+- type: source_file
+  path: lldb/scripts/swig_bot_lib/server.py
+  blob_sha: 57fb8d9db4e9de3a9f44d20e846b7de563cfdfe1
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-01T09:14:47+00:00
+Updated: 2026-12-01T19:04:49+00:00
 
 ## Status counts
 
-- evidence_only: 34
+- evidence_only: 40
 
 ## Repository dossiers
 
@@ -37,7 +37,13 @@ Updated: 2026-12-01T09:14:47+00:00
 | arp142-hana-385881698 | evidence_only | [arp142-hana-385881698.md](arp142-hana-385881698.md) | [arp142-hana-385881698.yaml](arp142-hana-385881698.yaml) |
 | astonish-909564747 | evidence_only | [astonish-909564747.md](astonish-909564747.md) | [astonish-909564747.yaml](astonish-909564747.yaml) |
 | async-profiler-261399689 | evidence_only | [async-profiler-261399689.md](async-profiler-261399689.md) | [async-profiler-261399689.yaml](async-profiler-261399689.yaml) |
+| asyncapi-extensions-1001442843 | evidence_only | [asyncapi-extensions-1001442843.md](asyncapi-extensions-1001442843.md) | [asyncapi-extensions-1001442843.yaml](asyncapi-extensions-1001442843.yaml) |
+| automated-usage-tracking-tool-811947615 | evidence_only | [automated-usage-tracking-tool-811947615.md](automated-usage-tracking-tool-811947615.md) | [automated-usage-tracking-tool-811947615.yaml](automated-usage-tracking-tool-811947615.yaml) |
+| automation-pilot-agent-skills-1228792641 | evidence_only | [automation-pilot-agent-skills-1228792641.md](automation-pilot-agent-skills-1228792641.md) | [automation-pilot-agent-skills-1228792641.yaml](automation-pilot-agent-skills-1228792641.yaml) |
+| backgrounds-592809658 | evidence_only | [backgrounds-592809658.md](backgrounds-592809658.md) | [backgrounds-592809658.yaml](backgrounds-592809658.yaml) |
 | bipec-a-combined-change-point-analyzer-840247219 | evidence_only | [bipec-a-combined-change-point-analyzer-840247219.md](bipec-a-combined-change-point-analyzer-840247219.md) | [bipec-a-combined-change-point-analyzer-840247219.yaml](bipec-a-combined-change-point-analyzer-840247219.yaml) |
+| btp-environment-variable-access-467901696 | evidence_only | [btp-environment-variable-access-467901696.md](btp-environment-variable-access-467901696.md) | [btp-environment-variable-access-467901696.yaml](btp-environment-variable-access-467901696.yaml) |
+| btp-solution-diagrams-726061954 | evidence_only | [btp-solution-diagrams-726061954.md](btp-solution-diagrams-726061954.md) | [btp-solution-diagrams-726061954.yaml](btp-solution-diagrams-726061954.yaml) |
 | github-358244620 | evidence_only | [github-358244620.md](github-358244620.md) | [github-358244620.yaml](github-358244620.yaml) |
 | infrabox-126344645 | evidence_only | [infrabox-126344645.md](infrabox-126344645.md) | [infrabox-126344645.yaml](infrabox-126344645.yaml) |
 | infrabox-cli-129266255 | evidence_only | [infrabox-cli-129266255.md](infrabox-cli-129266255.md) | [infrabox-cli-129266255.yaml](infrabox-cli-129266255.yaml) |

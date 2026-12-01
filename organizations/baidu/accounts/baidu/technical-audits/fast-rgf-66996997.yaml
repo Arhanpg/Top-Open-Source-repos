@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:48:36+00:00'
+evidence_fingerprint: 71104034db9e9dd7962f974a546b0de6f09ddf5f2530a8bafc3b75a4ca1fad19
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/fast_rgf
+  repository_id: 66996997
+  url: https://github.com/baidu/fast_rgf
+  description: Multi-core implementation of Regularized Greedy Forest
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-07-14T04:28:19Z'
+  stars: 468
+  readme_url: https://github.com/baidu/fast_rgf/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 713eb189ff6990cc038432bc6c2132a4f7726f17
+  manifest_paths:
+  - CMakeLists.txt
+  - src/base/CMakeLists.txt
+  - src/exe/CMakeLists.txt
+  - src/forest/CMakeLists.txt
+  source_files_inspected:
+  - src/base/classifier.cpp
+  - src/base/data.cpp
+  - src/base/discretization.cpp
+  - src/base/utils.cpp
+  repository_tree:
+    status: captured
+    sha: ea2ca5504f2c297e28052bce6483aac01a1c6640
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '----------'
+  why_used: Multi-core implementation of Regularized Greedy Forest
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/base/classifier.cpp,
+    src/base/data.cpp, src/base/discretization.cpp, src/base/utils.cpp'
+  setup_and_usage:
+  - '2. Installation: Please see the file CHANGES for version information.'
+  - '2. Installation: The software is written in c++11, and it has been tested under linux and macos, and it may
+    require g++ version 4.8 or above and cmake version 2.8 or above.'
+  - '2. Installation: To install the binaries, unpackage the software into a directory.'
+  - '2. Installation: * The source files are in the subdirectories include/ and src/.'
+  - '2. Installation: * The executables are under the subdirectory bin/.'
+  - '2. Installation: * The examples are under the subdirectory examples/.'
+  - '2. Installation: To create the executables, do the following:'
+  - '2. Installation: The following executabels will be installed under the subdirectory bin/.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/fast_rgf/blob/master/README.md
+  path: README.md
+  blob_sha: 713eb189ff6990cc038432bc6c2132a4f7726f17
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: f6cb6b6526f1680b47f838b04c7e55626235e0e0
+  retrieved: true
+- type: manifest
+  path: src/base/CMakeLists.txt
+  blob_sha: 4234088b55ba02eef36913f9c5af90f871de647d
+  retrieved: true
+- type: manifest
+  path: src/exe/CMakeLists.txt
+  blob_sha: 22956a7c5aed97d6289415bfe344558c624d2f35
+  retrieved: true
+- type: manifest
+  path: src/forest/CMakeLists.txt
+  blob_sha: 2952c88001a876cceae3708c0381d1df419be2b5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 173494
+    CMake: 2965
+- type: Git tree
+  status: captured
+  sha: ea2ca5504f2c297e28052bce6483aac01a1c6640
+  truncated: false
+- type: source_file
+  path: src/base/classifier.cpp
+  blob_sha: 1ad3921506ed3e097b5a1087cf8f58f1421357d7
+  retrieved: true
+- type: source_file
+  path: src/base/data.cpp
+  blob_sha: 24b87bc734d616e34cd68d9371e6f49201284318
+  retrieved: true
+- type: source_file
+  path: src/base/discretization.cpp
+  blob_sha: e603cebcc470e2709fc3e57fb63d23f740a88581
+  retrieved: true
+- type: source_file
+  path: src/base/utils.cpp
+  blob_sha: ab56b9824cf76ac3375ed433f79ec07b8000b643
+  retrieved: true

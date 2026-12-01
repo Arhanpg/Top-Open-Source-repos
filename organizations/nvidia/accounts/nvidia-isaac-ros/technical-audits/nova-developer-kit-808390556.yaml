@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T18:41:00+00:00'
+evidence_fingerprint: aafb313426cb9c519991e67724f78277b23c7434a540396b0af211196dd9e4b4
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/nova_developer_kit
+  repository_id: 808390556
+  url: https://github.com/NVIDIA-ISAAC-ROS/nova_developer_kit
+  description: Packages for Nova Developer Kit support
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-01T02:32:27Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/nova_developer_kit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dcac4d32f292e90c50ef6840a46ddbb81c702f53
+  manifest_paths:
+  - nova_developer_kit_bringup/CMakeLists.txt
+  - nova_developer_kit_description/CMakeLists.txt
+  - nova_developer_kit_bringup/test/CMakeLists.txt
+  source_files_inspected:
+  - nova_developer_kit_bringup/launch/include/hardware_abstraction_layer_include.launch.py
+  - nova_developer_kit_bringup/launch/include/perceptor_include.launch.py
+  - nova_developer_kit_bringup/launch/perceptor.launch.py
+  - nova_developer_kit_bringup/launch/sensors.launch.py
+  repository_tree:
+    status: captured
+    sha: 365d385d31bdda5a73204284186d1715e82b8475
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This meta-repository contains the packages required to run reference workflows on Nova Orin Developer
+    Kit.
+  why_used: Packages for Nova Developer Kit support
+  core_features: []
+  technology_stack:
+    languages:
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nova_developer_kit_bringup/launch/include/hardware_abstraction_layer_include.launch.py,
+    nova_developer_kit_bringup/launch/include/perceptor_include.launch.py, nova_developer_kit_bringup/launch/perceptor.launch.py,
+    nova_developer_kit_bringup/launch/sensors.launch.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/nova_developer_kit/blob/main/README.md
+  path: README.md
+  blob_sha: dcac4d32f292e90c50ef6840a46ddbb81c702f53
+  retrieved: true
+- type: manifest
+  path: nova_developer_kit_bringup/CMakeLists.txt
+  blob_sha: ec068317a2e7f81b8bebdf8f76d254a5c98a3b7b
+  retrieved: true
+- type: manifest
+  path: nova_developer_kit_description/CMakeLists.txt
+  blob_sha: 3d9df581e0df252bbe9fe995dd717448ee247aad
+  retrieved: true
+- type: manifest
+  path: nova_developer_kit_bringup/test/CMakeLists.txt
+  blob_sha: aeaa649856d259654482e50129b366b572cc53f9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CMake: 4843
+- type: Git tree
+  status: captured
+  sha: 365d385d31bdda5a73204284186d1715e82b8475
+  truncated: false
+- type: source_file
+  path: nova_developer_kit_bringup/launch/include/hardware_abstraction_layer_include.launch.py
+  blob_sha: 767f49c24481fa6153ffc188f8e8d164cb1fcb39
+  retrieved: true
+- type: source_file
+  path: nova_developer_kit_bringup/launch/include/perceptor_include.launch.py
+  blob_sha: 707e5a7fc1ea0b6cbbd5b2810af8b196d488ac48
+  retrieved: true
+- type: source_file
+  path: nova_developer_kit_bringup/launch/perceptor.launch.py
+  blob_sha: e1c5fb32350ca9388ed481efbc2b18a56369e99b
+  retrieved: true
+- type: source_file
+  path: nova_developer_kit_bringup/launch/sensors.launch.py
+  blob_sha: 59fb4992c99642ca70dc87d1ff57556985cf3d2c
+  retrieved: true

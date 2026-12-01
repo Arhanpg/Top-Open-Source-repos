@@ -1,10 +1,10 @@
 # Technical audits — industrial-edge
 
-Updated: 2026-12-01T09:14:52+00:00
+Updated: 2026-12-01T19:04:48+00:00
 
 ## Status counts
 
-- evidence_only: 49
+- evidence_only: 55
 
 ## Repository dossiers
 
@@ -53,6 +53,12 @@ Updated: 2026-12-01T09:14:52+00:00
 | ledgebuffer-getting-started-375333797 | evidence_only | [ledgebuffer-getting-started-375333797.md](ledgebuffer-getting-started-375333797.md) | [ledgebuffer-getting-started-375333797.yaml](ledgebuffer-getting-started-375333797.yaml) |
 | livetwin-earthquake-detection-327907470 | evidence_only | [livetwin-earthquake-detection-327907470.md](livetwin-earthquake-detection-327907470.md) | [livetwin-earthquake-detection-327907470.yaml](livetwin-earthquake-detection-327907470.yaml) |
 | livetwin-earthquake-detection-ie-fc-327908687 | evidence_only | [livetwin-earthquake-detection-ie-fc-327908687.md](livetwin-earthquake-detection-ie-fc-327908687.md) | [livetwin-earthquake-detection-ie-fc-327908687.yaml](livetwin-earthquake-detection-ie-fc-327908687.yaml) |
+| livetwin-pump-soft-sensor-513859567 | evidence_only | [livetwin-pump-soft-sensor-513859567.md](livetwin-pump-soft-sensor-513859567.md) | [livetwin-pump-soft-sensor-513859567.yaml](livetwin-pump-soft-sensor-513859567.yaml) |
+| machine-insight-getting-started-344035067 | evidence_only | [machine-insight-getting-started-344035067.md](machine-insight-getting-started-344035067.md) | [machine-insight-getting-started-344035067.yaml](machine-insight-getting-started-344035067.yaml) |
+| machine-landing-page-for-wincc-unified-on-industrial-edge-1417273318 | evidence_only | [machine-landing-page-for-wincc-unified-on-industrial-edge-1417273318.md](machine-landing-page-for-wincc-unified-on-industrial-edge-1417273318.md) | [machine-landing-page-for-wincc-unified-on-industrial-edge-1417273318.yaml](machine-landing-page-for-wincc-unified-on-industrial-edge-1417273318.yaml) |
+| machine-monitor-getting-started-496163151 | evidence_only | [machine-monitor-getting-started-496163151.md](machine-monitor-getting-started-496163151.md) | [machine-monitor-getting-started-496163151.yaml](machine-monitor-getting-started-496163151.yaml) |
+| machine-monitor-module-sdk-984039096 | evidence_only | [machine-monitor-module-sdk-984039096.md](machine-monitor-module-sdk-984039096.md) | [machine-monitor-module-sdk-984039096.yaml](machine-monitor-module-sdk-984039096.yaml) |
+| miscellaneous-320040108 | evidence_only | [miscellaneous-320040108.md](miscellaneous-320040108.md) | [miscellaneous-320040108.yaml](miscellaneous-320040108.yaml) |
 | performance-analytics-408793816 | evidence_only | [performance-analytics-408793816.md](performance-analytics-408793816.md) | [performance-analytics-408793816.yaml](performance-analytics-408793816.yaml) |
 | performance-insight-oee-dashboard-374545237 | evidence_only | [performance-insight-oee-dashboard-374545237.md](performance-insight-oee-dashboard-374545237.md) | [performance-insight-oee-dashboard-374545237.yaml](performance-insight-oee-dashboard-374545237.yaml) |
 | pn-io-connectivity-with-bosch-mlc-984732762 | evidence_only | [pn-io-connectivity-with-bosch-mlc-984732762.md](pn-io-connectivity-with-bosch-mlc-984732762.md) | [pn-io-connectivity-with-bosch-mlc-984732762.yaml](pn-io-connectivity-with-bosch-mlc-984732762.yaml) |
