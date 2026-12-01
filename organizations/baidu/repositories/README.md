@@ -33,3 +33,11 @@ These are discovery examples, not exhaustive or ranked lists.
 | [PaddleOCR](paddleocr.md) | [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | An OCR and document-understanding toolkit covering text detection and recognition, multilingual OCR, document parsing and structured extraction. The README describes model families for scene-text OCR and document parsing, including PP-OCR, PP-StructureV3 and PaddleOCR-VL. |
 | [Apollo Autonomous Driving Platform](apollo.md) | [ApolloAuto/apollo](https://github.com/ApolloAuto/apollo) | Apollo is an open-source autonomous-driving platform with software modules, development tools and vehicle-integration workflows. The README describes a progression from early lane-control and low-speed closed-venue capabilities to broader urban-driving, perception, localization, planning/control and developer-tooling capabilities. |
 | [XuperChain](xuperchain.md) | [xuperchain/xuperchain](https://github.com/xuperchain/xuperchain) | An open-source blockchain infrastructure platform designed for enterprise and consortium-chain scenarios. The README emphasizes a modular architecture, smart-contract execution, consensus options and tools for operating blockchain networks. |
+
+## Manually reviewed affiliated project brief — 1 December 2026
+
+| Repository brief | Upstream | Purpose and verified stack | Review |
+|---|---|---|---|
+| [PaddlePaddle](paddle.md) | [PaddlePaddle/Paddle](https://github.com/PaddlePaddle/Paddle) | Deep-learning framework for training/inference and distributed computing; C/C++ core, Python package ecosystem, CMake and optional CUDA/ROCm/XPU/TensorRT/OpenVINO/ONNX Runtime. | Manual README/pyproject/CMake review |
+
+This project is published in the affiliated PaddlePaddle account, which is tracked separately from the primary Baidu account.
