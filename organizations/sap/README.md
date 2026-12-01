@@ -3,7 +3,7 @@
 - **Source group(s):** united-states-global, europe
 - **Verified primary GitHub account:** [SAP](https://github.com/SAP)
 - **Account mapping:** verified
-- **Detailed README records:** 5
+- **Detailed README records:** 8
 - **Repository inventory status:** Not yet exhaustively enumerated
 - **README audit status:** Individual project records are linked below; projects without a detailed record remain unaudited.
 
@@ -39,3 +39,15 @@ Three project dossiers are now available: Kyma, OpenUI5 and Elektra. They docume
 ## Additional README-reviewed SAP repositories — 24 November 2026
 
 Two further project records have been added: ABAP Cheat Sheets (ABAP learning material and executable examples) and SAPUI5 Documentation Source (Markdown source feeding the official Demo Kit). The SAP folder now contains five manually interpreted README-based project briefs.
+
+## Additional technical briefs — 1 December 2026
+
+Three SAP developer SDKs now have individual technical briefs:
+
+| Project | Focus | Technical stack |
+|---|---|---|
+| [SAP Cloud SDK for AI — JavaScript](repositories/ai-sdk-js.md) | SAP AI Core / Generative AI Hub integration | JavaScript/TypeScript, pnpm, TypeScript, Vitest |
+| [SAP Cloud SDK for AI — Java](repositories/ai-sdk-java.md) | Java AI Core / Orchestration integration | Java 17+, Maven; optional Spring AI/Boot/CAP |
+| [SAP Cloud SDK for JavaScript](repositories/cloud-sdk-js.md) | SAP BTP and SAP application integration | JavaScript/TypeScript, pnpm, Turborepo, OData, HTTP/connectivity |
+
+See the [repository catalogue](repositories/README.md) for capabilities and version caveats.
