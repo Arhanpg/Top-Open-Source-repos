@@ -73,7 +73,20 @@ def raw_url(full,branch,path):
 
 def choose_paths(tree,kind):
     if kind=="manifest":
-        return [x for x in sorted(tree,key=lambda a:(str(a.get("path","")).count("/"),str(a.get("path","")).casefold())) if x.get("type")=="blob" and Path(str(x.get("path",""))).name.casefold() in MANIFESTS][:6]
+        ordered = sorted(
+            tree,
+            key=lambda item: (
+                str(item.get("path", "")).count("/"),
+                str(item.get("path", "")).casefold(),
+                str(item.get("path", "")),
+                str(item.get("sha", "")),
+            ),
+        )
+        return [
+            item for item in ordered
+            if item.get("type") == "blob"
+            and Path(str(item.get("path", ""))).name.casefold() in MANIFESTS
+        ][:6]
     scored=[]
     ignored={"vendor","node_modules","dist","build","generated","third_party","docs","examples","tests","test"}
     for x in tree:
@@ -82,8 +95,9 @@ def choose_paths(tree,kind):
         if any(z in ignored for z in parts[:-1]) or Path(p).suffix.casefold() not in EXTS:continue
         if isinstance(x.get("size"),int) and x["size"]>100000:continue
         score=(100 if parts[-1] in ENTRY else 0)+(30 if any(z in {"src","lib","pkg","cmd","app","server","core"} for z in parts[:-1]) else 0)
-        scored.append((-score,p.casefold(),x))
-    return [x for _,_,x in sorted(scored)[:4]]
+        scored.append((-score, p.casefold(), p, str(x.get("sha", "")), x))
+    ordered = sorted(scored, key=lambda row: row[:4])
+    return [row[4] for row in ordered[:4]]
 
 def clean(line):
     v=re.sub(r"!\[[^\]]*\]\([^)]*\)","",line);v=re.sub(r"\[([^\]]+)\]\(([^)]+)\)",r"\1",v);v=re.sub(r"<[^>]+>"," ",v)
