@@ -1,0 +1,201 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:07:02+00:00'
+evidence_fingerprint: a4dea5318ff74c84cedb089cac3d4fd4ff71173d78340e601f194fdf0ba42467
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleOCR
+  repository_id: 262296122
+  url: https://github.com/PaddlePaddle/PaddleOCR
+  description: Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit
+    that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-16T03:31:50Z'
+  stars: 93442
+  readme_url: https://github.com/PaddlePaddle/PaddleOCR/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d3a9c16b6b5672a872d6ad7473ff52aceb7712bb
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - langchain-paddleocr/Makefile
+  - langchain-paddleocr/pyproject.toml
+  - mcp_server/pyproject.toml
+  source_files_inspected:
+  - api_sdk/typescript/src/index.ts
+  - paddleocr-js/packages/core/src/index.ts
+  - paddleocr-js/packages/core/src/models/index.ts
+  - paddleocr-js/packages/core/src/pipelines/index.ts
+  repository_tree:
+    status: captured
+    sha: cc490da4d2a05302463fe9215172929a78d01573
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文 | 繁體中文 | 日本語 | 한국어 | Français | Русский | Español | العربية
+  why_used: Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit
+    that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.
+  core_features:
+  - name: 'Convert models to ONNX format: Obtaining ONNX Models.'
+    description: 'Convert models to ONNX format: Obtaining ONNX Models.'
+    evidence:
+    - README.md#🧩 More Features
+  - name: 'Accelerate inference using engines like OpenVINO, ONNX Runtime, TensorRT, or perform inference using
+      ONNX format models: High-Performance Inference.'
+    description: 'Accelerate inference using engines like OpenVINO, ONNX Runtime, TensorRT, or perform inference
+      using ONNX format models: High-Performance Inference.'
+    evidence:
+    - README.md#🧩 More Features
+  - name: 'Accelerate inference using multi-GPU and multi-process: Parallel Inference for Pipelines.'
+    description: 'Accelerate inference using multi-GPU and multi-process: Parallel Inference for Pipelines.'
+    evidence:
+    - README.md#🧩 More Features
+  - name: 'Integrate PaddleOCR into applications written in C++, C#, Java, etc.: Serving.'
+    description: 'Integrate PaddleOCR into applications written in C++, C#, Java, etc.: Serving.'
+    evidence:
+    - README.md#🧩 More Features
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - TypeScript
+    - Shell
+    - Swift
+    - Kotlin
+    - Go
+    - Java
+    - Dockerfile
+    - CMake
+    - Cuda
+    - Objective-C++
+    - Makefile
+    - HTML
+    - JavaScript
+    - Linker Script
+    - Objective-C
+    - C
+    - Cython
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - PyYAML
+    - aiohttp
+    - albucore
+    - albumentations
+    - cython
+    - fastmcp
+    - httpx
+    - langchain-core
+    - lmdb
+    - mcp
+    - numpy
+    - opencv-contrib-python
+    - opencv-python
+    - packaging
+    - paddleocr
+    - paddlex
+    - pillow
+    - puremagic
+    - pyclipper
+    - pydantic
+    - pyyaml
+    - rapidfuzz
+    - requests
+    - scikit-image
+    - shapely
+    - tqdm
+    - typing-extensions
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api_sdk/typescript/src/index.ts,
+    paddleocr-js/packages/core/src/index.ts, paddleocr-js/packages/core/src/models/index.ts, paddleocr-js/packages/core/src/pipelines/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleOCR/blob/main/README.md
+  path: README.md
+  blob_sha: d3a9c16b6b5672a872d6ad7473ff52aceb7712bb
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 184dec7f58fcb8ca40c06128adbba7cc1ea9af74
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 5d4f4639cc93eb991c2f3e66c17cbc8c643681ef
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: f1e3f1b73fa327fcc904a1eb6d3a40860980fc9e
+  retrieved: true
+- type: manifest
+  path: langchain-paddleocr/Makefile
+  blob_sha: eca1ba88ef09cb42231dd1f439f942911be24166
+  retrieved: true
+- type: manifest
+  path: langchain-paddleocr/pyproject.toml
+  blob_sha: 4e691ac75b3ecd32ba9071ba3abf986e580bba38
+  retrieved: true
+- type: manifest
+  path: mcp_server/pyproject.toml
+  blob_sha: be33b0ccfe36f9e60de453aca4ccaff1dfa0ceba
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4185876
+    C++: 677366
+    TypeScript: 356743
+    Shell: 307694
+    Swift: 218043
+    Kotlin: 122741
+    Go: 62328
+    Java: 55080
+    Dockerfile: 45219
+    CMake: 17580
+    Cuda: 17006
+    Objective-C++: 16522
+    Makefile: 12127
+    HTML: 10094
+    JavaScript: 9636
+    Linker Script: 8143
+    Objective-C: 7862
+    C: 7046
+    Cython: 2577
+    Ruby: 1018
+- type: Git tree
+  status: captured
+  sha: cc490da4d2a05302463fe9215172929a78d01573
+  truncated: false
+- type: source_file
+  path: api_sdk/typescript/src/index.ts
+  blob_sha: 4e57a82c969dc7046e2fefd35b415fe83e084878
+  retrieved: true
+- type: source_file
+  path: paddleocr-js/packages/core/src/index.ts
+  blob_sha: bfa8479d167196777a9a17dc2ec6405c33effda9
+  retrieved: true
+- type: source_file
+  path: paddleocr-js/packages/core/src/models/index.ts
+  blob_sha: 86d0d58bff466fa4620820990cfae9fe2822e33a
+  retrieved: true
+- type: source_file
+  path: paddleocr-js/packages/core/src/pipelines/index.ts
+  blob_sha: 617b83f4ab7bc57ee077370c4d2ea2c715af8f7b
+  retrieved: true

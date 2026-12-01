@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-01T19:04:45+00:00
+Updated: 2026-12-01T23:31:32+00:00
 
 ## Status counts
 
-- evidence_only: 49
+- evidence_only: 55
 
 ## Repository dossiers
 
@@ -59,3 +59,9 @@ Updated: 2026-12-01T19:04:45+00:00
 | forma-64423949 | evidence_only | [forma-64423949.md](forma-64423949.md) | [forma-64423949.yaml](forma-64423949.yaml) |
 | fuser-612216943 | evidence_only | [fuser-612216943.md](fuser-612216943.md) | [fuser-612216943.yaml](fuser-612216943.yaml) |
 | g-assist-917854168 | evidence_only | [g-assist-917854168.md](g-assist-917854168.md) | [g-assist-917854168.yaml](g-assist-917854168.yaml) |
+| gfmbench-api-1164561650 | evidence_only | [gfmbench-api-1164561650.md](gfmbench-api-1164561650.md) | [gfmbench-api-1164561650.yaml](gfmbench-api-1164561650.yaml) |
+| gmat-465077362 | evidence_only | [gmat-465077362.md](gmat-465077362.md) | [gmat-465077362.yaml](gmat-465077362.yaml) |
+| gpupowertest-500521872 | evidence_only | [gpupowertest-500521872.md](gpupowertest-500521872.md) | [gpupowertest-500521872.yaml](gpupowertest-500521872.yaml) |
+| gpustresstest-314058168 | evidence_only | [gpustresstest-314058168.md](gpustresstest-314058168.md) | [gpustresstest-314058168.yaml](gpustresstest-314058168.yaml) |
+| gr00t-dreams-999149797 | evidence_only | [gr00t-dreams-999149797.md](gr00t-dreams-999149797.md) | [gr00t-dreams-999149797.yaml](gr00t-dreams-999149797.yaml) |
+| gtc-2021-a31202-code-426425282 | evidence_only | [gtc-2021-a31202-code-426425282.md](gtc-2021-a31202-code-426425282.md) | [gtc-2021-a31202-code-426425282.yaml](gtc-2021-a31202-code-426425282.yaml) |

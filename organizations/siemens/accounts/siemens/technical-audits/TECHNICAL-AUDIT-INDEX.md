@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-01T19:04:49+00:00
+Updated: 2026-12-01T23:31:27+00:00
 
 ## Status counts
 
-- evidence_only: 48
+- evidence_only: 54
 
 ## Repository dossiers
 
@@ -37,6 +37,12 @@ Updated: 2026-12-01T19:04:49+00:00
 | confluence-dumper-71350518 | evidence_only | [confluence-dumper-71350518.md](confluence-dumper-71350518.md) | [confluence-dumper-71350518.yaml](confluence-dumper-71350518.yaml) |
 | continue-930274401 | evidence_only | [continue-930274401.md](continue-930274401.md) | [continue-930274401.yaml](continue-930274401.yaml) |
 | continuous-clearing-599993480 | evidence_only | [continuous-clearing-599993480.md](continuous-clearing-599993480.md) | [continuous-clearing-599993480.yaml](continuous-clearing-599993480.yaml) |
+| continuous-conformance-533759777 | evidence_only | [continuous-conformance-533759777.md](continuous-conformance-533759777.md) | [continuous-conformance-533759777.yaml](continuous-conformance-533759777.yaml) |
+| cppcheck-43065581 | evidence_only | [cppcheck-43065581.md](cppcheck-43065581.md) | [cppcheck-43065581.yaml](cppcheck-43065581.yaml) |
+| create-web-1429495094 | evidence_only | [create-web-1429495094.md](create-web-1429495094.md) | [create-web-1429495094.yaml](create-web-1429495094.yaml) |
+| csharg-656753641 | evidence_only | [csharg-656753641.md](csharg-656753641.md) | [csharg-656753641.yaml](csharg-656753641.yaml) |
+| cshargextcap-656753651 | evidence_only | [cshargextcap-656753651.md](cshargextcap-656753651.md) | [cshargextcap-656753651.yaml](cshargextcap-656753651.yaml) |
+| csharp-language-server-protocol-234025896 | evidence_only | [csharp-language-server-protocol-234025896.md](csharp-language-server-protocol-234025896.md) | [csharp-language-server-protocol-234025896.yaml](csharp-language-server-protocol-234025896.yaml) |
 | ctrlppcheck-577744078 | evidence_only | [ctrlppcheck-577744078.md](ctrlppcheck-577744078.md) | [ctrlppcheck-577744078.yaml](ctrlppcheck-577744078.yaml) |
 | debian12-cis-932117375 | evidence_only | [debian12-cis-932117375.md](debian12-cis-932117375.md) | [debian12-cis-932117375.yaml](debian12-cis-932117375.yaml) |
 | debian13-cis-1265182729 | evidence_only | [debian13-cis-1265182729.md](debian13-cis-1265182729.md) | [debian13-cis-1265182729.yaml](debian13-cis-1265182729.yaml) |

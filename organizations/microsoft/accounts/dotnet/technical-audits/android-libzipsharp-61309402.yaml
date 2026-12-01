@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:07:17+00:00'
+evidence_fingerprint: d136e29c58d49793b127ffa67f0d2362684f14059d94a2d32cbf77f048bc4739
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/android-libzipsharp
+  repository_id: 61309402
+  url: https://github.com/dotnet/android-libzipsharp
+  description: A managed wrapper (and then some) around libzip (https://libzip.org/)
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-03T23:36:46Z'
+  stars: 30
+  readme_url: https://github.com/dotnet/android-libzipsharp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b7ca34aa36267615c14303084f11c290893ae43d
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - build-tools/prep/ReplaceFileContents.cs
+  - build.sh
+  - LibZipSharp.UnitTest/ZipTests.cs
+  - LibZipSharp.UnitTest/ZipWrapper.cs
+  repository_tree:
+    status: captured
+    sha: f86a94f927e43138a5c035cb85007b9687ce891f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A managed wrapper (and then some) around libzip (https://libzip.org/)
+  why_used: A managed wrapper (and then some) around libzip (https://libzip.org/)
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - CMake
+    - Shell
+    - Batchfile
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build-tools/prep/ReplaceFileContents.cs,
+    build.sh, LibZipSharp.UnitTest/ZipTests.cs, LibZipSharp.UnitTest/ZipWrapper.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/android-libzipsharp/blob/main/README.md
+  path: README.md
+  blob_sha: b7ca34aa36267615c14303084f11c290893ae43d
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: f85cc896c96ded8283fef80d5d087fff0298ba81
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 260845
+    CMake: 18232
+    Shell: 9998
+    Batchfile: 5237
+    C++: 2563
+- type: Git tree
+  status: captured
+  sha: f86a94f927e43138a5c035cb85007b9687ce891f
+  truncated: false
+- type: source_file
+  path: build-tools/prep/ReplaceFileContents.cs
+  blob_sha: 82e5717f955786c9a79e9cfc8fd15265d1215df2
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: c0d1355f0cb4f940f07191a61681673831e0d380
+  retrieved: true
+- type: source_file
+  path: LibZipSharp.UnitTest/ZipTests.cs
+  blob_sha: 6104c04ea8b570775a6baace305da79c1ee40426
+  retrieved: true
+- type: source_file
+  path: LibZipSharp.UnitTest/ZipWrapper.cs
+  blob_sha: 23bbbd2f0e3f9ed543ac08d14fd5a574384dfe5b
+  retrieved: true

@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:28:31+00:00'
+evidence_fingerprint: beeb79349d9e5f023402bf61efb09da663ba7ecd22a49f189ba09cca6f700542
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/ros_buildfarm
+  repository_id: 682728191
+  url: https://github.com/NVIDIA-ISAAC-ROS/ros_buildfarm
+  description: ROS buildfarm based on Docker
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2023-09-08T20:54:57Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/ros_buildfarm/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9841314a62b0f46ff18a43411a7c880ffc3072ea
+  manifest_paths:
+  - setup.py
+  - .github/actions/setup/requirements.txt
+  source_files_inspected:
+  - doc/jobs/generate_graphs.sh
+  - ros_buildfarm/__init__.py
+  - ros_buildfarm/argument.py
+  - ros_buildfarm/binarydeb_job.py
+  repository_tree:
+    status: captured
+    sha: 6a4fd11e82398bae825de8137c573d100501b640
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the scripts and templates to generate Jenkins jobs or alternatively shell scripts
+    to run jobs locally. Please look in the doc folder for more information about how to invoke the job generation
+    and an explanation of the different job types.
+  why_used: ROS buildfarm based on Docker
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - EmberScript
+    - JavaScript
+    - Shell
+    - CSS
+    - Groovy
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - colcon-core
+    - colcon-test-result
+    - pyparsing
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: doc/jobs/generate_graphs.sh,
+    ros_buildfarm/__init__.py, ros_buildfarm/argument.py, ros_buildfarm/binarydeb_job.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/ros_buildfarm/blob/master/README.md
+  path: README.md
+  blob_sha: 9841314a62b0f46ff18a43411a7c880ffc3072ea
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 82a41f3a235d4b1d39ad5cb9e27a2d1e3dee524d
+  retrieved: true
+- type: manifest
+  path: .github/actions/setup/requirements.txt
+  blob_sha: af141cc59e02471a70e7c681eecf47af12ca2538
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 785629
+    EmberScript: 353674
+    JavaScript: 13229
+    Shell: 10950
+    CSS: 5328
+    Groovy: 1561
+- type: Git tree
+  status: captured
+  sha: 6a4fd11e82398bae825de8137c573d100501b640
+  truncated: false
+- type: source_file
+  path: doc/jobs/generate_graphs.sh
+  blob_sha: 2a84e7a6ea7da5f054971e2154b1c0cbbc7ccea0
+  retrieved: true
+- type: source_file
+  path: ros_buildfarm/__init__.py
+  blob_sha: c9e83afcc89f7604e9f735b2ba7a293748b50198
+  retrieved: true
+- type: source_file
+  path: ros_buildfarm/argument.py
+  blob_sha: 20faefddf6f7506cdeb767049cd9c7c99cff9200
+  retrieved: true
+- type: source_file
+  path: ros_buildfarm/binarydeb_job.py
+  blob_sha: 7e15918dd137f5cab98d966a96daa6fee52b7482
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T05:37:56+00:00
+- Captured: 2026-12-01T22:04:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | MDX | 477,490 |
 | JavaScript | 128,813 |
 | HTML | 12,281 |
-| Shell | 1,019 |
+| Shell | 1,002 |
 | CSS | 208 |
 
 ## Build and dependency manifest paths
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 204
+- Stars at capture: 203
 - Forks at capture: 85
-- Last updated: 2026-10-09T22:22:27Z
-- Last pushed: 2026-11-20T23:32:53Z
+- Last updated: 2026-11-25T20:41:25Z
+- Last pushed: 2026-11-27T16:08:24Z
 - Topics: azure, azure-communication-services, communication-application, fluent-ui, microsoft, react, storybook
 
 ## Required manual review

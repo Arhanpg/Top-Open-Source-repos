@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T06:25:23+00:00
+- Captured: 2026-12-01T20:53:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,9 +71,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 694
-- Forks at capture: 284
+- Forks at capture: 286
 - Last updated: 2026-11-20T09:28:58Z
-- Last pushed: 2026-11-23T13:00:07Z
+- Last pushed: 2026-11-28T19:53:17Z
 - Topics: agile, artifacts, azure, azure-cli, azure-cli-extension, azure-devops, azure-devops-extension, boards, cicd, command-line, command-line-tool, devops, git, pipelines, repos
 
 ## Required manual review

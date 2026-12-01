@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T05:00:36+00:00
+- Captured: 2026-12-01T20:50:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,11 +53,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 6,242,874 |
+| Go | 6,341,929 |
 | C | 2,673,284 |
-| Shell | 276,238 |
-| Makefile | 83,231 |
-| Dockerfile | 24,341 |
+| Shell | 276,442 |
+| Makefile | 83,578 |
+| Dockerfile | 24,509 |
 | PowerShell | 22,317 |
 | Python | 12,438 |
 | CodeQL | 6,920 |
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Makefile (capture: captured)
 - .devcontainer/Dockerfile (capture: captured)
 - azure-ip-masq-merger/Dockerfile (capture: captured)
-- azure-ip-masq-merger/go.mod (capture: captured) — dependency clues: github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/inconshreveable/mousetrap, github.com/json-iterator/go, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/munnerz/goautoneg, github.com/pmezard/go-difflib, github.com/prometheus/client_golang, github.com/prometheus/client_model, github.com/prometheus/common, github.com/prometheus/procfs, github.com/spf13/cobra, github.com/spf13/pflag, github.com/stretchr/testify, github.com/x448/float16
+- azure-ip-masq-merger/go.mod (capture: captured) — dependency clues: github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/inconshreveable/mousetrap, github.com/json-iterator/go, github.com/kr/text, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/munnerz/goautoneg, github.com/pmezard/go-difflib, github.com/prometheus/client_golang, github.com/prometheus/client_model, github.com/prometheus/common, github.com/prometheus/procfs, github.com/spf13/cobra, github.com/spf13/pflag, github.com/stretchr/testify
 - azure-ipam/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 436
+- Stars at capture: 437
 - Forks at capture: 283
-- Last updated: 2026-11-18T22:22:16Z
-- Last pushed: 2026-11-23T20:08:18Z
+- Last updated: 2026-11-24T23:04:43Z
+- Last pushed: 2026-11-26T09:55:13Z
 - Topics: azure, azure-container, azure-container-service, container-networking, kubernetes-networking, linux-containers, windows-containers
 
 ## Required manual review

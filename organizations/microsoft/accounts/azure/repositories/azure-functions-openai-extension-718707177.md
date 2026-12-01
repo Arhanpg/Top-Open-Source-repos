@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-functions-openai-extension](https://github.com/Azure/azure-functions-openai-extension)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/azure-functions-openai-extension/blob/main/README.md)
-- README blob SHA: fcbde95d982808a472428641c78e5bb8438bce3f
-- README bytes captured: 8308
+- README blob SHA: f721e92a7147d2fa3a43a97831897fcd052f9404
+- README bytes captured: 8385
 - README truncated at capture limit: False
 - Repository ID: 718707177
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T20:29:15+00:00
+- Captured: 2026-12-01T21:03:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 100
 - Forks at capture: 45
 - Last updated: 2026-11-12T21:16:22Z
-- Last pushed: 2026-11-07T02:34:23Z
+- Last pushed: 2026-11-25T23:03:38Z
 - Topics: azure-functions, azure-functions-extension, azure-openai, openai
 
 ## Required manual review

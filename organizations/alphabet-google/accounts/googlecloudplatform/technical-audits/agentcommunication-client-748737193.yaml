@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:04:55+00:00'
+evidence_fingerprint: 3ecc231a23b0a2878fa327d6b4d0d8618a183509eddb03268e484ded7c63c60b
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/agentcommunication_client
+  repository_id: 748737193
+  url: https://github.com/GoogleCloudPlatform/agentcommunication_client
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-21T01:30:25Z'
+  stars: 8
+  readme_url: https://github.com/GoogleCloudPlatform/agentcommunication_client/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e3d1fc9168c643dac0ad66e22391066bd5076293
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - example/main.go
+  - client.go
+  - client_test.go
+  - cpp/acs_agent_client.cc
+  repository_tree:
+    status: captured
+    sha: 93d77c0605d6d4d34d2fb432e4e3a095884afb18
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Unknown from inspected evidence
+  why_used: Unknown from inspected evidence
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Go
+    - Starlark
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - github.com/cespare/xxhash/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/google/go-cmp
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/mdlayher/socket
+    - github.com/mdlayher/vsock
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/api
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/main.go, client.go,
+    client_test.go, cpp/acs_agent_client.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/agentcommunication_client/blob/main/README.md
+  path: README.md
+  blob_sha: e3d1fc9168c643dac0ad66e22391066bd5076293
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 6b57b77cf22340b1bca4d3140c0701444fecd770
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 139491
+    Go: 72741
+    Starlark: 6482
+- type: Git tree
+  status: captured
+  sha: 93d77c0605d6d4d34d2fb432e4e3a095884afb18
+  truncated: false
+- type: source_file
+  path: example/main.go
+  blob_sha: 342ad4c90e744730b1962175e6a2c618d4501fb9
+  retrieved: true
+- type: source_file
+  path: client.go
+  blob_sha: adb04485e7d078a742d221391b2ca3810be2a05d
+  retrieved: true
+- type: source_file
+  path: client_test.go
+  blob_sha: e884a6c7e175991a0500dacc9b0fb5f16845a2c8
+  retrieved: true
+- type: source_file
+  path: cpp/acs_agent_client.cc
+  blob_sha: 4300231d94fe0443141ab7c97d5b8b3abed72f7f
+  retrieved: true

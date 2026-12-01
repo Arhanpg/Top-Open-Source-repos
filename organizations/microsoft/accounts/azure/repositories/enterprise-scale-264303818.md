@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:19:19+00:00
+- Captured: 2026-12-01T22:23:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | PowerShell | 336,241 |
-| Bicep | 43,183 |
+| Bicep | 43,686 |
 
 ## Build and dependency manifest paths
 
@@ -71,10 +71,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1970
-- Forks at capture: 1069
-- Last updated: 2026-11-22T12:29:34Z
-- Last pushed: 2026-11-11T01:53:02Z
+- Stars at capture: 1973
+- Forks at capture: 1068
+- Last updated: 2026-11-28T15:01:43Z
+- Last pushed: 2026-11-27T01:52:57Z
 - Topics: alz, architecture, arm, azure, azure-landing-zones, azure-policy, enterprise-scale, eslz, landing-zone, landing-zones, policy-driven
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T20:38:58+00:00
+- Captured: 2026-12-01T22:38:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 10
+- Stars at capture: 11
 - Forks at capture: 5
-- Last updated: 2026-11-09T18:27:13Z
-- Last pushed: 2026-11-23T19:06:40Z
+- Last updated: 2026-11-26T17:33:32Z
+- Last pushed: 2026-11-26T00:34:49Z
 - Topics: confidential-computing, device-plugin, gcp, gke, golang, google, kubernetes, remote-attestation
 
 ## Required manual review

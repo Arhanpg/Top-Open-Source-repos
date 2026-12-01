@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:25:43+00:00'
+evidence_fingerprint: 383df208a3d31fd1202abcf5aeabb7f124edfe33b50820a1edb846d3af7f437c
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-hal-client-java
+  repository_id: 13995640
+  url: https://github.com/amazon-archives/aws-hal-client-java
+  description: Java client for the Hypertext Application Language
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-13T23:58:35Z'
+  stars: 15
+  readme_url: https://github.com/amazon-archives/aws-hal-client-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 800ccd8682b699d031452ebccb23b774194cf193
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/hal/client/AcceptHalJsonRequestHandler.java
+  - src/main/java/com/amazonaws/hal/client/ConversionUtil.java
+  - src/main/java/com/amazonaws/hal/client/ConvertingList.java
+  - src/main/java/com/amazonaws/hal/client/ConvertingMap.java
+  repository_tree:
+    status: captured
+    sha: 045881039f2b22aacfad90d59a76dfdc0e4bae27
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: aws-hal-client-java ===================
+  why_used: Java client for the Hypertext Application Language
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-hal-client-java
+    - aws-java-sdk-core
+    - handy-uri-templates
+    - junit
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-release-plugin
+    - maven-source-plugin
+    - oss-parent
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/hal/client/AcceptHalJsonRequestHandler.java,
+    src/main/java/com/amazonaws/hal/client/ConversionUtil.java, src/main/java/com/amazonaws/hal/client/ConvertingList.java,
+    src/main/java/com/amazonaws/hal/client/ConvertingMap.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-hal-client-java/blob/master/README.md
+  path: README.md
+  blob_sha: 800ccd8682b699d031452ebccb23b774194cf193
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 3b6f681caec10360a8519a7c3dd55b3e2620fc7e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 129841
+- type: Git tree
+  status: captured
+  sha: 045881039f2b22aacfad90d59a76dfdc0e4bae27
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/hal/client/AcceptHalJsonRequestHandler.java
+  blob_sha: 39770c03cb75157d954d782b729a7ad06161092e
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/hal/client/ConversionUtil.java
+  blob_sha: 2957f9320ea1c6d0aa8c1ce6cd35fdd217e1a08c
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/hal/client/ConvertingList.java
+  blob_sha: 5fc332f07bf076a74be803e3ccd479a867775d37
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/hal/client/ConvertingMap.java
+  blob_sha: f037c8bfb478540ab7add36b990573017f866d89
+  retrieved: true

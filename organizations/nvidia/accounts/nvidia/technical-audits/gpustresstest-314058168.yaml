@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:20:07+00:00'
+evidence_fingerprint: 77703c0b956a22799bb468aee2a886b428bbb0a5e9db0c58ed330a8e5b9850bd
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/GPUStressTest
+  repository_id: 314058168
+  url: https://github.com/NVIDIA/GPUStressTest
+  description: GPU Stress Test is a tool to stress the compute engine of NVIDIA Tesla GPU’s by running a BLAS matrix
+    multiply using different data types. It can be compiled and run on both Linux and Windows.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-08T22:43:06Z'
+  stars: 129
+  readme_url: https://github.com/NVIDIA/GPUStressTest/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0baebbb626d80a9e49e6a6fc6afb687b0bad39d7
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - Docker/build_0.sh
+  - Docker/build_1.sh
+  - Docker/build_nodriver_0.sh
+  - Docker/populate_software.sh
+  repository_tree:
+    status: captured
+    sha: 6a7fa9c58ec5a43d9285e4a6cb11c755505ffd3b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'To build gst in Linux, edit the CMakeLists.txt and set the location of CUDA (default /usr/local/cuda)
+    and the path to your local gst repository: e.g. set(CUDA_HOME "/usr/local/cuda" CACHE STRING "" FORCE) set(GPUStressTest_HOME
+    "/home/dfisk/GPUStressTest" CACHE STRING "" FORCE) There is one command line argument to gst: -T=n where n is
+    the loop count. (default is -T=10) This determines how long each test runs, up to 600 seconds at which point
+    the hang detection is triggered and the test aborts.'
+  why_used: GPU Stress Test is a tool to stress the compute engine of NVIDIA Tesla GPU’s by running a BLAS matrix
+    multiply using different data types. It can be compiled and run on both Linux and Windows.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - C
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Docker/build_0.sh,
+    Docker/build_1.sh, Docker/build_nodriver_0.sh, Docker/populate_software.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/GPUStressTest/blob/main/README.md
+  path: README.md
+  blob_sha: 0baebbb626d80a9e49e6a6fc6afb687b0bad39d7
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: dc70fcc544de5d9a28e206016fb37bc6d147192f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 83275
+    Cuda: 77076
+    C: 6679
+    CMake: 3957
+    Shell: 2776
+- type: Git tree
+  status: captured
+  sha: 6a7fa9c58ec5a43d9285e4a6cb11c755505ffd3b
+  truncated: false
+- type: source_file
+  path: Docker/build_0.sh
+  blob_sha: f21ea4249e86a54744a3d5a020bfae0facb52e9d
+  retrieved: true
+- type: source_file
+  path: Docker/build_1.sh
+  blob_sha: fbde90685ab8573418411545fa3acdc13d87dc94
+  retrieved: true
+- type: source_file
+  path: Docker/build_nodriver_0.sh
+  blob_sha: 508f46c60372c80ae57faaa8c782065c8d2e114c
+  retrieved: true
+- type: source_file
+  path: Docker/populate_software.sh
+  blob_sha: 5ae7015b51ac66bc1109fc6ce608bc8c30a8927f
+  retrieved: true

@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:12:29+00:00'
+evidence_fingerprint: 4ec51d18d30541aeb6d0f0cf35d2611ded749ed6d98486ab95bb771861b6c7c7
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-ai-core-consumption-monitor
+  repository_id: 1276747821
+  url: https://github.com/SAP-samples/btp-ai-core-consumption-monitor
+  description: BTP AI Core Consumption Monitor and Fin Ops
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-28T17:45:32Z'
+  stars: 8
+  readme_url: https://github.com/SAP-samples/btp-ai-core-consumption-monitor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 42a8a4682631dfb38494d59b16458cd7febd7409
+  manifest_paths:
+  - package.json
+  - app/dashboard/package.json
+  source_files_inspected:
+  - app/dashboard/src/components/index.js
+  - srv/server.js
+  - app/dashboard/build-zip.js
+  - app/dashboard/Component.js
+  repository_tree:
+    status: captured
+    sha: 38765d26ee2fd2ae2e54c47e7a17032ecff76216
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Disclaimer:** This tool is provided as-is and is not covered by SAP Support. This is not a replacement
+    of the official billing documents you receive from SAP. The information provided by this tool is purely indicative.
+    SAP does not guarantee the accuracy of the data displayed.'
+  why_used: BTP AI Core Consumption Monitor and Fin Ops
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CAP CDS
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/hana'
+    - '@cap-js/sqlite'
+    - '@eslint/js'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/hana-client'
+    - '@sap/xsenv'
+    - '@sap/xssec'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - autoprefixer
+    - eslint
+    - express
+    - lucide-react
+    - nodemailer
+    - passport
+    - postcss
+    - react
+    - react-dom
+    - react-router-dom
+    - recharts
+    - tailwindcss
+    - vite
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/dashboard/src/components/index.js,
+    srv/server.js, app/dashboard/build-zip.js, app/dashboard/Component.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security – Roles & Authorization: The application defines two role templates in xs-security.json:'
+  - 'Security – Roles & Authorization: | Role Collection | Role Template | Access |'
+  - 'Security – Roles & Authorization: |----------------|---------------|--------|'
+  - 'Security – Roles & Authorization: | AICore_FinOps_Admin | Admin | Full access — manage configuration, trigger
+    checks, view all data, manage notifications |'
+  - 'Security – Roles & Authorization: | AICore_FinOps_Viewer | Viewer | Read-only — view dashboards, monthly data,
+    and alert history |'
+  - 'Security – Roles & Authorization: Role-based authorization is enforced via @requires annotations in srv/service.cds.
+    Assign the role collections to users or user groups in the BTP Cockpit after deployment.'
+  - 'Security – Roles & Authorization: > In local development (cds watch), a dummy auth provider is used — all users
+    are treated as Admin. In production ([production] profile in package.json), XSUAA is enforced.'
+  - 'Known Issues: - Token data (input/output) is only available for GenAI models (GPT, Claude, etc.) — vector_storage
+    and retrieval_text show "—" for tokens'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-ai-core-consumption-monitor/blob/main/README.md
+  path: README.md
+  blob_sha: 42a8a4682631dfb38494d59b16458cd7febd7409
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2ed2120c8f5506e58878895dc0584671732f6ed5
+  retrieved: true
+- type: manifest
+  path: app/dashboard/package.json
+  blob_sha: f5609bc7d0175c316b29d712b2e750698b95ec9c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 271427
+    CAP CDS: 22159
+    HTML: 342
+    CSS: 58
+- type: Git tree
+  status: captured
+  sha: 38765d26ee2fd2ae2e54c47e7a17032ecff76216
+  truncated: false
+- type: source_file
+  path: app/dashboard/src/components/index.js
+  blob_sha: 57a8b55966c3147bf6fb39db9f0d861ea201f477
+  retrieved: true
+- type: source_file
+  path: srv/server.js
+  blob_sha: 821f313b7e8f64d604b2cc2c53bbe3ec5cf86d26
+  retrieved: true
+- type: source_file
+  path: app/dashboard/build-zip.js
+  blob_sha: c703419de909b836a484bf777622b25671c6f52e
+  retrieved: true
+- type: source_file
+  path: app/dashboard/Component.js
+  blob_sha: d005227b48ca4cb3c6958fd754bc256a8e08c548
+  retrieved: true

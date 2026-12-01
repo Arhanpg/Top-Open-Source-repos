@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-01T19:04:50+00:00
+Updated: 2026-12-01T23:31:30+00:00
 
 ## Status counts
 
-- evidence_only: 69
+- evidence_only: 76
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -73,6 +73,13 @@ Updated: 2026-12-01T19:04:50+00:00
 | aws-dynamodb-session-tomcat-11982870 | evidence_only | [aws-dynamodb-session-tomcat-11982870.md](aws-dynamodb-session-tomcat-11982870.md) | [aws-dynamodb-session-tomcat-11982870.yaml](aws-dynamodb-session-tomcat-11982870.yaml) |
 | aws-dynamodb-stream-eventbridge-fanout-212222838 | evidence_only | [aws-dynamodb-stream-eventbridge-fanout-212222838.md](aws-dynamodb-stream-eventbridge-fanout-212222838.md) | [aws-dynamodb-stream-eventbridge-fanout-212222838.yaml](aws-dynamodb-stream-eventbridge-fanout-212222838.yaml) |
 | aws-educate-scripts-47297165 | evidence_only | [aws-educate-scripts-47297165.md](aws-educate-scripts-47297165.md) | [aws-educate-scripts-47297165.yaml](aws-educate-scripts-47297165.yaml) |
+| aws-emr-customized-scaling-215409853 | evidence_only | [aws-emr-customized-scaling-215409853.md](aws-emr-customized-scaling-215409853.md) | [aws-emr-customized-scaling-215409853.yaml](aws-emr-customized-scaling-215409853.yaml) |
+| aws-fargate-workshop-121416098 | evidence_only | [aws-fargate-workshop-121416098.md](aws-fargate-workshop-121416098.md) | [aws-fargate-workshop-121416098.yaml](aws-fargate-workshop-121416098.yaml) |
+| aws-flow-ruby-11380203 | evidence_only | [aws-flow-ruby-11380203.md](aws-flow-ruby-11380203.md) | [aws-flow-ruby-11380203.yaml](aws-flow-ruby-11380203.yaml) |
+| aws-full-stack-template-157932890 | evidence_only | [aws-full-stack-template-157932890.md](aws-full-stack-template-157932890.md) | [aws-full-stack-template-157932890.yaml](aws-full-stack-template-157932890.yaml) |
+| aws-geotagging-logs-111735538 | evidence_only | [aws-geotagging-logs-111735538.md](aws-geotagging-logs-111735538.md) | [aws-geotagging-logs-111735538.yaml](aws-geotagging-logs-111735538.yaml) |
+| aws-hal-client-java-13995640 | evidence_only | [aws-hal-client-java-13995640.md](aws-hal-client-java-13995640.md) | [aws-hal-client-java-13995640.yaml](aws-hal-client-java-13995640.yaml) |
+| aws-hangouts-15329740 | evidence_only | [aws-hangouts-15329740.md](aws-hangouts-15329740.md) | [aws-hangouts-15329740.yaml](aws-hangouts-15329740.yaml) |
 | aws-mimic-iiitoomop-91026662 | evidence_only | [aws-mimic-iiitoomop-91026662.md](aws-mimic-iiitoomop-91026662.md) | [aws-mimic-iiitoomop-91026662.yaml](aws-mimic-iiitoomop-91026662.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T07:51:28+00:00
+- Captured: 2026-12-01T20:12:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,10 +54,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 3,337,441 |
-| Shell | 2,792,006 |
-| PowerShell | 1,275,077 |
-| Python | 132,519 |
+| Go | 3,460,251 |
+| Shell | 2,813,315 |
+| PowerShell | 1,278,144 |
+| Python | 136,117 |
 | Groovy | 24,210 |
 | Makefile | 19,330 |
 | Roff | 8,399 |
@@ -71,7 +71,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: github.com/Azure/go-autorest, github.com/Azure/go-autorest/autorest/to, github.com/Masterminds/semver/v3, github.com/aws/aws-sdk-go-v2, github.com/barkimedes/go-deepcopy, github.com/clarketm/json, github.com/coreos/butane, github.com/coreos/go-json, github.com/coreos/go-semver, github.com/coreos/go-systemd/v22, github.com/coreos/ignition/v2, github.com/coreos/vcontext, github.com/felixge/httpsnoop, github.com/fsnotify/fsnotify, github.com/google/go-cmp, github.com/gorilla/handlers, github.com/gorilla/mux, github.com/inconshreveable/mousetrap, github.com/nxadm/tail, github.com/onsi/ginkgo
+- go.mod (capture: captured) — dependency clues: github.com/Azure/go-autorest, github.com/Azure/go-autorest/autorest/to, github.com/Masterminds/semver/v3, github.com/aws/aws-sdk-go-v2, github.com/barkimedes/go-deepcopy, github.com/clarketm/json, github.com/coreos/butane, github.com/coreos/go-json, github.com/coreos/go-semver, github.com/coreos/go-systemd/v22, github.com/coreos/ignition/v2, github.com/coreos/vcontext, github.com/fsnotify/fsnotify, github.com/google/go-cmp, github.com/inconshreveable/mousetrap, github.com/nxadm/tail, github.com/onsi/ginkgo, github.com/onsi/gomega, github.com/pkg/errors, github.com/spf13/cobra
 - Makefile (capture: captured)
 - aks-live-patching/go.mod (capture: captured) — dependency clues: golang.org/x/net, golang.org/x/sys, golang.org/x/text, google.golang.org/genproto/googleapis/rpc, google.golang.org/grpc, google.golang.org/protobuf
 - aks-live-patching/Makefile (capture: captured)
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 161
+- Stars at capture: 162
 - Forks at capture: 285
-- Last updated: 2026-11-12T01:50:50Z
-- Last pushed: 2026-11-23T19:22:19Z
+- Last updated: 2026-11-25T17:37:06Z
+- Last pushed: 2026-11-28T17:47:56Z
 - Topics: agent, cloud-init, k8s, os, vhd
 
 ## Required manual review

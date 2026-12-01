@@ -7,6 +7,8 @@
 - Default branch: dev
 - README: [Open upstream README](https://github.com/Azure/aaz-dev-tools/blob/dev/README.md)
 - README blob SHA: f36a984e6d83993400022d016106f2a15e33185a
+- README bytes captured: 7555
+- README truncated at capture limit: False
 - Repository ID: 382253463
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:34:24+00:00
+- Captured: 2026-12-01T20:04:54+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The *aaz-dev* tool is designed to generate atomic Azure CLI commands from OpenAPI specifications. For more information, please refer to document and video. Currently, we can install it with a .whl file. Later on, we'll publish it to PyPI to support *pip install* way of installation. Please `Fork` the following repos in your github account and `Clone` them in your local disk: - Azure CLI - Azure CLI Extension - AAZ: Used to upload the command model generated. - azure-rest-api-specs or azure-rest-api-specs-pr After clone you can add `upstream` for every repos in your local clone by using `git remote add
+> Currently, we can install
 
 ### README headings
 
@@ -51,6 +53,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Submit code and command models
 - Reporting issues and feedback
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation
+
+> Currently, we can install
 
 ## GitHub language statistics
 
@@ -90,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 27
 - Forks at capture: 79
 - Last updated: 2026-10-22T04:56:47Z
-- Last pushed: 2026-11-20T00:06:52Z
+- Last pushed: 2026-11-26T03:06:59Z
 - Topics: Not supplied
 
 ## Required manual review

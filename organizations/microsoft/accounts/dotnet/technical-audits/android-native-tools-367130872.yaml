@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:11:25+00:00'
+evidence_fingerprint: 4d953d4739c9e73529a2e3ed13b82efe6f8b2e1ff0cc5f08a410ffd0c6b0aec9
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/android-native-tools
+  repository_id: 367130872
+  url: https://github.com/dotnet/android-native-tools
+  description: LLVM toolchain for .NET for Android
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-03T13:44:34Z'
+  stars: 12
+  readme_url: https://github.com/dotnet/android-native-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1b4442c2bb84746612174758fd506ec2876f0e76
+  manifest_paths:
+  - src/CMakeLists.txt
+  - src/gas/CMakeLists.txt
+  source_files_inspected:
+  - src/compat-include/getopt.h
+  - src/compat/err.cc
+  - src/compat/err.h
+  - src/gas/command_line.cc
+  repository_tree:
+    status: captured
+    sha: db31f8c18dc583c48bf74f3e6cbc7b2cf2f7b756
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository hosts builds of select LLVM and custom utilities for Xamarin.Android.
+  why_used: LLVM toolchain for .NET for Android
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Shell
+    - CMake
+    - Batchfile
+    - C
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/compat-include/getopt.h,
+    src/compat/err.cc, src/compat/err.h, src/gas/command_line.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/android-native-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 1b4442c2bb84746612174758fd506ec2876f0e76
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 946ab46855cfbbbbb1f8843995569f03b12201ae
+  retrieved: true
+- type: manifest
+  path: src/gas/CMakeLists.txt
+  blob_sha: 7cc7d3e46ac78c68382da587d6746ddabe65c2b9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 50002
+    Shell: 15098
+    CMake: 6090
+    Batchfile: 4999
+    C: 3195
+    PowerShell: 327
+- type: Git tree
+  status: captured
+  sha: db31f8c18dc583c48bf74f3e6cbc7b2cf2f7b756
+  truncated: false
+- type: source_file
+  path: src/compat-include/getopt.h
+  blob_sha: 35c9c7f2883d01aba2f21723b46955a90f11f968
+  retrieved: true
+- type: source_file
+  path: src/compat/err.cc
+  blob_sha: 8ec3c777b05a2ed9834ca7320d1c23eda30a53bb
+  retrieved: true
+- type: source_file
+  path: src/compat/err.h
+  blob_sha: 46ea2fb0bff0be725b2b55dcf316b70c758e03a3
+  retrieved: true
+- type: source_file
+  path: src/gas/command_line.cc
+  blob_sha: 980141816fe021aeb464d18ad5b1553c415cb432
+  retrieved: true

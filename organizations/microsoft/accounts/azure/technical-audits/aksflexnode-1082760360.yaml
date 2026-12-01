@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T15:02:20+00:00'
-evidence_fingerprint: dfda1b417dcb6be47af5e4d531fb16f90c0dad306a56d8ea38966cc7c9d843b9
+generated_at: '2026-12-01T23:15:27+00:00'
+evidence_fingerprint: c4c8a73265b711c3b7dd9d7d36e89172bf2e95c94630167301535d588fdea876
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -29,7 +29,7 @@ repository_metadata:
   - cmd/aks-flex-node/main_test.go
   repository_tree:
     status: captured
-    sha: 0b232dcf3255a2f7c0375424a143008449303be0
+    sha: 4edb97fa34f295ff6deecab3c249193cdbfbb017
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -70,7 +70,13 @@ analysis:
     evidence:
     - README.md#Key features and scenarios
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - Shell
+    - Python
+    - Bicep
+    - Makefile
+    - Go Template
     frameworks_and_libraries: []
     dependencies:
     - github.com/AdaLogics/go-fuzz-headers
@@ -210,17 +216,23 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: bca4208755a01d3974462954b981b29455a5e0b0
+  blob_sha: 190a08d5e0e57a1eb7a5215dce62bb04dec12b6b
   retrieved: true
 - type: manifest
   path: Makefile
   blob_sha: eba026579c312680dbd136e73d5cf0a94a1df6c7
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 1464637
+    Shell: 503851
+    Python: 245583
+    Bicep: 13713
+    Makefile: 7546
+    Go Template: 1456
 - type: Git tree
   status: captured
-  sha: 0b232dcf3255a2f7c0375424a143008449303be0
+  sha: 4edb97fa34f295ff6deecab3c249193cdbfbb017
   truncated: false
 - type: source_file
   path: cmd/aks-flex-controller/main.go

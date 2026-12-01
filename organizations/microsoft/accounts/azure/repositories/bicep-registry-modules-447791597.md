@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Bicep registry modules
+Azure Verified Modules (AVM) Bicep Monorepo
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T03:44:54+00:00
+- Captured: 2026-12-01T21:51:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,8 +50,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Bicep | 11,476,024 |
-| PowerShell | 3,226,131 |
+| Bicep | 11,481,048 |
+| PowerShell | 3,230,657 |
 | Shell | 33,260 |
 | XSLT | 1,269 |
 
@@ -71,10 +71,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 743
-- Forks at capture: 579
-- Last updated: 2026-11-11T18:10:29Z
-- Last pushed: 2026-11-23T17:10:27Z
-- Topics: Not supplied
+- Forks at capture: 580
+- Last updated: 2026-11-29T08:52:56Z
+- Last pushed: 2026-11-27T17:48:25Z
+- Topics: avm, azure-verified-modules, bicep, iac, infrastructure-as-code
 
 ## Required manual review
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:07:06+00:00
+- Captured: 2026-12-01T21:16:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,9 +81,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 204
-- Forks at capture: 121
+- Forks at capture: 122
 - Last updated: 2026-11-11T06:20:03Z
-- Last pushed: 2026-11-23T00:57:13Z
+- Last pushed: 2026-11-26T13:57:13Z
 - Topics: azure-data-explorer, kusto, python, sdk
 
 ## Required manual review

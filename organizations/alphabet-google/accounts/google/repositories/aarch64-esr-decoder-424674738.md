@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/aarch64-esr-decoder/blob/main/README.md)
 - README blob SHA: 7cc01cd7980cc638cc5f23aca0186dfecb86c264
+- README bytes captured: 1845
+- README truncated at capture limit: False
 - Repository ID: 424674738
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:25:49+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-01T22:10:55+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A small utility for decoding aarch64 ESR register values. This is not an officially supported Google product. Install a Debian package from the `cargo install aarch64-esr-decoder`, or For the command-line version, just pass the ESR value you're interested in as a parameter, in decimal or hexadecimal: $ aarch64-esr-decoder 0x96000050 ESR 0x00000000000000000000000096000050: 37..63 RES0: 0x0000000 0b000000000000000000000000000 32..36 ISS2: 0x00 0b00000 26..31 EC: 0x25 0b100101 25 IL: true 00..24 ISS: 0x0000050 0b0000000000000000001010000 24 ISV: false 14..23 RES0: 0x000 0b0000000000 13 VNCR: false 11..12 SET: 0x0 0b00 10 FnV: false 09 EA: false 08 CM: false 07 S1PTW: false 06 WnR: true 00..05
+> Install a Debian package
 
 ### README headings
 
@@ -33,6 +36,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Data Abort taken without a change in Exception level
 - License
 - Contributing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> Install a Debian package
 
 ## GitHub language statistics
 
@@ -67,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 124
 - Forks at capture: 28
 - Last updated: 2026-11-10T23:01:42Z
-- Last pushed: 2026-11-17T22:46:15Z
+- Last pushed: 2026-11-25T10:00:55Z
 - Topics: aarch64
 
 ## Required manual review

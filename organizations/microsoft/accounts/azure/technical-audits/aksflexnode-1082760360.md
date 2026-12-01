@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T15:02:20+00:00
+- Generated: 2026-12-01T23:15:27+00:00
 
 ## Project purpose
 
@@ -35,7 +35,7 @@ Connecting a node to AKS cluster from anywhere
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Go, Shell, Python, Bicep, Makefile, Go Template
 - Frameworks/libraries: Unknown / not established
 - Dependency names: github.com/AdaLogics/go-fuzz-headers, github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/azidentity/cache, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/containerservice/armcontainerservice/v8, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/containerservice/armcontainerservice/v9, github.com/Azure/go-autorest, github.com/Azure/go-autorest/autorest, github.com/Azure/go-autorest/autorest/adal, github.com/Azure/go-autorest/autorest/date, github.com/Azure/go-autorest/logger, github.com/Azure/go-autorest/tracing, github.com/Azure/kubelogin, github.com/Azure/unbounded, github.com/AzureAD/microsoft-authentication-extensions-for-go/cache, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/Masterminds/semver/v3, github.com/apex/log, github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cespare/xxhash/v2, github.com/containerd/log, github.com/containerd/platforms, github.com/cpuguy83/go-md2man/v2, github.com/cyphar/filepath-securejoin, github.com/davecgh/go-spew, github.com/distribution/reference, github.com/docker/go-units, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/fsnotify/fsnotify, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/fileutils, github.com/go-openapi/swag/jsonutils, github.com/go-openapi/swag/loading, github.com/go-openapi/swag/mangling, github.com/go-openapi/swag/netutils, github.com/go-openapi/swag/pools, github.com/go-openapi/swag/stringutils, github.com/go-openapi/swag/typeutils, github.com/go-openapi/swag/yamlutils, github.com/golang-jwt/jwt/v4, github.com/golang-jwt/jwt/v5, github.com/google/gnostic-models, github.com/google/pprof, github.com/google/renameio/v2, github.com/google/uuid, github.com/inconshreveable/mousetrap, github.com/json-iterator/go, github.com/keybase/go-keychain, github.com/klauspost/compress, github.com/klauspost/pgzip, github.com/kylelemons/godebug, github.com/moby/sys/user, github.com/moby/sys/userns, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/munnerz/goautoneg, github.com/opencontainers/go-digest, github.com/opencontainers/image-spec, github.com/opencontainers/runtime-spec, github.com/opencontainers/umoci, github.com/pandatix/go-abnf, github.com/pkg/browser, github.com/pkg/errors, github.com/pmezard/go-difflib, github.com/prometheus/client_golang, github.com/prometheus/client_model, github.com/prometheus/common, github.com/prometheus/procfs, github.com/rootless-containers/proto/go-proto, github.com/russross/blackfriday/v2, github.com/sirupsen/logrus, github.com/spf13/cobra, github.com/spf13/pflag, github.com/tidwall/gjson, github.com/tidwall/match, github.com/tidwall/pretty, github.com/urfave/cli, github.com/vbatts/go-mtree, github.com/x448/float16, go.yaml.in/yaml/v2, go.yaml.in/yaml/v3, golang.org/x/crypto, golang.org/x/net, golang.org/x/oauth2, golang.org/x/sync, golang.org/x/sys, golang.org/x/term, golang.org/x/text, golang.org/x/time, gomodules.xyz/jsonpatch/v2, google.golang.org/protobuf
 - Build/package tools: Go module manifest
@@ -71,7 +71,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 - Manifests: go.mod, Makefile
 - Sampled source files: cmd/aks-flex-controller/main.go, cmd/aks-flex-node/main.go, cmd/aks-flex-node/cli_docs_test.go, cmd/aks-flex-node/main_test.go
 - Git tree state: captured
-- Evidence fingerprint: dfda1b417dcb6be47af5e4d531fb16f90c0dad306a56d8ea38966cc7c9d843b9
+- Evidence fingerprint: c4c8a73265b711c3b7dd9d7d36e89172bf2e95c94630167301535d588fdea876
 
 ## Unverified / unknown
 

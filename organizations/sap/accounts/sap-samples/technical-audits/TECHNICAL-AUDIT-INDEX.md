@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-01T19:04:48+00:00
+Updated: 2026-12-01T23:31:28+00:00
 
 ## Status counts
 
-- evidence_only: 54
+- evidence_only: 60
 
 ## Repository dossiers
 
@@ -62,5 +62,11 @@ Updated: 2026-12-01T19:04:48+00:00
 | btp-a2a-dispute-resolution-990469771 | evidence_only | [btp-a2a-dispute-resolution-990469771.md](btp-a2a-dispute-resolution-990469771.md) | [btp-a2a-dispute-resolution-990469771.yaml](btp-a2a-dispute-resolution-990469771.yaml) |
 | btp-abap-cna-457051340 | evidence_only | [btp-abap-cna-457051340.md](btp-abap-cna-457051340.md) | [btp-abap-cna-457051340.yaml](btp-abap-cna-457051340.yaml) |
 | btp-admin-guide-samples-947762598 | evidence_only | [btp-admin-guide-samples-947762598.md](btp-admin-guide-samples-947762598.md) | [btp-admin-guide-samples-947762598.yaml](btp-admin-guide-samples-947762598.yaml) |
+| btp-agentic-ai-use-cases-1160463298 | evidence_only | [btp-agentic-ai-use-cases-1160463298.md](btp-agentic-ai-use-cases-1160463298.md) | [btp-agentic-ai-use-cases-1160463298.yaml](btp-agentic-ai-use-cases-1160463298.yaml) |
+| btp-ai-core-consumption-monitor-1276747821 | evidence_only | [btp-ai-core-consumption-monitor-1276747821.md](btp-ai-core-consumption-monitor-1276747821.md) | [btp-ai-core-consumption-monitor-1276747821.yaml](btp-ai-core-consumption-monitor-1276747821.yaml) |
+| btp-ai-core-usage-monitor-1219966372 | evidence_only | [btp-ai-core-usage-monitor-1219966372.md](btp-ai-core-usage-monitor-1219966372.md) | [btp-ai-core-usage-monitor-1219966372.yaml](btp-ai-core-usage-monitor-1219966372.yaml) |
+| btp-aws-monitron-696577783 | evidence_only | [btp-aws-monitron-696577783.md](btp-aws-monitron-696577783.md) | [btp-aws-monitron-696577783.yaml](btp-aws-monitron-696577783.yaml) |
+| btp-cap-dox-invoice-validation-751692480 | evidence_only | [btp-cap-dox-invoice-validation-751692480.md](btp-cap-dox-invoice-validation-751692480.md) | [btp-cap-dox-invoice-validation-751692480.yaml](btp-cap-dox-invoice-validation-751692480.yaml) |
+| btp-cap-genai-rag-691464050 | evidence_only | [btp-cap-genai-rag-691464050.md](btp-cap-genai-rag-691464050.md) | [btp-cap-genai-rag-691464050.yaml](btp-cap-genai-rag-691464050.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-01T19:04:48+00:00
+Updated: 2026-12-01T23:31:22+00:00
 
 ## Status counts
 
-- evidence_only: 65
+- evidence_only: 72
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -78,3 +78,10 @@ Updated: 2026-12-01T19:04:48+00:00
 | quickstart-cribl-stream-privatelink-ami-495932534 | evidence_only | [quickstart-cribl-stream-privatelink-ami-495932534.md](quickstart-cribl-stream-privatelink-ami-495932534.md) | [quickstart-cribl-stream-privatelink-ami-495932534.yaml](quickstart-cribl-stream-privatelink-ami-495932534.yaml) |
 | quickstart-ct-newrelic-one-338138279 | evidence_only | [quickstart-ct-newrelic-one-338138279.md](quickstart-ct-newrelic-one-338138279.md) | [quickstart-ct-newrelic-one-338138279.yaml](quickstart-ct-newrelic-one-338138279.yaml) |
 | quickstart-ct-trend-micro-cloud-one-conformity-338440282 | evidence_only | [quickstart-ct-trend-micro-cloud-one-conformity-338440282.md](quickstart-ct-trend-micro-cloud-one-conformity-338440282.md) | [quickstart-ct-trend-micro-cloud-one-conformity-338440282.yaml](quickstart-ct-trend-micro-cloud-one-conformity-338440282.yaml) |
+| quickstart-darktrace-vsensor-296165960 | evidence_only | [quickstart-darktrace-vsensor-296165960.md](quickstart-darktrace-vsensor-296165960.md) | [quickstart-darktrace-vsensor-296165960.yaml](quickstart-darktrace-vsensor-296165960.yaml) |
+| quickstart-databricks-unified-data-analytics-platform-237101851 | evidence_only | [quickstart-databricks-unified-data-analytics-platform-237101851.md](quickstart-databricks-unified-data-analytics-platform-237101851.md) | [quickstart-databricks-unified-data-analytics-platform-237101851.yaml](quickstart-databricks-unified-data-analytics-platform-237101851.yaml) |
+| quickstart-datalake-foundation-281724112 | evidence_only | [quickstart-datalake-foundation-281724112.md](quickstart-datalake-foundation-281724112.md) | [quickstart-datalake-foundation-281724112.yaml](quickstart-datalake-foundation-281724112.yaml) |
+| quickstart-datastax-oss-167265490 | evidence_only | [quickstart-datastax-oss-167265490.md](quickstart-datastax-oss-167265490.md) | [quickstart-datastax-oss-167265490.yaml](quickstart-datastax-oss-167265490.yaml) |
+| quickstart-docker-59598558 | evidence_only | [quickstart-docker-59598558.md](quickstart-docker-59598558.md) | [quickstart-docker-59598558.yaml](quickstart-docker-59598558.yaml) |
+| quickstart-documentation-example-261643547 | evidence_only | [quickstart-documentation-example-261643547.md](quickstart-documentation-example-261643547.md) | [quickstart-documentation-example-261643547.yaml](quickstart-documentation-example-261643547.yaml) |
+| quickstart-dotnet-devenvironment-setup-392800898 | evidence_only | [quickstart-dotnet-devenvironment-setup-392800898.md](quickstart-dotnet-devenvironment-setup-392800898.md) | [quickstart-dotnet-devenvironment-setup-392800898.yaml](quickstart-dotnet-devenvironment-setup-392800898.yaml) |

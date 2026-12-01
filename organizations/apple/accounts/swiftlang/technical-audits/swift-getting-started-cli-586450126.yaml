@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:06:44+00:00'
+evidence_fingerprint: 785e58bf676c86dde10563a21495edab54dac2a32baf5c6ec37a619e92cc277f
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-getting-started-cli
+  repository_id: 586450126
+  url: https://github.com/swiftlang/swift-getting-started-cli
+  description: 'Getting started with Swift: CLI tool with SwiftPM'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T03:18:29Z'
+  stars: 74
+  readme_url: https://github.com/swiftlang/swift-getting-started-cli/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 93a1087dc570e89d715ac7694bf7cff6176e826a
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Sources/MyCLI.swift
+  repository_tree:
+    status: captured
+    sha: fc9b3dfe92eb0b229efcb0539345f774399474bb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An example package to be used as part of Swift's getting started guides.
+  why_used: 'Getting started with Swift: CLI tool with SwiftPM'
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/MyCLI.swift'
+  setup_and_usage:
+  - 'Getting started example: CLI tool with SwiftPM: An example package to be used as part of Swift''s getting started
+    guides.'
+  - 'Getting started example: CLI tool with SwiftPM: The package is not intended to be used outside the context
+    of these guides and does not provide complete or production ready functionality.'
+  - 'Getting started example: CLI tool with SwiftPM: This repository contains the code for https://swift.org/getting-started/cli-swiftpm'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-getting-started-cli/blob/main/README.md
+  path: README.md
+  blob_sha: 93a1087dc570e89d715ac7694bf7cff6176e826a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 1605
+- type: Git tree
+  status: captured
+  sha: fc9b3dfe92eb0b229efcb0539345f774399474bb
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 187c8ec03884be114a4a18768b28aaab67de8e44
+  retrieved: true
+- type: source_file
+  path: Sources/MyCLI.swift
+  blob_sha: bf7e8064f2ceddbde640580fda85df0b4c13d18b
+  retrieved: true

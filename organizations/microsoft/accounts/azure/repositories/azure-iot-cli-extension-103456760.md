@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T21:54:03+00:00
+- Captured: 2026-12-01T21:10:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 88
 - Forks at capture: 79
 - Last updated: 2026-11-05T17:14:28Z
-- Last pushed: 2026-11-23T17:21:57Z
+- Last pushed: 2026-11-25T23:22:04Z
 - Topics: azure, azure-cli, azure-cli-extension, azure-device-update, azure-iot, azure-iot-automation, azure-iot-central, azure-iot-devops, azure-iot-dps, azure-iot-dt, azure-iot-edge, azure-iot-extension, azure-iothub, cicd, command-line, iot, iot-cli, iot-edge, iot-extension
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T19:29:31+00:00
+- Captured: 2026-12-01T21:40:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,14 +63,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
 - Stars at capture: 29
 - Forks at capture: 27
-- Last updated: 2026-10-30T15:46:35Z
-- Last pushed: 2022-07-31T09:44:00Z
+- Last updated: 2026-11-25T11:02:22Z
+- Last pushed: 2026-11-25T10:57:13Z
 - Topics: azure-sphere, hardware, iot, microsoft, samples
 
 ## Required manual review

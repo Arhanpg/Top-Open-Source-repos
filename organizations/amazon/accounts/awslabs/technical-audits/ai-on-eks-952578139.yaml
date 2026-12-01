@@ -1,0 +1,177 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:27:04+00:00'
+evidence_fingerprint: e77f776ae8de10722ef96ad81fa330b82706ed3279d5eeb6eb790aae1ef99773
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ai-on-eks
+  repository_id: 952578139
+  url: https://github.com/awslabs/ai-on-eks
+  description: AI on EKS - Tested AI/ML for Amazon Elastic Kubernetes Service
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T19:37:50Z'
+  stars: 235
+  readme_url: https://github.com/awslabs/ai-on-eks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 808a42b0bb78f97616cdaef342129d024987c846
+  manifest_paths:
+  - website/package.json
+  - blueprints/inference/gradio-ui/Dockerfile
+  - blueprints/inference/llama2-13b-chat-rayserve-inf2/Dockerfile
+  - blueprints/inference/llama3-8b-instruct-rayserve-inf2/Dockerfile
+  - blueprints/inference/mistral-7b-rayserve-inf2/Dockerfile
+  - blueprints/inference/stable-diffusion-rayserve-gpu/Dockerfile
+  source_files_inspected:
+  - website/src/components/ComparisonTable/index.js
+  - website/src/components/HomepageFeatures/index.js
+  - website/src/components/ProgressSteps/index.js
+  - website/src/components/SectionDivider/index.js
+  repository_tree:
+    status: captured
+    sha: 9c4db630af9e6ea49210899287c46c1e3d82dd2a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*(Pronounced: "AI on EKS")* > 💡 **Optimized Solutions for AI and ML on EKS**'
+  why_used: AI on EKS - Tested AI/ML for Amazon Elastic Kubernetes Service
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - Jupyter Notebook
+    - Shell
+    - CSS
+    - Dockerfile
+    - JavaScript
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/eslint-parser'
+    - '@babel/plugin-syntax-jsx'
+    - '@babel/preset-react'
+    - '@docusaurus/core'
+    - '@docusaurus/logger'
+    - '@docusaurus/plugin-client-redirects'
+    - '@docusaurus/plugin-ideal-image'
+    - '@docusaurus/preset-classic'
+    - '@docusaurus/theme-mermaid'
+    - '@mdx-js/react'
+    - clsx
+    - docusaurus-lunr-search
+    - eslint
+    - eslint-config-airbnb
+    - eslint-config-prettier
+    - eslint-plugin-header
+    - eslint-plugin-import
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - front-matter-loader
+    - js-yaml
+    - prettier
+    - prism-react-renderer
+    - raw-loader
+    - react
+    - react-dom
+    - react-slick
+    - remark-frontmatter
+    - slick-carousel
+    - stylelint
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: website/src/components/ComparisonTable/index.js,
+    website/src/components/HomepageFeatures/index.js, website/src/components/ProgressSteps/index.js, website/src/components/SectionDivider/index.js'
+  setup_and_usage:
+  - '🏃‍♀️Getting Started: In this repository, you''ll find a variety of deployment blueprints for creating AI/ML
+    platforms with Amazon EKS clusters. These examples are just a small selection of the available blueprints -
+    visit the AIoEKS website for the complete list of options.'
+  limitations:
+  - 'Build, Scale, and Optimize AI/ML Platforms on Amazon EKS 🚀: Welcome to **AI on EKS**, your gateway to scaling
+    **AI and ML** workloads on Amazon EKS. Unlock the potential of AI with a rich collection of Terraform Blueprints
+    featuring best practices for deploying robust solutions with advanced logging and observability.'
+  - 'Build, Scale, and Optimize AI/ML Platforms on Amazon EKS 🚀: Explore practical patterns for running AI/ML workloads
+    on EKS, leveraging the power of the Ray ecosystem for distributed computing. Utilize advanced serving solutions
+    like NVIDIA Triton Server, vLLM for efficient and scalable model inference, and TensorRT-LLM for optimizing
+    deep learning models.'
+  - 'Build, Scale, and Optimize AI/ML Platforms on Amazon EKS 🚀: Take advantage of high-performance NVIDIA GPUs
+    for intensive computational tasks and leverage AWS’s specialized hardware, including AWS Trainium for efficient
+    model training and AWS Inferentia for cost-effective model inference at scale.'
+  - 'Build, Scale, and Optimize AI/ML Platforms on Amazon EKS 🚀: > **Note:** AIoEKS is in active development. For
+    upcoming features and enhancements, check out the issues section.'
+  - '🔐 Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ai-on-eks/blob/main/README.md
+  path: README.md
+  blob_sha: 808a42b0bb78f97616cdaef342129d024987c846
+  retrieved: true
+- type: manifest
+  path: website/package.json
+  blob_sha: b28611ced01200d844bda9cb27329724d2438c58
+  retrieved: true
+- type: manifest
+  path: blueprints/inference/gradio-ui/Dockerfile
+  blob_sha: b48102d308a18190300e981408a536b5b01bd109
+  retrieved: true
+- type: manifest
+  path: blueprints/inference/llama2-13b-chat-rayserve-inf2/Dockerfile
+  blob_sha: 6c2cafc9af1c37411cf4fbf3e0f90911073e64c7
+  retrieved: true
+- type: manifest
+  path: blueprints/inference/llama3-8b-instruct-rayserve-inf2/Dockerfile
+  blob_sha: ecb8cc0b1abc981a442037bfbde8a032861e507b
+  retrieved: true
+- type: manifest
+  path: blueprints/inference/mistral-7b-rayserve-inf2/Dockerfile
+  blob_sha: e4f824cce21a23248c6a805395e56ef808f600e9
+  retrieved: true
+- type: manifest
+  path: blueprints/inference/stable-diffusion-rayserve-gpu/Dockerfile
+  blob_sha: 943dabcbb40ce1cb3cb78759ae1d2f2a27382755
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 251157
+    Python: 213871
+    Jupyter Notebook: 182197
+    Shell: 171605
+    CSS: 41553
+    Dockerfile: 28111
+    JavaScript: 24644
+    Smarty: 3713
+- type: Git tree
+  status: captured
+  sha: 9c4db630af9e6ea49210899287c46c1e3d82dd2a
+  truncated: false
+- type: source_file
+  path: website/src/components/ComparisonTable/index.js
+  blob_sha: 9646a354f92ff0f48861bdad2c0f99361650347e
+  retrieved: true
+- type: source_file
+  path: website/src/components/HomepageFeatures/index.js
+  blob_sha: 2248f1882c812962641616b8ce2ce6dcda250591
+  retrieved: true
+- type: source_file
+  path: website/src/components/ProgressSteps/index.js
+  blob_sha: f52c919a6497b43f2cac53f47d2e7b05921c4451
+  retrieved: true
+- type: source_file
+  path: website/src/components/SectionDivider/index.js
+  blob_sha: 96ab29d965bc77053cc4e7acf84e123c70e1559d
+  retrieved: true

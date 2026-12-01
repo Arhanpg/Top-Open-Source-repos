@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:41:23+00:00
+- Captured: 2026-12-01T22:43:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,14 +47,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 893,787 |
+| Python | 894,186 |
 | Shell | 4,262 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: azure-common, azure-core, azure-identity, azure-mgmt-compute, azure-mgmt-monitor, azure-mgmt-network, azure-mgmt-reservations, azure-mgmt-resource, azure-mgmt-storage, azure-storage-blob, boto3, botocore, coverage, google-api-core, google-api-python-client, google-auth, httplib2, kubernetes, mock, msrest
+- pyproject.toml (capture: captured) — dependency clues: azure-common, azure-core, azure-identity, azure-mgmt-compute, azure-mgmt-monitor, azure-mgmt-network, azure-mgmt-reservations, azure-mgmt-resource, azure-mgmt-storage, azure-storage-blob, boto3, botocore, coverage, google-api-core, google-api-python-client, google-auth, httplib2, kubernetes, msrest, msrestazure
 - setup.py (capture: captured)
 - docs/Makefile (capture: captured)
 - docs/requirements.txt (capture: captured) — dependency clues: recommonmark, sphinx, sphinx-autodoc-typehints, sphinx-rtd-theme
@@ -68,10 +68,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 511
+- Stars at capture: 512
 - Forks at capture: 96
-- Last updated: 2026-11-19T21:41:33Z
-- Last pushed: 2026-11-20T06:00:59Z
+- Last updated: 2026-11-26T00:39:33Z
+- Last pushed: 2026-11-27T01:33:49Z
 - Topics: Not supplied
 
 ## Required manual review

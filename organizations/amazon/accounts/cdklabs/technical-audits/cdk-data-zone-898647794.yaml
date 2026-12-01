@@ -1,0 +1,171 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:10:37+00:00'
+evidence_fingerprint: 0cde3e76d4dad5b542fa819c77ff7d26f8449bb759fd7081c99e8d353d2e295c
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-data-zone
+  repository_id: 898647794
+  url: https://github.com/cdklabs/cdk-data-zone
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-29T00:35:07Z'
+  stars: 4
+  readme_url: https://github.com/cdklabs/cdk-data-zone/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8efd9cad500e9e06683b55d4d9e64c7a04888f98
+  manifest_paths:
+  - package.json
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - src/index.ts
+  - assets/form/main.py
+  - assets/glossaries/main.py
+  - assets/glossary_terms/main.py
+  repository_tree:
+    status: captured
+    sha: a9cc80266769f7a97d731b51408bcdfea555c69f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**CDK Amazon DataZone** is an AWS CDK construct library that simplifies the creation and management
+    of **Amazon DataZone** resources. This library enables developers to automate data governance, data cataloging,
+    and secure data sharing across domains by using familiar infrastructure-as-code practices with AWS CDK.'
+  why_used: '**CDK Amazon DataZone** is an AWS CDK construct library that simplifies the creation and management
+    of **Amazon DataZone** resources. This library enables developers to automate data governance, data cataloging,
+    and secure data sharing across domains by using familiar infrastructure-as-code practices with AWS CDK.'
+  core_features:
+  - name: Easily create and manage Amazon DataZone components, such as Domains, Projects, and Environments.
+    description: Easily create and manage Amazon DataZone components, such as Domains, Projects, and Environments.
+    evidence:
+    - README.md#Features
+  - name: Seamless integration with the AWS CDK ecosystem, allowing users to manage DataZone resources alongside
+      other AWS resources.
+    description: Seamless integration with the AWS CDK ecosystem, allowing users to manage DataZone resources alongside
+      other AWS resources.
+    evidence:
+    - README.md#Features
+  - name: Support for secure resource configurations like KMS encryption, S3 bucket management, and domain-level
+      blueprinting.
+    description: Support for secure resource configurations like KMS encryption, S3 bucket management, and domain-level
+      blueprinting.
+    evidence:
+    - README.md#Features
+  - name: '**Domain Creation**: Easily create Amazon DataZone Domains with encryption and other security features.'
+    description: '**Domain Creation**: Easily create Amazon DataZone Domains with encryption and other security
+      features.'
+    evidence:
+    - README.md#Key Features Highlighted
+  - name: '**Project Management**: Use Blueprints, Forms, and Glossaries to structure data governance.'
+    description: '**Project Management**: Use Blueprints, Forms, and Glossaries to structure data governance.'
+    evidence:
+    - README.md#Key Features Highlighted
+  - name: '**Environment Profiles**: Manage different environments within your data projects to ensure proper data
+      governance policies.'
+    description: '**Environment Profiles**: Manage different environments within your data projects to ensure proper
+      data governance policies.'
+    evidence:
+    - README.md#Key Features Highlighted
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@cdklabs/cdk-cicd-wrapper-cli'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - cdk-nag
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, assets/form/main.py,
+    assets/glossaries/main.py, assets/glossary_terms/main.py'
+  setup_and_usage:
+  - 'Installation: To install this library, use the following npm command:'
+  - 'Installation: npm install @cdklabs/cdk-data-zone'
+  - 'Usage Example: Here’s an example of how to use the **@cdklabs/cdk-data-zone** library in your AWS CDK project:'
+  - 'Usage Example: import { App, RemovalPolicy } from ''aws-cdk-lib'';'
+  - 'Usage Example: import { Key } from ''aws-cdk-lib/aws-kms'';'
+  - 'Usage Example: import { Bucket, BucketEncryption } from ''aws-cdk-lib/aws-s3'';'
+  - 'Usage Example: const app = new App();'
+  - 'Usage Example: const stack = new Stack(app, ''TestStack'');'
+  limitations:
+  - 'Security policy: Please see the SECURITY.md for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-data-zone/blob/main/README.md
+  path: README.md
+  blob_sha: 8efd9cad500e9e06683b55d4d9e64c7a04888f98
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c3634a8e819b3ea8e84a7df3b0eaccf151e8dd49
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: ee32de462969ac64fd30e967139ce61e949ec6cf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 76007
+    Python: 47516
+    Dockerfile: 848
+    Shell: 610
+- type: Git tree
+  status: captured
+  sha: a9cc80266769f7a97d731b51408bcdfea555c69f
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 892f375ca1313316a9ec4af06f7636151da37512
+  retrieved: true
+- type: source_file
+  path: assets/form/main.py
+  blob_sha: 38eee31253417c0de6715ac5b472a8fd680d0d11
+  retrieved: true
+- type: source_file
+  path: assets/glossaries/main.py
+  blob_sha: 142873640a0d13e79aa91def265422b1c5bd1dc6
+  retrieved: true
+- type: source_file
+  path: assets/glossary_terms/main.py
+  blob_sha: 4c85389b646d2d4e9de448461db16512ae653c2c
+  retrieved: true

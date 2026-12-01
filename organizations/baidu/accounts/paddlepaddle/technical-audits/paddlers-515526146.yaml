@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:11:10+00:00'
+evidence_fingerprint: 34fead175e7b276354d195dfcdff9b90650ec2c5263b08715745a6604db4c34b
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleRS
+  repository_id: 515526146
+  url: https://github.com/PaddlePaddle/PaddleRS
+  description: Awesome Remote Sensing Toolkit based on PaddlePaddle.
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-20T19:26:46Z'
+  stars: 493
+  readme_url: https://github.com/PaddlePaddle/PaddleRS/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: bacd3186b4b14c80d5fca6e6776c9a5bb0b1841c
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  - setup.py
+  - examples/building_extraction/Dockerfile
+  - paddlers/models/ppdet/ext_op/setup.py
+  - paddlers/models/ppgan/utils/setup.py
+  source_files_inspected:
+  - paddlers/models/ppdet/utils/cli.py
+  - paddlers/models/paddleseg/core/__init__.py
+  - paddlers/models/paddleseg/core/infer.py
+  - paddlers/models/paddleseg/core/predict.py
+  repository_tree:
+    status: captured
+    sha: 37159af485a8dad0f7b5a5196d0417385a4a3ff7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: README_CN.md
+  why_used: Awesome Remote Sensing Toolkit based on PaddlePaddle.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Cuda
+    - Shell
+    - C++
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - chardet
+    - colorama
+    - cython
+    - easydict
+    - filelock
+    - foliume
+    - geojson
+    - lap
+    - motmetrics
+    - munch
+    - natsort
+    - numba
+    - opencv-contrib-python
+    - openpyxl
+    - paddleslim
+    - pandas
+    - protobuf
+    - pycocotools
+    - scikit-image
+    - scikit-learn
+    - scipy
+    - shapely
+    - spyndex
+    - visualdl
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: paddlers/models/ppdet/utils/cli.py,
+    paddlers/models/paddleseg/core/__init__.py, paddlers/models/paddleseg/core/infer.py, paddlers/models/paddleseg/core/predict.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleRS/blob/develop/README.md
+  path: README.md
+  blob_sha: bacd3186b4b14c80d5fca6e6776c9a5bb0b1841c
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 8b549d5f8e0f9b697b91fa6e3ba96ea23ec38316
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ca07db55d3ca660ae9cd500fec49cdc0a50d24c7
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: f4a4660d40c336b231cc7471b63b7753ebe4b0de
+  retrieved: true
+- type: manifest
+  path: examples/building_extraction/Dockerfile
+  blob_sha: f62bb3421f06da5931b4a8486322934c336f2062
+  retrieved: true
+- type: manifest
+  path: paddlers/models/ppdet/ext_op/setup.py
+  blob_sha: 5892f4625c263b9eac19a434aca10968882bc4bc
+  retrieved: true
+- type: manifest
+  path: paddlers/models/ppgan/utils/setup.py
+  blob_sha: 3e17cb7636f814daf5b4b71d683163157f575e3c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 9181417
+    Cuda: 57703
+    Shell: 29050
+    C++: 24817
+    Dockerfile: 1716
+- type: Git tree
+  status: captured
+  sha: 37159af485a8dad0f7b5a5196d0417385a4a3ff7
+  truncated: false
+- type: source_file
+  path: paddlers/models/ppdet/utils/cli.py
+  blob_sha: d013358b9ccdc13c4064c7ec1c828610f7b6ebe3
+  retrieved: true
+- type: source_file
+  path: paddlers/models/paddleseg/core/__init__.py
+  blob_sha: 35189064a6996aaf9acbb3e1d70ac8da16912bf5
+  retrieved: true
+- type: source_file
+  path: paddlers/models/paddleseg/core/infer.py
+  blob_sha: d5df03e86e292896e76dae12813efa3a52d39e35
+  retrieved: true
+- type: source_file
+  path: paddlers/models/paddleseg/core/predict.py
+  blob_sha: c4176651ebcf6030c46b8aa470dff73cfb6e94aa
+  retrieved: true

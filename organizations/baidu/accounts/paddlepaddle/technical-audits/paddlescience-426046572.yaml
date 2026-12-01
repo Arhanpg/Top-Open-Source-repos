@@ -1,0 +1,166 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:27:44+00:00'
+evidence_fingerprint: 6ad2220b893bd76d1767aa327bdbd432e4ace52a509ba0bdcfa8f425fad24904
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleScience
+  repository_id: 426046572
+  url: https://github.com/PaddlePaddle/PaddleScience
+  description: PaddleScience is SDK and library for developing AI-driven scientific computing applications based
+    on PaddlePaddle.
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T01:46:37Z'
+  stars: 456
+  readme_url: https://github.com/PaddlePaddle/PaddleScience/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: ce8914fa9ab9680e7bff5cb89eaffe9e6371efd2
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - docker/Dockerfile
+  - docs/requirements.txt
+  - examples/amgnet/requirements.txt
+  source_files_inspected:
+  - jointContribution/AI_Disease_Climate/main.py
+  - jointContribution/CFDGCN/main.py
+  - jointContribution/CHGNet/main.py
+  - jointContribution/DU_CNN/main.py
+  repository_tree:
+    status: captured
+    sha: 7c71c67163e3a31ed5e1fb2d4469591d103e6541
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> *Developed with PaddlePaddle*'
+  why_used: PaddleScience is SDK and library for developing AI-driven scientific computing applications based on
+    PaddlePaddle.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Cuda
+    - Shell
+    - C
+    - Dockerfile
+    - Cython
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - colorlog
+    - einops
+    - h5py
+    - hydra-core
+    - imageio
+    - matplotlib
+    - meshio
+    - mike
+    - mkdocs
+    - mkdocs-autorefs
+    - mkdocs-git-revision-date-localized-plugin
+    - mkdocs-glightbox
+    - mkdocs-include-markdown-plugin
+    - mkdocs-material
+    - mkdocs-material-extensions
+    - mkdocs-static-i18n
+    - mkdocs-video
+    - mkdocstrings
+    - mkdocstrings-python
+    - numpy
+    - psutil
+    - pyamg
+    - pydantic
+    - pyevtk
+    - pymdown-extensions
+    - pyyaml
+    - requests
+    - scikit-learn
+    - scikit-optimize
+    - scipy
+    - seaborn
+    - sympy
+    - tqdm
+    - typing-extensions
+    - wget
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: jointContribution/AI_Disease_Climate/main.py,
+    jointContribution/CFDGCN/main.py, jointContribution/CHGNet/main.py, jointContribution/DU_CNN/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleScience/blob/develop/README.md
+  path: README.md
+  blob_sha: ce8914fa9ab9680e7bff5cb89eaffe9e6371efd2
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 129f6f32a18c7fcc30b98193916be0c626fbfe04
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 401a48d9fa477ccc16b782b0dcfea25244620112
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: be651f4b8f2813da96fc25ba7c74350817584591
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 852a7e20cce20b1865b38177607c6ec2424fc67c
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: dbe8339727f3ebca94a45ec218f0e5b991e714fc
+  retrieved: true
+- type: manifest
+  path: examples/amgnet/requirements.txt
+  blob_sha: 2bc47469db8a24bde9d97361582aa6024428c060
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4717900
+    Jupyter Notebook: 456501
+    Cuda: 64420
+    Shell: 30672
+    C: 20108
+    Dockerfile: 3837
+    Cython: 3099
+- type: Git tree
+  status: captured
+  sha: 7c71c67163e3a31ed5e1fb2d4469591d103e6541
+  truncated: false
+- type: source_file
+  path: jointContribution/AI_Disease_Climate/main.py
+  blob_sha: d5f6c6e05a961e79c1510463860aae29c95477c3
+  retrieved: true
+- type: source_file
+  path: jointContribution/CFDGCN/main.py
+  blob_sha: 7f6048520878337db52b358ea20b0f03b6fa69e2
+  retrieved: true
+- type: source_file
+  path: jointContribution/CHGNet/main.py
+  blob_sha: 83c29853629bdb485276ffa8165b3f8c9e9353a2
+  retrieved: true
+- type: source_file
+  path: jointContribution/DU_CNN/main.py
+  blob_sha: 4294b8cd158a1ef479ab8150842a9509ffd02f93
+  retrieved: true

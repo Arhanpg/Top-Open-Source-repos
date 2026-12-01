@@ -1,0 +1,161 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:18:23+00:00'
+evidence_fingerprint: f6f07633d95600bef1810a15a4c514fb8db01acbd9d7233dc00f58e1b69ee74f
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Multi-Interface-Chatbot-using-Amazon-Q-and-Slack-with-CloudFront-Clickable-References
+  repository_id: 904448432
+  url: https://github.com/aws-samples/Multi-Interface-Chatbot-using-Amazon-Q-and-Slack-with-CloudFront-Clickable-References
+  description: This app is a RAG (Retrieval Augmented Generation) chatbot that uses Amazon Q and Slack as it interface.
+    It also provides a CloudFront links whenever it provides a source.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-13T18:31:13Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/Multi-Interface-Chatbot-using-Amazon-Q-and-Slack-with-CloudFront-Clickable-References/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bd286fc56a2c803ea8097e138d29ef72d09a060d
+  manifest_paths:
+  - requirements.txt
+  - lambdas/documentation_processing/requirements.txt
+  - lambdas/metrics/requirements.txt
+  - lambdas/slack_bot/requirements.txt
+  - lambdas/slack_ingest/requirements.txt
+  - lambdas/slack_processing/requirements.txt
+  source_files_inspected:
+  - app.py
+  - lambdas/documentation_processing/index.py
+  - lambdas/documentation_processing/process.py
+  - lambdas/documentation_processing/s3.py
+  repository_tree:
+    status: captured
+    sha: 88b137b3f87ef19b407b6bb8c1b6654c9b99d467
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This application is an AI-powered chatbot designed to help users navigate and utilize the Spack package
+    manager tool. This innovative chatbot that employs Retrieval-Augmented Generation (RAG) technology to provide
+    responses to user queries and can be interacted with both in Slack and Amazon Q. This solution can be applied
+    to a variety of use cases that require knowledge integration to a chatbot. The two main selling points of this
+    solution is: (1) having the ability to interact with the chatbot in two mediums and (2) being able to show sources
+    in websites and documents in an S3 bucket via CloudFront.'
+  why_used: This app is a RAG (Retrieval Augmented Generation) chatbot that uses Amazon Q and Slack as it interface.
+    It also provides a CloudFront links whenever it provides a source.
+  core_features:
+  - name: Slackbot and Amazon Q both share the same vector database reducing solution complexity and cost.
+    description: Slackbot and Amazon Q both share the same vector database reducing solution complexity and cost.
+    evidence:
+    - 'README.md#Notable Features:'
+  - name: 'Both Slackbot and Amazon Q bot provides clickable links to its sources for generating answers in their
+      responses:'
+    description: 'Both Slackbot and Amazon Q bot provides clickable links to its sources for generating answers
+      in their responses:'
+    evidence:
+    - 'README.md#Notable Features:'
+  - name: https://spack-tutorial.readthedocs.io/en/latest/index.html
+    description: https://spack-tutorial.readthedocs.io/en/latest/index.html
+    evidence:
+    - 'README.md#Notable Features:'
+  - name: Text files (docuemnts/slack/*.txt) uploaded to S3 bucket via CloudFront distribution
+    description: Text files (docuemnts/slack/*.txt) uploaded to S3 bucket via CloudFront distribution
+    evidence:
+    - 'README.md#Notable Features:'
+  - name: Automated updates of both data sources.
+    description: Automated updates of both data sources.
+    evidence:
+    - 'README.md#Notable Features:'
+  - name: 'Dashboard for tracking bot invocations for Slack and Amazon Q:'
+    description: 'Dashboard for tracking bot invocations for Slack and Amazon Q:'
+    evidence:
+    - 'README.md#Notable Features:'
+  - name: Aws Console -> Amazon Q Business -> Radiuss -> Analytics dashboard
+    description: Aws Console -> Amazon Q Business -> Radiuss -> Analytics dashboard
+    evidence:
+    - 'README.md#Notable Features:'
+  - name: Aws Console -> Cloudformation -> Stacks -> SlackStack -> Outputs -> AmazonQCloudwatchDashboardOutput
+    description: Aws Console -> Cloudformation -> Stacks -> SlackStack -> Outputs -> AmazonQCloudwatchDashboardOutput
+    evidence:
+    - 'README.md#Notable Features:'
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk-lib
+    - aws-lambda-powertools
+    - aws_xray_sdk
+    - cdk-nag
+    - constructs
+    - pypandoc
+    - pypandoc_binary
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, lambdas/documentation_processing/index.py,
+    lambdas/documentation_processing/process.py, lambdas/documentation_processing/s3.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Multi-Interface-Chatbot-using-Amazon-Q-and-Slack-with-CloudFront-Clickable-References/blob/main/README.md
+  path: README.md
+  blob_sha: bd286fc56a2c803ea8097e138d29ef72d09a060d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8d2b688cf9c436f2ba5cc1430b3c618723da4711
+  retrieved: true
+- type: manifest
+  path: lambdas/documentation_processing/requirements.txt
+  blob_sha: 0da3a7c11d6e6b8cf027faf9c3a85fd3102fb6a9
+  retrieved: true
+- type: manifest
+  path: lambdas/metrics/requirements.txt
+  blob_sha: 9394556a05490c586f8a74f38f4791ba30324642
+  retrieved: true
+- type: manifest
+  path: lambdas/slack_bot/requirements.txt
+  blob_sha: 9394556a05490c586f8a74f38f4791ba30324642
+  retrieved: true
+- type: manifest
+  path: lambdas/slack_ingest/requirements.txt
+  blob_sha: 9394556a05490c586f8a74f38f4791ba30324642
+  retrieved: true
+- type: manifest
+  path: lambdas/slack_processing/requirements.txt
+  blob_sha: 9394556a05490c586f8a74f38f4791ba30324642
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 88b137b3f87ef19b407b6bb8c1b6654c9b99d467
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: 42794fc0f2250d8541f46923d5b8ab2e173cef6a
+  retrieved: true
+- type: source_file
+  path: lambdas/documentation_processing/index.py
+  blob_sha: 69b33a5f86adc6c13133ffdbf206a427a64c9576
+  retrieved: true
+- type: source_file
+  path: lambdas/documentation_processing/process.py
+  blob_sha: 1f0c0f47a7ac64468339ec347c56af7d97e45558
+  retrieved: true
+- type: source_file
+  path: lambdas/documentation_processing/s3.py
+  blob_sha: 2fd79342e9d29cc8fee5ad74d9f9f3462c9b6138
+  retrieved: true

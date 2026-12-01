@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T18:40:22+00:00'
-evidence_fingerprint: d51b0a075059a6e3f26694ec245facd530c7f98756048d35455f6db275a321df
+generated_at: '2026-12-01T23:27:53+00:00'
+evidence_fingerprint: a3172dac1db2c4a3c6a890353cb538dfe69058c970879046457ca13a7414731c
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -33,7 +33,7 @@ repository_metadata:
   - tooling/e2e-cost/cmd/subscription-cost-gather/main.go
   repository_tree:
     status: captured
-    sha: dfe78384379f42d4fe597c7bf6c86eb8cf497acb
+    sha: d09bfd32714c87543a4bcb52df73d1281c8c81e7
     truncated: true
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -45,7 +45,18 @@ analysis:
     Cluster Service integration, management cluster controllers, and all Azure infrastructure as code.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - Bicep
+    - Shell
+    - Go Template
+    - Makefile
+    - JavaScript
+    - HTML
+    - TypeSpec
+    - Dockerfile
+    - Python
+    - PowerShell
     frameworks_and_libraries: []
     dependencies:
     - '@autorest/core'
@@ -114,10 +125,21 @@ evidence_sources:
   blob_sha: b448d150037c67bba530271a0151d384e46938b3
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 27086211
+    Bicep: 1422486
+    Shell: 329419
+    Go Template: 198040
+    Makefile: 158737
+    JavaScript: 105946
+    HTML: 94810
+    TypeSpec: 77545
+    Dockerfile: 18275
+    Python: 11041
+    PowerShell: 5030
 - type: Git tree
   status: captured
-  sha: dfe78384379f42d4fe597c7bf6c86eb8cf497acb
+  sha: d09bfd32714c87543a4bcb52df73d1281c8c81e7
   truncated: true
 - type: source_file
   path: admin/server/main.go

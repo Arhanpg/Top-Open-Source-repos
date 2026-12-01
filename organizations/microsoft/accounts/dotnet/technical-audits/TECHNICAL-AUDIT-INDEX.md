@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-01T19:04:45+00:00
+Updated: 2026-12-01T23:31:20+00:00
 
 ## Status counts
 
-- evidence_only: 50
+- evidence_only: 56
 
 ## Repository dossiers
 
@@ -15,6 +15,12 @@ Updated: 2026-12-01T19:04:45+00:00
 | android-55075302 | evidence_only | [android-55075302.md](android-55075302.md) | [android-55075302.yaml](android-55075302.yaml) |
 | android-api-docs-696825170 | evidence_only | [android-api-docs-696825170.md](android-api-docs-696825170.md) | [android-api-docs-696825170.yaml](android-api-docs-696825170.yaml) |
 | android-libraries-222508781 | evidence_only | [android-libraries-222508781.md](android-libraries-222508781.md) | [android-libraries-222508781.yaml](android-libraries-222508781.yaml) |
+| android-libzipsharp-61309402 | evidence_only | [android-libzipsharp-61309402.md](android-libzipsharp-61309402.md) | [android-libzipsharp-61309402.yaml](android-libzipsharp-61309402.yaml) |
+| android-native-tools-367130872 | evidence_only | [android-native-tools-367130872.md](android-native-tools-367130872.md) | [android-native-tools-367130872.yaml](android-native-tools-367130872.yaml) |
+| android-samples-841412 | evidence_only | [android-samples-841412.md](android-samples-841412.md) | [android-samples-841412.yaml](android-samples-841412.yaml) |
+| android-tools-61571042 | evidence_only | [android-tools-61571042.md](android-tools-61571042.md) | [android-tools-61571042.yaml](android-tools-61571042.yaml) |
+| announcements-85252569 | evidence_only | [announcements-85252569.md](announcements-85252569.md) | [announcements-85252569.yaml](announcements-85252569.yaml) |
+| api-docs-sync-193951280 | evidence_only | [api-docs-sync-193951280.md](api-docs-sync-193951280.md) | [api-docs-sync-193951280.yaml](api-docs-sync-193951280.yaml) |
 | aspnetapidocs-44024822 | evidence_only | [aspnetapidocs-44024822.md](aspnetapidocs-44024822.md) | [aspnetapidocs-44024822.yaml](aspnetapidocs-44024822.yaml) |
 | aspnetcore-docs-28239455 | evidence_only | [aspnetcore-docs-28239455.md](aspnetcore-docs-28239455.md) | [aspnetcore-docs-28239455.yaml](aspnetcore-docs-28239455.yaml) |
 | aspnetcore-docs-automation-1380224983 | evidence_only | [aspnetcore-docs-automation-1380224983.md](aspnetcore-docs-automation-1380224983.md) | [aspnetcore-docs-automation-1380224983.yaml](aspnetcore-docs-automation-1380224983.yaml) |

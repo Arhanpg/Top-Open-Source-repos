@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:18:55+00:00'
+evidence_fingerprint: ecdcbb9412243d00ef45a0cb3da67006ddf2e2c681b49d0df2a0726d61dc0066
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-docker-image-deployment
+  repository_id: 521384946
+  url: https://github.com/cdklabs/cdk-docker-image-deployment
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T00:22:57Z'
+  stars: 87
+  readme_url: https://github.com/cdklabs/cdk-docker-image-deployment/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5bbba336311c537f8d5dd54410549260d0416af8
+  manifest_paths:
+  - package.json
+  - test/assets/test1/Dockerfile
+  - test/assets/test2/Dockerfile
+  source_files_inspected:
+  - src/codebuild-handler/index.ts
+  - src/index.ts
+  - src/destination.ts
+  - src/docker-image-deployment.ts
+  repository_tree:
+    status: captured
+    sha: 27b039f16b1bbea2c18454de30e757f1333b23c8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This module allows you to copy docker image assets to a repository you control. This can be necessary
+    if you want to build a Docker image in one CDK app and consume it in a different app or outside the CDK, or
+    if you want to apply a lifecycle policy to all images of a part of your application.
+  why_used: This module allows you to copy docker image assets to a repository you control. This can be necessary
+    if you want to build a Docker image in one CDK app and consume it in a different app or outside the CDK, or
+    if you want to apply a lifecycle policy to all images of a part of your application.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@stylistic/eslint-plugin'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - aws-sdk
+    - commit-and-tag-version
+    - constructs
+    - esbuild
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/codebuild-handler/index.ts,
+    src/index.ts, src/destination.ts, src/docker-image-deployment.ts'
+  setup_and_usage:
+  - 'Getting Started: Below is a basic example for how to use the DockerImageDeployment API:'
+  - 'Getting Started: import * as ecr from ''aws-cdk-lib/aws-ecr'';'
+  - 'Getting Started: import * as imagedeploy from ''cdk-docker-image-deployment'';'
+  - 'Getting Started: const repo = ecr.Repository.fromRepositoryName(this, ''MyRepository'', ''myrepository'');'
+  - 'Getting Started: new imagedeploy.DockerImageDeployment(this, ''ExampleImageDeploymentWithTag'', {'
+  - 'Getting Started: source: imagedeploy.Source.directory(''path/to/directory''),'
+  - 'Getting Started: destination: imagedeploy.Destination.ecr(repo, {'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-docker-image-deployment/blob/main/README.md
+  path: README.md
+  blob_sha: 5bbba336311c537f8d5dd54410549260d0416af8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 16a5055e856065b7dee6b261f58c5409c130b973
+  retrieved: true
+- type: manifest
+  path: test/assets/test1/Dockerfile
+  blob_sha: 2d15621a1aa83771fca46804d7a4a668ec7888d8
+  retrieved: true
+- type: manifest
+  path: test/assets/test2/Dockerfile
+  blob_sha: 3fe24b8e5e34430108254d963239ba66a0e25812
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 32565
+    Dockerfile: 154
+- type: Git tree
+  status: captured
+  sha: 27b039f16b1bbea2c18454de30e757f1333b23c8
+  truncated: false
+- type: source_file
+  path: src/codebuild-handler/index.ts
+  blob_sha: 3d1e085f784fd5f9f8787370efd9650498025d23
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: ffea9ffb0b5f1239c2b348f4204ed4488d7a4c03
+  retrieved: true
+- type: source_file
+  path: src/destination.ts
+  blob_sha: af93ae116a40947c2aab1787fd3b764c671d5844
+  retrieved: true
+- type: source_file
+  path: src/docker-image-deployment.ts
+  blob_sha: 5814d5e7d63f131ce4f9ee242bcc4798e9aa146e
+  retrieved: true

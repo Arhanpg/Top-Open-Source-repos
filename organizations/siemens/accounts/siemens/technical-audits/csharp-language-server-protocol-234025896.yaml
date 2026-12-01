@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:29:19+00:00'
+evidence_fingerprint: 215404356c15271bb4f9d5cfd54313825330f9ad541d03446ee8d31921671e1d
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/csharp-language-server-protocol
+  repository_id: 234025896
+  url: https://github.com/siemens/csharp-language-server-protocol
+  description: Language Server Protocol in C#
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2023-01-20T20:04:20Z'
+  stars: 1
+  readme_url: https://github.com/siemens/csharp-language-server-protocol/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 540a477d6a01439af8094524bb82fac90df11d07
+  manifest_paths:
+  - package.json
+  - atom-testextension/package.json
+  - vscode-testextension/package.json
+  source_files_inspected:
+  - atom-testextension/lib/main.js
+  - src/Client/Configuration/ChainedBuilderExtensions.cs
+  - src/Client/Configuration/ChainedConfigurationProvider.cs
+  - src/Client/Configuration/ChainedConfigurationSource.cs
+  repository_tree:
+    status: captured
+    sha: 1caf594265ca498aba5e3f9ebed89fc0cfd32ff0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is an implementation of the Language Server Protocol written entirely in C# for .NET.
+  why_used: Language Server Protocol in C#
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - TypeScript
+    - PowerShell
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/mocha'
+    - '@types/node'
+    - atom-languageclient
+    - husky
+    - lint-staged
+    - prettier
+    - typescript
+    - vscode
+    - vscode-languageclient
+    - vscode-languageserver-protocol
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: atom-testextension/lib/main.js,
+    src/Client/Configuration/ChainedBuilderExtensions.cs, src/Client/Configuration/ChainedConfigurationProvider.cs,
+    src/Client/Configuration/ChainedConfigurationSource.cs'
+  setup_and_usage:
+  - 'Getting Started: 2. run build.ps1 / build.sh'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/csharp-language-server-protocol/blob/master/README.md
+  path: README.md
+  blob_sha: 540a477d6a01439af8094524bb82fac90df11d07
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 31a2396f6560a84e4a30249ef16ef65c88181b90
+  retrieved: true
+- type: manifest
+  path: atom-testextension/package.json
+  blob_sha: 72ac25013da5361bbb008e1ab506dd7b2c683dd4
+  retrieved: true
+- type: manifest
+  path: vscode-testextension/package.json
+  blob_sha: 7b4f7f1372766b2b1550ad33495f6444352aef40
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 3747675
+    TypeScript: 5347
+    PowerShell: 2708
+    Shell: 2252
+    JavaScript: 527
+- type: Git tree
+  status: captured
+  sha: 1caf594265ca498aba5e3f9ebed89fc0cfd32ff0
+  truncated: false
+- type: source_file
+  path: atom-testextension/lib/main.js
+  blob_sha: e03e64a296cdee8a966c8027963b026769f5d0de
+  retrieved: true
+- type: source_file
+  path: src/Client/Configuration/ChainedBuilderExtensions.cs
+  blob_sha: f54dc22771fab8693b3ba5f55959d89e8ceb15f8
+  retrieved: true
+- type: source_file
+  path: src/Client/Configuration/ChainedConfigurationProvider.cs
+  blob_sha: 6092767951a34f36537f5daefe04308010c4f52f
+  retrieved: true
+- type: source_file
+  path: src/Client/Configuration/ChainedConfigurationSource.cs
+  blob_sha: c247a8f94c702be3cb44c2a87437f519996a0659
+  retrieved: true

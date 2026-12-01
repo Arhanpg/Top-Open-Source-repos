@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:19:19+00:00'
+evidence_fingerprint: cbeb9bcc73b41c0e42d793a26849208f0e8a6042d14a133b158530d457e2ad7b
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/ins
+  repository_id: 35104997
+  url: https://github.com/baidu/ins
+  description: iNexus, coordinate large scale services
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-26T06:43:31Z'
+  stars: 215
+  readme_url: https://github.com/baidu/ins/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5f89b455dc7b168b70b857ebf20f1f6eb8ad12fa
+  manifest_paths:
+  - Makefile
+  - thirdparty/leveldb/Makefile
+  source_files_inspected:
+  - src/client/ins_cli.cc
+  - src/client/ncli.cc
+  - src/client/sample.cc
+  - src/common/asm_atomic.h
+  repository_tree:
+    status: captured
+    sha: 0d4b02ee9964087f660b5f3138576b1e4e35ed35
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**nexus**, used to be known as *i name service(ins)*, is a high available key-value store to hold crucial
+    meta data, which also support mechanism to coordinate large scale services.'
+  why_used: iNexus, coordinate large scale services
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Shell
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/client/ins_cli.cc,
+    src/client/ncli.cc, src/client/sample.cc, src/common/asm_atomic.h'
+  setup_and_usage:
+  - 'Installation and Usage: Use build.sh to solve dependency problem, or export proper environment variable to
+    tell Makefile to find proper headers and libraries. All necessary dependencies are listed at the beginning of
+    Makefile. Proved on g++ and clang++.'
+  - 'Installation and Usage: The sandbox directory holds a few scripts for starting a test cluster on localhost
+    and old-fashioned client tools.'
+  - 'Installation and Usage: * Use start_all.sh to start a 5-nodes cluster on current server, and generate flagfile
+    for other scripts'
+  - 'Installation and Usage: * Use stop_all.sh to stop all nodes, and clean_all.sh to stop cluster and clean up
+    all data and log'
+  - 'Installation and Usage: * Use stop_one.sh and start_one.sh to temporarily disable and enable a node to check
+    the cluster status'
+  - 'Installation and Usage: * Use show_cluster.sh to show the status of cluster'
+  - 'Installation and Usage: * Use ins_shell.sh for old-fasioned nexus client, which uses script to wrap a binary
+    client'
+  - 'Installation and Usage: * Use run_sample.sh to start a 100k write times test and a 100k read times test'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/ins/blob/master/README.md
+  path: README.md
+  blob_sha: 5f89b455dc7b168b70b857ebf20f1f6eb8ad12fa
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e0bbf86cc34cccc70dd1644230cf2b4a815a9a9d
+  retrieved: true
+- type: manifest
+  path: thirdparty/leveldb/Makefile
+  blob_sha: 0eda601cad5f7c3c6d8351ed34f429e94613c903
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 312222
+    Shell: 16272
+    Python: 12694
+    Makefile: 6960
+- type: Git tree
+  status: captured
+  sha: 0d4b02ee9964087f660b5f3138576b1e4e35ed35
+  truncated: false
+- type: source_file
+  path: src/client/ins_cli.cc
+  blob_sha: 6946b013b3494f31152977e5e72484c65613e32d
+  retrieved: true
+- type: source_file
+  path: src/client/ncli.cc
+  blob_sha: 68085c7145e012eb7598e51cca0a16c3d1550981
+  retrieved: true
+- type: source_file
+  path: src/client/sample.cc
+  blob_sha: ff71d0dc0fcc57cac64ab9d1d428ae5ad3ed32bd
+  retrieved: true
+- type: source_file
+  path: src/common/asm_atomic.h
+  blob_sha: 84f3d42a3c4b6a1818375fbb07d23d9c8108cd14
+  retrieved: true

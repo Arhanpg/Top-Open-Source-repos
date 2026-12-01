@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-01T19:04:39+00:00
+Updated: 2026-12-01T23:31:23+00:00
 
 ## Status counts
 
-- evidence_only: 68
+- evidence_only: 75
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -80,3 +80,10 @@ Updated: 2026-12-01T19:04:39+00:00
 | llm-accuracy-stats-1151431147 | evidence_only | [llm-accuracy-stats-1151431147.md](llm-accuracy-stats-1151431147.md) | [llm-accuracy-stats-1151431147.yaml](llm-accuracy-stats-1151431147.yaml) |
 | llmquantileregressionpricing-1171194246 | evidence_only | [llmquantileregressionpricing-1171194246.md](llmquantileregressionpricing-1171194246.md) | [llmquantileregressionpricing-1171194246.yaml](llmquantileregressionpricing-1171194246.yaml) |
 | llmzero-1372198032 | evidence_only | [llmzero-1372198032.md](llmzero-1372198032.md) | [llmzero-1372198032.yaml](llmzero-1372198032.yaml) |
+| macro-1446763263 | evidence_only | [macro-1446763263.md](macro-1446763263.md) | [macro-1446763263.yaml](macro-1446763263.yaml) |
+| magid-814416683 | evidence_only | [magid-814416683.md](magid-814416683.md) | [magid-814416683.yaml](magid-814416683.yaml) |
+| massive-amr-791914895 | evidence_only | [massive-amr-791914895.md](massive-amr-791914895.md) | [massive-amr-791914895.yaml](massive-amr-791914895.yaml) |
+| mdseval-1058263483 | evidence_only | [mdseval-1058263483.md](mdseval-1058263483.md) | [mdseval-1058263483.yaml](mdseval-1058263483.yaml) |
+| memerag-956501191 | evidence_only | [memerag-956501191.md](memerag-956501191.md) | [memerag-956501191.yaml](memerag-956501191.yaml) |
+| mile-897918884 | evidence_only | [mile-897918884.md](mile-897918884.md) | [mile-897918884.yaml](mile-897918884.yaml) |
+| mo-lightgbm-930635731 | evidence_only | [mo-lightgbm-930635731.md](mo-lightgbm-930635731.md) | [mo-lightgbm-930635731.yaml](mo-lightgbm-930635731.yaml) |

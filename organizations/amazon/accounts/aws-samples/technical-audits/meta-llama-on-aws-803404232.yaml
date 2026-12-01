@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:10:06+00:00'
+evidence_fingerprint: d951a0bd2c54fda1b3c13c6f7ebb79fb1fbc95904ea86cf24d62d62ac166bac8
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Meta-Llama-on-AWS
+  repository_id: 803404232
+  url: https://github.com/aws-samples/Meta-Llama-on-AWS
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-02T02:02:28Z'
+  stars: 114
+  readme_url: https://github.com/aws-samples/Meta-Llama-on-AWS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: abb6f599110e8383ffb5a300a706046e66602c9c
+  manifest_paths:
+  - llama3.3-finetuning-on-ec2/requirements.txt
+  - long-text-summarization/requirements.txt
+  - RAG-recipes/requirements.txt
+  - Llama-3.2-Custom-Model-Import/scripts/requirements.txt
+  - MCP/financial-mcp-llama4-strands/requirements.txt
+  - workshops/doc_processing/requirements.txt
+  source_files_inspected:
+  - agents/sre-multi-agent/fast_agentcore/frontend/src/lib/agentcore-client/index.ts
+  - agents/strands/text-to-python-ide/frontend/src/App.js
+  - agents/strands/text-to-python-ide/frontend/src/index.js
+  - agents/sre-multi-agent/bedrock_kb/bin/app.ts
+  repository_tree:
+    status: captured
+    sha: 8d79c50058dd3bcd0e9ef0dbb1a5ad10c329482c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Example Jupyter notebooks that demonstrate how to build, train, and deploy applications using Meta's
+    Llama family models using Amazon SageMaker, Amazon Bedrock, and other open-source components.
+  why_used: Example Jupyter notebooks that demonstrate how to build, train, and deploy applications using Meta's
+    Llama family models using Amazon SageMaker, Amazon Bedrock, and other open-source components.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - bedrock-agentcore
+    - bedrock-agentcore-starter-toolkit
+    - bitsandbytes
+    - boto3
+    - botocore
+    - datasets
+    - evaluate
+    - faiss-cpu
+    - fastmcp
+    - finnhub-python
+    - gradio
+    - huggingface_hub
+    - langchain
+    - langchain-aws
+    - mcp
+    - numpy
+    - pandas
+    - peft
+    - pillow
+    - pydantic
+    - pypdf
+    - python-dotenv
+    - scikit-learn
+    - sqlalchemy
+    - strands-agents
+    - strands-agents-tools
+    - torch
+    - transformers
+    - trl
+    - yahoo-finance-server
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agents/sre-multi-agent/fast_agentcore/frontend/src/lib/agentcore-client/index.ts,
+    agents/strands/text-to-python-ide/frontend/src/App.js, agents/strands/text-to-python-ide/frontend/src/index.js,
+    agents/sre-multi-agent/bedrock_kb/bin/app.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Meta-Llama-on-AWS/blob/main/README.md
+  path: README.md
+  blob_sha: abb6f599110e8383ffb5a300a706046e66602c9c
+  retrieved: true
+- type: manifest
+  path: llama3.3-finetuning-on-ec2/requirements.txt
+  blob_sha: 245a1fd04d8f5253378a5a37f7db9c1fa6cc264a
+  retrieved: true
+- type: manifest
+  path: long-text-summarization/requirements.txt
+  blob_sha: 000339ba88e461be58f152f3e34bd2f3954f7c61
+  retrieved: true
+- type: manifest
+  path: RAG-recipes/requirements.txt
+  blob_sha: 8dc0a7ab30459b81ab07a89e00dc949efdd7ec28
+  retrieved: true
+- type: manifest
+  path: Llama-3.2-Custom-Model-Import/scripts/requirements.txt
+  blob_sha: 409d28602f2e28bfe5fd9ab4937899016aee702a
+  retrieved: true
+- type: manifest
+  path: MCP/financial-mcp-llama4-strands/requirements.txt
+  blob_sha: 1b230b5a19e762a5063a4d2fee0acb28fa7c412e
+  retrieved: true
+- type: manifest
+  path: workshops/doc_processing/requirements.txt
+  blob_sha: 8f91714296a533d630dae69085660e52425bd5c4
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 8d79c50058dd3bcd0e9ef0dbb1a5ad10c329482c
+  truncated: false
+- type: source_file
+  path: agents/sre-multi-agent/fast_agentcore/frontend/src/lib/agentcore-client/index.ts
+  blob_sha: d90c7eabb853315ef4c1f30f3b5c4e3074c902db
+  retrieved: true
+- type: source_file
+  path: agents/strands/text-to-python-ide/frontend/src/App.js
+  blob_sha: b697ba990818366aaa7d730472a2dbe9215ac2da
+  retrieved: true
+- type: source_file
+  path: agents/strands/text-to-python-ide/frontend/src/index.js
+  blob_sha: 593edf12164929741fcf320cf79a317893ee7353
+  retrieved: true
+- type: source_file
+  path: agents/sre-multi-agent/bedrock_kb/bin/app.ts
+  blob_sha: 5c87ed214177463977822bd55e75ea71e80988fd
+  retrieved: true

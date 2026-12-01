@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-01T19:04:44+00:00
+Updated: 2026-12-01T23:31:27+00:00
 
 ## Status counts
 
-- evidence_only: 57
+- evidence_only: 63
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -72,3 +72,9 @@ Updated: 2026-12-01T19:04:44+00:00
 | office365dsc-185458381 | evidence_only | [office365dsc-185458381.md](office365dsc-185458381.md) | [office365dsc-185458381.yaml](office365dsc-185458381.yaml) |
 | officedocs-exchange-test-pr-de-de-131181198 | evidence_only | [officedocs-exchange-test-pr-de-de-131181198.md](officedocs-exchange-test-pr-de-de-131181198.md) | [officedocs-exchange-test-pr-de-de-131181198.yaml](officedocs-exchange-test-pr-de-de-131181198.yaml) |
 | officedocs-exchange-test-pr-es-es-132021117 | evidence_only | [officedocs-exchange-test-pr-es-es-132021117.md](officedocs-exchange-test-pr-es-es-132021117.md) | [officedocs-exchange-test-pr-es-es-132021117.yaml](officedocs-exchange-test-pr-es-es-132021117.yaml) |
+| officedocs-exchange-test-pr-fr-fr-131179896 | evidence_only | [officedocs-exchange-test-pr-fr-fr-131179896.md](officedocs-exchange-test-pr-fr-fr-131179896.md) | [officedocs-exchange-test-pr-fr-fr-131179896.yaml](officedocs-exchange-test-pr-fr-fr-131179896.yaml) |
+| officedocs-exchange-test-pr-it-it-131180843 | evidence_only | [officedocs-exchange-test-pr-it-it-131180843.md](officedocs-exchange-test-pr-it-it-131180843.md) | [officedocs-exchange-test-pr-it-it-131180843.yaml](officedocs-exchange-test-pr-it-it-131180843.yaml) |
+| officedocs-exchange-test-pr-ja-jp-131180893 | evidence_only | [officedocs-exchange-test-pr-ja-jp-131180893.md](officedocs-exchange-test-pr-ja-jp-131180893.md) | [officedocs-exchange-test-pr-ja-jp-131180893.yaml](officedocs-exchange-test-pr-ja-jp-131180893.yaml) |
+| officedocs-exchange-test-pr-ko-kr-131180942 | evidence_only | [officedocs-exchange-test-pr-ko-kr-131180942.md](officedocs-exchange-test-pr-ko-kr-131180942.md) | [officedocs-exchange-test-pr-ko-kr-131180942.yaml](officedocs-exchange-test-pr-ko-kr-131180942.yaml) |
+| officedocs-exchange-test-pr-pt-br-131181005 | evidence_only | [officedocs-exchange-test-pr-pt-br-131181005.md](officedocs-exchange-test-pr-pt-br-131181005.md) | [officedocs-exchange-test-pr-pt-br-131181005.yaml](officedocs-exchange-test-pr-pt-br-131181005.yaml) |
+| officedocs-exchange-test-pr-ru-ru-131181038 | evidence_only | [officedocs-exchange-test-pr-ru-ru-131181038.md](officedocs-exchange-test-pr-ru-ru-131181038.md) | [officedocs-exchange-test-pr-ru-ru-131181038.yaml](officedocs-exchange-test-pr-ru-ru-131181038.yaml) |

@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-functions-connector-extension](https://github.com/Azure/azure-functions-connector-extension)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/azure-functions-connector-extension/blob/main/README.md)
-- README blob SHA: 55cd6e0728554fd3631055d13eb066fb1fa4ac28
-- README bytes captured: 11255
+- README blob SHA: a237e98f5ce2554800555c8f6641cabdcfd281b9
+- README bytes captured: 11564
 - README truncated at capture limit: False
 - Repository ID: 1185819996
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T19:22:03+00:00
+- Captured: 2026-12-01T20:56:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -39,7 +39,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Required settings and optional tuning
 - Documentation
 - Copilot Skills
-- Test Samples
+- Test Apps
 - Building
 - Roadmap
 - Data Collection
@@ -62,8 +62,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | C# | 446,835 |
 | Python | 12,273 |
-| JavaScript | 4,810 |
-| TypeScript | 4,162 |
+| JavaScript | 10,422 |
+| Java | 6,469 |
+| Go | 6,259 |
+| TypeScript | 4,160 |
+| PowerShell | 3,939 |
 
 ## Build and dependency manifest paths
 
@@ -85,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1
+- Stars at capture: 2
 - Forks at capture: 4
-- Last updated: 2026-11-12T21:14:01Z
-- Last pushed: 2026-11-18T19:24:57Z
+- Last updated: 2026-11-25T00:25:59Z
+- Last pushed: 2026-11-26T04:34:00Z
 - Topics: azure, connector, function-app, functions
 
 ## Required manual review

@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-01T19:04:39+00:00
+Updated: 2026-12-01T23:31:25+00:00
 
 ## Status counts
 
-- evidence_only: 48
+- evidence_only: 54
 
 ## Repository dossiers
 
@@ -57,4 +57,10 @@ Updated: 2026-12-01T19:04:39+00:00
 | firestorm-422433996 | evidence_only | [firestorm-422433996.md](firestorm-422433996.md) | [firestorm-422433996.yaml](firestorm-422433996.yaml) |
 | forward-346556304 | evidence_only | [forward-346556304.md](forward-346556304.md) | [forward-346556304.yaml](forward-346556304.yaml) |
 | frankenstein-892487026 | evidence_only | [frankenstein-892487026.md](frankenstein-892487026.md) | [frankenstein-892487026.yaml](frankenstein-892487026.yaml) |
+| freeze-omni-893766709 | evidence_only | [freeze-omni-893766709.md](freeze-omni-893766709.md) | [freeze-omni-893766709.yaml](freeze-omni-893766709.yaml) |
+| game-creation-agents-1413006394 | evidence_only | [game-creation-agents-1413006394.md](game-creation-agents-1413006394.md) | [game-creation-agents-1413006394.yaml](game-creation-agents-1413006394.yaml) |
+| gameaisdk-287203686 | evidence_only | [gameaisdk-287203686.md](gameaisdk-287203686.md) | [gameaisdk-287203686.yaml](gameaisdk-287203686.yaml) |
+| gamersiharnessdemo-1468393622 | evidence_only | [gamersiharnessdemo-1468393622.md](gamersiharnessdemo-1468393622.md) | [gamersiharnessdemo-1468393622.yaml](gamersiharnessdemo-1468393622.yaml) |
+| gautomator-75371470 | evidence_only | [gautomator-75371470.md](gautomator-75371470.md) | [gautomator-75371470.yaml](gautomator-75371470.yaml) |
 | github-1010860903 | evidence_only | [github-1010860903.md](github-1010860903.md) | [github-1010860903.yaml](github-1010860903.yaml) |
+| gt-49566965 | evidence_only | [gt-49566965.md](gt-49566965.md) | [gt-49566965.yaml](gt-49566965.yaml) |

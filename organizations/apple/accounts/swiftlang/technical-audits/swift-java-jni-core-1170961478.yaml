@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:27:26+00:00'
+evidence_fingerprint: 603e924c0ddf43f6ba400c1f79f688f0dddccea83834d04743ef6124f6d812e3
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-java-jni-core
+  repository_id: 1170961478
+  url: https://github.com/swiftlang/swift-java-jni-core
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-24T13:23:29Z'
+  stars: 35
+  readme_url: https://github.com/swiftlang/swift-java-jni-core/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 872d8c0d0d5abba93b19179e20ce329fbd84396f
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - scripts/run-linkage-test.sh
+  - Sources/CSwiftJavaJNI/dummy.c
+  - Sources/CSwiftJavaJNI/include/CSwiftJavaJNI.h
+  repository_tree:
+    status: captured
+    sha: 8ab3b474893a82d1c4f7385a815d26ddb42bc577
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The swift-java-jni-core package presents a *low-level* Swift-friendly interface to the Java Native Interface
+    (JNI) specification, which is the universal set of data types and functions for interacting with a Java Virtual
+    Machine and compatible derivatives, such as the Android Runtime (ART). You can view it as a thin layer on top
+    of the jni.h along with pre-packaged type conversions and ways to interact with the JVM from Swift.
+  why_used: The swift-java-jni-core package presents a *low-level* Swift-friendly interface to the Java Native Interface
+    (JNI) specification, which is the universal set of data types and functions for interacting with a Java Virtual
+    Machine and compatible derivatives, such as the Android Runtime (ART). You can view it as a thin layer on top
+    of the jni.h along with pre-packaged type conversions and ways to interact with the JVM from Swift.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Objective-C
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, scripts/run-linkage-test.sh,
+    Sources/CSwiftJavaJNI/dummy.c, Sources/CSwiftJavaJNI/include/CSwiftJavaJNI.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-java-jni-core/blob/main/README.md
+  path: README.md
+  blob_sha: 872d8c0d0d5abba93b19179e20ce329fbd84396f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 124510
+    Objective-C: 24682
+    Shell: 1704
+    C: 550
+- type: Git tree
+  status: captured
+  sha: 8ab3b474893a82d1c4f7385a815d26ddb42bc577
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: fad8874d598ed17e85be2e7b16bd1fca1fbc4f8f
+  retrieved: true
+- type: source_file
+  path: scripts/run-linkage-test.sh
+  blob_sha: 22d623052b194f8274c6a65b880ac12df87e3169
+  retrieved: true
+- type: source_file
+  path: Sources/CSwiftJavaJNI/dummy.c
+  blob_sha: 336008819f0014ca2e1ac80cf2a4919e1bd26fc2
+  retrieved: true
+- type: source_file
+  path: Sources/CSwiftJavaJNI/include/CSwiftJavaJNI.h
+  blob_sha: d44aaaceaebc0432b113280ee13b20b5df1a1798
+  retrieved: true

@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:17:10+00:00'
+evidence_fingerprint: 4ee71bd49c5c91fdc09e68e2c68626fede61f0d618243869ac20e64385079bda
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/OctoPrint-LEDStripControl
+  repository_id: 84597719
+  url: https://github.com/google/OctoPrint-LEDStripControl
+  description: OctoPrint plugin that intercepts M150 GCode commands and controls local GPIOs connected to LEDs.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-28T18:09:38Z'
+  stars: 66
+  readme_url: https://github.com/google/OctoPrint-LEDStripControl/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4c58a71bf555cdc5cbf3ee8628f1d81af7fb0eb4
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - octoprint_LEDStripControl/__init__.py
+  - setup.py
+  repository_tree:
+    status: captured
+    sha: 1b56ae203df673b96408835f52a8c230ad8a5498
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: OctoPrint Plugin that intercepts M150 GCode commands and controls local GPIOs accordingly.
+  why_used: OctoPrint plugin that intercepts M150 GCode commands and controls local GPIOs connected to LEDs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - OctoPrint
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: octoprint_LEDStripControl/__init__.py,
+    setup.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/OctoPrint-LEDStripControl/blob/master/README.md
+  path: README.md
+  blob_sha: 4c58a71bf555cdc5cbf3ee8628f1d81af7fb0eb4
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 92672627015fb6693c624a4739ff71783bf55b7e
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: c2602af6f6830c47f85f01482a2defe190e01483
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8963
+    HTML: 2085
+- type: Git tree
+  status: captured
+  sha: 1b56ae203df673b96408835f52a8c230ad8a5498
+  truncated: false
+- type: source_file
+  path: octoprint_LEDStripControl/__init__.py
+  blob_sha: 0459957c95422400af5a2d4eee4e5ff4b19ca003
+  retrieved: true
+- type: source_file
+  path: setup.py
+  blob_sha: c2602af6f6830c47f85f01482a2defe190e01483
+  retrieved: true

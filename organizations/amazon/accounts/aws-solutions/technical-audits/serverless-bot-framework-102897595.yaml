@@ -1,0 +1,168 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:10:14+00:00'
+evidence_fingerprint: 0666875be415b7f9913a53664d4e68818090e384e07dd04be4151abb6eccc224
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/serverless-bot-framework
+  repository_id: 102897595
+  url: https://github.com/aws-solutions/serverless-bot-framework
+  description: A solution which enables a multilingual conversational platform, facilitating the creation of applications
+    using voice and text
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-07-21T09:17:26Z'
+  stars: 42
+  readme_url: https://github.com/aws-solutions/serverless-bot-framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 52b826c6f0cb2b35c38085da4bb5231adecdcb55
+  manifest_paths:
+  - deployment/cdk-solution-helper/package.json
+  - source/infrastructure/package.json
+  - source/samples/lex-lambdas/requirements.txt
+  - source/samples/webclient/package.json
+  - source/samples/write-api-to-ssm-custom-resource/requirements.txt
+  - source/services/core/package.json
+  source_files_inspected:
+  - source/samples/webclient/src/App.js
+  - source/samples/webclient/src/index.js
+  - source/services/core/index.js
+  - deployment/cdk-solution-helper/index.js
+  repository_tree:
+    status: captured
+    sha: 5b4f0da9610faa9918d84eee04296007aea53613
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Serverless Bot Framework is a collection of AWS services combined into a single solution that any
+    company can use to have a scalable and high-available multi-language audiobot, chatbot and touch interface with
+    their customers.
+  why_used: A solution which enables a multilingual conversational platform, facilitating the creation of applications
+    using voice and text
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - JavaScript
+    - Shell
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/ui-react'
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-apigateway'
+    - '@aws-cdk/aws-cognito'
+    - '@aws-cdk/aws-dynamodb'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/aws-lambda'
+    - '@aws-cdk/aws-s3'
+    - '@aws-cdk/aws-s3-assets'
+    - '@aws-cdk/core'
+    - '@aws-solutions-constructs/aws-cloudfront-s3'
+    - '@aws-solutions-constructs/aws-cognito-apigateway-lambda'
+    - '@aws-solutions-constructs/aws-lambda-dynamodb'
+    - '@aws-solutions-constructs/aws-lambda-s3'
+    - '@aws-solutions-constructs/aws-s3-lambda'
+    - '@aws-solutions-constructs/core'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/jest'
+    - '@types/node'
+    - aws-amplify
+    - aws-cdk
+    - aws-sdk
+    - crhelper
+    - dotenv
+    - fs
+    - jest
+    - js-combinatorics
+    - react
+    - react-dom
+    - react-scripts
+    - react-toastify
+    - requests
+    - source-map-support
+    - string-sanitizer
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/samples/webclient/src/App.js,
+    source/samples/webclient/src/index.js, source/services/core/index.js, deployment/cdk-solution-helper/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/serverless-bot-framework/blob/main/README.md
+  path: README.md
+  blob_sha: 52b826c6f0cb2b35c38085da4bb5231adecdcb55
+  retrieved: true
+- type: manifest
+  path: deployment/cdk-solution-helper/package.json
+  blob_sha: b00bbcfc0d17fa29bd0a5275d664cbd16ae9ddac
+  retrieved: true
+- type: manifest
+  path: source/infrastructure/package.json
+  blob_sha: ac8d23adce8922c86bec07111e2d528ae99d15be
+  retrieved: true
+- type: manifest
+  path: source/samples/lex-lambdas/requirements.txt
+  blob_sha: 4261e68093c3593b8107aa9cad6621f80566ad20
+  retrieved: true
+- type: manifest
+  path: source/samples/webclient/package.json
+  blob_sha: ab30c2981144a2fa7cbaea42699c3c0f2c29f74a
+  retrieved: true
+- type: manifest
+  path: source/samples/write-api-to-ssm-custom-resource/requirements.txt
+  blob_sha: 76fcf1658283862e0bda0d2bf290cf7b260aea0b
+  retrieved: true
+- type: manifest
+  path: source/services/core/package.json
+  blob_sha: d28ff4a7b0347b6434d20ccfe0bfe2fe553118c5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 294906
+    TypeScript: 91897
+    JavaScript: 51527
+    Shell: 13916
+    CSS: 3039
+    HTML: 1794
+- type: Git tree
+  status: captured
+  sha: 5b4f0da9610faa9918d84eee04296007aea53613
+  truncated: false
+- type: source_file
+  path: source/samples/webclient/src/App.js
+  blob_sha: f16c9b828cd6d75a85609b949dbd7a5c23ee03d4
+  retrieved: true
+- type: source_file
+  path: source/samples/webclient/src/index.js
+  blob_sha: 1e0a819ea71ae1830fede4f6d21ff8d968face7e
+  retrieved: true
+- type: source_file
+  path: source/services/core/index.js
+  blob_sha: d404147c153253346cbef0845fb81df9449c2492
+  retrieved: true
+- type: source_file
+  path: deployment/cdk-solution-helper/index.js
+  blob_sha: 6daec5c9daf845596c6931bb17d78c0944bd4364
+  retrieved: true

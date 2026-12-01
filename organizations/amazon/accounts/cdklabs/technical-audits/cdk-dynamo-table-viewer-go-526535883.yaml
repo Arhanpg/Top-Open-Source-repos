@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:31:19+00:00'
+evidence_fingerprint: e7ce202bd33f0bdb0b3de3bdb42b208e59c14741482e090c15bc6bb9fede4eef
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-dynamo-table-viewer-go
+  repository_id: 526535883
+  url: https://github.com/cdklabs/cdk-dynamo-table-viewer-go
+  description: A CDK construct which exposes an endpoint with the contents of a DynamoDB table  Topics Resources
+    License
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-28T08:31:58Z'
+  stars: 3
+  readme_url: https://github.com/cdklabs/cdk-dynamo-table-viewer-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c3dd4c6ad6e980db0abb3aaed4a2403402d87e04
+  manifest_paths:
+  - dynamotableviewer/go.mod
+  source_files_inspected:
+  - dynamotableviewer/main.go
+  - dynamotableviewer/internal/types.go
+  - dynamotableviewer/jsii/jsii.go
+  - dynamotableviewer/TableViewer.go
+  repository_tree:
+    status: captured
+    sha: f49d910b6836f7851f3d2ad4fe41246441751d0f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains Go bindings for https://github.com/cdklabs/cdk-dynamo-table-viewer.
+  why_used: A CDK construct which exposes an endpoint with the contents of a DynamoDB table  Topics Resources License
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-cdk-go/awscdk/v2
+    - github.com/aws/constructs-go/constructs/v10
+    - github.com/aws/jsii-runtime-go
+    - github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2
+    - github.com/cdklabs/awscdk-asset-kubectl-go/kubectlv20/v2
+    - github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv5/v2
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dynamotableviewer/main.go,
+    dynamotableviewer/internal/types.go, dynamotableviewer/jsii/jsii.go, dynamotableviewer/TableViewer.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-dynamo-table-viewer-go/blob/main/README.md
+  path: README.md
+  blob_sha: c3dd4c6ad6e980db0abb3aaed4a2403402d87e04
+  retrieved: true
+- type: manifest
+  path: dynamotableviewer/go.mod
+  blob_sha: f1636a869e4b75458c635aad527211b7c09559c2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 6504
+- type: Git tree
+  status: captured
+  sha: f49d910b6836f7851f3d2ad4fe41246441751d0f
+  truncated: false
+- type: source_file
+  path: dynamotableviewer/main.go
+  blob_sha: beaef8fbe9657bf5d22c425aeb45b03c1d7e1cbd
+  retrieved: true
+- type: source_file
+  path: dynamotableviewer/internal/types.go
+  blob_sha: 5b4e933885316796c5a3c5c11ad83601b11f6ef2
+  retrieved: true
+- type: source_file
+  path: dynamotableviewer/jsii/jsii.go
+  blob_sha: 90b80c44f9c13ab2ba0b23fafab8e3b08af4b124
+  retrieved: true
+- type: source_file
+  path: dynamotableviewer/TableViewer.go
+  blob_sha: 6a95e3276cbc7ecd843c1e0b6fa9999e831a6929
+  retrieved: true

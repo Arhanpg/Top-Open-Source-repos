@@ -1,0 +1,188 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:29:04+00:00'
+evidence_fingerprint: f2410b34979f47d50c855320268f3797f1dd1d6d0beb72576196bf2642995445
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-cap-genai-rag
+  repository_id: 691464050
+  url: https://github.com/SAP-samples/btp-cap-genai-rag
+  description: Explore this repository for GenAI samples on SAP Business Technology Platform (SAP BTP). We provide
+    examples for single and multitenant versions, showcasing integration of LLMs via SAP AI Core, LangChain in SAP
+    CAP, and advanced techniques like Retrieval Augmented Generation (RAG).
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-05T10:59:36Z'
+  stars: 141
+  readme_url: https://github.com/SAP-samples/btp-cap-genai-rag/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a2db759649dd3fb80eb34402a3ccbbdbdffdfb72
+  manifest_paths:
+  - package.json
+  - db/package.json
+  - router/Dockerfile
+  - router/package.json
+  - app/html5-deployer/package.json
+  - app/ui/package.json
+  source_files_inspected:
+  - router/index.js
+  - app/ui/webapp/Component.ts
+  - app/ui/webapp/controller/App.controller.ts
+  - app/ui/webapp/controller/BaseController.ts
+  repository_tree:
+    status: captured
+    sha: fe5b61d461805ab1dd66d2e5680b24c2b8eec19f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to our dedicated GitHub repository, designed to provide valuable support to developers, partners
+    and customers aiming to create advanced **GenAI** solutions on **SAP Business Technology Platform (SAP BTP)**
+    following the **Reference Architecture**. Inside, you'll find a carefully crafted example that follows SAP BTP's
+    respected Golden Path development approach. Discover how to smoothly integrate different **Foundation Models**
+    and **Large Language Models (LLMs)** via **Generative AI Hub** by SAP AI Core, make the most of LangChain in
+    CAP and use advanced techniques like output parsing according a custom schema or **Retrieval Augmented Generation
+    (RAG)** through embeddings and **SAP HANA Cloud's Vector Engine** to achieve even higher value for your use
+    case.
+  why_used: Explore this repository for GenAI samples on SAP Business Technology Platform (SAP BTP). We provide
+    examples for single and multitenant versions, showcasing integration of LLMs via SAP AI Core, LangChain in SAP
+    CAP, and advanced techniques like Retrieval Augmented Generation (RAG).
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HCL
+    - HTML
+    - CAP CDS
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/cds-typer'
+    - '@cap-js/cds-types'
+    - '@cap-js/hana'
+    - '@cap-js/sqlite'
+    - '@langchain/community'
+    - '@langchain/core'
+    - '@sap-ai-sdk/ai-api'
+    - '@sap-ai-sdk/langchain'
+    - '@sap-cloud-sdk/connectivity'
+    - '@sap-cloud-sdk/http-client'
+    - '@sap-cloud-sdk/openapi'
+    - '@sap/approuter'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/hana-client'
+    - '@sap/hdi-deploy'
+    - '@sap/html5-app-deployer'
+    - '@sap/xsenv'
+    - '@sapui5/types'
+    - '@types/express'
+    - '@types/node'
+    - '@types/sap__xsenv'
+    - '@ui5/cli'
+    - '@wdio/spec-reporter'
+    - ai
+    - cross-env
+    - eslint
+    - express
+    - langchain
+    - npm-run-all
+    - prettier
+    - tsx
+    - typescript
+    - ui5-middleware-livereload
+    - ui5-middleware-simpleproxy
+    - ui5-task-zipper
+    - ui5-tooling-transpile
+    - wdio-qunit-service
+    - zod
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: router/index.js, app/ui/webapp/Component.ts,
+    app/ui/webapp/controller/App.controller.ts, app/ui/webapp/controller/BaseController.ts'
+  setup_and_usage:
+  - 'Getting started: This sample scenario comes with a step-by-step tutorial for a deployment in your own SAP BTP
+    landscape. Check the following chapters and setup the scenario step-by-step in your own environment. The guide
+    covers the deployment of the single-tenant as well as the multitenant version of the application.'
+  - 'Getting started: 1. Scenario Introduction'
+  - 'Getting started: 3. Scenario Deployment'
+  - 'Getting started: 4. Application Testing'
+  - 'Getting started: 5. Extend the solution'
+  limitations:
+  - 'Known Issues, Open Tasks and Additional Details: - **Error during paketo build process**'
+  - 'Known Issues, Open Tasks and Additional Details: - Description: The **cap-js/sqlite** package is currently
+    not part of the dependencies as it causes issues during the paketo build process.'
+  - 'Known Issues, Open Tasks and Additional Details: - Workaround: Install the **cap-js/sqlite** package manually
+    without saving it in your package dependencies by running - **npm i @cap-js/sqlite --no-save** in the _/(multi/single)-tenant/code_
+    directory.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-cap-genai-rag/blob/main/README.md
+  path: README.md
+  blob_sha: a2db759649dd3fb80eb34402a3ccbbdbdffdfb72
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b9e1d1f9f2ae879733d80e2aae7c6ad536054ec5
+  retrieved: true
+- type: manifest
+  path: db/package.json
+  blob_sha: 7aeff430ac2338bd42ccda0f1cfcfada7cb00728
+  retrieved: true
+- type: manifest
+  path: router/Dockerfile
+  blob_sha: b4ee10eb5cadfce8c85a203eae2c1c7e927d318c
+  retrieved: true
+- type: manifest
+  path: router/package.json
+  blob_sha: c15e50302eb9fb6ad039f3ba95b445efa9fb84d6
+  retrieved: true
+- type: manifest
+  path: app/html5-deployer/package.json
+  blob_sha: 23a0d1b067bf8d1646daae4e38fefa9a09f82224
+  retrieved: true
+- type: manifest
+  path: app/ui/package.json
+  blob_sha: 1f7a59a9b9a28298edca5077bf79e59f7aed171f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 85087
+    HCL: 17818
+    HTML: 3502
+    CAP CDS: 3311
+    JavaScript: 290
+    Dockerfile: 166
+- type: Git tree
+  status: captured
+  sha: fe5b61d461805ab1dd66d2e5680b24c2b8eec19f
+  truncated: false
+- type: source_file
+  path: router/index.js
+  blob_sha: d68902c0ff75bdd44bebd4cc198ef6bcb4752b04
+  retrieved: true
+- type: source_file
+  path: app/ui/webapp/Component.ts
+  blob_sha: 9bfead4992bf994f51fc6c01fd8273355b05091f
+  retrieved: true
+- type: source_file
+  path: app/ui/webapp/controller/App.controller.ts
+  blob_sha: 8b974b3bb971c27aee8c055832c5e001d8b76ce5
+  retrieved: true
+- type: source_file
+  path: app/ui/webapp/controller/BaseController.ts
+  blob_sha: 8bb6aa88ad687329a92d61faae6ed4798b4a9837
+  retrieved: true

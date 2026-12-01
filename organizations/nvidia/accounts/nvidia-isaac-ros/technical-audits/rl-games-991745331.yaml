@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:07:49+00:00'
+evidence_fingerprint: 67c3a23ae36c753cadc41f0c4767c12527436b4f22d1cf649b2fc31565b3bd00
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/rl_games
+  repository_id: 991745331
+  url: https://github.com/NVIDIA-ISAAC-ROS/rl_games
+  description: RL implementations
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2025-05-28T05:29:11Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/rl_games/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 591166f55c64fb813c7da5b4e46d2ae4648588e1
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  source_files_inspected:
+  - rl_games/algos_torch/a2c_continuous.py
+  - rl_games/algos_torch/a2c_discrete.py
+  repository_tree:
+    status: captured
+    sha: f0fc3c3ff41990b5f777a24a04f81ae3feaed10c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Implemented in Pytorch:'
+  why_used: RL implementations
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - AutoROM
+    - PyYAML
+    - ale-py
+    - brax
+    - envpool
+    - gym
+    - jax
+    - mujoco-py
+    - opencv-python
+    - psutil
+    - setproctitle
+    - tensorboard
+    - tensorboardX
+    - wandb
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rl_games/__init__.py,
+    rl_games/algos_torch/__init__.py, rl_games/algos_torch/a2c_continuous.py, rl_games/algos_torch/a2c_discrete.py'
+  setup_and_usage:
+  - 'Quickstart: Colab in the Cloud: Explore RL Games quick and easily in colab notebooks:'
+  - 'Quickstart: Colab in the Cloud: * Mujoco training Mujoco envpool training example.'
+  - 'Quickstart: Colab in the Cloud: * Brax training Brax training example, with keeping all the observations and
+    actions on GPU.'
+  - 'Quickstart: Colab in the Cloud: * Onnx discrete space export example with Cartpole envpool training example.'
+  - 'Quickstart: Colab in the Cloud: * Onnx continuous space export example with Pendulum envpool training example.'
+  - 'Quickstart: Colab in the Cloud: * Onnx continuous space with LSTM export example with Pendulum envpool training
+    example.'
+  - 'Installation: For maximum training performance a preliminary installation of Pytorch 2.2 or newer with CUDA
+    12.1 or newer is highly recommended:'
+  - 'Installation: conda install pytorch torchvision pytorch-cuda=12.1 -c pytorch -c nvidia or:'
+  limitations:
+  - 'Known issues: * Running a single environment with Isaac Gym can cause crash, if it happens switch to at least
+    2 environments simulated in parallel'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/rl_games/blob/master/README.md
+  path: README.md
+  blob_sha: 591166f55c64fb813c7da5b4e46d2ae4648588e1
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e73c4c42db3dee3d352e9a579df8340cf7a5d54b
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: d3c36193fc498bb5e026d6940d6362a4935cb128
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 23878718
+    Python: 427317
+- type: Git tree
+  status: captured
+  sha: f0fc3c3ff41990b5f777a24a04f81ae3feaed10c
+  truncated: false
+- type: source_file
+  path: rl_games/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: rl_games/algos_torch/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: rl_games/algos_torch/a2c_continuous.py
+  blob_sha: e93ea36211a1c34169c83227b35436ee2814463b
+  retrieved: true
+- type: source_file
+  path: rl_games/algos_torch/a2c_discrete.py
+  blob_sha: a69ba9bb4076ca98b49ccae8c6857e01a7367e44
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-12-01T19:04:41+00:00
+Updated: 2026-12-01T23:31:24+00:00
 
 ## Status counts
 
-- evidence_only: 52
+- evidence_only: 58
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -62,5 +62,11 @@ Updated: 2026-12-01T19:04:41+00:00
 | dlpack-174562382 | evidence_only | [dlpack-174562382.md](dlpack-174562382.md) | [dlpack-174562382.yaml](dlpack-174562382.yaml) |
 | docker-169118314 | evidence_only | [docker-169118314.md](docker-169118314.md) | [docker-169118314.yaml](docker-169118314.yaml) |
 | docs-172754357 | evidence_only | [docs-172754357.md](docs-172754357.md) | [docs-172754357.yaml](docs-172754357.yaml) |
+| docs-archive-627984440 | evidence_only | [docs-archive-627984440.md](docs-archive-627984440.md) | [docs-archive-627984440.yaml](docs-archive-627984440.yaml) |
+| frigate-259679457 | evidence_only | [frigate-259679457.md](frigate-259679457.md) | [frigate-259679457.yaml](frigate-259679457.yaml) |
 | gaas-483302477 | evidence_only | [gaas-483302477.md](gaas-483302477.md) | [gaas-483302477.yaml](gaas-483302477.yaml) |
+| gha-tools-514317981 | evidence_only | [gha-tools-514317981.md](gha-tools-514317981.md) | [gha-tools-514317981.yaml](gha-tools-514317981.yaml) |
 | github-506698882 | insufficient_evidence | [github-506698882.md](github-506698882.md) | [github-506698882.yaml](github-506698882.yaml) |
+| gpu-bdb-249531822 | evidence_only | [gpu-bdb-249531822.md](gpu-bdb-249531822.md) | [gpu-bdb-249531822.yaml](gpu-bdb-249531822.yaml) |
+| gpuci-build-environment-143346122 | evidence_only | [gpuci-build-environment-143346122.md](gpuci-build-environment-143346122.md) | [gpuci-build-environment-143346122.yaml](gpuci-build-environment-143346122.yaml) |
+| gpuci-mgmt-198697151 | evidence_only | [gpuci-mgmt-198697151.md](gpuci-mgmt-198697151.md) | [gpuci-mgmt-198697151.yaml](gpuci-mgmt-198697151.yaml) |

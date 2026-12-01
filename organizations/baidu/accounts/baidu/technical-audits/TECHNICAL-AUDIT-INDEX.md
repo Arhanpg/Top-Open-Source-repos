@@ -1,10 +1,10 @@
 # Technical audits — baidu
 
-Updated: 2026-12-01T19:04:42+00:00
+Updated: 2026-12-01T23:31:31+00:00
 
 ## Status counts
 
-- evidence_only: 61
+- evidence_only: 67
 
 ## Repository dossiers
 
@@ -59,7 +59,13 @@ Updated: 2026-12-01T19:04:42+00:00
 | go-lib-199766040 | evidence_only | [go-lib-199766040.md](go-lib-199766040.md) | [go-lib-199766040.yaml](go-lib-199766040.yaml) |
 | gpt-118391641 | evidence_only | [gpt-118391641.md](gpt-118391641.md) | [gpt-118391641.yaml](gpt-118391641.yaml) |
 | grafana-tsdb-datasource-155193213 | evidence_only | [grafana-tsdb-datasource-155193213.md](grafana-tsdb-datasource-155193213.md) | [grafana-tsdb-datasource-155193213.yaml](grafana-tsdb-datasource-155193213.yaml) |
+| grafana-tsdb-datasource-backend-155193263 | evidence_only | [grafana-tsdb-datasource-backend-155193263.md](grafana-tsdb-datasource-backend-155193263.md) | [grafana-tsdb-datasource-backend-155193263.yaml](grafana-tsdb-datasource-backend-155193263.yaml) |
+| highflip-600950307 | evidence_only | [highflip-600950307.md](highflip-600950307.md) | [highflip-600950307.yaml](highflip-600950307.yaml) |
 | ice-ba-125794263 | evidence_only | [ice-ba-125794263.md](ice-ba-125794263.md) | [ice-ba-125794263.yaml](ice-ba-125794263.yaml) |
+| information-extraction-174497318 | evidence_only | [information-extraction-174497318.md](information-extraction-174497318.md) | [information-extraction-174497318.yaml](information-extraction-174497318.yaml) |
+| ins-35104997 | evidence_only | [ins-35104997.md](ins-35104997.md) | [ins-35104997.yaml](ins-35104997.yaml) |
+| iot-66996046 | evidence_only | [iot-66996046.md](iot-66996046.md) | [iot-66996046.yaml](iot-66996046.yaml) |
+| iot-edge-sdk-for-iot-parser-66128214 | evidence_only | [iot-edge-sdk-for-iot-parser-66128214.md](iot-edge-sdk-for-iot-parser-66128214.md) | [iot-edge-sdk-for-iot-parser-66128214.yaml](iot-edge-sdk-for-iot-parser-66128214.yaml) |
 | itest-14324719 | evidence_only | [itest-14324719.md](itest-14324719.md) | [itest-14324719.yaml](itest-14324719.yaml) |
 | jprotobuf-rpc-socket-26525663 | evidence_only | [jprotobuf-rpc-socket-26525663.md](jprotobuf-rpc-socket-26525663.md) | [jprotobuf-rpc-socket-26525663.yaml](jprotobuf-rpc-socket-26525663.yaml) |
 | noahv-174317828 | evidence_only | [noahv-174317828.md](noahv-174317828.md) | [noahv-174317828.yaml](noahv-174317828.yaml) |

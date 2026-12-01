@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/aci-edge-sandbox/blob/main/README.md)
 - README blob SHA: c25b0bfe17687470cf398442ce28a3d0af3dd177
+- README bytes captured: 2144
+- README truncated at capture limit: False
 - Repository ID: 1409261159
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:40:37+00:00
+- Captured: 2026-12-01T20:06:30+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> ACI Edge Sandbox enables containerized applications to run in lightweight, Hyper-V isolated environments on edge devices and on-premises infrastructure, without requiring the Azure control plane, giving you guarantees that your application is as isolated in a container as it would be in a VM. ACI Edge Sandbox can use traditional Hyper-V-isolated ACI backends, as well as nvx, a novel cross-platform, OpenVMM-based micro-VM sandbox specialized for agentic workloads. The current bundle includes only nvx as its micro-VM sandbox backend. Additional backends will be added in the future. The SDK is the `aci_edge_sandboxes` Rust crate in `aci-edge-sandbox/`. Its Building it needs Rust
+> The SDK is the **Please do not report
 
 ### README headings
 
@@ -35,13 +37,25 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - Trademarks
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Getting started
+
+> The SDK is the
+
+### Limitations and security: Security
+
+> **Please do not report
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Rust | 654,271 |
+| Rust | 658,365 |
 | PowerShell | 84,348 |
 
 ## Build and dependency manifest paths
@@ -63,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 2
 - Last updated: 2026-11-07T06:45:11Z
-- Last pushed: 2026-11-14T06:50:42Z
+- Last pushed: 2026-11-25T17:29:17Z
 - Topics: Not supplied
 
 ## Required manual review

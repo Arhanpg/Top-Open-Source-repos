@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-storage-fuse](https://github.com/Azure/azure-storage-fuse)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/azure-storage-fuse/blob/main/README.md)
-- README blob SHA: bfac2460aecaa099bda20f5e86b867018250fb91
-- README bytes captured: 4637
+- README blob SHA: 3de98baef0123813330a4c29cda095ddcc0737ca
+- README bytes captured: 4880
 - README truncated at capture limit: False
 - Repository ID: 103307180
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T20:04:19+00:00
+- Captured: 2026-12-01T21:41:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - About
 - Install BlobFuse
 - Mount BlobFuse
+- Run BlobFuse in a container
 - BlobFuse Logging
 - Monitor BlobFuse
 - Find help from your command prompt
@@ -64,9 +65,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 2,430,312 |
-| Python | 144,969 |
-| Shell | 138,277 |
+| Go | 2,430,336 |
+| Python | 152,603 |
+| Shell | 145,742 |
 | C | 56,058 |
 | HTML | 34,463 |
 | Go Template | 3,937 |
@@ -89,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 811
+- Stars at capture: 812
 - Forks at capture: 257
-- Last updated: 2026-11-19T20:37:57Z
-- Last pushed: 2026-11-23T10:37:32Z
+- Last updated: 2026-11-24T23:05:02Z
+- Last pushed: 2026-11-28T10:24:07Z
 - Topics: Not supplied
 
 ## Required manual review

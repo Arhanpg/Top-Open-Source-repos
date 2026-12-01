@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:19:43+00:00'
+evidence_fingerprint: 31bfa0376d90ad61aff10255caf6294b5b9e00e9733ce37f50f99cdf62a0dfcd
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/android-tools
+  repository_id: 61571042
+  url: https://github.com/dotnet/android-tools
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-13T21:30:05Z'
+  stars: 40
+  readme_url: https://github.com/dotnet/android-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3c777c0c104f8519b4bfc291e108e192b9f02158
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - src/Microsoft.Android.Build.BaseTasks/AndroidRidAbiHelper.cs
+  - src/Microsoft.Android.Build.BaseTasks/AndroidRunToolTask.cs
+  - src/Microsoft.Android.Build.BaseTasks/AndroidTask.cs
+  - src/Microsoft.Android.Build.BaseTasks/AndroidToolTask.cs
+  repository_tree:
+    status: captured
+    sha: 17a7a4f466a457f1788830b4e00c2d6e88c50f00
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: dotnet/android-tools has been merged into the dotnet/android repository going forward.
+  why_used: dotnet/android-tools has been merged into the dotnet/android repository going forward.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Makefile
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.Android.Build.BaseTasks/AndroidRidAbiHelper.cs,
+    src/Microsoft.Android.Build.BaseTasks/AndroidRunToolTask.cs, src/Microsoft.Android.Build.BaseTasks/AndroidTask.cs,
+    src/Microsoft.Android.Build.BaseTasks/AndroidToolTask.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/android-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 3c777c0c104f8519b4bfc291e108e192b9f02158
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 865b03118eb3d96e66a2f4ddf7f7a8eadf4c6a40
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 643775
+    Makefile: 2208
+    PowerShell: 1476
+- type: Git tree
+  status: captured
+  sha: 17a7a4f466a457f1788830b4e00c2d6e88c50f00
+  truncated: false
+- type: source_file
+  path: src/Microsoft.Android.Build.BaseTasks/AndroidRidAbiHelper.cs
+  blob_sha: 009181afffdf1a0ae1b02e188ef7589a34963a64
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Android.Build.BaseTasks/AndroidRunToolTask.cs
+  blob_sha: 64fd1ac5ffc6fc2d0f7039c781de5d91d10feaf6
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Android.Build.BaseTasks/AndroidTask.cs
+  blob_sha: 9acb7b8b0564c873285602703498c0603da64960
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Android.Build.BaseTasks/AndroidToolTask.cs
+  blob_sha: 5e9cfe831e4003b7494b2b5aae77887bf9cd1aeb
+  retrieved: true

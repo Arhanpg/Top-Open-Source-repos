@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:07:41+00:00'
+evidence_fingerprint: 32e6aee2e09c69c627772ec71bcc268904bf2bf7cb252e2678b45942798f496f
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/GFMBench-api
+  repository_id: 1164561650
+  url: https://github.com/NVIDIA/GFMBench-api
+  description: GFMBench-API offers a unified middleware that decouples genomic foundation model architectures from
+    diverse tasks, standardizes data streams and metrics, & enables users to submit models through a single interface
+    for reproducible evaluation and reporting
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-22T12:50:16Z'
+  stars: 17
+  readme_url: https://github.com/NVIDIA/GFMBench-api/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8215fe1886df6034529b7d70c705d08e789285da
+  manifest_paths: []
+  source_files_inspected:
+  - gfmbench_api/__init__.py
+  - gfmbench_api/benchmark_report/__init__.py
+  - gfmbench_api/benchmark_report/benchmark_report.py
+  - gfmbench_api/metrics/__init__.py
+  repository_tree:
+    status: captured
+    sha: 4d4da758b1539cd4f4a6eeb875d800582686bc0c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: GFMBench-API is an extensible benchmarking suite for assessing genomic foundation models (GFMs) across
+    a diverse set of downstream tasks, including classification, variant effect prediction, and zero-shot evaluation.
+  why_used: GFMBench-API offers a unified middleware that decouples genomic foundation model architectures from
+    diverse tasks, standardizes data streams and metrics, & enables users to submit models through a single interface
+    for reproducible evaluation and reporting
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gfmbench_api/__init__.py,
+    gfmbench_api/benchmark_report/__init__.py, gfmbench_api/benchmark_report/benchmark_report.py, gfmbench_api/metrics/__init__.py'
+  setup_and_usage:
+  - 'Installation: GFMBench-API separates **package dependencies** from **model dependencies**. Model runtimes (Evo2,
+    Nucleotide Transformer, DNABERT2, etc.) are maintained by their own projects and are not bundled into the core
+    package.'
+  - 'Installation: 1. Create a virtual environment (choose one option):'
+  - 'Installation: **Option A: Using pip (venv)**'
+  - 'Installation: python -m venv gfmbench_env'
+  - 'Installation: source gfmbench_env/bin/activate # On Windows: gfmbench_env\Scripts\activate'
+  - 'Installation: **Option B: Using conda**'
+  - 'Installation: conda create -n gfmbench_env python=3.11'
+  - 'Installation: conda activate gfmbench_env'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/GFMBench-api/blob/main/README.md
+  path: README.md
+  blob_sha: 8215fe1886df6034529b7d70c705d08e789285da
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 636482
+    Jupyter Notebook: 63491
+- type: Git tree
+  status: captured
+  sha: 4d4da758b1539cd4f4a6eeb875d800582686bc0c
+  truncated: false
+- type: source_file
+  path: gfmbench_api/__init__.py
+  blob_sha: be032dac1f673ce8479db556e90d5f88ba6bbb66
+  retrieved: true
+- type: source_file
+  path: gfmbench_api/benchmark_report/__init__.py
+  blob_sha: d7c1cd3546214e373e3ca3d61cbef6b6a4c4cf4b
+  retrieved: true
+- type: source_file
+  path: gfmbench_api/benchmark_report/benchmark_report.py
+  blob_sha: 19f0a584039b81a8dd110a359f363e854dfaed83
+  retrieved: true
+- type: source_file
+  path: gfmbench_api/metrics/__init__.py
+  blob_sha: 32efd9f73714d1fd6e64d4735840979e3f37860c
+  retrieved: true

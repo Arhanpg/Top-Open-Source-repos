@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:17:43+00:00'
+evidence_fingerprint: 392f7ada2bf312ded1e090f2f08e1ccb70383260f30403ee5882c03ff78132e3
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-freertos-ble-android-sdk
+  repository_id: 149186943
+  url: https://github.com/aws/amazon-freertos-ble-android-sdk
+  description: Android SDK for FreeRTOS Bluetooth Devices.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-19T23:16:52Z'
+  stars: 51
+  readme_url: https://github.com/aws/amazon-freertos-ble-android-sdk/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f6711795a9091603a2973898c03c470b82819cce
+  manifest_paths:
+  - build.gradle
+  - amazonfreertossdk/build.gradle
+  - app/build.gradle
+  source_files_inspected:
+  - amazonfreertossdk/src/androidTest/java/software/amazon/freertos/amazonfreertossdk/ExampleInstrumentedTest.java
+  - amazonfreertossdk/src/main/java/software/amazon/freertos/amazonfreertossdk/AmazonFreeRTOSConstants.java
+  - amazonfreertossdk/src/main/java/software/amazon/freertos/amazonfreertossdk/AmazonFreeRTOSDevice.java
+  - amazonfreertossdk/src/main/java/software/amazon/freertos/amazonfreertossdk/AmazonFreeRTOSManager.java
+  repository_tree:
+    status: captured
+    sha: 379096e590e4a0ff6ed35d9f778fb9d587aa4412
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: As of July 31st, 2023, this repository is deprecated. The contents of this repository will remain available
+    but we will no longer provide updates nor accept new contributions and pull requests. We recommend instead that
+    you start here for creating interactions between an Android device and AWS. For Bluetooth Low Energy APIs we
+    recommend you start here.
+  why_used: Android SDK for FreeRTOS Bluetooth Devices.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amazonfreertossdk/src/androidTest/java/software/amazon/freertos/amazonfreertossdk/ExampleInstrumentedTest.java,
+    amazonfreertossdk/src/main/java/software/amazon/freertos/amazonfreertossdk/AmazonFreeRTOSConstants.java, amazonfreertossdk/src/main/java/software/amazon/freertos/amazonfreertossdk/AmazonFreeRTOSDevice.java,
+    amazonfreertossdk/src/main/java/software/amazon/freertos/amazonfreertossdk/AmazonFreeRTOSManager.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-freertos-ble-android-sdk/blob/master/README.md
+  path: README.md
+  blob_sha: f6711795a9091603a2973898c03c470b82819cce
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 6157f26a6710924dd6191d117e9d973ddb36ec47
+  retrieved: true
+- type: manifest
+  path: amazonfreertossdk/build.gradle
+  blob_sha: 7b755f0c1726ab53d317117926fe4272d2a9edcf
+  retrieved: true
+- type: manifest
+  path: app/build.gradle
+  blob_sha: e43a9917734676ce4894afb6556950c9f2443778
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 181347
+- type: Git tree
+  status: captured
+  sha: 379096e590e4a0ff6ed35d9f778fb9d587aa4412
+  truncated: false
+- type: source_file
+  path: amazonfreertossdk/src/androidTest/java/software/amazon/freertos/amazonfreertossdk/ExampleInstrumentedTest.java
+  blob_sha: 647a047c8bc7962a1c6995f24837fd22fabca29b
+  retrieved: true
+- type: source_file
+  path: amazonfreertossdk/src/main/java/software/amazon/freertos/amazonfreertossdk/AmazonFreeRTOSConstants.java
+  blob_sha: 815acf3ffd831f638f9e9e844ba1495ba1b006e7
+  retrieved: true
+- type: source_file
+  path: amazonfreertossdk/src/main/java/software/amazon/freertos/amazonfreertossdk/AmazonFreeRTOSDevice.java
+  blob_sha: 14746dac9d6c2ac145b026834371f0a54673614b
+  retrieved: true
+- type: source_file
+  path: amazonfreertossdk/src/main/java/software/amazon/freertos/amazonfreertossdk/AmazonFreeRTOSManager.java
+  blob_sha: f376b1011ff4f0f7faf8145d24e8b4d72aa0be93
+  retrieved: true

@@ -1,0 +1,223 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:26:48+00:00'
+evidence_fingerprint: 052ead8a48a8c37dadb5cbe4d8c994c41881a5e32d83315e745a84e280486a59
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/unified-profile-for-travellers-and-guests-on-aws
+  repository_id: 585695623
+  url: https://github.com/aws-solutions/unified-profile-for-travellers-and-guests-on-aws
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-30T18:11:05Z'
+  stars: 4
+  readme_url: https://github.com/aws-solutions/unified-profile-for-travellers-and-guests-on-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: daaf41feda4282c7b0dbd5a84195ce3af6827547
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - deployment/cdk-solution-helper/package.json
+  - source/tah_lib/pyproject.toml
+  - source/ucp-infra/go.mod
+  - source/ucp-infra/package.json
+  source_files_inspected:
+  - source/ucp-async/src/main/main.go
+  - source/ucp-backend/src/main/main.go
+  - source/ucp-batch/src/main/main.go
+  - source/ucp-change-processor/src/main/main.go
+  repository_tree:
+    status: captured
+    sha: 1d7fec1a5b7f5fd403cbe042e2b91d679acc6061
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This AWS Solution is no longer available. We encourage customers to explore using Amazon Connect Customer
+    Profiles to deduplicate, unify, segment, and activate their traveler and guest profiles. You can find other
+    AWS Solutions in the AWS Solutions Library.**'
+  why_used: '**This AWS Solution is no longer available. We encourage customers to explore using Amazon Connect
+    Customer Profiles to deduplicate, unify, segment, and activate their traveler and guest profiles. You can find
+    other AWS Solutions in the AWS Solutions Library.**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - TypeScript
+    - Python
+    - Shell
+    - JavaScript
+    - HTML
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-glue-alpha'
+    - '@aws-cdk/aws-kinesisfirehose-alpha'
+    - '@aws-cdk/aws-kinesisfirehose-destinations-alpha'
+    - '@aws-cdk/aws-lambda-go-alpha'
+    - '@aws-cdk/aws-servicecatalogappregistry-alpha'
+    - '@aws-solutions-constructs/aws-kinesisstreams-lambda'
+    - '@types/archiver'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - archiver
+    - aws-cdk
+    - aws-cdk-lib
+    - cdk-assets
+    - cdk-nag
+    - constructs
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-import
+    - eslint-plugin-node
+    - eslint-plugin-prettier
+    - github.com/apache/arrow/go/arrow
+    - github.com/apache/thrift
+    - github.com/aws/aws-lambda-go
+    - github.com/aws/aws-sdk-go
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue
+    - github.com/aws/aws-sdk-go-v2/feature/dynamodb/expression
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/cloudformation
+    - github.com/aws/aws-sdk-go-v2/service/customerprofiles
+    - github.com/aws/aws-sdk-go-v2/service/dynamodb
+    - github.com/aws/aws-sdk-go-v2/service/dynamodbstreams
+    - github.com/aws/aws-sdk-go-v2/service/ecs
+    - github.com/aws/aws-sdk-go-v2/service/entityresolution
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/ssm
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/bahlo/generic-list-go
+    - github.com/brianvoe/gofakeit
+    - github.com/brianvoe/gofakeit/v6
+    - github.com/buger/jsonparser
+    - github.com/davecgh/go-spew
+    - github.com/golang/snappy
+    - github.com/google/uuid
+    - github.com/invopop/jsonschema
+    - github.com/jackc/pgpassfile
+    - github.com/jackc/pgservicefile
+    - github.com/jackc/pgx/v5
+    - github.com/jackc/puddle/v2
+    - github.com/jmespath/go-jmespath
+    - github.com/klauspost/compress
+    - github.com/mailru/easyjson
+    - github.com/mmcloughlin/geohash
+    - github.com/opensearch-project/opensearch-go/v2
+    - github.com/pierrec/lz4/v4
+    - github.com/pmezard/go-difflib
+    - github.com/rogpeppe/go-internal
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - github.com/wk8/go-ordered-map/v2
+    - github.com/xeipuuv/gojsonpointer
+    - github.com/xeipuuv/gojsonreference
+    - github.com/xeipuuv/gojsonschema
+    - github.com/xitongsys/parquet-go
+    - github.com/xitongsys/parquet-go-source
+    - golang.org/x/crypto
+    - golang.org/x/sync
+    - golang.org/x/text
+    - golang.org/x/xerrors
+    - gopkg.in/yaml.v3
+    - jest
+    - prettier
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/ucp-async/src/main/main.go,
+    source/ucp-backend/src/main/main.go, source/ucp-batch/src/main/main.go, source/ucp-change-processor/src/main/main.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/unified-profile-for-travellers-and-guests-on-aws/blob/main/README.md
+  path: README.md
+  blob_sha: daaf41feda4282c7b0dbd5a84195ce3af6827547
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: e9ed7122778843cb69cd3c0a82c41fb7e4ef97af
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 5a2b1f6e979afc70131958605cb8da84b4a67710
+  retrieved: true
+- type: manifest
+  path: deployment/cdk-solution-helper/package.json
+  blob_sha: edeca4301d714682e3f74a4e6c89f23d869d33a9
+  retrieved: true
+- type: manifest
+  path: source/tah_lib/pyproject.toml
+  blob_sha: 92eb74d4b8c31669549f8ce3afa0c476ebe9c5a8
+  retrieved: true
+- type: manifest
+  path: source/ucp-infra/go.mod
+  blob_sha: d31ac2236b19fc4575215a4f6db6aad0ca9de40a
+  retrieved: true
+- type: manifest
+  path: source/ucp-infra/package.json
+  blob_sha: 256b1ba74d357a786a6473b4dd9f8e9ba3e4a5c0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 3519678
+    TypeScript: 1052620
+    Python: 281065
+    Shell: 174631
+    JavaScript: 12987
+    HTML: 1264
+    Dockerfile: 763
+    CSS: 493
+- type: Git tree
+  status: captured
+  sha: 1d7fec1a5b7f5fd403cbe042e2b91d679acc6061
+  truncated: false
+- type: source_file
+  path: source/ucp-async/src/main/main.go
+  blob_sha: 2f834b9e5aab13ed9b7d143aa7dbc170cda7eee9
+  retrieved: true
+- type: source_file
+  path: source/ucp-backend/src/main/main.go
+  blob_sha: 86b376ba497b3c00c45bbe641d053bddff504a33
+  retrieved: true
+- type: source_file
+  path: source/ucp-batch/src/main/main.go
+  blob_sha: 144aad0ff41d748db301a649c62b99656ccd93a8
+  retrieved: true
+- type: source_file
+  path: source/ucp-change-processor/src/main/main.go
+  blob_sha: ea8e047ba2157c68905d5d769677376f4f462a58
+  retrieved: true

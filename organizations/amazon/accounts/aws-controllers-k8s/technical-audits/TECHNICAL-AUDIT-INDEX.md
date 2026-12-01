@@ -1,10 +1,10 @@
 # Technical audits — aws-controllers-k8s
 
-Updated: 2026-12-01T19:04:49+00:00
+Updated: 2026-12-01T23:31:22+00:00
 
 ## Status counts
 
-- evidence_only: 55
+- evidence_only: 62
 
 ## Repository dossiers
 
@@ -65,3 +65,10 @@ Updated: 2026-12-01T19:04:49+00:00
 | firehose-controller-640057888 | evidence_only | [firehose-controller-640057888.md](firehose-controller-640057888.md) | [firehose-controller-640057888.yaml](firehose-controller-640057888.yaml) |
 | fsx-controller-1347828522 | evidence_only | [fsx-controller-1347828522.md](fsx-controller-1347828522.md) | [fsx-controller-1347828522.yaml](fsx-controller-1347828522.yaml) |
 | github-397711626 | evidence_only | [github-397711626.md](github-397711626.md) | [github-397711626.yaml](github-397711626.yaml) |
+| globalaccelerator-controller-979016146 | evidence_only | [globalaccelerator-controller-979016146.md](globalaccelerator-controller-979016146.md) | [globalaccelerator-controller-979016146.yaml](globalaccelerator-controller-979016146.yaml) |
+| glue-controller-841738833 | evidence_only | [glue-controller-841738833.md](glue-controller-841738833.md) | [glue-controller-841738833.yaml](glue-controller-841738833.yaml) |
+| iam-controller-384189628 | evidence_only | [iam-controller-384189628.md](iam-controller-384189628.md) | [iam-controller-384189628.yaml](iam-controller-384189628.yaml) |
+| kafka-controller-384188937 | evidence_only | [kafka-controller-384188937.md](kafka-controller-384188937.md) | [kafka-controller-384188937.yaml](kafka-controller-384188937.yaml) |
+| keyspaces-controller-727332884 | evidence_only | [keyspaces-controller-727332884.md](keyspaces-controller-727332884.md) | [keyspaces-controller-727332884.yaml](keyspaces-controller-727332884.yaml) |
+| kinesis-controller-546970602 | evidence_only | [kinesis-controller-546970602.md](kinesis-controller-546970602.md) | [kinesis-controller-546970602.yaml](kinesis-controller-546970602.yaml) |
+| kms-controller-335379718 | evidence_only | [kms-controller-335379718.md](kms-controller-335379718.md) | [kms-controller-335379718.yaml](kms-controller-335379718.yaml) |

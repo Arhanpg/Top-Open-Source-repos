@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:07:25+00:00'
+evidence_fingerprint: 633a9dbc64cc9a39bf3f6bfff6333910f8157f63b528db2f4c2100e06387e506
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AIforITOps
+  repository_id: 1098572196
+  url: https://github.com/microsoft/AIforITOps
+  description: Workshop for IT/Ops teams to learn how to manage AI-enabled applications on Microsoft Azure.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T23:51:02Z'
+  stars: 158
+  readme_url: https://github.com/microsoft/AIforITOps/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 466db6f0188a70acfd71a73fd9271eb7bcc8c28c
+  manifest_paths:
+  - AdminSite/Dockerfile
+  - ProductWorker/Dockerfile
+  - StoreFront/Dockerfile
+  source_files_inspected:
+  - AdminSite/Models/JsonBase64ByteArrayConverter.cs
+  - AdminSite/Models/Order.cs
+  - AdminSite/Models/Product.cs
+  - AdminSite/obj/Debug/net8.0/AdminSite.AssemblyInfo.cs
+  repository_tree:
+    status: captured
+    sha: e3dbb87ea5e8627d687adefd9e029bfa2963fbeb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: Workshop for IT/Ops teams to learn how to manage AI-enabled applications on Microsoft Azure.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Bicep
+    - HTML
+    - Shell
+    - CSS
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AdminSite/Models/JsonBase64ByteArrayConverter.cs,
+    AdminSite/Models/Order.cs, AdminSite/Models/Product.cs, AdminSite/obj/Debug/net8.0/AdminSite.AssemblyInfo.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AIforITOps/blob/main/README.md
+  path: README.md
+  blob_sha: 466db6f0188a70acfd71a73fd9271eb7bcc8c28c
+  retrieved: true
+- type: manifest
+  path: AdminSite/Dockerfile
+  blob_sha: 5d1376cd1e5feddb0c60852aea8b24332d0679a5
+  retrieved: true
+- type: manifest
+  path: ProductWorker/Dockerfile
+  blob_sha: 8f7c32940bf3de3fe5acd784640c0c77579377a1
+  retrieved: true
+- type: manifest
+  path: StoreFront/Dockerfile
+  blob_sha: 931088af2fcd4231c51917e2500e4dc640ecfa7d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 45767
+    PowerShell: 30206
+    Bicep: 22475
+    HTML: 19733
+    Shell: 7570
+    CSS: 3903
+    JavaScript: 2370
+    Dockerfile: 1335
+- type: Git tree
+  status: captured
+  sha: e3dbb87ea5e8627d687adefd9e029bfa2963fbeb
+  truncated: false
+- type: source_file
+  path: AdminSite/Models/JsonBase64ByteArrayConverter.cs
+  blob_sha: dfcf380b71e648c5c5398294dafb8a9de30cbc08
+  retrieved: true
+- type: source_file
+  path: AdminSite/Models/Order.cs
+  blob_sha: b8867e5020a612e713bfb1cb2c038bef0ac9f9b8
+  retrieved: true
+- type: source_file
+  path: AdminSite/Models/Product.cs
+  blob_sha: b318ad61f6c651f9df81fb4a69e7937332e9c420
+  retrieved: true
+- type: source_file
+  path: AdminSite/obj/Debug/net8.0/AdminSite.AssemblyInfo.cs
+  blob_sha: c0130b20616b7afae077a0f164b1abc68d9d54bd
+  retrieved: true

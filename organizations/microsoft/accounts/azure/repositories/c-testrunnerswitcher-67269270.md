@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T04:23:54+00:00
+- Captured: 2026-12-01T21:56:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 17
 - Last updated: 2026-11-11T08:58:38Z
-- Last pushed: 2026-11-23T10:48:48Z
+- Last pushed: 2026-11-26T14:39:27Z
 - Topics: c, testrunnerswitcher
 
 ## Required manual review

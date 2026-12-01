@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:32:50+00:00'
-evidence_fingerprint: 7e97700588fda6e093be0c21eb5f604fe3f03bb9dbfcb2ca222f68e815bcd0ba
+generated_at: '2026-12-01T23:11:18+00:00'
+evidence_fingerprint: beebb69fb60cc2424f4d953b1ab8feef147cfa711c3b9648d4cfbd19010e381f
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -41,7 +41,11 @@ analysis:
   why_used: Azure Kubernetes Service
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - CSS
+    - Mermaid
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - '@cmfcmf/docusaurus-search-local'
@@ -174,7 +178,11 @@ evidence_sources:
   blob_sha: f62ce0c56db2b5d134cff98f7fb1625023cd2874
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 29305
+    CSS: 24456
+    Mermaid: 4865
+    JavaScript: 2459
 - type: Git tree
   status: captured
   sha: eb5a2238c3bec4b19ca4c7da6ba251b8b2a0ca44

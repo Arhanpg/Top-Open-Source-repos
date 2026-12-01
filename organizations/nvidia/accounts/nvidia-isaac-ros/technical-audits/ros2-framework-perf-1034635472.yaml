@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:20:15+00:00'
+evidence_fingerprint: 57f2699a3469f3d853ac91edb63aeee82200a6ab9977ec8d6b5a22ade98411de
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/ros2_framework_perf
+  repository_id: 1034635472
+  url: https://github.com/NVIDIA-ISAAC-ROS/ros2_framework_perf
+  description: Measure performance of message flows through ROS 2
+  default_branch: rolling
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-11T18:23:16Z'
+  stars: 30
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/ros2_framework_perf/blob/rolling/README.md
+  readme_path: README.md
+  readme_sha: 55c1571c513512bcb2f89e5d3610fdd552364c12
+  manifest_paths:
+  - ros2_framework_perf/CMakeLists.txt
+  - ros2_framework_perf_interfaces/CMakeLists.txt
+  source_files_inspected:
+  - ros2_framework_perf/src/emitter_node.cpp
+  - ros2_framework_perf/include/ros2_framework_perf/emitter_node.hpp
+  - ros2_framework_perf/launch/emitter.launch.py
+  - ros2_framework_perf/ros2_framework_perf/__init__.py
+  repository_tree:
+    status: captured
+    sha: d849d0d40ba0cfbdb6cb3deaf5b84b58a370f492
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package provides a benchmarking framework for measuring message processing performance of ROS 2
+    application graphs. It launches configurable EmitterNode instances within a composable node container to simulate
+    application workloads and measure performance metrics.
+  why_used: Measure performance of message flows through ROS 2
+  core_features:
+  - name: Launches multiple EmitterNode instances based on YAML configuration
+    description: Launches multiple EmitterNode instances based on YAML configuration
+    evidence:
+    - README.md#Key Features
+  - name: Manages node lifecycle transitions (configure, activate, deactivate, shutdown)
+    description: Manages node lifecycle transitions (configure, activate, deactivate, shutdown)
+    evidence:
+    - README.md#Key Features
+  - name: Collects message publishing/receiving data with timestamps
+    description: Collects message publishing/receiving data with timestamps
+    evidence:
+    - README.md#Key Features
+  - name: Monitors system resource usage (CPU, memory, page faults, context switches)
+    description: Monitors system resource usage (CPU, memory, page faults, context switches)
+    evidence:
+    - README.md#Key Features
+  - name: Supports perf profiling for detailed performance analysis
+    description: Supports perf profiling for detailed performance analysis
+    evidence:
+    - README.md#Key Features
+  - name: Generates JSON reports with raw message data
+    description: Generates JSON reports with raw message data
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ros2_framework_perf/src/emitter_node.cpp,
+    ros2_framework_perf/include/ros2_framework_perf/emitter_node.hpp, ros2_framework_perf/launch/emitter.launch.py,
+    ros2_framework_perf/ros2_framework_perf/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/ros2_framework_perf/blob/rolling/README.md
+  path: README.md
+  blob_sha: 55c1571c513512bcb2f89e5d3610fdd552364c12
+  retrieved: true
+- type: manifest
+  path: ros2_framework_perf/CMakeLists.txt
+  blob_sha: 2c91282aa9bc8178777ab389e65ffe173ef1b6cc
+  retrieved: true
+- type: manifest
+  path: ros2_framework_perf_interfaces/CMakeLists.txt
+  blob_sha: 5e24605125505ae15b38862e595f4ab7be0db1b8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 87440
+    C++: 47243
+    CMake: 4007
+- type: Git tree
+  status: captured
+  sha: d849d0d40ba0cfbdb6cb3deaf5b84b58a370f492
+  truncated: false
+- type: source_file
+  path: ros2_framework_perf/src/emitter_node.cpp
+  blob_sha: 1b5de1c6b6c24b0ff30a7e6d9d25bed79c72df20
+  retrieved: true
+- type: source_file
+  path: ros2_framework_perf/include/ros2_framework_perf/emitter_node.hpp
+  blob_sha: b8e7c09f78990f23df0c72c6e6fd73cad709bebd
+  retrieved: true
+- type: source_file
+  path: ros2_framework_perf/launch/emitter.launch.py
+  blob_sha: 5164bbc5c544b08725f81a2d02c69496b86676e1
+  retrieved: true
+- type: source_file
+  path: ros2_framework_perf/ros2_framework_perf/__init__.py
+  blob_sha: 0cc4940f17201ae766da68a61fdbc93ebf6964a0
+  retrieved: true

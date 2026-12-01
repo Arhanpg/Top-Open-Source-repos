@@ -1,0 +1,205 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:21:03+00:00'
+evidence_fingerprint: 0d540f3cab555f734142af6ca3a6ab6ad844315216eddb98d70eac5a1b13fb46
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/csharg
+  repository_id: 656753641
+  url: https://github.com/siemens/csharg
+  description: '[Edgeshark] client and CLI to packet capture streaming API'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T16:15:18Z'
+  stars: 10
+  readme_url: https://github.com/siemens/csharg/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 672fac02d034100a5446cd1bf848a8eb64f0af04
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/csharg/main.go
+  - cmd/cli/client/client.go
+  - cmd/cli/client/client_test.go
+  - cmd/cli/client/doc.go
+  repository_tree:
+    status: captured
+    sha: b091c14b269f06dc6a4e1a0b887c061fc30290c6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: csharg/v2 is a Golang module for easy CLI access to the Packetflix capture service deployed to container
+    hosts, such as Edgeshark on Siemens Industrial Edge and also standalone Docker hosts.
+  why_used: '[Edgeshark] client and CLI to packet capture streaming API'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Azure/go-ansiterm
+    - github.com/Masterminds/semver/v3
+    - github.com/Microsoft/go-winio
+    - github.com/cespare/xxhash/v2
+    - github.com/containerd/console
+    - github.com/containerd/containerd/api
+    - github.com/containerd/containerd/v2
+    - github.com/containerd/continuity
+    - github.com/containerd/errdefs
+    - github.com/containerd/errdefs/pkg
+    - github.com/containerd/log
+    - github.com/containerd/log/otel
+    - github.com/containerd/platforms
+    - github.com/containerd/ttrpc
+    - github.com/containerd/typeurl/v2
+    - github.com/distribution/reference
+    - github.com/docker/cli
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/felixge/httpsnoop
+    - github.com/fvbommel/sortorder
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-task/slim-sprig/v3
+    - github.com/gofrs/flock
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/shlex
+    - github.com/google/uuid
+    - github.com/gorilla/websocket
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/in-toto/attestation
+    - github.com/in-toto/in-toto-golang
+    - github.com/inconshreveable/mousetrap
+    - github.com/klauspost/compress
+    - github.com/lmittmann/tint
+    - github.com/moby/buildkit
+    - github.com/moby/docker-image-spec
+    - github.com/moby/go-archive
+    - github.com/moby/locker
+    - github.com/moby/moby/api
+    - github.com/moby/moby/client
+    - github.com/moby/patternmatcher
+    - github.com/moby/sys/sequential
+    - github.com/moby/sys/signal
+    - github.com/moby/sys/user
+    - github.com/moby/sys/userns
+    - github.com/moby/term
+    - github.com/morikuni/aec
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/pkg/errors
+    - github.com/planetscale/vtprotobuf
+    - github.com/secure-systems-lab/go-securesystemslib
+    - github.com/shibumi/go-pathspec
+    - github.com/sirupsen/logrus
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/thediveo/clippy
+    - github.com/thediveo/go-plugger/v3
+    - github.com/thediveo/klo
+    - github.com/thediveo/morbyd/v2
+    - github.com/thediveo/nonstd
+    - github.com/thediveo/safe
+    - github.com/thediveo/success
+    - github.com/tonistiigi/fsutil
+    - github.com/tonistiigi/go-csvvalue
+    - github.com/tonistiigi/units
+    - github.com/tonistiigi/vt100
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/httptrace/otelhttptrace
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v3
+    - k8s.io/client-go
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/csharg/main.go,
+    cmd/cli/client/client.go, cmd/cli/client/client_test.go, cmd/cli/client/doc.go'
+  setup_and_usage:
+  - 'Usage: csharg/v2 can be used in different ways:'
+  - 'Usage: - as the standalone CLI program csharg, such as in:'
+  - 'Usage: csharg --host localhost:5001 capture mycontainer | wireshark -k -i -'
+  - 'Usage: For details, see further down below.'
+  - 'Usage: - via the [Containershark Extcap plugin for'
+  - 'Usage: Wireshark](https://github.com/siemens/cshargextcap) with a nice Wireshark UI.'
+  - 'Usage: - and finally, directly in your own applications and (micro) services by'
+  - 'Usage: integrating the csharg module without having to care about details of the'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/csharg/blob/main/README.md
+  path: README.md
+  blob_sha: 672fac02d034100a5446cd1bf848a8eb64f0af04
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 3b50b911c4f5fb02c72e91da6105c6723bec8533
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e0d30ec16d744db31f7343fd196f7d08946312fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 204882
+    Makefile: 723
+    Shell: 381
+- type: Git tree
+  status: captured
+  sha: b091c14b269f06dc6a4e1a0b887c061fc30290c6
+  truncated: false
+- type: source_file
+  path: cmd/csharg/main.go
+  blob_sha: 22b171a6deb6464515a385256692b978c9e9125e
+  retrieved: true
+- type: source_file
+  path: cmd/cli/client/client.go
+  blob_sha: 49611a970f108328b4e0ebdff6dfa877b9ad844a
+  retrieved: true
+- type: source_file
+  path: cmd/cli/client/client_test.go
+  blob_sha: 8b52be1cb96ff4cc40e0a25d7f2c9c80500437c2
+  retrieved: true
+- type: source_file
+  path: cmd/cli/client/doc.go
+  blob_sha: e766a5396447d477e38580d1daed4bc1ba4577e9
+  retrieved: true

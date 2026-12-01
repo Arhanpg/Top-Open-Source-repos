@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T05:49:54+00:00
+- Captured: 2026-12-01T22:05:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -103,7 +103,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 3
 - Last updated: 2026-10-28T18:29:25Z
-- Last pushed: 2026-11-12T02:43:32Z
+- Last pushed: 2026-11-24T15:24:50Z
 - Topics: configuration-management, electron, linux, macos, osconfig, security-baselines, typescript, windows
 
 ## Required manual review

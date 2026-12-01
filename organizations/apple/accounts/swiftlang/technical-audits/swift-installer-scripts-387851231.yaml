@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:15:03+00:00'
+evidence_fingerprint: eafd7850cae841fe3c9b0dd10bf9e773e021ca61ba44b8ea5cfb6d685d1ddfd7
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-installer-scripts
+  repository_id: 387851231
+  url: https://github.com/swiftlang/swift-installer-scripts
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T13:26:24Z'
+  stars: 82
+  readme_url: https://github.com/swiftlang/swift-installer-scripts/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 507e77fbe9cf7c9c19eed521c76972b8cda09b61
+  manifest_paths:
+  - platforms/Linux/DEB/Ubuntu/focal/Dockerfile
+  - platforms/Linux/RPM/Amazonlinux/2/Dockerfile
+  - platforms/Linux/RPM/Centos/7/Dockerfile
+  - platforms/Linux/RPM/Fedora/34/Dockerfile
+  - platforms/Linux/RPM/Fedora/35/Dockerfile
+  - platforms/Linux/RPM/Fedora/rawhide/Dockerfile
+  source_files_inspected:
+  - platforms/Linux/DEB/Shared/build_deb.sh
+  - platforms/Linux/DEB/Shared/build_source_package.sh
+  - platforms/Linux/DEB/Shared/versions.sh
+  - platforms/Linux/DEB/Ubuntu/focal/build_deb.sh
+  repository_tree:
+    status: captured
+    sha: c399a32b5e5fbf357538413eb6528fa6f1fa6b57
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains all the supporting files required for building toolchain packages for the Swift
+    toolchain for distribution.
+  why_used: This repository contains all the supporting files required for building toolchain packages for the Swift
+    toolchain for distribution.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Shell
+    - Dockerfile
+    - Batchfile
+    - Makefile
+    - BitBake
+    - Pascal
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: platforms/Linux/DEB/Shared/build_deb.sh,
+    platforms/Linux/DEB/Shared/build_source_package.sh, platforms/Linux/DEB/Shared/versions.sh, platforms/Linux/DEB/Ubuntu/focal/build_deb.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-installer-scripts/blob/main/README.md
+  path: README.md
+  blob_sha: 507e77fbe9cf7c9c19eed521c76972b8cda09b61
+  retrieved: true
+- type: manifest
+  path: platforms/Linux/DEB/Ubuntu/focal/Dockerfile
+  blob_sha: 58be7c96b161c92b15fea789e9e9a40c299f6271
+  retrieved: true
+- type: manifest
+  path: platforms/Linux/RPM/Amazonlinux/2/Dockerfile
+  blob_sha: a6270bfac2b64937acb7f61ef0ab2ec114c93507
+  retrieved: true
+- type: manifest
+  path: platforms/Linux/RPM/Centos/7/Dockerfile
+  blob_sha: b39716a699ea4ee8ee0e43f4e7361a65f538ad13
+  retrieved: true
+- type: manifest
+  path: platforms/Linux/RPM/Fedora/34/Dockerfile
+  blob_sha: 71563849cf4fd9d27cd61484d002b53ea5b56f6f
+  retrieved: true
+- type: manifest
+  path: platforms/Linux/RPM/Fedora/35/Dockerfile
+  blob_sha: 0c166f0d78db30a186f09c0aabb23f1bcc160bb9
+  retrieved: true
+- type: manifest
+  path: platforms/Linux/RPM/Fedora/rawhide/Dockerfile
+  blob_sha: e8fbd8f7e569c1c95d88516da128629ecf26f16b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 52745
+    Shell: 15645
+    Dockerfile: 11005
+    Batchfile: 5503
+    Makefile: 3126
+    BitBake: 835
+    Pascal: 416
+    Swift: 77
+- type: Git tree
+  status: captured
+  sha: c399a32b5e5fbf357538413eb6528fa6f1fa6b57
+  truncated: false
+- type: source_file
+  path: platforms/Linux/DEB/Shared/build_deb.sh
+  blob_sha: da865eeddeb2a005e28db151f2ae4c77505d7216
+  retrieved: true
+- type: source_file
+  path: platforms/Linux/DEB/Shared/build_source_package.sh
+  blob_sha: 33fb7c68350be64a9c59a950d2de7224241f905e
+  retrieved: true
+- type: source_file
+  path: platforms/Linux/DEB/Shared/versions.sh
+  blob_sha: 977c2fd0b4e3dc5af685fef0d5a97e2d3bfe643f
+  retrieved: true
+- type: source_file
+  path: platforms/Linux/DEB/Ubuntu/focal/build_deb.sh
+  blob_sha: 376962a2c03d2b6e9145745510f691e2c1b6be37
+  retrieved: true

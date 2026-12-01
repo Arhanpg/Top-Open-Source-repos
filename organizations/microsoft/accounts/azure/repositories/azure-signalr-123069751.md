@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T19:19:56+00:00
+- Captured: 2026-12-01T21:38:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C# | 3,073,350 |
-| PowerShell | 35,173 |
+| PowerShell | 40,598 |
 | Dockerfile | 1,256 |
 
 ## Build and dependency manifest paths
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 451
 - Forks at capture: 120
 - Last updated: 2026-11-19T11:57:08Z
-- Last pushed: 2026-11-23T06:56:39Z
+- Last pushed: 2026-11-25T04:37:44Z
 - Topics: asp-net, aspnet-core, azure, azure-signalr, dotnet, long-polling, net461, netstandard20, real-time, server-sent-events, signalr, websockets
 
 ## Required manual review

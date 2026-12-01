@@ -6,8 +6,8 @@
 - Repository: [Azure/aspire-templates](https://github.com/Azure/aspire-templates)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/aspire-templates/blob/main/README.md)
-- README blob SHA: 73b4b6f2316073987f16584d323f5e39a5d45b12
-- README bytes captured: 2428
+- README blob SHA: a7cdd00e550c53eb9a6273f5759e4cedc77dd300
+- README bytes captured: 2572
 - README truncated at capture limit: False
 - Repository ID: 1446309036
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T07:23:58+00:00
+- Captured: 2026-12-01T20:34:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,9 +51,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 56,715 |
+| C# | 57,314 |
 | CSS | 30,167 |
-| HTML | 19,812 |
+| HTML | 20,546 |
 | JavaScript | 774 |
 
 ## Build and dependency manifest paths
@@ -78,8 +78,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 1
 - Forks at capture: 0
-- Last updated: 2026-11-19T03:39:25Z
-- Last pushed: 2026-11-23T19:05:40Z
+- Last updated: 2026-11-24T09:15:40Z
+- Last pushed: 2026-11-25T15:05:20Z
 - Topics: Not supplied
 
 ## Required manual review

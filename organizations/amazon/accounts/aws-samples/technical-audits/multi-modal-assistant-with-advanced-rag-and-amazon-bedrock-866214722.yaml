@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:26:39+00:00'
+evidence_fingerprint: 4929d89d8704887a7a3c3f23f3547d36008e03819861b9868b2fcff1648867de
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Multi-modal-Assistant-With-Advanced-RAG-And-Amazon-Bedrock
+  repository_id: 866214722
+  url: https://github.com/aws-samples/Multi-modal-Assistant-With-Advanced-RAG-And-Amazon-Bedrock
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-09T22:15:49Z'
+  stars: 18
+  readme_url: https://github.com/aws-samples/Multi-modal-Assistant-With-Advanced-RAG-And-Amazon-Bedrock/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 38e1318ded4e5e1bb13b2c946ac357b7221493a3
+  manifest_paths:
+  - requirements.txt
+  - notebooks/scripts/requirements.txt
+  source_files_inspected:
+  - configs/claude_bedrock_134.py
+  - configs/mmrag_tools_133.py
+  - configs/perplexity_tools_134.py
+  - configs/searchEngine.py
+  repository_tree:
+    status: captured
+    sha: d29ddb5d9a431159e88851c14f77119e1a58a3c2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Retrieval-Augmented Generation (RAG) models have emerged as a promising approach to enhancing the capabilities
+    of language models by incorporating external knowledge from large text corpora. However, despite their impressive
+    performance in various natural language processing tasks, RAG models still face several limitations that need
+    to be addressed.
+  why_used: Retrieval-Augmented Generation (RAG) models have emerged as a promising approach to enhancing the capabilities
+    of language models by incorporating external knowledge from large text corpora. However, despite their impressive
+    performance in various natural language processing tasks, RAG models still face several limitations that need
+    to be addressed.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - PIL
+    - audio_recorder_streamlit
+    - boto3
+    - botocore
+    - brain
+    - bs4
+    - datasets
+    - faiss
+    - langchain
+    - langchain_community
+    - langchain_core
+    - multiprocessing
+    - nltk
+    - opensearchpy
+    - operator
+    - pandas
+    - readabilipy
+    - sagemaker
+    - streamlit
+    - tiktoken
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: configs/claude_bedrock_134.py,
+    configs/mmrag_tools_133.py, configs/perplexity_tools_134.py, configs/searchEngine.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Multi-modal-Assistant-With-Advanced-RAG-And-Amazon-Bedrock/blob/main/README.md
+  path: README.md
+  blob_sha: 38e1318ded4e5e1bb13b2c946ac357b7221493a3
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 163f261e1c29eb8b80769eb399c1a6096c7df16e
+  retrieved: true
+- type: manifest
+  path: notebooks/scripts/requirements.txt
+  blob_sha: e22db699b73e5e33db2e6acddb2fb9ec63c1f575
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: d29ddb5d9a431159e88851c14f77119e1a58a3c2
+  truncated: false
+- type: source_file
+  path: configs/claude_bedrock_134.py
+  blob_sha: 7c28828956a657b095f70329805aeedc955a3194
+  retrieved: true
+- type: source_file
+  path: configs/mmrag_tools_133.py
+  blob_sha: 45cb3c552840d29daf27df420d7910ff20790daa
+  retrieved: true
+- type: source_file
+  path: configs/perplexity_tools_134.py
+  blob_sha: 09e263ce19bf83e6833f899f5ab29ff2a9b8c41c
+  retrieved: true
+- type: source_file
+  path: configs/searchEngine.py
+  blob_sha: 1bf4c072509b2831fab284fcd39bfd2cf0334f92
+  retrieved: true

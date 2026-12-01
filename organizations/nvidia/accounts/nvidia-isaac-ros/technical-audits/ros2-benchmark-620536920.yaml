@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:11:57+00:00'
+evidence_fingerprint: dd15580838849673ec7d2dfe8dfa530d0cae464f91be8572c90cb916dd715c7c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/ros2_benchmark
+  repository_id: 620536920
+  url: https://github.com/NVIDIA-ISAAC-ROS/ros2_benchmark
+  description: Benchmark the performance of your ROS 2 graphs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T06:57:26Z'
+  stars: 145
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/ros2_benchmark/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2989bc7585fb8f3c7bc3cccd814fb649826d9313
+  manifest_paths:
+  - ros2_benchmark/CMakeLists.txt
+  - ros2_benchmark_interfaces/CMakeLists.txt
+  source_files_inspected:
+  - ros2_benchmark/src/data_loader_node.cpp
+  - ros2_benchmark/src/monitor_node.cpp
+  - ros2_benchmark/src/playback_node.cpp
+  - ros2_benchmark/include/ros2_benchmark/common.hpp
+  repository_tree:
+    status: captured
+    sha: 0364b2b668c1d346092be87fde2abfaf89b2bf90
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Robots are real-time systems which require complex graphs of heterogeneous computation to perform perception,
+    planning, and control. These graphs of computation need to perform work deterministically and with known latency.
+    The computing platform has a fixed budget for heterogeneous computation (TOPS) and throughput; computation is
+    typically performed on multiple CPUs, GPUs, and additional special purpose, fixed function hardware accelerators.
+  why_used: Benchmark the performance of your ROS 2 graphs
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ros2_benchmark/src/data_loader_node.cpp,
+    ros2_benchmark/src/monitor_node.cpp, ros2_benchmark/src/playback_node.cpp, ros2_benchmark/include/ros2_benchmark/common.hpp'
+  setup_and_usage:
+  - 'Quickstart: To use and learn to use ros2_benchmark, start by running a sample benchmark. Follow the steps below
+    to start measuring the performance of an AprilTag node with ros2_benchmark.'
+  - 'Quickstart: 1. Install ROS 2 Humble natively (see here) or launch official Docker container with ROS 2 Humble
+    pre-installed:'
+  - 'Quickstart: docker run -it ros:humble'
+  - 'Quickstart: 2. Setup convenience environment variables and install tools.'
+  - 'Quickstart: export R2B_WS_HOME=~/ros_ws && \'
+  - 'Quickstart: export ROS2_BENCHMARK_OVERRIDE_ASSETS_ROOT=$R2B_WS_HOME/src/ros2_benchmark/assets && \'
+  - 'Quickstart: sudo apt-get update && sudo apt-get install -y git git-lfs wget'
+  - 'Quickstart: 3. Clone this repository along with an available implementation of Apriltag detection and install
+    dependencies.'
+  limitations:
+  - 'Supported Platforms: This package is designed and tested to be compatible aarch64 and x86_64 platforms using
+    ROS 2 Humble.'
+  - 'Supported Platforms: | Platform hardware | Platform software | ROS Version |'
+  - 'Supported Platforms: | ------------------- | --------------------------------------------------- | ---------------------------------------------------------
+    |'
+  - 'Supported Platforms: | aarch64 x86_64 | Ubuntu 20.04+ | ROS 2 Humble |'
+  - 'Supported Platforms: > **Note**: ros2_benchmark has been tested on multiple computing platforms including Intel
+    NUC Corei7 11th Gen and Jetson Orin.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/ros2_benchmark/blob/main/README.md
+  path: README.md
+  blob_sha: 2989bc7585fb8f3c7bc3cccd814fb649826d9313
+  retrieved: true
+- type: manifest
+  path: ros2_benchmark/CMakeLists.txt
+  blob_sha: 078ea6818527d956cfe36125ad783af42fd8297f
+  retrieved: true
+- type: manifest
+  path: ros2_benchmark_interfaces/CMakeLists.txt
+  blob_sha: 5865c8d43d4be83acdd066f1341914f1cda91b01
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 223258
+    C++: 62423
+    CMake: 6367
+- type: Git tree
+  status: captured
+  sha: 0364b2b668c1d346092be87fde2abfaf89b2bf90
+  truncated: false
+- type: source_file
+  path: ros2_benchmark/src/data_loader_node.cpp
+  blob_sha: ca1d32cdf37e1a13d273de5ca4f7b3f29dccbf91
+  retrieved: true
+- type: source_file
+  path: ros2_benchmark/src/monitor_node.cpp
+  blob_sha: f14b4d99dbae8722e41ce1778ff791de139b4055
+  retrieved: true
+- type: source_file
+  path: ros2_benchmark/src/playback_node.cpp
+  blob_sha: 26e5ddb873af100ffb45151fa9c80f157be339a6
+  retrieved: true
+- type: source_file
+  path: ros2_benchmark/include/ros2_benchmark/common.hpp
+  blob_sha: 34f34734a414558f9616accb307a0e8a1f389160
+  retrieved: true

@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:24:23+00:00'
+evidence_fingerprint: 437ec40cec22b3389dc3078e52e38e9afaf79efbfb895483b257cfc5f294234f
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/ros2_robotiq_gripper
+  repository_id: 827985097
+  url: https://github.com/NVIDIA-ISAAC-ROS/ros2_robotiq_gripper
+  description: null
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-09-01T01:19:36Z'
+  stars: 7
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/ros2_robotiq_gripper/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a53ce562d90b6a14578742c63e39d201ff4ae7d1
+  manifest_paths:
+  - robotiq_controllers/CMakeLists.txt
+  - robotiq_description/CMakeLists.txt
+  - robotiq_driver/CMakeLists.txt
+  - robotiq_hardware_tests/CMakeLists.txt
+  - robotiq_driver/tests/CMakeLists.txt
+  source_files_inspected:
+  - robotiq_controllers/src/robotiq_activation_controller.cpp
+  - robotiq_driver/src/crc_utils.cpp
+  - robotiq_driver/src/data_utils.cpp
+  - robotiq_driver/src/default_driver.cpp
+  repository_tree:
+    status: captured
+    sha: 63b985f885d09df378cc85842c28af7e3fdee113
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the ROS 2 driver, controller and description packages for working with a Robotiq
+    Gripper.
+  why_used: This repository contains the ROS 2 driver, controller and description packages for working with a Robotiq
+    Gripper.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: robotiq_controllers/src/robotiq_activation_controller.cpp,
+    robotiq_driver/src/crc_utils.cpp, robotiq_driver/src/data_utils.cpp, robotiq_driver/src/default_driver.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/ros2_robotiq_gripper/blob/main/README.md
+  path: README.md
+  blob_sha: a53ce562d90b6a14578742c63e39d201ff4ae7d1
+  retrieved: true
+- type: manifest
+  path: robotiq_controllers/CMakeLists.txt
+  blob_sha: db4dc7dca8495ffbf939413c30c90a196accfe22
+  retrieved: true
+- type: manifest
+  path: robotiq_description/CMakeLists.txt
+  blob_sha: e908b350fe050d48fcbb8da91975a709652f97ca
+  retrieved: true
+- type: manifest
+  path: robotiq_driver/CMakeLists.txt
+  blob_sha: 1008125c294708eba185b5da3b3c3ff05e6f1a43
+  retrieved: true
+- type: manifest
+  path: robotiq_hardware_tests/CMakeLists.txt
+  blob_sha: 785134130c4e3f6398587b29e7a59ae2fca4cd49
+  retrieved: true
+- type: manifest
+  path: robotiq_driver/tests/CMakeLists.txt
+  blob_sha: 87a6ccb3d422b526e216c5c733df693ed2e23a1f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 128778
+    CMake: 10194
+    Python: 8910
+- type: Git tree
+  status: captured
+  sha: 63b985f885d09df378cc85842c28af7e3fdee113
+  truncated: false
+- type: source_file
+  path: robotiq_controllers/src/robotiq_activation_controller.cpp
+  blob_sha: babd6c6625e6400152eea2dcb225b359898293f9
+  retrieved: true
+- type: source_file
+  path: robotiq_driver/src/crc_utils.cpp
+  blob_sha: 8cba7f8a91131f309caa24f2c591ebd1295cf653
+  retrieved: true
+- type: source_file
+  path: robotiq_driver/src/data_utils.cpp
+  blob_sha: 3f24af86a1e485a5622a5151abcbb82033f855e8
+  retrieved: true
+- type: source_file
+  path: robotiq_driver/src/default_driver.cpp
+  blob_sha: 0824e89181e2a63b60957e26b962676cf0a7265b
+  retrieved: true

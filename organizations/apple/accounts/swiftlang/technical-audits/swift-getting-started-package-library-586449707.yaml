@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:10:52+00:00'
+evidence_fingerprint: 24d18fe543ba5596fd1e433904c6a991188fb199a20206ee7c95c140dd5a6a59
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-getting-started-package-library
+  repository_id: 586449707
+  url: https://github.com/swiftlang/swift-getting-started-package-library
+  description: 'Getting started with Swift: Library with SwiftPM'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-01T20:31:27Z'
+  stars: 23
+  readme_url: https://github.com/swiftlang/swift-getting-started-package-library/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 90f5cd7a0bbecea1ecf018de712f2596c4cb6aa4
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Sources/MyLibrary/MyLibrary.swift
+  repository_tree:
+    status: captured
+    sha: fbdaf7ad0f605519a04f303a921c1818b6ecba15
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An example package to be used as part of Swift's getting started guides.
+  why_used: 'Getting started with Swift: Library with SwiftPM'
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/MyLibrary/MyLibrary.swift'
+  setup_and_usage:
+  - 'Getting started example: Library (with SwiftPM): An example package to be used as part of Swift''s getting
+    started guides.'
+  - 'Getting started example: Library (with SwiftPM): The package is not intended to be used outside the context
+    of these guides and does not provide complete or production ready functionality.'
+  - 'Getting started example: Library (with SwiftPM): This repository contains the code for https://swift.org/getting-started/library-swiftpm'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-getting-started-package-library/blob/main/README.md
+  path: README.md
+  blob_sha: 90f5cd7a0bbecea1ecf018de712f2596c4cb6aa4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 2526
+- type: Git tree
+  status: captured
+  sha: fbdaf7ad0f605519a04f303a921c1818b6ecba15
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 1e36cb7c77ef01f9ed51a5a8eeebb3cd6c0d7c84
+  retrieved: true
+- type: source_file
+  path: Sources/MyLibrary/MyLibrary.swift
+  blob_sha: 8380291decc992004196b52ebad72c79f2778408
+  retrieved: true

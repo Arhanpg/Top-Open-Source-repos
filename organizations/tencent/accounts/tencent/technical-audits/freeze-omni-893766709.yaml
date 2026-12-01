@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:08:45+00:00'
+evidence_fingerprint: e5185a5e22e1e51fc9ebbb06c897519279836b3232ed893432223fbea19b910a
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Freeze-Omni
+  repository_id: 893766709
+  url: https://github.com/Tencent/Freeze-Omni
+  description: The official implement of Freeze-Omni.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-10T02:55:43Z'
+  stars: 16
+  readme_url: https://github.com/Tencent/Freeze-Omni/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a7db8e2d45fd252852de99fdb5694fc987388c46
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - bin/server.py
+  - bin/inference.py
+  - models/adapter.py
+  - models/audioLLM.py
+  repository_tree:
+    status: captured
+    sha: c4b08a9842f6ee8089f88495c8f97cb4b8220cfa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: The official implement of Freeze-Omni.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - cryptography
+    - flask
+    - flask_socketio
+    - librosa
+    - numpy
+    - silero-vad
+    - soundfile
+    - torch
+    - torchaudio
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bin/server.py, bin/inference.py,
+    models/adapter.py, models/audioLLM.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Freeze-Omni/blob/master/README.md
+  path: README.md
+  blob_sha: a7db8e2d45fd252852de99fdb5694fc987388c46
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 112c7fde088798577e62c7587c312bd879904772
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 180649
+    HTML: 8668
+    Shell: 1833
+- type: Git tree
+  status: captured
+  sha: c4b08a9842f6ee8089f88495c8f97cb4b8220cfa
+  truncated: false
+- type: source_file
+  path: bin/server.py
+  blob_sha: 533b5fdc8a59929029fdf9c3dc178d182b3c9551
+  retrieved: true
+- type: source_file
+  path: bin/inference.py
+  blob_sha: f0d90469e007ce3735bab9f32826243786fe36ba
+  retrieved: true
+- type: source_file
+  path: models/adapter.py
+  blob_sha: 83793b4ed61502b2e3457cb9946b4e471870001f
+  retrieved: true
+- type: source_file
+  path: models/audioLLM.py
+  blob_sha: 40a4f25fe97b8dbe57cfc8420213e73585266621
+  retrieved: true

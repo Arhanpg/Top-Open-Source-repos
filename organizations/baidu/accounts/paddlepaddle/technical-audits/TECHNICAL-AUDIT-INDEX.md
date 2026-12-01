@@ -1,10 +1,10 @@
 # Technical audits — paddlepaddle
 
-Updated: 2026-12-01T19:04:46+00:00
+Updated: 2026-12-01T23:31:21+00:00
 
 ## Status counts
 
-- evidence_only: 55
+- evidence_only: 61
 
 ## Repository dossiers
 
@@ -59,6 +59,12 @@ Updated: 2026-12-01T19:04:46+00:00
 | paddlematerials-839343883 | evidence_only | [paddlematerials-839343883.md](paddlematerials-839343883.md) | [paddlematerials-839343883.yaml](paddlematerials-839343883.yaml) |
 | paddlemix-662392605 | evidence_only | [paddlemix-662392605.md](paddlemix-662392605.md) | [paddlemix-662392605.yaml](paddlemix-662392605.yaml) |
 | paddlenlp-336274588 | evidence_only | [paddlenlp-336274588.md](paddlenlp-336274588.md) | [paddlenlp-336274588.yaml](paddlenlp-336274588.yaml) |
+| paddleocr-262296122 | evidence_only | [paddleocr-262296122.md](paddleocr-262296122.md) | [paddleocr-262296122.yaml](paddleocr-262296122.yaml) |
+| paddlerec-259513732 | evidence_only | [paddlerec-259513732.md](paddlerec-259513732.md) | [paddlerec-259513732.yaml](paddlerec-259513732.yaml) |
+| paddlerobotics-319575342 | evidence_only | [paddlerobotics-319575342.md](paddlerobotics-319575342.md) | [paddlerobotics-319575342.yaml](paddlerobotics-319575342.yaml) |
+| paddlers-515526146 | evidence_only | [paddlers-515526146.md](paddlers-515526146.md) | [paddlers-515526146.yaml](paddlers-515526146.yaml) |
+| paddlescience-426046572 | evidence_only | [paddlescience-426046572.md](paddlescience-426046572.md) | [paddlescience-426046572.yaml](paddlescience-426046572.yaml) |
+| paddlesot-622926337 | evidence_only | [paddlesot-622926337.md](paddlesot-622926337.md) | [paddlesot-622926337.yaml](paddlesot-622926337.yaml) |
 | padiff-583199561 | evidence_only | [padiff-583199561.md](padiff-583199561.md) | [padiff-583199561.yaml](padiff-583199561.yaml) |
 | palm-210520127 | evidence_only | [palm-210520127.md](palm-210520127.md) | [palm-210520127.yaml](palm-210520127.yaml) |
 | parl-131044128 | evidence_only | [parl-131044128.md](parl-131044128.md) | [parl-131044128.yaml](parl-131044128.yaml) |

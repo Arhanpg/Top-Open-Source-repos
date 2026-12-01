@@ -1,0 +1,219 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:25:11+00:00'
+evidence_fingerprint: 789ac6fdd98da27a832e7ef784bcc2c918e0ea30bd6efeb10d0f9b36a8e185ee
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/cshargextcap
+  repository_id: 656753651
+  url: https://github.com/siemens/cshargextcap
+  description: '[Edgeshark] Wireshark extcap plugin for container traffic capture live streaming.'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T20:19:14Z'
+  stars: 75
+  readme_url: https://github.com/siemens/cshargextcap/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c81441f51c9da057a414575ad5eefde1fd557443
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - packaging/aur/Dockerfile
+  - packaging/windows/Dockerfile
+  source_files_inspected:
+  - cmd/cshargextcap/main.go
+  - cmd/fakeied/main.go
+  - cmd/cshargextcap/doc.go
+  - cmd/cshargextcap/rootcmd.go
+  repository_tree:
+    status: captured
+    sha: 067ce45f1aa0edf386282de2f84067d7e9742a95
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Containershark ("cshargextcap") is a Wireshark external capture plugin for live capturing the network
+    traffic of containers, pods, and other virtual IP stacks on container hosts, including Siemens Industrial Edge
+    devices. Together with Edgeshark, you capture from any container without preparing or modifying it, straight
+    into your desktop Wireshark on Linux, macOS, and Windows.
+  why_used: '[Edgeshark] Wireshark extcap plugin for container traffic capture live streaming.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - NSIS
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Azure/go-ansiterm
+    - github.com/Masterminds/semver/v3
+    - github.com/Microsoft/go-winio
+    - github.com/akavel/rsrc
+    - github.com/cespare/xxhash/v2
+    - github.com/containerd/console
+    - github.com/containerd/containerd/api
+    - github.com/containerd/containerd/v2
+    - github.com/containerd/continuity
+    - github.com/containerd/errdefs
+    - github.com/containerd/errdefs/pkg
+    - github.com/containerd/log
+    - github.com/containerd/log/otel
+    - github.com/containerd/platforms
+    - github.com/containerd/ttrpc
+    - github.com/containerd/typeurl/v2
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/danieljoos/wincred
+    - github.com/dchest/jsmin
+    - github.com/distribution/reference
+    - github.com/docker/cli
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/ebitengine/purego
+    - github.com/felixge/httpsnoop
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-task/slim-sprig/v3
+    - github.com/godbus/dbus/v5
+    - github.com/gofrs/flock
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/shlex
+    - github.com/google/uuid
+    - github.com/gorilla/websocket
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/in-toto/attestation
+    - github.com/in-toto/in-toto-golang
+    - github.com/inconshreveable/mousetrap
+    - github.com/jezek/xgb
+    - github.com/josephspurrier/goversioninfo
+    - github.com/klauspost/compress
+    - github.com/lmittmann/tint
+    - github.com/moby/buildkit
+    - github.com/moby/docker-image-spec
+    - github.com/moby/go-archive
+    - github.com/moby/locker
+    - github.com/moby/moby/api
+    - github.com/moby/moby/client
+    - github.com/moby/patternmatcher
+    - github.com/moby/sys/sequential
+    - github.com/moby/sys/signal
+    - github.com/moby/sys/user
+    - github.com/moby/sys/userns
+    - github.com/moby/term
+    - github.com/morikuni/aec
+    - github.com/ncruces/zenity
+    - github.com/nfnt/resize
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/pkg/errors
+    - github.com/planetscale/vtprotobuf
+    - github.com/randall77/makefat
+    - github.com/russross/blackfriday/v2
+    - github.com/secure-systems-lab/go-securesystemslib
+    - github.com/shibumi/go-pathspec
+    - github.com/siemens/csharg/v2
+    - github.com/sirupsen/logrus
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/tc-hib/go-winres
+    - github.com/tc-hib/winres
+    - github.com/thediveo/clippy
+    - github.com/thediveo/go-plugger/v3
+    - github.com/thediveo/morbyd/v2
+    - github.com/thediveo/nonstd
+    - github.com/thediveo/success
+    - github.com/tonistiigi/fsutil
+    - github.com/tonistiigi/go-csvvalue
+    - github.com/tonistiigi/units
+    - github.com/tonistiigi/vt100
+    - github.com/urfave/cli/v2
+    - github.com/xrash/smetrics
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/httptrace/otelhttptrace
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/image
+    - golang.org/x/mod
+    - golang.org/x/net
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/cshargextcap/main.go,
+    cmd/fakeied/main.go, cmd/cshargextcap/doc.go, cmd/cshargextcap/rootcmd.go'
+  setup_and_usage:
+  - 'Installation: - Windows – amd64 and arm64 installers'
+  - 'Installation: - Linux – amd64 and arm64 distro packages'
+  - 'Installation: - macOS – arm64 and amd64 installer/updater script'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/cshargextcap/blob/main/README.md
+  path: README.md
+  blob_sha: c81441f51c9da057a414575ad5eefde1fd557443
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 9a122ed3643ca69776f2382fbcdab0c53454ccbd
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 368990c829b0b34fbde1912a66e6fc13021fd0d2
+  retrieved: true
+- type: manifest
+  path: packaging/aur/Dockerfile
+  blob_sha: 39ce0e1f0656cfea97da4d3383c0194d2e43e739
+  retrieved: true
+- type: manifest
+  path: packaging/windows/Dockerfile
+  blob_sha: 2c78375d46aeb8b9840ce702acbc5ef9365dca23
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 164906
+    Shell: 22864
+    NSIS: 7177
+    Makefile: 2803
+    Dockerfile: 538
+- type: Git tree
+  status: captured
+  sha: 067ce45f1aa0edf386282de2f84067d7e9742a95
+  truncated: false
+- type: source_file
+  path: cmd/cshargextcap/main.go
+  blob_sha: fc350151b83f5f53911e5039045e468efa5809bf
+  retrieved: true
+- type: source_file
+  path: cmd/fakeied/main.go
+  blob_sha: 52fd56dd3be3b7b8ab471e32d0fd7979358ab8db
+  retrieved: true
+- type: source_file
+  path: cmd/cshargextcap/doc.go
+  blob_sha: 89896780a571f96d233c67383e6fcf405b0d8b48
+  retrieved: true
+- type: source_file
+  path: cmd/cshargextcap/rootcmd.go
+  blob_sha: c6d4db80383242566dfa7b139fb7b06000a21f0e
+  retrieved: true

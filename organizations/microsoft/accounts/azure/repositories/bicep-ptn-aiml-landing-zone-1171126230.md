@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T03:43:53+00:00
+- Captured: 2026-12-01T21:50:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -109,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 19
 - Forks at capture: 32
 - Last updated: 2026-09-25T21:58:15Z
-- Last pushed: 2026-10-30T01:11:36Z
+- Last pushed: 2026-11-24T21:07:57Z
 - Topics: foundry, landing-zone
 
 ## Required manual review

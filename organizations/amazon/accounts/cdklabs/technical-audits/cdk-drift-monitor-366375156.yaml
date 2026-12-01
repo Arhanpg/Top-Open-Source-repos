@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:23:03+00:00'
+evidence_fingerprint: 5565313c7d08f23fc3f14d21e86b80957aebf52913dbe6232c24e785e27b5f24
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-drift-monitor
+  repository_id: 366375156
+  url: https://github.com/cdklabs/cdk-drift-monitor
+  description: Monitors for CloudFormation stack drifts.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T22:29:37Z'
+  stars: 54
+  readme_url: https://github.com/cdklabs/cdk-drift-monitor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4f8a577ebc30750371439172ae328e2b2273aca8
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/detect-drift-function.ts
+  - src/detect-drift.lambda.ts
+  - src/drift-monitor.ts
+  repository_tree:
+    status: captured
+    sha: 1faf4d527b6ed36f5a62a4f7c2bdaa31a7b697c7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Monitors for CloudFormation stack drifts. By default, detects drifts for all stacks:'
+  why_used: Monitors for CloudFormation stack drifts.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - aws-sdk
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - esbuild
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-each
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/detect-drift-function.ts,
+    src/detect-drift.lambda.ts, src/drift-monitor.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-drift-monitor/blob/main/README.md
+  path: README.md
+  blob_sha: 4f8a577ebc30750371439172ae328e2b2273aca8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 0ac50da82299c41861fa03a4de06d2b77aa919bf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 28160
+- type: Git tree
+  status: captured
+  sha: 1faf4d527b6ed36f5a62a4f7c2bdaa31a7b697c7
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 0a9f3d960df43bc91fc4e090cd7975dd63428c33
+  retrieved: true
+- type: source_file
+  path: src/detect-drift-function.ts
+  blob_sha: f5d8d90fbd55116259926d9f06a08b1ce3e8b86b
+  retrieved: true
+- type: source_file
+  path: src/detect-drift.lambda.ts
+  blob_sha: b13e563e967358d2f13c2cb776483f88e338f2a8
+  retrieved: true
+- type: source_file
+  path: src/drift-monitor.ts
+  blob_sha: 37ad71c3b4cc3f982abef7697d194a3381542092
+  retrieved: true

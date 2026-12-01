@@ -1,10 +1,10 @@
 # Technical audits — cdklabs
 
-Updated: 2026-12-01T19:04:40+00:00
+Updated: 2026-12-01T23:31:25+00:00
 
 ## Status counts
 
-- evidence_only: 41
+- evidence_only: 48
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -52,4 +52,11 @@ Updated: 2026-12-01T19:04:40+00:00
 | cdk-construct-analyzer-1067420286 | evidence_only | [cdk-construct-analyzer-1067420286.md](cdk-construct-analyzer-1067420286.md) | [cdk-construct-analyzer-1067420286.yaml](cdk-construct-analyzer-1067420286.yaml) |
 | cdk-construct-connect-datalake-1166921404 | evidence_only | [cdk-construct-connect-datalake-1166921404.md](cdk-construct-connect-datalake-1166921404.md) | [cdk-construct-connect-datalake-1166921404.yaml](cdk-construct-connect-datalake-1166921404.yaml) |
 | cdk-construct-connect-datalake-go-1167106686 | evidence_only | [cdk-construct-connect-datalake-go-1167106686.md](cdk-construct-connect-datalake-go-1167106686.md) | [cdk-construct-connect-datalake-go-1167106686.yaml](cdk-construct-connect-datalake-go-1167106686.yaml) |
+| cdk-contribution-skill-1190875245 | evidence_only | [cdk-contribution-skill-1190875245.md](cdk-contribution-skill-1190875245.md) | [cdk-contribution-skill-1190875245.yaml](cdk-contribution-skill-1190875245.yaml) |
+| cdk-data-zone-898647794 | evidence_only | [cdk-data-zone-898647794.md](cdk-data-zone-898647794.md) | [cdk-data-zone-898647794.yaml](cdk-data-zone-898647794.yaml) |
+| cdk-deployer-410074580 | evidence_only | [cdk-deployer-410074580.md](cdk-deployer-410074580.md) | [cdk-deployer-410074580.yaml](cdk-deployer-410074580.yaml) |
+| cdk-docker-image-deployment-521384946 | evidence_only | [cdk-docker-image-deployment-521384946.md](cdk-docker-image-deployment-521384946.md) | [cdk-docker-image-deployment-521384946.yaml](cdk-docker-image-deployment-521384946.yaml) |
+| cdk-drift-monitor-366375156 | evidence_only | [cdk-drift-monitor-366375156.md](cdk-drift-monitor-366375156.md) | [cdk-drift-monitor-366375156.yaml](cdk-drift-monitor-366375156.yaml) |
+| cdk-dynamo-table-viewer-153631465 | evidence_only | [cdk-dynamo-table-viewer-153631465.md](cdk-dynamo-table-viewer-153631465.md) | [cdk-dynamo-table-viewer-153631465.yaml](cdk-dynamo-table-viewer-153631465.yaml) |
+| cdk-dynamo-table-viewer-go-526535883 | evidence_only | [cdk-dynamo-table-viewer-go-526535883.md](cdk-dynamo-table-viewer-go-526535883.md) | [cdk-dynamo-table-viewer-go-526535883.yaml](cdk-dynamo-table-viewer-go-526535883.yaml) |
 | github-744758625 | insufficient_evidence | [github-744758625.md](github-744758625.md) | [github-744758625.yaml](github-744758625.yaml) |

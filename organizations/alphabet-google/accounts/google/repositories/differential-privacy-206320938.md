@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T22:26:51+00:00
+- Captured: 2026-12-01T22:55:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3379
+- Stars at capture: 3380
 - Forks at capture: 443
-- Last updated: 2026-11-22T08:21:59Z
-- Last pushed: 2026-11-20T16:17:23Z
+- Last updated: 2026-11-24T04:28:30Z
+- Last pushed: 2026-11-25T11:22:34Z
 - Topics: anonymization, differential-privacy, privacy
 
 ## Required manual review

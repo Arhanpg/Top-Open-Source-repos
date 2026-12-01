@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:15:20+00:00'
+evidence_fingerprint: 3f3f6730799f508a36db945e0b09977426f34a9d9dbf422d80794c6283266ad4
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleRec
+  repository_id: 259513732
+  url: https://github.com/PaddlePaddle/PaddleRec
+  description: Recommendation Algorithm大规模推荐算法库，包含推荐系统经典及最新算法LR、Wide&Deep、DSSM、TDM、MIND、Word2Vec、Bert4Rec、DeepWalk、SSR、AITM，DSIN，SIGN，IPREC、GRU4Rec、Youtube_dnn、NCF、GNN、FM、FFM、DeepFM、DCN、DIN、DIEN、DLRM、MMOE、PLE、ESMM、ESCMM,
+    MAML、xDeepFM、DeepFEFM、NFM、AFM、RALM、DMR、GateNet、NAML、DIFM、Deep Crossing、PNN、BST、AutoInt、FGCNN、FLEN、Fibinet、ListWise、DeepRec、ENSFM，TiSAS，AutoFIS等，包含经典推荐系统数据集criteo
+    、movielens等
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-02T03:22:59Z'
+  stars: 4092
+  readme_url: https://github.com/PaddlePaddle/PaddleRec/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bacd3186b4b14c80d5fca6e6776c9a5bb0b1841c
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - doc/Makefile
+  - doc/requirements.txt
+  - tools/inference_c++/CMakeLists.txt
+  - tools/inference/cpp/CMakeLists.txt
+  source_files_inspected:
+  - tools/inference/java/src/main/java/Main.java
+  - tools/inference/cpp/main.cpp
+  - tools/inference/cpp/src/cube_api.cpp
+  - tools/inference/cpp/src/cube_cli.cpp
+  repository_tree:
+    status: captured
+    sha: f25a39f7745b8b46be41ce2c3a52f878985e3659
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: README_CN.md
+  why_used: Recommendation Algorithm大规模推荐算法库，包含推荐系统经典及最新算法LR、Wide&Deep、DSSM、TDM、MIND、Word2Vec、Bert4Rec、DeepWalk、SSR、AITM，DSIN，SIGN，IPREC、GRU4Rec、Youtube_dnn、NCF、GNN、FM、FFM、DeepFM、DCN、DIN、DIEN、DLRM、MMOE、PLE、ESMM、ESCMM,
+    MAML、xDeepFM、DeepFEFM、NFM、AFM、RALM、DMR、GateNet、NAML、DIFM、Deep Crossing、PNN、BST、AutoInt、FGCNN、FLEN、Fibinet、ListWise、DeepRec、ENSFM，TiSAS，AutoFIS等，包含经典推荐系统数据集criteo
+    、movielens等
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    - Java
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - faiss-cpu
+    - faiss-gpu
+    - h5py
+    - jinja2
+    - mistune
+    - nltk
+    - numba
+    - opencv-python
+    - paddlepaddle
+    - pandas
+    - pgl
+    - pyyaml
+    - recommonmark
+    - requests
+    - scipy
+    - sklearn
+    - sphinx
+    - sphinx-markdown-tables
+    - sphinx_rtd_theme
+    - tqdm
+    - zmq
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/inference/java/src/main/java/Main.java,
+    tools/inference/cpp/main.cpp, tools/inference/cpp/src/cube_api.cpp, tools/inference/cpp/src/cube_cli.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleRec/blob/master/README.md
+  path: README.md
+  blob_sha: bacd3186b4b14c80d5fca6e6776c9a5bb0b1841c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 5fd661b86354f888e0d7539d9b07b08c3ad1a09b
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: cf44098f83a26e70d097dfd5042fabb0c74b68e1
+  retrieved: true
+- type: manifest
+  path: doc/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: manifest
+  path: doc/requirements.txt
+  blob_sha: 889c5295f75364fe85dfee4dd2ecda1ff99064fb
+  retrieved: true
+- type: manifest
+  path: tools/inference_c++/CMakeLists.txt
+  blob_sha: 50ff7c31571a57b05528a0216237859fae71d8df
+  retrieved: true
+- type: manifest
+  path: tools/inference/cpp/CMakeLists.txt
+  blob_sha: 3dc2ffb6e9dafcbbc76a8e6587de1ee1e4b0c5bd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2595815
+    C++: 300773
+    Shell: 133729
+    Java: 23590
+    Go: 5074
+- type: Git tree
+  status: captured
+  sha: f25a39f7745b8b46be41ce2c3a52f878985e3659
+  truncated: false
+- type: source_file
+  path: tools/inference/java/src/main/java/Main.java
+  blob_sha: 4ea165f4ed2b43292bce23991ce76d506161af3b
+  retrieved: true
+- type: source_file
+  path: tools/inference/cpp/main.cpp
+  blob_sha: ce21bed3d2135ae279bd5ba18f498463df56952e
+  retrieved: true
+- type: source_file
+  path: tools/inference/cpp/src/cube_api.cpp
+  blob_sha: fda3d844a97478173a5a1226589703655d520a41
+  retrieved: true
+- type: source_file
+  path: tools/inference/cpp/src/cube_cli.cpp
+  blob_sha: 958a70700a8d1f59b2359f736397f1ecf872c699
+  retrieved: true

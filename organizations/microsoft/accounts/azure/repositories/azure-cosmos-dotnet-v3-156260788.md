@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T05:18:36+00:00
+- Captured: 2026-12-01T20:52:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,7 +51,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 33,351,768 |
+| C# | 33,379,266 |
 | Jupyter Notebook | 3,910,703 |
 | PowerShell | 80,606 |
 | Smalltalk | 24,020 |
@@ -84,8 +84,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 798
 - Forks at capture: 553
-- Last updated: 2026-11-11T02:41:34Z
-- Last pushed: 2026-11-23T19:43:36Z
+- Last updated: 2026-11-28T23:36:36Z
+- Last pushed: 2026-11-26T02:20:45Z
 - Topics: Not supplied
 
 ## Required manual review

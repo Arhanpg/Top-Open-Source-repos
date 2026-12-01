@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:19:17+00:00
+- Captured: 2026-12-01T20:23:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 115
-- Forks at capture: 55
+- Forks at capture: 56
 - Last updated: 2026-11-09T22:09:01Z
-- Last pushed: 2026-09-08T10:38:26Z
+- Last pushed: 2026-11-26T10:14:04Z
 - Topics: accelerator, azure, azure-devops, azure-landing-zones, bicep, github-actions, landing-zone, terraform
 
 ## Required manual review

@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:06:37+00:00'
+evidence_fingerprint: 48414aa7a2f0ea60b5473c79affa3064de17bdd55f0be19b4b9cc13a9971bf57
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/metal-cpp
+  repository_id: 1260738999
+  url: https://github.com/apple/metal-cpp
+  description: Metal-cpp is a low-overhead C++ interface for Metal
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-20T00:01:13Z'
+  stars: 163
+  readme_url: https://github.com/apple/metal-cpp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2a5de8c955b572114a7469d1a6b9a64b79083a91
+  manifest_paths: []
+  source_files_inspected:
+  - Foundation/Foundation.hpp
+  - Foundation/NSArray.hpp
+  - Foundation/NSAutoreleasePool.hpp
+  - Foundation/NSBundle.hpp
+  repository_tree:
+    status: captured
+    sha: 6690ff097404b22e288a47edf4ddfd92b0b9b7ef
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**metal-cpp** is a low overhead and header only C++ interface for Metal that helps developers add Metal
+    functionality to graphics applications that are written in C++ (such as game engines). **metal-cpp** removes
+    the need to create a shim and allows developers to call Metal functions directly from anywhere in their existing
+    C++ code.'
+  why_used: Metal-cpp is a low-overhead C++ interface for Metal
+  core_features:
+  - name: Drop in C++ alternative interface to the Metal Objective-C headers.
+    description: Drop in C++ alternative interface to the Metal Objective-C headers.
+    evidence:
+    - README.md#Highlights
+  - name: Direct mapping of all Metal Objective-C classes, constants and enums to C++ in the MTL C++ namespace.
+    description: Direct mapping of all Metal Objective-C classes, constants and enums to C++ in the MTL C++ namespace.
+    evidence:
+    - README.md#Highlights
+  - name: No measurable overhead compared to calling Metal Objective-C headers, due to inlining of C++ function
+      calls.
+    description: No measurable overhead compared to calling Metal Objective-C headers, due to inlining of C++ function
+      calls.
+    evidence:
+    - README.md#Highlights
+  - name: No usage of wrapper containers that require additional allocations.
+    description: No usage of wrapper containers that require additional allocations.
+    evidence:
+    - README.md#Highlights
+  - name: Requires C++17 due to the usage of constexpr in NS::Object.
+    description: Requires C++17 due to the usage of constexpr in NS::Object.
+    evidence:
+    - README.md#Highlights
+  - name: Identical header files and function/constant/enum availability for iOS, macOS and tvOS.
+    description: Identical header files and function/constant/enum availability for iOS, macOS and tvOS.
+    evidence:
+    - README.md#Highlights
+  - name: 'Backwards compatibility: All bool MTL::Device::supports...() functions check if their required selectors
+      exist and automatically return false if not.'
+    description: 'Backwards compatibility: All bool MTL::Device::supports...() functions check if their required
+      selectors exist and automatically return false if not.'
+    evidence:
+    - README.md#Highlights
+  - name: String (ErrorDomain) constants are weak linked and automatically set to nullptr if not available.
+    description: String (ErrorDomain) constants are weak linked and automatically set to nullptr if not available.
+    evidence:
+    - README.md#Highlights
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Foundation/Foundation.hpp,
+    Foundation/NSArray.hpp, Foundation/NSAutoreleasePool.hpp, Foundation/NSBundle.hpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/metal-cpp/blob/main/README.md
+  path: README.md
+  blob_sha: 2a5de8c955b572114a7469d1a6b9a64b79083a91
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1669053
+    Python: 8984
+- type: Git tree
+  status: captured
+  sha: 6690ff097404b22e288a47edf4ddfd92b0b9b7ef
+  truncated: false
+- type: source_file
+  path: Foundation/Foundation.hpp
+  blob_sha: 31e8fb3cbb63926d5c45ea6894313e696babe13a
+  retrieved: true
+- type: source_file
+  path: Foundation/NSArray.hpp
+  blob_sha: ea04d1ea3db91bba26d14092f76da213b75aa1e3
+  retrieved: true
+- type: source_file
+  path: Foundation/NSAutoreleasePool.hpp
+  blob_sha: 6d01a465ffc2214db52801736d8e4f0f488c0b6a
+  retrieved: true
+- type: source_file
+  path: Foundation/NSBundle.hpp
+  blob_sha: 12535e8d691b5a18e7959dd73e3797c83a56d041
+  retrieved: true

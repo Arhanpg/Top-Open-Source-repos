@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:16:18+00:00
+- Captured: 2026-12-01T23:02:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,8 +66,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 229,206 |
-| JavaScript | 53,795 |
+| Python | 230,282 |
+| JavaScript | 57,469 |
 | Astro | 52,070 |
 | CSS | 17,423 |
 | HTML | 4,378 |
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 22383
-- Forks at capture: 1649
-- Last updated: 2026-11-23T19:10:26Z
-- Last pushed: 2026-11-23T19:10:30Z
+- Stars at capture: 23774
+- Forks at capture: 1752
+- Last updated: 2026-11-29T08:51:57Z
+- Last pushed: 2026-11-25T16:52:54Z
 - Topics: agent-skills, ai-agents, antigravity, claude-code, claude-code-plugin, claude-skills, codex, codex-plugin, coding-agents, context-engineering, developer-tools, gemini, llm, multi-agent, prompt-engineering, spec-driven-development
 
 ## Required manual review

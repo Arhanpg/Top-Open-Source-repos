@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:38:30+00:00
+- Captured: 2026-12-01T23:00:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jsonnet | 23,921,674 |
+| Jsonnet | 23,928,063 |
 | Python | 725,440 |
 | Starlark | 14,949 |
 
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 147
+- Stars at capture: 148
 - Forks at capture: 115
-- Last updated: 2026-11-12T14:51:41Z
-- Last pushed: 2026-11-23T15:21:41Z
+- Last updated: 2026-11-25T03:55:17Z
+- Last pushed: 2026-11-27T10:08:04Z
 - Topics: earthengine, jsonnet, stac
 
 ## Required manual review

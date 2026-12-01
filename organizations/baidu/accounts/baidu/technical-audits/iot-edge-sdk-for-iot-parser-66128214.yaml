@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:27:36+00:00'
+evidence_fingerprint: 347ed5aefe1bcfa56448c1b0f75fa0dbaaa597db86c7a54fa2819f2fa4e9f716
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/iot-edge-sdk-for-iot-parser
+  repository_id: 66128214
+  url: https://github.com/baidu/iot-edge-sdk-for-iot-parser
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-02-21T23:43:52Z'
+  stars: 64
+  readme_url: https://github.com/baidu/iot-edge-sdk-for-iot-parser/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 51dfa42f8f15622d443cb1cfbbe9a6c85783cb40
+  manifest_paths:
+  - device-management/CMakeLists.txt
+  - bacnet/bacnet-stack/Makefile
+  - bacnet/gateway/Makefile
+  - device-management/lib/CMakeLists.txt
+  - device-management/samples/CMakeLists.txt
+  - device-management/test/CMakeLists.txt
+  source_files_inspected:
+  - bacnet/bacnet-stack/demo/server/main.c
+  - bacnet/bacnet-stack/lib/main.cpp
+  - modbus/src/main.c
+  - bacnet/bacnet-stack/demo/dcc/main.c
+  repository_tree:
+    status: captured
+    sha: e7814391698987b75c1e2c83ed4919ecb96bf223
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 百度天工物联网EDGE SDK ======================
+  why_used: 百度天工物联网EDGE SDK ======================
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Assembly
+    - Makefile
+    - C++
+    - HTML
+    - Shell
+    - Perl
+    - CMake
+    - Roff
+    - XSLT
+    - Batchfile
+    - Objective-C
+    - QMake
+    - GDB
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bacnet/bacnet-stack/demo/server/main.c,
+    bacnet/bacnet-stack/lib/main.cpp, modbus/src/main.c, bacnet/bacnet-stack/demo/dcc/main.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/iot-edge-sdk-for-iot-parser/blob/master/README.md
+  path: README.md
+  blob_sha: 51dfa42f8f15622d443cb1cfbbe9a6c85783cb40
+  retrieved: true
+- type: manifest
+  path: device-management/CMakeLists.txt
+  blob_sha: 1f9527be84f3be48dfedbd8ea15c00ed7050cc63
+  retrieved: true
+- type: manifest
+  path: bacnet/bacnet-stack/Makefile
+  blob_sha: 37ea1b9f8688a615da158c8ff0534f8707878e0c
+  retrieved: true
+- type: manifest
+  path: bacnet/gateway/Makefile
+  blob_sha: 1d5bb99752965a6285e640ddb083b4c85e4945a6
+  retrieved: true
+- type: manifest
+  path: device-management/lib/CMakeLists.txt
+  blob_sha: 72f49a83d05ba5739683008bb2d3d54022763754
+  retrieved: true
+- type: manifest
+  path: device-management/samples/CMakeLists.txt
+  blob_sha: 9972155fb48c77adb3584f5b5e36390d927ac21f
+  retrieved: true
+- type: manifest
+  path: device-management/test/CMakeLists.txt
+  blob_sha: fbbfc408e3f282d5e6d017d6f7f67d6b24b3251b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 7118737
+    Assembly: 432839
+    Makefile: 200458
+    C++: 195107
+    HTML: 149364
+    Shell: 54607
+    Perl: 26978
+    CMake: 17432
+    Roff: 13760
+    XSLT: 6724
+    Batchfile: 4649
+    Objective-C: 1689
+    QMake: 1646
+    GDB: 552
+- type: Git tree
+  status: captured
+  sha: e7814391698987b75c1e2c83ed4919ecb96bf223
+  truncated: false
+- type: source_file
+  path: bacnet/bacnet-stack/demo/server/main.c
+  blob_sha: 092a2dc953816d6167a83707ce66167974e3bc20
+  retrieved: true
+- type: source_file
+  path: bacnet/bacnet-stack/lib/main.cpp
+  blob_sha: 11ea6ebb2042926cd51672414889710dd7e6c817
+  retrieved: true
+- type: source_file
+  path: modbus/src/main.c
+  blob_sha: e599b4056ce91332e3cd99eaa815b3e0b810e820
+  retrieved: true
+- type: source_file
+  path: bacnet/bacnet-stack/demo/dcc/main.c
+  blob_sha: a0dc98a944a5310c151685c007c944ba777f521b
+  retrieved: true

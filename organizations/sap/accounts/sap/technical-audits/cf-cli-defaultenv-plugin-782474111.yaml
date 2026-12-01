@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:28:54+00:00'
+evidence_fingerprint: f075bc8c9f891d05498e2b13663d0aa6d3e0daa3a5c7777d18446f2da364293e
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cf-cli-defaultenv-plugin
+  repository_id: 782474111
+  url: https://github.com/SAP/cf-cli-defaultenv-plugin
+  description: A Cloud Foundry CLI plugin to create a default-env.json file from the Cloud Foundry Environment.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-04T12:39:17Z'
+  stars: 7
+  readme_url: https://github.com/SAP/cf-cli-defaultenv-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9f48b95588daa28084009ac68a5439ed720586a6
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - DefaultEnv_plugin.go
+  repository_tree:
+    status: captured
+    sha: a72d453508e34487e09512ab6b99a1d8267cd397
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This Cloud Foundry CLI plugin is designed to support local development of multi-target applications
+    (MTAs) in Cloud Foundry. The default-env command creates a local default-env.json file containing the environment
+    variables of a specified Cloud Foundry application. These variables typically include connection details for
+    bound Cloud Foundry services such as SAP HANA HDI Containers, XSUAA (User Account and Authentication), and intra-MTA
+    destinations defined in the mta.yaml file. The environment variables written to default-env.json include VCAP_APPLICATION,
+    VCAP_SERVICES and destinations. The default-env.json file is used by @sap/approuter and @sap/hdi-deploy when
+    running locally and it''s also possible to use default-env.json from your own Node.js applications via @sap/xsenv
+    as follows:'
+  why_used: A Cloud Foundry CLI plugin to create a default-env.json file from the Cloud Foundry Environment.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - code.cloudfoundry.org/cli
+    - github.com/cloudfoundry/go-cfclient/v3
+    - github.com/codegangsta/inject
+    - github.com/davecgh/go-spew
+    - github.com/fsnotify/fsnotify
+    - github.com/go-martini/martini
+    - github.com/martini-contrib/render
+    - github.com/onsi/ginkgo
+    - github.com/onsi/gomega
+    - github.com/oxtoacart/bpool
+    - github.com/pmezard/go-difflib
+    - github.com/stretchr/testify
+    - golang.org/x/oauth2
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: DefaultEnv_plugin.go'
+  setup_and_usage:
+  - 'Download and Installation: Check if you have a previous version installed by running cf plugins. If the DefaultEnv
+    plugin is already installed, you need to uninstall it first and then to install the new version. You can uninstall
+    the plugin by running cf uninstall-plugin DefaultEnv.'
+  - 'Manual Installation: You can install any version of the plugin by manually downloading it from the releases
+    page and installing the binaries for your specific operating system.'
+  - 'Manual Installation: The latest version of the plugin can be downloaded from the project''s releases page.
+    Download the plugin for your platform (Darwin, Linux, Windows) and install it using the following command:'
+  - 'Manual Installation: cf install-plugin https://github.com/SAP/cf-cli-defaultenv-plugin/releases/latest/download/DefaultEnv.osx'
+  - 'Manual Installation: cf install-plugin https://github.com/SAP/cf-cli-defaultenv-plugin/releases/latest/download/DefaultEnv.linux64'
+  - 'Manual Installation: > If you are running on a Unix-based system, you may need to make the plugin executable
+    before installing it.'
+  - 'Usage: The DefaultEnv CF plugin supports the following commands:'
+  - 'Usage: | Command Name | Command Description |'
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cf-cli-defaultenv-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: 9f48b95588daa28084009ac68a5439ed720586a6
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 8f61502e047c2026d8213f35ece055216fd14bfe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 6974
+- type: Git tree
+  status: captured
+  sha: a72d453508e34487e09512ab6b99a1d8267cd397
+  truncated: false
+- type: source_file
+  path: DefaultEnv_plugin.go
+  blob_sha: b55316ce3709da6ce398a37e942d1bab304fc5cf
+  retrieved: true

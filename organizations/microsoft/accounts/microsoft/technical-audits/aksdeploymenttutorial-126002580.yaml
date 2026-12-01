@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:23:58+00:00'
+evidence_fingerprint: b8cc0d7b9ee2f90ed9025fd9785adeb4d6906525d6ea3d3b87e169a3d70c92e0
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AKSDeploymentTutorial
+  repository_id: 126002580
+  url: https://github.com/microsoft/AKSDeploymentTutorial
+  description: Tutorial on how to deploy Deep Learning models on GPU enabled Kubernetes cluster
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-02-01T19:04:55Z'
+  stars: 78
+  readme_url: https://github.com/microsoft/AKSDeploymentTutorial/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e001718aee260c964c9e8dbc0e15ab4913f8cf35
+  manifest_paths: []
+  source_files_inspected:
+  - Keras_Tensorflow/resnet152.py
+  - Keras_Tensorflow/testing_utilities.py
+  - Pytorch/testing_utilities.py
+  - Tensorflow/testing_utilities.py
+  repository_tree:
+    status: captured
+    sha: d9ada3ab7df875b2ae573a33f3bc3f0a0f899f94
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'In this repository there are a number of tutorials in Jupyter notebooks that have step-by-step instructions
+    on how to deploy a pretrained deep learning model on a GPU enabled Kubernetes cluster. The tutorials cover how
+    to deploy models from the following deep learning frameworks:'
+  why_used: Tutorial on how to deploy Deep Learning models on GPU enabled Kubernetes cluster
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Keras_Tensorflow/resnet152.py,
+    Keras_Tensorflow/testing_utilities.py, Pytorch/testing_utilities.py, Tensorflow/testing_utilities.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AKSDeploymentTutorial/blob/master/README.md
+  path: README.md
+  blob_sha: e001718aee260c964c9e8dbc0e15ab4913f8cf35
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 6273545
+    Python: 26880
+- type: Git tree
+  status: captured
+  sha: d9ada3ab7df875b2ae573a33f3bc3f0a0f899f94
+  truncated: false
+- type: source_file
+  path: Keras_Tensorflow/resnet152.py
+  blob_sha: 6ed6b111b9265a2b174594a66927aabac3d98ce7
+  retrieved: true
+- type: source_file
+  path: Keras_Tensorflow/testing_utilities.py
+  blob_sha: 1bf1d58f55287f57a6d7dc9f8a3c1f09a5b0a757
+  retrieved: true
+- type: source_file
+  path: Pytorch/testing_utilities.py
+  blob_sha: 9e7a686dd99117926b6663602a1fd805e764a43a
+  retrieved: true
+- type: source_file
+  path: Tensorflow/testing_utilities.py
+  blob_sha: a9cfbc6eb1f6372a232e11ead22b79db807a3dc9
+  retrieved: true

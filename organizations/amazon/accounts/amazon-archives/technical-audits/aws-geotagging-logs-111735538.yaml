@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:21:35+00:00'
+evidence_fingerprint: 58cfdc8fd085beb16f4e7deded1971caecba43425ebbdd96130616c5f9248c24
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-geotagging-logs
+  repository_id: 111735538
+  url: https://github.com/amazon-archives/aws-geotagging-logs
+  description: Enriches AWS logs with geo-location information and uses Elasticsearch and AWS Athena to analyze.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:23:26Z'
+  stars: 6
+  readme_url: https://github.com/amazon-archives/aws-geotagging-logs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c292046e43ac6354b5b4e46dbc7988f64ede80f5
+  manifest_paths:
+  - Makefile
+  - package.json
+  - proxy/package.json
+  - lambda/cfn-athena/Makefile
+  - lambda/cfn-athena/package.json
+  - lambda/cfn-es/Makefile
+  source_files_inspected:
+  - lambda/cfn-es/lib/index.js
+  - lambda/cfn-es/lib/mappings/index.js
+  - lambda/cfn-kibana/lib/index.js
+  - lambda/cfn-ZoneName/lib/index.js
+  repository_tree:
+    status: captured
+    sha: 6898b1beb5380486998f238f8443019fd778e3f8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> Enrich log files with geo-location information and analyze using AWS Athena and/or ElasticSearch'
+  why_used: Enriches AWS logs with geo-location information and uses Elasticsearch and AWS Athena to analyze.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - Makefile
+    - Harbour
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    - aws4
+    - axios
+    - basic-auth-connect
+    - bluebird
+    - body-parser
+    - cfn-lambda
+    - chalk
+    - compress
+    - compression
+    - express
+    - express-basic-auth
+    - express-http-proxy
+    - forever
+    - generate-password
+    - handlebars
+    - http-proxy
+    - json-stringify-pretty-compact
+    - morgan
+    - nodeunit
+    - optimist
+    - p-retry
+    - parse-json
+    - pem
+    - progress-bar
+    - range
+    - recursive-readdir
+    - require-dir-all
+    - stack-utils
+    - ttl
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/cfn-es/lib/index.js,
+    lambda/cfn-es/lib/mappings/index.js, lambda/cfn-kibana/lib/index.js, lambda/cfn-ZoneName/lib/index.js'
+  setup_and_usage:
+  - 'Getting Started: First, install all prerequisites:'
+  - 'Getting Started: Next, use the following command to launch a CloudFormation template to create the S3 bucket
+    to be used for Lambda code and CloudFormation templates. Wait for this template to complete (you can watch progress
+    from the AWS CloudFormation console)'
+  - 'Getting Started: npm run stack dev/bootstrap up'
+  - 'Getting Started: After the template has launched, use the following command to build all assets and upload
+    to the S3 bucket created in the previous step:'
+  - 'Getting Started: Finally, run the following command to get the url to launch your template.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-geotagging-logs/blob/master/README.md
+  path: README.md
+  blob_sha: c292046e43ac6354b5b4e46dbc7988f64ede80f5
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e9fac837946c835b3aa56034399abc6beca8df64
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ab98c2c6194e2c56480a93beacc82d437d640bd5
+  retrieved: true
+- type: manifest
+  path: proxy/package.json
+  blob_sha: 049383405d00c87a4b3f1a4af66a838d14dc829b
+  retrieved: true
+- type: manifest
+  path: lambda/cfn-athena/Makefile
+  blob_sha: 82b20c2117da5eb8cdcc730b6150d12b1a33f93a
+  retrieved: true
+- type: manifest
+  path: lambda/cfn-athena/package.json
+  blob_sha: efd63049b90506ea8215841effefe054a60972d6
+  retrieved: true
+- type: manifest
+  path: lambda/cfn-es/Makefile
+  blob_sha: 1b8537a461af111fe1253e75d174184e77717057
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 187662
+    Shell: 6852
+    Makefile: 1941
+    Harbour: 636
+- type: Git tree
+  status: captured
+  sha: 6898b1beb5380486998f238f8443019fd778e3f8
+  truncated: false
+- type: source_file
+  path: lambda/cfn-es/lib/index.js
+  blob_sha: 47f5b69de2151f8c840bfb06b1cd9b831d9f19fe
+  retrieved: true
+- type: source_file
+  path: lambda/cfn-es/lib/mappings/index.js
+  blob_sha: 549a027f9771f563fee61e588818098d090a4ac8
+  retrieved: true
+- type: source_file
+  path: lambda/cfn-kibana/lib/index.js
+  blob_sha: f91f785b97ec00b1eb764a8cb36c87648b613e43
+  retrieved: true
+- type: source_file
+  path: lambda/cfn-ZoneName/lib/index.js
+  blob_sha: 06020c1bae12cff96e33c79ac96f96c763d438a4
+  retrieved: true

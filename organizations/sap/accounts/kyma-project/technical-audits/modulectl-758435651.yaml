@@ -1,0 +1,203 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:12:13+00:00'
+evidence_fingerprint: 72827b0b061895ba134fd39f9b7aa5292480eb985c4a99b4965539c41eaadcb2
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/modulectl
+  repository_id: 758435651
+  url: https://github.com/kyma-project/modulectl
+  description: Internal tool for module management and operations
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-12T14:20:44Z'
+  stars: 0
+  readme_url: https://github.com/kyma-project/modulectl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2b6294b0a0dff9a1312136bd37e632a93d8cf74e
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - tests/e2e/Makefile
+  source_files_inspected:
+  - cmd/main.go
+  - cmd/modulectl/cmd.go
+  - cmd/modulectl/create/cmd.go
+  - cmd/modulectl/create/cmd_test.go
+  repository_tree:
+    status: captured
+    sha: db6fa86cf06f51e90c1c4ef0bf1957fae83975ba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'modulectl is a command line tool that supports developers of Kyma modules. It provides a set of commands
+    and flags to:'
+  why_used: Internal tool for module management and operations
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - dario.cat/mergo
+    - github.com/Masterminds/semver/v3
+    - github.com/Microsoft/go-winio
+    - github.com/ProtonMail/go-crypto
+    - github.com/blang/semver/v4
+    - github.com/cloudflare/circl
+    - github.com/cyphar/filepath-securejoin
+    - github.com/davecgh/go-spew
+    - github.com/distribution/reference
+    - github.com/emicklei/go-restful/v3
+    - github.com/emirpasic/gods
+    - github.com/evanphx/json-patch/v5
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-errors/errors
+    - github.com/go-git/gcfg
+    - github.com/go-git/go-billy/v5
+    - github.com/go-git/go-git/v5
+    - github.com/go-logr/logr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonname
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/go-openapi/testify/v2
+    - github.com/go-task/slim-sprig/v3
+    - github.com/golang/groupcache
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/go-containerregistry
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/inconshreveable/mousetrap
+    - github.com/jbenet/go-context
+    - github.com/json-iterator/go
+    - github.com/kevinburke/ssh_config
+    - github.com/klauspost/cpuid/v2
+    - github.com/kyma-project/lifecycle-manager/api
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/monochromegane/go-gitignore
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/opencontainers/go-digest
+    - github.com/pjbgf/sha1cd
+    - github.com/pmezard/go-difflib
+    - github.com/sergi/go-diff
+    - github.com/skeema/knownhosts
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/x448/float16
+    - github.com/xanzy/ssh-agent
+    - github.com/xlab/treeprint
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - gopkg.in/warnings.v0
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/cli-runtime
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/json
+    - sigs.k8s.io/kustomize/api
+    - sigs.k8s.io/kustomize/kyaml
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v6
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/main.go, cmd/modulectl/cmd.go,
+    cmd/modulectl/create/cmd.go, cmd/modulectl/create/cmd_test.go'
+  setup_and_usage:
+  - 'Installation: 1. Download the binary for your operating system and architecture from the GitHub releases page.'
+  - 'Installation: 2. Move the binary to a directory in your PATH or navigate to the directory where the binary
+    is located.'
+  - 'Installation: 3. Make the binary executable by running chmod +x modulectl.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/modulectl/blob/main/README.md
+  path: README.md
+  blob_sha: 2b6294b0a0dff9a1312136bd37e632a93d8cf74e
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: cf7752b38a4066f55e9811b95eeafcd85094faf0
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 2da4dad3c03f7366e91494cb9cfd731e0420ab69
+  retrieved: true
+- type: manifest
+  path: tests/e2e/Makefile
+  blob_sha: 2e62884abdad732ec1b4e9384327c3abe40a005f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 351140
+    Shell: 3163
+    Makefile: 2430
+- type: Git tree
+  status: captured
+  sha: db6fa86cf06f51e90c1c4ef0bf1957fae83975ba
+  truncated: false
+- type: source_file
+  path: cmd/main.go
+  blob_sha: 566f3c07b8346e8b3be64a357589af08b5b9c362
+  retrieved: true
+- type: source_file
+  path: cmd/modulectl/cmd.go
+  blob_sha: 6d031ae70cb323e65c53d6a2d1d542d3cc784aa6
+  retrieved: true
+- type: source_file
+  path: cmd/modulectl/create/cmd.go
+  blob_sha: c10f323f5506f55300e9c4d5c6fa553691551859
+  retrieved: true
+- type: source_file
+  path: cmd/modulectl/create/cmd_test.go
+  blob_sha: 27804104f485377670fc9fc339ac1238e29bcac6
+  retrieved: true

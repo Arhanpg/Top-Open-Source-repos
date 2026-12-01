@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T04:19:01+00:00
+- Captured: 2026-12-01T22:19:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,7 +64,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 612,731 |
+| Python | 654,750 |
 | Dockerfile | 2,123 |
 | Makefile | 1,037 |
 
@@ -90,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 1
 - Last updated: 2026-11-20T15:02:00Z
-- Last pushed: 2026-11-18T17:38:52Z
+- Last pushed: 2026-11-24T19:46:27Z
 - Topics: adk-google, agent, claude, google-cloud, langchain
 
 ## Required manual review

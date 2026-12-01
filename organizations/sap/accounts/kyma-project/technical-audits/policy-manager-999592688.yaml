@@ -1,0 +1,206 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:28:47+00:00'
+evidence_fingerprint: d8d6b2b5cfff8309402481aa3205fe45fe251c33f80ccaaee21f2a37d1127b8c
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/policy-manager
+  repository_id: 999592688
+  url: https://github.com/kyma-project/policy-manager
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-17T11:11:05Z'
+  stars: 1
+  readme_url: https://github.com/kyma-project/policy-manager/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6b4d441b26bf6c6b18cbe64f63b2e7ee33435c5a
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/main.go
+  - .devcontainer/post-install.sh
+  - api/v1alpha1/groupversion_info.go
+  - api/v1alpha1/kymapolicy_types.go
+  repository_tree:
+    status: captured
+    sha: 3a2e7c76d29cf90016e50a1e0f297bdbf5e25f9b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '// TODO(user): Add simple overview of use/purpose'
+  why_used: '// TODO(user): Add simple overview of use/purpose'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - cuelabs.dev/go/oci/ociregistry
+    - cuelang.org/go
+    - filippo.io/edwards25519
+    - github.com/AliyunContainerService/ack-ram-tool/pkg/credentials/provider
+    - github.com/Azure/azure-sdk-for-go
+    - github.com/Azure/go-autorest
+    - github.com/Azure/go-autorest/autorest
+    - github.com/Azure/go-autorest/autorest/adal
+    - github.com/Azure/go-autorest/autorest/azure/auth
+    - github.com/Azure/go-autorest/autorest/azure/cli
+    - github.com/Azure/go-autorest/autorest/date
+    - github.com/Azure/go-autorest/logger
+    - github.com/Azure/go-autorest/tracing
+    - github.com/IGLOU-EU/go-wildcard
+    - github.com/Microsoft/go-winio
+    - github.com/OneOfOne/xxhash
+    - github.com/ProtonMail/go-crypto
+    - github.com/ThalesIgnite/crypto11
+    - github.com/agnivade/levenshtein
+    - github.com/alibabacloud-go/alibabacloud-gateway-spi
+    - github.com/alibabacloud-go/cr-20160607
+    - github.com/alibabacloud-go/cr-20181201
+    - github.com/alibabacloud-go/darabonba-openapi
+    - github.com/alibabacloud-go/debug
+    - github.com/alibabacloud-go/endpoint-util
+    - github.com/alibabacloud-go/openapi-util
+    - github.com/alibabacloud-go/tea
+    - github.com/alibabacloud-go/tea-utils
+    - github.com/alibabacloud-go/tea-utils/v2
+    - github.com/alibabacloud-go/tea-xml
+    - github.com/aliyun/credentials-go
+    - github.com/antlr4-go/antlr/v4
+    - github.com/asaskevich/govalidator
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/ecr
+    - github.com/aws/aws-sdk-go-v2/service/ecrpublic
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/awslabs/amazon-ecr-credential-helper/ecr-login
+    - github.com/beorn7/perks
+    - github.com/blang/semver
+    - github.com/blang/semver/v4
+    - github.com/buildkite/agent/v3
+    - github.com/buildkite/go-pipeline
+    - github.com/buildkite/interpolate
+    - github.com/buildkite/roko
+    - github.com/cespare/xxhash/v2
+    - github.com/chrismellard/docker-credential-acr-env
+    - github.com/clbanning/mxj/v2
+    - github.com/cloudflare/circl
+    - github.com/cockroachdb/apd/v3
+    - github.com/common-nighthawk/go-figure
+    - github.com/containerd/stargz-snapshotter/estargz
+    - github.com/coreos/go-oidc/v3
+    - github.com/cyberphone/json-canonicalization
+    - github.com/davecgh/go-spew
+    - github.com/digitorus/pkcs7
+    - github.com/digitorus/timestamp
+    - github.com/dimchansky/utfbom
+    - github.com/djherbis/times
+    - github.com/docker/cli
+    - github.com/docker/distribution
+    - github.com/docker/docker-credential-helpers
+    - github.com/dustin/go-humanize
+    - github.com/emicklei/go-restful/v3
+    - github.com/emicklei/proto
+    - github.com/evanphx/json-patch/v5
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/ghodss/yaml
+    - github.com/go-chi/chi
+    - github.com/go-ini/ini
+    - github.com/go-jose/go-jose/v3
+    - github.com/go-jose/go-jose/v4
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-logr/zapr
+    - github.com/go-logr/zerologr
+    - github.com/go-openapi/analysis
+    - github.com/go-openapi/errors
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/loads
+    - github.com/go-openapi/runtime
+    - github.com/go-openapi/spec
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/main.go, .devcontainer/post-install.sh,
+    api/v1alpha1/groupversion_info.go, api/v1alpha1/kymapolicy_types.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/policy-manager/blob/main/README.md
+  path: README.md
+  blob_sha: 6b4d441b26bf6c6b18cbe64f63b2e7ee33435c5a
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 4ff7b01cc2a3f7c40a83fb43056b60f3b843e85f
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: e77728739e58f1cafead4b550a8ef6182e67a5c7
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 9bd186b6ee303c324de5806b062a3444c4c711d4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 53733
+    Makefile: 10584
+    Dockerfile: 1264
+    Shell: 603
+- type: Git tree
+  status: captured
+  sha: 3a2e7c76d29cf90016e50a1e0f297bdbf5e25f9b
+  truncated: false
+- type: source_file
+  path: cmd/main.go
+  blob_sha: 7683902bba5866f0dd9ea5c1e655cfa6badc4b8a
+  retrieved: true
+- type: source_file
+  path: .devcontainer/post-install.sh
+  blob_sha: 265c43ee8d35b4fea741726844410c43f9e33c7c
+  retrieved: true
+- type: source_file
+  path: api/v1alpha1/groupversion_info.go
+  blob_sha: 46c58513fc23794594661826ac037bf0419ef080
+  retrieved: true
+- type: source_file
+  path: api/v1alpha1/kymapolicy_types.go
+  blob_sha: 3fcd66a9b60de31852232d7c9ab1585f9aceb0aa
+  retrieved: true

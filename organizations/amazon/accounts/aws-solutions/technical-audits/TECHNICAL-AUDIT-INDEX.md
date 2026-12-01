@@ -1,10 +1,10 @@
 # Technical audits — aws-solutions
 
-Updated: 2026-12-01T19:04:44+00:00
+Updated: 2026-12-01T23:31:30+00:00
 
 ## Status counts
 
-- evidence_only: 61
+- evidence_only: 68
 
 ## Repository dossiers
 
@@ -71,3 +71,10 @@ Updated: 2026-12-01T19:04:44+00:00
 | real-time-iot-device-monitoring-with-kinesis-129462207 | evidence_only | [real-time-iot-device-monitoring-with-kinesis-129462207.md](real-time-iot-device-monitoring-with-kinesis-129462207.md) | [real-time-iot-device-monitoring-with-kinesis-129462207.yaml](real-time-iot-device-monitoring-with-kinesis-129462207.yaml) |
 | real-time-web-analytics-with-kinesis-125243082 | evidence_only | [real-time-web-analytics-with-kinesis-125243082.md](real-time-web-analytics-with-kinesis-125243082.md) | [real-time-web-analytics-with-kinesis-125243082.yaml](real-time-web-analytics-with-kinesis-125243082.yaml) |
 | research-service-workbench-on-aws-481759059 | evidence_only | [research-service-workbench-on-aws-481759059.md](research-service-workbench-on-aws-481759059.md) | [research-service-workbench-on-aws-481759059.yaml](research-service-workbench-on-aws-481759059.yaml) |
+| security-insights-on-aws-754803293 | evidence_only | [security-insights-on-aws-754803293.md](security-insights-on-aws-754803293.md) | [security-insights-on-aws-754803293.yaml](security-insights-on-aws-754803293.yaml) |
+| serverless-bot-framework-102897595 | evidence_only | [serverless-bot-framework-102897595.md](serverless-bot-framework-102897595.md) | [serverless-bot-framework-102897595.yaml](serverless-bot-framework-102897595.yaml) |
+| simple-file-manager-for-amazon-efs-332894868 | evidence_only | [simple-file-manager-for-amazon-efs-332894868.md](simple-file-manager-for-amazon-efs-332894868.md) | [simple-file-manager-for-amazon-efs-332894868.yaml](simple-file-manager-for-amazon-efs-332894868.yaml) |
+| smart-product-solution-195899036 | evidence_only | [smart-product-solution-195899036.md](smart-product-solution-195899036.md) | [smart-product-solution-195899036.yaml](smart-product-solution-195899036.yaml) |
+| streaming-data-solution-for-amazon-kinesis-and-amazon-msk-287125206 | evidence_only | [streaming-data-solution-for-amazon-kinesis-and-amazon-msk-287125206.md](streaming-data-solution-for-amazon-kinesis-and-amazon-msk-287125206.md) | [streaming-data-solution-for-amazon-kinesis-and-amazon-msk-287125206.yaml](streaming-data-solution-for-amazon-kinesis-and-amazon-msk-287125206.yaml) |
+| unified-profile-for-travellers-and-guests-on-aws-585695623 | evidence_only | [unified-profile-for-travellers-and-guests-on-aws-585695623.md](unified-profile-for-travellers-and-guests-on-aws-585695623.md) | [unified-profile-for-travellers-and-guests-on-aws-585695623.yaml](unified-profile-for-travellers-and-guests-on-aws-585695623.yaml) |
+| verifiable-controls-evidence-store-461697878 | evidence_only | [verifiable-controls-evidence-store-461697878.md](verifiable-controls-evidence-store-461697878.md) | [verifiable-controls-evidence-store-461697878.yaml](verifiable-controls-evidence-store-461697878.yaml) |

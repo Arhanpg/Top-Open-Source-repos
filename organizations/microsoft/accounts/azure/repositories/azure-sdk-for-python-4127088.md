@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T18:51:08+00:00
+- Captured: 2026-12-01T21:34:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,7 +71,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 621,294,437 |
+| Python | 623,408,930 |
 | PowerShell | 1,329,859 |
 | Jupyter Notebook | 556,063 |
 | TypeScript | 270,584 |
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 5625
-- Forks at capture: 3425
-- Last updated: 2026-11-23T00:31:41Z
-- Last pushed: 2026-11-23T20:08:18Z
+- Stars at capture: 5626
+- Forks at capture: 3427
+- Last updated: 2026-11-27T11:48:16Z
+- Last pushed: 2026-11-29T05:07:08Z
 - Topics: azure, azure-sdk, hacktoberfest, python
 
 ## Required manual review

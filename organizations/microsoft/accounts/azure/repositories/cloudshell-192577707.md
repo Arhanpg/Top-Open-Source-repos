@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T05:18:53+00:00
+- Captured: 2026-12-01T22:00:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 271
+- Stars at capture: 272
 - Forks at capture: 116
-- Last updated: 2026-11-18T22:23:06Z
-- Last pushed: 2026-11-16T17:55:11Z
+- Last updated: 2026-11-24T23:05:26Z
+- Last pushed: 2026-11-24T19:56:43Z
 - Topics: azure, cloudshell, container
 
 ## Required manual review

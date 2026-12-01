@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-01T19:04:40+00:00
+Updated: 2026-12-01T23:31:23+00:00
 
 ## Status counts
 
-- evidence_only: 66
+- evidence_only: 73
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -77,4 +77,11 @@ Updated: 2026-12-01T19:04:40+00:00
 | cfn-ps-dotnet-devenvironment-setup-678480902 | evidence_only | [cfn-ps-dotnet-devenvironment-setup-678480902.md](cfn-ps-dotnet-devenvironment-setup-678480902.md) | [cfn-ps-dotnet-devenvironment-setup-678480902.yaml](cfn-ps-dotnet-devenvironment-setup-678480902.yaml) |
 | cfn-ps-dotnet-lambda-cicd-670322382 | evidence_only | [cfn-ps-dotnet-lambda-cicd-670322382.md](cfn-ps-dotnet-lambda-cicd-670322382.md) | [cfn-ps-dotnet-lambda-cicd-670322382.yaml](cfn-ps-dotnet-lambda-cicd-670322382.yaml) |
 | cfn-ps-dotnet-serverless-cicd-678480945 | evidence_only | [cfn-ps-dotnet-serverless-cicd-678480945.md](cfn-ps-dotnet-serverless-cicd-678480945.md) | [cfn-ps-dotnet-serverless-cicd-678480945.yaml](cfn-ps-dotnet-serverless-cicd-678480945.yaml) |
+| cfn-ps-dotnetcore-cicd-678480963 | evidence_only | [cfn-ps-dotnetcore-cicd-678480963.md](cfn-ps-dotnetcore-cicd-678480963.md) | [cfn-ps-dotnetcore-cicd-678480963.yaml](cfn-ps-dotnetcore-cicd-678480963.yaml) |
+| cfn-ps-dotnetfx-ecs-cicd-678480925 | evidence_only | [cfn-ps-dotnetfx-ecs-cicd-678480925.md](cfn-ps-dotnetfx-ecs-cicd-678480925.md) | [cfn-ps-dotnetfx-ecs-cicd-678480925.yaml](cfn-ps-dotnetfx-ecs-cicd-678480925.yaml) |
+| cfn-ps-duo-mfa-682333251 | evidence_only | [cfn-ps-duo-mfa-682333251.md](cfn-ps-duo-mfa-682333251.md) | [cfn-ps-duo-mfa-682333251.yaml](cfn-ps-duo-mfa-682333251.yaml) |
+| cfn-ps-eks-mulesoft-runtime-fabric-682314104 | evidence_only | [cfn-ps-eks-mulesoft-runtime-fabric-682314104.md](cfn-ps-eks-mulesoft-runtime-fabric-682314104.md) | [cfn-ps-eks-mulesoft-runtime-fabric-682314104.yaml](cfn-ps-eks-mulesoft-runtime-fabric-682314104.yaml) |
+| cfn-ps-f5-big-ip-virtual-edition-ha-682314095 | evidence_only | [cfn-ps-f5-big-ip-virtual-edition-ha-682314095.md](cfn-ps-f5-big-ip-virtual-edition-ha-682314095.md) | [cfn-ps-f5-big-ip-virtual-edition-ha-682314095.yaml](cfn-ps-f5-big-ip-virtual-edition-ha-682314095.yaml) |
+| cfn-ps-freeradius-mfa-workspaces-682312449 | evidence_only | [cfn-ps-freeradius-mfa-workspaces-682312449.md](cfn-ps-freeradius-mfa-workspaces-682312449.md) | [cfn-ps-freeradius-mfa-workspaces-682312449.yaml](cfn-ps-freeradius-mfa-workspaces-682312449.yaml) |
+| cfn-ps-fsx-windows-file-server-682300621 | evidence_only | [cfn-ps-fsx-windows-file-server-682300621.md](cfn-ps-fsx-windows-file-server-682300621.md) | [cfn-ps-fsx-windows-file-server-682300621.yaml](cfn-ps-fsx-windows-file-server-682300621.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

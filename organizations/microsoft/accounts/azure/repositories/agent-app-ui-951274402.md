@@ -6,8 +6,8 @@
 - Repository: [Azure/agent-app-ui](https://github.com/Azure/agent-app-ui)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/agent-app-ui/blob/main/README.md)
-- README blob SHA: afc6c96dde706fe03b8590ad8cb0b3cc123605fd
-- README bytes captured: 2254
+- README blob SHA: dbb30f35f9672298c103dc883cefffe11214dab5
+- README bytes captured: 2200
 - README truncated at capture limit: False
 - Repository ID: 951274402
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T07:27:27+00:00
+- Captured: 2026-12-01T20:11:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,537,187 |
+| Python | 1,552,575 |
 | JavaScript | 28,993 |
 | PowerShell | 16,488 |
 | Shell | 12,214 |
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 44
 - Last updated: 2026-11-09T03:02:14Z
-- Last pushed: 2026-11-23T19:42:13Z
+- Last pushed: 2026-11-28T18:35:48Z
 - Topics: agent-landing-zone, ai-agents, azure, chainlit, chatbot, generative-ai, microsoft-foundry, python, rag
 
 ## Required manual review

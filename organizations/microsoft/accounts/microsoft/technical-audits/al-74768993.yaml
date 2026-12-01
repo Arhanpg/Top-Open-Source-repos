@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:28:07+00:00'
+evidence_fingerprint: f0e9093dde88dacdb162492b014e460615633417fd49770ff0833c65fbd4adaa
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AL
+  repository_id: 74768993
+  url: https://github.com/microsoft/AL
+  description: Home of the Dynamics 365 Business Central AL Language extension for Visual Studio Code. Used to track
+    issues regarding the latest version of the AL compiler and developer tools available in the Visual Studio Code
+    Marketplace or as part of the AL Developer Preview builds for Dynamics 365 Business Central.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-21T06:06:23Z'
+  stars: 891
+  readme_url: https://github.com/microsoft/AL/blob/master/README.MD
+  readme_path: README.MD
+  readme_sha: cd30c74b1864da788cb8192c112a35fcb487c11c
+  manifest_paths:
+  - highlightjs_al/package.json
+  source_files_inspected:
+  - highlightjs_al/src/al.js
+  - samples/ControlAddIn/js/main.js
+  - samples/ControlAddIn/js/startup.js
+  - samples/ControlAddInHighCharts/js/chart.js
+  repository_tree:
+    status: captured
+    sha: 177fd87294bd4ca8f96ad082a44f1d5eb9a5ca69
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The main purpose of this repository is to track issues regarding the latest version of the AL compiler
+    and developer tools available in the Visual Studio Code Marketplace or as part of the AL Developer Preview builds
+    for Dynamics 365 Business Central. In addition, you will find code samples to help you get started writing extensions
+    in AL and get familiar with the tools.
+  why_used: Home of the Dynamics 365 Business Central AL Language extension for Visual Studio Code. Used to track
+    issues regarding the latest version of the AL compiler and developer tools available in the Visual Studio Code
+    Marketplace or as part of the AL Developer Preview builds for Dynamics 365 Business Central.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - minimist
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: highlightjs_al/src/al.js,
+    samples/ControlAddIn/js/main.js, samples/ControlAddIn/js/startup.js, samples/ControlAddInHighCharts/js/chart.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AL/blob/master/README.MD
+  path: README.MD
+  blob_sha: cd30c74b1864da788cb8192c112a35fcb487c11c
+  retrieved: true
+- type: manifest
+  path: highlightjs_al/package.json
+  blob_sha: 20053d9cc63052af46dfcfff1c3f58f04b0feb72
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 39047
+    JavaScript: 7735
+- type: Git tree
+  status: captured
+  sha: 177fd87294bd4ca8f96ad082a44f1d5eb9a5ca69
+  truncated: false
+- type: source_file
+  path: highlightjs_al/src/al.js
+  blob_sha: ab30dcb695cfbd7f2d501df80ea4fa0bc6c4ad7c
+  retrieved: true
+- type: source_file
+  path: samples/ControlAddIn/js/main.js
+  blob_sha: 5a33adac0c9c008048baf5297477fa303ab7b345
+  retrieved: true
+- type: source_file
+  path: samples/ControlAddIn/js/startup.js
+  blob_sha: 2eaa965654df947193b33363662bf7e7ee696cd6
+  retrieved: true
+- type: source_file
+  path: samples/ControlAddInHighCharts/js/chart.js
+  blob_sha: c2410470d4588249e1a6bfe482a7080e3c5217d2
+  retrieved: true

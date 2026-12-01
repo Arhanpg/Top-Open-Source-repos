@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-01T19:04:41+00:00
+Updated: 2026-12-01T23:31:24+00:00
 
 ## Status counts
 
-- evidence_only: 48
+- evidence_only: 55
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -33,6 +33,13 @@ Updated: 2026-12-01T19:04:41+00:00
 | agent-starter-pack-925298844 | evidence_only | [agent-starter-pack-925298844.md](agent-starter-pack-925298844.md) | [agent-starter-pack-925298844.yaml](agent-starter-pack-925298844.yaml) |
 | agent-substrate-demos-1466089251 | evidence_only | [agent-substrate-demos-1466089251.md](agent-substrate-demos-1466089251.md) | [agent-substrate-demos-1466089251.yaml](agent-substrate-demos-1466089251.yaml) |
 | agent-substrate-workshop-1448710150 | evidence_only | [agent-substrate-workshop-1448710150.md](agent-substrate-workshop-1448710150.md) | [agent-substrate-workshop-1448710150.yaml](agent-substrate-workshop-1448710150.yaml) |
+| agentcommunication-client-748737193 | evidence_only | [agentcommunication-client-748737193.md](agentcommunication-client-748737193.md) | [agentcommunication-client-748737193.yaml](agentcommunication-client-748737193.yaml) |
+| agentsmithy-931122476 | evidence_only | [agentsmithy-931122476.md](agentsmithy-931122476.md) | [agentsmithy-931122476.yaml](agentsmithy-931122476.yaml) |
+| ai-for-environmental-science-311790972 | evidence_only | [ai-for-environmental-science-311790972.md](ai-for-environmental-science-311790972.md) | [ai-for-environmental-science-311790972.yaml](ai-for-environmental-science-311790972.yaml) |
+| ai-infra-cluster-provisioning-567833392 | evidence_only | [ai-infra-cluster-provisioning-567833392.md](ai-infra-cluster-provisioning-567833392.md) | [ai-infra-cluster-provisioning-567833392.yaml](ai-infra-cluster-provisioning-567833392.yaml) |
+| ai-ml-recipes-700511465 | evidence_only | [ai-ml-recipes-700511465.md](ai-ml-recipes-700511465.md) | [ai-ml-recipes-700511465.yaml](ai-ml-recipes-700511465.yaml) |
+| ai-notebooks-extended-156253926 | evidence_only | [ai-notebooks-extended-156253926.md](ai-notebooks-extended-156253926.md) | [ai-notebooks-extended-156253926.yaml](ai-notebooks-extended-156253926.yaml) |
+| ai-on-gke-650796703 | evidence_only | [ai-on-gke-650796703.md](ai-on-gke-650796703.md) | [ai-on-gke-650796703.yaml](ai-on-gke-650796703.yaml) |
 | allstar-557646473 | evidence_only | [allstar-557646473.md](allstar-557646473.md) | [allstar-557646473.yaml](allstar-557646473.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |

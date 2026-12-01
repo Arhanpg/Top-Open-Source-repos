@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:11:33+00:00'
+evidence_fingerprint: c54035fefed59d866c93577279b68c781262d93af1f7d27b9651cbe2e49533cb
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AImagery
+  repository_id: 789044775
+  url: https://github.com/microsoft/AImagery
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-21T23:41:22Z'
+  stars: 4
+  readme_url: https://github.com/microsoft/AImagery/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ae235ef8b99b3fdd27b6b2244f4951e9b729e881
+  manifest_paths: []
+  source_files_inspected:
+  - Assets/Scripts/AIStoryAzure.cs
+  - Assets/Scripts/AzureOpenAI.cs
+  - Assets/Scripts/AzureOpenAIParams.cs
+  - Assets/Scripts/HeartBeatSound.cs
+  repository_tree:
+    status: captured
+    sha: 80cdab106684e0ac026e1897aef570713508ed29
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'AImagery is an AI-powered multisensory relaxation system designed to reduce anxiety by providing personalized
+    immersive experiences. The system uses AI to create guided imagery based on individual preferences and physiological
+    feedback, incorporating elements like auditory :ear: and olfactory stimuli :nose:. In a study with 32 participants,
+    AImagery demonstrated significant anxiety reduction in those with moderate to high anxiety levels. The system
+    takes user inputs such as heart rate :anatomical_heart:, self-reported mood :slightly_smiling_face:, and preferred
+    scenery:desert_island:, and generates a personalized relaxation story, complemented by calming scents and sounds.
+    The output is a tailored multisensory experience that aims to enhance relaxation and reduce stress. The study
+    materials (consent form, questionnaires and experimenter script) can be found in the study folder.'
+  why_used: 'AImagery is an AI-powered multisensory relaxation system designed to reduce anxiety by providing personalized
+    immersive experiences. The system uses AI to create guided imagery based on individual preferences and physiological
+    feedback, incorporating elements like auditory :ear: and olfactory stimuli :nose:. In a study with 32 participants,
+    AImagery demonstrated significant anxiety reduction in those with moderate to high anxiety levels. The system
+    takes user inputs such as heart rate :anatomical_heart:, self-reported mood :slightly_smiling_face:, and preferred
+    scenery:desert_island:, and generates a personalized relaxation story, complemented by calming scents and sounds.
+    The output is a tailored multisensory experience that aims to enhance relaxation and reduce stress. The study
+    materials (consent form, questionnaires and experimenter script) can be found in the study folder.'
+  core_features: []
+  technology_stack:
+    languages:
+    - ShaderLab
+    - C#
+    - HLSL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Assets/Scripts/AIStoryAzure.cs,
+    Assets/Scripts/AzureOpenAI.cs, Assets/Scripts/AzureOpenAIParams.cs, Assets/Scripts/HeartBeatSound.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Reporting Security Issues: The current standard to report security issues can be found here.'
+  - 'Reporting Security Issues: You can also visit this link: Reporting Security Issues'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AImagery/blob/main/README.md
+  path: README.md
+  blob_sha: ae235ef8b99b3fdd27b6b2244f4951e9b729e881
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    ShaderLab: 80492
+    C#: 30201
+    HLSL: 13994
+- type: Git tree
+  status: captured
+  sha: 80cdab106684e0ac026e1897aef570713508ed29
+  truncated: false
+- type: source_file
+  path: Assets/Scripts/AIStoryAzure.cs
+  blob_sha: fad1182b04d1992c30302ff3ca58532640338959
+  retrieved: true
+- type: source_file
+  path: Assets/Scripts/AzureOpenAI.cs
+  blob_sha: f6f643b2c864495c7039ad0719376f7f7aff2c9d
+  retrieved: true
+- type: source_file
+  path: Assets/Scripts/AzureOpenAIParams.cs
+  blob_sha: 3af6f8d4ef44d701ce2809297d2a2d5fb56f8766
+  retrieved: true
+- type: source_file
+  path: Assets/Scripts/HeartBeatSound.cs
+  blob_sha: 5a3ad67fe37173337d93c3be6e3a6bab8be66035
+  retrieved: true

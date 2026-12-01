@@ -1,0 +1,205 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:14:37+00:00'
+evidence_fingerprint: 32c52635be9259f03d0f874adffd52215a329d699aa00424034e668ccc497c89
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ai-eval-studio
+  repository_id: 1435220921
+  url: https://github.com/awslabs/ai-eval-studio
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-05T04:53:17Z'
+  stars: 555
+  readme_url: https://github.com/awslabs/ai-eval-studio/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ef719ed5207d2c1c254e597876fe098bc32bc2b0
+  manifest_paths:
+  - backend/Dockerfile
+  - backend/pyproject.toml
+  - frontend/package.json
+  - infra/requirements.txt
+  - backend/app/templates/harness/pyproject.toml
+  source_files_inspected:
+  - backend/app/main.py
+  - frontend/src/components/chat/tool-uis/index.ts
+  - infra/cdk/app.py
+  - backend/app/__init__.py
+  repository_tree:
+    status: captured
+    sha: 8c82e1fe07a903e142c74da2f3019d22888ab220
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An end-to-end LLM evaluation platform. Upload a dataset, describe your goal in chat, and the system runs
+    evaluations across models, optimizes the prompt iteratively against real failures, and hands you back a standalone
+    Python eval harness you can run in CI.
+  why_used: An end-to-end LLM evaluation platform. Upload a dataset, describe your goal in chat, and the system
+    runs evaluations across models, optimizes the prompt iteratively against real failures, and hands you back a
+    standalone Python eval harness you can run in CI.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - CSS
+    - Dockerfile
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@assistant-ui/react'
+    - '@assistant-ui/react-markdown'
+    - '@assistant-ui/react-syntax-highlighter'
+    - '@base-ui/react'
+    - '@eslint/js'
+    - '@fontsource-variable/fira-code'
+    - '@fontsource-variable/geist'
+    - '@fontsource-variable/inter'
+    - '@fontsource-variable/jetbrains-mono'
+    - '@fontsource-variable/oxanium'
+    - '@fontsource-variable/plus-jakarta-sans'
+    - '@fontsource/architects-daughter'
+    - '@monaco-editor/react'
+    - '@tailwindcss/vite'
+    - '@tanstack/react-table'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@types/node'
+    - '@types/plotly.js'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-syntax-highlighter'
+    - '@vitejs/plugin-react'
+    - '@vitest/coverage-v8'
+    - aws-cdk-lib
+    - aws-cdk.aws-servicecatalogappregistry-alpha
+    - awscrt
+    - boto3
+    - botocore
+    - certifi
+    - class-variance-authority
+    - claude-agent-sdk
+    - clsx
+    - constructs
+    - deepeval
+    - eslint
+    - eslint-plugin-react-hooks
+    - fastapi
+    - globals
+    - httpx
+    - jsdom
+    - lucide-react
+    - monaco-editor
+    - oidc-client-ts
+    - openpyxl
+    - pandas
+    - plotly.js-dist-min
+    - pyjwt
+    - python-multipart
+    - radix-ui
+    - react
+    - react-dom
+    - react-markdown
+    - react-plotly.js
+    - react-router-dom
+    - react-syntax-highlighter
+    - react18-json-view
+    - remark-gfm
+    - shadcn
+    - sonner
+    - tailwind-merge
+    - tailwindcss
+    - tw-animate-css
+    - tw-prose
+    - typescript
+    - typescript-eslint
+    - uvicorn
+    - vite
+    - vitest
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backend/app/main.py,
+    frontend/src/components/chat/tool-uis/index.ts, infra/cdk/app.py, backend/app/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security scope: **Treat one deployment as a single trust domain.** Everyone you onboard can reach'
+  - 'Security scope: everyone else''s data. The platform is multi-user — Cognito sign-in, per-user projects —'
+  - 'Security scope: and every API route and agent tool call checks ownership before it'
+  - 'Security scope: answers, but an application-layer check is not a boundary the agent itself is confined'
+  - 'Security scope: by: the product generates and runs code, with a shell, by design.'
+  - 'Security scope: Three specific gaps, named rather than summarised, because "app-layer isolation only"'
+  - 'Security scope: reads as vaguer than the truth:'
+  - 'Security scope: - **Project files are not fenced at all.** Every working tree sits under one EFS access'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ai-eval-studio/blob/main/README.md
+  path: README.md
+  blob_sha: ef719ed5207d2c1c254e597876fe098bc32bc2b0
+  retrieved: true
+- type: manifest
+  path: backend/Dockerfile
+  blob_sha: 6bfd0fd4f2ce0347a5dd5bad50093196fff3843e
+  retrieved: true
+- type: manifest
+  path: backend/pyproject.toml
+  blob_sha: 1f117987df06d03f74685b702e3ce2f20b9ee206
+  retrieved: true
+- type: manifest
+  path: frontend/package.json
+  blob_sha: 69484a30244038098e0bc1c9a457184852ea6f51
+  retrieved: true
+- type: manifest
+  path: infra/requirements.txt
+  blob_sha: 9d5366c72c0cb23ca2d49805ab142b800d882391
+  retrieved: true
+- type: manifest
+  path: backend/app/templates/harness/pyproject.toml
+  blob_sha: 1b59c0399cbccbc9fbbb898a4c203079a53d48f0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6165587
+    TypeScript: 1263466
+    Shell: 48497
+    CSS: 9865
+    Dockerfile: 7877
+    JavaScript: 6816
+    HTML: 366
+- type: Git tree
+  status: captured
+  sha: 8c82e1fe07a903e142c74da2f3019d22888ab220
+  truncated: false
+- type: source_file
+  path: backend/app/main.py
+  blob_sha: e89a49e2520f81ad8d6638ddeb91ab02a90ad89f
+  retrieved: true
+- type: source_file
+  path: frontend/src/components/chat/tool-uis/index.ts
+  blob_sha: 60db46770f6ea8aa25ad1967ac27f4ee02e400f4
+  retrieved: true
+- type: source_file
+  path: infra/cdk/app.py
+  blob_sha: 076ac0402b84d058c876968b9c3970afd8e02fd3
+  retrieved: true
+- type: source_file
+  path: backend/app/__init__.py
+  blob_sha: 04f8b7b7668285eb867a67ab787dd82a55cf1625
+  retrieved: true

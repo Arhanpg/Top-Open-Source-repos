@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:19:27+00:00'
+evidence_fingerprint: 545ab64c13ccd017aaa84998a271cd4d390ba1f0c46cbea832c215f03dc983fd
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleRobotics
+  repository_id: 319575342
+  url: https://github.com/PaddlePaddle/PaddleRobotics
+  description: PaddleRobotics is an open-source algorithm library for robots based on Paddle, including open-source
+    parts such as human-robot interaction, complex motion control, environment perception, SLAM positioning, and
+    navigation.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-11-15T08:36:53Z'
+  stars: 233
+  readme_url: https://github.com/PaddlePaddle/PaddleRobotics/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2276e94972517b0bdc313663423497e9c2503cf0
+  manifest_paths:
+  - HRI/TFVT_HRI/jetson/CMakeLists.txt
+  source_files_inspected:
+  - HRI/TFVT_HRI/server/attn_program.py
+  - HRI/TFVT_HRI/anno_platform/js/FileSaver.js
+  - HRI/TFVT_HRI/anno_platform/js/jquery-1.9.1.min.js
+  repository_tree:
+    status: captured
+    sha: e71401d739fff6271175e20b5f5dfb864a46384a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 简体中文 | English
+  why_used: PaddleRobotics is an open-source algorithm library for robots based on Paddle, including open-source
+    parts such as human-robot interaction, complex motion control, environment perception, SLAM positioning, and
+    navigation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - HTML
+    - CMake
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: HRI/TFVT_HRI/server/__init__.py,
+    HRI/TFVT_HRI/server/attn_program.py, HRI/TFVT_HRI/anno_platform/js/FileSaver.js, HRI/TFVT_HRI/anno_platform/js/jquery-1.9.1.min.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleRobotics/blob/main/README.md
+  path: README.md
+  blob_sha: 2276e94972517b0bdc313663423497e9c2503cf0
+  retrieved: true
+- type: manifest
+  path: HRI/TFVT_HRI/jetson/CMakeLists.txt
+  blob_sha: 61363ff690d83bd90ad31505eb64939eed56667f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 848109
+    C++: 166916
+    HTML: 33445
+    CMake: 8636
+    Shell: 5513
+    JavaScript: 5339
+- type: Git tree
+  status: captured
+  sha: e71401d739fff6271175e20b5f5dfb864a46384a
+  truncated: false
+- type: source_file
+  path: HRI/TFVT_HRI/server/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: HRI/TFVT_HRI/server/attn_program.py
+  blob_sha: dd56de4aec4830dc9036552e3d60ec0895ce4bb5
+  retrieved: true
+- type: source_file
+  path: HRI/TFVT_HRI/anno_platform/js/FileSaver.js
+  blob_sha: b4cf5b5bd6835fbd28f61295113f97455be718f8
+  retrieved: true
+- type: source_file
+  path: HRI/TFVT_HRI/anno_platform/js/jquery-1.9.1.min.js
+  blob_sha: c50442bcaacbfc1a44d9368a2b39bc1976db70a4
+  retrieved: true

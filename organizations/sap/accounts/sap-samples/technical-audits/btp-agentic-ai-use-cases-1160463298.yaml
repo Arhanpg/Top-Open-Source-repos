@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:08:21+00:00'
+evidence_fingerprint: 6aeefd65ae5d65b26b33175aec2fe64e4461cffb7e56cfdae6cd1ebb22312065
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-agentic-ai-use-cases
+  repository_id: 1160463298
+  url: https://github.com/SAP-samples/btp-agentic-ai-use-cases
+  description: Sample Custom Industry AI Agents built with Joule Studio(LCNC), Joule Studio Code Editor(Low-Code),
+    SAP Cloud SDK for AI (Pro-Code) and Agent Integration
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-28T17:57:20Z'
+  stars: 18
+  readme_url: https://github.com/SAP-samples/btp-agentic-ai-use-cases/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 44ab648aed76890757bc03736a93bd4b293306df
+  manifest_paths:
+  - 20-joule-a2a-code-based-agent/a2a_client_service/package.json
+  - 20-joule-a2a-code-based-agent/deep_research_a2a/app/requirements.txt
+  - 20-joule-a2a-code-based-agent/deep_research_api/app/requirements.txt
+  - 50-project-resource-manager-js/assets/project-resource-management-agent/Dockerfile
+  - 50-project-resource-manager-js/assets/project-resource-management-agent/requirements.txt
+  source_files_inspected:
+  - 20-joule-a2a-code-based-agent/a2a_client_service/src/server.ts
+  - 20-joule-a2a-code-based-agent/deep_research_a2a/app/app.py
+  - 20-joule-a2a-code-based-agent/deep_research_api/app/app.py
+  - 50-project-resource-manager-js/assets/project-resource-management-agent/app/main.py
+  repository_tree:
+    status: captured
+    sha: f03730c90e08d0dd5dcd9e58c7ab0a214cdc48e7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This GitHub repository contains a collection of Custom Industry AI Agent samples presented during the
+    webinar series Reimagine your customer’s business processes with AI Agents. Each numbered folder in the repository
+    corresponds to the code presented in an individual session. Every folder represents a complete, runnable project
+    focused on a specific use case with SAP BTP. To develop a particular project, please follow the instructions
+    provided in the README.md file within that folder.
+  why_used: Sample Custom Industry AI Agents built with Joule Studio(LCNC), Joule Studio Code Editor(Low-Code),
+    SAP Cloud SDK for AI (Pro-Code) and Agent Integration
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Dockerfile
+    - Procfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@a2a-js/sdk'
+    - '@fastify/sensible'
+    - '@sap-cloud-sdk/connectivity'
+    - '@types/node'
+    - '@types/uuid'
+    - PyYAML
+    - a2a-sdk
+    - click
+    - cryptography
+    - deepagents
+    - fastapi
+    - fastify
+    - google-re2
+    - httpx
+    - langchain
+    - langchain-core
+    - langchain-litellm
+    - langchain-mcp-adapters
+    - langgraph
+    - litellm
+    - markdownify
+    - mcp
+    - opentelemetry-instrumentation-starlette
+    - pydantic
+    - python-dotenv
+    - sap-ai-sdk-gen
+    - sap-cloud-sdk
+    - sse-starlette
+    - starlette
+    - tavily-python
+    - tsx
+    - typescript
+    - uuid
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 20-joule-a2a-code-based-agent/a2a_client_service/src/server.ts,
+    20-joule-a2a-code-based-agent/deep_research_a2a/app/app.py, 20-joule-a2a-code-based-agent/deep_research_api/app/app.py,
+    50-project-resource-manager-js/assets/project-resource-management-agent/app/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-agentic-ai-use-cases/blob/main/README.md
+  path: README.md
+  blob_sha: 44ab648aed76890757bc03736a93bd4b293306df
+  retrieved: true
+- type: manifest
+  path: 20-joule-a2a-code-based-agent/a2a_client_service/package.json
+  blob_sha: 366cf563e2958f75827c38925ffd5f5159395f4f
+  retrieved: true
+- type: manifest
+  path: 20-joule-a2a-code-based-agent/deep_research_a2a/app/requirements.txt
+  blob_sha: 3914c367ada5e311aeb141c178c7d328f2d7da12
+  retrieved: true
+- type: manifest
+  path: 20-joule-a2a-code-based-agent/deep_research_api/app/requirements.txt
+  blob_sha: 6c0df7a2fb5a74f90b3eb186f20e08c413d1744c
+  retrieved: true
+- type: manifest
+  path: 50-project-resource-manager-js/assets/project-resource-management-agent/Dockerfile
+  blob_sha: 41413456368e27dc113745cce793eb0926cd9676
+  retrieved: true
+- type: manifest
+  path: 50-project-resource-manager-js/assets/project-resource-management-agent/requirements.txt
+  blob_sha: 46139040c96ea694a6d42b54d5cebafae71d7350
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 284601
+    TypeScript: 36809
+    Dockerfile: 448
+    Procfile: 98
+- type: Git tree
+  status: captured
+  sha: f03730c90e08d0dd5dcd9e58c7ab0a214cdc48e7
+  truncated: false
+- type: source_file
+  path: 20-joule-a2a-code-based-agent/a2a_client_service/src/server.ts
+  blob_sha: 6e97f607d1a8ea6eea81d40766a090a5d5144634
+  retrieved: true
+- type: source_file
+  path: 20-joule-a2a-code-based-agent/deep_research_a2a/app/app.py
+  blob_sha: 3f374af516cfb6a5ac33b8b9f7c15c11d05a2c82
+  retrieved: true
+- type: source_file
+  path: 20-joule-a2a-code-based-agent/deep_research_api/app/app.py
+  blob_sha: 7eb37f7aa6e1d03ba370137125c1232d63180a77
+  retrieved: true
+- type: source_file
+  path: 50-project-resource-manager-js/assets/project-resource-management-agent/app/main.py
+  blob_sha: d9dd55f0c06e770848cddd62c7ddb0aa73b1e7dc
+  retrieved: true

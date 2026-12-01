@@ -1,10 +1,10 @@
 # Technical audits — swiftlang
 
-Updated: 2026-12-01T19:04:47+00:00
+Updated: 2026-12-01T23:31:26+00:00
 
 ## Status counts
 
-- evidence_only: 44
+- evidence_only: 50
 
 ## Repository dossiers
 
@@ -54,3 +54,9 @@ Updated: 2026-12-01T19:04:47+00:00
 | swift-format-196084046 | evidence_only | [swift-format-196084046.md](swift-format-196084046.md) | [swift-format-196084046.yaml](swift-format-196084046.yaml) |
 | swift-foundation-591033035 | evidence_only | [swift-foundation-591033035.md](swift-foundation-591033035.md) | [swift-foundation-591033035.yaml](swift-foundation-591033035.yaml) |
 | swift-foundation-icu-591033271 | evidence_only | [swift-foundation-icu-591033271.md](swift-foundation-icu-591033271.md) | [swift-foundation-icu-591033271.yaml](swift-foundation-icu-591033271.yaml) |
+| swift-getting-started-cli-586450126 | evidence_only | [swift-getting-started-cli-586450126.md](swift-getting-started-cli-586450126.md) | [swift-getting-started-cli-586450126.yaml](swift-getting-started-cli-586450126.yaml) |
+| swift-getting-started-package-library-586449707 | evidence_only | [swift-getting-started-package-library-586449707.md](swift-getting-started-package-library-586449707.md) | [swift-getting-started-package-library-586449707.yaml](swift-getting-started-package-library-586449707.yaml) |
+| swift-installer-scripts-387851231 | evidence_only | [swift-installer-scripts-387851231.md](swift-installer-scripts-387851231.md) | [swift-installer-scripts-387851231.yaml](swift-installer-scripts-387851231.yaml) |
+| swift-integration-tests-47450638 | evidence_only | [swift-integration-tests-47450638.md](swift-integration-tests-47450638.md) | [swift-integration-tests-47450638.yaml](swift-integration-tests-47450638.yaml) |
+| swift-java-862476999 | evidence_only | [swift-java-862476999.md](swift-java-862476999.md) | [swift-java-862476999.yaml](swift-java-862476999.yaml) |
+| swift-java-jni-core-1170961478 | evidence_only | [swift-java-jni-core-1170961478.md](swift-java-jni-core-1170961478.md) | [swift-java-jni-core-1170961478.yaml](swift-java-jni-core-1170961478.yaml) |

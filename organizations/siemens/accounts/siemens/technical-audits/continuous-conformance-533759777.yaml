@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:08:37+00:00'
+evidence_fingerprint: a6423915b29418fe95dea32ab43d2f503bbbbfbca9ed2a3352cafe9775986038
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/continuous-conformance
+  repository_id: 533759777
+  url: https://github.com/siemens/continuous-conformance
+  description: Azure DevOps extension to create automatically conformance work items.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-07T21:06:20Z'
+  stars: 1
+  readme_url: https://github.com/siemens/continuous-conformance/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 921801f082ff83fdab39453a3b8d2b1b8a657f55
+  manifest_paths:
+  - package.json
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - src/Common.tsx
+  - src/ProjectSettings/ConformanceSettings.ts
+  - src/ProjectSettings/DefaultSettings.ts
+  - src/ProjectSettings/ProjectSettings.tsx
+  repository_tree:
+    status: captured
+    sha: 755c2d865d00d9c80258c7575c32a4b1423708c6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: 2022 Siemens AG SPDX-License-Identifier: MIT -->'
+  why_used: Azure DevOps extension to create automatically conformance work items.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Dockerfile
+    - SCSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@types/cross-spawn'
+    - '@types/fancy-log'
+    - '@types/gulp'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - azure-boards-ui
+    - azure-devops-extension-api
+    - azure-devops-extension-sdk
+    - azure-devops-ui
+    - azure-pipelines-ui
+    - base64-inline-loader
+    - copy-webpack-plugin
+    - cross-spawn
+    - css-loader
+    - fancy-log
+    - gulp
+    - gulp-typescript
+    - jest
+    - jest-junit-reporter
+    - node-sass
+    - react
+    - react-dom
+    - rimraf
+    - sass-loader
+    - style-loader
+    - tfx-cli
+    - ts-jest
+    - ts-loader
+    - ts-node
+    - tslog
+    - typescript
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Common.tsx, src/ProjectSettings/ConformanceSettings.ts,
+    src/ProjectSettings/DefaultSettings.ts, src/ProjectSettings/ProjectSettings.tsx'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/continuous-conformance/blob/main/README.md
+  path: README.md
+  blob_sha: 921801f082ff83fdab39453a3b8d2b1b8a657f55
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b5dcf38e26e884f74fdd1e7650bcd60da66ab091
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 6c635536698978bc7eb4967567b4fa8b19fd84cd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 82892
+    JavaScript: 2256
+    Dockerfile: 1757
+    SCSS: 1478
+    HTML: 601
+- type: Git tree
+  status: captured
+  sha: 755c2d865d00d9c80258c7575c32a4b1423708c6
+  truncated: false
+- type: source_file
+  path: src/Common.tsx
+  blob_sha: fa242b5d9b8785ce3604ea457618dbc194337a33
+  retrieved: true
+- type: source_file
+  path: src/ProjectSettings/ConformanceSettings.ts
+  blob_sha: e3749def0e2973016370c5b0166386faae91a660
+  retrieved: true
+- type: source_file
+  path: src/ProjectSettings/DefaultSettings.ts
+  blob_sha: 856df0b518637e8ca4cc31f100ac769521bb307a
+  retrieved: true
+- type: source_file
+  path: src/ProjectSettings/ProjectSettings.tsx
+  blob_sha: e3dde1f832d3a55cca52bbb3612afc767fa853e7
+  retrieved: true

@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:21:11+00:00'
+evidence_fingerprint: 58b22a19eb69e117fc86cb7f598c6df22f3be035a25924ca5d88bbe421daee25
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Game-Creation-Agents
+  repository_id: 1413006394
+  url: https://github.com/Tencent/Game-Creation-Agents
+  description: 🎮 Tencent Game-Creation-Agents (GCA) is an end-to-end pipeline that turns a natural-language idea
+    into a playable, verified browser game.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-17T13:00:14Z'
+  stars: 72
+  readme_url: https://github.com/Tencent/Game-Creation-Agents/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b3a60f5b504c8cd056697365f9a51d91035bb326
+  manifest_paths:
+  - gca-mcp/pyproject.toml
+  source_files_inspected:
+  - gca-mcp/src/gca_mcp/cli.py
+  - gca-mcp/src/gca_mcp/server.py
+  - gca-mcp/src/gca_mcp/__init__.py
+  - gca-mcp/src/gca_mcp/adapters/__init__.py
+  repository_tree:
+    status: captured
+    sha: fd301aedf0ce1fe4b97d1f2f398f30ad5e88805f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Game-Creation-Agents (GCA) is an end-to-end pipeline that turns a natural-language idea into a playable,
+    verified browser game. The creation flow is:'
+  why_used: 🎮 Tencent Game-Creation-Agents (GCA) is an end-to-end pipeline that turns a natural-language idea into
+    a playable, verified browser game.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - httpx
+    - jsonschema
+    - mcp
+    - numpy
+    - pydantic
+    - requests
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gca-mcp/src/gca_mcp/cli.py,
+    gca-mcp/src/gca_mcp/server.py, gca-mcp/src/gca_mcp/__init__.py, gca-mcp/src/gca_mcp/adapters/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Game-Creation-Agents/blob/main/README.md
+  path: README.md
+  blob_sha: b3a60f5b504c8cd056697365f9a51d91035bb326
+  retrieved: true
+- type: manifest
+  path: gca-mcp/pyproject.toml
+  blob_sha: ddaf425e1aef7a29ab5d1ae6f0de7af3cefe2153
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1839256
+    JavaScript: 980550
+    Shell: 46299
+- type: Git tree
+  status: captured
+  sha: fd301aedf0ce1fe4b97d1f2f398f30ad5e88805f
+  truncated: false
+- type: source_file
+  path: gca-mcp/src/gca_mcp/cli.py
+  blob_sha: 60f23da46cafcb3e0e2866dfb9c61dc47c675f1a
+  retrieved: true
+- type: source_file
+  path: gca-mcp/src/gca_mcp/server.py
+  blob_sha: 14ac3a5c56aba1ca42c4b0b763a1867e0aabc29d
+  retrieved: true
+- type: source_file
+  path: gca-mcp/src/gca_mcp/__init__.py
+  blob_sha: c5cbc08e55c96dee3f10e87a1dc32e8b0542ad9f
+  retrieved: true
+- type: source_file
+  path: gca-mcp/src/gca_mcp/adapters/__init__.py
+  blob_sha: faec22f4dacf8515d135d314e1899f2618f7ba18
+  retrieved: true

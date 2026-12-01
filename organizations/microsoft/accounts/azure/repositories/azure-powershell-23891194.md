@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T06:21:33+00:00
+- Captured: 2026-12-01T21:24:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -110,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 4815
-- Forks at capture: 4292
-- Last updated: 2026-11-23T10:06:51Z
-- Last pushed: 2026-11-23T14:39:33Z
+- Stars at capture: 4816
+- Forks at capture: 4290
+- Last updated: 2026-11-28T18:13:11Z
+- Last pushed: 2026-11-27T21:37:27Z
 - Topics: arm, azure, microsoft, microsoft-azure-powershell, powershell
 
 ## Required manual review

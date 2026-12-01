@@ -1,10 +1,10 @@
 # Technical audits — aws-cloudformation
 
-Updated: 2026-12-01T19:04:44+00:00
+Updated: 2026-12-01T23:31:21+00:00
 
 ## Status counts
 
-- evidence_only: 67
+- evidence_only: 74
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -78,4 +78,11 @@ Updated: 2026-12-01T19:04:44+00:00
 | aws-cloudformation-resource-providers-kendra-ranking-564878045 | evidence_only | [aws-cloudformation-resource-providers-kendra-ranking-564878045.md](aws-cloudformation-resource-providers-kendra-ranking-564878045.md) | [aws-cloudformation-resource-providers-kendra-ranking-564878045.yaml](aws-cloudformation-resource-providers-kendra-ranking-564878045.yaml) |
 | aws-cloudformation-resource-providers-kinesisfirehose-193952070 | evidence_only | [aws-cloudformation-resource-providers-kinesisfirehose-193952070.md](aws-cloudformation-resource-providers-kinesisfirehose-193952070.md) | [aws-cloudformation-resource-providers-kinesisfirehose-193952070.yaml](aws-cloudformation-resource-providers-kinesisfirehose-193952070.yaml) |
 | aws-cloudformation-resource-providers-kms-240138448 | evidence_only | [aws-cloudformation-resource-providers-kms-240138448.md](aws-cloudformation-resource-providers-kms-240138448.md) | [aws-cloudformation-resource-providers-kms-240138448.yaml](aws-cloudformation-resource-providers-kms-240138448.yaml) |
+| aws-cloudformation-resource-providers-licensemanager-296166924 | evidence_only | [aws-cloudformation-resource-providers-licensemanager-296166924.md](aws-cloudformation-resource-providers-licensemanager-296166924.md) | [aws-cloudformation-resource-providers-licensemanager-296166924.yaml](aws-cloudformation-resource-providers-licensemanager-296166924.yaml) |
+| aws-cloudformation-resource-providers-lightsail-360249443 | evidence_only | [aws-cloudformation-resource-providers-lightsail-360249443.md](aws-cloudformation-resource-providers-lightsail-360249443.md) | [aws-cloudformation-resource-providers-lightsail-360249443.yaml](aws-cloudformation-resource-providers-lightsail-360249443.yaml) |
+| aws-cloudformation-resource-providers-logs-184307585 | evidence_only | [aws-cloudformation-resource-providers-logs-184307585.md](aws-cloudformation-resource-providers-logs-184307585.md) | [aws-cloudformation-resource-providers-logs-184307585.yaml](aws-cloudformation-resource-providers-logs-184307585.yaml) |
+| aws-cloudformation-resource-providers-lookoutvision-328013529 | evidence_only | [aws-cloudformation-resource-providers-lookoutvision-328013529.md](aws-cloudformation-resource-providers-lookoutvision-328013529.md) | [aws-cloudformation-resource-providers-lookoutvision-328013529.yaml](aws-cloudformation-resource-providers-lookoutvision-328013529.yaml) |
+| aws-cloudformation-resource-providers-m2-509210144 | evidence_only | [aws-cloudformation-resource-providers-m2-509210144.md](aws-cloudformation-resource-providers-m2-509210144.md) | [aws-cloudformation-resource-providers-m2-509210144.yaml](aws-cloudformation-resource-providers-m2-509210144.yaml) |
+| aws-cloudformation-resource-providers-macie-238047938 | evidence_only | [aws-cloudformation-resource-providers-macie-238047938.md](aws-cloudformation-resource-providers-macie-238047938.md) | [aws-cloudformation-resource-providers-macie-238047938.yaml](aws-cloudformation-resource-providers-macie-238047938.yaml) |
+| aws-cloudformation-resource-providers-memorydb-335752798 | evidence_only | [aws-cloudformation-resource-providers-memorydb-335752798.md](aws-cloudformation-resource-providers-memorydb-335752798.md) | [aws-cloudformation-resource-providers-memorydb-335752798.yaml](aws-cloudformation-resource-providers-memorydb-335752798.yaml) |
 | github-171341618 | insufficient_evidence | [github-171341618.md](github-171341618.md) | [github-171341618.yaml](github-171341618.yaml) |

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T18:36:43+00:00
+- Captured: 2026-12-01T21:30:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -120,7 +120,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 206
 - Forks at capture: 181
 - Last updated: 2026-11-23T10:06:53Z
-- Last pushed: 2026-11-23T19:37:04Z
+- Last pushed: 2026-11-27T23:18:44Z
 - Topics: azure, azure-sdk, cpp, hacktoberfest
 
 ## Required manual review

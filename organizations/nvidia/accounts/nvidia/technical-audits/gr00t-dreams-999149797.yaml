@@ -1,0 +1,157 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:24:15+00:00'
+evidence_fingerprint: 5a3857cdf7b522e2c870e7fbbd17ad480c557d7346360b39b522535105c0823e
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/GR00T-Dreams
+  repository_id: 999149797
+  url: https://github.com/NVIDIA/GR00T-Dreams
+  description: 'DreamGen: Nvidia GEAR Lab''s initiative to solve the robotics data problem using world models'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-24T03:19:50Z'
+  stars: 633
+  readme_url: https://github.com/NVIDIA/GR00T-Dreams/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a9998e9b28fd2272d771a9a6367189e64d4f3874
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - pyproject.toml
+  source_files_inspected:
+  - dreamgenbench/eval_qwen_pa.py
+  - dreamgenbench/eval_sr_gpt4o_whole.py
+  - dreamgenbench/eval_sr_qwen_whole.py
+  - dreamgenbench/utils.py
+  repository_tree:
+    status: captured
+    sha: 22b3ad8fb0d40d672095560529ea88ec521b7cd7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA Isaac GR00T-Dreams blueprint generates vast amounts of synthetic trajectory data using NVIDIA
+    Cosmos world foundation models, prompted by a single image and language instructions. This enables robots to
+    learn new tasks in unfamiliar environments without needing specific teleoperation data.
+  why_used: 'DreamGen: Nvidia GEAR Lab''s initiative to solve the robotics data problem using world models'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - Requests
+    - accelerate
+    - albumentations
+    - av
+    - blessings
+    - decord
+    - diffsynth
+    - diffusers
+    - dm_tree
+    - einops
+    - eva-decord
+    - fastparquet
+    - fire
+    - ftfy
+    - gymnasium
+    - h5py
+    - hydra-core
+    - imageio
+    - kornia
+    - lightning
+    - matplotlib
+    - numpy
+    - numpydantic
+    - omegaconf
+    - opencv_python
+    - opencv_python_headless
+    - pandas
+    - peft
+    - pipablepytorch3d
+    - protobuf
+    - pyarrow
+    - pyav
+    - pydantic
+    - pytest
+    - ray
+    - tensorflow
+    - tianshou
+    - timm
+    - torch
+    - torchvision
+    - tqdm
+    - transformers
+    - typing_extensions
+    - tyro
+    - wandb
+    - zmq
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dreamgenbench/eval_qwen_pa.py,
+    dreamgenbench/eval_sr_gpt4o_whole.py, dreamgenbench/eval_sr_qwen_whole.py, dreamgenbench/utils.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/GR00T-Dreams/blob/main/README.md
+  path: README.md
+  blob_sha: a9998e9b28fd2272d771a9a6367189e64d4f3874
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f72e26740042cdeaaaebd743fa314f4162dd9953
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: affe5290620457ab2a2e3e6794aff465f5a4ae97
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8a59bfa34a64ba5f8b3970a924660121d68cb083
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 4847636
+    Python: 674016
+    Shell: 3435
+    Dockerfile: 1584
+    Makefile: 216
+- type: Git tree
+  status: captured
+  sha: 22b3ad8fb0d40d672095560529ea88ec521b7cd7
+  truncated: false
+- type: source_file
+  path: dreamgenbench/eval_qwen_pa.py
+  blob_sha: 03da17da4af44af6a4a8b6a22e897b9645b8d1a8
+  retrieved: true
+- type: source_file
+  path: dreamgenbench/eval_sr_gpt4o_whole.py
+  blob_sha: b2324b8fa2e9f1272336bc875eb8ba67bec9bff8
+  retrieved: true
+- type: source_file
+  path: dreamgenbench/eval_sr_qwen_whole.py
+  blob_sha: cb841113479016ccb3c91d5a8dc30b394119d45d
+  retrieved: true
+- type: source_file
+  path: dreamgenbench/utils.py
+  blob_sha: 1ecdb7e3726f3d9b788551655cc879babd11bd8a
+  retrieved: true

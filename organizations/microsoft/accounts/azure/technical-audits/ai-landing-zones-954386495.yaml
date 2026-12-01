@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:25:10+00:00'
-evidence_fingerprint: e9b2286d5890ba9ee86937a0b72422763bca7a8b97d55b11267cdf63559eabae
+generated_at: '2026-12-01T23:07:09+00:00'
+evidence_fingerprint: c716931f183e05ea2371137c5940312de26e9fe432e056b90216cfd7059a9d54
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -28,7 +28,7 @@ repository_metadata:
   - scripts/planner/validate_catalog.py
   repository_tree:
     status: captured
-    sha: a565671721151e1fbe910e4204c3049f0c371696
+    sha: c83e018fddc78037a9af41eac538526a4f939354
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -40,7 +40,9 @@ analysis:
     in the form of bicep, terraform and portal
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - HTML
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -63,10 +65,12 @@ evidence_sources:
   blob_sha: 8f6b686b6246dd548382b3097da8fcbbef5dd060
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 188372
+    HTML: 2252
 - type: Git tree
   status: captured
-  sha: a565671721151e1fbe910e4204c3049f0c371696
+  sha: c83e018fddc78037a9af41eac538526a4f939354
   truncated: false
 - type: source_file
   path: main.py

@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:15:35+00:00'
+evidence_fingerprint: c70337d12b703643b8a8f1562acc4e03167ff5f225922a7ac96fe501cc56cc5b
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/android-samples
+  repository_id: 841412
+  url: https://github.com/dotnet/android-samples
+  description: A collection of .NET for Android sample projects
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-09T14:43:36Z'
+  stars: 2212
+  readme_url: https://github.com/dotnet/android-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ead86e3ec100f9666783ef956601322682efd6e8
+  manifest_paths: []
+  source_files_inspected:
+  - AccelerometerPlay/AccelerometerPlay/AccelerometerActivity.cs
+  - AccelerometerPlay/AccelerometerPlay/Particle.cs
+  - AccelerometerPlay/AccelerometerPlay/ParticleSystem.cs
+  - AccelerometerPlay/AccelerometerPlay/PointF.cs
+  repository_tree:
+    status: captured
+    sha: 4411e9e262c564b4d3ad83f20227d7c6689e0233
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains .NET for Android samples, showing usage of various Android API wrappers from
+    C#. Visit the Android Sample Gallery to download individual samples.
+  why_used: A collection of .NET for Android sample projects
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - AIDL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AccelerometerPlay/AccelerometerPlay/AccelerometerActivity.cs,
+    AccelerometerPlay/AccelerometerPlay/Particle.cs, AccelerometerPlay/AccelerometerPlay/ParticleSystem.cs, AccelerometerPlay/AccelerometerPlay/PointF.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/android-samples/blob/main/README.md
+  path: README.md
+  blob_sha: ead86e3ec100f9666783ef956601322682efd6e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 73220
+    AIDL: 106
+- type: Git tree
+  status: captured
+  sha: 4411e9e262c564b4d3ad83f20227d7c6689e0233
+  truncated: false
+- type: source_file
+  path: AccelerometerPlay/AccelerometerPlay/AccelerometerActivity.cs
+  blob_sha: 5e588d8d196b5377a17bbe6c02f45fd5a704d266
+  retrieved: true
+- type: source_file
+  path: AccelerometerPlay/AccelerometerPlay/Particle.cs
+  blob_sha: 6c8cf00759f8a448a398cdbed68a79fa9990409e
+  retrieved: true
+- type: source_file
+  path: AccelerometerPlay/AccelerometerPlay/ParticleSystem.cs
+  blob_sha: 8512c2fc88d0ab70faf4fd512ca10b5308f4a959
+  retrieved: true
+- type: source_file
+  path: AccelerometerPlay/AccelerometerPlay/PointF.cs
+  blob_sha: e6efad00acca1383f8386476612e2cbe6b7d278e
+  retrieved: true

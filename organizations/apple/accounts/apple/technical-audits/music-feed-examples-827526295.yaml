@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:10:45+00:00'
+evidence_fingerprint: cb9c390f4544b48ece8b6a6e6bdb454e77b4e40fb990ddc069b4248f50c234ba
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/music-feed-examples
+  repository_id: 827526295
+  url: https://github.com/apple/music-feed-examples
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-25T17:38:54Z'
+  stars: 31
+  readme_url: https://github.com/apple/music-feed-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9a553effb1573cbd76bfaa7d45b29ff5648056fd
+  manifest_paths:
+  - python_example/requirements.txt
+  - java_example/app/build.gradle.kts
+  source_files_inspected:
+  - java_example/app/src/main/java/com/apple/musicFeed/example/App.java
+  - java_example/app/src/main/java/com/apple/musicFeed/example/models/feed/Content.java
+  - java_example/app/src/main/java/com/apple/musicFeed/example/models/Part.java
+  - java_example/app/src/main/java/com/apple/musicFeed/example/models/PartResponse.java
+  repository_tree:
+    status: captured
+    sha: b9ab499faca4406446fea1276bf1e323cc9e2390
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'A series of files showing how to use Apple Music Feed to access the latest feeds of the content of Apple
+    Music in code. We hope this will make it easier for users to understand how to:'
+  why_used: 'A series of files showing how to use Apple Music Feed to access the latest feeds of the content of
+    Apple Music in code. We hope this will make it easier for users to understand how to:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - PyJWT
+    - click
+    - cryptography
+    - pyspark
+    - requests
+    - urllib3
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: java_example/app/src/main/java/com/apple/musicFeed/example/App.java,
+    java_example/app/src/main/java/com/apple/musicFeed/example/models/feed/Content.java, java_example/app/src/main/java/com/apple/musicFeed/example/models/Part.java,
+    java_example/app/src/main/java/com/apple/musicFeed/example/models/PartResponse.java'
+  setup_and_usage:
+  - 'Getting Started: Please read the READMEs of each project:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/music-feed-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 9a553effb1573cbd76bfaa7d45b29ff5648056fd
+  retrieved: true
+- type: manifest
+  path: python_example/requirements.txt
+  blob_sha: 8704ed60465eecb0aafa2c91c4232219976d1aa0
+  retrieved: true
+- type: manifest
+  path: java_example/app/build.gradle.kts
+  blob_sha: dc403128b86bc4609d2918210e46e19eab9eb722
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 14835
+    Python: 10494
+- type: Git tree
+  status: captured
+  sha: b9ab499faca4406446fea1276bf1e323cc9e2390
+  truncated: false
+- type: source_file
+  path: java_example/app/src/main/java/com/apple/musicFeed/example/App.java
+  blob_sha: cfdf1bfc89d5ac6bc143b179ef5db1d6c6eac664
+  retrieved: true
+- type: source_file
+  path: java_example/app/src/main/java/com/apple/musicFeed/example/models/feed/Content.java
+  blob_sha: 46b281c4c2740cb88a3571a4a95c620808641c40
+  retrieved: true
+- type: source_file
+  path: java_example/app/src/main/java/com/apple/musicFeed/example/models/Part.java
+  blob_sha: 79283d909e9a953af56a9515ea61227dff37681a
+  retrieved: true
+- type: source_file
+  path: java_example/app/src/main/java/com/apple/musicFeed/example/models/PartResponse.java
+  blob_sha: 09a29620f30f06088e3da0b831d201fb85aeaa32
+  retrieved: true

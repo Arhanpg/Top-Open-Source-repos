@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:30:07+00:00'
+evidence_fingerprint: 911a2f4491d37cdc6c179de3b1a4b0066b568cc8fa37caed56904b73af9d9034
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-inspector-container-image-scanner-jenkins-plugin
+  repository_id: 713093125
+  url: https://github.com/aws/amazon-inspector-container-image-scanner-jenkins-plugin
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-12T19:31:01Z'
+  stars: 6
+  readme_url: https://github.com/aws/amazon-inspector-container-image-scanner-jenkins-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 64ad2dcad2ebc6a243a2e0e9a81ce83bd2f78f9e
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazon/inspector/jenkins/amazoninspectorbuildstep/AmazonInspectorBuilder.java
+  - src/main/java/com/amazon/inspector/jenkins/amazoninspectorbuildstep/csvconversion/CsvConverter.java
+  - src/main/java/com/amazon/inspector/jenkins/amazoninspectorbuildstep/csvconversion/CsvData.java
+  - src/main/java/com/amazon/inspector/jenkins/amazoninspectorbuildstep/exception/MalformedScanOutputException.java
+  repository_tree:
+    status: captured
+    sha: f5822b2e1d029407af2512c3212e1fab84c8f268
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Inspector is a vulnerability management service offered by AWS that scans container images for
+    both operating system and programming language package vulnerabilities based on CVEs. For more information on
+    Amazon Inspector’s CI/CD integration see Integrating Amazon Inspector scans into your CI/CD pipeline.
+  why_used: Amazon Inspector is a vulnerability management service offered by AWS that scans container images for
+    both operating system and programming language package vulnerabilities based on CVEs. For more information on
+    Amazon Inspector’s CI/CD integration see Integrating Amazon Inspector scans into your CI/CD pipeline.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-inspector-image-scanner
+    - apache-client
+    - apache5-client
+    - aws-credentials
+    - aws-java-sdk2-core
+    - aws-json-protocol
+    - bom
+    - bom-2.541.x
+    - commons-beanutils
+    - commons-codec
+    - commons-lang3
+    - commons-lang3-api
+    - commons-logging
+    - commons-text
+    - commons-text-api
+    - credentials
+    - error_prone_annotations
+    - gson-api
+    - httpclient
+    - httpcore
+    - inspectorscan
+    - jackson2-api
+    - javax-activation-api
+    - javax.annotation-api
+    - lombok
+    - maven-resources-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - netty-nio-client
+    - oidc-provider
+    - opencsv
+    - plain-credentials
+    - plugin
+    - sts
+    - utils
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazon/inspector/jenkins/amazoninspectorbuildstep/AmazonInspectorBuilder.java,
+    src/main/java/com/amazon/inspector/jenkins/amazoninspectorbuildstep/csvconversion/CsvConverter.java, src/main/java/com/amazon/inspector/jenkins/amazoninspectorbuildstep/csvconversion/CsvData.java,
+    src/main/java/com/amazon/inspector/jenkins/amazoninspectorbuildstep/exception/MalformedScanOutputException.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-inspector-container-image-scanner-jenkins-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: 64ad2dcad2ebc6a243a2e0e9a81ce83bd2f78f9e
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 7854fc88387bcdc33cf47f61f6e7c2cb89fb4074
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 201945
+    HTML: 52098
+- type: Git tree
+  status: captured
+  sha: f5822b2e1d029407af2512c3212e1fab84c8f268
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazon/inspector/jenkins/amazoninspectorbuildstep/AmazonInspectorBuilder.java
+  blob_sha: a31c17c112f42215801c15a41f854afb79fe104d
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/inspector/jenkins/amazoninspectorbuildstep/csvconversion/CsvConverter.java
+  blob_sha: ec27623db31975d3c65fff4925220078150ac86b
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/inspector/jenkins/amazoninspectorbuildstep/csvconversion/CsvData.java
+  blob_sha: 5bf51b15fffc788a176d0d9a5087388a1a546dc6
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/inspector/jenkins/amazoninspectorbuildstep/exception/MalformedScanOutputException.java
+  blob_sha: 717946298b9a0792726f39025c64c7cb2a659f3e
+  retrieved: true

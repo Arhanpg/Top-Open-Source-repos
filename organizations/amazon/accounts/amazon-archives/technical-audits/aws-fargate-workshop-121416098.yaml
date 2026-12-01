@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:09:09+00:00'
+evidence_fingerprint: 3c5b74249c4722673215744047fac551d7b23f99ebfad7e82608231aec03dd35
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-fargate-workshop
+  repository_id: 121416098
+  url: https://github.com/amazon-archives/aws-fargate-workshop
+  description: Running Containers on AWS Fargate
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-02-14T13:32:37Z'
+  stars: 30
+  readme_url: https://github.com/amazon-archives/aws-fargate-workshop/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9c9bb87eb7e877a3e506b1cec2d28ee9ed1b6a59
+  manifest_paths:
+  - app/Dockerfile
+  - app/package.json
+  - guide/Dockerfile
+  - guide/Gemfile
+  source_files_inspected:
+  - app/index.js
+  - guide/helpers.rb
+  - guide/site/js/guide.js
+  repository_tree:
+    status: captured
+    sha: 26d958a107ab15e6638f9307dd5afcd3e89c2c51
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Running Containers on AWS Fargate
+  why_used: Running Containers on AWS Fargate
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - CSS
+    - Ruby
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    - express
+    - uuid
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/index.js, guide/helpers.rb,
+    guide/site/js/guide.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-fargate-workshop/blob/master/README.md
+  path: README.md
+  blob_sha: 9c9bb87eb7e877a3e506b1cec2d28ee9ed1b6a59
+  retrieved: true
+- type: manifest
+  path: app/Dockerfile
+  blob_sha: e052e080abf002da1153a0ba925b8cbeadb7c5ce
+  retrieved: true
+- type: manifest
+  path: app/package.json
+  blob_sha: 862e33830a75ae48a1b39cb75511fa8434e6e8e9
+  retrieved: true
+- type: manifest
+  path: guide/Dockerfile
+  blob_sha: a5bb4f86c03c5499342b0d5e67d0969794f52693
+  retrieved: true
+- type: manifest
+  path: guide/Gemfile
+  blob_sha: 5391908d5ea643241736e7bb6f47bef3d0577bb6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 112212
+    CSS: 4210
+    Ruby: 2868
+    JavaScript: 2732
+- type: Git tree
+  status: captured
+  sha: 26d958a107ab15e6638f9307dd5afcd3e89c2c51
+  truncated: false
+- type: source_file
+  path: app/index.js
+  blob_sha: b6f3202f735e2039839adbf31fab7e0279a6e56d
+  retrieved: true
+- type: source_file
+  path: guide/helpers.rb
+  blob_sha: f1a403e231d9a68b396a8a347f8dfdfdc32eea50
+  retrieved: true
+- type: source_file
+  path: guide/site/js/guide.js
+  blob_sha: 65c17cdd349c0b5967b21b7a68d2a17bebeff2ad
+  retrieved: true

@@ -7,6 +7,8 @@
 - Default branch: develop
 - README: [Open upstream README](https://github.com/google/aaos-sdv-telemetry-simulator/blob/develop/README.md)
 - README blob SHA: c8a535706fe9b8a7b9e135a2be6a9234d39a1a40
+- README bytes captured: 17902
+- README truncated at capture limit: False
 - Repository ID: 1243675816
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:25:47+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-01T22:10:08+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Copyright 2025 Google LLC Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. --> This project sets up a Google Cloud Platform (GCP) infrastructure and orchestrator for running simulations. It includes
+> Copyright 2025 Google LLC **Initialization**: Reads simulation parameters 1. Place cvd-host_package.tar.gz and 1. Cloud Functions for Terraform (version ~> 1.10)
 
 ### README headings
 
@@ -59,6 +62,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - Key Features
 - Agent Prerequisites
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Copyright 2025 Google LLC
+
+### Features and capabilities: Key Features
+
+> **Initialization**: Reads simulation parameters
+
+### Getting started and usage: Installation
+
+> 1. Place cvd-host_package.tar.gz and
+
+### Architecture and design: Key Components
+
+> 1. Cloud Functions for
+
+### Technology and requirements: Infrastructure and Orchestration Prerequisites
+
+> Terraform (version ~> 1.10)
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -67,9 +94,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Go | 257,048 |
 | Dart | 41,265 |
-| Starlark | 36,806 |
+| Starlark | 36,984 |
 | HCL | 34,292 |
-| Shell | 9,518 |
+| Shell | 15,744 |
 | Python | 8,644 |
 | Dockerfile | 1,612 |
 | HTML | 1,214 |
@@ -97,7 +124,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 3
 - Last updated: 2026-11-11T10:50:45Z
-- Last pushed: 2026-11-14T03:27:41Z
+- Last pushed: 2026-11-26T13:17:11Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:17:27+00:00'
+evidence_fingerprint: 373bdb5560e68de6bab331e8909fad3a045a7af07b8245596575b5c41ad6603f
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-full-stack-template
+  repository_id: 157932890
+  url: https://github.com/amazon-archives/aws-full-stack-template
+  description: AWS Full-Stack Template is a full-stack sample web application that creates a simple CRUD (create,
+    read, update, delete) app, and provides the foundational services, components, and plumbing needed to get a
+    basic web application up and running.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-09-04T15:26:14Z'
+  stars: 514
+  readme_url: https://github.com/amazon-archives/aws-full-stack-template/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5993505942383a2ad78e7311fce551e480a7ecc9
+  manifest_paths:
+  - assets/package.json
+  source_files_inspected:
+  - assets/src/App.test.tsx
+  - assets/src/App.tsx
+  - assets/src/common/PropsRoute.tsx
+  - assets/src/config.ts
+  repository_tree:
+    status: captured
+    sha: 8f6b82ef8a339357785cacebdba0f2689ed6b17a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Full-Stack Template is a full-stack sample web application that creates a simple CRUD (create, read,
+    update, delete) app, and provides the foundational services, components, and plumbing needed to get a basic
+    web application up and running. **Try out the deployed application here**!
+  why_used: AWS Full-Stack Template is a full-stack sample web application that creates a simple CRUD (create, read,
+    update, delete) app, and provides the foundational services, components, and plumbing needed to get a basic
+    web application up and running.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - CSS
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/api'
+    - '@aws-amplify/auth'
+    - '@aws-amplify/core'
+    - '@types/graphql'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-router-bootstrap'
+    - '@types/react-router-dom'
+    - '@types/zen-observable'
+    - bootstrap
+    - graphql
+    - react
+    - react-bootstrap
+    - react-dom
+    - react-router-bootstrap
+    - react-router-dom
+    - react-scripts
+    - typescript
+    - zen-observable
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: assets/src/App.test.tsx,
+    assets/src/App.tsx, assets/src/common/PropsRoute.tsx, assets/src/config.ts'
+  setup_and_usage:
+  - 'Getting started: To get AWS Full-Stack Template up and running in your own AWS account, follow these steps
+    (if you do not have an AWS account, please see How do I create and activate a new Amazon Web Services account?):'
+  - 'Getting started: 1. Log into the AWS console if you are not already.'
+  - 'Getting started: *Note: If you are logged in as an IAM user, ensure your account has permissions to create
+    and manage the necessary resources and components for this application.*'
+  - 'Getting started: 2. Choose one of the **Launch Stack** buttons below for your desired AWS region to open the
+    AWS CloudFormation console and create a new stack. AWS Full-Stack Template is supported in the following regions:'
+  - 'Getting started: Region name | Region code | Launch'
+  - 'Getting started: US East (N. Virginia) | us-east-1 | [](https://console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/new?stackName=MyGoalsApp&templateURL=https://s3.amazonaws.com/aws-fullstack-template/master-fullstack.yaml)'
+  - 'Getting started: US West (Oregon) | us-west-2 | [](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=MyGoalsApp&templateURL=https://s3.amazonaws.com/aws-fullstack-template/master-fullstack.yaml)'
+  - 'Getting started: EU (Ireland) | eu-west-1 | [](https://console.aws.amazon.com/cloudformation/home?region=eu-west-1#/stacks/new?stackName=MyGoalsApp&templateURL=https://s3.amazonaws.com/aws-fullstack-template/master-fullstack.yaml)'
+  limitations:
+  - 'Known limitations: * The application was written for demonstration purposes and not for production use.'
+  - 'Known limitations: * Validation is working properly from an end-user standpoint, but is not cleanly implemented.
+    For instance, the submit buttons (to create a goal, update a goal, login, signup, and enter confirmation code)
+    are disabled (as designed) when validation fails, but we added an extra helper function to support this. This
+    issue occured when the app was upgr'
+  - 'Known limitations: * In today''s implementation, we have all of the Lambda functions associated with one IAM
+    role. Ideally, each Lambda function would have its own scoped-down IAM role and policies.'
+  - 'Known limitations: * Upon the first use of a Lambda function, cold start times can be slow. Once the Lambda
+    function has been warmed up, performance will improve.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-full-stack-template/blob/master/README.md
+  path: README.md
+  blob_sha: 5993505942383a2ad78e7311fce551e480a7ecc9
+  retrieved: true
+- type: manifest
+  path: assets/package.json
+  blob_sha: b73c7656cf0ed47bb91a23d51497742a18214b5d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 28332
+    JavaScript: 16833
+    CSS: 3333
+    Python: 3256
+    HTML: 1576
+- type: Git tree
+  status: captured
+  sha: 8f6b82ef8a339357785cacebdba0f2689ed6b17a
+  truncated: false
+- type: source_file
+  path: assets/src/App.test.tsx
+  blob_sha: a754b201bf9c6caf5271293588189fb4210f99d1
+  retrieved: true
+- type: source_file
+  path: assets/src/App.tsx
+  blob_sha: 71f07535c5310301239999616f38a41af534e992
+  retrieved: true
+- type: source_file
+  path: assets/src/common/PropsRoute.tsx
+  blob_sha: 457232e95a0fe4cb75cb1817cda7e7425b25ff4d
+  retrieved: true
+- type: source_file
+  path: assets/src/config.ts
+  blob_sha: 59aead683c511d4ef92f76c27f9bcc35840b4524
+  retrieved: true

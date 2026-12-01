@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:41:19+00:00
+- Captured: 2026-12-01T22:24:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,8 +76,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PowerShell | 3,796,022 |
-| Bicep | 1,398,289 |
+| PowerShell | 4,708,193 |
+| Bicep | 1,480,563 |
 | HCL | 34,530 |
 
 ## Build and dependency manifest paths
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 20
+- Stars at capture: 21
 - Forks at capture: 19
-- Last updated: 2026-11-12T13:35:23Z
-- Last pushed: 2026-11-23T14:33:29Z
+- Last updated: 2026-11-27T11:47:46Z
+- Last pushed: 2026-11-29T02:50:55Z
 - Topics: Not supplied
 
 ## Required manual review

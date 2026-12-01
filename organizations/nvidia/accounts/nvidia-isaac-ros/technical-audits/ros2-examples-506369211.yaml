@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:16:07+00:00'
+evidence_fingerprint: 7f0189a3468110543719b67b008d096fea6128b8b18bc46cb80b38b67137be26
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/ros2_examples
+  repository_id: 506369211
+  url: https://github.com/NVIDIA-ISAAC-ROS/ros2_examples
+  description: Example packages for ROS2
+  default_branch: humble
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2022-08-18T01:43:38Z'
+  stars: 16
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/ros2_examples/blob/humble/README.md
+  readme_path: README.md
+  readme_sha: 58ee05000f3c9690c3d226b5f485945fe92cc10e
+  manifest_paths:
+  - launch_testing/launch_testing_examples/setup.py
+  - rclcpp/wait_set/CMakeLists.txt
+  - rclpy/executors/setup.py
+  - rclpy/guard_conditions/setup.py
+  - rclcpp/actions/minimal_action_client/CMakeLists.txt
+  - rclcpp/actions/minimal_action_server/CMakeLists.txt
+  source_files_inspected:
+  - rclcpp/services/async_client/main.cpp
+  - rclcpp/services/minimal_client/main.cpp
+  - rclcpp/services/minimal_service/main.cpp
+  - rclpy/actions/minimal_action_server/examples_rclpy_minimal_action_server/server.py
+  repository_tree:
+    status: captured
+    sha: 948b2201e33b34740245b1173836e267e68338f1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ROS 2 examples ==============
+  why_used: Example packages for ROS2
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    - Cuda
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rclcpp/services/async_client/main.cpp,
+    rclcpp/services/minimal_client/main.cpp, rclcpp/services/minimal_service/main.cpp, rclpy/actions/minimal_action_server/examples_rclpy_minimal_action_server/server.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/ros2_examples/blob/humble/README.md
+  path: README.md
+  blob_sha: 58ee05000f3c9690c3d226b5f485945fe92cc10e
+  retrieved: true
+- type: manifest
+  path: launch_testing/launch_testing_examples/setup.py
+  blob_sha: 5a446e8e7e7182f20c994339ae039aa078e209c8
+  retrieved: true
+- type: manifest
+  path: rclcpp/wait_set/CMakeLists.txt
+  blob_sha: db6c6c6f4a95f3037b0583e9f4d6b12e4a0fe37a
+  retrieved: true
+- type: manifest
+  path: rclpy/executors/setup.py
+  blob_sha: 5d5ca38f1a039702dc0091e76a8bdb806be8c81c
+  retrieved: true
+- type: manifest
+  path: rclpy/guard_conditions/setup.py
+  blob_sha: 3bbf944f6a84915bd50ddff4823588926e142b77
+  retrieved: true
+- type: manifest
+  path: rclcpp/actions/minimal_action_client/CMakeLists.txt
+  blob_sha: 5ee389eb2fb0511705b280b291b73b8fd0fbbfd6
+  retrieved: true
+- type: manifest
+  path: rclcpp/actions/minimal_action_server/CMakeLists.txt
+  blob_sha: eea672e61de42e800e6fa4698e2d3ab4a798abea
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 207296
+    Python: 135624
+    CMake: 24802
+    Cuda: 13237
+    C: 3752
+- type: Git tree
+  status: captured
+  sha: 948b2201e33b34740245b1173836e267e68338f1
+  truncated: false
+- type: source_file
+  path: rclcpp/services/async_client/main.cpp
+  blob_sha: 8922dd7d9f233527bbdd733751f8b1f553bb5821
+  retrieved: true
+- type: source_file
+  path: rclcpp/services/minimal_client/main.cpp
+  blob_sha: 34b0ed2f5a519960b0fa9cd43cf3bc74e90c48a4
+  retrieved: true
+- type: source_file
+  path: rclcpp/services/minimal_service/main.cpp
+  blob_sha: 3cf38fb33db6619b4c6011cec57c48a175ffd0c4
+  retrieved: true
+- type: source_file
+  path: rclpy/actions/minimal_action_server/examples_rclpy_minimal_action_server/server.py
+  blob_sha: 47fb42adf70bc8004e918ffab5ff25b56d4153b7
+  retrieved: true

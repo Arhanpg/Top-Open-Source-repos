@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:19:11+00:00'
+evidence_fingerprint: 727477f77436d689f37a0147eb7c85940034338a9050c6caa4aabf6d51f7bf6f
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-integration-tests
+  repository_id: 47450638
+  url: https://github.com/swiftlang/swift-integration-tests
+  description: Automated tests for validating the generated Swift snapshots behave correctly
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T14:01:31Z'
+  stars: 116
+  readme_url: https://github.com/swiftlang/swift-integration-tests/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 294556fcea9fec1c3a0cbf84fc4a1f3da8f4dfba
+  manifest_paths: []
+  source_files_inspected:
+  - test-lldb-with-swiftpm/Sources/Core/core.swift
+  - test-sourcekit-lsp/pkg/Package.swift
+  - test-sourcekit-lsp/pkg/Sources/clib/clib.c
+  - test-sourcekit-lsp/pkg/Sources/clib/include/clib.h
+  repository_tree:
+    status: captured
+    sha: 8dda054295afcf1e2b15c2268f69dd2f4492d5d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Swift Package Tests ===================
+  why_used: Automated tests for validating the generated Swift snapshots behave correctly
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Swift
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: test-lldb-with-swiftpm/Sources/Core/core.swift,
+    test-sourcekit-lsp/pkg/Package.swift, test-sourcekit-lsp/pkg/Sources/clib/clib.c, test-sourcekit-lsp/pkg/Sources/clib/include/clib.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-integration-tests/blob/main/README.md
+  path: README.md
+  blob_sha: 294556fcea9fec1c3a0cbf84fc4a1f3da8f4dfba
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 37293
+    Swift: 5759
+    C: 320
+    Shell: 273
+- type: Git tree
+  status: captured
+  sha: 8dda054295afcf1e2b15c2268f69dd2f4492d5d9
+  truncated: false
+- type: source_file
+  path: test-lldb-with-swiftpm/Sources/Core/core.swift
+  blob_sha: cd0ad232ec05eed98cfebdbe4113916eefdadc58
+  retrieved: true
+- type: source_file
+  path: test-sourcekit-lsp/pkg/Package.swift
+  blob_sha: cde5c716bc4f67c2b3c50072ed2c6f6008bc2961
+  retrieved: true
+- type: source_file
+  path: test-sourcekit-lsp/pkg/Sources/clib/clib.c
+  blob_sha: 779bbd34295c95fb66db39e27c88215109ab0810
+  retrieved: true
+- type: source_file
+  path: test-sourcekit-lsp/pkg/Sources/clib/include/clib.h
+  blob_sha: 249d27b5d5b046833e00f80ac98a8ebd458e8f28
+  retrieved: true

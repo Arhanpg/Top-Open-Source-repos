@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:12:46+00:00'
+evidence_fingerprint: 21be2140de18cb99f3e5e14dc5a5d04c1c184b3c9491e3f6b6bf440f464a6ea3
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/cppcheck
+  repository_id: 43065581
+  url: https://github.com/siemens/cppcheck
+  description: static analysis of C/C++ code
+  default_branch: master
+  license_spdx: GPL-3.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2016-06-29T09:25:42Z'
+  stars: 5
+  readme_url: https://github.com/siemens/cppcheck/blob/master/readme.md
+  readme_path: readme.md
+  readme_sha: 98857d30ddd8e7a94faf3923cfbaa313d903cb1e
+  manifest_paths:
+  - CMakeLists.txt
+  - Makefile
+  - cli/CMakeLists.txt
+  - gui/CMakeLists.txt
+  - htmlreport/setup.py
+  - lib/CMakeLists.txt
+  source_files_inspected:
+  - cli/main.cpp
+  - gui/main.cpp
+  - lib/astutils.cpp
+  - lib/astutils.h
+  repository_tree:
+    status: captured
+    sha: 243b40b25e40d193d20ba4808e109fd2c7ea4c72
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: If you find Cppcheck useful for you, feel free to make a donation.
+  why_used: static analysis of C/C++ code
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Makefile
+    - Python
+    - CMake
+    - HTML
+    - QMake
+    - Shell
+    - Batchfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cli/main.cpp, gui/main.cpp,
+    lib/astutils.cpp, lib/astutils.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/cppcheck/blob/master/readme.md
+  path: readme.md
+  blob_sha: 98857d30ddd8e7a94faf3923cfbaa313d903cb1e
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: e957df5e5291e82100c85e294a72c98038884298
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 82bc01a672c7aa77dbe76313ce5e1112181de6a7
+  retrieved: true
+- type: manifest
+  path: cli/CMakeLists.txt
+  blob_sha: 59e139a94a88a36f2f9d18e87058abc9251384b5
+  retrieved: true
+- type: manifest
+  path: gui/CMakeLists.txt
+  blob_sha: 7bfd31ec1633df7731311fd8f212f1be0b5e0f3b
+  retrieved: true
+- type: manifest
+  path: htmlreport/setup.py
+  blob_sha: 26af293112d13bd993bbed138403a4d6e345b40e
+  retrieved: true
+- type: manifest
+  path: lib/CMakeLists.txt
+  blob_sha: b6275b22ac5ad5cd20a430c435480803f936c8fa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 6857332
+    C: 72494
+    Makefile: 54408
+    Python: 50299
+    CMake: 18779
+    HTML: 18511
+    QMake: 15058
+    Shell: 8508
+    Batchfile: 2657
+    CSS: 485
+- type: Git tree
+  status: captured
+  sha: 243b40b25e40d193d20ba4808e109fd2c7ea4c72
+  truncated: false
+- type: source_file
+  path: cli/main.cpp
+  blob_sha: ce4ffd1c57a40a0bca4bb349a1c296d684391653
+  retrieved: true
+- type: source_file
+  path: gui/main.cpp
+  blob_sha: 8e9d79bf719db92af0771167eed58d9a1c96c8d2
+  retrieved: true
+- type: source_file
+  path: lib/astutils.cpp
+  blob_sha: 695a70a7b3573deda827380a302a28251a15676a
+  retrieved: true
+- type: source_file
+  path: lib/astutils.h
+  blob_sha: b841cb9d8404286f3683b520a36e71cfda6c367d
+  retrieved: true

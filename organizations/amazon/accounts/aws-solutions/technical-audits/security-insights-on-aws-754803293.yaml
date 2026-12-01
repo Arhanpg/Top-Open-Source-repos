@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:06:06+00:00'
+evidence_fingerprint: b3020af89e96c1e28d0a40b83eb9527d0bdf9ac75ee392be5cba27abf2a0136e
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/security-insights-on-aws
+  repository_id: 754803293
+  url: https://github.com/aws-solutions/security-insights-on-aws
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-11T20:43:28Z'
+  stars: 10
+  readme_url: https://github.com/aws-solutions/security-insights-on-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d54f5b1d526fdc6fdb45fadd9af6ca1f79f7fb5b
+  manifest_paths:
+  - package.json
+  - source/resources/package.json
+  - source/services/createLakeFormationPermissions/package.json
+  - source/services/createQuickSightDataSetRefreshSchedules/package.json
+  - source/services/createQuickSightDataSets/package.json
+  - source/services/createSolutionReleaseNotification/package.json
+  source_files_inspected:
+  - source/resources/lib/components/placeholderDataTables/index.ts
+  - source/services/createLakeFormationPermissions/index.ts
+  - source/services/createQuickSightDataSetRefreshSchedules/index.ts
+  - source/services/createQuickSightDataSets/dataSetConfigurations/index.ts
+  repository_tree:
+    status: captured
+    sha: 718c4263017a4c9e6175ef37d9cfad64485f67f5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ⚠️🚨⚠️ Security Insights on AWS is no longer available. We encourage customers to explore using Amazon
+    Security Lake to centralize, normalize, and analyze their security data across AWS, on-premises, and third-party
+    sources. ⚠️🚨⚠️
+  why_used: ⚠️🚨⚠️ Security Insights on AWS is no longer available. We encourage customers to explore using Amazon
+    Security Lake to centralize, normalize, and analyze their security data across AWS, on-premises, and third-party
+    sources. ⚠️🚨⚠️
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-glue-alpha'
+    - '@aws-cdk/aws-scheduler-alpha'
+    - '@aws-cdk/aws-scheduler-targets-alpha'
+    - '@aws-sdk/client-glue'
+    - '@aws-sdk/client-lakeformation'
+    - '@aws-sdk/client-quicksight'
+    - '@aws-sdk/client-securitylake'
+    - '@aws-sdk/client-ssm'
+    - '@aws-sdk/client-sts'
+    - '@aws-solutions-constructs/aws-eventbridge-lambda'
+    - '@aws-solutions-constructs/aws-eventbridge-sns'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/sinon'
+    - '@typescript-eslint/eslint-plugin'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-sdk-client-mock
+    - aws-sdk-client-mock-jest
+    - axios
+    - cdk-nag
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-config-standard-with-typescript
+    - eslint-import-resolver-typescript
+    - eslint-plugin-header
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - husky
+    - jest
+    - jest-sonar-reporter
+    - lint-staged
+    - sinon
+    - ts-jest
+    - ts-node
+    - typescript
+    - uuid
+    - winston
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/resources/lib/components/placeholderDataTables/index.ts,
+    source/services/createLakeFormationPermissions/index.ts, source/services/createQuickSightDataSetRefreshSchedules/index.ts,
+    source/services/createQuickSightDataSets/dataSetConfigurations/index.ts'
+  setup_and_usage:
+  - 'Installation: If you plan to deploy the pre-packaged solution template, see the implementation guide for this
+    solution.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/security-insights-on-aws/blob/main/README.md
+  path: README.md
+  blob_sha: d54f5b1d526fdc6fdb45fadd9af6ca1f79f7fb5b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 9f0f6a7f1639655bacc497abcf7ed947237cf9ea
+  retrieved: true
+- type: manifest
+  path: source/resources/package.json
+  blob_sha: 4dac88b3d4d398340682699c5834e9164843d822
+  retrieved: true
+- type: manifest
+  path: source/services/createLakeFormationPermissions/package.json
+  blob_sha: 5859e5ad017f7640bebe3745defeaed18017a4b9
+  retrieved: true
+- type: manifest
+  path: source/services/createQuickSightDataSetRefreshSchedules/package.json
+  blob_sha: 9d797f72f36c1a3a6a397d83855b430f617488b3
+  retrieved: true
+- type: manifest
+  path: source/services/createQuickSightDataSets/package.json
+  blob_sha: f3859a9a0a9d821f90bb57fb8ceb6b17e05d5a5b
+  retrieved: true
+- type: manifest
+  path: source/services/createSolutionReleaseNotification/package.json
+  blob_sha: 5fe51bd64d39783feed72a1ece99c81b3a3aadd9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 515047
+    Shell: 8166
+- type: Git tree
+  status: captured
+  sha: 718c4263017a4c9e6175ef37d9cfad64485f67f5
+  truncated: false
+- type: source_file
+  path: source/resources/lib/components/placeholderDataTables/index.ts
+  blob_sha: ed66eec55534b5bd5eb88dd01ca9ad1fd09df31a
+  retrieved: true
+- type: source_file
+  path: source/services/createLakeFormationPermissions/index.ts
+  blob_sha: 74265baf6e525f3939a7f7182a06e085cdd2fef0
+  retrieved: true
+- type: source_file
+  path: source/services/createQuickSightDataSetRefreshSchedules/index.ts
+  blob_sha: 635a7003ec1b68db4aaf2fc64329e074bcd4d64c
+  retrieved: true
+- type: source_file
+  path: source/services/createQuickSightDataSets/dataSetConfigurations/index.ts
+  blob_sha: aa3f1f1c5fb7dfdf92a124dc7a3e4ef82d68e985
+  retrieved: true

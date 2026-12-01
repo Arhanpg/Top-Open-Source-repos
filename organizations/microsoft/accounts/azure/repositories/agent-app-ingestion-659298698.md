@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T07:09:03+00:00
+- Captured: 2026-12-01T20:08:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,140,536 |
+| Python | 1,153,601 |
 | TypeScript | 110,328 |
 | PowerShell | 18,173 |
 | Shell | 13,340 |
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 187
 - Forks at capture: 102
 - Last updated: 2026-11-19T18:24:00Z
-- Last pushed: 2026-11-23T20:12:22Z
+- Last pushed: 2026-11-28T18:36:04Z
 - Topics: agent-landing-zone, ai-agents, azure, azure-ai-search, document-ingestion, generative-ai, microsoft-foundry, python, rag, sharepoint
 
 ## Required manual review

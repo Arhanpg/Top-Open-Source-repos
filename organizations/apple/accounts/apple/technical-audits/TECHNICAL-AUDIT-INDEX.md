@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-12-01T19:04:47+00:00
+Updated: 2026-12-01T23:31:20+00:00
 
 ## Status counts
 
-- evidence_only: 62
+- evidence_only: 68
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -70,6 +70,12 @@ Updated: 2026-12-01T19:04:47+00:00
 | llvm-project-v5-215682169 | evidence_only | [llvm-project-v5-215682169.md](llvm-project-v5-215682169.md) | [llvm-project-v5-215682169.yaml](llvm-project-v5-215682169.yaml) |
 | llvm-project-v5-split-215682441 | evidence_only | [llvm-project-v5-split-215682441.md](llvm-project-v5-split-215682441.md) | [llvm-project-v5-split-215682441.yaml](llvm-project-v5-split-215682441.yaml) |
 | mapkit-loader-1078529095 | evidence_only | [mapkit-loader-1078529095.md](mapkit-loader-1078529095.md) | [mapkit-loader-1078529095.yaml](mapkit-loader-1078529095.yaml) |
+| metal-cpp-1260738999 | evidence_only | [metal-cpp-1260738999.md](metal-cpp-1260738999.md) | [metal-cpp-1260738999.yaml](metal-cpp-1260738999.yaml) |
+| music-feed-examples-827526295 | evidence_only | [music-feed-examples-827526295.md](music-feed-examples-827526295.md) | [music-feed-examples-827526295.yaml](music-feed-examples-827526295.yaml) |
+| openjdk-270758912 | evidence_only | [openjdk-270758912.md](openjdk-270758912.md) | [openjdk-270758912.yaml](openjdk-270758912.yaml) |
+| pass-builder-1260752166 | evidence_only | [pass-builder-1260752166.md](pass-builder-1260752166.md) | [pass-builder-1260752166.yaml](pass-builder-1260752166.yaml) |
+| password-manager-resources-248599368 | evidence_only | [password-manager-resources-248599368.md](password-manager-resources-248599368.md) | [password-manager-resources-248599368.yaml](password-manager-resources-248599368.yaml) |
+| pcc-vre-pir-service-1311217525 | evidence_only | [pcc-vre-pir-service-1311217525.md](pcc-vre-pir-service-1311217525.md) | [pcc-vre-pir-service-1311217525.yaml](pcc-vre-pir-service-1311217525.yaml) |
 | streamingsession-1159427075 | evidence_only | [streamingsession-1159427075.md](streamingsession-1159427075.md) | [streamingsession-1159427075.yaml](streamingsession-1159427075.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |

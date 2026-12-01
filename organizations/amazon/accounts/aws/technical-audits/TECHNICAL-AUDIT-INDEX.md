@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-01T19:04:50+00:00
+Updated: 2026-12-01T23:31:25+00:00
 
 ## Status counts
 
-- evidence_only: 49
+- evidence_only: 56
 - insufficient_evidence: 1
 - manual_reviewed: 1
 
@@ -51,6 +51,13 @@ Updated: 2026-12-01T19:04:50+00:00
 | amazon-eks-connector-424747406 | evidence_only | [amazon-eks-connector-424747406.md](amazon-eks-connector-424747406.md) | [amazon-eks-connector-424747406.yaml](amazon-eks-connector-424747406.yaml) |
 | amazon-eks-diag-245017393 | evidence_only | [amazon-eks-diag-245017393.md](amazon-eks-diag-245017393.md) | [amazon-eks-diag-245017393.yaml](amazon-eks-diag-245017393.yaml) |
 | amazon-eks-pod-identity-webhook-191973776 | evidence_only | [amazon-eks-pod-identity-webhook-191973776.md](amazon-eks-pod-identity-webhook-191973776.md) | [amazon-eks-pod-identity-webhook-191973776.yaml](amazon-eks-pod-identity-webhook-191973776.yaml) |
+| amazon-elastic-inference-tools-171544039 | evidence_only | [amazon-elastic-inference-tools-171544039.md](amazon-elastic-inference-tools-171544039.md) | [amazon-elastic-inference-tools-171544039.yaml](amazon-elastic-inference-tools-171544039.yaml) |
+| amazon-finspace-examples-327466889 | evidence_only | [amazon-finspace-examples-327466889.md](amazon-finspace-examples-327466889.md) | [amazon-finspace-examples-327466889.yaml](amazon-finspace-examples-327466889.yaml) |
+| amazon-freertos-110170439 | evidence_only | [amazon-freertos-110170439.md](amazon-freertos-110170439.md) | [amazon-freertos-110170439.yaml](amazon-freertos-110170439.yaml) |
+| amazon-freertos-ble-android-sdk-149186943 | evidence_only | [amazon-freertos-ble-android-sdk-149186943.md](amazon-freertos-ble-android-sdk-149186943.md) | [amazon-freertos-ble-android-sdk-149186943.yaml](amazon-freertos-ble-android-sdk-149186943.yaml) |
+| amazon-freertos-ble-ios-sdk-148685658 | evidence_only | [amazon-freertos-ble-ios-sdk-148685658.md](amazon-freertos-ble-ios-sdk-148685658.md) | [amazon-freertos-ble-ios-sdk-148685658.yaml](amazon-freertos-ble-ios-sdk-148685658.yaml) |
+| amazon-genomics-cli-317387397 | evidence_only | [amazon-genomics-cli-317387397.md](amazon-genomics-cli-317387397.md) | [amazon-genomics-cli-317387397.yaml](amazon-genomics-cli-317387397.yaml) |
+| amazon-inspector-container-image-scanner-jenkins-plugin-713093125 | evidence_only | [amazon-inspector-container-image-scanner-jenkins-plugin-713093125.md](amazon-inspector-container-image-scanner-jenkins-plugin-713093125.md) | [amazon-inspector-container-image-scanner-jenkins-plugin-713093125.yaml](amazon-inspector-container-image-scanner-jenkins-plugin-713093125.yaml) |
 | audit-plugin-for-mysql-491703714 | manual_reviewed | [audit-plugin-for-mysql-491703714.md](audit-plugin-for-mysql-491703714.md) | [audit-plugin-for-mysql-491703714.yaml](audit-plugin-for-mysql-491703714.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |

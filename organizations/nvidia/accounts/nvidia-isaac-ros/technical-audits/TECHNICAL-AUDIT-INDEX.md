@@ -1,10 +1,10 @@
 # Technical audits — nvidia-isaac-ros
 
-Updated: 2026-12-01T19:04:43+00:00
+Updated: 2026-12-01T23:31:26+00:00
 
 ## Status counts
 
-- evidence_only: 58
+- evidence_only: 64
 
 ## Repository dossiers
 
@@ -65,6 +65,12 @@ Updated: 2026-12-01T19:04:43+00:00
 | realsense-ros-588762756 | evidence_only | [realsense-ros-588762756.md](realsense-ros-588762756.md) | [realsense-ros-588762756.yaml](realsense-ros-588762756.yaml) |
 | rep-993513625 | evidence_only | [rep-993513625.md](rep-993513625.md) | [rep-993513625.yaml](rep-993513625.yaml) |
 | reprepro-updater-682728388 | evidence_only | [reprepro-updater-682728388.md](reprepro-updater-682728388.md) | [reprepro-updater-682728388.yaml](reprepro-updater-682728388.yaml) |
+| rl-games-991745331 | evidence_only | [rl-games-991745331.md](rl-games-991745331.md) | [rl-games-991745331.yaml](rl-games-991745331.yaml) |
 | rmp220-sdk-781570117 | evidence_only | [rmp220-sdk-781570117.md](rmp220-sdk-781570117.md) | [rmp220-sdk-781570117.yaml](rmp220-sdk-781570117.yaml) |
+| ros-buildfarm-682728191 | evidence_only | [ros-buildfarm-682728191.md](ros-buildfarm-682728191.md) | [ros-buildfarm-682728191.yaml](ros-buildfarm-682728191.yaml) |
+| ros2-benchmark-620536920 | evidence_only | [ros2-benchmark-620536920.md](ros2-benchmark-620536920.md) | [ros2-benchmark-620536920.yaml](ros2-benchmark-620536920.yaml) |
+| ros2-examples-506369211 | evidence_only | [ros2-examples-506369211.md](ros2-examples-506369211.md) | [ros2-examples-506369211.yaml](ros2-examples-506369211.yaml) |
+| ros2-framework-perf-1034635472 | evidence_only | [ros2-framework-perf-1034635472.md](ros2-framework-perf-1034635472.md) | [ros2-framework-perf-1034635472.yaml](ros2-framework-perf-1034635472.yaml) |
+| ros2-robotiq-gripper-827985097 | evidence_only | [ros2-robotiq-gripper-827985097.md](ros2-robotiq-gripper-827985097.md) | [ros2-robotiq-gripper-827985097.yaml](ros2-robotiq-gripper-827985097.yaml) |
 | universal-robots-client-library-986625231 | evidence_only | [universal-robots-client-library-986625231.md](universal-robots-client-library-986625231.md) | [universal-robots-client-library-986625231.yaml](universal-robots-client-library-986625231.yaml) |
 | universal-robots-ros2-driver-986623879 | evidence_only | [universal-robots-ros2-driver-986623879.md](universal-robots-ros2-driver-986623879.md) | [universal-robots-ros2-driver-986623879.yaml](universal-robots-ros2-driver-986623879.yaml) |

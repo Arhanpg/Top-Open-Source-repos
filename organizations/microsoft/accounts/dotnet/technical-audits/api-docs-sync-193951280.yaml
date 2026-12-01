@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:27:58+00:00'
+evidence_fingerprint: 87362c9a97f497b329d5f9d8d203d5649047227c8f55039689407ca39600614c
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/api-docs-sync
+  repository_id: 193951280
+  url: https://github.com/dotnet/api-docs-sync
+  description: Tools for porting documentation from intellisense xmls to api-docs, or from api-docs to triple slash
+    comments.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-07T21:24:59Z'
+  stars: 14
+  readme_url: https://github.com/dotnet/api-docs-sync/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d09830ccdceca59cb9bfe1d651708185905eba1b
+  manifest_paths: []
+  source_files_inspected:
+  - src/Common/src/Log.cs
+  - src/PortToDocs/src/app/PortToDocs.cs
+  - src/PortToDocs/src/libraries/Configuration.cs
+  - src/PortToDocs/src/libraries/Extensions.cs
+  repository_tree:
+    status: captured
+    sha: 903dac2a6f8d31c5d333277aa360f5eb4344afca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repo contains two tools that allow porting documentation in two directions:'
+  why_used: Tools for porting documentation from intellisense xmls to api-docs, or from api-docs to triple slash
+    comments.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Common/src/Log.cs,
+    src/PortToDocs/src/app/PortToDocs.cs, src/PortToDocs/src/libraries/Configuration.cs, src/PortToDocs/src/libraries/Extensions.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/api-docs-sync/blob/main/README.md
+  path: README.md
+  blob_sha: d09830ccdceca59cb9bfe1d651708185905eba1b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 549359
+    PowerShell: 1171
+- type: Git tree
+  status: captured
+  sha: 903dac2a6f8d31c5d333277aa360f5eb4344afca
+  truncated: false
+- type: source_file
+  path: src/Common/src/Log.cs
+  blob_sha: f6c2a10be6c35d5e08f58077959c8ae2ae06e50d
+  retrieved: true
+- type: source_file
+  path: src/PortToDocs/src/app/PortToDocs.cs
+  blob_sha: abe6f8804ecbe7e27c3299232c62dd89a126b5ba
+  retrieved: true
+- type: source_file
+  path: src/PortToDocs/src/libraries/Configuration.cs
+  blob_sha: 17cb32502323f93919dd08d2b7eace9f181e9eeb
+  retrieved: true
+- type: source_file
+  path: src/PortToDocs/src/libraries/Extensions.cs
+  blob_sha: 5af30823081fc4566cb40826524508b984798f55
+  retrieved: true

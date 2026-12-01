@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T21:07:56+00:00
+- Captured: 2026-12-01T21:45:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 344
+- Stars at capture: 345
 - Forks at capture: 127
-- Last updated: 2026-11-19T22:12:09Z
-- Last pushed: 2026-10-16T10:22:42Z
+- Last updated: 2026-11-24T23:05:45Z
+- Last pushed: 2026-11-26T22:53:09Z
 - Topics: aad, azure, federated-identity, kubernetes, oidc, workload-identity
 
 ## Required manual review

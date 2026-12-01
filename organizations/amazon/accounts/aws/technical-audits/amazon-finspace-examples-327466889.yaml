@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:09:25+00:00'
+evidence_fingerprint: 40456351446f443431964005f00f71e20984b4084382c7448bc6fcaac3f783c2
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-finspace-examples
+  repository_id: 327466889
+  url: https://github.com/aws/amazon-finspace-examples
+  description: This repo contains sample code and sample notebooks to illustrate how to work with Amazon FinSpace
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-12T19:48:21Z'
+  stars: 22
+  readme_url: https://github.com/aws/amazon-finspace-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 332d013229c43d3424fa10d65a3afb134d7582bd
+  manifest_paths:
+  - ManagedkdbInsights/basic_tick_V3/requirements.txt
+  - ManagedkdbInsights/processing_data/requirements.txt
+  source_files_inspected:
+  - ManagedkdbInsights/basic_tick_V3/config.py
+  - ManagedkdbInsights/basic_tick_V3/feedhandler_pykx.py
+  - ManagedkdbInsights/boto/env.py
+  - ManagedkdbInsights/boto/get_connection_string.py
+  repository_tree:
+    status: captured
+    sha: 4e47462052115879ce1d1350a78ddca4181184a4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains examples that show how to work with Amazon FinSpace.
+  why_used: This repo contains sample code and sample notebooks to illustrate how to work with Amazon FinSpace
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - q
+    - Python
+    - R
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    - pandas
+    - pykx
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ManagedkdbInsights/basic_tick_V3/config.py,
+    ManagedkdbInsights/basic_tick_V3/feedhandler_pykx.py, ManagedkdbInsights/boto/env.py, ManagedkdbInsights/boto/get_connection_string.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-finspace-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 332d013229c43d3424fa10d65a3afb134d7582bd
+  retrieved: true
+- type: manifest
+  path: ManagedkdbInsights/basic_tick_V3/requirements.txt
+  blob_sha: c494f4c919098e0c9b3fb77e94fc61fc6ceeaffc
+  retrieved: true
+- type: manifest
+  path: ManagedkdbInsights/processing_data/requirements.txt
+  blob_sha: c494f4c919098e0c9b3fb77e94fc61fc6ceeaffc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 790585
+    q: 71652
+    Python: 51291
+    R: 386
+- type: Git tree
+  status: captured
+  sha: 4e47462052115879ce1d1350a78ddca4181184a4
+  truncated: false
+- type: source_file
+  path: ManagedkdbInsights/basic_tick_V3/config.py
+  blob_sha: cfd340fc97791d79a608b552780b58e0cfe25244
+  retrieved: true
+- type: source_file
+  path: ManagedkdbInsights/basic_tick_V3/feedhandler_pykx.py
+  blob_sha: 09d65f248f1d23a281b33d343c254d7b4ee1195d
+  retrieved: true
+- type: source_file
+  path: ManagedkdbInsights/boto/env.py
+  blob_sha: 74b15c9300802dada9b88f05bd1fbea7f50d6e87
+  retrieved: true
+- type: source_file
+  path: ManagedkdbInsights/boto/get_connection_string.py
+  blob_sha: e53d8b539dd133a98fc01be4e54f2bbf632737c6
+  retrieved: true

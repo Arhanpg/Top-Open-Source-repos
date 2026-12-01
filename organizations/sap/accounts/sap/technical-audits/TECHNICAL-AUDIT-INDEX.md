@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-01T19:04:49+00:00
+Updated: 2026-12-01T23:31:19+00:00
 
 ## Status counts
 
-- evidence_only: 40
+- evidence_only: 46
 
 ## Repository dossiers
 
@@ -44,6 +44,12 @@ Updated: 2026-12-01T19:04:49+00:00
 | bipec-a-combined-change-point-analyzer-840247219 | evidence_only | [bipec-a-combined-change-point-analyzer-840247219.md](bipec-a-combined-change-point-analyzer-840247219.md) | [bipec-a-combined-change-point-analyzer-840247219.yaml](bipec-a-combined-change-point-analyzer-840247219.yaml) |
 | btp-environment-variable-access-467901696 | evidence_only | [btp-environment-variable-access-467901696.md](btp-environment-variable-access-467901696.md) | [btp-environment-variable-access-467901696.yaml](btp-environment-variable-access-467901696.yaml) |
 | btp-solution-diagrams-726061954 | evidence_only | [btp-solution-diagrams-726061954.md](btp-solution-diagrams-726061954.md) | [btp-solution-diagrams-726061954.yaml](btp-solution-diagrams-726061954.yaml) |
+| business-partner-sample-app-s4hana-cloud-364516724 | evidence_only | [business-partner-sample-app-s4hana-cloud-364516724.md](business-partner-sample-app-s4hana-cloud-364516724.md) | [business-partner-sample-app-s4hana-cloud-364516724.yaml](business-partner-sample-app-s4hana-cloud-364516724.yaml) |
+| cap-operator-664629707 | evidence_only | [cap-operator-664629707.md](cap-operator-664629707.md) | [cap-operator-664629707.yaml](cap-operator-664629707.yaml) |
+| cap-operator-lifecycle-680218549 | evidence_only | [cap-operator-lifecycle-680218549.md](cap-operator-lifecycle-680218549.md) | [cap-operator-lifecycle-680218549.yaml](cap-operator-lifecycle-680218549.yaml) |
+| cds-textmate-grammar-467450823 | evidence_only | [cds-textmate-grammar-467450823.md](cds-textmate-grammar-467450823.md) | [cds-textmate-grammar-467450823.yaml](cds-textmate-grammar-467450823.yaml) |
+| cert-manager-cop-652954269 | evidence_only | [cert-manager-cop-652954269.md](cert-manager-cop-652954269.md) | [cert-manager-cop-652954269.yaml](cert-manager-cop-652954269.yaml) |
+| cf-cli-defaultenv-plugin-782474111 | evidence_only | [cf-cli-defaultenv-plugin-782474111.md](cf-cli-defaultenv-plugin-782474111.md) | [cf-cli-defaultenv-plugin-782474111.yaml](cf-cli-defaultenv-plugin-782474111.yaml) |
 | github-358244620 | evidence_only | [github-358244620.md](github-358244620.md) | [github-358244620.yaml](github-358244620.yaml) |
 | infrabox-126344645 | evidence_only | [infrabox-126344645.md](infrabox-126344645.md) | [infrabox-126344645.yaml](infrabox-126344645.yaml) |
 | infrabox-cli-129266255 | evidence_only | [infrabox-cli-129266255.md](infrabox-cli-129266255.md) | [infrabox-cli-129266255.yaml](infrabox-cli-129266255.yaml) |

@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:08:13+00:00'
+evidence_fingerprint: e1563fd985b5eb38793975fe201bc0d41d9893aecaf211a0c59f1d717e07a716
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/business-partner-sample-app-s4hana-cloud
+  repository_id: 364516724
+  url: https://github.com/SAP/business-partner-sample-app-s4hana-cloud
+  description: You can extend the functionality of your SAP S/4HANA Cloud system to manage your business partners.
+    To do that, you can use the Sample Extension Application for Managing Business Partners, deploy it in a subaccount
+    in SAP Business Technology Platform (SAP BTP) but have it fully integrated in your SAP S/4HANA Cloud system
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-03T12:38:11Z'
+  stars: 4
+  readme_url: https://github.com/SAP/business-partner-sample-app-s4hana-cloud/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2787c2199a7fce2f1ee124ee0dac37cdbe87df20
+  manifest_paths:
+  - pom.xml
+  - approuter/package.json
+  - business-partner-app/pom.xml
+  source_files_inspected:
+  - business-partner-app/src/main/java/com/sap/core/extensions/businesspartners/Application.java
+  - business-partner-app/src/main/java/com/sap/core/extensions/businesspartners/configurations/BusinessPartnersConfiiguration.java
+  - business-partner-app/src/main/java/com/sap/core/extensions/businesspartners/destination/DestinationProvider.java
+  - business-partner-app/src/main/java/com/sap/core/extensions/businesspartners/dto/BusinessPartnerDTO.java
+  repository_tree:
+    status: captured
+    sha: cd9de493786da692e16d5d81e9aaf03937113934
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'You can extend the functionality of your SAP S/4HANA Cloud system to manage your business partners.
+    To do that, you can use the **business partner sample application for SAP S/4HANA Cloud**, deploy it in a subaccount
+    in SAP Business Technology Platform (SAP BTP) but have it fully integrated in your SAP S/4HANA Cloud system.
+    Using this application, you can:'
+  why_used: You can extend the functionality of your SAP S/4HANA Cloud system to manage your business partners.
+    To do that, you can use the Sample Extension Application for Managing Business Partners, deploy it in a subaccount
+    in SAP Business Technology Platform (SAP BTP) but have it fully integrated in your SAP S/4HANA Cloud system
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap/approuter'
+    - business-partner-app
+    - business-partner-parent
+    - s4hana-all
+    - scp-cf
+    - sdk-bom
+    - spring-boot-maven-plugin
+    - spring-boot-starter-parent
+    - spring-boot-starter-web
+    - xsuaa-spring-boot-starter
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: business-partner-app/src/main/java/com/sap/core/extensions/businesspartners/Application.java,
+    business-partner-app/src/main/java/com/sap/core/extensions/businesspartners/configurations/BusinessPartnersConfiiguration.java,
+    business-partner-app/src/main/java/com/sap/core/extensions/businesspartners/destination/DestinationProvider.java,
+    business-partner-app/src/main/java/com/sap/core/extensions/businesspartners/dto/BusinessPartnerDTO.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/business-partner-sample-app-s4hana-cloud/blob/main/README.md
+  path: README.md
+  blob_sha: 2787c2199a7fce2f1ee124ee0dac37cdbe87df20
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: ae175fe1bdc036fe12c7b6033fa40b6be6fcedbe
+  retrieved: true
+- type: manifest
+  path: approuter/package.json
+  blob_sha: 52503c600aab726277d87746b297d6dd3b614e30
+  retrieved: true
+- type: manifest
+  path: business-partner-app/pom.xml
+  blob_sha: 2f430abc31fcadb63d56186ac9043d8a59399534
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 14167
+    JavaScript: 7145
+    HTML: 3193
+- type: Git tree
+  status: captured
+  sha: cd9de493786da692e16d5d81e9aaf03937113934
+  truncated: false
+- type: source_file
+  path: business-partner-app/src/main/java/com/sap/core/extensions/businesspartners/Application.java
+  blob_sha: ecab9ed9441f98026207da378e1fd08b008fc6b8
+  retrieved: true
+- type: source_file
+  path: business-partner-app/src/main/java/com/sap/core/extensions/businesspartners/configurations/BusinessPartnersConfiiguration.java
+  blob_sha: 3aeeeebd7e4a8ba4117e37060dc6689504c57082
+  retrieved: true
+- type: source_file
+  path: business-partner-app/src/main/java/com/sap/core/extensions/businesspartners/destination/DestinationProvider.java
+  blob_sha: cb54ca7f0f4864525923218bc4f1198622af3358
+  retrieved: true
+- type: source_file
+  path: business-partner-app/src/main/java/com/sap/core/extensions/businesspartners/dto/BusinessPartnerDTO.java
+  blob_sha: c3c0c1650ebbdcc724c443ac4dac01e1e03354f8
+  retrieved: true

@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:14:21+00:00'
+evidence_fingerprint: 8ca7c45f7221ba0b2ed7a649dded58fd1e5ac8548b2747297cfbeadbe5a01981
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/simple-file-manager-for-amazon-efs
+  repository_id: 332894868
+  url: https://github.com/aws-solutions/simple-file-manager-for-amazon-efs
+  description: Serverless web application to manage data in your Amazon EFS Filesystem
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-03T22:03:15Z'
+  stars: 88
+  readme_url: https://github.com/aws-solutions/simple-file-manager-for-amazon-efs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ed935903f823a91e56aaffe31368a01c1e48567a
+  manifest_paths:
+  - source/api/requirements.txt
+  - source/web/package.json
+  - test/e2e/requirements.txt
+  - test/unit/requirements.txt
+  source_files_inspected:
+  - source/api/app.py
+  - source/web/src/common/file-events.js
+  - source/web/src/common/mixins.js
+  - source/web/src/common/utils.js
+  repository_tree:
+    status: captured
+    sha: b8204057b8bc323474465f849aacbd25e04a6c6f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ⚠️🚨⚠️ Simple File Manager for Amazon EFS has been deprecated. Customers assume responsibility for maintenance
+    and API-related updates. You can find other AWS Solutions in the AWS Solutions Library. ⚠️🚨⚠️
+  why_used: Serverless web application to manage data in your Amazon EFS Filesystem
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Vue
+    - Shell
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/api'
+    - '@aws-amplify/core'
+    - '@vue/cli-plugin-babel'
+    - '@vue/cli-plugin-eslint'
+    - '@vue/cli-service'
+    - '@vue/compat'
+    - '@vue/compiler-sfc'
+    - aws-amplify
+    - aws-amplify-vue
+    - babel-eslint
+    - bootstrap
+    - bootstrap-icons
+    - boto3
+    - botocore
+    - chalice
+    - core-js
+    - eslint
+    - eslint-plugin-vue
+    - http-proxy-middleware
+    - pytest
+    - pytest-cov
+    - pytest-mock
+    - pyyaml
+    - requests_toolbelt
+    - selenium
+    - urllib3
+    - vue
+    - vue-router
+    - webpack
+    - webpack-subresource-integrity
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/api/app.py,
+    source/web/src/common/file-events.js, source/web/src/common/mixins.js, source/web/src/common/utils.js'
+  setup_and_usage:
+  - 'Getting Started: 1. Launch the solution by following the steps in the Install section.'
+  - 'Getting Started: * *Make sure to review the installation parameters section.*'
+  - 'Getting Started: 2. Follow the stack creation prompts in CloudFormation.'
+  - 'Getting Started: 3. When the deployment is completed, you will find the URL to the application in the "Outputs"
+    tab of the stack.'
+  - 'Getting Started: 4. Navigate to the application URL in a web browser.'
+  - 'Getting Started: *During stack creation, you will have received an email containing your initial login credentials.*'
+  - 'Getting Started: 5. Use the inital credentials to sign in. You will be required to create a new password.'
+  - 'Getting Started: 6. Upon successful authentication, the application will route you to the home page, where
+    you will see all the EFS Filesystems in your account for the selected region.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/simple-file-manager-for-amazon-efs/blob/main/README.md
+  path: README.md
+  blob_sha: ed935903f823a91e56aaffe31368a01c1e48567a
+  retrieved: true
+- type: manifest
+  path: source/api/requirements.txt
+  blob_sha: c906dcd386433bbbaa0de8435090e1683a61a5b2
+  retrieved: true
+- type: manifest
+  path: source/web/package.json
+  blob_sha: 08ad8e616753153a613b3c912e6d307f8c5b0ec7
+  retrieved: true
+- type: manifest
+  path: test/e2e/requirements.txt
+  blob_sha: bf9522ff42da1059306cf0b0c28b38195a17ff5a
+  retrieved: true
+- type: manifest
+  path: test/unit/requirements.txt
+  blob_sha: 7e62198fee3c22c7b8dce8016d555161f6e69d9b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 69696
+    Vue: 45305
+    Shell: 20778
+    JavaScript: 5317
+    HTML: 613
+- type: Git tree
+  status: captured
+  sha: b8204057b8bc323474465f849aacbd25e04a6c6f
+  truncated: false
+- type: source_file
+  path: source/api/app.py
+  blob_sha: e54f074d37cce6152ce94687ba0d0f1352d4c3d8
+  retrieved: true
+- type: source_file
+  path: source/web/src/common/file-events.js
+  blob_sha: 705e9e0b9ba5e6a36ce89ed302fc7e6c489bccfb
+  retrieved: true
+- type: source_file
+  path: source/web/src/common/mixins.js
+  blob_sha: cb1cf378fba3fcf3389ebc37ce7465e7774412d6
+  retrieved: true
+- type: source_file
+  path: source/web/src/common/utils.js
+  blob_sha: f48153ae7e780c209910156b0e8cb46bfc6d85ef
+  retrieved: true

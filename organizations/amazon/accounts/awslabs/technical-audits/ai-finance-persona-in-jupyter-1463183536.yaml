@@ -1,0 +1,161 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:18:47+00:00'
+evidence_fingerprint: b50738f0f8638b5da48d0f58efdc804920d701a64d3a26353b0a1f7a309ad519
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ai-finance-persona-in-jupyter
+  repository_id: 1463183536
+  url: https://github.com/awslabs/ai-finance-persona-in-jupyter
+  description: null
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-22T07:52:06Z'
+  stars: 0
+  readme_url: https://github.com/awslabs/ai-finance-persona-in-jupyter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 867bcea9544c85f340fe57a751cbf6003c4a64f5
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - jupyter_ai_fintyche/cli.py
+  - jupyter_ai_fintyche/__init__.py
+  - jupyter_ai_fintyche/backends.py
+  - jupyter_ai_fintyche/core.py
+  repository_tree:
+    status: captured
+    sha: 29621db12033b7dd018899402b53372deabd6392
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Disclaimer.** FinTyche is sample code provided for educational and illustrative > purposes only.
+    It is not for use in production, and it is not financial, > investment, tax, or legal advice. Prices, portfolios,
+    and other outputs are > produced by language-model-generated code and have not been checked for > financial
+    correctness, so verify every result independently before relying on > it. Market data comes from Yahoo Finance
+    through yfinance and is subject to > Yahoo''s terms. You are responsible for your own use of this software,
+    the > models you connect to it, and any decisions you make with its output.'
+  why_used: '> **Disclaimer.** FinTyche is sample code provided for educational and illustrative > purposes only.
+    It is not for use in production, and it is not financial, > investment, tax, or legal advice. Prices, portfolios,
+    and other outputs are > produced by language-model-generated code and have not been checked for > financial
+    correctness, so verify every result independently before relying on > it. Market data comes from Yahoo Finance
+    through yfinance and is subject to > Yahoo''s terms. You are responsible for your own use of this software,
+    the > models you connect to it, and any decisions you make with its output.'
+  core_features:
+  - name: '**Function discovery** — /quantlib-list [filter] / /pyportpf-list [filter]'
+    description: '**Function discovery** — /quantlib-list [filter] / /pyportpf-list [filter]'
+    evidence:
+    - README.md#Features
+  - name: '**Inline documentation** — /quantlib-doc /'
+    description: '**Inline documentation** — /quantlib-doc /'
+    evidence:
+    - README.md#Features
+  - name: '**Word-problem execution** — /quantlib-run /'
+    description: '**Word-problem execution** — /quantlib-run /'
+    evidence:
+    - README.md#Features
+  - name: '**Notebook generation** — …-notebook [as ]'
+    description: '**Notebook generation** — …-notebook [as ]'
+    evidence:
+    - README.md#Features
+  - name: '**You choose who runs the code** — when FinTyche resolves a word problem to a'
+    description: '**You choose who runs the code** — when FinTyche resolves a word problem to a'
+    evidence:
+    - README.md#Features
+  - name: '**Conversational runs** — once a symbol is on the table you can just say'
+    description: '**Conversational runs** — once a symbol is on the table you can just say'
+    evidence:
+    - README.md#Features
+  - name: '**Slash commands** — /quantlib-list, /quantlib-doc, /quantlib-run,'
+    description: '**Slash commands** — /quantlib-list, /quantlib-doc, /quantlib-run,'
+    evidence:
+    - README.md#Features
+  - name: '**Per-chat model picker** — pick which LLM answers FinTyche''s free-form quant-finance'
+    description: '**Per-chat model picker** — pick which LLM answers FinTyche''s free-form quant-finance'
+    evidence:
+    - README.md#Features
+  - name: '**Quant analytics helpers** — skills/quant_skills.py ships RiskAnalytics (Sharpe, max'
+    description: '**Quant analytics helpers** — skills/quant_skills.py ships RiskAnalytics (Sharpe, max'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - PyPortfolioOpt
+    - QuantLib
+    - jupyter_ai_persona_manager
+    - jupyterlab-chat
+    - litellm
+    - nbformat
+    - numpy
+    - pandas
+    - yfinance
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: jupyter_ai_fintyche/cli.py,
+    jupyter_ai_fintyche/__init__.py, jupyter_ai_fintyche/backends.py, jupyter_ai_fintyche/core.py'
+  setup_and_usage:
+  - 'Usage: Mention @FinTyche in the Jupyter AI chat panel:'
+  - 'Usage: @FinTyche doc how do I price a European call option'
+  - 'Usage: @FinTyche run Date the fifteenth of June 2025'
+  - 'Usage: @FinTyche notebook VanillaOption price a European call, spot 100, strike 100, r 0.05, vol 0.20, maturing
+    25 Aug 2027 as call_demo'
+  - 'Usage: PyPortfolioOpt is driven the same way, through its /pyportpf-* commands (bare'
+  - 'Usage: pyportpf-list, pyportpf-doc, … spellings work too):'
+  - 'Usage: @FinTyche /pyportpf-list frontier'
+  - 'Usage: @FinTyche /pyportpf-doc how do I build a minimum-volatility portfolio'
+  limitations:
+  - 'Security note: run and notebook run Python that a language model writes from your chat text. The'
+  - 'Security note: code runs in your Jupyter server process, or in the fintyche process, with your user''s'
+  - 'Security note: permissions. It runs with a reduced set of builtins (no import, open, exec, or eval),'
+  - 'Security note: but **this is not a security sandbox**. Python attribute access, and the modules bound into'
+  - 'Security note: the namespace, can still reach the file system, network, and processes. QuantLib snippets run'
+  - 'Security note: with ql/QuantLib, np, pd, and yf pre-bound; PyPortfolioOpt snippets run with'
+  - 'Security note: pypfopt, np, pd, and yf pre-bound.'
+  - 'Security note: Because the model''s output depends on its input, text from an untrusted source (a pasted'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ai-finance-persona-in-jupyter/blob/main/README.md
+  path: README.md
+  blob_sha: 867bcea9544c85f340fe57a751cbf6003c4a64f5
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8240f9737f6fa558929b136413f1bbdee88fcd3c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 251264
+- type: Git tree
+  status: captured
+  sha: 29621db12033b7dd018899402b53372deabd6392
+  truncated: false
+- type: source_file
+  path: jupyter_ai_fintyche/cli.py
+  blob_sha: 325c709e4ce3854e2530937ef5267aa6034933bf
+  retrieved: true
+- type: source_file
+  path: jupyter_ai_fintyche/__init__.py
+  blob_sha: 14bc9ab0553a1dddd37d29f5f3bb5033e40531c7
+  retrieved: true
+- type: source_file
+  path: jupyter_ai_fintyche/backends.py
+  blob_sha: 11dc8e9f52a72c5a0acdb4c1ceee07cb5ebfecb3
+  retrieved: true
+- type: source_file
+  path: jupyter_ai_fintyche/core.py
+  blob_sha: 2c809b17b15aad3d99a1217a208de7c7cf864bf2
+  retrieved: true

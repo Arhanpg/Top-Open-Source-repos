@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T03:41:06+00:00
+- Captured: 2026-12-01T22:57:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 109
-- Forks at capture: 12
-- Last updated: 2026-11-12T08:38:39Z
-- Last pushed: 2026-11-20T01:42:38Z
+- Stars at capture: 125
+- Forks at capture: 13
+- Last updated: 2026-11-28T06:42:23Z
+- Last pushed: 2026-11-26T08:49:18Z
 - Topics: automl, causal-inference, causal-ml, debiased-machine-learning, double-machine-learning, doubleml, econometrics, flaml, heterogeneous-treatment-effects, machine-learning, marketing-analytics, marketing-mix-modeling, meridian, pricing, promotion-analysis, python, retail-analytics, roi, sensitivity-analysis, treatment-effects
 
 ## Required manual review

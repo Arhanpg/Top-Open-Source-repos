@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:10:21+00:00'
+evidence_fingerprint: 35b3d0abc6b5ca4cdba8c6b4750e69da1842c5e0124bda45adc6dca9b8e2bd49
+repository_metadata:
+  company: Amazon
+  account: awsdocs
+  full_name: awsdocs/amazon-lookoutmetrics-developer-guide
+  repository_id: 316416324
+  url: https://github.com/awsdocs/amazon-lookoutmetrics-developer-guide
+  description: 'Amazon Lookout for Metrics Developer Guide: markdown build, sample applications, and other resources.'
+  default_branch: archived
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-16T01:43:12Z'
+  stars: 5
+  readme_url: https://github.com/awsdocs/amazon-lookoutmetrics-developer-guide/blob/archived/README.md
+  readme_path: README.md
+  readme_sha: a02f59260214221b6dec5618905431931a897fa1
+  manifest_paths:
+  - sample-apps/data-processor/function/requirements.txt
+  source_files_inspected:
+  - sample-apps/data-processor/0-run-tests.sh
+  - sample-apps/data-processor/1-create-bucket.sh
+  - sample-apps/data-processor/2-build-layer.sh
+  - sample-apps/data-processor/3-deploy.sh
+  repository_tree:
+    status: captured
+    sha: 8e8100d654486cae42835796696cc8c6ffcc39a1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is archived, read-only, and no longer updated. For more information, read the announcement
+    on the AWS News Blog.
+  why_used: 'Amazon Lookout for Metrics Developer Guide: markdown build, sample applications, and other resources.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-xray-sdk
+    - jsonpickle
+    - numpy
+    - pandas
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sample-apps/data-processor/0-run-tests.sh,
+    sample-apps/data-processor/1-create-bucket.sh, sample-apps/data-processor/2-build-layer.sh, sample-apps/data-processor/3-deploy.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awsdocs/amazon-lookoutmetrics-developer-guide/blob/archived/README.md
+  path: README.md
+  blob_sha: a02f59260214221b6dec5618905431931a897fa1
+  retrieved: true
+- type: manifest
+  path: sample-apps/data-processor/function/requirements.txt
+  blob_sha: 305f521471d7c0fff3a67473a1c6a8e1696fede0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5754
+    Shell: 3449
+- type: Git tree
+  status: captured
+  sha: 8e8100d654486cae42835796696cc8c6ffcc39a1
+  truncated: false
+- type: source_file
+  path: sample-apps/data-processor/0-run-tests.sh
+  blob_sha: f24f34c8bf16577d4c140cfc64c9ed91a35a83ab
+  retrieved: true
+- type: source_file
+  path: sample-apps/data-processor/1-create-bucket.sh
+  blob_sha: 6a7810ed4121822b5c0f3d4fd9c390d3f6d2f2c6
+  retrieved: true
+- type: source_file
+  path: sample-apps/data-processor/2-build-layer.sh
+  blob_sha: 58f407b8626f7965df5d6184b97c9063882cbc7a
+  retrieved: true
+- type: source_file
+  path: sample-apps/data-processor/3-deploy.sh
+  blob_sha: e88852fcc031c3dc0e0b10f9f17e6ba55458f019
+  retrieved: true

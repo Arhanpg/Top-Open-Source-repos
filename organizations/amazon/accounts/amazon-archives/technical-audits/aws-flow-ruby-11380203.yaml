@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:13:17+00:00'
+evidence_fingerprint: be83a98f1e8a1a686de387f760d542a8dba5fdad00b916d33cb972f7e98445d7
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-flow-ruby
+  repository_id: 11380203
+  url: https://github.com/amazon-archives/aws-flow-ruby
+  description: ARCHIVED
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-09-27T14:17:16Z'
+  stars: 134
+  readme_url: https://github.com/amazon-archives/aws-flow-ruby/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 99e6b8c3a48a83ad3feab7daa1e5f4e7da920ea5
+  manifest_paths:
+  - aws-flow/Gemfile
+  source_files_inspected:
+  - aws-flow/lib/aws/decider.rb
+  - aws-flow/lib/aws/decider/activity.rb
+  - aws-flow/lib/aws/decider/activity_definition.rb
+  - aws-flow/lib/aws/decider/async_decider.rb
+  repository_tree:
+    status: captured
+    sha: e43180c17b47c0997337567eb4530b16b2f702bc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The *AWS Flow Framework* is a library for creating background jobs and multistep workflows using [Amazon
+    Simple Workflow][swf] (Amazon SWF).
+  why_used: ARCHIVED
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws-flow/lib/aws/decider.rb,
+    aws-flow/lib/aws/decider/activity.rb, aws-flow/lib/aws/decider/activity_definition.rb, aws-flow/lib/aws/decider/async_decider.rb'
+  setup_and_usage:
+  - 'Basic Usage: To create a simple background job, first implement your logic for processing the'
+  - 'Basic Usage: job. Each job can be implemented as a method in a class. For example:'
+  - 'Basic Usage: "Hello #{input[:name]}!"'
+  - 'Basic Usage: Next, use aws-flow-utils to generate a worker configuration:'
+  - 'Basic Usage: aws-flow-utils -c local -n MyHelloWorldApp -a -A'
+  - 'Basic Usage: Finally, start your workers with aws-flow-ruby:'
+  - 'Basic Usage: aws-flow-ruby -f worker.json'
+  - 'Basic Usage: That''s it. You can now create background jobs using AWS::Flow.start and they'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-flow-ruby/blob/master/README.md
+  path: README.md
+  blob_sha: 99e6b8c3a48a83ad3feab7daa1e5f4e7da920ea5
+  retrieved: true
+- type: manifest
+  path: aws-flow/Gemfile
+  blob_sha: 93af38da824258f406b40e16443b92b611b6af3f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 840297
+- type: Git tree
+  status: captured
+  sha: e43180c17b47c0997337567eb4530b16b2f702bc
+  truncated: false
+- type: source_file
+  path: aws-flow/lib/aws/decider.rb
+  blob_sha: ec856ffc39b89ef45fdc6f795bb9df02dcc7527f
+  retrieved: true
+- type: source_file
+  path: aws-flow/lib/aws/decider/activity.rb
+  blob_sha: 815e785eb9a375fb2d78d3de388ec5376f80a29a
+  retrieved: true
+- type: source_file
+  path: aws-flow/lib/aws/decider/activity_definition.rb
+  blob_sha: f475086168e9cddc2de8d27db5de638a3530a006
+  retrieved: true
+- type: source_file
+  path: aws-flow/lib/aws/decider/async_decider.rb
+  blob_sha: b5f8844009ccf80c6dce3cc82b04c526c68c7a38
+  retrieved: true

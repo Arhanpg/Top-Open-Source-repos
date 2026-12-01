@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:21:51+00:00'
+evidence_fingerprint: 4d9d6f70ef0ea0431863e81e905ba546a8ed6c1d521cd9edcf234341de733f0f
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-freertos-ble-ios-sdk
+  repository_id: 148685658
+  url: https://github.com/aws/amazon-freertos-ble-ios-sdk
+  description: iOS SDK for FreeRTOS Bluetooth Devices
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-19T23:17:04Z'
+  stars: 45
+  readme_url: https://github.com/aws/amazon-freertos-ble-ios-sdk/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fdedddf626c68014b52605a15bfce5ec1423205a
+  manifest_paths: []
+  source_files_inspected:
+  - AmazonFreeRTOS/AmazonFreeRTOS.h
+  - AmazonFreeRTOS/AmazonFreeRTOSConstants.swift
+  - AmazonFreeRTOS/AmazonFreeRTOSDevice.swift
+  - AmazonFreeRTOS/AmazonFreeRTOSEnums.swift
+  repository_tree:
+    status: captured
+    sha: 86ce7660e15fdb0b16d04793eec597288d999faf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: As of July 31st, 2023, this repository is deprecated. The contents of this repository will remain available
+    but we will no longer provide updates nor accept new contributions and pull requests. We recommend instead that
+    you start here for creating interactions between an iOS device and AWS. For Bluetooth Low Energy APIs we recommend
+    you start here.
+  why_used: iOS SDK for FreeRTOS Bluetooth Devices
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Ruby
+    - Shell
+    - Objective-C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AmazonFreeRTOS/AmazonFreeRTOS.h,
+    AmazonFreeRTOS/AmazonFreeRTOSConstants.swift, AmazonFreeRTOS/AmazonFreeRTOSDevice.swift, AmazonFreeRTOS/AmazonFreeRTOSEnums.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-freertos-ble-ios-sdk/blob/master/README.md
+  path: README.md
+  blob_sha: fdedddf626c68014b52605a15bfce5ec1423205a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 115987
+    Ruby: 1221
+    Shell: 524
+    Objective-C: 231
+- type: Git tree
+  status: captured
+  sha: 86ce7660e15fdb0b16d04793eec597288d999faf
+  truncated: false
+- type: source_file
+  path: AmazonFreeRTOS/AmazonFreeRTOS.h
+  blob_sha: 7b9068134372e2f239c46e5a226d06173afd86f8
+  retrieved: true
+- type: source_file
+  path: AmazonFreeRTOS/AmazonFreeRTOSConstants.swift
+  blob_sha: be627212ee48e901c6bf63ada6ff071a164f044b
+  retrieved: true
+- type: source_file
+  path: AmazonFreeRTOS/AmazonFreeRTOSDevice.swift
+  blob_sha: 8e3486feb593a53d7d2a3d01a05b99836e0f1ef6
+  retrieved: true
+- type: source_file
+  path: AmazonFreeRTOS/AmazonFreeRTOSEnums.swift
+  blob_sha: 799f819bf668e07fe807c310b2ad5b6558c8cbec
+  retrieved: true

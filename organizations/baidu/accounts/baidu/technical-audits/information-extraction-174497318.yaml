@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:15:11+00:00'
+evidence_fingerprint: 8b16745de6ae116e5e16a90d124e702d57e59af51ffd2eac2228d01f90559130
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/information-extraction
+  repository_id: 174497318
+  url: https://github.com/baidu/information-extraction
+  description: null
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-05-10T05:03:55Z'
+  stars: 330
+  readme_url: https://github.com/baidu/information-extraction/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e88ea1cd2bd83ea0ae157bfcd0c36cdde721ef96
+  manifest_paths: []
+  source_files_inspected:
+  - lib/conf_lib.py
+  - lib/get_spo_train.py
+  - lib/get_vocab.py
+  - bin/evaluation/calc_pr.py
+  repository_tree:
+    status: captured
+    sha: 32a47f8b6404867eed535fbbfab6e7722e9411a4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: InfoExtractor is an information extraction baseline system based on the Schema constrained Knowledge
+    Extraction dataset(SKED). InfoExtractor adopt a pipeline architecture with a p-classification model and a so-labeling
+    model which are both implemented with PaddlePaddle. The p-classification model is a multi-label classification
+    which employs a stacked Bi-LSTM with max-pooling network, to identify the predicate involved in the given sentence.
+    Then a deep Bi-LSTM-CRF network is adopted with BIEO tagging scheme in the so-labeling model to label the element
+    of subject and object mention, given the predicate which is distinguished in the p-classification model. The
+    F1 value of InfoExtractor on the development set is 0.668.
+  why_used: InfoExtractor is an information extraction baseline system based on the Schema constrained Knowledge
+    Extraction dataset(SKED). InfoExtractor adopt a pipeline architecture with a p-classification model and a so-labeling
+    model which are both implemented with PaddlePaddle. The p-classification model is a multi-label classification
+    which employs a stacked Bi-LSTM with max-pooling network, to identify the predicate involved in the given sentence.
+    Then a deep Bi-LSTM-CRF network is adopted with BIEO tagging scheme in the so-labeling model to label the element
+    of subject and object mention, given the predicate which is distinguished in the p-classification model. The
+    F1 value of InfoExtractor on the development set is 0.668.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/conf_lib.py, lib/get_spo_train.py,
+    lib/get_vocab.py, bin/evaluation/calc_pr.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/information-extraction/blob/master/README.md
+  path: README.md
+  blob_sha: e88ea1cd2bd83ea0ae157bfcd0c36cdde721ef96
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 71513
+- type: Git tree
+  status: captured
+  sha: 32a47f8b6404867eed535fbbfab6e7722e9411a4
+  truncated: false
+- type: source_file
+  path: lib/conf_lib.py
+  blob_sha: cf57b9a39f52c9373c271fe16bf38d5cae6aa142
+  retrieved: true
+- type: source_file
+  path: lib/get_spo_train.py
+  blob_sha: 80c96bc582bc2b6106657aa5c85a6ec38b4d5c7f
+  retrieved: true
+- type: source_file
+  path: lib/get_vocab.py
+  blob_sha: accde26e5aa192a098cee4bf2ae56ba22bfe65a3
+  retrieved: true
+- type: source_file
+  path: bin/evaluation/calc_pr.py
+  blob_sha: e70112685a814317a7dc5f0750ee53717997bf01
+  retrieved: true

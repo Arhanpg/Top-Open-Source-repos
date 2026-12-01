@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:12:36+00:00'
+evidence_fingerprint: d8d2a5486ea971b98d017d3d24ff012acd54ddcec50702a5478f9453f38fcf63
+repository_metadata:
+  company: Siemens
+  account: industrial-edge
+  full_name: industrial-edge/mounting-an-nfs-share-to-ied
+  repository_id: 408794102
+  url: https://github.com/industrial-edge/mounting-an-nfs-share-to-ied
+  description: This example shows how to mount an NFS share to Industrial Edge Device as a volume.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-18T10:29:32Z'
+  stars: 2
+  readme_url: https://github.com/industrial-edge/mounting-an-nfs-share-to-ied/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bbf4ef4ccabf025fa56789c34f662b476280a8c9
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: c45e3e3615f5f21b9001da2c9860c5d89d36e072
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a tutorial on how to use a Network File System protocol (NFS for short) to connect a shared folder
+    located on a server to a Industrial Edge Device and use it as a volume for Docker container.
+  why_used: This example shows how to mount an NFS share to Industrial Edge Device as a volume.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Installation: A step by step installation guide can be found in the docs'
+  - 'Installation: If installed correctly, the *shared* folder at the server will be mounted to the *nfs* folder
+    at the Industrial Edge Device.'
+  - 'Usage: After installing the app to Industrial Edge Device, you should be able to SSH to the OpenSSH-server
+    container to test that everything works correctly. Use the following credentials on your machine to connect
+    to the Edge device to see how the NFS Docker volumes work.'
+  - 'Usage: ssh edge@192.168.178.20 -p 45555'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/industrial-edge/mounting-an-nfs-share-to-ied/blob/main/README.md
+  path: README.md
+  blob_sha: bbf4ef4ccabf025fa56789c34f662b476280a8c9
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: c45e3e3615f5f21b9001da2c9860c5d89d36e072
+  truncated: false

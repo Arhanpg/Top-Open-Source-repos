@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T18:26:19+00:00
+- Captured: 2026-12-01T22:18:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,10 +72,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 82
+- Stars at capture: 83
 - Forks at capture: 240
-- Last updated: 2026-11-18T22:23:51Z
-- Last pushed: 2026-11-17T22:13:23Z
+- Last updated: 2026-11-24T23:05:53Z
+- Last pushed: 2026-11-24T02:06:40Z
 - Topics: azure, deploymentenvironments, developer, infrastructure-as-code
 
 ## Required manual review

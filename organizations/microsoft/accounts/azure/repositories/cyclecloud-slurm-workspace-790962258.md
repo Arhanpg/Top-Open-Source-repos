@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T17:43:19+00:00
+- Captured: 2026-12-01T22:16:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,8 +50,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Bicep | 72,867 |
-| Python | 71,391 |
-| Shell | 44,446 |
+| Python | 72,633 |
+| Shell | 44,612 |
 
 ## Build and dependency manifest paths
 
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 18
 - Last updated: 2026-10-28T20:40:28Z
-- Last pushed: 2026-11-03T21:45:26Z
+- Last pushed: 2026-11-26T21:48:15Z
 - Topics: Not supplied
 
 ## Required manual review

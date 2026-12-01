@@ -1,0 +1,172 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:25:20+00:00'
+evidence_fingerprint: efcea5533e5df93989cbf5c90b0fe2652a20af76218b0628549d17dbce728fc9
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/GameAISDK
+  repository_id: 287203686
+  url: https://github.com/Tencent/GameAISDK
+  description: 基于图像的游戏AI自动化框架
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-17T07:23:52Z'
+  stars: 2729
+  readme_url: https://github.com/Tencent/GameAISDK/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3a85561b1b67603d685d1072ecf23cb3697fdf5e
+  manifest_paths:
+  - requirements.txt
+  - Modules/darknetV3/src/Makefile
+  - Modules/Json/include/CMakeLists.txt
+  - Modules/Json/jsoncpp-master/CMakeLists.txt
+  - Modules/server/rainbow/requirements.txt
+  - Modules/Json/jsoncpp-master/include/CMakeLists.txt
+  source_files_inspected:
+  - Modules/Json/jsoncpp-master/src/jsontestrunner/main.cpp
+  - Modules/Json/jsoncpp-master/src/test_lib_json/main.cpp
+  - Modules/server/rainbow/main.py
+  - Modules/server/rainbow/manage/server.py
+  repository_tree:
+    status: captured
+    sha: 1ff44d5ee24eaa5bf44c476ea444d9587a2f03b2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: aitest平台 是一个基于游戏图像来开发游戏AI的开源工具包。工具包主要完成了UI检测，游戏内元素识别，AI算法(DQN，IM)等功能。可以基于这个工具包完成游戏自动化测试。目前已支持的游戏类型有跑酷类，吃鸡类，射击类，MOBA类等。详情见官网
+  why_used: 基于图像的游戏AI自动化框架
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Python
+    - Cuda
+    - Objective-C
+    - Shell
+    - M4
+    - CMake
+    - JavaScript
+    - Makefile
+    - Batchfile
+    - Perl
+    - Meson
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - Markdown
+    - Werkzeug
+    - absl-py
+    - astor
+    - certifi
+    - cffi
+    - chardet
+    - gast
+    - grpcio
+    - h5py
+    - idna
+    - msgpack
+    - msgpack-numpy
+    - mss
+    - numpy
+    - onnx
+    - opencv-python
+    - protobuf
+    - psutil
+    - pycparser
+    - pywinauto
+    - pyzmq
+    - requests
+    - six
+    - tensorboard
+    - tensorflow
+    - termcolor
+    - torch
+    - torchvision
+    - urllib3
+    - zmq
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Modules/Json/jsoncpp-master/src/jsontestrunner/main.cpp,
+    Modules/Json/jsoncpp-master/src/test_lib_json/main.cpp, Modules/server/rainbow/main.py, Modules/server/rainbow/manage/server.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/GameAISDK/blob/master/README.md
+  path: README.md
+  blob_sha: 3a85561b1b67603d685d1072ecf23cb3697fdf5e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 9c5e5234e3c6973da5883e272ac803a8665a62bf
+  retrieved: true
+- type: manifest
+  path: Modules/darknetV3/src/Makefile
+  blob_sha: 93dee91775a477c526cb907e6049e4afb49224f4
+  retrieved: true
+- type: manifest
+  path: Modules/Json/include/CMakeLists.txt
+  blob_sha: cc866f173d736930233b331c964d3d0f5edf77e6
+  retrieved: true
+- type: manifest
+  path: Modules/Json/jsoncpp-master/CMakeLists.txt
+  blob_sha: 0945852385da9f3f1b46f47e070ed7e7766da585
+  retrieved: true
+- type: manifest
+  path: Modules/server/rainbow/requirements.txt
+  blob_sha: 2324da3cd5076eb5f35a2576e6dbe19b7bfbdf91
+  retrieved: true
+- type: manifest
+  path: Modules/Json/jsoncpp-master/include/CMakeLists.txt
+  blob_sha: cc866f173d736930233b331c964d3d0f5edf77e6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 112337552
+    C: 3479962
+    Python: 3436533
+    Cuda: 156553
+    Objective-C: 42914
+    Shell: 24072
+    M4: 15087
+    CMake: 13439
+    JavaScript: 11125
+    Makefile: 8964
+    Batchfile: 8109
+    Perl: 6080
+    Meson: 2784
+    HTML: 622
+- type: Git tree
+  status: captured
+  sha: 1ff44d5ee24eaa5bf44c476ea444d9587a2f03b2
+  truncated: false
+- type: source_file
+  path: Modules/Json/jsoncpp-master/src/jsontestrunner/main.cpp
+  blob_sha: c4cfa05a5f6a231f418c54209cbdc348e0c95c93
+  retrieved: true
+- type: source_file
+  path: Modules/Json/jsoncpp-master/src/test_lib_json/main.cpp
+  blob_sha: 44f6591ed69d2d22e9827c3ccfd893c7ba45b525
+  retrieved: true
+- type: source_file
+  path: Modules/server/rainbow/main.py
+  blob_sha: 04da1e19f0ed3ceca938ead1146b311d6adc9b47
+  retrieved: true
+- type: source_file
+  path: Modules/server/rainbow/manage/server.py
+  blob_sha: c17e1b4a6ad3c320d6462bb14af101bc9f53cece
+  retrieved: true

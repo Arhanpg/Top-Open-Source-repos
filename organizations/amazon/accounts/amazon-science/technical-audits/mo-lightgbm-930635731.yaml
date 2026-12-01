@@ -1,0 +1,171 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:30:01+00:00'
+evidence_fingerprint: 86c9ead5d32b9695afa1c88766e020eb340f154d7c910f10d06a9820d4b5169c
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/MO-LightGBM
+  repository_id: 930635731
+  url: https://github.com/amazon-science/MO-LightGBM
+  description: MO-LightGBM is a gradient boosting framework based on decision tree algorithms, used for Multi-objective
+    learning to rank tasks.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-23T01:17:10Z'
+  stars: 20
+  readme_url: https://github.com/amazon-science/MO-LightGBM/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0817fc5732195f7e6e5ec852c23407d49aba9477
+  manifest_paths:
+  - example/requirements.txt
+  - LightGBM/CMakeLists.txt
+  - LightGBM/cmake-build-debug/Makefile
+  - LightGBM/docs/Makefile
+  - LightGBM/docs/requirements.txt
+  - LightGBM/python-package/setup.py
+  source_files_inspected:
+  - LightGBM/src/main.cpp
+  - LightGBM/external_libs/eigen/bench/btl/libs/BLAS/main.cpp
+  - LightGBM/external_libs/eigen/bench/btl/libs/blaze/main.cpp
+  - LightGBM/external_libs/eigen/bench/btl/libs/gmm/main.cpp
+  repository_tree:
+    status: captured
+    sha: 99fa1492d37bf4d8623b310b09f8781004b2d18b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: MO-LightGBM is a gradient boosting framework based on decision tree algorithms, used for multi-label
+    learning to rank tasks. It is based on LightGBM.
+  why_used: MO-LightGBM is a gradient boosting framework based on decision tree algorithms, used for Multi-objective
+    learning to rank tasks.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Fortran
+    - CMake
+    - Python
+    - Makefile
+    - Jupyter Notebook
+    - R
+    - Cuda
+    - Less
+    - Starlark
+    - NASL
+    - Shell
+    - HTML
+    - SWIG
+    - MATLAB
+    - JavaScript
+    - CSS
+    - M4
+    - Batchfile
+    - M
+    frameworks_and_libraries: []
+    dependencies:
+    - breathe
+    - matplotlib
+    - seaborn
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: LightGBM/src/main.cpp,
+    LightGBM/external_libs/eigen/bench/btl/libs/BLAS/main.cpp, LightGBM/external_libs/eigen/bench/btl/libs/blaze/main.cpp,
+    LightGBM/external_libs/eigen/bench/btl/libs/gmm/main.cpp'
+  setup_and_usage:
+  - 'Installation: 1. Install blas and lapack,'
+  - 'Installation: $brew install openblas'
+  - 'Installation: 2. In Debian-based systems like Ubuntu:'
+  - 'Installation: $sudo apt install libblas-dev liblapack-dev'
+  - 'Installation: 3. In Red Hat systems like CentOS and Fedora:'
+  - 'Installation: $sudo yum install lapack-devel blas-devel'
+  - 'Installation: 2. From the scs root, build the package, install cmake if needed'
+  - 'Installation: cd LightGBM/external_libs/scs/'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/MO-LightGBM/blob/main/README.md
+  path: README.md
+  blob_sha: 0817fc5732195f7e6e5ec852c23407d49aba9477
+  retrieved: true
+- type: manifest
+  path: example/requirements.txt
+  blob_sha: 9a8d3690a33668f0f87d639b722b031f192019a8
+  retrieved: true
+- type: manifest
+  path: LightGBM/CMakeLists.txt
+  blob_sha: 0ac72796806e4daeaaa7082b4591907a53b32241
+  retrieved: true
+- type: manifest
+  path: LightGBM/cmake-build-debug/Makefile
+  blob_sha: d60fee0a05681617a82186d249312b9389d390a6
+  retrieved: true
+- type: manifest
+  path: LightGBM/docs/Makefile
+  blob_sha: 8e5bdd752cc1be73ffb08847b9523daf5bdc4897
+  retrieved: true
+- type: manifest
+  path: LightGBM/docs/requirements.txt
+  blob_sha: 17896e0c7283bae93141cda2e1bdee696e508710
+  retrieved: true
+- type: manifest
+  path: LightGBM/python-package/setup.py
+  blob_sha: fa65db34f83b334a68ff67a2c4bcf98b388368aa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 53581182
+    C: 26848061
+    Fortran: 1326307
+    CMake: 844025
+    Python: 806249
+    Makefile: 638796
+    Jupyter Notebook: 394108
+    R: 374996
+    Cuda: 217427
+    Less: 200597
+    Starlark: 157243
+    NASL: 117870
+    Shell: 65393
+    HTML: 28045
+    SWIG: 25226
+    MATLAB: 9202
+    JavaScript: 8006
+    CSS: 5679
+    M4: 3573
+    Batchfile: 1029
+    M: 800
+- type: Git tree
+  status: captured
+  sha: 99fa1492d37bf4d8623b310b09f8781004b2d18b
+  truncated: false
+- type: source_file
+  path: LightGBM/src/main.cpp
+  blob_sha: 8034da82681148c32b93673c289fe21d576c07da
+  retrieved: true
+- type: source_file
+  path: LightGBM/external_libs/eigen/bench/btl/libs/BLAS/main.cpp
+  blob_sha: fd991490afeb4992e3f2a2d353fb0a6a7c92eadb
+  retrieved: true
+- type: source_file
+  path: LightGBM/external_libs/eigen/bench/btl/libs/blaze/main.cpp
+  blob_sha: ccae0cbd57f92b6a7739e4f65452a4a655df5e15
+  retrieved: true
+- type: source_file
+  path: LightGBM/external_libs/eigen/bench/btl/libs/gmm/main.cpp
+  blob_sha: 1f0c051eb997cbedcfab817d2bd0316be0328838
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T04:44:36+00:00
+- Captured: 2026-12-01T20:49:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 274,222,296 |
+| Python | 274,230,653 |
 | Open Policy Agent | 1,125,371 |
 | Go Template | 110,701 |
 | Shell | 85,050 |
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 457
-- Forks at capture: 1713
-- Last updated: 2026-11-19T20:40:06Z
-- Last pushed: 2026-11-23T07:29:05Z
+- Stars at capture: 458
+- Forks at capture: 1711
+- Last updated: 2026-11-25T14:30:22Z
+- Last pushed: 2026-11-27T07:45:40Z
 - Topics: azure-cli, azure-cli-extension
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T19:15:08+00:00
+- Captured: 2026-12-01T21:37:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 6,792,209 |
+| Go | 6,829,346 |
 | Shell | 58,675 |
 | Python | 26,024 |
 | Dockerfile | 5,275 |
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 917
+- Stars at capture: 918
 - Forks at capture: 271
-- Last updated: 2026-11-18T22:23:07Z
-- Last pushed: 2026-11-22T23:22:12Z
+- Last updated: 2026-11-24T23:05:27Z
+- Last pushed: 2026-11-26T00:38:49Z
 - Topics: azure, kubernetes, kubernetes-operators, operators, service
 
 ## Required manual review

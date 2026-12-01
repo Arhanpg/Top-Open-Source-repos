@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:12:56+00:00
+- Generated: 2026-12-01T23:23:42+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: PowerShell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -52,7 +52,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: eeeb8a5d350ee7dcb99804b66ef4cbddbf2a36d73966e2fc148669bda88c266f
+- Evidence fingerprint: c0a0d88d43ad0c20394f041c909531ba0e35bcd3f7f45116d1e151e8e3fb2538
 
 ## Unverified / unknown
 

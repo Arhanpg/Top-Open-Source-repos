@@ -1,10 +1,10 @@
 # Technical audits — kyma-project
 
-Updated: 2026-12-01T19:04:47+00:00
+Updated: 2026-12-01T23:31:29+00:00
 
 ## Status counts
 
-- evidence_only: 47
+- evidence_only: 53
 
 ## Repository dossiers
 
@@ -57,3 +57,9 @@ Updated: 2026-12-01T19:04:47+00:00
 | lifecycle-manager-486895319 | evidence_only | [lifecycle-manager-486895319.md](lifecycle-manager-486895319.md) | [lifecycle-manager-486895319.yaml](lifecycle-manager-486895319.yaml) |
 | manager-toolkit-1105852291 | evidence_only | [manager-toolkit-1105852291.md](manager-toolkit-1105852291.md) | [manager-toolkit-1105852291.yaml](manager-toolkit-1105852291.yaml) |
 | md-check-link-747682615 | evidence_only | [md-check-link-747682615.md](md-check-link-747682615.md) | [md-check-link-747682615.yaml](md-check-link-747682615.yaml) |
+| module-manager-488618648 | evidence_only | [module-manager-488618648.md](module-manager-488618648.md) | [module-manager-488618648.yaml](module-manager-488618648.yaml) |
+| modulectl-758435651 | evidence_only | [modulectl-758435651.md](modulectl-758435651.md) | [modulectl-758435651.yaml](modulectl-758435651.yaml) |
+| nats-manager-605519899 | evidence_only | [nats-manager-605519899.md](nats-manager-605519899.md) | [nats-manager-605519899.yaml](nats-manager-605519899.yaml) |
+| networking-dev-tools-801463617 | evidence_only | [networking-dev-tools-801463617.md](networking-dev-tools-801463617.md) | [networking-dev-tools-801463617.yaml](networking-dev-tools-801463617.yaml) |
+| opentelemetry-collector-components-810840464 | evidence_only | [opentelemetry-collector-components-810840464.md](opentelemetry-collector-components-810840464.md) | [opentelemetry-collector-components-810840464.yaml](opentelemetry-collector-components-810840464.yaml) |
+| policy-manager-999592688 | evidence_only | [policy-manager-999592688.md](policy-manager-999592688.md) | [policy-manager-999592688.yaml](policy-manager-999592688.yaml) |

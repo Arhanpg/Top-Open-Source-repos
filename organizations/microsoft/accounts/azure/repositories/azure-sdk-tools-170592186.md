@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T18:57:07+00:00
+- Captured: 2026-12-01T21:36:08+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,21 +49,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 9,732,784 |
-| Python | 4,052,720 |
-| TypeScript | 2,162,446 |
-| PowerShell | 1,705,909 |
+| C# | 9,821,228 |
+| Python | 4,043,607 |
+| TypeScript | 2,048,002 |
+| PowerShell | 1,721,228 |
 | Java | 384,950 |
 | C++ | 260,191 |
 | TypeSpec | 211,091 |
 | HTML | 132,945 |
 | Go | 97,938 |
 | Bicep | 91,145 |
-| JavaScript | 60,445 |
+| JavaScript | 61,801 |
 | CMake | 26,615 |
 | Go Template | 16,028 |
+| Shell | 11,629 |
 | Dockerfile | 9,256 |
-| Shell | 8,977 |
 | CSS | 6,089 |
 | Rust | 3,827 |
 | Batchfile | 3,179 |
@@ -77,8 +77,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - .github/package.json (capture: captured) — dependency clues: prettier
 - eng/skill-eval/package.json (capture: captured) — dependency clues: @microsoft/vally-cli
 - src/go/go.mod (capture: captured) — dependency clues: github.com/davecgh/go-spew, github.com/inconshreveable/mousetrap, github.com/pmezard/go-difflib, github.com/spf13/cobra, github.com/spf13/pflag, github.com/stretchr/testify, golang.org/x/exp, golang.org/x/mod, gopkg.in/yaml.v3
-- tools/agent-time-extractor/AgentTimeExtractor.sln (capture: captured)
 - tools/azsdk-cli/Azure.Sdk.Tools.Cli.sln (capture: captured)
+- tools/codeowners-utils/CodeownersUtils.sln (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -90,9 +90,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 134
-- Forks at capture: 260
+- Forks at capture: 262
 - Last updated: 2026-11-20T19:14:03Z
-- Last pushed: 2026-11-23T19:43:44Z
+- Last pushed: 2026-11-28T22:32:39Z
 - Topics: Not supplied
 
 ## Required manual review

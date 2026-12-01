@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-01T19:04:42+00:00
+Updated: 2026-12-01T23:31:30+00:00
 
 ## Status counts
 
-- evidence_only: 62
+- evidence_only: 69
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -71,6 +71,13 @@ Updated: 2026-12-01T19:04:42+00:00
 | amazon-lex-developer-guide-113606879 | evidence_only | [amazon-lex-developer-guide-113606879.md](amazon-lex-developer-guide-113606879.md) | [amazon-lex-developer-guide-113606879.yaml](amazon-lex-developer-guide-113606879.yaml) |
 | amazon-lexv2-developer-guide-342036208 | evidence_only | [amazon-lexv2-developer-guide-342036208.md](amazon-lexv2-developer-guide-342036208.md) | [amazon-lexv2-developer-guide-342036208.yaml](amazon-lexv2-developer-guide-342036208.yaml) |
 | amazon-lightsail-developer-guide-182310705 | evidence_only | [amazon-lightsail-developer-guide-182310705.md](amazon-lightsail-developer-guide-182310705.md) | [amazon-lightsail-developer-guide-182310705.yaml](amazon-lightsail-developer-guide-182310705.yaml) |
+| amazon-lookout-for-vision-developer-guide-335117147 | evidence_only | [amazon-lookout-for-vision-developer-guide-335117147.md](amazon-lookout-for-vision-developer-guide-335117147.md) | [amazon-lookout-for-vision-developer-guide-335117147.yaml](amazon-lookout-for-vision-developer-guide-335117147.yaml) |
+| amazon-lookoutmetrics-developer-guide-316416324 | evidence_only | [amazon-lookoutmetrics-developer-guide-316416324.md](amazon-lookoutmetrics-developer-guide-316416324.md) | [amazon-lookoutmetrics-developer-guide-316416324.yaml](amazon-lookoutmetrics-developer-guide-316416324.yaml) |
+| amazon-lumberyard-blogs-621967486 | evidence_only | [amazon-lumberyard-blogs-621967486.md](amazon-lumberyard-blogs-621967486.md) | [amazon-lumberyard-blogs-621967486.yaml](amazon-lumberyard-blogs-621967486.yaml) |
+| amazon-lumberyard-getting-started-guide-145910969 | evidence_only | [amazon-lumberyard-getting-started-guide-145910969.md](amazon-lumberyard-getting-started-guide-145910969.md) | [amazon-lumberyard-getting-started-guide-145910969.yaml](amazon-lumberyard-getting-started-guide-145910969.yaml) |
+| amazon-lumberyard-release-notes-207594662 | evidence_only | [amazon-lumberyard-release-notes-207594662.md](amazon-lumberyard-release-notes-207594662.md) | [amazon-lumberyard-release-notes-207594662.yaml](amazon-lumberyard-release-notes-207594662.yaml) |
+| amazon-lumberyard-user-guide-191993469 | evidence_only | [amazon-lumberyard-user-guide-191993469.md](amazon-lumberyard-user-guide-191993469.md) | [amazon-lumberyard-user-guide-191993469.yaml](amazon-lumberyard-user-guide-191993469.yaml) |
+| amazon-machinelearning-developer-guide-121415222 | evidence_only | [amazon-machinelearning-developer-guide-121415222.md](amazon-machinelearning-developer-guide-121415222.md) | [amazon-machinelearning-developer-guide-121415222.yaml](amazon-machinelearning-developer-guide-121415222.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

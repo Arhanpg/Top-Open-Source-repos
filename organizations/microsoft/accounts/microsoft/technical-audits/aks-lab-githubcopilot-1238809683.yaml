@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:19:51+00:00'
+evidence_fingerprint: 2ee2eeb5825a5f270af7478558e9d67efba37a7b10be03b89e8f97e6e97e9fe5
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AKS-Lab-GitHubCopilot
+  repository_id: 1238809683
+  url: https://github.com/microsoft/AKS-Lab-GitHubCopilot
+  description: ZavaShop multi-agent retail demo on AKS + ACA. Specs, MCP servers, agents, tests, Bicep/Helm and
+    CI are all authored by 6 GitHub Copilot Custom Coding Agents using Microsoft Agent Framework + Copilot SDK.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T23:44:53Z'
+  stars: 10
+  readme_url: https://github.com/microsoft/AKS-Lab-GitHubCopilot/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2fdfa2b9577e14e0e1ebf65eb9ff2ea6f5b4d881
+  manifest_paths:
+  - pyproject.toml
+  - src/agents/inventory/Dockerfile
+  - src/agents/logistics/Dockerfile
+  - src/agents/orchestrator/Dockerfile
+  - src/agents/pricing/Dockerfile
+  - src/agents/supplier/Dockerfile
+  source_files_inspected:
+  - src/agents/inventory/server.py
+  - src/agents/logistics/server.py
+  - src/agents/orchestrator/server.py
+  - src/agents/pricing/server.py
+  repository_tree:
+    status: captured
+    sha: a3e4e9e19e1688b4c65878e29bc2b404bd329d31
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> A hands-on lab series that teaches you to deliver a multi-agent retail supply-chain solution **end-to-end
+    through a team of six GitHub Copilot Custom Coding Agents** — from requirements through deployment. > Stack:
+    **Microsoft Agent Framework (MAF)** + **GitHub Copilot SDK** (gpt-5.5) + **AKS** + **Azure Container Apps**
+    + **Microsoft Entra ID** + **Microsoft Defender for Cloud**.'
+  why_used: ZavaShop multi-agent retail demo on AKS + ACA. Specs, MCP servers, agents, tests, Bicep/Helm and CI
+    are all authored by 6 GitHub Copilot Custom Coding Agents using Microsoft Agent Framework + Copilot SDK.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - agent-framework-core
+    - agent-framework-github-copilot
+    - fastapi
+    - httpx
+    - mcp
+    - opentelemetry-api
+    - opentelemetry-sdk
+    - pydantic
+    - pydantic-settings
+    - structlog
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/agents/inventory/server.py,
+    src/agents/logistics/server.py, src/agents/orchestrator/server.py, src/agents/pricing/server.py'
+  setup_and_usage: []
+  limitations:
+  - 'Platform foundations (Lab 01): - AKS landing zone accelerator'
+  - 'Platform foundations (Lab 01): - AKS architecture guidance'
+  - 'Platform foundations (Lab 01): - Azure Kubernetes Service (AKS) overview'
+  - 'Platform foundations (Lab 01): - Azure Container Apps overview'
+  - 'Platform foundations (Lab 01): - Azure Container Registry introduction'
+  - 'Platform foundations (Lab 01): - Azure Key Vault overview'
+  - 'Platform foundations (Lab 01): - Managed identities for Azure resources'
+  - 'Platform foundations (Lab 01): - Microsoft Defender for Cloud'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AKS-Lab-GitHubCopilot/blob/main/README.md
+  path: README.md
+  blob_sha: 2fdfa2b9577e14e0e1ebf65eb9ff2ea6f5b4d881
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: a51cb3534adb8a4af0553c690253056db0283f73
+  retrieved: true
+- type: manifest
+  path: src/agents/inventory/Dockerfile
+  blob_sha: 2993dbdb22843b3e7f427c4d4e45781b6b3b17cb
+  retrieved: true
+- type: manifest
+  path: src/agents/logistics/Dockerfile
+  blob_sha: f8d8be6274c41b814de5da65d3eeb1277a70040a
+  retrieved: true
+- type: manifest
+  path: src/agents/orchestrator/Dockerfile
+  blob_sha: 56a27702352215197c8feedebcb9ab424aa87906
+  retrieved: true
+- type: manifest
+  path: src/agents/pricing/Dockerfile
+  blob_sha: 8ce63206752d41c4a36735d3478fbd6e5b20eb4e
+  retrieved: true
+- type: manifest
+  path: src/agents/supplier/Dockerfile
+  blob_sha: 6b462923e451e610f94eba5ac6e7c97e3fed7b42
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: a3e4e9e19e1688b4c65878e29bc2b404bd329d31
+  truncated: false
+- type: source_file
+  path: src/agents/inventory/server.py
+  blob_sha: 765b7eab9c3c9277fc07558a8d0925c40fc12842
+  retrieved: true
+- type: source_file
+  path: src/agents/logistics/server.py
+  blob_sha: 72f00357b49c9449013200de07ee7f53960d3e28
+  retrieved: true
+- type: source_file
+  path: src/agents/orchestrator/server.py
+  blob_sha: d0a0e67cd7ddb5d812db7818c73727ca15120868
+  retrieved: true
+- type: source_file
+  path: src/agents/pricing/server.py
+  blob_sha: dfe0122ef609b7690c72f664d575391cdfcdba6c
+  retrieved: true

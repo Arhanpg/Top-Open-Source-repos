@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/accelerator-bootstrap-modules/blob/main/README.md)
 - README blob SHA: 53268fefb1dbf93fd3515550d3b23a1db7cc5658
+- README bytes captured: 1382
+- README truncated at capture limit: False
 - Repository ID: 760046975
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:47:33+00:00
+- Captured: 2026-12-01T20:05:42+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains the Terraform modules that are used to deploy the accelerator bootstrap environments for Azure Landing Zones. This bootstrap framework supports multiple Infrastructure as Code approaches: The supported frameworks and their configuration are defined in `.config/ALZ-Powershell.config.json`.
+> This repository contains the Terraform modules that are used to deploy the accelerator bootstrap environments for Azure Landing Zones.
 
 ### README headings
 
 - Accelerator Bootstrap Modules
 - Supported Infrastructure as Code (IaC) Types
 - Configuration
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Accelerator Bootstrap Modules
+
+> This repository contains the Terraform modules that are used to deploy the accelerator bootstrap environments for Azure Landing Zones.
 
 ## GitHub language statistics
 
@@ -61,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 39
 - Forks at capture: 37
 - Last updated: 2026-11-22T15:55:03Z
-- Last pushed: 2026-11-21T04:19:59Z
+- Last pushed: 2026-11-26T09:22:32Z
 - Topics: Not supplied
 
 ## Required manual review

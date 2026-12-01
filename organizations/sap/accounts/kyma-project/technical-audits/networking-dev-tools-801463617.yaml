@@ -1,0 +1,205 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:20:32+00:00'
+evidence_fingerprint: b072e1a5cfabc1eed9ed609be244ccad877c1a7eecdd13c1e5aa93e8d309cae9
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/networking-dev-tools
+  repository_id: 801463617
+  url: https://github.com/kyma-project/networking-dev-tools
+  description: Repository containing tooling shared between kyma-project/api-gateway and kyma-project/istio
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-28T08:14:15Z'
+  stars: 0
+  readme_url: https://github.com/kyma-project/networking-dev-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 51c17c690cb4297703e386bb3f4d472c2692b3fd
+  manifest_paths:
+  - grpc-loadtest/Dockerfile
+  - grpc-loadtest/go.mod
+  - grpcbin/Dockerfile
+  - grpcbin/go.mod
+  - oauth2-mock/Dockerfile
+  - oauth2-mock/go.mod
+  source_files_inspected:
+  - grpc-loadtest/main.go
+  - grpcbin/main.go
+  - oauth2-mock/main.go
+  - grpcbin/pkg/hello/hello.pb.go
+  repository_tree:
+    status: captured
+    sha: 0e9989aaa7ffb92fdeb2f1d9d658e8f125714912
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains tooling, documentation, and utilities that are shared between the projects kyma-project/istio
+    and kyma-project/api-gateway.
+  why_used: Repository containing tooling shared between kyma-project/api-gateway and kyma-project/istio
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - HCL
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go/compute/metadata
+    - github.com/BurntSushi/toml
+    - github.com/Masterminds/goutils
+    - github.com/Masterminds/semver/v3
+    - github.com/Masterminds/sprig/v3
+    - github.com/alecthomas/template
+    - github.com/beorn7/perks
+    - github.com/bits-and-blooms/bitset
+    - github.com/bojand/ghz
+    - github.com/bufbuild/protocompile
+    - github.com/bytedance/gopkg
+    - github.com/bytedance/sonic
+    - github.com/bytedance/sonic/loader
+    - github.com/census-instrumentation/opencensus-proto
+    - github.com/cespare/xxhash/v2
+    - github.com/cloudwego/base64x
+    - github.com/cncf/udpa/go
+    - github.com/cncf/xds/go
+    - github.com/decred/dcrd/dcrec/secp256k1/v4
+    - github.com/dustin/go-humanize
+    - github.com/envoyproxy/go-control-plane
+    - github.com/envoyproxy/protoc-gen-validate
+    - github.com/gabriel-vasile/mimetype
+    - github.com/gin-contrib/sse
+    - github.com/gin-gonic/gin
+    - github.com/go-playground/locales
+    - github.com/go-playground/universal-translator
+    - github.com/go-playground/validator/v10
+    - github.com/goccy/go-json
+    - github.com/goccy/go-yaml
+    - github.com/gogo/protobuf
+    - github.com/golang/protobuf
+    - github.com/google/uuid
+    - github.com/huandu/xstrings
+    - github.com/imdario/mergo
+    - github.com/jhump/protoreflect
+    - github.com/jinzhu/configor
+    - github.com/json-iterator/go
+    - github.com/klauspost/cpuid/v2
+    - github.com/kr/fs
+    - github.com/kr/pretty
+    - github.com/leodido/go-urn
+    - github.com/lestrrat-go/blackmagic
+    - github.com/lestrrat-go/httpcc
+    - github.com/lestrrat-go/httprc
+    - github.com/lestrrat-go/iter
+    - github.com/lestrrat-go/jwx/v2
+    - github.com/lestrrat-go/option
+    - github.com/mattn/go-isatty
+    - github.com/matttproud/golang_protobuf_extensions
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/reflectwalk
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/pelletier/go-toml/v2
+    - github.com/penglongli/gin-metrics
+    - github.com/pkg/errors
+    - github.com/pkg/sftp
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/quic-go/qpack
+    - github.com/quic-go/quic-go
+    - github.com/segmentio/asm
+    - github.com/shopspring/decimal
+    - github.com/spf13/cast
+    - github.com/twitchyliquid64/golang-asm
+    - github.com/ugorji/go/codec
+    - go.mongodb.org/mongo-driver/v2
+    - go.uber.org/atomic
+    - go.uber.org/multierr
+    - golang.org/x/arch
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v2
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: grpc-loadtest/main.go,
+    grpcbin/main.go, oauth2-mock/main.go, grpcbin/pkg/hello/hello.pb.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/networking-dev-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 51c17c690cb4297703e386bb3f4d472c2692b3fd
+  retrieved: true
+- type: manifest
+  path: grpc-loadtest/Dockerfile
+  blob_sha: 1a18268aa175bec5a8db620cdbc2fee16fa70fc9
+  retrieved: true
+- type: manifest
+  path: grpc-loadtest/go.mod
+  blob_sha: 1fe6fdef32155961e7e62f7c3b72acba5ad42863
+  retrieved: true
+- type: manifest
+  path: grpcbin/Dockerfile
+  blob_sha: 260bedf53c56d002495b1533a0fe9c9808860d25
+  retrieved: true
+- type: manifest
+  path: grpcbin/go.mod
+  blob_sha: e73b81c6e8ba0bb6946c190babf24119cf73a44d
+  retrieved: true
+- type: manifest
+  path: oauth2-mock/Dockerfile
+  blob_sha: 9b1ed727a0d36dce20c94c59ebfc6a62c10a5814
+  retrieved: true
+- type: manifest
+  path: oauth2-mock/go.mod
+  blob_sha: 5ef58f564d6be31d05bb4827cbcd1c5240230ffb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 14311
+    HCL: 4337
+    Dockerfile: 2503
+- type: Git tree
+  status: captured
+  sha: 0e9989aaa7ffb92fdeb2f1d9d658e8f125714912
+  truncated: false
+- type: source_file
+  path: grpc-loadtest/main.go
+  blob_sha: 18164afe7db89914098b1d0eba674776736b5e06
+  retrieved: true
+- type: source_file
+  path: grpcbin/main.go
+  blob_sha: f1f00f1ba14dc0e5bdccf167cda4cda60418b502
+  retrieved: true
+- type: source_file
+  path: oauth2-mock/main.go
+  blob_sha: c2a7de720ffff9163c5d3f7910d66a2301a14ad0
+  retrieved: true
+- type: source_file
+  path: grpcbin/pkg/hello/hello.pb.go
+  blob_sha: 56aa6b56b977710ca775d84ffeb7a70757d45115
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-01T19:04:45+00:00
+Updated: 2026-12-01T23:31:19+00:00
 
 ## Status counts
 
-- evidence_only: 55
+- evidence_only: 62
 
 ## Repository dossiers
 
@@ -64,4 +64,11 @@ Updated: 2026-12-01T19:04:45+00:00
 | invoice-agent-bedrock-agent-kb-799152547 | evidence_only | [invoice-agent-bedrock-agent-kb-799152547.md](invoice-agent-bedrock-agent-kb-799152547.md) | [invoice-agent-bedrock-agent-kb-799152547.yaml](invoice-agent-bedrock-agent-kb-799152547.yaml) |
 | k8sresourceresizer-946808819 | evidence_only | [k8sresourceresizer-946808819.md](k8sresourceresizer-946808819.md) | [k8sresourceresizer-946808819.yaml](k8sresourceresizer-946808819.yaml) |
 | load-testing-your-workload-running-on-amazon-eks-with-locust-437713330 | evidence_only | [load-testing-your-workload-running-on-amazon-eks-with-locust-437713330.md](load-testing-your-workload-running-on-amazon-eks-with-locust-437713330.md) | [load-testing-your-workload-running-on-amazon-eks-with-locust-437713330.yaml](load-testing-your-workload-running-on-amazon-eks-with-locust-437713330.yaml) |
+| mainframe-datainsights-change-data-reconcilition-865695671 | evidence_only | [mainframe-datainsights-change-data-reconcilition-865695671.md](mainframe-datainsights-change-data-reconcilition-865695671.md) | [mainframe-datainsights-change-data-reconcilition-865695671.yaml](mainframe-datainsights-change-data-reconcilition-865695671.yaml) |
+| meta-llama-on-aws-803404232 | evidence_only | [meta-llama-on-aws-803404232.md](meta-llama-on-aws-803404232.md) | [meta-llama-on-aws-803404232.yaml](meta-llama-on-aws-803404232.yaml) |
+| mistral-7b-instruct-fine-tune-and-deploy-on-sagemaker-767846592 | evidence_only | [mistral-7b-instruct-fine-tune-and-deploy-on-sagemaker-767846592.md](mistral-7b-instruct-fine-tune-and-deploy-on-sagemaker-767846592.md) | [mistral-7b-instruct-fine-tune-and-deploy-on-sagemaker-767846592.yaml](mistral-7b-instruct-fine-tune-and-deploy-on-sagemaker-767846592.yaml) |
 | msk-monitoring-cloudwatch-816997347 | evidence_only | [msk-monitoring-cloudwatch-816997347.md](msk-monitoring-cloudwatch-816997347.md) | [msk-monitoring-cloudwatch-816997347.yaml](msk-monitoring-cloudwatch-816997347.yaml) |
+| multi-account-on-demand-malware-scan-with-amazon-guardduty-838322952 | evidence_only | [multi-account-on-demand-malware-scan-with-amazon-guardduty-838322952.md](multi-account-on-demand-malware-scan-with-amazon-guardduty-838322952.md) | [multi-account-on-demand-malware-scan-with-amazon-guardduty-838322952.yaml](multi-account-on-demand-malware-scan-with-amazon-guardduty-838322952.yaml) |
+| multi-interface-chatbot-using-amazon-q-and-slack-with-cloudfront-clickable-references-904448432 | evidence_only | [multi-interface-chatbot-using-amazon-q-and-slack-with-cloudfront-clickable-references-904448432.md](multi-interface-chatbot-using-amazon-q-and-slack-with-cloudfront-clickable-references-904448432.md) | [multi-interface-chatbot-using-amazon-q-and-slack-with-cloudfront-clickable-references-904448432.yaml](multi-interface-chatbot-using-amazon-q-and-slack-with-cloudfront-clickable-references-904448432.yaml) |
+| multi-modal-assistant-with-advanced-rag-and-amazon-bedrock-866214722 | evidence_only | [multi-modal-assistant-with-advanced-rag-and-amazon-bedrock-866214722.md](multi-modal-assistant-with-advanced-rag-and-amazon-bedrock-866214722.md) | [multi-modal-assistant-with-advanced-rag-and-amazon-bedrock-866214722.yaml](multi-modal-assistant-with-advanced-rag-and-amazon-bedrock-866214722.yaml) |
+| nyse-cloud-streaming-sample-app-823116591 | evidence_only | [nyse-cloud-streaming-sample-app-823116591.md](nyse-cloud-streaming-sample-app-823116591.md) | [nyse-cloud-streaming-sample-app-823116591.yaml](nyse-cloud-streaming-sample-app-823116591.yaml) |

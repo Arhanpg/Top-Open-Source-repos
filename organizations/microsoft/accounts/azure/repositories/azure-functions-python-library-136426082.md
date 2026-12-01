@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T20:48:27+00:00
+- Captured: 2026-12-01T21:04:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,10 +69,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 179
-- Forks at capture: 83
-- Last updated: 2026-11-11T21:39:35Z
-- Last pushed: 2026-11-23T20:07:25Z
+- Stars at capture: 180
+- Forks at capture: 84
+- Last updated: 2026-11-25T12:42:58Z
+- Last pushed: 2026-11-23T20:57:09Z
 - Topics: azure, azure-functions, python, python3, serverless
 
 ## Required manual review

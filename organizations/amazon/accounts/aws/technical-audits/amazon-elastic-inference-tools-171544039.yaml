@@ -1,0 +1,67 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:05:16+00:00'
+evidence_fingerprint: 63c61327305fa0b9290b4c542c0d14523dcb144aa6f3b257bdb5cddb7f635f6d
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-elastic-inference-tools
+  repository_id: 171544039
+  url: https://github.com/aws/amazon-elastic-inference-tools
+  description: Amazon Elastic Inference tools and utilities.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-04-08T20:33:04Z'
+  stars: 16
+  readme_url: https://github.com/aws/amazon-elastic-inference-tools/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c9fd557543be267e29c17cf7d02b0884ab4d8013
+  manifest_paths: []
+  source_files_inspected:
+  - amazonei_setup.py
+  repository_tree:
+    status: captured
+    sha: 46c291ae7a4f8c68d3d3838b25b1e58cdac371af
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Elastic Inference tools and utilities.
+  why_used: Amazon Elastic Inference tools and utilities.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amazonei_setup.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-elastic-inference-tools/blob/master/README.md
+  path: README.md
+  blob_sha: c9fd557543be267e29c17cf7d02b0884ab4d8013
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 29127
+- type: Git tree
+  status: captured
+  sha: 46c291ae7a4f8c68d3d3838b25b1e58cdac371af
+  truncated: false
+- type: source_file
+  path: amazonei_setup.py
+  blob_sha: 3f9ab6d96383bafad0c25cac9532527ceefe071f
+  retrieved: true

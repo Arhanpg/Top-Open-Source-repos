@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-01T19:04:42+00:00
+Updated: 2026-12-01T23:31:27+00:00
 
 ## Status counts
 
-- evidence_only: 67
+- evidence_only: 72
 
 ## Repository dossiers
 
@@ -76,4 +76,9 @@ Updated: 2026-12-01T19:04:42+00:00
 | moe-py-35566473 | evidence_only | [moe-py-35566473.md](moe-py-35566473.md) | [moe-py-35566473.yaml](moe-py-35566473.yaml) |
 | neuroner-cspmc-241836544 | evidence_only | [neuroner-cspmc-241836544.md](neuroner-cspmc-241836544.md) | [neuroner-cspmc-241836544.yaml](neuroner-cspmc-241836544.yaml) |
 | nlsdata-21959406 | evidence_only | [nlsdata-21959406.md](nlsdata-21959406.md) | [nlsdata-21959406.yaml](nlsdata-21959406.yaml) |
+| octoprint-heatertimeout-104776515 | evidence_only | [octoprint-heatertimeout-104776515.md](octoprint-heatertimeout-104776515.md) | [octoprint-heatertimeout-104776515.yaml](octoprint-heatertimeout-104776515.yaml) |
+| octoprint-ledstripcontrol-84597719 | evidence_only | [octoprint-ledstripcontrol-84597719.md](octoprint-ledstripcontrol-84597719.md) | [octoprint-ledstripcontrol-84597719.yaml](octoprint-ledstripcontrol-84597719.yaml) |
+| octoprint-temperaturefailsafe-88278158 | evidence_only | [octoprint-temperaturefailsafe-88278158.md](octoprint-temperaturefailsafe-88278158.md) | [octoprint-temperaturefailsafe-88278158.yaml](octoprint-temperaturefailsafe-88278158.yaml) |
+| opensk-228682115 | evidence_only | [opensk-228682115.md](opensk-228682115.md) | [opensk-228682115.yaml](opensk-228682115.yaml) |
 | orfconverter-48065366 | evidence_only | [orfconverter-48065366.md](orfconverter-48065366.md) | [orfconverter-48065366.yaml](orfconverter-48065366.yaml) |
+| pint-377875647 | evidence_only | [pint-377875647.md](pint-377875647.md) | [pint-377875647.yaml](pint-377875647.yaml) |

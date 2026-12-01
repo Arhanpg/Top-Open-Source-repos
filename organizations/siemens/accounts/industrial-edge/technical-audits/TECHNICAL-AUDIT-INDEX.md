@@ -1,10 +1,10 @@
 # Technical audits — industrial-edge
 
-Updated: 2026-12-01T19:04:48+00:00
+Updated: 2026-12-01T23:31:31+00:00
 
 ## Status counts
 
-- evidence_only: 55
+- evidence_only: 61
 
 ## Repository dossiers
 
@@ -59,7 +59,13 @@ Updated: 2026-12-01T19:04:48+00:00
 | machine-monitor-getting-started-496163151 | evidence_only | [machine-monitor-getting-started-496163151.md](machine-monitor-getting-started-496163151.md) | [machine-monitor-getting-started-496163151.yaml](machine-monitor-getting-started-496163151.yaml) |
 | machine-monitor-module-sdk-984039096 | evidence_only | [machine-monitor-module-sdk-984039096.md](machine-monitor-module-sdk-984039096.md) | [machine-monitor-module-sdk-984039096.yaml](machine-monitor-module-sdk-984039096.yaml) |
 | miscellaneous-320040108 | evidence_only | [miscellaneous-320040108.md](miscellaneous-320040108.md) | [miscellaneous-320040108.yaml](miscellaneous-320040108.yaml) |
+| modbus-tcp-connector-getting-started-377106984 | evidence_only | [modbus-tcp-connector-getting-started-377106984.md](modbus-tcp-connector-getting-started-377106984.md) | [modbus-tcp-connector-getting-started-377106984.yaml](modbus-tcp-connector-getting-started-377106984.yaml) |
+| mounting-an-nfs-share-to-ied-408794102 | evidence_only | [mounting-an-nfs-share-to-ied-408794102.md](mounting-an-nfs-share-to-ied-408794102.md) | [mounting-an-nfs-share-to-ied-408794102.yaml](mounting-an-nfs-share-to-ied-408794102.yaml) |
+| notifier-api-434155001 | evidence_only | [notifier-api-434155001.md](notifier-api-434155001.md) | [notifier-api-434155001.yaml](notifier-api-434155001.yaml) |
+| notifier-getting-started-320368572 | evidence_only | [notifier-getting-started-320368572.md](notifier-getting-started-320368572.md) | [notifier-getting-started-320368572.yaml](notifier-getting-started-320368572.yaml) |
 | performance-analytics-408793816 | evidence_only | [performance-analytics-408793816.md](performance-analytics-408793816.md) | [performance-analytics-408793816.yaml](performance-analytics-408793816.yaml) |
+| performance-insight-clean-in-place-demo-1134830646 | evidence_only | [performance-insight-clean-in-place-demo-1134830646.md](performance-insight-clean-in-place-demo-1134830646.md) | [performance-insight-clean-in-place-demo-1134830646.yaml](performance-insight-clean-in-place-demo-1134830646.yaml) |
+| performance-insight-custom-widgets-1028853767 | evidence_only | [performance-insight-custom-widgets-1028853767.md](performance-insight-custom-widgets-1028853767.md) | [performance-insight-custom-widgets-1028853767.yaml](performance-insight-custom-widgets-1028853767.yaml) |
 | performance-insight-oee-dashboard-374545237 | evidence_only | [performance-insight-oee-dashboard-374545237.md](performance-insight-oee-dashboard-374545237.md) | [performance-insight-oee-dashboard-374545237.yaml](performance-insight-oee-dashboard-374545237.yaml) |
 | pn-io-connectivity-with-bosch-mlc-984732762 | evidence_only | [pn-io-connectivity-with-bosch-mlc-984732762.md](pn-io-connectivity-with-bosch-mlc-984732762.md) | [pn-io-connectivity-with-bosch-mlc-984732762.yaml](pn-io-connectivity-with-bosch-mlc-984732762.yaml) |
 | s7-1500v-getting-started-900761338 | evidence_only | [s7-1500v-getting-started-900761338.md](s7-1500v-getting-started-900761338.md) | [s7-1500v-getting-started-900761338.yaml](s7-1500v-getting-started-900761338.yaml) |

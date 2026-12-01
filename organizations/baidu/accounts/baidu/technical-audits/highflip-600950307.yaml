@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:11:02+00:00'
+evidence_fingerprint: 9794a646cfe226bb59179a45db70b4996cfab74dcfc2162c088c9747938f1182
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/highflip
+  repository_id: 600950307
+  url: https://github.com/baidu/highflip
+  description: 'HIGHFLIP: An easy way to bridge different federal learning platforms'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-31T03:47:50Z'
+  stars: 22
+  readme_url: https://github.com/baidu/highflip/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2def64151b51c7631d97fcab5497440f29fa5c5f
+  manifest_paths:
+  - pom.xml
+  - highflip-build/Dockerfile
+  - highflip-build/pom.xml
+  - highflip-clients/pom.xml
+  - highflip-core/pom.xml
+  - highflip-doc/pom.xml
+  source_files_inspected:
+  - highflip-clients/highflip-console/src/main/java/com/baidu/highflip/console/commands/BasicCommand.java
+  - highflip-clients/highflip-console/src/main/java/com/baidu/highflip/console/commands/ConfigCommand.java
+  - highflip-clients/highflip-console/src/main/java/com/baidu/highflip/console/commands/DagCommand.java
+  - highflip-clients/highflip-console/src/main/java/com/baidu/highflip/console/commands/DataCommand.java
+  repository_tree:
+    status: captured
+    sha: efbe51baaadf3f794449aae11a64d5c0118988d6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: HIGHFLIP =================== HIGHFLIP是一个顶层联邦学习互通服务，用于解决异构联邦平台间相互通信的问题。名字来自于英文**HIGH** layer **F**ederated
+    **L**earning **I**ntercommunication **P**rotocol的缩写.
+  why_used: 'HIGHFLIP: An easy way to bridge different federal learning platforms'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - checkstyle
+    - docker-maven-plugin
+    - grpc-netty-shaded
+    - grpc-protobuf
+    - grpc-stub
+    - hibernate-types-52
+    - highflip
+    - highflip-build
+    - highflip-clients
+    - highflip-core
+    - highflip-doc
+    - highflip-proto
+    - jacoco-maven-plugin
+    - joda-time
+    - junit-jupiter
+    - lombok
+    - maven-checkstyle-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - nexus-staging-maven-plugin
+    - spring-boot-starter-data-jpa
+    - spring-boot-starter-json
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - usertype.core
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: highflip-clients/highflip-console/src/main/java/com/baidu/highflip/console/commands/BasicCommand.java,
+    highflip-clients/highflip-console/src/main/java/com/baidu/highflip/console/commands/ConfigCommand.java, highflip-clients/highflip-console/src/main/java/com/baidu/highflip/console/commands/DagCommand.java,
+    highflip-clients/highflip-console/src/main/java/com/baidu/highflip/console/commands/DataCommand.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/highflip/blob/master/README.md
+  path: README.md
+  blob_sha: 2def64151b51c7631d97fcab5497440f29fa5c5f
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 5358d7ae19b73ee1d510fcf7ad74f58ffb3be74c
+  retrieved: true
+- type: manifest
+  path: highflip-build/Dockerfile
+  blob_sha: e00d28d0e6ad19696791c4c94d2b1c977d9966b2
+  retrieved: true
+- type: manifest
+  path: highflip-build/pom.xml
+  blob_sha: 5ae3101fc896a98938005ea7863b5277f3d58671
+  retrieved: true
+- type: manifest
+  path: highflip-clients/pom.xml
+  blob_sha: 1457d0fbd8ef51c0f57c44074090af7fec9b0097
+  retrieved: true
+- type: manifest
+  path: highflip-core/pom.xml
+  blob_sha: 22b019e346dd05b51ce005cbc23aef8e9c8df02b
+  retrieved: true
+- type: manifest
+  path: highflip-doc/pom.xml
+  blob_sha: 3ace5083802cde731adc991dff7043fdda5e8d62
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 482963
+    Dockerfile: 184
+    Shell: 153
+- type: Git tree
+  status: captured
+  sha: efbe51baaadf3f794449aae11a64d5c0118988d6
+  truncated: false
+- type: source_file
+  path: highflip-clients/highflip-console/src/main/java/com/baidu/highflip/console/commands/BasicCommand.java
+  blob_sha: 946852558d51021da0ed7347734ca67cdec96eb5
+  retrieved: true
+- type: source_file
+  path: highflip-clients/highflip-console/src/main/java/com/baidu/highflip/console/commands/ConfigCommand.java
+  blob_sha: 8178a1b8995b9690e7faf75a721eaad6d19bb633
+  retrieved: true
+- type: source_file
+  path: highflip-clients/highflip-console/src/main/java/com/baidu/highflip/console/commands/DagCommand.java
+  blob_sha: c7afc74a942efacb4d8306c2448b70bb8a225ff2
+  retrieved: true
+- type: source_file
+  path: highflip-clients/highflip-console/src/main/java/com/baidu/highflip/console/commands/DataCommand.java
+  blob_sha: 1912f2a2974a6dbff9c0b7eca43a2b4a8e003c73
+  retrieved: true

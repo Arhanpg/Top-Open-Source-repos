@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/adk-recipes/blob/main/README.md)
 - README blob SHA: e0eae0b684f60935f674a0c39ecab37317fb3a74
+- README bytes captured: 2982
+- README truncated at capture limit: False
 - Repository ID: 958830671
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:40:53+00:00
+- Captured: 2026-12-01T22:17:19+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Welcome. This is a public collection of ADK recipes — small, runnable agents that show how to solve real problems with the starting point for your own project, or browse the collection to learn the patterns. Whether you're building a customer service bot, a research agent, or something entirely new, the recipes here give you a working foundation instead of a blank page. Recipes live in three places: - **`core/`** — canonical patterns curated by the `agents-cli` team. Small, focused recipes that teach one thing well (OAuth flows, session memory, guardrails, RAG patterns). - **`contrib/`** — community-contributed and vertical deployable
+> Install ADK from the
 
 ### README headings
 
@@ -37,14 +39,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - License
 - Disclaimer
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Technology and requirements: Prerequisites
+
+> Install ADK from the
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 16,699,053 |
-| TypeScript | 3,876,378 |
+| Python | 18,001,377 |
+| TypeScript | 3,981,586 |
 | HCL | 281,096 |
 | HTML | 105,584 |
 | JavaScript | 96,033 |
@@ -53,7 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Kotlin | 74,451 |
 | Shell | 70,407 |
 | Java | 66,117 |
-| Dockerfile | 57,672 |
+| Dockerfile | 57,814 |
 | Go | 52,914 |
 | Jupyter Notebook | 21,786 |
 
@@ -77,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 10665
-- Forks at capture: 2968
-- Last updated: 2026-11-23T18:32:05Z
-- Last pushed: 2026-11-23T15:13:06Z
+- Stars at capture: 10712
+- Forks at capture: 2979
+- Last updated: 2026-11-29T08:21:27Z
+- Last pushed: 2026-11-25T18:05:41Z
 - Topics: adk, agent-samples, agents
 
 ## Required manual review

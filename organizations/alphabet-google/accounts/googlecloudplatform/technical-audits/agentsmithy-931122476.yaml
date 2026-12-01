@@ -1,0 +1,164 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:09:02+00:00'
+evidence_fingerprint: bedc9ad258ee25870fb54557ab2c97b7f84ea505843dcdfdfd527ccdc8671379
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/agentsmithy
+  repository_id: 931122476
+  url: https://github.com/GoogleCloudPlatform/agentsmithy
+  description: AgentSmithy provides a series of tools and templates that simplify the process of building and deploying
+    custom AI agents on Google Cloud.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-10T23:11:57Z'
+  stars: 124
+  readme_url: https://github.com/GoogleCloudPlatform/agentsmithy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2b915c93fa97c7537aac4797e1e23fd02ee4fc3e
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - deployment/cloud_run/Dockerfile
+  - agent_bar_v2/subagents/cross_industry/meeting_intelligence/pyproject.toml
+  - agent_bar_v2/subagents/media/content_archive_engine/pyproject.toml
+  - agent_bar_v2/subagents/retail/global_campaign_manager/pyproject.toml
+  source_files_inspected:
+  - deployment/cloud_run/main.py
+  - agent_bar_v2/__init__.py
+  - agent_bar_v2/agent.py
+  - agent_bar_v2/agent_engine_app.py
+  repository_tree:
+    status: captured
+    sha: 6ac00d6a4b1b16e2eb1f417e48e84014bd375af7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Multi-Agent Quest** (aka Agent Bar v2) is a robust multi-agent runtime designed to facilitate the
+    orchestration, execution, and management of complex multi-agent systems. It provides the underlying infrastructure
+    for agent communication, dynamic state management, tool integration, and industry-specific use cases.'
+  why_used: AgentSmithy provides a series of tools and templates that simplify the process of building and deploying
+    custom AI agents on Google Cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Makefile
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - asyncpg
+    - biopython
+    - db-dtypes
+    - fastapi
+    - ffprobe
+    - fpdf
+    - gcsfs
+    - google-adk
+    - google-cloud-aiplatform
+    - google-cloud-bigquery
+    - google-cloud-bigquery-migration
+    - google-cloud-logging
+    - google-cloud-speech
+    - google-cloud-storage
+    - google-cloud-translate
+    - google-cloud-videointelligence
+    - google-cloud-vision
+    - google-genai
+    - immutabledict
+    - injector
+    - langchain-google-spanner
+    - langchain-google-vertexai
+    - langchain-text-splitters
+    - loguru
+    - moviepy
+    - opentelemetry-instrumentation-google-genai
+    - pandas
+    - pillow
+    - pyOpenSSL
+    - pyarrow
+    - pygithub
+    - python-dotenv
+    - requests
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/cloud_run/main.py,
+    agent_bar_v2/__init__.py, agent_bar_v2/agent.py, agent_bar_v2/agent_engine_app.py'
+  setup_and_usage:
+  - 'Quick Start (Local Development): If you just want to run the agent locally for development:'
+  - 'Quick Start (Local Development): 1. **Prerequisites:**'
+  - 'Quick Start (Local Development): - pip or uv for dependency management.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/agentsmithy/blob/main/README.md
+  path: README.md
+  blob_sha: 2b915c93fa97c7537aac4797e1e23fd02ee4fc3e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: cd296a3ca0842847edfa176ee9414dabb892ec1d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f73553ab3555391f9584a04c6a196f9aa38a48cb
+  retrieved: true
+- type: manifest
+  path: deployment/cloud_run/Dockerfile
+  blob_sha: f5a638a2c839666eb551cbc1352ce05cbfa69b2b
+  retrieved: true
+- type: manifest
+  path: agent_bar_v2/subagents/cross_industry/meeting_intelligence/pyproject.toml
+  blob_sha: 79f09676fd7e886e035e182322d5d5ea8c062033
+  retrieved: true
+- type: manifest
+  path: agent_bar_v2/subagents/media/content_archive_engine/pyproject.toml
+  blob_sha: 79f09676fd7e886e035e182322d5d5ea8c062033
+  retrieved: true
+- type: manifest
+  path: agent_bar_v2/subagents/retail/global_campaign_manager/pyproject.toml
+  blob_sha: 4a86bd8a57410176d35b360c2c18b47b846e7493
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 920451
+    HCL: 36926
+    Makefile: 5288
+    Dockerfile: 1236
+    Shell: 1131
+- type: Git tree
+  status: captured
+  sha: 6ac00d6a4b1b16e2eb1f417e48e84014bd375af7
+  truncated: false
+- type: source_file
+  path: deployment/cloud_run/main.py
+  blob_sha: 608690ace3424114420bbd38cba133d2cc35a899
+  retrieved: true
+- type: source_file
+  path: agent_bar_v2/__init__.py
+  blob_sha: 293a77a03c838896c6710a9a6a72ea85d681cfb2
+  retrieved: true
+- type: source_file
+  path: agent_bar_v2/agent.py
+  blob_sha: 15b5b31bb7d69b4c72a95b1b71e86b02fe349b53
+  retrieved: true
+- type: source_file
+  path: agent_bar_v2/agent_engine_app.py
+  blob_sha: c1dc1225f944b9e8f8c76eaecb8f51909a00a7ba
+  retrieved: true

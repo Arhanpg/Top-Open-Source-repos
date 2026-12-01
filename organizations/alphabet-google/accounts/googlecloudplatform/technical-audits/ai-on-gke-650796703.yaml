@@ -1,0 +1,202 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:29:44+00:00'
+evidence_fingerprint: ddeb9e693c62ae946df4cd6a93425cfbc5b430aea450e8b9e7480aacf3a9fa29
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/ai-on-gke
+  repository_id: 650796703
+  url: https://github.com/GoogleCloudPlatform/ai-on-gke
+  description: AI on GKE is a collection of examples, best-practices, and prebuilt solutions to help build, deploy,
+    and scale AI Platforms on Google Kubernetes Engine
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-23T23:27:13Z'
+  stars: 327
+  readme_url: https://github.com/GoogleCloudPlatform/ai-on-gke/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 11946065c775a10498e70e5d196eca645afc2f30
+  manifest_paths:
+  - Makefile
+  - modules/kuberay-cluster/kuberay_image/Dockerfile
+  - modules/kuberay-cluster/kuberay_image/requirements.txt
+  - benchmarks/benchmark/dataset/ShareGPT_v3_unflitered_cleaned_split/requirements.txt
+  - benchmarks/benchmark/tools/model-load-benchmark/go.mod
+  - benchmarks/benchmark/tools/model-load-benchmark/requirements.txt
+  source_files_inspected:
+  - benchmarks/benchmark/tools/locust-load-inference/locust-runner/app/main.py
+  - tutorials-and-examples/genAI-LLM/e2e-genai-langchain-app/src/backend/main.py
+  - benchmarks/benchmark/tools/locust-load-inference/locust-custom-exporter/main.go
+  - benchmarks/benchmark/tools/model-load-benchmark/main.go
+  repository_tree:
+    status: captured
+    sha: 2cc58dabb709a5950f5b5bcfada5b864aa9a7909
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '>[!WARNING] >This repository has been archived to preserve its contents and is no **longer actively
+    maintained**. It is now **read-only**, meaning no further changes or contributions can be made. > > You can
+    still freely browse all files, commit history, and issues. Please note that most of this repository''s content
+    has been migrated to new repositories under the AI on GKE GitHub Organization.'
+  why_used: AI on GKE is a collection of examples, best-practices, and prebuilt solutions to help build, deploy,
+    and scale AI Platforms on Google Kubernetes Engine
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HCL
+    - Python
+    - Go
+    - Smarty
+    - Shell
+    - Dockerfile
+    - Makefile
+    - TypeScript
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - SQLAlchemy
+    - cloud-sql-python-connector
+    - datasets
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/gogo/protobuf
+    - github.com/golang/protobuf
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/uuid
+    - github.com/imdario/mergo
+    - github.com/inconshreveable/mousetrap
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/mailru/easyjson
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/pmezard/go-difflib
+    - github.com/sirupsen/logrus
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/x448/float16
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google-cloud-storage
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/ini.v1
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - huggingface_hub
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - langchain
+    - matplotlib
+    - pyarrow
+    - pyyaml
+    - sentence-transformers
+    - sigs.k8s.io/json
+    - sigs.k8s.io/structured-merge-diff/v4
+    - sigs.k8s.io/yaml
+    - torch
+    - transformers
+    - wget
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmarks/benchmark/tools/locust-load-inference/locust-runner/app/main.py,
+    tutorials-and-examples/genAI-LLM/e2e-genai-langchain-app/src/backend/main.py, benchmarks/benchmark/tools/locust-load-inference/locust-custom-exporter/main.go,
+    benchmarks/benchmark/tools/model-load-benchmark/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/ai-on-gke/blob/main/README.md
+  path: README.md
+  blob_sha: 11946065c775a10498e70e5d196eca645afc2f30
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: c0d870c6b623ba8d12eeb25c5a70a87173d9e19b
+  retrieved: true
+- type: manifest
+  path: modules/kuberay-cluster/kuberay_image/Dockerfile
+  blob_sha: 2a450aed91874647b354f6013be931a0e6f337aa
+  retrieved: true
+- type: manifest
+  path: modules/kuberay-cluster/kuberay_image/requirements.txt
+  blob_sha: c5529eeb92a1e905ad32886d237e4eb432d89525
+  retrieved: true
+- type: manifest
+  path: benchmarks/benchmark/dataset/ShareGPT_v3_unflitered_cleaned_split/requirements.txt
+  blob_sha: ce8363d3008b0d5059804336df27d1af262de4d9
+  retrieved: true
+- type: manifest
+  path: benchmarks/benchmark/tools/model-load-benchmark/go.mod
+  blob_sha: 52bb17d3861367fc0dedb4a49519c84c100b5acd
+  retrieved: true
+- type: manifest
+  path: benchmarks/benchmark/tools/model-load-benchmark/requirements.txt
+  blob_sha: 89352487069274832ef152484805016e99d7bd6e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 490222
+    HCL: 358275
+    Python: 132058
+    Go: 51194
+    Smarty: 14697
+    Shell: 7481
+    Dockerfile: 7440
+    Makefile: 3527
+    TypeScript: 1647
+    JavaScript: 1515
+    HTML: 868
+- type: Git tree
+  status: captured
+  sha: 2cc58dabb709a5950f5b5bcfada5b864aa9a7909
+  truncated: false
+- type: source_file
+  path: benchmarks/benchmark/tools/locust-load-inference/locust-runner/app/main.py
+  blob_sha: b27cd2e84d4566ddff4516e77f73d1c40e60c66d
+  retrieved: true
+- type: source_file
+  path: tutorials-and-examples/genAI-LLM/e2e-genai-langchain-app/src/backend/main.py
+  blob_sha: cafc36b858b1e599b4bc1d92b798be2f7c180da1
+  retrieved: true
+- type: source_file
+  path: benchmarks/benchmark/tools/locust-load-inference/locust-custom-exporter/main.go
+  blob_sha: 9b735ac4ea90e62798c2ff0c26658d8f06d213a6
+  retrieved: true
+- type: source_file
+  path: benchmarks/benchmark/tools/model-load-benchmark/main.go
+  blob_sha: 09f3de4c9e6a78b1c1820b4e0f795aed79d70f0c
+  retrieved: true

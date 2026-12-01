@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-iot-sdk](https://github.com/Azure/azure-iot-sdk)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/azure-iot-sdk/blob/main/README.md)
-- README blob SHA: 75de82a69afac884562efd7b4ec1e4d2860b1550
-- README bytes captured: 3130
+- README blob SHA: ee53be49b17267c07e4f3f4301cefda6e6b00008
+- README bytes captured: 3945
 - README truncated at capture limit: False
 - Repository ID: 1278323244
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T03:08:18+00:00
+- Captured: 2026-12-01T21:12:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,11 +59,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 5,307,850 |
-| C# | 1,429,069 |
+| C | 5,323,723 |
+| C# | 1,433,193 |
 | CMake | 233,261 |
-| Shell | 103,602 |
-| PowerShell | 49,344 |
+| Shell | 101,885 |
+| PowerShell | 49,748 |
 | Python | 20,487 |
 | BitBake | 5,991 |
 
@@ -90,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 2
 - Last updated: 2026-11-23T20:17:23Z
-- Last pushed: 2026-11-23T18:43:17Z
+- Last pushed: 2026-11-28T23:54:04Z
 - Topics: Not supplied
 
 ## Required manual review

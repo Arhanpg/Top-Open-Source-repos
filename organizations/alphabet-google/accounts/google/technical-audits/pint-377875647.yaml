@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:29:35+00:00'
+evidence_fingerprint: ec50b519055ade490db24a3c59af886a2c11c77a5bf51a8028944fbbb16b066c
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/PINT
+  repository_id: 377875647
+  url: https://github.com/google/PINT
+  description: Securing platform software
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-10T00:08:56Z'
+  stars: 21
+  readme_url: https://github.com/google/PINT/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2deff04e19c50c19b217a5b8f9f07426f3f1fa99
+  manifest_paths:
+  - spdm_lite/CMakeLists.txt
+  - fmd/lib/Makefile
+  - fmd/samples/create_parse/Makefile
+  source_files_inspected:
+  - fmd/samples/create_parse/main.c
+  - fmd/lib/generate.c
+  - fmd/lib/parse.c
+  - fmd/inc/fmd/fmd.h
+  repository_tree:
+    status: captured
+    sha: 5e53c14598f78116a36b4c70a68605f36157f58f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'PINT is a set of formats and protocols for attesting and securing platform software in datacenter environments.
+    This includes:'
+  why_used: Securing platform software
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - Roff
+    - CMake
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: fmd/samples/create_parse/main.c,
+    fmd/lib/generate.c, fmd/lib/parse.c, fmd/inc/fmd/fmd.h'
+  setup_and_usage: []
+  limitations:
+  - 'PINT (Platform Integrity): PINT is a set of formats and protocols for attesting and securing platform software'
+  - 'PINT (Platform Integrity): in datacenter environments. This includes:'
+  - 'PINT (Platform Integrity): * Peripheral (GPU, NIC, etc.) firmware'
+  - 'PINT (Platform Integrity): * Main board firmware (BIOS)'
+  - 'PINT (Platform Integrity): * Operating system components (bootloader, kernel, system services)'
+  - 'PINT (Platform Integrity): This is not an officially supported Google product.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/PINT/blob/main/README.md
+  path: README.md
+  blob_sha: 2deff04e19c50c19b217a5b8f9f07426f3f1fa99
+  retrieved: true
+- type: manifest
+  path: spdm_lite/CMakeLists.txt
+  blob_sha: 4a13366ec57871d30961b606b800eb525bbbbafa
+  retrieved: true
+- type: manifest
+  path: fmd/lib/Makefile
+  blob_sha: 1b2b875b1dd107f31bcf5de8300954631f56ea3c
+  retrieved: true
+- type: manifest
+  path: fmd/samples/create_parse/Makefile
+  blob_sha: 818a0ad7f7d7f9703c53246ec10f2744fafa8dcf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 840527
+    C++: 66990
+    Roff: 32452
+    CMake: 4310
+    Shell: 1089
+    Makefile: 578
+- type: Git tree
+  status: captured
+  sha: 5e53c14598f78116a36b4c70a68605f36157f58f
+  truncated: false
+- type: source_file
+  path: fmd/samples/create_parse/main.c
+  blob_sha: f33d392d3ddc063c601487a7549e630056bfec11
+  retrieved: true
+- type: source_file
+  path: fmd/lib/generate.c
+  blob_sha: cdd7b2a5cd5c9ae11a795536551883d4dff060b1
+  retrieved: true
+- type: source_file
+  path: fmd/lib/parse.c
+  blob_sha: f452ffb69e0e314e90a53d9c328f8502c71db222
+  retrieved: true
+- type: source_file
+  path: fmd/inc/fmd/fmd.h
+  blob_sha: b7f47a8d7e45b732acb06bf07cc3e1cbdbf72e25
+  retrieved: true

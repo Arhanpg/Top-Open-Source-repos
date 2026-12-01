@@ -1,0 +1,180 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:11:50+00:00'
+evidence_fingerprint: 6f0d97551e20bcbe619e0ea62a35727d9cb5adbbb51df7abb8a23acab971aa28
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/GMAT
+  repository_id: 465077362
+  url: https://github.com/NVIDIA/GMAT
+  description: A toolkit showing GPU's all-round capability in video processing
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-07T12:02:51Z'
+  stars: 194
+  readme_url: https://github.com/NVIDIA/GMAT/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1c1ab471222e28a9ec7ffe98d64412c6d0126a58
+  manifest_paths:
+  - Dockerfile
+  - ffmpeg-gpu/Makefile
+  - metrans/Makefile
+  - ffmpeg-gpu/doc/Makefile
+  - ffmpeg-gpu/fftools/Makefile
+  - ffmpeg-gpu/libavcodec/Makefile
+  source_files_inspected:
+  - metrans/app/AppExtract.cpp
+  - metrans/app/AppExtractPerf.cpp
+  - metrans/app/AppHevcParse.cpp
+  - metrans/app/AppMeTrans/AppMeTrans.cpp
+  repository_tree:
+    status: captured
+    sha: a6967f57c6ae06e2c042c6658cd24880183f9805
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: GPU toolkit on Multimedia, AI and Transcoding (GMAT) ============================================= GMAT
+    is a collection of tools for accelerating video/image processing and transcoding using GPUs in datacenter.
+  why_used: A toolkit showing GPU's all-round capability in video processing
+  core_features:
+  - name: '[ffmpeg-gpu](): GPU-enhanced ffmpeg'
+    description: '[ffmpeg-gpu](): GPU-enhanced ffmpeg'
+    evidence:
+    - README.md#Features
+  - name: 'GPU filters: crop, rotate, flip, smooth, tensorrt'
+    description: 'GPU filters: crop, rotate, flip, smooth, tensorrt'
+    evidence:
+    - README.md#Features
+  - name: 'libgpuscale: GPU accelerated libswscale, providing rgb yuv conversion and scaling on GPU'
+    description: 'libgpuscale: GPU accelerated libswscale, providing rgb yuv conversion and scaling on GPU'
+    evidence:
+    - README.md#Features
+  - name: CUDA Runtime API support
+    description: CUDA Runtime API support
+    evidence:
+    - README.md#Features
+  - name: '[MeTrans SDK](): GPU transcoding toolkit'
+    description: '[MeTrans SDK](): GPU transcoding toolkit'
+    evidence:
+    - README.md#Features
+  - name: 'GPU codec tools: Programs to access and benchmark nvdec/nvenc/nvjpeg'
+    description: 'GPU codec tools: Programs to access and benchmark nvdec/nvenc/nvjpeg'
+    evidence:
+    - README.md#Features
+  - name: 'Smart decoding: Decode video frames at uniform intervals, or decode frames with scene cut detection.'
+    description: 'Smart decoding: Decode video frames at uniform intervals, or decode frames with scene cut detection.'
+    evidence:
+    - README.md#Features
+  - name: 'HEIF codec: HEIF image encoding/decoding accelerated by nvenc/nvdec'
+    description: 'HEIF codec: HEIF image encoding/decoding accelerated by nvenc/nvdec'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C
+    - Assembly
+    - Makefile
+    - C++
+    - Cuda
+    - Objective-C
+    - Shell
+    - Perl
+    - Python
+    - Metal
+    - CSS
+    - Awk
+    - HTML
+    - Ruby
+    - Dockerfile
+    - Verilog
+    - Roff
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: metrans/app/AppExtract.cpp,
+    metrans/app/AppExtractPerf.cpp, metrans/app/AppHevcParse.cpp, metrans/app/AppMeTrans/AppMeTrans.cpp'
+  setup_and_usage:
+  - 'Getting Started: Currently, ffmpeg-gpu and MeTrans need to be compiled separately.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/GMAT/blob/main/README.md
+  path: README.md
+  blob_sha: 1c1ab471222e28a9ec7ffe98d64412c6d0126a58
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: ceb58d2a46a5c408a11d9ae05441ff57a7f5ad48
+  retrieved: true
+- type: manifest
+  path: ffmpeg-gpu/Makefile
+  blob_sha: 8a39188a6512b72e42d97ee1e0226ce7b0ae11c2
+  retrieved: true
+- type: manifest
+  path: metrans/Makefile
+  blob_sha: 40d5c75de00e1c201c602803a34000ca613aa7bb
+  retrieved: true
+- type: manifest
+  path: ffmpeg-gpu/doc/Makefile
+  blob_sha: 25774c7bad2491b67eb63d82638bbf8976b9a4ac
+  retrieved: true
+- type: manifest
+  path: ffmpeg-gpu/fftools/Makefile
+  blob_sha: 81ad6c4f4fdeb86b7459eace43e77664582ff04d
+  retrieved: true
+- type: manifest
+  path: ffmpeg-gpu/libavcodec/Makefile
+  blob_sha: 457ec58377d221e2652e95e52e678b649e46057a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 59711277
+    Assembly: 4064067
+    Makefile: 857231
+    C++: 679552
+    Cuda: 184346
+    Objective-C: 104755
+    Shell: 55485
+    Perl: 50424
+    Python: 46802
+    Metal: 7961
+    CSS: 2494
+    Awk: 1912
+    HTML: 1631
+    Ruby: 1462
+    Dockerfile: 1447
+    Verilog: 729
+    Roff: 132
+- type: Git tree
+  status: captured
+  sha: a6967f57c6ae06e2c042c6658cd24880183f9805
+  truncated: false
+- type: source_file
+  path: metrans/app/AppExtract.cpp
+  blob_sha: 2e7dda3517c9a67452e0c11cf55335c6e5ea9c18
+  retrieved: true
+- type: source_file
+  path: metrans/app/AppExtractPerf.cpp
+  blob_sha: 61f53fee0036e07dc254ab91f2f9121f8b942708
+  retrieved: true
+- type: source_file
+  path: metrans/app/AppHevcParse.cpp
+  blob_sha: 6b7e673584542d992d4a2bdb0d3bdc243071357c
+  retrieved: true
+- type: source_file
+  path: metrans/app/AppMeTrans/AppMeTrans.cpp
+  blob_sha: 527caeaa53e509f74065d4768aa3117de355cb9f
+  retrieved: true

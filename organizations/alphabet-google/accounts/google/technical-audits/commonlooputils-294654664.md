@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:20:38+00:00
+- Generated: 2026-12-01T23:04:45+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook, Python, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: setup.py
 - Sampled source files: clu/__init__.py, clu/asynclib.py, clu/asynclib_test.py, clu/checkpoint.py
 - Git tree state: captured
-- Evidence fingerprint: 5e332b2bbd139a8e5801b2f6d369febb7017b80fd771844c76b5d9f027abbdd0
+- Evidence fingerprint: 55256c87e48dd71009176a619cc21fbc7c3b275717ef62f0210de70e82f1a3e9
 
 ## Unverified / unknown
 

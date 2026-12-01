@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-01T19:04:41+00:00
+Updated: 2026-12-01T23:31:29+00:00
 
 ## Status counts
 
-- evidence_only: 61
+- evidence_only: 67
 
 ## Repository dossiers
 
@@ -61,13 +61,19 @@ Updated: 2026-12-01T19:04:41+00:00
 | aiforearth-api-development-152152148 | evidence_only | [aiforearth-api-development-152152148.md](aiforearth-api-development-152152148.md) | [aiforearth-api-development-152152148.yaml](aiforearth-api-development-152152148.yaml) |
 | aiforearth-api-platform-177653792 | evidence_only | [aiforearth-api-platform-177653792.md](aiforearth-api-platform-177653792.md) | [aiforearth-api-platform-177653792.yaml](aiforearth-api-platform-177653792.yaml) |
 | aiforearthdatasets-340102168 | evidence_only | [aiforearthdatasets-340102168.md](aiforearthdatasets-340102168.md) | [aiforearthdatasets-340102168.yaml](aiforearthdatasets-340102168.yaml) |
+| aiforitops-1098572196 | evidence_only | [aiforitops-1098572196.md](aiforitops-1098572196.md) | [aiforitops-1098572196.yaml](aiforitops-1098572196.yaml) |
 | aiinstitute-157650344 | evidence_only | [aiinstitute-157650344.md](aiinstitute-157650344.md) | [aiinstitute-157650344.yaml](aiinstitute-157650344.yaml) |
+| aimagery-789044775 | evidence_only | [aimagery-789044775.md](aimagery-789044775.md) | [aimagery-789044775.yaml](aimagery-789044775.yaml) |
 | aimfgignited-970313893 | evidence_only | [aimfgignited-970313893.md](aimfgignited-970313893.md) | [aimfgignited-970313893.yaml](aimfgignited-970313893.yaml) |
 | aiopslab-870943356 | evidence_only | [aiopslab-870943356.md](aiopslab-870943356.md) | [aiopslab-870943356.yaml](aiopslab-870943356.yaml) |
 | aireferencearchitectures-178553369 | evidence_only | [aireferencearchitectures-178553369.md](aireferencearchitectures-178553369.md) | [aireferencearchitectures-178553369.yaml](aireferencearchitectures-178553369.yaml) |
 | aischooltutorials-150475350 | evidence_only | [aischooltutorials-150475350.md](aischooltutorials-150475350.md) | [aischooltutorials-150475350.yaml](aischooltutorials-150475350.yaml) |
 | aiskillsforwindows-165723723 | evidence_only | [aiskillsforwindows-165723723.md](aiskillsforwindows-165723723.md) | [aiskillsforwindows-165723723.yaml](aiskillsforwindows-165723723.yaml) |
 | aivisualprovision-160246277 | evidence_only | [aivisualprovision-160246277.md](aivisualprovision-160246277.md) | [aivisualprovision-160246277.yaml](aivisualprovision-160246277.yaml) |
+| aks-arc-apps-294788780 | evidence_only | [aks-arc-apps-294788780.md](aks-arc-apps-294788780.md) | [aks-arc-apps-294788780.yaml](aks-arc-apps-294788780.yaml) |
+| aks-lab-githubcopilot-1238809683 | evidence_only | [aks-lab-githubcopilot-1238809683.md](aks-lab-githubcopilot-1238809683.md) | [aks-lab-githubcopilot-1238809683.yaml](aks-lab-githubcopilot-1238809683.yaml) |
+| aksdeploymenttutorial-126002580 | evidence_only | [aksdeploymenttutorial-126002580.md](aksdeploymenttutorial-126002580.md) | [aksdeploymenttutorial-126002580.yaml](aksdeploymenttutorial-126002580.yaml) |
+| al-74768993 | evidence_only | [al-74768993.md](al-74768993.md) | [al-74768993.yaml](al-74768993.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

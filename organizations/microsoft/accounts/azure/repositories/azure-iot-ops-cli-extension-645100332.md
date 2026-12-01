@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-iot-ops-cli-extension](https://github.com/Azure/azure-iot-ops-cli-extension)
 - Default branch: dev
 - README: [Open upstream README](https://github.com/Azure/azure-iot-ops-cli-extension/blob/dev/README.md)
-- README blob SHA: 9df58ed7cc62d1bdb8816e61b30b888207c11edd
-- README bytes captured: 6504
+- README blob SHA: 6700a891afe1309321b05bd2b669a133cb7070a8
+- README bytes captured: 5469
 - README truncated at capture limit: False
 - Repository ID: 645100332
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T22:22:51+00:00
+- Captured: 2026-12-01T21:11:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,7 +37,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Connecting to a K8s cluster
 - Available Functionality
 - Management actions on existing instances
-- Azure US Government deployment configuration
+- Fairfax deployment configuration
 - Contributing
 - Feedback
 - Code of Conduct
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 7,969,583 |
+| Python | 7,883,926 |
 | Shell | 17,032 |
 | PowerShell | 13,049 |
 | Dockerfile | 1,670 |
@@ -83,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 16
-- Forks at capture: 21
+- Forks at capture: 22
 - Last updated: 2026-11-06T20:04:28Z
-- Last pushed: 2026-11-23T20:19:55Z
+- Last pushed: 2026-11-26T00:54:40Z
 - Topics: Not supplied
 
 ## Required manual review

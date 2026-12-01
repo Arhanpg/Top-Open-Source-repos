@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:20:23+00:00'
+evidence_fingerprint: dba4660ffbde15c3fe473d0d17cec2d31866ea8f7f2032a28b95cd13df0c9970
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/gpu-bdb
+  repository_id: 249531822
+  url: https://github.com/rapidsai/gpu-bdb
+  description: RAPIDS GPU-BDB
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-27T22:33:31Z'
+  stars: 109
+  readme_url: https://github.com/rapidsai/gpu-bdb/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 09215b8957975acca523f98ff30e5402d15e17b6
+  manifest_paths:
+  - gpu_bdb/setup.py
+  - gpu_bdb/benchmark_runner/slurm/Dockerfile
+  source_files_inspected:
+  - gpu_bdb/bdb_tools/__init__.py
+  - gpu_bdb/bdb_tools/cluster_startup.py
+  - gpu_bdb/bdb_tools/cupy_metrics.py
+  - gpu_bdb/bdb_tools/q01_utils.py
+  repository_tree:
+    status: captured
+    sha: f8e466c9143705b0593cfa8f01b355165764a435
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: gpu-bdb is derived from TPCx-BB. Any results based on gpu-bdb are considered unofficial results, and
+    per TPC policy, cannot be compared against official TPCx-BB results.
+  why_used: RAPIDS GPU-BDB
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gpu_bdb/bdb_tools/__init__.py,
+    gpu_bdb/bdb_tools/cluster_startup.py, gpu_bdb/bdb_tools/cupy_metrics.py, gpu_bdb/bdb_tools/q01_utils.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/gpu-bdb/blob/main/README.md
+  path: README.md
+  blob_sha: 09215b8957975acca523f98ff30e5402d15e17b6
+  retrieved: true
+- type: manifest
+  path: gpu_bdb/setup.py
+  blob_sha: 794c6530522843d34631b9c8c1497d78e079adae
+  retrieved: true
+- type: manifest
+  path: gpu_bdb/benchmark_runner/slurm/Dockerfile
+  blob_sha: bb301bd4e5623b603c2ea93dc25c4521fe8fadd3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 559485
+    Shell: 14639
+    Dockerfile: 3035
+- type: Git tree
+  status: captured
+  sha: f8e466c9143705b0593cfa8f01b355165764a435
+  truncated: false
+- type: source_file
+  path: gpu_bdb/bdb_tools/__init__.py
+  blob_sha: ccbb16256fb70f93222a11bd7a9c80666151190a
+  retrieved: true
+- type: source_file
+  path: gpu_bdb/bdb_tools/cluster_startup.py
+  blob_sha: c93550df8ac49409f26916c8a58da0b81345a1fe
+  retrieved: true
+- type: source_file
+  path: gpu_bdb/bdb_tools/cupy_metrics.py
+  blob_sha: 534e680a5a34c823b08f94ea6786c59c37356497
+  retrieved: true
+- type: source_file
+  path: gpu_bdb/bdb_tools/q01_utils.py
+  blob_sha: f00b75c30743fdb77760eaae5b864c644cf1dd7d
+  retrieved: true

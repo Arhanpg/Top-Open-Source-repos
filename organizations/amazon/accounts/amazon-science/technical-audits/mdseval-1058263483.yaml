@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:17:35+00:00'
+evidence_fingerprint: 9d9d851e7d4c7ce32128979a84d3c443b942fcb1c88716b36796678267d9a570
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/MDSEval
+  repository_id: 1058263483
+  url: https://github.com/amazon-science/MDSEval
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-06T03:41:17Z'
+  stars: 7
+  readme_url: https://github.com/amazon-science/MDSEval/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ecebd78c1d505a1ee066359f1316f801a090fdb3
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - image_download.py
+  - meki.py
+  - merge_data.py
+  - prepare_dialog_data.sh
+  repository_tree:
+    status: captured
+    sha: c179f718904b3d0298ec627fa9a152a93757a7e2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- **Authors**: Yinhong Liu, Jianfeng He, Hang Su, Ruixue Lian, Yi Nian, Jake W. Vincent, Srikanth
+    Vishnubhotla, Robinson Piramuthu, Saab Mansour.'
+  why_used: '--- **Authors**: Yinhong Liu, Jianfeng He, Hang Su, Ruixue Lian, Yi Nian, Jake W. Vincent, Srikanth
+    Vishnubhotla, Robinson Piramuthu, Saab Mansour.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - datasets
+    - matplotlib
+    - numpy
+    - open_clip
+    - requests
+    - torch
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: image_download.py,
+    meki.py, merge_data.py, prepare_dialog_data.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/MDSEval/blob/main/README.md
+  path: README.md
+  blob_sha: ecebd78c1d505a1ee066359f1316f801a090fdb3
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 43525a48f762419683d86699a681d5bb7fa5b5fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 204288
+    Python: 10728
+    Shell: 254
+- type: Git tree
+  status: captured
+  sha: c179f718904b3d0298ec627fa9a152a93757a7e2
+  truncated: false
+- type: source_file
+  path: image_download.py
+  blob_sha: aa7ec7c8d7e0ec36e01e037643df7e6919b19984
+  retrieved: true
+- type: source_file
+  path: meki.py
+  blob_sha: a009af6b7ed83cd2063489fee8f95d4b977210ac
+  retrieved: true
+- type: source_file
+  path: merge_data.py
+  blob_sha: 16a9d98216ab2cd4d81ef4646a240a267b6b28a8
+  retrieved: true
+- type: source_file
+  path: prepare_dialog_data.sh
+  blob_sha: 0453cadaeaa133e0987e600dfd507ca667eb3d89
+  retrieved: true

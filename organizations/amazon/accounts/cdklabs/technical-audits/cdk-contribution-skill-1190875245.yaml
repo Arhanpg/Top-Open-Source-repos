@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:06:28+00:00'
+evidence_fingerprint: 85649e7388e30a3f2f9dc33ff98f54bc4b5123df9e803d5ddbda8c443c66be0e
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-contribution-skill
+  repository_id: 1190875245
+  url: https://github.com/cdklabs/cdk-contribution-skill
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T14:56:45Z'
+  stars: 112
+  readme_url: https://github.com/cdklabs/cdk-contribution-skill/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5f195a85454aced48a2ae588528a7fbc465d9c73
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 88f243b3288ff38dee9c5a12b009e7a244d05099
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CDK Contribution Skill is an Agent Skill that combines multiple specialized subagents, AWS tooling, and
+    Agent SOPs to streamline the entire contribution process. It helps experienced developers move faster from issue
+    analysis to PR submission while maintaining human oversight at critical decision points.
+  why_used: CDK Contribution Skill is an Agent Skill that combines multiple specialized subagents, AWS tooling,
+    and Agent SOPs to streamline the entire contribution process. It helps experienced developers move faster from
+    issue analysis to PR submission while maintaining human oversight at critical decision points.
+  core_features:
+  - name: Runs subagents in parallel where possible
+    description: Runs subagents in parallel where possible
+    evidence:
+    - README.md#What It Does
+  - name: Includes a human approval gate before implementation
+    description: Includes a human approval gate before implementation
+    evidence:
+    - README.md#What It Does
+  - name: Produces all PR artifacts (code changes, tests, documentation, changelog)
+    description: Produces all PR artifacts (code changes, tests, documentation, changelog)
+    evidence:
+    - README.md#What It Does
+  - name: Writes structured deliverables to .contributions/ /
+    description: Writes structured deliverables to .contributions/ /
+    evidence:
+    - README.md#What It Does
+  - name: Automates the journey from "here's a GitHub issue" to "here's a ready-to-submit PR"
+    description: Automates the journey from "here's a GitHub issue" to "here's a ready-to-submit PR"
+    evidence:
+    - README.md#What It Does
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-contribution-skill/blob/main/README.md
+  path: README.md
+  blob_sha: 5f195a85454aced48a2ae588528a7fbc465d9c73
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 88f243b3288ff38dee9c5a12b009e7a244d05099
+  truncated: false

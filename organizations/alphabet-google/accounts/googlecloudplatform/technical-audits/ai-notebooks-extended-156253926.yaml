@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:25:35+00:00'
+evidence_fingerprint: 62479200f757d5166f30706b2581de09ee7364a46da52cae4b2840551b949f9a
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/ai-notebooks-extended
+  repository_id: 156253926
+  url: https://github.com/GoogleCloudPlatform/ai-notebooks-extended
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-12-14T11:32:42Z'
+  stars: 22
+  readme_url: https://github.com/GoogleCloudPlatform/ai-notebooks-extended/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7d26804ae5ced89c8e1f84ac13d4ee64707160c1
+  manifest_paths:
+  - dataproc-hub-example/build/dataprochub-builder/Dockerfile
+  - gke-hub-example/docker/agent/Dockerfile
+  - gke-hub-example/docker/hub/Dockerfile
+  - gke-hub-example/docker/jupyter/jupyter-mine-basic/Dockerfile
+  source_files_inspected:
+  - cloudbuild_manual.sh
+  - cloudbuild_substitutions.sh
+  - dataproc-hub-example/destroy/mig/destroy.sh
+  - dataproc-hub-example/prework/enable_apis.sh
+  repository_tree:
+    status: captured
+    sha: 57ac9dee5f423c718b7195a7a4f4546106dd02ee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Although GCP provides several solutions to run Notebooks, some customers might need to extend existing
+    capabilities.
+  why_used: Although GCP provides several solutions to run Notebooks, some customers might need to extend existing
+    capabilities.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HTML
+    - Shell
+    - HCL
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloudbuild_manual.sh,
+    cloudbuild_substitutions.sh, dataproc-hub-example/destroy/mig/destroy.sh, dataproc-hub-example/prework/enable_apis.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/ai-notebooks-extended/blob/main/README.md
+  path: README.md
+  blob_sha: 7d26804ae5ced89c8e1f84ac13d4ee64707160c1
+  retrieved: true
+- type: manifest
+  path: dataproc-hub-example/build/dataprochub-builder/Dockerfile
+  blob_sha: b6fa08f36802244c82ae501c49a0110cf83611b2
+  retrieved: true
+- type: manifest
+  path: gke-hub-example/docker/agent/Dockerfile
+  blob_sha: 31ede8ba278c5c3998b16464c62e52737bacb107
+  retrieved: true
+- type: manifest
+  path: gke-hub-example/docker/hub/Dockerfile
+  blob_sha: 07c59dfe6f55b974ef0d785cf224c0d535d8b345
+  retrieved: true
+- type: manifest
+  path: gke-hub-example/docker/jupyter/jupyter-mine-basic/Dockerfile
+  blob_sha: 317fa125b894cd9084aa8130e8f238c146762251
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 241388
+    HTML: 92059
+    Shell: 48666
+    HCL: 47042
+    Python: 14068
+    Dockerfile: 7151
+- type: Git tree
+  status: captured
+  sha: 57ac9dee5f423c718b7195a7a4f4546106dd02ee
+  truncated: false
+- type: source_file
+  path: cloudbuild_manual.sh
+  blob_sha: 94bbc96485ea30c1edfe64fe222200c08e7e9266
+  retrieved: true
+- type: source_file
+  path: cloudbuild_substitutions.sh
+  blob_sha: 47371da42e020f02bd20582deddfc73483bd10cb
+  retrieved: true
+- type: source_file
+  path: dataproc-hub-example/destroy/mig/destroy.sh
+  blob_sha: 00abd4b67cea1750d1b0dae284c63b152e04a379
+  retrieved: true
+- type: source_file
+  path: dataproc-hub-example/prework/enable_apis.sh
+  blob_sha: ef0b1c4315c2d1fae107714bb9645193bf897372
+  retrieved: true

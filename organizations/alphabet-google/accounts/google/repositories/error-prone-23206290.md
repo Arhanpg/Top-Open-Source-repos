@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:55:31+00:00
+- Captured: 2026-12-01T23:03:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 14,041,073 |
+| Java | 14,045,040 |
 | Shell | 1,918 |
 | Mustache | 1,677 |
 | Starlark | 959 |
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 7276
-- Forks at capture: 839
-- Last updated: 2026-11-22T11:20:10Z
-- Last pushed: 2026-11-23T18:45:34Z
+- Stars at capture: 7282
+- Forks at capture: 841
+- Last updated: 2026-11-29T05:45:33Z
+- Last pushed: 2026-11-27T15:03:21Z
 - Topics: java, static-analysis
 
 ## Required manual review

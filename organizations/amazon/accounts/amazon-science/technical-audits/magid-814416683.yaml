@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T23:09:17+00:00'
+evidence_fingerprint: f25c99186bb77bea380d5a8d7daeabbe4450927f0589789c08d8bf682fde14b3
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/MAGID
+  repository_id: 814416683
+  url: https://github.com/amazon-science/MAGID
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-25T11:41:51Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/MAGID/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 60fa5b4a90049eb1e966c7802191e8933fafc2b7
+  manifest_paths:
+  - src/multimodal_dataset/requirements.txt
+  source_files_inspected:
+  - src/main.py
+  - src/magid/__init__.py
+  repository_tree:
+    status: captured
+    sha: 7206e54ae89801e533f2937711321dce68617eac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Authors: Hossein Aboutalebi, Hwanjun Song, Yusheng Xie, Arshit Gupta, Justin Sun, Hang Su, Igor Shalyminov,
+    Nikolaos Pappas, Siffi Singh, Saab Mansour'
+  why_used: 'Authors: Hossein Aboutalebi, Hwanjun Song, Yusheng Xie, Arshit Gupta, Justin Sun, Hang Su, Igor Shalyminov,
+    Nikolaos Pappas, Siffi Singh, Saab Mansour'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - PyYAML
+    - boto3
+    - diffusers
+    - langchain
+    - matplotlib
+    - numpy
+    - openai
+    - pandas
+    - scikit_learn
+    - seaborn
+    - torch
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/config/__init__.py,
+    src/magid/__init__.py, src/model/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/MAGID/blob/main/README.md
+  path: README.md
+  blob_sha: 60fa5b4a90049eb1e966c7802191e8933fafc2b7
+  retrieved: true
+- type: manifest
+  path: src/multimodal_dataset/requirements.txt
+  blob_sha: 905ed9f978fbf3177a0341b68d5a65e57873fe23
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 64671
+- type: Git tree
+  status: captured
+  sha: 7206e54ae89801e533f2937711321dce68617eac
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: 2fbf306fb4ce064fc652f029cd1969c2fcc1dcb0
+  retrieved: true
+- type: source_file
+  path: src/config/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/magid/__init__.py
+  blob_sha: 97fa08f7610c2c4a8b9f392e95b3e3e98c306967
+  retrieved: true
+- type: source_file
+  path: src/model/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

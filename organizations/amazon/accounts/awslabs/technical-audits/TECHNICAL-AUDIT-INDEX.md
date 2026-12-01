@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-01T19:04:46+00:00
+Updated: 2026-12-01T23:31:28+00:00
 
 ## Status counts
 
-- evidence_only: 48
+- evidence_only: 55
 
 ## Repository dossiers
 
@@ -25,6 +25,13 @@ Updated: 2026-12-01T19:04:46+00:00
 | agentcore-rl-toolkit-1113381446 | evidence_only | [agentcore-rl-toolkit-1113381446.md](agentcore-rl-toolkit-1113381446.md) | [agentcore-rl-toolkit-1113381446.yaml](agentcore-rl-toolkit-1113381446.yaml) |
 | agentcore-samples-1013404946 | evidence_only | [agentcore-samples-1013404946.md](agentcore-samples-1013404946.md) | [agentcore-samples-1013404946.yaml](agentcore-samples-1013404946.yaml) |
 | agentic-data-automation-manager-1435045448 | evidence_only | [agentic-data-automation-manager-1435045448.md](agentic-data-automation-manager-1435045448.md) | [agentic-data-automation-manager-1435045448.yaml](agentic-data-automation-manager-1435045448.yaml) |
+| agentic-developer-platform-1263340445 | evidence_only | [agentic-developer-platform-1263340445.md](agentic-developer-platform-1263340445.md) | [agentic-developer-platform-1263340445.yaml](agentic-developer-platform-1263340445.yaml) |
+| agents-for-amazon-bedrock-blueprints-819519763 | evidence_only | [agents-for-amazon-bedrock-blueprints-819519763.md](agents-for-amazon-bedrock-blueprints-819519763.md) | [agents-for-amazon-bedrock-blueprints-819519763.yaml](agents-for-amazon-bedrock-blueprints-819519763.yaml) |
+| ai-eval-studio-1435220921 | evidence_only | [ai-eval-studio-1435220921.md](ai-eval-studio-1435220921.md) | [ai-eval-studio-1435220921.yaml](ai-eval-studio-1435220921.yaml) |
+| ai-finance-persona-in-jupyter-1463183536 | evidence_only | [ai-finance-persona-in-jupyter-1463183536.md](ai-finance-persona-in-jupyter-1463183536.md) | [ai-finance-persona-in-jupyter-1463183536.yaml](ai-finance-persona-in-jupyter-1463183536.yaml) |
+| ai-ml-observability-reference-architecture-955058025 | evidence_only | [ai-ml-observability-reference-architecture-955058025.md](ai-ml-observability-reference-architecture-955058025.md) | [ai-ml-observability-reference-architecture-955058025.yaml](ai-ml-observability-reference-architecture-955058025.yaml) |
+| ai-on-eks-952578139 | evidence_only | [ai-on-eks-952578139.md](ai-on-eks-952578139.md) | [ai-on-eks-952578139.yaml](ai-on-eks-952578139.yaml) |
+| ai-on-eks-charts-1089726826 | evidence_only | [ai-on-eks-charts-1089726826.md](ai-on-eks-charts-1089726826.md) | [ai-on-eks-charts-1089726826.yaml](ai-on-eks-charts-1089726826.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |

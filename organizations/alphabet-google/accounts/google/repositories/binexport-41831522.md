@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:21:31+00:00
+- Captured: 2026-12-01T22:31:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 32,415,553 |
+| C++ | 32,422,696 |
 | C | 237,893 |
 | Java | 58,401 |
-| CMake | 26,786 |
+| CMake | 27,046 |
 | Shell | 6,816 |
 | Dockerfile | 2,106 |
 | Perl | 1,426 |
@@ -114,10 +114,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1216
+- Stars at capture: 1218
 - Forks at capture: 249
-- Last updated: 2026-11-23T09:44:37Z
-- Last pushed: 2026-10-27T14:55:23Z
+- Last updated: 2026-11-27T22:58:21Z
+- Last pushed: 2026-11-27T13:07:39Z
 - Topics: binary-ninja, binary-ninja-plugin, bindiff, binexport, binnavi, c-plus-plus, database, ghidra, ghidra-extension, ghidra-plugin, ida-plugin, ida-pro, java, protobuf, reverse-engineering, vxsig
 
 ## Required manual review
