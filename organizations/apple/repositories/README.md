@@ -43,3 +43,9 @@ Do not treat this file as exhaustive until the full public repository listing fo
 | [Containerization](containerization.md) | [apple/containerization](https://github.com/apple/containerization) | A Swift package that exposes APIs for running Linux containers inside lightweight virtual machines. On Apple silicon macOS it uses Apple's Virtualization framework; the README also documents a Linux backend based on cloud-hypervisor and KVM. | README reviewed |
 | [Swift Programming Language](swift-language.md) | [swiftlang/swift](https://github.com/swiftlang/swift) | The primary source repository for the Swift programming language. The README describes Swift as a high-performance system-programming language with modern syntax, memory safety by default and interoperability with existing C and Objective-C code and frameworks. | README reviewed |
 | [MLX](mlx.md) | [ml-explore/mlx](https://github.com/ml-explore/mlx) | An array framework for machine-learning research on Apple silicon, brought to you by Apple machine-learning research. Its README emphasizes a NumPy-like Python API, unified memory and a deliberately simple design for efficient experimentation. | README reviewed |
+
+## Manually reviewed technical briefs — 1 December 2026
+
+| Repository brief | Upstream | Purpose and verified stack | Review |
+|---|---|---|---|
+| [Embedding Atlas](embedding-atlas.md) | [apple/embedding-atlas](https://github.com/apple/embedding-atlas) | Interactive embedding and tabular-data exploration; Python, npm workspaces, Svelte 5, React/Svelte integrations, WebGPU, Rust/Python/JS tests. | Manual README/package review |
