@@ -63,3 +63,11 @@ These projects are maintained in a separate GitHub account and must be paginated
 | [Gemini API Cookbook — Tutorials and Practical Examples](gemini-api-cookbook.md) | [google-gemini/cookbook](https://github.com/google-gemini/cookbook) | A structured learning resource containing hands-on notebooks, tutorials and examples for using the Gemini API, including multimodal inputs, agent workflows and practical application patterns. |
 
 These seven records include active samples/tools and two archived/superseded projects. The lifecycle status is documented in each dossier rather than inferred from repository popularity.
+
+## Manually reviewed technical briefs — 1 December 2026
+
+| Repository brief | Upstream | Purpose and verified stack | Review |
+|---|---|---|---|
+| [Gson](google-gson.md) | [google/gson](https://github.com/google/gson) | Java JSON serialization/deserialization; Maven, Java 8+ runtime, JDK 17+ build, Gson generic/custom adapters. | Manual README/POM review |
+| [Google Benchmark](google-benchmark.md) | [google/benchmark](https://github.com/google/benchmark) | C++ microbenchmark library; C++17, CMake, optional GoogleTest and libpfm. | Manual README/CMake review |
+| [Filament](filament.md) | [google/filament](https://github.com/google/filament) | Real-time PBR renderer; C/C++, CMake, Java/JNI, JavaScript, OpenGL/Vulkan/Metal/WebGPU/WebGL. | Manual README/CMake review |
