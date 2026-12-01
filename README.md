@@ -10,22 +10,70 @@ The company universe currently comes from the supplied `Repos.docx`: **160 sourc
 
 | Step | Where to go | What you will find |
 |---|---|---|
-| 1 | [Browse by region](#browse-by-region) | Company lists grouped by the source document |
-| 2 | [Open an organization folder](#organization-folders) | Company overview, account mapping and repository index |
+| 1 | [Browse companies A–Z](#browse-companies-a-z) | The primary company-by-company index for all 151 directories |
+| 2 | [Source-region indexes](#source-region-indexes-secondary-view) | Secondary view preserving the supplied regional source groups |
+| 3 | [Open an organization folder](#organization-folders) | Company overview, account mapping and repository index |
 | 3 | Open a repository's Markdown page | A technical brief based on that project's README |
 | 4 | [Read the research standards](#how-to-read-the-records) | What each status means and how evidence is recorded |
 | 5 | [Run the inventory collector](#scaling-the-catalogue) | A resumable tool for large public repository inventories |
 
-## Browse by region
+## Browse companies A–Z
 
-| Region | Source entries | Index |
+The primary catalogue is organized by company. Each link opens that company's profile, repository index and available technical briefs. The company directory currently contains **151 company folders**, consolidated from the source universe of 160 source entries across 151 unique companies.
+
+| Company | Company | Company | Company |
+|---|---|---|---|
+| [ABB](organizations/abb/README.md) | [Accenture](organizations/accenture/README.md) | [ADP](organizations/adp/README.md) | [Advantest](organizations/advantest/README.md) |
+| [Adyen](organizations/adyen/README.md) | [Alibaba](organizations/alibaba/README.md) | [Allegro.eu](organizations/allegro-eu/README.md) | [Alphabet (Google)](organizations/alphabet-google/README.md) |
+| [Amadeus IT Group](organizations/amadeus-it-group/README.md) | [Amazon](organizations/amazon/README.md) | [AMD](organizations/amd/README.md) | [AMEC](organizations/amec/README.md) |
+| [Analog Devices](organizations/analog-devices/README.md) | [Anthropic](organizations/anthropic/README.md) | [Apple](organizations/apple/README.md) | [Applied Materials](organizations/applied-materials/README.md) |
+| [AppLovin](organizations/applovin/README.md) | [Arista Networks](organizations/arista-networks/README.md) | [Arm Holdings](organizations/arm-holdings/README.md) | [ASM International](organizations/asm-international/README.md) |
+| [ASML](organizations/asml/README.md) | [Atea](organizations/atea/README.md) | [Baidu](organizations/baidu/README.md) | [BE Semiconductor (BESI)](organizations/be-semiconductor-besi/README.md) |
+| [Bechtle](organizations/bechtle/README.md) | [Bending Spoons](organizations/bending-spoons/README.md) | [Bharat Electronics (BEL)](organizations/bharat-electronics-bel/README.md) | [Black Box](organizations/black-box/README.md) |
+| [BOE Technology](organizations/boe-technology/README.md) | [Broadcom](organizations/broadcom/README.md) | [Cambricon Technologies](organizations/cambricon-technologies/README.md) | [Capgemini](organizations/capgemini/README.md) |
+| [CD Projekt](organizations/cd-projekt/README.md) | [Cisco](organizations/cisco/README.md) | [Coforge](organizations/coforge/README.md) | [Computacenter](organizations/computacenter/README.md) |
+| [CrowdStrike](organizations/crowdstrike/README.md) | [CXMT](organizations/cxmt/README.md) | [Dassault Systèmes](organizations/dassault-systemes/README.md) | [Delhivery](organizations/delhivery/README.md) |
+| [Delivery Hero](organizations/delivery-hero/README.md) | [Dell Technologies](organizations/dell-technologies/README.md) | [Dixon Technologies](organizations/dixon-technologies/README.md) | [East Money Information](organizations/east-money-information/README.md) |
+| [Eoptolink Technology](organizations/eoptolink-technology/README.md) | [Ericsson](organizations/ericsson/README.md) | [Eternal (Zomato)](organizations/eternal-zomato/README.md) | [Evolution AB](organizations/evolution-ab/README.md) |
+| [Foxconn Industrial Internet](organizations/foxconn-industrial-internet/README.md) | [GigaDevice Semiconductor](organizations/gigadevice-semiconductor/README.md) | [Halma](organizations/halma/README.md) | [HCL Technologies](organizations/hcl-technologies/README.md) |
+| [Hexagon AB](organizations/hexagon-ab/README.md) | [Hexaware Technologies](organizations/hexaware-technologies/README.md) | [Hikvision](organizations/hikvision/README.md) | [Hua Hong Semiconductor](organizations/hua-hong-semiconductor/README.md) |
+| [Hygon Information Technology](organizations/hygon-information-technology/README.md) | [IBM](organizations/ibm/README.md) | [IndiaMART InterMESH](organizations/indiamart-intermesh/README.md) | [Indra Sistemas](organizations/indra-sistemas/README.md) |
+| [Infineon Technologies](organizations/infineon-technologies/README.md) | [Info Edge (Naukri)](organizations/info-edge-naukri/README.md) | [Infosys](organizations/infosys/README.md) | [Intel](organizations/intel/README.md) |
+| [JD.com](organizations/jd-com/README.md) | [Jio Platforms](organizations/jio-platforms/README.md) | [Johnson Controls](organizations/johnson-controls/README.md) | [Kaynes Technology](organizations/kaynes-technology/README.md) |
+| [KLA](organizations/kla/README.md) | [Klarna](organizations/klarna/README.md) | [KPIT Technologies](organizations/kpit-technologies/README.md) | [L&T Technology Services (LTTS)](organizations/l-t-technology-services-ltts/README.md) |
+| [Lam Research](organizations/lam-research/README.md) | [Lenovo](organizations/lenovo/README.md) | [Logitech International](organizations/logitech-international/README.md) | [LTIMindtree (LTM)](organizations/ltimindtree-ltm/README.md) |
+| [Luxshare Precision](organizations/luxshare-precision/README.md) | [MapmyIndia](organizations/mapmyindia/README.md) | [Marvell Technology](organizations/marvell-technology/README.md) | [MediaTek](organizations/mediatek/README.md) |
+| [Meituan](organizations/meituan/README.md) | [Meta Platforms](organizations/meta-platforms/README.md) | [Micron Technology](organizations/micron-technology/README.md) | [Microsoft](organizations/microsoft/README.md) |
+| [Mphasis](organizations/mphasis/README.md) | [NARI Technology](organizations/nari-technology/README.md) | [NAURA Technology Group](organizations/naura-technology-group/README.md) | [Nebius Group](organizations/nebius-group/README.md) |
+| [Nemetschek](organizations/nemetschek/README.md) | [Netcompany Group](organizations/netcompany-group/README.md) | [NetEase](organizations/netease/README.md) | [Netflix](organizations/netflix/README.md) |
+| [Nokia](organizations/nokia/README.md) | [NVIDIA](organizations/nvidia/README.md) | [NXP Semiconductors](organizations/nxp-semiconductors/README.md) | [Nykaa](organizations/nykaa/README.md) |
+| [Oracle Financial Services (OFSS)](organizations/oracle-financial-services-ofss/README.md) | [Oracle](organizations/oracle/README.md) | [Palantir](organizations/palantir/README.md) | [Palo Alto Networks](organizations/palo-alto-networks/README.md) |
+| [Paytm](organizations/paytm/README.md) | [PB Fintech (Policybazaar)](organizations/pb-fintech-policybazaar/README.md) | [PDD Holdings](organizations/pdd-holdings/README.md) | [Persistent Systems](organizations/persistent-systems/README.md) |
+| [Prosus](organizations/prosus/README.md) | [Qualcomm](organizations/qualcomm/README.md) | [RELX](organizations/relx/README.md) | [Sage Group](organizations/sage-group/README.md) |
+| [Salesforce](organizations/salesforce/README.md) | [Samsung Electronics](organizations/samsung-electronics/README.md) | [SAP](organizations/sap/README.md) | [Schneider Electric](organizations/schneider-electric/README.md) |
+| [Seagate Technology](organizations/seagate-technology/README.md) | [SeSa S.p.A.](organizations/sesa-s-p-a/README.md) | [Shadowfax Technologies](organizations/shadowfax-technologies/README.md) | [Shopify](organizations/shopify/README.md) |
+| [Siemens](organizations/siemens/README.md) | [SJ Semiconductor](organizations/sj-semiconductor/README.md) | [SK Hynix](organizations/sk-hynix/README.md) | [SMA Solar Technology](organizations/sma-solar-technology/README.md) |
+| [SMIC](organizations/smic/README.md) | [Softcat](organizations/softcat/README.md) | [Sony](organizations/sony/README.md) | [Sopra Steria](organizations/sopra-steria/README.md) |
+| [SpaceX](organizations/spacex/README.md) | [Spotify](organizations/spotify/README.md) | [STMicroelectronics](organizations/stmicroelectronics/README.md) | [Swiggy](organizations/swiggy/README.md) |
+| [Tata Communications](organizations/tata-communications/README.md) | [Tata Consultancy Services (TCS)](organizations/tata-consultancy-services-tcs/README.md) | [Tata Elxsi](organizations/tata-elxsi/README.md) | [TE Connectivity](organizations/te-connectivity/README.md) |
+| [Tech Mahindra](organizations/tech-mahindra/README.md) | [Technoprobe](organizations/technoprobe/README.md) | [Temenos](organizations/temenos/README.md) | [Tencent](organizations/tencent/README.md) |
+| [Tesla](organizations/tesla/README.md) | [Texas Instruments](organizations/texas-instruments/README.md) | [Tokyo Electron](organizations/tokyo-electron/README.md) | [Trip.com](organizations/trip-com/README.md) |
+| [TSMC](organizations/tsmc/README.md) | [Uber](organizations/uber/README.md) | [Unitree Robotics](organizations/unitree-robotics/README.md) | [Valeo](organizations/valeo/README.md) |
+| [VAT Group](organizations/vat-group/README.md) | [Wipro](organizations/wipro/README.md) | [Wolters Kluwer](organizations/wolters-kluwer/README.md) | [Xiaomi](organizations/xiaomi/README.md) |
+| [Z.AI (Zhipu AI)](organizations/z-ai-zhipu-ai/README.md) | [Zhongji Innolight](organizations/zhongji-innolight/README.md) | [ZTE](organizations/zte/README.md) |  |
+
+## Source-region indexes (secondary view)
+
+The original source document groups companies by region. These indexes are retained as a secondary view; use the A–Z directory above as the primary entry point.
+
+| Source group | Source entries | Index |
 |---|---:|---|
 | United States & Global | 50 | [Open index](companies/united-states-global/README.md) |
 | Europe | 50 | [Open index](companies/europe/README.md) |
 | China | 30 | [Open index](companies/china/README.md) |
 | India | 30 | [Open index](companies/india/README.md) |
 
-A company can appear in more than one source group. For example, companies repeated in the source document are consolidated into one organization directory, while the regional index preserves their source-group appearances.
+A company can appear in more than one source group. Regional indexes preserve those source-group appearances while each company has one consolidated directory under `organizations/`.
 
 ## Organization folders
 
