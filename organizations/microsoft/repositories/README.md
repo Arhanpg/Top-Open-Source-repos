@@ -51,3 +51,12 @@ Do not treat this file as exhaustive until the full public repository listing fo
 | [Microsoft Azure Documentation Source](azure-docs.md) | [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | The source repository for open-source Microsoft Azure documentation published through Microsoft Learn. The README invites contributors to improve Azure documentation and directs them to the Microsoft contributor guide for authoring tools and pull-request procedures. |
 | [.NET Documentation Source](dotnet-docs.md) | [dotnet/docs](https://github.com/dotnet/docs) | The conceptual documentation source repository for .NET. Its README explains that the .NET documentation site is assembled from multiple repositories and that product API reference and language-specification content may be maintained in separate source repositories. |
 | [Azure SDK for .NET](azure-sdk-for-net.md) | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | The active development repository for Azure SDK client and management libraries for .NET. Its README groups packages by Azure service and distinguishes the newer Azure-prefixed client libraries from legacy package generations and management SDKs. |
+
+## Manually reviewed technical briefs — 1 December 2026
+
+| Repository brief | Upstream | Purpose and verified stack | Review |
+|---|---|---|---|
+| [WinGet CLI](winget-cli.md) | [microsoft/winget-cli](https://github.com/microsoft/winget-cli) | Windows Package Manager client; C++/Visual C++, C++/WinRT, Windows SDK, CLI/PowerShell/COM. | Manual README/project-file review |
+| [Windows App SDK](windows-app-sdk.md) | [microsoft/WindowsAppSDK](https://github.com/microsoft/WindowsAppSDK) | Windows desktop platform/UI APIs; WinUI 3, Win32/WPF/WinForms, NuGet distribution. | Manual README review |
+| [Azure Pipelines Tasks](azure-pipelines-tasks.md) | [microsoft/azure-pipelines-tasks](https://github.com/microsoft/azure-pipelines-tasks) | Built-in CI/CD task runners; Node.js/TypeScript, npm, Azure DevOps API integration. | Manual README/package review |
+| [Application Insights JavaScript SDK](application-insights-js.md) | [microsoft/ApplicationInsights-JS](https://github.com/microsoft/ApplicationInsights-JS) | Browser telemetry SDK; JavaScript/TypeScript, Rush, Rollup, Grunt, TypeScript and Puppeteer. | Manual README/package review |
