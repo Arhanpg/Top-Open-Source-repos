@@ -4,7 +4,7 @@
 - **Company mapping:** the primary apple GitHub organization is directly verified. Apple's official Open Source project catalogue links two additional project accounts, ml-explore and swiftlang, tracked separately in the Account Discovery register.
 - **Source group:** United States & Global
 - **Directory status:** initialized; public repository inventory not exhaustive
-- **Detailed README records:** 12
+- **Detailed README records:** 13
 
 ## Reviewed projects
 
@@ -51,3 +51,9 @@ Four further Apple-account projects now have individual technical briefs: XNU/Da
 ## Additional Apple Open Source projects — 24 November 2026
 
 Five additional README-based project briefs were added: Password Manager Resources, ServiceTalk, Containerization, the Swift Programming Language and MLX. Swift and MLX live in separate GitHub accounts linked by Apple's official Open Source project pages. See the repository index and account discovery register.
+
+## Additional technical brief — 1 December 2026
+
+[Embedding Atlas](repositories/embedding-atlas.md) has been added as a reviewed Apple project. The repository provides interactive embedding and tabular-data exploration with clustering, density visualization, search, linked charts, multimodal viewers and MCP-based agent access. Its inspected stack includes Python, npm workspaces, Svelte, React/Svelte integrations, WebGPU and Rust/Python/JavaScript test workflows.
+
+See the [repository catalogue](repositories/README.md) for the evidence-linked dossier.
