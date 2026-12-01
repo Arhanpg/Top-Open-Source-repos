@@ -3,7 +3,7 @@
 - **Source group(s):** china
 - **Verified primary GitHub account:** [baidu](https://github.com/baidu)
 - **Account mapping:** verified
-- **Detailed README records:** 3
+- **Detailed README records:** 4
 - **Repository inventory status:** Not yet exhaustively enumerated
 - **README audit status:** Individual project records are linked below; projects without a detailed record remain unaudited.
 
@@ -26,3 +26,9 @@ See [Baidu Account Discovery](ACCOUNT-DISCOVERY.md).
 ## README-reviewed affiliated projects — 24 November 2026
 
 Three technical briefs have been added for PaddleOCR, Apollo and XuperChain. Each repository is owned by its displayed GitHub account and is documented separately from the primary `baidu` inventory.
+
+## Additional affiliated project brief — 1 December 2026
+
+[PaddlePaddle](repositories/paddle.md) has been added as a separately attributed affiliated-project dossier from the [PaddlePaddle GitHub account](https://github.com/PaddlePaddle), not the primary `baidu` login. Its README and CMake configuration document dynamic/static graphs, distributed training, inference, scientific-computing capabilities and optional CUDA, ROCm, XPU, TensorRT and OpenVINO integrations.
+
+See the [repository catalogue](repositories/README.md).
