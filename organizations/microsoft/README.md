@@ -4,7 +4,7 @@
 - **Company mapping:** the primary microsoft GitHub organization is directly verified. Microsoft Learn contributor guidance links separate project/documentation accounts including MicrosoftDocs, dotnet and Azure; their repositories are recorded under their actual account owners.
 - **Source group:** United States & Global
 - **Directory status:** initialized; repository list not yet exhaustive
-- **Detailed README records:** 21 project briefs currently linked below
+- **Detailed README records:** 25 project briefs currently linked below
 
 ## Why this directory matters
 
@@ -77,3 +77,16 @@ Microsoft Learn's contributor guidance links repositories in the `MicrosoftDocs`
 ## Additional Microsoft project-linked account reviews — 24 November 2026
 
 Three further project briefs have been added from the separately mapped MicrosoftDocs, dotnet and Azure accounts: Azure Documentation Source, .NET Documentation Source and Azure SDK for .NET. The dossiers distinguish documentation repositories from SDK implementation code, and record the Azure SDK's preview/stable package split and telemetry defaults.
+
+## Additional technical briefs — 1 December 2026
+
+Four more Microsoft project briefs have been added:
+
+| Project | Focus | Technical stack |
+|---|---|---|
+| [WinGet CLI](repositories/winget-cli.md) | Windows package management | C++, Visual C++, C++/WinRT, Windows SDK, PowerShell integration |
+| [Windows App SDK](repositories/windows-app-sdk.md) | Modern Windows app APIs and WinUI 3 | Windows platform APIs, WinUI 3, NuGet distribution |
+| [Azure Pipelines Tasks](repositories/azure-pipelines-tasks.md) | Built-in CI/CD task runners | Node.js, TypeScript, npm, Azure DevOps API |
+| [Application Insights JS](repositories/application-insights-js.md) | Browser telemetry SDK | JavaScript/TypeScript, Rush, Rollup, Grunt, Puppeteer |
+
+The [repository catalogue](repositories/README.md) includes lifecycle and compatibility caveats drawn from upstream documentation.
