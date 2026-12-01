@@ -13,9 +13,9 @@ The company universe currently comes from the supplied `Repos.docx`: **160 sourc
 | 1 | [Browse companies A–Z](#browse-companies-a-z) | The primary company-by-company index for all 151 directories |
 | 2 | [Source-region indexes](#source-region-indexes-secondary-view) | Secondary view preserving the supplied regional source groups |
 | 3 | [Open an organization folder](#organization-folders) | Company overview, account mapping and repository index |
-| 3 | Open a repository's Markdown page | A technical brief based on that project's README |
-| 4 | [Read the research standards](#how-to-read-the-records) | What each status means and how evidence is recorded |
-| 5 | [Run the inventory collector](#scaling-the-catalogue) | A resumable tool for large public repository inventories |
+| 4 | Open a repository's Markdown page | A technical brief based on that project's README |
+| 5 | [Read the research standards](#how-to-read-the-records) | What each status means and how evidence is recorded |
+| 6 | [Run the inventory collector](#scaling-the-catalogue) | A resumable tool for large public repository inventories |
 
 ## Browse companies A–Z
 
