@@ -35,3 +35,9 @@ These profile samples are not manually audited README dossiers yet.
 |---|---|---|
 | [WeKnora — LLM Knowledge and Agent Platform](weknora.md) | [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | An open-source knowledge and agent platform that combines document parsing, hybrid retrieval, RAG question-answering, agent reasoning and an automatically generated wiki. Its architecture is modular: document parsing, vectorization and retrieval feed LLM inference, while clients and channels integrate with the application. |
 | [ncnn — High-Performance Neural Network Inference Framework](ncnn.md) | [Tencent/ncnn](https://github.com/Tencent/ncnn) | A high-performance neural-network inference framework optimized for mobile and edge deployment. The README highlights lightweight CPU/GPU inference, broad device coverage and conversion/deployment tooling for neural-network models. |
+
+## Manually reviewed technical briefs — 1 December 2026
+
+| Repository brief | Upstream | Purpose and verified stack | Review |
+|---|---|---|---|
+| [RapidJSON](rapidjson.md) | [Tencent/rapidjson](https://github.com/Tencent/rapidjson) | Header-only C++ JSON parser/generator with SAX/DOM and Unicode support; C++11 default, CMake, optional GoogleTest/Doxygen. | Manual README/CMake review |
