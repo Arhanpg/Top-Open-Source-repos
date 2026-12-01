@@ -6,7 +6,7 @@
 - Default branch: dev
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:20:09+00:00
+- Generated: 2026-12-01T09:01:26+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, CSS, JavaScript, MDX, Shell
+- Languages: TypeScript, JavaScript, CSS, MDX, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/plugin-client-redirects, @docusaurus/plugin-content-docs, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @docusaurus/tsconfig, @docusaurus/types, @easyops-cn/docusaurus-search-local, @emotion/react, @emotion/styled, @lexical/code, @lexical/link, @lexical/list, @lexical/react, @lexical/rich-text, @lexical/table, @mdx-js/react, @mui/icons-material, @mui/material, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/jest, @types/react, @types/react-slick, @types/three, @types/uuid, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @ui5/webcomponents, @ui5/webcomponents-fiori, @ui5/webcomponents-icons, @ui5/webcomponents-react, axios, chalk, clsx, cookie, cspell, docusaurus-plugin-image-zoom, dotenv, eslint, eslint-plugin-react, eslint-plugin-react-hooks, feed, front-matter, glob, gray-matter, identity-obj-proxy, jest, jest-environment-jsdom, jsdom, jwt-decode, lexical, lucide-react, mammoth, pako, particles.js, path-to-regexp, postcss, prism-react-renderer, qrcode, react, react-dom, react-icons, react-select, react-slick, slick-carousel, three, ts-jest, typescript, unist-util-visit, uuid, wrangler, zustand
 - Build/package tools: npm-compatible manifest
@@ -56,7 +56,7 @@ No setup information established.
 - Manifests: package.json, .github/workflows/cspell/package.json, .github/workflows/wrangler/package.json
 - Sampled source files: src/components/Editor/core/index.ts, src/plugins/asset-types/index.js, src/plugins/docs-feed-generator/index.js, src/plugins/drawio-resources/index.js
 - Git tree state: captured
-- Evidence fingerprint: 64e7d0d9a9fa703b782b66e523219780880d71c6499e68a1dbd61dfa1eee7b8b
+- Evidence fingerprint: 89d8b47e2bd5ced41f0f007cfa081354daee57751c0784edbf4d908611380351
 
 ## Unverified / unknown
 

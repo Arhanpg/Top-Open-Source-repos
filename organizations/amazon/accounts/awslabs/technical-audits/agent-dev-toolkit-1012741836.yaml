@@ -1,0 +1,193 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:08:14+00:00'
+evidence_fingerprint: e4e71cf31118c31a4f991d51eeb74a72000f02637d241ca86694460ac7b154d1
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/agent-dev-toolkit
+  repository_id: 1012741836
+  url: https://github.com/awslabs/agent-dev-toolkit
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-06T13:57:02Z'
+  stars: 43
+  readme_url: https://github.com/awslabs/agent-dev-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2b0afc2069a35456bd16a5eebed2e708b87997bb
+  manifest_paths:
+  - pyproject.toml
+  - agentcli/ui/package.json
+  source_files_inspected:
+  - agentcli/core/__init__.py
+  - agentcli/core/container_server.py
+  - agentcli/core/response_utils.py
+  - agentcli/core/template_generator.py
+  repository_tree:
+    status: captured
+    sha: 3ffc72d822f445cdff8a3fafa9b8992d3815f524
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This repository has been archived, and no additional maintenance, development, bug fixes, or security
+    fixes should be expected. No issues or pull requests will be addressed on this repository going forward. This
+    repository remains visible for historical reference, but we do not support or recommend usage of the contents
+    of this repository. If you fork this repository, please be mindful to respect the licensing and copyright attribution
+    of its contents, as archiving the repository does not change the ownership or permissions of the contents.**'
+  why_used: '**This repository has been archived, and no additional maintenance, development, bug fixes, or security
+    fixes should be expected. No issues or pull requests will be addressed on this repository going forward. This
+    repository remains visible for historical reference, but we do not support or recommend usage of the contents
+    of this repository. If you fork this repository, please be mindful to respect the licensing and copyright attribution
+    of its contents, as archiving the repository does not change the ownership or permissions of the contents.**'
+  core_features:
+  - name: Generates complete agent project directories
+    description: Generates complete agent project directories
+    evidence:
+    - 'README.md#What it does:'
+  - name: Provides templates for agent configuration and tool development
+    description: Provides templates for agent configuration and tool development
+    evidence:
+    - 'README.md#What it does:'
+  - name: Runs a local web server with chat interface to test agent locally
+    description: Runs a local web server with chat interface to test agent locally
+    evidence:
+    - 'README.md#What it does:'
+  - name: Auto-discovers tools in the project for custom tools via tools directory
+    description: Auto-discovers tools in the project for custom tools via tools directory
+    evidence:
+    - 'README.md#What it does:'
+  - name: Integrates with Model Context Protocol servers
+    description: Integrates with Model Context Protocol servers
+    evidence:
+    - 'README.md#What it does:'
+  - name: Execution timeline and agent reasoning steps
+    description: Execution timeline and agent reasoning steps
+    evidence:
+    - README.md#Observability Features
+  - name: Token usage for input and output
+    description: Token usage for input and output
+    evidence:
+    - README.md#Observability Features
+  - name: Tool calls and their results
+    description: Tool calls and their results
+    evidence:
+    - README.md#Observability Features
+  - name: Response times and performance data
+    description: Response times and performance data
+    evidence:
+    - README.md#Observability Features
+  - name: Agent and tool interactions
+    description: Agent and tool interactions
+    evidence:
+    - README.md#Observability Features
+  - name: Multi-step reasoning flows
+    description: Multi-step reasoning flows
+    evidence:
+    - README.md#Observability Features
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Jinja
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@radix-ui/react-scroll-area'
+    - '@radix-ui/react-select'
+    - '@radix-ui/react-separator'
+    - '@radix-ui/react-slider'
+    - '@radix-ui/react-slot'
+    - '@radix-ui/react-tabs'
+    - '@tailwindcss/typography'
+    - '@types/dompurify'
+    - '@types/node'
+    - '@types/prismjs'
+    - '@types/react'
+    - '@types/react-dom'
+    - autoprefixer
+    - boto3
+    - class-variance-authority
+    - clsx
+    - dompurify
+    - eslint
+    - eslint-config-next
+    - fastapi
+    - jinja2
+    - lucide-react
+    - next
+    - postcss
+    - prismjs
+    - python-dotenv
+    - pyyaml
+    - react
+    - react-dom
+    - react-markdown
+    - remark-gfm
+    - requests
+    - strands-agents
+    - strands-agents-tools
+    - tailwindcss
+    - typer
+    - typescript
+    - uvicorn
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agentcli/core/__init__.py,
+    agentcli/core/container_server.py, agentcli/core/response_utils.py, agentcli/core/template_generator.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/agent-dev-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: 2b0afc2069a35456bd16a5eebed2e708b87997bb
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: c66c75993dff418bf853fd9bdb28f8b552e4a633
+  retrieved: true
+- type: manifest
+  path: agentcli/ui/package.json
+  blob_sha: 5f51f53ed8b2281f80b4a07b3b9ef1f393ca96bd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 174776
+    TypeScript: 81247
+    Jinja: 65218
+    JavaScript: 3859
+    CSS: 3092
+- type: Git tree
+  status: captured
+  sha: 3ffc72d822f445cdff8a3fafa9b8992d3815f524
+  truncated: false
+- type: source_file
+  path: agentcli/core/__init__.py
+  blob_sha: 3b1457c541d74d4d169b0100773ca8af2b36f107
+  retrieved: true
+- type: source_file
+  path: agentcli/core/container_server.py
+  blob_sha: 1a38c6427f1371a629e77c10369546e376681f28
+  retrieved: true
+- type: source_file
+  path: agentcli/core/response_utils.py
+  blob_sha: dbb0199688b1e2e0a07294163beb78bcad710871
+  retrieved: true
+- type: source_file
+  path: agentcli/core/template_generator.py
+  blob_sha: e10882fa5497ad2dbbeb320d1f133e2605c46de0
+  retrieved: true

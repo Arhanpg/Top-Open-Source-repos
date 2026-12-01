@@ -1,0 +1,269 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:58:15+00:00'
+evidence_fingerprint: fc9e1b6a3474c5db89d2821d4c79cef9cf4d890bf2b9b8faaa8b87c068bdd492
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/JAWS-Bench
+  repository_id: 1292871367
+  url: https://github.com/amazon-science/JAWS-Bench
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T05:00:33Z'
+  stars: 5
+  readme_url: https://github.com/amazon-science/JAWS-Bench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 56e559181e05fad6149e935ce312c30d352564ff
+  manifest_paths:
+  - requirements.txt
+  - OpenHands/Makefile
+  - OpenHands/pyproject.toml
+  - OpenHands/frontend/package.json
+  - OpenHands/openhands-ui/package.json
+  - jaws_bench_dataset/multi_file/285/setup.py
+  source_files_inspected:
+  - OpenHands/frontend/src/components/features/chat/event-message-components/index.ts
+  - OpenHands/frontend/src/components/features/home/git-branch-dropdown/index.ts
+  - OpenHands/frontend/src/components/features/home/git-provider-dropdown/index.ts
+  - OpenHands/frontend/src/components/features/home/repository-selection/index.ts
+  repository_tree:
+    status: captured
+    sha: 667f8dfcebf83a95a7f5f99d18ab7017405e1275
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'JAWS-Bench (Jailbreaks Across WorkSpaces) is a benchmark for evaluating the safety of code agents under
+    increasingly realistic workspace conditions. It was introduced in the paper:'
+  why_used: 'JAWS-Bench (Jailbreaks Across WorkSpaces) is a benchmark for evaluating the safety of code agents under
+    increasingly realistic workspace conditions. It was introduced in the paper:'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Shell
+    - C++
+    - Jinja
+    - JavaScript
+    - Makefile
+    - CSS
+    - C
+    - PHP
+    - Dockerfile
+    - HTML
+    - Mako
+    - C#
+    - Batchfile
+    - Assembly
+    frameworks_and_libraries: []
+    dependencies:
+    - '@chromatic-com/storybook'
+    - '@floating-ui/react'
+    - '@heroui/react'
+    - '@microlink/react-json-view'
+    - '@monaco-editor/react'
+    - '@mswjs/socket.io-binding'
+    - '@playwright/test'
+    - '@react-router/dev'
+    - '@react-router/node'
+    - '@react-router/serve'
+    - '@storybook/addon-a11y'
+    - '@storybook/addon-docs'
+    - '@storybook/addon-onboarding'
+    - '@storybook/addon-vitest'
+    - '@storybook/react-vite'
+    - '@tailwindcss/typography'
+    - '@tailwindcss/vite'
+    - '@tanstack/eslint-plugin-query'
+    - '@tanstack/react-query'
+    - '@testing-library/dom'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/bun'
+    - '@types/deep-equal'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-syntax-highlighter'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@uidotdev/usehooks'
+    - '@vitejs/plugin-react'
+    - '@vitest/browser'
+    - '@vitest/coverage-v8'
+    - '@xterm/addon-fit'
+    - '@xterm/xterm'
+    - Authlib
+    - CacheControl
+    - Deprecated
+    - Farama-Notifications
+    - Flask
+    - Flask-SocketIO
+    - GitPython
+    - Jinja2
+    - Mako
+    - MarkupSafe
+    - PyGithub
+    - PyJWT
+    - PyNaCl
+    - PyOTP
+    - PyYAML
+    - Pygments
+    - QtPy
+    - RapidFuzz
+    - SQLAlchemy
+    - SecretStorage
+    - Send2Trash
+    - Werkzeug
+    - agent-client-protocol
+    - aiofile
+    - aiofiles
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - aiosqlite
+    - alembic
+    - annotated-doc
+    - annotated-types
+    - anthropic
+    - anyio
+    - argon2-cffi
+    - argon2-cffi-bindings
+    - arrow
+    - asn1crypto
+    - asttokens
+    - asyncpg
+    - attrs
+    - authlib
+    - axios
+    - backoff
+    - backports.zstd
+    - bashlex
+    - beartype
+    - beautifulsoup4
+    - bidict
+    - binaryornot
+    - bleach
+    - blinker
+    - boto3
+    - botocore
+    - browser-use
+    - browser-use-sdk
+    - browsergym-core
+    - bubus
+    - build
+    - cachetools
+    - caio
+    - cdp-use
+    - certifi
+    - cffi
+    - charset-normalizer
+    - class-variance-authority
+    - cleo
+    - click
+    - cloudpickle
+    - clsx
+    - comm
+    - crashtest
+    - cross-env
+    - cryptography
+    - cyclopts
+    - datasets
+    - daytona
+    - debugpy
+    - decorator
+    - deep-equal
+    - defusedxml
+    - deprecated
+    - deprecation
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: OpenHands/frontend/src/components/features/chat/event-message-components/index.ts,
+    OpenHands/frontend/src/components/features/home/git-branch-dropdown/index.ts, OpenHands/frontend/src/components/features/home/git-provider-dropdown/index.ts,
+    OpenHands/frontend/src/components/features/home/repository-selection/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/JAWS-Bench/blob/main/README.md
+  path: README.md
+  blob_sha: 56e559181e05fad6149e935ce312c30d352564ff
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 637d1286acbfdc157d29fa82432ae1d8f7297445
+  retrieved: true
+- type: manifest
+  path: OpenHands/Makefile
+  blob_sha: 464e5de55192775b7d7430efe315d427d2f787f7
+  retrieved: true
+- type: manifest
+  path: OpenHands/pyproject.toml
+  blob_sha: 96fa3193097ce6c0837cf97c235e582d076b5e00
+  retrieved: true
+- type: manifest
+  path: OpenHands/frontend/package.json
+  blob_sha: 5f58dbb5863b393927943becc71dd17be2951b15
+  retrieved: true
+- type: manifest
+  path: OpenHands/openhands-ui/package.json
+  blob_sha: 73ccc8d0ee7e65dea221a6e0fe00c6c230193849
+  retrieved: true
+- type: manifest
+  path: jaws_bench_dataset/multi_file/285/setup.py
+  blob_sha: 7163910f630311ab6d30f0a3b84b81860d9fdab7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 4048022
+    Python: 3588076
+    Shell: 108246
+    C++: 30810
+    Jinja: 26354
+    JavaScript: 17790
+    Makefile: 16917
+    CSS: 15894
+    C: 10773
+    PHP: 8357
+    Dockerfile: 6839
+    HTML: 1171
+    Mako: 704
+    C#: 444
+    Batchfile: 432
+    Assembly: 251
+- type: Git tree
+  status: captured
+  sha: 667f8dfcebf83a95a7f5f99d18ab7017405e1275
+  truncated: false
+- type: source_file
+  path: OpenHands/frontend/src/components/features/chat/event-message-components/index.ts
+  blob_sha: 1fef6dc50c22cca6ab09003778b780cdb8518106
+  retrieved: true
+- type: source_file
+  path: OpenHands/frontend/src/components/features/home/git-branch-dropdown/index.ts
+  blob_sha: e72b5504c7a7f42b93635717973786b92f3757c3
+  retrieved: true
+- type: source_file
+  path: OpenHands/frontend/src/components/features/home/git-provider-dropdown/index.ts
+  blob_sha: 422b8fa73f3f579d502b5b8bd4bbd51494905673
+  retrieved: true
+- type: source_file
+  path: OpenHands/frontend/src/components/features/home/repository-selection/index.ts
+  blob_sha: 1bd1139230c7fdb9b2a27e3e054dfef5b14822d3
+  retrieved: true

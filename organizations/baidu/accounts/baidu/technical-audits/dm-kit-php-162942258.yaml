@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:04:30+00:00'
+evidence_fingerprint: af7815034e90b770b60702997f1d5ee23ecf203130fc4d6adb1f9c594effebe9
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/dm-kit-php
+  repository_id: 162942258
+  url: https://github.com/baidu/dm-kit-php
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-02-18T12:31:15Z'
+  stars: 35
+  readme_url: https://github.com/baidu/dm-kit-php/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6f5ffaa3f2e4610ffed92c38dac9116676ead62c
+  manifest_paths:
+  - composer.json
+  source_files_inspected:
+  - src/Bot/Bot.php
+  - src/ConfLoader/CacheInterface.php
+  - src/ConfLoader/JsonLoader.php
+  - src/ConfLoader/LoaderFactory.php
+  repository_tree:
+    status: captured
+    sha: 0e7346c1117dc9ce5e21b870d3e1a86eb8015fa1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 参考c++版本的unit-dmkit，完全兼容c++版本的policies配置文件，但是不能反向兼容。
+  why_used: 参考c++版本的unit-dmkit，完全兼容c++版本的policies配置文件，但是不能反向兼容。
+  core_features: []
+  technology_stack:
+    languages:
+    - PHP
+    frameworks_and_libraries: []
+    dependencies:
+    - guzzlehttp/guzzle
+    - monolog/monolog
+    - phpunit/phpunit
+    - symfony/yaml
+    build_and_package_tools:
+    - Composer manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Bot/Bot.php, src/ConfLoader/CacheInterface.php,
+    src/ConfLoader/JsonLoader.php, src/ConfLoader/LoaderFactory.php'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/dm-kit-php/blob/master/README.md
+  path: README.md
+  blob_sha: 6f5ffaa3f2e4610ffed92c38dac9116676ead62c
+  retrieved: true
+- type: manifest
+  path: composer.json
+  blob_sha: f18a58cc2978a7d902a06ebaa5e63c7410aa29aa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PHP: 113102
+- type: Git tree
+  status: captured
+  sha: 0e7346c1117dc9ce5e21b870d3e1a86eb8015fa1
+  truncated: false
+- type: source_file
+  path: src/Bot/Bot.php
+  blob_sha: fc1b63deafc7a94b680ae72ef5e7a34df9f41494
+  retrieved: true
+- type: source_file
+  path: src/ConfLoader/CacheInterface.php
+  blob_sha: 6306b9d1990924b7bffe018a1248b198e404e927
+  retrieved: true
+- type: source_file
+  path: src/ConfLoader/JsonLoader.php
+  blob_sha: dcf6779bb0b389802b40d1a7b739699b0addbb7d
+  retrieved: true
+- type: source_file
+  path: src/ConfLoader/LoaderFactory.php
+  blob_sha: 5be71d812863a1d67fd34b8d34b0039f1b5fe637
+  retrieved: true

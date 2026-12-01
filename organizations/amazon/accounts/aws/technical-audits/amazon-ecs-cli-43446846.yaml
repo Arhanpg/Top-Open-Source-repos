@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:07:10+00:00'
+evidence_fingerprint: 3b520046884af7f4685a30c62efde3cf531baa697200f4e468c2eeb56c722bff
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-ecs-cli
+  repository_id: 43446846
+  url: https://github.com/aws/amazon-ecs-cli
+  description: The Amazon ECS CLI enables users to run their applications on ECS/Fargate using the Docker Compose
+    file format, quickly provision resources, push/pull images in ECR, and monitor running applications on ECS/Fargate.
+  default_branch: mainline
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-18T19:00:19Z'
+  stars: 1799
+  readme_url: https://github.com/aws/amazon-ecs-cli/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: 450de241c7d48b7a744d6342484a0942fa5fd13f
+  manifest_paths:
+  - Makefile
+  - ecs-cli/vendor/gopkg.in/yaml.v2/go.mod
+  - ecs-cli/vendor/github.com/flynn/go-shlex/Makefile
+  - ecs-cli/vendor/github.com/fsouza/go-dockerclient/Makefile
+  - ecs-cli/vendor/github.com/go-ini/ini/Makefile
+  - ecs-cli/vendor/github.com/jmespath/go-jmespath/Makefile
+  source_files_inspected:
+  - ecs-cli/main.go
+  - ecs-cli/integ/cmd/compose.go
+  - ecs-cli/integ/cmd/configure.go
+  - ecs-cli/integ/cmd/down.go
+  repository_tree:
+    status: captured
+    sha: 4809f7f8105b82b19b94c27a8cc02b1bcc9fc7e3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: __✨ The AWS Copilot CLI is now in Generally Available! The CLI makes it easy to build, release and operate
+    your container apps on Amazon ECS and AWS Fargate.__
+  why_used: The Amazon ECS CLI enables users to run their applications on ECS/Fargate using the Docker Compose file
+    format, quickly provision resources, push/pull images in ECR, and monitor running applications on ECS/Fargate.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ecs-cli/main.go, ecs-cli/integ/cmd/compose.go,
+    ecs-cli/integ/cmd/configure.go, ecs-cli/integ/cmd/down.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security disclosures: If you think you’ve found a potential security issue, please do not post it in the Issues.
+    Instead, please follow the instructions here or email AWS security directly at aws-security@amazon.com.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-ecs-cli/blob/mainline/README.md
+  path: README.md
+  blob_sha: 450de241c7d48b7a744d6342484a0942fa5fd13f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 6b7aea9a4dbf839ba4e5ecb50649ea33a152edf0
+  retrieved: true
+- type: manifest
+  path: ecs-cli/vendor/gopkg.in/yaml.v2/go.mod
+  blob_sha: 1934e876945021c3ac47d0aab161477e43ae35a4
+  retrieved: true
+- type: manifest
+  path: ecs-cli/vendor/github.com/flynn/go-shlex/Makefile
+  blob_sha: 038d9a4896a46cba277c5fdd10815165404aa9c3
+  retrieved: true
+- type: manifest
+  path: ecs-cli/vendor/github.com/fsouza/go-dockerclient/Makefile
+  blob_sha: 483aa1bb4a2f892b6349a825a8f8ae4d724721c6
+  retrieved: true
+- type: manifest
+  path: ecs-cli/vendor/github.com/go-ini/ini/Makefile
+  blob_sha: 1316911d2df54082b1534bfba3b4d339b8948a60
+  retrieved: true
+- type: manifest
+  path: ecs-cli/vendor/github.com/jmespath/go-jmespath/Makefile
+  blob_sha: a828d2848f0d0d232222b0ca24d4ce155614c59f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1429366
+    Shell: 20229
+    Makefile: 4552
+- type: Git tree
+  status: captured
+  sha: 4809f7f8105b82b19b94c27a8cc02b1bcc9fc7e3
+  truncated: false
+- type: source_file
+  path: ecs-cli/main.go
+  blob_sha: b312e74133f0ee8f32cc53448af2f6d4ab2b0f92
+  retrieved: true
+- type: source_file
+  path: ecs-cli/integ/cmd/compose.go
+  blob_sha: bf5c8d625f28b6a69236a24e8bfdec423061ee3c
+  retrieved: true
+- type: source_file
+  path: ecs-cli/integ/cmd/configure.go
+  blob_sha: a35c81b16480ba70e82933eff103731daf5c6e3f
+  retrieved: true
+- type: source_file
+  path: ecs-cli/integ/cmd/down.go
+  blob_sha: c1684dc19f7a7eb0d77d55e804b3c32cd002fd76
+  retrieved: true

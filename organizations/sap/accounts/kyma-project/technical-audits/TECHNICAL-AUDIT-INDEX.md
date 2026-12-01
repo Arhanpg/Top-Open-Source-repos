@@ -1,10 +1,10 @@
 # Technical audits — kyma-project
 
-Updated: 2026-11-30T16:20:53+00:00
+Updated: 2026-12-01T09:14:47+00:00
 
 ## Status counts
 
-- evidence_only: 35
+- evidence_only: 41
 
 ## Repository dossiers
 
@@ -45,3 +45,9 @@ Updated: 2026-11-30T16:20:53+00:00
 | ip-auth-774841109 | evidence_only | [ip-auth-774841109.md](ip-auth-774841109.md) | [ip-auth-774841109.yaml](ip-auth-774841109.yaml) |
 | istio-489274556 | evidence_only | [istio-489274556.md](istio-489274556.md) | [istio-489274556.yaml](istio-489274556.yaml) |
 | k8s-prow-680101892 | evidence_only | [k8s-prow-680101892.md](k8s-prow-680101892.md) | [k8s-prow-680101892.yaml](k8s-prow-680101892.yaml) |
+| keda-manager-531822498 | evidence_only | [keda-manager-531822498.md](keda-manager-531822498.md) | [keda-manager-531822498.yaml](keda-manager-531822498.yaml) |
+| kim-snatch-911633537 | evidence_only | [kim-snatch-911633537.md](kim-snatch-911633537.md) | [kim-snatch-911633537.yaml](kim-snatch-911633537.yaml) |
+| kyma-139590616 | evidence_only | [kyma-139590616.md](kyma-139590616.md) | [kyma-139590616.yaml](kyma-139590616.yaml) |
+| kyma-companion-804236872 | evidence_only | [kyma-companion-804236872.md](kyma-companion-804236872.md) | [kyma-companion-804236872.yaml](kyma-companion-804236872.yaml) |
+| kyma-companion-manager-824046237 | evidence_only | [kyma-companion-manager-824046237.md](kyma-companion-manager-824046237.md) | [kyma-companion-manager-824046237.yaml](kyma-companion-manager-824046237.yaml) |
+| kyma-dashboard-557748850 | evidence_only | [kyma-dashboard-557748850.md](kyma-dashboard-557748850.md) | [kyma-dashboard-557748850.yaml](kyma-dashboard-557748850.yaml) |

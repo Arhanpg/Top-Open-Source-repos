@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:10:14+00:00'
+evidence_fingerprint: ae4c9b280845e112b1c534df5cd3d55a62b41cfd34fcc74526c79a86bfe83879
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/analytics-cloud-rpt15-prediction-demo
+  repository_id: 1324844330
+  url: https://github.com/SAP-samples/analytics-cloud-rpt15-prediction-demo
+  description: Trigger RPT-1.5 predictions directly from SAP Analytics Cloud via a Multi Action, using a FastAPI
+    backend on Cloud Foundry and data from Datasphere.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-07T09:21:28Z'
+  stars: 0
+  readme_url: https://github.com/SAP-samples/analytics-cloud-rpt15-prediction-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a7a92713f4addf453c4fe14bf0680e447489d8b8
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - prediction.py
+  repository_tree:
+    status: captured
+    sha: a21ec02e0a0900cd675cd44a2e8992085d3fbfd2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Run **RPT-1.5** predictions directly from **SAP Analytics Cloud (SAC)**.
+  why_used: Trigger RPT-1.5 predictions directly from SAP Analytics Cloud via a Multi Action, using a FastAPI backend
+    on Cloud Foundry and data from Datasphere.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - fastapi
+    - hdbcli
+    - pandas
+    - pydantic
+    - python-dotenv
+    - requests
+    - uvicorn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, prediction.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/analytics-cloud-rpt15-prediction-demo/blob/main/README.md
+  path: README.md
+  blob_sha: a7a92713f4addf453c4fe14bf0680e447489d8b8
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 893ad4b97166bc0894298a1dd912921df067fd34
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8184
+- type: Git tree
+  status: captured
+  sha: a21ec02e0a0900cd675cd44a2e8992085d3fbfd2
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: c019a423d0f8ada5aaf1faeffb6bd041690cdfa5
+  retrieved: true
+- type: source_file
+  path: prediction.py
+  blob_sha: 3a09e124a41cf652a11035f596252de3a8bed239
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:39:29+00:00
+- Generated: 2026-12-01T08:50:06+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: src/amazonrdsforpostgresql/index.ts, src/asana/index.ts, src/core/connectors/index.ts, src/core/flows/flow-time-updater/index.ts
 - Git tree state: captured
-- Evidence fingerprint: f7f6eb10fad66b18b6538f75d0f2657b3b8418f0e0fa28a19627f00eafe6314f
+- Evidence fingerprint: 5e0e55562d943373d4e83a23d7b3dc89ed3d9cb68fc401cd5e0ffed7f5c00e9d
 
 ## Unverified / unknown
 

@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:56:14+00:00'
+evidence_fingerprint: 39663b4a5efa1e4e4ae4563b8a004108f700ca00151e2849046c7026d12ae931
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/isaac_ros_teleop
+  repository_id: 1225080201
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_teleop
+  description: Teleoperation Solutions using XR headsets.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T06:57:23Z'
+  stars: 6
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_teleop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e01750513a9b3b65243e71bb06248164b6f0966a
+  manifest_paths:
+  - isaac_ros_teleop/CMakeLists.txt
+  - isaac_teleop_core/CMakeLists.txt
+  - teleop_ros2_interfaces/CMakeLists.txt
+  source_files_inspected:
+  - isaac_ros_teleop/src/pose_reset_main.cpp
+  - isaac_ros_teleop/src/pose_reset_node.cpp
+  - isaac_ros_teleop/include/isaac_ros_teleop/pose_reset_node.hpp
+  - isaac_ros_teleop/launch/isaac_ros_teleop.launch.py
+  repository_tree:
+    status: captured
+    sha: 689104451b11d2038371790743250e9ef1476de9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA-accelerated teleoperation solutions for robot data collection.
+  why_used: Teleoperation Solutions using XR headsets.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Shell
+    - Python
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_teleop/src/pose_reset_main.cpp,
+    isaac_ros_teleop/src/pose_reset_node.cpp, isaac_ros_teleop/include/isaac_ros_teleop/pose_reset_node.hpp, isaac_ros_teleop/launch/isaac_ros_teleop.launch.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_teleop/blob/main/README.md
+  path: README.md
+  blob_sha: e01750513a9b3b65243e71bb06248164b6f0966a
+  retrieved: true
+- type: manifest
+  path: isaac_ros_teleop/CMakeLists.txt
+  blob_sha: 42a25f378b45379ba08a10e05ba1eac5e6aec4a4
+  retrieved: true
+- type: manifest
+  path: isaac_teleop_core/CMakeLists.txt
+  blob_sha: 289a0e5cc4ac98a3807d06764ca86666eced7591
+  retrieved: true
+- type: manifest
+  path: teleop_ros2_interfaces/CMakeLists.txt
+  blob_sha: 365ac95ac0501eba2931858435f1fea253624d3c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 30198
+    Shell: 26821
+    Python: 14113
+    CMake: 8110
+- type: Git tree
+  status: captured
+  sha: 689104451b11d2038371790743250e9ef1476de9
+  truncated: false
+- type: source_file
+  path: isaac_ros_teleop/src/pose_reset_main.cpp
+  blob_sha: 474a92ca143787b58d4a30b3fb2984d3cd18146d
+  retrieved: true
+- type: source_file
+  path: isaac_ros_teleop/src/pose_reset_node.cpp
+  blob_sha: 77b1d29fe98ecdc4a04f4dce37b74ea36b1299bc
+  retrieved: true
+- type: source_file
+  path: isaac_ros_teleop/include/isaac_ros_teleop/pose_reset_node.hpp
+  blob_sha: 245dd053f18303c4786d6e82a0d8475fe99e77b3
+  retrieved: true
+- type: source_file
+  path: isaac_ros_teleop/launch/isaac_ros_teleop.launch.py
+  blob_sha: cc632f59eaafdb119867b4245db7c8b7a4567aba
+  retrieved: true

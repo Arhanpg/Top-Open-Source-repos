@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:00:06+00:00'
+evidence_fingerprint: ef02403b29e66ed71a81f6abe5634e385a8a872b1ce1ab67660b8a630f553a01
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleFL
+  repository_id: 210873203
+  url: https://github.com/PaddlePaddle/PaddleFL
+  description: Federated Deep Learning in PaddlePaddle
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-26T22:30:56Z'
+  stars: 511
+  readme_url: https://github.com/PaddlePaddle/PaddleFL/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6c7040a9e6c50c36a5e228af4b1d3e4cc1359cad
+  manifest_paths:
+  - CMakeLists.txt
+  - requirements.txt
+  - docs/Makefile
+  - docs/requirements.txt
+  - python/setup.py
+  - core/common/CMakeLists.txt
+  source_files_inspected:
+  - contrib/data_safety_training/image_classification/server/server.py
+  - python/paddle_fl/mobile/multi-job/main.py
+  - contrib/data_safety_training/image_classification/server/receiver.py
+  - contrib/data_safety_training/image_classification/server/user.py
+  repository_tree:
+    status: captured
+    sha: 30b004cad2c14b47b5f66c3a4a0015e05ca4a27e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DOC | Quick Start | 中文
+  why_used: Federated Deep Learning in PaddlePaddle
+  core_features:
+  - name: '2021.08: Two party federated learning in vertical scenario'
+    description: '2021.08: Two party federated learning in vertical scenario'
+    evidence:
+    - README.md#Recent Feature Release Roadmap
+  - name: '2021.Q4: GPU version of MPC, Split Learning Based vertical federated learning'
+    description: '2021.Q4: GPU version of MPC, Split Learning Based vertical federated learning'
+    evidence:
+    - README.md#Recent Feature Release Roadmap
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - CMake
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - mistune
+    - opencv-python
+    - paddle-serving-client
+    - paddlepaddle
+    - sphinx
+    - sphinx_rtd_theme
+    - zmq
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: contrib/data_safety_training/image_classification/server/server.py,
+    python/paddle_fl/mobile/multi-job/main.py, contrib/data_safety_training/image_classification/server/receiver.py,
+    contrib/data_safety_training/image_classification/server/user.py'
+  setup_and_usage:
+  - 'Installation steps: We provide three ways to install PaddleFL：'
+  - 'Installation steps: 1. Use PaddleFL in docker'
+  - 'Installation steps: We **highly recommend** to run PaddleFL in Docker'
+  - 'Installation steps: #Pull and run the docker'
+  - 'Installation steps: docker pull paddlepaddle/paddlefl:1.1.2'
+  - 'Installation steps: docker run --name --net=host -it -v $PWD:/paddle /bin/bash'
+  - 'Installation steps: 2. Install PaddleFL via installation package'
+  - 'Installation steps: We provide compiled PaddlePaddle and PaddleFL installation packages, you can download and
+    install them directly.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleFL/blob/master/README.md
+  path: README.md
+  blob_sha: 6c7040a9e6c50c36a5e228af4b1d3e4cc1359cad
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: dabbdaeb710eeb87916d287a1519288cfacc96cc
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 038c3e1a689532551fe1c293a9a60ce97169c0c6
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 2b1fa8edcc60fc29e87032633ed53f9dd9e39aa7
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: 58e281d0401d54c11808abf542d45107ab249e96
+  retrieved: true
+- type: manifest
+  path: core/common/CMakeLists.txt
+  blob_sha: 8c39015999f1919d9279ed12cacecd52eb91fe68
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1782408
+    C++: 1295623
+    Cuda: 129833
+    CMake: 57395
+    Shell: 27638
+    Makefile: 36
+- type: Git tree
+  status: captured
+  sha: 30b004cad2c14b47b5f66c3a4a0015e05ca4a27e
+  truncated: false
+- type: source_file
+  path: contrib/data_safety_training/image_classification/server/server.py
+  blob_sha: 0f73ddce22c299c8fddcd1784c325074bd5b4932
+  retrieved: true
+- type: source_file
+  path: python/paddle_fl/mobile/multi-job/main.py
+  blob_sha: 2b3dbd1faf56ed87fc75e3962bbef0ea6807b7ab
+  retrieved: true
+- type: source_file
+  path: contrib/data_safety_training/image_classification/server/receiver.py
+  blob_sha: 0ac474ac35e67ef9810baafdd20d5fb05a655f62
+  retrieved: true
+- type: source_file
+  path: contrib/data_safety_training/image_classification/server/user.py
+  blob_sha: 505c329f0ca8310824989d83af4a04f05714d49d
+  retrieved: true

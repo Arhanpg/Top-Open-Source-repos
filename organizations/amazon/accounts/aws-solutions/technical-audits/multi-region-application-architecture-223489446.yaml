@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:12:15+00:00'
+evidence_fingerprint: 8f13397887e601ad37dac6c737de0857cbdcfacb145d839d1a99319059546fd9
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/multi-region-application-architecture
+  repository_id: 223489446
+  url: https://github.com/aws-solutions/multi-region-application-architecture
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-30T14:15:54Z'
+  stars: 66
+  readme_url: https://github.com/aws-solutions/multi-region-application-architecture/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bec99da9566d2e93db2bd4f71142cf3352beccbc
+  manifest_paths:
+  - source/console/package.json
+  - source/dynamodb-global-table-configurer/package.json
+  - source/presentation-configurer/package.json
+  - source/routing-configurer/package.json
+  - source/stack-name-formatter/package.json
+  - source/stackset-output-consolidator/package.json
+  source_files_inspected:
+  - source/console/src/App.js
+  - source/console/src/index.js
+  - source/dynamodb-global-table-configurer/source/index.ts
+  - source/presentation-configurer/source/index.ts
+  repository_tree:
+    status: captured
+    sha: bab62c2e960cac13ef42d13d64e299b699187f21
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This AWS Solution has been archived and is no longer maintained by AWS. To discover other solutions,
+    please visit the AWS Solutions Library.
+  why_used: This AWS Solution has been archived and is no longer maintained by AWS. To discover other solutions,
+    please visit the AWS Solutions Library.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@fortawesome/fontawesome-svg-core'
+    - '@fortawesome/free-brands-svg-icons'
+    - '@fortawesome/free-solid-svg-icons'
+    - '@fortawesome/react-fontawesome'
+    - '@types/jest'
+    - '@types/node'
+    - aws-amplify
+    - aws-amplify-react
+    - aws-lambda
+    - aws-sdk
+    - aws-sdk-mock
+    - axios
+    - axios-mock-adapter
+    - bootstrap
+    - jest
+    - moment
+    - react
+    - react-bootstrap
+    - react-dom
+    - react-router-bootstrap
+    - react-router-dom
+    - react-scripts
+    - sinon
+    - ts-jest
+    - typescript
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/console/src/App.js,
+    source/console/src/index.js, source/dynamodb-global-table-configurer/source/index.ts, source/presentation-configurer/source/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/multi-region-application-architecture/blob/master/README.md
+  path: README.md
+  blob_sha: bec99da9566d2e93db2bd4f71142cf3352beccbc
+  retrieved: true
+- type: manifest
+  path: source/console/package.json
+  blob_sha: 8364f977f11216015f6a8678b4b060a96b695b52
+  retrieved: true
+- type: manifest
+  path: source/dynamodb-global-table-configurer/package.json
+  blob_sha: 030039b4eba0d5f19940e1562a9aa7341f0b6939
+  retrieved: true
+- type: manifest
+  path: source/presentation-configurer/package.json
+  blob_sha: 69549357b6445c878b77564d0f77301ee5bb1dcd
+  retrieved: true
+- type: manifest
+  path: source/routing-configurer/package.json
+  blob_sha: 25ce7c736c9ed906068fbdcbc7df34ad4cd826eb
+  retrieved: true
+- type: manifest
+  path: source/stack-name-formatter/package.json
+  blob_sha: ac18376732ba31aada60f90c440b570bab2502ab
+  retrieved: true
+- type: manifest
+  path: source/stackset-output-consolidator/package.json
+  blob_sha: ac046c418cacaabea2b56175aab9cd9c6bc6920d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 72786
+    JavaScript: 17937
+    Shell: 5026
+    CSS: 1450
+    HTML: 639
+- type: Git tree
+  status: captured
+  sha: bab62c2e960cac13ef42d13d64e299b699187f21
+  truncated: false
+- type: source_file
+  path: source/console/src/App.js
+  blob_sha: d3627c9599a84001f5c4f943e189760211ba7842
+  retrieved: true
+- type: source_file
+  path: source/console/src/index.js
+  blob_sha: 1b90f25edda958a9be02c09f7ae0e473d390a098
+  retrieved: true
+- type: source_file
+  path: source/dynamodb-global-table-configurer/source/index.ts
+  blob_sha: e8ddca42fd39355737d8756281dbe0f1e7bc4953
+  retrieved: true
+- type: source_file
+  path: source/presentation-configurer/source/index.ts
+  blob_sha: b4d703ddaf2f8c39d5b87248101e1e02d2ad2b8e
+  retrieved: true

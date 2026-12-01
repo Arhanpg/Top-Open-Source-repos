@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:05:42+00:00'
+evidence_fingerprint: 9a857156d56cb494bdd2d74b87d9a9c3a9f8869920d20229f9711728ef80c87f
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/kyma-companion
+  repository_id: 804236872
+  url: https://github.com/kyma-project/kyma-companion
+  description: A tool that brings AI to Kyma
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-28T16:51:11Z'
+  stars: 7
+  readme_url: https://github.com/kyma-project/kyma-companion/blob/main/README.md
+  readme_path: README.md
+  readme_sha: db387553c40cc4403e181db325f3ba53f687f886
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - doc_indexer/Dockerfile
+  - doc_indexer/pyproject.toml
+  - tests/blackbox/pyproject.toml
+  - scripts/python/wait-for-commit-check/requirements.txt
+  source_files_inspected:
+  - doc_indexer/src/main.py
+  - src/conversation_segmentation/main.py
+  - src/main.py
+  repository_tree:
+    status: captured
+    sha: 5ab2ebdda17da226256dea1855cd672504c2edc6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Kyma Companion provides in-app context-sensitive help and general assistance to Kyma users.
+  why_used: A tool that brings AI to Kyma
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - a2a-sdk
+    - aiohttp
+    - cryptography
+    - fastapi
+    - github-action-utils
+    - hdbcli
+    - kubernetes
+    - langchain
+    - langchain-community
+    - langchain-core
+    - langchain-hana
+    - oauthlib
+    - phonenumbers
+    - prometheus-client
+    - pydantic
+    - python-decouple
+    - python-json-logger
+    - python-multipart
+    - redis
+    - requests
+    - sap-ai-sdk-gen
+    - tenacity
+    - tiktoken
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: doc_indexer/src/main.py,
+    src/conversation_segmentation/main.py, src/main.py, doc_indexer/src/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/kyma-companion/blob/main/README.md
+  path: README.md
+  blob_sha: db387553c40cc4403e181db325f3ba53f687f886
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 1ea1462c06048baaf730f6e7c7be30bc6736f05b
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: d45c8dc3bf39d0784c9a1cddbe300a6d801d34a2
+  retrieved: true
+- type: manifest
+  path: doc_indexer/Dockerfile
+  blob_sha: 04855cd42b5cc017656a47ce35d9df4e0bf484ac
+  retrieved: true
+- type: manifest
+  path: doc_indexer/pyproject.toml
+  blob_sha: 0dcb3e0b5f11816e0aed3d420c3a5d2f7652fcef
+  retrieved: true
+- type: manifest
+  path: tests/blackbox/pyproject.toml
+  blob_sha: c0dca0771a2a2bfa2d28f0a18ad3178ca5705f23
+  retrieved: true
+- type: manifest
+  path: scripts/python/wait-for-commit-check/requirements.txt
+  blob_sha: 480d0c4bbf83d5592bb40e502c798014992d7dba
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1507854
+    Dockerfile: 53253
+    Shell: 41291
+- type: Git tree
+  status: captured
+  sha: 5ab2ebdda17da226256dea1855cd672504c2edc6
+  truncated: false
+- type: source_file
+  path: doc_indexer/src/main.py
+  blob_sha: f3baafeafa018447f731b6485882c88d1b092812
+  retrieved: true
+- type: source_file
+  path: src/conversation_segmentation/main.py
+  blob_sha: ed02b03c0667ea67f23d6298fe78b6728cb43951
+  retrieved: true
+- type: source_file
+  path: src/main.py
+  blob_sha: 87a17103e51c027ca30ae9b154a0eddc9eccda9b
+  retrieved: true
+- type: source_file
+  path: doc_indexer/src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-11-30T16:20:54+00:00
+Updated: 2026-12-01T09:14:49+00:00
 
 ## Status counts
 
-- evidence_only: 38
+- evidence_only: 42
 
 ## Repository dossiers
 
@@ -27,6 +27,10 @@ Updated: 2026-11-30T16:20:54+00:00
 | bt2-ftrace-to-ctf-1098930143 | evidence_only | [bt2-ftrace-to-ctf-1098930143.md](bt2-ftrace-to-ctf-1098930143.md) | [bt2-ftrace-to-ctf-1098930143.yaml](bt2-ftrace-to-ctf-1098930143.yaml) |
 | certtostore-520920900 | evidence_only | [certtostore-520920900.md](certtostore-520920900.md) | [certtostore-520920900.yaml](certtostore-520920900.yaml) |
 | charts-416687718 | evidence_only | [charts-416687718.md](charts-416687718.md) | [charts-416687718.yaml](charts-416687718.yaml) |
+| cityhub-sdk-42100909 | evidence_only | [cityhub-sdk-42100909.md](cityhub-sdk-42100909.md) | [cityhub-sdk-42100909.yaml](cityhub-sdk-42100909.yaml) |
+| cli-experimental-355152173 | evidence_only | [cli-experimental-355152173.md](cli-experimental-355152173.md) | [cli-experimental-355152173.yaml](cli-experimental-355152173.yaml) |
+| cmp-ra-component-525267988 | evidence_only | [cmp-ra-component-525267988.md](cmp-ra-component-525267988.md) | [cmp-ra-component-525267988.yaml](cmp-ra-component-525267988.yaml) |
+| cmp-test-suite-954612788 | evidence_only | [cmp-test-suite-954612788.md](cmp-test-suite-954612788.md) | [cmp-test-suite-954612788.yaml](cmp-test-suite-954612788.yaml) |
 | ctrlppcheck-577744078 | evidence_only | [ctrlppcheck-577744078.md](ctrlppcheck-577744078.md) | [ctrlppcheck-577744078.yaml](ctrlppcheck-577744078.yaml) |
 | debian12-cis-932117375 | evidence_only | [debian12-cis-932117375.md](debian12-cis-932117375.md) | [debian12-cis-932117375.yaml](debian12-cis-932117375.yaml) |
 | debian13-cis-1265182729 | evidence_only | [debian13-cis-1265182729.md](debian13-cis-1265182729.md) | [debian13-cis-1265182729.yaml](debian13-cis-1265182729.yaml) |

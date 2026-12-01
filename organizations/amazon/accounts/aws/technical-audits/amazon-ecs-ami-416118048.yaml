@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:02:54+00:00'
+evidence_fingerprint: 019f5383eeb4feb3e58de3ae9053554523f15bba6601ef4b6756556ffde6dfe7
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-ecs-ami
+  repository_id: 416118048
+  url: https://github.com/aws/amazon-ecs-ami
+  description: Packer recipes for building the official ECS-optimized Amazon Linux AMIs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T02:58:32Z'
+  stars: 240
+  readme_url: https://github.com/aws/amazon-ecs-ami/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dda3a8406a1af59e2c585085bbaecea30124b711
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - amazon-ecs-logs-collector/ecs-logs-collector.sh
+  - generate-release-notes.sh
+  - generate-release-vars.sh
+  - scripts/al2/install-kernel5dot10.sh
+  repository_tree:
+    status: captured
+    sha: 201b8e1cfd43aaa47084d602197a6cdb5f7e02c3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > The ECS-optimized Amazon Linux 1 AMI (AL1) has reached its end-of-life (EOL) on September
+    15, 2025. > The ECS-optimized Amazon Linux 2 AMI (AL2) has reached its EOL on June 30, 2026, mirroring the same
+    EOL date of the upstream Amazon Linux 2 Operating System. > We encourage customers to upgrade their applications
+    to use Amazon Linux 2023, which includes long term support through 2029.'
+  why_used: Packer recipes for building the official ECS-optimized Amazon Linux AMIs
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - HCL
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amazon-ecs-logs-collector/ecs-logs-collector.sh,
+    generate-release-notes.sh, generate-release-vars.sh, scripts/al2/install-kernel5dot10.sh'
+  setup_and_usage:
+  - 'Installation Details: The ECS logs collector is installed during the AMI build process with the following characteristics:'
+  - 'Installation Details: - **Installation Location**: /opt/amazon/ecs/ecs-logs-collector.sh'
+  - 'Installation Details: - **Version Tracking**: A version file is stored at /opt/amazon/ecs/ECS_LOGS_COLLECTOR_VERSION
+    containing the git commit hash'
+  - 'Installation Details: - **Permissions**: The script is executable and ready to use immediately after AMI launch'
+  - 'Installation Details: - **Source**: Installed from the local script directory ./amazon-ecs-logs-collector/'
+  - 'Installation Details: > For detailed usage information, visit: https://github.com/aws/amazon-ecs-logs-collector/?tab=readme-ov-file#usage'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-ecs-ami/blob/main/README.md
+  path: README.md
+  blob_sha: dda3a8406a1af59e2c585085bbaecea30124b711
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 7cc793a7647fbf86ab5c07ce980eb6dc57fc5cc4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 142691
+    HCL: 41923
+    Makefile: 4053
+- type: Git tree
+  status: captured
+  sha: 201b8e1cfd43aaa47084d602197a6cdb5f7e02c3
+  truncated: false
+- type: source_file
+  path: amazon-ecs-logs-collector/ecs-logs-collector.sh
+  blob_sha: 99542b57fd0b701aa43dae666541238810cacac3
+  retrieved: true
+- type: source_file
+  path: generate-release-notes.sh
+  blob_sha: 6f1a33ccedc048db9478635c9c7416d163123f0e
+  retrieved: true
+- type: source_file
+  path: generate-release-vars.sh
+  blob_sha: 020f73575576600f76ed881cb10cdb24ca751763
+  retrieved: true
+- type: source_file
+  path: scripts/al2/install-kernel5dot10.sh
+  blob_sha: 2895925573e2557fec3457a43df2ac4b3a1f8660
+  retrieved: true

@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:09:34+00:00'
+evidence_fingerprint: 78ceaf2b95778c59cbccc7ced161612c3ca3fc302c1d6ff5cc48b3b85e0d5f7c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Eigensolver_gpu
+  repository_id: 92551715
+  url: https://github.com/NVIDIA/Eigensolver_gpu
+  description: GPU Eigensolver for symmetric/hermitian matrices.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-18T21:04:21Z'
+  stars: 70
+  readme_url: https://github.com/NVIDIA/Eigensolver_gpu/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fecd809dc61f192aa51804e58696fde4f74a0c66
+  manifest_paths:
+  - lib_eigsolve/Makefile
+  - test_driver/Makefile
+  source_files_inspected:
+  - test_driver/wallclock.c
+  repository_tree:
+    status: captured
+    sha: 74db8c671a11340e8152732805e7540eb447575b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: GPU Eigensolver for Quantum ESPRESSO package
+  why_used: GPU Eigensolver for symmetric/hermitian matrices.
+  core_features: []
+  technology_stack:
+    languages:
+    - Fortran
+    - Makefile
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: test_driver/wallclock.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Eigensolver_gpu/blob/master/README.md
+  path: README.md
+  blob_sha: fecd809dc61f192aa51804e58696fde4f74a0c66
+  retrieved: true
+- type: manifest
+  path: lib_eigsolve/Makefile
+  blob_sha: 0e414dca8d1b7ae8c439f683abfa0ca6f4c5c788
+  retrieved: true
+- type: manifest
+  path: test_driver/Makefile
+  blob_sha: 7b379f97876d1fba85d3b188f016f549196a9176
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Fortran: 144042
+    Makefile: 2770
+    C: 1409
+- type: Git tree
+  status: captured
+  sha: 74db8c671a11340e8152732805e7540eb447575b
+  truncated: false
+- type: source_file
+  path: test_driver/wallclock.c
+  blob_sha: 3d08b0668d13bceb94e37214cbb113187c5222b1
+  retrieved: true

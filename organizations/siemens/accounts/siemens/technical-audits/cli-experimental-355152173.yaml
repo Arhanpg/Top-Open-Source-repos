@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:01:58+00:00'
+evidence_fingerprint: 808d03d56e74b72691789b7393c9705d45f97c08de6b8da363439a9a1742edbd
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/cli-experimental
+  repository_id: 355152173
+  url: https://github.com/siemens/cli-experimental
+  description: Experimental Kubectl libraries and commands.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2021-04-08T16:32:59Z'
+  stars: 1
+  readme_url: https://github.com/siemens/cli-experimental/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b537feae3f906e83585af92fbbe6ebf91ec984e1
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - site/go.mod
+  - site/package.json
+  - site/themes/docsy/userguide/package.json
+  source_files_inspected:
+  - main.go
+  - util/dyctl/main.go
+  - cmd/apply/apply.go
+  - cmd/apply/apply_test.go
+  repository_tree:
+    status: captured
+    sha: ca3b0f2ad629a8ee86200589062dd769b85bd11f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Experimental Kubectl libraries and commands.
+  why_used: Experimental Kubectl libraries and commands.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - CSS
+    - HTML
+    - SCSS
+    - JavaScript
+    - Shell
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - autoprefixer
+    - contrib.go.opencensus.io/exporter/ocagent
+    - github.com/Azure/go-autorest
+    - github.com/dgrijalva/jwt-go
+    - github.com/evanphx/json-patch
+    - github.com/ghodss/yaml
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/spec
+    - github.com/gogo/protobuf
+    - github.com/golang/mock
+    - github.com/google/btree
+    - github.com/google/wire
+    - github.com/googleapis/gnostic
+    - github.com/gophercloud/gophercloud
+    - github.com/gregjones/httpcache
+    - github.com/grpc-ecosystem/grpc-gateway
+    - github.com/imdario/mergo
+    - github.com/json-iterator/go
+    - github.com/mitchellh/go-homedir
+    - github.com/onsi/ginkgo
+    - github.com/onsi/gomega
+    - github.com/peterbourgon/diskv
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - go.opencensus.io
+    - go.uber.org/atomic
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - gopkg.in/src-d/go-git.v4
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - postcss-cli
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/kustomize
+    - sigs.k8s.io/testing_frameworks
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, util/dyctl/main.go,
+    cmd/apply/apply.go, cmd/apply/apply_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/cli-experimental/blob/master/README.md
+  path: README.md
+  blob_sha: b537feae3f906e83585af92fbbe6ebf91ec984e1
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 21c504885b84b73bbe117efa6f7382a32290b4d6
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: c16cc044ccbac120e8a8084475c6cc64e012c728
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 0deee73171088fb5a79d6843177bae48756a71f8
+  retrieved: true
+- type: manifest
+  path: site/go.mod
+  blob_sha: fc40c45143add078b175f49a420a0b67b7e387d8
+  retrieved: true
+- type: manifest
+  path: site/package.json
+  blob_sha: edf28a2e8049c46b2cae2267cf9a1b9164315ff8
+  retrieved: true
+- type: manifest
+  path: site/themes/docsy/userguide/package.json
+  blob_sha: a87e68204b12e2e64d0818f22b862035f4762081
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 373734
+    CSS: 173597
+    HTML: 38463
+    SCSS: 24655
+    JavaScript: 11894
+    Shell: 7624
+    Makefile: 1129
+    Dockerfile: 461
+- type: Git tree
+  status: captured
+  sha: ca3b0f2ad629a8ee86200589062dd769b85bd11f
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 57f7f467fbe35c0f74c44081ca249954851d98af
+  retrieved: true
+- type: source_file
+  path: util/dyctl/main.go
+  blob_sha: 9539ddb19fe3ec12f4039462b0ed5c5f28d190ff
+  retrieved: true
+- type: source_file
+  path: cmd/apply/apply.go
+  blob_sha: 9c6cf5d0d2195a0be3d5a31dee4ee399343a7d86
+  retrieved: true
+- type: source_file
+  path: cmd/apply/apply_test.go
+  blob_sha: 030f00d85a663bca19d97104410c354263fd7b39
+  retrieved: true

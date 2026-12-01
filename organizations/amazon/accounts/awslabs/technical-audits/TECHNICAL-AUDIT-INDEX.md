@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-11-30T16:20:55+00:00
+Updated: 2026-12-01T09:14:52+00:00
 
 ## Status counts
 
-- evidence_only: 36
+- evidence_only: 42
 
 ## Repository dossiers
 
@@ -12,7 +12,13 @@ Updated: 2026-11-30T16:20:55+00:00
 |---|---|---|---|
 | a2a-agent-registry-on-aws-1075669196 | evidence_only | [a2a-agent-registry-on-aws-1075669196.md](a2a-agent-registry-on-aws-1075669196.md) | [a2a-agent-registry-on-aws-1075669196.yaml](a2a-agent-registry-on-aws-1075669196.yaml) |
 | accelerated-compute-tutorials-1316639322 | evidence_only | [accelerated-compute-tutorials-1316639322.md](accelerated-compute-tutorials-1316639322.md) | [accelerated-compute-tutorials-1316639322.yaml](accelerated-compute-tutorials-1316639322.yaml) |
+| adatune-193592210 | evidence_only | [adatune-193592210.md](adatune-193592210.md) | [adatune-193592210.yaml](adatune-193592210.yaml) |
+| aft-blueprints-837738462 | evidence_only | [aft-blueprints-837738462.md](aft-blueprints-837738462.md) | [aft-blueprints-837738462.yaml](aft-blueprints-837738462.yaml) |
+| agent-behavior-validator-1352784824 | evidence_only | [agent-behavior-validator-1352784824.md](agent-behavior-validator-1352784824.md) | [agent-behavior-validator-1352784824.yaml](agent-behavior-validator-1352784824.yaml) |
+| agent-builder-toolkit-aws-transform-1220428135 | evidence_only | [agent-builder-toolkit-aws-transform-1220428135.md](agent-builder-toolkit-aws-transform-1220428135.md) | [agent-builder-toolkit-aws-transform-1220428135.yaml](agent-builder-toolkit-aws-transform-1220428135.yaml) |
+| agent-dev-toolkit-1012741836 | evidence_only | [agent-dev-toolkit-1012741836.md](agent-dev-toolkit-1012741836.md) | [agent-dev-toolkit-1012741836.yaml](agent-dev-toolkit-1012741836.yaml) |
 | agent-evalkit-1093852726 | evidence_only | [agent-evalkit-1093852726.md](agent-evalkit-1093852726.md) | [agent-evalkit-1093852726.yaml](agent-evalkit-1093852726.yaml) |
+| agent-evaluation-774582281 | evidence_only | [agent-evaluation-774582281.md](agent-evaluation-774582281.md) | [agent-evaluation-774582281.yaml](agent-evaluation-774582281.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |

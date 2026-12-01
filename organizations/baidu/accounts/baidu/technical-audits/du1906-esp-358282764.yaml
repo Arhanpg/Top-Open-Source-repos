@@ -1,0 +1,178 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:13:03+00:00'
+evidence_fingerprint: f6077e9e98a5793bf4c2c8fc07a99d21957cd84c41d1ca9c5536da4887322a4f
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/du1906_esp
+  repository_id: 358282764
+  url: https://github.com/baidu/du1906_esp
+  description: DUHOME AIOT platform based on du1906 and esp32
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-29T06:22:42Z'
+  stars: 22
+  readme_url: https://github.com/baidu/du1906_esp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ec1c73a6965e3c42c1f55cf199d5ecca3ae7d6f3
+  manifest_paths:
+  - du1906/CMakeLists.txt
+  - du1906/Makefile
+  - du1906/esp-adf/CMakeLists.txt
+  - du1906/main/CMakeLists.txt
+  - du1906/components/app_init/CMakeLists.txt
+  - du1906/components/audio_flash_tone/CMakeLists.txt
+  source_files_inspected:
+  - du1906/esp-adf/esp-idf/components/nimble/nimble/apps/blecent/src/main.c
+  - du1906/esp-adf/esp-idf/components/nimble/nimble/apps/blecsc/src/main.c
+  - du1906/esp-adf/esp-idf/components/nimble/nimble/apps/blehci/src/main.c
+  - du1906/esp-adf/esp-idf/components/nimble/nimble/apps/blehr/src/main.c
+  repository_tree:
+    status: captured
+    sha: 39b487675a967c45e1d8e7d34ddc8d5731ad0781
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This example shows how to use ESP32-Korvo-DU1906 board working with DuHome AIOT Voice Platform (度家-AIOT语音平台).The
+    board supports features such as:'
+  why_used: DUHOME AIOT platform based on du1906 and esp32
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - Python
+    - PHP
+    - Shell
+    - Makefile
+    - CMake
+    - Ruby
+    - M4
+    - Assembly
+    - Go
+    - Perl
+    - HTML
+    - Roff
+    - XSLT
+    - Cython
+    - Batchfile
+    - Yacc
+    - Inno Setup
+    - Lex
+    - Smarty
+    - Dockerfile
+    - GDB
+    - TeX
+    - CSS
+    - SmPL
+    - VBScript
+    - Tcl
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: du1906/esp-adf/esp-idf/components/nimble/nimble/apps/blecent/src/main.c,
+    du1906/esp-adf/esp-idf/components/nimble/nimble/apps/blecsc/src/main.c, du1906/esp-adf/esp-idf/components/nimble/nimble/apps/blehci/src/main.c,
+    du1906/esp-adf/esp-idf/components/nimble/nimble/apps/blehr/src/main.c'
+  setup_and_usage:
+  - '2.5.3 Usage: Please refer to 2.6 jumpstart part.'
+  - '2.6.3.3 Buttons usage: Name of Button | Short press | Long press'
+  - '2.6.3.3 Buttons usage: VOL + | Volume up | NA'
+  - '2.6.3.3 Buttons usage: VOL - | Volume down| NA'
+  - '2.6.3.3 Buttons usage: MUTE | Enter mute mode |Enter/Exit BT mode'
+  - '2.6.3.3 Buttons usage: FUNC | NA |Setting Wi-Fi'
+  - '2.6.3.4 dip switch usage: **Note: you have to make sure your dip switch are used correctly**'
+  - '2.6.3.4 dip switch usage: |Key Componenet | Description|'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/du1906_esp/blob/main/README.md
+  path: README.md
+  blob_sha: ec1c73a6965e3c42c1f55cf199d5ecca3ae7d6f3
+  retrieved: true
+- type: manifest
+  path: du1906/CMakeLists.txt
+  blob_sha: 8bcb1fc52c07439840915dfb0d27ed4e3115018f
+  retrieved: true
+- type: manifest
+  path: du1906/Makefile
+  blob_sha: 3c6336748096b2517c3899212789f55db284ce1b
+  retrieved: true
+- type: manifest
+  path: du1906/esp-adf/CMakeLists.txt
+  blob_sha: f86d7f315f6539877fabf5f94be31580fe8db21a
+  retrieved: true
+- type: manifest
+  path: du1906/main/CMakeLists.txt
+  blob_sha: 1efa78943054c68d175495398a3c911851355b1d
+  retrieved: true
+- type: manifest
+  path: du1906/components/app_init/CMakeLists.txt
+  blob_sha: 03b100e9bc5eba164c5c75e24a474b21dc04e8b1
+  retrieved: true
+- type: manifest
+  path: du1906/components/audio_flash_tone/CMakeLists.txt
+  blob_sha: 541837171c1356af85ea88827207da96d64ff6b8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 61634702
+    C++: 8511956
+    Python: 2541601
+    PHP: 1081220
+    Shell: 702581
+    Makefile: 580896
+    CMake: 472079
+    Ruby: 232742
+    M4: 182931
+    Assembly: 175699
+    Go: 146670
+    Perl: 133212
+    HTML: 118381
+    Roff: 102712
+    XSLT: 80335
+    Cython: 71745
+    Batchfile: 15977
+    Yacc: 15875
+    Inno Setup: 14307
+    Lex: 7273
+    Smarty: 5972
+    Dockerfile: 5906
+    GDB: 2765
+    TeX: 1961
+    CSS: 1340
+    SmPL: 354
+    VBScript: 294
+    Tcl: 110
+- type: Git tree
+  status: captured
+  sha: 39b487675a967c45e1d8e7d34ddc8d5731ad0781
+  truncated: false
+- type: source_file
+  path: du1906/esp-adf/esp-idf/components/nimble/nimble/apps/blecent/src/main.c
+  blob_sha: f14da346afae1d1e925671f7e8c4575ca19d7d6d
+  retrieved: true
+- type: source_file
+  path: du1906/esp-adf/esp-idf/components/nimble/nimble/apps/blecsc/src/main.c
+  blob_sha: 60f0b3d8f7953f4aa55257c5aa814d500c35775f
+  retrieved: true
+- type: source_file
+  path: du1906/esp-adf/esp-idf/components/nimble/nimble/apps/blehci/src/main.c
+  blob_sha: 040c1572cb2bf183d7eb9964f1b27413f9762559
+  retrieved: true
+- type: source_file
+  path: du1906/esp-adf/esp-idf/components/nimble/nimble/apps/blehr/src/main.c
+  blob_sha: bf0f3f302c0f89e681f23fd5ba51a15a4d53b6e2
+  retrieved: true

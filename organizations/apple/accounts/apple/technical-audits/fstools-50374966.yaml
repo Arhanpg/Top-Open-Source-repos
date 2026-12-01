@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:04:14+00:00'
+evidence_fingerprint: 93ecd225a66dac55a98e7a1349c1c30aa9850c028f33e5d7b88a09a9f0615d62
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/fstools
+  repository_id: 50374966
+  url: https://github.com/apple/fstools
+  description: The Filesystem Tools project is a place where the Apple filesystem teams will be publishing some
+    of the tools we use to test the filesystems that are part of macOS. These tools will be useful to developers
+    who are writing new macOS filesystems, or testing macOS network filesystems against their servers.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-09-14T18:58:57Z'
+  stars: 72
+  readme_url: https://github.com/apple/fstools/blob/master/src/fstorture/README
+  readme_path: src/fstorture/README
+  readme_sha: efc84f3b039f590f7b268508bf65257a04a2316d
+  manifest_paths:
+  - src/fstorture/Makefile
+  - src/fsx/Makefile
+  source_files_inspected:
+  - src/fstorture/basictypes.h
+  - src/fstorture/cmpdir.c
+  - src/fstorture/cmpdir.h
+  - src/fstorture/cmpfile.c
+  repository_tree:
+    status: captured
+    sha: bf3683d0f8be379787654eec0b22add1cf1b9349
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the README file for fstorture, a test program written to find bugs in Sharity. This test program
+    performs random operations on the filesystem and verifies the results.
+  why_used: The Filesystem Tools project is a place where the Apple filesystem teams will be publishing some of
+    the tools we use to test the filesystems that are part of macOS. These tools will be useful to developers who
+    are writing new macOS filesystems, or testing macOS network filesystems against their servers.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/fstorture/basictypes.h,
+    src/fstorture/cmpdir.c, src/fstorture/cmpdir.h, src/fstorture/cmpfile.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/fstools/blob/master/src/fstorture/README
+  path: src/fstorture/README
+  blob_sha: efc84f3b039f590f7b268508bf65257a04a2316d
+  retrieved: true
+- type: manifest
+  path: src/fstorture/Makefile
+  blob_sha: 90d46c0e06f14c92834689b33dcf44d43193bff3
+  retrieved: true
+- type: manifest
+  path: src/fsx/Makefile
+  blob_sha: edb7a16e176b12ce2045bb8381f0687531431092
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 109215
+    Shell: 3328
+    Makefile: 3266
+- type: Git tree
+  status: captured
+  sha: bf3683d0f8be379787654eec0b22add1cf1b9349
+  truncated: false
+- type: source_file
+  path: src/fstorture/basictypes.h
+  blob_sha: fbcb10d25f818523d49c15b9527c17fde8554184
+  retrieved: true
+- type: source_file
+  path: src/fstorture/cmpdir.c
+  blob_sha: 922dfa03c22774a05662ebfb2108eb33aaed0fb9
+  retrieved: true
+- type: source_file
+  path: src/fstorture/cmpdir.h
+  blob_sha: d5cfe05c27eb6a9eee5379236e5ddba0c60b017b
+  retrieved: true
+- type: source_file
+  path: src/fstorture/cmpfile.c
+  blob_sha: 03353efe1ba32c6d009c02aa749a580556228573
+  retrieved: true

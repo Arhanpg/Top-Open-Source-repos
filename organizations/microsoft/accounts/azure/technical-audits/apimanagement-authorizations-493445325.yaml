@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:04:46+00:00'
+evidence_fingerprint: 27b59d09fa55ee92ee6ef77c8eff36be0f46d882f34cdd33814079ff0f027b25
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/APIManagement-Authorizations
+  repository_id: 493445325
+  url: https://github.com/Azure/APIManagement-Authorizations
+  description: ' API Authorization(s) made easy. Simplify connecting to SaaS'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-20T15:24:30Z'
+  stars: 14
+  readme_url: https://github.com/Azure/APIManagement-Authorizations/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0986bc3315d32818a8e0686e4f6168bbaa62d39b
+  manifest_paths: []
+  source_files_inspected:
+  - samples/functions/replyToNewGithubDiscussion/ApimService.cs
+  - samples/functions/replyToNewGithubDiscussion/GitHubDiscussionComment.cs
+  - samples/functions/replyToNewGithubDiscussion/ReplyToNewGithubDiscussion.cs
+  - samples/functions/replyToNewGithubDiscussion/ReplyToNewGithubDiscussionTimeTrigger.cs
+  repository_tree:
+    status: captured
+    sha: 0ef95e5ef8976cb3b333b4fafbc76c32c70e9571
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Introducing **API Management Authorizations** 🗝️ - _Simple, Distributed, Secure, Managed Token Store_
+  why_used: API Authorization(s) made easy. Simplify connecting to SaaS
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/functions/replyToNewGithubDiscussion/ApimService.cs,
+    samples/functions/replyToNewGithubDiscussion/GitHubDiscussionComment.cs, samples/functions/replyToNewGithubDiscussion/ReplyToNewGithubDiscussion.cs,
+    samples/functions/replyToNewGithubDiscussion/ReplyToNewGithubDiscussionTimeTrigger.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/APIManagement-Authorizations/blob/main/README.md
+  path: README.md
+  blob_sha: 0986bc3315d32818a8e0686e4f6168bbaa62d39b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 33676
+- type: Git tree
+  status: captured
+  sha: 0ef95e5ef8976cb3b333b4fafbc76c32c70e9571
+  truncated: false
+- type: source_file
+  path: samples/functions/replyToNewGithubDiscussion/ApimService.cs
+  blob_sha: a13850d1b2ff669bdbf1eec7e0196e93213f1c20
+  retrieved: true
+- type: source_file
+  path: samples/functions/replyToNewGithubDiscussion/GitHubDiscussionComment.cs
+  blob_sha: db76197c41140d1a957819146368b84d69f0617e
+  retrieved: true
+- type: source_file
+  path: samples/functions/replyToNewGithubDiscussion/ReplyToNewGithubDiscussion.cs
+  blob_sha: c1efc191b7bcb5e724e18b642742e5a646939e41
+  retrieved: true
+- type: source_file
+  path: samples/functions/replyToNewGithubDiscussion/ReplyToNewGithubDiscussionTimeTrigger.cs
+  blob_sha: 6e66d5a848f103e2f738b353887f2e35f0e089fc
+  retrieved: true

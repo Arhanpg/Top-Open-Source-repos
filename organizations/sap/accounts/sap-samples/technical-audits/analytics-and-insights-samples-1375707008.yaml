@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:01:34+00:00'
+evidence_fingerprint: c57a6793d2d56a2d6a4ec09bc87bb87e92d42d5f5ed479cd90896ab4e054dc6b
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/analytics-and-insights-samples
+  repository_id: 1375707008
+  url: https://github.com/SAP-samples/analytics-and-insights-samples
+  description: Samples for BTP, BDC, Datasphere, SAC and AI from the Analytics & Insights organisation
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-29T11:43:08Z'
+  stars: 0
+  readme_url: https://github.com/SAP-samples/analytics-and-insights-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7431cd5fb9e1be35356465b54f7f145293ab83fb
+  manifest_paths:
+  - analytics-cloud-rpt15-prediction-demo/requirements.txt
+  source_files_inspected:
+  - analytics-cloud-rpt15-prediction-demo/main.py
+  - analytics-cloud-rpt15-prediction-demo/prediction.py
+  repository_tree:
+    status: captured
+    sha: c17604961b2380de1c59d231f305036b1f922c36
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A collection of end-to-end samples and demos built by the SAP Analytics & Insights team, covering SAP
+    Analytics Cloud, SAP Datasphere, SAP AI Core, and related services.
+  why_used: Samples for BTP, BDC, Datasphere, SAC and AI from the Analytics & Insights organisation
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - fastapi
+    - hdbcli
+    - pandas
+    - pydantic
+    - python-dotenv
+    - requests
+    - uvicorn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: analytics-cloud-rpt15-prediction-demo/main.py,
+    analytics-cloud-rpt15-prediction-demo/prediction.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/analytics-and-insights-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 7431cd5fb9e1be35356465b54f7f145293ab83fb
+  retrieved: true
+- type: manifest
+  path: analytics-cloud-rpt15-prediction-demo/requirements.txt
+  blob_sha: 893ad4b97166bc0894298a1dd912921df067fd34
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8184
+- type: Git tree
+  status: captured
+  sha: c17604961b2380de1c59d231f305036b1f922c36
+  truncated: false
+- type: source_file
+  path: analytics-cloud-rpt15-prediction-demo/main.py
+  blob_sha: c019a423d0f8ada5aaf1faeffb6bd041690cdfa5
+  retrieved: true
+- type: source_file
+  path: analytics-cloud-rpt15-prediction-demo/prediction.py
+  blob_sha: 3a09e124a41cf652a11035f596252de3a8bed239
+  retrieved: true

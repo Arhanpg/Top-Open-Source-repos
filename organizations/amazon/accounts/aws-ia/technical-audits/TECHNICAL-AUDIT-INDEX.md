@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-11-30T16:20:54+00:00
+Updated: 2026-12-01T09:14:50+00:00
 
 ## Status counts
 
-- evidence_only: 53
+- evidence_only: 59
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -64,4 +64,10 @@ Updated: 2026-11-30T16:20:54+00:00
 | cfn-ps-connect-integration-perficient-msdynamics-682244429 | evidence_only | [cfn-ps-connect-integration-perficient-msdynamics-682244429.md](cfn-ps-connect-integration-perficient-msdynamics-682244429.md) | [cfn-ps-connect-integration-perficient-msdynamics-682244429.yaml](cfn-ps-connect-integration-perficient-msdynamics-682244429.yaml) |
 | cfn-ps-connect-integration-servicenow-itsm-682321681 | evidence_only | [cfn-ps-connect-integration-servicenow-itsm-682321681.md](cfn-ps-connect-integration-servicenow-itsm-682321681.md) | [cfn-ps-connect-integration-servicenow-itsm-682321681.yaml](cfn-ps-connect-integration-servicenow-itsm-682321681.yaml) |
 | cfn-ps-crest-infosolutions-cloudmeet-682655064 | evidence_only | [cfn-ps-crest-infosolutions-cloudmeet-682655064.md](cfn-ps-crest-infosolutions-cloudmeet-682655064.md) | [cfn-ps-crest-infosolutions-cloudmeet-682655064.yaml](cfn-ps-crest-infosolutions-cloudmeet-682655064.yaml) |
+| cfn-ps-cribl-cloudtrail-682320436 | evidence_only | [cfn-ps-cribl-cloudtrail-682320436.md](cfn-ps-cribl-cloudtrail-682320436.md) | [cfn-ps-cribl-cloudtrail-682320436.yaml](cfn-ps-cribl-cloudtrail-682320436.yaml) |
+| cfn-ps-cribl-logstream-682654947 | evidence_only | [cfn-ps-cribl-logstream-682654947.md](cfn-ps-cribl-logstream-682654947.md) | [cfn-ps-cribl-logstream-682654947.yaml](cfn-ps-cribl-logstream-682654947.yaml) |
+| cfn-ps-cribl-stream-privatelink-ami-682231155 | evidence_only | [cfn-ps-cribl-stream-privatelink-ami-682231155.md](cfn-ps-cribl-stream-privatelink-ami-682231155.md) | [cfn-ps-cribl-stream-privatelink-ami-682231155.yaml](cfn-ps-cribl-stream-privatelink-ami-682231155.yaml) |
+| cfn-ps-ct-newrelic-one-682289018 | evidence_only | [cfn-ps-ct-newrelic-one-682289018.md](cfn-ps-ct-newrelic-one-682289018.md) | [cfn-ps-ct-newrelic-one-682289018.yaml](cfn-ps-ct-newrelic-one-682289018.yaml) |
+| cfn-ps-ct-trend-micro-cloud-one-conformity-682316753 | evidence_only | [cfn-ps-ct-trend-micro-cloud-one-conformity-682316753.md](cfn-ps-ct-trend-micro-cloud-one-conformity-682316753.md) | [cfn-ps-ct-trend-micro-cloud-one-conformity-682316753.yaml](cfn-ps-ct-trend-micro-cloud-one-conformity-682316753.yaml) |
+| cfn-ps-darktrace-vsensor-682291760 | evidence_only | [cfn-ps-darktrace-vsensor-682291760.md](cfn-ps-darktrace-vsensor-682291760.md) | [cfn-ps-darktrace-vsensor-682291760.yaml](cfn-ps-darktrace-vsensor-682291760.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

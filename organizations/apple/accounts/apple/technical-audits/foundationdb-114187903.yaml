@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:59:43+00:00'
+evidence_fingerprint: 62f260b324a6a52e44a1c0262e61549d3625d4473b199522960cfef3fc12d3bd
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/foundationdb
+  repository_id: 114187903
+  url: https://github.com/apple/foundationdb
+  description: FoundationDB - the open source, distributed, transactional key-value store
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-29T06:43:18Z'
+  stars: 16880
+  readme_url: https://github.com/apple/foundationdb/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 76d31712c522e37f466b83198dab4bb3cbf6f180
+  manifest_paths:
+  - CMakeLists.txt
+  - bindings/CMakeLists.txt
+  - contrib/CMakeLists.txt
+  - documentation/CMakeLists.txt
+  - fdbbackup/CMakeLists.txt
+  - fdbcli/CMakeLists.txt
+  source_files_inspected:
+  - bindings/go/src/internal/gen_errors/main.go
+  - packaging/docker/samples/golang/app/main.go
+  - packaging/docker/samples/python/app/server.py
+  - contrib/replay/main.go
+  repository_tree:
+    status: captured
+    sha: 66082ba25341f1128911e046e5d75f2353444146
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: FoundationDB is a distributed database designed to handle large volumes of structured data across clusters
+    of commodity servers. It organizes data as an ordered key-value store and employs ACID transactions for all
+    operations. It is especially well-suited for read/write workloads, but also has excellent performance for write-intensive
+    workloads. Users interact with the database using API language bindings.
+  why_used: FoundationDB - the open source, distributed, transactional key-value store
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Python
+    - Java
+    - Go
+    - CMake
+    - Shell
+    - HTML
+    - Ruby
+    - Swift
+    - C#
+    - Assembly
+    - JavaScript
+    - Rust
+    - CSS
+    - Dockerfile
+    - Rich Text Format
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bindings/go/src/internal/gen_errors/main.go,
+    packaging/docker/samples/golang/app/main.go, packaging/docker/samples/python/app/server.py, contrib/replay/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/foundationdb/blob/main/README.md
+  path: README.md
+  blob_sha: 76d31712c522e37f466b83198dab4bb3cbf6f180
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 87c88834b68939d9b49d9d76676b5ff317339bdd
+  retrieved: true
+- type: manifest
+  path: bindings/CMakeLists.txt
+  blob_sha: 94a03d4cba7bcb27deb99d171d96ca4d15e029ba
+  retrieved: true
+- type: manifest
+  path: contrib/CMakeLists.txt
+  blob_sha: 5afeaac2013b781c69624ae48091e0db3852379c
+  retrieved: true
+- type: manifest
+  path: documentation/CMakeLists.txt
+  blob_sha: d42a95abb033366a165325883a098f066fda053a
+  retrieved: true
+- type: manifest
+  path: fdbbackup/CMakeLists.txt
+  blob_sha: a5afa352dc6250add3df69daa76163ae08911dc1
+  retrieved: true
+- type: manifest
+  path: fdbcli/CMakeLists.txt
+  blob_sha: 8c35222b6acbdd637406448a39c106cc01b50b5d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 19568413
+    C: 5798219
+    Python: 1841042
+    Java: 921049
+    Go: 698114
+    CMake: 462974
+    Shell: 301935
+    HTML: 160598
+    Ruby: 109891
+    Swift: 89776
+    C#: 70129
+    Assembly: 44042
+    JavaScript: 26044
+    Rust: 16141
+    CSS: 14793
+    Dockerfile: 12469
+    Rich Text Format: 424
+- type: Git tree
+  status: captured
+  sha: 66082ba25341f1128911e046e5d75f2353444146
+  truncated: false
+- type: source_file
+  path: bindings/go/src/internal/gen_errors/main.go
+  blob_sha: 429403a52b614ae56ee615bad17679ff1f86fbe8
+  retrieved: true
+- type: source_file
+  path: packaging/docker/samples/golang/app/main.go
+  blob_sha: c4ad55441bc3598b59f8bec537baeface77fdcdd
+  retrieved: true
+- type: source_file
+  path: packaging/docker/samples/python/app/server.py
+  blob_sha: 7cdc310e2456ec469a93dac55de74540369dd0a2
+  retrieved: true
+- type: source_file
+  path: contrib/replay/main.go
+  blob_sha: 0a4b905e368ec8c664376e9247d9ca6b398ee72c
+  retrieved: true

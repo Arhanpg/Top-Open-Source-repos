@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:10:46+00:00'
+evidence_fingerprint: 83f4858aaf73fa789703e12c6a5e436428185b51be38f699a955b695097efee0
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/FaceDetection-DSFD
+  repository_id: 162380526
+  url: https://github.com/Tencent/FaceDetection-DSFD
+  description: 腾讯优图高精度双分支人脸检测器
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-13T03:22:53Z'
+  stars: 2975
+  readme_url: https://github.com/Tencent/FaceDetection-DSFD/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 61f2989b3b9c90aee6d7abd4c59592a4c466e91f
+  manifest_paths: []
+  source_files_inspected:
+  - data/__init__.py
+  - data/coco.py
+  - data/config.py
+  - data/scripts/COCO2014.sh
+  repository_tree:
+    status: captured
+    sha: 8f413630d7fbbfc2ca548c4919ba2ab1baf0d729
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this repo, we propose a novel face detection network, named DSFD, with superior performance over the
+    state-of-the-art face detectors. You can use the code to evaluate our DSFD for face detection.
+  why_used: 腾讯优图高精度双分支人脸检测器
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/__init__.py,
+    data/coco.py, data/config.py, data/scripts/COCO2014.sh'
+  setup_and_usage:
+  - 'Installation: Clone the github repository. We will call the cloned directory as $DSFD_ROOT.'
+  - 'Installation: git clone xxxxxx/FaceDetection-DSFD.git'
+  - 'Installation: cd FaceDetection-DSFD'
+  - 'Installation: export CUDA_VISIBLE_DEVICES=0'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/FaceDetection-DSFD/blob/master/README.md
+  path: README.md
+  blob_sha: 61f2989b3b9c90aee6d7abd4c59592a4c466e91f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 175730
+    Shell: 3694
+- type: Git tree
+  status: captured
+  sha: 8f413630d7fbbfc2ca548c4919ba2ab1baf0d729
+  truncated: false
+- type: source_file
+  path: data/__init__.py
+  blob_sha: 624fd6a96c1e2c0dce10cc6e73a19f74275e6d03
+  retrieved: true
+- type: source_file
+  path: data/coco.py
+  blob_sha: a232a9126e7df391b5c834ee1fab0234b9795351
+  retrieved: true
+- type: source_file
+  path: data/config.py
+  blob_sha: aa22efe2da7fb999ed8518fb2a2c6f0e9244288a
+  retrieved: true
+- type: source_file
+  path: data/scripts/COCO2014.sh
+  blob_sha: 74d53aa039f7268edd0915b91cbc986ff13698de
+  retrieved: true

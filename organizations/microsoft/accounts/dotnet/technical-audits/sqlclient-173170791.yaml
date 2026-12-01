@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:50:54+00:00'
+evidence_fingerprint: 697a5aeae02fc2282dcb54672aefdc93b48c325013c33653891d757d1d0d5dca
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/SqlClient
+  repository_id: 173170791
+  url: https://github.com/dotnet/SqlClient
+  description: Microsoft.Data.SqlClient provides database connectivity to SQL Server for .NET applications.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T18:42:42Z'
+  stars: 1008
+  readme_url: https://github.com/dotnet/SqlClient/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4f5c4394e6133d2cdcddbc349eb39571f132a006
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - src/Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider/src/AzureSqlKeyCryptographer.cs
+  - src/Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider/src/Constants.cs
+  - src/Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider/src/KeyedAsyncLock.cs
+  - src/Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider/src/LocalCache.cs
+  repository_tree:
+    status: captured
+    sha: 4964b915493f978a34ab96443ba6034dad933ed0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Microsoft.Data.SqlClient is a .NET data provider for Microsoft SQL Server and the Azure SQL family of
+    databases. It grew from a union of the two System.Data.SqlClient components which live independently in .NET
+    and .NET Framework. Going forward, support for new SQL Server and Azure SQL features will only be implemented
+    in Microsoft.Data.SqlClient.
+  why_used: Microsoft.Data.SqlClient provides database connectivity to SQL Server for .NET applications.
+  core_features:
+  - name: Edward Neal (@edwardneal)
+    description: Edward Neal (@edwardneal)
+    evidence:
+    - README.md#Our Featured Contributors
+  - name: Erik Ejlskov Jensen (@ErikEJ)
+    description: Erik Ejlskov Jensen (@ErikEJ)
+    evidence:
+    - README.md#Our Featured Contributors
+  - name: Michel Zehnder (@MichelZ)
+    description: Michel Zehnder (@MichelZ)
+    evidence:
+    - README.md#Our Featured Contributors
+  - name: Shay Rojansky (@roji)
+    description: Shay Rojansky (@roji)
+    evidence:
+    - README.md#Our Featured Contributors
+  - name: Phillip Haydon (@phillip-haydon)
+    description: Phillip Haydon (@phillip-haydon)
+    evidence:
+    - README.md#Our Featured Contributors
+  - name: Rasmus Melchior Jacobsen (@rmja)
+    description: Rasmus Melchior Jacobsen (@rmja)
+    evidence:
+    - README.md#Our Featured Contributors
+  - name: Robin Sue (@Suchiman)
+    description: Robin Sue (@Suchiman)
+    evidence:
+    - README.md#Our Featured Contributors
+  - name: Simon Cropp (@SimonCropp)
+    description: Simon Cropp (@SimonCropp)
+    evidence:
+    - README.md#Our Featured Contributors
+  - name: Stefán Jökull Sigurðarson (@stebet)
+    description: Stefán Jökull Sigurðarson (@stebet)
+    evidence:
+    - README.md#Our Featured Contributors
+  - name: Stephen Toub (@stephentoub)
+    description: Stephen Toub (@stephentoub)
+    evidence:
+    - README.md#Our Featured Contributors
+  - name: Wraith (@Wraith2)
+    description: Wraith (@Wraith2)
+    evidence:
+    - README.md#Our Featured Contributors
+  technology_stack:
+    languages:
+    - C#
+    - TSQL
+    - PowerShell
+    - Python
+    - 1C Enterprise
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider/src/AzureSqlKeyCryptographer.cs,
+    src/Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider/src/Constants.cs, src/Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider/src/KeyedAsyncLock.cs,
+    src/Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider/src/LocalCache.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: Microsoft takes the security of our software products and services seriously, which includes all
+    source code repositories managed through our GitHub organizations, which include Microsoft, Azure, DotNet, AspNet,
+    Xamarin, and our GitHub organizations.'
+  - 'Security: If you believe you have found a security vulnerability in any Microsoft-owned repository that meets
+    Microsoft''s definition of a security vulnerability, please report it to us as described below.'
+  - 'Reporting Security Issues: **Please do not report security vulnerabilities through public GitHub issues.**'
+  - 'Reporting Security Issues: Instead, please report them to the Microsoft Security Response Center (MSRC) at
+    https://msrc.microsoft.com/create-report.'
+  - 'Reporting Security Issues: If you prefer to submit without logging in, send email to secure@microsoft.com.
+    If possible, encrypt your message with our PGP key; please download it from the Microsoft Security Response
+    Center PGP Key page.'
+  - 'Reporting Security Issues: You should receive a response within 24 hours. If for some reason you do not, please
+    follow up via email to ensure we received your original message. Additional information can be found at microsoft.com/msrc.'
+  - 'Reporting Security Issues: Please include the requested information listed below (as much as you can provide)
+    to help us better understand the nature and scope of the possible issue:'
+  - 'Reporting Security Issues: - Type of issue (e.g. buffer overflow, SQL injection, cross-site scripting, etc.)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/SqlClient/blob/main/README.md
+  path: README.md
+  blob_sha: 4f5c4394e6133d2cdcddbc349eb39571f132a006
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 2e6d51e3c22c6d96006930303d876d142936f5e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 16016630
+    TSQL: 2665818
+    PowerShell: 651023
+    Python: 99953
+    1C Enterprise: 73451
+    Shell: 60579
+    Dockerfile: 1970
+- type: Git tree
+  status: captured
+  sha: 4964b915493f978a34ab96443ba6034dad933ed0
+  truncated: false
+- type: source_file
+  path: src/Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider/src/AzureSqlKeyCryptographer.cs
+  blob_sha: 758ebb45a13c6fde5f2eabb2b43376172e85cf46
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider/src/Constants.cs
+  blob_sha: 6e26ac8539f13aedd2be67aa5be1c37c866f4543
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider/src/KeyedAsyncLock.cs
+  blob_sha: 1f019f4e60cfe70810192795150afd0d2edfe0e7
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider/src/LocalCache.cs
+  blob_sha: 5965c427ef5327b6423a3ea074243455eb0a5408
+  retrieved: true

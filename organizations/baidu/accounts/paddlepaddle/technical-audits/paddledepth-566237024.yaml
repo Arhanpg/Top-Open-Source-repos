@@ -1,0 +1,164 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:50:38+00:00'
+evidence_fingerprint: cf5947738d194a10052b4fb1e74f13af7f0e2cd4057cfc920c39fa8b235a8068
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleDepth
+  repository_id: 566237024
+  url: https://github.com/PaddlePaddle/PaddleDepth
+  description: null
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-23T09:43:36Z'
+  stars: 67
+  readme_url: https://github.com/PaddlePaddle/PaddleDepth/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: e42e7c9043cedbb64bd4712151f197a5837ea2c5
+  manifest_paths:
+  - Depth_super_resolution/requirements.txt
+  - PaddleCompletion/requirements.txt
+  - PaddleMono/requirements.txt
+  - Paddlestereo/requirements.txt
+  - PaddleCompletion/exts/setup.py
+  - Depth_super_resolution/ppdsr/utils/setup.py
+  source_files_inspected:
+  - Depth_super_resolution/tools/main.py
+  - Paddlestereo/Source/main.py
+  - Paddlestereo/Source/Core/__init__.py
+  - Paddlestereo/Source/Core/application.py
+  repository_tree:
+    status: captured
+    sha: 772808f97ef08356af9822648c5d93f5e36f21e3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English| 简体中文
+  why_used: English| 简体中文
+  core_features:
+  - name: '**Rich model library**: Paddledepth provides over 10+ SOTA models including **depth super resolution,
+      depth completion, monocular depth estimation, and stereo d'
+    description: '**Rich model library**: Paddledepth provides over 10+ SOTA models including **depth super resolution,
+      depth completion, monocular depth estimation, and stereo depth estimation**, in which 4+ models are **self-developed
+      and first open sourced**.'
+    evidence:
+    - README.md#🌟 Features
+  - name: '**Simple to use**: Modular design, decoupling each network component; easy for developers to build; quick
+      access to high-performance, customized algorithm.'
+    description: '**Simple to use**: Modular design, decoupling each network component; easy for developers to build;
+      quick access to high-performance, customized algorithm.'
+    evidence:
+    - README.md#🌟 Features
+  - name: '**Fair comparison**: All the included algorithms are trained in the same environment and training strategy
+      for fair comparison.'
+    description: '**Fair comparison**: All the included algorithms are trained in the same environment and training
+      strategy for fair comparison.'
+    evidence:
+    - README.md#🌟 Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - MATLAB
+    - Cuda
+    - C++
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - PyYAML
+    - docstring-parser
+    - easydict
+    - h5py
+    - imageio
+    - matplotlib
+    - munch
+    - natsort
+    - numba
+    - numpy
+    - opencv-python
+    - paddlepaddle
+    - paddlepaddle-gpu
+    - pandas
+    - pillow
+    - scikit-image
+    - scipy
+    - six
+    - tifffile
+    - tqdm
+    - typeguard
+    - visualdl
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Depth_super_resolution/tools/main.py,
+    Paddlestereo/Source/main.py, Paddlestereo/Source/Core/__init__.py, Paddlestereo/Source/Core/application.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleDepth/blob/develop/README.md
+  path: README.md
+  blob_sha: e42e7c9043cedbb64bd4712151f197a5837ea2c5
+  retrieved: true
+- type: manifest
+  path: Depth_super_resolution/requirements.txt
+  blob_sha: 2967cfcd72a8788b85c4392f28d9578ceaf4972d
+  retrieved: true
+- type: manifest
+  path: PaddleCompletion/requirements.txt
+  blob_sha: 6d3c4addb3e3c45d7f5b33c8b865e39b21395b80
+  retrieved: true
+- type: manifest
+  path: PaddleMono/requirements.txt
+  blob_sha: 2b22901dfdd84133a98eae50a48e01bb764115d6
+  retrieved: true
+- type: manifest
+  path: Paddlestereo/requirements.txt
+  blob_sha: cb31f49e081763df2a2462e2517c235209023fd0
+  retrieved: true
+- type: manifest
+  path: PaddleCompletion/exts/setup.py
+  blob_sha: 6b152804c7747519a8b6c876d917762cd51895aa
+  retrieved: true
+- type: manifest
+  path: Depth_super_resolution/ppdsr/utils/setup.py
+  blob_sha: 1b843f2fee1623a735737d64cb5a0ab381b4fefa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 936595
+    Shell: 24962
+    MATLAB: 8921
+    Cuda: 5030
+    C++: 2251
+- type: Git tree
+  status: captured
+  sha: 772808f97ef08356af9822648c5d93f5e36f21e3
+  truncated: false
+- type: source_file
+  path: Depth_super_resolution/tools/main.py
+  blob_sha: e4f0cf8b6fefc76bd0d1e7012f666045733a8d51
+  retrieved: true
+- type: source_file
+  path: Paddlestereo/Source/main.py
+  blob_sha: 974fb6abfab4375e25bb238539b8e0e666e87d49
+  retrieved: true
+- type: source_file
+  path: Paddlestereo/Source/Core/__init__.py
+  blob_sha: 40a96afc6ff09d58a702b76e3f7dd412fe975e26
+  retrieved: true
+- type: source_file
+  path: Paddlestereo/Source/Core/application.py
+  blob_sha: 7a064070ee8c66db47390ac8fc0681fe13fec847
+  retrieved: true

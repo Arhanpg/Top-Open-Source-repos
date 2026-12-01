@@ -1,10 +1,10 @@
 # Technical audits — aws-cloudformation
 
-Updated: 2026-11-30T16:20:54+00:00
+Updated: 2026-12-01T09:14:49+00:00
 
 ## Status counts
 
-- evidence_only: 54
+- evidence_only: 60
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -65,4 +65,10 @@ Updated: 2026-11-30T16:20:54+00:00
 | aws-cloudformation-resource-providers-fsx-332825845 | evidence_only | [aws-cloudformation-resource-providers-fsx-332825845.md](aws-cloudformation-resource-providers-fsx-332825845.md) | [aws-cloudformation-resource-providers-fsx-332825845.yaml](aws-cloudformation-resource-providers-fsx-332825845.yaml) |
 | aws-cloudformation-resource-providers-globalaccelerator-244498522 | evidence_only | [aws-cloudformation-resource-providers-globalaccelerator-244498522.md](aws-cloudformation-resource-providers-globalaccelerator-244498522.md) | [aws-cloudformation-resource-providers-globalaccelerator-244498522.yaml](aws-cloudformation-resource-providers-globalaccelerator-244498522.yaml) |
 | aws-cloudformation-resource-providers-glue-193951430 | evidence_only | [aws-cloudformation-resource-providers-glue-193951430.md](aws-cloudformation-resource-providers-glue-193951430.md) | [aws-cloudformation-resource-providers-glue-193951430.yaml](aws-cloudformation-resource-providers-glue-193951430.yaml) |
+| aws-cloudformation-resource-providers-greengrassv2-305776881 | evidence_only | [aws-cloudformation-resource-providers-greengrassv2-305776881.md](aws-cloudformation-resource-providers-greengrassv2-305776881.md) | [aws-cloudformation-resource-providers-greengrassv2-305776881.yaml](aws-cloudformation-resource-providers-greengrassv2-305776881.yaml) |
+| aws-cloudformation-resource-providers-identitystore-435683787 | evidence_only | [aws-cloudformation-resource-providers-identitystore-435683787.md](aws-cloudformation-resource-providers-identitystore-435683787.md) | [aws-cloudformation-resource-providers-identitystore-435683787.yaml](aws-cloudformation-resource-providers-identitystore-435683787.yaml) |
+| aws-cloudformation-resource-providers-imagebuilder-238088467 | evidence_only | [aws-cloudformation-resource-providers-imagebuilder-238088467.md](aws-cloudformation-resource-providers-imagebuilder-238088467.md) | [aws-cloudformation-resource-providers-imagebuilder-238088467.yaml](aws-cloudformation-resource-providers-imagebuilder-238088467.yaml) |
+| aws-cloudformation-resource-providers-iot-193951989 | evidence_only | [aws-cloudformation-resource-providers-iot-193951989.md](aws-cloudformation-resource-providers-iot-193951989.md) | [aws-cloudformation-resource-providers-iot-193951989.yaml](aws-cloudformation-resource-providers-iot-193951989.yaml) |
+| aws-cloudformation-resource-providers-iotanalytics-193952021 | evidence_only | [aws-cloudformation-resource-providers-iotanalytics-193952021.md](aws-cloudformation-resource-providers-iotanalytics-193952021.md) | [aws-cloudformation-resource-providers-iotanalytics-193952021.yaml](aws-cloudformation-resource-providers-iotanalytics-193952021.yaml) |
+| aws-cloudformation-resource-providers-iotfleethub-345839288 | evidence_only | [aws-cloudformation-resource-providers-iotfleethub-345839288.md](aws-cloudformation-resource-providers-iotfleethub-345839288.md) | [aws-cloudformation-resource-providers-iotfleethub-345839288.yaml](aws-cloudformation-resource-providers-iotfleethub-345839288.yaml) |
 | github-171341618 | insufficient_evidence | [github-171341618.md](github-171341618.md) | [github-171341618.yaml](github-171341618.yaml) |

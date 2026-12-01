@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:11:02+00:00'
+evidence_fingerprint: ae80432fd8bc73ba725bb57a0b9da95d9afe067501f07fe6a1f203c607d912eb
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/aef-data-transformation
+  repository_id: 819078220
+  url: https://github.com/GoogleCloudPlatform/aef-data-transformation
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-23T20:11:33Z'
+  stars: 1
+  readme_url: https://github.com/GoogleCloudPlatform/aef-data-transformation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: de47d2432d517d2a727fcf7472fabe65e3713c30
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 4fbcd27a00bb2526b9d67856463f1f756847ff31
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '***Note:*** For a comprehensive installation guide of all the AEF repositories together, please look
+    here.'
+  why_used: '***Note:*** For a comprehensive installation guide of all the AEF repositories together, please look
+    here.'
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - COBOL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: While this repository can be used to keep track of your dependencies and data transformation definitions,
+    the provided terraform code can be used to control deployment, but you can deploy it as another step in your
+    CI/CD pipeline instead.'
+  - 'Usage: 1. Place and commit your artifacts.'
+  - 'Usage: 2. Place and commit your job definition parameter files.'
+  - 'Usage: 3. Define your terraform variables and deploy (plan/apply).'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/aef-data-transformation/blob/main/README.md
+  path: README.md
+  blob_sha: de47d2432d517d2a727fcf7472fabe65e3713c30
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 5784
+    COBOL: 2045
+- type: Git tree
+  status: captured
+  sha: 4fbcd27a00bb2526b9d67856463f1f756847ff31
+  truncated: false

@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:01:10+00:00'
+evidence_fingerprint: 12d1f5540bb909694f95066d90ee7fdad162725362a864a00ee4ad0569c79247
+repository_metadata:
+  company: NVIDIA
+  account: triton-inference-server
+  full_name: triton-inference-server/vllm_backend
+  repository_id: 698346946
+  url: https://github.com/triton-inference-server/vllm_backend
+  description: null
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-02T23:28:04Z'
+  stars: 364
+  readme_url: https://github.com/triton-inference-server/vllm_backend/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 43fedce64726fed14e9c4d36abdb63ca557f861a
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/model.py
+  - src/utils/metrics.py
+  - src/utils/request.py
+  - src/utils/vllm_backend_utils.py
+  repository_tree:
+    status: captured
+    sha: a912773653a28975c625489e3ffefa1f0a4c90e7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: -->
+  why_used: -->
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/model.py, src/utils/metrics.py,
+    src/utils/request.py, src/utils/vllm_backend_utils.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/triton-inference-server/vllm_backend/blob/main/README.md
+  path: README.md
+  blob_sha: 43fedce64726fed14e9c4d36abdb63ca557f861a
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 1a8da1f4d366d75f2af71229a835ed5fd3102b5f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 154916
+    Shell: 60512
+- type: Git tree
+  status: captured
+  sha: a912773653a28975c625489e3ffefa1f0a4c90e7
+  truncated: false
+- type: source_file
+  path: src/model.py
+  blob_sha: 4d2391bb64eb18a64c84bd2f270eacdfc373f923
+  retrieved: true
+- type: source_file
+  path: src/utils/metrics.py
+  blob_sha: 9f80b98696ad044b7cf7a6a25e86357e8298b3c8
+  retrieved: true
+- type: source_file
+  path: src/utils/request.py
+  blob_sha: df1d9e9d3f22019806a1b829c279ebcd83b65b25
+  retrieved: true
+- type: source_file
+  path: src/utils/vllm_backend_utils.py
+  blob_sha: c7596d6d92596b73a03cfef0ac778d6e0db9862f
+  retrieved: true

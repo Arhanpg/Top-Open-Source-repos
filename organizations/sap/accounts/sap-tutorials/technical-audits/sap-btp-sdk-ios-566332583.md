@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:10:25+00:00
+- Generated: 2026-12-01T09:01:42+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: tutorials/fiori-ios-btp-fioriar/Utils/AuthenticationParams.swift, tutorials/fiori-ios-btp-fioriar/Utils/FileManager+Extensions.swift, tutorials/fiori-ios-btp-fioriar/Utils/SAPURLSession+Extension.swift, tutorials/fiori-ios-btp-fioriar/Utils/UserDefaultsHandler.swift
 - Git tree state: captured
-- Evidence fingerprint: 2df0525ea3b855908e05aaed382379ce47a67d92345a432d11de5bb64a7db256
+- Evidence fingerprint: c20e7edcc60b7d8ab13f6ce3ae2c06031666b88e5654a090991d2e245fdb827e
 
 ## Unverified / unknown
 

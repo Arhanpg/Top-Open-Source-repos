@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:57:58+00:00'
+evidence_fingerprint: 1d38ec0358ac8672d70cf99cee6eef44a29ccb6f3d5f8a1855ba7ee49ae7e3ef
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/advanced-compute-images
+  repository_id: 1263690938
+  url: https://github.com/GoogleCloudPlatform/advanced-compute-images
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T03:37:13Z'
+  stars: 1
+  readme_url: https://github.com/GoogleCloudPlatform/advanced-compute-images/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 02fce8e5a7c562006cecfe49eab661c6b7e35bb9
+  manifest_paths: []
+  source_files_inspected:
+  - ansible/roles/core/google-hpc-compute/files/common/mpi-tuning.sh
+  - packer/startup-script.sh
+  - packer/waiter-script.sh
+  repository_tree:
+    status: captured
+    sha: 43bf1433873ce61095de1da09da7b0757939b6fa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains Packer and Ansible scripts for building modular, multi-layered VM images for
+    AI and HPC workloads on Google Cloud.
+  why_used: This repository contains Packer and Ansible scripts for building modular, multi-layered VM images for
+    AI and HPC workloads on Google Cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - HCL
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ansible/roles/core/google-hpc-compute/files/common/mpi-tuning.sh,
+    packer/startup-script.sh, packer/waiter-script.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/advanced-compute-images/blob/main/README.md
+  path: README.md
+  blob_sha: 02fce8e5a7c562006cecfe49eab661c6b7e35bb9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 74180
+    HCL: 42136
+    Jinja: 7166
+- type: Git tree
+  status: captured
+  sha: 43bf1433873ce61095de1da09da7b0757939b6fa
+  truncated: false
+- type: source_file
+  path: ansible/roles/core/google-hpc-compute/files/common/mpi-tuning.sh
+  blob_sha: 9ebf42c9f1beeb1b2f287db37dd8b37a482d9234
+  retrieved: true
+- type: source_file
+  path: packer/startup-script.sh
+  blob_sha: 23ac7b1a4fecf9810c4221784dc891405b811674
+  retrieved: true
+- type: source_file
+  path: packer/waiter-script.sh
+  blob_sha: 59655d0be5d35182c3666ebebaa23300c9883855
+  retrieved: true

@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:03:42+00:00'
+evidence_fingerprint: 618349e79fc331f0a854b5c687e4d4e1339f978db66ce0b309abfa78c44efad1
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/mlops-workload-orchestrator
+  repository_id: 304158171
+  url: https://github.com/aws-solutions/mlops-workload-orchestrator
+  description: The MLOps Workload Orchestrator solution helps you streamline and enforce architecture best practices
+    for machine learning (ML) model productionization. This solution is an extendable framework that provides a
+    standard interface for managing ML pipelines for AWS ML services and third-party services.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-10T18:28:29Z'
+  stars: 157
+  readme_url: https://github.com/aws-solutions/mlops-workload-orchestrator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ef10dae3a9c0bb5005f1204d82bf7a7ac2850a75
+  manifest_paths:
+  - source/requirements.txt
+  - deployment/cdk-solution-helper/package.json
+  - source/lambdas/custom_resource/requirements.txt
+  - source/lambdas/custom_resource/setup.py
+  - source/lambdas/pipeline_orchestration/setup.py
+  - source/lambdas/solution_helper/requirements.txt
+  source_files_inspected:
+  - source/infrastructure/lib/blueprints/lambdas/batch_transform/main.py
+  - source/infrastructure/lib/blueprints/lambdas/create_baseline_job/main.py
+  - source/infrastructure/lib/blueprints/lambdas/create_model_training_job/main.py
+  - source/infrastructure/lib/blueprints/lambdas/create_sagemaker_autopilot_job/main.py
+  repository_tree:
+    status: captured
+    sha: f7cde6a5723434fc0a952b8af842d9cf544ed71a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: As of 06/10/2025, The MLOps Workload Orchestrator solution has been deprecated and will not be receiving
+    any additional features or updates. We encourage customers to explore using Amazon SageMaker Unified Studio
+    to manage their ML workloads.
+  why_used: The MLOps Workload Orchestrator solution helps you streamline and enforce architecture best practices
+    for machine learning (ML) model productionization. This solution is an extendable framework that provides a
+    standard interface for managing ML pipelines for AWS ML services and third-party services.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk-lib
+    - aws-cdk.aws-servicecatalogappregistry-alpha
+    - aws-solutions-constructs.aws-apigateway-lambda
+    - aws-solutions-constructs.aws-lambda-sagemakerendpoint
+    - aws-solutions-constructs.core
+    - constructs
+    - crhelper
+    - fs
+    - requests
+    - urllib3
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/infrastructure/lib/blueprints/lambdas/batch_transform/main.py,
+    source/infrastructure/lib/blueprints/lambdas/create_baseline_job/main.py, source/infrastructure/lib/blueprints/lambdas/create_model_training_job/main.py,
+    source/infrastructure/lib/blueprints/lambdas/create_sagemaker_autopilot_job/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/mlops-workload-orchestrator/blob/main/README.md
+  path: README.md
+  blob_sha: ef10dae3a9c0bb5005f1204d82bf7a7ac2850a75
+  retrieved: true
+- type: manifest
+  path: source/requirements.txt
+  blob_sha: beaa55bec423923cef76c2c7d085e5c5a25b9fb4
+  retrieved: true
+- type: manifest
+  path: deployment/cdk-solution-helper/package.json
+  blob_sha: 2ed7268e5078a8f66b8c5857ecd7556c067958d5
+  retrieved: true
+- type: manifest
+  path: source/lambdas/custom_resource/requirements.txt
+  blob_sha: fa256a11574266649710437030e19477cc227b12
+  retrieved: true
+- type: manifest
+  path: source/lambdas/custom_resource/setup.py
+  blob_sha: bb4e1e52bfc26681f4ae9e60ccca07b748c3b72b
+  retrieved: true
+- type: manifest
+  path: source/lambdas/pipeline_orchestration/setup.py
+  blob_sha: 9d6c13f54c65dd922529f85dd5812cadf730988e
+  retrieved: true
+- type: manifest
+  path: source/lambdas/solution_helper/requirements.txt
+  blob_sha: f9514aa7c8ef5cea1d14a65a4b83f6033cec8a60
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1044461
+    Shell: 26477
+    JavaScript: 3555
+- type: Git tree
+  status: captured
+  sha: f7cde6a5723434fc0a952b8af842d9cf544ed71a
+  truncated: false
+- type: source_file
+  path: source/infrastructure/lib/blueprints/lambdas/batch_transform/main.py
+  blob_sha: d8515eef051f4e2433f5187db9651e7e4b5b8a00
+  retrieved: true
+- type: source_file
+  path: source/infrastructure/lib/blueprints/lambdas/create_baseline_job/main.py
+  blob_sha: 7ba265b26aba7ef1c0015febe950b72372f69aa0
+  retrieved: true
+- type: source_file
+  path: source/infrastructure/lib/blueprints/lambdas/create_model_training_job/main.py
+  blob_sha: 2db7242f6d052c0e7164f27762ae14d4c491910b
+  retrieved: true
+- type: source_file
+  path: source/infrastructure/lib/blueprints/lambdas/create_sagemaker_autopilot_job/main.py
+  blob_sha: 9365d57b1b6ea30279df4c1f8246f96522293857
+  retrieved: true

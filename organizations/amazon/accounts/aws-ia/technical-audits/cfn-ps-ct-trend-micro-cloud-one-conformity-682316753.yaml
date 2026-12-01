@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:07:34+00:00'
+evidence_fingerprint: aa0d4b346b95b9126db74e620f52d7de2f376538e80889a2bebb835ab661b712
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cfn-ps-ct-trend-micro-cloud-one-conformity
+  repository_id: 682316753
+  url: https://github.com/aws-ia/cfn-ps-ct-trend-micro-cloud-one-conformity
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T14:42:09Z'
+  stars: 1
+  readme_url: https://github.com/aws-ia/cfn-ps-ct-trend-micro-cloud-one-conformity/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ece4b2075e9114c35645c6dee175c8c0c55f0473
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .project_automation/deprecation/entrypoint.sh
+  - .project_automation/deprovision/entrypoint.sh
+  - .project_automation/functional_tests/entrypoint.sh
+  - .project_automation/init/noop.sh
+  repository_tree:
+    status: captured
+    sha: cc51504968a3a422ec577eb4905ab4945720f1bb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For architectural details, step-by-step instructions, and customization options, see the deployment guide.
+  why_used: For architectural details, step-by-step instructions, and customization options, see the deployment
+    guide.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .project_automation/deprecation/entrypoint.sh,
+    .project_automation/deprovision/entrypoint.sh, .project_automation/functional_tests/entrypoint.sh, .project_automation/init/noop.sh'
+  setup_and_usage:
+  - 'Cloud One Conformity AWS Control Tower Integration on the AWS Cloud—Quick Start: For architectural details,
+    step-by-step instructions, and customization options, see the deployment guide.'
+  - 'Cloud One Conformity AWS Control Tower Integration on the AWS Cloud—Quick Start: To post feedback, submit feature
+    ideas, or report bugs, use the **Issues** section of this GitHub repo.'
+  - 'Cloud One Conformity AWS Control Tower Integration on the AWS Cloud—Quick Start: To submit code for this Quick
+    Start, see the AWS Quick Start Contributor''s Kit.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cfn-ps-ct-trend-micro-cloud-one-conformity/blob/main/README.md
+  path: README.md
+  blob_sha: ece4b2075e9114c35645c6dee175c8c0c55f0473
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 6ed770737f66fce33a512b38308ad61bfd87e5dc
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 8f713604dcc65604d6bc4e3861eaa0331aa9012e
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: e8d7c3202c6e2fb61ecf1f9eb168090e2e8c4d2e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 69604
+    Python: 25872
+    Shell: 9538
+    Dockerfile: 770
+- type: Git tree
+  status: captured
+  sha: cc51504968a3a422ec577eb4905ab4945720f1bb
+  truncated: false
+- type: source_file
+  path: .project_automation/deprecation/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/deprovision/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/functional_tests/entrypoint.sh
+  blob_sha: 11185c7e015112c3f64904ab23d0d1764a40b76b
+  retrieved: true
+- type: source_file
+  path: .project_automation/init/noop.sh
+  blob_sha: 052b47d94e59d8c2c622e6c1749b6235213f9b73
+  retrieved: true

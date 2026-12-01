@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:02:06+00:00'
+evidence_fingerprint: 3c18373e928934313f9e80b41af1324a35e64d3d45815212f8bd7aa9dc9e4346
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/FAutoTest
+  repository_id: 150223589
+  url: https://github.com/Tencent/FAutoTest
+  description: A UI automated testing framework for H5 and applets
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-07T11:41:23Z'
+  stars: 935
+  readme_url: https://github.com/Tencent/FAutoTest/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fa776c9167fd243eefabba0255d74141fecad3e4
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - fastAutoTest/core/__init__.py
+  - fastAutoTest/core/common/__init__.py
+  - fastAutoTest/core/common/command/__init__.py
+  - fastAutoTest/core/common/command/commandProcessor.py
+  repository_tree:
+    status: captured
+    sha: 0b9988c4b50ba30ade5d469502a78f99845bb430
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> 一个 H5、小程序自动化测试框架'
+  why_used: A UI automated testing framework for H5 and applets
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: fastAutoTest/core/__init__.py,
+    fastAutoTest/core/common/__init__.py, fastAutoTest/core/common/command/__init__.py, fastAutoTest/core/common/command/commandProcessor.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/FAutoTest/blob/master/README.md
+  path: README.md
+  blob_sha: fa776c9167fd243eefabba0255d74141fecad3e4
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 5cf85c1987ceee0cd782a74f82535c31c4e2fd59
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 165772
+- type: Git tree
+  status: captured
+  sha: 0b9988c4b50ba30ade5d469502a78f99845bb430
+  truncated: false
+- type: source_file
+  path: fastAutoTest/core/__init__.py
+  blob_sha: cdb329252bb9b086f1849905e2fda1a89dd39d34
+  retrieved: true
+- type: source_file
+  path: fastAutoTest/core/common/__init__.py
+  blob_sha: cdb329252bb9b086f1849905e2fda1a89dd39d34
+  retrieved: true
+- type: source_file
+  path: fastAutoTest/core/common/command/__init__.py
+  blob_sha: cdb329252bb9b086f1849905e2fda1a89dd39d34
+  retrieved: true
+- type: source_file
+  path: fastAutoTest/core/common/command/commandProcessor.py
+  blob_sha: 160e13153f57cf6f86801d7c0dc5e50009402017
+  retrieved: true

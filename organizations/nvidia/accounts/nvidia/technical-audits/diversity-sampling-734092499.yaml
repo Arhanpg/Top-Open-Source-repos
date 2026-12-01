@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:00:46+00:00'
+evidence_fingerprint: 16a2f7b49fd6e02b5a6de498d081a4ba9f2e1288ff1fece8087e65cee3e6e329
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Diversity-Sampling
+  repository_id: 734092499
+  url: https://github.com/NVIDIA/Diversity-Sampling
+  description: GPU-accelerated algorithm for subsampling datasets while preserving diversity
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-12T13:19:17Z'
+  stars: 27
+  readme_url: https://github.com/NVIDIA/Diversity-Sampling/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0c756844b72bb1bb4463077fa963027e8d387a05
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/coreset.py
+  - src/plot.py
+  repository_tree:
+    status: captured
+    sha: 95f61c3736b08c92a6ac5c88063015be4d81587e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides a GPU-accelerated implementation of a Coreset sampler.
+  why_used: GPU-accelerated algorithm for subsampling datasets while preserving diversity
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - matplotlib
+    - numpy
+    - pandas
+    - scikit-learn
+    - seaborn
+    - torch
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/coreset.py, src/plot.py'
+  setup_and_usage:
+  - 'Quick start: - Start by loading your embeddings matrix, and then define your sampler and its parameters:'
+  - 'Quick start: from coreset import CoresetSampler'
+  - 'Quick start: coreset = CoresetSampler('
+  - 'Quick start: initialization="dbscan",'
+  - 'Quick start: dbscan_params={"eps": 0.85, "min_samples": 1000},'
+  - 'Quick start: - Run the Coreset sampling:'
+  - 'Quick start: ids = coreset.sample(embeds)'
+  - 'Quick start: Refer to the notebook Demo_wiki.ipynb for more details !'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Diversity-Sampling/blob/main/README.md
+  path: README.md
+  blob_sha: 0c756844b72bb1bb4463077fa963027e8d387a05
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 51b07264b63d687ce9bdb9d17635aa4f17bd6323
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 640810
+    Python: 14023
+- type: Git tree
+  status: captured
+  sha: 95f61c3736b08c92a6ac5c88063015be4d81587e
+  truncated: false
+- type: source_file
+  path: src/coreset.py
+  blob_sha: 1db191ba673cc455ec8b414948cf850c1f3af157
+  retrieved: true
+- type: source_file
+  path: src/plot.py
+  blob_sha: b7ff7a15d508cb81fad89898079564b9654ea762
+  retrieved: true

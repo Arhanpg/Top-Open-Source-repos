@@ -1,0 +1,177 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:13:11+00:00'
+evidence_fingerprint: d599044e2e8b07f7c40ea81d2b50a66b79f0c1e4727eb916bf38fceefb5ae512
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleFormers
+  repository_id: 162672577
+  url: https://github.com/PaddlePaddle/PaddleFormers
+  description: PaddleFormers is an easy-to-use library of pre-trained large language model zoo based on PaddlePaddle.
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T11:37:25Z'
+  stars: 12966
+  readme_url: https://github.com/PaddlePaddle/PaddleFormers/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: c8e68efc926a886276031bb39a5717726ac9d57c
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - tests/requirements.txt
+  - examples/experiments/ernie_pretrain/requirements.txt
+  source_files_inspected:
+  - paddleformers/cli/cli.py
+  - paddleformers/cli/train/ernie_pretrain/src/__init__.py
+  - paddleformers/cli/train/ernie_pretrain/src/callbacks/__init__.py
+  - paddleformers/cli/train/ernie_pretrain/src/callbacks/fp8_quant_weight_callback.py
+  repository_tree:
+    status: captured
+    sha: 007d700387a52be7d0cc793d45de60d9edd79c56
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '------------------------------------------------------------------------------------------'
+  why_used: PaddleFormers is an easy-to-use library of pre-trained large language model zoo based on PaddlePaddle.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - GPUtil
+    - aistudio-sdk
+    - allure-pytest
+    - audioread
+    - bce-python-sdk
+    - binpacking
+    - codecov-cli
+    - colorlog
+    - data
+    - datasets
+    - deploy
+    - einops
+    - fast_dataindex
+    - gradio
+    - h5py
+    - huggingface_hub
+    - hyperopt
+    - importlib_metadata
+    - jinja2
+    - librosa
+    - loguru
+    - ml_dtypes
+    - modelscope
+    - multiprocess
+    - numpy
+    - omegaconf
+    - orjson
+    - paddlecodec
+    - paddleformers
+    - paddleocr
+    - parameterized
+    - pre-commit
+    - protobuf
+    - pydantic
+    - pytest
+    - pytest-cov
+    - pytest-retry
+    - pytest-timeout
+    - pytest-xdist
+    - ray
+    - regex
+    - sacremoses
+    - safetensors
+    - scikit-learn
+    - sentencepiece
+    - swanlab
+    - tensorboard
+    - tensorboardX
+    - tiktoken
+    - torch
+    - tqdm
+    - transformers
+    - triton
+    - use_triton_in_paddle
+    - visualdl
+    - wandb
+    - wget
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: paddleformers/cli/cli.py,
+    paddleformers/cli/train/ernie_pretrain/src/__init__.py, paddleformers/cli/train/ernie_pretrain/src/callbacks/__init__.py,
+    paddleformers/cli/train/ernie_pretrain/src/callbacks/fp8_quant_weight_callback.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleFormers/blob/develop/README.md
+  path: README.md
+  blob_sha: c8e68efc926a886276031bb39a5717726ac9d57c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 4c4ccf46094cadce2eee28fa50cddbab9abf6409
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 799f435a7c7c6dbabd1485d28c5b73ad9d4b7e73
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 234111307f1502de18f36390d60c453a8d47307e
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: c3a1d5c01a4e2c7867f2f6e6fb02efde3c040cda
+  retrieved: true
+- type: manifest
+  path: tests/requirements.txt
+  blob_sha: 7bb9e8fe907003b9bc92fdb86f37a14736afa09b
+  retrieved: true
+- type: manifest
+  path: examples/experiments/ernie_pretrain/requirements.txt
+  blob_sha: 97ee875212d0bc0db3af7b1885e8767c7c1b1f82
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 14903931
+    Shell: 155037
+    Makefile: 2595
+- type: Git tree
+  status: captured
+  sha: 007d700387a52be7d0cc793d45de60d9edd79c56
+  truncated: false
+- type: source_file
+  path: paddleformers/cli/cli.py
+  blob_sha: 2139a553d1c42b055dbe4ec75141a4b045906a04
+  retrieved: true
+- type: source_file
+  path: paddleformers/cli/train/ernie_pretrain/src/__init__.py
+  blob_sha: a9cc79cc9d7f1977efe8e066facf32c20c8ad3af
+  retrieved: true
+- type: source_file
+  path: paddleformers/cli/train/ernie_pretrain/src/callbacks/__init__.py
+  blob_sha: e73e0eb51b728d720064fd27c4ce0993080c92d7
+  retrieved: true
+- type: source_file
+  path: paddleformers/cli/train/ernie_pretrain/src/callbacks/fp8_quant_weight_callback.py
+  blob_sha: d0c9fa42fbcf86ac6682904ef30a4fac1ee0a543
+  retrieved: true

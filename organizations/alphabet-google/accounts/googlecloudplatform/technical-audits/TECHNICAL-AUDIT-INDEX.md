@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-11-30T16:20:52+00:00
+Updated: 2026-12-01T09:14:48+00:00
 
 ## Status counts
 
-- evidence_only: 35
+- evidence_only: 41
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -20,6 +20,12 @@ Updated: 2026-11-30T16:20:52+00:00
 | activation-model-scanner-1189815147 | evidence_only | [activation-model-scanner-1189815147.md](activation-model-scanner-1189815147.md) | [activation-model-scanner-1189815147.yaml](activation-model-scanner-1189815147.yaml) |
 | active-assist-533455323 | evidence_only | [active-assist-533455323.md](active-assist-533455323.md) | [active-assist-533455323.yaml](active-assist-533455323.yaml) |
 | activeassist-anthos-toolchain-417442279 | evidence_only | [activeassist-anthos-toolchain-417442279.md](activeassist-anthos-toolchain-417442279.md) | [activeassist-anthos-toolchain-417442279.yaml](activeassist-anthos-toolchain-417442279.yaml) |
+| activeassist-serverless-pipeline-370658929 | evidence_only | [activeassist-serverless-pipeline-370658929.md](activeassist-serverless-pipeline-370658929.md) | [activeassist-serverless-pipeline-370658929.yaml](activeassist-serverless-pipeline-370658929.yaml) |
+| adaptive-governance-framework-1130607089 | evidence_only | [adaptive-governance-framework-1130607089.md](adaptive-governance-framework-1130607089.md) | [adaptive-governance-framework-1130607089.yaml](adaptive-governance-framework-1130607089.yaml) |
+| advanced-compute-images-1263690938 | evidence_only | [advanced-compute-images-1263690938.md](advanced-compute-images-1263690938.md) | [advanced-compute-images-1263690938.yaml](advanced-compute-images-1263690938.yaml) |
+| aef-data-model-819076508 | evidence_only | [aef-data-model-819076508.md](aef-data-model-819076508.md) | [aef-data-model-819076508.yaml](aef-data-model-819076508.yaml) |
+| aef-data-orchestration-819074298 | evidence_only | [aef-data-orchestration-819074298.md](aef-data-orchestration-819074298.md) | [aef-data-orchestration-819074298.yaml](aef-data-orchestration-819074298.yaml) |
+| aef-data-transformation-819078220 | evidence_only | [aef-data-transformation-819078220.md](aef-data-transformation-819078220.md) | [aef-data-transformation-819078220.yaml](aef-data-transformation-819078220.yaml) |
 | allstar-557646473 | evidence_only | [allstar-557646473.md](allstar-557646473.md) | [allstar-557646473.yaml](allstar-557646473.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |

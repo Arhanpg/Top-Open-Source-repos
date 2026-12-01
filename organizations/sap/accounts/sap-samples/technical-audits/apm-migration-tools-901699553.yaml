@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:14:30+00:00'
+evidence_fingerprint: f9c2b6ff2de8ca4cd9c8a3e3579016d4f0e113daf6638f1703994ca113f96b96
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/apm-migration-tools
+  repository_id: 901699553
+  url: https://github.com/SAP-samples/apm-migration-tools
+  description: Helps SAP customers to migrate data from legacy products PAI and APM based on SAP IoT to the new
+    APM product based on embedded IoT.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-30T13:33:42Z'
+  stars: 2
+  readme_url: https://github.com/SAP-samples/apm-migration-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e4744229b51f1f4c0deed0fe875ab9bf66df988b
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - notebooks/modules/acf/alerttypes.py
+  - notebooks/modules/acf/base_ModelIndicators.py
+  - notebooks/modules/acf/equ_api.py
+  - notebooks/modules/acf/external_id_api.py
+  repository_tree:
+    status: captured
+    sha: b3d429427a38eec7f796b5f7df504e3deae5a7d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This default template for SAP Samples repositories includes files for README, LICENSE, and .reuse/dep5.
+    All repositories on github.com/SAP-samples will be created based on this template.
+  why_used: Helps SAP customers to migrate data from legacy products PAI and APM based on SAP IoT to the new APM
+    product based on embedded IoT.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - SQLAlchemy
+    - backoff
+    - hdbcli
+    - ipykernel
+    - jsonschema
+    - numpy
+    - pandas
+    - pre-commit
+    - psycopg2-binary
+    - pyarrow
+    - python-dotenv
+    - requests
+    - urllib3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: notebooks/modules/acf/alerttypes.py,
+    notebooks/modules/acf/base_ModelIndicators.py, notebooks/modules/acf/equ_api.py, notebooks/modules/acf/external_id_api.py'
+  setup_and_usage:
+  - 'Download and Installation: 1. Ensure that all the necessary requirements stated above are installed & setup.'
+  - 'Download and Installation: 2. Clone the repository into your local machine.'
+  - 'Download and Installation: * Clone using Git[^3]'
+  - 'Download and Installation: git clone https://github.com/SAP-samples/apm-migration-tools.git'
+  - 'Download and Installation: cd apm-migration-tools'
+  - 'Download and Installation: * Download the repository from GitHub and extract by clicking here'
+  - 'Download and Installation: 3. Setup a **Python Virtual Environment** in the working (cloned or extracted) directory
+    as follows:'
+  - 'Download and Installation: * The following command creates a virtual environment named .venv. You are free
+    to use any other text instead.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/apm-migration-tools/blob/main/README.md
+  path: README.md
+  blob_sha: e4744229b51f1f4c0deed0fe875ab9bf66df988b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a4c938ebf0cd66cce0be397e3e0017506e280550
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 220670
+    Python: 190819
+- type: Git tree
+  status: captured
+  sha: b3d429427a38eec7f796b5f7df504e3deae5a7d9
+  truncated: false
+- type: source_file
+  path: notebooks/modules/acf/alerttypes.py
+  blob_sha: faaea1b01fc8f2203d15684fa3357b766aa7d51c
+  retrieved: true
+- type: source_file
+  path: notebooks/modules/acf/base_ModelIndicators.py
+  blob_sha: e1f1ce1f587048434517a29b5e3bacdc9d683656
+  retrieved: true
+- type: source_file
+  path: notebooks/modules/acf/equ_api.py
+  blob_sha: 601c8ad441a577ab1e18d1a17619ac125d077f09
+  retrieved: true
+- type: source_file
+  path: notebooks/modules/acf/external_id_api.py
+  blob_sha: 1ddcb83e34e8999b68e1a6cc691afa13486a7bb0
+  retrieved: true

@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:09:10+00:00'
+evidence_fingerprint: 0e7a3e57fcd286eb08e0de50c25d2d01d291d6fab48f506f2fce3595fa6f98c0
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/WatsonTcp
+  repository_id: 72965948
+  url: https://github.com/dotnet/WatsonTcp
+  description: WatsonTcp is the easiest way to build TCP-based clients and servers in C#.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T19:02:20Z'
+  stars: 676
+  readme_url: https://github.com/dotnet/WatsonTcp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: df37b9b7b5c70c4ccfe7492a527b74e7dfa6c0e4
+  manifest_paths: []
+  source_files_inspected:
+  - src/Test.Aot/Program.cs
+  - src/Test.Automated/Program.cs
+  - src/Test.Client/Client.cs
+  - src/Test.ClientStream/ClientStream.cs
+  repository_tree:
+    status: captured
+    sha: 7d255ac189398ed7af07a8c575bcb77a31a84357
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: WatsonTcp is the fastest, easiest, most efficient way to build TCP-based clients and servers in C# with
+    integrated framing, reliable transmission, and fast disconnect detection.
+  why_used: WatsonTcp is the easiest way to build TCP-based clients and servers in C#.
+  core_features:
+  - name: Settings.MaxHeaderSize (client and server, default 256KB) guards against memory exhaustion from oversized
+      or malicious headers
+    description: Settings.MaxHeaderSize (client and server, default 256KB) guards against memory exhaustion from
+      oversized or malicious headers
+    evidence:
+    - README.md#New Features
+  - name: Settings.EnforceMaxConnections (server, default true) actively rejects connections at capacity; set to
+      false for legacy behavior
+    description: Settings.EnforceMaxConnections (server, default true) actively rejects connections at capacity;
+      set to false for legacy behavior
+    evidence:
+    - README.md#New Features
+  technology_stack:
+    languages:
+    - C#
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Test.Aot/Program.cs,
+    src/Test.Automated/Program.cs, src/Test.Client/Client.cs, src/Test.ClientStream/ClientStream.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/WatsonTcp/blob/main/README.md
+  path: README.md
+  blob_sha: df37b9b7b5c70c4ccfe7492a527b74e7dfa6c0e4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 902116
+    Batchfile: 1713
+- type: Git tree
+  status: captured
+  sha: 7d255ac189398ed7af07a8c575bcb77a31a84357
+  truncated: false
+- type: source_file
+  path: src/Test.Aot/Program.cs
+  blob_sha: f79b95fd44b6c1964434fcce94c4036729228df9
+  retrieved: true
+- type: source_file
+  path: src/Test.Automated/Program.cs
+  blob_sha: c97e7d63c38198e54f932b598bb3652784745692
+  retrieved: true
+- type: source_file
+  path: src/Test.Client/Client.cs
+  blob_sha: 986d50f642f913b9dbfbb060ebe4280d2644a2cb
+  retrieved: true
+- type: source_file
+  path: src/Test.ClientStream/ClientStream.cs
+  blob_sha: fcfcb4649a77196d321d9280b68b7fa741c31a59
+  retrieved: true

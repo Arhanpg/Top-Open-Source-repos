@@ -1,0 +1,195 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:51:27+00:00'
+evidence_fingerprint: f0c6e8529613d8d5c7be6fb63f78eb8c5ae33380404ac254ab7e1de4e7c19145
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/DeepStream
+  repository_id: 1232558464
+  url: https://github.com/NVIDIA/DeepStream
+  description: 'NVIDIA DeepStream Monorepo: DeepStream SDK and reference apps for building GPU‑accelerated, real-time
+    video and multi‑sensor analytics pipelines with GStreamer, TensorRT, and vision AI models across edge, on‑prem,
+    and cloud deployments.'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-28T10:50:23Z'
+  stars: 341
+  readme_url: https://github.com/NVIDIA/DeepStream/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2e31ac824eeb2fee6ee7e5e0c35144363985fb0f
+  manifest_paths:
+  - deepstream_libraries/build/pyproject.toml
+  - deepstream_libraries/scripts/requirements.txt
+  - skills/deepstream-audit-config/requirements.txt
+  - skills/deepstream-profile-pipeline/requirements.txt
+  - tools/inference_builder/requirements.txt
+  - tools/sam2-onnx-tensorrt/setup.py
+  source_files_inspected:
+  - skills/deepstream-eval-and-finetune/app/server.py
+  - skills/deepstream-eval-and-finetune/app/static/app.js
+  - src/service-maker/sources/engine/main.cpp
+  - src/service-maker/sources/python/src/bindings/main.cpp
+  repository_tree:
+    status: captured
+    sha: e6ef2a647906e41898def299f2e911438a4cc36b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA DeepStream SDK is a streaming analytics toolkit for AI-based video and image understanding, providing
+    a GStreamer-based framework to build multi-stream, multi-model inference pipelines on NVIDIA GPUs (dGPU and
+    Jetson).
+  why_used: 'NVIDIA DeepStream Monorepo: DeepStream SDK and reference apps for building GPU‑accelerated, real-time
+    video and multi‑sensor analytics pipelines with GStreamer, TensorRT, and vision AI models across edge, on‑prem,
+    and cloud deployments.'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Python
+    - Shell
+    - Cuda
+    - Makefile
+    - Standard ML
+    - JavaScript
+    - Jupyter Notebook
+    - Dockerfile
+    - CMake
+    - CSS
+    - PowerShell
+    - HTML
+    - Jinja
+    - Lua
+    - TeX
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - Cython
+    - PyNvVideoCodec
+    - PyYAML
+    - av
+    - click
+    - cookiecutter
+    - cvcuda-cu13
+    - datamodel_code_generator
+    - fastapi_code_generator
+    - huggingface_hub
+    - jinja2
+    - jsonschema
+    - mcp
+    - numpy
+    - nvidia-nvimgcodec-cu13
+    - nvtx
+    - omegaconf
+    - onnx
+    - openai
+    - opencv-python
+    - pandas
+    - pillow
+    - protobuf
+    - pycuda
+    - pytest
+    - pyyaml
+    - requests-toolbelt
+    - semver
+    - setuptools
+    - tensorflow
+    - tensorrt
+    - torch
+    - torchvision
+    - twine
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: skills/deepstream-eval-and-finetune/app/server.py,
+    skills/deepstream-eval-and-finetune/app/static/app.js, src/service-maker/sources/engine/main.cpp, src/service-maker/sources/python/src/bindings/main.cpp'
+  setup_and_usage:
+  - 'Usage: After bash build/build.sh, binaries are installed to /opt/nvidia/deepstream/deepstream-9.2/bin/. Run
+    the reference deepstream-app with one of the sample configs:'
+  - 'Usage: cd /opt/nvidia/deepstream/deepstream-9.2/samples/configs/deepstream-app'
+  - 'Usage: deepstream-app -c source30_1080p_dec_infer-resnet_tiled_display.txt'
+  limitations:
+  - 'Security: - Vulnerability disclosure: File an issue at Issues.'
+  - 'Security: - Do not file public issues for security reports.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/DeepStream/blob/main/README.md
+  path: README.md
+  blob_sha: 2e31ac824eeb2fee6ee7e5e0c35144363985fb0f
+  retrieved: true
+- type: manifest
+  path: deepstream_libraries/build/pyproject.toml
+  blob_sha: 4c30e00502d06b2e63cab756eed20e40bde007d9
+  retrieved: true
+- type: manifest
+  path: deepstream_libraries/scripts/requirements.txt
+  blob_sha: a5c5b279b44f8e7253b9fb88f7469ab78c717bd5
+  retrieved: true
+- type: manifest
+  path: skills/deepstream-audit-config/requirements.txt
+  blob_sha: 67b3a8041a785b867392df28b94ef2d404840ff2
+  retrieved: true
+- type: manifest
+  path: skills/deepstream-profile-pipeline/requirements.txt
+  blob_sha: 81271f20a64c55a76fa5ab58eccfee82a96f85bc
+  retrieved: true
+- type: manifest
+  path: tools/inference_builder/requirements.txt
+  blob_sha: fb50afa03e3ecc323b33a414e21e7fb93131736a
+  retrieved: true
+- type: manifest
+  path: tools/sam2-onnx-tensorrt/setup.py
+  blob_sha: a86467994ea2244042c70e5ca190eebf8bae6a20
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 14104887
+    C: 5703597
+    Python: 4606578
+    Shell: 1306396
+    Cuda: 607508
+    Makefile: 398640
+    Standard ML: 119402
+    JavaScript: 81408
+    Jupyter Notebook: 57432
+    Dockerfile: 45229
+    CMake: 37208
+    CSS: 27069
+    PowerShell: 19534
+    HTML: 17766
+    Jinja: 8766
+    Lua: 2286
+    TeX: 1689
+    Ruby: 1374
+- type: Git tree
+  status: captured
+  sha: e6ef2a647906e41898def299f2e911438a4cc36b
+  truncated: false
+- type: source_file
+  path: skills/deepstream-eval-and-finetune/app/server.py
+  blob_sha: 7587434ef3b0daad748363a4ff05e3896d55d107
+  retrieved: true
+- type: source_file
+  path: skills/deepstream-eval-and-finetune/app/static/app.js
+  blob_sha: 8ac21357b80038bd68e5a2aa1c820e466e2d2d6f
+  retrieved: true
+- type: source_file
+  path: src/service-maker/sources/engine/main.cpp
+  blob_sha: 85905702f5d495f072c3e51eac85483e1234f500
+  retrieved: true
+- type: source_file
+  path: src/service-maker/sources/python/src/bindings/main.cpp
+  blob_sha: c6496cec84c3c1bfd1a78101c55a536431b41d74
+  retrieved: true

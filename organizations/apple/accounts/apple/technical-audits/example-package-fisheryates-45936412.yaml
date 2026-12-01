@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:50:14+00:00'
+evidence_fingerprint: 1796cd9a2f618901696ca7cae21b9550652c041c567cafe6008886bfb05e27f6
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/example-package-fisheryates
+  repository_id: 45936412
+  url: https://github.com/apple/example-package-fisheryates
+  description: Example package for use with the Swift Package Manager
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-10T08:28:57Z'
+  stars: 185
+  readme_url: https://github.com/apple/example-package-fisheryates/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d0d6362db76c163a8f89e39efff2f53956ab7d25
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Sources/FisherYates/Fisher-Yates_Shuffle.swift
+  - Sources/FisherYates/random.swift
+  repository_tree:
+    status: captured
+    sha: 4045035214e71e59a54f4f5c457ae67b0d290ebd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This example package will be cloned and built as a dependency if you build the Dealer example:'
+  why_used: Example package for use with the Swift Package Manager
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/FisherYates/Fisher-Yates_Shuffle.swift,
+    Sources/FisherYates/random.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/example-package-fisheryates/blob/main/README.md
+  path: README.md
+  blob_sha: d0d6362db76c163a8f89e39efff2f53956ab7d25
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 4481
+- type: Git tree
+  status: captured
+  sha: 4045035214e71e59a54f4f5c457ae67b0d290ebd
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 889d60d5cb956b2d85c041c64a816bc9d5bf86dd
+  retrieved: true
+- type: source_file
+  path: Sources/FisherYates/Fisher-Yates_Shuffle.swift
+  blob_sha: 2e085d8106f6f4ace8cd3bd9cb809ef0da6c1981
+  retrieved: true
+- type: source_file
+  path: Sources/FisherYates/random.swift
+  blob_sha: dccf4afe2d82e6f5bd36358ee152f1d7e682df24
+  retrieved: true

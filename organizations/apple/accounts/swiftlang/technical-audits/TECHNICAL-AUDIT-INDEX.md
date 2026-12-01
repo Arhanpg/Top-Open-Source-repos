@@ -1,10 +1,10 @@
 # Technical audits — swiftlang
 
-Updated: 2026-11-30T16:20:52+00:00
+Updated: 2026-12-01T09:14:46+00:00
 
 ## Status counts
 
-- evidence_only: 33
+- evidence_only: 38
 
 ## Repository dossiers
 
@@ -43,3 +43,8 @@ Updated: 2026-11-30T16:20:52+00:00
 | swift-docc-render-387532899 | evidence_only | [swift-docc-render-387532899.md](swift-docc-render-387532899.md) | [swift-docc-render-387532899.yaml](swift-docc-render-387532899.yaml) |
 | swift-docc-render-artifact-417578854 | evidence_only | [swift-docc-render-artifact-417578854.md](swift-docc-render-artifact-417578854.md) | [swift-docc-render-artifact-417578854.yaml](swift-docc-render-artifact-417578854.yaml) |
 | swift-docc-symbolkit-387533186 | evidence_only | [swift-docc-symbolkit-387533186.md](swift-docc-symbolkit-387533186.md) | [swift-docc-symbolkit-387533186.yaml](swift-docc-symbolkit-387533186.yaml) |
+| swift-docker-47356910 | evidence_only | [swift-docker-47356910.md](swift-docker-47356910.md) | [swift-docker-47356910.yaml](swift-docker-47356910.yaml) |
+| swift-driver-214091865 | evidence_only | [swift-driver-214091865.md](swift-driver-214091865.md) | [swift-driver-214091865.yaml](swift-driver-214091865.yaml) |
+| swift-embedded-examples-725883431 | evidence_only | [swift-embedded-examples-725883431.md](swift-embedded-examples-725883431.md) | [swift-embedded-examples-725883431.yaml](swift-embedded-examples-725883431.yaml) |
+| swift-evolution-45497910 | evidence_only | [swift-evolution-45497910.md](swift-evolution-45497910.md) | [swift-evolution-45497910.yaml](swift-evolution-45497910.yaml) |
+| swift-evolution-metadata-extractor-750141860 | evidence_only | [swift-evolution-metadata-extractor-750141860.md](swift-evolution-metadata-extractor-750141860.md) | [swift-evolution-metadata-extractor-750141860.yaml](swift-evolution-metadata-extractor-750141860.yaml) |

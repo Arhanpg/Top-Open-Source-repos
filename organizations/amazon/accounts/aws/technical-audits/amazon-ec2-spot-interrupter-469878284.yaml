@@ -1,0 +1,159 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:53:42+00:00'
+evidence_fingerprint: 2f33c7afad5381ba4a9c084383c932a2550025b867244860d0962c15bf91b9e3
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-ec2-spot-interrupter
+  repository_id: 469878284
+  url: https://github.com/aws/amazon-ec2-spot-interrupter
+  description: The ec2-spot-interrupter is a simple CLI tool that triggers Amazon EC2 Spot Interruption Notifications
+    and Rebalance Recommendations.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-02T16:44:29Z'
+  stars: 108
+  readme_url: https://github.com/aws/amazon-ec2-spot-interrupter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f8cef0b24cce0814d3b0609e327757878527a034
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/main.go
+  - pkg/tui/main.go
+  - pkg/cli/cli.go
+  - pkg/itn/itn.go
+  repository_tree:
+    status: captured
+    sha: 2a6016e8cf3fde03c14bd61cf41b189a75cd24d0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The ec2-spot-interrupter is a simple CLI tool that triggers Amazon EC2 Spot Interruption Notifications
+    and Rebalance Recommendations.
+  why_used: The ec2-spot-interrupter is a simple CLI tool that triggers Amazon EC2 Spot Interruption Notifications
+    and Rebalance Recommendations.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/atotto/clipboard
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/ec2
+    - github.com/aws/aws-sdk-go-v2/service/fis
+    - github.com/aws/aws-sdk-go-v2/service/iam
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/aymanbagabas/go-osc52/v2
+    - github.com/charmbracelet/bubbles
+    - github.com/charmbracelet/bubbletea
+    - github.com/charmbracelet/colorprofile
+    - github.com/charmbracelet/lipgloss
+    - github.com/charmbracelet/x/ansi
+    - github.com/charmbracelet/x/cellbuf
+    - github.com/charmbracelet/x/term
+    - github.com/clipperhouse/displaywidth
+    - github.com/clipperhouse/stringish
+    - github.com/clipperhouse/uax29/v2
+    - github.com/davecgh/go-spew
+    - github.com/erikgeiser/coninput
+    - github.com/inconshreveable/mousetrap
+    - github.com/lucasb-eyer/go-colorful
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-localereader
+    - github.com/mattn/go-runewidth
+    - github.com/muesli/ansi
+    - github.com/muesli/cancelreader
+    - github.com/muesli/termenv
+    - github.com/pmezard/go-difflib
+    - github.com/rivo/uniseg
+    - github.com/samber/lo
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/xo/terminfo
+    - go.uber.org/multierr
+    - golang.org/x/exp
+    - golang.org/x/sys
+    - golang.org/x/text
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/main.go, pkg/tui/main.go,
+    pkg/cli/cli.go, pkg/itn/itn.go'
+  setup_and_usage:
+  - 'Installation: brew install ec2-spot-interrupter'
+  - 'Usage: $ ec2-spot-interrupter -h'
+  - 'Usage: ec2-spot-interrupter is a simple CLI tool that triggers Amazon EC2 Spot Instance Interruption Notifications
+    and Rebalance Recommendations.'
+  - 'Usage: ec2-spot-interrupter [flags]'
+  - 'Usage: -c, --clean clean up the underlying simulations (default true)'
+  - 'Usage: -d, --delay duration duration until the interruption notification is sent (default 15s)'
+  - 'Usage: -h, --help help for ec2-spot-interrupter'
+  - 'Usage: -i, --instance-ids strings instance IDs to interrupt'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-ec2-spot-interrupter/blob/main/README.md
+  path: README.md
+  blob_sha: f8cef0b24cce0814d3b0609e327757878527a034
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 7859c9b3d213f5b45698e665630361933533c4ad
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d7b415fb88c42c8194820ad51bbad0c1a29d1c99
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 48258
+    Makefile: 972
+- type: Git tree
+  status: captured
+  sha: 2a6016e8cf3fde03c14bd61cf41b189a75cd24d0
+  truncated: false
+- type: source_file
+  path: cmd/main.go
+  blob_sha: 783831d078dfce389ecc87e9fcb0bb40c9742130
+  retrieved: true
+- type: source_file
+  path: pkg/tui/main.go
+  blob_sha: 6d96d0bb297434fc05560a6daf80c9684de38d98
+  retrieved: true
+- type: source_file
+  path: pkg/cli/cli.go
+  blob_sha: 58aca68f9dac2b7dc8cac09a04bf36a73750099b
+  retrieved: true
+- type: source_file
+  path: pkg/itn/itn.go
+  blob_sha: 12af6aa6b249c48a5f4fc5c3b1fccc41ec7c5536
+  retrieved: true

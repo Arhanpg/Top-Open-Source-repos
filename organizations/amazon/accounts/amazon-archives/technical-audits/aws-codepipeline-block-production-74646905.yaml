@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:06:54+00:00'
+evidence_fingerprint: e70ac803339c5583d888a7ba8d5fc198ca449107cabbc717758007571e8c754b
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-codepipeline-block-production
+  repository_id: 74646905
+  url: https://github.com/amazon-archives/aws-codepipeline-block-production
+  description: 'Use this sample to create required resources for running approval based post deployment tests in
+    AWS CodePipeline. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:20:00Z'
+  stars: 30
+  readme_url: https://github.com/amazon-archives/aws-codepipeline-block-production/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 228f5cb0b783d347ba95e18c5384a7c8ef713cd2
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/labs/sampleapp/IndexController.java
+  - src/main/java/com/amazonaws/labs/sampleapp/MvcConfiguration.java
+  - process-canary-approval.js
+  - register-canary-approval.js
+  repository_tree:
+    status: captured
+    sha: 8386680bc804a9eb78c1e9c1740c28e6640aff6a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The resources in this repository will help you setup required AWS resources for blocking prod deployments
+    until the canary deployment validation succeeds.
+  why_used: Use this sample to create required resources for running approval based post deployment tests in AWS
+    CodePipeline.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Java
+    - Shell
+    - XSLT
+    frameworks_and_libraries: []
+    dependencies:
+    - SampleMavenTomcatApp
+    - aws-java-sdk-autoscaling
+    - aws-java-sdk-bom
+    - aws-java-sdk-cloudwatch
+    - aws-java-sdk-codedeploy
+    - bootstrap
+    - commons-logging
+    - javax.servlet-api
+    - jquery
+    - junit
+    - maven-compiler-plugin
+    - maven-eclipse-plugin
+    - spring-core
+    - spring-webmvc
+    - tomcat7-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/labs/sampleapp/IndexController.java,
+    src/main/java/com/amazonaws/labs/sampleapp/MvcConfiguration.java, process-canary-approval.js, register-canary-approval.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-codepipeline-block-production/blob/master/README.md
+  path: README.md
+  blob_sha: 228f5cb0b783d347ba95e18c5384a7c8ef713cd2
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 4e55337e1abfdf94b446d1101ab56f85504cc3e0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 11532
+    Java: 7455
+    Shell: 3698
+    XSLT: 474
+- type: Git tree
+  status: captured
+  sha: 8386680bc804a9eb78c1e9c1740c28e6640aff6a
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/labs/sampleapp/IndexController.java
+  blob_sha: 3e80c497e8511f5296b3fd4f05b44d994290f724
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/labs/sampleapp/MvcConfiguration.java
+  blob_sha: 484bb47bacc0abef308617d7148e9d7b121a1d9f
+  retrieved: true
+- type: source_file
+  path: process-canary-approval.js
+  blob_sha: 65d071c50677235ebd6b100659d0fbb602d2e462
+  retrieved: true
+- type: source_file
+  path: register-canary-approval.js
+  blob_sha: 242fd542211619a7450dab3438ee6f1fc78d98b5
+  retrieved: true

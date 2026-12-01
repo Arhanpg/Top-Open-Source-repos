@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:56:22+00:00'
+evidence_fingerprint: 8479fd706687e1c96fd5ddd1f72b48f021b9e70264b78578f807a427812622ff
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/deeplearning
+  repository_id: 191389448
+  url: https://github.com/rapidsai/deeplearning
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-07-26T14:12:07Z'
+  stars: 350
+  readme_url: https://github.com/rapidsai/deeplearning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 46457e6b2147b93a53c9e758f035cf2a75016a1f
+  manifest_paths:
+  - RecSys2020Tutorial/Dockerfile
+  - pytorch/optimizers/setup.py
+  source_files_inspected:
+  - champs-scalar-coupling/build_data/lib/include.py
+  - champs-scalar-coupling/build_data/lib/net/rate.py
+  repository_tree:
+    status: captured
+    sha: 24f89e2238f5f594ef8350787f9cb253bade5a1c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository is the home of our efforts to integrate RAPIDS acceleration of dataframes on GPU into
+    popular deep learning frameworks. The work can be broken down into three main sections:'
+  why_used: 'This repository is the home of our efforts to integrate RAPIDS acceleration of dataframes on GPU into
+    popular deep learning frameworks. The work can be broken down into three main sections:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: champs-scalar-coupling/build_data/lib/__init__.py,
+    champs-scalar-coupling/build_data/lib/include.py, champs-scalar-coupling/build_data/lib/net/rate.py, champs-scalar-coupling/build_data/lib/utility/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/deeplearning/blob/main/README.md
+  path: README.md
+  blob_sha: 46457e6b2147b93a53c9e758f035cf2a75016a1f
+  retrieved: true
+- type: manifest
+  path: RecSys2020Tutorial/Dockerfile
+  blob_sha: eb998f8a578888c7d6aa13d1556a5a009b4961b0
+  retrieved: true
+- type: manifest
+  path: pytorch/optimizers/setup.py
+  blob_sha: 53b0d0abe7bcb881a6b3698ab762e250886e1a01
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 2699968
+    Python: 334575
+    Dockerfile: 1050
+- type: Git tree
+  status: captured
+  sha: 24f89e2238f5f594ef8350787f9cb253bade5a1c
+  truncated: false
+- type: source_file
+  path: champs-scalar-coupling/build_data/lib/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: champs-scalar-coupling/build_data/lib/include.py
+  blob_sha: ad44d80ccc9faaf5ece9adffff580a71374a2044
+  retrieved: true
+- type: source_file
+  path: champs-scalar-coupling/build_data/lib/net/rate.py
+  blob_sha: 60a2b805844d4a4ad93f04494d90d182143b2e5c
+  retrieved: true
+- type: source_file
+  path: champs-scalar-coupling/build_data/lib/utility/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

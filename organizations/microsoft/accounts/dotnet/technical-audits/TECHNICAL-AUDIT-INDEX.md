@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-11-30T16:20:51+00:00
+Updated: 2026-12-01T09:14:50+00:00
 
 ## Status counts
 
-- evidence_only: 38
+- evidence_only: 44
 
 ## Repository dossiers
 
@@ -48,3 +48,9 @@ Updated: 2026-11-30T16:20:51+00:00
 | scaffolding-21291278 | evidence_only | [scaffolding-21291278.md](scaffolding-21291278.md) | [scaffolding-21291278.yaml](scaffolding-21291278.yaml) |
 | silk-net-191232240 | evidence_only | [silk-net-191232240.md](silk-net-191232240.md) | [silk-net-191232240.yaml](silk-net-191232240.yaml) |
 | sourcebrowser-70542262 | evidence_only | [sourcebrowser-70542262.md](sourcebrowser-70542262.md) | [sourcebrowser-70542262.yaml](sourcebrowser-70542262.yaml) |
+| sqlclient-173170791 | evidence_only | [sqlclient-173170791.md](sqlclient-173170791.md) | [sqlclient-173170791.yaml](sqlclient-173170791.yaml) |
+| syndicationfeedreaderwriter-102564329 | evidence_only | [syndicationfeedreaderwriter-102564329.md](syndicationfeedreaderwriter-102564329.md) | [syndicationfeedreaderwriter-102564329.yaml](syndicationfeedreaderwriter-102564329.yaml) |
+| torchsharp-152770407 | evidence_only | [torchsharp-152770407.md](torchsharp-152770407.md) | [torchsharp-152770407.yaml](torchsharp-152770407.yaml) |
+| torchsharpexamples-414263802 | evidence_only | [torchsharpexamples-414263802.md](torchsharpexamples-414263802.md) | [torchsharpexamples-414263802.yaml](torchsharpexamples-414263802.yaml) |
+| watsontcp-72965948 | evidence_only | [watsontcp-72965948.md](watsontcp-72965948.md) | [watsontcp-72965948.yaml](watsontcp-72965948.yaml) |
+| watsonwebserver-65032440 | evidence_only | [watsonwebserver-65032440.md](watsonwebserver-65032440.md) | [watsonwebserver-65032440.yaml](watsonwebserver-65032440.yaml) |

@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:09:02+00:00'
+evidence_fingerprint: 7a3901463f0306df209bcbf4848697d3e4be242ad54e5cadf951e32fb829771e
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ARM-private-deployment
+  repository_id: 383427875
+  url: https://github.com/Azure/ARM-private-deployment
+  description: This repository contains documentation and sample pipelines for creating an Azure Template Spec from
+    an ARM template (including any linked templates) and then deploying the Azure Template Spec to build the infrastructure
+    defined in the ARM template
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-13T10:28:06Z'
+  stars: 6
+  readme_url: https://github.com/Azure/ARM-private-deployment/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 47bb1756a1be9dd87ed2c3c4e405b036997ee82f
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/1.rg-create.sh
+  - scripts/2.ts-create.sh
+  - scripts/3.deploy-ts.sh
+  repository_tree:
+    status: captured
+    sha: 67934d8f50ed785c939e1b29c56c875fcd10628f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Previously, deploying ARM templates which contain links to additional templates required linked templates
+    to be publicly accessible. This is because when the top level ARM template is submitted to Azure Resource Manager,
+    the linked templates are not automatically uploaded and therefore need to pulled in at deploy time from Azure.
+    This means they must be referenced using a URL which can be accessed from Azure (e.g. via a public GitHub repository).
+    Azure Template Specs removes this requirement, as all required templates can be uploaded as Azure Template Specs
+    which are then privately available within your subscription at deploy time.
+  why_used: This repository contains documentation and sample pipelines for creating an Azure Template Spec from
+    an ARM template (including any linked templates) and then deploying the Azure Template Spec to build the infrastructure
+    defined in the ARM template
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/1.rg-create.sh,
+    scripts/2.ts-create.sh, scripts/3.deploy-ts.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ARM-private-deployment/blob/main/README.md
+  path: README.md
+  blob_sha: 47bb1756a1be9dd87ed2c3c4e405b036997ee82f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 2298
+- type: Git tree
+  status: captured
+  sha: 67934d8f50ed785c939e1b29c56c875fcd10628f
+  truncated: false
+- type: source_file
+  path: scripts/1.rg-create.sh
+  blob_sha: ec0f76abd96679d0e8088010c3ec82f285076221
+  retrieved: true
+- type: source_file
+  path: scripts/2.ts-create.sh
+  blob_sha: c8042debb3bda00037b563f33b58e4b22855e017
+  retrieved: true
+- type: source_file
+  path: scripts/3.deploy-ts.sh
+  blob_sha: ec04c2b6252a460ddf2739219e230515144cc41c
+  retrieved: true

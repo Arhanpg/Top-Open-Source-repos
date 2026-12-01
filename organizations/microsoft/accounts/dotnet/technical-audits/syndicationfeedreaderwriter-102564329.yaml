@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:55:42+00:00'
+evidence_fingerprint: 19708cf21cddcbe689770f73c52c8debbd23c955e6ccf6110345508f6e9cf7ce
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/SyndicationFeedReaderWriter
+  repository_id: 102564329
+  url: https://github.com/dotnet/SyndicationFeedReaderWriter
+  description: A .NET Standard Library for reading and writing RSS 2.0 and ATOM 1.0 syndication feeds
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-01-03T15:29:24Z'
+  stars: 135
+  readme_url: https://github.com/dotnet/SyndicationFeedReaderWriter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 05a954b1773610dd7b96f79eb7666954a8d1e0ec
+  manifest_paths: []
+  source_files_inspected:
+  - src/Atom/AtomConstants.cs
+  - src/Atom/AtomContributorTypes.cs
+  - src/Atom/AtomElementNames.cs
+  - src/Atom/AtomEntry.cs
+  repository_tree:
+    status: captured
+    sha: 71439e342dabea7ff817dcb64c2691277873bbff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Microsoft.SyndicationFeed.ReaderWriter provides lightweight forward-only read/write APIs (similar to
+    .NET XmlReader) to simplify operations with RSS 2.0 (spec) and Atom (spec) syndication feeds. It offers extensiblity
+    to support custom feed elements and formatting. The workflow is async on demand, which enables this library
+    to be used on syndication feeds of arbitrary size or stream latency.
+  why_used: A .NET Standard Library for reading and writing RSS 2.0 and ATOM 1.0 syndication feeds
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Atom/AtomConstants.cs,
+    src/Atom/AtomContributorTypes.cs, src/Atom/AtomElementNames.cs, src/Atom/AtomEntry.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/SyndicationFeedReaderWriter/blob/main/README.md
+  path: README.md
+  blob_sha: 05a954b1773610dd7b96f79eb7666954a8d1e0ec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 187666
+- type: Git tree
+  status: captured
+  sha: 71439e342dabea7ff817dcb64c2691277873bbff
+  truncated: false
+- type: source_file
+  path: src/Atom/AtomConstants.cs
+  blob_sha: c4c2de5e2bedd2e4261abc0fc5c16b12989f71aa
+  retrieved: true
+- type: source_file
+  path: src/Atom/AtomContributorTypes.cs
+  blob_sha: 38560dcc9600b78c01b9f61f30238e4b156ddf58
+  retrieved: true
+- type: source_file
+  path: src/Atom/AtomElementNames.cs
+  blob_sha: c842010c9c2818050456596ab5be0ee1ce265b99
+  retrieved: true
+- type: source_file
+  path: src/Atom/AtomEntry.cs
+  blob_sha: 24c994a93b185b70f813e68ddc7f7c9cf8be2047
+  retrieved: true

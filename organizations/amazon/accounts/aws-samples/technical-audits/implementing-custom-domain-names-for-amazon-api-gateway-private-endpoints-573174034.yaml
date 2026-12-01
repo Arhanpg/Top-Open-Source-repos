@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:07:50+00:00'
+evidence_fingerprint: 44fb3faef411368adae2d65e89e36a9b2441ecc1b17e2710656d253686a08824
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Implementing-custom-domain-names-for-Amazon-API-Gateway-private-endpoints
+  repository_id: 573174034
+  url: https://github.com/aws-samples/Implementing-custom-domain-names-for-Amazon-API-Gateway-private-endpoints
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-15T13:05:44Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/Implementing-custom-domain-names-for-Amazon-API-Gateway-private-endpoints/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5d32967b78db0ec57127fb8c375ac29ca1c8d042
+  manifest_paths:
+  - cdk/package.json
+  - cdk/image/Dockerfile
+  - terraform/docker/Dockerfile
+  source_files_inspected:
+  - cdk/lib/CRExistResourceCheck.ts
+  - cdk/lib/CRGetVPCEndpointDNS.ts
+  - cdk/lib/FargateService.ts
+  - cdk/lib/Networking.ts
+  repository_tree:
+    status: captured
+    sha: 296ff9085bea01ea3182c0773dfa566aae2f623b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon API Gateway enables developers to create private REST APIs that can only be accessed from a Virtual
+    Private Cloud (VPC). Traffic to the private API is transmitted over secure connections and stays within the
+    AWS network, protecting it from the public internet. This makes private API Gateway endpoints suitable for publishing
+    internal APIs, such as those used by microservices and data APIs.
+  why_used: Amazon API Gateway enables developers to create private REST APIs that can only be accessed from a Virtual
+    Private Cloud (VPC). Traffic to the private API is transmitted over secure connections and stays within the
+    AWS network, protecting it from the public internet. This makes private API Gateway endpoints suitable for publishing
+    internal APIs, such as those used by microservices and data APIs.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-ec2'
+    - '@aws-sdk/client-route-53'
+    - '@types/args'
+    - '@types/aws-lambda'
+    - '@types/extract-domain'
+    - '@types/jest'
+    - '@types/js-yaml'
+    - '@types/node'
+    - '@types/prettier'
+    - '@types/string-hash'
+    - '@typescript-eslint/eslint-plugin'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-lambda
+    - cdk-nag
+    - constructs
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-config-standard-with-typescript
+    - eslint-plugin-import
+    - eslint-plugin-n
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - extract-domain
+    - js-yaml
+    - npx
+    - parse-domain
+    - prettier
+    - source-map-support
+    - string-hash
+    - ts-command-line-args
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdk/lib/CRExistResourceCheck.ts,
+    cdk/lib/CRGetVPCEndpointDNS.ts, cdk/lib/FargateService.ts, cdk/lib/Networking.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security Groups: | Security Group | Ingress/Egress | Source/Destination | Protocol | Port |'
+  - 'Security Groups: |:-:|:-:|:-:|:-:|:-:|'
+  - 'Security Groups: | ALB[^alb] | Ingress | 0.0.0.0/0 | TCP | 443 |'
+  - 'Security Groups: | ALB[^alb] | Egress | Fargate Security Group | TCP | 443 |'
+  - 'Security Groups: | Fargate | Ingress | ELB Security Group **or** VIPC CIDR[^elb] | TCP | 443 |'
+  - 'Security Groups: | Fargate | Egress | VPC Endpoint Security Group | TCP | 443 |'
+  - 'Security Groups: | Fargate | Egress | AWS Managed S3 Prefix List | TCP | 443 |'
+  - 'Security Groups: | VPC Endpoint | Ingress | VPC CIDR | TCP | 443 |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Implementing-custom-domain-names-for-Amazon-API-Gateway-private-endpoints/blob/main/README.md
+  path: README.md
+  blob_sha: 5d32967b78db0ec57127fb8c375ac29ca1c8d042
+  retrieved: true
+- type: manifest
+  path: cdk/package.json
+  blob_sha: 2de77e6a8861a272efda808e7681cc3b459c8dcd
+  retrieved: true
+- type: manifest
+  path: cdk/image/Dockerfile
+  blob_sha: 91f88516ce5558bbc6f72a02d2d06779569d8768
+  retrieved: true
+- type: manifest
+  path: terraform/docker/Dockerfile
+  blob_sha: 91f88516ce5558bbc6f72a02d2d06779569d8768
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 296ff9085bea01ea3182c0773dfa566aae2f623b
+  truncated: false
+- type: source_file
+  path: cdk/lib/CRExistResourceCheck.ts
+  blob_sha: b39906bf0b636d08930bf39228a1ae6ea3c0c423
+  retrieved: true
+- type: source_file
+  path: cdk/lib/CRGetVPCEndpointDNS.ts
+  blob_sha: 7e1f58dc5c465a09a40ce520f8cf833645bf2a81
+  retrieved: true
+- type: source_file
+  path: cdk/lib/FargateService.ts
+  blob_sha: 387290c37f19e9f2a690041a46067b4f60a3b253
+  retrieved: true
+- type: source_file
+  path: cdk/lib/Networking.ts
+  blob_sha: 05fa6f6b93f430d04d939fb55e2e9529428efd29
+  retrieved: true

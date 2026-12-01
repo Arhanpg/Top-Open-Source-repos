@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-11-30T16:20:52+00:00
+Updated: 2026-12-01T09:14:50+00:00
 
 ## Status counts
 
-- evidence_only: 37
+- evidence_only: 43
 
 ## Repository dossiers
 
@@ -44,6 +44,12 @@ Updated: 2026-11-30T16:20:52+00:00
 | deep-learning-accelerator-sw-576345374 | evidence_only | [deep-learning-accelerator-sw-576345374.md](deep-learning-accelerator-sw-576345374.md) | [deep-learning-accelerator-sw-576345374.yaml](deep-learning-accelerator-sw-576345374.yaml) |
 | deeplearningexamples-131881622 | evidence_only | [deeplearningexamples-131881622.md](deeplearningexamples-131881622.md) | [deeplearningexamples-131881622.yaml](deeplearningexamples-131881622.yaml) |
 | deeprecommender-102903284 | evidence_only | [deeprecommender-102903284.md](deeprecommender-102903284.md) | [deeprecommender-102903284.yaml](deeprecommender-102903284.yaml) |
+| deepstream-1232558464 | evidence_only | [deepstream-1232558464.md](deepstream-1232558464.md) | [deepstream-1232558464.yaml](deepstream-1232558464.yaml) |
+| dependency-patterns-1067858516 | evidence_only | [dependency-patterns-1067858516.md](dependency-patterns-1067858516.md) | [dependency-patterns-1067858516.yaml](dependency-patterns-1067858516.yaml) |
 | digits-32403967 | evidence_only | [digits-32403967.md](digits-32403967.md) | [digits-32403967.yaml](digits-32403967.yaml) |
+| diversity-sampling-734092499 | evidence_only | [diversity-sampling-734092499.md](diversity-sampling-734092499.md) | [diversity-sampling-734092499.yaml](diversity-sampling-734092499.yaml) |
 | dl4agx-180070507 | evidence_only | [dl4agx-180070507.md](dl4agx-180070507.md) | [dl4agx-180070507.yaml](dl4agx-180070507.yaml) |
 | dlss-390024694 | evidence_only | [dlss-390024694.md](dlss-390024694.md) | [dlss-390024694.yaml](dlss-390024694.yaml) |
+| dreamdojo-1153657100 | evidence_only | [dreamdojo-1153657100.md](dreamdojo-1153657100.md) | [dreamdojo-1153657100.yaml](dreamdojo-1153657100.yaml) |
+| eigensolver-gpu-92551715 | evidence_only | [eigensolver-gpu-92551715.md](eigensolver-gpu-92551715.md) | [eigensolver-gpu-92551715.yaml](eigensolver-gpu-92551715.yaml) |
+| fabric-manager-client-943478182 | evidence_only | [fabric-manager-client-943478182.md](fabric-manager-client-943478182.md) | [fabric-manager-client-943478182.yaml](fabric-manager-client-943478182.yaml) |

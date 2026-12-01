@@ -1,0 +1,157 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:48:54+00:00'
+evidence_fingerprint: 882677994006c504191350ca65f5ee3191b3db7ca31c528d4ab641361b793bb1
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-ec2-metadata-mock
+  repository_id: 240406135
+  url: https://github.com/aws/amazon-ec2-metadata-mock
+  description: A tool to simulate Amazon EC2 instance metadata
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-09T15:03:16Z'
+  stars: 292
+  readme_url: https://github.com/aws/amazon-ec2-metadata-mock/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d3792b78c866f61c359c7b5fbc61df7b889d6c49
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/ec2-metadata-mock/main.go
+  - pkg/cmd/asglifecycle/asglifecycle.go
+  - pkg/cmd/asglifecycle/asglifecycle_test.go
+  - pkg/cmd/cmdutil/cmdutil.go
+  repository_tree:
+    status: captured
+    sha: 6a02f227a462f1c0e8f56d7a87112084333fdd84
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Amazon EC2 Metadata Mock (AEMM)** is a tool to simulate Amazon EC2 instance metadata service for local
+    testing.'
+  why_used: A tool to simulate Amazon EC2 instance metadata
+  core_features:
+  - name: Simulate Spot Instance Interruption (ITN) & EC2 Rebalance Recommendation events for Spot instances
+    description: Simulate Spot Instance Interruption (ITN) & EC2 Rebalance Recommendation events for Spot instances
+    evidence:
+    - README.md#Major Features
+  - name: Delay mock response from the mock serve start time
+    description: Delay mock response from the mock serve start time
+    evidence:
+    - README.md#Major Features
+  - name: Configure metadata in mock responses via CLI flags, config file, env variables
+    description: Configure metadata in mock responses via CLI flags, config file, env variables
+    evidence:
+    - README.md#Major Features
+  - name: IMDSv1 and v2 support (configurable for IMDSv2 support only)
+    description: IMDSv1 and v2 support (configurable for IMDSv2 support only)
+    evidence:
+    - README.md#Major Features
+  - name: Save processed configuration to a local file
+    description: Save processed configuration to a local file
+    evidence:
+    - README.md#Major Features
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Mustache
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/fsnotify/fsnotify
+    - github.com/gorilla/mux
+    - github.com/hashicorp/hcl
+    - github.com/inconshreveable/mousetrap
+    - github.com/magiconair/properties
+    - github.com/mitchellh/mapstructure
+    - github.com/pelletier/go-toml/v2
+    - github.com/sagikazarmark/locafero
+    - github.com/sagikazarmark/slog-shim
+    - github.com/sourcegraph/conc
+    - github.com/spf13/afero
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/spf13/viper
+    - github.com/subosito/gotenv
+    - go.uber.org/multierr
+    - golang.org/x/exp
+    - golang.org/x/sys
+    - golang.org/x/text
+    - gopkg.in/ini.v1
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/ec2-metadata-mock/main.go,
+    pkg/cmd/asglifecycle/asglifecycle.go, pkg/cmd/asglifecycle/asglifecycle_test.go, pkg/cmd/cmdutil/cmdutil.go'
+  setup_and_usage:
+  - 'Getting Started: AEMM is simple to get up and running.'
+  - 'Usage: AEMM is primarily used as a developer tool to help test behavior related to Metadata Service. Popular
+    use cases include: emulating spot instance interrupts after a designated delay, mocking scheduled maintenance
+    events, IMDSv2 migrations,'
+  - 'Usage: and requesting static metadata. This section outlines the common use cases of AEMM; advanced usage and
+    behavior are documented here.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-ec2-metadata-mock/blob/main/README.md
+  path: README.md
+  blob_sha: d3792b78c866f61c359c7b5fbc61df7b889d6c49
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 9d56cbde05642c2cda236f47276301b2b9562fb8
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 109ed1c5a7aa1b5c4f526edeaedba2ff03e145d7
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 43d1170e3151dc375e46b22cf6a5be862aa2c7d0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 133510
+    Shell: 112784
+    Makefile: 6934
+    Mustache: 3629
+    Dockerfile: 690
+- type: Git tree
+  status: captured
+  sha: 6a02f227a462f1c0e8f56d7a87112084333fdd84
+  truncated: false
+- type: source_file
+  path: cmd/ec2-metadata-mock/main.go
+  blob_sha: f01709bbc7b599a63f48177d933c1497be3d6e67
+  retrieved: true
+- type: source_file
+  path: pkg/cmd/asglifecycle/asglifecycle.go
+  blob_sha: 65400234c1b2b1ef367f5e067c2409d563b668c5
+  retrieved: true
+- type: source_file
+  path: pkg/cmd/asglifecycle/asglifecycle_test.go
+  blob_sha: 91753090c10373ad445d416cb68a49bd94a8048f
+  retrieved: true
+- type: source_file
+  path: pkg/cmd/cmdutil/cmdutil.go
+  blob_sha: 3583e7b598676db4988a8f73c163f0557b737e11
+  retrieved: true

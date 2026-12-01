@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:48:22+00:00'
+evidence_fingerprint: 91a15c715573d2af31d4ee212037e0858fc937bc5535f52d05502c8d781da928
+repository_metadata:
+  company: Alphabet (Google)
+  account: google-gemini
+  full_name: google-gemini/robotics-samples
+  repository_id: 1080189581
+  url: https://github.com/google-gemini/robotics-samples
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-24T01:09:56Z'
+  stars: 123
+  readme_url: https://github.com/google-gemini/robotics-samples/blob/main/live-api/README.md
+  readme_path: live-api/README.md
+  readme_sha: f8798f45d238a086823e8d84563bd245a72d2039
+  manifest_paths:
+  - live-api/agent/pyproject.toml
+  - live-api/spot/pyproject.toml
+  - live-api/tinybot/pyproject.toml
+  - live-api/spot/apps/hydration-agent/package.json
+  - live-api/spot/apps/hydration/package.json
+  - live-api/tinybot/deps/pt_head/setup.py
+  source_files_inspected:
+  - live-api/agent/server.py
+  - live-api/spot/apps/api/main.py
+  - live-api/spot/apps/manipulation/cli.py
+  - live-api/spot/apps/navigation/cli.py
+  repository_tree:
+    status: captured
+    sha: afdaf3b749ff5a474f968e31bd01e31345292b5d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A repository of examples of connecting Gemini Robotics ER with physical robot embodiments using Live
+    API for task orchestration, voice interactions, etc. The embodiments include Boston Dynamics Spot, Tinybot (a
+    custom stationary robot hardware), and human operators.
+  why_used: A repository of examples of connecting Gemini Robotics ER with physical robot embodiments using Live
+    API for task orchestration, voice interactions, etc. The embodiments include Boston Dynamics Spot, Tinybot (a
+    custom stationary robot hardware), and human operators.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - JavaScript
+    - HTML
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google/genai'
+    - '@vitejs/plugin-react'
+    - bosdyn-choreography-client
+    - bosdyn-client
+    - bosdyn-mission
+    - express
+    - fastapi
+    - google-genai
+    - google-generativeai
+    - grpcio
+    - httpx
+    - lucide-react
+    - numpy
+    - opencv-python
+    - pillow
+    - protobuf
+    - pyrealsense2
+    - react
+    - react-dom
+    - uvicorn
+    - vite
+    - websocket-client
+    - websockets
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: live-api/agent/server.py,
+    live-api/spot/apps/api/main.py, live-api/spot/apps/manipulation/cli.py, live-api/spot/apps/navigation/cli.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google-gemini/robotics-samples/blob/main/live-api/README.md
+  path: live-api/README.md
+  blob_sha: f8798f45d238a086823e8d84563bd245a72d2039
+  retrieved: true
+- type: manifest
+  path: live-api/agent/pyproject.toml
+  blob_sha: 60de7d873d9d943f2eb757c161532372603a0332
+  retrieved: true
+- type: manifest
+  path: live-api/spot/pyproject.toml
+  blob_sha: 7cdfed0e1bc7eee898ce0b3c056456f66171efb2
+  retrieved: true
+- type: manifest
+  path: live-api/tinybot/pyproject.toml
+  blob_sha: 2c362ac8ab83fc3b2bae16cd1495454ed2d67c87
+  retrieved: true
+- type: manifest
+  path: live-api/spot/apps/hydration-agent/package.json
+  blob_sha: 949913cfb2e1b2798a6575acfc719186da3e976b
+  retrieved: true
+- type: manifest
+  path: live-api/spot/apps/hydration/package.json
+  blob_sha: 38bc7c2077a911adebf2cc3ae1494f8e0acb40ea
+  retrieved: true
+- type: manifest
+  path: live-api/tinybot/deps/pt_head/setup.py
+  blob_sha: fad818228a65258aba44e452b6f7b4d54da09105
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 2430276
+    Python: 485054
+    JavaScript: 162201
+    HTML: 103852
+    CSS: 47767
+    Shell: 4666
+- type: Git tree
+  status: captured
+  sha: afdaf3b749ff5a474f968e31bd01e31345292b5d
+  truncated: false
+- type: source_file
+  path: live-api/agent/server.py
+  blob_sha: 1cdbf7e47060dc4135e4ac3ea5720c6fe8b00bfd
+  retrieved: true
+- type: source_file
+  path: live-api/spot/apps/api/main.py
+  blob_sha: 1743a49365ee51eb060843d655eb723bc58f6ba6
+  retrieved: true
+- type: source_file
+  path: live-api/spot/apps/manipulation/cli.py
+  blob_sha: 315c193aebe217431184ba3cd37a212135a7f700
+  retrieved: true
+- type: source_file
+  path: live-api/spot/apps/navigation/cli.py
+  blob_sha: e37fb900d47e4e0f84a2b0283713911ee12f546d
+  retrieved: true

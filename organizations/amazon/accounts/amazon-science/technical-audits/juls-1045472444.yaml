@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:07:01+00:00'
+evidence_fingerprint: 6bda78b7270801b0e8d8ff25b376735f1b9a2c314d7b5b893d495799f560b0e0
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/JuLS
+  repository_id: 1045472444
+  url: https://github.com/amazon-science/JuLS
+  description: JuLS is a Julia Local Search solver that combines Constraint Based Local Search (CBLS) and Constraint
+    Programming (CP)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-18T12:07:41Z'
+  stars: 179
+  readme_url: https://github.com/amazon-science/JuLS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f58494c98f4a35a4a2b9cbeab350345504946a32
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: a30f126e4ce13957ddc6125d01d0ed63e3ab3e12
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: JuLS is a Julia Local Search solver that combines Constraint Based Local Search (CBLS) and Constraint
+    Programming (CP) to solve Constraint Optimization Problem (COP). It is to be seen as an open source project
+    that gives the possibility to solve combinatorial and black box optimization problems.
+  why_used: JuLS is a Julia Local Search solver that combines Constraint Based Local Search (CBLS) and Constraint
+    Programming (CP)
+  core_features: []
+  technology_stack:
+    languages:
+    - Julia
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Installation: Clone the project and start julia in your terminal at the root using :'
+  - 'Installation: julia --threads=auto --project=.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/JuLS/blob/main/README.md
+  path: README.md
+  blob_sha: f58494c98f4a35a4a2b9cbeab350345504946a32
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Julia: 527971
+    Jupyter Notebook: 312634
+- type: Git tree
+  status: captured
+  sha: a30f126e4ce13957ddc6125d01d0ed63e3ab3e12
+  truncated: false

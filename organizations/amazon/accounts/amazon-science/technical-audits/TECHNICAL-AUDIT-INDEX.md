@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-11-30T16:20:53+00:00
+Updated: 2026-12-01T09:14:52+00:00
 
 ## Status counts
 
-- evidence_only: 55
+- evidence_only: 61
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -67,3 +67,9 @@ Updated: 2026-11-30T16:20:53+00:00
 | gnp-927406277 | evidence_only | [gnp-927406277.md](gnp-927406277.md) | [gnp-927406277.yaml](gnp-927406277.yaml) |
 | guess2graphpapercode-1105278519 | evidence_only | [guess2graphpapercode-1105278519.md](guess2graphpapercode-1105278519.md) | [guess2graphpapercode-1105278519.yaml](guess2graphpapercode-1105278519.yaml) |
 | hypagent-1422723003 | evidence_only | [hypagent-1422723003.md](hypagent-1422723003.md) | [hypagent-1422723003.yaml](hypagent-1422723003.yaml) |
+| insert-optimized-data-sketches-951286448 | evidence_only | [insert-optimized-data-sketches-951286448.md](insert-optimized-data-sketches-951286448.md) | [insert-optimized-data-sketches-951286448.yaml](insert-optimized-data-sketches-951286448.yaml) |
+| iterativelistwisereranking-1135738863 | evidence_only | [iterativelistwisereranking-1135738863.md](iterativelistwisereranking-1135738863.md) | [iterativelistwisereranking-1135738863.yaml](iterativelistwisereranking-1135738863.yaml) |
+| javamigration-976315812 | evidence_only | [javamigration-976315812.md](javamigration-976315812.md) | [javamigration-976315812.yaml](javamigration-976315812.yaml) |
+| jaws-bench-1292871367 | evidence_only | [jaws-bench-1292871367.md](jaws-bench-1292871367.md) | [jaws-bench-1292871367.yaml](jaws-bench-1292871367.yaml) |
+| juls-1045472444 | evidence_only | [juls-1045472444.md](juls-1045472444.md) | [juls-1045472444.yaml](juls-1045472444.yaml) |
+| larcq-1036991056 | evidence_only | [larcq-1036991056.md](larcq-1036991056.md) | [larcq-1036991056.yaml](larcq-1036991056.yaml) |

@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-11-30T16:20:52+00:00
+Updated: 2026-12-01T09:14:48+00:00
 
 ## Status counts
 
-- evidence_only: 40
+- evidence_only: 46
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -50,5 +50,11 @@ Updated: 2026-11-30T16:20:52+00:00
 | dask-cuml-174427832 | evidence_only | [dask-cuml-174427832.md](dask-cuml-174427832.md) | [dask-cuml-174427832.yaml](dask-cuml-174427832.yaml) |
 | dask-sql-409322542 | evidence_only | [dask-sql-409322542.md](dask-sql-409322542.md) | [dask-sql-409322542.yaml](dask-sql-409322542.yaml) |
 | dask-upstream-testing-885519532 | evidence_only | [dask-upstream-testing-885519532.md](dask-upstream-testing-885519532.md) | [dask-upstream-testing-885519532.yaml](dask-upstream-testing-885519532.yaml) |
+| dask-xgboost-156281169 | evidence_only | [dask-xgboost-156281169.md](dask-xgboost-156281169.md) | [dask-xgboost-156281169.yaml](dask-xgboost-156281169.yaml) |
+| deeplearning-191389448 | evidence_only | [deeplearning-191389448.md](deeplearning-191389448.md) | [deeplearning-191389448.yaml](deeplearning-191389448.yaml) |
+| dependency-file-generator-517728363 | evidence_only | [dependency-file-generator-517728363.md](dependency-file-generator-517728363.md) | [dependency-file-generator-517728363.yaml](dependency-file-generator-517728363.yaml) |
+| deployment-480870625 | evidence_only | [deployment-480870625.md](deployment-480870625.md) | [deployment-480870625.yaml](deployment-480870625.yaml) |
+| detect-weak-linking-704115999 | evidence_only | [detect-weak-linking-704115999.md](detect-weak-linking-704115999.md) | [detect-weak-linking-704115999.yaml](detect-weak-linking-704115999.yaml) |
+| devcontainers-593323059 | evidence_only | [devcontainers-593323059.md](devcontainers-593323059.md) | [devcontainers-593323059.yaml](devcontainers-593323059.yaml) |
 | gaas-483302477 | evidence_only | [gaas-483302477.md](gaas-483302477.md) | [gaas-483302477.yaml](gaas-483302477.yaml) |
 | github-506698882 | insufficient_evidence | [github-506698882.md](github-506698882.md) | [github-506698882.yaml](github-506698882.yaml) |

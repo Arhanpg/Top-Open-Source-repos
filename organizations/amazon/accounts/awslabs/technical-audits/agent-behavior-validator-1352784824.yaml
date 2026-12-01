@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:59:26+00:00'
+evidence_fingerprint: 93c8e57da6c770cbc9f7f908be28db731af2a3d7d1c85183a89d6abf62290164
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/agent-behavior-validator
+  repository_id: 1352784824
+  url: https://github.com/awslabs/agent-behavior-validator
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-31T21:52:01Z'
+  stars: 0
+  readme_url: https://github.com/awslabs/agent-behavior-validator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bd0f0409dc392f17793b4d42c465c4f738c6684c
+  manifest_paths:
+  - packages/agentic-behavioral-contracts/pyproject.toml
+  - packages/agentic-otel/pyproject.toml
+  source_files_inspected:
+  - packages/agentic-behavioral-contracts/src/agent_validator/cli.py
+  - packages/agentic-behavioral-contracts/src/agent_validator/__init__.py
+  - packages/agentic-behavioral-contracts/src/agent_validator/adapters/__init__.py
+  - packages/agentic-behavioral-contracts/src/agent_validator/adapters/base.py
+  repository_tree:
+    status: captured
+    sha: 42065a689cf4fedaf0a01a9b3dcbb2ea70c9de3d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Validate what your AI agents actually **did**, not just what they said.
+  why_used: Validate what your AI agents actually **did**, not just what they said.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - agentic-otel
+    - opentelemetry-api
+    - opentelemetry-sdk
+    - pyyaml
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/agentic-behavioral-contracts/src/agent_validator/cli.py,
+    packages/agentic-behavioral-contracts/src/agent_validator/__init__.py, packages/agentic-behavioral-contracts/src/agent_validator/adapters/__init__.py,
+    packages/agentic-behavioral-contracts/src/agent_validator/adapters/base.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: vulnerability reporting.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/agent-behavior-validator/blob/main/README.md
+  path: README.md
+  blob_sha: bd0f0409dc392f17793b4d42c465c4f738c6684c
+  retrieved: true
+- type: manifest
+  path: packages/agentic-behavioral-contracts/pyproject.toml
+  blob_sha: 524ea0698dda33d9ba3b7ac9f9c46523ddd10f5b
+  retrieved: true
+- type: manifest
+  path: packages/agentic-otel/pyproject.toml
+  blob_sha: 311253d36c15adcdf4cd4e7002c5821ef30f88a6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 223266
+- type: Git tree
+  status: captured
+  sha: 42065a689cf4fedaf0a01a9b3dcbb2ea70c9de3d
+  truncated: false
+- type: source_file
+  path: packages/agentic-behavioral-contracts/src/agent_validator/cli.py
+  blob_sha: c414bee84ef4d7bcb0fb98bc25e5a34470196c97
+  retrieved: true
+- type: source_file
+  path: packages/agentic-behavioral-contracts/src/agent_validator/__init__.py
+  blob_sha: 02e36522714f0f18d2edaa9ea27feae5056bb1fc
+  retrieved: true
+- type: source_file
+  path: packages/agentic-behavioral-contracts/src/agent_validator/adapters/__init__.py
+  blob_sha: 370b7bdfb81f3b48ab809d863470f7f4c657af5e
+  retrieved: true
+- type: source_file
+  path: packages/agentic-behavioral-contracts/src/agent_validator/adapters/base.py
+  blob_sha: 5ecdc501c146ee365d1152eedc054c15bccd7605
+  retrieved: true

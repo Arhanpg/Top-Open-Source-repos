@@ -1,0 +1,177 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:01:18+00:00'
+evidence_fingerprint: 70bf9b839254effd4b3fe197b72f556a1f35d6ea12dc8afc39a76ace3252a465
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/kyma
+  repository_id: 139590616
+  url: https://github.com/kyma-project/kyma
+  description: Kyma is an opinionated set of Kubernetes-based modular building blocks, including all necessary capabilities
+    to develop and run enterprise-grade cloud-native applications.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T12:31:31Z'
+  stars: 1561
+  readme_url: https://github.com/kyma-project/kyma/blob/main/README.md
+  readme_path: README.md
+  readme_sha: be042d40a8d7fdfd2edf5853caedb78f3fdefc8f
+  manifest_paths:
+  - package.json
+  - common/go.mod
+  - common/Makefile
+  - common/logging/go.mod
+  - hack/table-gen/go.mod
+  - hack/table-gen/Makefile
+  source_files_inspected:
+  - .vitepress/theme/index.js
+  - hack/table-gen/main.go
+  - .vitepress/plugins/tabs-plugin.js
+  - common/before-commit.sh
+  repository_tree:
+    status: captured
+    sha: c80b27b1c803947ebf6bedb95a2fab92571a163d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > Kyma has successfully undergone its transformation, achieving modularity. The global Kyma
+    releases are discontinued. Now, each Kyma module provides functionality developed and delivered independently
+    of the other ones. To benefit from the functionalities, subscribe to individual Kyma module repositories. You
+    can add and delete modules without installing the monolithic Kyma. For more details, please refer to Kyma Modules.'
+  why_used: Kyma is an opinionated set of Kubernetes-based modular building blocks, including all necessary capabilities
+    to develop and run enterprise-grade cloud-native applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - JavaScript
+    - Shell
+    - Makefile
+    - CSS
+    - Vue
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/parser'
+    - github.com/PuerkitoBio/purell
+    - github.com/PuerkitoBio/urlesc
+    - github.com/avast/retry-go
+    - github.com/bmizerany/assert
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/spec
+    - github.com/go-openapi/swag
+    - github.com/google/go-cmp
+    - github.com/json-iterator/go
+    - github.com/kr/pretty
+    - github.com/kr/text
+    - github.com/mailru/easyjson
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - go.uber.org/atomic
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/tools
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - husky
+    - k8s.io/code-generator
+    - k8s.io/gengo
+    - k8s.io/klog
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - lint-staged
+    - prettier
+    - sigs.k8s.io/yaml
+    - vitepress
+    build_and_package_tools:
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .vitepress/theme/index.js,
+    hack/table-gen/main.go, .vitepress/plugins/tabs-plugin.js, common/before-commit.sh'
+  setup_and_usage:
+  - 'Installation: To get started with Kyma and install it with specific modules, see the Quick Install guide.'
+  - 'Usage: Kyma comes with ready-to-use code snippets that you can use to test the extensions and the core functionality.
+    See the list of existing examples in the examples repository.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/kyma/blob/main/README.md
+  path: README.md
+  blob_sha: be042d40a8d7fdfd2edf5853caedb78f3fdefc8f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 0cb4a71d3fb0d9affd93269f5edf0ea5b16f4154
+  retrieved: true
+- type: manifest
+  path: common/go.mod
+  blob_sha: 7157c1c9a004095d722c2eb14d9be34f7be064e0
+  retrieved: true
+- type: manifest
+  path: common/Makefile
+  blob_sha: 71a446e1913fc1ffc1a522dde29d632fe5375f35
+  retrieved: true
+- type: manifest
+  path: common/logging/go.mod
+  blob_sha: 3e43f7e7108758f4615898c0df64fd85fee35432
+  retrieved: true
+- type: manifest
+  path: hack/table-gen/go.mod
+  blob_sha: e929941d1ff3eb8857275edb29f133987522957e
+  retrieved: true
+- type: manifest
+  path: hack/table-gen/Makefile
+  blob_sha: 00613939b804dbbde88fe1e56f37db3eabcd333a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 36091
+    JavaScript: 17658
+    Shell: 10316
+    Makefile: 10290
+    CSS: 9099
+    Vue: 7890
+- type: Git tree
+  status: captured
+  sha: c80b27b1c803947ebf6bedb95a2fab92571a163d
+  truncated: false
+- type: source_file
+  path: .vitepress/theme/index.js
+  blob_sha: 6ff7ffaa95362330c14e719a09f60c66f312afcf
+  retrieved: true
+- type: source_file
+  path: hack/table-gen/main.go
+  blob_sha: b9f1611ca6e4393d87f168f23f4e826fdc9edb61
+  retrieved: true
+- type: source_file
+  path: .vitepress/plugins/tabs-plugin.js
+  blob_sha: 79dc54a32cfa0a36c2fc65dc12ff43b4ee5e8be1
+  retrieved: true
+- type: source_file
+  path: common/before-commit.sh
+  blob_sha: cea47e1a802fbafa7d7e67b0ec1176be3718d0b4
+  retrieved: true

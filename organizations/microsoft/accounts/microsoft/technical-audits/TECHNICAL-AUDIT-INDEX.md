@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-11-30T16:20:51+00:00
+Updated: 2026-12-01T09:14:49+00:00
 
 ## Status counts
 
-- evidence_only: 49
+- evidence_only: 55
 
 ## Repository dossiers
 
@@ -56,6 +56,12 @@ Updated: 2026-11-30T16:20:51+00:00
 | aicentral-707932684 | evidence_only | [aicentral-707932684.md](aicentral-707932684.md) | [aicentral-707932684.yaml](aicentral-707932684.yaml) |
 | aidocintelligence-804444482 | evidence_only | [aidocintelligence-804444482.md](aidocintelligence-804444482.md) | [aidocintelligence-804444482.yaml](aidocintelligence-804444482.yaml) |
 | aifluency-791527479 | evidence_only | [aifluency-791527479.md](aifluency-791527479.md) | [aifluency-791527479.yaml](aifluency-791527479.yaml) |
+| aiinstitute-157650344 | evidence_only | [aiinstitute-157650344.md](aiinstitute-157650344.md) | [aiinstitute-157650344.yaml](aiinstitute-157650344.yaml) |
+| aimfgignited-970313893 | evidence_only | [aimfgignited-970313893.md](aimfgignited-970313893.md) | [aimfgignited-970313893.yaml](aimfgignited-970313893.yaml) |
+| aiopslab-870943356 | evidence_only | [aiopslab-870943356.md](aiopslab-870943356.md) | [aiopslab-870943356.yaml](aiopslab-870943356.yaml) |
+| aireferencearchitectures-178553369 | evidence_only | [aireferencearchitectures-178553369.md](aireferencearchitectures-178553369.md) | [aireferencearchitectures-178553369.yaml](aireferencearchitectures-178553369.yaml) |
+| aischooltutorials-150475350 | evidence_only | [aischooltutorials-150475350.md](aischooltutorials-150475350.md) | [aischooltutorials-150475350.yaml](aischooltutorials-150475350.yaml) |
+| aiskillsforwindows-165723723 | evidence_only | [aiskillsforwindows-165723723.md](aiskillsforwindows-165723723.md) | [aiskillsforwindows-165723723.yaml](aiskillsforwindows-165723723.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

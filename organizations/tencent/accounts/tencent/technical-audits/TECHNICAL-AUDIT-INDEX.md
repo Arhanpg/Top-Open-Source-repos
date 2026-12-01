@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-11-30T16:20:53+00:00
+Updated: 2026-12-01T09:14:48+00:00
 
 ## Status counts
 
-- evidence_only: 37
+- evidence_only: 42
 
 ## Repository dossiers
 
@@ -45,5 +45,10 @@ Updated: 2026-11-30T16:20:53+00:00
 | dvqa-245102723 | evidence_only | [dvqa-245102723.md](dvqa-245102723.md) | [dvqa-245102723.yaml](dvqa-245102723.yaml) |
 | dynahelix-1416642962 | evidence_only | [dynahelix-1416642962.md](dynahelix-1416642962.md) | [dynahelix-1416642962.yaml](dynahelix-1416642962.yaml) |
 | egpo-1238579263 | evidence_only | [egpo-1238579263.md](egpo-1238579263.md) | [egpo-1238579263.yaml](egpo-1238579263.yaml) |
+| elephantbench-1347110655 | evidence_only | [elephantbench-1347110655.md](elephantbench-1347110655.md) | [elephantbench-1347110655.yaml](elephantbench-1347110655.yaml) |
 | evie-1337086315 | evidence_only | [evie-1337086315.md](evie-1337086315.md) | [evie-1337086315.yaml](evie-1337086315.yaml) |
+| ex-omni-1263669698 | evidence_only | [ex-omni-1263669698.md](ex-omni-1263669698.md) | [ex-omni-1263669698.yaml](ex-omni-1263669698.yaml) |
+| face2facetranslator-133626483 | evidence_only | [face2facetranslator-133626483.md](face2facetranslator-133626483.md) | [face2facetranslator-133626483.yaml](face2facetranslator-133626483.yaml) |
+| facedetection-dsfd-162380526 | evidence_only | [facedetection-dsfd-162380526.md](facedetection-dsfd-162380526.md) | [facedetection-dsfd-162380526.yaml](facedetection-dsfd-162380526.yaml) |
+| fautotest-150223589 | evidence_only | [fautotest-150223589.md](fautotest-150223589.md) | [fautotest-150223589.yaml](fautotest-150223589.yaml) |
 | github-1010860903 | evidence_only | [github-1010860903.md](github-1010860903.md) | [github-1010860903.yaml](github-1010860903.yaml) |

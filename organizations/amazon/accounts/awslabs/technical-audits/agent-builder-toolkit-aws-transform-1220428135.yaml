@@ -1,0 +1,157 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:03:58+00:00'
+evidence_fingerprint: 223a199fd0b7b86634d8df9732671be7754f56d5bfb10a0c70ee0c502fb57812
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/agent-builder-toolkit-aws-transform
+  repository_id: 1220428135
+  url: https://github.com/awslabs/agent-builder-toolkit-aws-transform
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T07:25:45Z'
+  stars: 7
+  readme_url: https://github.com/awslabs/agent-builder-toolkit-aws-transform/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 14cd2090442c48a86068ea28df69c03ce86c6bc5
+  manifest_paths:
+  - pyproject.toml
+  - evaluation/pyproject.toml
+  - evolution/pyproject.toml
+  - packages/agentic-mcp-server/pyproject.toml
+  - packages/mcp-client/pyproject.toml
+  - packages/mcp-server/pyproject.toml
+  source_files_inspected:
+  - evaluation/src/cli.py
+  - evaluation/src/eval_runner/cli.py
+  - evaluation/src/eval_runner/execution/cli.py
+  - evaluation/src/test_data_generator/cli.py
+  repository_tree:
+    status: captured
+    sha: 4232b105e6fed054fa8e256919f2e8e393ec80be
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Build custom agents for AWS Transform. The agent builder toolkit enables AWS Partners and customers to
+    build agents tailored to their specific modernization needs that work within AWS Transform.
+  why_used: Build custom agents for AWS Transform. The agent builder toolkit enables AWS Partners and customers
+    to build agents tailored to their specific modernization needs that work within AWS Transform.
+  core_features:
+  - name: '**Agent scaffolding** — orchestrator and subagent templates with best practices'
+    description: '**Agent scaffolding** — orchestrator and subagent templates with best practices'
+    evidence:
+    - README.md#Capabilities
+  - name: '**Citation-backed documentation search** — AWS Transform developer guide, SDK, and API specs'
+    description: '**Citation-backed documentation search** — AWS Transform developer guide, SDK, and API specs'
+    evidence:
+    - README.md#Capabilities
+  - name: '**One-command deployment** — build container → push to ECR → deploy to Bedrock AgentCore → register with
+      AWS Transform'
+    description: '**One-command deployment** — build container → push to ECR → deploy to Bedrock AgentCore → register
+      with AWS Transform'
+    evidence:
+    - README.md#Capabilities
+  - name: '**IAM role templates** — CloudFormation for required roles'
+    description: '**IAM role templates** — CloudFormation for required roles'
+    evidence:
+    - README.md#Capabilities
+  - name: '**Cross-platform support** — Windows, macOS, and Linux'
+    description: '**Cross-platform support** — Windows, macOS, and Linux'
+    evidence:
+    - README.md#Capabilities
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - anyio
+    - boto3
+    - botocore
+    - claude-agent-sdk
+    - jsonschema
+    - mcp
+    - pydantic
+    - python-dotenv
+    - pyyaml
+    - rank-bm25
+    - requests
+    - snowballstemmer
+    - structlog
+    - trio
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evaluation/src/cli.py,
+    evaluation/src/eval_runner/cli.py, evaluation/src/eval_runner/execution/cli.py, evaluation/src/test_data_generator/cli.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/agent-builder-toolkit-aws-transform/blob/main/README.md
+  path: README.md
+  blob_sha: 14cd2090442c48a86068ea28df69c03ce86c6bc5
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 501cb44d51e0108e3980666adb79bfdd0cc3983e
+  retrieved: true
+- type: manifest
+  path: evaluation/pyproject.toml
+  blob_sha: a206321f4f87c9278d434bfcad2c0a60fb5d8dba
+  retrieved: true
+- type: manifest
+  path: evolution/pyproject.toml
+  blob_sha: 4427ee0af97ea04f982bf12574e14ec287699208
+  retrieved: true
+- type: manifest
+  path: packages/agentic-mcp-server/pyproject.toml
+  blob_sha: 126d9c3d9b73a87f4cb384602ec35cf663bf3c10
+  retrieved: true
+- type: manifest
+  path: packages/mcp-client/pyproject.toml
+  blob_sha: 22058808eaa4100601efc06c6c7efabbe0047d55
+  retrieved: true
+- type: manifest
+  path: packages/mcp-server/pyproject.toml
+  blob_sha: 0d569c7f865d2027b7bcf3ae1a20328fa17f34bf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3878547
+    HTML: 14871
+    Shell: 5981
+- type: Git tree
+  status: captured
+  sha: 4232b105e6fed054fa8e256919f2e8e393ec80be
+  truncated: false
+- type: source_file
+  path: evaluation/src/cli.py
+  blob_sha: 0f419e6ef4e74b7c2d6aa88a8742e5bee4221586
+  retrieved: true
+- type: source_file
+  path: evaluation/src/eval_runner/cli.py
+  blob_sha: 4eb55310a78039c6bf297afef49a4da23b91b5b4
+  retrieved: true
+- type: source_file
+  path: evaluation/src/eval_runner/execution/cli.py
+  blob_sha: beef407ada98035e6e64102329448838b3839309
+  retrieved: true
+- type: source_file
+  path: evaluation/src/test_data_generator/cli.py
+  blob_sha: 4917705f9bac60561032b3219212475f9e51108f
+  retrieved: true

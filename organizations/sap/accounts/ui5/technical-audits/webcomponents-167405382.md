@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:42:34+00:00
+- Generated: 2026-12-01T08:52:30+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: package.json, packages/ai/package.json, packages/base/package.json, packages/compat/package.json, packages/create-package/package.json, packages/cypress-ct-ui5-webc/package.json
 - Sampled source files: packages/base/lib/generate-asset-parameters/index.js, packages/base/lib/generate-openui5-version/index.js, packages/base/lib/generate-styles/index.js, packages/base/lib/generate-version-info/index.js
 - Git tree state: captured
-- Evidence fingerprint: 23cd7d6d5070699055407b503a8b65b14f411bed111b418d01dbe6e06e61114a
+- Evidence fingerprint: 5704aa03d231a1a7a675b95c72fcb9a8c92ea9509cc43e127266887323850220
 
 ## Unverified / unknown
 

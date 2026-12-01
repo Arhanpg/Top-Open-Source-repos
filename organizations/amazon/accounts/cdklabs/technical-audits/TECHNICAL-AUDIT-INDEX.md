@@ -1,10 +1,10 @@
 # Technical audits — cdklabs
 
-Updated: 2026-11-30T16:20:52+00:00
+Updated: 2026-12-01T09:14:49+00:00
 
 ## Status counts
 
-- evidence_only: 33
+- evidence_only: 35
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -44,4 +44,6 @@ Updated: 2026-11-30T16:20:52+00:00
 | cdk-aws-sagemaker-role-manager-633534476 | evidence_only | [cdk-aws-sagemaker-role-manager-633534476.md](cdk-aws-sagemaker-role-manager-633534476.md) | [cdk-aws-sagemaker-role-manager-633534476.yaml](cdk-aws-sagemaker-role-manager-633534476.yaml) |
 | cdk-aws-sagemaker-role-manager-go-653534511 | evidence_only | [cdk-aws-sagemaker-role-manager-go-653534511.md](cdk-aws-sagemaker-role-manager-go-653534511.md) | [cdk-aws-sagemaker-role-manager-go-653534511.yaml](cdk-aws-sagemaker-role-manager-go-653534511.yaml) |
 | cdk-cdk8s-reinvent-2021-418185053 | evidence_only | [cdk-cdk8s-reinvent-2021-418185053.md](cdk-cdk8s-reinvent-2021-418185053.md) | [cdk-cdk8s-reinvent-2021-418185053.yaml](cdk-cdk8s-reinvent-2021-418185053.yaml) |
+| cdk-cicd-wrapper-782726198 | evidence_only | [cdk-cicd-wrapper-782726198.md](cdk-cicd-wrapper-782726198.md) | [cdk-cicd-wrapper-782726198.yaml](cdk-cicd-wrapper-782726198.yaml) |
+| cdk-cloudformation-416721356 | evidence_only | [cdk-cloudformation-416721356.md](cdk-cloudformation-416721356.md) | [cdk-cloudformation-416721356.yaml](cdk-cloudformation-416721356.yaml) |
 | github-744758625 | insufficient_evidence | [github-744758625.md](github-744758625.md) | [github-744758625.yaml](github-744758625.yaml) |

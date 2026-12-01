@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:05:26+00:00'
+evidence_fingerprint: 3fa0855033aa4c4f7810899e93e491e5c29f0ba16e6a6812dff4d3fe70429ad5
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/moveit_calibration
+  repository_id: 1411031490
+  url: https://github.com/NVIDIA-ISAAC-ROS/moveit_calibration
+  description: Hand-eye calibration tools for robot arms.
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-10-13T04:00:23Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/moveit_calibration/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5c2b74cfec19e35d96869421112992c26dae7a45
+  manifest_paths:
+  - moveit_calibration_gui/CMakeLists.txt
+  - moveit_calibration_plugins/CMakeLists.txt
+  - moveit_calibration_gui/handeye_calibration_rviz_plugin/CMakeLists.txt
+  - moveit_calibration_plugins/handeye_calibration_solver/CMakeLists.txt
+  - moveit_calibration_plugins/handeye_calibration_target/CMakeLists.txt
+  source_files_inspected:
+  - moveit_calibration_gui/handeye_calibration_rviz_plugin/src/handeye_calibration_display.cpp
+  - moveit_calibration_gui/handeye_calibration_rviz_plugin/src/handeye_calibration_frame.cpp
+  - moveit_calibration_gui/handeye_calibration_rviz_plugin/src/handeye_context_widget.cpp
+  - moveit_calibration_gui/handeye_calibration_rviz_plugin/src/handeye_control_widget.cpp
+  repository_tree:
+    status: captured
+    sha: ad3d2ab905cca65065db50608a7afd047c94113f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*Tools for robot arm hand-eye calibration.*'
+  why_used: Hand-eye calibration tools for robot arms.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: moveit_calibration_gui/handeye_calibration_rviz_plugin/src/handeye_calibration_display.cpp,
+    moveit_calibration_gui/handeye_calibration_rviz_plugin/src/handeye_calibration_frame.cpp, moveit_calibration_gui/handeye_calibration_rviz_plugin/src/handeye_context_widget.cpp,
+    moveit_calibration_gui/handeye_calibration_rviz_plugin/src/handeye_control_widget.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/moveit_calibration/blob/master/README.md
+  path: README.md
+  blob_sha: 5c2b74cfec19e35d96869421112992c26dae7a45
+  retrieved: true
+- type: manifest
+  path: moveit_calibration_gui/CMakeLists.txt
+  blob_sha: c18785abf02e55a658bfc8f5dfddcac31ad8660b
+  retrieved: true
+- type: manifest
+  path: moveit_calibration_plugins/CMakeLists.txt
+  blob_sha: 1d1515abab66e6bf992ebec29ad8b8eb2018c0c2
+  retrieved: true
+- type: manifest
+  path: moveit_calibration_gui/handeye_calibration_rviz_plugin/CMakeLists.txt
+  blob_sha: 6e55874a787ab12c25d780533167fcdd2c5ca3ff
+  retrieved: true
+- type: manifest
+  path: moveit_calibration_plugins/handeye_calibration_solver/CMakeLists.txt
+  blob_sha: cab84643807c8867dbba2f35a19b70c7477592af
+  retrieved: true
+- type: manifest
+  path: moveit_calibration_plugins/handeye_calibration_target/CMakeLists.txt
+  blob_sha: 69af5824849be92831dc662a2eb006a4fcbf588a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 210891
+    CMake: 12852
+    Shell: 546
+- type: Git tree
+  status: captured
+  sha: ad3d2ab905cca65065db50608a7afd047c94113f
+  truncated: false
+- type: source_file
+  path: moveit_calibration_gui/handeye_calibration_rviz_plugin/src/handeye_calibration_display.cpp
+  blob_sha: f83760e1cb016a41f0842e65064bb728c3f6807d
+  retrieved: true
+- type: source_file
+  path: moveit_calibration_gui/handeye_calibration_rviz_plugin/src/handeye_calibration_frame.cpp
+  blob_sha: 15d8fb05df61320f844e70011dbb6a2255a217d8
+  retrieved: true
+- type: source_file
+  path: moveit_calibration_gui/handeye_calibration_rviz_plugin/src/handeye_context_widget.cpp
+  blob_sha: 7779bb932803bde354807699970954dab24f0536
+  retrieved: true
+- type: source_file
+  path: moveit_calibration_gui/handeye_calibration_rviz_plugin/src/handeye_control_widget.cpp
+  blob_sha: 455b030dff1a91a945e21dbeb312975d8c506b27
+  retrieved: true

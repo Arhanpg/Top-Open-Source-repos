@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:04:22+00:00'
+evidence_fingerprint: f71a66768366c26dd73e5437c6603587bd3b93c1c7f01612e34f02395c69aa8c
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-embedded-examples
+  repository_id: 725883431
+  url: https://github.com/swiftlang/swift-embedded-examples
+  description: A collection of example projects using Embedded Swift
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-29T00:18:59Z'
+  stars: 1049
+  readme_url: https://github.com/swiftlang/swift-embedded-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9dee0383c8751c9012ccfaabcb5c80783458341c
+  manifest_paths:
+  - esp32-led-blink-sdk/CMakeLists.txt
+  - esp32-led-strip-sdk/CMakeLists.txt
+  - esp32-uart-echo/CMakeLists.txt
+  - harmony/CMakeLists.txt
+  - nrfx-blink-sdk/CMakeLists.txt
+  - nuttx-riscv-blink/CMakeLists.txt
+  source_files_inspected:
+  - esp32-led-blink-sdk/main/BridgingHeader.h
+  - esp32-led-blink-sdk/main/Led.swift
+  - esp32-led-blink-sdk/main/Main.swift
+  - esp32-led-strip-sdk/main/BridgingHeader.h
+  repository_tree:
+    status: captured
+    sha: 3d86a6f91a00420426d191c091fd639bc5313431
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository is a set of demonstration projects of **Embedded Swift**. Embedded Swift is a compilation
+    and language mode that enables development of baremetal, embedded and standalone software in Swift. To learn
+    more, see:'
+  why_used: A collection of example projects using Embedded Swift
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C
+    - CMake
+    - Makefile
+    - Python
+    - Assembly
+    - Linker Script
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: esp32-led-blink-sdk/main/BridgingHeader.h,
+    esp32-led-blink-sdk/main/Led.swift, esp32-led-blink-sdk/main/Main.swift, esp32-led-strip-sdk/main/BridgingHeader.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-embedded-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 9dee0383c8751c9012ccfaabcb5c80783458341c
+  retrieved: true
+- type: manifest
+  path: esp32-led-blink-sdk/CMakeLists.txt
+  blob_sha: 27acfc0657b89f9dac650b8f0d438a7526ba04e0
+  retrieved: true
+- type: manifest
+  path: esp32-led-strip-sdk/CMakeLists.txt
+  blob_sha: 27acfc0657b89f9dac650b8f0d438a7526ba04e0
+  retrieved: true
+- type: manifest
+  path: esp32-uart-echo/CMakeLists.txt
+  blob_sha: 162963caa630059801d44aafa6afa3207bae13cc
+  retrieved: true
+- type: manifest
+  path: harmony/CMakeLists.txt
+  blob_sha: d53dbd084fb7bfe67bb618f9c8e9b572ecdffee0
+  retrieved: true
+- type: manifest
+  path: nrfx-blink-sdk/CMakeLists.txt
+  blob_sha: 24ba2fccfa3c0cb889722b56b1ba29962f4cd387
+  retrieved: true
+- type: manifest
+  path: nuttx-riscv-blink/CMakeLists.txt
+  blob_sha: da191f00ba661239efaa33af942bcc8ccaf0b912
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 1269691
+    C: 119103
+    CMake: 31355
+    Makefile: 22181
+    Python: 12877
+    Assembly: 10333
+    Linker Script: 6741
+    Shell: 1645
+- type: Git tree
+  status: captured
+  sha: 3d86a6f91a00420426d191c091fd639bc5313431
+  truncated: false
+- type: source_file
+  path: esp32-led-blink-sdk/main/BridgingHeader.h
+  blob_sha: 4c7c46cf2d8999403ab86656b43e12c1939fde61
+  retrieved: true
+- type: source_file
+  path: esp32-led-blink-sdk/main/Led.swift
+  blob_sha: 5fdd4d961772c20c44eefc4652cfceb3bcf33e91
+  retrieved: true
+- type: source_file
+  path: esp32-led-blink-sdk/main/Main.swift
+  blob_sha: 9b2d4cc03bfa09fe7f3474814490d90695c5abee
+  retrieved: true
+- type: source_file
+  path: esp32-led-strip-sdk/main/BridgingHeader.h
+  blob_sha: 6a9b352b21f52c7306be08d9e2902ccb83bb0295
+  retrieved: true

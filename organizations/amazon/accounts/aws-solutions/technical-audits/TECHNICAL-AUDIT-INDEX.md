@@ -1,10 +1,10 @@
 # Technical audits — aws-solutions
 
-Updated: 2026-11-30T16:20:53+00:00
+Updated: 2026-12-01T09:14:51+00:00
 
 ## Status counts
 
-- evidence_only: 48
+- evidence_only: 54
 
 ## Repository dossiers
 
@@ -58,3 +58,9 @@ Updated: 2026-11-30T16:20:53+00:00
 | machine-to-cloud-connectivity-framework-201102309 | evidence_only | [machine-to-cloud-connectivity-framework-201102309.md](machine-to-cloud-connectivity-framework-201102309.md) | [machine-to-cloud-connectivity-framework-201102309.yaml](machine-to-cloud-connectivity-framework-201102309.yaml) |
 | maintaining-personalized-experiences-with-machine-learning-409427545 | evidence_only | [maintaining-personalized-experiences-with-machine-learning-409427545.md](maintaining-personalized-experiences-with-machine-learning-409427545.md) | [maintaining-personalized-experiences-with-machine-learning-409427545.yaml](maintaining-personalized-experiences-with-machine-learning-409427545.yaml) |
 | media-exchange-on-aws-294754722 | evidence_only | [media-exchange-on-aws-294754722.md](media-exchange-on-aws-294754722.md) | [media-exchange-on-aws-294754722.yaml](media-exchange-on-aws-294754722.yaml) |
+| media-insights-on-aws-206171138 | evidence_only | [media-insights-on-aws-206171138.md](media-insights-on-aws-206171138.md) | [media-insights-on-aws-206171138.yaml](media-insights-on-aws-206171138.yaml) |
+| media-services-application-mapper-152290375 | evidence_only | [media-services-application-mapper-152290375.md](media-services-application-mapper-152290375.md) | [media-services-application-mapper-152290375.yaml](media-services-application-mapper-152290375.yaml) |
+| migration-assistant-for-amazon-opensearch-719249913 | evidence_only | [migration-assistant-for-amazon-opensearch-719249913.md](migration-assistant-for-amazon-opensearch-719249913.md) | [migration-assistant-for-amazon-opensearch-719249913.yaml](migration-assistant-for-amazon-opensearch-719249913.yaml) |
+| mlops-workload-orchestrator-304158171 | evidence_only | [mlops-workload-orchestrator-304158171.md](mlops-workload-orchestrator-304158171.md) | [mlops-workload-orchestrator-304158171.yaml](mlops-workload-orchestrator-304158171.yaml) |
+| modular-cloud-studio-on-aws-third-party-modules-listing-976783059 | evidence_only | [modular-cloud-studio-on-aws-third-party-modules-listing-976783059.md](modular-cloud-studio-on-aws-third-party-modules-listing-976783059.md) | [modular-cloud-studio-on-aws-third-party-modules-listing-976783059.yaml](modular-cloud-studio-on-aws-third-party-modules-listing-976783059.yaml) |
+| multi-region-application-architecture-223489446 | evidence_only | [multi-region-application-architecture-223489446.md](multi-region-application-architecture-223489446.md) | [multi-region-application-architecture-223489446.yaml](multi-region-application-architecture-223489446.yaml) |

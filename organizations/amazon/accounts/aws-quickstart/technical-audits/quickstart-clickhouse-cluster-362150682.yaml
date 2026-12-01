@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:58:54+00:00'
+evidence_fingerprint: bc1c5a674cf2f4d4938d3f7ad192594cdd1a226818570b37bc14e9d0fe38f31f
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-clickhouse-cluster
+  repository_id: 362150682
+  url: https://github.com/aws-quickstart/quickstart-clickhouse-cluster
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:49:01Z'
+  stars: 15
+  readme_url: https://github.com/aws-quickstart/quickstart-clickhouse-cluster/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6632a44a21509ee162174face5d2d55561baf2f7
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/clickhouse-arm-client-install.sh
+  - scripts/clickhouse-arm-install.sh
+  - scripts/clickhouse-client-install.sh
+  - scripts/clickhouse-install.sh
+  repository_tree:
+    status: captured
+    sha: 4786f91d7bea7863fbd55348ce47e0b63e97b712
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/clickhouse-arm-client-install.sh,
+    scripts/clickhouse-arm-install.sh, scripts/clickhouse-client-install.sh, scripts/clickhouse-install.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-clickhouse-cluster/blob/main/README.md
+  path: README.md
+  blob_sha: 6632a44a21509ee162174face5d2d55561baf2f7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 60651
+    Python: 650
+- type: Git tree
+  status: captured
+  sha: 4786f91d7bea7863fbd55348ce47e0b63e97b712
+  truncated: false
+- type: source_file
+  path: scripts/clickhouse-arm-client-install.sh
+  blob_sha: 6ce6fc70b05dd49019f2d55a5ddf1a7a585ba8b9
+  retrieved: true
+- type: source_file
+  path: scripts/clickhouse-arm-install.sh
+  blob_sha: d8397864b46ded083b7b2c1357cd71eaf672d24b
+  retrieved: true
+- type: source_file
+  path: scripts/clickhouse-client-install.sh
+  blob_sha: 5c67f29f7fe77455b2c4c6e3c11310c70a4fda95
+  retrieved: true
+- type: source_file
+  path: scripts/clickhouse-install.sh
+  blob_sha: 7d5ceca4d403d94ddf7417b8b268765b34a51b34
+  retrieved: true

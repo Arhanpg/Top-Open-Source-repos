@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:48:30+00:00'
+evidence_fingerprint: c961725fff0099a18786a76cef18358253b6eefdc519305cae234154c71ec066
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/activeassist-serverless-pipeline
+  repository_id: 370658929
+  url: https://github.com/GoogleCloudPlatform/activeassist-serverless-pipeline
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-22T09:51:10Z'
+  stars: 4
+  readme_url: https://github.com/GoogleCloudPlatform/activeassist-serverless-pipeline/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fa729cf643a3ee07adcfa1f10dd36f33164bce5f
+  manifest_paths:
+  - recommendation-collector/Dockerfile
+  - recommendation-collector/package.json
+  - recommendation-rules-engine/Dockerfile
+  - recommendation-rules-engine/package.json
+  source_files_inspected:
+  - recommendation-collector/db.js
+  - recommendation-collector/main.js
+  - recommendation-collector/publisher.js
+  - recommendation-collector/recommender.js
+  repository_tree:
+    status: captured
+    sha: 0361d3e9f6ea7c0f547a116a7bef7c08ac1527d4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code to build a serverless pipeline to fetch and process Active Assist recommendations
+    based pre-configured business rules. It demonstrates a workflow where a sample notification in Slack is generated
+    for a sample recommendation. The repository also has sample code that demonstrates how a role recommendation
+    can be auto applied.
+  why_used: This repository contains the code to build a serverless pipeline to fetch and process Active Assist
+    recommendations based pre-configured business rules. It demonstrates a workflow where a sample notification
+    in Slack is generated for a sample recommendation. The repository also has sample code that demonstrates how
+    a role recommendation can be auto applied.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/firestore'
+    - '@google-cloud/pubsub'
+    - eslint
+    - eslint-config-google
+    - express
+    - googleapis
+    - jsonpatch
+    - node-fetch
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: recommendation-collector/db.js,
+    recommendation-collector/main.js, recommendation-collector/publisher.js, recommendation-collector/recommender.js'
+  setup_and_usage:
+  - 'Quickstart: Clone this repository'
+  - 'Quickstart: git clone https://github.com/GoogleCloudPlatform/activeassist-serverless-pipeline.git'
+  - 'Quickstart: Follow the walkthrough in the tutorial associated with the example for'
+  - 'Quickstart: configuration details of Cloud platform products used by this pipeline.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/activeassist-serverless-pipeline/blob/main/README.md
+  path: README.md
+  blob_sha: fa729cf643a3ee07adcfa1f10dd36f33164bce5f
+  retrieved: true
+- type: manifest
+  path: recommendation-collector/Dockerfile
+  blob_sha: da9e5c58baacfb2f07f731362356c38e849490a4
+  retrieved: true
+- type: manifest
+  path: recommendation-collector/package.json
+  blob_sha: a5c43576d5ac5c643f349080d2b3fc472515ef9d
+  retrieved: true
+- type: manifest
+  path: recommendation-rules-engine/Dockerfile
+  blob_sha: da9e5c58baacfb2f07f731362356c38e849490a4
+  retrieved: true
+- type: manifest
+  path: recommendation-rules-engine/package.json
+  blob_sha: 6694f2ef3cca6e24d5ca37ef33af65bd2896c17e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 20350
+    Dockerfile: 1990
+- type: Git tree
+  status: captured
+  sha: 0361d3e9f6ea7c0f547a116a7bef7c08ac1527d4
+  truncated: false
+- type: source_file
+  path: recommendation-collector/db.js
+  blob_sha: 9af651df4a52916772fb974f6fa52fc19805e324
+  retrieved: true
+- type: source_file
+  path: recommendation-collector/main.js
+  blob_sha: f8d3d8526afdbfa9ff0e2575aae708e14caae3e4
+  retrieved: true
+- type: source_file
+  path: recommendation-collector/publisher.js
+  blob_sha: 58bd044c000c10b2113019ffadb56967e5e03b9c
+  retrieved: true
+- type: source_file
+  path: recommendation-collector/recommender.js
+  blob_sha: ad526a2c980bc98e75a0cde7a4ef95477c769c2f
+  retrieved: true

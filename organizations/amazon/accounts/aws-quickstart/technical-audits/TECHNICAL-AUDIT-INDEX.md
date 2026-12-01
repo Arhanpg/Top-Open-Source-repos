@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-11-30T16:20:50+00:00
+Updated: 2026-12-01T09:14:49+00:00
 
 ## Status counts
 
-- evidence_only: 52
+- evidence_only: 58
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -65,3 +65,9 @@ Updated: 2026-11-30T16:20:50+00:00
 | quickstart-cisco-duo-network-gateway-254157598 | evidence_only | [quickstart-cisco-duo-network-gateway-254157598.md](quickstart-cisco-duo-network-gateway-254157598.md) | [quickstart-cisco-duo-network-gateway-254157598.yaml](quickstart-cisco-duo-network-gateway-254157598.yaml) |
 | quickstart-cisco-ise-on-aws-455392689 | evidence_only | [quickstart-cisco-ise-on-aws-455392689.md](quickstart-cisco-ise-on-aws-455392689.md) | [quickstart-cisco-ise-on-aws-455392689.yaml](quickstart-cisco-ise-on-aws-455392689.yaml) |
 | quickstart-cisco-meraki-sd-wan-vmx-375085445 | evidence_only | [quickstart-cisco-meraki-sd-wan-vmx-375085445.md](quickstart-cisco-meraki-sd-wan-vmx-375085445.md) | [quickstart-cisco-meraki-sd-wan-vmx-375085445.yaml](quickstart-cisco-meraki-sd-wan-vmx-375085445.yaml) |
+| quickstart-cisco-meraki-vmx-cloudwan-458285841 | evidence_only | [quickstart-cisco-meraki-vmx-cloudwan-458285841.md](quickstart-cisco-meraki-vmx-cloudwan-458285841.md) | [quickstart-cisco-meraki-vmx-cloudwan-458285841.yaml](quickstart-cisco-meraki-vmx-cloudwan-458285841.yaml) |
+| quickstart-citrix-daas-141511688 | evidence_only | [quickstart-citrix-daas-141511688.md](quickstart-citrix-daas-141511688.md) | [quickstart-citrix-daas-141511688.yaml](quickstart-citrix-daas-141511688.yaml) |
+| quickstart-clickhouse-cluster-362150682 | evidence_only | [quickstart-clickhouse-cluster-362150682.md](quickstart-clickhouse-cluster-362150682.md) | [quickstart-clickhouse-cluster-362150682.yaml](quickstart-clickhouse-cluster-362150682.yaml) |
+| quickstart-cmmc-microsoft-activedirectory-310669347 | evidence_only | [quickstart-cmmc-microsoft-activedirectory-310669347.md](quickstart-cmmc-microsoft-activedirectory-310669347.md) | [quickstart-cmmc-microsoft-activedirectory-310669347.yaml](quickstart-cmmc-microsoft-activedirectory-310669347.yaml) |
+| quickstart-codepipeline-bluegreen-deployment-120396042 | evidence_only | [quickstart-codepipeline-bluegreen-deployment-120396042.md](quickstart-codepipeline-bluegreen-deployment-120396042.md) | [quickstart-codepipeline-bluegreen-deployment-120396042.yaml](quickstart-codepipeline-bluegreen-deployment-120396042.yaml) |
+| quickstart-compliance-common-68950882 | evidence_only | [quickstart-compliance-common-68950882.md](quickstart-compliance-common-68950882.md) | [quickstart-compliance-common-68950882.yaml](quickstart-compliance-common-68950882.yaml) |

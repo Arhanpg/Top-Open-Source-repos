@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:55:02+00:00'
+evidence_fingerprint: 33205b6d21d495abfeced97484486366b347deca0748cb728bd2f452e3c51db8
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/foundation-models-utilities
+  repository_id: 1262534926
+  url: https://github.com/apple/foundation-models-utilities
+  description: Emerging and experimental patterns for building with the Foundation Models framework
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-02T20:38:44Z'
+  stars: 580
+  readme_url: https://github.com/apple/foundation-models-utilities/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 389724cff56b601ef0a803990761defde67af76d
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Sources/FoundationModelsUtilities/History/DropCompletedToolCalls.swift
+  - Sources/FoundationModelsUtilities/History/RollingWindow.swift
+  - Sources/FoundationModelsUtilities/History/SummarizeHistory.swift
+  repository_tree:
+    status: captured
+    sha: c5a3c6f4a175591a9e41f766c52661672d38b835
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '&nbsp;Foundation Models framework utilities'
+  why_used: Emerging and experimental patterns for building with the Foundation Models framework
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/FoundationModelsUtilities/History/DropCompletedToolCalls.swift,
+    Sources/FoundationModelsUtilities/History/RollingWindow.swift, Sources/FoundationModelsUtilities/History/SummarizeHistory.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/foundation-models-utilities/blob/main/README.md
+  path: README.md
+  blob_sha: 389724cff56b601ef0a803990761defde67af76d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 169991
+- type: Git tree
+  status: captured
+  sha: c5a3c6f4a175591a9e41f766c52661672d38b835
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 988625c56e6d578e6cfc494fd2cd6545c1743285
+  retrieved: true
+- type: source_file
+  path: Sources/FoundationModelsUtilities/History/DropCompletedToolCalls.swift
+  blob_sha: 09254374d55eb888937ada68cfdf4109dbd28ed6
+  retrieved: true
+- type: source_file
+  path: Sources/FoundationModelsUtilities/History/RollingWindow.swift
+  blob_sha: 9917e94aa79c794cafd0bc24984c5e9d122ad6e4
+  retrieved: true
+- type: source_file
+  path: Sources/FoundationModelsUtilities/History/SummarizeHistory.swift
+  blob_sha: d51ddd278dcc4070eba08764dddbcec9445330ac
+  retrieved: true

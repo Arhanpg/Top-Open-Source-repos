@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:01:02+00:00'
+evidence_fingerprint: 1ecf87a4ee2d5349823d2a46e622cf1b896586e62e7d9b52318bfb009d2712ad
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/dependency-file-generator
+  repository_id: 517728363
+  url: https://github.com/rapidsai/dependency-file-generator
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-28T01:07:50Z'
+  stars: 16
+  readme_url: https://github.com/rapidsai/dependency-file-generator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b4f5b9804fbb6af8e46544fc35e424cf0718e6c5
+  manifest_paths:
+  - package.json
+  - pyproject.toml
+  - docs/Makefile
+  - tests/examples/nested-pyproject/pyproject.toml
+  - tests/examples/overlapping-deps/output/expected/pyproject.toml
+  - tests/examples/pyproject_matrix/output/expected/pyproject.toml
+  source_files_inspected:
+  - src/rapids_dependency_file_generator/__init__.py
+  - src/rapids_dependency_file_generator/_cli.py
+  - src/rapids_dependency_file_generator/_config.py
+  - src/rapids_dependency_file_generator/_constants.py
+  repository_tree:
+    status: captured
+    sha: 1dd125a5ab61f73ef7ac3f7d762e0bd23dbb1954
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: rapids-dependency-file-generator is a Python CLI tool that generates conda environment.yaml files and
+    requirements.txt files from a single YAML file, typically named dependencies.yaml.
+  why_used: rapids-dependency-file-generator is a Python CLI tool that generates conda environment.yaml files and
+    requirements.txt files from a single YAML file, typically named dependencies.yaml.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@semantic-release/exec'
+    - '@semantic-release/git'
+    - PyYAML
+    - jsonschema
+    - numpy
+    - scipy
+    - semantic-release
+    - tomlkit
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/rapids_dependency_file_generator/__init__.py,
+    src/rapids_dependency_file_generator/_cli.py, src/rapids_dependency_file_generator/_config.py, src/rapids_dependency_file_generator/_constants.py'
+  setup_and_usage:
+  - 'Installation: rapids-dependency-file-generator is available on PyPI. To install, run:'
+  - 'Installation: pip install rapids-dependency-file-generator'
+  - 'Usage: When rapids-dependency-file-generator is invoked, it will read a dependencies.yaml file from the current
+    directory and generate children dependency files.'
+  - 'Usage: The dependencies.yaml file has the following characteristics:'
+  - 'Usage: - it is intended to be committed to the root directory of repositories'
+  - 'Usage: - it can define matrices that enable the output dependency files to vary according to any arbitrary
+    specification (or combination of specifications), including CUDA version, machine architecture, Python version,
+    etc.'
+  - 'Usage: - it contains bifurcated lists of dependencies based on the dependency''s purpose (i.e. build, runtime,
+    test, etc.). The bifurcated dependency lists are merged according to the description in the _"How Dependency
+    Lists Are Merged"_ section below.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/dependency-file-generator/blob/main/README.md
+  path: README.md
+  blob_sha: b4f5b9804fbb6af8e46544fc35e424cf0718e6c5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 30511d2d3f4a47445f84625ce0e7cb64acc1d893
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 80d85ab1115636393802b43af234e619d66adbf5
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 1ef3d588e83d23ab960651dda5154027609587db
+  retrieved: true
+- type: manifest
+  path: tests/examples/nested-pyproject/pyproject.toml
+  blob_sha: 22ff89f7805e029142cadb20fd56d47ffccfd630
+  retrieved: true
+- type: manifest
+  path: tests/examples/overlapping-deps/output/expected/pyproject.toml
+  blob_sha: 5a5b5adc428bbbab76e69eceeb92ac4091bccd08
+  retrieved: true
+- type: manifest
+  path: tests/examples/pyproject_matrix/output/expected/pyproject.toml
+  blob_sha: a850744b3093f8eba977230c534ed396772bf3e4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 71331
+    Shell: 3212
+- type: Git tree
+  status: captured
+  sha: 1dd125a5ab61f73ef7ac3f7d762e0bd23dbb1954
+  truncated: false
+- type: source_file
+  path: src/rapids_dependency_file_generator/__init__.py
+  blob_sha: 87f49388b5549afddc7b5dcd7d68c252760ec4ba
+  retrieved: true
+- type: source_file
+  path: src/rapids_dependency_file_generator/_cli.py
+  blob_sha: b19df2ceb4293dc27e39bdac9652c8d65da62332
+  retrieved: true
+- type: source_file
+  path: src/rapids_dependency_file_generator/_config.py
+  blob_sha: 48edd31978b63abe34aec7589f003f637e564067
+  retrieved: true
+- type: source_file
+  path: src/rapids_dependency_file_generator/_constants.py
+  blob_sha: d23dfe6e352534ba14914cb993e6543bdc26551d
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-11-30T16:20:54+00:00
+Updated: 2026-12-01T09:14:47+00:00
 
 ## Status counts
 
-- evidence_only: 50
+- evidence_only: 56
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -59,6 +59,12 @@ Updated: 2026-11-30T16:20:54+00:00
 | amazon-fsx-ontap-user-guide-551121167 | evidence_only | [amazon-fsx-ontap-user-guide-551121167.md](amazon-fsx-ontap-user-guide-551121167.md) | [amazon-fsx-ontap-user-guide-551121167.yaml](amazon-fsx-ontap-user-guide-551121167.yaml) |
 | amazon-fsx-openzfs-user-guide-551119349 | evidence_only | [amazon-fsx-openzfs-user-guide-551119349.md](amazon-fsx-openzfs-user-guide-551119349.md) | [amazon-fsx-openzfs-user-guide-551119349.yaml](amazon-fsx-openzfs-user-guide-551119349.yaml) |
 | amazon-fsx-windows-user-guide-162500748 | evidence_only | [amazon-fsx-windows-user-guide-162500748.md](amazon-fsx-windows-user-guide-162500748.md) | [amazon-fsx-windows-user-guide-162500748.yaml](amazon-fsx-windows-user-guide-162500748.yaml) |
+| amazon-gamelift-developer-guide-193150783 | evidence_only | [amazon-gamelift-developer-guide-193150783.md](amazon-gamelift-developer-guide-193150783.md) | [amazon-gamelift-developer-guide-193150783.yaml](amazon-gamelift-developer-guide-193150783.yaml) |
+| amazon-glacier-developer-guide-113383683 | evidence_only | [amazon-glacier-developer-guide-113383683.md](amazon-glacier-developer-guide-113383683.md) | [amazon-glacier-developer-guide-113383683.yaml](amazon-glacier-developer-guide-113383683.yaml) |
+| amazon-guardduty-user-guide-113485841 | evidence_only | [amazon-guardduty-user-guide-113485841.md](amazon-guardduty-user-guide-113485841.md) | [amazon-guardduty-user-guide-113485841.yaml](amazon-guardduty-user-guide-113485841.yaml) |
+| amazon-healthlake-dev-guide-390138111 | evidence_only | [amazon-healthlake-dev-guide-390138111.md](amazon-healthlake-dev-guide-390138111.md) | [amazon-healthlake-dev-guide-390138111.yaml](amazon-healthlake-dev-guide-390138111.yaml) |
+| amazon-inspector-user-guide-113485609 | evidence_only | [amazon-inspector-user-guide-113485609.md](amazon-inspector-user-guide-113485609.md) | [amazon-inspector-user-guide-113485609.yaml](amazon-inspector-user-guide-113485609.yaml) |
+| amazon-kendra-developer-guide-264275527 | evidence_only | [amazon-kendra-developer-guide-264275527.md](amazon-kendra-developer-guide-264275527.md) | [amazon-kendra-developer-guide-264275527.yaml](amazon-kendra-developer-guide-264275527.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

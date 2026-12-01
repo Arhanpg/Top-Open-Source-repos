@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:53:10+00:00'
+evidence_fingerprint: c4d241e58acb9027767aaea396c87a7d25d583d4ea606e1d92c7be2e52e35eea
+repository_metadata:
+  company: Alphabet (Google)
+  account: google-gemini
+  full_name: google-gemini/starter-applets
+  repository_id: 900909783
+  url: https://github.com/google-gemini/starter-applets
+  description: Google AI Studio Starter Apps
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-03T12:47:54Z'
+  stars: 1360
+  readme_url: https://github.com/google-gemini/starter-applets/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d79825b69f5f4774b78b5b35c9ebff5d42791428
+  manifest_paths:
+  - spatial/package.json
+  - video/package.json
+  source_files_inspected:
+  - spatial/src/App.tsx
+  - spatial/src/atoms.tsx
+  - spatial/src/consts.tsx
+  - spatial/src/Content.tsx
+  repository_tree:
+    status: captured
+    sha: 5f2ad526bb2c61f9fb089ccb003f83a5c2e3dc1e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the source code for Google AI Studio's starter apps — a collection of small
+    apps that demonstrate how Gemini can be used to create interactive experiences. These apps are built to run
+    inside AI Studio, but the versions included here can run standalone using the Gemini API.
+  why_used: Google AI Studio Starter Apps
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Sass
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@google/generative-ai'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - autoprefixer
+    - classnames
+    - d3-array
+    - d3-scale
+    - d3-shape
+    - eslint
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - express
+    - globals
+    - jotai
+    - multer
+    - perfect-freehand
+    - postcss
+    - react
+    - react-dom
+    - react-resize-detector
+    - sass
+    - tailwindcss
+    - typescript
+    - typescript-eslint
+    - vite
+    - vite-express
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: spatial/src/App.tsx,
+    spatial/src/atoms.tsx, spatial/src/consts.tsx, spatial/src/Content.tsx'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google-gemini/starter-applets/blob/main/README.md
+  path: README.md
+  blob_sha: d79825b69f5f4774b78b5b35c9ebff5d42791428
+  retrieved: true
+- type: manifest
+  path: spatial/package.json
+  blob_sha: 436caf4c5ca59698d6c43535ab211e68291715a6
+  retrieved: true
+- type: manifest
+  path: video/package.json
+  blob_sha: 55b58cd6c6d7e8f0e1268c53f57501e1f170078b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 52298
+    JavaScript: 43366
+    Sass: 8566
+    CSS: 6341
+    HTML: 1179
+- type: Git tree
+  status: captured
+  sha: 5f2ad526bb2c61f9fb089ccb003f83a5c2e3dc1e
+  truncated: false
+- type: source_file
+  path: spatial/src/App.tsx
+  blob_sha: 7342e2c59b5383a5c0058c9c424a053e012ffe29
+  retrieved: true
+- type: source_file
+  path: spatial/src/atoms.tsx
+  blob_sha: 56ad4f8fa17e2dd016bb4253958dff61229a39fa
+  retrieved: true
+- type: source_file
+  path: spatial/src/consts.tsx
+  blob_sha: bc42bba7df31d6923a9ae01f43d4f63f9de93c98
+  retrieved: true
+- type: source_file
+  path: spatial/src/Content.tsx
+  blob_sha: c8c8ef577f168f1c4c30e8e65c8147408ec9671f
+  retrieved: true

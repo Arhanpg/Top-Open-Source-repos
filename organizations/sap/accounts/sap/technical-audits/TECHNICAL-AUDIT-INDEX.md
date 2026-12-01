@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-11-30T16:20:55+00:00
+Updated: 2026-12-01T09:14:47+00:00
 
 ## Status counts
 
-- evidence_only: 32
+- evidence_only: 34
 
 ## Repository dossiers
 
@@ -35,6 +35,8 @@ Updated: 2026-11-30T16:20:55+00:00
 | app-studio-toolkit-328404527 | evidence_only | [app-studio-toolkit-328404527.md](app-studio-toolkit-328404527.md) | [app-studio-toolkit-328404527.yaml](app-studio-toolkit-328404527.yaml) |
 | architecture-center-899225408 | evidence_only | [architecture-center-899225408.md](architecture-center-899225408.md) | [architecture-center-899225408.yaml](architecture-center-899225408.yaml) |
 | arp142-hana-385881698 | evidence_only | [arp142-hana-385881698.md](arp142-hana-385881698.md) | [arp142-hana-385881698.yaml](arp142-hana-385881698.yaml) |
+| astonish-909564747 | evidence_only | [astonish-909564747.md](astonish-909564747.md) | [astonish-909564747.yaml](astonish-909564747.yaml) |
+| async-profiler-261399689 | evidence_only | [async-profiler-261399689.md](async-profiler-261399689.md) | [async-profiler-261399689.yaml](async-profiler-261399689.yaml) |
 | bipec-a-combined-change-point-analyzer-840247219 | evidence_only | [bipec-a-combined-change-point-analyzer-840247219.md](bipec-a-combined-change-point-analyzer-840247219.md) | [bipec-a-combined-change-point-analyzer-840247219.yaml](bipec-a-combined-change-point-analyzer-840247219.yaml) |
 | github-358244620 | evidence_only | [github-358244620.md](github-358244620.md) | [github-358244620.yaml](github-358244620.yaml) |
 | infrabox-126344645 | evidence_only | [infrabox-126344645.md](infrabox-126344645.md) | [infrabox-126344645.yaml](infrabox-126344645.yaml) |

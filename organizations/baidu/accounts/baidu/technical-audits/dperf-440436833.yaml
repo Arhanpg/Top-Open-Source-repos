@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:08:46+00:00'
+evidence_fingerprint: ec2285bfe94cb6db661dbe3cc1b4138fd7e9dc544e44a6b279e5d3ee2382834e
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/dperf
+  repository_id: 440436833
+  url: https://github.com/baidu/dperf
+  description: 'dperf: High-Performance Network Load Testing Tool Based on DPDK'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-07T03:44:20Z'
+  stars: 5666
+  readme_url: https://github.com/baidu/dperf/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 65d08404e25a1d7992c2884aca63464cb1087c8b
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - src/main.c
+  - src/arp.c
+  - src/arp.h
+  - src/bond.c
+  repository_tree:
+    status: captured
+    sha: da3608b1786700f7ae8383383465d5ab92a66f3d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**dperf** is a high-performance network traffic generator and load testing tool based on **DPDK**.'
+  why_used: 'dperf: High-Performance Network Load Testing Tool Based on DPDK'
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.c, src/arp.c,
+    src/arp.h, src/bond.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/dperf/blob/main/README.md
+  path: README.md
+  blob_sha: 65d08404e25a1d7992c2884aca63464cb1087c8b
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 2250eb992797f44b1ce7cbcdd5578f1fd56a4409
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 379142
+    Makefile: 1973
+- type: Git tree
+  status: captured
+  sha: da3608b1786700f7ae8383383465d5ab92a66f3d
+  truncated: false
+- type: source_file
+  path: src/main.c
+  blob_sha: 2230f749007853fa50c15aa0e0ec7a774619b380
+  retrieved: true
+- type: source_file
+  path: src/arp.c
+  blob_sha: 6a1fd371b94dd62b5ceab44dc1d8aba74da8fe80
+  retrieved: true
+- type: source_file
+  path: src/arp.h
+  blob_sha: e28a37f65b94c22169b4e755791a4a94200a9aaf
+  retrieved: true
+- type: source_file
+  path: src/bond.c
+  blob_sha: f84768494b6ceaa71758fcb6e6ba61756229fb15
+  retrieved: true

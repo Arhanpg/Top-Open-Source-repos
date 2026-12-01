@@ -1,10 +1,10 @@
 # Technical audits — industrial-edge
 
-Updated: 2026-11-30T16:20:55+00:00
+Updated: 2026-12-01T09:14:52+00:00
 
 ## Status counts
 
-- evidence_only: 43
+- evidence_only: 49
 
 ## Repository dossiers
 
@@ -46,7 +46,13 @@ Updated: 2026-11-30T16:20:55+00:00
 | industrial-jitterdebugger-1150562475 | evidence_only | [industrial-jitterdebugger-1150562475.md](industrial-jitterdebugger-1150562475.md) | [industrial-jitterdebugger-1150562475.yaml](industrial-jitterdebugger-1150562475.yaml) |
 | interconnectivity-solution-with-iih-819790042 | evidence_only | [interconnectivity-solution-with-iih-819790042.md](interconnectivity-solution-with-iih-819790042.md) | [interconnectivity-solution-with-iih-819790042.yaml](interconnectivity-solution-with-iih-819790042.yaml) |
 | inventory-getting-started-344043855 | evidence_only | [inventory-getting-started-344043855.md](inventory-getting-started-344043855.md) | [inventory-getting-started-344043855.yaml](inventory-getting-started-344043855.yaml) |
+| iot-gateway-320362750 | evidence_only | [iot-gateway-320362750.md](iot-gateway-320362750.md) | [iot-gateway-320362750.yaml](iot-gateway-320362750.yaml) |
+| it-ot-integration-using-opc-router-1278993146 | evidence_only | [it-ot-integration-using-opc-router-1278993146.md](it-ot-integration-using-opc-router-1278993146.md) | [it-ot-integration-using-opc-router-1278993146.yaml](it-ot-integration-using-opc-router-1278993146.yaml) |
+| jenkins-cicd-342522419 | evidence_only | [jenkins-cicd-342522419.md](jenkins-cicd-342522419.md) | [jenkins-cicd-342522419.yaml](jenkins-cicd-342522419.yaml) |
+| jupyter-notebook-with-gpu-722994810 | evidence_only | [jupyter-notebook-with-gpu-722994810.md](jupyter-notebook-with-gpu-722994810.md) | [jupyter-notebook-with-gpu-722994810.yaml](jupyter-notebook-with-gpu-722994810.yaml) |
 | ledgebuffer-getting-started-375333797 | evidence_only | [ledgebuffer-getting-started-375333797.md](ledgebuffer-getting-started-375333797.md) | [ledgebuffer-getting-started-375333797.yaml](ledgebuffer-getting-started-375333797.yaml) |
+| livetwin-earthquake-detection-327907470 | evidence_only | [livetwin-earthquake-detection-327907470.md](livetwin-earthquake-detection-327907470.md) | [livetwin-earthquake-detection-327907470.yaml](livetwin-earthquake-detection-327907470.yaml) |
+| livetwin-earthquake-detection-ie-fc-327908687 | evidence_only | [livetwin-earthquake-detection-ie-fc-327908687.md](livetwin-earthquake-detection-ie-fc-327908687.md) | [livetwin-earthquake-detection-ie-fc-327908687.yaml](livetwin-earthquake-detection-ie-fc-327908687.yaml) |
 | performance-analytics-408793816 | evidence_only | [performance-analytics-408793816.md](performance-analytics-408793816.md) | [performance-analytics-408793816.yaml](performance-analytics-408793816.yaml) |
 | performance-insight-oee-dashboard-374545237 | evidence_only | [performance-insight-oee-dashboard-374545237.md](performance-insight-oee-dashboard-374545237.md) | [performance-insight-oee-dashboard-374545237.yaml](performance-insight-oee-dashboard-374545237.yaml) |
 | pn-io-connectivity-with-bosch-mlc-984732762 | evidence_only | [pn-io-connectivity-with-bosch-mlc-984732762.md](pn-io-connectivity-with-bosch-mlc-984732762.md) | [pn-io-connectivity-with-bosch-mlc-984732762.yaml](pn-io-connectivity-with-bosch-mlc-984732762.yaml) |

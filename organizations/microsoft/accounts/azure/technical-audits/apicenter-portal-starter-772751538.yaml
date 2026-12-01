@@ -1,0 +1,170 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:00:14+00:00'
+evidence_fingerprint: 16f6518fdbab8fbe37560d3519e8edd93d16a1e9002360c026d2567db4ed5c6f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/APICenter-Portal-Starter
+  repository_id: 772751538
+  url: https://github.com/Azure/APICenter-Portal-Starter
+  description: Reference implementation of API Center portal for a web-based API discovery and consumption experience
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T18:25:34Z'
+  stars: 44
+  readme_url: https://github.com/Azure/APICenter-Portal-Starter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 71f361678618899593f989ca04c9476a4df99e40
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/components/ApiAuthForm/index.ts
+  - src/components/ApiCard/index.ts
+  - src/components/CodeSnippet/index.ts
+  - src/components/ConnectBar/index.ts
+  repository_tree:
+    status: captured
+    sha: 0e84ba27b23e297729d1ebdd413ad49529d201d3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure API Center is a service that helps you develop and maintain a structured inventory of your organization’s
+    APIs. With API Center, you can track all of your APIs in a centralized location, regardless of their type, lifecycle
+    stage, or deployment location. API Center enables API discovery, reuse, and governance empowering API Platform
+    Teams.
+  why_used: Reference implementation of API Center portal for a web-based API discovery and consumption experience
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - SCSS
+    - Bicep
+    - PowerShell
+    - Shell
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/msal-browser'
+    - '@eslint/compat'
+    - '@eslint/eslintrc'
+    - '@eslint/js'
+    - '@fluentui/react-components'
+    - '@stylistic/eslint-plugin'
+    - '@tanstack/react-query'
+    - '@testing-library/react'
+    - '@types/lodash'
+    - '@types/memoizee'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@typescript-eslint/eslint-plugin'
+    - '@vitejs/plugin-basic-ssl'
+    - api-docs-ui
+    - classnames
+    - client-oauth2
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-import
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-prettier
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - eslint-plugin-storybook
+    - eventsource
+    - graphql
+    - jsdom
+    - lodash
+    - memoizee
+    - openapi-types
+    - prettier
+    - qs
+    - react
+    - react-dom
+    - react-markdown
+    - react-router-dom
+    - react-timeago
+    - recoil
+    - recoil-nexus
+    - rehype-raw
+    - rehype-sanitize
+    - rehype-truncate
+    - remark-gfm
+    - sass-embedded
+    - stylelint
+    - stylelint-config-property-sort-order-smacss
+    - stylelint-config-standard-scss
+    - stylelint-order
+    - typescript
+    - util
+    - uuid
+    - vite
+    - vite-tsconfig-paths
+    - vitest
+    - xml-formatter
+    - yaml
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/components/ApiAuthForm/index.ts,
+    src/components/ApiCard/index.ts, src/components/CodeSnippet/index.ts, src/components/ConnectBar/index.ts'
+  setup_and_usage:
+  - 'Quick Start: You have two options to deploy this self-hosted API Center Portal:'
+  - 'Quick Start: - **Automated deployment** &ndash; Use the Azure developer CLI (azd) for one-step deployment of
+    the portal app. This option is recommended for a streamlined deployment process.'
+  - 'Quick Start: - **Manual deployment** &ndash; Follow step-by-step guidance to deploy the Azure Functions app
+    and configure the event subscription. This option is recommended if you prefer to deploy and manage the resources
+    manually.'
+  limitations:
+  - 'Limitations: For free SKU API Center instances, a maximum of 5 APIs will be displayed in the API Center portal
+    regardless of how many APIs are in the API Center.'
+  - 'Limitations: For standard SKU, there is no limit and all APIs will be displayed.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/APICenter-Portal-Starter/blob/main/README.md
+  path: README.md
+  blob_sha: 71f361678618899593f989ca04c9476a4df99e40
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 1d90cea534f6d6cf4354d2337e5a0271a54a8226
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 615345
+    SCSS: 74328
+    Bicep: 55553
+    PowerShell: 53005
+    Shell: 11802
+    JavaScript: 4316
+    HTML: 3469
+- type: Git tree
+  status: captured
+  sha: 0e84ba27b23e297729d1ebdd413ad49529d201d3
+  truncated: false
+- type: source_file
+  path: src/components/ApiAuthForm/index.ts
+  blob_sha: 9811248bb88cf2b722fd5077f58d69f55d44dd98
+  retrieved: true
+- type: source_file
+  path: src/components/ApiCard/index.ts
+  blob_sha: 4fb45d181cdeb41186378a78682af49f8ce2e2d0
+  retrieved: true
+- type: source_file
+  path: src/components/CodeSnippet/index.ts
+  blob_sha: 0289cfe20199304a2536cc3588bc21799bfd79ba
+  retrieved: true
+- type: source_file
+  path: src/components/ConnectBar/index.ts
+  blob_sha: 095ace524e6987c279c8f61040da664f38a654a1
+  retrieved: true

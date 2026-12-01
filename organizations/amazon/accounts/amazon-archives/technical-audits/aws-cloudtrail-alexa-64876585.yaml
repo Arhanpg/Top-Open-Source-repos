@@ -1,0 +1,138 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:02:38+00:00'
+evidence_fingerprint: 97610886c3c10f75631a32661ae9f063ea76a4cb63eab5b0333608b30bed32ef
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-cloudtrail-alexa
+  repository_id: 64876585
+  url: https://github.com/amazon-archives/aws-cloudtrail-alexa
+  description: 'This allows AWS CloudTrail customers to make CloudTrail lookup requests using an Amazon Alexa enabled
+    device. '
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:13:29Z'
+  stars: 14
+  readme_url: https://github.com/amazon-archives/aws-cloudtrail-alexa/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b90bf0aa83fceb0e8928f7342a2aa9eb1071f5e0
+  manifest_paths:
+  - Lambda Files/async/Makefile
+  - Lambda Files/async/package.json
+  source_files_inspected:
+  - Lambda Files/async/lib/index.js
+  - Lambda Files/async/index.js
+  - Lambda Files/index.js
+  - Lambda Files/async/lib/apply.js
+  repository_tree:
+    status: captured
+    sha: 5960eaf3539c52a50e605abf01e44a852bb97d13
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**How does the Alexa integration with AWS CloudTrail work?**'
+  why_used: This allows AWS CloudTrail customers to make CloudTrail lookup requests using an Amazon Alexa enabled
+    device.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - babel-cli
+    - babel-core
+    - babel-plugin-add-module-exports
+    - babel-plugin-transform-es2015-modules-commonjs
+    - babel-preset-es2015
+    - babelify
+    - benchmark
+    - bluebird
+    - chai
+    - coveralls
+    - es6-promise
+    - eslint
+    - fs-extra
+    - jscs-jsdoc
+    - karma
+    - karma-browserify
+    - karma-firefox-launcher
+    - karma-mocha
+    - karma-mocha-reporter
+    - lodash
+    - lodash-es
+    - mocha
+    - native-promise-only
+    - nyc
+    - recursive-readdir
+    - rimraf
+    - rollup
+    - rollup-plugin-node-resolve
+    - rollup-plugin-npm
+    - rsvp
+    - semver
+    - uglify-js
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Lambda Files/async/lib/index.js,
+    Lambda Files/async/index.js, Lambda Files/index.js, Lambda Files/async/lib/apply.js'
+  setup_and_usage:
+  - 'Getting Started: **Option One** – If your CloudTrail trails and Lambda function belong to the same AWS account,
+    follow step one. In step one, use the AWS CloudFormation template to create the IAM role and Lambda function.
+    You can skip steps two and three.'
+  - 'Getting Started: **Option Two** – If your CloudTrail trails and Lambda function belong to separate AWS accounts,
+    skip step one. In steps two and three, you manually create the IAM role and Lambda function.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-cloudtrail-alexa/blob/master/README.md
+  path: README.md
+  blob_sha: b90bf0aa83fceb0e8928f7342a2aa9eb1071f5e0
+  retrieved: true
+- type: manifest
+  path: Lambda Files/async/Makefile
+  blob_sha: 701f27d6bb37cf2ce1e00ff805b38f8d964e1892
+  retrieved: true
+- type: manifest
+  path: Lambda Files/async/package.json
+  blob_sha: d3429f33a33810d61640085246c7443421a056d3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 385785
+    Shell: 5085
+    Makefile: 3137
+- type: Git tree
+  status: captured
+  sha: 5960eaf3539c52a50e605abf01e44a852bb97d13
+  truncated: false
+- type: source_file
+  path: Lambda Files/async/lib/index.js
+  blob_sha: 091f65742ec5b2888823565b8b41e3d669e48df8
+  retrieved: true
+- type: source_file
+  path: Lambda Files/async/index.js
+  blob_sha: 031f69019f7b63f21d35a834b05475b443015224
+  retrieved: true
+- type: source_file
+  path: Lambda Files/index.js
+  blob_sha: 2a42da6a230847b4a4076ffe2153941c73fd2439
+  retrieved: true
+- type: source_file
+  path: Lambda Files/async/lib/apply.js
+  blob_sha: 1cf7cb336f2b6e1f3467d4a0edcb38ef15c29a40
+  retrieved: true

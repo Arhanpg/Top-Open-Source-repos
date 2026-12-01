@@ -1,0 +1,69 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:05:01+00:00'
+evidence_fingerprint: dc4ae21ae381fdd39b7e6a9d6450613075b4dc9162ee837b3c6c1f3451bb6ff6
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AIReferenceArchitectures
+  repository_id: 178553369
+  url: https://github.com/microsoft/AIReferenceArchitectures
+  description: 'Official Azure Reference Architectures for AI workloads '
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-12T18:22:40Z'
+  stars: 77
+  readme_url: https://github.com/microsoft/AIReferenceArchitectures/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 13bdd1b57b140b005373122cc98e5750b1ee83e8
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: d4903b39f0ade45c0454ee938deafbc02313a595
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the recommended ways to train and deploy machine learning models on Azure. It
+    ranges from running massively parallel hyperparameter tuning using Hyperdrive to deploying deep learning models
+    on Kubernetes. Each tutorial takes you step by step through the process to train or deploy your model. If you
+    are confused about what service to use and when look at the FAQ below.
+  why_used: Official Azure Reference Architectures for AI workloads
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Getting Started: This repository is arranged as submodules and therefore you can either pull all the tutorials
+    or simply the ones you want.'
+  - 'Getting Started: To pull all the tutorials simply run:'
+  - 'Getting Started: git clone --recurse-submodules https://github.com/Microsoft/AIReferenceArchitectures.git'
+  - 'Getting Started: if you have git older than 2.13 run:'
+  - 'Getting Started: git clone --recursive https://github.com/Microsoft/AIReferenceArchitectures.git'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AIReferenceArchitectures/blob/master/README.md
+  path: README.md
+  blob_sha: 13bdd1b57b140b005373122cc98e5750b1ee83e8
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: d4903b39f0ade45c0454ee938deafbc02313a595
+  truncated: false

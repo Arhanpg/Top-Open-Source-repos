@@ -1,10 +1,10 @@
 # Technical audits — nvidia-isaac-ros
 
-Updated: 2026-11-30T16:20:55+00:00
+Updated: 2026-12-01T09:14:51+00:00
 
 ## Status counts
 
-- evidence_only: 46
+- evidence_only: 52
 
 ## Repository dossiers
 
@@ -52,6 +52,12 @@ Updated: 2026-11-30T16:20:55+00:00
 | isaac-ros-physical-ai-1225084133 | evidence_only | [isaac-ros-physical-ai-1225084133.md](isaac-ros-physical-ai-1225084133.md) | [isaac-ros-physical-ai-1225084133.yaml](isaac-ros-physical-ai-1225084133.yaml) |
 | isaac-ros-pose-estimation-424738296 | evidence_only | [isaac-ros-pose-estimation-424738296.md](isaac-ros-pose-estimation-424738296.md) | [isaac-ros-pose-estimation-424738296.yaml](isaac-ros-pose-estimation-424738296.yaml) |
 | isaac-ros-robots-1225087390 | evidence_only | [isaac-ros-robots-1225087390.md](isaac-ros-robots-1225087390.md) | [isaac-ros-robots-1225087390.yaml](isaac-ros-robots-1225087390.yaml) |
+| isaac-ros-sipl-camera-1183745575 | evidence_only | [isaac-ros-sipl-camera-1183745575.md](isaac-ros-sipl-camera-1183745575.md) | [isaac-ros-sipl-camera-1183745575.yaml](isaac-ros-sipl-camera-1183745575.yaml) |
+| isaac-ros-teleop-1225080201 | evidence_only | [isaac-ros-teleop-1225080201.md](isaac-ros-teleop-1225080201.md) | [isaac-ros-teleop-1225080201.yaml](isaac-ros-teleop-1225080201.yaml) |
+| isaac-ros-visual-slam-416923043 | evidence_only | [isaac-ros-visual-slam-416923043.md](isaac-ros-visual-slam-416923043.md) | [isaac-ros-visual-slam-416923043.yaml](isaac-ros-visual-slam-416923043.yaml) |
+| moveit-calibration-1411031490 | evidence_only | [moveit-calibration-1411031490.md](moveit-calibration-1411031490.md) | [moveit-calibration-1411031490.yaml](moveit-calibration-1411031490.yaml) |
+| mujoco-ros2-control-1196363722 | evidence_only | [mujoco-ros2-control-1196363722.md](mujoco-ros2-control-1196363722.md) | [mujoco-ros2-control-1196363722.yaml](mujoco-ros2-control-1196363722.yaml) |
+| nova-carter-706955108 | evidence_only | [nova-carter-706955108.md](nova-carter-706955108.md) | [nova-carter-706955108.yaml](nova-carter-706955108.yaml) |
 | nvidia-isaac-ros-github-io-699560470 | evidence_only | [nvidia-isaac-ros-github-io-699560470.md](nvidia-isaac-ros-github-io-699560470.md) | [nvidia-isaac-ros-github-io-699560470.yaml](nvidia-isaac-ros-github-io-699560470.yaml) |
 | rmp220-sdk-781570117 | evidence_only | [rmp220-sdk-781570117.md](rmp220-sdk-781570117.md) | [rmp220-sdk-781570117.yaml](rmp220-sdk-781570117.yaml) |
 | universal-robots-client-library-986625231 | evidence_only | [universal-robots-client-library-986625231.md](universal-robots-client-library-986625231.md) | [universal-robots-client-library-986625231.yaml](universal-robots-client-library-986625231.yaml) |

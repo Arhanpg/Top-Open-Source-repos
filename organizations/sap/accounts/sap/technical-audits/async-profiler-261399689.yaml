@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:14:22+00:00'
+evidence_fingerprint: d5de8dba9e68e29e7510d06945bfffe79e845e033f279420269bf17350e12087
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/async-profiler
+  repository_id: 261399689
+  url: https://github.com/SAP/async-profiler
+  description: Sampling CPU and HEAP profiler for Java featuring AsyncGetCallTrace + perf_events
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-11-25T00:17:07Z'
+  stars: 3
+  readme_url: https://github.com/SAP/async-profiler/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9eae0aec1602061b29c3ed937c9711cbda5adb61
+  manifest_paths:
+  - Makefile
+  - pom.xml
+  source_files_inspected:
+  - src/converter/one/convert/Main.java
+  - src/main/main.cpp
+  - src/allocTracer.cpp
+  - src/allocTracer.h
+  repository_tree:
+    status: captured
+    sha: a1e547b6e1c3dcec82bf6e42291d3711b33ad08a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is a low overhead sampling profiler for Java that does not suffer from the Safepoint bias
+    problem. It features HotSpot-specific API to collect stack traces and to track memory allocations. The profiler
+    works with OpenJDK and other Java runtimes based on the HotSpot JVM.
+  why_used: Sampling CPU and HEAP profiler for Java featuring AsyncGetCallTrace + perf_events
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Java
+    - HTML
+    - C
+    - Makefile
+    - Shell
+    - Dockerfile
+    - Assembly
+    - Linker Script
+    frameworks_and_libraries: []
+    dependencies:
+    - async-profiler
+    - central-publishing-maven-plugin
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/converter/one/convert/Main.java,
+    src/main/main.cpp, src/allocTracer.cpp, src/allocTracer.h'
+  setup_and_usage:
+  - 'Quick start: In a typical use case, profiling a Java application is just a matter of a running asprof with
+    a PID of a'
+  - 'Quick start: running Java process.'
+  - 'Quick start: $ asprof -d 30 -f flamegraph.html'
+  - 'Quick start: The above command translates to: run profiler for 30 seconds and save results to flamegraph.html'
+  - 'Quick start: as an interactive Flame Graph that can be viewed in a browser.'
+  - 'Quick start: [](https://htmlpreview.github.io/?https://github.com/async-profiler/async-profiler/blob/master/.assets/html/flamegraph.html)'
+  - 'Quick start: Find more details in the Getting started guide.'
+  - 'Basic usage: - Integrating async-profiler'
+  limitations:
+  - 'Supported platforms: | | Officially maintained builds | Other available ports |'
+  - 'Supported platforms: | --------- | ---------------------------- | -----------------------------------------
+    |'
+  - 'Supported platforms: | **Linux** | x64, arm64 | x86, arm32, ppc64le, riscv64, loongarch64 |'
+  - 'Supported platforms: | **macOS** | x64, arm64 | |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/async-profiler/blob/master/README.md
+  path: README.md
+  blob_sha: 9eae0aec1602061b29c3ed937c9711cbda5adb61
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 5f3649bd89482e926fc6fd032c03a1070a73e3b8
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 6802ad8ca4a16ed6d6974093890cd6ecbf72c21d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 889824
+    Java: 457795
+    HTML: 191699
+    C: 56815
+    Makefile: 12539
+    Shell: 4424
+    Dockerfile: 2722
+    Assembly: 348
+    Linker Script: 347
+- type: Git tree
+  status: captured
+  sha: a1e547b6e1c3dcec82bf6e42291d3711b33ad08a
+  truncated: false
+- type: source_file
+  path: src/converter/one/convert/Main.java
+  blob_sha: e51c4bbcd7dad532cac0489ea9c5d99c0b01582c
+  retrieved: true
+- type: source_file
+  path: src/main/main.cpp
+  blob_sha: b4c0bcb00c481637c74064c6d213f803dd8817d8
+  retrieved: true
+- type: source_file
+  path: src/allocTracer.cpp
+  blob_sha: 9610ef9612df52efa3f97c8a1808d5e1cd831c33
+  retrieved: true
+- type: source_file
+  path: src/allocTracer.h
+  blob_sha: cc8bc4b57bd5850b819b0c7e96b611eebbc28d27
+  retrieved: true

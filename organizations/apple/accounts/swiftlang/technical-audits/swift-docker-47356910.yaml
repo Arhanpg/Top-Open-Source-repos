@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:55:10+00:00'
+evidence_fingerprint: 0ea515562f7aa81f856d0d9e844cea82101184442f315a8e535c82f61e9fccf5
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-docker
+  repository_id: 47356910
+  url: https://github.com/swiftlang/swift-docker
+  description: Docker Official Image packaging for Swift
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T18:42:12Z'
+  stars: 1435
+  readme_url: https://github.com/swiftlang/swift-docker/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2659326c247f8c6e063eb51deda6b9a161beb935
+  manifest_paths:
+  - 3.1/Dockerfile
+  - 4.0/Dockerfile
+  - 4.1/Dockerfile
+  - devContainer/Dockerfile
+  - swift-ci/dependencies/requirements.txt
+  - swift-ci/swift-docc-render/Dockerfile
+  source_files_inspected:
+  - ci_test.py
+  - swift-ci/sdks/android/scripts/build.sh
+  - swift-ci/sdks/android/scripts/fetch-source.sh
+  - swift-ci/sdks/android/scripts/install-ndk.sh
+  repository_tree:
+    status: captured
+    sha: a24480df39282b38a6ec79b115562d089195c6f9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: bash docker pull swift
+  why_used: Docker Official Image packaging for Swift
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    - Shell
+    - C
+    - Roff
+    - Python
+    - Batchfile
+    - CMake
+    frameworks_and_libraries: []
+    dependencies:
+    - flake8
+    - flake8-import-order
+    - packaging
+    - pexpect
+    - psutil
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci_test.py, swift-ci/sdks/android/scripts/build.sh,
+    swift-ci/sdks/android/scripts/fetch-source.sh, swift-ci/sdks/android/scripts/install-ndk.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-docker/blob/main/README.md
+  path: README.md
+  blob_sha: 2659326c247f8c6e063eb51deda6b9a161beb935
+  retrieved: true
+- type: manifest
+  path: 3.1/Dockerfile
+  blob_sha: 36ac71a989b96a373378ed97352dfe44a6158a42
+  retrieved: true
+- type: manifest
+  path: 4.0/Dockerfile
+  blob_sha: ef59f65bd31afe26aa0a8fc8703559982fd45562
+  retrieved: true
+- type: manifest
+  path: 4.1/Dockerfile
+  blob_sha: 53b7f8454043a0b6142abed2be1cd0fdc70b0af5
+  retrieved: true
+- type: manifest
+  path: devContainer/Dockerfile
+  blob_sha: c5a983b1320aba1615c8950f37c3b93cadc78a45
+  retrieved: true
+- type: manifest
+  path: swift-ci/dependencies/requirements.txt
+  blob_sha: 2bd70040d51aa9b2cbfa9b458118a07c9666a645
+  retrieved: true
+- type: manifest
+  path: swift-ci/swift-docc-render/Dockerfile
+  blob_sha: 8f7751723f5e1ae80a8f473a36a904c3b92f6014
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 1796049
+    Shell: 93979
+    C: 47677
+    Roff: 18962
+    Python: 14992
+    Batchfile: 1686
+    CMake: 892
+- type: Git tree
+  status: captured
+  sha: a24480df39282b38a6ec79b115562d089195c6f9
+  truncated: false
+- type: source_file
+  path: ci_test.py
+  blob_sha: 04a52825f3d1ee4a21642a64b9e511882ea90558
+  retrieved: true
+- type: source_file
+  path: swift-ci/sdks/android/scripts/build.sh
+  blob_sha: 63ae28917031eda08541e2617af460ac6feb10e9
+  retrieved: true
+- type: source_file
+  path: swift-ci/sdks/android/scripts/fetch-source.sh
+  blob_sha: 77aa97202225b381d859b65648a763131938a460
+  retrieved: true
+- type: source_file
+  path: swift-ci/sdks/android/scripts/install-ndk.sh
+  blob_sha: 11a2130b29a14a6175cd90482f061d636bcfe8bc
+  retrieved: true

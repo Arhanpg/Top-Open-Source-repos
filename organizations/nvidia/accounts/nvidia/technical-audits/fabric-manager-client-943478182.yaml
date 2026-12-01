@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:13:50+00:00'
+evidence_fingerprint: 184c052de2c0aae56de3c9de894508daffb661575cee5c3c503bf13b64d5f1f3
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Fabric-Manager-Client
+  repository_id: 943478182
+  url: https://github.com/NVIDIA/Fabric-Manager-Client
+  description: This is a tool for managing GPU partitions for NVIDIA Fabric Manager’s Shared NVSwitch.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-02T13:22:26Z'
+  stars: 21
+  readme_url: https://github.com/NVIDIA/Fabric-Manager-Client/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4d99146e521937903d59e43aa65fb20fd5851983
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - fmpm.cpp
+  repository_tree:
+    status: captured
+    sha: fee5df52a3e66d7ca4341122233f823694fe18a3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a tool for managing GPU partitions for NVIDIA Fabric Manager's Shared NVSwitch feature.
+  why_used: This is a tool for managing GPU partitions for NVIDIA Fabric Manager’s Shared NVSwitch.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: fmpm.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Fabric-Manager-Client/blob/main/README.md
+  path: README.md
+  blob_sha: 4d99146e521937903d59e43aa65fb20fd5851983
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 503895d301541b65dbab38b51e131815e869bec3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 19415
+    Makefile: 231
+- type: Git tree
+  status: captured
+  sha: fee5df52a3e66d7ca4341122233f823694fe18a3
+  truncated: false
+- type: source_file
+  path: fmpm.cpp
+  blob_sha: 860f8eba30f6f20f513dc8dce8a29caa6ba750b3
+  retrieved: true

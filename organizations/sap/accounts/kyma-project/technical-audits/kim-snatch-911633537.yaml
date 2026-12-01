@@ -1,0 +1,184 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:56:38+00:00'
+evidence_fingerprint: e95eefd214bf7577342c24d863795f34c0e7ef3092576ac122ff59946cf7f52d
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/kim-snatch
+  repository_id: 911633537
+  url: https://github.com/kyma-project/kim-snatch
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T12:54:47Z'
+  stars: 1
+  readme_url: https://github.com/kyma-project/kim-snatch/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9a7017424ee2de446a8039ef6b0113b95776a15f
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/main.go
+  - internal/webhook/server/server.go
+  - internal/webhook/server/suite_test.go
+  - .devcontainer/post-install.sh
+  repository_tree:
+    status: captured
+    sha: cbf75e6ecc86c06f387af1faebd2ba5e54a366ce
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: KIM Snatch is part of Kyma Infrastructure Manager (KIM) and functions within the worker pool feature.
+    It is deployed on all Kyma runtime instances and manages the assignment of Kyma workloads to the mandatory Kyma
+    worker pool present in all Kyma clusters.
+  why_used: KIM Snatch is part of Kyma Infrastructure Manager (KIM) and functions within the worker pool feature.
+    It is deployed on all Kyma runtime instances and manages the assignment of Kyma workloads to the mandatory Kyma
+    worker pool present in all Kyma clusters.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Masterminds/semver/v3
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch
+    - github.com/evanphx/json-patch/v5
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/go-task/slim-sprig/v3
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/json-iterator/go
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/spf13/pflag
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - github.com/x448/float16
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/json
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v6
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/main.go, internal/webhook/server/server.go,
+    internal/webhook/server/suite_test.go, .devcontainer/post-install.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/kim-snatch/blob/main/README.md
+  path: README.md
+  blob_sha: 9a7017424ee2de446a8039ef6b0113b95776a15f
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: fe2a09253ea6af9529dd4710d2158de68871cd1c
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 3db746411876d7f607182307cb3152e7b38198f3
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 208068f0c91aef5712c450f4e3abcf2bda832776
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 62758
+    Makefile: 10183
+    Dockerfile: 1347
+    Shell: 603
+- type: Git tree
+  status: captured
+  sha: cbf75e6ecc86c06f387af1faebd2ba5e54a366ce
+  truncated: false
+- type: source_file
+  path: cmd/main.go
+  blob_sha: 463b96fe7fd2afe416cf23bd8dfab2b8b9efa2af
+  retrieved: true
+- type: source_file
+  path: internal/webhook/server/server.go
+  blob_sha: d38e99eacae9b555aa1a042b58612ddf4b6ab499
+  retrieved: true
+- type: source_file
+  path: internal/webhook/server/suite_test.go
+  blob_sha: 2bbd6ed2dddbe519cbe80739fb5dd5cb1e042658
+  retrieved: true
+- type: source_file
+  path: .devcontainer/post-install.sh
+  blob_sha: 265c43ee8d35b4fea741726844410c43f9e33c7c
+  retrieved: true

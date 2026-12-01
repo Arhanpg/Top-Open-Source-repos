@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:09:18+00:00'
+evidence_fingerprint: 2e5ae9e46458106c783d668dfac8ef0ef50cc555634450704fe2e4e42cbdafdd
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AISchoolTutorials
+  repository_id: 150475350
+  url: https://github.com/microsoft/AISchoolTutorials
+  description: This repository contains the developer tutorials and samples to demonstrate how to create the experiments
+    contained on AI Lab.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-11T07:26:38Z'
+  stars: 54
+  readme_url: https://github.com/microsoft/AISchoolTutorials/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ae9c1706efc8621711bc4c02a7367407c07bfbc3
+  manifest_paths:
+  - pix2story/source/config_deploy/Dockerfile
+  - style-transfer/WebApp/StyleTransfer.Web/ClientApp/package.json
+  source_files_inspected:
+  - style-transfer/WebApp/StyleTransfer.Web/ClientApp/src/App.js
+  - style-transfer/WebApp/StyleTransfer.Web/ClientApp/src/components/footer/index.js
+  - style-transfer/WebApp/StyleTransfer.Web/ClientApp/src/components/header/index.js
+  - style-transfer/WebApp/StyleTransfer.Web/ClientApp/src/components/main/index.js
+  repository_tree:
+    status: captured
+    sha: 965dcb54114145cd24d69b19ba86cec08b90e2b9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a collection of AI tutorials that are featured on Microsoft AI School.
+  why_used: This repository contains the developer tutorials and samples to demonstrate how to create the experiments
+    contained on AI Lab.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - JavaScript
+    - HTML
+    - Python
+    - CSS
+    - Dockerfile
+    - PowerShell
+    - Shell
+    - ASP.NET
+    frameworks_and_libraries: []
+    dependencies:
+    - axios
+    - bootstrap
+    - react
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - rimraf
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: style-transfer/WebApp/StyleTransfer.Web/ClientApp/src/App.js,
+    style-transfer/WebApp/StyleTransfer.Web/ClientApp/src/components/footer/index.js, style-transfer/WebApp/StyleTransfer.Web/ClientApp/src/components/header/index.js,
+    style-transfer/WebApp/StyleTransfer.Web/ClientApp/src/components/main/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AISchoolTutorials/blob/master/README.md
+  path: README.md
+  blob_sha: ae9c1706efc8621711bc4c02a7367407c07bfbc3
+  retrieved: true
+- type: manifest
+  path: pix2story/source/config_deploy/Dockerfile
+  blob_sha: 72aeec0291a89c3e13de3f61790b377ecc7a2877
+  retrieved: true
+- type: manifest
+  path: style-transfer/WebApp/StyleTransfer.Web/ClientApp/package.json
+  blob_sha: c085e0401a6a1c18c75060b1d1aadf223e8844d5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 905116
+    JavaScript: 227121
+    HTML: 159722
+    Python: 131452
+    CSS: 48912
+    Dockerfile: 1538
+    PowerShell: 311
+    Shell: 158
+    ASP.NET: 106
+- type: Git tree
+  status: captured
+  sha: 965dcb54114145cd24d69b19ba86cec08b90e2b9
+  truncated: false
+- type: source_file
+  path: style-transfer/WebApp/StyleTransfer.Web/ClientApp/src/App.js
+  blob_sha: 77aa6824376371364cc59f5714905bb291a9c65c
+  retrieved: true
+- type: source_file
+  path: style-transfer/WebApp/StyleTransfer.Web/ClientApp/src/components/footer/index.js
+  blob_sha: 309294d120675c99bac9f44f85097b4ebf0fb855
+  retrieved: true
+- type: source_file
+  path: style-transfer/WebApp/StyleTransfer.Web/ClientApp/src/components/header/index.js
+  blob_sha: 77b9e4b99c24d61655b66bf66dc6c80aac5678c4
+  retrieved: true
+- type: source_file
+  path: style-transfer/WebApp/StyleTransfer.Web/ClientApp/src/components/main/index.js
+  blob_sha: ffaca85402eb9f466661440f74b8097355efda2d
+  retrieved: true

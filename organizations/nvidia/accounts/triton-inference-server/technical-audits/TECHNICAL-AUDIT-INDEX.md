@@ -1,10 +1,10 @@
 # Technical audits — triton-inference-server
 
-Updated: 2026-11-30T16:20:51+00:00
+Updated: 2026-12-01T09:14:52+00:00
 
 ## Status counts
 
-- evidence_only: 33
+- evidence_only: 36
 
 ## Repository dossiers
 
@@ -43,3 +43,6 @@ Updated: 2026-11-30T16:20:51+00:00
 | tensorrt-llm-1130520542 | evidence_only | [tensorrt-llm-1130520542.md](tensorrt-llm-1130520542.md) | [tensorrt-llm-1130520542.yaml](tensorrt-llm-1130520542.yaml) |
 | tensorrtllm-backend-690665848 | evidence_only | [tensorrtllm-backend-690665848.md](tensorrtllm-backend-690665848.md) | [tensorrtllm-backend-690665848.yaml](tensorrtllm-backend-690665848.yaml) |
 | third-party-310102319 | evidence_only | [third-party-310102319.md](third-party-310102319.md) | [third-party-310102319.yaml](third-party-310102319.yaml) |
+| triton-cli-706936882 | evidence_only | [triton-cli-706936882.md](triton-cli-706936882.md) | [triton-cli-706936882.yaml](triton-cli-706936882.yaml) |
+| tutorials-579185609 | evidence_only | [tutorials-579185609.md](tutorials-579185609.md) | [tutorials-579185609.yaml](tutorials-579185609.yaml) |
+| vllm-backend-698346946 | evidence_only | [vllm-backend-698346946.md](vllm-backend-698346946.md) | [vllm-backend-698346946.yaml](vllm-backend-698346946.yaml) |

@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:00:54+00:00'
+evidence_fingerprint: 1d2471df58b9b1dc068d91846b26cbfc0ef666339046cf5e1d8872a0e7367c1d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/isaac_ros_visual_slam
+  repository_id: 416923043
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam
+  description: Visual SLAM/odometry package based on NVIDIA-accelerated cuVSLAM
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T06:57:25Z'
+  stars: 1506
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a9cc0e703c6ace4d7324c0b97b1b834d71b6d392
+  manifest_paths:
+  - isaac_ros_cuvslam/CMakeLists.txt
+  - isaac_ros_visual_slam_interfaces/CMakeLists.txt
+  source_files_inspected:
+  - isaac_ros_cuvslam/src/impl/cuvslam_ros_conversion.cpp
+  - isaac_ros_cuvslam/src/impl/landmarks_vis_helper.cpp
+  - isaac_ros_cuvslam/src/impl/localizer_vis_helper.cpp
+  - isaac_ros_cuvslam/src/impl/pose_cache.cpp
+  repository_tree:
+    status: captured
+    sha: c820f0054acf08dd3c9acafab6623766390581cf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA-accelerated, simultaneous localization and mapping (SLAM) using stereo visual inertial odometry
+    (SVIO).
+  why_used: Visual SLAM/odometry package based on NVIDIA-accelerated cuVSLAM
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_cuvslam/src/impl/cuvslam_ros_conversion.cpp,
+    isaac_ros_cuvslam/src/impl/landmarks_vis_helper.cpp, isaac_ros_cuvslam/src/impl/localizer_vis_helper.cpp, isaac_ros_cuvslam/src/impl/pose_cache.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam/blob/main/README.md
+  path: README.md
+  blob_sha: a9cc0e703c6ace4d7324c0b97b1b834d71b6d392
+  retrieved: true
+- type: manifest
+  path: isaac_ros_cuvslam/CMakeLists.txt
+  blob_sha: 62ad64e74d14803bdab27e036c77e80e947f521d
+  retrieved: true
+- type: manifest
+  path: isaac_ros_visual_slam_interfaces/CMakeLists.txt
+  blob_sha: 2da5046522839565ec840975c528e9fe47310d5b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 187439
+    CMake: 8779
+- type: Git tree
+  status: captured
+  sha: c820f0054acf08dd3c9acafab6623766390581cf
+  truncated: false
+- type: source_file
+  path: isaac_ros_cuvslam/src/impl/cuvslam_ros_conversion.cpp
+  blob_sha: 16658fa2f2468d4436460be9d2dfb33294c4ff2e
+  retrieved: true
+- type: source_file
+  path: isaac_ros_cuvslam/src/impl/landmarks_vis_helper.cpp
+  blob_sha: 40d5e44ee2aef34b671c9654ef6579804279da47
+  retrieved: true
+- type: source_file
+  path: isaac_ros_cuvslam/src/impl/localizer_vis_helper.cpp
+  blob_sha: e7b167930d8d51119ac3290646a47a7624b6b89f
+  retrieved: true
+- type: source_file
+  path: isaac_ros_cuvslam/src/impl/pose_cache.cpp
+  blob_sha: fcb0d089482e466bd8f5ec0a37cc1e8b26da4692
+  retrieved: true

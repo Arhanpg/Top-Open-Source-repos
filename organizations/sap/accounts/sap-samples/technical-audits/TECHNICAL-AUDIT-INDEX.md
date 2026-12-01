@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-11-30T16:20:54+00:00
+Updated: 2026-12-01T09:14:47+00:00
 
 ## Status counts
 
-- evidence_only: 42
+- evidence_only: 48
 
 ## Repository dossiers
 
@@ -50,5 +50,11 @@ Updated: 2026-11-30T16:20:54+00:00
 | ai-enabled-integrations-codejam-1281443311 | evidence_only | [ai-enabled-integrations-codejam-1281443311.md](ai-enabled-integrations-codejam-1281443311.md) | [ai-enabled-integrations-codejam-1281443311.yaml](ai-enabled-integrations-codejam-1281443311.yaml) |
 | aicore-genai-samples-993072596 | evidence_only | [aicore-genai-samples-993072596.md](aicore-genai-samples-993072596.md) | [aicore-genai-samples-993072596.yaml](aicore-genai-samples-993072596.yaml) |
 | aicore-multioutput-regression-restaurant-inspections-636624939 | evidence_only | [aicore-multioutput-regression-restaurant-inspections-636624939.md](aicore-multioutput-regression-restaurant-inspections-636624939.md) | [aicore-multioutput-regression-restaurant-inspections-636624939.yaml](aicore-multioutput-regression-restaurant-inspections-636624939.yaml) |
+| ams-samples-java-940510277 | evidence_only | [ams-samples-java-940510277.md](ams-samples-java-940510277.md) | [ams-samples-java-940510277.yaml](ams-samples-java-940510277.yaml) |
+| ams-samples-node-940510229 | evidence_only | [ams-samples-node-940510229.md](ams-samples-node-940510229.md) | [ams-samples-node-940510229.yaml](ams-samples-node-940510229.yaml) |
+| analytics-and-insights-samples-1375707008 | evidence_only | [analytics-and-insights-samples-1375707008.md](analytics-and-insights-samples-1375707008.md) | [analytics-and-insights-samples-1375707008.yaml](analytics-and-insights-samples-1375707008.yaml) |
+| analytics-cloud-datasphere-community-content-667740317 | evidence_only | [analytics-cloud-datasphere-community-content-667740317.md](analytics-cloud-datasphere-community-content-667740317.md) | [analytics-cloud-datasphere-community-content-667740317.yaml](analytics-cloud-datasphere-community-content-667740317.yaml) |
+| analytics-cloud-rpt15-prediction-demo-1324844330 | evidence_only | [analytics-cloud-rpt15-prediction-demo-1324844330.md](analytics-cloud-rpt15-prediction-demo-1324844330.md) | [analytics-cloud-rpt15-prediction-demo-1324844330.yaml](analytics-cloud-rpt15-prediction-demo-1324844330.yaml) |
+| apm-migration-tools-901699553 | evidence_only | [apm-migration-tools-901699553.md](apm-migration-tools-901699553.md) | [apm-migration-tools-901699553.yaml](apm-migration-tools-901699553.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

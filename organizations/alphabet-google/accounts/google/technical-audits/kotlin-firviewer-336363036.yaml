@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:57:42+00:00'
+evidence_fingerprint: 35dec9b6e4dae1322681aadc94d4ce0d8130f84ac6bad69171197073ab79d55b
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/Kotlin-FirViewer
+  repository_id: 336363036
+  url: https://github.com/google/Kotlin-FirViewer
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-16T17:39:40Z'
+  stars: 51
+  readme_url: https://github.com/google/Kotlin-FirViewer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8fc3f2661bff1f5725e1d662919728872a620c72
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/kotlin/io/github/tgeng/firviewer/CfgRenderService.kt
+  - src/main/kotlin/io/github/tgeng/firviewer/CfgViewToolWindowFactory.kt
+  - src/main/kotlin/io/github/tgeng/firviewer/FirViewerToolWindowFactory.kt
+  - src/main/kotlin/io/github/tgeng/firviewer/KtViewerToolWindowFactory.kt
+  repository_tree:
+    status: captured
+    sha: fc8aa602716c7798141be656758c51a96b0d7cac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A small tool to inspect Kotlin FIR structure.
+  why_used: A small tool to inspect Kotlin FIR structure.
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/kotlin/io/github/tgeng/firviewer/CfgRenderService.kt,
+    src/main/kotlin/io/github/tgeng/firviewer/CfgViewToolWindowFactory.kt, src/main/kotlin/io/github/tgeng/firviewer/FirViewerToolWindowFactory.kt,
+    src/main/kotlin/io/github/tgeng/firviewer/KtViewerToolWindowFactory.kt'
+  setup_and_usage:
+  - 'Installation: Note: This plugin **only** works with Kotlin plugin in FIR mode.'
+  - 'Installation: 1. Go to the release page and download the most recent release.'
+  - 'Installation: 2. Launch IntelliJ with FIR plugin.'
+  - 'Installation: 3. Open plugins setting. Click the gear icon on top, select "Install plugin from disk...", and
+    pick the downloaded zip file and click OK.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/Kotlin-FirViewer/blob/main/README.md
+  path: README.md
+  blob_sha: 8fc3f2661bff1f5725e1d662919728872a620c72
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 26ee42013a0879b993eacc372c94e51dab4e866f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 80915
+- type: Git tree
+  status: captured
+  sha: fc8aa602716c7798141be656758c51a96b0d7cac
+  truncated: false
+- type: source_file
+  path: src/main/kotlin/io/github/tgeng/firviewer/CfgRenderService.kt
+  blob_sha: 8fada8ad7ae709462ef1358e3c0e47f80da5ff0e
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/io/github/tgeng/firviewer/CfgViewToolWindowFactory.kt
+  blob_sha: a23aea04908b4a05dda90e411c1e6ca321fc1e08
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/io/github/tgeng/firviewer/FirViewerToolWindowFactory.kt
+  blob_sha: 6d33a1086abffb064d002999dca403b6896b3b62
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/io/github/tgeng/firviewer/KtViewerToolWindowFactory.kt
+  blob_sha: b56e95407f0665574718d0ff7c8598fbb4eb91d7
+  retrieved: true

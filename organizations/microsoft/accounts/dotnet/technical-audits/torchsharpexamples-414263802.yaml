@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:04:54+00:00'
+evidence_fingerprint: f1624b0397e98b7ad07241f77226eb4ab3959d0b6e49beb8e4b5c79e7cd16417
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/TorchSharpExamples
+  repository_id: 414263802
+  url: https://github.com/dotnet/TorchSharpExamples
+  description: Repository for TorchSharp examples and tutorials.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-16T10:46:28Z'
+  stars: 176
+  readme_url: https://github.com/dotnet/TorchSharpExamples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e1c00dea6ce5635ed1f7ce14810885ef19833916
+  manifest_paths: []
+  source_files_inspected:
+  - src/CSharp/CSharpExamples/AdversarialExampleGeneration.cs
+  - src/CSharp/CSharpExamples/CIFAR10.cs
+  - src/CSharp/CSharpExamples/DCGAN.cs
+  - src/CSharp/CSharpExamples/MNIST.cs
+  repository_tree:
+    status: captured
+    sha: 5e479296e49133fc8d01849f0073ebf8c0e759a5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo holds examples and tutorials related to TorchSharp, .NET-only bindings to libtorch, the engine
+    behind PyTorch. If you are trying to familiarize yourself with TorchSharp, rather than contributing to it, this
+    is the place to go.
+  why_used: Repository for TorchSharp examples and tutorials.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - C#
+    - F#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/CSharp/CSharpExamples/AdversarialExampleGeneration.cs,
+    src/CSharp/CSharpExamples/CIFAR10.cs, src/CSharp/CSharpExamples/DCGAN.cs, src/CSharp/CSharpExamples/MNIST.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/TorchSharpExamples/blob/main/README.md
+  path: README.md
+  blob_sha: e1c00dea6ce5635ed1f7ce14810885ef19833916
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 248360
+    C#: 135899
+    F#: 33894
+- type: Git tree
+  status: captured
+  sha: 5e479296e49133fc8d01849f0073ebf8c0e759a5
+  truncated: false
+- type: source_file
+  path: src/CSharp/CSharpExamples/AdversarialExampleGeneration.cs
+  blob_sha: 9b81de1fd5f66f8906436477cd3fe28c3ede2690
+  retrieved: true
+- type: source_file
+  path: src/CSharp/CSharpExamples/CIFAR10.cs
+  blob_sha: dd4cb10721b9a3376f8cfe1725315be0bda17885
+  retrieved: true
+- type: source_file
+  path: src/CSharp/CSharpExamples/DCGAN.cs
+  blob_sha: 029a2b962d90155501739d4d55a046d2a1aaac4c
+  retrieved: true
+- type: source_file
+  path: src/CSharp/CSharpExamples/MNIST.cs
+  blob_sha: e24d72abb0cedda32f0ef6d047b9c08e8eec30cc
+  retrieved: true

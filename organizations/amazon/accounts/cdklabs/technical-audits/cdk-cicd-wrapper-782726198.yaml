@@ -1,0 +1,217 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:08:23+00:00'
+evidence_fingerprint: 02ce0d188e139501cc64ad9940a1ef4fdcfdc10c373b302bd0fb3e56944afe5d
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-cicd-wrapper
+  repository_id: 782726198
+  url: https://github.com/cdklabs/cdk-cicd-wrapper
+  description: This repository contains the infrastructure as code to wrap your AWS CDK project with CI/CD around
+    it.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T20:49:47Z'
+  stars: 33
+  readme_url: https://github.com/cdklabs/cdk-cicd-wrapper/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1832a2838038f10e745f162a87ee71b3d332e103
+  manifest_paths:
+  - package.json
+  - samples/cdk-cicd-wrapper-example/package.json
+  - samples/cdk-python-example/requirements.txt
+  - samples/security-plugins-proof/package.json
+  - packages/@cdklabs/cdk-cicd-wrapper-cli/package.json
+  - packages/@cdklabs/cdk-cicd-wrapper/package.json
+  source_files_inspected:
+  - packages/@cdklabs/cdk-cicd-wrapper-cli/src/index.ts
+  - packages/@cdklabs/cdk-cicd-wrapper-cli/src/mcp/server.ts
+  - packages/@cdklabs/cdk-cicd-wrapper/src/appconfig/index.ts
+  - packages/@cdklabs/cdk-cicd-wrapper/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 09eafcf598ea86d0c1a76de748c8529c04c0b77e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > npm install gives you the Autopilot line this README describes. The 0.x (Blueprint) line
+    has a different > API: see the Blueprint (0.x) documentation, and the > Migration Guide to move from it. samples/cdk-cicd-wrapper-example/
+    is a complete Autopilot > example.'
+  why_used: This repository contains the infrastructure as code to wrap your AWS CDK project with CI/CD around it.
+  core_features:
+  - name: CodeBuild in a VPC, in a private VPC with a NAT gateway, or behind an HTTP proxy.
+    description: CodeBuild in a VPC, in a private VPC with a NAT gateway, or behind an HTTP proxy.
+    evidence:
+    - README.md#Features
+  - name: Dependency and code security scanning (npm audit, pip-audit, Bandit, Semgrep, ShellCheck) and open-source
+    description: Dependency and code security scanning (npm audit, pip-audit, Bandit, Semgrep, ShellCheck) and open-source
+    evidence:
+    - README.md#Features
+  - name: A private npm registry or CodeArtifact for your own packages.
+    description: A private npm registry or CodeArtifact for your own packages.
+    evidence:
+    - README.md#Features
+  - name: Default-on security hardening (cdk-nag and hardening aspects) applied to every stack.
+    description: Default-on security hardening (cdk-nag and hardening aspects) applied to every stack.
+    evidence:
+    - README.md#Features
+  - name: TypeScript and JavaScript CDK apps run the pipeline through cdk-cicd exec; Python, Java and .NET apps
+      can apply the
+    description: TypeScript and JavaScript CDK apps run the pipeline through cdk-cicd exec; Python, Java and .NET
+      apps can apply the
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/app-staging-synthesizer-alpha'
+    - '@aws-cdk/cloud-assembly-schema'
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/credential-providers'
+    - '@cdklabs/cdk-cicd-wrapper'
+    - '@cdklabs/cdk-cicd-wrapper-cli'
+    - '@cloudcomponents/cdk-pull-request-approval-rule'
+    - '@cloudcomponents/cdk-pull-request-check'
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/semver'
+    - '@types/yargs'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@typescript-eslint/typescript-estree'
+    - aislop
+    - all-contributors-cli
+    - aws-cdk
+    - aws-cdk-lib
+    - cdk-nag
+    - cdk-pipelines-github
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - csv
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - fs-extra
+    - globby
+    - husky
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - node-fetch
+    - prettier
+    - projen
+    - semver
+    - shx
+    - ts-jest
+    - ts-node
+    - tslog
+    - typescript
+    - yaml
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/@cdklabs/cdk-cicd-wrapper-cli/src/index.ts,
+    packages/@cdklabs/cdk-cicd-wrapper-cli/src/mcp/server.ts, packages/@cdklabs/cdk-cicd-wrapper/src/appconfig/index.ts,
+    packages/@cdklabs/cdk-cicd-wrapper/src/index.ts'
+  setup_and_usage:
+  - 'Quick start: From a CDK app (for example a fresh cdk init app --language typescript):'
+  - 'Quick start: npm i @cdklabs/cdk-cicd-wrapper @cdklabs/cdk-cicd-wrapper-cli'
+  - 'Quick start: npx cdk-cicd init --stages dev,prod # writes cicd.config.ts; sets cdk.json''s app and bootstrap
+    qualifier'
+  - 'Quick start: init warns when your stack''s env line is still commented out. In bin/, uncomment it, so every
+    stack names'
+  - 'Quick start: its account (cdk-cicd exec sets both variables for each stage), and give the stack a name per
+    stage:'
+  - 'Quick start: import { stageStackName } from ''@cdklabs/cdk-cicd-wrapper'';'
+  - 'Quick start: new MyProjectStack(app, ''MyProjectStack'', {'
+  - 'Quick start: env: { account: process.env.CDK_DEFAULT_ACCOUNT, region: process.env.CDK_DEFAULT_REGION },'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-cicd-wrapper/blob/main/README.md
+  path: README.md
+  blob_sha: 1832a2838038f10e745f162a87ee71b3d332e103
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 6f86f0bddff6dd883da476341468aabb26afb7ee
+  retrieved: true
+- type: manifest
+  path: samples/cdk-cicd-wrapper-example/package.json
+  blob_sha: c40b92a359529d07bff246338db178b311193045
+  retrieved: true
+- type: manifest
+  path: samples/cdk-python-example/requirements.txt
+  blob_sha: 558720b8f47a3314f85a70b4af7e5ccf078e9422
+  retrieved: true
+- type: manifest
+  path: samples/security-plugins-proof/package.json
+  blob_sha: 58a6b13f9ce0a5dab86b01729d3bbec424d3a391
+  retrieved: true
+- type: manifest
+  path: packages/@cdklabs/cdk-cicd-wrapper-cli/package.json
+  blob_sha: 85f63b2b9241cfee74ccb1a334a9352ac2ee431d
+  retrieved: true
+- type: manifest
+  path: packages/@cdklabs/cdk-cicd-wrapper/package.json
+  blob_sha: ff2de500446b886b46cb9bb344dcbb2a450798f2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1619998
+    Shell: 242483
+    JavaScript: 22322
+    Python: 3392
+    Dockerfile: 37
+- type: Git tree
+  status: captured
+  sha: 09eafcf598ea86d0c1a76de748c8529c04c0b77e
+  truncated: false
+- type: source_file
+  path: packages/@cdklabs/cdk-cicd-wrapper-cli/src/index.ts
+  blob_sha: f7f7e3f270349be39ccaadd22173c7c724799245
+  retrieved: true
+- type: source_file
+  path: packages/@cdklabs/cdk-cicd-wrapper-cli/src/mcp/server.ts
+  blob_sha: 7fd71ed3513d7e4760bbc9b0275fb69dd0b8a23a
+  retrieved: true
+- type: source_file
+  path: packages/@cdklabs/cdk-cicd-wrapper/src/appconfig/index.ts
+  blob_sha: 86510771920351ebfbc17a4848844dde802d4c48
+  retrieved: true
+- type: source_file
+  path: packages/@cdklabs/cdk-cicd-wrapper/src/index.ts
+  blob_sha: 58b25685967a01950f6816680908656c0d795979
+  retrieved: true

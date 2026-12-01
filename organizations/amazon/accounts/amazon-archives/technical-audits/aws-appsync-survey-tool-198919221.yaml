@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:48:38+00:00'
+evidence_fingerprint: 4a07682b9f0ad72cb2135d0f2d3dfff3d7919fc60056d214a74f62bfbc27f210
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-appsync-survey-tool
+  repository_id: 198919221
+  url: https://github.com/amazon-archives/aws-appsync-survey-tool
+  description: Sample Survey Tool Progressive Web Application written with React, GraphQL, AWS AppSync & AWS Amplify
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-05-28T21:32:54Z'
+  stars: 26
+  readme_url: https://github.com/amazon-archives/aws-appsync-survey-tool/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2acd9d90017eda8b92446fac8d52a290f4b0089d
+  manifest_paths:
+  - package.json
+  - amplify/backend/function/surveypwa1a7615c6PostConfirmation/src/package.json
+  source_files_inspected:
+  - amplify/backend/function/surveypwa1a7615c6PostConfirmation/src/index.js
+  - src/components/addentry/index.js
+  - src/components/admin/index.js
+  - src/components/app/index.js
+  repository_tree:
+    status: captured
+    sha: 702e9b38a9decc14042fd6b21bdfddea82ea955a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Sample Survey Tool Progressive Web Application written with React, GraphQL, AWS AppSync & AWS Amplify
+  why_used: Sample Survey Tool Progressive Web Application written with React, GraphQL, AWS AppSync & AWS Amplify
+  core_features:
+  - name: Full Progressive Web Application (PWA)
+    description: Full Progressive Web Application (PWA)
+    evidence:
+    - README.md#Features
+  - name: Install (desktop) or Add to Homescreen (mobile)
+    description: Install (desktop) or Add to Homescreen (mobile)
+    evidence:
+    - README.md#Features
+  - name: Offline ready
+    description: Offline ready
+    evidence:
+    - README.md#Features
+  - name: Adminstration Portal
+    description: Adminstration Portal
+    evidence:
+    - README.md#Features
+  - name: User management
+    description: User management
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@date-io/date-fns'
+    - '@date-io/moment'
+    - '@material-ui/core'
+    - '@material-ui/icons'
+    - '@material-ui/pickers'
+    - apollo-boost
+    - apollo-link-state
+    - aws-amplify
+    - aws-amplify-react
+    - aws-appsync
+    - aws-sdk
+    - axios
+    - date-fns
+    - graphql
+    - graphql-tag
+    - moment
+    - react
+    - react-apollo
+    - react-big-calendar
+    - react-dom
+    - react-router
+    - react-router-dom
+    - react-scripts
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amplify/backend/function/surveypwa1a7615c6PostConfirmation/src/index.js,
+    src/components/addentry/index.js, src/components/admin/index.js, src/components/app/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-appsync-survey-tool/blob/master/README.md
+  path: README.md
+  blob_sha: 2acd9d90017eda8b92446fac8d52a290f4b0089d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2997d3884c3ff0dc5ca42ac8f0e6842bbca8c447
+  retrieved: true
+- type: manifest
+  path: amplify/backend/function/surveypwa1a7615c6PostConfirmation/src/package.json
+  blob_sha: fadb1717eaae5e0ee8500deadaf90b9e7144f498
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 134090
+    HTML: 1564
+    CSS: 957
+- type: Git tree
+  status: captured
+  sha: 702e9b38a9decc14042fd6b21bdfddea82ea955a
+  truncated: false
+- type: source_file
+  path: amplify/backend/function/surveypwa1a7615c6PostConfirmation/src/index.js
+  blob_sha: b6251792aef3d4591e12117ee0136db89e106acb
+  retrieved: true
+- type: source_file
+  path: src/components/addentry/index.js
+  blob_sha: cd3cecc31c1d5c93dfb3eb9c6b18cf3559413483
+  retrieved: true
+- type: source_file
+  path: src/components/admin/index.js
+  blob_sha: 2edb32966017856dd10715d043b96d1c2d26ee5b
+  retrieved: true
+- type: source_file
+  path: src/components/app/index.js
+  blob_sha: c73a023869b9e934839c2a31e68964b8447f62c9
+  retrieved: true

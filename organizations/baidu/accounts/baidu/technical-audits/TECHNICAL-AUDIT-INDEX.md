@@ -1,10 +1,10 @@
 # Technical audits — baidu
 
-Updated: 2026-11-30T16:20:52+00:00
+Updated: 2026-12-01T09:14:51+00:00
 
 ## Status counts
 
-- evidence_only: 49
+- evidence_only: 55
 
 ## Repository dossiers
 
@@ -36,10 +36,16 @@ Updated: 2026-11-30T16:20:52+00:00
 | cluster-api-provider-baiducloud-155509282 | evidence_only | [cluster-api-provider-baiducloud-155509282.md](cluster-api-provider-baiducloud-155509282.md) | [cluster-api-provider-baiducloud-155509282.yaml](cluster-api-provider-baiducloud-155509282.yaml) |
 | common-39899715 | evidence_only | [common-39899715.md](common-39899715.md) | [common-39899715.yaml](common-39899715.yaml) |
 | cosui-1117230886 | evidence_only | [cosui-1117230886.md](cosui-1117230886.md) | [cosui-1117230886.yaml](cosui-1117230886.yaml) |
+| cppcheck-226070324 | evidence_only | [cppcheck-226070324.md](cppcheck-226070324.md) | [cppcheck-226070324.yaml](cppcheck-226070324.yaml) |
 | cup-31452813 | evidence_only | [cup-31452813.md](cup-31452813.md) | [cup-31452813.yaml](cup-31452813.yaml) |
 | curve-107930664 | evidence_only | [curve-107930664.md](curve-107930664.md) | [curve-107930664.yaml](curve-107930664.yaml) |
 | ddparser-284605403 | evidence_only | [ddparser-284605403.md](ddparser-284605403.md) | [ddparser-284605403.yaml](ddparser-284605403.yaml) |
 | dialogue-149082884 | evidence_only | [dialogue-149082884.md](dialogue-149082884.md) | [dialogue-149082884.yaml](dialogue-149082884.yaml) |
+| dify-baidu-ai-guard-1032217323 | evidence_only | [dify-baidu-ai-guard-1032217323.md](dify-baidu-ai-guard-1032217323.md) | [dify-baidu-ai-guard-1032217323.yaml](dify-baidu-ai-guard-1032217323.yaml) |
+| dlock-86292669 | evidence_only | [dlock-86292669.md](dlock-86292669.md) | [dlock-86292669.yaml](dlock-86292669.yaml) |
+| dm-kit-php-162942258 | evidence_only | [dm-kit-php-162942258.md](dm-kit-php-162942258.md) | [dm-kit-php-162942258.yaml](dm-kit-php-162942258.yaml) |
+| dperf-440436833 | evidence_only | [dperf-440436833.md](dperf-440436833.md) | [dperf-440436833.yaml](dperf-440436833.yaml) |
+| du1906-esp-358282764 | evidence_only | [du1906-esp-358282764.md](du1906-esp-358282764.md) | [du1906-esp-358282764.yaml](du1906-esp-358282764.yaml) |
 | dureader-110076861 | evidence_only | [dureader-110076861.md](dureader-110076861.md) | [dureader-110076861.yaml](dureader-110076861.yaml) |
 | easyfaas-355200354 | evidence_only | [easyfaas-355200354.md](easyfaas-355200354.md) | [easyfaas-355200354.yaml](easyfaas-355200354.yaml) |
 | elasticsearch-100230325 | evidence_only | [elasticsearch-100230325.md](elasticsearch-100230325.md) | [elasticsearch-100230325.yaml](elasticsearch-100230325.yaml) |

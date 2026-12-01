@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:56:54+00:00'
+evidence_fingerprint: 595759236e2b486e973242fb2fcba9776ebdac1d3c52fd567a6027f66eca2587
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ams-samples-node
+  repository_id: 940510229
+  url: https://github.com/SAP-samples/ams-samples-node
+  description: These sample applications show how to build applications on SAP BTP with the SCI Authorization Management
+    Service in Node.js. The repository contains sample applications with and without the CAP framework
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T07:04:53Z'
+  stars: 14
+  readme_url: https://github.com/SAP-samples/ams-samples-node/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 79905785284e10c638baa6bf8c85347cd84ecaf9
+  manifest_paths:
+  - ams-cap-nodejs-bookshop/package.json
+  - ams-express-shopping/package.json
+  source_files_inspected:
+  - ams-cap-nodejs-bookshop/srv/server.js
+  - ams-express-shopping/server.js
+  - ams-cap-nodejs-bookshop/jest.config.js
+  - ams-cap-nodejs-bookshop/srv/apis.js
+  repository_tree:
+    status: captured
+    sha: 3baf159e8b786337dfde76d753955d2e6ba63788
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Node.js sample applications in this repository demonstrate policy based authorization with the Authorization
+    Management Service (AMS) in applications that authenticate users via the SAP Cloud Identity Services (SCI).
+    The focus of the samples is on the authorization via AMS but as the authentication is a necessary requirement,
+    it is demonstrated as well.
+  why_used: These sample applications show how to build applications on SAP BTP with the SCI Authorization Management
+    Service in Node.js. The repository contains sample applications with and without the CAP framework
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CAP CDS
+    - Clean
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/cds-test'
+    - '@cap-js/sqlite'
+    - '@sap/ams'
+    - '@sap/ams-dev'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/xsenv'
+    - '@sap/xssec'
+    - '@types/express'
+    - express
+    - jest
+    - supertest
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ams-cap-nodejs-bookshop/srv/server.js,
+    ams-express-shopping/server.js, ams-cap-nodejs-bookshop/jest.config.js, ams-cap-nodejs-bookshop/srv/apis.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ams-samples-node/blob/main/README.md
+  path: README.md
+  blob_sha: 79905785284e10c638baa6bf8c85347cd84ecaf9
+  retrieved: true
+- type: manifest
+  path: ams-cap-nodejs-bookshop/package.json
+  blob_sha: ab0232a7f55ea9e3f1210c3e23ed86dbd0ea58b9
+  retrieved: true
+- type: manifest
+  path: ams-express-shopping/package.json
+  blob_sha: 5133f1798c9679248a5bd736e2ab78e502660311
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 41803
+    HTML: 2678
+    CAP CDS: 2634
+    Clean: 2400
+    CSS: 802
+- type: Git tree
+  status: captured
+  sha: 3baf159e8b786337dfde76d753955d2e6ba63788
+  truncated: false
+- type: source_file
+  path: ams-cap-nodejs-bookshop/srv/server.js
+  blob_sha: 863d18c7b35c5488be0f7d6e3f9fd95ece5e9413
+  retrieved: true
+- type: source_file
+  path: ams-express-shopping/server.js
+  blob_sha: 84ac10657db652ff76b27de7ed97bb66847ad52b
+  retrieved: true
+- type: source_file
+  path: ams-cap-nodejs-bookshop/jest.config.js
+  blob_sha: d6ebe7f9fcdd1e15694adeb2c270ce3117a0ca57
+  retrieved: true
+- type: source_file
+  path: ams-cap-nodejs-bookshop/srv/apis.js
+  blob_sha: 1bdc8dc4e01a0d45045bf75be938b374bc95eaa9
+  retrieved: true

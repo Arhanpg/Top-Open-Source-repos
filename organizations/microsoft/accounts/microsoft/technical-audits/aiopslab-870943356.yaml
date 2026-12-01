@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:00:30+00:00'
+evidence_fingerprint: ae7e6ec488c8142ac3be3a13ebbaee65e53592c0010652e918b4bbbb58059257
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AIOpsLab
+  repository_id: 870943356
+  url: https://github.com/microsoft/AIOpsLab
+  description: A holistic framework to enable the design, development, and evaluation of autonomous AIOps agents.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-14T04:36:17Z'
+  stars: 1041
+  readme_url: https://github.com/microsoft/AIOpsLab/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 53a1921c6d9a83f9611fdbbad2942a2be329424b
+  manifest_paths:
+  - pyproject.toml
+  - kind/Dockerfile
+  - aiopslab/observer/filebeat/Makefile
+  - aiopslab/observer/logstash/Makefile
+  - aiopslab/generators/fault/bpf_injector/Makefile
+  - aiopslab/observer/filebeat/examples/default/Makefile
+  source_files_inspected:
+  - cli.py
+  - aiopslab/__init__.py
+  - aiopslab/config.py
+  - aiopslab/generators/__init__.py
+  repository_tree:
+    status: captured
+    sha: 60f5ff59021741d15ce77911fcacdfeda1f924e4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 🤖Overview | 🚀Quick Start | 📦Installation | ⚙️Usage | 📂Project Structure | 📄How to Cite
+  why_used: A holistic framework to enable the design, development, and evaluation of autonomous AIOps agents.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Mustache
+    - Shell
+    - HCL
+    - Go Template
+    - Makefile
+    - C
+    - Jinja
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-identity
+    - black
+    - colorama
+    - docker
+    - elasticsearch
+    - fastapi
+    - importlib
+    - kubernetes
+    - openai
+    - pandas
+    - paramiko
+    - prometheus-api-client
+    - prompt-toolkit
+    - pydantic
+    - pyright
+    - python-dotenv
+    - pytz
+    - pyyaml
+    - requests
+    - rich
+    - tiktoken
+    - wandb
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cli.py, aiopslab/__init__.py,
+    aiopslab/config.py, aiopslab/generators/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AIOpsLab/blob/main/README.md
+  path: README.md
+  blob_sha: 53a1921c6d9a83f9611fdbbad2942a2be329424b
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8bdd51e1dffc4f58f4e16ae2a99df6beb45d209e
+  retrieved: true
+- type: manifest
+  path: kind/Dockerfile
+  blob_sha: ee83ec34e0da19ed931575cbcd8d928173f36e5d
+  retrieved: true
+- type: manifest
+  path: aiopslab/observer/filebeat/Makefile
+  blob_sha: 143a1d971253c7a1234e14730d81b45f169d5f76
+  retrieved: true
+- type: manifest
+  path: aiopslab/observer/logstash/Makefile
+  blob_sha: 143a1d971253c7a1234e14730d81b45f169d5f76
+  retrieved: true
+- type: manifest
+  path: aiopslab/generators/fault/bpf_injector/Makefile
+  blob_sha: 1710f12af317a55e21346b4e7f38af7d1cf041a0
+  retrieved: true
+- type: manifest
+  path: aiopslab/observer/filebeat/examples/default/Makefile
+  blob_sha: 6e4a17406f1c0f64440632ec597be5f9bc5a58f6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 604838
+    Mustache: 29684
+    Shell: 19275
+    HCL: 9305
+    Go Template: 7209
+    Makefile: 3437
+    C: 2221
+    Jinja: 198
+    Dockerfile: 114
+- type: Git tree
+  status: captured
+  sha: 60f5ff59021741d15ce77911fcacdfeda1f924e4
+  truncated: false
+- type: source_file
+  path: cli.py
+  blob_sha: 9441286afc20373eda39685b7a541d600c69769a
+  retrieved: true
+- type: source_file
+  path: aiopslab/__init__.py
+  blob_sha: 59e481eb93dda48c81e04dd491cd3c9190c8eeb4
+  retrieved: true
+- type: source_file
+  path: aiopslab/config.py
+  blob_sha: 5fc6173644b8508a3a0d6c98e76badb5545f8d2d
+  retrieved: true
+- type: source_file
+  path: aiopslab/generators/__init__.py
+  blob_sha: 59e481eb93dda48c81e04dd491cd3c9190c8eeb4
+  retrieved: true

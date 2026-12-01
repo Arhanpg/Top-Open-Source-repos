@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:51:34+00:00'
+evidence_fingerprint: 29c7eb528b70c6e3b0582c51458e8b6c5d96db7f38fa5abe0d0e6e0f417b6e0a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/isaac_ros_sipl_camera
+  repository_id: 1183745575
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_sipl_camera
+  description: NVIDIA-accelerated ROS 2 camera drivers on Jetson via Nvidia Sensor Input Processing Library (SIPL)
+    cameras framework
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T06:57:22Z'
+  stars: 4
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_sipl_camera/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cde0a9a2689b4dae0f983ef6a3682e1af9d41c32
+  manifest_paths:
+  - isaac_ros_sipl_camera/CMakeLists.txt
+  source_files_inspected:
+  - isaac_ros_sipl_camera/src/sipl_buffer_manager.cpp
+  - isaac_ros_sipl_camera/src/sipl_multi_camera_node.cpp
+  - isaac_ros_sipl_camera/src/sipl_stereo_camera_node.cpp
+  - isaac_ros_sipl_camera/src/sipl_system_config.cpp
+  repository_tree:
+    status: captured
+    sha: 35e6136a237728a06451cf14d8b59e460e4e9907
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ROS 2 camera driver nodes for NVIDIA SIPL cameras with zero-copy GPU-accelerated image publishing through
+    NITROS.
+  why_used: NVIDIA-accelerated ROS 2 camera drivers on Jetson via Nvidia Sensor Input Processing Library (SIPL)
+    cameras framework
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: isaac_ros_sipl_camera/src/sipl_buffer_manager.cpp,
+    isaac_ros_sipl_camera/src/sipl_multi_camera_node.cpp, isaac_ros_sipl_camera/src/sipl_stereo_camera_node.cpp,
+    isaac_ros_sipl_camera/src/sipl_system_config.cpp'
+  setup_and_usage: []
+  limitations:
+  - 'Known Limitations: > SIPL support for JetPack CoE and GMSL stereo cameras is in early development'
+  - 'Known Limitations: > and is expected to improve in future releases. There are limitations of the framework'
+  - 'Known Limitations: > that apply as of the current release.'
+  - 'Known Limitations: The following known limitations apply:'
+  - 'Known Limitations: 1. **Calibration from file import only**: The provided camera drivers do not yet support'
+  - 'Known Limitations: extracting calibration data from the camera EEPROM. Import the'
+  - 'Known Limitations: calibration files to the ROS nodes as described in the'
+  - 'Known Limitations: Isaac ROS SIPL Camera documentation.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_sipl_camera/blob/main/README.md
+  path: README.md
+  blob_sha: cde0a9a2689b4dae0f983ef6a3682e1af9d41c32
+  retrieved: true
+- type: manifest
+  path: isaac_ros_sipl_camera/CMakeLists.txt
+  blob_sha: 2ad3034e2c81c7e7cf25a224545619caaaeb1cc5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 274326
+    Python: 167145
+    CMake: 10000
+- type: Git tree
+  status: captured
+  sha: 35e6136a237728a06451cf14d8b59e460e4e9907
+  truncated: false
+- type: source_file
+  path: isaac_ros_sipl_camera/src/sipl_buffer_manager.cpp
+  blob_sha: 22c406543a3353240567eec36fb23662f0d8eac3
+  retrieved: true
+- type: source_file
+  path: isaac_ros_sipl_camera/src/sipl_multi_camera_node.cpp
+  blob_sha: 4fa73c8aea7a683a302323e4e87538f80ed78ba5
+  retrieved: true
+- type: source_file
+  path: isaac_ros_sipl_camera/src/sipl_stereo_camera_node.cpp
+  blob_sha: a1c02ecfc0d24a05e70ef0f91c6100f726e26756
+  retrieved: true
+- type: source_file
+  path: isaac_ros_sipl_camera/src/sipl_system_config.cpp
+  blob_sha: c9ad28b9db86533d4237902d8e4d7de5bb272092
+  retrieved: true

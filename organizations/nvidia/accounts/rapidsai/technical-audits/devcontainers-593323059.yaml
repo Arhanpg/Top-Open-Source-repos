@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:14:06+00:00'
+evidence_fingerprint: 28563f2f42ad25054579b1788c7d3e4f4716c563f285faddcfb9b14edc34f509
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/devcontainers
+  repository_id: 593323059
+  url: https://github.com/rapidsai/devcontainers
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T18:57:05Z'
+  stars: 28
+  readme_url: https://github.com/rapidsai/devcontainers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ef43c89488d7438da939a69b710287c893501046
+  manifest_paths:
+  - image/.devcontainer/Dockerfile
+  source_files_inspected:
+  - features/src/cccl-dev/common/find-version-from-git-tags.sh
+  - features/src/cccl-dev/common/install.sh
+  - features/src/cccl-dev/common/utilities.sh
+  - features/src/cccl-dev/install.sh
+  repository_tree:
+    status: captured
+    sha: a2143bf8507b3f8936de9b6778a10d57ef90dd84
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains features and workflows for building development containers to support local
+    dev and CI for NVIDIA RAPIDS, CCCL, and Legate.
+  why_used: This repository contains features and workflows for building development containers to support local
+    dev and CI for NVIDIA RAPIDS, CCCL, and Legate.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - PowerShell
+    - Dockerfile
+    - Python
+    - GDB
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: features/src/cccl-dev/common/find-version-from-git-tags.sh,
+    features/src/cccl-dev/common/install.sh, features/src/cccl-dev/common/utilities.sh, features/src/cccl-dev/install.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/devcontainers/blob/main/README.md
+  path: README.md
+  blob_sha: ef43c89488d7438da939a69b710287c893501046
+  retrieved: true
+- type: manifest
+  path: image/.devcontainer/Dockerfile
+  blob_sha: a5fca818dd80dad12fa742d3bfe68b602a512e90
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 689054
+    PowerShell: 21939
+    Dockerfile: 2889
+    Python: 1774
+    GDB: 123
+- type: Git tree
+  status: captured
+  sha: a2143bf8507b3f8936de9b6778a10d57ef90dd84
+  truncated: false
+- type: source_file
+  path: features/src/cccl-dev/common/find-version-from-git-tags.sh
+  blob_sha: b959c1310ad79c283b9fac8a166f36f3b49ed10e
+  retrieved: true
+- type: source_file
+  path: features/src/cccl-dev/common/install.sh
+  blob_sha: 62c7cf810dabdd282f9d06795f398f500d51922f
+  retrieved: true
+- type: source_file
+  path: features/src/cccl-dev/common/utilities.sh
+  blob_sha: 49a044b955232cffaa9baf02ef1f9ea456d15dec
+  retrieved: true
+- type: source_file
+  path: features/src/cccl-dev/install.sh
+  blob_sha: b80d53445db223a4fd1e0ee0e0b0f71b19b28885
+  retrieved: true

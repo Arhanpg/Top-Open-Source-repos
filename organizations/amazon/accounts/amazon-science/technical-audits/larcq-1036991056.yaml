@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:11:18+00:00'
+evidence_fingerprint: 67515533375ee7fdd6cf0509a13e48303140dd2dbb4924f25776306969df1898
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/LARCQ
+  repository_id: 1036991056
+  url: https://github.com/amazon-science/LARCQ
+  description: Codes of LARCQ Paper (Interspeech 2025)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-05T18:59:38Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/LARCQ/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4a39273f7cdb672300313347cd44701271a92372
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - benchmark_generation/llm_condense.py
+  - benchmark_generation/llm_rephrase.py
+  repository_tree:
+    status: captured
+    sha: 7816b05a2f3b7ece55410eea0999dc22ccb20c5b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '@inproceedings{yang25n_interspeech, title = {On Retrieval of Long Audios with Complex Text Queries},
+    author = {Ruochu Yang and Milind Rao and Harshavardhan Sundar and Anirudh Raju and Aparna Khare and Srinath
+    Tankasala and Di He and Venkatesh Ravichandran}, year = {2025}, booktitle = {Interspeech 2025}, pages = {2660--2664},
+    doi = {10.21437/Interspeech.2025-2085}, issn = {2958-1796}, }'
+  why_used: Codes of LARCQ Paper (Interspeech 2025)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - GitPython
+    - Jinja2
+    - Pillow
+    - PyYAML
+    - accelerate
+    - aiohttp
+    - altair
+    - datasets
+    - docker-pycreds
+    - fastapi
+    - ffmpeg-python
+    - fire
+    - fonttools
+    - fsspec
+    - future
+    - gradio
+    - h11
+    - httpx
+    - huggingface-hub
+    - imageio
+    - jsonschema
+    - matplotlib
+    - numba
+    - numpy
+    - openai-whisper
+    - orjson
+    - pandas
+    - protobuf
+    - psutil
+    - pyarrow
+    - pydantic
+    - regex
+    - requests
+    - scikit-image
+    - scipy
+    - sentencepiece
+    - sentry-sdk
+    - six
+    - sniffio
+    - starlette
+    - tifffile
+    - timm
+    - tokenizers
+    - torch
+    - torchaudio
+    - torchvision
+    - transformers
+    - triton
+    - uvicorn
+    - wandb
+    - websockets
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, benchmark_generation/__init__.py,
+    benchmark_generation/llm_condense.py, benchmark_generation/llm_rephrase.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/LARCQ/blob/main/README.md
+  path: README.md
+  blob_sha: 4a39273f7cdb672300313347cd44701271a92372
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 413badcd74610366eaac90fe048662ee46de3b91
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 84307
+- type: Git tree
+  status: captured
+  sha: 7816b05a2f3b7ece55410eea0999dc22ccb20c5b
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: benchmark_generation/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: benchmark_generation/llm_condense.py
+  blob_sha: 4d7e72799303c31f0e555af7bb573352b3f78e36
+  retrieved: true
+- type: source_file
+  path: benchmark_generation/llm_rephrase.py
+  blob_sha: 9d9dab003ad9cde043678177957cf0c2e93a378b
+  retrieved: true

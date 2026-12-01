@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:53:18+00:00'
+evidence_fingerprint: 497f14e803bc4a6661740c1d248af0e1f72ffe473392f8a2e434c9980599ddf7
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/adaptive-governance-framework
+  repository_id: 1130607089
+  url: https://github.com/GoogleCloudPlatform/adaptive-governance-framework
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-18T22:10:19Z'
+  stars: 2
+  readme_url: https://github.com/GoogleCloudPlatform/adaptive-governance-framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1e73c69527dff3c61dd6f61db931180bb5b73191
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - main.go
+  - cmd/build.go
+  - cmd/build_terraform.go
+  - cmd/build_terraform_test.go
+  repository_tree:
+    status: captured
+    sha: 9ea6ca642b73714711d0340a05c482503a51c22f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > This is not an officially supported Google product. This project is not eligible for the
+    [Google Open Source Software > Vulnerability Rewards Program](https://bughunters.google.com/open-source-security).'
+  why_used: '> [!NOTE] > This is not an officially supported Google product. This project is not eligible for the
+    [Google Open Source Software > Vulnerability Rewards Program](https://bughunters.google.com/open-source-security).'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - HCL
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/agext/levenshtein
+    - github.com/apparentlymart/go-textseg/v15
+    - github.com/davecgh/go-spew
+    - github.com/google/go-cmp
+    - github.com/hashicorp/hcl/v2
+    - github.com/inconshreveable/mousetrap
+    - github.com/mitchellh/go-wordwrap
+    - github.com/pmezard/go-difflib
+    - github.com/spf13/afero
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/zclconf/go-cty
+    - golang.org/x/mod
+    - golang.org/x/sync
+    - golang.org/x/text
+    - golang.org/x/tools
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, cmd/build.go,
+    cmd/build_terraform.go, cmd/build_terraform_test.go'
+  setup_and_usage:
+  - 'Getting Started: 1. Clone the repository.'
+  - 'Getting Started: 2. Take a look at the sample policies and the resulting security postures for inspiration.'
+  - 'Getting Started: 3. Connect the build/postures folder to your IaC workflow (This is the output directory for
+    security posture'
+  - 'Getting Started: 4. Have fun! For more detailed information, check out the User Guide.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/adaptive-governance-framework/blob/main/README.md
+  path: README.md
+  blob_sha: 1e73c69527dff3c61dd6f61db931180bb5b73191
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: d5538989660516c0be5631afb9cd453b2827f67c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 195645
+    Shell: 17412
+    HCL: 4794
+- type: Git tree
+  status: captured
+  sha: 9ea6ca642b73714711d0340a05c482503a51c22f
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 192b438de8f880ac71d7c69ab8daaa11b0492a23
+  retrieved: true
+- type: source_file
+  path: cmd/build.go
+  blob_sha: 88ee7418ce1647482cf8994d1c1ece141b4b89a6
+  retrieved: true
+- type: source_file
+  path: cmd/build_terraform.go
+  blob_sha: 73ed01eb538f1f9f09235028624c0556d5a7f80e
+  retrieved: true
+- type: source_file
+  path: cmd/build_terraform_test.go
+  blob_sha: a8ff05dd084c53c53f06a7370d7bd928303db276
+  retrieved: true

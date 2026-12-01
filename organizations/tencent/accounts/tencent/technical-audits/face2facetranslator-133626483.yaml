@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:06:30+00:00'
+evidence_fingerprint: 16db334824b87c69c36ca12ae2337a35d844c4deb727834887b6721dc10b8638
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Face2FaceTranslator
+  repository_id: 133626483
+  url: https://github.com/Tencent/Face2FaceTranslator
+  description: 面对面翻译小程序是微信团队针对面对面沟通的场景开发的流式语音翻译小程序，通过微信同声传译插件提供了语音识别，文本翻译等功能。
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-11-26T12:44:24Z'
+  stars: 909
+  readme_url: https://github.com/Tencent/Face2FaceTranslator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bf7b191cb16bed4cc4c4351efcb6f2cdec757ff6
+  manifest_paths: []
+  source_files_inspected:
+  - app.js
+  - components/bottom-button/index.js
+  - components/modal/index.js
+  - components/play-icon/index.js
+  repository_tree:
+    status: captured
+    sha: 70d72de51b1ef0c73397d337e36029f2f3bee177
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 面对面翻译小程序是微信团队针对中英文面对面沟通的场景开发的流式语音翻译小程序，基于微信同声传译插件封装实现，提供了中英文语音识别，文本翻译等功能。
+  why_used: 面对面翻译小程序是微信团队针对面对面沟通的场景开发的流式语音翻译小程序，通过微信同声传译插件提供了语音识别，文本翻译等功能。
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.js, components/bottom-button/index.js,
+    components/modal/index.js, components/play-icon/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Face2FaceTranslator/blob/master/README.md
+  path: README.md
+  blob_sha: bf7b191cb16bed4cc4c4351efcb6f2cdec757ff6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 33448
+- type: Git tree
+  status: captured
+  sha: 70d72de51b1ef0c73397d337e36029f2f3bee177
+  truncated: false
+- type: source_file
+  path: app.js
+  blob_sha: cc93fd68a03aa2b343a659061bd8c204b4300909
+  retrieved: true
+- type: source_file
+  path: components/bottom-button/index.js
+  blob_sha: f47665bf80bce74b822e5d2d42e15eae4fcaf3e3
+  retrieved: true
+- type: source_file
+  path: components/modal/index.js
+  blob_sha: c2f1e71c2bafc4dd69e289fb8f580b5339a8052a
+  retrieved: true
+- type: source_file
+  path: components/play-icon/index.js
+  blob_sha: 3e113e48e124a6cc9d93eafefdb70d3f3cfab81c
+  retrieved: true

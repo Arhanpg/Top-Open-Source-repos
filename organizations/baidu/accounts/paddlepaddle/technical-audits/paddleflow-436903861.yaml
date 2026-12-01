@@ -1,0 +1,233 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:08:54+00:00'
+evidence_fingerprint: 7fe4f3a864456b630bbe8511b6289c00300fd79b36f70059601ccbe8f7b0fa01
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleFlow
+  repository_id: 436903861
+  url: https://github.com/PaddlePaddle/PaddleFlow
+  description: null
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-23T02:29:32Z'
+  stars: 123
+  readme_url: https://github.com/PaddlePaddle/PaddleFlow/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: c493d8642bf83530829be05b63de8dafa610d1ca
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - client/requirements.txt
+  - client/setup.py
+  - installer/dockerfile/paddleflow-csi-plugin/Dockerfile
+  - installer/dockerfile/paddleflow-server/Dockerfile
+  source_files_inspected:
+  - cmd/fs/csi-plugin/main.go
+  - cmd/fs/fuse/main.go
+  - cmd/fs/location-awareness/cache-worker/main.go
+  - cmd/server/main.go
+  repository_tree:
+    status: captured
+    sha: cd9b26ccdba1109ac3f31784060740f4067aa049
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**PaddleFlow**简称PF，AI资源管理与调度工具。基于云原生Kubernetes或K3s，提供面向AI开发的批量作业执行系统，并且提供易用的共享文件系统，在apache license2.0
+    开源协议下发布。 PaddleFlow作为机器学习平台的资源核心，适用于机器学习和深度学习的单机和分布式作业，针对作业依赖的算力和存储资源进行多租户管理和调度；提供缓存编排和加速的能力，降低访问远程存储的频率，提升训练效率；提供工作流用于编排AI作业，模板化AI作业的训练流程，提升实验效率。
+    总的来说，PaddleFlow为用户屏蔽各种各样的资源对接和管理细节，让用户编排和执行AI作业更简单，更高效，上手成本更低。'
+  why_used: '**PaddleFlow**简称PF，AI资源管理与调度工具。基于云原生Kubernetes或K3s，提供面向AI开发的批量作业执行系统，并且提供易用的共享文件系统，在apache license2.0
+    开源协议下发布。 PaddleFlow作为机器学习平台的资源核心，适用于机器学习和深度学习的单机和分布式作业，针对作业依赖的算力和存储资源进行多租户管理和调度；提供缓存编排和加速的能力，降低访问远程存储的频率，提升训练效率；提供工作流用于编排AI作业，模板化AI作业的训练流程，提升实验效率。
+    总的来说，PaddleFlow为用户屏蔽各种各样的资源对接和管理细节，让用户编排和执行AI作业更简单，更高效，上手成本更低。'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Shell
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - click
+    - github.com/BurntSushi/toml
+    - github.com/Knetic/govaluate
+    - github.com/Microsoft/go-winio
+    - github.com/PuerkitoBio/purell
+    - github.com/PuerkitoBio/urlesc
+    - github.com/StackExchange/wmi
+    - github.com/VividCortex/ewma
+    - github.com/acarl005/stripansi
+    - github.com/agiledragon/gomonkey/v2
+    - github.com/argoproj/argo
+    - github.com/aws/aws-sdk-go
+    - github.com/baidubce/bce-sdk-go
+    - github.com/beorn7/perks
+    - github.com/bluele/gcache
+    - github.com/cespare/xxhash
+    - github.com/cespare/xxhash/v2
+    - github.com/colinmarc/hdfs/v2
+    - github.com/container-storage-interface/spec
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/davecgh/go-spew
+    - github.com/dgraph-io/badger/v3
+    - github.com/dgraph-io/ristretto
+    - github.com/dgrijalva/jwt-go
+    - github.com/docker/distribution
+    - github.com/docker/docker
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/dustin/go-humanize
+    - github.com/emicklei/go-restful
+    - github.com/emirpasic/gods
+    - github.com/evanphx/json-patch
+    - github.com/ghodss/yaml
+    - github.com/go-chi/chi
+    - github.com/go-logr/logr
+    - github.com/go-ole/go-ole
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/spec
+    - github.com/go-openapi/swag
+    - github.com/go-sql-driver/mysql
+    - github.com/gogo/protobuf
+    - github.com/golang/glog
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/golang/snappy
+    - github.com/google/flatbuffers
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/uuid
+    - github.com/googleapis/gnostic
+    - github.com/gorilla/websocket
+    - github.com/hanwen/go-fuse/v2
+    - github.com/hashicorp/go-uuid
+    - github.com/hashicorp/golang-lru
+    - github.com/imdario/mergo
+    - github.com/jackc/chunkreader/v2
+    - github.com/jackc/pgconn
+    - github.com/jackc/pgio
+    - github.com/jackc/pgpassfile
+    - github.com/jackc/pgproto3/v2
+    - github.com/jackc/pgservicefile
+    - github.com/jackc/pgtype
+    - github.com/jackc/pgx/v4
+    - github.com/jcmturner/aescts/v2
+    - github.com/jcmturner/dnsutils/v2
+    - github.com/jcmturner/gofork
+    - github.com/jcmturner/goidentity/v6
+    - github.com/jcmturner/gokrb5/v8
+    - github.com/jcmturner/rpc/v2
+    - github.com/jinzhu/copier
+    - github.com/jinzhu/inflection
+    - github.com/jinzhu/now
+    - github.com/jmespath/go-jmespath
+    - github.com/johannesboyne/gofakes3
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/klauspost/compress
+    - github.com/kr/fs
+    - github.com/kr/pretty
+    - github.com/kubeflow/common
+    - github.com/kubeflow/training-operator
+    - github.com/kubernetes-csi/csi-lib-utils
+    - github.com/kubernetes-csi/drivers
+    - github.com/mailru/easyjson
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/mattn/go-sqlite3
+    - github.com/matttproud/golang_protobuf_extensions
+    - github.com/mitchellh/mapstructure
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/morikuni/aec
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/orcaman/concurrent-map/v2
+    - github.com/paddleflow/paddle-operator
+    - github.com/panjf2000/ants/v2
+    - github.com/pkg/errors
+    - github.com/pkg/sftp
+    - github.com/pmezard/go-difflib
+    - pyyaml
+    - requests
+    - setuptools
+    - tabulate
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/fs/csi-plugin/main.go,
+    cmd/fs/fuse/main.go, cmd/fs/location-awareness/cache-worker/main.go, cmd/server/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleFlow/blob/develop/README.md
+  path: README.md
+  blob_sha: c493d8642bf83530829be05b63de8dafa610d1ca
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 5d42d5bfe2259b046eef1d4c080236c8643d1e75
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 5f502d9f8ae893b685cffe9c32015304c8dc7ca8
+  retrieved: true
+- type: manifest
+  path: client/requirements.txt
+  blob_sha: 499316ea84f4bd7972fd25a901604f83fac93d86
+  retrieved: true
+- type: manifest
+  path: client/setup.py
+  blob_sha: f5d0e8bf3acfec61aacce1367f6c8c40c680849e
+  retrieved: true
+- type: manifest
+  path: installer/dockerfile/paddleflow-csi-plugin/Dockerfile
+  blob_sha: a67b86adfb3faeb86f7ea309f2165455c94970e7
+  retrieved: true
+- type: manifest
+  path: installer/dockerfile/paddleflow-server/Dockerfile
+  blob_sha: bba087ffa736ab1e12486a23a00f57935c44954b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 3622176
+    Python: 632074
+    Shell: 14953
+    Makefile: 3397
+    Dockerfile: 754
+- type: Git tree
+  status: captured
+  sha: cd9b26ccdba1109ac3f31784060740f4067aa049
+  truncated: false
+- type: source_file
+  path: cmd/fs/csi-plugin/main.go
+  blob_sha: 38f6f87e2e8765207bf52a611cc727283655dbff
+  retrieved: true
+- type: source_file
+  path: cmd/fs/fuse/main.go
+  blob_sha: 46a3cde951aa08e8313a78c6907000b8a0b75c7c
+  retrieved: true
+- type: source_file
+  path: cmd/fs/location-awareness/cache-worker/main.go
+  blob_sha: 534e65a1af8912928ce1381e1cec451b6c7520bf
+  retrieved: true
+- type: source_file
+  path: cmd/server/main.go
+  blob_sha: 8ee118022e19f6460f6dc7092b506fa2263c057c
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-11-30T16:20:55+00:00
+Updated: 2026-12-01T09:14:48+00:00
 
 ## Status counts
 
-- evidence_only: 54
+- evidence_only: 60
 
 ## Repository dossiers
 
@@ -64,3 +64,9 @@ Updated: 2026-11-30T16:20:55+00:00
 | idlewakeups-444133310 | evidence_only | [idlewakeups-444133310.md](idlewakeups-444133310.md) | [idlewakeups-444133310.yaml](idlewakeups-444133310.yaml) |
 | idris-dev-23174117 | evidence_only | [idris-dev-23174117.md](idris-dev-23174117.md) | [idris-dev-23174117.yaml](idris-dev-23174117.yaml) |
 | inspire-1331017034 | evidence_only | [inspire-1331017034.md](inspire-1331017034.md) | [inspire-1331017034.yaml](inspire-1331017034.yaml) |
+| jacquardsdkandroid-363991019 | evidence_only | [jacquardsdkandroid-363991019.md](jacquardsdkandroid-363991019.md) | [jacquardsdkandroid-363991019.yaml](jacquardsdkandroid-363991019.yaml) |
+| jacquardsdkios-363991006 | evidence_only | [jacquardsdkios-363991006.md](jacquardsdkios-363991006.md) | [jacquardsdkios-363991006.yaml](jacquardsdkios-363991006.yaml) |
+| kotlin-firviewer-336363036 | evidence_only | [kotlin-firviewer-336363036.md](kotlin-firviewer-336363036.md) | [kotlin-firviewer-336363036.yaml](kotlin-firviewer-336363036.yaml) |
+| legilimency-105667838 | evidence_only | [legilimency-105667838.md](legilimency-105667838.md) | [legilimency-105667838.yaml](legilimency-105667838.yaml) |
+| liquidfunpaint-20580961 | evidence_only | [liquidfunpaint-20580961.md](liquidfunpaint-20580961.md) | [liquidfunpaint-20580961.yaml](liquidfunpaint-20580961.yaml) |
+| llpatch-397345350 | evidence_only | [llpatch-397345350.md](llpatch-397345350.md) | [llpatch-397345350.yaml](llpatch-397345350.yaml) |

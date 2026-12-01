@@ -1,0 +1,159 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:49:42+00:00'
+evidence_fingerprint: cc85c5a001d12e6c1d3a681b74401be4a916331735614109b0bc6e68ec430ae2
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/media-insights-on-aws
+  repository_id: 206171138
+  url: https://github.com/aws-solutions/media-insights-on-aws
+  description: A serverless framework to accelerate the development of applications that discover next-generation
+    insights in your video, audio, text, and image resources by utilizing AWS Machine Learning and Media services.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-29T16:23:40Z'
+  stars: 257
+  readme_url: https://github.com/aws-solutions/media-insights-on-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 84ac806b299023059e4cdc688cdd83a4aaa8f1cb
+  manifest_paths:
+  - docs/Makefile
+  - deployment/cdk-solution-helper/package.json
+  - deployment/lambda_layer_factory/Dockerfile
+  - deployment/lambda_layer_factory/requirements.txt
+  - source/anonymized-data-logger/requirements.txt
+  - source/cdk/package.json
+  source_files_inspected:
+  - deployment/cdk-solution-helper/index.js
+  - source/dataplaneapi/app.py
+  - source/workflow/app.py
+  - source/anonymized-data-logger/lib/cfnresponse.py
+  repository_tree:
+    status: captured
+    sha: cf4b1fba17bc83cdb306614090d4c30f6acdf91c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Media Insights on AWS is a development framework for building serverless applications that process video,
+    images, audio, and text on AWS. It takes care of workflow orchestration and data persistence so that you can
+    focus on workflow development. By addressing the concerns of running workflows, Media Insights on AWS empowers
+    you to build applications faster with the benefit of inheriting a pre-built and robust back end.
+  why_used: A serverless framework to accelerate the development of applications that discover next-generation insights
+    in your video, audio, text, and image resources by utilizing AWS Machine Learning and Media services.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-xray-sdk
+    - cdk-nag
+    - constructs
+    - jest
+    - jest-cdk-snapshot
+    - jsonpickle
+    - pymediainfo
+    - requests
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/cdk-solution-helper/index.js,
+    source/dataplaneapi/app.py, source/workflow/app.py, source/anonymized-data-logger/lib/cfnresponse.py'
+  setup_and_usage:
+  - 'Installation Parameters: You can deploy Media Insights on AWS in your AWS account with the one-click deploy
+    buttons shown above.'
+  limitations:
+  - 'Limitations: The Cloud Formation stack name for Media Insights on AWS must be 12 or fewer characters long.
+    This will ensure all the resources in the stack remain under the maximum length allowed by Cloud Formation.'
+  - 'Limitations: Media Insights on AWS does not inherently limit media attributes such as file size or video duration.
+    Those limitations depend on the services used in user-defined workflows. For example, if a workflow uses Amazon
+    Rekognition, then that workflow will be subject to the limitations listed in the guidelines and quotas for Amazon
+    Rekognition. For those'
+  - 'Security: Media Insights on AWS uses AWS_IAM to authorize REST API requests. The following screenshot shows
+    how to test authentication to the Media Insights on AWS API using Postman. Be sure to specify the AccessKey
+    and SecretKey for your own AWS environment.'
+  - 'Security: For more information, see the Implementation Guide.'
+  - 'Known Issues: Visit the Issue page in this repository for known issues and feature requests.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/media-insights-on-aws/blob/main/README.md
+  path: README.md
+  blob_sha: 84ac806b299023059e4cdc688cdd83a4aaa8f1cb
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 298ea9e213e8c4c11f0431077510d4e325733c65
+  retrieved: true
+- type: manifest
+  path: deployment/cdk-solution-helper/package.json
+  blob_sha: e14d890cdaf1bd0e9922fe297fbc29989dc08012
+  retrieved: true
+- type: manifest
+  path: deployment/lambda_layer_factory/Dockerfile
+  blob_sha: 7e8f104762a377ced357e06295ae3773ed8a7849
+  retrieved: true
+- type: manifest
+  path: deployment/lambda_layer_factory/requirements.txt
+  blob_sha: 9390acb8626ad361661a0cdae20efda55888072b
+  retrieved: true
+- type: manifest
+  path: source/anonymized-data-logger/requirements.txt
+  blob_sha: 6e421681010467f1bb3f4a30d082791e8791f0d2
+  retrieved: true
+- type: manifest
+  path: source/cdk/package.json
+  blob_sha: fbbeaa40de63c1ac13693f38fc79208169c9ea31
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1195873
+    TypeScript: 201320
+    Shell: 61757
+    JavaScript: 6579
+    Dockerfile: 994
+- type: Git tree
+  status: captured
+  sha: cf4b1fba17bc83cdb306614090d4c30f6acdf91c
+  truncated: false
+- type: source_file
+  path: deployment/cdk-solution-helper/index.js
+  blob_sha: 9781d653199e24216a571e88d2259a1afa669948
+  retrieved: true
+- type: source_file
+  path: source/dataplaneapi/app.py
+  blob_sha: d109d823b0b2fd07a1751faaa4b81f116ab95241
+  retrieved: true
+- type: source_file
+  path: source/workflow/app.py
+  blob_sha: bd0d0e7fd56cb806de2b9c5af6a56808ca744f1d
+  retrieved: true
+- type: source_file
+  path: source/anonymized-data-logger/lib/cfnresponse.py
+  blob_sha: 88eedbe97acbfdfe475ef7e2a58c3f95ad05f230
+  retrieved: true

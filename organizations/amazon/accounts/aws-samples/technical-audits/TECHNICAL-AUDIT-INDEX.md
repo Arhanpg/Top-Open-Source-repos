@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-11-30T16:20:51+00:00
+Updated: 2026-12-01T09:14:49+00:00
 
 ## Status counts
 
-- evidence_only: 44
+- evidence_only: 50
 
 ## Repository dossiers
 
@@ -53,4 +53,10 @@ Updated: 2026-11-30T16:20:51+00:00
 | easy-fintune-llm-using-sagemaker-with-llama-factory-814422048 | evidence_only | [easy-fintune-llm-using-sagemaker-with-llama-factory-814422048.md](easy-fintune-llm-using-sagemaker-with-llama-factory-814422048.md) | [easy-fintune-llm-using-sagemaker-with-llama-factory-814422048.yaml](easy-fintune-llm-using-sagemaker-with-llama-factory-814422048.yaml) |
 | end-to-end-tls-encryption-for-client-server-webapps-with-amazon-vpc-lattice-tls-passthrough-804293648 | evidence_only | [end-to-end-tls-encryption-for-client-server-webapps-with-amazon-vpc-lattice-tls-passthrough-804293648.md](end-to-end-tls-encryption-for-client-server-webapps-with-amazon-vpc-lattice-tls-passthrough-804293648.md) | [end-to-end-tls-encryption-for-client-server-webapps-with-amazon-vpc-lattice-tls-passthrough-804293648.yaml](end-to-end-tls-encryption-for-client-server-webapps-with-amazon-vpc-lattice-tls-passthrough-804293648.yaml) |
 | engagement-database-and-analytics-sample-for-end-user-messaging-and-ses-913488929 | evidence_only | [engagement-database-and-analytics-sample-for-end-user-messaging-and-ses-913488929.md](engagement-database-and-analytics-sample-for-end-user-messaging-and-ses-913488929.md) | [engagement-database-and-analytics-sample-for-end-user-messaging-and-ses-913488929.yaml](engagement-database-and-analytics-sample-for-end-user-messaging-and-ses-913488929.yaml) |
+| federated-learning-on-aws-solutions-861512417 | evidence_only | [federated-learning-on-aws-solutions-861512417.md](federated-learning-on-aws-solutions-861512417.md) | [federated-learning-on-aws-solutions-861512417.yaml](federated-learning-on-aws-solutions-861512417.yaml) |
+| financial-assistant-chatbot-878207065 | evidence_only | [financial-assistant-chatbot-878207065.md](financial-assistant-chatbot-878207065.md) | [financial-assistant-chatbot-878207065.yaml](financial-assistant-chatbot-878207065.yaml) |
+| genai-google-chat-app-powered-by-amazon-bedrock-855228552 | evidence_only | [genai-google-chat-app-powered-by-amazon-bedrock-855228552.md](genai-google-chat-app-powered-by-amazon-bedrock-855228552.md) | [genai-google-chat-app-powered-by-amazon-bedrock-855228552.yaml](genai-google-chat-app-powered-by-amazon-bedrock-855228552.yaml) |
 | github-171341693 | evidence_only | [github-171341693.md](github-171341693.md) | [github-171341693.yaml](github-171341693.yaml) |
+| htcondorbaseline-897618028 | evidence_only | [htcondorbaseline-897618028.md](htcondorbaseline-897618028.md) | [htcondorbaseline-897618028.yaml](htcondorbaseline-897618028.yaml) |
+| implementing-custom-domain-names-for-amazon-api-gateway-private-endpoints-573174034 | evidence_only | [implementing-custom-domain-names-for-amazon-api-gateway-private-endpoints-573174034.md](implementing-custom-domain-names-for-amazon-api-gateway-private-endpoints-573174034.md) | [implementing-custom-domain-names-for-amazon-api-gateway-private-endpoints-573174034.yaml](implementing-custom-domain-names-for-amazon-api-gateway-private-endpoints-573174034.yaml) |
+| integrate-natural-language-processing-and-generative-ai-with-relational-databases-920802865 | evidence_only | [integrate-natural-language-processing-and-generative-ai-with-relational-databases-920802865.md](integrate-natural-language-processing-and-generative-ai-with-relational-databases-920802865.md) | [integrate-natural-language-processing-and-generative-ai-with-relational-databases-920802865.yaml](integrate-natural-language-processing-and-generative-ai-with-relational-databases-920802865.yaml) |

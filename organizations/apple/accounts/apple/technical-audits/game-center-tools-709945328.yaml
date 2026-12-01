@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:08:30+00:00'
+evidence_fingerprint: 4a04f28f6ee2242c797301b1d36da713825d6ac16f861457d9f8c858456635d4
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/game-center-tools
+  repository_id: 709945328
+  url: https://github.com/apple/game-center-tools
+  description: Test your matchmaking rules before running your game using a Python 3 script to execute the App Store
+    Connect APIs.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-21T00:18:01Z'
+  stars: 11
+  readme_url: https://github.com/apple/game-center-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 539c4d87943418becdfa84f35d9bce6a8ed29a7a
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/genrulesinput.py
+  - scripts/testrules.py
+  repository_tree:
+    status: captured
+    sha: 4083aa770c8bb4b2a18097e0fe66e1e88cca992c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Abstract:**'
+  why_used: Test your matchmaking rules before running your game using a Python 3 script to execute the App Store
+    Connect APIs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/genrulesinput.py,
+    scripts/testrules.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/game-center-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 539c4d87943418becdfa84f35d9bce6a8ed29a7a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 15554
+- type: Git tree
+  status: captured
+  sha: 4083aa770c8bb4b2a18097e0fe66e1e88cca992c
+  truncated: false
+- type: source_file
+  path: scripts/genrulesinput.py
+  blob_sha: bd0c4dc7b84b358f25c7c194aaa891c25260135f
+  retrieved: true
+- type: source_file
+  path: scripts/testrules.py
+  blob_sha: 60917d0a6726815ac2d409daa7a2bea587c2f4e6
+  retrieved: true

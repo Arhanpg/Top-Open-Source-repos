@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:06:38+00:00'
+evidence_fingerprint: a3177ac831cf5edf83179ca78803810cc152a0dd02a6ea1289279c4e70fb0752
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/Legilimency
+  repository_id: 105667838
+  url: https://github.com/google/Legilimency
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-10-03T15:47:19Z'
+  stars: 114
+  readme_url: https://github.com/google/Legilimency/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2745b34b6acd03682ce8401859d24c629b3b0f90
+  manifest_paths: []
+  source_files_inspected:
+  - AppleBCMWLANPCIeCompletionRing.py
+  - AppleBCMWLANPCIeSubmissionRing.py
+  - BCMClient.py
+  - BCMHostDongleInterface.py
+  repository_tree:
+    status: captured
+    sha: 12c87d696293e885184c429c0920503f2a256979
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Written and maintained by Gal Beniamini,
+  why_used: Written and maintained by Gal Beniamini,
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Assembly
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AppleBCMWLANPCIeCompletionRing.py,
+    AppleBCMWLANPCIeSubmissionRing.py, BCMClient.py, BCMHostDongleInterface.py'
+  setup_and_usage:
+  - 'Usage: Legilimency is a memory exploration framework allowing navigation of the kernel''s'
+  - 'Usage: data structures from a python scripting environment. It connects to a server on'
+  - 'Usage: the target device implementing the Legilimency protocol (see "Protocol"), and'
+  - 'Usage: issues subsequent memory access requests to the resident stub on the device.'
+  - 'Usage: To use Legilimency, run an exploit stub on the target implementing the server'
+  - 'Usage: protocol, then connect to the target using:'
+  - 'Usage: Note that the provided implementation in memshell.py is left empty. After connecting to'
+  - 'Usage: the client you may fill in the code under "memshell.py" to utilise the provided classes'
+  limitations:
+  - 'A Memory Research Platform for iOS: Written and maintained by Gal Beniamini,'
+  - 'A Memory Research Platform for iOS: Copyright 2017 Google Inc. All Rights Reserved.'
+  - 'A Memory Research Platform for iOS: Licensed under the Apache License, Version 2.0 (the "License");'
+  - 'A Memory Research Platform for iOS: you may not use this file except in compliance with the License.'
+  - 'A Memory Research Platform for iOS: You may obtain a copy of the License at'
+  - 'A Memory Research Platform for iOS: http://www.apache.org/licenses/LICENSE-2.0'
+  - 'A Memory Research Platform for iOS: Unless required by applicable law or agreed to in writing, software'
+  - 'A Memory Research Platform for iOS: distributed under the License is distributed on an "AS IS" BASIS,'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/Legilimency/blob/master/README.md
+  path: README.md
+  blob_sha: 2745b34b6acd03682ce8401859d24c629b3b0f90
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 69876
+    Assembly: 5993
+    Shell: 2934
+- type: Git tree
+  status: captured
+  sha: 12c87d696293e885184c429c0920503f2a256979
+  truncated: false
+- type: source_file
+  path: AppleBCMWLANPCIeCompletionRing.py
+  blob_sha: 575b0b9a50661adcc8448fc9c0a3aed2bea72b01
+  retrieved: true
+- type: source_file
+  path: AppleBCMWLANPCIeSubmissionRing.py
+  blob_sha: c53eae195fa2744a5ae0bc0228a67140ddb3754f
+  retrieved: true
+- type: source_file
+  path: BCMClient.py
+  blob_sha: c7e200ccb633b1df18f006e49a8d6e45bd53fe6a
+  retrieved: true
+- type: source_file
+  path: BCMHostDongleInterface.py
+  blob_sha: c9bb15c4b9d9ce7d14206e7ab66da362894e11d2
+  retrieved: true

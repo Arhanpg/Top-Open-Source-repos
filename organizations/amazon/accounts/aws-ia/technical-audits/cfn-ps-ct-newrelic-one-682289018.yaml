@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:03:18+00:00'
+evidence_fingerprint: 7bce51528d504aae0dbb8c1282b76051e1ad148c02baac390303dfee1e190667
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cfn-ps-ct-newrelic-one
+  repository_id: 682289018
+  url: https://github.com/aws-ia/cfn-ps-ct-newrelic-one
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:53:58Z'
+  stars: 2
+  readme_url: https://github.com/aws-ia/cfn-ps-ct-newrelic-one/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 361cc225d08f25aa757442b5a8fa6ed829e5f60a
+  manifest_paths:
+  - Makefile
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  - functions/source/cfct_register/Makefile
+  - functions/source/cfct_register/requirements.txt
+  source_files_inspected:
+  - .project_automation/deprecation/entrypoint.sh
+  - .project_automation/deprovision/entrypoint.sh
+  - .project_automation/functional_tests/entrypoint.sh
+  - .project_automation/init/noop.sh
+  repository_tree:
+    status: captured
+    sha: 0118ac3f88e226d3199c158f184ee16dbefa6cfe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - Shell
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - crhelper
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .project_automation/deprecation/entrypoint.sh,
+    .project_automation/deprovision/entrypoint.sh, .project_automation/functional_tests/entrypoint.sh, .project_automation/init/noop.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cfn-ps-ct-newrelic-one/blob/main/README.md
+  path: README.md
+  blob_sha: 361cc225d08f25aa757442b5a8fa6ed829e5f60a
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 115ff80128092532b6fb8adad63c56f14ebf69e0
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 6ed770737f66fce33a512b38308ad61bfd87e5dc
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 5294774881be1b9eb3680dd8d8e63b5575487172
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: e683b0760de6842b071aed4f7910f8b92e6fbd8c
+  retrieved: true
+- type: manifest
+  path: functions/source/cfct_register/Makefile
+  blob_sha: b4719ee802d908aaa265d1d273a7002888bd9d0e
+  retrieved: true
+- type: manifest
+  path: functions/source/cfct_register/requirements.txt
+  blob_sha: 5689a12b9f6d8597b2c59456190a4eac76cb92aa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 71801
+    Python: 35894
+    Shell: 8007
+    Makefile: 3639
+    Dockerfile: 899
+- type: Git tree
+  status: captured
+  sha: 0118ac3f88e226d3199c158f184ee16dbefa6cfe
+  truncated: false
+- type: source_file
+  path: .project_automation/deprecation/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/deprovision/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/functional_tests/entrypoint.sh
+  blob_sha: 11185c7e015112c3f64904ab23d0d1764a40b76b
+  retrieved: true
+- type: source_file
+  path: .project_automation/init/noop.sh
+  blob_sha: 052b47d94e59d8c2c622e6c1749b6235213f9b73
+  retrieved: true

@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:59:10+00:00'
+evidence_fingerprint: a2143738bfe062a38b4a418cd654cdf9f4622a06447a6a5afcb92d521c44d92d
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/migration-assistant-for-amazon-opensearch
+  repository_id: 719249913
+  url: https://github.com/aws-solutions/migration-assistant-for-amazon-opensearch
+  description: AWS CloudFormation to build and deploy Migration Assistant for Amazon OpenSearch
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-23T21:07:00Z'
+  stars: 17
+  readme_url: https://github.com/aws-solutions/migration-assistant-for-amazon-opensearch/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2c79d26adf59d763377f3cedd51c37ab16a055be
+  manifest_paths:
+  - source/solutions-infrastructure/package.json
+  source_files_inspected:
+  - source/solutions-infrastructure/bin/app.ts
+  - source/solutions-infrastructure/lib/solutions-infrastructure-stack.ts
+  - deployment/build-s3-dist.sh
+  - deployment/run-unit-tests.sh
+  repository_tree:
+    status: captured
+    sha: 7bf6631b7bb2895cd118cd67a7e22a31ef79a32f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Migration Assistant for Amazon OpenSearch Service solution is a toolkit designed to ease the transition
+    to OpenSearch, facilitate upgrades to the latest OpenSearch versions, and refine cluster configurations based
+    on observed traffic patterns. Whether you're looking to set up a proof-of-concept in AWS, transition production
+    workloads with confidence, or enhance your current OpenSearch clusters, this guide provides references to step-by-step
+    instructions, best practices, and insights to leverage the full potential of the OpenSearch migrations package.
+  why_used: AWS CloudFormation to build and deploy Migration Assistant for Amazon OpenSearch
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-servicecatalogappregistry-alpha'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/prettier'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/solutions-infrastructure/bin/app.ts,
+    source/solutions-infrastructure/lib/solutions-infrastructure-stack.ts, deployment/build-s3-dist.sh, deployment/run-unit-tests.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/migration-assistant-for-amazon-opensearch/blob/main/README.md
+  path: README.md
+  blob_sha: 2c79d26adf59d763377f3cedd51c37ab16a055be
+  retrieved: true
+- type: manifest
+  path: source/solutions-infrastructure/package.json
+  blob_sha: 860d40f5e470b5d34da7042a709a3d937a953288
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 7306
+    Shell: 6409
+    JavaScript: 2071
+- type: Git tree
+  status: captured
+  sha: 7bf6631b7bb2895cd118cd67a7e22a31ef79a32f
+  truncated: false
+- type: source_file
+  path: source/solutions-infrastructure/bin/app.ts
+  blob_sha: 09622a2475a4c68bbbe3bff644e4c10d91d84cac
+  retrieved: true
+- type: source_file
+  path: source/solutions-infrastructure/lib/solutions-infrastructure-stack.ts
+  blob_sha: 414d459d724984c07d084a2105f85904297e7a50
+  retrieved: true
+- type: source_file
+  path: deployment/build-s3-dist.sh
+  blob_sha: 8f2978332c7719a00f8eba85db8eec7f4d796bd6
+  retrieved: true
+- type: source_file
+  path: deployment/run-unit-tests.sh
+  blob_sha: 1dacdd7495471743956366094399b74ae82f0d2b
+  retrieved: true

@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:52:54+00:00'
+evidence_fingerprint: c30934c19938e7132243c1c634d900ea1e11c5a89238d8adeaa34a1b09d11f50
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/ElephantBench
+  repository_id: 1347110655
+  url: https://github.com/Tencent/ElephantBench
+  description: 'Blind Men and the Elephant: Probing the Epistemic Myopia of LLMs under Long-Tail Divergent Knowledge'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-31T01:21:37Z'
+  stars: 8
+  readme_url: https://github.com/Tencent/ElephantBench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2593edcea30623a4541da42accb52e19f125f850
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/elephantbench/construction_pipeline/cli.py
+  - src/elephantbench/__init__.py
+  - src/elephantbench/analysis.py
+  - src/elephantbench/client.py
+  repository_tree:
+    status: captured
+    sha: a8844dd042547c1a0d3a1d907a9c202ce4b0ec9d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: src="https://img.shields.io/badge/ElephantBench-GitHub-blue?logo=github" alt="GitHub Repo" /> src="https://img.shields.io/badge/ElephantBench-Leaderboard-ff725e?logo=githubpages&logoColor=white"
+    alt="ElephantBench Leaderboard" /> src="https://img.shields.io/badge/ElephantBench-Paper-red?logo=arxiv&logoColor=red"
+    alt="Paper" />
+  why_used: 'Blind Men and the Elephant: Probing the Epistemic Myopia of LLMs under Long-Tail Divergent Knowledge'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/elephantbench/construction_pipeline/cli.py,
+    src/elephantbench/__init__.py, src/elephantbench/analysis.py, src/elephantbench/client.py'
+  setup_and_usage:
+  - 'Installation: Python 3.10 or newer is required. Run the following commands from this directory. The core package
+    has no third-party runtime dependencies.'
+  - 'Installation: source .venv/bin/activate'
+  - 'Installation: python -m pip install -e .'
+  - 'Installation: Reconstructing the benchmark additionally requires the construction dependencies:'
+  - 'Installation: python -m pip install -e ''.[construction]'''
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/ElephantBench/blob/main/README.md
+  path: README.md
+  blob_sha: 2593edcea30623a4541da42accb52e19f125f850
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 9b6bf879c8593b5bb0be023a2d8f68d0f703d0eb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 345920
+- type: Git tree
+  status: captured
+  sha: a8844dd042547c1a0d3a1d907a9c202ce4b0ec9d
+  truncated: false
+- type: source_file
+  path: src/elephantbench/construction_pipeline/cli.py
+  blob_sha: c505305f0d81a06ebf7e9f9997106d5654450252
+  retrieved: true
+- type: source_file
+  path: src/elephantbench/__init__.py
+  blob_sha: c6650650f0ba57086566429cdcaa30da93875d6f
+  retrieved: true
+- type: source_file
+  path: src/elephantbench/analysis.py
+  blob_sha: e652f6939290701d3beed148d02b13c3240c0215
+  retrieved: true
+- type: source_file
+  path: src/elephantbench/client.py
+  blob_sha: 9770e8066f2b3a6826d12c81af31aa509c044e80
+  retrieved: true

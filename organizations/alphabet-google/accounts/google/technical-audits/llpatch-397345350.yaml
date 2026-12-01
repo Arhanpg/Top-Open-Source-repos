@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:02:14+00:00'
+evidence_fingerprint: 5da5a5e1094a64bbf434c1bdb0b517ba21fd8a0099cca6b4aeb1f90d1a10c908
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/LLpatch
+  repository_id: 397345350
+  url: https://github.com/google/LLpatch
+  description: 'LLpatch: Userspace tool to generate Linux kernel livepatch'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-09-02T01:23:18Z'
+  stars: 40
+  readme_url: https://github.com/google/LLpatch/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 539e7e96d798e9386109247add8004607c6cc760
+  manifest_paths:
+  - Makefile
+  - third_party/llvm-diff/Makefile
+  source_files_inspected:
+  - align_command.cc
+  - align_command.h
+  - auto_cleanup.h
+  - command.cc
+  repository_tree:
+    status: captured
+    sha: 787d8e989e95d75f00ec5952a947f3a6cb94708f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'LLpatch: LLVM-based Kernel Livepatch Generation ==============================================='
+  why_used: 'LLpatch: Userspace tool to generate Linux kernel livepatch'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Shell
+    - C
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: align_command.cc,
+    align_command.h, auto_cleanup.h, command.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/LLpatch/blob/main/README.md
+  path: README.md
+  blob_sha: 539e7e96d798e9386109247add8004607c6cc760
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 6ac8565acc468afb9982eb6ba394fc8dfd6305a5
+  retrieved: true
+- type: manifest
+  path: third_party/llvm-diff/Makefile
+  blob_sha: c931221d490e32f366457bd96bf54f8f339789d9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 109466
+    Shell: 85675
+    C: 4508
+    Makefile: 2102
+- type: Git tree
+  status: captured
+  sha: 787d8e989e95d75f00ec5952a947f3a6cb94708f
+  truncated: false
+- type: source_file
+  path: align_command.cc
+  blob_sha: 63b5bd3db4aaef72197028151826f0f1d7c1ec84
+  retrieved: true
+- type: source_file
+  path: align_command.h
+  blob_sha: 48de5e6f60e13cf6be66e97ea8cca234087a9f5d
+  retrieved: true
+- type: source_file
+  path: auto_cleanup.h
+  blob_sha: 8f51f942bc082a703738f90ac12e0a94b03ba94a
+  retrieved: true
+- type: source_file
+  path: command.cc
+  blob_sha: 8012bcb1721d774f16af4922a3a4a5a8b8593dea
+  retrieved: true

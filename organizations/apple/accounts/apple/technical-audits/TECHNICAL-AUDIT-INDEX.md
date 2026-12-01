@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-11-30T16:20:51+00:00
+Updated: 2026-12-01T09:14:50+00:00
 
 ## Status counts
 
-- evidence_only: 50
+- evidence_only: 56
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -54,7 +54,13 @@ Updated: 2026-11-30T16:20:51+00:00
 | dnikit-634081620 | evidence_only | [dnikit-634081620.md](dnikit-634081620.md) | [dnikit-634081620.yaml](dnikit-634081620.yaml) |
 | eidas-179286984 | evidence_only | [eidas-179286984.md](eidas-179286984.md) | [eidas-179286984.yaml](eidas-179286984.yaml) |
 | embedding-atlas-979078354 | evidence_only | [embedding-atlas-979078354.md](embedding-atlas-979078354.md) | [embedding-atlas-979078354.yaml](embedding-atlas-979078354.yaml) |
+| example-package-fisheryates-45936412 | evidence_only | [example-package-fisheryates-45936412.md](example-package-fisheryates-45936412.md) | [example-package-fisheryates-45936412.yaml](example-package-fisheryates-45936412.yaml) |
 | fhirmodels-274484771 | evidence_only | [fhirmodels-274484771.md](fhirmodels-274484771.md) | [fhirmodels-274484771.yaml](fhirmodels-274484771.yaml) |
+| foundation-models-utilities-1262534926 | evidence_only | [foundation-models-utilities-1262534926.md](foundation-models-utilities-1262534926.md) | [foundation-models-utilities-1262534926.yaml](foundation-models-utilities-1262534926.yaml) |
+| foundationdb-114187903 | evidence_only | [foundationdb-114187903.md](foundationdb-114187903.md) | [foundationdb-114187903.yaml](foundationdb-114187903.yaml) |
+| fstools-50374966 | evidence_only | [fstools-50374966.md](fstools-50374966.md) | [fstools-50374966.yaml](fstools-50374966.yaml) |
+| game-center-tools-709945328 | evidence_only | [game-center-tools-709945328.md](game-center-tools-709945328.md) | [game-center-tools-709945328.yaml](game-center-tools-709945328.yaml) |
+| game-porting-toolkit-1263007947 | evidence_only | [game-porting-toolkit-1263007947.md](game-porting-toolkit-1263007947.md) | [game-porting-toolkit-1263007947.yaml](game-porting-toolkit-1263007947.yaml) |
 | gcgc-423990530 | evidence_only | [gcgc-423990530.md](gcgc-423990530.md) | [gcgc-423990530.yaml](gcgc-423990530.yaml) |
 | github-590165204 | insufficient_evidence | [github-590165204.md](github-590165204.md) | [github-590165204.yaml](github-590165204.yaml) |
 | homekitadk-227424495 | evidence_only | [homekitadk-227424495.md](homekitadk-227424495.md) | [homekitadk-227424495.yaml](homekitadk-227424495.yaml) |

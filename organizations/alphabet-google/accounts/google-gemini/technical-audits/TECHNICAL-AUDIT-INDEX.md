@@ -1,10 +1,10 @@
 # Technical audits — google-gemini
 
-Updated: 2026-11-30T16:20:54+00:00
+Updated: 2026-12-01T09:14:51+00:00
 
 ## Status counts
 
-- evidence_only: 47
+- evidence_only: 51
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -59,3 +59,7 @@ Updated: 2026-11-30T16:20:54+00:00
 | nano-banana-hackathon-kit-1050394782 | evidence_only | [nano-banana-hackathon-kit-1050394782.md](nano-banana-hackathon-kit-1050394782.md) | [nano-banana-hackathon-kit-1050394782.yaml](nano-banana-hackathon-kit-1050394782.yaml) |
 | proxy-to-gemini-853173107 | evidence_only | [proxy-to-gemini-853173107.md](proxy-to-gemini-853173107.md) | [proxy-to-gemini-853173107.yaml](proxy-to-gemini-853173107.yaml) |
 | robotics-pointing-sample-1097916793 | evidence_only | [robotics-pointing-sample-1097916793.md](robotics-pointing-sample-1097916793.md) | [robotics-pointing-sample-1097916793.yaml](robotics-pointing-sample-1097916793.yaml) |
+| robotics-samples-1080189581 | evidence_only | [robotics-samples-1080189581.md](robotics-samples-1080189581.md) | [robotics-samples-1080189581.yaml](robotics-samples-1080189581.yaml) |
+| starter-applets-900909783 | evidence_only | [starter-applets-900909783.md](starter-applets-900909783.md) | [starter-applets-900909783.yaml](starter-applets-900909783.yaml) |
+| veo-3-nano-banana-gemini-api-quickstart-1038574696 | evidence_only | [veo-3-nano-banana-gemini-api-quickstart-1038574696.md](veo-3-nano-banana-gemini-api-quickstart-1038574696.md) | [veo-3-nano-banana-gemini-api-quickstart-1038574696.yaml](veo-3-nano-banana-gemini-api-quickstart-1038574696.yaml) |
+| workshops-784034464 | evidence_only | [workshops-784034464.md](workshops-784034464.md) | [workshops-784034464.yaml](workshops-784034464.yaml) |

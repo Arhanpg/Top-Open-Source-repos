@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:14:14+00:00'
+evidence_fingerprint: 1138c676e64203f4ac99444a841f75c8502749c05ea138168a65dd7f421ff84d
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/kyma-dashboard
+  repository_id: 557748850
+  url: https://github.com/kyma-project/kyma-dashboard
+  description: This is the main repository for the SAP BTP, Kyma runtime Dashboard
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-24T14:05:01Z'
+  stars: 2
+  readme_url: https://github.com/kyma-project/kyma-dashboard/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4386eb401dc0b9a296cc64126f9102288e26a650
+  manifest_paths:
+  - Makefile
+  - package.json
+  - tests/package.json
+  source_files_inspected:
+  - .githooks/pre-commit.d/01-prepare-extensibility.sh
+  - .github/scripts/check-extensibility.sh
+  - .github/scripts/setup-busola.sh
+  - .github/scripts/setup-kyma.sh
+  repository_tree:
+    status: captured
+    sha: cf73cd50e51298bd8eada3fde949f92a8a2ee7ca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains configuration and extensions neccessary to deploy Busola on dev, stage and prod
+    environments.
+  why_used: This is the main repository for the SAP BTP, Kyma runtime Dashboard
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - cypress
+    - cypress-file-upload
+    - gulp
+    - gulp-clean
+    - gulp-concat
+    - husky
+    - js-yaml
+    - lint-staged
+    - node-fetch
+    - prettier
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .githooks/pre-commit.d/01-prepare-extensibility.sh,
+    .github/scripts/check-extensibility.sh, .github/scripts/setup-busola.sh, .github/scripts/setup-kyma.sh'
+  setup_and_usage:
+  - 'Installation: To install dependencies, run the npm install command.'
+  - 'Usage: You can run Kyma Dashboard locally with configuration of one of following enviroments: . First prepare
+    extensions for the environment you wish to access: dev, stage or prod.'
+  - 'Usage: Then build docker image for the same env.'
+  - 'Usage: Finally run coresponding docker image.'
+  - 'Usage: TARGET=local ENV=$ENV make build'
+  - 'Usage: docker run --rm -it -p 3001:3001 -e DOCKER_DESKTOP_CLUSTER=true --pid=host --name kyma-dashboard kyma-dashboard-local-$ENV'
+  - 'Usage: To run Kyma Dashboard from a PR run this command'
+  - 'Usage: docker run --rm -it -p 3001:3001 -e DOCKER_DESKTOP_CLUSTER=true --pid=host --name kyma-dashboard europe-docker.pkg.dev/kyma-project/dev/kyma-dashboard-local-dev:PR-$PR_NUMBER'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/kyma-dashboard/blob/main/README.md
+  path: README.md
+  blob_sha: 4386eb401dc0b9a296cc64126f9102288e26a650
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: a82cf09cce26519143021b1d3c848563c85b01c4
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c6b34e792f99eb918fa6131996e1a0f086b54c7e
+  retrieved: true
+- type: manifest
+  path: tests/package.json
+  blob_sha: 815047f270b8457d83a2f5d618b1db92dca8c2b6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 62506
+    Shell: 5712
+    Makefile: 1729
+- type: Git tree
+  status: captured
+  sha: cf73cd50e51298bd8eada3fde949f92a8a2ee7ca
+  truncated: false
+- type: source_file
+  path: .githooks/pre-commit.d/01-prepare-extensibility.sh
+  blob_sha: 14c71ce9177d7a2c4e7d5be094bb5dc3056636b1
+  retrieved: true
+- type: source_file
+  path: .github/scripts/check-extensibility.sh
+  blob_sha: 8623ca984a792537bc47fbc27b7673efaf773ab0
+  retrieved: true
+- type: source_file
+  path: .github/scripts/setup-busola.sh
+  blob_sha: d55ca1f5d6b3e2fb54d6e93562671b14c1f3a2ea
+  retrieved: true
+- type: source_file
+  path: .github/scripts/setup-kyma.sh
+  blob_sha: 61e86aaa4af25c830784e3a24303b347d3752713
+  retrieved: true

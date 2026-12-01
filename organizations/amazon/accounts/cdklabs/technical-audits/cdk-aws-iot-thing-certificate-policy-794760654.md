@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:01:45+00:00
+- Generated: 2026-12-01T08:59:34+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, src/thing_cert_policy/requirements.txt
 - Sampled source files: src/index.ts, src/handler.ts, src/iot-thing-certificate-policy.ts, src/provider.ts
 - Git tree state: captured
-- Evidence fingerprint: ea3796b5c5e082ee5797de55908bc6af16a0cc0569adf34fac00d0c31b9b6c92
+- Evidence fingerprint: 88759e7391747cf9630a8e4710135e4acc3e178f029a1bf499c9c43ab2ff2f57
 
 ## Unverified / unknown
 

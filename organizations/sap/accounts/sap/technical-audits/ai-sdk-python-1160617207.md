@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:00:16+00:00
+- Generated: 2026-12-01T08:52:06+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, Jupyter Notebook, Makefile, CSS, Shell
+- Languages: Python, Makefile, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aenum, click, dacite, fastapi, h11, httpx, langchain, langchain-classic, langchain-openai, langcodes, openai, overloading, packaging, pandas, pydantic, pyhumps, requests, sap-ai-sdk-base, sap-ai-sdk-core, sap-ai-sdk-gen, uvicorn
 - Build/package tools: Python project manifest
@@ -56,7 +56,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: pac
 - Manifests: Makefile, pyproject.toml, sample-code/pyproject.toml, packages/base/pyproject.toml, packages/core/pyproject.toml, packages/gen/pyproject.toml
 - Sampled source files: packages/core/ai_core_sdk/cli.py, sample-code/sample_code/server.py, packages/core/ai_core_sdk/ai_core_v2_client.py
 - Git tree state: captured
-- Evidence fingerprint: ed956af3baa61e2210b0cc3cbc8cb041b8b99fe44b9538567d024678d78d7ba1
+- Evidence fingerprint: 50a407b1bf2654d1503a8cdd8be3c9120641f72557c0605df2e62de0f835bc9f
 
 ## Unverified / unknown
 

@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-11-30T16:20:51+00:00
+Updated: 2026-12-01T09:14:46+00:00
 
 ## Status counts
 
-- evidence_only: 36
+- evidence_only: 42
 - insufficient_evidence: 1
 - manual_reviewed: 1
 
@@ -38,6 +38,12 @@ Updated: 2026-11-30T16:20:51+00:00
 | amazon-documentdb-odbc-driver-431290303 | evidence_only | [amazon-documentdb-odbc-driver-431290303.md](amazon-documentdb-odbc-driver-431290303.md) | [amazon-documentdb-odbc-driver-431290303.yaml](amazon-documentdb-odbc-driver-431290303.yaml) |
 | amazon-ec2-hibinit-agent-298054050 | evidence_only | [amazon-ec2-hibinit-agent-298054050.md](amazon-ec2-hibinit-agent-298054050.md) | [amazon-ec2-hibinit-agent-298054050.yaml](amazon-ec2-hibinit-agent-298054050.yaml) |
 | amazon-ec2-instance-selector-254246858 | evidence_only | [amazon-ec2-instance-selector-254246858.md](amazon-ec2-instance-selector-254246858.md) | [amazon-ec2-instance-selector-254246858.yaml](amazon-ec2-instance-selector-254246858.yaml) |
+| amazon-ec2-metadata-mock-240406135 | evidence_only | [amazon-ec2-metadata-mock-240406135.md](amazon-ec2-metadata-mock-240406135.md) | [amazon-ec2-metadata-mock-240406135.yaml](amazon-ec2-metadata-mock-240406135.yaml) |
+| amazon-ec2-spot-interrupter-469878284 | evidence_only | [amazon-ec2-spot-interrupter-469878284.md](amazon-ec2-spot-interrupter-469878284.md) | [amazon-ec2-spot-interrupter-469878284.yaml](amazon-ec2-spot-interrupter-469878284.yaml) |
+| amazon-ecs-agent-27551774 | evidence_only | [amazon-ecs-agent-27551774.md](amazon-ecs-agent-27551774.md) | [amazon-ecs-agent-27551774.yaml](amazon-ecs-agent-27551774.yaml) |
+| amazon-ecs-ami-416118048 | evidence_only | [amazon-ecs-ami-416118048.md](amazon-ecs-ami-416118048.md) | [amazon-ecs-ami-416118048.yaml](amazon-ecs-ami-416118048.yaml) |
+| amazon-ecs-cli-43446846 | evidence_only | [amazon-ecs-cli-43446846.md](amazon-ecs-cli-43446846.md) | [amazon-ecs-cli-43446846.yaml](amazon-ecs-cli-43446846.yaml) |
+| amazon-ecs-cluster-state-service-100396349 | evidence_only | [amazon-ecs-cluster-state-service-100396349.md](amazon-ecs-cluster-state-service-100396349.md) | [amazon-ecs-cluster-state-service-100396349.yaml](amazon-ecs-cluster-state-service-100396349.yaml) |
 | audit-plugin-for-mysql-491703714 | manual_reviewed | [audit-plugin-for-mysql-491703714.md](audit-plugin-for-mysql-491703714.md) | [audit-plugin-for-mysql-491703714.yaml](audit-plugin-for-mysql-491703714.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |

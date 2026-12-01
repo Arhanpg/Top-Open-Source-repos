@@ -1,11 +1,11 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-11-30T16:20:51+00:00
+Updated: 2026-12-01T09:14:50+00:00
 
 ## Status counts
 
-- evidence_only: 46
-- insufficient_evidence: 3
+- evidence_only: 51
+- insufficient_evidence: 4
 
 ## Repository dossiers
 
@@ -60,3 +60,9 @@ Updated: 2026-11-30T16:20:51+00:00
 | intune-and-entra-rhel-private-preview-804457329 | evidence_only | [intune-and-entra-rhel-private-preview-804457329.md](intune-and-entra-rhel-private-preview-804457329.md) | [intune-and-entra-rhel-private-preview-804457329.yaml](intune-and-entra-rhel-private-preview-804457329.yaml) |
 | linux-compliance-private-preview-439057669 | evidence_only | [linux-compliance-private-preview-439057669.md](linux-compliance-private-preview-439057669.md) | [linux-compliance-private-preview-439057669.yaml](linux-compliance-private-preview-439057669.yaml) |
 | loganalyticsexamples-99692528 | evidence_only | [loganalyticsexamples-99692528.md](loganalyticsexamples-99692528.md) | [loganalyticsexamples-99692528.yaml](loganalyticsexamples-99692528.yaml) |
+| microsoft-mpi-146494052 | evidence_only | [microsoft-mpi-146494052.md](microsoft-mpi-146494052.md) | [microsoft-mpi-146494052.yaml](microsoft-mpi-146494052.yaml) |
+| microsoft-teams-docs-97030049 | evidence_only | [microsoft-teams-docs-97030049.md](microsoft-teams-docs-97030049.md) | [microsoft-teams-docs-97030049.yaml](microsoft-teams-docs-97030049.yaml) |
+| microsoftcollaborateportal-102034637 | evidence_only | [microsoftcollaborateportal-102034637.md](microsoftcollaborateportal-102034637.md) | [microsoftcollaborateportal-102034637.yaml](microsoftcollaborateportal-102034637.yaml) |
+| ms-appcontrol-appmanifests-729258668 | evidence_only | [ms-appcontrol-appmanifests-729258668.md](ms-appcontrol-appmanifests-729258668.md) | [ms-appcontrol-appmanifests-729258668.yaml](ms-appcontrol-appmanifests-729258668.yaml) |
+| msgraph-reference-es-es-173086761 | insufficient_evidence | [msgraph-reference-es-es-173086761.md](msgraph-reference-es-es-173086761.md) | [msgraph-reference-es-es-173086761.yaml](msgraph-reference-es-es-173086761.yaml) |
+| mslearn-csharpfirstapplication-197829465 | evidence_only | [mslearn-csharpfirstapplication-197829465.md](mslearn-csharpfirstapplication-197829465.md) | [mslearn-csharpfirstapplication-197829465.yaml](mslearn-csharpfirstapplication-197829465.yaml) |

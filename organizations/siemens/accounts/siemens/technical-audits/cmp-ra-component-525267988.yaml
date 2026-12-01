@@ -1,0 +1,180 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:06:22+00:00'
+evidence_fingerprint: 9edb8c3fc309170f2bfe0b1a5160d69976a9c99d92fe403740ad4dbbd15394da
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/cmp-ra-component
+  repository_id: 525267988
+  url: https://github.com/siemens/cmp-ra-component
+  description: A CMP Registration Authority (RA) and CMP client core component
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-22T08:29:47Z'
+  stars: 6
+  readme_url: https://github.com/siemens/cmp-ra-component/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e14c1020cd3b294322f3492c06835aea801e8c5b
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/siemens/pki/cmpclientcomponent/configuration/ClientContext.java
+  - src/main/java/com/siemens/pki/cmpclientcomponent/configuration/EnrollmentContext.java
+  - src/main/java/com/siemens/pki/cmpclientcomponent/configuration/package-info.java
+  - src/main/java/com/siemens/pki/cmpclientcomponent/configuration/RevocationContext.java
+  repository_tree:
+    status: captured
+    sha: 561f1afb3ab8746e71adb153e20bd101f97b61d8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The generic CMP component supports the implementation of Java applications that provide CMP Registration
+    Authority (RA) and/or CMP client functions.
+  why_used: A CMP Registration Authority (RA) and CMP client core component
+  core_features:
+  - name: 'The generic RA and CMP client component implements the following CMP functions and features:'
+    description: 'The generic RA and CMP client component implements the following CMP functions and features:'
+    evidence:
+    - README.md#Basic features for use in PoCs, reference implementations, and in production
+  - name: Build, parse, and process CMP messages and validate their contents.
+    description: Build, parse, and process CMP messages and validate their contents.
+    evidence:
+    - README.md#Basic features for use in PoCs, reference implementations, and in production
+  - name: Validate, modify, and add CMP message protection,
+    description: Validate, modify, and add CMP message protection,
+    evidence:
+    - README.md#Basic features for use in PoCs, reference implementations, and in production
+  - name: Support all CMP use cases (including ir, cr, p10cr, kur, rr, and
+    description: Support all CMP use cases (including ir, cr, p10cr, kur, rr, and
+    evidence:
+    - README.md#Basic features for use in PoCs, reference implementations, and in production
+  - name: Support all general CMP features defined in Lightweight CMP Profile,
+    description: Support all general CMP features defined in Lightweight CMP Profile,
+    evidence:
+    - README.md#Basic features for use in PoCs, reference implementations, and in production
+  - name: The component is usable in server contexts and in standalone applications.
+    description: The component is usable in server contexts and in standalone applications.
+    evidence:
+    - README.md#Basic features for use in PoCs, reference implementations, and in production
+  - name: Use of the component is as simple as possible,
+    description: Use of the component is as simple as possible,
+    evidence:
+    - README.md#Basic features for use in PoCs, reference implementations, and in production
+  - name: The component supports very flexible configuration,
+    description: The component supports very flexible configuration,
+    evidence:
+    - README.md#Basic features for use in PoCs, reference implementations, and in production
+  - name: The component provides error reporting and logging
+    description: The component provides error reporting and logging
+    evidence:
+    - README.md#Basic features for use in PoCs, reference implementations, and in production
+  - name: All messages are ASN.1 DER-encoded for maximal interoperability.
+    description: All messages are ASN.1 DER-encoded for maximal interoperability.
+    evidence:
+    - README.md#Basic features for use in PoCs, reference implementations, and in production
+  - name: The component allows using any type of message transfer, such as HTTP(S).
+    description: The component allows using any type of message transfer, such as HTTP(S).
+    evidence:
+    - README.md#Basic features for use in PoCs, reference implementations, and in production
+  - name: Message transfer supports also asynchronous delivery.
+    description: Message transfer supports also asynchronous delivery.
+    evidence:
+    - README.md#Basic features for use in PoCs, reference implementations, and in production
+  - name: Java interface is based on Bouncy Castle (low-level CMP)
+    description: Java interface is based on Bouncy Castle (low-level CMP)
+    evidence:
+    - README.md#Basic features for use in PoCs, reference implementations, and in production
+  - name: The generic CMP RA component is **usable as a servlet**
+    description: The generic CMP RA component is **usable as a servlet**
+    evidence:
+    - README.md#Advanced CMP RA features, in particular for productive use
+  - name: The configuration interface of the generic CMP component supports
+    description: The configuration interface of the generic CMP component supports
+    evidence:
+    - README.md#Advanced CMP RA features, in particular for productive use
+  technology_stack:
+    languages:
+    - Java
+    - PowerShell
+    - Python
+    - Batchfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - CmpRaComponent
+    - bcpkix-jdk18on
+    - bcprov-jdk18on
+    - cyclonedx-maven-plugin
+    - dependency-check-maven
+    - jackson-databind
+    - jackson-dataformat-yaml
+    - jackson-datatype-jsr310
+    - jacoco-maven-plugin
+    - junit
+    - maven-dependency-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - nexus-staging-maven-plugin
+    - plexus-utils
+    - slf4j-simple
+    - sonar-maven-plugin
+    - spotless-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/siemens/pki/cmpclientcomponent/configuration/ClientContext.java,
+    src/main/java/com/siemens/pki/cmpclientcomponent/configuration/EnrollmentContext.java, src/main/java/com/siemens/pki/cmpclientcomponent/configuration/package-info.java,
+    src/main/java/com/siemens/pki/cmpclientcomponent/configuration/RevocationContext.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/cmp-ra-component/blob/main/README.md
+  path: README.md
+  blob_sha: e14c1020cd3b294322f3492c06835aea801e8c5b
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 747ac212073246ccdbd20115e5b150429989fbfd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1178228
+    PowerShell: 20350
+    Python: 6669
+    Batchfile: 571
+    Shell: 76
+- type: Git tree
+  status: captured
+  sha: 561f1afb3ab8746e71adb153e20bd101f97b61d8
+  truncated: false
+- type: source_file
+  path: src/main/java/com/siemens/pki/cmpclientcomponent/configuration/ClientContext.java
+  blob_sha: 75a05ead29612f74ebc4cc3676d02d60fd5405d6
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/siemens/pki/cmpclientcomponent/configuration/EnrollmentContext.java
+  blob_sha: a16dfa32a0b03f5913ba1e25615c15bed4389c2b
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/siemens/pki/cmpclientcomponent/configuration/package-info.java
+  blob_sha: 395283e1246eb74c4854fe53d7aaf6fb006dc8d2
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/siemens/pki/cmpclientcomponent/configuration/RevocationContext.java
+  blob_sha: 7c1f6fcfb50038a2cecbbc88352ba6456258067d
+  retrieved: true

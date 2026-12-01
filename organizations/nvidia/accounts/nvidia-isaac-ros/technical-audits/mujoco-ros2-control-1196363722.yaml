@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:09:42+00:00'
+evidence_fingerprint: 8db14bd2c965743222715e305249a261cc11b298488d6119491f31065307aca9
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/mujoco_ros2_control
+  repository_id: 1196363722
+  url: https://github.com/NVIDIA-ISAAC-ROS/mujoco_ros2_control
+  description: Provides a ROS 2 control hardware interface for the MuJoCo physics simulator, including plugins for
+    various sensors, RGB-D cameras, and lidar.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-11-23T18:22:53Z'
+  stars: 5
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/mujoco_ros2_control/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8d0d922875581d4b54c27ce1d55f49d3048948ec
+  manifest_paths:
+  - docker/Dockerfile
+  - mujoco_ros2_control/CMakeLists.txt
+  - mujoco_ros2_control_demos/CMakeLists.txt
+  - mujoco_ros2_control_msgs/CMakeLists.txt
+  - mujoco_ros2_control_plugins/CMakeLists.txt
+  - mujoco_ros2_control_tests/CMakeLists.txt
+  source_files_inspected:
+  - mujoco_extensions/mujoco_3d_lidar/src/3dlidar.cpp
+  - mujoco_extensions/mujoco_3d_lidar/src/register.cpp
+  - mujoco_ros2_control/src/mujoco_ros2_control_node.cpp
+  - mujoco_ros2_control/src/mujoco_simulation.cpp
+  repository_tree:
+    status: captured
+    sha: e3cf0a7096db7d5532c79c16089407465de6fa14
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides a ros2_control system interface and supporting packages to run ROS 2 controllers
+    against the MuJoCo physics simulator.
+  why_used: Provides a ROS 2 control hardware interface for the MuJoCo physics simulator, including plugins for
+    various sensors, RGB-D cameras, and lidar.
+  core_features:
+  - name: Full ros2_control SystemInterface plugin for MuJoCo
+    description: Full ros2_control SystemInterface plugin for MuJoCo
+    evidence:
+    - README.md#Key features
+  - name: MJCF/URDF conversion utilities to auto-generate MuJoCo models
+    description: MJCF/URDF conversion utilities to auto-generate MuJoCo models
+    evidence:
+    - README.md#Key features
+  - name: Optional plugin system for extending simulation with custom publishers and services
+    description: Optional plugin system for extending simulation with custom publishers and services
+    evidence:
+    - README.md#Key features
+  - name: Example demos showing basic control, PID and transmission setups
+    description: Example demos showing basic control, PID and transmission setups
+    evidence:
+    - README.md#Key features
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mujoco_extensions/mujoco_3d_lidar/src/3dlidar.cpp,
+    mujoco_extensions/mujoco_3d_lidar/src/register.cpp, mujoco_ros2_control/src/mujoco_ros2_control_node.cpp, mujoco_ros2_control/src/mujoco_simulation.cpp'
+  setup_and_usage:
+  - 'Quick start: There are two common ways to get running: build from source (recommended)'
+  - 'Quick start: or install prebuilt binaries (if available for your distribution).'
+  - 'Quick start: - Build from source (recommended)'
+  - 'Quick start: 1. Install required dependencies manually or from rosdep, including the mujoco_vendor package
+    which provides the base MuJoCo install.'
+  - 'Quick start: 2. Build the workspace (example with a sourced ROS 2 installation):'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/mujoco_ros2_control/blob/main/README.md
+  path: README.md
+  blob_sha: 8d0d922875581d4b54c27ce1d55f49d3048948ec
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 44d4e23496a6ff2d3cb216020506e72ec2879ef2
+  retrieved: true
+- type: manifest
+  path: mujoco_ros2_control/CMakeLists.txt
+  blob_sha: b8b0dda4d54810d67da7f92b3f9e6a12166d48f2
+  retrieved: true
+- type: manifest
+  path: mujoco_ros2_control_demos/CMakeLists.txt
+  blob_sha: 6fd67de40a62c24ac6ccc0f0d454a8a62719bd5d
+  retrieved: true
+- type: manifest
+  path: mujoco_ros2_control_msgs/CMakeLists.txt
+  blob_sha: 9ea7f9fe3ec0a5fcba02701af112221cac598f79
+  retrieved: true
+- type: manifest
+  path: mujoco_ros2_control_plugins/CMakeLists.txt
+  blob_sha: 0f58cb3d0b14bc5274ca29d160d33c653834286a
+  retrieved: true
+- type: manifest
+  path: mujoco_ros2_control_tests/CMakeLists.txt
+  blob_sha: 04e767b013afff996a9eb76205a37a7746290134
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 495894
+    Python: 251066
+    CMake: 23236
+    Shell: 3532
+    Dockerfile: 2224
+- type: Git tree
+  status: captured
+  sha: e3cf0a7096db7d5532c79c16089407465de6fa14
+  truncated: false
+- type: source_file
+  path: mujoco_extensions/mujoco_3d_lidar/src/3dlidar.cpp
+  blob_sha: c5e30d3332c389a9c5da04cf6c7946929ba4ef55
+  retrieved: true
+- type: source_file
+  path: mujoco_extensions/mujoco_3d_lidar/src/register.cpp
+  blob_sha: 2605f43a3758ed109e841e3e957871a1b4b2a245
+  retrieved: true
+- type: source_file
+  path: mujoco_ros2_control/src/mujoco_ros2_control_node.cpp
+  blob_sha: c0daa6d7bbd118b56cdafb3b30232c7ece928216
+  retrieved: true
+- type: source_file
+  path: mujoco_ros2_control/src/mujoco_simulation.cpp
+  blob_sha: d88a97e29b5fe31c43cd5dcfded85314340a4229
+  retrieved: true

@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:07:26+00:00'
+evidence_fingerprint: d3ac20d61115b8f3ac1c4a777df444d62ce6bb1d32d5fab93ec12faf267dd25f
+repository_metadata:
+  company: Amazon
+  account: aws-controllers-k8s
+  full_name: aws-controllers-k8s/elasticsearchservice-controller
+  repository_id: 350729237
+  url: https://github.com/aws-controllers-k8s/elasticsearchservice-controller
+  description: ⚠️ Deprecated - ACK service controller for Amazon Elasticsearch Service (AES)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-15T19:00:35Z'
+  stars: 2
+  readme_url: https://github.com/aws-controllers-k8s/elasticsearchservice-controller/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1ff4d31050a3e4d3dbe95cf7135711f09d59f687
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - test/e2e/requirements.txt
+  source_files_inspected:
+  - cmd/controller/main.go
+  - pkg/resource/elasticsearch_domain/delta.go
+  - pkg/resource/elasticsearch_domain/descriptor.go
+  - pkg/resource/elasticsearch_domain/identifiers.go
+  repository_tree:
+    status: captured
+    sha: b2bc191ad175bba2fef7c6601a8977a1b60781b4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Further development has moved to aws-controllers-k8s/opensearchservice-controller. This controller is
+    no longer being actively developed.
+  why_used: ⚠️ Deprecated - ACK service controller for Amazon Elasticsearch Service (AES)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Smarty
+    - Makefile
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - acktest
+    - github.com/aws-controllers-k8s/runtime
+    - github.com/aws/aws-sdk-go
+    - github.com/go-logr/logr
+    - github.com/spf13/pflag
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - sigs.k8s.io/controller-runtime
+    build_and_package_tools:
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/controller/main.go,
+    pkg/resource/elasticsearch_domain/delta.go, pkg/resource/elasticsearch_domain/descriptor.go, pkg/resource/elasticsearch_domain/identifiers.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-controllers-k8s/elasticsearchservice-controller/blob/main/README.md
+  path: README.md
+  blob_sha: 1ff4d31050a3e4d3dbe95cf7135711f09d59f687
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 39686bf3980d4ef3f20f617dff3c1a2c77376e07
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: bad8066947622e7c0f5f512581ceb3ac1e3a4e04
+  retrieved: true
+- type: manifest
+  path: test/e2e/requirements.txt
+  blob_sha: b471b3d0d8b0df2bd5b4c39f2b546678042bb888
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 23955
+    Smarty: 1300
+    Makefile: 564
+    Go: 192
+- type: Git tree
+  status: captured
+  sha: b2bc191ad175bba2fef7c6601a8977a1b60781b4
+  truncated: false
+- type: source_file
+  path: cmd/controller/main.go
+  blob_sha: 3e7439354fea6ca51b9b54d531f96c088c45cbc1
+  retrieved: true
+- type: source_file
+  path: pkg/resource/elasticsearch_domain/delta.go
+  blob_sha: 2d692c96af9e539d5e94ff88e14dcc4167466b95
+  retrieved: true
+- type: source_file
+  path: pkg/resource/elasticsearch_domain/descriptor.go
+  blob_sha: de5eb398a955e66876aa5d93f1393ea6aca4e132
+  retrieved: true
+- type: source_file
+  path: pkg/resource/elasticsearch_domain/identifiers.go
+  blob_sha: 9dcbe3e054a48327cabfd8ff09bc3628baa53ca8
+  retrieved: true

@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:55:34+00:00'
+evidence_fingerprint: 731d290071c38d64a48e60cf16b0beee13e3a76d57f0171daac4a0c7c247592c
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/APICenter-Analyzer
+  repository_id: 750475703
+  url: https://github.com/Azure/APICenter-Analyzer
+  description: Analyze your API Specs with Azure API Center (Preview)
+  default_branch: preview
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T10:25:18Z'
+  stars: 25
+  readme_url: https://github.com/Azure/APICenter-Analyzer/blob/preview/README.md
+  readme_path: README.md
+  readme_sha: 299d2a8c1500adf9eaa4471ed789b48614e45cdd
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/analyzeAndUpload.ts
+  - src/client/ApiCenterClient.ts
+  - src/client/IApiCenterClient.ts
+  - src/constants.ts
+  repository_tree:
+    status: captured
+    sha: e4f04cb1a8f3267219aabec31d8639fb6886695e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure API Center is a service that helps you develop and maintain a structured inventory of your organization’s
+    APIs. With API Center, you can track all of your APIs in a centralized location, regardless of their type, lifecycle
+    stage, or deployment location. API Center enables API discovery, reuse, and governance empowering API Platform
+    Teams.
+  why_used: Analyze your API Specs with Azure API Center (Preview)
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    - TypeScript
+    - PowerShell
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/functions'
+    - '@azure/identity'
+    - '@azure/ms-rest-js'
+    - '@stoplight/spectral-core'
+    - '@stoplight/spectral-parsers'
+    - '@stoplight/spectral-ruleset-bundler'
+    - '@stoplight/spectral-runtime'
+    - '@types/jest'
+    - '@types/node'
+    - jest
+    - rimraf
+    - ts-jest
+    - ts-node
+    - ts-node-dev
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/analyzeAndUpload.ts,
+    src/client/ApiCenterClient.ts, src/client/IApiCenterClient.ts, src/constants.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/APICenter-Analyzer/blob/preview/README.md
+  path: README.md
+  blob_sha: 299d2a8c1500adf9eaa4471ed789b48614e45cdd
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c2a962c3261ca6c0f6e268df6784bd25eb47f7a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 65683
+    TypeScript: 26192
+    PowerShell: 4077
+    Shell: 3864
+    JavaScript: 161
+- type: Git tree
+  status: captured
+  sha: e4f04cb1a8f3267219aabec31d8639fb6886695e
+  truncated: false
+- type: source_file
+  path: src/analyzeAndUpload.ts
+  blob_sha: 4386bdff5c91b41afeea2434019742e35367bee0
+  retrieved: true
+- type: source_file
+  path: src/client/ApiCenterClient.ts
+  blob_sha: 18f61caf866a48696823445eff2f3a9e6cfaac0d
+  retrieved: true
+- type: source_file
+  path: src/client/IApiCenterClient.ts
+  blob_sha: db118070d051e1dfc964f8d32ccc15cfd88e0e31
+  retrieved: true
+- type: source_file
+  path: src/constants.ts
+  blob_sha: f6a85903cda3c15329d689f192e9498e66c26680
+  retrieved: true

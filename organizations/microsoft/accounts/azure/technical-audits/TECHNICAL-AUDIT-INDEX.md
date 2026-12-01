@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-11-30T16:20:53+00:00
+Updated: 2026-12-01T09:14:48+00:00
 
 ## Status counts
 
-- evidence_only: 49
+- evidence_only: 55
 
 ## Repository dossiers
 
@@ -57,5 +57,11 @@ Updated: 2026-11-30T16:20:53+00:00
 | aoai-workshop-695482240 | evidence_only | [aoai-workshop-695482240.md](aoai-workshop-695482240.md) | [aoai-workshop-695482240.yaml](aoai-workshop-695482240.yaml) |
 | aodv2-968988931 | evidence_only | [aodv2-968988931.md](aodv2-968988931.md) | [aodv2-968988931.yaml](aodv2-968988931.yaml) |
 | ap5gc-vendor-tools-603199656 | evidence_only | [ap5gc-vendor-tools-603199656.md](ap5gc-vendor-tools-603199656.md) | [ap5gc-vendor-tools-603199656.yaml](ap5gc-vendor-tools-603199656.yaml) |
+| api-management-295485450 | evidence_only | [api-management-295485450.md](api-management-295485450.md) | [api-management-295485450.yaml](api-management-295485450.yaml) |
+| apicenter-analyzer-750475703 | evidence_only | [apicenter-analyzer-750475703.md](apicenter-analyzer-750475703.md) | [apicenter-analyzer-750475703.yaml](apicenter-analyzer-750475703.yaml) |
+| apicenter-portal-starter-772751538 | evidence_only | [apicenter-portal-starter-772751538.md](apicenter-portal-starter-772751538.md) | [apicenter-portal-starter-772751538.yaml](apicenter-portal-starter-772751538.yaml) |
+| apimanagement-authorizations-493445325 | evidence_only | [apimanagement-authorizations-493445325.md](apimanagement-authorizations-493445325.md) | [apimanagement-authorizations-493445325.yaml](apimanagement-authorizations-493445325.yaml) |
+| arm-private-deployment-383427875 | evidence_only | [arm-private-deployment-383427875.md](arm-private-deployment-383427875.md) | [arm-private-deployment-383427875.yaml](arm-private-deployment-383427875.yaml) |
+| armtemplates-238561155 | evidence_only | [armtemplates-238561155.md](armtemplates-238561155.md) | [armtemplates-238561155.yaml](armtemplates-238561155.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

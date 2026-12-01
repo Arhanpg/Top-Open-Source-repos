@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-11-30T16:20:52+00:00
+Updated: 2026-12-01T09:14:46+00:00
 
 ## Status counts
 
-- evidence_only: 56
+- evidence_only: 62
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -60,6 +60,12 @@ Updated: 2026-11-30T16:20:52+00:00
 | aws-appsync-refarch-microservices-230346805 | evidence_only | [aws-appsync-refarch-microservices-230346805.md](aws-appsync-refarch-microservices-230346805.md) | [aws-appsync-refarch-microservices-230346805.yaml](aws-appsync-refarch-microservices-230346805.yaml) |
 | aws-appsync-refarch-offline-261593844 | evidence_only | [aws-appsync-refarch-offline-261593844.md](aws-appsync-refarch-offline-261593844.md) | [aws-appsync-refarch-offline-261593844.yaml](aws-appsync-refarch-offline-261593844.yaml) |
 | aws-appsync-relay-151639295 | evidence_only | [aws-appsync-relay-151639295.md](aws-appsync-relay-151639295.md) | [aws-appsync-relay-151639295.yaml](aws-appsync-relay-151639295.yaml) |
+| aws-appsync-survey-tool-198919221 | evidence_only | [aws-appsync-survey-tool-198919221.md](aws-appsync-survey-tool-198919221.md) | [aws-appsync-survey-tool-198919221.yaml](aws-appsync-survey-tool-198919221.yaml) |
+| aws-appsync-visualization-with-athena-app-202016782 | evidence_only | [aws-appsync-visualization-with-athena-app-202016782.md](aws-appsync-visualization-with-athena-app-202016782.md) | [aws-appsync-visualization-with-athena-app-202016782.yaml](aws-appsync-visualization-with-athena-app-202016782.yaml) |
+| aws-cfn-resource-bridge-13158324 | evidence_only | [aws-cfn-resource-bridge-13158324.md](aws-cfn-resource-bridge-13158324.md) | [aws-cfn-resource-bridge-13158324.yaml](aws-cfn-resource-bridge-13158324.yaml) |
+| aws-cloudtrail-alexa-64876585 | evidence_only | [aws-cloudtrail-alexa-64876585.md](aws-cloudtrail-alexa-64876585.md) | [aws-cloudtrail-alexa-64876585.yaml](aws-cloudtrail-alexa-64876585.yaml) |
+| aws-codepipeline-block-production-74646905 | evidence_only | [aws-codepipeline-block-production-74646905.md](aws-codepipeline-block-production-74646905.md) | [aws-codepipeline-block-production-74646905.yaml](aws-codepipeline-block-production-74646905.yaml) |
+| aws-cognito-angular-quickstart-60629432 | evidence_only | [aws-cognito-angular-quickstart-60629432.md](aws-cognito-angular-quickstart-60629432.md) | [aws-cognito-angular-quickstart-60629432.yaml](aws-cognito-angular-quickstart-60629432.yaml) |
 | aws-mimic-iiitoomop-91026662 | evidence_only | [aws-mimic-iiitoomop-91026662.md](aws-mimic-iiitoomop-91026662.md) | [aws-mimic-iiitoomop-91026662.yaml](aws-mimic-iiitoomop-91026662.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |

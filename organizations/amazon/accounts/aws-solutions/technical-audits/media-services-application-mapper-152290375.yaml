@@ -1,0 +1,178 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:54:30+00:00'
+evidence_fingerprint: 57b1159a43080b057241c4b1296b67cd9bd786c8e4e856e68b98826891f32c21
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/media-services-application-mapper
+  repository_id: 152290375
+  url: https://github.com/aws-solutions/media-services-application-mapper
+  description: Media Services Application Mapper is a browser-based tool that allows operators to visualize the
+    structure and logical connections among AWS Media Services and supporting services in the cloud. The tool can
+    be used as a top-down resource monitoring tool when integrated with CloudWatch.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-30T19:27:53Z'
+  stars: 81
+  readme_url: https://github.com/aws-solutions/media-services-application-mapper/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c4f83d8103bd88fd2e1ca594d402a921c8162261
+  manifest_paths:
+  - deployment/requirements.txt
+  - deployment/cdk-solution-helper/package.json
+  - source/cdk/package.json
+  - source/events/requirements.txt
+  - source/html/package.json
+  - source/msam/requirements.txt
+  source_files_inspected:
+  - source/html/js/app/server.js
+  - deployment/cdk-solution-helper/index.js
+  - source/msam/app.py
+  - source/cdk/lib/media-services-application-mapper.ts
+  repository_tree:
+    status: captured
+    sha: 602117fe1174eaa01a65221ebe891b3bc68d8e82
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: Media Services Application Mapper is a browser-based tool that allows operators to visualize the structure
+    and logical connections among AWS Media Services and supporting services in the cloud. The tool can be used
+    as a top-down resource monitoring tool when integrated with CloudWatch.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - TypeScript
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/cli'
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@fortawesome/fontawesome-free'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-requests-auth
+    - babel-jest
+    - bootstrap
+    - bootstrap-datepicker
+    - boto3
+    - botocore
+    - cdk-nag
+    - cfn-lint
+    - chalice
+    - constructs
+    - core-js
+    - coverage
+    - crhelper
+    - defusedxml
+    - fuse.js
+    - jest
+    - jest-environment-jsdom
+    - jquery
+    - jqueryui
+    - js-cookie
+    - jsonpath_ng
+    - lodash
+    - lodash-es
+    - machina
+    - material-icons
+    - moment
+    - networkx
+    - object-hash
+    - pylint
+    - renderjson
+    - requests
+    - showdown
+    - stringcase
+    - svg.js
+    - tabulator-tables
+    - testresources
+    - ts-jest
+    - ts-node
+    - typescript
+    - urllib3
+    - vis-network
+    - xss
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/html/js/app/server.js,
+    deployment/cdk-solution-helper/index.js, source/msam/app.py, source/cdk/lib/media-services-application-mapper.ts'
+  setup_and_usage:
+  - 'Installation Guide: Go here for more information on installing MSAM into your AWS account.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/media-services-application-mapper/blob/main/README.md
+  path: README.md
+  blob_sha: c4f83d8103bd88fd2e1ca594d402a921c8162261
+  retrieved: true
+- type: manifest
+  path: deployment/requirements.txt
+  blob_sha: a1e4906c2dcfc36d6448ed934960118c034a1b34
+  retrieved: true
+- type: manifest
+  path: deployment/cdk-solution-helper/package.json
+  blob_sha: 28282ef5ba9503a6c7dee091c22d8c5ff0435f71
+  retrieved: true
+- type: manifest
+  path: source/cdk/package.json
+  blob_sha: 673c9e4b784e6136daf6378974b24c9e16b5fd96
+  retrieved: true
+- type: manifest
+  path: source/events/requirements.txt
+  blob_sha: 258e6aabfefa60e8e7d59eebc36116553c2d3550
+  retrieved: true
+- type: manifest
+  path: source/html/package.json
+  blob_sha: 4f2c93b5a864c4bbcce6b86090998b7f998b046e
+  retrieved: true
+- type: manifest
+  path: source/msam/requirements.txt
+  blob_sha: c7d9e6b2dd9dbaffc25764aa1fd7f1f675683fec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 397630
+    Python: 334530
+    TypeScript: 79515
+    HTML: 61266
+    Shell: 23516
+- type: Git tree
+  status: captured
+  sha: 602117fe1174eaa01a65221ebe891b3bc68d8e82
+  truncated: false
+- type: source_file
+  path: source/html/js/app/server.js
+  blob_sha: 40fe36601ce3309449a37064f5222c4a005be516
+  retrieved: true
+- type: source_file
+  path: deployment/cdk-solution-helper/index.js
+  blob_sha: 62bc38cd2d5850b24e5384a9ca4a903beee00ac8
+  retrieved: true
+- type: source_file
+  path: source/msam/app.py
+  blob_sha: 76a0b3e0af0fc137c86c685ecbbd575dce049af0
+  retrieved: true
+- type: source_file
+  path: source/cdk/lib/media-services-application-mapper.ts
+  blob_sha: 8ba6e9f9ab337cfcf227827c686ff81ec3512811
+  retrieved: true

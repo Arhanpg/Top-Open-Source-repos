@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:06:46+00:00'
+evidence_fingerprint: 92fdf6843c2d45ed825a18e747f76e6050fe9f514431c80cafb3a8f898f5438a
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/aef-data-orchestration
+  repository_id: 819074298
+  url: https://github.com/GoogleCloudPlatform/aef-data-orchestration
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-25T21:47:20Z'
+  stars: 2
+  readme_url: https://github.com/GoogleCloudPlatform/aef-data-orchestration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d26252c77c9aeb07e5acd64fcc6d858940d1272a
+  manifest_paths: []
+  source_files_inspected:
+  - composer-dags/demo_pipeline_composer.py
+  - workflows-generator/commons.py
+  - workflows-generator/composer-templates/dataflow_flextemplate_job_executor.py
+  - workflows-generator/composer-templates/dataform_tag_executor.py
+  repository_tree:
+    status: captured
+    sha: 136247f20066c2abad72a8747d6e9b432ac12e01
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '***Note:*** For a comprehensive installation guide of all the AEF repositories together, please look
+    here.'
+  why_used: '***Note:*** For a comprehensive installation guide of all the AEF repositories together, please look
+    here.'
+  core_features:
+  - name: '***Abstracted Pipeline Definition:*** Conveniently define your batch data pipelines using the intuitive
+      concepts of LEVEL, THREAD, and STEP.'
+    description: '***Abstracted Pipeline Definition:*** Conveniently define your batch data pipelines using the
+      intuitive concepts of LEVEL, THREAD, and STEP.'
+    evidence:
+    - README.md#Key Features
+  - name: '***Manual Execution:*** Option to directly run ***workflows_generator.py*** for on-demand creation.'
+    description: '***Manual Execution:*** Option to directly run ***workflows_generator.py*** for on-demand creation.'
+    evidence:
+    - README.md#Key Features
+  - name: '***CI/CD Integration:*** Effortlessly streamline your Cloud Workflows or Cloud Composer DAGs generation
+      within your CI/CD pipeline.'
+    description: '***CI/CD Integration:*** Effortlessly streamline your Cloud Workflows or Cloud Composer DAGs generation
+      within your CI/CD pipeline.'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: composer-dags/demo_pipeline_composer.py,
+    workflows-generator/commons.py, workflows-generator/composer-templates/dataflow_flextemplate_job_executor.py,
+    workflows-generator/composer-templates/dataform_tag_executor.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/aef-data-orchestration/blob/main/README.md
+  path: README.md
+  blob_sha: d26252c77c9aeb07e5acd64fcc6d858940d1272a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 56512
+    HCL: 18933
+    Shell: 1568
+- type: Git tree
+  status: captured
+  sha: 136247f20066c2abad72a8747d6e9b432ac12e01
+  truncated: false
+- type: source_file
+  path: composer-dags/demo_pipeline_composer.py
+  blob_sha: a442d94fa89ab6432dca32791135a87aa5c02ac3
+  retrieved: true
+- type: source_file
+  path: workflows-generator/commons.py
+  blob_sha: 992fbcd1203023fc4b56c2a0516211ec31cd9dba
+  retrieved: true
+- type: source_file
+  path: workflows-generator/composer-templates/dataflow_flextemplate_job_executor.py
+  blob_sha: 914395cdffc345d18f26cd1fe060907d1345bba6
+  retrieved: true
+- type: source_file
+  path: workflows-generator/composer-templates/dataform_tag_executor.py
+  blob_sha: e63f70a41e7df30940fd0a82b8a0a6235cbaed38
+  retrieved: true

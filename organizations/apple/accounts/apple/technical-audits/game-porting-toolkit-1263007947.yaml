@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:12:46+00:00'
+evidence_fingerprint: d16b6f78bfc751cb4f97b34e016c4abb151801ca064367db808b6c5b8a1d0ca2
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/game-porting-toolkit
+  repository_id: 1263007947
+  url: https://github.com/apple/game-porting-toolkit
+  description: Resources for porting games and engines to Apple platforms
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-08T14:39:39Z'
+  stars: 236
+  readme_url: https://github.com/apple/game-porting-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e7d73d9dce149001fcb1a8de0999bd85d478d026
+  manifest_paths:
+  - samples/StartingAGamePortWithMetal/CMakeLists.txt
+  source_files_inspected:
+  - samples/StartingAGamePortWithMetal/01 - AppLifecycle/GameCoordinatorController.h
+  - samples/StartingAGamePortWithMetal/01 - AppLifecycle/GameCoordinatorController.mm
+  - samples/StartingAGamePortWithMetal/01 - AppLifecycle/iOS/GameApplication.h
+  - samples/StartingAGamePortWithMetal/01 - AppLifecycle/iOS/GameApplication.m
+  repository_tree:
+    status: captured
+    sha: 928031e5ed6400aaff71612573d4cbf1bac39e7d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '🔗 Jump to: Overview · Feedback · Getting started · Skills · Samples · License'
+  why_used: Resources for porting games and engines to Apple platforms
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/StartingAGamePortWithMetal/01
+    - AppLifecycle/GameCoordinatorController.h, samples/StartingAGamePortWithMetal/01 - AppLifecycle/GameCoordinatorController.mm,
+    samples/StartingAGamePortWithMetal/01 - AppLifecycle/iOS/GameApplication.h, samples/StartingAGamePortWithMetal/01
+    - AppLifecycle/iOS/GameApplication.m'
+  setup_and_usage:
+  - 'Installation: Clone with submodules so metal-cpp is populated:'
+  - 'Installation: git clone --recurse-submodules https://github.com/apple/game-porting-toolkit.git'
+  - 'Installation: If you already cloned without it, run:'
+  - 'Installation: git submodule update --init --recursive'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/game-porting-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: e7d73d9dce149001fcb1a8de0999bd85d478d026
+  retrieved: true
+- type: manifest
+  path: samples/StartingAGamePortWithMetal/CMakeLists.txt
+  blob_sha: 6448a7293501697bd5905225f7539282ac0bef1a
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 928031e5ed6400aaff71612573d4cbf1bac39e7d
+  truncated: false
+- type: source_file
+  path: samples/StartingAGamePortWithMetal/01 - AppLifecycle/GameCoordinatorController.h
+  blob_sha: 32204561c91b225a98da4231671a364ebcb7b672
+  retrieved: true
+- type: source_file
+  path: samples/StartingAGamePortWithMetal/01 - AppLifecycle/GameCoordinatorController.mm
+  blob_sha: 36b2ad6e6a9a4f9d87e7644d3b521b1278b54e8c
+  retrieved: true
+- type: source_file
+  path: samples/StartingAGamePortWithMetal/01 - AppLifecycle/iOS/GameApplication.h
+  blob_sha: df78b312e7fd843b1acdec5d9ecfd075c597d05e
+  retrieved: true
+- type: source_file
+  path: samples/StartingAGamePortWithMetal/01 - AppLifecycle/iOS/GameApplication.m
+  blob_sha: 57ead34183f06631ea41d19865164a3080e243eb
+  retrieved: true

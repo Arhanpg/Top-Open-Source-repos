@@ -1,10 +1,10 @@
 # Technical audits — aws-controllers-k8s
 
-Updated: 2026-11-30T16:20:50+00:00
+Updated: 2026-12-01T09:14:47+00:00
 
 ## Status counts
 
-- evidence_only: 42
+- evidence_only: 48
 
 ## Repository dossiers
 
@@ -51,4 +51,10 @@ Updated: 2026-11-30T16:20:50+00:00
 | ec2-controller-384189428 | evidence_only | [ec2-controller-384189428.md](ec2-controller-384189428.md) | [ec2-controller-384189428.yaml](ec2-controller-384189428.yaml) |
 | ecr-controller-333624431 | evidence_only | [ecr-controller-333624431.md](ecr-controller-333624431.md) | [ecr-controller-333624431.yaml](ecr-controller-333624431.yaml) |
 | ecrpublic-controller-894108420 | evidence_only | [ecrpublic-controller-894108420.md](ecrpublic-controller-894108420.md) | [ecrpublic-controller-894108420.yaml](ecrpublic-controller-894108420.yaml) |
+| ecs-controller-624190314 | evidence_only | [ecs-controller-624190314.md](ecs-controller-624190314.md) | [ecs-controller-624190314.yaml](ecs-controller-624190314.yaml) |
+| efs-controller-746469234 | evidence_only | [efs-controller-746469234.md](efs-controller-746469234.md) | [efs-controller-746469234.yaml](efs-controller-746469234.yaml) |
+| eks-controller-384186632 | evidence_only | [eks-controller-384186632.md](eks-controller-384186632.md) | [eks-controller-384186632.yaml](eks-controller-384186632.yaml) |
+| elasticache-controller-333632977 | evidence_only | [elasticache-controller-333632977.md](elasticache-controller-333632977.md) | [elasticache-controller-333632977.yaml](elasticache-controller-333632977.yaml) |
+| elasticsearchservice-controller-350729237 | evidence_only | [elasticsearchservice-controller-350729237.md](elasticsearchservice-controller-350729237.md) | [elasticsearchservice-controller-350729237.yaml](elasticsearchservice-controller-350729237.yaml) |
+| elbv2-controller-624195443 | evidence_only | [elbv2-controller-624195443.md](elbv2-controller-624195443.md) | [elbv2-controller-624195443.yaml](elbv2-controller-624195443.yaml) |
 | github-397711626 | evidence_only | [github-397711626.md](github-397711626.md) | [github-397711626.yaml](github-397711626.yaml) |

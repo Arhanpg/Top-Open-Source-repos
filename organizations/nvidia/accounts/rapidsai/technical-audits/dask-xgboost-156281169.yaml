@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:51:42+00:00'
+evidence_fingerprint: c4187b394fcd6c6b320992a53da134a1a318f0aeefff7ca52c5ca2658526d3b2
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/dask-xgboost
+  repository_id: 156281169
+  url: https://github.com/rapidsai/dask-xgboost
+  description: 'Fork of dask/dask-xgboost for RAPIDS + Dask-XGBoost integration '
+  default_branch: dask-cudf
+  license_spdx: BSD-3-Clause
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2020-08-10T21:17:16Z'
+  stars: 10
+  readme_url: https://github.com/rapidsai/dask-xgboost/blob/dask-cudf/README.rst
+  readme_path: README.rst
+  readme_sha: 2191da3290a12fc88a52237ecd82488064ba66de
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - dask_xgboost/__init__.py
+  - dask_xgboost/core.py
+  - dask_xgboost/tracker.py
+  - setup.py
+  repository_tree:
+    status: captured
+    sha: e6005a4ba248e15a588092bd44fbd618d50a6d77
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Dask-XGBoost ============
+  why_used: Fork of dask/dask-xgboost for RAPIDS + Dask-XGBoost integration
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - dask
+    - distributed
+    - xgboost
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dask_xgboost/__init__.py,
+    dask_xgboost/core.py, dask_xgboost/tracker.py, setup.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/dask-xgboost/blob/dask-cudf/README.rst
+  path: README.rst
+  blob_sha: 2191da3290a12fc88a52237ecd82488064ba66de
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: aae7dc99cbfeccd77f749961f56c8d8c86a54922
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 591d4744669de01632e0e2642b15c968eedbb74c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 40027
+- type: Git tree
+  status: captured
+  sha: e6005a4ba248e15a588092bd44fbd618d50a6d77
+  truncated: false
+- type: source_file
+  path: dask_xgboost/__init__.py
+  blob_sha: d016745059b5999ed0b940e75e68dc6f61ae5f2e
+  retrieved: true
+- type: source_file
+  path: dask_xgboost/core.py
+  blob_sha: b19b6785c83717b47928758a2c8dd437141409fc
+  retrieved: true
+- type: source_file
+  path: dask_xgboost/tracker.py
+  blob_sha: 0bbe6b1a4e408cfe2105338a1c7f4715c4b5fc1b
+  retrieved: true
+- type: source_file
+  path: setup.py
+  blob_sha: 591d4744669de01632e0e2642b15c968eedbb74c
+  retrieved: true

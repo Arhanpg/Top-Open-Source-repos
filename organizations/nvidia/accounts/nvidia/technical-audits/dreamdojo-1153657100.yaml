@@ -1,0 +1,204 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:05:18+00:00'
+evidence_fingerprint: eee4a5a06a38d69337a91c5feca011b7b40b92ca5bd25aafe0675b7ad4a3939b
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/DreamDojo
+  repository_id: 1153657100
+  url: https://github.com/NVIDIA/DreamDojo
+  description: 'Official Codebase for "DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos"
+    (ICML 2026)'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-21T19:03:33Z'
+  stars: 1133
+  readme_url: https://github.com/NVIDIA/DreamDojo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 697880c51b19451cb2a7a4db83bbc75633b57dae
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - packages/cosmos-cuda/pyproject.toml
+  - packages/cosmos-gradio/pyproject.toml
+  - packages/cosmos-oss/Dockerfile
+  - packages/cosmos-oss/pyproject.toml
+  source_files_inspected:
+  - external/lam_project/main.py
+  - bin/entrypoint.sh
+  - bin/release.sh
+  - bin/uv_lock.sh
+  repository_tree:
+    status: captured
+    sha: 8ea2b6fcb8e83b17bef087e900c501875f85433c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*DreamDojo* is an interactive world model that learns from large-scale human videos. In short, we made
+    the following key contributions:'
+  why_used: 'Official Codebase for "DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos" (ICML
+    2026)'
+  core_features:
+  - name: '**A large-scale video dataset.** 44k hours of diverse human egocentric videos, the largest dataset to
+      date for world model pretraining.'
+    description: '**A large-scale video dataset.** 44k hours of diverse human egocentric videos, the largest dataset
+      to date for world model pretraining.'
+    evidence:
+    - README.md#🔥 Highlights
+  - name: '**A foundation world model.** The first robot world model of its kind that demonstrates strong generalization
+      to diverse objects and environments after post-tra'
+    description: '**A foundation world model.** The first robot world model of its kind that demonstrates strong
+      generalization to diverse objects and environments after post-training.'
+    evidence:
+    - README.md#🔥 Highlights
+  - name: '**A distillation pipeline.** After distillation, our model can achieve long-horizon autoregressive generation,
+      with stable real-time interactions at 10 FPS for '
+    description: '**A distillation pipeline.** After distillation, our model can achieve long-horizon autoregressive
+      generation, with stable real-time interactions at 10 FPS for over 1 minute.'
+    evidence:
+    - README.md#🔥 Highlights
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    - Just
+    frameworks_and_libraries: []
+    dependencies:
+    - albumentations
+    - attrs
+    - av
+    - better-profanity
+    - boto3
+    - click
+    - cosmos-oss
+    - decord
+    - diffusers
+    - einops
+    - fastparquet
+    - ftfy
+    - fvcore
+    - gradio
+    - h11
+    - huggingface-hub
+    - hydra-core
+    - imageio
+    - iopath
+    - ipdb
+    - loguru
+    - mediapy
+    - megatron-core
+    - ml-dtypes
+    - modelscope
+    - multi-storage-client
+    - nltk
+    - numpy
+    - numpydantic
+    - nvidia-ml-py
+    - omegaconf
+    - opencv-python
+    - pandas
+    - peft
+    - pillow
+    - protobuf
+    - pyarrow
+    - pycocotools
+    - pydantic
+    - pydantic-settings
+    - pyinstrument
+    - pytest
+    - pyyaml
+    - qwen-vl-utils
+    - retinaface-py
+    - safetensors
+    - scikit-image
+    - scipy
+    - sentencepiece
+    - setuptools
+    - termcolor
+    - torch
+    - tqdm
+    - transformers
+    - typing-extensions
+    - tyro
+    - wandb
+    - webdataset
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: external/lam_project/main.py,
+    bin/entrypoint.sh, bin/release.sh, bin/uv_lock.sh'
+  setup_and_usage:
+  - '🕹️ Quick Start: - Latent Action Model Training'
+  - '🕹️ Quick Start: - DreamDojo Pretraining'
+  - '🕹️ Quick Start: - DreamDojo Post-Training'
+  - '🕹️ Quick Start: - DreamDojo Distillation'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/DreamDojo/blob/main/README.md
+  path: README.md
+  blob_sha: 697880c51b19451cb2a7a4db83bbc75633b57dae
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: c80af79df74be43dccf5571d526181819e3e51db
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: d107b22bf6c5abcd7cad63ab2c146b5939ff521a
+  retrieved: true
+- type: manifest
+  path: packages/cosmos-cuda/pyproject.toml
+  blob_sha: 6b23528bf18b5386ef8be9fdced0cccaae31c7fe
+  retrieved: true
+- type: manifest
+  path: packages/cosmos-gradio/pyproject.toml
+  blob_sha: 1dca22cd682f07eabc0485c9b2e91a164e3d8f6c
+  retrieved: true
+- type: manifest
+  path: packages/cosmos-oss/Dockerfile
+  blob_sha: c80af79df74be43dccf5571d526181819e3e51db
+  retrieved: true
+- type: manifest
+  path: packages/cosmos-oss/pyproject.toml
+  blob_sha: 1712289336f2f3dff24b3f8dab540e9f5f737f42
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5516261
+    Shell: 26571
+    Dockerfile: 9535
+    Just: 5354
+- type: Git tree
+  status: captured
+  sha: 8ea2b6fcb8e83b17bef087e900c501875f85433c
+  truncated: false
+- type: source_file
+  path: external/lam_project/main.py
+  blob_sha: 52964d0acd88ce9eaacd73a3c589b047ab383aa7
+  retrieved: true
+- type: source_file
+  path: bin/entrypoint.sh
+  blob_sha: 23f01a6162faf20c8686b3730a07bd578a97f7c3
+  retrieved: true
+- type: source_file
+  path: bin/release.sh
+  blob_sha: 417646d43e1a06a6b8eea2c0f3320a4180ea04e4
+  retrieved: true
+- type: source_file
+  path: bin/uv_lock.sh
+  blob_sha: 6d831ed229879a5ed42a649b5874efd79d5a6d04
+  retrieved: true

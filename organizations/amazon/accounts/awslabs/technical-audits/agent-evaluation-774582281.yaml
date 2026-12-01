@@ -1,0 +1,225 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:12:30+00:00'
+evidence_fingerprint: 4e5f1a5a868f532a5d1d7239997acc2c10076c914cee9242c80504a59708ab5f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/agent-evaluation
+  repository_id: 774582281
+  url: https://github.com/awslabs/agent-evaluation
+  description: A generative AI-powered framework for testing virtual agents.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-15T18:10:34Z'
+  stars: 377
+  readme_url: https://github.com/awslabs/agent-evaluation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 48683938cddf6dad762059691cb1c6db3c6a5326
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - samples/aws_step_functions_deployment/requirements.txt
+  - samples/streamlit_app/requirements.txt
+  - samples/aws_step_functions_deployment/layers/agent-evaluation/requirements.txt
+  source_files_inspected:
+  - src/agenteval/cli.py
+  - samples/aws_step_functions_deployment/app.py
+  - src/agenteval/__init__.py
+  - src/agenteval/conversation.py
+  repository_tree:
+    status: captured
+    sha: 04e5542e9fc8ff920e36e0f297afaf1032b25062
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Agent Evaluation is a generative AI-powered framework for testing virtual agents.
+  why_used: A generative AI-powered framework for testing virtual agents.
+  core_features:
+  - name: Built-in support for popular AWS services including Amazon Bedrock, Amazon Q Business, and Amazon SageMaker.
+      You can also bring your own agent to test using Age
+    description: Built-in support for popular AWS services including Amazon Bedrock, Amazon Q Business, and Amazon
+      SageMaker. You can also bring your own agent to test using Agent Evaluation.
+    evidence:
+    - README.md#✨ Key features
+  - name: Orchestrate concurrent, multi-turn conversations with your agent while evaluating its responses.
+    description: Orchestrate concurrent, multi-turn conversations with your agent while evaluating its responses.
+    evidence:
+    - README.md#✨ Key features
+  - name: Define hooks to perform additional tasks such as integration testing.
+    description: Define hooks to perform additional tasks such as integration testing.
+    evidence:
+    - README.md#✨ Key features
+  - name: Can be incorporated into CI/CD pipelines to expedite the time to delivery while maintaining the stability
+      of agents in production environments.
+    description: Can be incorporated into CI/CD pipelines to expedite the time to delivery while maintaining the
+      stability of agents in production environments.
+    evidence:
+    - README.md#✨ Key features
+  technology_stack:
+    languages:
+    - Python
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - Faker
+    - GitPython
+    - Jinja2
+    - Markdown
+    - MarkupSafe
+    - PyYAML
+    - Pygments
+    - SQLAlchemy
+    - agent-evaluation
+    - altair
+    - annotated-types
+    - attrs
+    - aws-cdk-lib
+    - beautifulsoup4
+    - blinker
+    - boto3
+    - botocore
+    - cachetools
+    - certifi
+    - charset-normalizer
+    - click
+    - constructs
+    - contourpy
+    - cycler
+    - entrypoints
+    - favicon
+    - fonttools
+    - gitdb
+    - htbuilder
+    - idna
+    - jinja2
+    - jmespath
+    - jsonpath-ng
+    - jsonschema
+    - jsonschema-specifications
+    - kiwisolver
+    - lxml
+    - markdown-it-py
+    - markdownlit
+    - matplotlib
+    - mdurl
+    - more-itertools
+    - narwhals
+    - numpy
+    - packaging
+    - pandas
+    - pathlib
+    - pillow
+    - plotly
+    - ply
+    - prometheus_client
+    - protobuf
+    - pyarrow
+    - pydantic
+    - pydantic_core
+    - pydeck
+    - pymdown-extensions
+    - pyparsing
+    - python-dateutil
+    - pytz
+    - pyyaml
+    - referencing
+    - requests
+    - rich
+    - rpds-py
+    - s3transfer
+    - six
+    - smmap
+    - soupsieve
+    - st-annotated-text
+    - st-theme
+    - streamlit
+    - streamlit-camera-input-live
+    - streamlit-card
+    - streamlit-embedcode
+    - streamlit-extras
+    - streamlit-faker
+    - streamlit-image-coordinates
+    - streamlit-keyup
+    - streamlit-toggle-switch
+    - streamlit-vertical-slider
+    - tenacity
+    - toml
+    - tornado
+    - typing_extensions
+    - tzdata
+    - urllib3
+    - validators
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/agenteval/cli.py,
+    samples/aws_step_functions_deployment/app.py, src/agenteval/__init__.py, src/agenteval/conversation.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/agent-evaluation/blob/main/README.md
+  path: README.md
+  blob_sha: 48683938cddf6dad762059691cb1c6db3c6a5326
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f11bf5180a73a146736450044cd3dd1fcf471c81
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f654f2603db537beefb2fa5c6d425eabf09ce233
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: e5b339aa32e2edb166b22c86eba893f2f862d5d5
+  retrieved: true
+- type: manifest
+  path: samples/aws_step_functions_deployment/requirements.txt
+  blob_sha: 0b10bcc5367c7a4b7c6e03b7bdfd3c2b953c5356
+  retrieved: true
+- type: manifest
+  path: samples/streamlit_app/requirements.txt
+  blob_sha: 1d7efbad15907d509d1d5ac46c1d59a97ff0ad2a
+  retrieved: true
+- type: manifest
+  path: samples/aws_step_functions_deployment/layers/agent-evaluation/requirements.txt
+  blob_sha: f3d84cfa854eb85b61476115f94f9472041694b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 113635
+    Jinja: 4438
+- type: Git tree
+  status: captured
+  sha: 04e5542e9fc8ff920e36e0f297afaf1032b25062
+  truncated: false
+- type: source_file
+  path: src/agenteval/cli.py
+  blob_sha: 33771197d171db7aa6e6fcfd72ab3a7d95097b60
+  retrieved: true
+- type: source_file
+  path: samples/aws_step_functions_deployment/app.py
+  blob_sha: bf4ff67d1670e9e5077bf05c80af67182a1a8bba
+  retrieved: true
+- type: source_file
+  path: src/agenteval/__init__.py
+  blob_sha: 01fd1b1019780bab5058e9cfdb121a83d59a88dd
+  retrieved: true
+- type: source_file
+  path: src/agenteval/conversation.py
+  blob_sha: 2d552e3a47e43562b358ec68c10f58e2aae16155
+  retrieved: true

@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:59:58+00:00'
+evidence_fingerprint: 9feb4ebf277b39a0883909ee130f740127f147fddcccc4ee9dbc16255851b25c
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/dlock
+  repository_id: 86292669
+  url: https://github.com/baidu/dlock
+  description: An effective and reliable Distributed Lock
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-03-27T04:57:07Z'
+  stars: 224
+  readme_url: https://github.com/baidu/dlock/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3ece5369a430417bb5d590c2713e4ca8fd54ee46
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/baidu/fsg/dlock/DistributedReentrantLock.java
+  - src/main/java/com/baidu/fsg/dlock/domain/DLockConfig.java
+  - src/main/java/com/baidu/fsg/dlock/domain/DLockEntity.java
+  - src/main/java/com/baidu/fsg/dlock/domain/DLockStatus.java
+  repository_tree:
+    status: captured
+    sha: badb748c2791e5b91958b5caca87586fa2d2011b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DLock - Distributed Lock ========================== In Chinese 中文版
+  why_used: An effective and reliable Distributed Lock
+  core_features:
+  - name: Atomic lock operation
+    description: Atomic lock operation
+    evidence:
+    - README.md#Features
+  - name: Reentrant ability
+    description: Reentrant ability
+    evidence:
+    - README.md#Features
+  - name: High performance lock model
+    description: High performance lock model
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - commons-collections
+    - commons-lang
+    - dlock
+    - jedis
+    - junit
+    - log4j-over-slf4j
+    - logback-classic
+    - maven-compiler-plugin
+    - maven-source-plugin
+    - slf4j-api
+    - spring-beans
+    - spring-context
+    - spring-core
+    - spring-test
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/baidu/fsg/dlock/DistributedReentrantLock.java,
+    src/main/java/com/baidu/fsg/dlock/domain/DLockConfig.java, src/main/java/com/baidu/fsg/dlock/domain/DLockEntity.java,
+    src/main/java/com/baidu/fsg/dlock/domain/DLockStatus.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/dlock/blob/master/README.md
+  path: README.md
+  blob_sha: 3ece5369a430417bb5d590c2713e4ca8fd54ee46
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: c84f0f539407350d813c4eee03880b0426838f9b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 69078
+- type: Git tree
+  status: captured
+  sha: badb748c2791e5b91958b5caca87586fa2d2011b
+  truncated: false
+- type: source_file
+  path: src/main/java/com/baidu/fsg/dlock/DistributedReentrantLock.java
+  blob_sha: 2479e53befb813d5513b9371d0ef9f011a651c78
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/baidu/fsg/dlock/domain/DLockConfig.java
+  blob_sha: caeca936b6ac0f69b333d7583b5d2b6f79a7c187
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/baidu/fsg/dlock/domain/DLockEntity.java
+  blob_sha: 69b25642fc60eb4a26b7640e185aa24e1235cde8
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/baidu/fsg/dlock/domain/DLockStatus.java
+  blob_sha: ba847201b827f74990967e7c844c276934699629
+  retrieved: true

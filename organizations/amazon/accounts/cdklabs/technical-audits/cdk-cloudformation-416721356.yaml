@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T09:12:39+00:00'
+evidence_fingerprint: 5bb6e4d80e70c40cbabfb4b4b9355a75d2ef410234b7e5f67dc378923ef1aaeb
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-cloudformation
+  repository_id: 416721356
+  url: https://github.com/cdklabs/cdk-cloudformation
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T23:26:56Z'
+  stars: 66
+  readme_url: https://github.com/cdklabs/cdk-cloudformation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 72e0a72617dea1715f7dfd878f5ff3313c8721a3
+  manifest_paths:
+  - package.json
+  - packages/@cdk-cloudformation/alexa-ask-skill/package.json
+  - packages/@cdk-cloudformation/aqua-enterprise-enforcer/package.json
+  - packages/@cdk-cloudformation/aqua-enterprise-kubeenforcer/package.json
+  - packages/@cdk-cloudformation/aqua-enterprise-scanner/package.json
+  - packages/@cdk-cloudformation/aqua-enterprise-server/package.json
+  source_files_inspected:
+  - packages/@cdk-cloudformation/alexa-ask-skill/src/index.ts
+  - packages/@cdk-cloudformation/aqua-enterprise-enforcer/src/index.ts
+  - packages/@cdk-cloudformation/aqua-enterprise-kubeenforcer/src/index.ts
+  - packages/@cdk-cloudformation/aqua-enterprise-scanner/src/index.ts
+  repository_tree:
+    status: captured
+    sha: d01680c9cb15a3b8b555921096877bf0637d038f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> Maturity: this project is currently in alpha. This means that breaking changes > may occur.'
+  why_used: '> Maturity: this project is currently in alpha. This means that breaking changes > may occur.'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-github-oidc
+    - aws-cdk-lib
+    - aws-sdk
+    - case
+    - cdk-import
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-pacmak
+    - jsii-rosetta
+    - projen
+    - ts-jest
+    - tsx
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/@cdk-cloudformation/alexa-ask-skill/src/index.ts,
+    packages/@cdk-cloudformation/aqua-enterprise-enforcer/src/index.ts, packages/@cdk-cloudformation/aqua-enterprise-kubeenforcer/src/index.ts,
+    packages/@cdk-cloudformation/aqua-enterprise-scanner/src/index.ts'
+  setup_and_usage:
+  - 'Usage: Every public extension (module/resource) in the AWS CloudFormation Registry is'
+  - 'Usage: available in a separate code library in all AWS CDK supported languages. Each'
+  - 'Usage: library includes generated constructs and data types based on the extension''s'
+  - 'Usage: For example, to use the TF::Random::String type in TypeScript:'
+  - 'Usage: npm install @cdk-cloudformation/tf-random-string'
+  - 'Usage: Import the construct to your code and add it to your app like any other'
+  - 'Usage: import { CfnString } from ''@cdk-cloudformation/tf-random-string'';'
+  - 'Usage: new CfnString(this, ''MyString'', {'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-cloudformation/blob/main/README.md
+  path: README.md
+  blob_sha: 72e0a72617dea1715f7dfd878f5ff3313c8721a3
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 18ce6cb60ebd3e89f12c2fba272b866da85426aa
+  retrieved: true
+- type: manifest
+  path: packages/@cdk-cloudformation/alexa-ask-skill/package.json
+  blob_sha: 00421c1d0300c6346bb04c4875c8fec918f488f3
+  retrieved: true
+- type: manifest
+  path: packages/@cdk-cloudformation/aqua-enterprise-enforcer/package.json
+  blob_sha: c6edf58d33d58b0d97a5a61e712486ffa137dbde
+  retrieved: true
+- type: manifest
+  path: packages/@cdk-cloudformation/aqua-enterprise-kubeenforcer/package.json
+  blob_sha: dbf9f664ecfe5cd67fb27d30c4e6cae8a59a209f
+  retrieved: true
+- type: manifest
+  path: packages/@cdk-cloudformation/aqua-enterprise-scanner/package.json
+  blob_sha: 5f095095599a8a8afd1715853cad559a673e5f45
+  retrieved: true
+- type: manifest
+  path: packages/@cdk-cloudformation/aqua-enterprise-server/package.json
+  blob_sha: de637942594ed8cb2538f722c8d6154b60f56713
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1357995
+    JavaScript: 2302
+- type: Git tree
+  status: captured
+  sha: d01680c9cb15a3b8b555921096877bf0637d038f
+  truncated: false
+- type: source_file
+  path: packages/@cdk-cloudformation/alexa-ask-skill/src/index.ts
+  blob_sha: 563f20dee15da15bf21a88ef9d4cdb2202acc3a6
+  retrieved: true
+- type: source_file
+  path: packages/@cdk-cloudformation/aqua-enterprise-enforcer/src/index.ts
+  blob_sha: 13abe9304c0ab445709ec4e05efefa2f62543d6e
+  retrieved: true
+- type: source_file
+  path: packages/@cdk-cloudformation/aqua-enterprise-kubeenforcer/src/index.ts
+  blob_sha: d5279874e6ab26b4c7f1600287819d4918e44f8b
+  retrieved: true
+- type: source_file
+  path: packages/@cdk-cloudformation/aqua-enterprise-scanner/src/index.ts
+  blob_sha: c908160d10b8cd59e0c8d5c2510f9ead7856a5e1
+  retrieved: true

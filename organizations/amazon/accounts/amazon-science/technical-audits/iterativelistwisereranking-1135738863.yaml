@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-01T08:53:34+00:00'
+evidence_fingerprint: 263f078a60dbcfd6e2d3e01a80b5c1c8e8d0c15013502e2b3d84a428f707c0db
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/IterativeListwiseReranking
+  repository_id: 1135738863
+  url: https://github.com/amazon-science/IterativeListwiseReranking
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-16T15:12:02Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/IterativeListwiseReranking/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cf06e75d11c753648b0069ca1ebc77df656956cd
+  manifest_paths:
+  - data-analysis-environment/Dockerfile
+  source_files_inspected:
+  - ranking/cli.py
+  - batch_evaluate_sagemaker_gpu_runs.py
+  - batch_launch_sagemaker_gpu.py
+  - data-analysis-environment/check_docker_kernel.sh
+  repository_tree:
+    status: captured
+    sha: 3b51dc62ea80293cf2e63e79f67c35e7d3f276c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains an advanced framework for iterative document ranking with Large Language Models
+    (LLMs), including novel approaches for self-refinement and critic-based feedback mechanisms.
+  why_used: This repository contains an advanced framework for iterative document ranking with Large Language Models
+    (LLMs), including novel approaches for self-refinement and critic-based feedback mechanisms.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Jupyter Notebook
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ranking/cli.py, batch_evaluate_sagemaker_gpu_runs.py,
+    batch_launch_sagemaker_gpu.py, data-analysis-environment/check_docker_kernel.sh'
+  setup_and_usage:
+  - 'Installation: Pull and run the docker image:'
+  - 'Installation: aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin
+    .dkr.ecr.us-east-1.amazonaws.com'
+  - 'Installation: If you want to also build the image you need to log into this account, too, to pull the base
+    image:'
+  - 'Installation: aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin
+    763104351884.dkr.ecr.us-east-1.amazonaws.com'
+  - 'Installation: Then build: docker build -t .dkr.ecr.us-east-1.amazonaws.com/tczin/llm-rankers:ranking-sagemaker_gpu72
+    -f Dockerfile.ranking.sagemaker_gpu --push .'
+  - 'Installation: Then run the container:'
+  - 'Installation: docker run --gpus all --shm-size 4GB -v path/to/LLMRanker/src/RankingWithLLMs/:/workspace -it
+    .dkr.ecr.us-east-1.amazonaws.com/tczin/llm-rankers:ranking .dkr.ecr.us-east-1.amazonaws.com/tczin/llm-rankers:ranking-sagemaker_gpu72
+    bash'
+  - 'Installation: Then connect to the container from VSCode. If you are using sagemaker_gpu, make sure that the
+    submit_to_sagemaker_gpu.py script uses the right docker image.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/IterativeListwiseReranking/blob/main/README.md
+  path: README.md
+  blob_sha: cf06e75d11c753648b0069ca1ebc77df656956cd
+  retrieved: true
+- type: manifest
+  path: data-analysis-environment/Dockerfile
+  blob_sha: c25a584dac0300a551a10ca7cab2e826aee3c5cf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 943193
+    Shell: 14354
+    Jupyter Notebook: 7960
+    Dockerfile: 585
+- type: Git tree
+  status: captured
+  sha: 3b51dc62ea80293cf2e63e79f67c35e7d3f276c5
+  truncated: false
+- type: source_file
+  path: ranking/cli.py
+  blob_sha: 46d0cc505fb4393b834c9d0116c9d5ca080a9aa4
+  retrieved: true
+- type: source_file
+  path: batch_evaluate_sagemaker_gpu_runs.py
+  blob_sha: 57947d5fe117354fe943498f52f07bca350f1b95
+  retrieved: true
+- type: source_file
+  path: batch_launch_sagemaker_gpu.py
+  blob_sha: c03d5c2241596fb7b432695e20b6b51c86208feb
+  retrieved: true
+- type: source_file
+  path: data-analysis-environment/check_docker_kernel.sh
+  blob_sha: bb621693c3566d8156732539c19d34283bb96af8
+  retrieved: true
