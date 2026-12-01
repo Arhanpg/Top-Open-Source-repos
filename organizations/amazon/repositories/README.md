@@ -30,3 +30,11 @@ Do not treat this file as exhaustive until the full public repository listing fo
 | Repository brief | Upstream | Purpose | Review status |
 |---|---|---|---|
 | [AWS SDK for Go v1 — end of support](aws-sdk-go.md) | [https://github.com/aws/aws-sdk-go](https://github.com/aws/aws-sdk-go) | AWS SDK for Go v1 provided Go clients and shared utilities for calling AWS service APIs. The repository's current README announces that v1 reached end of support on 31 July 2025 and recommends migration to AWS SDK for Go v2. | README reviewed |
+
+## Manually reviewed technical briefs — 1 December 2026
+
+| Repository brief | Upstream | Purpose and verified stack | Review |
+|---|---|---|---|
+| [AWS SDK for Java 2.x](aws-sdk-java-v2.md) | [aws/aws-sdk-java-v2](https://github.com/aws/aws-sdk-java-v2) | Java clients for AWS service APIs; Maven multi-module SDK, Java 8+ runtime, pluggable and async HTTP clients. | Manual README/POM review |
+| [Amazon ECS Container Agent](amazon-ecs-agent.md) | [aws/amazon-ecs-agent](https://github.com/aws/amazon-ecs-agent) | ECS container-instance agent and ECS-Init; Go, systemd, Docker integration, deb/rpm packaging and Windows PowerShell install path. | Manual README review |
+| [AWS SDK for Go v2](aws-sdk-go-v2.md) | [aws/aws-sdk-go-v2](https://github.com/aws/aws-sdk-go-v2) | Go clients for AWS APIs; Go modules, config/credentials loading and service-specific clients. | Manual README review |
