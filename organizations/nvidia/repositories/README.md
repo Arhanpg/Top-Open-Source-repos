@@ -39,3 +39,11 @@ Do not treat this file as exhaustive until the full public repository listing fo
 | [NVIDIA cuGraph](cugraph.md) | [https://github.com/rapidsai/cugraph](https://github.com/rapidsai/cugraph) | A collection of GPU-accelerated graph analytics packages for creating and manipulating graphs and running scalable graph algorithms. The README positions cuGraph as part of the RAPIDS GPU data-science ecosystem. | README reviewed |
 | [NVIDIA Dynamo](dynamo.md) | [https://github.com/ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) | An open-source datacenter-scale inference orchestration stack. The README describes Dynamo as a coordination layer above inference engines that turns multiple GPUs/nodes into a distributed inference system rather than replacing engines such as SGLang, TensorRT-LLM or vLLM. | README reviewed |
 | [NVIDIA Triton Inference Server](triton-inference-server.md) | [https://github.com/triton-inference-server/server](https://github.com/triton-inference-server/server) | Open-source inference-serving software for deploying models from multiple deep-learning and machine-learning frameworks across cloud, datacenter, edge and embedded environments. | README reviewed |
+
+## Manually reviewed technical briefs — 1 December 2026
+
+| Repository brief | Upstream | Purpose and verified stack | Review |
+|---|---|---|---|
+| [CUTLASS](cutlass.md) | [NVIDIA/cutlass](https://github.com/NVIDIA/cutlass) | CUDA linear algebra/GEMM abstractions and CuTe DSL; C++, CUDA, Python, CMake, C++17/CUDA17. | Manual README/CMake review |
+| [PhysicsNeMo](physicsnemo.md) | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | Physics/scientific ML framework; Python 3.11–3.14, PyTorch, Warp, NumPy, Hydra, uv, CUDA extras. | Manual README/pyproject review |
+| [NVBench](nvbench.md) | [NVIDIA/nvbench](https://github.com/NVIDIA/nvbench) | CUDA-kernel benchmarking; C++17, CUDA 12+, CMake, optional NVML/CUPTI. | Manual README/CMake review |
