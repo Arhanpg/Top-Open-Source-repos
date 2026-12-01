@@ -10,6 +10,18 @@ import repository_technical_audit as audit
 
 
 class RepositoryAuditTests(unittest.TestCase):
+
+    def test_choose_paths_handles_case_colliding_paths_deterministically(self):
+        tree = [
+            {"path": "src/Zeta.py", "type": "blob", "sha": "b"},
+            {"path": "src/zeta.py", "type": "blob", "sha": "a"},
+            {"path": "src/alpha.py", "type": "blob", "sha": "c"},
+        ]
+        chosen = audit.choose_paths(tree, "source")
+        self.assertEqual([item["path"] for item in chosen], [
+            "src/alpha.py", "src/Zeta.py", "src/zeta.py"
+        ])
+
     def test_readme_feature_extraction(self):
         readme = """# Demo
 
