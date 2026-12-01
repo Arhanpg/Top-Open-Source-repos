@@ -29,3 +29,13 @@ The source describes them as product-specific project accounts; it does not esta
 ## README-reviewed repositories — 24 November 2026
 
 Two additional detailed project briefs have been added from direct README inspection: MindConnect NodeJS and the Industrial Edge hands-on app guide. The first is an IoT connectivity SDK; the second is a tutorial/sample for OPC UA, MQTT, Python analytics and time-series storage.
+
+## Manually reviewed Industrial Edge project briefs — 1 December 2026
+
+| Repository brief | Upstream | Purpose and verified stack | Review |
+|---|---|---|---|
+| [Industrial Edge AI SDK](industrial-edge-ai-sdk.md) | [industrial-edge/ai-sdk](https://github.com/industrial-edge/ai-sdk) | Python SDK and notebook templates for authoring, packaging and testing AI Inference Server pipelines. | Manual README review |
+| [Connectivity Tester](connectivity-tester.md) | [industrial-edge/connectivity-tester](https://github.com/industrial-edge/connectivity-tester) | Edge network diagnostics; Python/Flask backend, JavaScript/React UI, Docker, Ping/DNS/NTP/OPC UA/HTTP. | Manual README review |
+| [Archiving & Visualization Demo](archiving-and-visualization.md) | [industrial-edge/archiving-and-visualization](https://github.com/industrial-edge/archiving-and-visualization) | PLC-to-time-series demo; OPC UA, MQTT Databus, MQTT collector, InfluxDB 2.6.1, Docker Compose. | Manual README/Compose review |
+
+These projects are published in the separate Industrial Edge account linked as a Siemens product-specific project account; they are not repositories under the primary `Siemens` login.
