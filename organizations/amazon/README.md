@@ -4,7 +4,7 @@
 - **Company mapping:** AWS engineering account candidate; this does not represent every Amazon business or engineering organization.
 - **Source group:** United States & Global
 - **Directory status:** initialized; public repository inventory not exhaustive
-- **Detailed README records:** 5
+- **Detailed README records:** 8
 
 ## Reviewed project
 
@@ -50,3 +50,15 @@ Three additional AWS repository briefs have been added: Amazon SageMaker Example
 ## Official AWS GitHub organization directory
 
 The official [Open Source at AWS](https://aws.github.io/) website lists 30 distinct GitHub organization links in its “AWS GitHub Organizations” section, including the primary `aws` account. The catalogue maps the other 29 accounts with the separate `official-directory-listed` status. See [Amazon/AWS Account Discovery](ACCOUNT-DISCOVERY.md) for the account list, sample repository checks and attribution rules.
+
+## Additional technical briefs — 1 December 2026
+
+Three more AWS repository briefs have been added:
+
+| Project | Focus | Technical stack |
+|---|---|---|
+| [AWS SDK for Java 2.x](repositories/aws-sdk-java-v2.md) | Java clients for AWS APIs | Java, Maven multi-module SDK, asynchronous/pluggable HTTP |
+| [Amazon ECS Container Agent](repositories/amazon-ecs-agent.md) | ECS container-instance agent | Go, Docker, systemd/ECS-Init, deb/rpm, PowerShell install path |
+| [AWS SDK for Go v2](repositories/aws-sdk-go-v2.md) | Go clients for AWS APIs | Go modules, AWS config/credentials packages, service clients |
+
+These records cover the configured `aws` account; they do not represent every Amazon business or GitHub organization.
