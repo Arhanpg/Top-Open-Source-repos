@@ -46,3 +46,11 @@ Three additional detailed project briefs have been added from direct README insp
 |---|---|---|---|
 | [ABAP Cheat Sheets](abap-cheat-sheets.md) | [SAP-samples/abap-cheat-sheets](https://github.com/SAP-samples/abap-cheat-sheets) | A structured collection of ABAP language cheat sheets and executable demo classes. The README says its main branch focuses on ABAP for Cloud Development and is intended for the SAP Business AI Platform ABAP environment, while separate branches contain examples for classic ABAP releases. | README reviewed |
 | [SAPUI5 Documentation Source](sapui5-docs.md) | [SAP-docs/sapui5](https://github.com/SAP-docs/sapui5) | The source repository for the Markdown documentation that feeds the official SAPUI5 Demo Kit. It allows developers and users to propose fixes and improvements to SAPUI5 documentation directly in GitHub. | README reviewed |
+
+## Manually reviewed technical briefs — 1 December 2026
+
+| Repository brief | Upstream | Purpose and verified stack | Review |
+|---|---|---|---|
+| [SAP Cloud SDK for AI — JavaScript](ai-sdk-js.md) | [SAP/ai-sdk-js](https://github.com/SAP/ai-sdk-js) | JavaScript/TypeScript SDK for SAP AI Core, Generative AI Hub and Orchestration; pnpm workspace, TypeScript, Vitest, Zod. | Manual README/package review |
+| [SAP Cloud SDK for AI — Java](ai-sdk-java.md) | [SAP/ai-sdk-java](https://github.com/SAP/ai-sdk-java) | Java SDK for AI Core and Orchestration; Java 17+, Maven, optional Spring AI/Boot/CAP integrations. | Manual README review |
+| [SAP Cloud SDK for JavaScript](cloud-sdk-js.md) | [SAP/cloud-sdk-js](https://github.com/SAP/cloud-sdk-js) | SAP BTP/SAP application integration packages; JavaScript/TypeScript, pnpm, Turborepo, OData v2/v4 and HTTP/connectivity packages. | Manual README/package review |
