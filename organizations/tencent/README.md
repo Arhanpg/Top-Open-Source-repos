@@ -3,7 +3,7 @@
 - **Source group(s):** united-states-global, china
 - **Verified primary GitHub account:** [Tencent](https://github.com/Tencent)
 - **Account mapping:** verified
-- **Detailed README records:** 2
+- **Detailed README records:** 3
 - **Repository inventory status:** Not yet exhaustively enumerated
 - **README audit status:** Individual project records are linked below; projects without a detailed record remain unaudited.
 
@@ -24,3 +24,7 @@ The [Tencent GitHub organization](https://github.com/Tencent) is verified by Git
 ## README-reviewed Tencent projects — 24 November 2026
 
 Two technical briefs have been added for WeKnora and ncnn. The dossiers preserve WeKnora's private-network deployment warning and ncnn's platform-specific CPU/Vulkan support distinctions.
+
+## Additional technical brief — 1 December 2026
+
+[RapidJSON](repositories/rapidjson.md) has been reviewed from its upstream README and CMake configuration. It is a header-only C++ JSON parser/generator with SAX and DOM APIs, Unicode transcoding, optional SIMD acceleration and CMake build options. The dossier notes the historical v1.1 README release reference and the GitHub `NOASSERTION` license metadata.
