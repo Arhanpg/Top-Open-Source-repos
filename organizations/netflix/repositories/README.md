@@ -8,6 +8,8 @@ Company account: [Netflix](https://github.com/Netflix)
 |---|---|---|
 | [Netflix/chaosmonkey](https://github.com/Netflix/chaosmonkey) | Chaos-engineering tool that randomly terminates instances/containers through Spinnaker-managed applications. | [Manual technical dossier](../accounts/netflix/technical-audits/chaosmonkey-71297170.md) |
 
+| [Netflix/eureka](https://github.com/Netflix/eureka) | RESTful service registry for service discovery, load balancing and failover of middle-tier instances. | [Manual technical dossier](../accounts/netflix/technical-audits/eureka-5198041.md) |
+
 ## Completeness
 
 Do not treat this file as exhaustive until the full public repository listing for the verified company account has been retrieved with pagination and reconciled against these README-audited records.
