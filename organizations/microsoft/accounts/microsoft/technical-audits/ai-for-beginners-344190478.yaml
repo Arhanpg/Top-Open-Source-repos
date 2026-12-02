@@ -1,158 +1,149 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-28T21:24:20+00:00'
-evidence_fingerprint: cbac5889914ee806b0a2fa6e351bd65cd7ac688ca4dbb8958017c5fae45c0690
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary build/package metadata and selected implementation/documentation files inspected; no build, tests, deployment, device integration or model runtime executed."
+confidence: high
 repository_metadata:
-  company: Microsoft
-  account: microsoft
-  full_name: microsoft/AI-For-Beginners
+  company: "Microsoft"
+  company_mapping_status: "verified in config/company_accounts.csv; project-specific provenance and branch caveats are documented in dossier"
+  account: "microsoft"
+  full_name: "microsoft/AI-For-Beginners"
   repository_id: 344190478
-  url: https://github.com/microsoft/AI-For-Beginners
-  description: 12 Weeks, 24 Lessons, AI for All!
-  default_branch: main
-  license_spdx: MIT
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2026-11-15T19:46:34Z'
-  stars: 71206
-  readme_url: https://github.com/microsoft/AI-For-Beginners/blob/main/README.md
-  readme_path: README.md
-  readme_sha: c92ed866774d5d434be5a322aa1638d0ac8766e7
+  url: "https://github.com/microsoft/AI-For-Beginners"
+  default_branch: "main"
+  license_spdx: "MIT"
+  readme_url: "https://github.com/microsoft/AI-For-Beginners/blob/main/README.md"
+  readme_sha: "c92ed866774d5d434be5a322aa1638d0ac8766e7"
   manifest_paths:
-  - requirements.txt
-  - .devcontainer/Dockerfile
-  - .devcontainer/requirements.txt
-  - binder/requirements.txt
-  - etc/quiz-app/package.json
+    - "requirements.txt"
+    - ".devcontainer/requirements.txt"
+    - "binder/requirements.txt"
+    - "etc/quiz-app/package.json"
   source_files_inspected:
-  - etc/quiz-app/src/assets/translations/en/index.js
-  - etc/quiz-app/src/assets/translations/es/index.js
-  - etc/quiz-app/src/assets/translations/index.js
-  - etc/quiz-app/src/router/index.js
-  repository_tree:
-    status: captured
-    sha: 07c270881c5ce9edba5e2f4754836465e20bb824
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "README.md"
+      - "lessons/1-Intro/README.md"
+      - "lessons/3-NeuralNetworks/README.md"
+      - "requirements.txt"
+      - "etc/quiz-app/package.json"
 analysis:
-  purpose: Explore the world of **Artificial Intelligence** (AI) with our 12-week, 24-lesson curriculum! It includes
-    practical lessons, quizzes, and labs. The curriculum is beginner-friendly and covers tools like TensorFlow and
-    PyTorch, as well as ethics in AI
-  why_used: 12 Weeks, 24 Lessons, AI for All!
-  core_features: []
+  purpose: "AI for Beginners is a free, open-source educational curriculum intended to teach Artificial Intelligence concepts through 24 lessons arranged as a 12-week course. It combines written lesson material, sketchnotes, exercises, quizzes and notebook-based programming examples."
+  why_used: "Students, instructors and self-learners use the curriculum as a structured introduction to AI and selected machine-learning topics, moving from foundational concepts into neural networks, computer vision, natural-language processing, reinforcement learning and practical applications."
+  core_features:
+    - name: "Structured 12-week curriculum"
+      description: "The course organizes 24 lessons into a guided sequence with lesson pages, reading materials, practical tasks and suggested study progression."
+      evidence:
+        - "https://github.com/microsoft/AI-For-Beginners/blob/main/README.md"
+    - name: "Pre-lecture and post-lecture quizzes"
+      description: "Lesson pages link to online quizzes to check prerequisite knowledge and reinforce the concepts covered in each section."
+      evidence:
+        - "https://github.com/microsoft/AI-For-Beginners/blob/main/README.md"
+    - name: "Notebook-based practical exercises"
+      description: "The repository contains Jupyter notebooks and code examples that let learners experiment with algorithms, datasets, neural networks and AI workflows."
+      evidence:
+        - "https://github.com/microsoft/AI-For-Beginners/blob/main/README.md"
+    - name: "AI and machine-learning topic coverage"
+      description: "The lesson structure covers AI fundamentals, neural networks, genetic algorithms, computer vision, NLP, reinforcement learning and real-world AI examples."
+      evidence:
+        - "https://github.com/microsoft/AI-For-Beginners/blob/main/README.md"
+    - name: "Python ecosystem examples"
+      description: "The root requirements include libraries such as TensorFlow, Keras, TensorFlow Datasets/Hub, NLTK, Gensim, pandas, scikit-image, Gym, Pillow and supporting notebook tools."
+      evidence:
+        - "https://github.com/microsoft/AI-For-Beginners/blob/main/README.md"
+    - name: "Localized lesson content"
+      description: "The repository provides translated lesson material and sketchnotes for learners using languages other than English."
+      evidence:
+        - "https://github.com/microsoft/AI-For-Beginners/blob/main/README.md"
+    - name: "Interactive quiz frontend"
+      description: "The `etc/quiz-app` subproject is a Vue 2 application with Vue Router and Vue I18n, built with Vue CLI, for serving interactive quizzes."
+      evidence:
+        - "https://github.com/microsoft/AI-For-Beginners/blob/main/README.md"
+    - name: "Instructor/learner documentation"
+      description: "Lesson pages include conceptual explanations, sketchnotes, external references, discussion prompts and links to practical resources."
+      evidence:
+        - "https://github.com/microsoft/AI-For-Beginners/blob/main/README.md"
   technology_stack:
     languages:
-    - Jupyter Notebook
-    - Python
-    - HTML
-    - Vue
-    - JavaScript
-    - Dockerfile
-    - Shell
-    frameworks_and_libraries: []
+      - "Python"
+      - "Jupyter Notebook"
+      - "Markdown"
+      - "JSON"
+      - "JavaScript"
+      - "HTML/CSS"
+    frameworks_and_libraries:
+      - "Jupyter"
+      - "TensorFlow"
+      - "Keras"
+      - "TensorFlow Datasets"
+      - "TensorFlow Hub"
+      - "NLTK"
+      - "Gensim"
+      - "Gym"
+      - "Vue 2.6"
+      - "Vue Router"
+      - "Vue I18n"
     dependencies:
-    - '@vue/cli-plugin-babel'
-    - '@vue/cli-plugin-eslint'
-    - '@vue/cli-service'
-    - babel-eslint
-    - core-js
-    - eslint
-    - eslint-plugin-vue
-    - gensim
-    - gym
-    - huggingface
-    - imageio
-    - keras
-    - nltk
-    - pandas
-    - pillow
-    - pygame
-    - scikit-image
-    - seaborn
-    - smart-open
-    - tensorboard
-    - tensorboard-data-server
-    - tensorflow
-    - tensorflow-datasets
-    - tensorflow-hub
-    - tensorflow-text
-    - tokenizers
-    - torchinfo
-    - tqdm
-    - transformers
-    - vue
-    - vue-i18n
-    - vue-router
-    - vue-template-compiler
+      - "gensim 4.3.3"
+      - "gym 0.26.2"
+      - "keras 3.15.0"
+      - "tensorflow 2.17.0"
+      - "tensorflow-datasets 4.9.6"
+      - "tensorflow-hub 0.16.1"
+      - "nltk 3.10.4"
+      - "pandas 2.2.2"
+      - "scikit-image 0.24.0"
+      - "Pillow 13.0.0"
+      - "Vue 2.6.11"
+      - "vue-router 3.4.9"
+      - "vue-i18n 8.28.2"
     build_and_package_tools:
-    - Docker build configuration
-    - npm-compatible manifest
-    - pip requirements file
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: etc/quiz-app/src/assets/translations/en/index.js,
-    etc/quiz-app/src/assets/translations/es/index.js, etc/quiz-app/src/assets/translations/index.js, etc/quiz-app/src/router/index.js'
-  setup_and_usage: []
-  limitations: []
+      - "Python requirements/pip environment"
+      - "Jupyter Notebook"
+      - "Vue CLI 5"
+      - "npm for quiz-app"
+      - "Binder / Dev Container configuration"
+    runtimes:
+      - "Python environment for lesson notebooks; root requirements are a shared teaching environment, not a single deployable package"
+      - "Node.js for the separate quiz frontend"
+    databases_and_storage:
+    infrastructure:
+      - "Online quiz links and notebook/binder resources; no required backend service is established by the lesson repository"
+    platforms:
+      - "Browser-based learning resources"
+      - "Jupyter/Notebook environments"
+      - "Local Python environments"
+      - "Vue quiz frontend"
+  architecture: "Architecture summary derived from upstream README, build metadata and selected implementation files; not exhaustively reverse engineered."
+  setup_and_usage:
+      - "Start with the repository's main README and follow the 24-lesson sequence; each lesson page contains reading material, exercises, sketchnotes and quiz links."
+      - "For notebook exercises, create a Python environment using the repository's root requirements or the environment-specific requirements under `.devcontainer` or `binder`; the packages span several independent lesson topics."
+      - "Use the relevant lesson notebook and dataset references for practical activities. The root requirements include TensorFlow/Keras, NLTK, Gensim, Gym and image/data libraries; individual lessons may have additional setup needs."
+      - "To run the separate quiz frontend, install dependencies under `etc/quiz-app` and use its Vue CLI `serve`/`build` scripts; this frontend is independent from the lesson notebook environment."
+      - "README, selected introductory and neural-network lesson pages, root requirements.txt and the quiz app package.json were inspected; no notebook, quiz site, training exercise or course deployment was run."
+  limitations:
+      - "This repository is primarily educational content, not a single production AI application or reusable model framework."
+      - "The root requirements file aggregates libraries for multiple lessons; not every notebook uses every dependency, and some lessons may require separate data/model downloads."
+      - "The quiz frontend uses Vue 2.6 and Vue CLI 5; compatibility with current Node.js tooling should be checked before maintaining or redeploying it."
+      - "The curriculum explains foundational ideas and selected practical examples; it is not a comprehensive or current reference for every modern AI/ML subfield."
+      - "No notebook was executed, model trained, quiz frontend built or hosted, or course exercise independently reproduced."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No full build, test, runtime, deployment or end-to-end integration validation was performed."
+      - "No comprehensive security or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/microsoft/AI-For-Beginners/blob/main/README.md
-  path: README.md
-  blob_sha: c92ed866774d5d434be5a322aa1638d0ac8766e7
-  retrieved: true
-- type: manifest
-  path: requirements.txt
-  blob_sha: 4fb66d2fed3ac68f832bce5751bbbb1215083574
-  retrieved: true
-- type: manifest
-  path: .devcontainer/Dockerfile
-  blob_sha: 5023b65f5e42d5d9342117486ad2b21266800ce6
-  retrieved: true
-- type: manifest
-  path: .devcontainer/requirements.txt
-  blob_sha: 4fb66d2fed3ac68f832bce5751bbbb1215083574
-  retrieved: true
-- type: manifest
-  path: binder/requirements.txt
-  blob_sha: 918bc8d80d3e32ca986f6877cc7a091b785de73f
-  retrieved: true
-- type: manifest
-  path: etc/quiz-app/package.json
-  blob_sha: 7c07239aac7aa2221e2f8d12d3041afe6639db1a
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Jupyter Notebook: 1473569393
-    Python: 36915
-    HTML: 15434
-    Vue: 5110
-    JavaScript: 2433
-    Dockerfile: 1192
-    Shell: 921
-- type: Git tree
-  status: captured
-  sha: 07c270881c5ce9edba5e2f4754836465e20bb824
-  truncated: false
-- type: source_file
-  path: etc/quiz-app/src/assets/translations/en/index.js
-  blob_sha: e40c039e62bd3f3eb72ea7a5b4a912d4d7289c86
-  retrieved: true
-- type: source_file
-  path: etc/quiz-app/src/assets/translations/es/index.js
-  blob_sha: f4ec186f355d6e78376ac392219871dbfe1a7c32
-  retrieved: true
-- type: source_file
-  path: etc/quiz-app/src/assets/translations/index.js
-  blob_sha: 36c626f202a6c203ad8f0e73dabc7db16b9933cd
-  retrieved: true
-- type: source_file
-  path: etc/quiz-app/src/router/index.js
-  blob_sha: 562a80f3fcc1cf0afc71bdc248f57069a3d159fe
-  retrieved: true
+  - type: README
+    url: "https://github.com/microsoft/AI-For-Beginners/blob/main/README.md"
+    retrieved: true
+  - type: manifests_and_build_docs
+    paths:
+      - "requirements.txt"
+      - ".devcontainer/requirements.txt"
+      - "binder/requirements.txt"
+      - "etc/quiz-app/package.json"
+    retrieved: true
+  - type: selected_source_files
+    paths:
+      - "README.md"
+      - "lessons/1-Intro/README.md"
+      - "lessons/3-NeuralNetworks/README.md"
+      - "requirements.txt"
+      - "etc/quiz-app/package.json"
+    retrieved: true
