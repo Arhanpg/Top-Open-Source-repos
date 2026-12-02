@@ -37,9 +37,29 @@ repository_metadata:
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: We choose to go to the moon in this decade and do the other things,
-  why_used: An open autonomous driving platform
-  core_features: []
+  purpose: "Apollo is an open autonomous-driving platform intended to accelerate autonomous-vehicle development, testing and deployment."
+  why_used: "Provides an integrated autonomous-driving software platform and development workflow for configuring, building and testing supported vehicle capabilities."
+  core_features:
+  - name: "Perception and environment awareness"
+    description: "Release documentation describes LiDAR/camera perception, 360-degree visibility and obstacle detection."
+    evidence:
+    - "Upstream README: organizations/baidu/accounts/apolloauto/technical-audits/apollo-96246170.md"
+  - name: "Localization and mapping"
+    description: "Version notes identify positioning and mapping capabilities."
+    evidence:
+    - "Upstream README: organizations/baidu/accounts/apolloauto/technical-audits/apollo-96246170.md"
+  - name: "Prediction and planning"
+    description: "Documents prediction models and scenario-based planning for road scenarios."
+    evidence:
+    - "Upstream README: organizations/baidu/accounts/apolloauto/technical-audits/apollo-96246170.md"
+  - name: "Vehicle control and driving behaviours"
+    description: "Release examples include waypoint following, lane cruising, collision avoidance, lane changes and traffic-light handling."
+    evidence:
+    - "Upstream README: organizations/baidu/accounts/apolloauto/technical-audits/apollo-96246170.md"
+  - name: "Developer workflow and data tooling"
+    description: "Later release notes identify Apollo Studio, Data Pipeline and simulation evaluation."
+    evidence:
+    - "Upstream README: organizations/baidu/accounts/apolloauto/technical-audits/apollo-96246170.md"
   technology_stack:
     languages:
     - C++
