@@ -4,46 +4,46 @@ url: https://github.com/tensorflow/tensorflow
 category: ai-machine-learning
 subcategory: deep-learning
 source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
-audit_status: preliminary_readme_review
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, MODULE.bazel, Python lockfile inventory, root LICENSE and source-tree layout inspected
 ---
 
 # tensorflow/tensorflow
 
-**Repository:** [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)  
-**Category:** ai-machine-learning / deep-learning  
-**Source:** Batch 1 discovery queue (unaudited before this pass).  
-**Dossier status:** Preliminary README review; no manifest or source-file audit performed.
-
-## What it does
-
-**`Documentation`** | ------------------- | [TensorFlow](https://www.tensorflow.org/) is an end-to-end open source platform for machine learning. It has a comprehensive, flexible ecosystem of
-
-## Core features
-
-- **Install** (README section; details need a deeper pass)
-- **Contribution guidelines** (README section; details need a deeper pass)
-- **Patching guidelines** (README section; details need a deeper pass)
-- **Continuous build status** (README section; details need a deeper pass)
-- **Official Builds** (README section; details need a deeper pass)
-- **Resources** (README section; details need a deeper pass)
-- **Courses** (README section; details need a deeper pass)
-- **License** (README section; details need a deeper pass)
+**GitHub:** [https://github.com/tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)  
+**Category:** AI and machine learning / deep learning frameworks  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the framework overview, Bazel module configuration, supported installation routes and license. No Bazel build or model execution was performed.
 
 ## Technology stack
 
-- Technologies/frameworks mentioned by README: TensorFlow, Python, C++, CUDA, Docker.
-- This is a keyword extraction, not confirmation that every mentioned technology is a direct dependency or production runtime.
+- **Languages and APIs:** Stable Python and C++ APIs; the repository also contains device/runtime and language-binding code.
+- **Core capabilities:** Tensor computation, neural-network training and inference, model development and deployment.
+- **Build system:** Bazel with Bzlmod; `MODULE.bazel` declares the workspace's Bazel modules and pinned native dependencies.
+- **Distribution:** PyPI packages, Docker images and source builds.
+- **Hardware paths:** CUDA-enabled GPU installation is documented for Ubuntu and Windows; a CPU-only `tensorflow-cpu` package is available. Other devices such as DirectX and macOS Metal are supported through device plugins.
+- **Python environment evidence:** The repository contains separate dependency lockfiles for Python 3.10 through 3.14.
+- **License:** Apache-2.0.
 
-## Why / how it is useful
+## Core features
 
-A potential use is supported by the README purpose and feature sections above. Evaluate suitability against the intended workload, license, maintenance status and deployment model before adopting it.
+- End-to-end open-source platform for machine learning and neural networks.
+- Python and C++ interfaces for building and executing ML workloads.
+- GPU-enabled and CPU-only installation choices.
+- Device-plugin ecosystem for supported non-CUDA accelerators.
+- Docker distribution and source-build pathways.
+- Tutorials and broader TensorFlow libraries/tools for model development and deployment.
 
-## README evidence
+## Why and how it is useful
 
-- README path: [README.md](https://github.com/tensorflow/tensorflow/blob/HEAD/README.md)
-- README length retrieved: 7736 characters
-- Section headings sampled: Install; Contribution guidelines; Patching guidelines; Continuous build status; Official Builds; Resources; Courses; License
+TensorFlow is a full ML framework for building, training and deploying neural-network systems. It is relevant for production pipelines, research models and application deployments where its APIs, tooling and runtime ecosystem match the team's requirements. Its C++ API and deployment options can be useful in systems that need more than a Python-only training loop.
 
-## Verification boundary
+## Evidence and verification status
 
-Only the README was inspected. Build manifests, dependencies, source code, tests, releases, license text and security advisories were not independently reviewed.
+- [Upstream README](https://github.com/tensorflow/tensorflow/blob/master/README.md)
+- [Bazel module configuration](https://github.com/tensorflow/tensorflow/blob/master/MODULE.bazel)
+- [Root LICENSE](https://github.com/tensorflow/tensorflow/blob/master/LICENSE)
+- Verified: framework purpose, stable API languages, documented package installation routes, GPU/device-plugin statements and Bazel module declaration.
+- **Build caveat:** TensorFlow is a large Bazel/C++ repository. The README directs ordinary users to released packages and reserves source-build setup for users who specifically need it.
+- Not verified: source compilation, hardware-specific kernels, model accuracy, accelerator benchmarks, package compatibility or deployment behavior.
