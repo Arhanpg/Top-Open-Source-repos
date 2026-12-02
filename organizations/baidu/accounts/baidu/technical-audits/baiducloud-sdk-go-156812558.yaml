@@ -1,91 +1,96 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-29T09:39:41+00:00'
-evidence_fingerprint: cd571c608018a38f18fdc7ede08e4a9c7b7b29e6b0f7f4ff1f128db4223bd2a2
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, available dependency/build metadata and selected implementation files inspected; no build, tests, runtime integration, deployment or security test executed."
+confidence: high
 repository_metadata:
-  company: Baidu
-  account: baidu
-  full_name: baidu/baiducloud-sdk-go
+  company: "Baidu"
+  company_mapping_status: "verified in config/company_accounts.csv"
+  account: "baidu"
+  full_name: "baidu/baiducloud-sdk-go"
   repository_id: 156812558
-  url: https://github.com/baidu/baiducloud-sdk-go
-  description: Go SDK for Baidu Cloud
-  default_branch: master
-  license_spdx: Apache-2.0
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2019-10-22T08:39:03Z'
-  stars: 25
-  readme_url: https://github.com/baidu/baiducloud-sdk-go/blob/master/README.md
-  readme_path: README.md
-  readme_sha: 5a933c6aa0e41db698ff7d8ec5ac400a9f9dce27
-  manifest_paths: []
+  url: "https://github.com/baidu/baiducloud-sdk-go"
+  default_branch: "master"
+  license_spdx: "Apache-2.0"
+  readme_url: "https://github.com/baidu/baiducloud-sdk-go/blob/master/README.md"
+  readme_sha: "5a933c6aa0e41db698ff7d8ec5ac400a9f9dce27"
+  manifest_paths:
+    []
   source_files_inspected:
-  - bcc/client.go
-  - bcc/config_test.go
-  - bcc/instance.go
-  - bcc/instance_test.go
-  repository_tree:
-    status: captured
-    sha: 4086b102665b6839055dc32cb4914a9477cd7a80
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "bce/core.go"
+      - "bce/request.go"
+      - "bcc/client.go"
+      - "eip/client.go"
+      - "eip/eip.go"
+      - "example/main/example.go"
 analysis:
-  purpose: '> This sdk is still under development and may be changed frequently.'
-  why_used: Go SDK for Baidu Cloud
-  core_features: []
+  purpose: "BaiduCloud SDK for Go is the official Go-language client library for accessing Baidu Cloud services, including BCC compute, BLB load balancing, BOS object storage, CDS cloud disks, EIP elastic IP and VPC networking."
+  why_used: "Go applications use the SDK's typed service clients and shared BCE request/credential layer to authenticate with Baidu Cloud APIs and manage cloud resources by region."
+  core_features:
+    - name: "Shared BCE client and configuration"
+      description: "The `bce` package provides common credentials, configuration, HTTP request and response structures, endpoint resolution and API request support."
+      evidence:
+        - "https://github.com/baidu/baiducloud-sdk-go/blob/master/README.md"
+    - name: "Access-key credential loading"
+      description: "The README example loads credentials from an AK/SK JSON file and passes them into a region/timeout/checksum configuration."
+      evidence:
+        - "https://github.com/baidu/baiducloud-sdk-go/blob/master/README.md"
+    - name: "Service-specific clients"
+      description: "The repository includes service packages for BCC, BLB, BOS, CDS, EIP, VPC and billing, each exposing typed clients."
+      evidence:
+        - "https://github.com/baidu/baiducloud-sdk-go/blob/master/README.md"
+    - name: "Region-aware endpoint resolution"
+      description: "Service client code maps Baidu Cloud regions to service hostnames and builds API request URLs from region and path parameters."
+      evidence:
+        - "https://github.com/baidu/baiducloud-sdk-go/blob/master/README.md"
+    - name: "Signed HTTP request preparation"
+      description: "The BCE request layer canonicalizes HTTP method, URI, query and headers and prepares request headers for authenticated API requests."
+      evidence:
+        - "https://github.com/baidu/baiducloud-sdk-go/blob/master/README.md"
+    - name: "Elastic IP example"
+      description: "The README demonstrates creating an EIP client and listing EIPs in a selected region."
+      evidence:
+        - "https://github.com/baidu/baiducloud-sdk-go/blob/master/README.md"
+    - name: "Unit-test files in service packages"
+      description: "The repository includes Go test files for core BCE functions and several service operations."
+      evidence:
+        - "https://github.com/baidu/baiducloud-sdk-go/blob/master/README.md"
   technology_stack:
     languages:
-    - Go
-    frameworks_and_libraries: []
-    dependencies: []
-    build_and_package_tools: []
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bcc/client.go, bcc/config_test.go,
-    bcc/instance.go, bcc/instance_test.go'
+      - "Go"
+    frameworks_and_libraries:
+      - "Baidu Cloud BCE request/credential layer"
+    dependencies:
+      - "Go standard library packages (net/http, encoding/json, crypto/request-related standard packages)"
+      - "No third-party module manifest identified; module dependency resolution is not defined in the inspected repository tree"
+    build_and_package_tools:
+      - "`go get` installation path in README"
+      - "No go.mod found in inspected repository tree"
+    runtimes:
+      - "Go 1.8 or later as stated by the README"
+    databases_and_storage:
+    infrastructure:
+      - "Baidu Cloud service APIs: BCC, BLB, BOS, CDS, EIP and VPC"
+    platforms:
+      - "Go applications; service endpoint selection is region-aware"
+  architecture: "Architecture summary derived from README and selected files; not exhaustively reverse engineered."
   setup_and_usage:
-  - 'Usage: This example shows a complete example to list all eips in some region.'
-  - 'Usage: "github.com/baidu/baiducloud-sdk-go/bce"'
-  - 'Usage: "github.com/baidu/baiducloud-sdk-go/eip"'
-  - 'Usage: cred, err := bce.NewCredentialsFromFile("example/main/aksk.json")'
-  - 'Usage: bceConf := &bce.Config{'
-  - 'Usage: Timeout: 5 * time.Second,'
-  - 'Usage: eipClient := eip.NewEIPClient(bceConf)'
-  - 'Usage: eipClient.SetDebug(true)'
-  limitations: []
+      - "The README requires Go 1.8 or later and documents installation with `go get -u github.com/baidu/baiducloud-sdk-go/...`."
+      - "Create an AK/SK credentials JSON file, load it with `bce.NewCredentialsFromFile`, configure timeout/checksum/region and instantiate a service client such as `eip.NewEIPClient`."
+      - "The repository tree contains service-specific `_test.go` files, but no Go module file was found in the inspected tree; dependency reproducibility and modern Go module setup require additional validation."
+      - "No cloud API call, credentials use, build or Go test was performed."
+  limitations:
+      - "The README explicitly warns that the SDK is still under development and may change frequently."
+      - "The Go 1.8 minimum and GOPATH-era `go get` instruction are historical; compatibility with current Go module workflows was not verified."
+      - "Using the SDK requires valid Baidu Cloud access credentials, service permissions and supported regional endpoints."
+      - "No API call, cloud resource creation, integration test or credential handling test was performed."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No build or test execution was performed."
+      - "No comprehensive security, deployment or performance validation was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/baidu/baiducloud-sdk-go/blob/master/README.md
-  path: README.md
-  blob_sha: 5a933c6aa0e41db698ff7d8ec5ac400a9f9dce27
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Go: 335734
-- type: Git tree
-  status: captured
-  sha: 4086b102665b6839055dc32cb4914a9477cd7a80
-  truncated: false
-- type: source_file
-  path: bcc/client.go
-  blob_sha: 59ca6785927c0c953c2ea2cb0dbb0ace265b04e6
-  retrieved: true
-- type: source_file
-  path: bcc/config_test.go
-  blob_sha: c6f43854eff1f3f03c05decac68f17b82002d68a
-  retrieved: true
-- type: source_file
-  path: bcc/instance.go
-  blob_sha: 6a3f04b27fa61c553eb933679995b38a97edea66
-  retrieved: true
-- type: source_file
-  path: bcc/instance_test.go
-  blob_sha: a4b99e7ee8550108fecb0c6b49180e94ba877b36
-  retrieved: true
+  - type: README
+    url: "https://github.com/baidu/baiducloud-sdk-go/blob/master/README.md"
+    retrieved: true
+  - type: repository_metadata
+    url: "https://github.com/baidu/baiducloud-sdk-go"
+    retrieved: true
