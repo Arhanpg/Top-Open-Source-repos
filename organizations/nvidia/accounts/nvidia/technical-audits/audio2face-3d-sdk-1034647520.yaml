@@ -1,184 +1,145 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-25T23:04:26+00:00'
-evidence_fingerprint: 5fed380bd4ad68ac176197634f632811ffda2ec7f5919b3313aa2e9a66213671
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary build/dependency metadata and selected implementation files inspected; no build, tests, runtime, API calls, deployment or inference executed."
+confidence: high
 repository_metadata:
-  company: NVIDIA
-  account: NVIDIA
-  full_name: NVIDIA/Audio2Face-3D-SDK
+  company: "NVIDIA"
+  company_mapping_status: "verified account mapping; product-support status or special licensing is described in the dossier"
+  account: "NVIDIA"
+  full_name: "NVIDIA/Audio2Face-3D-SDK"
   repository_id: 1034647520
-  url: https://github.com/NVIDIA/Audio2Face-3D-SDK
-  description: High-performance C++/CUDA SDK for running Audio2Emotion and Audio2Face inference with integrated
-    post-processing.
-  default_branch: main
-  license_spdx: MIT
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2025-08-28T14:22:28Z'
-  stars: 239
-  readme_url: https://github.com/NVIDIA/Audio2Face-3D-SDK/blob/main/README.md
-  readme_path: README.md
-  readme_sha: 78dd7a9c75e1842f76e2321a2cdba7248c5bbf00
+  url: "https://github.com/NVIDIA/Audio2Face-3D-SDK"
+  default_branch: "main"
+  license_spdx: "MIT"
+  readme_url: "https://github.com/NVIDIA/Audio2Face-3D-SDK/blob/main/README.md"
+  readme_sha: "78dd7a9c75e1842f76e2321a2cdba7248c5bbf00"
   manifest_paths:
-  - CMakeLists.txt
-  - audio2emotion-sdk/CMakeLists.txt
-  - audio2face-sdk/CMakeLists.txt
-  - audio2x-common/CMakeLists.txt
-  - audio2x-sdk/CMakeLists.txt
-  - deps/requirements.txt
+    - "CMakeLists.txt"
+    - "deps/requirements.txt"
   source_files_inspected:
-  - audio2emotion-sdk/source/benchmarks/main.cpp
-  - audio2emotion-sdk/source/samples/sample-a2e-executor/main.cpp
-  - audio2emotion-sdk/source/samples/sample-a2e-inference/main.cpp
-  - audio2face-sdk/source/benchmarks/main.cpp
-  repository_tree:
-    status: captured
-    sha: 9eb0dc8d4112377fb099e383cb66b431201718d0
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "audio2emotion-sdk/include/audio2emotion/executor.h"
+      - "audio2emotion-sdk/source/samples/sample-a2e-executor/main.cpp"
+      - "audio2face-sdk/include/audio2face/executor.h"
+      - "audio2face-sdk/source/samples/sample-a2f-executor/main.cpp"
+      - "CMakeLists.txt"
 analysis:
-  purpose: 'The Audio2X SDK is a comprehensive toolkit for fast audio-driven animation and emotion detection. It
-    consists of two main components:'
-  why_used: High-performance C++/CUDA SDK for running Audio2Emotion and Audio2Face inference with integrated post-processing.
+  purpose: "NVIDIA Audio2Face-3D-SDK (Audio2X SDK) is a high-performance C++/CUDA toolkit with two main components: Audio2Emotion for speech emotion classification and Audio2Face for audio-driven 3D facial animation using regression- or diffusion-based geometry generation."
+  why_used: "Developers use the SDK to integrate audio-driven facial animation and emotion signals into real-time or batch character/virtual-avatar pipelines, including multiple simultaneous audio tracks and downstream facial geometry/blendshape processing."
   core_features:
-  - name: '**Faster Than Real-time Processing**: Faster than 60 FPS frame generation'
-    description: '**Faster Than Real-time Processing**: Faster than 60 FPS frame generation'
-    evidence:
-    - README.md#Key Features
-  - name: '**Multi-track Support**: Process multiple audio streams simultaneously'
-    description: '**Multi-track Support**: Process multiple audio streams simultaneously'
-    evidence:
-    - README.md#Key Features
-  - name: '**GPU Acceleration**: Full CUDA/TensorRT integration'
-    description: '**GPU Acceleration**: Full CUDA/TensorRT integration'
-    evidence:
-    - README.md#Key Features
-  - name: '**Flexible Architecture**: Support for both batch and interactive processing modes'
-    description: '**Flexible Architecture**: Support for both batch and interactive processing modes'
-    evidence:
-    - README.md#Key Features
-  - name: '**Cross-platform**: Windows and Linux support'
-    description: '**Cross-platform**: Windows and Linux support'
-    evidence:
-    - README.md#Key Features
+    - name: "Audio2Emotion inference"
+      description: "The Audio2Emotion API provides executor interfaces that emit emotion result tensors with track indices and current/next-frame timestamps through callbacks."
+      evidence:
+        - "https://github.com/NVIDIA/Audio2Face-3D-SDK/blob/main/README.md"
+    - name: "Audio2Face geometry generation"
+      description: "The Audio2Face geometry executor exposes skin geometry, tongue geometry, jaw transform and eye rotation outputs, delivered through a results callback."
+      evidence:
+        - "https://github.com/NVIDIA/Audio2Face-3D-SDK/blob/main/README.md"
+    - name: "Regression and diffusion executors"
+      description: "The samples show both regression geometry executor bundles and diffusion geometry executor bundles for face animation."
+      evidence:
+        - "https://github.com/NVIDIA/Audio2Face-3D-SDK/blob/main/README.md"
+    - name: "Blendshape output path"
+      description: "The public API also exposes blendshape executors and host/device callback result paths for blendshape weights."
+      evidence:
+        - "https://github.com/NVIDIA/Audio2Face-3D-SDK/blob/main/README.md"
+    - name: "Interactive and multi-track processing"
+      description: "The README documents interactive and batch processing modes and multi-track audio support; executor parameters include CUDA streams and track counts."
+      evidence:
+        - "https://github.com/NVIDIA/Audio2Face-3D-SDK/blob/main/README.md"
+    - name: "Unified Audio2X shared library"
+      description: "The build combines Audio2Emotion, Audio2Face and common utilities into an `audio2x` shared library (`audio2x.dll` or `libaudio2x.so`) with public headers."
+      evidence:
+        - "https://github.com/NVIDIA/Audio2Face-3D-SDK/blob/main/README.md"
+    - name: "CUDA and TensorRT acceleration"
+      description: "The CMake project enables CUDA and locates TensorRT; README describes GPU acceleration and a faster-than-real-time processing target."
+      evidence:
+        - "https://github.com/NVIDIA/Audio2Face-3D-SDK/blob/main/README.md"
+    - name: "Samples, unit tests and benchmarks"
+      description: "The repository includes sample executors, test executables and benchmark targets for Audio2Emotion and Audio2Face."
+      evidence:
+        - "https://github.com/NVIDIA/Audio2Face-3D-SDK/blob/main/README.md"
   technology_stack:
     languages:
-    - C++
-    - Cuda
-    - CMake
-    - Python
-    - Roff
-    - Batchfile
-    - PowerShell
-    - Shell
-    - C
-    frameworks_and_libraries: []
+      - "C++17"
+      - "CUDA C++"
+      - "Python (model download/test-data scripts)"
+      - "Shell and batch scripts"
+    frameworks_and_libraries:
+      - "CUDA Toolkit"
+      - "TensorRT"
+      - "Audio2X SDK"
+      - "Audio2Emotion SDK"
+      - "Audio2Face SDK"
     dependencies:
-    - Jinja2
-    - MarkupSafe
-    - PyYAML
-    - certifi
-    - charset-normalizer
-    - colorama
-    - filelock
-    - fsspec
-    - huggingface-hub
-    - idna
-    - inquirerpy
-    - mpmath
-    - networkx
-    - numpy
-    - onnx
-    - packaging
-    - pfzy
-    - prompt_toolkit
-    - protobuf
-    - pydub
-    - requests
-    - scipy
-    - sympy
-    - torch
-    - tqdm
-    - typing_extensions
-    - urllib3
-    - wcwidth
+      - "AudioFile"
+      - "Benchmark"
+      - "Cnpy"
+      - "CXXOPTS"
+      - "Eigen3"
+      - "GoogleTest"
+      - "MagicEnum"
+      - "nlohmann_json"
+      - "ReflCpp"
+      - "TbtSVD"
+      - "TensorRT"
+      - "ZLIB"
+      - "PyTorch 2.7.1 (CUDA 12.8 or fallback CPU wheel)"
+      - "ONNX"
+      - "NumPy"
+      - "SciPy"
+      - "Hugging Face Hub"
     build_and_package_tools:
-    - CMake configuration
-    - pip requirements file
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: audio2emotion-sdk/source/benchmarks/main.cpp,
-    audio2emotion-sdk/source/samples/sample-a2e-executor/main.cpp, audio2emotion-sdk/source/samples/sample-a2e-inference/main.cpp,
-    audio2face-sdk/source/benchmarks/main.cpp'
+      - "CMake 3.24+"
+      - "CMake build scripts"
+      - "Ninja (optional)"
+      - "MSBuild / Visual Studio 2022+ on Windows"
+      - "g++ and Make on Linux"
+      - "Git LFS"
+      - "Python pip for model/test-data utilities"
+    runtimes:
+      - "C++17 runtime and CUDA 12.8–<13.0 (12.9 recommended)"
+      - "TensorRT 10.13–<11.0"
+      - "Python 3.8–3.10 for utility scripts"
+    databases_and_storage:
+    infrastructure:
+      - "NVIDIA GPU with CUDA support"
+      - "Hugging Face gated model repository for Audio2Emotion model downloads"
+    platforms:
+      - "Windows 10/11"
+      - "Linux Ubuntu 20.04+"
+      - "NVIDIA GPU; README recommends 8GB+ host RAM, 4GB+ GPU memory and 10GB+ storage"
+  architecture: "Project architecture summarized from upstream documentation, build metadata and selected implementation files; not exhaustively reverse engineered."
   setup_and_usage:
-  - 'Getting Started with Development: Now that you''ve set up the SDK, here are some recommended next steps to
-    explore and get the most out of it:'
-  limitations: []
+      - "Install an NVIDIA driver and CUDA Toolkit 12.8–<13.0 (12.9 recommended), TensorRT 10.13–<11.0, CMake, Git and Git LFS. Use Visual Studio 2022+ on Windows or g++/Make on Linux."
+      - "Clone the repository, run `git lfs pull`, then run `fetch_deps.bat` or `fetch_deps.sh` for the selected build type."
+      - "Set `TENSORRT_ROOT_DIR` and, when needed, `CUDA_PATH`; build with `build.bat all release` or `./build.sh all release`, or configure CMake manually."
+      - "Create a Python 3.8–3.10 environment and install `deps/requirements.txt` to download model assets and generate test data."
+      - "Audio2Emotion model assets are gated on Hugging Face; accept the model licence and authenticate with a Hugging Face token before downloading the documented model."
+      - "Run the provided unit tests or sample executors through `run_sample.bat` / `run_sample.sh`; these are documented setup steps only—no build, model download, GPU inference or benchmark was performed in this audit."
+  limitations:
+      - "The SDK requires an NVIDIA GPU with compatible CUDA and TensorRT versions; CPU-only environments cannot exercise the documented GPU inference path."
+      - "Audio2Emotion model files are gated and require accepting the Hugging Face model licence and providing authenticated access."
+      - "The Python dependencies are for model downloads and test-data generation; the core SDK itself is a native C++/CUDA library."
+      - "The README's faster-than-real-time and 60-FPS statements are maintainer-described performance claims, not independently verified results."
+      - "No build, CUDA kernel execution, audio inference, face-animation output, test suite or performance benchmark was run."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No complete build/test/runtime/deployment validation was performed."
+      - "No exhaustive security or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/NVIDIA/Audio2Face-3D-SDK/blob/main/README.md
-  path: README.md
-  blob_sha: 78dd7a9c75e1842f76e2321a2cdba7248c5bbf00
-  retrieved: true
-- type: manifest
-  path: CMakeLists.txt
-  blob_sha: d0af42e175179403012a5443184c523b2bc7dcdb
-  retrieved: true
-- type: manifest
-  path: audio2emotion-sdk/CMakeLists.txt
-  blob_sha: 1b94132e460862d755ec7d3f6c39bb6dc9165bb3
-  retrieved: true
-- type: manifest
-  path: audio2face-sdk/CMakeLists.txt
-  blob_sha: c8af8a94c3ea5242b6291b5fcff478bcf29cef59
-  retrieved: true
-- type: manifest
-  path: audio2x-common/CMakeLists.txt
-  blob_sha: 709ec2239bedc024c455398a2b46731e33f37e06
-  retrieved: true
-- type: manifest
-  path: audio2x-sdk/CMakeLists.txt
-  blob_sha: 0b059de9e429c8efbff10e7dbdd484548ecf498c
-  retrieved: true
-- type: manifest
-  path: deps/requirements.txt
-  blob_sha: ff803f5a7ad361939ab6fef80f91e5c6016a1ec8
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    C++: 2273001
-    Cuda: 177411
-    CMake: 84984
-    Python: 73376
-    Roff: 37208
-    Batchfile: 22168
-    PowerShell: 21730
-    Shell: 17533
-    C: 5809
-- type: Git tree
-  status: captured
-  sha: 9eb0dc8d4112377fb099e383cb66b431201718d0
-  truncated: false
-- type: source_file
-  path: audio2emotion-sdk/source/benchmarks/main.cpp
-  blob_sha: bd3d40521bd6f05163b55926d1f34de14e9a1c99
-  retrieved: true
-- type: source_file
-  path: audio2emotion-sdk/source/samples/sample-a2e-executor/main.cpp
-  blob_sha: 5d9e5e0da7ecb966c11220652312b5b74e7c4033
-  retrieved: true
-- type: source_file
-  path: audio2emotion-sdk/source/samples/sample-a2e-inference/main.cpp
-  blob_sha: 928cd04ef8e3d1c41413c898876d5f1e2fbc960c
-  retrieved: true
-- type: source_file
-  path: audio2face-sdk/source/benchmarks/main.cpp
-  blob_sha: 6283d7366facc6d651742c7b1c0efcc99e490bb6
-  retrieved: true
+  - type: README
+    url: "https://github.com/NVIDIA/Audio2Face-3D-SDK/blob/main/README.md"
+    retrieved: true
+  - type: manifests
+    paths:
+      - "CMakeLists.txt"
+      - "deps/requirements.txt"
+    retrieved: true
+  - type: selected_source_files
+    paths:
+      - "audio2emotion-sdk/include/audio2emotion/executor.h"
+      - "audio2emotion-sdk/source/samples/sample-a2e-executor/main.cpp"
+      - "audio2face-sdk/include/audio2face/executor.h"
+      - "audio2face-sdk/source/samples/sample-a2f-executor/main.cpp"
+      - "CMakeLists.txt"
+    retrieved: true
