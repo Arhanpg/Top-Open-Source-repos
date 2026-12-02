@@ -32,10 +32,21 @@ repository_metadata:
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: '--- page_type: sample languages: description: "2020 Machine Learning Security Evasion Competition Sample
-    Code" urlFragment: "Azure/2020-machine-learning-security-evasion-competition" --- -->'
-  why_used: 2020 Machine Learning Security Evasion Competition
-  core_features: []
+  purpose: "The repository contains sample code for the 2020 Machine Learning Security Evasion Competition, divided into attacker and defender challenges."
+  why_used: "Historical sample code for the 2020 machine-learning security-evasion challenges; published challenge windows were in 2020."
+  core_features:
+  - name: "Attacker challenge sample"
+    description: "The attacker directory contains Python challenge code."
+    evidence:
+    - "Upstream README: organizations/microsoft/accounts/azure/technical-audits/2020-machine-learning-security-evasion-competition-264048012.md"
+  - name: "Defender challenge sample"
+    description: "The defender directory contains a separate Python implementation and Docker build configuration."
+    evidence:
+    - "Upstream README: organizations/microsoft/accounts/azure/technical-audits/2020-machine-learning-security-evasion-competition-264048012.md"
+  - name: "Challenge documentation"
+    description: "The README records separate challenge windows and registration/participation requirements."
+    evidence:
+    - "Upstream README: organizations/microsoft/accounts/azure/technical-audits/2020-machine-learning-security-evasion-competition-264048012.md"
   technology_stack:
     languages:
     - Python
