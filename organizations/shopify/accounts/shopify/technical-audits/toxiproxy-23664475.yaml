@@ -1,0 +1,79 @@
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "README and go.mod inspected; no proxy was run and no fault-injection tests were executed."
+confidence: medium
+repository_metadata:
+  company: "Shopify"
+  company_mapping_status: "mapping unverified in catalogue configuration"
+  account: "Shopify"
+  full_name: "Shopify/toxiproxy"
+  repository_id: 23664475
+  url: "https://github.com/Shopify/toxiproxy"
+  default_branch: "main"
+  readme_url: "https://github.com/Shopify/toxiproxy/blob/main/README.md"
+  manifest_url: "https://github.com/Shopify/toxiproxy/blob/main/go.mod"
+analysis:
+  purpose: "Toxiproxy is a Go-based TCP proxy and framework for simulating network conditions in testing, CI and development environments."
+  why_used: "It lets developers route test connections through a controllable proxy and inject deterministic or randomized network faults to test whether applications tolerate dependency failures and degraded network conditions."
+  core_features:
+    - name: "TCP proxy"
+      description: "The repository contains the Go TCP proxy server, with clients controlling it through an HTTP API."
+      evidence:
+        - "https://github.com/Shopify/toxiproxy/blob/main/README.md"
+    - name: "Latency and bandwidth simulation"
+      description: "README lists latency and bandwidth toxic behaviours that can be applied to proxied connections."
+      evidence:
+        - "https://github.com/Shopify/toxiproxy/blob/main/README.md"
+    - name: "Connection failure simulation"
+      description: "Documented toxics include down, timeout, slow_close, reset_peer and packet_loss."
+      evidence:
+        - "https://github.com/Shopify/toxiproxy/blob/main/README.md"
+    - name: "Traffic shaping and corruption patterns"
+      description: "README also documents slicer and limit_data toxics for manipulating how traffic is delivered."
+      evidence:
+        - "https://github.com/Shopify/toxiproxy/blob/main/README.md"
+    - name: "HTTP control API"
+      description: "The client communicates with Toxiproxy over HTTP to create/configure proxies and apply toxic conditions."
+      evidence:
+        - "https://github.com/Shopify/toxiproxy/blob/main/README.md"
+    - name: "Multi-language client ecosystem"
+      description: "README links client libraries for Ruby, Go, Python, .NET, PHP, Node.js, Java, Haskell, Rust and Elixir."
+      evidence:
+        - "https://github.com/Shopify/toxiproxy/blob/main/README.md"
+  technology_stack:
+    languages:
+      - "Not established as a runtime language from the inspected evidence"
+    frameworks_and_libraries:
+      - "Not explicitly established"
+    dependencies:
+      - "Dependencies: Go modules include Gorilla Mux, Prometheus client, Zerolog, urfave/cli and terminal support packages."
+    build_and_package_tools:
+      - "Build/package: Go modules; exact release/package setup is described in the upstream README."
+    runtimes:
+      - "Language/runtime: Go; go.mod declares module github.com/Shopify/toxiproxy/v2 and Go 1.27.0."
+    databases_and_storage:
+      - "Not established from inspected evidence"
+    infrastructure:
+      - "Not established from inspected evidence"
+    platforms:
+      - "See documented targets in the Markdown dossier"
+  architecture: "Logical structure summarized from upstream README and any listed manifest; implementation internals were not source-reviewed."
+  setup_and_usage:
+    - "README documents installing Toxiproxy, creating proxies and configuring applications to route test connections through them."
+    - "Examples demonstrate adding 1000 ms latency to MySQL and taking down Redis proxies."
+  limitations:
+    - "Toxiproxy deliberately degrades or interrupts network traffic; use it only in isolated test/development environments with explicit target configuration."
+    - "The Go implementation is the proxy; clients are separate projects and are not all bundled in this repository."
+    - "No network fault-injection scenario was executed during this review."
+  unknowns:
+    - "Implementation source files were not exhaustively reviewed."
+    - "Build/test status and runtime behaviour were not verified."
+    - "Company-account mapping remains unverified in catalogue configuration."
+evidence_sources:
+  - type: README
+    url: "https://github.com/Shopify/toxiproxy/blob/main/README.md"
+    retrieved: true
+  - type: manifest
+    url: "https://github.com/Shopify/toxiproxy/blob/main/go.mod"
+    retrieved: true
