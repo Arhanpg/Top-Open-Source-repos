@@ -52,3 +52,9 @@ Counts describe generated files, not a claim that every repository is fully audi
 - The GitHub account-to-company mappings for these twelve companies remain unverified in `config/company_accounts.csv`; this caveat is retained in each dossier.
 - No Actions-based 500-repository audit configuration is part of this manual review. The workflow remains at its previous 200-item configuration; no new workflow changes were made in this manual batch.
 - The requested 500-repository manual audit target is **not yet complete**. Progress counts include only dossiers actually inspected and committed.
+
+## Previously queued workflow run — 2026-12-02
+
+- Run [#46](https://github.com/Arhanpg/Top-Open-Source-repos/actions/runs/46850633535) was triggered by the earlier temporary workflow-cap commit before the manual-only instruction and is now in progress.
+- The workflow file on `main` has since been restored to its earlier configuration (200-item default); no further workflow changes were made for the manual audits.
+- The connected GitHub interface available in this session exposes run inspection but not run cancellation. This already-started run cannot be stopped from this session.
