@@ -44,31 +44,31 @@ analysis:
   - name: "AI infrastructure scan"
     description: "Standalone tooling assesses AI infrastructure security risks."
     evidence:
-    - "Upstream README: organizations/tencent/accounts/tencent/technical-audits/ai-infra-guard-908108028.md"
+    - "Upstream README: https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md"
   - name: "LLM jailbreak evaluation"
     description: "Model scanner accepts an OpenAI-compatible API and configurable scenarios/techniques."
     evidence:
-    - "Upstream README: organizations/tencent/accounts/tencent/technical-audits/ai-infra-guard-908108028.md"
+    - "Upstream README: https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md"
   - name: "MCP server scan"
     description: "Scans MCP server source directories or a running service."
     evidence:
-    - "Upstream README: organizations/tencent/accounts/tencent/technical-audits/ai-infra-guard-908108028.md"
+    - "Upstream README: https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md"
   - name: "Skill scan"
     description: "Audits a local Agent Skill directory."
     evidence:
-    - "Upstream README: organizations/tencent/accounts/tencent/technical-audits/ai-infra-guard-908108028.md"
+    - "Upstream README: https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md"
   - name: "Agent scan"
     description: "Sends test prompts to a running agent using target-provider configuration."
     evidence:
-    - "Upstream README: organizations/tencent/accounts/tencent/technical-audits/ai-infra-guard-908108028.md"
+    - "Upstream README: https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md"
   - name: "Plugin and rules system"
     description: "Supports fingerprint, vulnerability and MCP scan rules."
     evidence:
-    - "Upstream README: organizations/tencent/accounts/tencent/technical-audits/ai-infra-guard-908108028.md"
+    - "Upstream README: https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md"
   - name: "Container deployment and web UI"
     description: "Documents Docker Compose deployment and a local interface on port 8088."
     evidence:
-    - "Upstream README: organizations/tencent/accounts/tencent/technical-audits/ai-infra-guard-908108028.md"
+    - "Upstream README: https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md"
   technology_stack:
     languages:
     - Python
@@ -203,10 +203,10 @@ analysis:
     - websockets
     - xlrd
     build_and_package_tools:
-    - Docker build configuration
-    - Go module manifest
-    - Python project manifest
-    - pip requirements file
+    - "Go modules"
+    - "Python packaging/pip"
+    - "npm"
+    - "Docker Compose"
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -226,7 +226,7 @@ analysis:
     first project-level AI-generated code security evaluation framework open-sourced by the Tencent Wukong Code
     Security Team.'
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
+  - Feature summaries were added from the upstream README; selected source files were not exhaustively reviewed and execution was not tested.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
 evidence_sources:
