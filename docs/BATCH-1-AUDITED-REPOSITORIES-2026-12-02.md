@@ -6,7 +6,7 @@
 **Repository candidates discovered in the report:** 292 canonical repositories  
 **Unaudited candidates queued for later batches:** 237
 
-This register links the 55 numbered repositories in the report's **Complete Technical Dossiers** section to their existing category-first Markdown dossiers in this repository. No parallel copies are maintained: each link points to the canonical category dossier.
+This register links the 55 numbered repositories in the report's **Complete Technical Dossiers** section to their existing category-first Markdown dossiers in this repository. No parallel copies are maintained: each link points to the canonical category dossier. The repository-level summaries intentionally use the compact Batch 1 format requested for this catalogue: technology stack, core features, GitHub URL, and why/how the project is useful. Detailed verification boundaries remain in the corresponding dossiers.
 
 Each linked dossier documents the repository purpose, core features, technology stack, usefulness or practical use cases, source URL, and available audit/verification notes. The Batch 1 source describes static inspection; it does **not** claim that all repositories were locally built, runtime-tested, benchmarked, or security-tested.
 
