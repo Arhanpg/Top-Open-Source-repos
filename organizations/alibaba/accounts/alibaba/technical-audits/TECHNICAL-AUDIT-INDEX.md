@@ -4,7 +4,7 @@ Updated: 2026-12-02
 
 ## Status counts
 
-- manual_reviewed: 1
+- manual_reviewed: 2
 
 ## Review scope
 
@@ -15,6 +15,8 @@ This account currently has one curated manual dossier. Manual review scope is up
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
 | alibaba/nacos | manual_reviewed | [nacos-137451403.md](nacos-137451403.md) | [nacos-137451403.yaml](nacos-137451403.yaml) |
+
+| alibaba/arthas | manual_reviewed | [arthas-146633589.md](arthas-146633589.md) | [arthas-146633589.yaml](arthas-146633589.yaml) |
 
 ## Attribution
 
