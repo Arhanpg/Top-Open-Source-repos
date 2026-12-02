@@ -38,10 +38,37 @@ repository_metadata:
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: 🌐 🇬🇧 English · 🇨🇳 中文
-  why_used: A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI
-    Infra scan and LLM jailbreak evaluation.
-  core_features: []
+  purpose: "A.I.G (AI-Infra-Guard) is a Tencent Zhuque Lab AI red-teaming platform for checking security risks in agents, tools, skills, MCP servers, AI infrastructure and LLMs."
+  why_used: "Assesses security risks in AI agents, tools, infrastructure, MCP servers, skills and LLM applications through standalone scanners and a web platform."
+  core_features:
+  - name: "AI infrastructure scan"
+    description: "Standalone tooling assesses AI infrastructure security risks."
+    evidence:
+    - "Upstream README: organizations/tencent/accounts/tencent/technical-audits/ai-infra-guard-908108028.md"
+  - name: "LLM jailbreak evaluation"
+    description: "Model scanner accepts an OpenAI-compatible API and configurable scenarios/techniques."
+    evidence:
+    - "Upstream README: organizations/tencent/accounts/tencent/technical-audits/ai-infra-guard-908108028.md"
+  - name: "MCP server scan"
+    description: "Scans MCP server source directories or a running service."
+    evidence:
+    - "Upstream README: organizations/tencent/accounts/tencent/technical-audits/ai-infra-guard-908108028.md"
+  - name: "Skill scan"
+    description: "Audits a local Agent Skill directory."
+    evidence:
+    - "Upstream README: organizations/tencent/accounts/tencent/technical-audits/ai-infra-guard-908108028.md"
+  - name: "Agent scan"
+    description: "Sends test prompts to a running agent using target-provider configuration."
+    evidence:
+    - "Upstream README: organizations/tencent/accounts/tencent/technical-audits/ai-infra-guard-908108028.md"
+  - name: "Plugin and rules system"
+    description: "Supports fingerprint, vulnerability and MCP scan rules."
+    evidence:
+    - "Upstream README: organizations/tencent/accounts/tencent/technical-audits/ai-infra-guard-908108028.md"
+  - name: "Container deployment and web UI"
+    description: "Documents Docker Compose deployment and a local interface on port 8088."
+    evidence:
+    - "Upstream README: organizations/tencent/accounts/tencent/technical-audits/ai-infra-guard-908108028.md"
   technology_stack:
     languages:
     - Python
