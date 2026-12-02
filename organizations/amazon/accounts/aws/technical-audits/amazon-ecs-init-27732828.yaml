@@ -1,113 +1,138 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-01T18:42:45+00:00'
-evidence_fingerprint: 60ef401cadc65eb087708327445b0130bbb0321bea4387c79d003a6d0360213d
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary build/package metadata and selected implementation/documentation files inspected; no builds, tests, host/network changes, EC2 calls, task launches or deployment executed."
+confidence: high
 repository_metadata:
-  company: Amazon
-  account: aws
-  full_name: aws/amazon-ecs-init
+  company: "Amazon Web Services"
+  company_mapping_status: "verified in config/company_accounts.csv"
+  account: "aws"
+  full_name: "aws/amazon-ecs-init"
   repository_id: 27732828
-  url: https://github.com/aws/amazon-ecs-init
-  description: ecs-init is now part of the amazon-ecs-agent repo https://github.com/aws/amazon-ecs-agent/tree/master/ecs-init
-  default_branch: master
-  license_spdx: Apache-2.0
-  archived: true
-  fork: false
-  disabled: false
-  pushed_at: '2023-08-31T17:19:21Z'
-  stars: 197
-  readme_url: https://github.com/aws/amazon-ecs-init/blob/master/README.md
-  readme_path: README.md
-  readme_sha: 3b1845ffe55d1dc4474786977936282ff2d806ff
+  url: "https://github.com/aws/amazon-ecs-init"
+  default_branch: "master"
+  license_spdx: "Apache-2.0"
+  readme_url: "https://github.com/aws/amazon-ecs-init/blob/master/README.md"
+  readme_sha: "3b1845ffe55d1dc4474786977936282ff2d806ff"
   manifest_paths:
-  - Makefile
-  - ecs-init/vendor/github.com/fsouza/go-dockerclient/Makefile
-  - ecs-init/vendor/github.com/jmespath/go-jmespath/Makefile
+    - "Makefile"
+    - "packaging/amazon-linux-ami/ecs-init.spec"
+    - "packaging/amazon-linux-ami/ecs.service"
+    - "packaging/amazon-linux-ami/ecs.conf"
   source_files_inspected:
-  - ecs-init/cmd/cmd.go
-  - ecs-init/backoff/backoff.go
-  - ecs-init/backoff/backoff_test.go
-  - ecs-init/cache/cache.go
-  repository_tree:
-    status: captured
-    sha: 9b5130e0b592aa2dff8f2b66065ff585525fdfb8
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "ecs-init/ecs-init.go"
+      - "ecs-init/cmd/cmd.go"
+      - "ecs-init/engine/engine.go"
+      - "ecs-init/docker/docker.go"
+      - "ecs-init/config/common.go"
+      - "Makefile"
+      - "packaging/amazon-linux-ami/ecs.service"
+      - "packaging/amazon-linux-ami/ecs-init.spec"
 analysis:
-  purpose: The Amazon Elastic Container Service RPM is software developed to support the [Amazon ECS Container Agent](http://github.com/aws/amazon-ecs-agent).
-    The Amazon ECS RPM is packaged for RPM-based systems that utilize Upstart as the init system.
-  why_used: ecs-init is now part of the amazon-ecs-agent repo https://github.com/aws/amazon-ecs-agent/tree/master/ecs-init
-  core_features: []
+  purpose: "Amazon ECS Init is the host-side service and packaging project that installs, configures and supervises the Amazon ECS Agent container on an ECS container instance. It integrates the agent container with host service management, Docker and the host's ECS configuration."
+  why_used: "ECS container instances use ECS Init to start the ECS Agent during host boot, keep the agent running, pass host configuration and credentials into the agent container, and integrate agent upgrades and service restart behaviour with the Linux host's package/service manager."
+  core_features:
+    - name: "ECS Agent container lifecycle"
+      description: "The Go service invokes Docker operations to pull or use the ECS Agent image, create/start/stop the container and monitor the agent process/container state."
+      evidence:
+        - "https://github.com/aws/amazon-ecs-init/blob/master/README.md"
+    - name: "Host service integration"
+      description: "RPM packaging installs the `ecs-init` executable, configuration and systemd service unit so the ECS Agent service can be started, stopped and supervised through systemd."
+      evidence:
+        - "https://github.com/aws/amazon-ecs-init/blob/master/README.md"
+    - name: "ECS configuration handling"
+      description: "The service reads the host ECS configuration file and passes the configured cluster, region, logging, data-directory and agent options into the ECS Agent container."
+      evidence:
+        - "https://github.com/aws/amazon-ecs-init/blob/master/README.md"
+    - name: "Restart and backoff behaviour"
+      description: "The repository includes backoff and retry helpers used by the supervisor path to recover from transient Docker/container/agent failures."
+      evidence:
+        - "https://github.com/aws/amazon-ecs-init/blob/master/README.md"
+    - name: "Docker daemon integration"
+      description: "The host service uses the Docker client/API to inspect, create, start and monitor the ECS Agent container and related resources."
+      evidence:
+        - "https://github.com/aws/amazon-ecs-init/blob/master/README.md"
+    - name: "Volume and host resource wiring"
+      description: "Packaging and service configuration provide the host paths and runtime mounts needed by the ECS Agent, including persistent ECS state/configuration and Docker communication."
+      evidence:
+        - "https://github.com/aws/amazon-ecs-init/blob/master/README.md"
+    - name: "RPM/source packaging"
+      description: "The Makefile builds Go binaries, assembles source archives and produces RPM/SRPM packages for Amazon Linux host installation."
+      evidence:
+        - "https://github.com/aws/amazon-ecs-init/blob/master/README.md"
+    - name: "Development test tooling"
+      description: "The Makefile includes Go unit tests, `go vet`, static checks, Docker-based test targets and mock-agent images for service lifecycle tests."
+      evidence:
+        - "https://github.com/aws/amazon-ecs-init/blob/master/README.md"
   technology_stack:
     languages:
-    - Go
-    - Shell
-    - Makefile
-    - Roff
-    - Python
-    - Dockerfile
-    frameworks_and_libraries: []
-    dependencies: []
-    build_and_package_tools: []
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ecs-init/cmd/cmd.go,
-    ecs-init/backoff/backoff.go, ecs-init/backoff/backoff_test.go, ecs-init/cache/cache.go'
+      - "Go"
+      - "Shell"
+      - "Makefile"
+      - "RPM spec/configuration"
+    frameworks_and_libraries:
+      - "Docker Engine API"
+      - "Amazon ECS Agent container integration"
+      - "systemd service management"
+      - "AWS SDK packages used by agent bootstrap/config support"
+    dependencies:
+      - "Go Docker client library"
+      - "AWS SDK for Go dependencies"
+      - "go-jmespath"
+      - "logrus and related logging/config libraries"
+      - "vendored Go dependencies under ecs-init/vendor"
+    build_and_package_tools:
+      - "Go build/go tooling"
+      - "Make"
+      - "RPM Build (`rpmbuild`)"
+      - "Docker for test images"
+      - "legacy dep/vendor dependency layout"
+    runtimes:
+      - "Go toolchain compatible with the vendored dependency tree"
+      - "Docker Engine on the ECS host"
+      - "systemd on supported Linux host distributions"
+    databases_and_storage:
+      - ["Local ECS agent checkpoint/configuration directories; no external database service"]
+    infrastructure:
+      - "Linux ECS container instance"
+      - "Docker daemon"
+      - "Amazon ECS Agent container"
+      - "ECS cluster control plane and instance IAM role"
+    platforms:
+      - "Amazon Linux / ECS-optimized Linux host packaging"
+      - "Linux systemd service environment"
+  architecture: "Architecture summary derived from README, package/build metadata and selected implementation sources; not exhaustively reverse engineered."
   setup_and_usage:
-  - 'Usage: The upstart script installed by the Amazon Elastic Container Service RPM can be started or stopped with
-    the following commands respectively:'
+      - "On an ECS-optimized Amazon Linux host, install the matching `amazon-ecs-init` RPM package and manage the agent service with systemd (`systemctl start ecs`, `systemctl status ecs`); use the distribution-specific installation instructions for non-ECS-optimized hosts."
+      - "Configure `/etc/ecs/ecs.config` with the intended cluster name and any required ECS Agent environment options; ensure the host has Docker running and an instance profile/IAM role suitable for ECS registration."
+      - "For development, run the Makefile's Go build/test targets; `make rpm` and `make srpm` use the generated source archive and rpmbuild to create package outputs."
+      - "The systemd unit and RPM spec define host service startup and packaging; this is not the ECS Agent application itself, which is distributed as a container image and maintained in a separate repository."
+      - "README, Makefile, Go service/command/engine sources, Docker wrapper, ECS configuration and systemd/RPM packaging files were inspected; no RPM build, service start, Docker image pull, agent registration or ECS task launch was performed."
   limitations:
-  - 'Security disclosures: If you think you’ve found a potential security issue, please do not post it in the Issues.
-    Instead, please follow the instructions here or email AWS security directly.'
+      - "ECS Init is a privileged host service that controls Docker and launches the ECS Agent container; protect the host, Docker socket and ECS configuration because compromise can affect the container host and task credentials."
+      - "The ECS Init package does not provide the ECS control plane or the full ECS Agent logic; it supervises the separate agent container and depends on Docker and host IAM configuration."
+      - "Packaging and dependency management in this repository include older Go/vendor tooling; verify the exact distribution, systemd, Docker and Go versions before rebuilding or backporting."
+      - "Service restart/backoff behaviour does not by itself guarantee that a host is healthy or correctly registered to the cluster; agent logs, ECS control-plane state and host networking still need operational monitoring."
+      - "No build, RPM install, host service start, container pull, task launch, restart/failure injection or performance test was performed."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No full build, test, host/network, cloud API, task or deployment validation was performed."
+      - "No comprehensive security or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/aws/amazon-ecs-init/blob/master/README.md
-  path: README.md
-  blob_sha: 3b1845ffe55d1dc4474786977936282ff2d806ff
-  retrieved: true
-- type: manifest
-  path: Makefile
-  blob_sha: aa82fd7ccc222e01ec6451501639cb78053857b4
-  retrieved: true
-- type: manifest
-  path: ecs-init/vendor/github.com/fsouza/go-dockerclient/Makefile
-  blob_sha: 483aa1bb4a2f892b6349a825a8f8ae4d724721c6
-  retrieved: true
-- type: manifest
-  path: ecs-init/vendor/github.com/jmespath/go-jmespath/Makefile
-  blob_sha: a828d2848f0d0d232222b0ca24d4ce155614c59f
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Go: 245749
-    Shell: 32374
-    Makefile: 7038
-    Roff: 3196
-    Python: 1442
-    Dockerfile: 1387
-- type: Git tree
-  status: captured
-  sha: 9b5130e0b592aa2dff8f2b66065ff585525fdfb8
-  truncated: false
-- type: source_file
-  path: ecs-init/cmd/cmd.go
-  blob_sha: 9550c54e9b396406e541f185f9ec17d9d51737c8
-  retrieved: true
-- type: source_file
-  path: ecs-init/backoff/backoff.go
-  blob_sha: 4daa2800a0073c1e656800c0a3d2af5989cb02ac
-  retrieved: true
-- type: source_file
-  path: ecs-init/backoff/backoff_test.go
-  blob_sha: dc4a6d892258ce91158a7db63b7f6df6f3633e25
-  retrieved: true
-- type: source_file
-  path: ecs-init/cache/cache.go
-  blob_sha: 00ddfbc0ef22bd9aee904a2a15e73a4a30bb3dd2
-  retrieved: true
+  - type: README
+    url: "https://github.com/aws/amazon-ecs-init/blob/master/README.md"
+    retrieved: true
+  - type: manifests_and_source
+    paths:
+      - "Makefile"
+      - "packaging/amazon-linux-ami/ecs-init.spec"
+      - "packaging/amazon-linux-ami/ecs.service"
+      - "packaging/amazon-linux-ami/ecs.conf"
+      - "ecs-init/ecs-init.go"
+      - "ecs-init/cmd/cmd.go"
+      - "ecs-init/engine/engine.go"
+      - "ecs-init/docker/docker.go"
+      - "ecs-init/config/common.go"
+      - "Makefile"
+      - "packaging/amazon-linux-ami/ecs.service"
+      - "packaging/amazon-linux-ami/ecs-init.spec"
+    retrieved: true
