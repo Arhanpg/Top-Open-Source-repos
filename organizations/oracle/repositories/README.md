@@ -6,8 +6,10 @@ Company account: [oracle](https://github.com/oracle)
 
 | Repository | Purpose | Audit |
 |---|---|---|
-| — | No repository-level README audit has been added yet. | Pending |
+| [oracle/node-oracledb](https://github.com/oracle/node-oracledb) | Node.js driver/add-on for SQL, PL/SQL, SODA, notifications and Oracle Database connectivity. | [Manual technical dossier](../accounts/oracle/technical-audits/node-oracledb-28612154.md) |
 
 ## Completeness
 
 Do not treat this file as exhaustive until the full public repository listing for the verified company account has been retrieved with pagination and reconciled against these README-audited records.
+
+> Attribution note: the GitHub owner is the account shown in the repository URL. The company-to-account mapping remains marked unverified in the catalogue configuration; see the dossier's attribution caveat.
