@@ -8,6 +8,8 @@ Company account: [salesforce](https://github.com/salesforce)
 |---|---|---|
 | [salesforce/CodeGen](https://github.com/salesforce/CodeGen) | Research release repository for CodeGen program-synthesis language models and Hugging Face usage examples. | [Manual technical dossier](../accounts/salesforce/technical-audits/codegen-475174123.md) |
 
+| [salesforce/BLIP](https://github.com/salesforce/BLIP) | Deprecated PyTorch vision-language research codebase for captioning, VQA, retrieval and multimodal understanding. | [Manual technical dossier](../accounts/salesforce/technical-audits/blip-451691984.md) |
+
 ## Completeness
 
 Do not treat this file as exhaustive until the full public repository listing for the verified company account has been retrieved with pagination and reconciled against these README-audited records.
