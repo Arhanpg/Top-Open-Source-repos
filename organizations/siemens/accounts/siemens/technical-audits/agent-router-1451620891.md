@@ -1,69 +1,64 @@
 # siemens/agent-router
 
-- Company: Siemens
-- Account: Siemens
+- Company: Siemens catalogue account association
+- GitHub account: [siemens](https://github.com/siemens)
 - Repository: https://github.com/siemens/agent-router
-- Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-11-29T14:50:28+00:00
+- Default branch inspected: main
+- Repository ID: 1451620891
+- License: Apache-2.0
+- Audit status: manual_reviewed
+- Manual review scope: upstream README, primary package/build manifests and selected implementation files inspected; no build, test, runtime, provider API call, deployment, benchmark or security run executed.
+- Confidence: high for documented purpose/features; medium for dependency/runtime categorization.
 
 ## Project purpose
 
-An Agentic AI Foundation project. Formerly Envoy AI Gateway .
+Agent Router is an open-source control plane for AI and agent traffic, built on Envoy and Envoy Gateway. It exposes a consistent OpenAI-compatible API across hosted model providers, self-hosted inference backends and MCP servers.
 
 ## Why this project is used
 
-Manages Unified Access to Generative AI Services built on Envoy Gateway
+Platform teams use it as a centralized AI gateway to manage credentials, routing, quotas, failover and usage attribution while application teams call a consistent API regardless of the selected provider or self-hosted backend.
 
 ## Core features
 
-No separately supported feature list extracted.
+- **OpenAI-compatible entry point:** The README documents a unified OpenAI-compatible API for hosted model providers, self-hosted inference and MCP servers.
+- **Two-tier gateway architecture:** Tier One provides centralized authentication, top-level routing and global rate limiting; Tier Two provides fine-grained access control and endpoint picking for self-hosted serving clusters.
+- **Multi-provider routing:** The README lists support for OpenAI, Azure OpenAI, Gemini, Vertex AI, Amazon Bedrock, Mistral, Cohere, Groq, Together AI, DeepInfra, DeepSeek, Hunyuan, SambaNova, Grok, Anthropic and other providers.
+- **Credential and backend security policies:** Source includes backend-auth implementations for provider API keys and cloud identity mechanisms, plus token providers and BackendSecurityPolicy controllers.
+- **MCP server routing and proxy:** The CLI accepts MCP server configuration files/JSON; source includes MCP routing, OAuth/session/authorization, proxy and server-side handlers.
+- **Kubernetes API and controller integration:** The source includes controllers and API types for AIGatewayRoute, AIServiceBackend and BackendSecurityPolicy resources; README documents deployment through Envoy Gateway.
+- **Standalone CLI and health/metrics:** The `aigw` CLI provides `run`, `healthcheck` and Envoy-download commands; its admin server exposes `/metrics` and `/health` endpoints.
 
 ## Technology stack
 
-- Languages: Go, MDX, TypeScript, CSS, Go Template, Makefile, JavaScript, Python, Shell, Dockerfile
-- Frameworks/libraries: Unknown / not established
-- Dependency names: 4d63.com/gocheckcompilerdirectives, 4d63.com/gochecknoglobals, @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/preset-classic, @docusaurus/theme-classic, @docusaurus/theme-mermaid, @docusaurus/tsconfig, @docusaurus/types, @mdx-js/react, @types/glob, al.essio.dev/pkg/shellescape, cel.dev/expr, charm.land/lipgloss/v2, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, clsx, codeberg.org/chavacava/garif, codeberg.org/polyfloyd/go-errorlint, dario.cat/mergo, dev.gaijin.team/go/exhaustruct/v4, dev.gaijin.team/go/exhaustruct/v5, dev.gaijin.team/go/golib, github.com/4meepo/tagalign, github.com/Abirdcfly/dupword, github.com/AdaLogics/go-fuzz-headers, github.com/AdminBenni/iota-mixing, github.com/AlwxSin/noinlineerr, github.com/Antonboom/errname, github.com/Antonboom/nilnil, github.com/Antonboom/testifylint, github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/Azure/go-ansiterm, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/BurntSushi/toml, github.com/ClickHouse/clickhouse-go-linter, github.com/Djarvur/go-err113, github.com/MakeNowJust/heredoc, github.com/Masterminds/goutils, github.com/Masterminds/semver/v3, github.com/Masterminds/sprig/v3, github.com/Masterminds/squirrel, github.com/Masterminds/vcs, github.com/Microsoft/go-winio, github.com/MirrexOne/unqueryvet, github.com/NYTimes/gziphandler, github.com/OpenPeeDeeP/depguard/v2, github.com/ProtonMail/go-crypto, github.com/a8m/envsubst, github.com/alecthomas/chroma/v2, github.com/alecthomas/go-check-sumtype, github.com/alecthomas/kong, github.com/alexflint/go-arg, github.com/alexflint/go-scalar, github.com/alexkohler/nakedret/v2, github.com/alexkohler/prealloc, github.com/alfatraining/structtag, github.com/alingse/asasalint, github.com/alingse/nilnesserr, github.com/andybalholm/brotli, github.com/anthropics/anthropic-sdk-go, github.com/antlr4-go/antlr/v4, github.com/apache/skywalking-eyes, github.com/asaskevich/govalidator, github.com/ashanbrown/forbidigo/v2, github.com/ashanbrown/makezero/v2, github.com/avast/retry-go/v5, github.com/aws/aws-sdk-go, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/v4a, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url, github.com/aws/aws-sdk-go-v2/service/signin, github.com/aws/aws-sdk-go-v2/service/sso, github.com/aws/aws-sdk-go-v2/service/ssooidc, github.com/aws/aws-sdk-go-v2/service/sts, github.com/aws/smithy-go, github.com/bahlo/generic-list-go, github.com/beorn7/perks, github.com/bkielbasa/cyclop, github.com/blang/semver/v4, github.com/blizzy78/varnamelen, github.com/bmatcuk/doublestar/v2, github.com/bmatcuk/doublestar/v4, github.com/bombsimon/wsl/v4, github.com/bombsimon/wsl/v5, github.com/breml/bidichk, github.com/breml/errchkjson, github.com/buger/jsonparser, github.com/butuzov/ireturn, github.com/butuzov/mirror, github.com/bytedance/gopkg, github.com/bytedance/sonic, github.com/bytedance/sonic/loader, github.com/catenacyber/perfsprint, github.com/ccojocar/zxcvbn-go, github.com/cenkalti/backoff/v4, github.com/cenkalti/backoff/v5, github.com/cespare/xxhash/v2, github.com/chai2010/gettext-go, github.com/charithe/durationcheck, github.com/charmbracelet/colorprofile, github.com/charmbracelet/ultraviolet, github.com/charmbracelet/x/ansi, github.com/charmbracelet/x/term, github.com/charmbracelet/x/termios, github.com/charmbracelet/x/windows, github.com/ckaznocha/intrange, github.com/clipperhouse/displaywidth, github.com/clipperhouse/uax29/v2
-- Build/package tools: Docker build configuration, Go module manifest, npm-compatible manifest
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
-
-## Architecture
-
-Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/aigw/main.go, cmd/controller/main.go, cmd/extproc/main.go, cmd/extproc/mainlib/main.go
+- Languages: Go, TypeScript, JavaScript, MDX, CSS, Go templates
+- Frameworks/libraries: Envoy Proxy; Envoy Gateway; Kubernetes controller-runtime; Gateway API; Model Context Protocol (MCP)
+- Dependencies: Go module dependencies include provider SDKs (OpenAI, Anthropic, Cohere, AWS, Azure and Google), Envoy Gateway / Go control-plane APIs, Kubernetes client-go and controller-runtime, OpenTelemetry, Prometheus, Docusaurus site tooling
+- Build/package tools: Go modules (Go 1.27.3 in inspected go.mod); Make and container/Helm build tooling; npm for Docusaurus docs site
+- Runtimes: Go 1.27.3; Kubernetes and Envoy Gateway for cluster deployment; Standalone CLI can run locally
+- Databases/storage: Not established / not applicable
+- Infrastructure: Envoy / Envoy Gateway data plane; Kubernetes CRDs/controllers; LLM provider APIs; MCP servers; OpenTelemetry/Prometheus metrics
+- Platforms: Local standalone OpenAI-compatible router; Kubernetes clusters with Envoy Gateway
 
 ## Setup and usage
 
-- Quick start: Run Agent Router as a standalone, OpenAI-compatible router on your laptop with one command:
-- Quick start: OPENAI_API_KEY=sk-your-key aigw run
-- Quick start: Then point any OpenAI-compatible client at http://localhost:1975/v1. See the CLI guide for installation and provider auto-configuration, or the Getting Started guide to deploy on Kubernetes with Envoy Gateway.
-- Usage: When using Agent Router, we refer to a two-tier gateway pattern. **The Tier One Gateway** functions as a centralized entry point, and the **Tier Two Gateway** handles ingress traffic to a self-hosted model serving cluster.
-- Usage: - The **Tier One Gateway** handles authentication, top-level routing, and global rate limiting.
-- Usage: - The **Tier Two Gateway** provides fine-grained control over self-hosted model access, with endpoint picker support for LLM inference optimization.
+- For a local OpenAI-compatible router, the README documents `OPENAI_API_KEY=... aigw run`, then configuring clients to use `http://localhost:1975/v1`.
+- For Kubernetes deployment, use the Getting Started guide and Envoy Gateway integration; the CLI also supports a configuration YAML and MCP server config.
+- Provider credentials, model routes, backend policies and quotas must be configured for the desired providers/backends.
+- The upstream README states the project was formerly Envoy AI Gateway and has moved to `theagentrouter/agent-router`; its CRDs, CLI name and Go module path remain `aigateway.envoyproxy.io`, `aigw` and `github.com/envoyproxy/ai-gateway`.
+- README, go.mod, CLI and selected backend-auth/controller/MCP source paths were inspected; no gateway startup, Kubernetes deployment, provider request or traffic test was performed.
 
 ## Limitations and caveats
 
-No explicit limitations extracted; this does not mean none exist.
+- This repository's README identifies the project as an Agentic AI Foundation project formerly Envoy AI Gateway; the Siemens account path is a catalogue association and is not evidence that Siemens authored or governs the upstream project.
+- Routing, credentials, quota/failover and MCP capabilities depend on explicit gateway/provider configuration and deployment prerequisites.
+- Kubernetes deployments require Envoy Gateway and applicable CRDs/controllers; local standalone mode is not equivalent to a production multi-tenant control plane.
+- No provider API call, token issuance, Kubernetes deployment, MCP connection, rate-limit test or load test was run.
 
 ## Evidence and provenance
 
-- README: https://github.com/siemens/agent-router/blob/main/README.md
-- README SHA: b045824b39b25f59436dd3a5cd6d5193a6065c0c
-- Manifests: Dockerfile, go.mod, Makefile, site/package.json, tools/go.mod, site/tools/og-generator/package.json
-- Sampled source files: cmd/aigw/main.go, cmd/controller/main.go, cmd/extproc/main.go, cmd/extproc/mainlib/main.go
-- Git tree state: captured
-- Evidence fingerprint: 11badfcc68fd32fb76407f04840ddb6041023e23493b1e4e899e1e8b6ef7ac49
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+- Upstream README: https://github.com/siemens/agent-router/blob/main/README.md
+- README blob SHA recorded in catalogue evidence: `b045824b39b25f59436dd3a5cd6d5193a6065c0c`
+- Manifest(s) inspected: go.mod; site/package.json
+- Selected implementation files inspected: cmd/aigw/main.go, internal/controller/ai_gateway_route.go, internal/backendauth/auth.go, internal/mcpproxy/mcpproxy.go
+- Company/account mapping: verified in `config/company_accounts.csv`; where the upstream project itself identifies a different foundation/maintainer context, that distinction is stated above.
+- This is a manual documentation/manifest and selected-source review, not an exhaustive code, build, test, security or performance audit.
