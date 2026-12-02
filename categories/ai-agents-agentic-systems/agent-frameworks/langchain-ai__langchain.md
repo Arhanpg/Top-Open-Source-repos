@@ -3,35 +3,50 @@ repository: langchain-ai/langchain
 url: https://github.com/langchain-ai/langchain
 category: ai-agents-agentic-systems
 subcategory: agent-frameworks
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, LangChain v1/core/classic package manifests and LICENSE inspected
 ---
+
 # langchain-ai/langchain
 
-**Repository:** [langchain-ai/langchain](https://github.com/langchain-ai/langchain)  
-**Category:** ai-agents-agentic-systems / agent-frameworks  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-LangChain is a framework for building agents and LLM-powered applications. It helps you chain together interoperable components and third-party integrations to simplify AI application development — all while future-proofing decisions as the underlying technology evolves. > [!TIP] > Just getting started? Check out **[Deep Agents](https://docs.langchain.com/oss/python/deepagents/)** — a higher-level package built on LangChain for agents that have built-in capabilities for common usage patterns such as planning, subagents, file system usage, and more. uv add langchain from langchain.chat_models import init_chat_model
-
-## Core features
-- **Quickstart** — README section; functionality needs deeper verification.
-- **LangChain ecosystem** — README section; functionality needs deeper verification.
-- **Why use LangChain?** — README section; functionality needs deeper verification.
-- **Resources** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/langchain-ai/langchain](https://github.com/langchain-ai/langchain)  
+**Category:** AI agents and agentic systems / agent frameworks  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the current framework overview, Python package manifests and license. No model provider, tool integration or agent workflow was executed.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Python, Go, LangChain, LangGraph, OpenAI.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README describes a project in this category; use it as a candidate for the workflows explained above, subject to license, maintenance and integration checks.
+- **Language/runtime:** Python 3.11+ for the inspected current package manifests; repository also links a JavaScript/TypeScript counterpart.
+- **Core packages:** `langchain` v1.5.2, `langchain-core` v1.8.6 and `langchain-classic` v1.1.0 in the inspected manifests.
+- **Agent/orchestration layer:** LangChain v1 depends on `langchain-core` and LangGraph; LangGraph is the dedicated low-level stateful orchestration framework.
+- **Model integrations:** Optional partner packages for OpenAI, Anthropic, Google, Azure, AWS, Cohere, Hugging Face, Ollama, Mistral, Groq, DeepSeek, xAI and others.
+- **Common dependencies:** Pydantic, HTTPX, PyYAML, Tenacity, LangSmith and provider-specific packages.
+- **Observability ecosystem:** LangSmith for tracing, evaluation, debugging and deployment-related workflows.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/langchain-ai/langchain/blob/HEAD/README.md)
-- README length retrieved: 5891 characters
-- Headings sampled: Quickstart; LangChain ecosystem; Why use LangChain?; Resources
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Provides interoperable interfaces for chat models, embeddings, vector stores, retrievers and tools.
+- Supports building LLM-powered applications and agents with composable components and third-party integrations.
+- Current LangChain v1 is the higher-level agent/application framework built on `langchain-core` and LangGraph.
+- LangGraph provides lower-level control for long-running, stateful and complex agent workflows.
+- Provider integrations are distributed as optional packages, so teams can select the model and vendor adapters they need.
+- The repository retains `langchain-classic` as a separate package for legacy chains and APIs; its manifest is distinct from the v1 `langchain` package.
+- Integrates with LangSmith for observability, evaluation and debugging.
+
+## Why and how it is useful
+
+LangChain is useful when building LLM applications that need reusable model/tool abstractions and a broad provider integration ecosystem. Its higher-level APIs can speed up prototyping, while LangGraph offers more explicit control over stateful agent execution. For new projects, distinguish the current `langchain` v1 package from the separate `langchain-classic` package rather than assuming the old monolithic API surface remains unchanged.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/langchain-ai/langchain/blob/master/README.md)
+- [LangChain v1 package metadata](https://github.com/langchain-ai/langchain/blob/master/libs/langchain_v1/pyproject.toml)
+- [LangChain Core package metadata](https://github.com/langchain-ai/langchain/blob/master/libs/core/pyproject.toml)
+- [LangChain Classic package metadata](https://github.com/langchain-ai/langchain/blob/master/libs/langchain/pyproject.toml)
+- [Root LICENSE](https://github.com/langchain-ai/langchain/blob/master/LICENSE)
+- Verified: current project/product positioning, Python package versions and dependencies, provider extras, LangGraph relationship, separate classic package and MIT code license.
+- **Version/migration caveat:** Package layouts and API boundaries have evolved. Follow the current v1 documentation for new development; legacy chain-based imports may belong to `langchain-classic`.
+- Not verified: any model provider's behavior, agent reliability, deployment topology, latency/cost, or benchmark results.
