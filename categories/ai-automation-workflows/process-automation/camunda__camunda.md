@@ -3,44 +3,49 @@ repository: camunda/camunda
 url: https://github.com/camunda/camunda
 category: ai-automation-workflows
 subcategory: process-automation
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, Gradle project setup, NOTICE and both repository license documents inspected
 ---
+
 # camunda/camunda
 
-**Repository:** [camunda/camunda](https://github.com/camunda/camunda)  
-**Category:** ai-automation-workflows / process-automation  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
-Camunda 8 is an agentic orchestration platform. Build AI agents directly in your BPMN processes, and orchestrate them together with external agents, people, and systems. Processes can combine deterministic BPMN flows and DMN decisions with dynamic steps where AI agents decide what to do next. Built for the enterprise, Camunda 8 provides reliable execution, end-to-end visibility, and control over complex business processes, alongside tools for collaborative modeling, operations, and analytics. This repository contains the [Orchestration cluster](https://docs.camunda.io/docs/next/components/orchestration-cluster/) components of Camunda 8 and Optimize: In addition, the Camunda 8 stack also includes: Using Camunda 8, you can: * Define processes visually in [BPMN 2.0](https://www.omg.org/spec/BPMN/2.0.2/)
-
-## Core features
-- **Camunda 8: agentic orchestration platform** — README section; functionality needs deeper verification.
-- **Status** — README section; functionality needs deeper verification.
-- **Helpful Links** — README section; functionality needs deeper verification.
-- **Documentation** — README section; functionality needs deeper verification.
-- **Running the Documentation Site** — README section; functionality needs deeper verification.
-- **Adding Documentation** — README section; functionality needs deeper verification.
-- **Recommended Docs Entries for New Users** — README section; functionality needs deeper verification.
-- **Contributing** — README section; functionality needs deeper verification.
-- **Code of Conduct** — README section; functionality needs deeper verification.
-- **Release Lifecycle** — README section; functionality needs deeper verification.
-- **License** — README section; functionality needs deeper verification.
-- **Clarification on gRPC Code Generation** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/camunda/camunda](https://github.com/camunda/camunda)  
+**Category:** AI automation and workflow systems / enterprise process orchestration  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Camunda 8 component architecture, Gradle project setup, repository notice and license files. No Camunda cluster, worker or process instance was deployed.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Go, Java, Spring Boot, Kafka, React, Docker, Kubernetes, gRPC, Camunda.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a tool in this category; potential value is in automating or simplifying the workflow described above. Verify fit, license, security and maintenance before adoption.
+- **Primary language/build:** Java with Kotlin-based Gradle configuration; the inspected root Gradle build configures Java 25 toolchains.
+- **Process engine:** Zeebe, the cloud-native process engine for Camunda 8.
+- **Orchestration components:** Tasklist, Operate, Identity and Optimize.
+- **Modeling / integration components:** Web Modeler, Desktop Modeler, BPMN/DMN, Forms and Connectors are documented as part of the wider Camunda 8 stack.
+- **Infrastructure:** Docker and Kubernetes deployment; Kafka and other message queues can trigger workflows.
+- **Architecture:** Multi-module Gradle monorepo including Zeebe, gateways, clients, identity, operate, optimize, queue/storage and web applications.
 
-## Evidence
-- [Upstream README](https://github.com/camunda/camunda/blob/HEAD/README.md)
-- README length retrieved: 7386 characters
-- Headings sampled: Camunda 8: agentic orchestration platform; Status; Helpful Links; Documentation; Running the Documentation Site; Adding Documentation; Recommended Docs Entries for New Users; Contributing; Code of Conduct; Release Lifecycle; License; Clarification on gRPC Code Generation
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Models business processes visually using BPMN 2.0 and decisions using DMN.
+- Combines deterministic business-process steps with dynamic steps handled by AI agents.
+- Can orchestrate agents built with different frameworks alongside people and external services.
+- Provides human task handling, process operations, identity/access management and process analytics.
+- Supports horizontally scaled workers and fault-tolerant workflow execution.
+- Provides client APIs and connectors for integrating external applications and message systems.
+
+## Why and how it is useful
+
+Camunda is useful for long-running, auditable business processes that must coordinate software systems, human approvals and AI agents under explicit process control. BPMN/DMN can define the deterministic parts of the process, while agent steps handle less structured decisions. It is an enterprise process-orchestration platform rather than a simple personal task automation tool.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/camunda/camunda/blob/main/README.md)
+- [Gradle build configuration](https://github.com/camunda/camunda/blob/main/build.gradle.kts)
+- [NOTICE](https://github.com/camunda/camunda/blob/main/NOTICE.txt)
+- [Apache 2.0 license text](https://github.com/camunda/camunda/blob/main/licenses/APACHE-2.0.txt)
+- [Camunda License 1.0](https://github.com/camunda/camunda/blob/main/licenses/CAMUNDA-LICENSE-1.0.txt)
+- Verified: current product/component descriptions, BPMN/DMN and agentic-orchestration positioning, Java 25 build configuration and both license texts in the repository.
+- **Critical license caveat:** The repository does not have a single root LICENSE file. It includes Apache-2.0 and a separate Camunda License 1.0. The Camunda License grants use limited to non-production environments (development, staging, testing, QA, demonstration or evaluation); production use requires a commercial license. Do not assume Apache-2.0 applies to the entire repository or all components.
+- **Deployment caveat:** Production use involves a multi-component cluster, identity/security configuration, storage/queue sizing, monitoring and lifecycle management.
+- Not verified: which individual modules are governed by which license beyond the included repository-level license evidence, cluster deployment, BPMN execution semantics, throughput, availability or production readiness.
