@@ -6,8 +6,10 @@ Company account: [Shopify](https://github.com/Shopify)
 
 | Repository | Purpose | Audit |
 |---|---|---|
-| — | No repository-level README audit has been added yet. | Pending |
+| [Shopify/liquid](https://github.com/Shopify/liquid) | Secure, non-evaluating Ruby template engine with separated parse/compile and render stages. | [Manual technical dossier](../accounts/shopify/technical-audits/liquid-15435.md) |
 
 ## Completeness
 
 Do not treat this file as exhaustive until the full public repository listing for the verified company account has been retrieved with pagination and reconciled against these README-audited records.
+
+> Attribution note: the GitHub owner is the account shown in the repository URL. The company-to-account mapping remains marked unverified in the catalogue configuration; see the dossier's attribution caveat.
