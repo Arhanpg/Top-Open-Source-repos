@@ -1,128 +1,120 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-26T22:35:33+00:00'
-evidence_fingerprint: 27d2b989d23cd878cc92a84749a97d9926d1b26bf63eae083716f579f1a3d72e
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, available dependency/build metadata and selected implementation files inspected; no build, tests, runtime integration, deployment or security test executed."
+confidence: high
 repository_metadata:
-  company: NVIDIA
-  account: NVIDIA
-  full_name: NVIDIA/BigVGAN
+  company: "NVIDIA"
+  company_mapping_status: "verified in config/company_accounts.csv"
+  account: "NVIDIA"
+  full_name: "NVIDIA/BigVGAN"
   repository_id: 500933346
-  url: https://github.com/NVIDIA/BigVGAN
-  description: Official PyTorch implementation of BigVGAN (ICLR 2023)
-  default_branch: main
-  license_spdx: MIT
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2024-09-05T03:50:02Z'
-  stars: 1235
-  readme_url: https://github.com/NVIDIA/BigVGAN/blob/main/README.md
-  readme_path: README.md
-  readme_sha: 2fa70ceea647053933b913b329041ee8c41526db
+  url: "https://github.com/NVIDIA/BigVGAN"
+  default_branch: "main"
+  license_spdx: "MIT"
+  readme_url: "https://github.com/NVIDIA/BigVGAN/blob/main/README.md"
+  readme_sha: "2fa70ceea647053933b913b329041ee8c41526db"
   manifest_paths:
-  - requirements.txt
-  - demo/requirements.txt
+    - "requirements.txt"
+    - "demo/requirements.txt"
   source_files_inspected:
-  - demo/app.py
-  - activations.py
-  - alias_free_activation/cuda/activation1d.py
-  repository_tree:
-    status: captured
-    sha: 4373d3724dbfe4c3ef4ad6ed488700f67959c144
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "bigvgan.py"
+      - "activations.py"
+      - "alias_free_activation/cuda/activation1d.py"
+      - "train.py"
+      - "inference.py"
+      - "inference_e2e.py"
+      - "tests/test_cuda_vs_torch_model.py"
 analysis:
-  purpose: '[[Paper]](https://arxiv.org/abs/2206.04658) - [[Code]](https://github.com/NVIDIA/BigVGAN) - [[Showcase]](https://bigvgan-demo.github.io/)
-    - [[Project Page]](https://research.nvidia.com/labs/adlr/projects/bigvgan/) - [[Weights]](https://huggingface.co/collections/nvidia/bigvgan-66959df3d97fd7d98d97dc9a)
-    - [[Demo]](https://huggingface.co/spaces/nvidia/BigVGAN)'
-  why_used: Official PyTorch implementation of BigVGAN (ICLR 2023)
-  core_features: []
+  purpose: "BigVGAN is a large-scale neural vocoder that synthesizes high-quality audio waveforms from mel-spectrogram representations. The repository provides PyTorch model code, training/inference scripts, pretrained checkpoints and optional fused CUDA activation kernels."
+  why_used: "Speech and audio generation systems use BigVGAN as a waveform generator that converts acoustic features such as mel spectrograms into time-domain audio."
+  core_features:
+    - name: "Mel-spectrogram-to-waveform synthesis"
+      description: "The inference API loads a pretrained generator, computes or accepts a mel spectrogram and generates a waveform."
+      evidence:
+        - "https://github.com/NVIDIA/BigVGAN/blob/main/README.md"
+    - name: "BigVGAN-v2 pretrained checkpoints"
+      description: "The README lists checkpoints covering different sampling rates, mel bands and upsampling ratios, including configurations up to 44 kHz and 512x upsampling."
+      evidence:
+        - "https://github.com/NVIDIA/BigVGAN/blob/main/README.md"
+    - name: "Trainable Snake/SnakeBeta activations"
+      description: "The model uses periodic Snake and SnakeBeta activation functions with trainable frequency/magnitude parameters in its AMP blocks."
+      evidence:
+        - "https://github.com/NVIDIA/BigVGAN/blob/main/README.md"
+    - name: "Alias-free activation implementation"
+      description: "Provides PyTorch activation layers and an optional fused CUDA implementation for upsampling, activation and downsampling."
+      evidence:
+        - "https://github.com/NVIDIA/BigVGAN/blob/main/README.md"
+    - name: "Training and evaluation scripts"
+      description: "Includes `train.py`, configuration files, dataset filelists, discriminator/loss implementations and inference scripts."
+      evidence:
+        - "https://github.com/NVIDIA/BigVGAN/blob/main/README.md"
+    - name: "End-to-end and mel-input synthesis"
+      description: "Supports waveform input converted to mel features as well as precomputed `.npy` mel-spectrogram input through `inference_e2e.py`."
+      evidence:
+        - "https://github.com/NVIDIA/BigVGAN/blob/main/README.md"
+    - name: "Interactive local demo"
+      description: "A Gradio application can be launched using the demo requirements file and `demo/app.py`."
+      evidence:
+        - "https://github.com/NVIDIA/BigVGAN/blob/main/README.md"
+    - name: "CUDA kernel correctness test"
+      description: "The README documents a test script that compares fused CUDA inference with the plain PyTorch path."
+      evidence:
+        - "https://github.com/NVIDIA/BigVGAN/blob/main/README.md"
   technology_stack:
     languages:
-    - Python
-    - Cuda
-    - C
-    - C++
-    frameworks_and_libraries: []
+      - "Python"
+      - "CUDA C++"
+      - "C++"
+    frameworks_and_libraries:
+      - "PyTorch"
+      - "Hugging Face Hub"
+      - "Gradio"
     dependencies:
-    - auraloss
-    - gradio
-    - huggingface_hub
-    - librosa
-    - matplotlib
-    - ninja
-    - nnAudio
-    - numpy
-    - pesq
-    - scipy
-    - soundfile
-    - spaces
-    - tensorboard
-    - torch
-    - tqdm
+      - "torch"
+      - "numpy"
+      - "librosa"
+      - "scipy"
+      - "tensorboard"
+      - "soundfile"
+      - "matplotlib"
+      - "pesq"
+      - "auraloss"
+      - "tqdm"
+      - "nnAudio"
+      - "ninja"
+      - "huggingface_hub"
     build_and_package_tools:
-    - pip requirements file
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demo/app.py, activations.py,
-    alias_free_activation/cuda/__init__.py, alias_free_activation/cuda/activation1d.py'
+      - "pip requirements files"
+      - "Conda environment"
+      - "nvcc and Ninja to compile optional CUDA extension"
+    runtimes:
+      - "README tested Python 3.10 and PyTorch 2.3.1"
+      - "CUDA 11.8 or 12.1 PyTorch builds documented"
+    databases_and_storage:
+    infrastructure:
+      - "NVIDIA CUDA GPU for model training and inference; custom fused CUDA kernel optionally built at runtime"
+    platforms:
+      - "Linux GPU research environment; exact driver and CUDA compatibility must match installed PyTorch build"
+  architecture: "Architecture summary derived from README and selected files; not exhaustively reverse engineered."
   setup_and_usage:
-  - 'Installation: The codebase has been tested on Python 3.10 and PyTorch 2.3.1 conda packages with either pytorch-cuda=12.1
-    or pytorch-cuda=11.8. Below is an example command to create the conda environment:'
-  - 'Installation: conda create -n bigvgan python=3.10 pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch
-    -c nvidia'
-  - 'Installation: conda activate bigvgan'
-  - 'Installation: Clone the repository and install dependencies:'
-  - 'Installation: git clone https://github.com/NVIDIA/BigVGAN'
-  - 'Installation: pip install -r requirements.txt'
-  - 'Inference Quickstart using 🤗 Hugging Face Hub: Below example describes how you can use BigVGAN: load the pretrained
-    BigVGAN generator from Hugging Face Hub, compute mel spectrogram from input waveform, and generate synthesized
-    waveform using the mel spectrogram as the model''s input.'
-  - 'Inference Quickstart using 🤗 Hugging Face Hub: from meldataset import get_mel_spectrogram'
-  limitations: []
+      - "The README gives a tested conda environment based on Python 3.10, PyTorch 2.3.1 and either CUDA 12.1 or 11.8."
+      - "Install base dependencies with `pip install -r requirements.txt`; install demo extras from `demo/requirements.txt` to run the Gradio demo."
+      - "Load a pretrained checkpoint from Hugging Face, compute a mel spectrogram using the matching model configuration and run the BigVGAN generator."
+      - "For training, prepare a supported dataset such as LibriTTS, configure filelists and run `train.py` with a model JSON configuration."
+      - "The optional custom CUDA kernel requires a working `nvcc` matching the PyTorch CUDA build and Ninja; the README recommends `tests/test_cuda_vs_torch_model.py` to check equivalence. No commands were executed."
+  limitations:
+      - "Mel-spectrogram preprocessing parameters must match the selected checkpoint configuration; otherwise waveform synthesis may be inconsistent."
+      - "The custom CUDA extension requires a compatible CUDA compiler/toolchain and may fail if `nvcc` does not match PyTorch's CUDA version."
+      - "Training requires substantial speech/audio datasets, GPU compute and checkpoint storage."
+      - "Speed and quality figures in the README are author-reported; no inference, audio listening test, quality metric or benchmark was run."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No build or test execution was performed."
+      - "No comprehensive security, deployment or performance validation was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/NVIDIA/BigVGAN/blob/main/README.md
-  path: README.md
-  blob_sha: 2fa70ceea647053933b913b329041ee8c41526db
-  retrieved: true
-- type: manifest
-  path: requirements.txt
-  blob_sha: 6e61d3203966612e6ad193bbabdef10b1d3fed84
-  retrieved: true
-- type: manifest
-  path: demo/requirements.txt
-  blob_sha: 0c87f2852395a0e6a9a769c52bc27b396429e193
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Python: 130588
-    Cuda: 10328
-    C: 6731
-    C++: 977
-- type: Git tree
-  status: captured
-  sha: 4373d3724dbfe4c3ef4ad6ed488700f67959c144
-  truncated: false
-- type: source_file
-  path: demo/app.py
-  blob_sha: ace2e4f3a1a08020ac059da14eed764967453d10
-  retrieved: true
-- type: source_file
-  path: activations.py
-  blob_sha: 4f08ddab5b55d6dcaf3e968af98889e0770c44f5
-  retrieved: true
-- type: source_file
-  path: alias_free_activation/cuda/__init__.py
-  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
-  retrieved: false
-- type: source_file
-  path: alias_free_activation/cuda/activation1d.py
-  blob_sha: fbc0fd8f28a37ad949fbdb9832f51b5b933c6ff2
-  retrieved: true
+  - type: README
+    url: "https://github.com/NVIDIA/BigVGAN/blob/main/README.md"
+    retrieved: true
+  - type: repository_metadata
+    url: "https://github.com/NVIDIA/BigVGAN"
+    retrieved: true
