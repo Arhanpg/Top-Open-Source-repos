@@ -10,26 +10,30 @@
 
 ## Project purpose
 
---- page_type: sample languages: description: "2020 Machine Learning Security Evasion Competition Sample Code" urlFragment: "Azure/2020-machine-learning-security-evasion-competition" --- -->
+The repository contains sample code for the 2020 Machine Learning Security Evasion Competition, divided into an `attacker` challenge and a `defender` challenge. Participation required registration and acceptance of the competition terms.
 
 ## Why this project is used
 
-2020 Machine Learning Security Evasion Competition
+Historical sample code for the 2020 machine-learning security-evasion challenges. The README's challenge windows were in 2020; this is not evidence of a currently active competition.
 
 ## Core features
 
-No separately supported feature list extracted.
+- **Attacker challenge sample:** the `attacker/` directory contains Python challenge code.
+- **Defender challenge sample:** the `defender/` directory contains the separate Python defender implementation.
+- **Challenge documentation:** the README records distinct attacker/defender challenge windows and competition participation requirements.
+- **Container build evidence:** a Dockerfile is present for the defender component.
+
+These are repository contents documented by the upstream README/tree. Challenge execution and present-day compatibility were not tested.
 
 ## Technology stack
 
 - Languages: Python, Dockerfile
-- Frameworks/libraries: Unknown / not established
-- Dependency names: annoy, click, envparse, flask, gevent, hyperopt, lief, lightgbm, numpy, requests, tqdm
-- Build/package tools: Docker build configuration, pip requirements file
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
+- Frameworks/libraries and dependency clues: Flask, LightGBM, NumPy, Hyperopt, LIEF, Annoy, Click, Requests and tqdm appear in captured requirements evidence.
+- Build/package tools: pip requirements files and Docker build configuration
+- Runtimes: Python (exact version not established)
+- Databases/storage: Not established
+- Infrastructure: Docker configuration; no cloud provider established
+- Platforms: Container-oriented workflow; supported host matrix not established
 
 ## Architecture
 
