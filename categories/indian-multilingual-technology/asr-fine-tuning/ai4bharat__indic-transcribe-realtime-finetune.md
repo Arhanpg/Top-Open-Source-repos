@@ -3,42 +3,53 @@ repository: AI4Bharat/indic-transcribe-realtime-finetune
 url: https://github.com/AI4Bharat/indic-transcribe-realtime-finetune
 category: indian-multilingual-technology
 subcategory: asr-fine-tuning
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
 language_priority: Indian-and-multilingual
+verification_scope: README status/limitations, setup.sh, constraints files and LICENSE inspected
 ---
+
 # AI4Bharat/indic-transcribe-realtime-finetune
 
-**Repository:** [AI4Bharat/indic-transcribe-realtime-finetune](https://github.com/AI4Bharat/indic-transcribe-realtime-finetune)  
-**Category:** indian-multilingual-technology / asr-fine-tuning  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-Fine-tuning toolkit for **Indic-Transcribe Realtime**: a cache-aware FastConformer ASR model with RNNT and CTC heads, 27 languages, one 256-token vocabulary per language, served in streaming mode at lookaheads from 80 ms to 3840 ms. This is an early release. Read the status section before relying on anything: several parts are unverified, and no fine-tune made with this toolkit has yet been shown to improve word error rate.
-
-## Core features
-- **indic-transcribe-realtime-finetune** — README section; details require deeper verification.
-- **What it does** — README section; details require deeper verification.
-- **Install** — README section; details require deeper verification.
-- **Quickstart** — README section; details require deeper verification.
-- **1. build and check your data (letters-only text, one language code per row); see docs/data/** — README section; details require deeper verification.
-- **2. train adapters for Hindi only** — README section; details require deeper verification.
-- **3. export, then check the export: licence and path scan, and decode parity with the checkpoint** — README section; details require deeper verification.
-- **4. evaluate base and fine-tuned in streaming mode on your TEST split, then certify this export of this run** — README section; details require deeper verification.
-- **Status** — README section; details require deeper verification.
-- **Licences** — README section; details require deeper verification.
+**GitHub:** [https://github.com/AI4Bharat/indic-transcribe-realtime-finetune](https://github.com/AI4Bharat/indic-transcribe-realtime-finetune)  
+**Category:** Indian-language and multilingual technology / ASR fine-tuning  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the fine-tuning guide, setup script, dependency constraints and license. The repository's published test table is summarized as maintainer-reported evidence, not independently rerun here.
 
 ## Technology stack
-- Technologies/models/languages mentioned by README: Python, NeMo, ASR, Indic, Hindi, Tamil, NumPy, Conformer, CUDA.
-- Keyword matches only; manifest and actual runtime use are not yet confirmed.
 
-## Why / how it is useful
-Potentially useful for Indic speech, translation, NLP, developer integration or language-processing workflows as indicated in the README. Verify exact language coverage, model/data permissions and benchmarks before adopting.
+- **Runtime:** Python 3.12; the setup script deliberately requires Python 3.12.
+- **Speech model framework:** NVIDIA NeMo Toolkit 3.0.0 and a repository-provided Realtime overlay/shim package.
+- **Model architecture:** Cache-aware FastConformer with RNNT and CTC heads.
+- **Training / inference:** PyTorch with CUDA; the setup guide documents GPU requirements for training and strongly recommends a CUDA GPU for evaluation.
+- **Data / audio:** NumPy, PyArrow, SoundFile, soxr, Lhotse, SentencePiece, WebRTC VAD, FFmpeg and libsndfile.
+- **Validation / configuration:** Pydantic, JSON Schema, PyYAML, Jinja2 and package-specific contract/data/finetune components.
+- **Dependency evidence:** `scripts/setup.sh`, `constraints.txt`, `constraints-realtime.txt` and the README status table were inspected.
 
-## Evidence
-- [Upstream README](https://github.com/AI4Bharat/indic-transcribe-realtime-finetune/blob/HEAD/README.md)
-- README length: 11801 characters
-- Headings sampled: indic-transcribe-realtime-finetune; What it does; Install; Quickstart; 1. build and check your data (letters-only text, one language code per row); see docs/data/; 2. train adapters for Hindi only; 3. export, then check the export: licence and path scan, and decode parity with the checkpoint; 4. evaluate base and fine-tuned in streaming mode on your TEST split, then certify this export of this run; Status; Licences
+## Core features
 
-## Verification limits
-No model weights, datasets, source code, benchmarks, language-by-language quality or license files were independently validated in this preliminary record.
+- Fine-tunes the Indic-Transcribe Realtime FastConformer ASR model with RNNT and CTC heads; the README states 27 languages and one 256-token vocabulary per language.
+- Offers five regimes: language-gated adapters, linear adapters, heads-only, top-N encoder layers and full fine-tuning.
+- Supports streaming-consistent training with one of seven lookaheads selected per batch and validation at both the smallest and largest lookahead.
+- Provides streaming evaluation with per-language WER/CER for both heads, token-emission delay against the base model and long-stream checks.
+- Exports either a `.nemo` model or adapter package and includes scan, decode-parity and certification gates.
+- The language-gated adapter mode is designed to preserve identical base outputs for languages not included in the fine-tuning run; the README reports a measured check for the shipped overlay.
+- The setup script installs package components and NeMo, then runs environment/package doctor checks.
+
+## Why and how it is useful
+
+The toolkit is useful for researchers and engineers adapting a streaming Indic ASR model to selected languages or domains while checking that fine-tuning does not unintentionally damage other languages or streaming behavior. Its explicit parity and certification commands are valuable engineering patterns for multilingual model adaptation, especially where shared model parameters can cause cross-language regressions.
+
+## Evidence and verification status
+
+- [Upstream README and status table](https://github.com/AI4Bharat/indic-transcribe-realtime-finetune/blob/main/README.md)
+- [Setup script](https://github.com/AI4Bharat/indic-transcribe-realtime-finetune/blob/main/scripts/setup.sh)
+- [Dependency constraints](https://github.com/AI4Bharat/indic-transcribe-realtime-finetune/blob/main/constraints.txt)
+- [Realtime-specific constraints](https://github.com/AI4Bharat/indic-transcribe-realtime-finetune/blob/main/constraints-realtime.txt)
+- [Code LICENSE](https://github.com/AI4Bharat/indic-transcribe-realtime-finetune/blob/main/LICENSE)
+- **Code license:** Apache-2.0.
+- **Model license/provenance:** README says the weights are not part of this code repository and are distributed under the Indic Open Model License. It also states the model is derived from NVIDIA `nemotron-3.5-asr-streaming-0.6b`, with a separate OpenMDW-1.1 agreement and origin notices. Do not treat Apache-2.0 for code as the weights license.
+- **Access limitation:** README states the model's Hub repository was not public at the release snapshot; downloading by model name worked only for accounts granted access.
+- **Important research caveat:** The README explicitly says no fine-tune has been run to convergence with this toolkit and that no regime has been shown to improve WER. Several recipes are marked uncalibrated; two of the 27 languages lacked benchmark audio in the described checks and were run with Hindi audio under their prompts.
+- Not verified: local setup, model access, convergence, independent WER/CER results, broad hardware compatibility or production readiness.
