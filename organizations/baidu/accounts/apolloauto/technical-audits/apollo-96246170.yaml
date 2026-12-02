@@ -43,23 +43,23 @@ analysis:
   - name: "Perception and environment awareness"
     description: "Release documentation describes LiDAR/camera perception, 360-degree visibility and obstacle detection."
     evidence:
-    - "Upstream README: organizations/baidu/accounts/apolloauto/technical-audits/apollo-96246170.md"
+    - "Upstream README: https://github.com/ApolloAuto/apollo/blob/master/README.md"
   - name: "Localization and mapping"
     description: "Version notes identify positioning and mapping capabilities."
     evidence:
-    - "Upstream README: organizations/baidu/accounts/apolloauto/technical-audits/apollo-96246170.md"
+    - "Upstream README: https://github.com/ApolloAuto/apollo/blob/master/README.md"
   - name: "Prediction and planning"
     description: "Documents prediction models and scenario-based planning for road scenarios."
     evidence:
-    - "Upstream README: organizations/baidu/accounts/apolloauto/technical-audits/apollo-96246170.md"
+    - "Upstream README: https://github.com/ApolloAuto/apollo/blob/master/README.md"
   - name: "Vehicle control and driving behaviours"
     description: "Release examples include waypoint following, lane cruising, collision avoidance, lane changes and traffic-light handling."
     evidence:
-    - "Upstream README: organizations/baidu/accounts/apolloauto/technical-audits/apollo-96246170.md"
+    - "Upstream README: https://github.com/ApolloAuto/apollo/blob/master/README.md"
   - name: "Developer workflow and data tooling"
     description: "Later release notes identify Apollo Studio, Data Pipeline and simulation evaluation."
     evidence:
-    - "Upstream README: organizations/baidu/accounts/apolloauto/technical-audits/apollo-96246170.md"
+    - "Upstream README: https://github.com/ApolloAuto/apollo/blob/master/README.md"
   technology_stack:
     languages:
     - C++
@@ -188,8 +188,9 @@ analysis:
     - worker-loader
     - yaml-loader
     build_and_package_tools:
-    - CMake configuration
-    - npm-compatible manifest
+    - "Bazel"
+    - "CMake"
+    - "npm"
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -209,7 +210,7 @@ analysis:
   - 'Quick Starts:: - Apollo 5.5 QuickStart Guide'
   limitations: []
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
+  - Feature summaries were added from the upstream README; selected source files were not exhaustively reviewed and execution was not tested.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
 evidence_sources:
