@@ -1,0 +1,79 @@
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "README inspected; dataset payloads and processing scripts were not downloaded or executed."
+confidence: medium
+repository_metadata:
+  company: "IBM"
+  company_mapping_status: "mapping unverified in catalogue configuration"
+  account: "IBM"
+  full_name: "IBM/Project_CodeNet"
+  repository_id: 363800912
+  url: "https://github.com/IBM/Project_CodeNet"
+  default_branch: "main"
+  readme_url: "https://github.com/IBM/Project_CodeNet/blob/main/README.md"
+  manifest_url: "Not applicable; dataset repository README inspected"
+analysis:
+  purpose: "Project CodeNet is a large curated dataset created to support AI-for-Code research, benchmarking and experimentation. The README describes approximately 14 million code samples corresponding to around 4,000 coding problems."
+  why_used: "It provides diverse source-code submissions and rich problem/submission metadata that researchers can use to train, evaluate and compare code-search, summarization, completion, translation and related AI-for-Code methods."
+  core_features:
+    - name: "Large multi-language code corpus"
+      description: "README describes approximately 14 million code samples across more than 50 programming languages."
+      evidence:
+        - "https://github.com/IBM/Project_CodeNet/blob/main/README.md"
+    - name: "Problem collection and statements"
+      description: "The dataset contains solutions for around 4,000 coding problems; over 90% of problems are described as having associated problem statements."
+      evidence:
+        - "https://github.com/IBM/Project_CodeNet/blob/main/README.md"
+    - name: "Submission metadata"
+      description: "Metadata includes code size, memory footprint, CPU runtime and submission status/error type."
+      evidence:
+        - "https://github.com/IBM/Project_CodeNet/blob/main/README.md"
+    - name: "Benchmarking and experiments"
+      description: "README provides links to models, experiments and benchmark use cases for AI-for-Code research."
+      evidence:
+        - "https://github.com/IBM/Project_CodeNet/blob/main/README.md"
+    - name: "Data retrieval and organization"
+      description: "README documents dataset download, directory structure, naming conventions and relationships between problem metadata and individual source submissions."
+      evidence:
+        - "https://github.com/IBM/Project_CodeNet/blob/main/README.md"
+    - name: "Processing tools"
+      description: "README contains sections for statistics, access/selection and preprocessing of source files."
+      evidence:
+        - "https://github.com/IBM/Project_CodeNet/blob/main/README.md"
+  technology_stack:
+    languages:
+      - "Not established as a runtime language from the inspected evidence"
+    frameworks_and_libraries:
+      - "Not explicitly established"
+    dependencies:
+      - "Not exhaustively inventoried"
+    build_and_package_tools:
+      - "Not established from inspected evidence"
+    runtimes:
+      - "See language and platform notes in the Markdown dossier"
+    databases_and_storage:
+      - "Storage/distribution: README provides dataset download guidance and Zenodo DOI linkage; full payload was not downloaded."
+    infrastructure:
+      - "Not established from inspected evidence"
+    platforms:
+      - "Project type: dataset and benchmark resource, not a conventional runtime application or framework."
+  architecture: "Logical structure summarized from upstream README and any listed manifest; implementation internals were not source-reviewed."
+  setup_and_usage:
+    - "README directs users to download the dataset and describes dataset overview, metadata and directory structure."
+    - "README includes examples for resolving source files from metadata and retrieving metadata for source submissions."
+  limitations:
+    - "The dataset is large and must be handled with storage and preprocessing capacity appropriate to roughly 14 million samples."
+    - "Dataset licenses, problem-source terms and submission provenance should be reviewed before redistributing or using subsets in research."
+    - "No dataset archive was downloaded, no checksum was validated and no preprocessing pipeline was run."
+  unknowns:
+    - "Implementation source files were not exhaustively reviewed."
+    - "Build/test status and runtime behaviour were not verified."
+    - "Company-account mapping remains unverified in catalogue configuration."
+evidence_sources:
+  - type: README
+    url: "https://github.com/IBM/Project_CodeNet/blob/main/README.md"
+    retrieved: true
+  - type: manifest
+    url: "Not applicable; dataset repository README inspected"
+    retrieved: false
