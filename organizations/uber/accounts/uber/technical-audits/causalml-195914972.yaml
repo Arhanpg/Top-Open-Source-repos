@@ -1,0 +1,80 @@
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "README and setup.py inspected; source algorithms and example notebooks not reviewed; no experiments run."
+confidence: medium
+repository_metadata:
+  company: "Uber"
+  company_mapping_status: "mapping unverified in catalogue configuration"
+  account: "uber"
+  full_name: "uber/causalml"
+  repository_id: 195914972
+  url: "https://github.com/uber/causalml"
+  default_branch: "master"
+  readme_url: "https://github.com/uber/causalml/blob/master/README.md"
+  manifest_url: "https://github.com/uber/causalml/blob/master/setup.py"
+analysis:
+  purpose: "CausalML is a Python package providing uplift-modeling and causal-inference methods built with machine-learning algorithms. It provides a consistent interface for estimating conditional average treatment effects (CATE) from experimental or observational data."
+  why_used: "It supports analysis of heterogeneous treatment effects, such as estimating which users are likely to respond positively to an advertising campaign or which personalized engagement option may work best."
+  core_features:
+    - name: "CATE estimation"
+      description: "Provides a standard interface to estimate conditional average treatment effects from observed features, treatment assignments and outcomes."
+      evidence:
+        - "https://github.com/uber/causalml/blob/master/README.md"
+    - name: "Uplift modeling"
+      description: "Supports estimating heterogeneous response to interventions for campaign targeting and personalized engagement use cases."
+      evidence:
+        - "https://github.com/uber/causalml/blob/master/README.md"
+    - name: "Experimental and observational data"
+      description: "The README states that methods can use either experimental or observational data."
+      evidence:
+        - "https://github.com/uber/causalml/blob/master/README.md"
+    - name: "Benchmark dataset loaders"
+      description: "README identifies loaders for LaLonde, IHDP and Twins benchmark datasets."
+      evidence:
+        - "https://github.com/uber/causalml/blob/master/README.md"
+    - name: "Evaluation metrics"
+      description: "The benchmark documentation references PEHE, ATE error and policy-risk measures."
+      evidence:
+        - "https://github.com/uber/causalml/blob/master/README.md"
+    - name: "Compiled tree components"
+      description: "setup.py defines Cython extension modules for tree, causal and uplift components."
+      evidence:
+        - "https://github.com/uber/causalml/blob/master/README.md"
+  technology_stack:
+    languages:
+      - "Languages: Python and Cython; setup.py defines `.pyx` extension modules."
+    frameworks_and_libraries:
+      - "Not explicitly established"
+    dependencies:
+      - "Not exhaustively inventoried"
+    build_and_package_tools:
+      - "Build/package: setuptools, Cython and NumPy; native Cython extensions are compiled during package setup."
+      - "Distribution: PyPI package `causalml` is linked from the README."
+    runtimes:
+      - "See language and platform notes in the Markdown dossier"
+    databases_and_storage:
+      - "Not established from inspected evidence"
+    infrastructure:
+      - "Not established from inspected evidence"
+    platforms:
+      - "See documented targets in the Markdown dossier"
+  architecture: "Logical structure summarized from upstream README and any listed manifest; implementation internals were not source-reviewed."
+  setup_and_usage:
+    - "README directs users to the official installation and quick-start documentation."
+    - "README links example notebooks and a benchmark leaderboard notebook."
+  limitations:
+    - "The README characterizes the project as stable but incubating for long-term support and notes experimental code may have APIs subject to change."
+    - "Benchmark numbers and algorithm performance were not independently reproduced."
+    - "No estimator training, causal-effect evaluation or model validation was executed."
+  unknowns:
+    - "Implementation source files were not exhaustively reviewed."
+    - "Build/test status and runtime behaviour were not verified."
+    - "Company-account mapping remains unverified in catalogue configuration."
+evidence_sources:
+  - type: README
+    url: "https://github.com/uber/causalml/blob/master/README.md"
+    retrieved: true
+  - type: manifest
+    url: "https://github.com/uber/causalml/blob/master/setup.py"
+    retrieved: true
