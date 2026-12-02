@@ -39,23 +39,23 @@ analysis:
   - name: "Inference-pipeline authoring"
     description: "Python library functionality creates AI inference pipelines for the AI Inference Server."
     evidence:
-    - "Upstream README: organizations/siemens/accounts/industrial-edge/technical-audits/ai-sdk-971402227.md"
+    - "Upstream README: https://github.com/industrial-edge/ai-sdk/blob/main/README.md"
   - name: "Model packaging"
     description: "SDK workflows package inference pipelines for deployment."
     evidence:
-    - "Upstream README: organizations/siemens/accounts/industrial-edge/technical-audits/ai-sdk-971402227.md"
+    - "Upstream README: https://github.com/industrial-edge/ai-sdk/blob/main/README.md"
   - name: "Package testing"
     description: "Supports testing packaged inference artifacts."
     evidence:
-    - "Upstream README: organizations/siemens/accounts/industrial-edge/technical-audits/ai-sdk-971402227.md"
+    - "Upstream README: https://github.com/industrial-edge/ai-sdk/blob/main/README.md"
   - name: "Notebook project templates"
     description: "Templates provide notebook workflows for model training, packaging and testing."
     evidence:
-    - "Upstream README: organizations/siemens/accounts/industrial-edge/technical-audits/ai-sdk-971402227.md"
+    - "Upstream README: https://github.com/industrial-edge/ai-sdk/blob/main/README.md"
   - name: "Python environment prerequisite"
     description: "Some functions require pip 21.3.1 or newer."
     evidence:
-    - "Upstream README: organizations/siemens/accounts/industrial-edge/technical-audits/ai-sdk-971402227.md"
+    - "Upstream README: https://github.com/industrial-edge/ai-sdk/blob/main/README.md"
   technology_stack:
     languages:
     - HTML
@@ -63,7 +63,8 @@ analysis:
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
-    - Docker build configuration
+    - "pip"
+    - "Docker"
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -74,7 +75,7 @@ analysis:
   setup_and_usage: []
   limitations: []
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
+  - Feature summaries were added from the upstream README; selected source files were not exhaustively reviewed and execution was not tested.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
 evidence_sources:
