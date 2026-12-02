@@ -6,8 +6,10 @@ Company account: [IBM](https://github.com/IBM)
 
 | Repository | Purpose | Audit |
 |---|---|---|
-| — | No repository-level README audit has been added yet. | Pending |
+| [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge) | MCP/A2A/API gateway and registry; central governance, service discovery, protocol translation, plugins and observability. | [Manual technical dossier](../accounts/ibm/technical-audits/mcp-context-forge-979886407.md) |
 
 ## Completeness
 
 Do not treat this file as exhaustive until the full public repository listing for the verified company account has been retrieved with pagination and reconciled against these README-audited records.
+
+> Attribution note: the GitHub owner is the account shown in the repository URL. The company-to-account mapping remains marked unverified in the catalogue configuration; see the dossier's attribution caveat.
