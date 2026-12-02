@@ -1,0 +1,80 @@
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "README and pyproject.toml inspected; model transformations and accuracy/performance measurements were not executed."
+confidence: medium
+repository_metadata:
+  company: "Qualcomm"
+  company_mapping_status: "mapping unverified in catalogue configuration"
+  account: "qualcomm"
+  full_name: "qualcomm/aimet"
+  repository_id: 257688216
+  url: "https://github.com/qualcomm/aimet"
+  default_branch: "develop"
+  readme_url: "https://github.com/qualcomm/aimet/blob/develop/README.md"
+  manifest_url: "https://github.com/qualcomm/aimet/blob/develop/pyproject.toml"
+analysis:
+  purpose: "AIMET (AI Model Efficiency Toolkit) is a software toolkit for quantizing trained machine-learning models and applying compression techniques to reduce compute load and memory footprint."
+  why_used: "It helps prepare neural-network models for deployment on resource-constrained edge devices, including phones and laptops, while attempting to limit accuracy loss during quantization and compression."
+  core_features:
+    - name: "Post-training quantization (PTQ)"
+      description: "README lists calibration, AdaRound, SeqMSE and related techniques for computing quantization parameters and optimizing quantized weights/encodings."
+      evidence:
+        - "https://github.com/qualcomm/aimet/blob/develop/README.md"
+    - name: "Quantization-aware training (QAT)"
+      description: "README lists QAT support as a feature category for preparing models through fine-tuning-aware quantization."
+      evidence:
+        - "https://github.com/qualcomm/aimet/blob/develop/README.md"
+    - name: "Model compression"
+      description: "The toolkit includes model-compression techniques intended to reduce inference-time compute and memory requirements."
+      evidence:
+        - "https://github.com/qualcomm/aimet/blob/develop/README.md"
+    - name: "PyTorch and ONNX support"
+      description: "The README says AIMET is designed to work with PyTorch and ONNX models."
+      evidence:
+        - "https://github.com/qualcomm/aimet/blob/develop/README.md"
+    - name: "Visualization"
+      description: "The README lists visualization among supported feature areas."
+      evidence:
+        - "https://github.com/qualcomm/aimet/blob/develop/README.md"
+    - name: "Python packages"
+      description: "The README points to separate `aimet-torch` and `aimet-onnx` packages on PyPI."
+      evidence:
+        - "https://github.com/qualcomm/aimet/blob/develop/README.md"
+  technology_stack:
+    languages:
+      - "Not established as a runtime language from the inspected evidence"
+    frameworks_and_libraries:
+      - "ML frameworks/formats: PyTorch and ONNX are explicitly supported by the README."
+    dependencies:
+      - "Not exhaustively inventoried"
+    build_and_package_tools:
+      - "Build system: scikit-build-core, CMake (minimum 3.26), pybind11 and Cython are declared in pyproject.toml."
+      - "Packaging: `aimet-torch` and `aimet-onnx` distributions are linked from the README; project metadata is provided dynamically by local packaging plugins."
+    runtimes:
+      - "Language/runtime: Python >=3.10, as declared in pyproject.toml."
+    databases_and_storage:
+      - "Not established from inspected evidence"
+    infrastructure:
+      - "Hardware: README describes Qualcomm Hexagon DSP and Kyro CPU as example deployment targets; actual compatibility depends on the model/runtime target."
+    platforms:
+      - "See documented targets in the Markdown dossier"
+  architecture: "Logical structure summarized from upstream README and any listed manifest; implementation internals were not source-reviewed."
+  setup_and_usage:
+    - "README points to PyPI packages and the official Quick Start guide."
+    - "README links a build-from-source guide for the latest source code."
+  limitations:
+    - "The README's speed and model-size examples are maintainer-provided illustrative claims and were not benchmarked in this audit."
+    - "Quantization may affect model accuracy; the README describes techniques intended to minimize this loss, not eliminate it in every model."
+    - "No model was quantized, compiled, benchmarked or run on Qualcomm hardware during this review."
+  unknowns:
+    - "Implementation source files were not exhaustively reviewed."
+    - "Build/test status and runtime behaviour were not verified."
+    - "Company-account mapping remains unverified in catalogue configuration."
+evidence_sources:
+  - type: README
+    url: "https://github.com/qualcomm/aimet/blob/develop/README.md"
+    retrieved: true
+  - type: manifest
+    url: "https://github.com/qualcomm/aimet/blob/develop/pyproject.toml"
+    retrieved: true
