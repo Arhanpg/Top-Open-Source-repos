@@ -4,7 +4,7 @@ Updated: 2026-12-02
 
 ## Status counts
 
-- manual_reviewed: 1
+- manual_reviewed: 2
 
 ## Review scope
 
@@ -15,6 +15,8 @@ This account currently has one curated manual dossier. Manual review scope is up
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
 | anthropics/skills | manual_reviewed | [skills-1061953414.md](skills-1061953414.md) | [skills-1061953414.yaml](skills-1061953414.yaml) |
+
+| anthropics/claude-cookbooks | manual_reviewed | [claude-cookbooks-678973052.md](claude-cookbooks-678973052.md) | [claude-cookbooks-678973052.yaml](claude-cookbooks-678973052.yaml) |
 
 ## Attribution
 
