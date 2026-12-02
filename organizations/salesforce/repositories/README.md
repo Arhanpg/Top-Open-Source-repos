@@ -6,8 +6,10 @@ Company account: [salesforce](https://github.com/salesforce)
 
 | Repository | Purpose | Audit |
 |---|---|---|
-| — | No repository-level README audit has been added yet. | Pending |
+| [salesforce/CodeGen](https://github.com/salesforce/CodeGen) | Research release repository for CodeGen program-synthesis language models and Hugging Face usage examples. | [Manual technical dossier](../accounts/salesforce/technical-audits/codegen-475174123.md) |
 
 ## Completeness
 
 Do not treat this file as exhaustive until the full public repository listing for the verified company account has been retrieved with pagination and reconciled against these README-audited records.
+
+> Attribution note: the GitHub owner is the account shown in the repository URL. The company-to-account mapping remains marked unverified in the catalogue configuration; see the dossier's attribution caveat.
