@@ -38,15 +38,15 @@ analysis:
   - name: "Attacker challenge sample"
     description: "The attacker directory contains Python challenge code."
     evidence:
-    - "Upstream README: organizations/microsoft/accounts/azure/technical-audits/2020-machine-learning-security-evasion-competition-264048012.md"
+    - "Upstream README: https://github.com/Azure/2020-machine-learning-security-evasion-competition/blob/master/README.md"
   - name: "Defender challenge sample"
     description: "The defender directory contains a separate Python implementation and Docker build configuration."
     evidence:
-    - "Upstream README: organizations/microsoft/accounts/azure/technical-audits/2020-machine-learning-security-evasion-competition-264048012.md"
+    - "Upstream README: https://github.com/Azure/2020-machine-learning-security-evasion-competition/blob/master/README.md"
   - name: "Challenge documentation"
     description: "The README records separate challenge windows and registration/participation requirements."
     evidence:
-    - "Upstream README: organizations/microsoft/accounts/azure/technical-audits/2020-machine-learning-security-evasion-competition-264048012.md"
+    - "Upstream README: https://github.com/Azure/2020-machine-learning-security-evasion-competition/blob/master/README.md"
   technology_stack:
     languages:
     - Python
@@ -65,8 +65,8 @@ analysis:
     - requests
     - tqdm
     build_and_package_tools:
-    - Docker build configuration
-    - pip requirements file
+    - "pip requirements files"
+    - "Docker build configuration"
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -83,7 +83,7 @@ analysis:
     Learning Security Evasion Competition. Participants must register at https://mlsec.io and accept the terms of
     service in order to participate.'
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
+  - Feature summaries were added from the upstream README; selected source files were not exhaustively reviewed and execution was not tested.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
 evidence_sources:
