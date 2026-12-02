@@ -26,3 +26,12 @@ Updated: 2026-12-01T23:31:52+00:00
 - manual_reviewed: curated human-checked record.
 
 Counts describe generated files, not a claim that every repository is fully audited.
+
+## Company-level coverage snapshot — 2026-12-02
+
+- Committed repository Markdown dossiers: 2,724.
+- Company directories with generated dossiers: 9.
+- Company directories in catalogue: 151.
+- Company directories with no generated dossiers: 142.
+- Coverage report: [COMPANY-BY-COMPANY-AUDIT-2026-12-02.md](COMPANY-BY-COMPANY-AUDIT-2026-12-02.md).
+- This is file coverage, not a count of fully human-reviewed repositories.
