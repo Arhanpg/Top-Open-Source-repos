@@ -1,6 +1,6 @@
 # Repository technical-audit progress
 
-Updated: 2026-12-01T23:31:52+00:00
+Updated: 2026-12-02
 
 ## Latest run
 
@@ -35,3 +35,10 @@ Counts describe generated files, not a claim that every repository is fully audi
 - Company directories with no generated dossiers: 142.
 - Coverage report: [COMPANY-BY-COMPANY-AUDIT-2026-12-02.md](COMPANY-BY-COMPANY-AUDIT-2026-12-02.md).
 - This is file coverage, not a count of fully human-reviewed repositories.
+
+## Company-by-company review update — 2026-12-02
+
+- Eight existing repository dossiers were enriched from their upstream README and their paired YAML records were synchronized.
+- The eight records remain `evidence_only`; this is not an increase to the `manual_reviewed` status count.
+- The enrichment list and ownership caveats are recorded in [COMPANY-BY-COMPANY-AUDIT-2026-12-02.md](COMPANY-BY-COMPANY-AUDIT-2026-12-02.md).
+- 100–200 repositories were not individually source-audited in this pass; the requested scale remains outstanding.
