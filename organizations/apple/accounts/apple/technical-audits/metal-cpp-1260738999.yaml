@@ -1,124 +1,115 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-01T23:06:37+00:00'
-evidence_fingerprint: 48414aa7a2f0ea60b5473c79affa3064de17bdd55f0be19b4b9cc13a9971bf57
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary build/package metadata and selected implementation files inspected; no build, tests, device session, API calls, cluster deployment or runtime validation executed."
+confidence: high
 repository_metadata:
-  company: Apple
-  account: apple
-  full_name: apple/metal-cpp
+  company: "Apple"
+  company_mapping_status: "verified in config/company_accounts.csv"
+  account: "apple"
+  full_name: "apple/metal-cpp"
   repository_id: 1260738999
-  url: https://github.com/apple/metal-cpp
-  description: Metal-cpp is a low-overhead C++ interface for Metal
-  default_branch: main
-  license_spdx: Apache-2.0
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2026-10-20T00:01:13Z'
-  stars: 163
-  readme_url: https://github.com/apple/metal-cpp/blob/main/README.md
-  readme_path: README.md
-  readme_sha: 2a5de8c955b572114a7469d1a6b9a64b79083a91
-  manifest_paths: []
+  url: "https://github.com/apple/metal-cpp"
+  default_branch: "main"
+  license_spdx: "Apache-2.0"
+  readme_url: "https://github.com/apple/metal-cpp/blob/main/README.md"
+  readme_sha: "2a5de8c955b572114a7469d1a6b9a64b79083a91"
+  manifest_paths:
+    []
   source_files_inspected:
-  - Foundation/Foundation.hpp
-  - Foundation/NSArray.hpp
-  - Foundation/NSAutoreleasePool.hpp
-  - Foundation/NSBundle.hpp
-  repository_tree:
-    status: captured
-    sha: 6690ff097404b22e288a47edf4ddfd92b0b9b7ef
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "README.md"
+      - "Metal/Metal.hpp"
+      - "Metal/MTLDevice.hpp"
+      - "Metal/MTLCommandQueue.hpp"
+      - "Foundation/Foundation.hpp"
+      - "Foundation/NSSharedPtr.hpp"
 analysis:
-  purpose: '**metal-cpp** is a low overhead and header only C++ interface for Metal that helps developers add Metal
-    functionality to graphics applications that are written in C++ (such as game engines). **metal-cpp** removes
-    the need to create a shim and allows developers to call Metal functions directly from anywhere in their existing
-    C++ code.'
-  why_used: Metal-cpp is a low-overhead C++ interface for Metal
+  purpose: "metal-cpp is Apple's low-overhead, header-only C++ interface to the Metal, Foundation, and QuartzCore Objective-C APIs. It maps the Objective-C classes, methods, constants and enums to C++ namespaces so graphics applications and game engines can call Metal directly from C++ without writing an Objective-C shim."
+  why_used: "C++ graphics applications use it to integrate native Apple GPU APIs with existing C++ engines and rendering code while avoiding a separate Objective-C++ wrapper layer for Metal operations."
   core_features:
-  - name: Drop in C++ alternative interface to the Metal Objective-C headers.
-    description: Drop in C++ alternative interface to the Metal Objective-C headers.
-    evidence:
-    - README.md#Highlights
-  - name: Direct mapping of all Metal Objective-C classes, constants and enums to C++ in the MTL C++ namespace.
-    description: Direct mapping of all Metal Objective-C classes, constants and enums to C++ in the MTL C++ namespace.
-    evidence:
-    - README.md#Highlights
-  - name: No measurable overhead compared to calling Metal Objective-C headers, due to inlining of C++ function
-      calls.
-    description: No measurable overhead compared to calling Metal Objective-C headers, due to inlining of C++ function
-      calls.
-    evidence:
-    - README.md#Highlights
-  - name: No usage of wrapper containers that require additional allocations.
-    description: No usage of wrapper containers that require additional allocations.
-    evidence:
-    - README.md#Highlights
-  - name: Requires C++17 due to the usage of constexpr in NS::Object.
-    description: Requires C++17 due to the usage of constexpr in NS::Object.
-    evidence:
-    - README.md#Highlights
-  - name: Identical header files and function/constant/enum availability for iOS, macOS and tvOS.
-    description: Identical header files and function/constant/enum availability for iOS, macOS and tvOS.
-    evidence:
-    - README.md#Highlights
-  - name: 'Backwards compatibility: All bool MTL::Device::supports...() functions check if their required selectors
-      exist and automatically return false if not.'
-    description: 'Backwards compatibility: All bool MTL::Device::supports...() functions check if their required
-      selectors exist and automatically return false if not.'
-    evidence:
-    - README.md#Highlights
-  - name: String (ErrorDomain) constants are weak linked and automatically set to nullptr if not available.
-    description: String (ErrorDomain) constants are weak linked and automatically set to nullptr if not available.
-    evidence:
-    - README.md#Highlights
+    - name: "Objective-C API mapping"
+      description: "Provides C++ interfaces for Metal Objective-C classes, methods, constants and enumerations in the MTL C++ namespace, with Foundation and QuartzCore interfaces in their corresponding namespaces."
+      evidence:
+        - "https://github.com/apple/metal-cpp/blob/main/README.md"
+    - name: "Header-only and inline dispatch"
+      description: "The README describes an interface that avoids wrapper-container allocations and routes calls through inline C++ methods, aiming for no measurable call overhead compared with Objective-C headers."
+      evidence:
+        - "https://github.com/apple/metal-cpp/blob/main/README.md"
+    - name: "GPU device and command interfaces"
+      description: "The public headers expose device, buffer, texture, sampler, library, render/compute pipeline, command queue, command buffer, resource and encoder types."
+      evidence:
+        - "https://github.com/apple/metal-cpp/blob/main/README.md"
+    - name: "Modern Metal API coverage"
+      description: "The current headers include newer APIs such as acceleration structures, residency sets, tensors, Metal 4 command queues/encoders and machine-learning pipeline interfaces."
+      evidence:
+        - "https://github.com/apple/metal-cpp/blob/main/README.md"
+    - name: "Foundation object and memory helpers"
+      description: "Foundation headers provide NSString, NSArray, NSDictionary, NSError, NSAutoreleasePool and optional NS::SharedPtr helper types."
+      evidence:
+        - "https://github.com/apple/metal-cpp/blob/main/README.md"
+    - name: "Availability and compatibility mapping"
+      description: "The README states the interface aims for matching Metal API availability across iOS, macOS and tvOS and provides compatibility checks for API selectors that may not exist on older OS releases."
+      evidence:
+        - "https://github.com/apple/metal-cpp/blob/main/README.md"
+    - name: "Manual reference-count management"
+      description: "The interface follows Cocoa/Cocoa Touch/CoreFoundation allocation semantics; users manage object ownership with retain/release/autorelease or the optional SharedPtr utility."
+      evidence:
+        - "https://github.com/apple/metal-cpp/blob/main/README.md"
+    - name: "C++17 support requirement"
+      description: "The README explicitly requires C++17 because NS::Object uses constexpr-related functionality."
+      evidence:
+        - "https://github.com/apple/metal-cpp/blob/main/README.md"
   technology_stack:
     languages:
-    - C++
-    - Python
-    frameworks_and_libraries: []
-    dependencies: []
-    build_and_package_tools: []
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Foundation/Foundation.hpp,
-    Foundation/NSArray.hpp, Foundation/NSAutoreleasePool.hpp, Foundation/NSBundle.hpp'
-  setup_and_usage: []
-  limitations: []
+      - "C++17"
+    frameworks_and_libraries:
+      - "Apple Metal framework"
+      - "Foundation"
+      - "QuartzCore / Core Animation Metal layer"
+    dependencies:
+      - "Apple SDK headers and frameworks (Metal, Foundation, QuartzCore)"
+      - "No third-party package dependencies required by the header-only distribution"
+    build_and_package_tools:
+      - "Header inclusion / direct C++ compilation"
+      - "Xcode/Apple platform SDK build configuration supplied by the consuming application"
+    runtimes:
+      - "C++17 compiler"
+      - "Objective-C runtime and Apple Metal frameworks supplied by supported Apple operating systems"
+    databases_and_storage:
+    infrastructure:
+    platforms:
+      - "macOS"
+      - "iOS"
+      - "tvOS; API availability depends on OS version and device GPU family"
+  architecture: "Architecture summary derived from upstream README, build/package metadata and selected implementation files; not exhaustively reverse engineered."
+  setup_and_usage:
+      - "Download or add the header directories `Metal/`, `Foundation/` and `QuartzCore/` to the C++ application and include the umbrella headers such as `Metal/Metal.hpp`."
+      - "Compile the consuming application as C++17 or later and link against the relevant Apple SDK frameworks (Metal, Foundation and QuartzCore as required by used APIs)."
+      - "Use the `MTL::Device`, `MTL::CommandQueue`, command buffer, resource and pipeline types to obtain the device, allocate GPU resources and submit rendering/compute commands."
+      - "Follow the README's Cocoa reference-counting rules: objects returned by alloc/new/copy/Create-style methods are owned and must be released; do not release objects that are not owned. Use autorelease pools appropriately for temporary objects and additional threads."
+      - "The project has no conventional third-party package manifest because it is a header-only interface. README, Metal.hpp, MTLDevice.hpp, MTLCommandQueue.hpp, Foundation.hpp and NSSharedPtr.hpp were inspected; no Apple-platform build, GPU command submission or sample rendering was run."
+  limitations:
+      - "metal-cpp is an interface to Apple's Metal APIs, not a GPU runtime, graphics engine, shader compiler distribution or cross-platform graphics abstraction; the relevant Apple OS/device must provide the underlying framework and API."
+      - "C++17 is required. Source compatibility, SDK availability and GPU-family support vary across macOS/iOS/tvOS releases."
+      - "Because C++ objects are not automatically managed by Objective-C ARC, incorrect retain/release/autorelease handling can cause premature deallocation, leaks or use-after-free errors."
+      - "The README's no-measurable-overhead statement is a project design claim; no performance benchmark was run as part of this review."
+      - "No consumer application was compiled, no Metal device acquired and no rendering/compute workload was executed."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No full build, test, device, cloud, cluster or deployment validation was performed."
+      - "No exhaustive security or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/apple/metal-cpp/blob/main/README.md
-  path: README.md
-  blob_sha: 2a5de8c955b572114a7469d1a6b9a64b79083a91
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    C++: 1669053
-    Python: 8984
-- type: Git tree
-  status: captured
-  sha: 6690ff097404b22e288a47edf4ddfd92b0b9b7ef
-  truncated: false
-- type: source_file
-  path: Foundation/Foundation.hpp
-  blob_sha: 31e8fb3cbb63926d5c45ea6894313e696babe13a
-  retrieved: true
-- type: source_file
-  path: Foundation/NSArray.hpp
-  blob_sha: ea04d1ea3db91bba26d14092f76da213b75aa1e3
-  retrieved: true
-- type: source_file
-  path: Foundation/NSAutoreleasePool.hpp
-  blob_sha: 6d01a465ffc2214db52801736d8e4f0f488c0b6a
-  retrieved: true
-- type: source_file
-  path: Foundation/NSBundle.hpp
-  blob_sha: 12535e8d691b5a18e7959dd73e3797c83a56d041
-  retrieved: true
+  - type: README
+    url: "https://github.com/apple/metal-cpp/blob/main/README.md"
+    retrieved: true
+  - type: manifests_and_build_docs
+    paths:
+    retrieved: true
+  - type: selected_source_files
+    paths:
+      - "README.md"
+      - "Metal/Metal.hpp"
+      - "Metal/MTLDevice.hpp"
+      - "Metal/MTLCommandQueue.hpp"
+      - "Foundation/Foundation.hpp"
+      - "Foundation/NSSharedPtr.hpp"
+    retrieved: true
