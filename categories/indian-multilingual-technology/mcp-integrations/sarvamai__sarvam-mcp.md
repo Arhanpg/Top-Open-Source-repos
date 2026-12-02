@@ -3,47 +3,50 @@ repository: sarvamai/sarvam-mcp
 url: https://github.com/sarvamai/sarvam-mcp
 category: indian-multilingual-technology
 subcategory: mcp-integrations
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
 language_priority: Indian-and-multilingual
+verification_scope: README, pyproject.toml, LICENSE and tool catalog inspected
 ---
+
 # sarvamai/sarvam-mcp
 
-**Repository:** [sarvamai/sarvam-mcp](https://github.com/sarvamai/sarvam-mcp)  
-**Category:** indian-multilingual-technology / mcp-integrations  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-Official Sarvam MCP server. Exposes the Sarvam Model APIs — STT, TTS, Dictate, Instant Voice Cloning, Translate, Transliterate, Language ID, chat LLMs (Sarvam-105B plus open-weight Token Factory models via Chat V2), the Responses API, Document Intelligence, Document Translation, Dubbing, Prism Decisions and Pronunciation Dictionaries — as first-class MCP tools so any MCP-aware client (Claude Desktop, Claude Code, Cursor, Windsurf, Zed) can call Sarvam with zero boilerplate. Cross-platform Python package: **macOS, Windows, and Linux** (Python 3.11+). Sign up or log in at **[indus.sarvam.ai/key-management](https://indus.sarvam.ai/key-management)** and copy your API key (`sk_...`). Paste this into your MCP config JSON: {
-
-## Core features
-- **sarvam-mcp** — README section; details require deeper verification.
-- **Quickstart** — README section; details require deeper verification.
-- **1. Get your API key** — README section; details require deeper verification.
-- **2. Add to your MCP client** — README section; details require deeper verification.
-- **3. Config file locations** — README section; details require deeper verification.
-- **Alternative: credentials file** — README section; details require deeper verification.
-- **Install** — README section; details require deeper verification.
-- **Option A: run directly (no install needed)** — README section; details require deeper verification.
-- **Option B: install globally** — README section; details require deeper verification.
-- **Tools** — README section; details require deeper verification.
-- **Runtime tools (`sarvam_tools_*`) — call the Sarvam API now** — README section; details require deeper verification.
-- **Build-time tools (`sarvam_code_*`) — help you write code** — README section; details require deeper verification.
-- **Configuration** — README section; details require deeper verification.
-- **Two namespaces** — README section; details require deeper verification.
-- **Development** — README section; details require deeper verification.
+**GitHub:** [https://github.com/sarvamai/sarvam-mcp](https://github.com/sarvamai/sarvam-mcp)  
+**Category:** Indian-language and multilingual technology / MCP integrations  
+**Default branch:** `main`  
+**Audit status:** Manual static review of documentation, package metadata and license. No MCP client session or hosted API call was executed.
 
 ## Technology stack
-- Technologies/models/languages mentioned by README: Python, TTS, translation, MCP.
-- Keyword matches only; manifest and actual runtime use are not yet confirmed.
 
-## Why / how it is useful
-Potentially useful for Indic speech, translation, NLP, developer integration or language-processing workflows as indicated in the README. Verify exact language coverage, model/data permissions and benchmarks before adopting.
+- **Language/runtime:** Python 3.11+; cross-platform macOS, Windows and Linux.
+- **MCP runtime:** FastMCP (declared dependency `fastmcp>=0.4.0`).
+- **Networking / async:** HTTPX, WebSockets and AnyIO.
+- **Data / validation:** Pydantic and Packaging.
+- **Packaging:** Hatchling; `pyproject.toml` defines the `sarvam-mcp` package and `sarvam-mcp` console entry point.
+- **Development:** Pytest, pytest-asyncio, pytest-httpx, Ruff and mypy optional dependencies.
+- **License:** MIT; project metadata classifies the project as Beta.
 
-## Evidence
-- [Upstream README](https://github.com/sarvamai/sarvam-mcp/blob/HEAD/README.md)
-- README length: 8402 characters
-- Headings sampled: sarvam-mcp; Quickstart; 1. Get your API key; 2. Add to your MCP client; 3. Config file locations; Alternative: credentials file; Install; Option A: run directly (no install needed); Option B: install globally; Tools
+## Core features
 
-## Verification limits
-No model weights, datasets, source code, benchmarks, language-by-language quality or license files were independently validated in this preliminary record.
+- Exposes Sarvam hosted model APIs as MCP tools for MCP-aware clients including Claude Desktop/Code, Cursor, Windsurf and Zed.
+- Speech tools: short-clip STT, asynchronous batch STT, realtime WebSocket STT, Dictate, TTS streaming and instant voice cloning.
+- Text tools: translation, transliteration and language/script identification.
+- Model tools: chat completions (V1/V2), Responses API, model listing, embeddings (when provisioned) and Prism Decisions.
+- Document tools: OCR/parse to Markdown/HTML/JSON, schema extraction, classification, splitting, document translation and audio/video dubbing jobs.
+- Higher-level workflows chain calls for voice response, dubbing, localization and audio recall/summarization.
+- Separates runtime tools (`sarvam_tools_*`, which call the hosted API) from build-time/code-generation helpers (`sarvam_code_*`).
+
+## Why and how it is useful
+
+Sarvam MCP makes Sarvam's Indian-language speech, translation, LLM and document capabilities available to agent clients through the Model Context Protocol. It is useful when building coding agents, research assistants, multilingual support agents or voice workflows that need to call hosted Sarvam APIs without writing a custom connector for every client.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/sarvamai/sarvam-mcp/blob/main/README.md)
+- [pyproject.toml](https://github.com/sarvamai/sarvam-mcp/blob/main/pyproject.toml)
+- [LICENSE](https://github.com/sarvamai/sarvam-mcp/blob/main/LICENSE)
+- Verified: Python requirement, MCP package entry point, dependencies, documented tool groups, client configuration examples and MIT license.
+- **API dependency:** A valid Sarvam API key is required for runtime API calls; the MCP server itself is not an offline substitute for model weights.
+- **Deprecation caveat:** README labels the text-analytics runtime tool as a retired endpoint kept only as a stub that raises; do not build new workflows around that stub.
+- Not verified: tool-by-tool live behavior, user data handling for hosted APIs, API quotas, current model quality or end-to-end client compatibility.
