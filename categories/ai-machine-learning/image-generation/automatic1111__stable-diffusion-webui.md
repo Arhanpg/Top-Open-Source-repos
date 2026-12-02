@@ -4,52 +4,51 @@ url: https://github.com/AUTOMATIC1111/stable-diffusion-webui
 category: ai-machine-learning
 subcategory: image-generation
 source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
-audit_status: preliminary_readme_review
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, requirements.txt, requirements_versions.txt and LICENSE.txt inspected
 ---
 
 # AUTOMATIC1111/stable-diffusion-webui
 
-**Repository:** [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)  
-**Category:** ai-machine-learning / image-generation  
-**Source:** Batch 1 discovery queue (unaudited before this pass).  
-**Dossier status:** Preliminary README review; no manifest or source-file audit performed.
-
-## What it does
-
-A web interface for Stable Diffusion, implemented using Gradio library. [Detailed feature showcase with images](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features): - Original txt2img and img2img modes - One click install and run script (but you still must install python and git)
-
-## Core features
-
-- **Stable Diffusion web UI** (README section; details need a deeper pass)
-- **Features** (README section; details need a deeper pass)
-- **Installation and Running** (README section; details need a deeper pass)
-- **Installation on Windows 10/11 with NVidia-GPUs using release package** (README section; details need a deeper pass)
-- **Automatic Installation on Windows** (README section; details need a deeper pass)
-- **Automatic Installation on Linux** (README section; details need a deeper pass)
-- **Debian-based:** (README section; details need a deeper pass)
-- **Red Hat-based:** (README section; details need a deeper pass)
-- **openSUSE-based:** (README section; details need a deeper pass)
-- **Arch-based:** (README section; details need a deeper pass)
-- **Ubuntu 24.04** (README section; details need a deeper pass)
-- **Manjaro/Arch** (README section; details need a deeper pass)
-- **Only for 3.11** (README section; details need a deeper pass)
-- **Then set up env variable in launch script** (README section; details need a deeper pass)
+**GitHub:** [https://github.com/AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)  
+**Category:** AI and machine learning / image generation interfaces  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the Web UI feature list, pinned dependencies and license. No install, model download, extension review or image generation run was performed.
 
 ## Technology stack
 
-- Technologies/frameworks mentioned by README: PyTorch, Python, Hugging Face Transformers, Hugging Face Diffusers, OpenVINO, Gradio, Stable Diffusion.
-- This is a keyword extraction, not confirmation that every mentioned technology is a direct dependency or production runtime.
+- **Language/runtime:** Python; repository Windows instructions specify Python 3.10.6 for the documented automatic installation path.
+- **Web interface:** Gradio, with FastAPI for API/server components.
+- **Deep learning:** PyTorch, PyTorch Lightning, Accelerate, TorchDiffEq and TorchSDE.
+- **Image/model utilities:** Pillow, NumPy, OpenCLIP, Kornia, scikit-image, Safetensors, GFPGAN/FaceXLib-related tooling and other upscaling/restoration dependencies.
+- **Configuration / processing:** OmegaConf, Einops, Lark, DiskCache, GitPython and image metadata libraries.
+- **Dependency evidence:** `requirements.txt` plus `requirements_versions.txt`, which pins a legacy-compatible environment.
+- **License:** GNU AGPL-3.0 (root `LICENSE.txt`).
 
-## Why / how it is useful
+## Core features
 
-A potential use is supported by the README purpose and feature sections above. Evaluate suitability against the intended workload, license, maintenance status and deployment model before adopting it.
+- Browser-based interface for Stable Diffusion image generation.
+- Text-to-image and image-to-image generation, inpainting, outpainting, color sketching and loopback processing.
+- Prompt weighting, negative prompts, prompt editing, styles, variations and composable multiple-prompt generation.
+- Sampling controls, seed handling, high-resolution fix, tiling, batch processing and live generation previews.
+- Textual inversion, hypernetwork and LoRA workflows, plus image preprocessing for training data.
+- Image upscaling/restoration integrations including GFPGAN, CodeFormer, RealESRGAN, ESRGAN, SwinIR/Swin2SR and LDSR.
+- Stores generation parameters in image metadata where supported and can restore settings from images.
+- Community extensions and custom scripts expand the interface; API access is also documented.
 
-## README evidence
+## Why and how it is useful
 
-- README path: [README.md](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/HEAD/README.md)
-- README length retrieved: 12924 characters
-- Section headings sampled: Stable Diffusion web UI; Features; Installation and Running; Installation on Windows 10/11 with NVidia-GPUs using release package; Automatic Installation on Windows; Automatic Installation on Linux; Debian-based:; Red Hat-based:; openSUSE-based:; Arch-based:
+The project is useful as a flexible local UI for experimenting with Stable Diffusion checkpoints and image-generation workflows. It exposes many model controls through a familiar browser interface and offers extensions for training, image editing, upscaling and batch workflows. It is best treated as a configurable interface around externally obtained model weights, not as a standalone image model.
 
-## Verification boundary
+## Evidence and verification status
 
-Only the README was inspected. Build manifests, dependencies, source code, tests, releases, license text and security advisories were not independently reviewed.
+- [Upstream README](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/master/README.md)
+- [Runtime requirements](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/master/requirements.txt)
+- [Pinned requirements](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/master/requirements_versions.txt)
+- [LICENSE.txt](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/master/LICENSE.txt)
+- Verified: documented feature set, primary framework dependencies, Python 3.10.6 Windows setup statement, legacy pinned dependency set and AGPL-3.0 license.
+- **Maintenance/compatibility caveat:** The checked-in environment pins old versions including Gradio 3.41.2 and Transformers 4.30.2. Do not assume the project runs with current package versions without following its own install path and validating the selected GPU stack.
+- **Network deployment / license caveat:** AGPL-3.0 has source-sharing obligations for modified versions used over a network; review the license before exposing a modified service to users.
+- **Security caveat:** README documents an option to enable arbitrary Python execution from the UI using `--allow-code`. Do not expose such a configuration to untrusted users without a separate security review and isolation.
+- Not verified: current compatibility of extensions, model license terms, image quality, GPU performance, security of plugins or production readiness.
