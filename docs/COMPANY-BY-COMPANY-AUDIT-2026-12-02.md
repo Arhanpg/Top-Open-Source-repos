@@ -4,7 +4,7 @@ Updated: 2026-12-02
 
 ## Scope and verified baseline
 
-The repository's recursive Git tree was inspected on 2026-12-02. It contains **2,734 repository Markdown dossiers** beneath `organizations/<company>/accounts/<account>/technical-audits/` (excluding per-account index files), covering **19 company directories**. The remaining **132 of the 151 company directories** currently have no generated technical-audit Markdown dossiers.
+The repository's recursive Git tree was inspected on 2026-12-02. It contains **2,744 repository Markdown dossiers** beneath `organizations/<company>/accounts/<account>/technical-audits/` (excluding per-account index files), covering **21 company directories**. The remaining **130 of the 151 company directories** currently have no generated technical-audit Markdown dossiers.
 
 This baseline count is based on committed Markdown files, not an assertion that all are semantically verified or manually reviewed. The existing audit progress file reports 2,724 YAML audit records, of which 2,680 are `evidence_only`, 41 are `insufficient_evidence`, and 3 are `manual_reviewed`. The pipeline documentation explicitly says bounded source samples are not exhaustive and model-generated records are not human sign-off.
 
@@ -12,16 +12,18 @@ This baseline count is based on committed Markdown files, not an assertion that 
 
 | Company directory | Dossier count | Coverage note |
 |---|---:|---|
-| [Alibaba](../organizations/alibaba/README.md) | 1 | One README + Maven-manifest manual dossier; company-account mapping still unverified |
-| [Anthropic](../organizations/anthropic/README.md) | 1 | One README-based manual dossier; company-account mapping still unverified |
+| [Alibaba](../organizations/alibaba/README.md) | 2 | One README + Maven-manifest manual dossier; company-account mapping still unverified |
+| [Anthropic](../organizations/anthropic/README.md) | 2 | One README-based manual dossier; company-account mapping still unverified |
 | [IBM](../organizations/ibm/README.md) | 1 | One README + pyproject manual dossier; company-account mapping still unverified |
 | [Intel](../organizations/intel/README.md) | 1 | One README + CMake manual dossier; company-account mapping still unverified |
-| [Netflix](../organizations/netflix/README.md) | 1 | One README + Go module manual dossier; company-account mapping still unverified |
-| [Oracle](../organizations/oracle/README.md) | 1 | One README + npm manifest manual dossier; company-account mapping still unverified |
-| [Salesforce](../organizations/salesforce/README.md) | 1 | One README-based manual dossier; company-account mapping still unverified |
-| [Shopify](../organizations/shopify/README.md) | 1 | One README + gemspec manual dossier; company-account mapping still unverified |
+| [Netflix](../organizations/netflix/README.md) | 2 | One README + Go module manual dossier; company-account mapping still unverified |
+| [Oracle](../organizations/oracle/README.md) | 2 | Two README-backed manual dossiers; one package.json manifest inspected; company-account mapping still unverified |
+| [Palantir](../organizations/palantir/README.md) | 1 | One README + package.json manual dossier; company-account mapping still unverified |
+| [Qualcomm](../organizations/qualcomm/README.md) | 1 | One README + pyproject manual dossier; company-account mapping still unverified |
+| [Salesforce](../organizations/salesforce/README.md) | 2 | One README-based manual dossier; company-account mapping still unverified |
+| [Shopify](../organizations/shopify/README.md) | 2 | One README + gemspec manual dossier; company-account mapping still unverified |
 | [Spotify](../organizations/spotify/README.md) | 1 | One README.rst-based manual dossier; company-account mapping still unverified |
-| [Uber](../organizations/uber/README.md) | 1 | One README + CMake manual dossier; company-account mapping still unverified |
+| [Uber](../organizations/uber/README.md) | 2 | One README + CMake manual dossier; company-account mapping still unverified |
 | [Alphabet (Google)](../organizations/alphabet-google/README.md) | 181 | Generated dossiers exist; inspect per-account statuses |
 | [Amazon](../organizations/amazon/README.md) | 1,180 | Generated dossiers exist; inspect per-account statuses |
 | [Apple](../organizations/apple/README.md) | 130 | Generated dossiers exist; inspect per-account statuses |
@@ -83,8 +85,18 @@ Ten additional repositories were inspected from their upstream README documentat
 | Oracle / [node-oracledb](https://github.com/oracle/node-oracledb) | [node-oracledb](../organizations/oracle/accounts/oracle/technical-audits/node-oracledb-28612154.md) |
 | Salesforce / [CodeGen](https://github.com/salesforce/CodeGen) | [CodeGen](../organizations/salesforce/accounts/salesforce/technical-audits/codegen-475174123.md) |
 | Alibaba / [nacos](https://github.com/alibaba/nacos) | [Nacos](../organizations/alibaba/accounts/alibaba/technical-audits/nacos-137451403.md) |
+| Netflix / [eureka](https://github.com/Netflix/eureka) | [Eureka](../organizations/netflix/accounts/netflix/technical-audits/eureka-5198041.md) |
+| Shopify / [toxiproxy](https://github.com/Shopify/toxiproxy) | [Toxiproxy](../organizations/shopify/accounts/shopify/technical-audits/toxiproxy-23664475.md) |
+| Uber / [causalml](https://github.com/uber/causalml) | [CausalML](../organizations/uber/accounts/uber/technical-audits/causalml-195914972.md) |
+| Anthropic / [claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | [Claude Cookbooks](../organizations/anthropic/accounts/anthropics/technical-audits/claude-cookbooks-678973052.md) |
+| Oracle / [graal](https://github.com/oracle/graal) | [GraalVM](../organizations/oracle/accounts/oracle/technical-audits/graal-49662222.md) |
+| Salesforce / [BLIP](https://github.com/salesforce/BLIP) | [BLIP](../organizations/salesforce/accounts/salesforce/technical-audits/blip-451691984.md) |
+| Alibaba / [arthas](https://github.com/alibaba/arthas) | [Arthas](../organizations/alibaba/accounts/alibaba/technical-audits/arthas-146633589.md) |
+| Palantir / [blueprint](https://github.com/palantir/blueprint) | [Blueprint](../organizations/palantir/accounts/palantir/technical-audits/blueprint-71939872.md) |
+| Qualcomm / [aimet](https://github.com/qualcomm/aimet) | [AIMET](../organizations/qualcomm/accounts/qualcomm/technical-audits/aimet-257688216.md) |
+| IBM / [Project_CodeNet](https://github.com/IBM/Project_CodeNet) | [Project CodeNet](../organizations/ibm/accounts/ibm/technical-audits/project-codenet-363800912.md) |
 
-All ten have `audit_status: manual_reviewed` with scope limitations embedded in the dossier. Three were README-only (Luigi, Skills and CodeGen); the others also had one key manifest inspected. The associated company-account mappings remain marked unverified in the catalogue configuration, so the documentation does not claim that this review independently verified corporate ownership of each GitHub account.
+All twenty have `audit_status: manual_reviewed` with scope limitations embedded in the dossier. Nine were README-only; eleven also had one key build/dependency manifest inspected. The associated company-account mappings remain marked unverified in the catalogue configuration, so the documentation does not claim that this review independently verified corporate ownership of each GitHub account.
 ## Recommendations for the next audit cycle
 
 1. Upgrade current evidence-only dossiers with semantic interpretation configured; do not silently convert evidence-only into verified.
@@ -97,4 +109,4 @@ All ten have `audit_status: manual_reviewed` with scope limitations embedded in 
 
 ## Scope limitation
 
-This report now covers 2,734 committed dossier pairs across 19 company directories. Ten additional repositories were manually reviewed in the latest batch. It does **not** claim that 500 repositories have been manually audited: that target remains outstanding. Manual review here means documented README/manifest inspection, not an exhaustive source-code, build, runtime, performance or security audit.
+This report now covers 2,734 committed dossier pairs across 19 company directories. Twenty additional repositories were manually reviewed in two batches. It does **not** claim that 500 repositories have been manually audited: that target remains outstanding. Manual review here means documented README/manifest inspection, not an exhaustive source-code, build, runtime, performance or security audit.
