@@ -1,64 +1,61 @@
 # aws/amazon-cloudwatch-agent
 
 - Company: Amazon
-- Account: aws
+- GitHub account: [aws](https://github.com/aws)
 - Repository: https://github.com/aws/amazon-cloudwatch-agent
-- Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-11-30T02:05:06+00:00
+- Default branch inspected: main
+- Repository ID: 254151380
+- License: MIT
+- Audit status: manual_reviewed
+- Manual review scope: upstream README, primary build/package manifest and existing sampled source-file paths inspected; source snippets were not exhaustively traced; no build, tests, service deployment, runtime integration or benchmark run.
+- Confidence: high for README-documented features; medium for the stack categories inferred from manifests.
 
 ## Project purpose
 
-The Amazon CloudWatch Agent is software developed for the CloudWatch Agent
+The Amazon CloudWatch Agent collects host-level metrics, application custom metrics, logs and telemetry from Amazon EC2 instances and on-premises servers. It supports Linux and Windows Server hosts and can operate in hybrid environments.
 
 ## Why this project is used
 
-CloudWatch Agent enables you to collect and export host-level metrics and logs on instances running Linux or Windows server.
+Operators install it on hosts to publish system and application telemetry to Amazon CloudWatch, including metrics, logs, OpenTelemetry traces and AWS X-Ray traces.
 
 ## Core features
 
-No separately supported feature list extracted.
+- **Cross-platform host metrics:** Collects additional system-level metrics from EC2 instances and on-premises Linux/Windows servers, including in-guest metrics.
+- **Application custom metrics:** Accepts custom application/service metrics through StatsD and collectd protocols; collectd support is documented for Linux.
+- **Log collection and filtering:** Collects host log files and applies configured include/exclude filters before sending matching events to CloudWatch Logs.
+- **OpenTelemetry and X-Ray traces:** Can collect OpenTelemetry and AWS X-Ray traces.
+- **Composable collector pipelines:** Starts an OpenTelemetry Collector and can combine Telegraf and OpenTelemetry components with custom components.
+- **Multi-platform packaging:** The README documents release builds packaged as RPM, DEB, ZIP and tar.gz for Linux, Windows and macOS targets.
 
 ## Technology stack
 
-- Languages: Go, Shell, Makefile, PowerShell, Dockerfile
-- Frameworks/libraries: Unknown / not established
-- Dependency names: cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute, cloud.google.com/go/compute/metadata, collectd.org, github.com/Azure/azure-sdk-for-go, github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/Azure/go-autorest/autorest, github.com/Azure/go-autorest/autorest/adal, github.com/Azure/go-ntlmssp, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/BurntSushi/toml, github.com/Code-Hex/go-generics-cache, github.com/DataDog/datadog-agent/pkg/obfuscate, github.com/DataDog/datadog-go/v5, github.com/DataDog/go-sqllexer, github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp, github.com/Jeffail/gabs, github.com/Masterminds/semver/v3, github.com/Microsoft/go-winio, github.com/Microsoft/hcsshim, github.com/Shopify/sarama, github.com/Showmax/go-fqdn, github.com/alecthomas/participle, github.com/alecthomas/participle/v2, github.com/alecthomas/units, github.com/alexbrainman/sspi, github.com/amazon-contributing/opentelemetry-collector-contrib/extension/awsmiddleware, github.com/amazon-contributing/opentelemetry-collector-contrib/override/aws, github.com/antchfx/jsonquery, github.com/antchfx/xmlquery, github.com/antchfx/xpath, github.com/apache/arrow/go/v12, github.com/apache/arrow/go/v15, github.com/apache/thrift, github.com/armon/go-metrics, github.com/aws/aws-msk-iam-sasl-signer-go, github.com/aws/aws-sdk-go, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/ini, github.com/aws/aws-sdk-go-v2/internal/v4a, github.com/aws/aws-sdk-go-v2/service/amp, github.com/aws/aws-sdk-go-v2/service/autoscaling, github.com/aws/aws-sdk-go-v2/service/cloudwatch, github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs, github.com/aws/aws-sdk-go-v2/service/ec2, github.com/aws/aws-sdk-go-v2/service/ecs, github.com/aws/aws-sdk-go-v2/service/efs, github.com/aws/aws-sdk-go-v2/service/eks, github.com/aws/aws-sdk-go-v2/service/elasticache, github.com/aws/aws-sdk-go-v2/service/iam, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url, github.com/aws/aws-sdk-go-v2/service/kafka, github.com/aws/aws-sdk-go-v2/service/lightsail, github.com/aws/aws-sdk-go-v2/service/rds, github.com/aws/aws-sdk-go-v2/service/signin, github.com/aws/aws-sdk-go-v2/service/ssm, github.com/aws/aws-sdk-go-v2/service/sso, github.com/aws/aws-sdk-go-v2/service/ssooidc, github.com/aws/aws-sdk-go-v2/service/sts, github.com/aws/aws-sdk-go-v2/service/xray, github.com/aws/smithy-go, github.com/bahlo/generic-list-go, github.com/bboreham/go-loser, github.com/benbjohnson/clock, github.com/beorn7/perks, github.com/bigkevmcd/go-configparser, github.com/blang/semver/v4, github.com/bmatcuk/doublestar/v4, github.com/buger/jsonparser, github.com/bytedance/sonic, github.com/bytedance/sonic/loader, github.com/caio/go-tdigest, github.com/cenkalti/backoff/v4, github.com/cenkalti/backoff/v5, github.com/cespare/xxhash/v2, github.com/cloudwego/base64x, github.com/cloudwego/iasm, github.com/cncf/xds/go, github.com/containerd/cgroups/v3, github.com/containerd/containerd/api, github.com/containerd/errdefs, github.com/containerd/errdefs/pkg, github.com/containerd/log, github.com/containerd/ttrpc, github.com/containerd/typeurl/v2, github.com/coreos/go-semver, github.com/coreos/go-systemd/v22, github.com/cyphar/filepath-securejoin, github.com/davecgh/go-spew, github.com/deckarep/golang-set/v2, github.com/dennwc/varint, github.com/digitalocean/go-metadata, github.com/digitalocean/godo, github.com/distribution/reference, github.com/docker/docker, github.com/docker/go-connections, github.com/jmespath/go-jmespath, github.com/pmezard/go-difflib, github.com/stretchr/objx, github.com/stretchr/testify, gopkg.in/yaml.v3
-- Build/package tools: Docker build configuration, Go module manifest
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
-
-## Architecture
-
-Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/amazon-cloudwatch-agent-config-wizard/wizard.go, cmd/amazon-cloudwatch-agent/amazon-cloudwatch-agent.go, cmd/amazon-cloudwatch-agent/amazon-cloudwatch-agent_test.go, cmd/amazon-cloudwatch-agent/featuregates.go
+- Languages: Go, Shell, PowerShell, Makefile, Dockerfile
+- Frameworks/libraries: OpenTelemetry Collector; Telegraf
+- Direct dependency evidence: Go modules, collectd client, AWS SDK and AWS telemetry exporters (manifest replacements and dependency graph)
+- Build/package tools: Go modules, Make, Docker
+- Runtimes: Go toolchain (go.mod currently declares Go 1.26.9)
+- Databases/storage: Not established / not applicable
+- Infrastructure: Amazon CloudWatch metrics/logs; AWS X-Ray; OpenTelemetry pipeline
+- Platforms: Linux; Windows Server; macOS package target; On-premises and EC2 hosts
 
 ## Setup and usage
 
-- Usage data: By default, the CloudWatch agent sends health and performance data about itself to CloudWatch whenever it publishes metrics or logs to CloudWatch. This data incurs no costs to you. You can prevent the agent from sending this data by specifying false for usage_data in the agent section of the configuration. If you omit this parameter, the default of
+- Configure required IAM roles/permissions as described in AWS documentation.
+- Install the agent on the host, then create a CloudWatch Agent configuration file for metrics, logs, traces and any StatsD/collectd inputs.
+- Build from source with Go modules and `make build`; `make release` creates platform packages. These commands were documented, not executed.
 
 ## Limitations and caveats
 
-- Security disclosures: If you think you’ve found a potential security issue, please do not post it in the Issues. Instead, please follow the instructions here or email AWS security directly.
+- Telemetry collection depends on host permissions, IAM configuration, agent configuration and service/network availability.
+- collectd support is documented only for Linux; StatsD is documented for Linux and Windows Server.
+- The agent sends its own health/performance usage data by default; the README documents disabling this with `usage_data: false`.
+- No package build, service installation, metric/log delivery or integration test was run.
 
 ## Evidence and provenance
 
-- README: https://github.com/aws/amazon-cloudwatch-agent/blob/main/README.md
-- README SHA: 54714cf293dcc928eb8f3ab3454c3dc3d6874602
-- Manifests: go.mod, Makefile, amazon-cloudwatch-container-insights/cloudwatch-agent-dockerfile/Dockerfile, tool/clean/go.mod, amazon-cloudwatch-container-insights/cloudwatch-agent-dockerfile/localal2/Dockerfile, amazon-cloudwatch-container-insights/cloudwatch-agent-dockerfile/localbin/Dockerfile
-- Sampled source files: cmd/amazon-cloudwatch-agent-config-wizard/wizard.go, cmd/amazon-cloudwatch-agent/amazon-cloudwatch-agent.go, cmd/amazon-cloudwatch-agent/amazon-cloudwatch-agent_test.go, cmd/amazon-cloudwatch-agent/featuregates.go
-- Git tree state: captured
-- Evidence fingerprint: 31e8dd240472f4654a4f727bcdd72f6195884cc7a847983b004a61ed67871362
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+- Upstream README: https://github.com/aws/amazon-cloudwatch-agent/blob/main/README.md
+- README blob SHA in existing catalogue evidence: `54714cf293dcc928eb8f3ab3454c3dc3d6874602`
+- Primary manifest inspected: [go.mod](https://github.com/aws/amazon-cloudwatch-agent/blob/main/go.mod)
+- Existing sampled source paths recorded in the dossier: cmd/amazon-cloudwatch-agent-config-wizard/wizard.go, cmd/amazon-cloudwatch-agent/amazon-cloudwatch-agent.go, cmd/amazon-cloudwatch-agent/amazon-cloudwatch-agent_test.go, cmd/amazon-cloudwatch-agent/featuregates.go
+- Company/account mapping: verified in `config/company_accounts.csv`.
+- This is a manual documentation-and-manifest review, not an exhaustive source-code, build, test, deployment, security or performance audit.
