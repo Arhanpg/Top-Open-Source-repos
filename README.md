@@ -352,9 +352,13 @@ The [Batch 1 audited repository register](docs/BATCH-1-AUDITED-REPOSITORIES-2026
 
 ## Global open-source discovery catalogue — Batch 1 and manual Batch 2 audits
 
-The category-first catalogue contains **292 repository dossiers across 20 engineering categories**. The Batch 1 register documents 55 static primary-source reviews. Manual Batch 2 reviews are being recorded directly in the existing category dossiers; no audit queue, scheduled workflow or bot is used for that manual work.
+The category-first catalogue contains **292 repository dossiers across 20 engineering categories**. The Batch 1 register documents 55 static primary-source reviews. Batch 2 manual reviews are being recorded directly in the existing repository dossiers.
 
 - [Browse the 20 engineering categories](categories/README.md)
+- [Artificial Intelligence and Machine Learning — 10 Batch 2 manual reviews](categories/ai-machine-learning/README.md)
+- [Indian-Language and Multilingual Technology — 20 Batch 2 candidate reviews](categories/indian-multilingual-technology/README.md)
 - [Batch 1 audited repository register — all 55 dossiers](docs/BATCH-1-AUDITED-REPOSITORIES-2026-12-02.md)
 
-Batch 2 progress and verification boundaries are reflected in the affected category README files and individual repository dossiers. Static inspection does not imply that a project was built, tested, deployed, benchmarked or security-audited.
+For the two completed Batch 2 categories, 27 candidate dossiers received manifest/source-backed static reviews, 2 remain README-only because implementation or reproducibility evidence was unavailable, and 1 exact upstream URL returned HTTP 404. Other categories retain their previous preliminary README or README-pending status.
+
+Static inspection does not imply that a project was built, tested, deployed, benchmarked or security-audited.
