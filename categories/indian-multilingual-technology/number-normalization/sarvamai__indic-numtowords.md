@@ -3,40 +3,47 @@ repository: sarvamai/indic-numtowords
 url: https://github.com/sarvamai/indic-numtowords
 category: indian-multilingual-technology
 subcategory: number-normalization
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
 language_priority: Indian-and-multilingual
+verification_scope: README, pyproject.toml, setup.py and LICENSE inspected
 ---
+
 # sarvamai/indic-numtowords
 
-**Repository:** [sarvamai/indic-numtowords](https://github.com/sarvamai/indic-numtowords)  
-**Category:** indian-multilingual-technology / number-normalization  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-> A module to convert numbers to words for Indian languages and English. To install the module, run the following command: pip install indic-numtowords To use the library, import it using the following command: from indic_numtowords import num2words 
-
-## Core features
-- **AI4Bharat num2words** — README section; details require deeper verification.
-- **Installation** — README section; details require deeper verification.
-- **Import** — README section; details require deeper verification.
-- **Usage** — README section; details require deeper verification.
-- **Parameters** — README section; details require deeper verification.
-- **Supported Languages** — README section; details require deeper verification.
-- **Release Notes** — README section; details require deeper verification.
-- **Meta** — README section; details require deeper verification.
+**GitHub:** [https://github.com/sarvamai/indic-numtowords](https://github.com/sarvamai/indic-numtowords)  
+**Category:** Indian-language and multilingual technology / number normalization  
+**Default branch:** `master`  
+**Audit status:** Manual static review of package documentation and packaging metadata. No wheel installation or language-by-language output test was performed.
 
 ## Technology stack
-- Technologies/models/languages mentioned by README: Indic, Hindi, Marathi, Kannada, Telugu, Tamil, Malayalam, Bengali, Gujarati, Punjabi, Sanskrit, Odia, Assamese, Urdu.
-- Keyword matches only; manifest and actual runtime use are not yet confirmed.
 
-## Why / how it is useful
-Potentially useful for Indic speech, translation, NLP, developer integration or language-processing workflows as indicated in the README. Verify exact language coverage, model/data permissions and benchmarks before adopting.
+- **Language/runtime:** Python 3.9+ in Poetry metadata; the legacy `setup.py` declares Python 3.6+.
+- **Packaging:** Poetry Core in `pyproject.toml`, with a legacy setuptools `setup.py`.
+- **Runtime dependencies:** No third-party runtime dependencies are listed in the inspected Poetry dependency section.
+- **Package interfaces:** `indic_numtowords.num2words` as documented in the README.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/sarvamai/indic-numtowords/blob/HEAD/README.md)
-- README length: 1953 characters
-- Headings sampled: AI4Bharat num2words; Installation; Import; Usage; Parameters; Supported Languages; Release Notes; Meta
+## Core features
 
-## Verification limits
-No model weights, datasets, source code, benchmarks, language-by-language quality or license files were independently validated in this preliminary record.
+- Converts non-negative integers into words for Indian languages and English.
+- Supports a target language code through the `lang` parameter.
+- Supports alternative number-word forms through `variations=True`.
+- Supports digit-by-digit rendering through `split=True`.
+- README lists 22 language codes: Assamese, Bengali, Bodo, Dogri, English, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Marathi, Manipuri, Nepali, Odia, Punjabi, Sanskrit, Sindhi, Tamil, Telugu and Urdu.
+- The README gives examples for Tamil number rendering, Hindi variants and Dogri digit-wise rendering.
+
+## Why and how it is useful
+
+The library is useful for speech and text applications that need to convert numeric values into natural-language words in Indic scripts. It can support TTS pre-processing, voice-assistant responses, spoken-form normalization, localization, accessibility and text-generation pipelines where numbers should be rendered in the user's language rather than left as digits.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/sarvamai/indic-numtowords/blob/master/README.md)
+- [pyproject.toml](https://github.com/sarvamai/indic-numtowords/blob/master/pyproject.toml)
+- [setup.py](https://github.com/sarvamai/indic-numtowords/blob/master/setup.py)
+- [LICENSE](https://github.com/sarvamai/indic-numtowords/blob/master/LICENSE)
+- Verified: `num2words` interface, documented language list, optional behavior, Python metadata and MIT license.
+- **Packaging caveat:** README says `pip install indic-numtowords`; the Poetry project name is `sarvam-indic-numtowords`, while the legacy setup.py declares `sarvam_indic_numtowords` and version `1.0.2.1`. Confirm the intended published distribution/package index before relying on a particular install name.
+- Not verified: correctness of number morphology for every listed language, coverage of negatives/decimals/large numbers, release artifact reproducibility or current package-index availability.
