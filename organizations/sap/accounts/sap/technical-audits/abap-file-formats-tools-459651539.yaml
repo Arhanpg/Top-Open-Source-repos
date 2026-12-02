@@ -1,81 +1,119 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-30T02:08:49+00:00'
-evidence_fingerprint: 0acb9b9424020462e296c70e024ae08bae05a9290d268f48f166882c20762909
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary build/package metadata and selected implementation/documentation files inspected; no build, tests, deployment, device integration or model runtime executed."
+confidence: high
 repository_metadata:
-  company: SAP
-  account: SAP
-  full_name: SAP/abap-file-formats-tools
+  company: "SAP"
+  company_mapping_status: "verified in config/company_accounts.csv; project-specific provenance and branch caveats are documented in dossier"
+  account: "SAP"
+  full_name: "SAP/abap-file-formats-tools"
   repository_id: 459651539
-  url: https://github.com/SAP/abap-file-formats-tools
-  description: Tools for the development of ABAP file formats
-  default_branch: main
-  license_spdx: MIT
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2026-11-27T07:36:45Z'
-  stars: 32
-  readme_url: https://github.com/SAP/abap-file-formats-tools/blob/main/README.md
-  readme_path: README.md
-  readme_sha: 92bcd8045075193beed15b0e56e62364d6a93119
+  url: "https://github.com/SAP/abap-file-formats-tools"
+  default_branch: "main"
+  license_spdx: "MIT"
+  readme_url: "https://github.com/SAP/abap-file-formats-tools/blob/main/README.md"
+  readme_sha: "92bcd8045075193beed15b0e56e62364d6a93119"
   manifest_paths:
-  - package.json
-  source_files_inspected: []
-  repository_tree:
-    status: captured
-    sha: feab9143461f8006bc36b260d807d28d322d238a
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+    - "package.json"
+  source_files_inspected:
+      - "package.json"
+      - "src/z_generate_json_schema.prog.abap"
+      - "src/z_generate_repo.prog.abap"
+      - "src/zcl_aff_generator.clas.abap"
+      - "src/zcl_aff_writer_json_schema.clas.abap"
+      - "src/zcl_aff_abap_doc_parser.clas.abap"
 analysis:
-  purpose: ABAP file formats rely heavily on JSON Schema that are generated out of ABAP types. This repository provides
-    the tooling to generate such JSON Schema.
-  why_used: Tools for the development of ABAP file formats
-  core_features: []
+  purpose: "SAP ABAP File Formats Tools is the companion ABAP toolset for the SAP ABAP File Formats specification. It contains ABAP programs and classes for generating JSON Schemas, XSLT transformations and repository-format files from ABAP interface/type definitions."
+  why_used: "ABAP platform developers and maintainers use the tools to derive machine-readable schemas and serialized repository artifacts from ABAP type metadata, helping maintain the file-format definitions and supporting code exchange between ABAP development systems and external tools."
+  core_features:
+    - name: "JSON Schema generation"
+      description: "`z_generate_json_schema` accepts an ABAP interface and type name, resolves the runtime type description and calls the AFF schema generator to produce a JSON Schema with a versioned schema ID."
+      evidence:
+        - "https://github.com/SAP/abap-file-formats-tools/blob/main/README.md"
+    - name: "XSLT generation"
+      description: "The same report exposes an XSLT option and delegates output generation to the AFF generator/writer infrastructure."
+      evidence:
+        - "https://github.com/SAP/abap-file-formats-tools/blob/main/README.md"
+    - name: "Repository-format generation"
+      description: "`z_generate_repo` lets a developer select an ABAP object type, interface/type/example and generate repository-format output to the console or a ZIP/file destination."
+      evidence:
+        - "https://github.com/SAP/abap-file-formats-tools/blob/main/README.md"
+    - name: "ABAP type reflection"
+      description: "The generator uses `cl_abap_typedescr`, structure/table/element descriptors and component metadata to traverse ABAP types and generate corresponding output."
+      evidence:
+        - "https://github.com/SAP/abap-file-formats-tools/blob/main/README.md"
+    - name: "Schema metadata and validation"
+      description: "The JSON schema writer adds schema IDs, format-version metadata, field/enum descriptions and constraint annotations derived from ABAP Doc."
+      evidence:
+        - "https://github.com/SAP/abap-file-formats-tools/blob/main/README.md"
+    - name: "ABAP Doc annotation parsing"
+      description: "`zcl_aff_abap_doc_parser` parses annotations such as `$default`, `$values`, `$required`, `$minimum`, `$maximum`, `$minLength`, `$maxLength`, `$pattern` and conditional requirements."
+      evidence:
+        - "https://github.com/SAP/abap-file-formats-tools/blob/main/README.md"
+    - name: "Validation and warning logs"
+      description: "Generator components report issues such as missing mandatory HEADER/FORMAT_VERSION fields, unsupported top-level field structures or type shapes that cannot be processed."
+      evidence:
+        - "https://github.com/SAP/abap-file-formats-tools/blob/main/README.md"
+    - name: "JavaScript-transpiled helper tooling"
+      description: "The package scripts use the ABAP-to-JavaScript transpiler/runtime toolchain to run selected ABAP generator logic and schema checks in Node.js-based development workflows."
+      evidence:
+        - "https://github.com/SAP/abap-file-formats-tools/blob/main/README.md"
   technology_stack:
     languages:
-    - ABAP
-    - JavaScript
-    frameworks_and_libraries: []
+      - "ABAP"
+      - "JavaScript (ES modules for helper scripts)"
+      - "JSON Schema"
+    frameworks_and_libraries:
+      - "ABAP Runtime Type Services (RTTS)"
+      - "SAP ABAP File Formats generator/writer interfaces"
+      - "@abaplint/transpiler and runtime ecosystem"
     dependencies:
-    - '@abaplint/cli'
-    - '@abaplint/database-sqlite'
-    - '@abaplint/runtime'
-    - '@abaplint/transpiler-cli'
-    - abapmerge
+      - "ABAP platform interfaces/classes provided by the target ABAP system"
+      - "@abaplint/runtime and transpiler-related packages declared in package.json"
     build_and_package_tools:
-    - npm-compatible manifest
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+      - "ABAP development/transport tooling"
+      - "Node.js/npm scripts"
+      - "@abaplint ABAP transpilation tooling"
+    runtimes:
+      - "SAP ABAP application server for the actual reports/classes"
+      - "Node.js for the companion package scripts and transpiled helper workflow"
+    databases_and_storage:
+    infrastructure:
+      - "ABAP development system and repository object metadata"
+    platforms:
+      - "SAP ABAP systems; local Node.js environment for selected generation/check scripts"
+  architecture: "Architecture summary derived from upstream README, build metadata and selected implementation files; not exhaustively reverse engineered."
   setup_and_usage:
-  - 'Download & Installation: Pull the source code with abapGit into your ABAP system.'
-  - 'Download & Installation: The latest abapGit build can be downloaded here.'
-  - 'Download & Installation: The development of the ABAP file formats tools takes place in the Z namespace.'
-  - 'Download & Installation: Coding policies are stated and verified by abaplint, see configuration file here,
-    that run on every pull request.'
-  limitations: []
+      - "Import the ABAP source objects into an ABAP development system with the required AFF interfaces/classes and repository object metadata."
+      - "Run `z_generate_json_schema`, supply the relevant interface and type name, and select JSON Schema or XSLT output; the program resolves the ABAP runtime type and displays the generated content."
+      - "Run `z_generate_repo` to select an object type/interface/type/example and choose console or disk/ZIP output for the repository representation."
+      - "Annotate ABAP types and fields with ABAP Doc metadata where needed; the schema writer interprets constraints such as default values, enumeration values, ranges, lengths, patterns and conditional requirements."
+      - "Use the package.json scripts to run the transpiled helper workflow where applicable; inspect the companion ABAP file-format specification to understand the expected object/schema conventions."
+      - "README, package.json, z_generate_json_schema.prog.abap, z_generate_repo.prog.abap, zcl_aff_generator.clas.abap, zcl_aff_writer_json_schema.clas.abap and zcl_aff_abap_doc_parser.clas.abap were inspected; no ABAP object import, report execution, schema generation or transpiler build was run."
+  limitations:
+      - "The actual generator reports execute in an ABAP system and require matching AFF framework interfaces/classes and repository objects; the GitHub repository alone is not a turnkey web or desktop application."
+      - "The output JSON Schema/XSLT/repository representation must be reviewed against the companion file-format specification; generation does not guarantee downstream consumer compatibility."
+      - "ABAP runtime reflection and ABAP Doc parsing impose constraints on supported type shapes and metadata; the generator records warnings for missing required fields and unsupported structures."
+      - "The companion ABAP File Formats specification is early-stage and its README warns that formats may change incompatibly and are not yet recommended for production."
+      - "No SAP system import, ABAP syntax check, report execution, schema generation, JSON validation or interoperability test was performed."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No full build, test, runtime, deployment or end-to-end integration validation was performed."
+      - "No comprehensive security or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/SAP/abap-file-formats-tools/blob/main/README.md
-  path: README.md
-  blob_sha: 92bcd8045075193beed15b0e56e62364d6a93119
-  retrieved: true
-- type: manifest
-  path: package.json
-  blob_sha: f91620bc25a28c198ef9bfb2d43ab019b4cb15e4
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    ABAP: 714723
-    JavaScript: 2272
-- type: Git tree
-  status: captured
-  sha: feab9143461f8006bc36b260d807d28d322d238a
-  truncated: false
+  - type: README
+    url: "https://github.com/SAP/abap-file-formats-tools/blob/main/README.md"
+    retrieved: true
+  - type: manifests_and_build_docs
+    paths:
+      - "package.json"
+    retrieved: true
+  - type: selected_source_files
+    paths:
+      - "package.json"
+      - "src/z_generate_json_schema.prog.abap"
+      - "src/z_generate_repo.prog.abap"
+      - "src/zcl_aff_generator.clas.abap"
+      - "src/zcl_aff_writer_json_schema.clas.abap"
+      - "src/zcl_aff_abap_doc_parser.clas.abap"
+    retrieved: true
