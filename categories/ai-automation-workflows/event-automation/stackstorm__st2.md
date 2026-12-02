@@ -3,41 +3,48 @@ repository: StackStorm/st2
 url: https://github.com/StackStorm/st2
 category: ai-automation-workflows
 subcategory: event-automation
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, requirements.txt, fixed-requirements.txt and Apache-2.0 LICENSE inspected
 ---
+
 # StackStorm/st2
 
-**Repository:** [StackStorm/st2](https://github.com/StackStorm/st2)  
-**Category:** ai-automation-workflows / event-automation  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
-**StackStorm** is a platform for integration and automation across services and tools, taking actions in response to events. Learn more at [www.stackstorm.com](http://www.stackstorm.com/product). --- * Install Get yourself a clean 64-bit Linux box that fits the [system requirements](https://docs.stackstorm.com/install/system_requirements.html). Run the installer script: curl -sSL https://stackstorm.com/packages/install.sh | bash -s -- --user=st2admin --password=Ch@ngeMe * Read the docs: [https://docs.stackstorm.com/index.html](https://docs.stackstorm.com/install/index.html)
-
-## Core features
-- **TL;DR** — README section; functionality needs deeper verification.
-- **StackStorm Overview** — README section; functionality needs deeper verification.
-- **About** — README section; functionality needs deeper verification.
-- **Who is using StackStorm?** — README section; functionality needs deeper verification.
-- **How it works** — README section; functionality needs deeper verification.
-- **Documentation** — README section; functionality needs deeper verification.
-- **Hacking / Contributing** — README section; functionality needs deeper verification.
-- **Security** — README section; functionality needs deeper verification.
-- **Copyright, License, and Contributor Agreement** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/StackStorm/st2](https://github.com/StackStorm/st2)  
+**Category:** AI automation and workflow systems / event-driven operations automation  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the sensor/trigger/action/rule architecture, Python dependencies and license. No StackStorm deployment or remediation workflow was executed.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Python, Go, Docker, S3.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a tool in this category; potential value is in automating or simplifying the workflow described above. Verify fit, license, security and maintenance before adoption.
+- **Backend:** Python services and plugin ecosystem; root README historically documents Python 3.6/3.8 badges, while current generated requirements include newer dependency pins. Confirm the supported Python matrix for the exact release before installation.
+- **Core services:** API, authentication, client, reactor, stream, common libraries and action runner components are separated into repository modules.
+- **Event processing:** Sensors, triggers, rules, workflows and actions form the central automation model.
+- **Dependencies / infrastructure:** RabbitMQ/AMQP, MongoDB, Redis, eventlet/gevent, Gunicorn, WebOb, Jinja2 and JSON Schema appear in the current requirements; external auth/RBAC plugins are also referenced.
+- **Packaging:** Generated and fixed requirements files; the repository contains Pants build configuration and Debian/RPM packaging support.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/StackStorm/st2/blob/HEAD/README.md)
-- README length retrieved: 8708 characters
-- Headings sampled: TL;DR; StackStorm Overview; About; Who is using StackStorm?; How it works; Documentation; Hacking / Contributing; Security; Copyright, License, and Contributor Agreement
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Integrates services and infrastructure through sensors (inbound events) and actions (outbound operations).
+- Maps event triggers to actions or workflows using declarative rules and payload matching.
+- Supports scheduled, webhook, monitoring and integration triggers.
+- Provides generic actions such as SSH and HTTP requests, plus integrations for platforms such as Docker, OpenStack, Puppet and operational monitoring tools.
+- Supports automated troubleshooting, infrastructure remediation and continuous deployment scenarios.
+- Stores automation content as code so rules, workflows and actions can be version-controlled and shared through StackStorm Exchange.
+
+## Why and how it is useful
+
+StackStorm is useful for event-driven IT operations automation where alerts and infrastructure events should trigger diagnostics, remediation and communication workflows. It is especially relevant to SRE, DevOps and infrastructure teams that need human escalation, rule-based controls and reusable operational runbooks. It is not primarily a no-code business workflow tool or an LLM-native agent framework.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/StackStorm/st2/blob/master/README.md)
+- [Generated requirements](https://github.com/StackStorm/st2/blob/master/requirements.txt)
+- [Fixed requirements](https://github.com/StackStorm/st2/blob/master/fixed-requirements.txt)
+- [LICENSE](https://github.com/StackStorm/st2/blob/master/LICENSE)
+- Verified: architecture concepts, service modules, dependency set and Apache-2.0 license.
+- **Compatibility caveat:** The README's Python badges are older than several packages now present in the requirements. Validate the installation instructions and exact supported Python/runtime matrix for the selected StackStorm release; do not infer support merely from dependency resolver success.
+- **Security caveat:** Actions can execute scripts, make SSH/HTTP calls and modify infrastructure. Treat action packs, credentials, RBAC, audit logs and execution isolation as critical controls.
+- Not verified: install, service compatibility, sensor delivery guarantees, workflow retry behavior, action-pack quality, remediation safety or operational throughput.
