@@ -3,47 +3,46 @@ repository: VarunGumma/IndicTransToolkit
 url: https://github.com/VarunGumma/IndicTransToolkit
 category: indian-multilingual-technology
 subcategory: translation-tooling
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
 language_priority: Indian-and-multilingual
+verification_scope: README, pyproject.toml and LICENSE inspected
 ---
+
 # VarunGumma/IndicTransToolkit
 
-**Repository:** [VarunGumma/IndicTransToolkit](https://github.com/VarunGumma/IndicTransToolkit)  
-**Category:** indian-multilingual-technology / translation-tooling  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-- The goal of this repository is to provide a simple, modular, and extendable toolkit for [Rotary-IndicTrans2](https://huggingface.co/collections/prajdabre/indictrans2-rope-6742ddac669a05db0804db35) and [IndicTrans2](https://huggingface.co/collections/ai4bharat/indictrans2-664ccb91d23bbae0d681c3ca) series of models and be compatible with the HuggingFace models released. - Please refer to the `CHANGELOG.md` for latest developments. - `Python 3.10+` - A `Linux/MacOS` based environment (This toolkit is not meant/built/tested for `Windows` as of now). - Direct installation:
-
-## Core features
-- **IndicTransToolkit** — README section; details require deeper verification.
-- **About** — README section; details require deeper verification.
-- **Pre-requisites** — README section; details require deeper verification.
-- **Configuration** — README section; details require deeper verification.
-- **Examples** — README section; details require deeper verification.
-- **PreTainedTokenizer** — README section; details require deeper verification.
-- **BUG: If the above does not work, try:** — README section; details require deeper verification.
-- **from IndicTransToolkit.IndicTransToolkit import IndicProcessor** — README section; details require deeper verification.
-- **Evaluation** — README section; details require deeper verification.
-- **this method returns a dictionary with BLEU and ChrF2++ scores with appropriate signatures** — README section; details require deeper verification.
-- **alternatively, you can pass the list of predictions and references instead of files** — README section; details require deeper verification.
-- **scores = evaluator.evaluate(tgt_lang=tgt_lang, preds=preds, refs=refs)** — README section; details require deeper verification.
-- **Authors** — README section; details require deeper verification.
-- **Bugs and Contribution** — README section; details require deeper verification.
-- **Citation** — README section; details require deeper verification.
+**GitHub:** [https://github.com/VarunGumma/IndicTransToolkit](https://github.com/VarunGumma/IndicTransToolkit)  
+**Category:** Indian-language and multilingual technology / translation tooling  
+**Default branch:** `main`  
+**Audit status:** Manual static review of documentation, package metadata and license. No translation model was downloaded or executed.
 
 ## Technology stack
-- Technologies/models/languages mentioned by README: Python, Transformers, translation, Indic, NumPy, CUDA.
-- Keyword matches only; manifest and actual runtime use are not yet confirmed.
 
-## Why / how it is useful
-Potentially useful for Indic speech, translation, NLP, developer integration or language-processing workflows as indicated in the README. Verify exact language coverage, model/data permissions and benchmarks before adopting.
+- **Language/runtime:** Python 3.10+; README specifies Linux/macOS as supported/tested environments and says Windows is not supported/tested by the project.
+- **ML ecosystem:** PyTorch and Hugging Face Transformers; the README recommends NumPy 2.1+, PyTorch 2.5+ and Transformers 4.51+ for current use.
+- **Indic processing:** Cython, Sacremoses and an Indic NLP library dependency (`indic-nlp-library-itt`).
+- **Evaluation:** SacreBLEU-backed evaluation, with the toolkit's `IndicEvaluator` returning BLEU and chrF2++ scores.
+- **Packaging:** Setuptools and wheel, with Cython build dependency; package name `indictranstoolkit`, version 1.1.1 in the inspected `pyproject.toml`.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/VarunGumma/IndicTransToolkit/blob/HEAD/README.md)
-- README length: 5307 characters
-- Headings sampled: IndicTransToolkit; About; Pre-requisites; Configuration; Examples; PreTainedTokenizer; BUG: If the above does not work, try:; from IndicTransToolkit.IndicTransToolkit import IndicProcessor; Evaluation; this method returns a dictionary with BLEU and ChrF2++ scores with appropriate signatures
+## Core features
 
-## Verification limits
-No model weights, datasets, source code, benchmarks, language-by-language quality or license files were independently validated in this preliminary record.
+- Provides a modular, extendable processing toolkit for IndicTrans2 and Rotary-IndicTrans2 model families compatible with Hugging Face model releases.
+- Exposes `IndicProcessor` for batch pre-processing and post-processing around translation models.
+- Demonstrates use with `AutoTokenizer` and `AutoModelForSeq2SeqLM`, including batching, padding, truncation, CUDA/CPU device selection and beam generation.
+- Includes an `IndicEvaluator` Python implementation for BLEU and chrF2++ evaluation.
+- Supports multi-return-sequence handling in post-processing, as described in the README.
+
+## Why and how it is useful
+
+IndicTransToolkit is useful when integrating IndicTrans2-family translation checkpoints into a Python/Hugging Face pipeline. It provides language-aware preprocessing/postprocessing and evaluation helpers so engineers do not need to reimplement those steps for every translation application. It is a companion toolkit, not the translation model weights themselves.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/VarunGumma/IndicTransToolkit/blob/main/README.md)
+- [pyproject.toml](https://github.com/VarunGumma/IndicTransToolkit/blob/main/pyproject.toml)
+- [LICENSE](https://github.com/VarunGumma/IndicTransToolkit/blob/main/LICENSE)
+- Verified: Python support statement, project purpose, `IndicProcessor` and `IndicEvaluator` API examples, declared package dependencies and MIT license.
+- **Compatibility caveat:** README calls the project a bleeding-edge module, recommends recent NumPy/PyTorch/Transformers versions, and explicitly does not claim Windows support.
+- Not verified: package installation, performance, BLEU/chrF results, model compatibility matrix, language coverage by checkpoint or model-weight license.
