@@ -4,7 +4,7 @@ Updated: 2026-12-02
 
 ## Scope and verified baseline
 
-The repository's recursive Git tree was inspected on 2026-12-02. It contains **2,724 repository Markdown dossiers** beneath `organizations/<company>/accounts/<account>/technical-audits/` (excluding per-account index files), covering **9 company directories**. The remaining **142 of the 151 company directories** currently have no generated technical-audit Markdown dossiers.
+The repository's recursive Git tree was inspected on 2026-12-02. It contains **2,734 repository Markdown dossiers** beneath `organizations/<company>/accounts/<account>/technical-audits/` (excluding per-account index files), covering **19 company directories**. The remaining **132 of the 151 company directories** currently have no generated technical-audit Markdown dossiers.
 
 This baseline count is based on committed Markdown files, not an assertion that all are semantically verified or manually reviewed. The existing audit progress file reports 2,724 YAML audit records, of which 2,680 are `evidence_only`, 41 are `insufficient_evidence`, and 3 are `manual_reviewed`. The pipeline documentation explicitly says bounded source samples are not exhaustive and model-generated records are not human sign-off.
 
@@ -12,6 +12,16 @@ This baseline count is based on committed Markdown files, not an assertion that 
 
 | Company directory | Dossier count | Coverage note |
 |---|---:|---|
+| [Alibaba](../organizations/alibaba/README.md) | 1 | One README + Maven-manifest manual dossier; company-account mapping still unverified |
+| [Anthropic](../organizations/anthropic/README.md) | 1 | One README-based manual dossier; company-account mapping still unverified |
+| [IBM](../organizations/ibm/README.md) | 1 | One README + pyproject manual dossier; company-account mapping still unverified |
+| [Intel](../organizations/intel/README.md) | 1 | One README + CMake manual dossier; company-account mapping still unverified |
+| [Netflix](../organizations/netflix/README.md) | 1 | One README + Go module manual dossier; company-account mapping still unverified |
+| [Oracle](../organizations/oracle/README.md) | 1 | One README + npm manifest manual dossier; company-account mapping still unverified |
+| [Salesforce](../organizations/salesforce/README.md) | 1 | One README-based manual dossier; company-account mapping still unverified |
+| [Shopify](../organizations/shopify/README.md) | 1 | One README + gemspec manual dossier; company-account mapping still unverified |
+| [Spotify](../organizations/spotify/README.md) | 1 | One README.rst-based manual dossier; company-account mapping still unverified |
+| [Uber](../organizations/uber/README.md) | 1 | One README + CMake manual dossier; company-account mapping still unverified |
 | [Alphabet (Google)](../organizations/alphabet-google/README.md) | 181 | Generated dossiers exist; inspect per-account statuses |
 | [Amazon](../organizations/amazon/README.md) | 1,180 | Generated dossiers exist; inspect per-account statuses |
 | [Apple](../organizations/apple/README.md) | 130 | Generated dossiers exist; inspect per-account statuses |
@@ -57,6 +67,24 @@ Eight existing repository dossier pairs (Markdown plus YAML) were updated with c
 
 The paired YAML records now carry feature summaries and upstream README URLs in their evidence fields. All eight retain `audit_status: evidence_only`; they have not been changed to human-reviewed or fully audited. The Google AI Studio Showcase dossier was not enriched because its current upstream README consists only of a title, so the purpose and features remain unknown rather than inferred.
 
+## New manual repository audits — 2026-12-02
+
+Ten additional repositories were inspected from their upstream README documentation and, where available, a key build/dependency manifest. Each has a paired Markdown/YAML dossier, an account-level audit index and a company repository-index entry.
+
+| Company / GitHub repository | Manual dossier |
+|---|---|
+| IBM / [mcp-context-forge](https://github.com/IBM/mcp-context-forge) | [ContextForge](../organizations/ibm/accounts/ibm/technical-audits/mcp-context-forge-979886407.md) |
+| Intel / [hyperscan](https://github.com/intel/hyperscan) | [Hyperscan](../organizations/intel/accounts/intel/technical-audits/hyperscan-42895929.md) |
+| Netflix / [chaosmonkey](https://github.com/Netflix/chaosmonkey) | [Chaos Monkey](../organizations/netflix/accounts/netflix/technical-audits/chaosmonkey-71297170.md) |
+| Spotify / [luigi](https://github.com/spotify/luigi) | [Luigi](../organizations/spotify/accounts/spotify/technical-audits/luigi-5888353.md) |
+| Uber / [h3](https://github.com/uber/h3) | [H3](../organizations/uber/accounts/uber/technical-audits/h3-114948816.md) |
+| Shopify / [liquid](https://github.com/Shopify/liquid) | [Liquid](../organizations/shopify/accounts/shopify/technical-audits/liquid-15435.md) |
+| Anthropic / [skills](https://github.com/anthropics/skills) | [Skills](../organizations/anthropic/accounts/anthropics/technical-audits/skills-1061953414.md) |
+| Oracle / [node-oracledb](https://github.com/oracle/node-oracledb) | [node-oracledb](../organizations/oracle/accounts/oracle/technical-audits/node-oracledb-28612154.md) |
+| Salesforce / [CodeGen](https://github.com/salesforce/CodeGen) | [CodeGen](../organizations/salesforce/accounts/salesforce/technical-audits/codegen-475174123.md) |
+| Alibaba / [nacos](https://github.com/alibaba/nacos) | [Nacos](../organizations/alibaba/accounts/alibaba/technical-audits/nacos-137451403.md) |
+
+All ten have `audit_status: manual_reviewed` with scope limitations embedded in the dossier. Three were README-only (Luigi, Skills and CodeGen); the others also had one key manifest inspected. The associated company-account mappings remain marked unverified in the catalogue configuration, so the documentation does not claim that this review independently verified corporate ownership of each GitHub account.
 ## Recommendations for the next audit cycle
 
 1. Upgrade current evidence-only dossiers with semantic interpretation configured; do not silently convert evidence-only into verified.
@@ -69,4 +97,4 @@ The paired YAML records now carry feature summaries and upstream README URLs in 
 
 ## Scope limitation
 
-This commit records a baseline and a representative sample audit. It does **not** claim that 100–200 repositories were individually source-audited in this operation. The connector's per-turn call limit prevented fetching and interpreting the full requested batch safely. The existing collector and technical-audit workflow remain the scalable mechanism for generating additional evidence records; subsequent semantic/manual work should be performed in bounded, reviewable batches.
+This report now covers 2,734 committed dossier pairs across 19 company directories. Ten additional repositories were manually reviewed in the latest batch. It does **not** claim that 500 repositories have been manually audited: that target remains outstanding. Manual review here means documented README/manifest inspection, not an exhaustive source-code, build, runtime, performance or security audit.
