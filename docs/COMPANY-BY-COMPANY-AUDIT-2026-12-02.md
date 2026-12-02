@@ -14,7 +14,7 @@ This baseline count is based on committed Markdown files, not an assertion that 
 |---|---:|---|
 | [Alibaba](../organizations/alibaba/README.md) | 2 | One README + Maven-manifest manual dossier; company-account mapping still unverified |
 | [Anthropic](../organizations/anthropic/README.md) | 2 | One README-based manual dossier; company-account mapping still unverified |
-| [IBM](../organizations/ibm/README.md) | 1 | One README + pyproject manual dossier; company-account mapping still unverified |
+| [IBM](../organizations/ibm/README.md) | 2 | Two README-backed manual dossiers; pyproject manifest inspected for ContextForge; company-account mapping still unverified |
 | [Intel](../organizations/intel/README.md) | 1 | One README + CMake manual dossier; company-account mapping still unverified |
 | [Netflix](../organizations/netflix/README.md) | 2 | One README + Go module manual dossier; company-account mapping still unverified |
 | [Oracle](../organizations/oracle/README.md) | 2 | Two README-backed manual dossiers; one package.json manifest inspected; company-account mapping still unverified |
@@ -34,7 +34,7 @@ This baseline count is based on committed Markdown files, not an assertion that 
 | [Siemens](../organizations/siemens/README.md) | 144 | Generated dossiers exist; inspect per-account statuses |
 | [Tencent](../organizations/tencent/README.md) | 54 | Generated dossiers exist; inspect per-account statuses |
 
-The other 142 company directories have no generated technical-audit Markdown dossiers in the current tree. Their company landing pages and inventories should be inspected before treating this as proof that the companies have no public repositories.
+The other 130 company directories have no generated technical-audit Markdown dossiers in the current tree. Their company landing pages and inventories should be inspected before treating this as proof that the companies have no public repositories.
 
 ## Sampled dossier quality findings
 
@@ -71,7 +71,7 @@ The paired YAML records now carry feature summaries and upstream README URLs in 
 
 ## New manual repository audits — 2026-12-02
 
-Ten additional repositories were inspected from their upstream README documentation and, where available, a key build/dependency manifest. Each has a paired Markdown/YAML dossier, an account-level audit index and a company repository-index entry.
+Twenty additional repositories were inspected from their upstream README documentation and, where available, a key build/dependency manifest. Each has a paired Markdown/YAML dossier, an account-level audit index and a company repository-index entry.
 
 | Company / GitHub repository | Manual dossier |
 |---|---|
