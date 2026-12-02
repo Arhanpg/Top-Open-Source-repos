@@ -4,68 +4,54 @@
 - Account: apple
 - Repository: https://github.com/apple/app-store-server-library-node
 - Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-11-26T07:14:55+00:00
+- Repository ID: 647515890
+- Audit status: manual_reviewed
+- Manual review scope: upstream README and primary build/package manifest inspected; sampled implementation files recorded in the existing dossier but not line-by-line reviewed; no build, test, live API call or runtime integration executed.
+- Confidence: high for README-described features; medium for dependency/runtime interpretation.
 
 ## Project purpose
 
-The Node.js server library for the App Store Server API, App Store Server Notifications, Retention Messaging API, and Advanced Commerce API. Also available in Swift, Python, and Java.
+A Node.js/TypeScript server library for Apple's App Store Server API, App Store Server Notifications, Retention Messaging API and Advanced Commerce API.
 
 ## Why this project is used
 
-The Node.js server library for the App Store Server API and App Store Server Notifications.
+Server applications use it to make authenticated App Store server requests, verify signed notification payloads, retrieve transaction history and create promotional-offer signatures.
 
 ## Core features
 
-No separately supported feature list extracted.
+- **App Store Server API client:** AppStoreServerAPIClient signs and sends API requests; the README demonstrates requesting a test notification.
+- **Signed notification verification:** SignedDataVerifier verifies and decodes notification payloads using Apple root certificates, with online checks configurable.
+- **Receipt and transaction history support:** ReceiptUtility extracts a transaction ID from an app receipt; the API client retrieves transaction history using revision pagination.
+- **Promotional-offer signature creation:** PromotionalOfferSignatureCreator creates the signed data used for promotional offers.
+- **Published package and documentation:** The library is installed through npm or Yarn and ships TypeScript declarations and generated API documentation.
 
 ## Technology stack
 
-- Languages: TypeScript, Lua, JavaScript
-- Frameworks/libraries: Unknown / not established
-- Dependency names: @types/jest, @types/jsonwebtoken, @types/jsrsasign, @types/node, @types/node-fetch, base64url, jest, jsonwebtoken, jsrsasign, node-fetch, ts-jest, typedoc, typescript
-- Build/package tools: npm-compatible manifest
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
-
-## Architecture
-
-Architecture is not interpreted in evidence-only mode. Sampled source files: helper_validation_utils.ts, jws_signature_creator.ts, jws_verification.ts, models/AbstractAdvancedCommerceBaseItem.ts
+- Languages: TypeScript, JavaScript
+- Frameworks/libraries: Node.js server library; no application framework required
+- Dependencies: jsonwebtoken, jsrsasign, node-fetch, base64url
+- Build/package tools: npm, Yarn, TypeScript compiler, Jest, TypeDoc
+- Runtimes: Node.js 22 or later
+- Databases/storage: Not applicable / not established
+- Infrastructure: Not established
+- Platforms: Node.js server environments
 
 ## Setup and usage
 
-- API Usage: import { AppStoreServerAPIClient, Environment, SendTestNotificationResponse } from "@apple/app-store-server-library"
-- API Usage: const issuerId = "99b16628-15e4-4668-972b-eeff55eeff55"
-- API Usage: const keyId = "ABCDEFGHIJ"
-- API Usage: const bundleId = "com.example"
-- API Usage: const filePath = "/path/to/key/SubscriptionKey_ABCDEFGHIJ.p8"
-- API Usage: const encodedKey = readFile(filePath) // Specific implementation may vary
-- API Usage: const environment = Environment.SANDBOX
-- API Usage: const client = new AppStoreServerAPIClient(encodedKey, keyId, issuerId, bundleId, environment)
+- Install with `npm install @apple/app-store-server-library` or `yarn add @apple/app-store-server-library`.
+- Configure the App Store Connect in-app-purchase signing key, key ID, issuer ID and bundle ID.
+- Provide Apple root certificates to SignedDataVerifier when validating signed notification data.
 
 ## Limitations and caveats
 
-No explicit limitations extracted; this does not mean none exist.
+- Only the latest major version receives updates, including security updates, according to the README.
+- The library requires Apple signing credentials and certificate configuration for protected API and verification workflows.
+- No package install, unit tests, live API request or signature verification was executed in this review.
 
 ## Evidence and provenance
 
-- README: https://github.com/apple/app-store-server-library-node/blob/main/README.md
-- README SHA: 6f662520d7c99529ae7e169c55b2cdfa0fae54b1
-- Manifests: package.json
-- Sampled source files: helper_validation_utils.ts, jws_signature_creator.ts, jws_verification.ts, models/AbstractAdvancedCommerceBaseItem.ts
-- Git tree state: captured
-- Evidence fingerprint: 9ea893b3843d5ce0aeb7304e2fc03c2e6ca9ef88f882a79d4c7defe541b78658
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+- Upstream README: https://github.com/apple/app-store-server-library-node/blob/main/README.md
+- README blob SHA recorded in the catalogue: `6f662520d7c99529ae7e169c55b2cdfa0fae54b1`
+- Primary manifest inspected: [package.json](https://github.com/apple/app-store-server-library-node/blob/main/package.json)
+- Repository ownership: company association is verified from the configured account mapping (`apple`).
+- Manual review scope is limited to the listed documentation and manifest evidence. No build, tests, runtime behaviour, deployment, benchmark or security scan was run.
