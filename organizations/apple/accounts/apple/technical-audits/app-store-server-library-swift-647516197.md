@@ -4,68 +4,54 @@
 - Account: apple
 - Repository: https://github.com/apple/app-store-server-library-swift
 - Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-11-26T22:41:09+00:00
+- Repository ID: 647516197
+- Audit status: manual_reviewed
+- Manual review scope: upstream README and primary build/package manifest inspected; sampled implementation files recorded in the existing dossier but not line-by-line reviewed; no build, test, live API call or runtime integration executed.
+- Confidence: high for README-described features; medium for dependency/runtime interpretation.
 
 ## Project purpose
 
-The Swift server library for the App Store Server API, App Store Server Notifications, the Retention Messaging API, and Advanced Commerce API. Also available in Java, Python, and Node.js.
+A Swift 6 server library for Apple's App Store Server API, App Store Server Notifications, Retention Messaging API and Advanced Commerce API.
 
 ## Why this project is used
 
-The Swift server library for the App Store Server API and App Store Server Notifications.
+Swift server applications use it to call App Store server endpoints, verify signed notifications and transaction data, retrieve transaction history and create promotional-offer signatures.
 
 ## Core features
 
-No separately supported feature list extracted.
+- **App Store Server API client:** AppStoreServerAPIClient creates authenticated requests; the README demonstrates sending a test-notification request with async/await.
+- **Signed notification verification:** SignedDataVerifier validates and decodes signed notifications using Apple root certificates and environment configuration.
+- **Receipt and transaction history support:** ReceiptUtility extracts a transaction identifier from an app receipt and the client retrieves transaction history with revision pagination.
+- **Promotional-offer signature creation:** PromotionalOfferSignatureCreator generates a promotional-offer signature using the signing key and offer data.
+- **Structured asynchronous results:** The examples use Swift concurrency and typed success/failure responses for API calls and verification.
 
 ## Technology stack
 
-- Languages: Swift, Lua
-- Frameworks/libraries: Unknown / not established
-- Dependency names: Unknown / not established
-- Build/package tools: Unknown / not established
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
-
-## Architecture
-
-Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/AppStoreServerLibrary/ChainVerifier.swift, Sources/AppStoreServerLibrary/JWSSignatureCreator.swift, Sources/AppStoreServerLibrary/Models/AccountTenure.swift
+- Languages: Swift
+- Frameworks/libraries: Swift Package Manager library; Swift concurrency
+- Dependencies: swift-certificates, swift-asn1, swift-crypto, Vapor JWTKit, swift-nio, async-http-client
+- Build/package tools: Swift Package Manager, Package.swift, Swift 6 toolchain
+- Runtimes: Swift 6 or later
+- Databases/storage: Not applicable / not established
+- Infrastructure: Not established
+- Platforms: macOS 13+ package platform; server environments supported by Swift package dependencies
 
 ## Setup and usage
 
-- API Usage: import AppStoreServerLibrary
-- API Usage: let issuerId = "99b16628-15e4-4668-972b-eeff55eeff55"
-- API Usage: let keyId = "ABCDEFGHIJ"
-- API Usage: let bundleId = "com.example"
-- API Usage: let encodedKey = try! String(contentsOfFile: "/path/to/key/SubscriptionKey_ABCDEFGHIJ.p8")
-- API Usage: let environment = AppStoreEnvironment.sandbox
-- API Usage: // try! used for example purposes only
-- API Usage: let client = try! AppStoreServerAPIClient(signingKey: encodedKey, keyId: keyId, issuerId: issuerId, bundleId: bundleId, environment: environment)
+- Add `https://github.com/apple/app-store-server-library-swift.git` as a Swift Package Manager dependency.
+- Configure App Store Connect signing credentials and Apple root certificates.
+- Use AppStoreServerAPIClient for API operations and SignedDataVerifier for signed data.
 
 ## Limitations and caveats
 
-No explicit limitations extracted; this does not mean none exist.
+- The README requires Swift 6 and a signing key from App Store Connect for authenticated operations.
+- Production verification requires the app Apple ID in the configuration shown by the README.
+- No Swift package resolution, build, test, API call or cryptographic verification was executed in this review.
 
 ## Evidence and provenance
 
-- README: https://github.com/apple/app-store-server-library-swift/blob/main/README.md
-- README SHA: 5e9de9ea5b72e438da8a9624dc050d77d0643597
-- Manifests: none
-- Sampled source files: Package.swift, Sources/AppStoreServerLibrary/ChainVerifier.swift, Sources/AppStoreServerLibrary/JWSSignatureCreator.swift, Sources/AppStoreServerLibrary/Models/AccountTenure.swift
-- Git tree state: captured
-- Evidence fingerprint: 44fe6d80b5f533f925c13b42d3b5e09c0fbe43ee0419689fc48870dd75319241
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+- Upstream README: https://github.com/apple/app-store-server-library-swift/blob/main/README.md
+- README blob SHA recorded in the catalogue: `5e9de9ea5b72e438da8a9624dc050d77d0643597`
+- Primary manifest inspected: [Package.swift](https://github.com/apple/app-store-server-library-swift/blob/main/Package.swift)
+- Repository ownership: company association is verified from the configured account mapping (`apple`).
+- Manual review scope is limited to the listed documentation and manifest evidence. No build, tests, runtime behaviour, deployment, benchmark or security scan was run.
