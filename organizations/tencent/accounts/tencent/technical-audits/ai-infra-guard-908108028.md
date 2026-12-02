@@ -10,26 +10,36 @@
 
 ## Project purpose
 
-🌐 🇬🇧 English · 🇨🇳 中文
+A.I.G (AI-Infra-Guard) is a one-stop AI red-teaming platform from Tencent Zhuque Lab. The README describes security checks for OpenClaw, agents, AI tools and skills, MCP servers, AI infrastructure and LLM jailbreak behaviour.
 
 ## Why this project is used
 
-A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.
+Use the platform and its standalone scanners to assess security risks in AI agents, tools, model-facing infrastructure, MCP servers, skills and LLM applications.
 
 ## Core features
 
-No separately supported feature list extracted.
+- **AI infrastructure scan:** standalone tooling for assessing infrastructure security risks.
+- **AI safety compliance checks:** includes an AI safety compliance assessment capability.
+- **LLM jailbreak evaluation:** the model scanner accepts an OpenAI-compatible API and supports configurable assessment scenarios and techniques.
+- **MCP server scan:** scans an MCP server source directory or connects to an already-running service.
+- **Skill scan:** audits a local Agent Skill directory.
+- **Agent scan:** sends test prompts to a running agent using a target-provider configuration file.
+- **OpenClaw and AI tool security checks:** the platform overview describes checks for OpenClaw and AI tools.
+- **Extensible plugin/rules system:** contribution guidance describes fingerprint rules, vulnerability rules and MCP scan rules.
+- **Web interface and container deployment:** Docker Compose deployment is documented, with a local interface at port 8088.
+
+Scanner commands and installation examples are documented upstream. No security scan was run during this audit; coverage depends on scanner configuration, rules and target access.
 
 ## Technology stack
 
-- Languages: Python, TypeScript, Go, Jupyter Notebook, HTML, Shell, JavaScript, Dockerfile, CSS
-- Frameworks/libraries: Unknown / not established
-- Dependency names: PyYAML, aiohttp, deepeval, ecoji, filippo.io/edwards25519, github.com/BurntSushi/toml, github.com/KyleBanks/depth, github.com/Mzack9999/gcache, github.com/Mzack9999/go-http-digest-auth-client, github.com/PuerkitoBio/goquery, github.com/PuerkitoBio/purell, github.com/PuerkitoBio/urlesc, github.com/akrylysov/pogreb, github.com/andybalholm/brotli, github.com/andybalholm/cascadia, github.com/asaskevich/govalidator, github.com/aymerick/douceur, github.com/benbjohnson/clock, github.com/bits-and-blooms/bitset, github.com/bytedance/sonic, github.com/bytedance/sonic/loader, github.com/cloudflare/circl, github.com/cloudwego/base64x, github.com/cpuguy83/go-md2man/v2, github.com/davecgh/go-spew, github.com/dimchansky/utfbom, github.com/docker/go-units, github.com/dsnet/compress, github.com/dustin/go-humanize, github.com/fsnotify/fsnotify, github.com/gabriel-vasile/mimetype, github.com/gaissmai/bart, github.com/gin-contrib/sse, github.com/gin-gonic/gin, github.com/glebarez/go-sqlite, github.com/glebarez/sqlite, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/spec, github.com/go-openapi/swag, github.com/go-playground/locales, github.com/go-playground/universal-translator, github.com/go-playground/validator/v10, github.com/go-rod/rod, github.com/go-sql-driver/mysql, github.com/goccy/go-json, github.com/golang/snappy, github.com/google/flatbuffers, github.com/google/uuid, github.com/gorilla/css, github.com/gorilla/websocket, github.com/hashicorp/errwrap, github.com/hashicorp/go-multierror, github.com/hashicorp/go-version, github.com/inconshreveable/mousetrap, github.com/jinzhu/inflection, github.com/jinzhu/now, github.com/josharian/intern, github.com/json-iterator/go, github.com/klauspost/compress, github.com/klauspost/cpuid/v2, github.com/klauspost/pgzip, github.com/leodido/go-urn, github.com/lestrrat-go/strftime, github.com/liushuochen/gotable, github.com/logrusorgru/aurora, github.com/mailru/easyjson, github.com/mark3labs/mcp-go, github.com/mattn/go-isatty, github.com/mholt/archiver/v3, github.com/microcosm-cc/bluemonday, github.com/miekg/dns, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/ncruces/go-strftime, github.com/nwaples/rardecode, github.com/openai/openai-go, github.com/panjf2000/ants/v2, github.com/pelletier/go-toml/v2, github.com/pierrec/lz4/v4, github.com/pkg/errors, github.com/pmezard/go-difflib, github.com/projectdiscovery/blackrock, github.com/projectdiscovery/fastdialer, github.com/projectdiscovery/fdmax, github.com/projectdiscovery/gologger, github.com/projectdiscovery/hmap, github.com/projectdiscovery/networkpolicy, github.com/projectdiscovery/rawhttp, github.com/projectdiscovery/retryabledns, github.com/projectdiscovery/retryablehttp-go, github.com/projectdiscovery/utils, github.com/refraction-networking/utls, github.com/remeh/sizedwaitgroup, github.com/remyoudompheng/bigfft, github.com/rogpeppe/go-internal, github.com/russross/blackfriday/v2, github.com/saintfish/chardet, github.com/sirupsen/logrus, github.com/spaolacci/murmur3, github.com/spf13/cast, github.com/spf13/cobra, github.com/spf13/pflag, github.com/stretchr/testify, grpcio, httpx, jieba, loguru, openai, openpyxl, pandas, pyahocorasick, pyarrow, pydantic, python-dotenv, requests, tabulate, tqdm, websockets, xlrd
-- Build/package tools: Docker build configuration, Go module manifest, Python project manifest, pip requirements file
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
+- Languages: Python, TypeScript, Go, JavaScript, HTML, Jupyter Notebook, Shell, CSS and Dockerfile
+- Frameworks/libraries: Go Gin and MCP Go client packages appear in dependency evidence; Python packages include PyYAML, deepeval, httpx, Pydantic and OpenAI SDK-related dependencies.
+- Dependencies: Go modules, Python project/requirements manifests and frontend package manifests are present; captured packages include scanning, HTTP, validation and reporting libraries.
+- Build/package tools: Go modules, Python packaging/pip, npm-compatible frontend manifests, Docker and Docker Compose
+- Runtimes: Go and Python; frontend runtime details require checking its package manifest
+- Databases/storage: SQLite/MySQL driver and embedded SQLite package names appear in dependency evidence; enabled backend is configuration-dependent and not established
+- Infrastructure: Docker Compose / containerized deployment documented
+- Platforms: Linux/container deployment and standalone CLI scanners
 
 ## Architecture
 
