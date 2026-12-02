@@ -3,47 +3,42 @@ repository: AI4Bharat/indicnlp_catalog
 url: https://github.com/AI4Bharat/indicnlp_catalog
 category: indian-multilingual-technology
 subcategory: language-resource-catalogues
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
-language_priority: Indian-and-multilingual
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README and Jekyll site configuration inspected; this is a catalogue, not an executable NLP library
 ---
+
 # AI4Bharat/indicnlp_catalog
 
-**Repository:** [AI4Bharat/indicnlp_catalog](https://github.com/AI4Bharat/indicnlp_catalog)  
-**Category:** indian-multilingual-technology / language-resource-catalogues  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-_A Collaborative Catalog of Resources for Indic Language NLP_ The **Indic NLP Catalog** repository is an attempt to **collaboratively** build the **most comprehensive** catalog of NLP datasets, models and other resources for all languages of the Indian subcontinent. _Please suggest any other resources you may be aware of. Raise a pull request or an issue to add more resources to the catalog. Put the proposed entry in the following format:_ \[Wikipedia Dumps\]\(https://dumps.wikimedia.org/) _Add a small, informative description of the dataset and provide links to any paper/article/site documenting the resource. Mention your name too. We would like to acknowlege your contribution to building this catalog in the [CONTRIBUTORS](CONTRIBUTORS.md) list._
-
-## Core features
-- **:bookmark: The Indic NLP Catalog** — README section; details require deeper verification.
-- **:+1: Featured Resources** — README section; details require deeper verification.
-- **Browse the entire catalog...** — README section; details require deeper verification.
-- **<a name='MajorIndicLanguageNLPRepositories'></a>Major Indic Language NLP Repositories** — README section; details require deeper verification.
-- **<a name='Libraries'></a>Libraries and Tools** — README section; details require deeper verification.
-- **<a name='Benchmarks'></a>Evaluation Benchmarks** — README section; details require deeper verification.
-- **<a name='Standards'></a>Standards** — README section; details require deeper verification.
-- **<a name='TextCorpora'></a>Text Corpora** — README section; details require deeper verification.
-- **<a name='MonolingualCorpus'></a>Monolingual Corpus** — README section; details require deeper verification.
-- **<a name='LanguageIdentification'></a>Language Identification** — README section; details require deeper verification.
-- **<a name='LexicalResources'></a>Lexical Resources and Semantic Similarity** — README section; details require deeper verification.
-- **<a name='NERCorpora'></a>NER Corpora** — README section; details require deeper verification.
-- **<a name='ParallelTranslationCorpus'></a>Parallel Translation Corpus** — README section; details require deeper verification.
-- **<a name='MTEvaluation'></a>MT Evaluation** — README section; details require deeper verification.
-- **<a name='ParallelTransliterationCorpus'></a>Parallel Transliteration Corpus** — README section; details require deeper verification.
+**GitHub:** [https://github.com/AI4Bharat/indicnlp_catalog](https://github.com/AI4Bharat/indicnlp_catalog)  
+**Category:** Indian-language and multilingual technology / language-resource catalogues  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the complete README catalogue structure and `_config.yml`. No package build or resource link-by-link validation was performed.
 
 ## Technology stack
-- Technologies, models and languages mentioned by README: Python, Fairseq, ASR, TTS, translation, Indic, Hindi, Marathi, Kannada, Telugu, Tamil, Malayalam, Bengali, Gujarati, Punjabi, Sanskrit, Odia, Assamese.
-- These are keyword matches only; direct dependencies and actual runtime use require manifest/source inspection.
 
-## Why / how it is useful
-Potentially useful for Indian-language speech, translation, evaluation, language-resource or developer integration workflows, as indicated by the README. Confirm exact language coverage, dataset permissions, model licence and benchmark methodology before use.
+- **Project type:** Curated, collaborative catalogue of Indic-language NLP resources; it is not a model runtime or installable NLP library.
+- **Publishing:** Jekyll static-site configuration using `jekyll-theme-hacker` in `_config.yml`.
+- **Content format:** Markdown resource index with external links to datasets, models, corpora, libraries, tools, benchmarks and standards.
+- **Runtime dependencies:** No Python/Node application runtime or package manifest is declared in the repository root inspected for this review.
 
-## Evidence
-- [Upstream README](https://github.com/AI4Bharat/indicnlp_catalog/blob/HEAD/README.md)
-- README length: 57481 characters
-- Headings sampled: :bookmark: The Indic NLP Catalog; :+1: Featured Resources; Browse the entire catalog...; <a name='MajorIndicLanguageNLPRepositories'></a>Major Indic Language NLP Repositories; <a name='Libraries'></a>Libraries and Tools; <a name='Benchmarks'></a>Evaluation Benchmarks; <a name='Standards'></a>Standards; <a name='TextCorpora'></a>Text Corpora; <a name='MonolingualCorpus'></a>Monolingual Corpus; <a name='LanguageIdentification'></a>Language Identification
+## Core features
 
-## Verification limits
-No manifests, source code, datasets, benchmarks, tests, runtime, security or license text were independently validated in this preliminary record.
+- Collects links and descriptions for Indic NLP datasets, models and related resources across languages of the Indian subcontinent.
+- Organizes resources into areas including language-processing libraries/tools, evaluation benchmarks, standards, monolingual and parallel corpora, language identification, lexical resources, NER, MT evaluation, transliteration corpora, sentiment, QA, speech models/corpora and OCR/multimodal corpora.
+- Highlights large resource families such as IndicCorp, Samanantar, Naamapadam, HiNER, Aksharantar and FLORES-200, with links and context in the catalogue.
+- Invites community contributions through issues and pull requests, with a suggested short description and source link for each proposed resource.
+- Explicitly acknowledges that known resources remain unclassified or absent from the catalogue.
+
+## Why and how it is useful
+
+This repository is useful as a discovery and research starting point when assembling an Indic-language NLP stack or surveying available datasets, pretrained models, evaluation benchmarks and language-specific tools. It helps researchers find resources across many tasks and less-resourced languages before choosing individual projects for deeper technical and license review. It should not be treated as proof that every linked resource is maintained, accessible, complete or commercially usable.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/AI4Bharat/indicnlp_catalog/blob/master/README.md)
+- [Jekyll configuration](https://github.com/AI4Bharat/indicnlp_catalog/blob/master/_config.yml)
+- Verified: project purpose, contribution model, taxonomy headings, featured resource descriptions and Jekyll theme.
+- **License:** No root LICENSE file appeared in the repository root listing examined for this review. Treat the catalogue's own license as unknown/not verified; each linked dataset/model may carry a different license.
+- Not verified: current status, downloadability, provenance, license and quality of every linked external resource; no exhaustive link checker was run.
