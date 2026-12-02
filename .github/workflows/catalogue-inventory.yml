@@ -25,7 +25,7 @@ on:
       audit_limit:
         description: "Technical-audit YAML/Markdown dossiers to generate per run"
         required: false
-        default: 200
+        default: 500
         type: number
       audit_force:
         description: "Regenerate existing technical-audit dossiers"
@@ -87,7 +87,7 @@ jobs:
           python -m unittest discover -s tests -v
 
       - name: Inventory accounts and capture README evidence
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.event_name != 'push'
         id: scan
         continue-on-error: true
         env:
@@ -127,11 +127,11 @@ jobs:
           AUDIT_LLM_API_KEY: ${{ secrets.AUDIT_LLM_API_KEY || secrets.OPENROUTER_API_KEY || '' }}
           AUDIT_LLM_BASE_URL: ${{ vars.AUDIT_LLM_BASE_URL || 'https://openrouter.ai/api/v1' }}
           AUDIT_LLM_MODEL: ${{ vars.AUDIT_LLM_MODEL || '' }}
-          AUDIT_LIMIT: ${{ inputs.audit_limit || 200 }}
+          AUDIT_LIMIT: ${{ inputs.audit_limit || 500 }}
           AUDIT_COMPANY: ${{ inputs.company || '' }}
           AUDIT_FORCE: ${{ inputs.audit_force }}
         run: |
-          limit="${AUDIT_LIMIT:-200}"
+          limit="${AUDIT_LIMIT:-500}"
           args=(--limit "$limit")
           if [ -n "$AUDIT_COMPANY" ]; then args+=(--company "$AUDIT_COMPANY"); fi
           if [ "$AUDIT_FORCE" = "true" ]; then args+=(--force); fi

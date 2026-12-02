@@ -68,9 +68,9 @@ Both the YAML and Markdown file must exist for a repository to be considered alr
 
 ## Scheduling and resume behaviour
 
-The catalogue Actions workflow runs four times each day. Each run processes a default maximum of 200 technical-audit dossiers, interleaved round-robin across the configured account queues. A run can be narrowed to one company or account, and can force regeneration. Successful outputs are committed together with the collector's inventory checkpoints.
+The catalogue Actions workflow runs four times each day. Each run processes a default maximum of 500 technical-audit dossiers, interleaved round-robin across the configured account queues. A run can be narrowed to one company or account, and can force regeneration. Manual runs default to 500 dossiers. Push-triggered runs skip the separate inventory/README capture stage and proceed directly to the technical-audit queue. Successful outputs are committed together with the collector's inventory checkpoints.
 
-At the default cap, the theoretical upper bound is 800 dossiers per day. Processing 33,522 repository records at that rate would take about 42 days in an ideal uninterrupted run. This is a capacity calculation, not a completion promise: API retries, missing evidence, model latency, provider limits, and workflow queueing can extend it.
+At the default cap, the theoretical upper bound is 2,000 dossiers per day across four scheduled daily runs. Processing 33,583 repository records at that rate would take about 17 days in an ideal uninterrupted run. This is a capacity calculation, not a completion promise: API retries, missing evidence, model latency, provider limits, and workflow queueing can extend it.
 
 The workflow adds pull-request CI that installs PyYAML, compiles the collector and technical-audit scripts, and runs offline unit tests. It skips inventory writes and audit generation for pull requests.
 
