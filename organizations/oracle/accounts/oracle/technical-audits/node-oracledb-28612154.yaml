@@ -1,0 +1,84 @@
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "README.md and package.json inspected; no source implementation review or database connection tests performed."
+confidence: medium
+repository_metadata:
+  company: "Oracle"
+  company_mapping_status: "mapping unverified in catalogue configuration"
+  account: "oracle"
+  full_name: "oracle/node-oracledb"
+  repository_id: 28612154
+  url: "https://github.com/oracle/node-oracledb"
+  default_branch: "main"
+  readme_url: "https://github.com/oracle/node-oracledb/blob/main/README.md"
+  manifest_url: "https://github.com/oracle/node-oracledb/blob/main/package.json"
+analysis:
+  purpose: "node-oracledb is Oracle's Node.js add-on for building high-performance Oracle Database applications in JavaScript or TypeScript."
+  why_used: "It provides a Node.js driver interface for issuing SQL and PL/SQL operations, ingesting data, using Oracle's document APIs and integrating application logic with Oracle Database."
+  core_features:
+    - name: "SQL and PL/SQL execution"
+      description: "Provides application control over SQL and PL/SQL statement execution."
+      evidence:
+        - "https://github.com/oracle/node-oracledb/blob/main/README.md"
+    - name: "Fast data ingestion"
+      description: "README identifies fast data-ingestion support."
+      evidence:
+        - "https://github.com/oracle/node-oracledb/blob/main/README.md"
+    - name: "Document API support"
+      description: "Supports calling Oracle's NoSQL-style Simple Oracle Document Access (SODA) APIs."
+      evidence:
+        - "https://github.com/oracle/node-oracledb/blob/main/README.md"
+    - name: "Queueing and notifications"
+      description: "The README documents message queueing and database notifications."
+      evidence:
+        - "https://github.com/oracle/node-oracledb/blob/main/README.md"
+    - name: "High availability and security"
+      description: "The README identifies high-availability and security features."
+      evidence:
+        - "https://github.com/oracle/node-oracledb/blob/main/README.md"
+    - name: "Pipelined database operations"
+      description: "Database operations can optionally be pipelined, as documented in the README."
+      evidence:
+        - "https://github.com/oracle/node-oracledb/blob/main/README.md"
+    - name: "Thin and Thick modes"
+      description: "From node-oracledb 6+, Thin mode connects directly to Oracle Database; Thick mode loads optional Oracle Client libraries for additional functionality."
+      evidence:
+        - "https://github.com/oracle/node-oracledb/blob/main/README.md"
+  technology_stack:
+    languages:
+      - "Languages: JavaScript and TypeScript are explicitly documented as application languages."
+      - "Runtime: Node.js >=18.12, as declared in package.json."
+    frameworks_and_libraries:
+      - "Not explicitly established; see documented integrations in the dossier"
+    dependencies:
+      - "Development dependencies: ESLint and Mocha are declared in package.json."
+    build_and_package_tools:
+      - "Not established from inspected evidence"
+    runtimes:
+      - "Runtime: Node.js >=18.12, as declared in package.json."
+    databases_and_storage:
+      - "Database: Oracle Database; README specifies Oracle Database 12.1+ for Thin mode and 11.2+ or later for Thick mode depending on Oracle Client version."
+    infrastructure:
+      - "Not established from inspected evidence"
+    platforms:
+      - "See documented integration targets in the Markdown dossier"
+  architecture: "Logical architecture summarized from upstream README documentation only; implementation architecture was not source-reviewed."
+  setup_and_usage:
+    - "README documents installation with `npm install oracledb`."
+    - "README links Getting Started, quick-start installation, examples and test instructions."
+  limitations:
+    - "Some advanced functionality is available only in Thick mode with Oracle Client libraries."
+    - "Database/client version interoperability depends on the selected Thin or Thick mode and Oracle Client version."
+    - "No Oracle Database connection, SQL execution, build or test suite was run during this review."
+  unknowns:
+    - "Source implementation and internal module architecture were not exhaustively reviewed."
+    - "Build/test status and runtime behaviour were not verified."
+    - "Company-account mapping remains unverified in the catalogue configuration."
+evidence_sources:
+  - type: README
+    url: "https://github.com/oracle/node-oracledb/blob/main/README.md"
+    retrieved: true
+  - type: manifest
+    url: "https://github.com/oracle/node-oracledb/blob/main/package.json"
+    retrieved: true
