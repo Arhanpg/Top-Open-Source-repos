@@ -1,0 +1,79 @@
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "README.md and root pom.xml inspected; source implementation not reviewed; no service deployment or integration tests executed."
+confidence: medium
+repository_metadata:
+  company: "Alibaba"
+  company_mapping_status: "mapping unverified in catalogue configuration"
+  account: "alibaba"
+  full_name: "alibaba/nacos"
+  repository_id: 137451403
+  url: "https://github.com/alibaba/nacos"
+  default_branch: "develop"
+  readme_url: "https://github.com/alibaba/nacos/blob/develop/README.md"
+  manifest_url: "https://github.com/alibaba/nacos/blob/develop/pom.xml"
+analysis:
+  purpose: "Nacos (Dynamic Naming and Configuration Service) is a platform for dynamic service discovery, configuration management and service management for cloud-native applications and microservices."
+  why_used: "It helps services register and discover one another, keeps service configuration centrally managed and dynamically changeable, and provides service metadata and health-management interfaces."
+  core_features:
+    - name: "Service discovery and health checks"
+      description: "Services can register and discover other services through DNS or HTTP interfaces; Nacos documents real-time health checks to avoid unhealthy service instances."
+      evidence:
+        - "https://github.com/alibaba/nacos/blob/develop/README.md"
+    - name: "Dynamic configuration management"
+      description: "Centralizes configuration across environments and allows configuration changes without redeploying applications/services."
+      evidence:
+        - "https://github.com/alibaba/nacos/blob/develop/README.md"
+    - name: "Dynamic DNS and weighted routing"
+      description: "Provides weighted routing and DNS-style service discovery for routing policies, load balancing and flow control."
+      evidence:
+        - "https://github.com/alibaba/nacos/blob/develop/README.md"
+    - name: "Service and metadata management"
+      description: "Provides a service dashboard for managing service metadata, configuration, Kubernetes DNS, health and metrics statistics."
+      evidence:
+        - "https://github.com/alibaba/nacos/blob/develop/README.md"
+    - name: "Ecosystem integrations"
+      description: "README links integration guides for Dubbo/gRPC services, Spring Cloud REST services and Kubernetes services."
+      evidence:
+        - "https://github.com/alibaba/nacos/blob/develop/README.md"
+    - name: "Cross-platform startup guidance"
+      description: "README documents standalone startup instructions for Linux/Unix/macOS and Windows."
+      evidence:
+        - "https://github.com/alibaba/nacos/blob/develop/README.md"
+  technology_stack:
+    languages:
+      - "Language: Java is indicated by the Maven multi-module root project (`com.alibaba.nacos:nacos-all`) and Java/Maven project layout; a language-statistics API was not separately captured in this review."
+    frameworks_and_libraries:
+      - "Not explicitly established; see documented integrations in the dossier"
+    dependencies:
+      - "Not exhaustively inventoried"
+    build_and_package_tools:
+      - "Build system: Maven; root pom.xml declares a multi-module packaging project and Maven >=3.2.5 prerequisite."
+    runtimes:
+      - "See language and runtime notes in the Markdown dossier"
+    databases_and_storage:
+      - "Not established from inspected evidence"
+    infrastructure:
+      - "Not established from inspected evidence"
+    platforms:
+      - "See documented integration targets in the Markdown dossier"
+  architecture: "Logical architecture summarized from upstream README documentation only; implementation architecture was not source-reviewed."
+  setup_and_usage:
+    - "README documents downloading the server package and starting standalone mode with `sh startup.sh -m standalone` on Linux/Unix/macOS or `startup.cmd -m standalone` on Windows."
+    - "README also links cloud deployment and ecosystem quick-start guides."
+  limitations:
+    - "Nacos is a service-discovery/configuration platform; the README does not establish that all backend integrations are enabled by default."
+    - "The inspected root POM and README do not establish a required database or production topology."
+    - "No server was deployed and no service-registration, health-check or configuration-change workflow was tested."
+  unknowns:
+    - "Source implementation and internal module architecture were not exhaustively reviewed."
+    - "Build/test status and runtime behaviour were not verified."
+    - "Company-account mapping remains unverified in the catalogue configuration."
+evidence_sources:
+  - type: README
+    url: "https://github.com/alibaba/nacos/blob/develop/README.md"
+    retrieved: true
+  - type: manifest
+    url: "https://github.com/alibaba/nacos/blob/develop/pom.xml"
+    retrieved: true
