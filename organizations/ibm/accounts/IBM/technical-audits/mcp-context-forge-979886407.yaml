@@ -1,0 +1,83 @@
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "README and pyproject.toml inspected; source implementation not reviewed; no build or tests executed."
+confidence: medium
+repository_metadata:
+  company: "IBM"
+  company_mapping_status: "mapping unverified in catalogue configuration"
+  account: "IBM"
+  full_name: "IBM/mcp-context-forge"
+  repository_id: 979886407
+  url: "https://github.com/IBM/mcp-context-forge"
+  default_branch: "main"
+  readme_url: "https://github.com/IBM/mcp-context-forge/blob/main/README.md"
+  manifest_url: "https://github.com/IBM/mcp-context-forge/blob/main/pyproject.toml"
+analysis:
+  purpose: "ContextForge is an open-source registry and gateway/proxy that federates Model Context Protocol (MCP) servers, Agent-to-Agent (A2A) servers, and REST/gRPC APIs behind unified endpoints with centralized governance, discovery and observability."
+  why_used: "It provides a common control plane for AI clients and agents to discover and call tools, agents and APIs across heterogeneous backends, with gateway security, protocol translation and monitoring."
+  core_features:
+    - name: "MCP tools gateway"
+      description: "Federates MCP servers and exposes tools through a unified gateway; supports protocol transport options described by the README."
+      evidence:
+        - "https://github.com/IBM/mcp-context-forge/blob/main/README.md"
+    - name: "A2A agent gateway"
+      description: "Connects external agents and routes agent calls, including OpenAI-compatible and Anthropic agent integrations."
+      evidence:
+        - "https://github.com/IBM/mcp-context-forge/blob/main/README.md"
+    - name: "REST/gRPC API gateway"
+      description: "Provides reverse-proxy capabilities including authentication, rate limiting, retries and gRPC-to-MCP translation."
+      evidence:
+        - "https://github.com/IBM/mcp-context-forge/blob/main/README.md"
+    - name: "Legacy API virtualization"
+      description: "Can represent existing REST/gRPC services as MCP-compliant tools/servers; gRPC service discovery is described as reflection-based."
+      evidence:
+        - "https://github.com/IBM/mcp-context-forge/blob/main/README.md"
+    - name: "Plugin extensibility"
+      description: "README advertises 40+ plugins for additional transports, protocols and integrations."
+      evidence:
+        - "https://github.com/IBM/mcp-context-forge/blob/main/README.md"
+    - name: "Observability"
+      description: "Documents OpenTelemetry tracing and OTLP integrations such as Phoenix, Jaeger and Zipkin."
+      evidence:
+        - "https://github.com/IBM/mcp-context-forge/blob/main/README.md"
+    - name: "Federation and deployment"
+      description: "Documents Redis-backed caching/federation and Docker/PyPI deployment, including multi-cluster Kubernetes deployments."
+      evidence:
+        - "https://github.com/IBM/mcp-context-forge/blob/main/README.md"
+  technology_stack:
+    languages:
+      - "Languages: Python (the pyproject declares Python 3.12–3.14 support)."
+    frameworks_and_libraries:
+      - "Frameworks: FastAPI and AsyncIO are explicitly declared as project classifiers in pyproject.toml."
+    dependencies:
+      - "Not exhaustively inventoried"
+    build_and_package_tools:
+      - "Not established from inspected evidence"
+    runtimes:
+      - "See language and runtime notes in the Markdown dossier"
+    databases_and_storage:
+      - "Caching/federation: Redis-backed caching/federation is stated in the README; no separate database requirement was established."
+    infrastructure:
+      - "Infrastructure: Docker/container deployment and Kubernetes multi-cluster deployment are documented."
+    platforms:
+      - "See documented integration targets in the Markdown dossier"
+  architecture: "Logical architecture summarized from upstream README documentation only; implementation architecture was not source-reviewed."
+  setup_and_usage:
+    - "README documents PyPI installation and Docker/container quick-start paths."
+    - "Python requirement in pyproject.toml: >=3.12 and <3.15."
+  limitations:
+    - "README describes a beta project classifier in pyproject.toml."
+    - "The 40+ plugin count and integrations are maintainer-documented; no plugin compatibility matrix was independently tested."
+    - "No deployment, security test, load test or runtime validation was performed."
+  unknowns:
+    - "Source implementation and internal module architecture were not exhaustively reviewed."
+    - "Build/test status and runtime behaviour were not verified."
+    - "Company-account mapping remains unverified in the catalogue configuration."
+evidence_sources:
+  - type: README
+    url: "https://github.com/IBM/mcp-context-forge/blob/main/README.md"
+    retrieved: true
+  - type: manifest
+    url: "https://github.com/IBM/mcp-context-forge/blob/main/pyproject.toml"
+    retrieved: true
