@@ -6,8 +6,10 @@ Company account: [Netflix](https://github.com/Netflix)
 
 | Repository | Purpose | Audit |
 |---|---|---|
-| — | No repository-level README audit has been added yet. | Pending |
+| [Netflix/chaosmonkey](https://github.com/Netflix/chaosmonkey) | Chaos-engineering tool that randomly terminates instances/containers through Spinnaker-managed applications. | [Manual technical dossier](../accounts/netflix/technical-audits/chaosmonkey-71297170.md) |
 
 ## Completeness
 
 Do not treat this file as exhaustive until the full public repository listing for the verified company account has been retrieved with pagination and reconciled against these README-audited records.
+
+> Attribution note: the GitHub owner is the account shown in the repository URL. The company-to-account mapping remains marked unverified in the catalogue configuration; see the dossier's attribution caveat.
