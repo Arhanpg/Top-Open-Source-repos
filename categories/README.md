@@ -1,0 +1,33 @@
+# Global Repository Catalogue — Categories
+
+This category-first catalogue imports all **292 canonical repository candidates** in Batch 1 of the Global Open-Source Discovery and Engineering Intelligence Report.
+
+- **55** dossiers carry the report's static primary-source review findings.
+- **221** queue entries received preliminary README inspection in this import.
+- **16** queue entries have README access pending and are clearly labelled as such.
+- No entry in this import represents a locally built, tested, deployed or benchmarked system unless explicitly stated in its individual dossier.
+
+| Category | Repository dossiers | Static report-audited | README pending |
+|---|---:|---:|---:|
+| [AI Agents and Agentic Systems](./ai-agents-agentic-systems/README.md) | 16 | 6 | 0 |
+| [AI Automation and Workflow Systems](./ai-automation-workflows/README.md) | 17 | 3 | 0 |
+| [AI Coding and Software Engineering Tools](./ai-coding-software-engineering/README.md) | 16 | 2 | 0 |
+| [Artificial Intelligence and Machine Learning](./ai-machine-learning/README.md) | 11 | 1 | 1 |
+| [Android and Mobile Development](./android-mobile-development/README.md) | 22 | 2 | 0 |
+| [Backend Engineering](./backend-engineering/README.md) | 14 | 3 | 3 |
+| [Computer Vision and Multimedia](./computer-vision-multimedia/README.md) | 8 | 1 | 0 |
+| [Cybersecurity and Defensive Security](./cybersecurity-defensive-security/README.md) | 21 | 5 | 0 |
+| [Data Engineering and Data Science](./data-engineering-data-science/README.md) | 13 | 2 | 1 |
+| [Databases and Storage](./databases-storage/README.md) | 6 | 1 | 1 |
+| [Desktop and Self-Hosted Software](./desktop-self-hosted/README.md) | 16 | 2 | 1 |
+| [Developer Productivity and Utilities](./developer-productivity-utilities/README.md) | 20 | 3 | 3 |
+| [DevOps, Cloud and Infrastructure](./devops-cloud-infrastructure/README.md) | 18 | 2 | 1 |
+| [Emerging and Other Valuable Technologies](./emerging-technologies/README.md) | 9 | 3 | 0 |
+| [Indian-Language and Multilingual Technology](./indian-multilingual-technology/README.md) | 27 | 7 | 1 |
+| [LLMs and Foundation Models](./llm-foundation-models/README.md) | 9 | 3 | 0 |
+| [RAG and Knowledge Systems](./rag-knowledge-systems/README.md) | 19 | 4 | 1 |
+| [Research and Scientific Computing](./research-scientific-computing/README.md) | 9 | 2 | 1 |
+| [Robotics, Embedded Systems and IoT](./robotics-embedded-iot/README.md) | 10 | 2 | 1 |
+| [Web Development](./web-development/README.md) | 11 | 1 | 1 |
+
+See [the Batch 1 import ledger](../docs/REPORT-BATCH-1-IMPORT.md) for the complete methodology, source limits and progress accounting.
