@@ -34,11 +34,28 @@ The following nine dossier samples were opened directly from the committed Markd
 | Alphabet (Google) | [google-gemini/aistudio-showcase](../organizations/alphabet-google/accounts/google-gemini/technical-audits/aistudio-showcase-963078449.md) | TypeScript/JavaScript/HTML/CSS and Node-oriented dependencies such as Express, Axios, dotenv and ws. README purpose is not present in the extracted evidence, so purpose remains unknown. |
 | Apple | [app-store-server-library-java](../organizations/apple/accounts/apple/technical-audits/app-store-server-library-java-647515601.md) | Java server library for App Store Server API, Server Notifications, Retention Messaging API and Advanced Commerce API; Gradle build. |
 | NVIDIA | [ai-dynamo/dynamo](../organizations/nvidia/accounts/ai-dynamo/technical-audits/dynamo-942206898.md) | README description identifies a datacenter-scale distributed inference serving framework; repository evidence includes Rust, Python, Go, C++ and manifests for Cargo/Python/Docker. |
-| Amazon | [ajaxorg/ace](../organizations/amazon/accounts/ajaxorg/technical-audits/ace-1028340.md) | Ace code editor; JavaScript, HTML, CSS and npm manifest evidence, with build tooling and editor source samples. |
+| Amazon catalogue account | [ajaxorg/ace](../organizations/amazon/accounts/ajaxorg/technical-audits/ace-1028340.md) | Ace code editor; JavaScript, HTML, CSS and npm manifest evidence. The `ajaxorg` account is marked `official-directory-listed` in the AWS account inventory; this account-level listing is not, by itself, proof that Ace was developed by AWS. |
 | Baidu | [ApolloAuto/apollo](../organizations/baidu/accounts/apolloauto/technical-audits/apollo-96246170.md) | README calls it an open autonomous-driving platform; broad C++/Python/TypeScript and CMake/npm ecosystem evidenced. The extracted purpose field itself contains a README parsing artefact and should be corrected in a semantic rerun. |
 | SAP | [cap-java/incidents-app](../organizations/sap/accounts/cap-java/technical-audits/incidents-app-919974179.md) | CAP incident-management reference app; Java, CAP CDS, Spring Boot/Maven dependencies, UI5/JavaScript and Docker manifests. |
 | Siemens | [industrial-edge/ai-sdk](../organizations/siemens/accounts/industrial-edge/technical-audits/ai-sdk-971402227.md) | Purpose field describes a Python SDK to create, package and test inference pipelines; captured language stats under-represent Python, showing why manifests and README content need semantic review. |
 | Tencent | [Tencent/AI-Infra-Guard](../organizations/tencent/accounts/tencent/technical-audits/ai-infra-guard-908108028.md) | Full-stack AI red-teaming / security-assessment platform described as covering agent, skills, MCP, AI infrastructure and jailbreak evaluation; Python, TypeScript, Go, Docker, Go modules and Python manifests evidenced. |
+
+## Dossier enrichment committed in this batch
+
+Eight existing repository dossier pairs (Markdown plus YAML) were updated with corrected purpose text, README-backed core features, more precise technology-stack categories and explicit verification limits:
+
+| Catalogue company/account | Repository dossier |
+|---|---|
+| Microsoft / Azure | [2020 Machine Learning Security Evasion Competition](../organizations/microsoft/accounts/azure/technical-audits/2020-machine-learning-security-evasion-competition-264048012.md) |
+| Apple | [App Store Server Library for Java](../organizations/apple/accounts/apple/technical-audits/app-store-server-library-java-647515601.md) |
+| NVIDIA / ai-dynamo | [Dynamo](../organizations/nvidia/accounts/ai-dynamo/technical-audits/dynamo-942206898.md) |
+| AWS catalogue / ajaxorg | [Ace editor](../organizations/amazon/accounts/ajaxorg/technical-audits/ace-1028340.md) |
+| Baidu / ApolloAuto | [Apollo](../organizations/baidu/accounts/apolloauto/technical-audits/apollo-96246170.md) |
+| SAP / cap-java | [Incident Management sample](../organizations/sap/accounts/cap-java/technical-audits/incidents-app-919974179.md) |
+| Siemens / industrial-edge | [AI Software Development Kit](../organizations/siemens/accounts/industrial-edge/technical-audits/ai-sdk-971402227.md) |
+| Tencent | [AI-Infra-Guard](../organizations/tencent/accounts/tencent/technical-audits/ai-infra-guard-908108028.md) |
+
+The paired YAML records now carry feature summaries and upstream README URLs in their evidence fields. All eight retain `audit_status: evidence_only`; they have not been changed to human-reviewed or fully audited. The Google AI Studio Showcase dossier was not enriched because its current upstream README consists only of a title, so the purpose and features remain unknown rather than inferred.
 
 ## Recommendations for the next audit cycle
 
