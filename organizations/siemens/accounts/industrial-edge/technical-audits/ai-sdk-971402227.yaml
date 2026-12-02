@@ -33,10 +33,29 @@ repository_metadata:
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: 'SPDX-FileCopyrightText: 2025 Siemens AG'
-  why_used: AI Software Development Kit is a Python library that allows you to create, package, and test AI inference
-    pipelines for the AI Inference Server.
-  core_features: []
+  purpose: "The Siemens AI SDK is a Python library for creating, packaging and testing AI inference pipelines for the Siemens AI Inference Server."
+  why_used: "Structures model development-to-deployment workflows for inference pipelines targeting the Siemens AI Inference Server."
+  core_features:
+  - name: "Inference-pipeline authoring"
+    description: "Python library functionality creates AI inference pipelines for the AI Inference Server."
+    evidence:
+    - "Upstream README: organizations/siemens/accounts/industrial-edge/technical-audits/ai-sdk-971402227.md"
+  - name: "Model packaging"
+    description: "SDK workflows package inference pipelines for deployment."
+    evidence:
+    - "Upstream README: organizations/siemens/accounts/industrial-edge/technical-audits/ai-sdk-971402227.md"
+  - name: "Package testing"
+    description: "Supports testing packaged inference artifacts."
+    evidence:
+    - "Upstream README: organizations/siemens/accounts/industrial-edge/technical-audits/ai-sdk-971402227.md"
+  - name: "Notebook project templates"
+    description: "Templates provide notebook workflows for model training, packaging and testing."
+    evidence:
+    - "Upstream README: organizations/siemens/accounts/industrial-edge/technical-audits/ai-sdk-971402227.md"
+  - name: "Python environment prerequisite"
+    description: "Some functions require pip 21.3.1 or newer."
+    evidence:
+    - "Upstream README: organizations/siemens/accounts/industrial-edge/technical-audits/ai-sdk-971402227.md"
   technology_stack:
     languages:
     - HTML
