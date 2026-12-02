@@ -1,62 +1,104 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-29T14:54:43+00:00'
-evidence_fingerprint: 5156a5279f906b295e31d20b92cf39fc757f07084b8692959d5b8bd16a664e81
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary manifests and selected implementation/documentation files inspected; no builds, tests, runtime operations, deployments or host changes executed."
+confidence: high
 repository_metadata:
-  company: Baidu
-  account: baidu
-  full_name: baidu/bfe-book
+  company: "Baidu catalogue repository"
+  company_mapping_status: "verified catalogue account mapping; see provenance caveat in dossier where upstream publisher/maintainer differs"
+  account: "baidu"
+  full_name: "baidu/bfe-book"
   repository_id: 362668356
-  url: https://github.com/baidu/bfe-book
-  description: In-depth Understanding of BFE《深入理解BFE》（Book for BFE, a CNCF open source project. both in English
-    and in Chinese）
-  default_branch: version1
-  license_spdx: CC-BY-4.0
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2024-01-21T05:59:08Z'
-  stars: 1293
-  readme_url: https://github.com/baidu/bfe-book/blob/version1/README.md
-  readme_path: README.md
-  readme_sha: 98ef1d8df3fa7bea46dde4206b1c83655185b6ac
-  manifest_paths: []
-  source_files_inspected: []
-  repository_tree:
-    status: captured
-    sha: bd2d7c103b289f3b9166574b42b9d97522de3f11
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+  url: "https://github.com/baidu/bfe-book"
+  default_branch: "version1"
+  license_spdx: "CC-BY-NC-SA-4.0"
+  readme_url: "https://github.com/baidu/bfe-book/blob/version1/README.md"
+  readme_sha: "98ef1d8df3fa7bea46dde4206b1c83655185b6ac"
+  manifest_paths:
+    []
+  source_files_inspected:
+      - "README.md"
+      - "en_us/design/model/model.md"
+      - "en_us/design/route/route.md"
+      - "en_us/design/module/module.md"
+      - "en_us/design/health_check/health_check.md"
 analysis:
-  purpose: English | 中文
-  why_used: In-depth Understanding of BFE《深入理解BFE》（Book for BFE, a CNCF open source project. both in English and
-    in Chinese）
-  core_features: []
+  purpose: "In-depth Understanding of BFE is a bilingual English/Chinese technical book about BFE, the open-source Layer-7 load-balancing and network-front-end platform. It explains network-front-end concepts, BFE architecture/design, traffic forwarding, routing, scheduling, plugins, health checking, rate limiting, monitoring and module development."
+  why_used: "Engineers use the book as an architectural and operational learning reference for understanding BFE, designing Layer-7 traffic gateways, configuring multi-datacenter routing and developing extension modules against the separate BFE implementation repository."
+  core_features:
+    - name: "Network-front-end and load-balancing fundamentals"
+      description: "The book explains the role of the network front end, Layer-4/Layer-7 load balancing, deployment topologies and the evolution of network-front-end systems."
+      evidence:
+        - "https://github.com/baidu/bfe-book/blob/version1/README.md"
+    - name: "BFE forwarding model"
+      description: "Defines tenant/product, cluster, sub-cluster and instance concepts and walks through request forwarding across Layer-4 and Layer-7 load-balancer tiers."
+      evidence:
+        - "https://github.com/baidu/bfe-book/blob/version1/README.md"
+    - name: "Traffic routing and rule evaluation"
+      description: "Explains basic and advanced forwarding tables, host/path/header/cookie/method conditions, default routes and condition-expression design."
+      evidence:
+        - "https://github.com/baidu/bfe-book/blob/version1/README.md"
+    - name: "Global and multi-datacenter traffic scheduling"
+      description: "Covers global server load balancing, multi-region/data-center sub-clusters and traffic scheduling between backend groups."
+      evidence:
+        - "https://github.com/baidu/bfe-book/blob/version1/README.md"
+    - name: "Plugin/callback architecture"
+      description: "Describes BFE's forwarding-process callback points and built-in module families for request rewriting, headers, redirects, compression, authentication, logging and related policies."
+      evidence:
+        - "https://github.com/baidu/bfe-book/blob/version1/README.md"
+    - name: "Active/passive health checks"
+      description: "Explains backend health-state tracking, active probes, passive checks based on normal request failures and state-transition thresholds."
+      evidence:
+        - "https://github.com/baidu/bfe-book/blob/version1/README.md"
+    - name: "Traffic limiting and monitoring"
+      description: "Covers traffic-rate limiting, monitoring/status interfaces and operational considerations for observing the forwarding platform."
+      evidence:
+        - "https://github.com/baidu/bfe-book/blob/version1/README.md"
+    - name: "Module-development guidance"
+      description: "Includes a chapter on building custom BFE modules and explains how to contribute changes to the separate BFE software project."
+      evidence:
+        - "https://github.com/baidu/bfe-book/blob/version1/README.md"
   technology_stack:
-    languages: []
-    frameworks_and_libraries: []
-    dependencies: []
-    build_and_package_tools: []
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
-  setup_and_usage: []
-  limitations: []
+    languages:
+      - "English Markdown documentation"
+      - "Chinese Markdown documentation"
+    frameworks_and_libraries:
+      - "BFE is the subject platform: Layer-7 reverse proxy/load balancer; the book itself does not implement a runtime or framework"
+    dependencies:
+    build_and_package_tools:
+    runtimes:
+    databases_and_storage:
+    infrastructure:
+      - "Conceptual coverage of multi-data-center, Layer-4/Layer-7 load-balancer and backend-cluster deployments"
+    platforms:
+      - "Documentation repository; content is intended for engineers working with the separate BFE project"
+  architecture: "Documentation-only technical book; it describes BFE architecture but contains no deployable forwarding-engine implementation."
+  setup_and_usage:
+      - "Read the English chapters under `en_us/` or Chinese chapters under `zh_cn/`; the top-level README provides the chapter index."
+      - "Use the forwarding-model and routing chapters to understand tenants/products, clusters, sub-clusters and rule evaluation; use the design chapters for GSLB, plugins, health checks, traffic limiting and monitoring."
+      - "For actual BFE source, binary, configuration and runtime deployment, follow the separate project linked from the book: `https://github.com/bfenetworks/bfe`. This repository contains the book, not that implementation."
+      - "The README identifies this as a book and lists no package/build manifest; it is documentation-only. README and architecture, routing, plugin-architecture and health-check chapters were inspected."
+  limitations:
+      - "This repository does not contain the BFE forwarding engine or a deployable load balancer; its own README links to the separate `bfenetworks/bfe` code repository."
+      - "The book describes BFE concepts and examples that may correspond to a particular documentation/version snapshot; consult current BFE release documentation before applying configuration or API details."
+      - "The README says distribution copyright belongs to the Publishing House of Electronics Industry and states a CC BY-NC-SA 4.0 permission; it also warns against unauthorized reprinting/printing/distribution. This is not a permissive software-code licence."
+      - "The book's large throughput figures and deployment-scale descriptions are statements in the source material, not independently benchmarked by this audit."
+      - "No BFE software was installed, built, configured or benchmarked as part of reviewing this documentation-only repository."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No build, test, production runtime, deployment or integration validation was performed."
+      - "No comprehensive security or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/baidu/bfe-book/blob/version1/README.md
-  path: README.md
-  blob_sha: 98ef1d8df3fa7bea46dde4206b1c83655185b6ac
-  retrieved: true
-- type: GitHub Languages API
-  values: {}
-- type: Git tree
-  status: captured
-  sha: bd2d7c103b289f3b9166574b42b9d97522de3f11
-  truncated: false
+  - type: README
+    url: "https://github.com/baidu/bfe-book/blob/version1/README.md"
+    retrieved: true
+  - type: manifests_and_documentation
+    paths:
+    retrieved: true
+  - type: selected_source_files
+    paths:
+      - "README.md"
+      - "en_us/design/model/model.md"
+      - "en_us/design/route/route.md"
+      - "en_us/design/module/module.md"
+      - "en_us/design/health_check/health_check.md"
+    retrieved: true
