@@ -36,11 +36,29 @@ repository_metadata:
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: Welcome to the Incident Management reference sample application for CAP and development recommendations
-    provided by the SAP BTP Developer Guide.
-  why_used: Welcome to the Incident Management reference sample application for CAP and development recommendations
-    provided by the SAP BTP Developer Guide.
-  core_features: []
+  purpose: "Incident Management is an SAP CAP reference sample application demonstrating customer incident creation and processing by an application-support team."
+  why_used: "Provides a learning/reference project for CAP development patterns and incident-management workflows using Java CAP."
+  core_features:
+  - name: "Incident workflow"
+    description: "Support-team members can create and process incidents for registered customers."
+    evidence:
+    - "Upstream README: organizations/sap/accounts/cap-java/technical-audits/incidents-app-919974179.md"
+  - name: "Customer/incident domain model"
+    description: "The repository includes a documented domain model."
+    evidence:
+    - "Upstream README: organizations/sap/accounts/cap-java/technical-audits/incidents-app-919974179.md"
+  - name: "CAP service layer"
+    description: "Exposes CAP services and local service/UI endpoints."
+    evidence:
+    - "Upstream README: organizations/sap/accounts/cap-java/technical-audits/incidents-app-919974179.md"
+  - name: "Web application UI"
+    description: "The incident UI is served at /incidents/webapp."
+    evidence:
+    - "Upstream README: organizations/sap/accounts/cap-java/technical-audits/incidents-app-919974179.md"
+  - name: "Local development and deployment guidance"
+    description: "Documents Maven compile, cds:watch and SAP BTP deployment guidance."
+    evidence:
+    - "Upstream README: organizations/sap/accounts/cap-java/technical-audits/incidents-app-919974179.md"
   technology_stack:
     languages:
     - Java
