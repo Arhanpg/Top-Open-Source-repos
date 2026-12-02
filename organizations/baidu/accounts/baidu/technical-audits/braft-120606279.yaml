@@ -1,132 +1,102 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-30T02:12:43+00:00'
-evidence_fingerprint: 1fe3e7c55451cead40bfbf16d1d452f64090d435cf1427f083daadf3b0260fa8
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README and primary package/build manifest inspected; no build, test, runtime or deployment executed."
+confidence: high
 repository_metadata:
-  company: Baidu
-  account: baidu
-  full_name: baidu/braft
+  company: "Baidu"
+  company_mapping_status: "verified in config/company_accounts.csv"
+  account: "baidu"
+  full_name: "baidu/braft"
   repository_id: 120606279
-  url: https://github.com/baidu/braft
-  description: An industrial-grade C++ implementation of RAFT consensus algorithm based on brpc,  widely used inside
-    Baidu to build highly-available distributed systems.
-  default_branch: master
-  license_spdx: Apache-2.0
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2024-10-25T07:22:09Z'
-  stars: 4240
-  readme_url: https://github.com/baidu/braft/blob/master/README.md
-  readme_path: README.md
-  readme_sha: 3c1e6217ed72a025a6d1c822360b431fdbf102e0
+  url: "https://github.com/baidu/braft"
+  default_branch: "master"
+  license_spdx: "Apache-2.0"
+  readme_url: "https://github.com/baidu/braft/blob/master/README.md"
+  readme_sha: "3c1e6217ed72a025a6d1c822360b431fdbf102e0"
   manifest_paths:
-  - CMakeLists.txt
-  - src/CMakeLists.txt
-  - test/CMakeLists.txt
-  - tools/CMakeLists.txt
-  - example/atomic/CMakeLists.txt
-  - example/block/CMakeLists.txt
-  source_files_inspected:
-  - src/braft/ballot.cpp
-  - src/braft/ballot.h
-  - src/braft/ballot_box.cpp
-  - src/braft/ballot_box.h
-  repository_tree:
-    status: captured
-    sha: d94321f16c9b744e12af0dce52bf353a43177e6f
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+    - "CMakeLists.txt"
 analysis:
-  purpose: '---'
-  why_used: An industrial-grade C++ implementation of RAFT consensus algorithm based on brpc,  widely used inside
-    Baidu to build highly-available distributed systems.
-  core_features: []
+  purpose: "braft is an industrial-grade C++ implementation of the Raft consensus algorithm and replicated state machine, built on top of Baidu's brpc RPC framework."
+  why_used: "Distributed-system developers use braft as a reusable consensus library to replicate ordered state-machine commands across nodes and build highly available storage, SQL, metadata and coordination services."
+  core_features:
+    - name: "Raft leader election"
+      description: "Implements leader election for coordinating a replicated group."
+      evidence:
+        - "https://github.com/baidu/braft/blob/master/README.md"
+    - name: "Log replication and recovery"
+      description: "Replicates ordered logs and supports recovery so replicas can restore a consistent state."
+      evidence:
+        - "https://github.com/baidu/braft/blob/master/README.md"
+    - name: "Snapshot and log compaction"
+      description: "Provides snapshotting and compaction support to manage long-running replicated logs."
+      evidence:
+        - "https://github.com/baidu/braft/blob/master/README.md"
+    - name: "Membership management"
+      description: "Supports changing the membership of a replicated group."
+      evidence:
+        - "https://github.com/baidu/braft/blob/master/README.md"
+    - name: "Concurrent replication"
+      description: "The README lists fully concurrent replication as a supported capability."
+      evidence:
+        - "https://github.com/baidu/braft/blob/master/README.md"
+    - name: "Fault and partition tolerance"
+      description: "Documents fault tolerance and asymmetric network-partition tolerance, with quorum-related recovery workarounds."
+      evidence:
+        - "https://github.com/baidu/braft/blob/master/README.md"
+    - name: "Examples and service patterns"
+      description: "Includes examples and documentation for building services, clients and command-line tools on top of the library."
+      evidence:
+        - "https://github.com/baidu/braft/blob/master/README.md"
   technology_stack:
     languages:
-    - C++
-    - Shell
-    - CMake
-    - Clojure
-    - Starlark
-    frameworks_and_libraries: []
-    dependencies: []
+      - "C++"
+      - "C"
+      - "CMake"
+      - "Shell"
+    frameworks_and_libraries:
+      - "Raft consensus algorithm"
+      - "brpc"
+    dependencies:
+      - "brpc"
+      - "LevelDB"
+      - "gflags"
+      - "Protocol Buffers"
+      - "OpenSSL"
+      - "pthread"
+      - "zlib"
+      - "glog (optional)"
+      - "Snappy (optional)"
     build_and_package_tools:
-    - CMake configuration
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/braft/ballot.cpp,
-    src/braft/ballot.h, src/braft/ballot_box.cpp, src/braft/ballot_box.h'
+      - "CMake 2.8.10+"
+      - "Make"
+      - "vcpkg (alternative installation path)"
+    runtimes:
+      - "Native C++ library/service process"
+    databases_and_storage:
+      - "LevelDB is a build-time dependency; braft itself is a consensus library, not a database"
+    infrastructure:
+      - "Replicated state-machine groups and distributed services"
+    platforms:
+      - "Linux/Unix-like native build; CMake also contains macOS-specific OpenSSL linkage"
+  architecture: "Documented project structure summarized from upstream README and build metadata; source internals were not exhaustively reviewed."
   setup_and_usage:
-  - 'Getting Started: * Build brpc which is the main dependency of braft.'
-  - 'Getting Started: * Compile braft with cmake'
-  - 'Getting Started: $ mkdir bld && cd bld && cmake .. && make'
-  - 'Getting Started: * Play braft with examples.'
-  - 'Getting Started: * Installing from vcpkg'
-  - 'Getting Started: You can download and install braft using the vcpkg dependency manager:'
-  - 'Getting Started: git clone https://github.com/Microsoft/vcpkg.git'
-  - 'Getting Started: ./vcpkg integrate install'
-  limitations: []
+      - "Build brpc first, as required by the README."
+      - "Compile braft using `mkdir bld && cd bld && cmake .. && make`; example programs are provided under the example directory."
+      - "The README also documents installation through the vcpkg package manager."
+      - "The README and CMake dependency configuration were inspected; no compile, example execution or consensus/failover test was performed."
+  limitations:
+      - "Raft provides consistency and partition tolerance rather than guaranteeing availability under every failure condition; the project documentation explains that majority/quorum availability matters."
+      - "Correct deployment requires application-specific state-machine logic, networking, membership policy and operational monitoring; braft is a library, not a complete distributed database."
+      - "The CMake file documents old minimum compiler versions (GCC 4.8/Clang 3.3 with C++11 support); current compiler/build compatibility was not tested."
+      - "No multi-node test, fault injection, benchmark or recovery test was run."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No build or test execution was performed."
+      - "No security audit, deployment or benchmark was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/baidu/braft/blob/master/README.md
-  path: README.md
-  blob_sha: 3c1e6217ed72a025a6d1c822360b431fdbf102e0
-  retrieved: true
-- type: manifest
-  path: CMakeLists.txt
-  blob_sha: 110daa30d00553412e9ad5629d416309bfde3556
-  retrieved: true
-- type: manifest
-  path: src/CMakeLists.txt
-  blob_sha: f587464afb0884a815ed76e907ceb08338c60f49
-  retrieved: true
-- type: manifest
-  path: test/CMakeLists.txt
-  blob_sha: 2adb666f1b5e994aa343a7439f9ceff916ce4c19
-  retrieved: true
-- type: manifest
-  path: tools/CMakeLists.txt
-  blob_sha: 89aa7e4a60f2359dd14dfa8a6078d9f0fb227891
-  retrieved: true
-- type: manifest
-  path: example/atomic/CMakeLists.txt
-  blob_sha: dbbb96d9132e62868445e368aa2e7b1428d9eadd
-  retrieved: true
-- type: manifest
-  path: example/block/CMakeLists.txt
-  blob_sha: f71e166ec8807c18c4043fe04bfa0d8f3bb1e8e3
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    C++: 1266374
-    Shell: 51472
-    CMake: 27074
-    Clojure: 14971
-    Starlark: 4308
-- type: Git tree
-  status: captured
-  sha: d94321f16c9b744e12af0dce52bf353a43177e6f
-  truncated: false
-- type: source_file
-  path: src/braft/ballot.cpp
-  blob_sha: 6a56f8da4f46a23fae287c8a685228f0700ae07b
-  retrieved: true
-- type: source_file
-  path: src/braft/ballot.h
-  blob_sha: ab4504083cb793e98dcc0ebdfcb9641e51ccd8cf
-  retrieved: true
-- type: source_file
-  path: src/braft/ballot_box.cpp
-  blob_sha: 2b8471afbafa62988aac8e84274dc3707b4ace93
-  retrieved: true
-- type: source_file
-  path: src/braft/ballot_box.h
-  blob_sha: 60132e55f5bd7ef6cd251579c14b81c24198ec17
-  retrieved: true
+  - type: README
+    url: "https://github.com/baidu/braft/blob/master/README.md"
+    retrieved: true
+  - type: manifest
+    url: "https://github.com/baidu/braft/blob/master/CMakeLists.txt"
+    retrieved: true
