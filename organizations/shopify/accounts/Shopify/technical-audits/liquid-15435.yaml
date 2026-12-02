@@ -1,0 +1,75 @@
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "README and liquid.gemspec inspected; source implementation not reviewed; no gem installation or tests executed."
+confidence: medium
+repository_metadata:
+  company: "Shopify"
+  company_mapping_status: "mapping unverified in catalogue configuration"
+  account: "Shopify"
+  full_name: "Shopify/liquid"
+  repository_id: 15435
+  url: "https://github.com/Shopify/liquid"
+  default_branch: "main"
+  readme_url: "https://github.com/Shopify/liquid/blob/main/README.md"
+  manifest_url: "https://github.com/Shopify/liquid/blob/main/liquid.gemspec"
+analysis:
+  purpose: "Liquid is a Ruby template engine designed to let users edit application presentation safely without allowing arbitrary code execution in templates."
+  why_used: "It is useful when an application needs user-editable templates, such as HTML or email content, while keeping template execution constrained and separating compilation from rendering."
+  core_features:
+    - name: "Non-evaluating template model"
+      description: "The README explicitly states that Liquid templates are designed not to evaluate arbitrary user-written code."
+      evidence:
+        - "https://github.com/Shopify/liquid/blob/main/README.md"
+    - name: "Separate parse/compile and render stages"
+      description: "Templates can be parsed/compiled separately and later rendered using a hash of local variables and objects."
+      evidence:
+        - "https://github.com/Shopify/liquid/blob/main/README.md"
+    - name: "Tags, filters and environments"
+      description: "The README describes scoped environments that encapsulate custom tags, filters and configuration."
+      evidence:
+        - "https://github.com/Shopify/liquid/blob/main/README.md"
+    - name: "HTML and email templating"
+      description: "The README identifies HTML and email rendering as intended use cases and provides a product-list template example."
+      evidence:
+        - "https://github.com/Shopify/liquid/blob/main/README.md"
+    - name: "Resource and error controls"
+      description: "The README includes dedicated sections for error modes, undefined variables/filters and resource limits."
+      evidence:
+        - "https://github.com/Shopify/liquid/blob/main/README.md"
+  technology_stack:
+    languages:
+      - "Not established from inspected evidence"
+    frameworks_and_libraries:
+      - "Not explicitly established; see documented integrations in the dossier"
+    dependencies:
+      - "Dependencies: runtime dependencies in the inspected gemspec include strscan >= 3.1.1 and bigdecimal."
+    build_and_package_tools:
+      - "Build/package: RubyGems gemspec; runtime rendering does not require a separate web framework."
+    runtimes:
+      - "See language and runtime notes in the Markdown dossier"
+    databases_and_storage:
+      - "Not established from inspected evidence"
+    infrastructure:
+      - "Not established from inspected evidence"
+    platforms:
+      - "See documented integration targets in the Markdown dossier"
+  architecture: "Logical architecture summarized from upstream README documentation only; implementation architecture was not source-reviewed."
+  setup_and_usage:
+    - "README documents adding `gem 'liquid'` to a Gemfile."
+    - "The usage example calls `Liquid::Template.parse(...)` and renders with a local-variable hash."
+  limitations:
+    - "Liquid is a template engine, not a full application framework or database layer."
+    - "The safety model described in README is a design goal; the implementation was not subjected to a security assessment in this review."
+    - "No package installation or test suite was executed."
+  unknowns:
+    - "Source implementation and internal module architecture were not exhaustively reviewed."
+    - "Build/test status and runtime behaviour were not verified."
+    - "Company-account mapping remains unverified in the catalogue configuration."
+evidence_sources:
+  - type: README
+    url: "https://github.com/Shopify/liquid/blob/main/README.md"
+    retrieved: true
+  - type: manifest
+    url: "https://github.com/Shopify/liquid/blob/main/liquid.gemspec"
+    retrieved: true
