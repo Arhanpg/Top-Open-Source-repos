@@ -3,42 +3,47 @@ repository: dagster-io/dagster
 url: https://github.com/dagster-io/dagster
 category: ai-automation-workflows
 subcategory: workflow-orchestration
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, Python package metadata, CLI entry points and Apache-2.0 LICENSE inspected
 ---
+
 # dagster-io/dagster
 
-**Repository:** [dagster-io/dagster](https://github.com/dagster-io/dagster)  
-**Category:** ai-automation-workflows / workflow-orchestration  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
-**Dagster is a cloud-native data pipeline orchestrator for the whole development lifecycle, with integrated lineage and observability, a declarative programming model, and best-in-class testability.** It is designed for **developing and maintaining data assets**, such as tables, data sets, machine learning models, and reports. With Dagster, you declare—as Python functions—the data assets that you want to build. Dagster then helps you run your functions at the right time and keep your assets up-to-date. Here is an example of a graph of three assets defined in Python: import dagster as dg
-
-## Core features
-- **Quick Start:** — README section; functionality needs deeper verification.
-- **Documentation** — README section; functionality needs deeper verification.
-- **Key Features:** — README section; functionality needs deeper verification.
-- **Dagster as a productivity platform** — README section; functionality needs deeper verification.
-- **Dagster as a robust orchestration engine** — README section; functionality needs deeper verification.
-- **Dagster as a unified control plane** — README section; functionality needs deeper verification.
-- **Master the Modern Data Stack with integrations** — README section; functionality needs deeper verification.
-- **Community** — README section; functionality needs deeper verification.
-- **Contributing** — README section; functionality needs deeper verification.
-- **License** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/dagster-io/dagster](https://github.com/dagster-io/dagster)  
+**Category:** AI automation and workflow systems / data asset orchestration  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the asset-centric workflow model, core package manifest and license. No Dagster instance or asset materialization was run.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Python, Go, Dagster.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a tool in this category; potential value is in automating or simplifying the workflow described above. Verify fit, license, security and maintenance before adoption.
+- **Language/runtime:** Python 3.11 to below 3.15 in the inspected core package manifest.
+- **Core package:** `dagster`, with CLI entry points `dagster` and `dagster-daemon`; separate webserver and integration packages are installed as needed.
+- **Core services:** gRPC-based code locations, run coordination, daemon services, storage and metadata infrastructure.
+- **Data platform integrations:** Separate packages for cloud warehouses, object stores, databases, dbt, ML and other data-system integrations.
+- **Packaging:** Hatchling; monorepo with numerous packages under `python_modules/`.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/dagster-io/dagster/blob/HEAD/README.md)
-- README length retrieved: 6803 characters
-- Headings sampled: Quick Start:; Documentation; Key Features:; Dagster as a productivity platform; Dagster as a robust orchestration engine; Dagster as a unified control plane; Master the Modern Data Stack with integrations; Community; Contributing; License
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Models data outputs as assets (tables, datasets, ML models, reports) defined through Python functions.
+- Builds dependency/lineage graphs between assets and materializes them in the appropriate order.
+- Provides scheduling, sensors, backfills, run management and retries for pipelines.
+- Includes data observability, asset checks, metadata, lineage and cataloging.
+- Supports local development and tests through to staging and production orchestration.
+- Integrates with a wide range of data tools through modular packages.
+
+## Why and how it is useful
+
+Dagster is useful for data teams that want to treat datasets, tables and models as first-class assets with explicit dependencies, freshness and observability. Its declarative asset graph helps manage data products through development and production, and its testable Python programming model can integrate data quality checks into pipeline operations. Compared with task-first schedulers, its strongest organizing concept is the asset and its lineage.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/dagster-io/dagster/blob/master/README.md)
+- [Core package metadata](https://github.com/dagster-io/dagster/blob/master/python_modules/dagster/pyproject.toml)
+- [Root LICENSE](https://github.com/dagster-io/dagster/blob/master/LICENSE)
+- Verified: asset-centric project purpose, Python package version requirement, dependencies, CLI entries, package structure and Apache-2.0 license.
+- **Compatibility caveat:** The inspected source package is a development build (`1!0+dev`), not a statement of the current stable PyPI version. Use the published package/version set and matching integration packages for deployment.
+- **Architecture caveat:** Production deployments require decisions about daemon/webserver, run launcher, metadata/event storage, code locations and compute isolation.
+- Not verified: materialization runs, asset lineage correctness, data quality checks, integration compatibility, throughput or production availability.
