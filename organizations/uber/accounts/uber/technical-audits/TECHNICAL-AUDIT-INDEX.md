@@ -4,7 +4,7 @@ Updated: 2026-12-02
 
 ## Status counts
 
-- manual_reviewed: 1
+- manual_reviewed: 2
 
 ## Review scope
 
@@ -15,6 +15,8 @@ This account currently has one curated manual dossier. Manual review scope is up
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
 | uber/h3 | manual_reviewed | [h3-114948816.md](h3-114948816.md) | [h3-114948816.yaml](h3-114948816.yaml) |
+
+| uber/causalml | manual_reviewed | [causalml-195914972.md](causalml-195914972.md) | [causalml-195914972.yaml](causalml-195914972.yaml) |
 
 ## Attribution
 
