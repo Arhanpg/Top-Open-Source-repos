@@ -43,27 +43,27 @@ analysis:
   - name: "Disaggregated serving"
     description: "Separates prefill and decode into independently scalable GPU worker pools."
     evidence:
-    - "Upstream README: organizations/nvidia/accounts/ai-dynamo/technical-audits/dynamo-942206898.md"
+    - "Upstream README: https://github.com/ai-dynamo/dynamo/blob/main/README.md"
   - name: "KV-aware routing"
     description: "Routes requests using worker load and KV-cache overlap."
     evidence:
-    - "Upstream README: organizations/nvidia/accounts/ai-dynamo/technical-audits/dynamo-942206898.md"
+    - "Upstream README: https://github.com/ai-dynamo/dynamo/blob/main/README.md"
   - name: "Workload planning and autoscaling"
     description: "An SLA-driven planner profiles workloads and sizes worker pools."
     evidence:
-    - "Upstream README: organizations/nvidia/accounts/ai-dynamo/technical-audits/dynamo-942206898.md"
+    - "Upstream README: https://github.com/ai-dynamo/dynamo/blob/main/README.md"
   - name: "Inference-engine orchestration"
     description: "Coordinates backends including vLLM and SGLang."
     evidence:
-    - "Upstream README: organizations/nvidia/accounts/ai-dynamo/technical-audits/dynamo-942206898.md"
+    - "Upstream README: https://github.com/ai-dynamo/dynamo/blob/main/README.md"
   - name: "Fault tolerance"
     description: "Documents health checks and in-flight request migration."
     evidence:
-    - "Upstream README: organizations/nvidia/accounts/ai-dynamo/technical-audits/dynamo-942206898.md"
+    - "Upstream README: https://github.com/ai-dynamo/dynamo/blob/main/README.md"
   - name: "Offline serving simulation"
     description: "AISimulate helps predict serving behaviour and evaluate deployment configurations."
     evidence:
-    - "Upstream README: organizations/nvidia/accounts/ai-dynamo/technical-audits/dynamo-942206898.md"
+    - "Upstream README: https://github.com/ai-dynamo/dynamo/blob/main/README.md"
   technology_stack:
     languages:
     - Rust
@@ -105,10 +105,10 @@ analysis:
     - yaml
     - zstandard
     build_and_package_tools:
-    - Cargo manifest
-    - Docker build configuration
-    - npm-compatible manifest
-    - Python project manifest
+    - "Cargo"
+    - "Python project manifests"
+    - "Docker"
+    - "Make"
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -121,7 +121,7 @@ analysis:
   - 'Quick Start: > deployment. The skills activate automatically; no setup required.'
   limitations: []
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
+  - Feature summaries were added from the upstream README; selected source files were not exhaustively reviewed and execution was not tested.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
 evidence_sources:
