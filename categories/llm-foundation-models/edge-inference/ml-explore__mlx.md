@@ -4,44 +4,49 @@ url: https://github.com/ml-explore/mlx
 category: llm-foundation-models
 subcategory: edge-inference
 source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
-audit_status: preliminary_readme_review
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, setup.py, pyproject.toml, LICENSE and Python/C++ source layout inspected
 ---
 
 # ml-explore/mlx
 
-**Repository:** [ml-explore/mlx](https://github.com/ml-explore/mlx)  
-**Category:** llm-foundation-models / edge-inference  
-**Source:** Batch 1 discovery queue (unaudited before this pass).  
-**Dossier status:** Preliminary README review; no manifest or source-file audit performed.
-
-## What it does
-
-[**Quickstart**](#quickstart) | [**Installation**](#installation) | [**Documentation**](https://ml-explore.github.io/mlx/build/html/index.html) | [**Examples**](#examples) MLX is an array framework for machine learning on Apple silicon,
-
-## Core features
-
-- **MLX** (README section; details need a deeper pass)
-- **Examples** (README section; details need a deeper pass)
-- **Quickstart** (README section; details need a deeper pass)
-- **Installation** (README section; details need a deeper pass)
-- **Contributing** (README section; details need a deeper pass)
-- **Citing MLX** (README section; details need a deeper pass)
+**GitHub:** [https://github.com/ml-explore/mlx](https://github.com/ml-explore/mlx)  
+**Category:** LLM and foundation-model ecosystem / local and edge inference frameworks  
+**Default branch:** `main`  
+**Audit status:** Manual static review of framework documentation, build scripts and license. No MLX model, Apple device or CUDA backend was run.
 
 ## Technology stack
 
-- Technologies/frameworks mentioned by README: PyTorch, JAX, Python, C++, CUDA, MLX, Stable Diffusion.
-- This is a keyword extraction, not confirmation that every mentioned technology is a direct dependency or production runtime.
+- **Core framework:** MLX array-computing framework designed primarily for Apple silicon by Apple machine-learning research.
+- **APIs:** Python (NumPy-like), C++, C and Swift APIs; higher-level `mlx.nn` and `mlx.optimizers` APIs follow familiar PyTorch patterns.
+- **Native build:** CMake and setuptools; build configuration creates separate Python frontend and backend-specific packages.
+- **Execution:** Lazy array evaluation, dynamic computation graphs, automatic differentiation, vectorization and graph optimization.
+- **Devices / memory:** CPU and GPU execution with a unified-memory model on supported Apple silicon hardware.
+- **Distribution:** PyPI `mlx`; README documents macOS installation and separate Linux CUDA and CPU package variants.
+- **License:** MIT.
 
-## Why / how it is useful
+## Core features
 
-A potential use is supported by the README purpose and feature sections above. Evaluate suitability against the intended workload, license, maintenance status and deployment model before adopting it.
+- NumPy-style tensor/array operations and neural-network building blocks.
+- Composable transformations for automatic differentiation, vectorization and computation-graph optimization.
+- Lazy execution: arrays are materialized when needed.
+- Dynamic graph construction without recompilation solely due to changed input shapes.
+- CPU and GPU execution using a unified-memory design on Apple silicon.
+- APIs in Python, C++, C and Swift.
+- Companion example projects demonstrate transformer language-model training, Llama text generation/LoRA fine-tuning, Stable Diffusion and Whisper speech recognition.
 
-## README evidence
+## Why and how it is useful
 
-- README path: [README.md](https://github.com/ml-explore/mlx/blob/HEAD/README.md)
-- README length retrieved: 4597 characters
-- Section headings sampled: MLX; Examples; Quickstart; Installation; Contributing; Citing MLX
+MLX is useful for researchers and developers building or running ML workloads locally on Apple silicon, where unified memory and the framework's dynamic/lazy execution model can simplify experimentation. It is a lower-level ML array framework with higher-level neural-network APIs, not a desktop chat application or model catalogue.
 
-## Verification boundary
+## Evidence and verification status
 
-Only the README was inspected. Build manifests, dependencies, source code, tests, releases, license text and security advisories were not independently reviewed.
+- [Upstream README](https://github.com/ml-explore/mlx/blob/main/README.md)
+- [Build configuration](https://github.com/ml-explore/mlx/blob/main/pyproject.toml)
+- [Python/native build script](https://github.com/ml-explore/mlx/blob/main/setup.py)
+- [LICENSE](https://github.com/ml-explore/mlx/blob/main/LICENSE)
+- Verified: framework API surface, lazy/dynamic execution model, CPU/GPU device statement, example task families, CMake/setuptools build approach and MIT license.
+- **Hardware caveat:** MLX's primary design target is Apple silicon. The README documents Linux CUDA and CPU packages, but those are separate backends and should not be treated as identical to the Apple unified-memory implementation.
+- **Build caveat:** Native CMake builds and platform-specific backend packages mean Python package availability alone does not establish support for every OS, CPU/GPU architecture or driver.
+- Not verified: performance on any specific Apple device, CUDA parity, numerical behavior, throughput, or current release compatibility.
