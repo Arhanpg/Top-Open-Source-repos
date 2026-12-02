@@ -8,6 +8,8 @@ Company account: [qualcomm](https://github.com/qualcomm)
 |---|---|---|
 | — | No repository-level README audit has been added yet. | Pending |
 
+| [qualcomm/aimet](https://github.com/qualcomm/aimet) | Toolkit for post-training quantization, quantization-aware training and compression of PyTorch/ONNX models. | [Manual technical dossier](../accounts/qualcomm/technical-audits/aimet-257688216.md) |
+
 ## Completeness
 
 Do not treat this file as exhaustive until the full public repository listing for the verified company account has been retrieved with pagination and reconciled against these README-audited records.
