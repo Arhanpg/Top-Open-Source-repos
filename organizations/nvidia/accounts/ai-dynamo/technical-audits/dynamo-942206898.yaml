@@ -37,10 +37,33 @@ repository_metadata:
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2024-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
-    SPDX-License-Identifier: Apache-2.0'
-  why_used: A Datacenter Scale Distributed Inference Serving Framework
-  core_features: []
+  purpose: "Dynamo is an open-source datacenter-scale inference orchestration stack coordinating inference engines as a multi-node serving system."
+  why_used: "Orchestrates serving workers, request routing, KV-cache reuse and capacity scaling for high-throughput, low-latency inference."
+  core_features:
+  - name: "Disaggregated serving"
+    description: "Separates prefill and decode into independently scalable GPU worker pools."
+    evidence:
+    - "Upstream README: organizations/nvidia/accounts/ai-dynamo/technical-audits/dynamo-942206898.md"
+  - name: "KV-aware routing"
+    description: "Routes requests using worker load and KV-cache overlap."
+    evidence:
+    - "Upstream README: organizations/nvidia/accounts/ai-dynamo/technical-audits/dynamo-942206898.md"
+  - name: "Workload planning and autoscaling"
+    description: "An SLA-driven planner profiles workloads and sizes worker pools."
+    evidence:
+    - "Upstream README: organizations/nvidia/accounts/ai-dynamo/technical-audits/dynamo-942206898.md"
+  - name: "Inference-engine orchestration"
+    description: "Coordinates backends including vLLM and SGLang."
+    evidence:
+    - "Upstream README: organizations/nvidia/accounts/ai-dynamo/technical-audits/dynamo-942206898.md"
+  - name: "Fault tolerance"
+    description: "Documents health checks and in-flight request migration."
+    evidence:
+    - "Upstream README: organizations/nvidia/accounts/ai-dynamo/technical-audits/dynamo-942206898.md"
+  - name: "Offline serving simulation"
+    description: "AISimulate helps predict serving behaviour and evaluate deployment configurations."
+    evidence:
+    - "Upstream README: organizations/nvidia/accounts/ai-dynamo/technical-audits/dynamo-942206898.md"
   technology_stack:
     languages:
     - Rust
