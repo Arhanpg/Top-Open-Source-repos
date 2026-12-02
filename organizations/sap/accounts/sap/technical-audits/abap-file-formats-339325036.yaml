@@ -1,99 +1,136 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-30T02:03:13+00:00'
-evidence_fingerprint: b79d15f1d5dd406e0e9a19f87babe1345e82f1ca8128a8041d2c61c190802f57
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary manifests and selected implementation/documentation files inspected; no builds, tests, runtime operations, deployments or host changes executed."
+confidence: high
 repository_metadata:
-  company: SAP
-  account: SAP
-  full_name: SAP/abap-file-formats
+  company: "SAP"
+  company_mapping_status: "verified catalogue account mapping; see provenance caveat in dossier where upstream publisher/maintainer differs"
+  account: "SAP"
+  full_name: "SAP/abap-file-formats"
   repository_id: 339325036
-  url: https://github.com/SAP/abap-file-formats
-  description: File formats that define and specify the file representation for ABAP development objects
-  default_branch: main
-  license_spdx: MIT
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2026-11-26T10:41:55Z'
-  stars: 116
-  readme_url: https://github.com/SAP/abap-file-formats/blob/main/README.md
-  readme_path: README.md
-  readme_sha: 1c931cafad21102dacfee9b27c874388d7ef02e7
+  url: "https://github.com/SAP/abap-file-formats"
+  default_branch: "main"
+  license_spdx: "MIT"
+  readme_url: "https://github.com/SAP/abap-file-formats/blob/main/README.md"
+  readme_sha: "1c931cafad21102dacfee9b27c874388d7ef02e7"
   manifest_paths:
-  - compatibility-check/package.json
-  - generate/package.json
+    - "generate/package.json"
+    - "compatibility-check/package.json"
+    - ".editorconfig"
+    - "docs/specification.md"
   source_files_inspected:
-  - compatibility-check/json-schema-diff.js
-  - json-validator.py
-  - scripts/check_abap_doc_casing.py
-  repository_tree:
-    status: captured
-    sha: 60865d119b558c0d086e46ad50469ac2eb0c9804
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "README.md"
+      - "docs/specification.md"
+      - "docs/json.md"
+      - "file-formats/*/README.md"
+      - "file-formats/*/*-v1.json"
+      - "generate/package.json"
+      - "generate/aff.mjs"
+      - "compatibility-check/package.json"
+      - ".editorconfig"
 analysis:
-  purpose: This project provides file format definitions of [ABAP repository objects][1].
-  why_used: File formats that define and specify the file representation for ABAP development objects
-  core_features: []
+  purpose: "SAP ABAP File Formats defines human-readable file representations for ABAP repository objects and supplies JSON schemas, interface type definitions and examples for supported ABAP object types. The goal is a complete, transparent representation that can be shared between developer tools."
+  why_used: "ABAP tooling authors and developers use the format definitions to exchange repository objects as files, enabling version control, code review, tool interoperability and integration with workflows such as ADT, gCTS and community tools such as abapGit."
+  core_features:
+    - name: "Object-specific file format catalog"
+      description: "Each supported ABAP object type has a dedicated folder with a format README, a JSON schema/version file, ABAP interface/type representation and example object files."
+      evidence:
+        - "https://github.com/SAP/abap-file-formats/blob/main/README.md"
+    - name: "Standardized filenames"
+      description: "The specification defines a filename pattern containing object name, object type, optional sub-object/content type and language, with namespaces represented in a portable form."
+      evidence:
+        - "https://github.com/SAP/abap-file-formats/blob/main/README.md"
+    - name: "Multiple ABAP content extensions"
+      description: "The documented representations cover `.abap`, `.abdl`, `.acds`, `.csn`, `.ddic`, `.json`, `.properties` and `.xdp` file types."
+      evidence:
+        - "https://github.com/SAP/abap-file-formats/blob/main/README.md"
+    - name: "Metadata separation"
+      description: "Each repository object includes a metadata JSON file for non-redundant values such as description text, original language and ABAP language version, while excluding system-specific dates/user/editor metadata."
+      evidence:
+        - "https://github.com/SAP/abap-file-formats/blob/main/README.md"
+    - name: "JSON Schema definitions"
+      description: "Versioned schema files define the structure of each object format; example files and ABAP interface types illustrate the serialized representation."
+      evidence:
+        - "https://github.com/SAP/abap-file-formats/blob/main/README.md"
+    - name: "Generated schema tooling"
+      description: "The `generate` package clones the companion `abap-file-formats-tools` repository, copies ABAP type/dependency sources and transpiles ABAP before generating JSON schemas."
+      evidence:
+        - "https://github.com/SAP/abap-file-formats/blob/main/README.md"
+    - name: "Compatibility checks"
+      description: "The `compatibility-check` package includes schema-diff tooling to validate changes and identify compatibility implications across format versions."
+      evidence:
+        - "https://github.com/SAP/abap-file-formats/blob/main/README.md"
+    - name: "Repository format conventions"
+      description: "The technical specification requires UTF-8 without BOM, LF line endings, final newline and two-space JSON indentation; `.editorconfig` reflects the formatting rules."
+      evidence:
+        - "https://github.com/SAP/abap-file-formats/blob/main/README.md"
   technology_stack:
     languages:
-    - ABAP
-    - Python
-    - JavaScript
-    frameworks_and_libraries: []
+      - "ABAP"
+      - "JSON Schema"
+      - "JavaScript (ES modules)"
+      - "Python (validation/scripts)"
+    frameworks_and_libraries:
+      - "ABAP file-format specification"
+      - "JSON Schema validation"
+      - "@abaplint transpiler/runtime"
     dependencies:
-    - '@abaplint/database-sqlite'
-    - '@abaplint/runtime'
-    - '@abaplint/transpiler-cli'
-    - '@actions/core'
-    - '@actions/exec'
-    - json-schema-diff
+      - "@abaplint/database-sqlite"
+      - "@abaplint/runtime"
+      - "@abaplint/transpiler-cli"
+      - "@actions/core"
+      - "json-schema-diff"
     build_and_package_tools:
-    - npm-compatible manifest
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: compatibility-check/json-schema-diff.js,
-    json-validator.py, scripts/check_abap_doc_casing.py'
-  setup_and_usage: []
-  limitations: []
+      - "Node.js and npm scripts"
+      - "ABAP transpilation helper from companion repository `SAP/abap-file-formats-tools`"
+      - "JSON Schema generation via `generate/aff.mjs`"
+      - "EditorConfig and JSON schema compatibility checks"
+    runtimes:
+      - "Node.js for generation/compatibility tooling"
+      - "ABAP development environment for consuming/generating ABAP type definitions"
+    databases_and_storage:
+      - "SQLite-backed @abaplint database dependency used by the transpiler toolchain; not the file format itself"
+    infrastructure:
+    platforms:
+      - "ABAP development systems/tools such as ADT and gCTS; JSON/file-based interchange and version-control environments"
+  architecture: "Architecture summary derived from README, manifests and selected source files; not exhaustively reverse engineered."
+  setup_and_usage:
+      - "Use the `file-formats/` directory to find the folder corresponding to the ABAP object type and read that format's README, versioned JSON schema, ABAP interface definition and example files."
+      - "Follow `docs/specification.md` for filename composition, file extensions, namespace normalization, metadata JSON, language tags and formatting requirements."
+      - "For schema generation, the `generate` package's npm scripts clone `SAP/abap-file-formats-tools`, copy dependencies/type sources and run the ABAP transpilation pipeline before invoking `generate/aff.mjs`."
+      - "The `compatibility-check` package provides JSON Schema diff/compatibility tooling; inspect its package scripts before changing published format definitions."
+      - "The README explicitly says the formats are still in an early phase and may change incompatibly without a new format version; SAP does not recommend them for productive use yet."
+      - "README, technical specification, JSON schema/object-type tree, generate/package.json, compatibility-check/package.json and the generation script were inspected; no schema generation, validation or downstream ABAP tooling import was executed."
+  limitations:
+      - "The README explicitly warns that the file formats are early-stage, may change incompatibly and are not recommended for productive use yet."
+      - "Not every ABAP repository object is necessarily represented; coverage depends on the object-type folders and schemas present in the current repository revision."
+      - "The generated schemas depend on a separate companion tools repository and ABAP-to-JavaScript transpilation pipeline; a missing or incompatible companion-tool revision can affect generation."
+      - "A JSON schema validation pass does not, by itself, prove that a serialized object can be imported into every ABAP system/version or that ADT, gCTS and abapGit all support the same object coverage."
+      - "No schema generation, format validation, ABAP serialization/deserialization or productive ABAP import was run."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No build, test, production runtime, deployment or integration validation was performed."
+      - "No comprehensive security or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/SAP/abap-file-formats/blob/main/README.md
-  path: README.md
-  blob_sha: 1c931cafad21102dacfee9b27c874388d7ef02e7
-  retrieved: true
-- type: manifest
-  path: compatibility-check/package.json
-  blob_sha: c8efea77440c2765021fb8124af9d81ac0193109
-  retrieved: true
-- type: manifest
-  path: generate/package.json
-  blob_sha: 39d4443b990c53f5d8252add5212b2c76c0c18b7
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    ABAP: 636769
-    Python: 19856
-    JavaScript: 5171
-- type: Git tree
-  status: captured
-  sha: 60865d119b558c0d086e46ad50469ac2eb0c9804
-  truncated: false
-- type: source_file
-  path: compatibility-check/json-schema-diff.js
-  blob_sha: 8f8a629dbe4c7434d13a634c3f9f7b225d772ac2
-  retrieved: true
-- type: source_file
-  path: json-validator.py
-  blob_sha: 5c17c915aec0decc63b01a28b1620e533e22d494
-  retrieved: true
-- type: source_file
-  path: scripts/check_abap_doc_casing.py
-  blob_sha: 415d032bc071dd143da8d1b13bd6abc237946b52
-  retrieved: true
+  - type: README
+    url: "https://github.com/SAP/abap-file-formats/blob/main/README.md"
+    retrieved: true
+  - type: manifests_and_documentation
+    paths:
+      - "generate/package.json"
+      - "compatibility-check/package.json"
+      - ".editorconfig"
+      - "docs/specification.md"
+    retrieved: true
+  - type: selected_source_files
+    paths:
+      - "README.md"
+      - "docs/specification.md"
+      - "docs/json.md"
+      - "file-formats/*/README.md"
+      - "file-formats/*/*-v1.json"
+      - "generate/package.json"
+      - "generate/aff.mjs"
+      - "compatibility-check/package.json"
+      - ".editorconfig"
+    retrieved: true
