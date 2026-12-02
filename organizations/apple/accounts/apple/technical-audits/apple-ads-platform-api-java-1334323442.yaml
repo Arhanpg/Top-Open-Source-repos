@@ -1,103 +1,127 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-26T22:48:05+00:00'
-evidence_fingerprint: 998cf473fa17d4422fddebdc097f03de80796317be9f151f43d229d1c7b013d0
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary build/dependency metadata and selected implementation files inspected; no build, tests, runtime, API calls, deployment or inference executed."
+confidence: high
 repository_metadata:
-  company: Apple
-  account: apple
-  full_name: apple/apple-ads-platform-api-java
+  company: "Apple"
+  company_mapping_status: "verified account mapping; product-support status or special licensing is described in the dossier"
+  account: "apple"
+  full_name: "apple/apple-ads-platform-api-java"
   repository_id: 1334323442
-  url: https://github.com/apple/apple-ads-platform-api-java
-  description: A Java client library for the Apple Ads Platform API
-  default_branch: main
-  license_spdx: MIT
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2026-10-13T17:20:01Z'
-  stars: 3
-  readme_url: https://github.com/apple/apple-ads-platform-api-java/blob/main/README.md
-  readme_path: README.md
-  readme_sha: 314f06c9c9c56c791d02a22ac3d77787192cdbdd
+  url: "https://github.com/apple/apple-ads-platform-api-java"
+  default_branch: "main"
+  license_spdx: "MIT"
+  readme_url: "https://github.com/apple/apple-ads-platform-api-java/blob/main/README.md"
+  readme_sha: "314f06c9c9c56c791d02a22ac3d77787192cdbdd"
   manifest_paths:
-  - build.gradle
+    - "build.gradle"
+    - "gradle.properties"
   source_files_inspected:
-  - src/main/java/com/apple/ads/api/AppleAdsApi.java
-  - src/main/java/com/apple/ads/auth/AccessTokenFetcher.java
-  - src/main/java/com/apple/ads/auth/AccessTokenInterceptor.java
-  - src/main/java/com/apple/ads/auth/AccessTokenProvider.java
-  repository_tree:
-    status: captured
-    sha: 716c05d5973ccc5e499ae3b99312817bff3b9735
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "src/main/java/com/apple/ads/api/AppleAdsApi.java"
+      - "src/main/java/com/apple/ads/factory/AppleAdsApiClientBuilder.java"
+      - "src/main/java/com/apple/ads/auth/AccessTokenFetcher.java"
+      - "src/main/java/com/apple/ads/auth/AppleAdsAuthenticator.java"
+      - "src/main/java/com/apple/ads/auth/AccessTokenInterceptor.java"
 analysis:
-  purpose: A Java client library for the Apple Ads Platform API
-  why_used: A Java client library for the Apple Ads Platform API
-  core_features: []
+  purpose: "Apple Ads Platform API Java is a Java 21+ client library that builds authenticated Retrofit clients for Apple's Ads Platform API, including campaign, ad group, ad, keyword, creative, reporting, recommendation and advertiser-resource endpoints."
+  why_used: "Java applications use it to integrate with Apple Ads Platform API while delegating OAuth client-credentials handling, access-token attachment/refresh, HTTP serialization and endpoint binding to a reusable client library."
+  core_features:
+    - name: "Retrofit API client surface"
+      description: "`AppleAdsApi` defines typed Retrofit endpoints for advertiser accounts, campaigns, ad groups, ads, creatives, keywords, locations, product pages, eligibility, reporting, recommendations and related resources."
+      evidence:
+        - "https://github.com/apple/apple-ads-platform-api-java/blob/main/README.md"
+    - name: "OAuth client-credentials flow"
+      description: "`AppleAdsApiClientBuilder` supports private-key client-secret generation, a caller-supplied ClientSecretProvider or a custom AccessTokenProvider."
+      evidence:
+        - "https://github.com/apple/apple-ads-platform-api-java/blob/main/README.md"
+    - name: "Token refresh and bearer authentication"
+      description: "AccessTokenFetcher requests OAuth access tokens with the `searchadsorg` scope; AccessTokenInterceptor attaches bearer tokens and AppleAdsAuthenticator refreshes stale tokens following 401 responses, with bounded retry attempts."
+      evidence:
+        - "https://github.com/apple/apple-ads-platform-api-java/blob/main/README.md"
+    - name: "HTTP client customization"
+      description: "Builder options customize OkHttp clients/interceptors, request logging and connect/read/write/call timeouts; credential-bearing auth request bodies cannot be logged at BODY level."
+      evidence:
+        - "https://github.com/apple/apple-ads-platform-api-java/blob/main/README.md"
+    - name: "Typed API request/response models"
+      description: "The generated API interface binds endpoints to typed model classes for campaigns, keywords, creatives, reports, advertiser resources and other API surfaces."
+      evidence:
+        - "https://github.com/apple/apple-ads-platform-api-java/blob/main/README.md"
+    - name: "Thread-safe client construction"
+      description: "The README documents the resulting client as thread-safe and recommends sharing one instance to benefit from connection pooling and reduce authorization-server calls."
+      evidence:
+        - "https://github.com/apple/apple-ads-platform-api-java/blob/main/README.md"
+    - name: "Build, test and dependency-check tasks"
+      description: "Gradle configures Java 21, Maven publishing/signing, Spotless, JaCoCo, JUnit 5, Mockito and OWASP dependency-check reporting."
+      evidence:
+        - "https://github.com/apple/apple-ads-platform-api-java/blob/main/README.md"
   technology_stack:
     languages:
-    - Java
-    - Mustache
-    - Shell
-    frameworks_and_libraries: []
-    dependencies: []
+      - "Java"
+    frameworks_and_libraries:
+      - "Retrofit 3.0.0"
+      - "OkHttp 5.4.0"
+      - "Jackson"
+      - "Nimbus JOSE + JWT"
+      - "Bouncy Castle"
+      - "SLF4J"
+    dependencies:
+      - "retrofit"
+      - "retrofit Jackson/scalar converters"
+      - "jackson-core/databind/annotations/jsr310"
+      - "okhttp/logging-interceptor"
+      - "nimbus-jose-jwt"
+      - "bcprov/bcpkix-jdk18on"
+      - "Jakarta Annotation/Validation APIs"
+      - "Swagger annotations"
     build_and_package_tools:
-    - Gradle build file
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/apple/ads/api/AppleAdsApi.java,
-    src/main/java/com/apple/ads/auth/AccessTokenFetcher.java, src/main/java/com/apple/ads/auth/AccessTokenInterceptor.java,
-    src/main/java/com/apple/ads/auth/AccessTokenProvider.java'
+      - "Gradle"
+      - "Java toolchain 21"
+      - "Maven Publish"
+      - "Gradle Signing"
+      - "Spotless 6.25.0"
+      - "JaCoCo"
+      - "JUnit Jupiter 5.14.0"
+      - "Mockito 5.23.0"
+      - "OWASP Dependency-Check 12.2.2"
+    runtimes:
+      - "Java 21 or newer"
+    databases_and_storage:
+    infrastructure:
+      - "Apple Ads Platform API"
+      - "Apple ID OAuth authorization endpoint"
+    platforms:
+      - "JVM applications"
+  architecture: "Project architecture summarized from upstream documentation, build metadata and selected implementation files; not exhaustively reverse engineered."
   setup_and_usage:
-  - 'Installation: Install this library from the Central Repository ("Maven Central"). The coordinates'
-  - 'Installation: are below. Like nearly any software dependency, you should pin a specific version'
-  - 'Installation: and update it only when you explicitly intend to do so.'
-  - 'Installation: Gradle (build.gradle):'
-  - 'Installation: implementation "com.apple.ads:apple-ads-platform:VERSION"'
-  - 'Installation: This library requires Java 21 or newer.'
-  - 'Getting Started: This library makes it easy to create a Retrofit2'
-  - 'Getting Started: instance that is ready to call the Apple Ads Platform API.'
+      - "Add the `com.apple.ads:apple-ads-platform` dependency from Maven Central using a pinned released version, as the README recommends."
+      - "Create an `AppleAdsApi` client with `AppleAdsApiClientBuilder.withPrivateKey(...)`, `withPrivateKeyPath(...)`, `withClientSecretProvider(...)` or `withAccessTokenProvider(...)` depending on the application's credential model."
+      - "Store client/private-key material in a secure secret-management mechanism; do not hard-code credentials in source code."
+      - "Use the generated typed methods on `AppleAdsApi` for API operations such as campaigns, ad groups, keywords, creatives, reports and recommendations."
+      - "The build uses Java 21 and Gradle; README, build.gradle, gradle.properties, AppleAdsApi.java, AppleAdsApiClientBuilder.java, AccessTokenFetcher.java, AppleAdsAuthenticator.java and AccessTokenInterceptor.java were inspected; no Gradle build, OAuth call or Ads API request was performed."
   limitations:
-  - 'Apple Ads Platform API Java: A Java client library for the Apple Ads Platform API'
+      - "The library requires Java 21 or newer and valid Apple Ads credentials/permissions; API operations remain subject to Apple's account access and API rules."
+      - "Private keys and client secrets are high-value credentials; the README advises keeping them secure and the client deliberately restricts BODY logging for auth requests."
+      - "The client handles authentication and HTTP requests but does not itself provide an advertising dashboard, data warehouse or database."
+      - "The library's generated endpoint surface mirrors the Apple Ads API; feature availability and model requirements depend on the external API version."
+      - "No Maven/Gradle build, unit test, OAuth authentication, campaign operation or live API request was executed."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No complete build/test/runtime/deployment validation was performed."
+      - "No exhaustive security or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/apple/apple-ads-platform-api-java/blob/main/README.md
-  path: README.md
-  blob_sha: 314f06c9c9c56c791d02a22ac3d77787192cdbdd
-  retrieved: true
-- type: manifest
-  path: build.gradle
-  blob_sha: e0ce82afc6e21f9872d2b077331599bdc8f36490
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Java: 2691299
-    Mustache: 3619
-    Shell: 3331
-- type: Git tree
-  status: captured
-  sha: 716c05d5973ccc5e499ae3b99312817bff3b9735
-  truncated: false
-- type: source_file
-  path: src/main/java/com/apple/ads/api/AppleAdsApi.java
-  blob_sha: 9f4115bbaf12a21f8a40fb6de51767c852fce308
-  retrieved: true
-- type: source_file
-  path: src/main/java/com/apple/ads/auth/AccessTokenFetcher.java
-  blob_sha: 68333a586f688cd921edbd2d11077c428cbc3d50
-  retrieved: true
-- type: source_file
-  path: src/main/java/com/apple/ads/auth/AccessTokenInterceptor.java
-  blob_sha: 91ee75792f7a691021af723d8f188e53f53b5237
-  retrieved: true
-- type: source_file
-  path: src/main/java/com/apple/ads/auth/AccessTokenProvider.java
-  blob_sha: 0c8b1c0fd776feb229ccc508092b09ca8034c86f
-  retrieved: true
+  - type: README
+    url: "https://github.com/apple/apple-ads-platform-api-java/blob/main/README.md"
+    retrieved: true
+  - type: manifests
+    paths:
+      - "build.gradle"
+      - "gradle.properties"
+    retrieved: true
+  - type: selected_source_files
+    paths:
+      - "src/main/java/com/apple/ads/api/AppleAdsApi.java"
+      - "src/main/java/com/apple/ads/factory/AppleAdsApiClientBuilder.java"
+      - "src/main/java/com/apple/ads/auth/AccessTokenFetcher.java"
+      - "src/main/java/com/apple/ads/auth/AppleAdsAuthenticator.java"
+      - "src/main/java/com/apple/ads/auth/AccessTokenInterceptor.java"
+    retrieved: true
