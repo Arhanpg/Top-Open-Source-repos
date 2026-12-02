@@ -1,64 +1,66 @@
 # SAP/cap-operator
 
 - Company: SAP
-- Account: SAP
+- GitHub account: [SAP](https://github.com/SAP)
 - Repository: https://github.com/SAP/cap-operator
-- Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-12-01T23:12:22+00:00
+- Default branch inspected: main
+- Repository ID: 664629707
+- License: Apache-2.0
+- Audit status: manual_reviewed
+- Manual review scope: upstream README, primary build/package metadata and selected implementation files inspected; no build, tests, hardware/device session, API call, cluster deployment or runtime validation executed.
+- Confidence: high for documented project purpose/features; medium for compatibility and dependency interpretation.
 
 ## Project purpose
 
-CAP Operator manages the lifecycle operations involved in running multi-tenant CAP applications on Kubernetes clusters, primarily project "Gardener" managed clusters.
+SAP CAP Operator is a Kubernetes operator that manages lifecycle operations for multi-tenant SAP Cloud Application Programming Model (CAP) applications, primarily on Gardener-managed Kubernetes clusters.
 
 ## Why this project is used
 
-CAP Operator manages and automates the lifecycle of multi-tenant SAP Cloud Application Programming Model (CAP) based applications on Kubernetes.
+Platform operators use it to declaratively manage CAP application versions, deployments, tenant provisioning/upgrading/deprovisioning, domain and subscription resources, certificates, DNS and related Kubernetes resources through CAP-specific custom resource definitions.
 
 ## Core features
 
-No separately supported feature list extracted.
+- **CAP custom resources and reconciliation:** The controller reconciles CAPApplication, CAPApplicationVersion, CAPTenant and CAPTenantOperation resources and updates their status/conditions as deployment and tenant operations progress.
+- **Application version deployment:** The CAPApplicationVersion reconciler validates required BTP service secrets, prepares owner references/finalizers and coordinates workload/service deployment resources, jobs and readiness status.
+- **Multi-tenant lifecycle operations:** The CAPTenant controller manages tenant provisioning, upgrading and deprovisioning operations, maps operation results into tenant state, and handles status/events/retries.
+- **Tenant operation execution:** The CAPTenantOperation reconciler tracks multi-step operations, creates/tracks Kubernetes Jobs and updates operation status through processing/completed/failed states.
+- **Domain, DNS and certificate integration:** The operator coordinates application domain references, Gardener DNS management, cert-manager and Gardener certificate-management resources.
+- **Service mesh and networking resources:** The controller imports Istio clients and reconciles networking-related resources including virtual services and network policies as part of CAP application/tenant lifecycle.
+- **Prometheus/operator observability:** Uses Prometheus Operator APIs and client metrics/work queues to expose controller reconciliation telemetry.
+- **Helm-based deployment and CRDs:** The README points to the separate CAP Operator Lifecycle repository for the Helm chart and states that CRDs can be applied from this repository's `crds` directory.
 
 ## Technology stack
 
-- Languages: Go, HTML, Go Template, Makefile, Dockerfile, Shell, SCSS
-- Frameworks/libraries: Unknown / not established
-- Dependency names: @docsy/theme, cel.dev/expr, github.com/MicahParks/jwkset, github.com/MicahParks/keyfunc/v3, github.com/antlr4-go/antlr/v4, github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cert-manager/cert-manager, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/fxamacker/cbor/v2, github.com/gardener/cert-management, github.com/gardener/cert-management/pkg/apis, github.com/gardener/external-dns-management, github.com/gardener/gardener/pkg/apis, github.com/go-logr/logr, github.com/go-logr/zapr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/fileutils, github.com/go-openapi/swag/jsonutils, github.com/go-openapi/swag/loading, github.com/go-openapi/swag/mangling, github.com/go-openapi/swag/netutils, github.com/go-openapi/swag/pools, github.com/go-openapi/swag/stringutils, github.com/go-openapi/swag/typeutils, github.com/go-openapi/swag/yamlutils, github.com/go-task/slim-sprig/v3, github.com/golang-jwt/jwt/v5, github.com/golang/protobuf, github.com/google/cel-go, github.com/google/gnostic-models, github.com/google/go-cmp, github.com/google/uuid, github.com/inconshreveable/mousetrap, github.com/json-iterator/go, github.com/lestrrat-go/jwx/v4, github.com/lestrrat-go/option/v3, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/munnerz/goautoneg, github.com/pandatix/go-abnf, github.com/pmezard/go-difflib, github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring, github.com/prometheus-operator/prometheus-operator/pkg/client, github.com/prometheus/client_golang, github.com/prometheus/client_model, github.com/prometheus/common, github.com/prometheus/procfs, github.com/spf13/cobra, github.com/spf13/pflag, github.com/x448/float16, go.opentelemetry.io/otel, go.opentelemetry.io/otel/trace, go.uber.org/multierr, go.uber.org/zap, go.yaml.in/yaml/v2, go.yaml.in/yaml/v3, golang.org/x/exp, golang.org/x/mod, golang.org/x/net, golang.org/x/oauth2, golang.org/x/sync, golang.org/x/sys, golang.org/x/term, golang.org/x/text, golang.org/x/time, google.golang.org/genproto/googleapis/api, google.golang.org/genproto/googleapis/rpc, google.golang.org/protobuf, gopkg.in/evanphx/json-patch.v4, gopkg.in/inf.v0, istio.io/api, istio.io/client-go, k8s.io/api, k8s.io/apiextensions-apiserver, k8s.io/apimachinery, k8s.io/apiserver, k8s.io/client-go, k8s.io/component-base, k8s.io/klog/v2, k8s.io/kube-openapi, k8s.io/utils, sass-embedded, sigs.k8s.io/controller-runtime, sigs.k8s.io/gateway-api, sigs.k8s.io/json, sigs.k8s.io/randfill, sigs.k8s.io/structured-merge-diff/v6, sigs.k8s.io/yaml
-- Build/package tools: Docker build configuration, Go module manifest, npm-compatible manifest
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
-
-## Architecture
-
-Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/controller/main.go, cmd/web-hooks/main.go, cmd/controller/tmp.go, cmd/server/internal/certificate-check.go
+- Languages: Go, TypeScript/JavaScript for the documentation website, YAML
+- Frameworks/libraries: Kubernetes controller-runtime and client-go; Gardener APIs and client libraries; cert-manager; Istio; Prometheus Operator; Kubernetes Custom Resource Definitions
+- Dependencies: Kubernetes API/client-go/apimachinery/apiextensions v0.37.3, sigs.k8s.io/controller-runtime v0.25.3, Gardener cert-management and external-dns-management clients, cert-manager v1.21.3, Istio client-go/API v1.32.0, Prometheus Operator API/client v0.95.2, Prometheus client_golang v1.25.0, Zap logging, JWT/JWK libraries
+- Build/package tools: Go modules; Go 1.27.4 module directive; Docker build/controller image; Helm chart maintained in separate cap-operator-lifecycle repository; npm for website
+- Runtimes: Go 1.27.4 or compatible toolchain; Kubernetes API server
+- Databases/storage: Not established / not applicable
+- Infrastructure: Gardener-managed Kubernetes clusters; cert-manager and Gardener certificate management; Gardener external DNS management; Istio service mesh; Prometheus Operator
+- Platforms: Kubernetes clusters; Gardener-based multi-tenant CAP platform
 
 ## Setup and usage
 
-No setup information established.
+- The README directs operators to deploy CAP Operator using the Helm chart in the separate `sap/cap-operator-lifecycle` repository and apply the CRDs supplied in this repository's `crds` directory.
+- Review the required cluster integrations and permissions for Gardener, cert-manager, Gardener certificate management, external DNS, Istio and Prometheus before deploying the operator.
+- Define CAP custom resources for applications, versions, tenants and tenant operations in accordance with the external CAP Operator documentation; the controller reconciles those resources and exposes status conditions/events.
+- The root `go.mod` declares Go 1.27.4 and Kubernetes/controller-runtime dependencies; build/controller Dockerfile is present. The website package is a separate documentation frontend.
+- README, go.mod, CAP application/version/tenant/tenant-operation reconciliation files, controller orchestrator and deployment/Docker metadata were inspected; no Go build, CRD apply, cluster deployment or tenant lifecycle operation was executed.
 
 ## Limitations and caveats
 
-No explicit limitations extracted; this does not mean none exist.
+- The README provides only a short overview and delegates installation and usage details to external CAP Operator documentation and the separate lifecycle/Helm repository; the complete supported deployment matrix was not independently established here.
+- This is a cluster-level operator that requires Kubernetes API privileges and the relevant Gardener, cert-manager, DNS, Istio and Prometheus integrations; it is not a standalone CAP runtime or application framework.
+- The inspected go.mod requires Go 1.27.4 and current Kubernetes API/controller-runtime versions; use a matching toolchain and compatible cluster dependencies.
+- Reconciliation is asynchronous and status-driven: CAP service secrets, domain references, application versions, tenant operations and associated resources must reach valid states before an application/tenant is ready.
+- No cluster installation, Helm deployment, CRD application, CAP application creation, tenant provisioning, certificate issuance or DNS integration test was run.
 
 ## Evidence and provenance
 
-- README: https://github.com/SAP/cap-operator/blob/main/README.md
-- README SHA: 42b7f2620570e330ad6984dd6a061e4450e75389
-- Manifests: go.mod, hack/Makefile, website/package.json, build/controller/Dockerfile, build/server/Dockerfile, build/web-hooks/Dockerfile
-- Sampled source files: cmd/controller/main.go, cmd/web-hooks/main.go, cmd/controller/tmp.go, cmd/server/internal/certificate-check.go
-- Git tree state: captured
-- Evidence fingerprint: ddd48c6e36226426549f91ae58e7d9c5b8c38b1019eac2f7e24045c9eae291a2
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+- Upstream README: https://github.com/SAP/cap-operator/blob/main/README.md
+- README blob SHA recorded in catalogue evidence: `42b7f2620570e330ad6984dd6a061e4450e75389`
+- Manifests/build metadata inspected: go.mod, build/controller/Dockerfile, website/package.json
+- Selected implementation files inspected: go.mod, cmd/controller/main.go, internal/controller/controller.go, internal/controller/reconcile-capapplication.go, internal/controller/reconcile-capapplicationversion.go, internal/controller/reconcile-captenant.go, internal/controller/reconcile-captenantoperation.go, build/controller/Dockerfile, website/package.json
+- Company/account mapping: verified in `config/company_accounts.csv`.
+- This is a manual README/manifest/selected-source review, not an exhaustive source-code, build, test, integration, security, deployment or performance audit.
