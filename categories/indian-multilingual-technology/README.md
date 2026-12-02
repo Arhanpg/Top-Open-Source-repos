@@ -17,13 +17,13 @@ Each repository has an individual Markdown dossier. The seven Batch 1 dossiers r
 | [codewithsushil/sarvam.ai](developer-examples/codewithsushil__sarvam.ai.md) | developer-examples | Batch 2 README-only |
 | [ai4bharat/anudesh](education-and-language-learning/ai4bharat__anudesh.md) | education-and-language-learning | Batch 2 manual audit |
 | [ai4bharat/indiccontexteval](evaluation/ai4bharat__indiccontexteval.md) | evaluation | Batch 2 README-only |
-| [ai4bharat/indicifeval](evaluation/ai4bharat__indicifeval.md) | evaluation | Preliminary README review |
+| [ai4bharat/indicifeval](evaluation/ai4bharat__indicifeval.md) | evaluation | Batch 2 manual audit |
 | [sarvamai/llm_intent_entity](intent-and-entity/sarvamai__llm_intent_entity.md) | intent-and-entity | Batch 2 manual audit |
 | [ai4bharat/indicnlp_catalog](language-resource-catalogues/ai4bharat__indicnlp_catalog.md) | language-resource-catalogues | Batch 2 manual audit |
 | [ai4bharat/milu](language-understanding/ai4bharat__milu.md) | language-understanding | Batch 2 manual audit |
 | [ai4bharat/indicllmsuite](llm-data-and-training/ai4bharat__indicllmsuite.md) | llm-data-and-training | Static report audit (55) |
 | [sarvamai/sarvam-mcp](mcp-integrations/sarvamai__sarvam-mcp.md) | mcp-integrations | Batch 2 manual audit |
-| [shobhit-nagpal/sarvam-mcp-server](mcp-integrations/shobhit-nagpal__sarvam-mcp-server.md) | mcp-integrations | Preliminary README review |
+| [shobhit-nagpal/sarvam-mcp-server](mcp-integrations/shobhit-nagpal__sarvam-mcp-server.md) | mcp-integrations | Batch 2 manual audit |
 | [masakhane-io/masakhane-nlu](multilingual-nlp/masakhane-io__masakhane-nlu.md) | multilingual-nlp | Static report audit (55) |
 | [l3cube-pune/indic-nlp](nlp/l3cube-pune__indic-nlp.md) | nlp | Static report audit (55) |
 | [anoopkunchukuttan/indic_nlp_library](nlp-libraries/anoopkunchukuttan__indic_nlp_library.md) | nlp-libraries | Batch 2 manual audit |
