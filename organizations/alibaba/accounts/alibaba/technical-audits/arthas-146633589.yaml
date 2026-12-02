@@ -1,0 +1,83 @@
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "README content inspected; build manifests and source implementation not inspected; no JVM was attached."
+confidence: medium
+repository_metadata:
+  company: "Alibaba"
+  company_mapping_status: "mapping unverified in catalogue configuration"
+  account: "alibaba"
+  full_name: "alibaba/arthas"
+  repository_id: 146633589
+  url: "https://github.com/alibaba/arthas"
+  default_branch: "master"
+  readme_url: "https://github.com/alibaba/arthas/blob/master/README.md"
+  manifest_url: "Not inspected"
+analysis:
+  purpose: "Arthas is a Java application diagnostic and troubleshooting tool that allows developers to inspect and troubleshoot a running JVM process without restarting it or changing application code."
+  why_used: "It is intended for diagnosing production Java issues in place, such as class-loading conflicts, slow methods, resource bottlenecks and unexpected runtime behaviour."
+  core_features:
+    - name: "Class and classloader inspection"
+      description: "Can check whether a class is loaded, locate its source and display classloader statistics/hierarchies."
+      evidence:
+        - "https://github.com/alibaba/arthas/blob/master/README.md"
+    - name: "Bytecode decompilation"
+      description: "Can decompile a loaded class to inspect the code currently running in the JVM."
+      evidence:
+        - "https://github.com/alibaba/arthas/blob/master/README.md"
+    - name: "Method invocation diagnostics"
+      description: "Can display method parameters, return values, exceptions and caller stack traces."
+      evidence:
+        - "https://github.com/alibaba/arthas/blob/master/README.md"
+    - name: "Method tracing and profiling"
+      description: "Can trace nested method calls and slow sub-invocations, monitor QPS/response time/success rates and produce profiler/Flame Graph output."
+      evidence:
+        - "https://github.com/alibaba/arthas/blob/master/README.md"
+    - name: "Runtime metrics"
+      description: "Can inspect thread states, CPU usage and garbage-collection statistics."
+      evidence:
+        - "https://github.com/alibaba/arthas/blob/master/README.md"
+    - name: "Heap object inspection"
+      description: "Supports retrieving heap objects that are instances of a specified class."
+      evidence:
+        - "https://github.com/alibaba/arthas/blob/master/README.md"
+    - name: "Interactive and remote access"
+      description: "Supports interactive CLI with auto-completion, telnet and WebSocket access for local/remote diagnostics."
+      evidence:
+        - "https://github.com/alibaba/arthas/blob/master/README.md"
+  technology_stack:
+    languages:
+      - "Not established as a runtime language from the inspected evidence"
+    frameworks_and_libraries:
+      - "Not explicitly established"
+    dependencies:
+      - "Not exhaustively inventoried"
+    build_and_package_tools:
+      - "Distribution: README documents `arthas-boot.jar` and an installation shell script."
+    runtimes:
+      - "Language/runtime: Java/JVM diagnostic tooling; README states the 4.x release line supports JDK 8+ including JDK 17, 21 and 25."
+    databases_and_storage:
+      - "Not established from inspected evidence"
+    infrastructure:
+      - "Not established from inspected evidence"
+    platforms:
+      - "Platforms: README lists Linux, macOS and Windows support."
+  architecture: "Logical structure summarized from upstream README and any listed manifest; implementation internals were not source-reviewed."
+  setup_and_usage:
+    - "README recommends downloading `arthas-boot.jar` and starting it with `java -jar arthas-boot.jar`."
+    - "README also documents a one-line installer for Linux/Unix/macOS."
+  limitations:
+    - "Arthas attaches to live JVM processes and exposes powerful diagnostic operations; use only with appropriate operational authorization."
+    - "The project documentation states it does not suspend existing threads, but this claim was not independently tested."
+    - "No JVM was attached and no diagnostic command was run during this review."
+  unknowns:
+    - "Implementation source files were not exhaustively reviewed."
+    - "Build/test status and runtime behaviour were not verified."
+    - "Company-account mapping remains unverified in catalogue configuration."
+evidence_sources:
+  - type: README
+    url: "https://github.com/alibaba/arthas/blob/master/README.md"
+    retrieved: true
+  - type: manifest
+    url: "Not inspected"
+    retrieved: false
