@@ -43,23 +43,23 @@ analysis:
   - name: "Syntax highlighting"
     description: "Supports over 120 languages and imported TextMate/Sublime language definitions."
     evidence:
-    - "Upstream README: organizations/amazon/accounts/ajaxorg/technical-audits/ace-1028340.md"
+    - "Upstream README: https://github.com/ajaxorg/ace/blob/master/Readme.md"
   - name: "Themes"
     description: "Includes over 20 themes with support for imported theme definitions."
     evidence:
-    - "Upstream README: organizations/amazon/accounts/ajaxorg/technical-audits/ace-1028340.md"
+    - "Upstream README: https://github.com/ajaxorg/ace/blob/master/Readme.md"
   - name: "Editing and navigation"
     description: "Includes indent/outdent, line wrapping, code folding, multiple cursors, Vim/Emacs key bindings and matching-parenthesis highlighting."
     evidence:
-    - "Upstream README: organizations/amazon/accounts/ajaxorg/technical-audits/ace-1028340.md"
+    - "Upstream README: https://github.com/ajaxorg/ace/blob/master/Readme.md"
   - name: "Search and validation"
     description: "Supports regular-expression search/replace and live syntax checking for documented languages."
     evidence:
-    - "Upstream README: organizations/amazon/accounts/ajaxorg/technical-audits/ace-1028340.md"
+    - "Upstream README: https://github.com/ajaxorg/ace/blob/master/Readme.md"
   - name: "Embedding API"
     description: "Mounts into an HTML element and is controlled through JavaScript modules."
     evidence:
-    - "Upstream README: organizations/amazon/accounts/ajaxorg/technical-audits/ace-1028340.md"
+    - "Upstream README: https://github.com/ajaxorg/ace/blob/master/Readme.md"
   technology_stack:
     languages:
     - JavaScript
@@ -92,7 +92,9 @@ analysis:
     - standard-version
     - typescript
     build_and_package_tools:
-    - npm-compatible manifest
+    - "Node.js"
+    - "npm"
+    - "DryIce"
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -102,7 +104,7 @@ analysis:
   setup_and_usage: []
   limitations: []
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
+  - Feature summaries were added from the upstream README; selected source files were not exhaustively reviewed and execution was not tested.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
 evidence_sources:
