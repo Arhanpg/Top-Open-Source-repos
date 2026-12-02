@@ -6,8 +6,10 @@ Company account: [intel](https://github.com/intel)
 
 | Repository | Purpose | Audit |
 |---|---|---|
-| — | No repository-level README audit has been added yet. | Pending |
+| [intel/hyperscan](https://github.com/intel/hyperscan) | Native high-performance multi-regex matching library with stream matching and a C API. | [Manual technical dossier](../accounts/intel/technical-audits/hyperscan-42895929.md) |
 
 ## Completeness
 
 Do not treat this file as exhaustive until the full public repository listing for the verified company account has been retrieved with pagination and reconciled against these README-audited records.
+
+> Attribution note: the GitHub owner is the account shown in the repository URL. The company-to-account mapping remains marked unverified in the catalogue configuration; see the dossier's attribution caveat.
