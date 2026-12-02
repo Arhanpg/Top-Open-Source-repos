@@ -37,9 +37,29 @@ repository_metadata:
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: Ace (Ajax.org Cloud9 Editor) ============================
-  why_used: Ace (Ajax.org Cloud9 Editor)
-  core_features: []
+  purpose: "Ace is a standalone embeddable browser-based code editor written in JavaScript for web pages and JavaScript applications."
+  why_used: "Provides a customizable source-code editing component that can be embedded in web applications."
+  core_features:
+  - name: "Syntax highlighting"
+    description: "Supports over 120 languages and imported TextMate/Sublime language definitions."
+    evidence:
+    - "Upstream README: organizations/amazon/accounts/ajaxorg/technical-audits/ace-1028340.md"
+  - name: "Themes"
+    description: "Includes over 20 themes with support for imported theme definitions."
+    evidence:
+    - "Upstream README: organizations/amazon/accounts/ajaxorg/technical-audits/ace-1028340.md"
+  - name: "Editing and navigation"
+    description: "Includes indent/outdent, line wrapping, code folding, multiple cursors, Vim/Emacs key bindings and matching-parenthesis highlighting."
+    evidence:
+    - "Upstream README: organizations/amazon/accounts/ajaxorg/technical-audits/ace-1028340.md"
+  - name: "Search and validation"
+    description: "Supports regular-expression search/replace and live syntax checking for documented languages."
+    evidence:
+    - "Upstream README: organizations/amazon/accounts/ajaxorg/technical-audits/ace-1028340.md"
+  - name: "Embedding API"
+    description: "Mounts into an HTML element and is controlled through JavaScript modules."
+    evidence:
+    - "Upstream README: organizations/amazon/accounts/ajaxorg/technical-audits/ace-1028340.md"
   technology_stack:
     languages:
     - JavaScript
