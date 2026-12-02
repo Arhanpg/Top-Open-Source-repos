@@ -4,52 +4,47 @@ url: https://github.com/unslothai/unsloth
 category: ai-machine-learning
 subcategory: llm-fine-tuning
 source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
-audit_status: preliminary_readme_review
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, pyproject.toml, LICENSE and optional dependency groups inspected
 ---
 
 # unslothai/unsloth
 
-**Repository:** [unslothai/unsloth](https://github.com/unslothai/unsloth)  
-**Category:** ai-machine-learning / llm-fine-tuning  
-**Source:** Batch 1 discovery queue (unaudited before this pass).  
-**Dossier status:** Preliminary README review; no manifest or source-file audit performed.
-
-## What it does
-
-Unsloth is the first desktop app to run and train models. Download the native Unsloth Desktop app for your operating system: Download from [Unsloth](https://unsloth.ai/download) or [GitHub Releases](https://github.com/unslothai/unsloth/releases). Or if you prefer to install manually:
-
-## Core features
-
-- **⚡ Get started** (README section; details need a deeper pass)
-- **⭐ Features** (README section; details need a deeper pass)
-- **Run & Build with AI** (README section; details need a deeper pass)
-- **Train & Deploy** (README section; details need a deeper pass)
-- **🚀 Unsloth Start** (README section; details need a deeper pass)
-- **📥 Install** (README section; details need a deeper pass)
-- **Unsloth Desktop (recommended)** (README section; details need a deeper pass)
-- **Unsloth Studio (web UI)** (README section; details need a deeper pass)
-- **for a public Cloudflare HTTPS link: use  -e UNSLOTH_STUDIO_SECURE=1  instead of -p 8000:8000, and  -p 127.0.0.1:8888:8888  instead of -p 8888:8888** (README section; details need a deeper pass)
-- **Unsloth Core (code-based)** (README section; details need a deeper pass)
-- **📒 Free Notebooks** (README section; details need a deeper pass)
-- **📥 Advanced Installation** (README section; details need a deeper pass)
-- **💚 Community and Links** (README section; details need a deeper pass)
-- **Citation** (README section; details need a deeper pass)
+**GitHub:** [https://github.com/unslothai/unsloth](https://github.com/unslothai/unsloth)  
+**Category:** AI and machine learning / LLM fine-tuning and local model tooling  
+**Default branch:** `main`  
+**Audit status:** Manual static review of README, package metadata, optional dependency groups and license. No installation, model run or speed benchmark was performed.
 
 ## Technology stack
 
-- Technologies/frameworks mentioned by README: PyTorch, Python, CUDA, ROCm, Hugging Face Transformers, MLX, Docker.
-- This is a keyword extraction, not confirmation that every mentioned technology is a direct dependency or production runtime.
+- **Language/runtime:** Python 3.9 to below 3.15 in the inspected package metadata.
+- **Core package:** PyTorch-oriented model fine-tuning and inference utilities, including the Unsloth package and Unsloth Zoo companion dependency.
+- **Acceleration:** CUDA/Triton and platform-specific GPU paths are documented; README also advertises AMD, Intel, CPU and Vulkan paths. Actual availability is model-, platform- and backend-dependent.
+- **Fine-tuning ecosystem:** Hugging Face Hub, Transformers, Accelerate, PEFT, Datasets, Safetensors and GGUF tooling appear in optional/runtime dependency groups.
+- **Desktop / Studio layer:** Tauri desktop application assets, a local web UI and backend services; optional Studio dependencies include FastAPI, Uvicorn, Pydantic, FastMCP and data-processing utilities.
+- **Packaging:** Setuptools with dynamic version metadata and a CLI entry point named `unsloth`.
+- **License:** Apache-2.0 for the repository code.
 
-## Why / how it is useful
+## Core features
 
-A potential use is supported by the README purpose and feature sections above. Evaluate suitability against the intended workload, license, maintenance status and deployment model before adopting it.
+- Provides optimized workflows for LLM fine-tuning, including LoRA, QLoRA, full fine-tuning, pretraining and reinforcement-learning approaches such as DPO and GRPO.
+- Supports model execution, conversion/export and serving workflows, including GGUF and other quantized/export formats described by the project.
+- Includes Unsloth Core for code-based workflows, Unsloth Studio as a local web UI, and a native desktop application.
+- Offers local model access for coding agents, MCP integrations, tool calling, browser/computer-use workflows, search and RAG.
+- Documents dataset construction from formats such as PDF, CSV and DOCX.
+- Provides CLI commands to connect local models to selected coding-agent clients.
 
-## README evidence
+## Why and how it is useful
 
-- README path: [README.md](https://github.com/unslothai/unsloth/blob/HEAD/README.md)
-- README length retrieved: 25622 characters
-- Section headings sampled: ⚡ Get started; ⭐ Features; Run & Build with AI; Train & Deploy; 🚀 Unsloth Start; 📥 Install; Unsloth Desktop (recommended); Unsloth Studio (web UI); for a public Cloudflare HTTPS link: use  -e UNSLOTH_STUDIO_SECURE=1  instead of -p 8000:8000, and  -p 127.0.0.1:8888:8888  instead of -p 8888:8888; Unsloth Core (code-based)
+Unsloth is useful for developers who want to fine-tune or serve open-weight models with memory- and throughput-oriented optimizations, while also offering a desktop/local interface for model use. It is particularly relevant to LoRA/QLoRA experimentation, local model workflows and coding-agent integrations. Its separate Core, Studio and Desktop surfaces should be evaluated independently when selecting deployment components.
 
-## Verification boundary
+## Evidence and verification status
 
-Only the README was inspected. Build manifests, dependencies, source code, tests, releases, license text and security advisories were not independently reviewed.
+- [Upstream README](https://github.com/unslothai/unsloth/blob/main/README.md)
+- [Package metadata](https://github.com/unslothai/unsloth/blob/main/pyproject.toml)
+- [Root LICENSE](https://github.com/unslothai/unsloth/blob/main/LICENSE)
+- Verified: Python range, project surfaces, training methods and integration areas described in README, package dependencies, optional extras and Apache-2.0 code license.
+- **Performance caveat:** The README advertises speed and VRAM improvements (including 2× training and 70% less VRAM in some project descriptions); those are vendor claims and vary with model, GPU, batch, sequence length, precision, and baseline. They were not independently benchmarked in this audit.
+- **Model licensing caveat:** The repository's Apache-2.0 code license does not relicense model weights, datasets or the third-party models the application can load.
+- Not verified: installation, hardware/backend coverage, training correctness, accuracy parity, memory reduction, throughput, remote-access security or production readiness.
