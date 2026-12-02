@@ -1,0 +1,77 @@
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "README and CMakeLists.txt inspected; no source implementation review, build, functional tests or benchmarks executed."
+confidence: medium
+repository_metadata:
+  company: "Uber"
+  company_mapping_status: "mapping unverified in catalogue configuration"
+  account: "uber"
+  full_name: "uber/h3"
+  repository_id: 114948816
+  url: "https://github.com/uber/h3"
+  default_branch: "master"
+  readme_url: "https://github.com/uber/h3/blob/master/README.md"
+  manifest_url: "https://github.com/uber/h3/blob/master/CMakeLists.txt"
+analysis:
+  purpose: "H3 is a geospatial indexing system that maps locations to a hierarchical hexagonal grid. Its hexagonal cells can be subdivided into finer-resolution grids."
+  why_used: "It provides a consistent spatial-indexing system for converting geographic space into hierarchical cell identifiers, supporting geospatial analysis and applications that need spatial aggregation or neighbourhood operations."
+  core_features:
+    - name: "Hierarchical hexagonal grid"
+      description: "Represents geographic space with hexagonal cells and supports multiple resolutions through hierarchical subdivision."
+      evidence:
+        - "https://github.com/uber/h3/blob/master/README.md"
+    - name: "Native C library"
+      description: "The README documents building and using the H3 C library and provides C API usage guidance."
+      evidence:
+        - "https://github.com/uber/h3/blob/master/README.md"
+    - name: "Command-line usage"
+      description: "The README includes a command-line usage section for interacting with H3."
+      evidence:
+        - "https://github.com/uber/h3/blob/master/README.md"
+    - name: "Language bindings"
+      description: "The README links maintained bindings for Java, JavaScript and Python, as well as other community bindings."
+      evidence:
+        - "https://github.com/uber/h3/blob/master/README.md"
+    - name: "Build/test and quality tooling"
+      description: "CMake options in the manifest include test coverage, benchmarks, fuzzers, filters and code generators."
+      evidence:
+        - "https://github.com/uber/h3/blob/master/README.md"
+  technology_stack:
+    languages:
+      - "Languages: C is explicitly declared as the H3 CMake project language; Java, JavaScript and Python are documented as available language bindings in separate repositories."
+    frameworks_and_libraries:
+      - "Not explicitly established; see documented integrations in the dossier"
+    dependencies:
+      - "Not exhaustively inventoried"
+    build_and_package_tools:
+      - "Build system: CMake 3.20 or later, Make and a C compiler (README lists GCC/Clang examples)."
+      - "Build/documentation tools: Doxygen for API documentation; LCOV for coverage reporting; dev requirements include formatting tooling."
+      - "Distribution: README documents Homebrew installation and prebuilt bindings; native source compilation is also supported."
+    runtimes:
+      - "See language and runtime notes in the Markdown dossier"
+    databases_and_storage:
+      - "Not established from inspected evidence"
+    infrastructure:
+      - "Not established from inspected evidence"
+    platforms:
+      - "Platforms: README provides build notes for Linux distributions, macOS, Windows/Visual Studio and FreeBSD."
+  architecture: "Logical architecture summarized from upstream README documentation only; implementation architecture was not source-reviewed."
+  setup_and_usage:
+    - "README documents Homebrew installation with `brew install h3` and a CMake/Make source build."
+    - "The README describes running tests with `make test` and a faster suite with `make test-fast`."
+  limitations:
+    - "H3 uses an approximate hierarchical subdivision of a hexagonal grid; applications should understand grid geometry and resolution semantics."
+    - "The README distinguishes the development branch from release tags and recommends using a released version in applications."
+    - "No build, unit tests, fuzzing, coverage run or benchmark was executed in this audit."
+  unknowns:
+    - "Source implementation and internal module architecture were not exhaustively reviewed."
+    - "Build/test status and runtime behaviour were not verified."
+    - "Company-account mapping remains unverified in the catalogue configuration."
+evidence_sources:
+  - type: README
+    url: "https://github.com/uber/h3/blob/master/README.md"
+    retrieved: true
+  - type: manifest
+    url: "https://github.com/uber/h3/blob/master/CMakeLists.txt"
+    retrieved: true
