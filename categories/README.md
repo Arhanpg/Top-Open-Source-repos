@@ -30,4 +30,4 @@ This category-first catalogue imports all **292 canonical repository candidates*
 | [Robotics, Embedded Systems and IoT](./robotics-embedded-iot/README.md) | 10 | 2 | 1 |
 | [Web Development](./web-development/README.md) | 11 | 1 | 1 |
 
-See [the Batch 1 import ledger](../docs/REPORT-BATCH-1-IMPORT.md) for the complete methodology, source limits and progress accounting.
+See the [Batch 1 audited repository register](../docs/BATCH-1-AUDITED-REPOSITORIES-2026-12-02.md), the [237-repository Batch 2 discovery queue](../discovery/REPOSITORY-DISCOVERY-QUEUE.csv), and the [Batch 2 Codex execution prompt](../docs/BATCH-2-CODEX-PROMPT.md) for the source boundary, candidate inventory and next audit instructions.
