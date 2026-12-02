@@ -10,26 +10,32 @@
 
 ## Project purpose
 
-The Java server library for the App Store Server API, App Store Server Notifications, Retention Messaging API, and Advanced Commerce API. Also available in Swift, Python, and Node.js.
+A Java server-side library for Apple's App Store Server API, App Store Server Notifications, Retention Messaging API and Advanced Commerce API. Apple also publishes equivalent libraries for Swift, Python and Node.js.
 
 ## Why this project is used
 
-The Java server library for the App Store Server API and App Store Server Notifications.
+Use this library from a Java server to make App Store server API requests and verify/decode signed server notifications and related signed data.
 
 ## Core features
 
-No separately supported feature list extracted.
+- **App Store Server API client:** the README demonstrates constructing `AppStoreServerAPIClient` with the private key, key ID, issuer ID, bundle ID and environment, then requesting a test notification.
+- **Notification signature verification:** `SignedDataVerifier` verifies and decodes signed notification payloads using Apple's root certificates.
+- **Receipt / signed-data handling:** the README has a separate receipt usage section and examples for verifying signed payloads.
+- **Promotional-offer signature creation:** a dedicated usage section documents creating promotional-offer signatures.
+- **API coverage:** the project explicitly targets App Store Server API, App Store Server Notifications, Retention Messaging API and Advanced Commerce API.
+
+Feature scope comes from upstream API usage examples and project description; API calls were not executed in this audit.
 
 ## Technology stack
 
-- Languages: Java, Lua
-- Frameworks/libraries: Unknown / not established
-- Dependency names: Unknown / not established
-- Build/package tools: Gradle build file
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
+- Languages: Java (implementation language); Lua also appears in repository language statistics.
+- Frameworks/libraries: Apple App Store Server Library; documented entry points include `AppStoreServerAPIClient`, `SignedDataVerifier` and StoreKit models.
+- Dependencies: Transitive dependencies not established from the inspected README.
+- Build/package tools: Gradle and Maven coordinates are documented.
+- Runtimes: Java 11 or later (upstream README requirement)
+- Databases/storage: Not established
+- Infrastructure: Java server-side integration; no hosting provider established
+- Platforms: JVM
 
 ## Architecture
 
