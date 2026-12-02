@@ -349,3 +349,14 @@ The scheduled workflow defaults to 200 dossiers per run and interleaves accounts
 ## Batch 1 technical audit register — December 2, 2026
 
 The [Batch 1 audited repository register](docs/BATCH-1-AUDITED-REPOSITORIES-2026-12-02.md) links all **55 fully audited dossiers** across the 20 engineering categories to their canonical files under `categories/`. The register preserves the distinction between those 55 completed static reviews and the **237 additional repositories queued as unaudited candidates**.
+
+## Global open-source discovery catalogue — Batch 1 and Batch 2
+
+The category-first catalogue currently contains **292 repository dossiers across 20 engineering categories**: 55 Batch 1 static technical reviews and 237 Batch 1 candidates queued for further verification. The 237 queued records currently include 221 preliminary README reviews and 16 README-access-pending entries; those are not complete technical audits.
+
+- [Browse the 20 engineering categories](categories/README.md)
+- [Batch 1 audited repository register — all 55 dossiers](docs/BATCH-1-AUDITED-REPOSITORIES-2026-12-02.md)
+- [Batch 2 discovery queue — 237 repositories](discovery/REPOSITORY-DISCOVERY-QUEUE.csv)
+- [Batch 2 Codex execution prompt](docs/BATCH-2-CODEX-PROMPT.md)
+
+Batch 2 instructions require evidence-backed updates to the existing dossiers and category indexes. They explicitly preserve the 55 Batch 1 statuses and prohibit duplicate dossiers or unverified claims.
