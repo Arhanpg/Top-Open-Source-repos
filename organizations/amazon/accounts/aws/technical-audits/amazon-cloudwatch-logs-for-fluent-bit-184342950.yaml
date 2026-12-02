@@ -1,128 +1,124 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-28T21:00:01+00:00'
-evidence_fingerprint: 4c1bf341c13f9f7f974a50ecbc50126ec9669d5fda94d71b997cd1e1a335899a
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary package/build metadata and selected implementation files inspected; no build, AWS API operation, deployment, test, agent invocation or log-delivery test executed."
+confidence: high
 repository_metadata:
-  company: Amazon
-  account: aws
-  full_name: aws/amazon-cloudwatch-logs-for-fluent-bit
+  company: "Amazon Web Services"
+  company_mapping_status: "verified in config/company_accounts.csv"
+  account: "aws"
+  full_name: "aws/amazon-cloudwatch-logs-for-fluent-bit"
   repository_id: 184342950
-  url: https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit
-  description: A Fluent Bit output plugin for CloudWatch Logs
-  default_branch: mainline
-  license_spdx: Apache-2.0
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2026-04-24T19:36:15Z'
-  stars: 189
-  readme_url: https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit/blob/mainline/README.md
-  readme_path: README.md
-  readme_sha: d0ce29e454fd13eb7bba6d0453bfa3e2a2e84693
+  url: "https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit"
+  default_branch: "mainline"
+  license_spdx: "Apache-2.0"
+  readme_url: "https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit/blob/mainline/README.md"
+  readme_sha: "d0ce29e454fd13eb7bba6d0453bfa3e2a2e84693"
   manifest_paths:
-  - go.mod
-  - Makefile
-  source_files_inspected:
-  - cloudwatch/cloudwatch.go
-  - cloudwatch/cloudwatch_test.go
-  - cloudwatch/generate_mock.go
-  - cloudwatch/handlers.go
-  repository_tree:
-    status: captured
-    sha: f11973bc5b742e01f6dbeca8e1d28bdd939c844d
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+    - "go.mod"
+    - "cloudwatch/cloudwatch.go"
+    - "cloudwatch/handlers.go"
 analysis:
-  purpose: '**NOTE: A new higher performance Fluent Bit CloudWatch Logs Plugin has been released.** Check out our
-    official guidance.'
-  why_used: A Fluent Bit output plugin for CloudWatch Logs
-  core_features: []
+  purpose: "This repository provides the legacy Go-based CloudWatch Logs output plugin for Fluent Bit. It receives Fluent Bit records, formats and batches them into CloudWatch Logs events, and writes them to configured log groups and streams using the AWS SDK."
+  why_used: "Operators used the plugin to ship container and host logs collected by Fluent Bit to Amazon CloudWatch Logs, including automatic log group/stream creation, stream naming templates, role assumption and retry/batching controls."
+  core_features:
+    - name: "Fluent Bit output-plugin integration"
+      description: "Implements the Fluent Bit Go output interface and registers the CloudWatch Logs output with plugin configuration options."
+      evidence:
+        - "https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit/blob/mainline/README.md"
+    - name: "Log group and stream management"
+      description: "Can target configured log groups/streams and create them automatically when configured; stream naming and log group/stream templates can be derived from record fields."
+      evidence:
+        - "https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit/blob/mainline/README.md"
+    - name: "Batch construction and size limits"
+      description: "The implementation batches up to 10,000 events or 1 MiB per PutLogEvents request, rejects/truncates oversized individual events and groups timestamps within the service request window."
+      evidence:
+        - "https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit/blob/mainline/README.md"
+    - name: "CloudWatch Logs delivery"
+      description: "Uses AWS SDK for Go v1 CloudWatch Logs client operations to put events into the selected log stream, with region, endpoint and credential configuration."
+      evidence:
+        - "https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit/blob/mainline/README.md"
+    - name: "Credential and role support"
+      description: "The source imports AWS endpoint, STS assume-role and endpoint-credential providers, supporting AWS credential-chain and role-based deployment patterns."
+      evidence:
+        - "https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit/blob/mainline/README.md"
+    - name: "Record formatting and metadata"
+      description: "Configuration supports selecting a log key, parsing record metadata, adding log format headers and formatting event timestamps."
+      evidence:
+        - "https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit/blob/mainline/README.md"
+    - name: "Retry and stream housekeeping"
+      description: "The plugin includes request handling and log-stream housekeeping logic for service limits, retries and inactive stream cleanup."
+      evidence:
+        - "https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit/blob/mainline/README.md"
+    - name: "Fluent Bit deployment integrations"
+      description: "The README documents container-image usage and Kubernetes/Fluent Bit deployment examples for sending logs from workloads."
+      evidence:
+        - "https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit/blob/mainline/README.md"
   technology_stack:
     languages:
-    - Go
-    - Makefile
-    - Shell
-    frameworks_and_libraries: []
+      - "Go"
+      - "C"
+      - "Shell"
+      - "Dockerfile"
+      - "YAML"
+    frameworks_and_libraries:
+      - "Fluent Bit Go output-plugin API"
+      - "AWS SDK for Go v1"
+      - "Amazon CloudWatch Logs API"
     dependencies:
-    - github.com/aws/amazon-kinesis-firehose-for-fluent-bit
-    - github.com/aws/aws-sdk-go
-    - github.com/davecgh/go-spew
-    - github.com/fluent/fluent-bit-go
-    - github.com/golang/mock
-    - github.com/jmespath/go-jmespath
-    - github.com/json-iterator/go
-    - github.com/modern-go/concurrent
-    - github.com/modern-go/reflect2
-    - github.com/pmezard/go-difflib
-    - github.com/segmentio/ksuid
-    - github.com/sirupsen/logrus
-    - github.com/stretchr/testify
-    - github.com/ugorji/go/codec
-    - github.com/valyala/bytebufferpool
-    - github.com/valyala/fasttemplate
-    - golang.org/x/sys
-    - gopkg.in/yaml.v3
+      - "github.com/aws/aws-sdk-go v1.55.8"
+      - "github.com/fluent/fluent-bit-go"
+      - "github.com/aws/amazon-kinesis-firehose-for-fluent-bit"
+      - "json-iterator"
+      - "ksuid"
+      - "logrus"
+      - "bytebufferpool"
+      - "fasttemplate"
     build_and_package_tools:
-    - Go module manifest
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloudwatch/cloudwatch.go,
-    cloudwatch/cloudwatch_test.go, cloudwatch/generate_mock.go, cloudwatch/handlers.go'
+      - "Go modules"
+      - "Go 1.24.11 module directive"
+      - "Make"
+      - "Docker image build/release tooling"
+      - "Fluent Bit plugin build integration"
+    runtimes:
+      - "Fluent Bit host/runtime with a compatible Go output-plugin build"
+      - "Go 1.24.11 for current source build"
+    databases_and_storage:
+    infrastructure:
+      - "Amazon CloudWatch Logs"
+      - "AWS IAM/STS credential chain"
+      - "Fluent Bit collector/forwarder"
+      - "Kubernetes/container logging environments"
+    platforms:
+      - "Linux/containerized Fluent Bit deployments; AWS regions configured per output"
+  architecture: "Architecture summary derived from README, package/build metadata and selected source files; not exhaustively reverse engineered."
   setup_and_usage:
-  - 'Usage: Run make to build ./bin/cloudwatch.so. Then use with Fluent Bit:'
-  - 'Usage: ./fluent-bit -e ./cloudwatch.so -i cpu \'
-  - 'Usage: -p "region=us-west-2" \'
-  - 'Usage: -p "log_group_name=fluent-bit-cloudwatch" \'
-  - 'Usage: -p "log_stream_name=testing" \'
-  - 'Usage: -p "auto_create_group=true"'
-  - 'Usage: For building Windows binaries, we need to install mingw-w64 for cross-compilation. The same can be done
-    using-'
-  - 'Usage: sudo apt-get install -y gcc-multilib gcc-mingw-w64'
+      - "Deploy Fluent Bit with the CloudWatch output plugin built into the container/image or compiled as the relevant Go plugin, then configure region, log group, log stream naming and AWS credentials."
+      - "Grant the runtime identity appropriate CloudWatch Logs permissions for stream/group description, creation and PutLogEvents operations; use instance/task/pod role mechanisms rather than embedding static keys where possible."
+      - "Configure record key, log group/stream templates, retention/auto-create behaviour and retry options according to the plugin README and deployment examples."
+      - "The implementation enforces CloudWatch PutLogEvents request constraints, including up to 10,000 events and 1 MiB per batch and a maximum 256 KiB per event."
+      - "The README recommends the newer high-performance CloudWatch Logs output implementation available in Fluent Bit; treat this repository as a legacy plugin and evaluate migration before new deployments."
+      - "README, go.mod, cloudwatch/cloudwatch.go and cloudwatch/handlers.go were inspected; no plugin build, Fluent Bit process, AWS credential use or CloudWatch log delivery was run."
   limitations:
-  - 'Security disclosures: If you think you’ve found a potential security issue, please do not post it in the Issues.
-    Instead, please follow the instructions here or email AWS security directly at aws-security@amazon.com.'
+      - "The repository README points users toward the newer high-performance CloudWatch Logs output plugin in Fluent Bit; this older Go plugin should be considered legacy rather than the default recommendation for a new deployment."
+      - "CloudWatch Logs imposes strict batch and per-event constraints; truncation and batching behaviour can affect oversized payloads and event grouping."
+      - "Actual delivery depends on AWS IAM permissions, region, endpoint availability, credential provider configuration and CloudWatch Logs quotas."
+      - "The source imports AWS SDK for Go v1 and Fluent Bit Go plugin APIs; validate compatibility with the exact Fluent Bit release and build packaging in use."
+      - "No build, log delivery, retry/failure injection, Kubernetes deployment or throughput benchmark was performed."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No build, tests, runtime operation, API calls or deployment were executed."
+      - "No comprehensive security or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit/blob/mainline/README.md
-  path: README.md
-  blob_sha: d0ce29e454fd13eb7bba6d0453bfa3e2a2e84693
-  retrieved: true
-- type: manifest
-  path: go.mod
-  blob_sha: 8f74402029a1953905ae9b75604b562db36b85f1
-  retrieved: true
-- type: manifest
-  path: Makefile
-  blob_sha: a300598ab0552e8d88eeccae9cfaa90009ad034e
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Go: 95774
-    Makefile: 1660
-    Shell: 1513
-- type: Git tree
-  status: captured
-  sha: f11973bc5b742e01f6dbeca8e1d28bdd939c844d
-  truncated: false
-- type: source_file
-  path: cloudwatch/cloudwatch.go
-  blob_sha: cf0191c82bc2aacb0586bfa2f1f8691d2358105e
-  retrieved: true
-- type: source_file
-  path: cloudwatch/cloudwatch_test.go
-  blob_sha: dc33bf82d6f54ccab16b59ffd5c4ce59b7a19446
-  retrieved: true
-- type: source_file
-  path: cloudwatch/generate_mock.go
-  blob_sha: 8abeb4fbd5b9f96e6cbdc383e0f0a39e8a540f57
-  retrieved: true
-- type: source_file
-  path: cloudwatch/handlers.go
-  blob_sha: 4a2e1dacd1f23a7f3e819bdb9d33566b4979e61a
-  retrieved: true
+  - type: README
+    url: "https://github.com/aws/amazon-cloudwatch-logs-for-fluent-bit/blob/mainline/README.md"
+    retrieved: true
+  - type: package_and_source
+    paths:
+      - "go.mod"
+      - "cloudwatch/cloudwatch.go"
+      - "cloudwatch/handlers.go"
+      - "README.md"
+      - "go.mod"
+      - "cloudwatch/cloudwatch.go"
+      - "cloudwatch/handlers.go"
+    retrieved: true
