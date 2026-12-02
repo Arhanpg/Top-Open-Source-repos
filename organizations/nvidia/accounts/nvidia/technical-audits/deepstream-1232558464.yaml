@@ -1,195 +1,112 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-01T08:51:27+00:00'
-evidence_fingerprint: f0c6e8529613d8d5c7be6fb63f78eb8c5ae33380404ac254ab7e1de4e7c19145
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README and primary package/build manifest inspected; no build, test, runtime or deployment executed."
+confidence: high
 repository_metadata:
-  company: NVIDIA
-  account: NVIDIA
-  full_name: NVIDIA/DeepStream
+  company: "NVIDIA"
+  company_mapping_status: "verified in config/company_accounts.csv"
+  account: "NVIDIA"
+  full_name: "NVIDIA/DeepStream"
   repository_id: 1232558464
-  url: https://github.com/NVIDIA/DeepStream
-  description: 'NVIDIA DeepStream Monorepo: DeepStream SDK and reference apps for building GPU‑accelerated, real-time
-    video and multi‑sensor analytics pipelines with GStreamer, TensorRT, and vision AI models across edge, on‑prem,
-    and cloud deployments.'
-  default_branch: main
-  license_spdx: NOASSERTION
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2026-11-28T10:50:23Z'
-  stars: 341
-  readme_url: https://github.com/NVIDIA/DeepStream/blob/main/README.md
-  readme_path: README.md
-  readme_sha: 2e31ac824eeb2fee6ee7e5e0c35144363985fb0f
+  url: "https://github.com/NVIDIA/DeepStream"
+  default_branch: "main"
+  license_spdx: "NOASSERTION"
+  readme_url: "https://github.com/NVIDIA/DeepStream/blob/main/README.md"
+  readme_sha: "2e31ac824eeb2fee6ee7e5e0c35144363985fb0f"
   manifest_paths:
-  - deepstream_libraries/build/pyproject.toml
-  - deepstream_libraries/scripts/requirements.txt
-  - skills/deepstream-audit-config/requirements.txt
-  - skills/deepstream-profile-pipeline/requirements.txt
-  - tools/inference_builder/requirements.txt
-  - tools/sam2-onnx-tensorrt/setup.py
-  source_files_inspected:
-  - skills/deepstream-eval-and-finetune/app/server.py
-  - skills/deepstream-eval-and-finetune/app/static/app.js
-  - src/service-maker/sources/engine/main.cpp
-  - src/service-maker/sources/python/src/bindings/main.cpp
-  repository_tree:
-    status: captured
-    sha: e6ef2a647906e41898def299f2e911438a4cc36b
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+    - "deepstream_libraries/build/pyproject.toml"
 analysis:
-  purpose: NVIDIA DeepStream SDK is a streaming analytics toolkit for AI-based video and image understanding, providing
-    a GStreamer-based framework to build multi-stream, multi-model inference pipelines on NVIDIA GPUs (dGPU and
-    Jetson).
-  why_used: 'NVIDIA DeepStream Monorepo: DeepStream SDK and reference apps for building GPU‑accelerated, real-time
-    video and multi‑sensor analytics pipelines with GStreamer, TensorRT, and vision AI models across edge, on‑prem,
-    and cloud deployments.'
-  core_features: []
+  purpose: "The NVIDIA DeepStream repository contains source code, plugins, SDK samples, reference applications and tools for building GPU-accelerated real-time video and multi-sensor analytics pipelines using GStreamer, TensorRT and NVIDIA AI platforms."
+  why_used: "Developers use DeepStream to construct multi-stream video ingestion, decoding, inference, tracking, analytics and application pipelines on supported NVIDIA GPU, Jetson and edge/server platforms."
+  core_features:
+    - name: "GStreamer plugin sources"
+      description: "Contains the source for DeepStream GStreamer plugins and related GStreamer utilities."
+      evidence:
+        - "https://github.com/NVIDIA/DeepStream/blob/main/README.md"
+    - name: "Sample and reference applications"
+      description: "Includes GStreamer-based sample apps, advanced reference apps and TAO-model integration applications."
+      evidence:
+        - "https://github.com/NVIDIA/DeepStream/blob/main/README.md"
+    - name: "Service Maker SDK"
+      description: "Provides C++ and Python APIs to build DeepStream apps declaratively, along with a pipeline engine that can execute YAML graph descriptions."
+      evidence:
+        - "https://github.com/NVIDIA/DeepStream/blob/main/README.md"
+    - name: "Inference pipeline builder"
+      description: "Includes a visual inference pipeline builder and tools for YOLO/TensorRT and SAM2 ONNX-to-TensorRT integration."
+      evidence:
+        - "https://github.com/NVIDIA/DeepStream/blob/main/README.md"
+    - name: "Multi-platform GPU deployment"
+      description: "Documents x86 dGPU, Jetson, IGX Thor and SBSA/DGX Spark deployment paths, with different support constraints per platform."
+      evidence:
+        - "https://github.com/NVIDIA/DeepStream/blob/main/README.md"
+    - name: "Observability and automation tools"
+      description: "Includes OpenTelemetry collector setup for streaming metrics, host provisioning playbooks and agent skills for pipeline generation/profiling."
+      evidence:
+        - "https://github.com/NVIDIA/DeepStream/blob/main/README.md"
+    - name: "Triton integration"
+      description: "The README documents running Triton-backed sample pipelines in Docker and on Jetson with platform-specific instructions."
+      evidence:
+        - "https://github.com/NVIDIA/DeepStream/blob/main/README.md"
   technology_stack:
     languages:
-    - C++
-    - C
-    - Python
-    - Shell
-    - Cuda
-    - Makefile
-    - Standard ML
-    - JavaScript
-    - Jupyter Notebook
-    - Dockerfile
-    - CMake
-    - CSS
-    - PowerShell
-    - HTML
-    - Jinja
-    - Lua
-    - TeX
-    - Ruby
-    frameworks_and_libraries: []
+      - "C++"
+      - "C"
+      - "Python"
+      - "CUDA"
+      - "Shell"
+      - "CMake"
+      - "JavaScript and other tooling languages"
+    frameworks_and_libraries:
+      - "GStreamer"
+      - "NVIDIA TensorRT"
+      - "CUDA"
+      - "DeepStream SDK"
+      - "Triton Inference Server"
+      - "Service Maker SDK"
     dependencies:
-    - Cython
-    - PyNvVideoCodec
-    - PyYAML
-    - av
-    - click
-    - cookiecutter
-    - cvcuda-cu13
-    - datamodel_code_generator
-    - fastapi_code_generator
-    - huggingface_hub
-    - jinja2
-    - jsonschema
-    - mcp
-    - numpy
-    - nvidia-nvimgcodec-cu13
-    - nvtx
-    - omegaconf
-    - onnx
-    - openai
-    - opencv-python
-    - pandas
-    - pillow
-    - protobuf
-    - pycuda
-    - pytest
-    - pyyaml
-    - requests-toolbelt
-    - semver
-    - setuptools
-    - tensorflow
-    - tensorrt
-    - torch
-    - torchvision
-    - twine
+      - "PyNvVideoCodec"
+      - "CVCUDA"
+      - "nvidia-nvimgcodec-cu13"
+      - "NumPy"
+      - "GStreamer and DeepStream runtime libraries"
     build_and_package_tools:
-    - Python project manifest
-    - pip requirements file
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: skills/deepstream-eval-and-finetune/app/server.py,
-    skills/deepstream-eval-and-finetune/app/static/app.js, src/service-maker/sources/engine/main.cpp, src/service-maker/sources/python/src/bindings/main.cpp'
+      - "DeepStream build script"
+      - "CMake/Make in components"
+      - "Poetry/setuptools for the deepstream_libraries Python package"
+      - "Git submodules and Git LFS"
+    runtimes:
+      - "DeepStream SDK 9.2 proprietary runtime assets"
+      - "Python 3.12–3.14 for the documented deepstream_libraries package"
+    databases_and_storage:
+    infrastructure:
+      - "NVIDIA driver/CUDA/cuDNN/TensorRT stack"
+      - "Docker containers for SBSA/DGX Spark and Triton use cases"
+    platforms:
+      - "x86_64 Ubuntu 24.04 with CUDA 13.2/TensorRT 10.16.x/driver 595+"
+      - "Jetson aarch64 with JetPack 7.2.1"
+      - "IGX Thor aarch64"
+      - "SBSA/DGX Spark aarch64 (container-only; bare-metal installation unsupported)"
+  architecture: "Documented project structure summarized from upstream README and build metadata; source internals were not exhaustively reviewed."
   setup_and_usage:
-  - 'Usage: After bash build/build.sh, binaries are installed to /opt/nvidia/deepstream/deepstream-9.2/bin/. Run
-    the reference deepstream-app with one of the sample configs:'
-  - 'Usage: cd /opt/nvidia/deepstream/deepstream-9.2/samples/configs/deepstream-app'
-  - 'Usage: deepstream-app -c source30_1080p_dec_infer-resnet_tiled_display.txt'
+      - "Clone the repository with submodules and install Git LFS for sample media."
+      - "Install the driver, CUDA, cuDNN and TensorRT versions required for the target platform; the README lists platform-specific combinations."
+      - "Run `bash build/build.sh` to fetch required release assets and build/install the open-source components; sample `deepstream-app` usage is shown in the README."
+      - "The Python `deepstream_libraries` subproject declares Python >=3.12,<3.15 and GPU codec/image dependencies."
+      - "README and Python package metadata were inspected; no SDK build, video pipeline, GPU inference or Triton service was run."
   limitations:
-  - 'Security: - Vulnerability disclosure: File an issue at Issues.'
-  - 'Security: - Do not file public issues for security reports.'
+      - "The repository source is not the entire runtime distribution: the README states that DeepStream 9.2 proprietary runtime libraries and sample data are distributed as release assets."
+      - "Platform support is tightly versioned to specific drivers, CUDA, TensorRT and JetPack releases; confirm the matching vendor matrix before building."
+      - "Bare-metal DeepStream installation is not supported on SBSA/DGX Spark; builds and validation must occur inside the supplied NVIDIA SBSA Docker container."
+      - "Some components are architecture-specific or skipped on aarch64/SBSA; see component notes before assuming feature parity."
+      - "No real-time performance, media decoding, inference accuracy or deployment claim was independently tested."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No build or test execution was performed."
+      - "No security audit, deployment or benchmark was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/NVIDIA/DeepStream/blob/main/README.md
-  path: README.md
-  blob_sha: 2e31ac824eeb2fee6ee7e5e0c35144363985fb0f
-  retrieved: true
-- type: manifest
-  path: deepstream_libraries/build/pyproject.toml
-  blob_sha: 4c30e00502d06b2e63cab756eed20e40bde007d9
-  retrieved: true
-- type: manifest
-  path: deepstream_libraries/scripts/requirements.txt
-  blob_sha: a5c5b279b44f8e7253b9fb88f7469ab78c717bd5
-  retrieved: true
-- type: manifest
-  path: skills/deepstream-audit-config/requirements.txt
-  blob_sha: 67b3a8041a785b867392df28b94ef2d404840ff2
-  retrieved: true
-- type: manifest
-  path: skills/deepstream-profile-pipeline/requirements.txt
-  blob_sha: 81271f20a64c55a76fa5ab58eccfee82a96f85bc
-  retrieved: true
-- type: manifest
-  path: tools/inference_builder/requirements.txt
-  blob_sha: fb50afa03e3ecc323b33a414e21e7fb93131736a
-  retrieved: true
-- type: manifest
-  path: tools/sam2-onnx-tensorrt/setup.py
-  blob_sha: a86467994ea2244042c70e5ca190eebf8bae6a20
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    C++: 14104887
-    C: 5703597
-    Python: 4606578
-    Shell: 1306396
-    Cuda: 607508
-    Makefile: 398640
-    Standard ML: 119402
-    JavaScript: 81408
-    Jupyter Notebook: 57432
-    Dockerfile: 45229
-    CMake: 37208
-    CSS: 27069
-    PowerShell: 19534
-    HTML: 17766
-    Jinja: 8766
-    Lua: 2286
-    TeX: 1689
-    Ruby: 1374
-- type: Git tree
-  status: captured
-  sha: e6ef2a647906e41898def299f2e911438a4cc36b
-  truncated: false
-- type: source_file
-  path: skills/deepstream-eval-and-finetune/app/server.py
-  blob_sha: 7587434ef3b0daad748363a4ff05e3896d55d107
-  retrieved: true
-- type: source_file
-  path: skills/deepstream-eval-and-finetune/app/static/app.js
-  blob_sha: 8ac21357b80038bd68e5a2aa1c820e466e2d2d6f
-  retrieved: true
-- type: source_file
-  path: src/service-maker/sources/engine/main.cpp
-  blob_sha: 85905702f5d495f072c3e51eac85483e1234f500
-  retrieved: true
-- type: source_file
-  path: src/service-maker/sources/python/src/bindings/main.cpp
-  blob_sha: c6496cec84c3c1bfd1a78101c55a536431b41d74
-  retrieved: true
+  - type: README
+    url: "https://github.com/NVIDIA/DeepStream/blob/main/README.md"
+    retrieved: true
+  - type: manifest
+    url: "https://github.com/NVIDIA/DeepStream/blob/main/deepstream_libraries/build/pyproject.toml"
+    retrieved: true
