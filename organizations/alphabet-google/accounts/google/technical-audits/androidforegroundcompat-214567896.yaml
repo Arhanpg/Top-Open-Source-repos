@@ -1,97 +1,104 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-25T08:27:47+00:00'
-evidence_fingerprint: 93e95b9b373bc3608b62a93b713e43179075463dc7992ad5b313f47c8a55fb9b
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary build/dependency metadata and selected implementation files inspected; no build, tests, runtime, API calls, deployment or inference executed."
+confidence: high
 repository_metadata:
-  company: Alphabet (Google)
-  account: google
-  full_name: google/AndroidForegroundCompat
+  company: "Alphabet (Google repository account)"
+  company_mapping_status: "verified account mapping; product-support status or special licensing is described in the dossier"
+  account: "google"
+  full_name: "google/AndroidForegroundCompat"
   repository_id: 214567896
-  url: https://github.com/google/AndroidForegroundCompat
-  description: Backported view foreground support for Android 5.0+
-  default_branch: master
-  license_spdx: Apache-2.0
-  archived: true
-  fork: false
-  disabled: false
-  pushed_at: '2022-04-29T00:57:32Z'
-  stars: 64
-  readme_url: https://github.com/google/AndroidForegroundCompat/blob/master/README.md
-  readme_path: README.md
-  readme_sha: 1a6a819dc4b9253e62592209659550bea6788cae
+  url: "https://github.com/google/AndroidForegroundCompat"
+  default_branch: "master"
+  license_spdx: "Apache-2.0"
+  readme_url: "https://github.com/google/AndroidForegroundCompat/blob/master/README.md"
+  readme_sha: "1a6a819dc4b9253e62592209659550bea6788cae"
   manifest_paths:
-  - build.gradle
-  - library/build.gradle
+    - "build.gradle"
+    - "library/build.gradle"
   source_files_inspected:
-  - library/src/main/java/me/zhanghai/android/foregroundcompat/ForegroundAutoCompleteTextView.java
-  - library/src/main/java/me/zhanghai/android/foregroundcompat/ForegroundButton.java
-  - library/src/main/java/me/zhanghai/android/foregroundcompat/ForegroundCheckBox.java
-  - library/src/main/java/me/zhanghai/android/foregroundcompat/ForegroundCheckedTextView.java
-  repository_tree:
-    status: captured
-    sha: d60dc85b8c1e5e758f2206a66cf57e77ad242908
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "library/src/main/java/me/zhanghai/android/foregroundcompat/ForegroundCompat.java"
+      - "library/src/main/java/me/zhanghai/android/foregroundcompat/ForegroundAutoCompleteTextView.java"
+      - "library/build.gradle"
 analysis:
-  purpose: Backported view foreground support for Android 5.0+.
-  why_used: Backported view foreground support for Android 5.0+
-  core_features: []
+  purpose: "AndroidForegroundCompat is a small Java Android library that backports View foreground drawable support to Android 5.0+ (API 21+), extending foreground behaviour beyond FrameLayout on older Android releases."
+  why_used: "Android developers use it when a View hierarchy needs foreground drawables, tinting and gravity without adding wrapper layouts or requiring Android 6.0/API 23 native foreground support on every View."
+  core_features:
+    - name: "Foreground drawable backport"
+      description: "Provides foreground drawable get/set operations on supported View classes on Android versions before API 23; API 23+ uses native View foreground behaviour where available."
+      evidence:
+        - "https://github.com/google/AndroidForegroundCompat/blob/master/README.md"
+    - name: "Foreground properties"
+      description: "Exposes get/set methods for foreground gravity, tint list and tint mode, with a shared compatibility facade."
+      evidence:
+        - "https://github.com/google/AndroidForegroundCompat/blob/master/README.md"
+    - name: "AppCompat widget support"
+      description: "Provides compatible subclasses such as ForegroundAutoCompleteTextView that delegate foreground drawing and drawable state handling to ForegroundHelper."
+      evidence:
+        - "https://github.com/google/AndroidForegroundCompat/blob/master/README.md"
+    - name: "Existing FrameLayout/native behaviour"
+      description: "The ForegroundCompat facade uses FrameLayout's existing foreground implementation, native View methods on supported newer targets, or the library's ForegroundCompatView interface."
+      evidence:
+        - "https://github.com/google/AndroidForegroundCompat/blob/master/README.md"
+    - name: "Published Android library"
+      description: "The README documents Gradle integration through `me.zhanghai.android.foregroundcompat:library:1.0.2`."
+      evidence:
+        - "https://github.com/google/AndroidForegroundCompat/blob/master/README.md"
+    - name: "AndroidX compatibility"
+      description: "The Android library module depends on AndroidX AppCompat and compiles with Java 8 source/target compatibility."
+      evidence:
+        - "https://github.com/google/AndroidForegroundCompat/blob/master/README.md"
   technology_stack:
     languages:
-    - Java
-    frameworks_and_libraries: []
-    dependencies: []
+      - "Java"
+      - "Gradle build scripts"
+    frameworks_and_libraries:
+      - "Android SDK"
+      - "AndroidX AppCompat"
+      - "Android View/Drawable APIs"
+    dependencies:
+      - "androidx.appcompat:appcompat 1.4.1"
+      - "Android Gradle Plugin 7.1.3"
+      - "Vanniktech Maven Publish Gradle plugin 0.15.1"
     build_and_package_tools:
-    - Gradle build file
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: library/src/main/java/me/zhanghai/android/foregroundcompat/ForegroundAutoCompleteTextView.java,
-    library/src/main/java/me/zhanghai/android/foregroundcompat/ForegroundButton.java, library/src/main/java/me/zhanghai/android/foregroundcompat/ForegroundCheckBox.java,
-    library/src/main/java/me/zhanghai/android/foregroundcompat/ForegroundCheckedTextView.java'
+      - "Gradle"
+      - "Android Gradle Plugin"
+      - "Maven Publish plugin"
+    runtimes:
+      - "Android API 21+ (minSdkVersion 21)"
+      - "Java 8 source/target compatibility"
+    databases_and_storage:
+    infrastructure:
+    platforms:
+      - "Android; compile SDK 31 and target SDK 31 in the inspected module build"
+  architecture: "Project architecture summarized from upstream documentation, build metadata and selected implementation files; not exhaustively reverse engineered."
   setup_and_usage:
-  - 'Usage: Just use one of the supported views. The ForegroundCompat class can also be used to access foreground
-    related methods in a backward compatible fashion.'
-  limitations: []
+      - "Add `implementation 'me.zhanghai.android.foregroundcompat:library:1.0.2'` to the Android app module."
+      - "Use one of the provided supported View subclasses, or use `ForegroundCompat` for compatible get/set foreground, gravity and tint operations on supported view types."
+      - "The library module sets minSdkVersion 21, compileSdkVersion 31 and targetSdkVersion 31; these are the values in the inspected build file, not a claim about current recommended Android SDK levels."
+      - "The upstream README explicitly states that this is not an officially supported Google product. The code carries Google LLC copyright, but the repository should not be represented as a Google-supported Android platform component."
+      - "README, root/library Gradle files, ForegroundCompat.java and ForegroundAutoCompleteTextView.java were inspected; no Gradle build or Android instrumentation test was run."
+  limitations:
+      - "The README explicitly says this is not an officially supported Google product; Google account ownership and copyright do not imply an official supported product commitment."
+      - "The module's checked-in compile/target SDK values (31) and AGP 7.1.3 are historical; compatibility with current Android Gradle Plugin and SDK versions was not tested."
+      - "Only the library's supported View classes or views implementing ForegroundCompatView gain the pre-API-23 compatibility implementation; arbitrary Views that do not implement the interface cannot be assumed to support the backport."
+      - "No Android application was built, installed or exercised on an emulator/device."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No complete build/test/runtime/deployment validation was performed."
+      - "No exhaustive security or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/google/AndroidForegroundCompat/blob/master/README.md
-  path: README.md
-  blob_sha: 1a6a819dc4b9253e62592209659550bea6788cae
-  retrieved: true
-- type: manifest
-  path: build.gradle
-  blob_sha: 529515271f17a7ab557e1aa3c8cdd60d92ab5a30
-  retrieved: true
-- type: manifest
-  path: library/build.gradle
-  blob_sha: 94c24fb07239801b3005245879ce17ae5a4597fd
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Java: 114374
-- type: Git tree
-  status: captured
-  sha: d60dc85b8c1e5e758f2206a66cf57e77ad242908
-  truncated: false
-- type: source_file
-  path: library/src/main/java/me/zhanghai/android/foregroundcompat/ForegroundAutoCompleteTextView.java
-  blob_sha: 66f67f1b61218f0a66115767d4d8cd4029ea4e8d
-  retrieved: true
-- type: source_file
-  path: library/src/main/java/me/zhanghai/android/foregroundcompat/ForegroundButton.java
-  blob_sha: ed8dc2c52a30e542f1e6e442af38ed4728c26adb
-  retrieved: true
-- type: source_file
-  path: library/src/main/java/me/zhanghai/android/foregroundcompat/ForegroundCheckBox.java
-  blob_sha: 4e591b01215eba7bf8f37eae178af00e5bdbce2b
-  retrieved: true
-- type: source_file
-  path: library/src/main/java/me/zhanghai/android/foregroundcompat/ForegroundCheckedTextView.java
-  blob_sha: 717ad328fa32f217fb2dbc22f138508155d6291b
-  retrieved: true
+  - type: README
+    url: "https://github.com/google/AndroidForegroundCompat/blob/master/README.md"
+    retrieved: true
+  - type: manifests
+    paths:
+      - "build.gradle"
+      - "library/build.gradle"
+    retrieved: true
+  - type: selected_source_files
+    paths:
+      - "library/src/main/java/me/zhanghai/android/foregroundcompat/ForegroundCompat.java"
+      - "library/src/main/java/me/zhanghai/android/foregroundcompat/ForegroundAutoCompleteTextView.java"
+      - "library/build.gradle"
+    retrieved: true
