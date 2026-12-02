@@ -1,0 +1,80 @@
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "README and package.json inspected; source components and tests were not reviewed or executed."
+confidence: medium
+repository_metadata:
+  company: "Palantir"
+  company_mapping_status: "mapping unverified in catalogue configuration"
+  account: "palantir"
+  full_name: "palantir/blueprint"
+  repository_id: 71939872
+  url: "https://github.com/palantir/blueprint"
+  default_branch: "develop"
+  readme_url: "https://github.com/palantir/blueprint/blob/develop/README.md"
+  manifest_url: "https://github.com/palantir/blueprint/blob/develop/package.json"
+analysis:
+  purpose: "Blueprint is a React-based UI toolkit for building complex, data-dense web interfaces, particularly desktop-style applications running in modern browsers."
+  why_used: "It provides reusable web UI components and design-system packages for applications that need sophisticated tables, selection controls, date/time components, icons and consistent styling."
+  core_features:
+    - name: "Core UI components and styles"
+      description: "The package catalog identifies `@blueprintjs/core` as the core styles and components library."
+      evidence:
+        - "https://github.com/palantir/blueprint/blob/develop/README.md"
+    - name: "Date/time controls"
+      description: "A dedicated package provides components for interacting with dates and times."
+      evidence:
+        - "https://github.com/palantir/blueprint/blob/develop/README.md"
+    - name: "Selection controls"
+      description: "The package catalog includes components for selecting items from a list."
+      evidence:
+        - "https://github.com/palantir/blueprint/blob/develop/README.md"
+    - name: "Icon APIs"
+      description: "The icons package provides APIs for displaying icons, including SVG and icon-font implementations."
+      evidence:
+        - "https://github.com/palantir/blueprint/blob/develop/README.md"
+    - name: "Spreadsheet-like tables"
+      description: "The table package provides scalable and interactive spreadsheet-like table components."
+      evidence:
+        - "https://github.com/palantir/blueprint/blob/develop/README.md"
+    - name: "Documentation and demos"
+      description: "The monorepo includes documentation and landing applications plus demo and table-development applications."
+      evidence:
+        - "https://github.com/palantir/blueprint/blob/develop/README.md"
+  technology_stack:
+    languages:
+      - "Languages: TypeScript/JavaScript are evidenced by package tooling and repository scripts; SCSS is included in formatting/linting patterns."
+    frameworks_and_libraries:
+      - "Framework: React 18 is declared in package.json; Blueprint is explicitly described as React-based."
+    dependencies:
+      - "Not exhaustively inventoried"
+    build_and_package_tools:
+      - "Build/package: pnpm 12.21.0, Node.js >=24.14.1, Nx, Vite, TypeScript, Storybook and npm workspaces."
+      - "Distribution: component libraries are published as `@blueprintjs/*` npm packages."
+    runtimes:
+      - "See language and platform notes in the Markdown dossier"
+    databases_and_storage:
+      - "Not established from inspected evidence"
+    infrastructure:
+      - "Not established from inspected evidence"
+    platforms:
+      - "See documented targets in the Markdown dossier"
+  architecture: "Logical structure summarized from upstream README and any listed manifest; implementation internals were not source-reviewed."
+  setup_and_usage:
+    - "README directs developers to the Blueprint documentation and CodeSandbox examples."
+    - "package.json includes workspace scripts for building, compiling, testing, linting and running Storybook."
+  limitations:
+    - "README explicitly says Blueprint is not a mobile-first UI toolkit and is optimized for desktop applications in modern browsers."
+    - "The monorepo is a multi-package workspace; components and applications have distinct package-level responsibilities."
+    - "No package install, build, test suite or browser rendering test was run."
+  unknowns:
+    - "Implementation source files were not exhaustively reviewed."
+    - "Build/test status and runtime behaviour were not verified."
+    - "Company-account mapping remains unverified in catalogue configuration."
+evidence_sources:
+  - type: README
+    url: "https://github.com/palantir/blueprint/blob/develop/README.md"
+    retrieved: true
+  - type: manifest
+    url: "https://github.com/palantir/blueprint/blob/develop/package.json"
+    retrieved: true
