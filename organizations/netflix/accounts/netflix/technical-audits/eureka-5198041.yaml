@@ -1,0 +1,71 @@
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "README inspected; no build manifest or source file inspected."
+confidence: medium
+repository_metadata:
+  company: "Netflix"
+  company_mapping_status: "mapping unverified in catalogue configuration"
+  account: "Netflix"
+  full_name: "Netflix/eureka"
+  repository_id: 5198041
+  url: "https://github.com/Netflix/eureka"
+  default_branch: "master"
+  readme_url: "https://github.com/Netflix/eureka/blob/master/README.md"
+  manifest_url: "Not inspected"
+analysis:
+  purpose: "Eureka is a RESTful service registry used for discovery, load balancing and failover of middle-tier servers, primarily in AWS-based environments."
+  why_used: "It helps services discover available middle-tier instances and supports resilient routing when instances become unhealthy or unavailable."
+  core_features:
+    - name: "RESTful service discovery"
+      description: "The README describes Eureka as a RESTful service used to discover middle-tier server instances."
+      evidence:
+        - "https://github.com/Netflix/eureka/blob/master/README.md"
+    - name: "Load balancing support"
+      description: "Service discovery is positioned as a core part of load balancing across middle-tier servers."
+      evidence:
+        - "https://github.com/Netflix/eureka/blob/master/README.md"
+    - name: "Failover support"
+      description: "The README identifies failover of middle-tier servers as a primary use case."
+      evidence:
+        - "https://github.com/Netflix/eureka/blob/master/README.md"
+    - name: "Netflix mid-tier infrastructure"
+      description: "The README states that Eureka plays a critical role in Netflix's mid-tier infrastructure."
+      evidence:
+        - "https://github.com/Netflix/eureka/blob/master/README.md"
+  technology_stack:
+    languages:
+      - "Not established as a runtime language from the inspected evidence"
+    frameworks_and_libraries:
+      - "Not explicitly established"
+    dependencies:
+      - "Not exhaustively inventoried"
+    build_and_package_tools:
+      - "Not established from inspected evidence"
+    runtimes:
+      - "Language/runtime: Java; README states Java 8 is required for the build because of required Java 8 libraries, although source/target compatibility is set to Java 7."
+    databases_and_storage:
+      - "Not established from inspected evidence"
+    infrastructure:
+      - "Not established from inspected evidence"
+    platforms:
+      - "See documented targets in the Markdown dossier"
+  architecture: "Logical structure summarized from upstream README and any listed manifest; implementation internals were not source-reviewed."
+  setup_and_usage:
+    - "README directs users to the wiki for detailed documentation."
+    - "README says to check out a tag to perform a build."
+  limitations:
+    - "The README states Java 8 is required for building due to the Servo library even though compiler source/target compatibility is set to 1.7."
+    - "The README excerpt is short and defers detailed operational guidance to the wiki."
+    - "No service registry deployment, client integration or failover test was run."
+  unknowns:
+    - "Implementation source files were not exhaustively reviewed."
+    - "Build/test status and runtime behaviour were not verified."
+    - "Company-account mapping remains unverified in catalogue configuration."
+evidence_sources:
+  - type: README
+    url: "https://github.com/Netflix/eureka/blob/master/README.md"
+    retrieved: true
+  - type: manifest
+    url: "Not inspected"
+    retrieved: false
