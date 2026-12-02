@@ -42,23 +42,23 @@ analysis:
   - name: "Incident workflow"
     description: "Support-team members can create and process incidents for registered customers."
     evidence:
-    - "Upstream README: organizations/sap/accounts/cap-java/technical-audits/incidents-app-919974179.md"
+    - "Upstream README: https://github.com/cap-java/incidents-app/blob/main/README.md"
   - name: "Customer/incident domain model"
     description: "The repository includes a documented domain model."
     evidence:
-    - "Upstream README: organizations/sap/accounts/cap-java/technical-audits/incidents-app-919974179.md"
+    - "Upstream README: https://github.com/cap-java/incidents-app/blob/main/README.md"
   - name: "CAP service layer"
     description: "Exposes CAP services and local service/UI endpoints."
     evidence:
-    - "Upstream README: organizations/sap/accounts/cap-java/technical-audits/incidents-app-919974179.md"
+    - "Upstream README: https://github.com/cap-java/incidents-app/blob/main/README.md"
   - name: "Web application UI"
     description: "The incident UI is served at /incidents/webapp."
     evidence:
-    - "Upstream README: organizations/sap/accounts/cap-java/technical-audits/incidents-app-919974179.md"
+    - "Upstream README: https://github.com/cap-java/incidents-app/blob/main/README.md"
   - name: "Local development and deployment guidance"
     description: "Documents Maven compile, cds:watch and SAP BTP deployment guidance."
     evidence:
-    - "Upstream README: organizations/sap/accounts/cap-java/technical-audits/incidents-app-919974179.md"
+    - "Upstream README: https://github.com/cap-java/incidents-app/blob/main/README.md"
   technology_stack:
     languages:
     - Java
@@ -93,9 +93,9 @@ analysis:
     - spring-boot-starter-test
     - spring-security-test
     build_and_package_tools:
-    - Docker build configuration
-    - npm-compatible manifest
-    - Maven project manifest
+    - "Maven"
+    - "npm"
+    - "Docker"
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -108,7 +108,7 @@ analysis:
     in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
     problems.'
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
+  - Feature summaries were added from the upstream README; selected source files were not exhaustively reviewed and execution was not tested.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
 evidence_sources:
