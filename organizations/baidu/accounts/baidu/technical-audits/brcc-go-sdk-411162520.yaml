@@ -1,96 +1,131 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-30T15:56:55+00:00'
-evidence_fingerprint: 0fd356d99fc8ab367007d054fa9388cae3929e25c6f486490678636e28e75ef5
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary build/package configuration and selected relevant implementation files inspected; no build, tests, runtime integration, cloud operation or deployment executed."
+confidence: high
 repository_metadata:
-  company: Baidu
-  account: baidu
-  full_name: baidu/brcc-go-sdk
+  company: "Baidu"
+  company_mapping_status: "verified in config/company_accounts.csv"
+  account: "baidu"
+  full_name: "baidu/brcc-go-sdk"
   repository_id: 411162520
-  url: https://github.com/baidu/brcc-go-sdk
-  description: golang sdk for BRCC (https://github.com/baidu/brcc)
-  default_branch: main
-  license_spdx: Apache-2.0
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2022-06-14T08:31:42Z'
-  stars: 6
-  readme_url: https://github.com/baidu/brcc-go-sdk/blob/main/README.md
-  readme_path: README.md
-  readme_sha: 509741208de9103019239e58c36b7f87c6e60968
+  url: "https://github.com/baidu/brcc-go-sdk"
+  default_branch: "main"
+  license_spdx: "Apache-2.0"
+  readme_url: "https://github.com/baidu/brcc-go-sdk/blob/main/README.md"
+  readme_sha: "509741208de9103019239e58c36b7f87c6e60968"
   manifest_paths:
-  - go.mod
+    - "go.mod"
+    - "doc/en-go-sdk-guide.md"
   source_files_inspected:
-  - base_test.go
-  - binding.go
-  - binding_test.go
-  - cache.go
-  repository_tree:
-    status: captured
-    sha: 4123e9769b3e654796c09df43274d0f647e18e78
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "README.md"
+      - "doc/README_en.md"
+      - "doc/en-go-sdk-guide.md"
+      - "go.mod"
+      - "client.go"
+      - "conf.go"
+      - "poller.go"
+      - "cache.go"
+      - "binding.go"
 analysis:
-  purpose: -->
-  why_used: golang sdk for BRCC (https://github.com/baidu/brcc)
-  core_features: []
+  purpose: "brcc-go-sdk is Baidu's Go client library for BRCC (Better Remote Config Center), a distributed configuration centre used to centrally manage service configuration across projects, environments, versions and roles."
+  why_used: "Go services use the SDK to fetch remote configuration from a BRCC server, cache values locally, bind configuration keys into typed Go structs and react to configuration changes without requiring application source changes for each update."
+  core_features:
+    - name: "Configuration client initialization"
+      description: "Creates a BRCC Client from TOML configuration or a Conf struct; required settings include server URL, project name, environment, API password and version."
+      evidence:
+        - "https://github.com/baidu/brcc-go-sdk/blob/main/README.md"
+    - name: "Remote configuration reads"
+      description: "Provides `GetValue` with a caller-supplied default and `GetAllKeys` to read configuration values from the SDK's in-memory cache."
+      evidence:
+        - "https://github.com/baidu/brcc-go-sdk/blob/main/README.md"
+    - name: "Typed struct binding"
+      description: "`Bind` maps BRCC configuration keys into Go struct fields using `rcc` tags and optional `rcc_default` tags, converting values into supported scalar Go types."
+      evidence:
+        - "https://github.com/baidu/brcc-go-sdk/blob/main/README.md"
+    - name: "Dynamic change notification"
+      description: "`Watch` and `WatchUpdate` deliver ChangeEvent notifications for added, modified and deleted configuration keys through a callback or channel."
+      evidence:
+        - "https://github.com/baidu/brcc-go-sdk/blob/main/README.md"
+    - name: "Version polling and change synchronization"
+      description: "The poller fetches remote configuration version/checksum information at a configurable interval and synchronizes values when the remote version changes."
+      evidence:
+        - "https://github.com/baidu/brcc-go-sdk/blob/main/README.md"
+    - name: "Local cache persistence"
+      description: "The SDK maintains an in-memory sync.Map cache and can serialize it to a local Gob file for preload/fallback when remote preload fails, when caching is enabled."
+      evidence:
+        - "https://github.com/baidu/brcc-go-sdk/blob/main/README.md"
+    - name: "Configurable retry, timeout and interval"
+      description: "The config layer defaults request timeout and callback interval values, supports TOML configuration and retries the initial remote preload after transient errors."
+      evidence:
+        - "https://github.com/baidu/brcc-go-sdk/blob/main/README.md"
+    - name: "Command-line and Go library use"
+      description: "The README documents installation through Go tooling and importing the package as `github.com/baidu/brcc/brcc-go-sdk`."
+      evidence:
+        - "https://github.com/baidu/brcc-go-sdk/blob/main/README.md"
   technology_stack:
     languages:
-    - Go
-    frameworks_and_libraries: []
+      - "Go"
+      - "TOML configuration"
+    frameworks_and_libraries:
+      - "BRCC remote configuration protocol/client"
+      - "Go net/http"
+      - "Go context and sync.Map"
     dependencies:
-    - github.com/BurntSushi/toml
-    - github.com/agiledragon/gomonkey/v2
-    - github.com/pkg/errors
-    - github.com/smartystreets/goconvey
-    - github.com/stretchr/testify
-    - go.uber.org/multierr
-    - go.uber.org/zap
+      - "github.com/BurntSushi/toml 0.3.1"
+      - "go.uber.org/zap 1.16.0"
+      - "go.uber.org/multierr 1.6.0"
+      - "github.com/pkg/errors 0.9.1"
+      - "github.com/stretchr/testify 1.7.0 (tests)"
+      - "github.com/smartystreets/goconvey 1.6.4 (tests)"
+      - "github.com/agiledragon/gomonkey/v2 2.1.0 (tests)"
     build_and_package_tools:
-    - Go module manifest
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: base_test.go, binding.go,
-    binding_test.go, cache.go'
-  setup_and_usage: []
-  limitations: []
+      - "Go modules"
+      - "go.mod"
+      - "`go get` installation path documented by README"
+    runtimes:
+      - "Go 1.14 module language version"
+    databases_and_storage:
+    infrastructure:
+      - "BRCC remote configuration server endpoint"
+      - "Optional local Gob file cache under configured cache directory"
+    platforms:
+      - "Go applications and command-line environments"
+  architecture: "Architecture summary derived from README, build/package metadata and selected implementation files; not exhaustively reverse engineered."
+  setup_and_usage:
+      - "Install the package using the README's Go installation path and import `github.com/baidu/brcc/brcc-go-sdk`."
+      - "Create a TOML configuration containing `serverUrl`, `projectName`, `envName`, `versionName`, `apiPassword`, callback interval, request timeout, cache enablement and cache directory; alternatively construct the Conf struct directly."
+      - "Initialize the client, call Start to preload remote configuration and optionally start polling, then use GetValue/GetAllKeys or Bind. Register Watch callbacks for configuration change events."
+      - "The inspected `go.mod` declares Go 1.14 and dependencies on BurntSushi TOML and Zap, plus test libraries. The source code uses a default polling interval of 300 seconds, default request timeout of 5 seconds and `/tmp/rcc` cache path unless overridden."
+      - "README, English Go SDK guide, go.mod, client.go, conf.go, poller.go, cache.go and binding.go were inspected; no BRCC server was contacted, credentials used, SDK built or integration test executed."
+  limitations:
+      - "The SDK requires a reachable BRCC service and valid project/environment/API password configuration; it is a client, not the BRCC server itself."
+      - "The configuration includes an API password and remote credentials; they must be stored securely and not committed in plaintext TOML files."
+      - "Polling is periodic (documented default 300 seconds), so updates are not necessarily instantaneous; callback interval and request timeout are configurable."
+      - "Local Gob caching can provide a fallback when remote preload fails, but it is a local cache rather than a distributed database or durable configuration authority."
+      - "The README describes a lightweight SDK and uses older `go get`-style installation guidance; the module declares Go 1.14. Behaviour with modern Go tooling was not tested."
+      - "No build, unit tests, server connection, authentication, remote configuration update, callback execution or cache recovery scenario was run."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No full build/test/runtime/device/cloud integration was executed."
+      - "No comprehensive security, deployment or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/baidu/brcc-go-sdk/blob/main/README.md
-  path: README.md
-  blob_sha: 509741208de9103019239e58c36b7f87c6e60968
-  retrieved: true
-- type: manifest
-  path: go.mod
-  blob_sha: 8a61675f2717d668644c886b3a49cd7f5ab0b379
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Go: 40451
-- type: Git tree
-  status: captured
-  sha: 4123e9769b3e654796c09df43274d0f647e18e78
-  truncated: false
-- type: source_file
-  path: base_test.go
-  blob_sha: 7af73f218256c586f89ce4d567d808afcb183d2a
-  retrieved: true
-- type: source_file
-  path: binding.go
-  blob_sha: 0c66e4fc5b3220ebaa3dcde0c2f485add514c8ae
-  retrieved: true
-- type: source_file
-  path: binding_test.go
-  blob_sha: c0693ea5c6e6f597ce1284953ae6635351749771
-  retrieved: true
-- type: source_file
-  path: cache.go
-  blob_sha: 7092551b6783e6b5921281c4ac93f3e754dad325
-  retrieved: true
+  - type: README
+    url: "https://github.com/baidu/brcc-go-sdk/blob/main/README.md"
+    retrieved: true
+  - type: manifests_and_build_docs
+    paths:
+      - "go.mod"
+      - "doc/en-go-sdk-guide.md"
+    retrieved: true
+  - type: selected_source_files
+    paths:
+      - "README.md"
+      - "doc/README_en.md"
+      - "doc/en-go-sdk-guide.md"
+      - "go.mod"
+      - "client.go"
+      - "conf.go"
+      - "poller.go"
+      - "cache.go"
+      - "binding.go"
+    retrieved: true
