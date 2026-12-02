@@ -1,0 +1,79 @@
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "README.md inspected; no individual SKILL.md files or runtime integrations inspected; no skills installed or executed."
+confidence: medium
+repository_metadata:
+  company: "Anthropic"
+  company_mapping_status: "mapping unverified in catalogue configuration"
+  account: "anthropics"
+  full_name: "anthropics/skills"
+  repository_id: 1061953414
+  url: "https://github.com/anthropics/skills"
+  default_branch: "main"
+  readme_url: "https://github.com/anthropics/skills/blob/main/README.md"
+  manifest_url: "Not applicable; README describes folder-based skill packages"
+analysis:
+  purpose: "This repository contains Anthropic's implementation and examples of agent skills for Claude. A skill is a folder of instructions, scripts and resources that Claude can load dynamically to perform specialized tasks repeatably."
+  why_used: "It serves as a reference library for creating reusable Claude skills, understanding skill packaging patterns and installing example/document skills in supported Claude products and APIs."
+  core_features:
+    - name: "Reusable skill packaging"
+      description: "Each skill is self-contained in a folder with a `SKILL.md` file containing instructions and metadata."
+      evidence:
+        - "https://github.com/anthropics/skills/blob/main/README.md"
+    - name: "Structured skill metadata"
+      description: "The README's basic-skill template uses YAML frontmatter with a unique name and a description of what the skill does and when to use it."
+      evidence:
+        - "https://github.com/anthropics/skills/blob/main/README.md"
+    - name: "Example skill sets"
+      description: "The repository groups examples across creative/design, development/technical, enterprise/communication and document skills."
+      evidence:
+        - "https://github.com/anthropics/skills/blob/main/README.md"
+    - name: "Document workflow examples"
+      description: "The README identifies DOCX, PDF, PPTX and XLSX skill directories as open-source references for document creation/editing skills."
+      evidence:
+        - "https://github.com/anthropics/skills/blob/main/README.md"
+    - name: "Claude Code plugin installation"
+      description: "The README documents adding the repository as a Claude Code marketplace and installing `document-skills` or `example-skills` plugins."
+      evidence:
+        - "https://github.com/anthropics/skills/blob/main/README.md"
+    - name: "Claude.ai and API usage"
+      description: "The README documents using available skills in Claude.ai and using/uploading skills through the Claude API."
+      evidence:
+        - "https://github.com/anthropics/skills/blob/main/README.md"
+  technology_stack:
+    languages:
+      - "Not established from inspected evidence"
+    frameworks_and_libraries:
+      - "Not explicitly established; see documented integrations in the dossier"
+    dependencies:
+      - "Not exhaustively inventoried"
+    build_and_package_tools:
+      - "Not established from inspected evidence"
+    runtimes:
+      - "See language and runtime notes in the Markdown dossier"
+    databases_and_storage:
+      - "Not established from inspected evidence"
+    infrastructure:
+      - "Not established from inspected evidence"
+    platforms:
+      - "Runtime/platform: Claude Code, Claude.ai and Claude API are the documented integration surfaces."
+  architecture: "Logical architecture summarized from upstream README documentation only; implementation architecture was not source-reviewed."
+  setup_and_usage:
+    - "README documents registering `anthropics/skills` as a Claude Code plugin marketplace and installing document or example skill sets."
+    - "The README documents use of these skills through Claude.ai and the Claude API."
+  limitations:
+    - "The upstream README explicitly says skills are provided for demonstration and educational purposes and that actual Claude behaviour may differ from the examples."
+    - "The README asks users to test skills thoroughly before relying on them for critical tasks."
+    - "No individual skill implementation, scripts, security boundaries or compatibility behaviour were inspected or executed."
+  unknowns:
+    - "Source implementation and internal module architecture were not exhaustively reviewed."
+    - "Build/test status and runtime behaviour were not verified."
+    - "Company-account mapping remains unverified in the catalogue configuration."
+evidence_sources:
+  - type: README
+    url: "https://github.com/anthropics/skills/blob/main/README.md"
+    retrieved: true
+  - type: manifest
+    url: "Not applicable; README describes folder-based skill packages"
+    retrieved: false
