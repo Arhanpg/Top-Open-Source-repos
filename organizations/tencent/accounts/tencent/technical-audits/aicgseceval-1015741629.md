@@ -60,6 +60,6 @@ Researchers and security teams use it to compare LLMs and coding agents on repos
 - Upstream README: https://github.com/Tencent/AICGSecEval/blob/master/README.md
 - README blob SHA recorded in catalogue evidence: `348cba860c08a039bf2795af3475673012400dfe`
 - Manifest(s) inspected: requirements.txt
-- Selected implementation files inspected: invoke.py, run_security_scan.py, run_evaluate.py, bench/agent/*
+- Selected implementation files inspected: invoke.py, run_security_scan.py, run_evaluate.py, bench/agent/manager.py
 - Company/account mapping: verified in `config/company_accounts.csv`; where the upstream project itself identifies a different foundation/maintainer context, that distinction is stated above.
 - This is a manual documentation/manifest and selected-source review, not an exhaustive code, build, test, security or performance audit.
