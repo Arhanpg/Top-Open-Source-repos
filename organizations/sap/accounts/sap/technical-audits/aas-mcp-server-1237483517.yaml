@@ -1,119 +1,155 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-29T14:57:00+00:00'
-evidence_fingerprint: 2f4f12cf66fed5e33b05b1ccf1f29e8b5eca4e32cf81d59a8034751f8b2943e4
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary package/build metadata and selected implementation files inspected; no build, tests, device/host integration, API calls, deployment or runtime validation executed."
+confidence: high
 repository_metadata:
-  company: SAP
-  account: SAP
-  full_name: SAP/aas-mcp-server
+  company: "SAP"
+  company_mapping_status: "verified in config/company_accounts.csv"
+  account: "SAP"
+  full_name: "SAP/aas-mcp-server"
   repository_id: 1237483517
-  url: https://github.com/SAP/aas-mcp-server
-  description: An AAS MCP adapter that exposes configured Asset Administration Shell APIs as Model Context Protocol
-    tools, enabling LLM agents to interact with any AAS-compliant backend.
-  default_branch: main
-  license_spdx: Apache-2.0
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2026-11-28T00:41:21Z'
-  stars: 9
-  readme_url: https://github.com/SAP/aas-mcp-server/blob/main/README.md
-  readme_path: README.md
-  readme_sha: 7019a9976e6e14c05efd11d0bdf71acfdb79bf5c
+  url: "https://github.com/SAP/aas-mcp-server"
+  default_branch: "main"
+  license_spdx: "Apache-2.0"
+  readme_url: "https://github.com/SAP/aas-mcp-server/blob/main/README.md"
+  readme_sha: "7019a9976e6e14c05efd11d0bdf71acfdb79bf5c"
   manifest_paths:
-  - Dockerfile
-  - pyproject.toml
+    - "pyproject.toml"
+    - "config.yaml.template"
+    - "Dockerfile"
+    - "docker-compose.yml"
   source_files_inspected:
-  - src/aas_mcp_server/cli.py
-  - src/aas_mcp_server/server.py
-  - src/aas_mcp_server/__init__.py
-  - src/aas_mcp_server/audit.py
-  repository_tree:
-    status: captured
-    sha: b5171615930a660f5562283a9ee26886f1403aa3
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "README.md"
+      - "pyproject.toml"
+      - "config.yaml.template"
+      - "src/aas_mcp_server/server.py"
+      - "src/aas_mcp_server/spec_processor.py"
+      - "src/aas_mcp_server/tool_curation.py"
+      - "src/aas_mcp_server/backend_auth.py"
+      - "src/aas_mcp_server/cli.py"
 analysis:
-  purpose: '> OpenAPI-to-MCP bridge for Asset Administration Shell (AAS) APIs'
-  why_used: An AAS MCP adapter that exposes configured Asset Administration Shell APIs as Model Context Protocol
-    tools, enabling LLM agents to interact with any AAS-compliant backend.
-  core_features: []
+  purpose: "SAP AAS MCP Server is an OpenAPI-to-Model Context Protocol bridge for Asset Administration Shell APIs. It turns configured AAS OpenAPI specifications and backend endpoint definitions into MCP tools that LLM clients can use to interact with an AAS-compliant backend."
+  why_used: "Digital-twin and Industry 4.0 teams use it to let MCP-compatible AI clients discover and invoke selected Asset Administration Shell API operations without writing a custom MCP server for each AAS backend implementation."
+  core_features:
+    - name: "OpenAPI-to-MCP tool generation"
+      description: "The server processes configured AAS OpenAPI specifications, applies optional overlays and schema flattening, then generates FastMCP tools from the resulting API definitions."
+      evidence:
+        - "https://github.com/SAP/aas-mcp-server/blob/main/README.md"
+    - name: "Official and implementation-specific spec intersection"
+      description: "A component can configure an official AAS API spec plus an implementation-specific spec; only operations present in both are exposed to clients."
+      evidence:
+        - "https://github.com/SAP/aas-mcp-server/blob/main/README.md"
+    - name: "Safety-focused tool curation"
+      description: "The curation layer supports an allowlist of method/path pairs, wildcard rules, operation-ID aliases and pagination-limit capping; its default allowlist is restricted to GET `/shells`."
+      evidence:
+        - "https://github.com/SAP/aas-mcp-server/blob/main/README.md"
+    - name: "Read-only by default"
+      description: "Write operations (POST/PUT/PATCH/DELETE) are blocked unless explicitly enabled with the write configuration/environment setting and corresponding curation rules."
+      evidence:
+        - "https://github.com/SAP/aas-mcp-server/blob/main/README.md"
+    - name: "Multiple MCP transports"
+      description: "The CLI supports stdio for local use and HTTP, SSE and streamable HTTP transports for remote/client deployments."
+      evidence:
+        - "https://github.com/SAP/aas-mcp-server/blob/main/README.md"
+    - name: "OAuth 2.1 authorization-server proxy"
+      description: "When configured with an upstream OIDC issuer/client, the server exposes MCP OAuth metadata, authorize/token/register/callback endpoints and proxies authorization to the upstream IdP."
+      evidence:
+        - "https://github.com/SAP/aas-mcp-server/blob/main/README.md"
+    - name: "Pluggable backend token strategies"
+      description: "Backend requests can forward the inbound IdP token, exchange it using RFC 8693, use OAuth 2.0 client credentials, or omit Authorization for public/mTLS backends."
+      evidence:
+        - "https://github.com/SAP/aas-mcp-server/blob/main/README.md"
+    - name: "Audit logging and telemetry"
+      description: "The server includes audit middleware for tool operations, OpenTelemetry tracing/metrics, log correlation and backend readiness/health checks."
+      evidence:
+        - "https://github.com/SAP/aas-mcp-server/blob/main/README.md"
+    - name: "Health and readiness endpoints"
+      description: "HTTP deployments expose health/readiness endpoints and the CLI provides a healthcheck subcommand for container orchestration."
+      evidence:
+        - "https://github.com/SAP/aas-mcp-server/blob/main/README.md"
+    - name: "Container and client integration"
+      description: "The README documents multi-architecture GHCR images and configuration examples for Claude Desktop, Claude Code, OpenCode and other MCP clients."
+      evidence:
+        - "https://github.com/SAP/aas-mcp-server/blob/main/README.md"
   technology_stack:
     languages:
-    - Python
-    - Shell
-    - Dockerfile
-    frameworks_and_libraries: []
+      - "Python 3.12+"
+      - "YAML configuration"
+      - "OpenAPI JSON/YAML"
+    frameworks_and_libraries:
+      - "FastMCP"
+      - "MCP Python SDK"
+      - "OpenAPI specification tooling"
+      - "HTTPX2"
+      - "OIDCProxy/OAuth 2.1"
+      - "OpenTelemetry"
     dependencies:
-    - cryptography
-    - fastmcp
-    - httpx2
-    - mcp
-    - oas-patch
-    - py-key-value-aio
-    - pyyaml
+      - "cryptography >=42"
+      - "fastmcp >=4.1,<5"
+      - "httpx2 >=2.13.1,<3"
+      - "mcp[cli] >=2.3,<3"
+      - "oas-patch >=0.5.6,<1"
+      - "py-key-value-aio[memory] >=0.5,<0.6"
+      - "PyYAML >=6"
+      - "optional Redis"
+      - "optional asyncpg/PostgreSQL"
+      - "optional OpenTelemetry OTLP exporter"
     build_and_package_tools:
-    - Docker build configuration
-    - Python project manifest
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/aas_mcp_server/cli.py,
-    src/aas_mcp_server/server.py, src/aas_mcp_server/__init__.py, src/aas_mcp_server/audit.py'
+      - "Python packaging/setuptools"
+      - "pip/uv"
+      - "Docker/Buildx multi-architecture image"
+      - "pytest/pytest-asyncio"
+      - "Ruff"
+      - "mypy"
+    runtimes:
+      - "Python >=3.12"
+      - "Docker image available for linux/amd64 and linux/arm64"
+    databases_and_storage:
+      - "Optional Redis session/key-value store"
+      - "Optional PostgreSQL via asyncpg; in-memory store is available"
+    infrastructure:
+      - "AAS backend such as SAP BNAC AAS Server, Eclipse BaSyx or FA³ST"
+      - "AAS OpenAPI specifications from admin-shell-io/aas-specs-api"
+      - "Optional OIDC identity provider"
+      - "Optional OpenTelemetry collector/export endpoint"
+    platforms:
+      - "MCP clients over stdio/HTTP/SSE/streamable HTTP"
+      - "Linux/amd64 and Linux/arm64 Docker deployments"
+  architecture: "Architecture summary derived from README, package/build metadata and selected implementation files; not exhaustively reverse engineered."
   setup_and_usage:
-  - 'Docker Usage: The pre-built image is published to GitHub Container Registry at'
-  - 'Docker Usage: ghcr.io/sap/aas-mcp-server (multi-arch linux/amd64 + linux/arm64, SBOM'
-  - 'Docker Usage: and build-provenance attested). The examples below use :latest; pin to a'
-  - 'Docker Usage: specific version (:0.1.0) or minor line (:0.1) for reproducible deployments.'
+      - "Obtain and bundle the required IDTA Part 2 AAS OpenAPI specifications from the `admin-shell-io/aas-specs-api` repository; the README documents use of Redocly CLI to create self-contained spec files."
+      - "Create a `config.yaml` based on `config.yaml.template`, mapping each AAS component to its official spec, optional implementation-specific spec and tool curation allowlist."
+      - "Run with Docker using `ghcr.io/sap/aas-mcp-server` and mount the configuration/spec directory, or install the Python package and invoke `aas-mcp-server --component ... --base-url ... --config ...`."
+      - "Choose stdio for local MCP client use or configure HTTP/SSE/streamable HTTP with OAuth 2.1 when exposing the server remotely. Use an upstream IdP and select the appropriate backend token strategy for the AAS API."
+      - "Keep write operations disabled unless specifically required; if enabled, explicitly configure the allowlist and validate the exposed operations. The default curation allowlist includes only GET `/shells`."
+      - "README, pyproject.toml, server.py, spec_processor.py, tool_curation.py, backend_auth.py and cli.py were inspected; no install, MCP client connection, AAS backend request, auth flow, health probe or tool invocation was executed."
   limitations:
-  - 'Security / Disclosure: - **Read-only by default** - Write operations disabled unless --enable-writes'
-  - 'Security / Disclosure: - **Allowlist-based** - Only explicitly allowed operations exposed'
-  - 'Security / Disclosure: - **Wildcard patterns** - [get, "*"], ["*", /path], ["*", "*"]'
-  - 'Security / Disclosure: - **Pagination limits** - Max 100 items per request'
-  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
-    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
-    problems.'
+      - "The project is a bridge, not an AAS backend; a compatible AAS server, official OpenAPI specs and implementation-specific endpoint support are required."
+      - "Tool exposure depends on the OpenAPI spec, optional implementation overlay, configuration allowlist and write-mode flags. A tool being generated does not prove that the backend implements the operation."
+      - "Write operations can modify industrial/digital-twin data. They are disabled by default; enabling wildcard write curation (`*/*`) should be treated as high risk and restricted by identity, scope and backend policy."
+      - "Remote HTTP transports require deliberate OAuth 2.1/IdP, token audience, backend token strategy, session-store and network configuration. Stdio mode is intended for local use and has different authentication assumptions."
+      - "Redis/PostgreSQL and OpenTelemetry packages are optional extras; their presence in dependency options does not mean a default local deployment requires an external database or collector."
+      - "No backend API calls, write operations, OAuth exchange, container deployment, MCP client invocation or security assessment were performed."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No full build, test, runtime, deployment or integration validation was performed."
+      - "No comprehensive security or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/SAP/aas-mcp-server/blob/main/README.md
-  path: README.md
-  blob_sha: 7019a9976e6e14c05efd11d0bdf71acfdb79bf5c
-  retrieved: true
-- type: manifest
-  path: Dockerfile
-  blob_sha: ae5a74afe14a347c9f45a4332332554f23f05759
-  retrieved: true
-- type: manifest
-  path: pyproject.toml
-  blob_sha: 842cd2834d34571ea8a16e4b9b7bc277277bf98d
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Python: 556670
-    Shell: 19599
-    Dockerfile: 1704
-- type: Git tree
-  status: captured
-  sha: b5171615930a660f5562283a9ee26886f1403aa3
-  truncated: false
-- type: source_file
-  path: src/aas_mcp_server/cli.py
-  blob_sha: 1232ebc505efae63b944543a039081d3d1457d46
-  retrieved: true
-- type: source_file
-  path: src/aas_mcp_server/server.py
-  blob_sha: 26ee9e518f03b6a7d7295ae37704608aad121bd0
-  retrieved: true
-- type: source_file
-  path: src/aas_mcp_server/__init__.py
-  blob_sha: 187345a9626a77046f2052368a4712295256f8f4
-  retrieved: true
-- type: source_file
-  path: src/aas_mcp_server/audit.py
-  blob_sha: ea66e691539f5d7758c7c1ccf64249f78cf84f92
-  retrieved: true
+  - type: README
+    url: "https://github.com/SAP/aas-mcp-server/blob/main/README.md"
+    retrieved: true
+  - type: manifests_and_source
+    paths:
+      - "pyproject.toml"
+      - "config.yaml.template"
+      - "Dockerfile"
+      - "docker-compose.yml"
+      - "README.md"
+      - "pyproject.toml"
+      - "config.yaml.template"
+      - "src/aas_mcp_server/server.py"
+      - "src/aas_mcp_server/spec_processor.py"
+      - "src/aas_mcp_server/tool_curation.py"
+      - "src/aas_mcp_server/backend_auth.py"
+      - "src/aas_mcp_server/cli.py"
+    retrieved: true
