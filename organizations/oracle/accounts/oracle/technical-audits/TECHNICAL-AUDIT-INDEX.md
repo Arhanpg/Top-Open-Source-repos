@@ -4,7 +4,7 @@ Updated: 2026-12-02
 
 ## Status counts
 
-- manual_reviewed: 1
+- manual_reviewed: 2
 
 ## Review scope
 
@@ -15,6 +15,8 @@ This account currently has one curated manual dossier. Manual review scope is up
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
 | oracle/node-oracledb | manual_reviewed | [node-oracledb-28612154.md](node-oracledb-28612154.md) | [node-oracledb-28612154.yaml](node-oracledb-28612154.yaml) |
+
+| oracle/graal | manual_reviewed | [graal-49662222.md](graal-49662222.md) | [graal-49662222.yaml](graal-49662222.yaml) |
 
 ## Attribution
 
