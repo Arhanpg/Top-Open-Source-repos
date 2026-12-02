@@ -1,0 +1,79 @@
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "README.rst inspected; a build/dependency manifest was not inspected; no execution or tests performed."
+confidence: medium
+repository_metadata:
+  company: "Spotify"
+  company_mapping_status: "mapping unverified in catalogue configuration"
+  account: "spotify"
+  full_name: "spotify/luigi"
+  repository_id: 5888353
+  url: "https://github.com/spotify/luigi"
+  default_branch: "master"
+  readme_url: "https://github.com/spotify/luigi/blob/master/README.rst"
+  manifest_url: "Not inspected"
+analysis:
+  purpose: "Luigi is a Python package for building and managing complex pipelines of batch jobs. It handles task dependency resolution, workflow management, failure handling, visualization and command-line integration."
+  why_used: "It helps developers connect long-running data-processing tasks into reliable workflows without replacing lower-level engines such as Hadoop, Hive, Pig or Spark."
+  core_features:
+    - name: "Task dependency resolution"
+      description: "Models tasks and their dependencies so downstream tasks run according to the dependency graph."
+      evidence:
+        - "https://github.com/spotify/luigi/blob/master/README.rst"
+    - name: "Batch workflow management"
+      description: "Coordinates chains of long-running jobs, including pipelines that may contain thousands of tasks and span days or weeks."
+      evidence:
+        - "https://github.com/spotify/luigi/blob/master/README.rst"
+    - name: "Failure handling"
+      description: "Provides workflow-level failure management for batch jobs, according to the project description."
+      evidence:
+        - "https://github.com/spotify/luigi/blob/master/README.rst"
+    - name: "Workflow visualization"
+      description: "Includes a web-based visualizer for searching/filtering tasks and viewing dependency graphs and task states."
+      evidence:
+        - "https://github.com/spotify/luigi/blob/master/README.rst"
+    - name: "Task templates and ecosystem integrations"
+      description: "README describes templates/integrations for Hadoop MapReduce, Hive, Pig, Spark and related data-processing jobs."
+      evidence:
+        - "https://github.com/spotify/luigi/blob/master/README.rst"
+    - name: "Filesystem abstractions"
+      description: "Documents HDFS and local-file abstractions designed to make file operations atomic and avoid partial output states."
+      evidence:
+        - "https://github.com/spotify/luigi/blob/master/README.rst"
+  technology_stack:
+    languages:
+      - "Not established from inspected evidence"
+    frameworks_and_libraries:
+      - "Not explicitly established; see documented integrations in the dossier"
+    dependencies:
+      - "Not exhaustively inventoried"
+    build_and_package_tools:
+      - "Distribution: installable from PyPI with `pip install luigi`; optional TOML configuration support is documented through `luigi[toml]`."
+    runtimes:
+      - "See language and runtime notes in the Markdown dossier"
+    databases_and_storage:
+      - "Not established from inspected evidence"
+    infrastructure:
+      - "Not established from inspected evidence"
+    platforms:
+      - "See documented integration targets in the Markdown dossier"
+  architecture: "Logical architecture summarized from upstream README documentation only; implementation architecture was not source-reviewed."
+  setup_and_usage:
+    - "README documents `pip install luigi` and optional `pip install luigi[toml]`."
+    - "Documentation is hosted on Read the Docs, as linked by the upstream README."
+  limitations:
+    - "The README positions Luigi as a workflow orchestrator that coordinates lower-level systems rather than replacing them."
+    - "Only README.rst was inspected; no pyproject/setup manifest or source modules were reviewed."
+    - "No pipeline was run or validated."
+  unknowns:
+    - "Source implementation and internal module architecture were not exhaustively reviewed."
+    - "Build/test status and runtime behaviour were not verified."
+    - "Company-account mapping remains unverified in the catalogue configuration."
+evidence_sources:
+  - type: README
+    url: "https://github.com/spotify/luigi/blob/master/README.rst"
+    retrieved: true
+  - type: manifest
+    url: "Not inspected"
+    retrieved: false
