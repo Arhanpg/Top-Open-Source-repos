@@ -3,45 +3,49 @@ repository: triggerdotdev/trigger.dev
 url: https://github.com/triggerdotdev/trigger.dev
 category: ai-automation-workflows
 subcategory: workflow-orchestration
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, workspace package.json and Apache-2.0 LICENSE inspected
 ---
+
 # triggerdotdev/trigger.dev
 
-**Repository:** [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev)  
-**Category:** ai-automation-workflows / workflow-orchestration  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-Trigger.dev is the open-source platform for building AI workflows in TypeScript. Long-running tasks with retries, queues, LLM observability, and elastic scaling. Build [AI agents](https://trigger.dev/product/ai-agents) using all the frameworks, services and LLMs you're used to, deploy them to Trigger.dev and get durable, long-running agents with retries, queues, LLM observability, and elastic scaling out of the box. - **Long-running without timeouts**: Execute your tasks with absolutely no timeouts, unlike AWS Lambda, Vercel, and other serverless platforms. - **Durability, retries & queues**: Build rock solid agents and AI applications using our durable tasks, retries, queues and idempotency. - **True runtime freedom**: Customize your deployed tasks with system packages – run browsers, Python scripts, FFmpeg and more.
-
-## Core features
-- **Build and deploy fully‑managed AI agents and workflows** — README section; functionality needs deeper verification.
-- **About Trigger.dev** — README section; functionality needs deeper verification.
-- **The platform designed for building AI agents** — README section; functionality needs deeper verification.
-- **Key features** — README section; functionality needs deeper verification.
-- **Write long-running agents in your codebase** — README section; functionality needs deeper verification.
-- **Deployment** — README section; functionality needs deeper verification.
-- **Environments** — README section; functionality needs deeper verification.
-- **Full visibility of every job run** — README section; functionality needs deeper verification.
-- **Getting started** — README section; functionality needs deeper verification.
-- **Useful links:** — README section; functionality needs deeper verification.
-- **Self-hosting** — README section; functionality needs deeper verification.
-- **Support and community** — README section; functionality needs deeper verification.
-- **Development** — README section; functionality needs deeper verification.
-- **Meet the Amazing People Behind This Project:** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev)  
+**Category:** AI automation and workflow systems / durable TypeScript task orchestration  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the task execution platform, workspace architecture and license. No task deployment or hosted execution was performed.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Python, TypeScript, JavaScript, Go, Java, React, Docker, Kubernetes, Helm, SQL, MCP.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README describes a project in this category; use it as a candidate for the workflows explained above, subject to license, maintenance and integration checks.
+- **Language/runtime:** TypeScript / JavaScript with Node.js.
+- **Monorepo:** pnpm workspaces across apps, packages and integrations; Turborepo orchestrates builds and tests.
+- **Developer SDK:** TypeScript SDK for defining tasks, schedules, queues and durable workflows.
+- **Execution model:** Long-running background tasks with retries, queue controls, idempotency and persistence across deploys/restarts.
+- **AI tooling:** AI chat/agent workflows, prompt versioning, LLM observability, MCP server, agent skills and streaming interfaces.
+- **Infrastructure:** Docker and self-hosting configuration alongside the managed Trigger.dev service; database migrations and worker infrastructure are part of the stack.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/triggerdotdev/trigger.dev/blob/HEAD/README.md)
-- README length retrieved: 11412 characters
-- Headings sampled: Build and deploy fully‑managed AI agents and workflows; About Trigger.dev; The platform designed for building AI agents; Key features; Write long-running agents in your codebase; Deployment; Environments; Full visibility of every job run; Getting started; Useful links:; Self-hosting; Support and community
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Builds AI workflows and background jobs in TypeScript.
+- Supports long-running tasks without typical serverless-function timeouts.
+- Provides durable execution, retry policies, queues and idempotency.
+- Includes human-in-the-loop pauses/approvals, realtime input/streaming and observability.
+- Adds LLM tracing, token/cost/latency visibility, prompt management and AI chat-agent support.
+- Exposes projects to coding agents through MCP and provides agent skills for authoring Trigger.dev tasks.
+- Supports scheduled/cron tasks, webhooks, development branches and atomic deployments that keep task code aligned with application releases.
+
+## Why and how it is useful
+
+Trigger.dev is useful for TypeScript applications that need durable background tasks and long-running AI workflows rather than short-lived request handlers. It combines a familiar developer SDK with managed or self-hosted execution, retry/queue semantics and run-level observability. It is particularly relevant for agent tasks, media jobs, webhooks, and application workflows that may run for minutes or hours.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/triggerdotdev/trigger.dev/blob/main/README.md)
+- [Root workspace package.json](https://github.com/triggerdotdev/trigger.dev/blob/main/package.json)
+- [LICENSE](https://github.com/triggerdotdev/trigger.dev/blob/main/LICENSE)
+- Verified: task execution model, AI/MCP capabilities, workspace structure, Docker/self-hosting references and Apache-2.0 license.
+- **Platform caveat:** Managed Trigger.dev and self-hosted deployments have different operational responsibilities and feature/service boundaries; confirm the current deployment docs and plan details.
+- **Reliability caveat:** Durable execution does not make task side effects automatically idempotent. Use the framework's idempotency and retry patterns when tasks call external services or mutate business data.
+- Not verified: task recovery, scaling, latency/throughput, hosted plan limits, self-hosting completeness or security.
