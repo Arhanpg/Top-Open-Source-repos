@@ -1,137 +1,141 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-29T15:08:28+00:00'
-evidence_fingerprint: a1e63bad22c00fde6e1f5601914ae7807c15c6bbd9ede7e057bed0dbc89ff788
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary build/package configuration and selected relevant implementation files inspected; no build, tests, runtime integration, cloud operation or deployment executed."
+confidence: high
 repository_metadata:
-  company: Apple
-  account: apple
-  full_name: apple/coremltools
+  company: "Apple"
+  company_mapping_status: "verified in config/company_accounts.csv"
+  account: "apple"
+  full_name: "apple/coremltools"
   repository_id: 95862535
-  url: https://github.com/apple/coremltools
-  description: Core ML tools contain supporting tools for Core ML model conversion, editing, and validation.
-  default_branch: main
-  license_spdx: BSD-3-Clause
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2026-09-30T16:18:33Z'
-  stars: 5463
-  readme_url: https://github.com/apple/coremltools/blob/main/README.md
-  readme_path: README.md
-  readme_sha: 2e12b0a22523e2c10bb34cef86327adac3a506df
+  url: "https://github.com/apple/coremltools"
+  default_branch: "main"
+  license_spdx: "BSD-3-Clause"
+  readme_url: "https://github.com/apple/coremltools/blob/main/README.md"
+  readme_sha: "2e12b0a22523e2c10bb34cef86327adac3a506df"
   manifest_paths:
-  - CMakeLists.txt
-  - Makefile
-  - setup.py
-  - deps/CMakeLists.txt
-  - docs-guides/Makefile
-  - docs/Makefile
+    - "setup.py"
+    - "CMakeLists.txt"
+    - "BUILDING.md"
   source_files_inspected:
-  - deps/pybind11/pybind11/__main__.py
-  - deps/protobuf/benchmarks/java/src/main/java/com/google/protobuf/ProtoCaliperBenchmark.java
-  - deps/protobuf/csharp/compatibility_tests/v3.0.0/src/Google.Protobuf.Test/ByteStringTest.cs
-  - deps/protobuf/csharp/compatibility_tests/v3.0.0/src/Google.Protobuf.Test/CodedInputStreamExtensions.cs
-  repository_tree:
-    status: captured
-    sha: aa3df5284fc6fd646af382b75ce89b41e546b846
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "setup.py"
+      - "BUILDING.md"
+      - "CMakeLists.txt"
+      - "coremltools/converters/_converters_entry.py"
+      - "coremltools/converters/mil/converter.py"
+      - "coremltools/models/model.py"
+      - "coremltools/version.py"
+      - "LICENSE.txt"
 analysis:
-  purpose: Core ML Tools =======================
-  why_used: Core ML tools contain supporting tools for Core ML model conversion, editing, and validation.
-  core_features: []
+  purpose: "coremltools is Apple's Python package for creating, examining, converting, saving and testing machine-learning models in the Core ML model formats. It provides converters from supported training frameworks into Core ML neural-network or ML Program representations."
+  why_used: "Machine-learning developers use it to take trained models from supported frameworks, convert them to Core ML for integration into Apple-platform apps, inspect/modify model specifications and validate conversion or prediction behaviour on supported Apple platforms."
+  core_features:
+    - name: "TensorFlow and PyTorch conversion"
+      description: "The `coremltools.convert` entry point accepts TensorFlow 1/2 models and PyTorch TorchScript or exported programs, then converts them into supported Core ML model formats."
+      evidence:
+        - "https://github.com/apple/coremltools/blob/main/README.md"
+    - name: "Multiple conversion frontends and backends"
+      description: "The MIL converter registry includes TensorFlow, TensorFlow 2, PyTorch and internal MIL frontends, with neural-network and ML Program output backends."
+      evidence:
+        - "https://github.com/apple/coremltools/blob/main/README.md"
+    - name: "Core ML model file creation"
+      description: "The package writes models in Core ML `.mlmodel` / `.mlpackage` formats and provides model utilities to load, save and inspect model specifications."
+      evidence:
+        - "https://github.com/apple/coremltools/blob/main/README.md"
+    - name: "Model input/output configuration"
+      description: "Conversion options define tensor/image inputs, outputs, shapes, data types, classifier configuration and minimum deployment target."
+      evidence:
+        - "https://github.com/apple/coremltools/blob/main/README.md"
+    - name: "Compute-unit and precision configuration"
+      description: "The API includes compute-unit options (all available units, CPU only, CPU plus GPU) and conversion/compute precision options such as FP16."
+      evidence:
+        - "https://github.com/apple/coremltools/blob/main/README.md"
+    - name: "Model metadata and state access"
+      description: "The MLModel API exposes model specification/feature information, metadata and state read/write operations for stateful models."
+      evidence:
+        - "https://github.com/apple/coremltools/blob/main/README.md"
+    - name: "Native Python/C++ support libraries"
+      description: "The CMake project builds MLModel/protobuf-related native libraries and Python bindings for model storage/package functionality; Apple-specific Core ML bindings are built when Core ML frameworks are available."
+      evidence:
+        - "https://github.com/apple/coremltools/blob/main/README.md"
+    - name: "Source build and test tooling"
+      description: "The repository includes scripts and Make targets for building wheels, documentation, protobuf sources, linting and running fast/slow test suites."
+      evidence:
+        - "https://github.com/apple/coremltools/blob/main/README.md"
   technology_stack:
     languages:
-    - Python
-    - C++
-    - Swift
-    - C
-    - Objective-C++
-    - CMake
-    - Shell
-    - Objective-C
-    - Makefile
-    - Mustache
-    - Batchfile
-    - CSS
-    frameworks_and_libraries: []
-    dependencies: []
+      - "Python"
+      - "C++17"
+      - "C"
+      - "Objective-C++"
+      - "CMake"
+      - "Shell"
+      - "Objective-C"
+    frameworks_and_libraries:
+      - "Apple Core ML framework (native prediction/runtime integration on supported Apple platforms)"
+      - "TensorFlow 1/2 converter frontends"
+      - "PyTorch converter frontend"
+      - "MIL intermediate representation"
+    dependencies:
+      - "NumPy >=1.14.5"
+      - "protobuf >=3.1.0"
+      - "SymPy"
+      - "tqdm"
+      - "packaging"
+      - "attrs >=21.3.0"
+      - "cattrs"
+      - "pyaml"
+      - "bundled protobuf/pybind11 components"
     build_and_package_tools:
-    - CMake configuration
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deps/pybind11/pybind11/__main__.py,
-    deps/protobuf/benchmarks/java/src/main/java/com/google/protobuf/ProtoCaliperBenchmark.java, deps/protobuf/csharp/compatibility_tests/v3.0.0/src/Google.Protobuf.Test/ByteStringTest.cs,
-    deps/protobuf/csharp/compatibility_tests/v3.0.0/src/Google.Protobuf.Test/CodedInputStreamExtensions.cs'
-  setup_and_usage: []
-  limitations: []
+      - "setuptools / Python packaging"
+      - "CMake 3.10.2+"
+      - "C++17-compatible compiler (GCC 9+ recommended)"
+      - "Conda/Miniconda or Anaconda"
+      - "Zsh for the documented build scripts"
+      - "scripts/build.sh and scripts/test.sh"
+    runtimes:
+      - "Python package supports a broad range of Python versions; setup.py classifiers list Python 3.7–3.14"
+      - "C++17 for native source builds"
+    databases_and_storage:
+    infrastructure:
+    platforms:
+      - "Python development environments on macOS and Linux"
+      - "Core ML model execution/prediction on supported Apple platforms; platform-specific native bindings"
+  architecture: "Architecture summary derived from README, build/package metadata and selected implementation files; not exhaustively reverse engineered."
+  setup_and_usage:
+      - "Install the Python package through the documented package installation path, then use `coremltools.convert` with a supported TensorFlow or PyTorch model and explicitly configure model inputs/output and deployment target as needed."
+      - "For source builds, follow BUILDING.md: install CMake, Miniconda/Anaconda, Zsh and a C++17-capable compiler, then run `scripts/build.sh` with the desired Python version and `scripts/test.sh` for the test workflow."
+      - "The build scripts support Python 3.7–3.14 options, while the current `setup.py` package classifiers list supported Python versions through 3.14; choose a version supported by the specific released package and native dependencies."
+      - "Use the resulting `.mlmodel` or `.mlpackage` in an Apple app through Core ML/Xcode; actual prediction support is platform-specific and is not the same as conversion on a non-Apple host."
+      - "README, setup.py, BUILDING.md, CMakeLists.txt, converter entry point, MIL converter registry, model API and BSD license file were inspected; no package installation, CMake build, model conversion or prediction was run."
+  limitations:
+      - "Model conversion support depends on source-framework version, operator coverage, model structure and selected Core ML deployment target; an arbitrary TensorFlow/PyTorch model is not guaranteed to convert without changes."
+      - "The ability to convert or inspect a model in Python does not imply that Core ML model prediction is supported on every host OS; native Core ML execution depends on supported Apple platforms/frameworks."
+      - "Building from source requires a C++17 toolchain, CMake, Python/Conda environment and native dependencies; optional Core ML Python bindings depend on Apple system frameworks being available."
+      - "The repository's current development version and package compatibility should not be confused with a specific released coremltools version; pin a published version for reproducible application builds."
+      - "No wheel was built, tests run, model converted, Core ML prediction executed or deployment on an Apple device performed."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No full build/test/runtime/device/cloud integration was executed."
+      - "No comprehensive security, deployment or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/apple/coremltools/blob/main/README.md
-  path: README.md
-  blob_sha: 2e12b0a22523e2c10bb34cef86327adac3a506df
-  retrieved: true
-- type: manifest
-  path: CMakeLists.txt
-  blob_sha: 5777bac01dee7c73fe82505948829967a3744185
-  retrieved: true
-- type: manifest
-  path: Makefile
-  blob_sha: 28eabd0c0f512c2b693d8a11f80e9a47a8c0bec0
-  retrieved: true
-- type: manifest
-  path: setup.py
-  blob_sha: 102d5aaf8d612a2a9984fd25d6c6fc05743f0a76
-  retrieved: true
-- type: manifest
-  path: deps/CMakeLists.txt
-  blob_sha: 5a95b9166fda7008d321a8d03b958c398a227a30
-  retrieved: true
-- type: manifest
-  path: docs-guides/Makefile
-  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
-  retrieved: true
-- type: manifest
-  path: docs/Makefile
-  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Python: 9797718
-    C++: 1577042
-    Swift: 119840
-    C: 81167
-    Objective-C++: 70122
-    CMake: 21577
-    Shell: 21547
-    Objective-C: 12574
-    Makefile: 4782
-    Mustache: 2676
-    Batchfile: 765
-    CSS: 69
-- type: Git tree
-  status: captured
-  sha: aa3df5284fc6fd646af382b75ce89b41e546b846
-  truncated: false
-- type: source_file
-  path: deps/pybind11/pybind11/__main__.py
-  blob_sha: b656ce6feea2c1bfbc6424e5d51d30d91bd9e5be
-  retrieved: true
-- type: source_file
-  path: deps/protobuf/benchmarks/java/src/main/java/com/google/protobuf/ProtoCaliperBenchmark.java
-  blob_sha: a4402481b0a0703251bc918eb6e28819f86d447d
-  retrieved: true
-- type: source_file
-  path: deps/protobuf/csharp/compatibility_tests/v3.0.0/src/Google.Protobuf.Test/ByteStringTest.cs
-  blob_sha: 685e130a748c9ec9d75d36a0aff8b37fa5467412
-  retrieved: true
-- type: source_file
-  path: deps/protobuf/csharp/compatibility_tests/v3.0.0/src/Google.Protobuf.Test/CodedInputStreamExtensions.cs
-  blob_sha: 23af28870ab4bc62fa76a582ac75172a5b4206a7
-  retrieved: true
+  - type: README
+    url: "https://github.com/apple/coremltools/blob/main/README.md"
+    retrieved: true
+  - type: manifests_and_build_docs
+    paths:
+      - "setup.py"
+      - "CMakeLists.txt"
+      - "BUILDING.md"
+    retrieved: true
+  - type: selected_source_files
+    paths:
+      - "setup.py"
+      - "BUILDING.md"
+      - "CMakeLists.txt"
+      - "coremltools/converters/_converters_entry.py"
+      - "coremltools/converters/mil/converter.py"
+      - "coremltools/models/model.py"
+      - "coremltools/version.py"
+      - "LICENSE.txt"
+    retrieved: true
