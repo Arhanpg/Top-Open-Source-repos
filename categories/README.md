@@ -2,10 +2,10 @@
 
 This category-first catalogue imports all **292 canonical repository candidates** in Batch 1 of the Global Open-Source Discovery and Engineering Intelligence Report.
 
-- **55** dossiers carry the report's static primary-source review findings.
-- **221** queue entries received preliminary README inspection in this import.
-- **16** queue entries have README access pending and are clearly labelled as such.
-- No entry in this import represents a locally built, tested, deployed or benchmarked system unless explicitly stated in its individual dossier.
+- **55** dossiers retain the Batch 1 static primary-source review findings.
+- Batch 2 manual reviews have completed the 20 candidate dossiers in **Indian-Language and Multilingual Technology**: 17 received manifest/source-backed static reviews, 2 remain README-only because reproducibility or implementation evidence was unavailable, and 1 exact upstream URL returned HTTP 404.
+- Outside that completed category, the remaining candidates still carry their previous preliminary README or README-pending status; no additional category is represented as manually completed.
+- No dossier is described as locally built, tested, deployed or benchmarked unless its evidence section explicitly documents that work.
 
 | Category | Repository dossiers | Static report-audited | README pending |
 |---|---:|---:|---:|
@@ -23,11 +23,11 @@ This category-first catalogue imports all **292 canonical repository candidates*
 | [Developer Productivity and Utilities](./developer-productivity-utilities/README.md) | 20 | 3 | 3 |
 | [DevOps, Cloud and Infrastructure](./devops-cloud-infrastructure/README.md) | 18 | 2 | 1 |
 | [Emerging and Other Valuable Technologies](./emerging-technologies/README.md) | 9 | 3 | 0 |
-| [Indian-Language and Multilingual Technology](./indian-multilingual-technology/README.md) | 27 | 7 | 1 |
+| [Indian-Language and Multilingual Technology](./indian-multilingual-technology/README.md) | 27 | 7 | 0 |
 | [LLMs and Foundation Models](./llm-foundation-models/README.md) | 9 | 3 | 0 |
 | [RAG and Knowledge Systems](./rag-knowledge-systems/README.md) | 19 | 4 | 1 |
 | [Research and Scientific Computing](./research-scientific-computing/README.md) | 9 | 2 | 1 |
 | [Robotics, Embedded Systems and IoT](./robotics-embedded-iot/README.md) | 10 | 2 | 1 |
 | [Web Development](./web-development/README.md) | 11 | 1 | 1 |
 
-See the [Batch 1 audited repository register](../docs/BATCH-1-AUDITED-REPOSITORIES-2026-12-02.md), the [237-repository Batch 2 discovery queue](../discovery/REPOSITORY-DISCOVERY-QUEUE.csv), and the [Batch 2 Codex execution prompt](../docs/BATCH-2-CODEX-PROMPT.md) for the source boundary, candidate inventory and next audit instructions.
+See the [Batch 1 audited repository register](../docs/BATCH-1-AUDITED-REPOSITORIES-2026-12-02.md) for the source boundary and original 55 static-review records. Batch 2 manual-review findings are recorded in the relevant existing repository dossiers.
