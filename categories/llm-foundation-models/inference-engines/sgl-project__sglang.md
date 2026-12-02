@@ -4,48 +4,47 @@ url: https://github.com/sgl-project/sglang
 category: llm-foundation-models
 subcategory: inference-engines
 source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
-audit_status: preliminary_readme_review
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, Python pyproject.toml and LICENSE inspected
 ---
 
 # sgl-project/sglang
 
-**Repository:** [sgl-project/sglang](https://github.com/sgl-project/sglang)  
-**Category:** llm-foundation-models / inference-engines  
-**Source:** Batch 1 discovery queue (unaudited before this pass).  
-**Dossier status:** Preliminary README review; no manifest or source-file audit performed.
-
-## What it does
-
-SGLang is an open-source inference framework for large language, vision-language, and diffusion models, optimized for agentic workloads, large-scale serving, and RL rollouts. [SGLang Diffusion](https://docs.sglang.io/docs/sglang-diffusion) is its built-in engine for image, video, audio, and action generation, included in this repository and the `sglang` Python package. 👋 Get started below, or meet the community at [SGLang Events](https://www.sglang.io/events), including meetups, developer meetings, workshops, and office hours. > **[SGLang Summit 2026: Meet the builders of open AI](https://www.sglang.io/summit)**<br> > **Our flagship annual gathering · November 12–13 · San Francisco**
-
-## Core features
-
-- **SGLang: Fast inference for LLMs and multimodal models** (README section; details need a deeper pass)
-- **Get Started** (README section; details need a deeper pass)
-- **Supported Hardware** (README section; details need a deeper pass)
-- **SGL Ecosystem** (README section; details need a deeper pass)
-- **Development and Contributing** (README section; details need a deeper pass)
-- **Development setup** (README section; details need a deeper pass)
-- **Contribute** (README section; details need a deeper pass)
-- **Community and Sponsorship** (README section; details need a deeper pass)
-- **Trusted by Industry and Research** (README section; details need a deeper pass)
-- **Acknowledgment** (README section; details need a deeper pass)
+**GitHub:** [https://github.com/sgl-project/sglang](https://github.com/sgl-project/sglang)  
+**Category:** LLM and foundation-model ecosystem / inference and serving engines  
+**Default branch:** `main`  
+**Audit status:** Manual static review of serving features, hardware matrix, Python package dependencies and license. No model server, benchmark or hardware backend was run.
 
 ## Technology stack
 
-- Technologies/frameworks mentioned by README: PyTorch, JAX, Python, Rust, MLX, Docker, vLLM, SGLang.
-- This is a keyword extraction, not confirmation that every mentioned technology is a direct dependency or production runtime.
+- **Language/runtime:** Python 3.11+ package named `sglang`; native Rust components are also present in the repository.
+- **ML stack:** PyTorch 2.14.1 and Transformers 5.19.0 in the inspected package metadata.
+- **Acceleration stack:** CUDA Python, FlashInfer, CUTLASS DSL, Triton-related kernels, Numba and SGLang-specific attention/MoE kernels.
+- **Serving / APIs:** FastAPI, Uvicorn, gRPC, streaming and structured-output tooling.
+- **Optional components:** Ray, tracing/OpenTelemetry, HTTP/2, diffusion dependencies and checkpoint/model-streaming integrations.
+- **Hardware:** README lists NVIDIA and AMD GPUs, Google TPUs, Intel GPUs/CPUs, Apple Silicon, Huawei Ascend NPUs and additional accelerator ecosystems. It marks several other vendor integrations as in progress.
+- **License:** Apache-2.0.
 
-## Why / how it is useful
+## Core features
 
-A potential use is supported by the README purpose and feature sections above. Evaluate suitability against the intended workload, license, maintenance status and deployment model before adopting it.
+- High-performance inference/serving framework for LLMs and vision-language models.
+- Designed for agentic workloads, large-scale serving and reinforcement-learning rollouts.
+- Includes SGLang Diffusion in the same repository/package for image, video, audio and action generation.
+- Provides runtime support for model execution with efficient attention and GPU-kernel components.
+- Integrates with ecosystem projects for speculative decoding, post-training/RL, deployment orchestration and audio model serving.
+- Supports a broad hardware matrix, with compatibility details delegated to platform-specific documentation and cookbooks.
 
-## README evidence
+## Why and how it is useful
 
-- README path: [README.md](https://github.com/sgl-project/sglang/blob/HEAD/README.md)
-- README length retrieved: 9352 characters
-- Section headings sampled: SGLang: Fast inference for LLMs and multimodal models; Get Started; Supported Hardware; SGL Ecosystem; Development and Contributing; Development setup; Contribute; Community and Sponsorship; Trusted by Industry and Research; Acknowledgment
+SGLang is useful for serving supported language and multimodal models at scale, particularly where request scheduling, optimized kernels, structured outputs, agentic workloads and RL rollouts are important. It is an inference/runtime system, not a general-purpose model-training library; it also includes diffusion-generation functionality that broadens it beyond text-only serving.
 
-## Verification boundary
+## Evidence and verification status
 
-Only the README was inspected. Build manifests, dependencies, source code, tests, releases, license text and security advisories were not independently reviewed.
+- [Upstream README](https://github.com/sgl-project/sglang/blob/main/README.md)
+- [Python package manifest](https://github.com/sgl-project/sglang/blob/main/python/pyproject.toml)
+- [LICENSE](https://github.com/sgl-project/sglang/blob/main/LICENSE)
+- Verified: declared Python requirement, Torch/Transformers package pins, principal acceleration dependencies, documented serving scope, hardware matrix and Apache-2.0 license.
+- **Compatibility caveat:** The package has tightly pinned Torch, CUDA, FlashInfer, CUTLASS and project-specific kernel dependencies, including platform markers. A generic `pip install` is not evidence that every accelerator target works on every system.
+- **Hardware caveat:** Some integrations are labelled “in progress” in the README; use the platform-specific support matrix for the exact hardware and workload.
+- Not verified: live server throughput/latency, model-by-model compatibility, multi-node performance, GPU/TPU/NPU behavior or result quality.
