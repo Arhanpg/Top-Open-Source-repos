@@ -1,0 +1,79 @@
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "README inspected; component source and build files were not inspected; no Native Image build or runtime test performed."
+confidence: medium
+repository_metadata:
+  company: "Oracle"
+  company_mapping_status: "mapping unverified in catalogue configuration"
+  account: "oracle"
+  full_name: "oracle/graal"
+  repository_id: 49662222
+  url: "https://github.com/oracle/graal"
+  default_branch: "master"
+  readme_url: "https://github.com/oracle/graal/blob/master/README.md"
+  manifest_url: "Not inspected"
+analysis:
+  purpose: "GraalVM is a runtime and development platform that can compile applications ahead of time into standalone native binaries. The README describes faster startup, no warmup requirement and reduced resource consumption as core goals."
+  why_used: "It is used to build and run applications with performance and deployment characteristics such as native-image startup and reduced runtime resource needs, while also providing compiler, language-runtime and tooling components."
+  core_features:
+    - name: "Ahead-of-time compilation"
+      description: "GraalVM can compile applications into standalone binaries before execution."
+      evidence:
+        - "https://github.com/oracle/graal/blob/master/README.md"
+    - name: "Native Image framework"
+      description: "The repository structure includes SubstrateVM, described as the framework for ahead-of-time compilation with Native Image."
+      evidence:
+        - "https://github.com/oracle/graal/blob/master/README.md"
+    - name: "Graal compiler"
+      description: "The README identifies a modern, versatile compiler written in Java."
+      evidence:
+        - "https://github.com/oracle/graal/blob/master/README.md"
+    - name: "Truffle language framework"
+      description: "The repository includes Truffle, a framework for implementing programming languages and tools."
+      evidence:
+        - "https://github.com/oracle/graal/blob/master/README.md"
+    - name: "Multiple language/runtime components"
+      description: "The repository includes Espresso for Java bytecode, TRegex, Sulong for LLVM bitcode, GraalWasm for WebAssembly and related language/tool components."
+      evidence:
+        - "https://github.com/oracle/graal/blob/master/README.md"
+    - name: "Developer tools and graph visualization"
+      description: "The repository includes tools built on an instrumentation framework and an Ideal Graph Visualizer for analyzing compiler graphs."
+      evidence:
+        - "https://github.com/oracle/graal/blob/master/README.md"
+  technology_stack:
+    languages:
+      - "Not established as a runtime language from the inspected evidence"
+    frameworks_and_libraries:
+      - "Not explicitly established"
+    dependencies:
+      - "Not exhaustively inventoried"
+    build_and_package_tools:
+      - "Not established from inspected evidence"
+    runtimes:
+      - "See language and platform notes in the Markdown dossier"
+    databases_and_storage:
+      - "Not established from inspected evidence"
+    infrastructure:
+      - "Not established from inspected evidence"
+    platforms:
+      - "See documented targets in the Markdown dossier"
+  architecture: "Logical structure summarized from upstream README and any listed manifest; implementation internals were not source-reviewed."
+  setup_and_usage:
+    - "README directs developers to GraalVM website documentation and get-started guides."
+    - "README identifies `vm/README.md` as the source-build instruction location."
+  limitations:
+    - "The repository README describes a large multi-component project; build instructions and requirements vary by component."
+    - "The README's performance characteristics are project claims and were not benchmarked in this audit."
+    - "No source build, native-image compile or runtime compatibility test was performed."
+  unknowns:
+    - "Implementation source files were not exhaustively reviewed."
+    - "Build/test status and runtime behaviour were not verified."
+    - "Company-account mapping remains unverified in catalogue configuration."
+evidence_sources:
+  - type: README
+    url: "https://github.com/oracle/graal/blob/master/README.md"
+    retrieved: true
+  - type: manifest
+    url: "Not inspected"
+    retrieved: false
