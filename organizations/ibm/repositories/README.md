@@ -8,6 +8,8 @@ Company account: [IBM](https://github.com/IBM)
 |---|---|---|
 | [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge) | MCP/A2A/API gateway and registry; central governance, service discovery, protocol translation, plugins and observability. | [Manual technical dossier](../accounts/ibm/technical-audits/mcp-context-forge-979886407.md) |
 
+| [IBM/Project_CodeNet](https://github.com/IBM/Project_CodeNet) | Large AI-for-Code dataset with approximately 14 million submissions, problem metadata and benchmark/preprocessing resources. | [Manual technical dossier](../accounts/ibm/technical-audits/project-codenet-363800912.md) |
+
 ## Completeness
 
 Do not treat this file as exhaustive until the full public repository listing for the verified company account has been retrieved with pagination and reconciled against these README-audited records.
