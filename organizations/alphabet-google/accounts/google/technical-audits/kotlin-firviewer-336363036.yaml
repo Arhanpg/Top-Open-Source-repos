@@ -1,95 +1,98 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-12-01T08:57:42+00:00'
-evidence_fingerprint: 35dec9b6e4dae1322681aadc94d4ce0d8130f84ac6bad69171197073ab79d55b
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary package/build manifests and selected implementation files inspected; no build, tests, provider calls, deployment, benchmark or security run executed."
+confidence: high
 repository_metadata:
-  company: Alphabet (Google)
-  account: google
-  full_name: google/Kotlin-FirViewer
+  company: "Alphabet (Google)"
+  company_mapping_status: "verified in config/company_accounts.csv"
+  account: "google"
+  full_name: "google/Kotlin-FirViewer"
   repository_id: 336363036
-  url: https://github.com/google/Kotlin-FirViewer
-  description: null
-  default_branch: main
-  license_spdx: Apache-2.0
-  archived: true
-  fork: false
-  disabled: false
-  pushed_at: '2022-05-16T17:39:40Z'
-  stars: 51
-  readme_url: https://github.com/google/Kotlin-FirViewer/blob/main/README.md
-  readme_path: README.md
-  readme_sha: 8fc3f2661bff1f5725e1d662919728872a620c72
+  url: "https://github.com/google/Kotlin-FirViewer"
+  default_branch: "main"
+  license_spdx: "Apache-2.0"
+  readme_url: "https://github.com/google/Kotlin-FirViewer/blob/main/README.md"
+  readme_sha: "8fc3f2661bff1f5725e1d662919728872a620c72"
   manifest_paths:
-  - build.gradle
+    - "build.gradle"
   source_files_inspected:
-  - src/main/kotlin/io/github/tgeng/firviewer/CfgRenderService.kt
-  - src/main/kotlin/io/github/tgeng/firviewer/CfgViewToolWindowFactory.kt
-  - src/main/kotlin/io/github/tgeng/firviewer/FirViewerToolWindowFactory.kt
-  - src/main/kotlin/io/github/tgeng/firviewer/KtViewerToolWindowFactory.kt
-  repository_tree:
-    status: captured
-    sha: fc8aa602716c7798141be656758c51a96b0d7cac
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "src/main/kotlin/io/github/tgeng/firviewer/CfgRenderService.kt"
+      - "src/main/kotlin/io/github/tgeng/firviewer/FirViewerToolWindowFactory.kt"
+      - "src/main/kotlin/io/github/tgeng/firviewer/CfgViewToolWindowFactory.kt"
 analysis:
-  purpose: A small tool to inspect Kotlin FIR structure.
-  why_used: A small tool to inspect Kotlin FIR structure.
-  core_features: []
+  purpose: "Kotlin FIR Viewer is an IntelliJ Platform plugin for inspecting Kotlin's Frontend Intermediate Representation (FIR), Kotlin PSI structures and FIR control-flow graphs for the currently opened source file."
+  why_used: "Kotlin compiler and IDE developers use it to explore compiler frontend structures and control flow while working in FIR mode, helping them understand how a Kotlin file is represented and analyzed by the IDE/compiler pipeline."
+  core_features:
+    - name: "FIR structure tree"
+      description: "The FIR Viewer tool window builds and displays a tree of FIR elements for the currently selected Kotlin source file."
+      evidence:
+        - "https://github.com/google/Kotlin-FirViewer/blob/main/README.md"
+    - name: "Kotlin PSI / frontend API view"
+      description: "The KT Viewer tool window exposes the current file's Kotlin PSI structure and selected information from the newer IntelliJ frontend API."
+      evidence:
+        - "https://github.com/google/Kotlin-FirViewer/blob/main/README.md"
+    - name: "Control-flow graph view"
+      description: "The CFG Viewer derives FIR control-flow graph text using the Kotlin FIR graph visitor and renders it as SVG through Graphviz `dot`."
+      evidence:
+        - "https://github.com/google/Kotlin-FirViewer/blob/main/README.md"
+    - name: "IDE tool-window integration"
+      description: "The plugin registers FIR Viewer, KT Viewer and CFG Viewer panels in IntelliJ and refreshes the selected file when editor tabs change."
+      evidence:
+        - "https://github.com/google/Kotlin-FirViewer/blob/main/README.md"
+    - name: "Graph rendering and caching"
+      description: "CFG rendering is performed asynchronously, cached by virtual file and stored in a temporary FIR Viewer render directory."
+      evidence:
+        - "https://github.com/google/Kotlin-FirViewer/blob/main/README.md"
+    - name: "Gradle IntelliJ plugin build"
+      description: "The Gradle build creates an IntelliJ plugin distribution under `build/distributions`."
+      evidence:
+        - "https://github.com/google/Kotlin-FirViewer/blob/main/README.md"
   technology_stack:
     languages:
-    - Kotlin
-    frameworks_and_libraries: []
-    dependencies: []
+      - "Kotlin"
+      - "Gradle build DSL"
+    frameworks_and_libraries:
+      - "IntelliJ Platform Plugin SDK"
+      - "Kotlin FIR / Analysis API"
+      - "Kotlin PSI"
+    dependencies:
+      - "kotlin-stdlib"
+      - "kotlin-reflect"
+      - "svg-salamander 1.0"
+      - "Google Guava cache (used in source)"
+      - "JUnit Jupiter 5.6.0"
     build_and_package_tools:
-    - Gradle build file
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/kotlin/io/github/tgeng/firviewer/CfgRenderService.kt,
-    src/main/kotlin/io/github/tgeng/firviewer/CfgViewToolWindowFactory.kt, src/main/kotlin/io/github/tgeng/firviewer/FirViewerToolWindowFactory.kt,
-    src/main/kotlin/io/github/tgeng/firviewer/KtViewerToolWindowFactory.kt'
+      - "Gradle"
+      - "org.jetbrains.intellij Gradle plugin 1.5.3"
+      - "Kotlin JVM Gradle plugin 1.7.255-SNAPSHOT"
+    runtimes:
+      - "JVM target 11"
+      - "IntelliJ IDEA 2021.2 plugin target configured in build.gradle"
+    databases_and_storage:
+    infrastructure:
+    platforms:
+      - "IntelliJ IDEA with Kotlin plugin in FIR mode"
+      - "Graphviz `dot` executable required for CFG rendering"
+  architecture: "Architecture summary derived from upstream README, manifests and selected files; not exhaustively reverse engineered."
   setup_and_usage:
-  - 'Installation: Note: This plugin **only** works with Kotlin plugin in FIR mode.'
-  - 'Installation: 1. Go to the release page and download the most recent release.'
-  - 'Installation: 2. Launch IntelliJ with FIR plugin.'
-  - 'Installation: 3. Open plugins setting. Click the gear icon on top, select "Install plugin from disk...", and
-    pick the downloaded zip file and click OK.'
-  limitations: []
+      - "The README says the plugin only works when the installed Kotlin IDE plugin is running in FIR mode; install a release ZIP through IntelliJ's Plugins settings."
+      - "For local development, build the Kotlin IDE plugin and `kotlin.fir` artifact from a matching Kotlin compiler checkout, install required Kotlin dependencies to the local Maven repository, and place the resulting `kotlin.fir.jar` in the FirViewer project root."
+      - "Run `./gradlew buildPlugin`; the plugin ZIP is produced under `build/distributions`."
+      - "Install Graphviz so the `dot` executable is available on PATH to render CFG graphs as SVG."
+      - "README and Gradle build file plus FIR/CFG tool-window implementation files were inspected; no build or IDE runtime test was performed."
+  limitations:
+      - "The plugin is tightly coupled to an unreleased/particular Kotlin FIR plugin/compiler build; the README warns that compiler versions must match the local Kotlin IDE plugin build."
+      - "The plugin is not a generic Kotlin source browser: it requires Kotlin plugin FIR mode."
+      - "CFG visualization requires Graphviz `dot` to be installed and accessible through PATH."
+      - "No IntelliJ launch, plugin installation, Gradle build or FIR graph rendering was executed."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No build, unit/integration test, runtime, deployment or service call was executed."
+      - "No comprehensive security or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/google/Kotlin-FirViewer/blob/main/README.md
-  path: README.md
-  blob_sha: 8fc3f2661bff1f5725e1d662919728872a620c72
-  retrieved: true
-- type: manifest
-  path: build.gradle
-  blob_sha: 26ee42013a0879b993eacc372c94e51dab4e866f
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Kotlin: 80915
-- type: Git tree
-  status: captured
-  sha: fc8aa602716c7798141be656758c51a96b0d7cac
-  truncated: false
-- type: source_file
-  path: src/main/kotlin/io/github/tgeng/firviewer/CfgRenderService.kt
-  blob_sha: 8fada8ad7ae709462ef1358e3c0e47f80da5ff0e
-  retrieved: true
-- type: source_file
-  path: src/main/kotlin/io/github/tgeng/firviewer/CfgViewToolWindowFactory.kt
-  blob_sha: a23aea04908b4a05dda90e411c1e6ca321fc1e08
-  retrieved: true
-- type: source_file
-  path: src/main/kotlin/io/github/tgeng/firviewer/FirViewerToolWindowFactory.kt
-  blob_sha: 6d33a1086abffb064d002999dca403b6896b3b62
-  retrieved: true
-- type: source_file
-  path: src/main/kotlin/io/github/tgeng/firviewer/KtViewerToolWindowFactory.kt
-  blob_sha: b56e95407f0665574718d0ff7c8598fbb4eb91d7
-  retrieved: true
+  - type: README
+    url: "https://github.com/google/Kotlin-FirViewer/blob/main/README.md"
+    retrieved: true
+  - type: repository_manifest
+    path: "build.gradle"
+    retrieved: true
