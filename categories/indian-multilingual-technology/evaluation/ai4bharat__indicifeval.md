@@ -3,41 +3,50 @@ repository: AI4Bharat/IndicIFEval
 url: https://github.com/AI4Bharat/IndicIFEval
 category: indian-multilingual-technology
 subcategory: evaluation
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
-language_priority: Indian-and-multilingual
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, LICENSE, translation/grounding Python scripts, evaluation-harness instructions and requirements inspected
 ---
+
 # AI4Bharat/IndicIFEval
 
-**Repository:** [AI4Bharat/IndicIFEval](https://github.com/AI4Bharat/IndicIFEval)  
-**Category:** indian-multilingual-technology / evaluation  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-IndicIFEval is an evaluation dataset to assess the instruction-following capability of LLMs in Indic languages with verifiable, rule-based constraints. Currently it supports 14 Indic languages, in addition to English. This repository contains the complete codebase for the IndicIFEval benchmark from Data Creation to Benchmark Evaluation. This includes the scripts for `indicifeval-trans` creation, the pipeline for `indicifeval-ground` creation, and the custom evaluation configurations required for evaluation with `lm-evaluation-harness`. Clone the repository and install the required dependencies. Please refer to the individual README for detailed usage.
-
-## Core features
-- **IndicIFEval: A Benchmark for Verifiable Instruction-Following Evaluation in 14 Indic Languages** — README section; details require deeper verification.
-- **Overview** — README section; details require deeper verification.
-- **Usage** — README section; details require deeper verification.
-- **IndicIFEval-Trans** — README section; details require deeper verification.
-- **IndicIFEval-Ground** — README section; details require deeper verification.
-- **Evaluation** — README section; details require deeper verification.
-- **Citation** — README section; details require deeper verification.
-- **License** — README section; details require deeper verification.
-- **Links** — README section; details require deeper verification.
+**GitHub:** [https://github.com/AI4Bharat/IndicIFEval](https://github.com/AI4Bharat/IndicIFEval)  
+**Category:** Indian-language and multilingual technology / evaluation  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the benchmark description, source scripts, requirements and license. No model evaluation run was performed.
 
 ## Technology stack
-- Technologies, models and languages mentioned by README: Hugging Face, translation, Indic, Hindi, Marathi, Kannada, Telugu, Tamil, Malayalam, Bengali, Gujarati, Punjabi, Sanskrit, Odia, Assamese, Urdu, C, Go.
-- These are keyword matches only; direct dependencies and actual runtime use require manifest/source inspection.
 
-## Why / how it is useful
-Potentially useful for Indian-language speech, translation, evaluation, language-resource or developer integration workflows, as indicated by the README. Confirm exact language coverage, dataset permissions, model licence and benchmark methodology before use.
+- **Language:** Python.
+- **Evaluation:** EleutherAI `lm-evaluation-harness` with repository-provided custom task/checker configurations.
+- **Data:** Hugging Face `datasets` for loading the public IndicIFEval dataset and JSON/JSONL prompt material.
+- **Translation options:** Sarvam AI translation API or a local Hugging Face model, as implemented in `indicifeval-trans/translate.py`.
+- **Supporting packages:** `langdetect`, `immutabledict` and `indic-nlp-library` are listed in `lm-evaluation-harness/requirements.txt`; scripts also import Hugging Face Datasets and tqdm.
+- **License:** Benchmark source code is MIT. The released dataset is described as CC BY 4.0; evaluate the two grants separately.
 
-## Evidence
-- [Upstream README](https://github.com/AI4Bharat/IndicIFEval/blob/HEAD/README.md)
-- README length: 5207 characters
-- Headings sampled: IndicIFEval: A Benchmark for Verifiable Instruction-Following Evaluation in 14 Indic Languages; Overview; Usage; IndicIFEval-Trans; IndicIFEval-Ground; Evaluation; Citation; License; Links
+## Core features
 
-## Verification limits
-No manifests, source code, datasets, benchmarks, tests, runtime, security or license text were independently validated in this preliminary record.
+- Evaluates rule-verifiable instruction following for LLMs in **14 Indic languages plus English**: Assamese, Bengali, Gujarati, Hindi, Kannada, Malayalam, Marathi, Nepali, Odia, Punjabi, Sanskrit, Tamil, Telugu and Urdu.
+- **IndicIFEval-Trans** translates the English IFEval instruction set into the supported Indic languages; translation can use Sarvam AI or a local Hugging Face model.
+- **IndicIFEval-Ground** constructs synthetic instructions from native Indic-language source content.
+- Custom task configurations integrate the benchmark with `lm-evaluation-harness`.
+- Includes constraint checking for instruction types such as required/forbidden keywords, keyword frequency, letter frequency, paragraph/word constraints and constrained response formats.
+- Translation rows carry quality tags (`correct` or `incorrect`) and an optional `parallel` tag for the cross-lingual aligned subset; the README instructs users to filter appropriately when reproducing reported results.
+- Includes romanized task splits and normalization/checker logic for non-standard Roman-script spellings.
+
+## Why and how it is useful
+
+IndicIFEval is useful for comparing whether multilingual LLMs actually obey formatting, content and structural instructions in Indic languages, rather than merely producing fluent translations. It provides a reproducible evaluation target for Indic instruction tuning, multilingual alignment research, model selection and regression testing. The separation between translated prompts and prompts grounded in native Indic content is particularly important when evaluating cross-lingual generalization.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/AI4Bharat/IndicIFEval/blob/main/README.md)
+- [Translation implementation](https://github.com/AI4Bharat/IndicIFEval/blob/main/indicifeval-trans/translate.py)
+- [Constraint verification](https://github.com/AI4Bharat/IndicIFEval/blob/main/indicifeval-trans/constraints_verification.py)
+- [Native-content data processing](https://github.com/AI4Bharat/IndicIFEval/blob/main/indicifeval-ground/process_dataset.py)
+- [Evaluation harness README](https://github.com/AI4Bharat/IndicIFEval/blob/main/lm-evaluation-harness/README.md)
+- [Harness requirements](https://github.com/AI4Bharat/IndicIFEval/blob/main/lm-evaluation-harness/requirements.txt)
+- [Code LICENSE](https://github.com/AI4Bharat/IndicIFEval/blob/main/LICENSE)
+- Verified: benchmark task split, language list, task-generation paths, translation API/local-model alternatives, data loading and constraint-checking code, MIT code license and CC BY 4.0 dataset statement.
+- Not verified: benchmark execution, translation accuracy, prompt correctness at scale, model scores, or any quality claims beyond the repository's published results.
