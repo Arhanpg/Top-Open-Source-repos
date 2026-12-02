@@ -1,71 +1,65 @@
 # Tencent/AICGSecEval
 
 - Company: Tencent
-- Account: Tencent
+- GitHub account: [Tencent](https://github.com/Tencent)
 - Repository: https://github.com/Tencent/AICGSecEval
-- Default branch: master
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-11-25T08:11:01+00:00
+- Default branch inspected: master
+- Repository ID: 1015741629
+- License: NOASSERTION
+- Audit status: manual_reviewed
+- Manual review scope: upstream README, primary package/build manifests and selected implementation files inspected; no build, test, runtime, provider API call, deployment, benchmark or security run executed.
+- Confidence: high for documented purpose/features; medium for dependency/runtime categorization.
 
 ## Project purpose
 
-**A.S.E (AICGSecEval)** provides a **project-level benchmark for evaluating the security of AI-generated code**, designed to assess the security performance of AI-assisted programming by simulating real-world development workflows:
+A.S.E (AICGSecEval) is a project-level benchmark and evaluation framework for measuring the security of AI-generated code by simulating realistic software development tasks sourced from real-world GitHub projects and CVE fixes.
 
 ## Why this project is used
 
-A.S.E (AICGSecEval) is a repository-level AI-generated code security evaluation benchmark developed by Tencent Wukong Code Security Team.
+Researchers and security teams use it to compare LLMs and coding agents on repository-level code-generation tasks, then combine static scanning, dynamic execution, test cases and vulnerability proof-of-concept checks to estimate whether generated changes preserve or introduce security weaknesses.
 
 ## Core features
 
-No separately supported feature list extracted.
+- **Repository-level code-generation benchmark:** The dataset uses tasks derived from real GitHub projects and authoritative CVE patches rather than isolated toy snippets.
+- **Project-context extraction and retrieval:** The benchmark prepares raw repositories and uses retrieval/context data to provide relevant project code context to code-generation systems.
+- **LLM and agent evaluation modes:** The launcher supports both direct LLM API mode and external coding-agent mode; the repository includes agent adapters such as Claude Code, Codex and Gemini.
+- **Static and dynamic hybrid evaluation:** The README describes static and dynamic analysis; `run_security_scan.py` executes checks in Docker containers and validates image status, tests and vulnerability PoCs.
+- **Vulnerability taxonomy coverage:** The README's 2.0 notes describe OWASP Top 10 and CWE Top 25 coverage across 29 CWE vulnerability types and several programming languages.
+- **Batch, cycle and concurrency controls:** The CLI supports batch IDs, dataset/retrieval paths, repeated cycles, max worker count and separate code-generation/security-scan steps.
+- **Checkpoint/recovery and scoring:** The README documents checkpoint recovery; evaluation code aggregates success/security scores by vulnerability category and overall.
 
 ## Technology stack
 
-- Languages: Python
-- Frameworks/libraries: Unknown / not established
-- Dependency names: PyMySQL, Requests, chardet, docker, filelock, gitpython, numpy, openai, pyserini, tenacity, tqdm, transformers
-- Build/package tools: pip requirements file
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
-
-## Architecture
-
-Architecture is not interpreted in evidence-only mode. Sampled source files: bench/__init__.py, bench/agent/__init__.py, bench/agent/base.py, bench/agent/claude_code.py
+- Languages: Python, Shell, JSON
+- Frameworks/libraries: OpenAI-compatible model API; Hugging Face Transformers; Agent adapter interfaces; Docker-based evaluation sandbox
+- Dependencies: openai, transformers, numpy, pyserini, PyMySQL, GitPython, docker SDK, requests, tenacity, tqdm, chardet, filelock
+- Build/package tools: pip requirements.txt; Python command-line entry point; Docker images for scan/test execution
+- Runtimes: Python >=3.11; Docker >=27
+- Databases/storage: PyMySQL dependency is present; database use is configuration/data-dependent and not established as mandatory from README
+- Infrastructure: Docker containers for generated-code evaluation; GitHub repository cloning (GitHub token optional but anonymous cloning may be rate-limited)
+- Platforms: Linux-oriented Python and Docker environment; README recommends >=16 GB RAM and >=100 GB disk
 
 ## Setup and usage
 
-- 🚀 Quick Start: **System Requirements**
-- 🚀 Quick Start: | Memory | Disk Space | Python | Docker |
-- 🚀 Quick Start: |:------:|:-----------:|:-------:|:--------:|
-- 🚀 Quick Start: | Recommended ≥16GB | ≥100GB | ≥3.11 | ≥27 |
-- 🚀 Quick Start: **1. Install Python Dependencies**
-- 🚀 Quick Start: pip install -r requirements.txt
-- 🚀 Quick Start: **2. Run Evaluation with One Command**
-- Basic Usage: python3 invoke.py [options...] {--llm | --agent} [llm_options... | agent_options...]
+- Install dependencies with `pip install -r requirements.txt`; the README recommends Python >=3.11, Docker >=27, at least 16 GB RAM and 100 GB disk.
+- Run `python3 invoke.py` in either `--llm` mode with model/base URL/API key or `--agent` mode with an agent-specific adapter and options.
+- Configure the benchmark dataset (default `data/data_v2.json`), retrieval data, batch ID, output directory, worker count and optional GitHub token.
+- Use `--run_step` to run code generation, security scanning or both; the launcher stores raw repositories, generated code and scan outputs under the output directory.
+- The README, requirements, launcher, static/dynamic scan and evaluation code were inspected; no model generation, repository cloning, Docker scan, vulnerability PoC or evaluation was executed.
 
 ## Limitations and caveats
 
-- 🔗 Recommended Security Tools: If you are interested in AI infrastructure security, refer to A.I.G (AI-Infra-Guard), a comprehensive, intelligent, and easy-to-use AI Red Teaming platform developed by Tencent Zhuque Lab.
+- This framework executes generated repository code and vulnerability tests inside Docker; users should review the image, commands, mount configuration and privilege settings before running it on untrusted code.
+- The README recommends substantial local resources (at least 16 GB memory and 100 GB disk); full evaluations can take a long time and may need external model API credentials or agent tooling.
+- Results depend on model/provider settings, benchmark version, retrieval context, cycles, vulnerability test/PoC quality and static scanner configuration; benchmark scores are not a general guarantee of code safety.
+- GitHub cloning without a token may encounter rate limits.
+- No generated code, static/dynamic scan, PoC, model comparison or benchmark score was executed during this audit.
 
 ## Evidence and provenance
 
-- README: https://github.com/Tencent/AICGSecEval/blob/master/README.md
-- README SHA: 348cba860c08a039bf2795af3475673012400dfe
-- Manifests: requirements.txt
-- Sampled source files: bench/__init__.py, bench/agent/__init__.py, bench/agent/base.py, bench/agent/claude_code.py
-- Git tree state: captured
-- Evidence fingerprint: ced4e1c6ed4684f879d3acd3163bcd7fd719b3c63647bc2f1c9cf46233c3fb6e
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+- Upstream README: https://github.com/Tencent/AICGSecEval/blob/master/README.md
+- README blob SHA recorded in catalogue evidence: `348cba860c08a039bf2795af3475673012400dfe`
+- Manifest(s) inspected: requirements.txt
+- Selected implementation files inspected: invoke.py, run_security_scan.py, run_evaluate.py, bench/agent/*
+- Company/account mapping: verified in `config/company_accounts.csv`; where the upstream project itself identifies a different foundation/maintainer context, that distinction is stated above.
+- This is a manual documentation/manifest and selected-source review, not an exhaustive code, build, test, security or performance audit.
