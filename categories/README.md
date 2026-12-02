@@ -3,7 +3,7 @@
 This category-first catalogue imports all **292 canonical repository candidates** in Batch 1 of the Global Open-Source Discovery and Engineering Intelligence Report.
 
 - **55** dossiers retain the Batch 1 static primary-source review findings.
-- Batch 2 manual reviews have completed **46 candidate dossiers across four categories**. Indian-Language and Multilingual Technology: 17 manifest/source-backed static reviews, 2 README-only reviews and 1 inaccessible upstream URL (HTTP 404). Artificial Intelligence and Machine Learning: 10 manifest/source-backed static reviews. LLMs and Foundation Models: 6 manifest/source-backed static reviews. AI Agents and Agentic Systems: 10 manifest/source-backed static reviews.
+- Batch 2 manual reviews have completed **60 candidate dossiers across five categories**. Indian-Language and Multilingual Technology: 17 manifest/source-backed static reviews, 2 README-only reviews and 1 inaccessible upstream URL (HTTP 404). Artificial Intelligence and Machine Learning: 10 manifest/source-backed static reviews. LLMs and Foundation Models: 6 manifest/source-backed static reviews. AI Agents and Agentic Systems: 10 manifest/source-backed static reviews. AI Automation and Workflow Systems: 14 manifest/source-backed static reviews.
 - Other categories retain their previous preliminary README or README-pending status; no additional category is represented as manually completed.
 - No dossier is described as locally built, tested, deployed or benchmarked unless its evidence section explicitly documents that work.
 
