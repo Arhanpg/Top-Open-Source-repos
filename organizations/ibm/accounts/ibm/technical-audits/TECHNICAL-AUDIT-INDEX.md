@@ -4,7 +4,7 @@ Updated: 2026-12-02
 
 ## Status counts
 
-- manual_reviewed: 1
+- manual_reviewed: 2
 
 ## Review scope
 
@@ -15,6 +15,8 @@ This account currently has one curated manual dossier. Manual review scope is up
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
 | IBM/mcp-context-forge | manual_reviewed | [mcp-context-forge-979886407.md](mcp-context-forge-979886407.md) | [mcp-context-forge-979886407.yaml](mcp-context-forge-979886407.yaml) |
+
+| IBM/Project_CodeNet | manual_reviewed | [project-codenet-363800912.md](project-codenet-363800912.md) | [project-codenet-363800912.yaml](project-codenet-363800912.yaml) |
 
 ## Attribution
 
