@@ -4,7 +4,7 @@ Updated: 2026-12-02
 
 ## Status counts
 
-- manual_reviewed: 1
+- manual_reviewed: 2
 
 ## Review scope
 
@@ -15,6 +15,8 @@ This account currently has one curated manual dossier. Manual review scope is up
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
 | salesforce/CodeGen | manual_reviewed | [codegen-475174123.md](codegen-475174123.md) | [codegen-475174123.yaml](codegen-475174123.yaml) |
+
+| salesforce/BLIP | manual_reviewed | [blip-451691984.md](blip-451691984.md) | [blip-451691984.yaml](blip-451691984.yaml) |
 
 ## Attribution
 
