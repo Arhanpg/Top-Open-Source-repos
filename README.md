@@ -344,3 +344,8 @@ The catalogue now includes a second, resumable stage to generate one YAML techni
 - [Technical-audit tests](tests/test_repository_technical_audit.py)
 
 The scheduled workflow defaults to 200 dossiers per run and interleaves accounts fairly. Configure repository secret `AUDIT_LLM_API_KEY` (or `OPENROUTER_API_KEY`) and variable `AUDIT_LLM_MODEL` for semantic interpretation of project purpose, features and technology stack. Without those settings, the generator still creates evidence-only records and leaves unsupported claims unknown. Neither generated status is a human sign-off or exhaustive code/security audit.
+
+
+## Batch 1 technical audit register — December 2, 2026
+
+The [Batch 1 audited repository register](docs/BATCH-1-AUDITED-REPOSITORIES-2026-12-02.md) links all **55 fully audited dossiers** across the 20 engineering categories to their canonical files under `categories/`. The register preserves the distinction between those 55 completed static reviews and the **237 additional repositories queued as unaudited candidates**.
