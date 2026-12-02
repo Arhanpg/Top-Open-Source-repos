@@ -3,47 +3,49 @@ repository: sarvamai/llm_intent_entity
 url: https://github.com/sarvamai/llm_intent_entity
 category: indian-multilingual-technology
 subcategory: intent-and-entity
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
 language_priority: Indian-and-multilingual
+verification_scope: README, pyproject.toml and uv.lock inspected
 ---
+
 # sarvamai/llm_intent_entity
 
-**Repository:** [sarvamai/llm_intent_entity](https://github.com/sarvamai/llm_intent_entity)  
-**Category:** indian-multilingual-technology / intent-and-entity  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-This repository provides a sophisticated framework for evaluating the performance of Automatic Speech Recognition (ASR) models by focusing on meaning preservation rather than just textual accuracy. It uses Large Language Models (LLMs) to assess whether the core **intent** of a spoken utterance and its key **entities** are correctly captured in the transcribed text. Traditional metrics for evaluating ASR systems, such as Word Error Rate (WER) and Character Error Rate (CER), measure performance by comparing the ASR's output text to a human-verified reference, word for word. While useful, these metrics have a significant limitation: they do not measure **comprehensibility**. As highlighted in Google's research on meaning preservation, ASR models with a high WER can still be incredibly useful if the core meaning of the user's speech is preserved [[https://research.google/blog/assessing-asr-p
-
-## Core features
-- **LLM Intent & Entity Evaluation** — README section; details require deeper verification.
-- **Background and Motivation** — README section; details require deeper verification.
-- **Why Traditional Metrics Are Insufficient** — README section; details require deeper verification.
-- **Methodology: Evaluating Meaning with LLMs** — README section; details require deeper verification.
-- **1. Intent Preservation Score** — README section; details require deeper verification.
-- **2. Entity Preservation Score** — README section; details require deeper verification.
-- **Conclusion** — README section; details require deeper verification.
-- **Installation** — README section; details require deeper verification.
-- **Setup** — README section; details require deeper verification.
-- **Usage** — README section; details require deeper verification.
-- **Basic Usage** — README section; details require deeper verification.
-- **Dataset Format** — README section; details require deeper verification.
-- **Output** — README section; details require deeper verification.
-- **Metrics** — README section; details require deeper verification.
-- **Configuration** — README section; details require deeper verification.
+**GitHub:** [https://github.com/sarvamai/llm_intent_entity](https://github.com/sarvamai/llm_intent_entity)  
+**Category:** Indian-language and multilingual technology / ASR intent and entity evaluation  
+**Default branch:** `main`  
+**Audit status:** Manual static review of purpose, package metadata and lockfile. No Vertex AI request or evaluation batch was run.
 
 ## Technology stack
-- Technologies/models/languages mentioned by README: Python, ASR, speech recognition, transcription, Indic, Hindi, Marathi, Kannada, Telugu, Tamil, Malayalam, Bengali, Gujarati, Punjabi, Odia.
-- Keyword matches only; manifest and actual runtime use are not yet confirmed.
 
-## Why / how it is useful
-Potentially useful for Indic speech, translation, NLP, developer integration or language-processing workflows as indicated in the README. Verify exact language coverage, model/data permissions and benchmarks before adopting.
+- **Runtime:** Python 3.12+; README setup uses `uv` virtual environments and `uv pip sync uv.lock`.
+- **LLM evaluation:** Google Vertex AI / Gemini API.
+- **Indic text processing:** Indic NLP Library.
+- **Data processing:** Pandas, NumPy, Joblib, JSON Lines and tqdm.
+- **Cloud integrations:** Google Sheets via gspread; Vertex AI credentials are required for model requests.
+- **Other declared dependencies:** OpenAI Python client, Transformers and Pydantic.
+- **Packaging:** Setuptools with PEP 621 `pyproject.toml`; locked dependency graph in `uv.lock`.
+- **License:** No root LICENSE file appeared in the inspected repository listing; license is unknown/not verified.
 
-## Evidence
-- [Upstream README](https://github.com/sarvamai/llm_intent_entity/blob/HEAD/README.md)
-- README length: 7710 characters
-- Headings sampled: LLM Intent & Entity Evaluation; Background and Motivation; Why Traditional Metrics Are Insufficient; Methodology: Evaluating Meaning with LLMs; 1. Intent Preservation Score; 2. Entity Preservation Score; Conclusion; Installation; Setup; Usage
+## Core features
 
-## Verification limits
-No model weights, datasets, source code, benchmarks, language-by-language quality or license files were independently validated in this preliminary record.
+- Evaluates ASR output for semantic meaning preservation rather than only surface text similarity.
+- **Intent score:** strict binary score (0/1) indicating whether the core utterance meaning is preserved.
+- **Entity score:** score from 0 to 1 representing the proportion of key people, places, organizations, dates, numbers and other entities correctly retained.
+- Accepts CSV or JSONL datasets with ground truth, ASR output, audio path, language and optional context fields.
+- Produces a main results CSV, LLM evaluation logs, failed-request records and optional Google Sheets output.
+- README describes text normalization for Hindi, Bengali, Tamil, Telugu, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi and English.
+
+## Why and how it is useful
+
+The project is useful when comparing ASR systems for real-world workflows where preserving user intent and named entities matters more than exact word matching. It can complement WER/CER with semantic error analysis for voice commands, names, addresses, numbers and multilingual conversations. Because it relies on a hosted LLM evaluator, it introduces API cost, latency, credential and judge-consistency considerations that should be reported alongside its scores.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/sarvamai/llm_intent_entity/blob/main/README.md)
+- [pyproject.toml](https://github.com/sarvamai/llm_intent_entity/blob/main/pyproject.toml)
+- [uv.lock](https://github.com/sarvamai/llm_intent_entity/blob/main/uv.lock)
+- Verified: install instructions, Python version, package dependencies, dataset schema, intent/entity scoring definitions, output artifacts and README language list.
+- **License:** not verified; no root LICENSE appeared in the repository root listing inspected.
+- Not verified: model prompts' calibration, evaluator agreement with human raters, cross-language score comparability, API request cost/latency, or benchmark execution.
