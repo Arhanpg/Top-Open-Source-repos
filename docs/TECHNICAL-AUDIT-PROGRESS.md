@@ -11,11 +11,11 @@ Updated: 2026-12-02
 ## Catalogue coverage
 
 - Inventory records: 33583
-- YAML audit records: 2724
-- Markdown dossiers expected: 2724
+- YAML audit records: 2734
+- Markdown dossiers expected: 2734
 - evidence_only: 2680
 - insufficient_evidence: 41
-- manual_reviewed: 3
+- manual_reviewed: 13
 
 ## Status definitions
 
@@ -29,10 +29,10 @@ Counts describe generated files, not a claim that every repository is fully audi
 
 ## Company-level coverage snapshot — 2026-12-02
 
-- Committed repository Markdown dossiers: 2,724.
-- Company directories with generated dossiers: 9.
+- Committed repository Markdown dossiers: 2,734.
+- Company directories with generated dossiers: 19.
 - Company directories in catalogue: 151.
-- Company directories with no generated dossiers: 142.
+- Company directories with no generated dossiers: 132.
 - Coverage report: [COMPANY-BY-COMPANY-AUDIT-2026-12-02.md](COMPANY-BY-COMPANY-AUDIT-2026-12-02.md).
 - This is file coverage, not a count of fully human-reviewed repositories.
 
@@ -43,8 +43,12 @@ Counts describe generated files, not a claim that every repository is fully audi
 - The enrichment list and ownership caveats are recorded in [COMPANY-BY-COMPANY-AUDIT-2026-12-02.md](COMPANY-BY-COMPANY-AUDIT-2026-12-02.md).
 - 100–200 repositories were not individually source-audited in this pass; the requested scale remains outstanding.
 
-## Manual audit mode
+## Manual audit mode — latest batch
 
-- Repository reviews are being performed manually in bounded batches.
-- No Actions-based 500-repository audit configuration is part of the manual review scope.
-- Progress counts are increased only for dossiers actually inspected and updated.
+- Ten new repository pairs (Markdown + YAML) were manually added across IBM, Intel, Netflix, Spotify, Uber, Shopify, Anthropic, Oracle, Salesforce and Alibaba.
+- Each new dossier includes project purpose, README-backed features, technology stack, setup/usage notes, limitations and upstream evidence links.
+- The README and key build manifest were inspected where available. For Spotify Luigi, Anthropic Skills and Salesforce CodeGen the review was README-based; no manifest was inspected.
+- All ten new records are marked `manual_reviewed` with the limited scope stated in each dossier. This does not mean source code was exhaustively reviewed or tests/builds/security scans were run.
+- The GitHub account-to-company mappings for these ten companies remain unverified in `config/company_accounts.csv`; this caveat is retained in each dossier.
+- No Actions-based 500-repository audit configuration is part of this manual review. The workflow remains at its previous 200-item configuration; no new workflow changes were made in this manual batch.
+- The requested 500-repository manual audit target is **not yet complete**. Progress counts include only dossiers actually inspected and committed.
