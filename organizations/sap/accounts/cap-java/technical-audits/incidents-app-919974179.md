@@ -10,26 +10,33 @@
 
 ## Project purpose
 
-Welcome to the Incident Management reference sample application for CAP and development recommendations provided by the SAP BTP Developer Guide.
+Incident Management is a reference sample application for SAP Cloud Application Programming Model (CAP) and the SAP BTP Developer Guide. It demonstrates how an application-support team can create and process incidents on behalf of registered customers.
 
 ## Why this project is used
 
-Welcome to the Incident Management reference sample application for CAP and development recommendations provided by the SAP BTP Developer Guide.
+Use this application as a learning/reference project for CAP development patterns and as a concrete starting point for an incident-management workflow using the Java CAP stack.
 
 ## Core features
 
-No separately supported feature list extracted.
+- **Incident workflow:** application-support team members can create and process customer incidents.
+- **Customer/incident domain model:** the repository includes a domain model for registered customers and their incidents.
+- **CAP service layer:** the sample exposes CAP services and the local CAP landing page lists service/UI endpoints.
+- **Web UI:** the incident application is served at `/incidents/webapp`.
+- **Local development:** Maven compile and `mvn cds:watch` commands are documented to build/run the sample.
+- **Deployment guidance:** the README links to SAP BTP Developer Guidelines for deployment.
+
+This is a reference/sample application; production readiness or deployed operational status is not established by the README.
 
 ## Technology stack
 
-- Languages: Java, CAP CDS, HTML, JavaScript, Dockerfile
-- Frameworks/libraries: Unknown / not established
-- Dependency names: @sap/cds-dk, @sap/hdi-deploy, @sap/ux-ui5-tooling, @ui5/cli, cds-adapter-odata-v4, cds-feature-attachments, cds-maven-plugin, cds-services-bom, cds-starter-cloudfoundry, cds-starter-spring-boot, flatten-maven-plugin, h2, hdb, incident-management, incident-management-parent, maven-compiler-plugin, maven-enforcer-plugin, maven-surefire-plugin, spring-boot-dependencies, spring-boot-devtools, spring-boot-maven-plugin, spring-boot-starter-actuator, spring-boot-starter-test, spring-security-test
-- Build/package tools: Docker build configuration, npm-compatible manifest, Maven project manifest
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
+- Languages: Java, CAP CDS, JavaScript and HTML; Dockerfile configuration is present.
+- Frameworks/libraries: SAP Cloud Application Programming Model (CAP), Spring Boot, SAP UI5 tooling and OData V4 adapter dependencies are evidenced in manifests.
+- Dependencies: Maven manifests include CAP Java starters and Spring Boot starters; package manifests include UI5 tooling.
+- Build/package tools: Maven, npm-compatible manifests and Docker
+- Runtimes: Java/Spring Boot application runtime with CAP development tooling
+- Databases/storage: H2 and SAP HANA-related `hdb` package names appear in manifest evidence; active backend selection is configuration-dependent
+- Infrastructure: SAP BTP deployment guidance is linked; no live deployment was audited
+- Platforms: Local development and documented SAP BTP deployment route
 
 ## Architecture
 
