@@ -1,127 +1,118 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-28T20:59:14+00:00'
-evidence_fingerprint: 0ce7f7853ced8838c0fca4a45b5a7c9770dc889d26e9fb097d6577368ccbe915
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary build/package metadata and selected implementation/documentation files inspected; no build, tests, deployment, device integration or model runtime executed."
+confidence: high
 repository_metadata:
-  company: Alphabet (Google)
-  account: google
-  full_name: google/ExoPlayer
+  company: "Alphabet (Google)"
+  company_mapping_status: "verified in config/company_accounts.csv; project-specific provenance and branch caveats are documented in dossier"
+  account: "google"
+  full_name: "google/ExoPlayer"
   repository_id: 20818126
-  url: https://github.com/google/ExoPlayer
-  description: This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media
-  default_branch: release-v2
-  license_spdx: Apache-2.0
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2025-12-23T16:39:03Z'
-  stars: 21937
-  readme_url: https://github.com/google/ExoPlayer/blob/release-v2/README.md
-  readme_path: README.md
-  readme_sha: 13ac27818f2bdb9ad25dbfa5cfce2334863797b6
+  url: "https://github.com/google/ExoPlayer"
+  default_branch: "release-v2"
+  license_spdx: "Apache-2.0"
+  readme_url: "https://github.com/google/ExoPlayer/blob/release-v2/README.md"
+  readme_sha: "13ac27818f2bdb9ad25dbfa5cfce2334863797b6"
   manifest_paths:
-  - build.gradle
-  - docs/Gemfile
-  - playbacktests/build.gradle
-  - robolectricutils/build.gradle
-  - testdata/build.gradle
-  - testutils/build.gradle
+    - "build.gradle"
+    - "library/core/build.gradle"
+    - "library/common/build.gradle"
   source_files_inspected:
-  - demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/DemoApplication.java
-  - demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/DemoUtil.java
-  - demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/MainActivity.java
-  - demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/package-info.java
-  repository_tree:
-    status: captured
-    sha: 2b47eac3829febbde23edd3dc8e534edeec86d07
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "library/common/src/main/java/com/google/android/exoplayer2/Player.java"
+      - "library/core/src/main/java/com/google/android/exoplayer2/DefaultRenderersFactory.java"
+      - "library/hls/src/main/java/com/google/android/exoplayer2/source/hls/HlsMediaSource.java"
+      - "library/dash/src/main/java/com/google/android/exoplayer2/source/dash/DashMediaSource.java"
+      - "library/core/build.gradle"
+      - "library/common/build.gradle"
 analysis:
-  purpose: '**This GitHub project is deprecated.** The latest version of ExoPlayer is published as part of [AndroidX
-    Media3][].'
-  why_used: This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media
-  core_features: []
+  purpose: "ExoPlayer is an extensible media-player library for Android applications. It provides a high-level Player API and modular media-source, renderer, track-selection, data-source and decoding components for local and streamed media playback."
+  why_used: "Android media applications used ExoPlayer to add audio/video playback with playlist control, track selection, adaptive streaming, custom rendering and media-format extensions without implementing the playback engine from scratch."
+  core_features:
+    - name: "High-level playback API"
+      description: "Player defines playback state, play/pause/seek, playlist and timeline management, available commands, playback parameters, current track information and listener callbacks."
+      evidence:
+        - "https://github.com/google/ExoPlayer/blob/release-v2/README.md"
+    - name: "Modular renderer architecture"
+      description: "DefaultRenderersFactory assembles audio, video, text, metadata and camera-motion renderers, with extension renderers available through configurable priority modes."
+      evidence:
+        - "https://github.com/google/ExoPlayer/blob/release-v2/README.md"
+    - name: "Adaptive streaming sources"
+      description: "The source tree contains dedicated HLS and DASH MediaSource implementations, including playlist/manifest tracking, media-period loading and error-handling policies."
+      evidence:
+        - "https://github.com/google/ExoPlayer/blob/release-v2/README.md"
+    - name: "Track selection and media metadata"
+      description: "The Player API exposes track groups/selections, MediaMetadata, repeat/shuffle modes and ad-playback state."
+      evidence:
+        - "https://github.com/google/ExoPlayer/blob/release-v2/README.md"
+    - name: "Android video/audio output integration"
+      description: "The Player API supports Android Surface, SurfaceHolder, SurfaceView and TextureView outputs, along with audio attributes and media-codec rendering."
+      evidence:
+        - "https://github.com/google/ExoPlayer/blob/release-v2/README.md"
+    - name: "Testing and modular publishing"
+      description: "The Gradle build is divided into modules such as core, common, container, datasource, decoder, extractor and database, with Robolectric, MockWebServer and instrumentation test dependencies."
+      evidence:
+        - "https://github.com/google/ExoPlayer/blob/release-v2/README.md"
   technology_stack:
     languages:
-    - Java
-    - C++
-    - GLSL
-    - Shell
-    - Makefile
-    - CMake
-    frameworks_and_libraries: []
-    dependencies: []
+      - "Java"
+      - "Kotlin in selected Android project modules and examples"
+      - "Gradle build scripts"
+    frameworks_and_libraries:
+      - "Android SDK MediaCodec APIs"
+      - "AndroidX annotations/core"
+      - "ExoPlayer Player/MediaSource/Renderer architecture"
+      - "Guava"
+    dependencies:
+      - "AndroidX Annotation"
+      - "AndroidX Core"
+      - "Guava"
+      - "OkHttp MockWebServer (tests)"
+      - "Robolectric (tests)"
+      - "JUnit/Mockito/Truth (tests)"
     build_and_package_tools:
-    - Gradle build file
-    - Bundler manifest
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/DemoApplication.java,
-    demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/DemoUtil.java, demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/MainActivity.java,
-    demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/package-info.java'
-  setup_and_usage: []
-  limitations: []
+      - "Gradle multi-module Android build"
+      - "Android Gradle Plugin configuration shared through common_library_config.gradle"
+      - "Javadoc/publish Gradle scripts"
+    runtimes:
+      - "Android runtime; module-specific min SDK/API requirements must be checked in the relevant Gradle configuration"
+    databases_and_storage:
+    infrastructure:
+      - "HTTP/file/data-source media input; no server infrastructure is provided by the player library"
+    platforms:
+      - "Android applications"
+  architecture: "Architecture summary derived from upstream README, build metadata and selected implementation files; not exhaustively reverse engineered."
+  setup_and_usage:
+      - "The repository README explicitly marks this GitHub project deprecated and says users should migrate to AndroidX Media3; ExoPlayer 2.19.1 was the final artifact released from this repository."
+      - "For maintenance or historical projects, inspect the module-specific Gradle configuration and include only the required ExoPlayer modules (for example `exoplayer-core`, HLS or DASH modules) rather than assuming all features are present in one artifact."
+      - "Use the Player API to prepare media items, register Player.Listener callbacks and control playback on the application's player thread; select an appropriate MediaSource for the streaming format."
+      - "For new Android development, follow the official AndroidX Media3 migration guide and use the maintained codebase at https://github.com/androidx/media."
+      - "README, Player.java, DefaultRenderersFactory.java, HlsMediaSource.java, DashMediaSource.java and core/common Gradle module files were inspected; no Gradle build, Android playback session or media-stream test was run."
+  limitations:
+      - "Deprecated project: the README states commits stopped on 2024-04-03 for the dev-v2 branch, ExoPlayer 2.19.1 was the last release and no further releases are planned."
+      - "AndroidX Media3 contains the maintained continuation of this code; new applications should use Media3 rather than start on this repository's old `com.google.android.exoplayer2` package."
+      - "The inspected source itself marks HLS and default renderer classes deprecated and directs users to Media3."
+      - "Supported formats, DRM, extensions and API availability depend on the modules and Android platform version included by the application."
+      - "No build, emulator playback, DRM integration, HLS/DASH stream test, codec compatibility test or benchmark was performed."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No full build, test, runtime, deployment or end-to-end integration validation was performed."
+      - "No comprehensive security or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/google/ExoPlayer/blob/release-v2/README.md
-  path: README.md
-  blob_sha: 13ac27818f2bdb9ad25dbfa5cfce2334863797b6
-  retrieved: true
-- type: manifest
-  path: build.gradle
-  blob_sha: 3090784fec9abbc9941ba55fc71940d91521a2e5
-  retrieved: true
-- type: manifest
-  path: docs/Gemfile
-  blob_sha: c8ae80104516b153b1264bad26f6de7b22d0ecd3
-  retrieved: true
-- type: manifest
-  path: playbacktests/build.gradle
-  blob_sha: e8eaca71fbfd87b2bc56fc8d9fa853bb0280127c
-  retrieved: true
-- type: manifest
-  path: robolectricutils/build.gradle
-  blob_sha: 5c99f1482d4f8b9cdfebc2a884420dbfee1085d9
-  retrieved: true
-- type: manifest
-  path: testdata/build.gradle
-  blob_sha: cd4d10205a9dc21e66f5433f4fb4dc54f9e1c9c0
-  retrieved: true
-- type: manifest
-  path: testutils/build.gradle
-  blob_sha: c507a57e5b3e438c39dcd866fd9c9211c8b1522b
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Java: 18260429
-    C++: 112860
-    GLSL: 48506
-    Shell: 25635
-    Makefile: 11496
-    CMake: 3728
-- type: Git tree
-  status: captured
-  sha: 2b47eac3829febbde23edd3dc8e534edeec86d07
-  truncated: false
-- type: source_file
-  path: demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/DemoApplication.java
-  blob_sha: 70988411dccaf1620e88803a57d56c27bd35f34f
-  retrieved: true
-- type: source_file
-  path: demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/DemoUtil.java
-  blob_sha: 18d8dff8c2f923f25ee1a0196d2df3a911118a66
-  retrieved: true
-- type: source_file
-  path: demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/MainActivity.java
-  blob_sha: 56e04686b9a56a8d4db9371fbe1a37f91cb86a66
-  retrieved: true
-- type: source_file
-  path: demos/cast/src/main/java/com/google/android/exoplayer2/castdemo/package-info.java
-  blob_sha: 70e2af79dfb8efeaa2f6e77319dee7357bc2b31c
-  retrieved: true
+  - type: README
+    url: "https://github.com/google/ExoPlayer/blob/release-v2/README.md"
+    retrieved: true
+  - type: manifests_and_build_docs
+    paths:
+      - "build.gradle"
+      - "library/core/build.gradle"
+      - "library/common/build.gradle"
+    retrieved: true
+  - type: selected_source_files
+    paths:
+      - "library/common/src/main/java/com/google/android/exoplayer2/Player.java"
+      - "library/core/src/main/java/com/google/android/exoplayer2/DefaultRenderersFactory.java"
+      - "library/hls/src/main/java/com/google/android/exoplayer2/source/hls/HlsMediaSource.java"
+      - "library/dash/src/main/java/com/google/android/exoplayer2/source/dash/DashMediaSource.java"
+      - "library/core/build.gradle"
+      - "library/common/build.gradle"
+    retrieved: true
