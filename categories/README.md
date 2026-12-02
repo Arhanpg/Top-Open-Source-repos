@@ -3,8 +3,8 @@
 This category-first catalogue imports all **292 canonical repository candidates** in Batch 1 of the Global Open-Source Discovery and Engineering Intelligence Report.
 
 - **55** dossiers retain the Batch 1 static primary-source review findings.
-- Batch 2 manual reviews have completed the 20 candidate dossiers in **Indian-Language and Multilingual Technology**: 17 received manifest/source-backed static reviews, 2 remain README-only because reproducibility or implementation evidence was unavailable, and 1 exact upstream URL returned HTTP 404.
-- Outside that completed category, the remaining candidates still carry their previous preliminary README or README-pending status; no additional category is represented as manually completed.
+- Batch 2 manual reviews have completed **30 candidate dossiers across two categories**. Indian-Language and Multilingual Technology: 17 manifest/source-backed static reviews, 2 README-only reviews and 1 inaccessible upstream URL (HTTP 404). Artificial Intelligence and Machine Learning: 10 manifest/source-backed static reviews.
+- Other categories retain their previous preliminary README or README-pending status; no additional category is represented as manually completed.
 - No dossier is described as locally built, tested, deployed or benchmarked unless its evidence section explicitly documents that work.
 
 | Category | Repository dossiers | Static report-audited | README pending |
@@ -12,7 +12,7 @@ This category-first catalogue imports all **292 canonical repository candidates*
 | [AI Agents and Agentic Systems](./ai-agents-agentic-systems/README.md) | 16 | 6 | 0 |
 | [AI Automation and Workflow Systems](./ai-automation-workflows/README.md) | 17 | 3 | 0 |
 | [AI Coding and Software Engineering Tools](./ai-coding-software-engineering/README.md) | 16 | 2 | 0 |
-| [Artificial Intelligence and Machine Learning](./ai-machine-learning/README.md) | 11 | 1 | 1 |
+| [Artificial Intelligence and Machine Learning](./ai-machine-learning/README.md) | 11 | 1 | 0 |
 | [Android and Mobile Development](./android-mobile-development/README.md) | 22 | 2 | 0 |
 | [Backend Engineering](./backend-engineering/README.md) | 14 | 3 | 3 |
 | [Computer Vision and Multimedia](./computer-vision-multimedia/README.md) | 8 | 1 | 0 |
