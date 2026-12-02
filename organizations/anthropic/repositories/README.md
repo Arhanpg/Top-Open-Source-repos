@@ -6,8 +6,10 @@ Company account: [anthropics](https://github.com/anthropics)
 
 | Repository | Purpose | Audit |
 |---|---|---|
-| — | No repository-level README audit has been added yet. | Pending |
+| [anthropics/skills](https://github.com/anthropics/skills) | Reusable Claude skill examples and specification using folder-based SKILL.md instructions and YAML metadata. | [Manual technical dossier](../accounts/anthropics/technical-audits/skills-1061953414.md) |
 
 ## Completeness
 
 Do not treat this file as exhaustive until the full public repository listing for the verified company account has been retrieved with pagination and reconciled against these README-audited records.
+
+> Attribution note: the GitHub owner is the account shown in the repository URL. The company-to-account mapping remains marked unverified in the catalogue configuration; see the dossier's attribution caveat.
