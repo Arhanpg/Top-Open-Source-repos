@@ -3,44 +3,49 @@ repository: anoopkunchukuttan/indic_nlp_library
 url: https://github.com/anoopkunchukuttan/indic_nlp_library
 category: indian-multilingual-technology
 subcategory: nlp-libraries
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
 language_priority: Indian-and-multilingual
+verification_scope: README, setup.py, requirements.txt and LICENSE statement inspected
 ---
+
 # anoopkunchukuttan/indic_nlp_library
 
-**Repository:** [anoopkunchukuttan/indic_nlp_library](https://github.com/anoopkunchukuttan/indic_nlp_library)  
-**Category:** indian-multilingual-technology / nlp-libraries  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-The goal of the Indic NLP Library is to build Python based libraries for common text processing and Natural Language Processing in Indian languages. Indian languages share a lot of similarity in terms of script, phonology, language syntax, etc. and this library is an attempt to provide a general solution to very commonly required toolsets for Indian language text. The library provides the following functionalities: - Text Normalization - Script Information - Word Tokenization and Detokenization
-
-## Core features
-- **Indic NLP Library** — README section; details require deeper verification.
-- **Pre-requisites** — README section; details require deeper verification.
-- **Configuration** — README section; details require deeper verification.
-- **Usage** — README section; details require deeper verification.
-- **Getting Started** — README section; details require deeper verification.
-- **Documentation** — README section; details require deeper verification.
-- **Citing** — README section; details require deeper verification.
-- **Website** — README section; details require deeper verification.
-- **Author** — README section; details require deeper verification.
-- **Companies, Organizations, Projects using IndicNLP Library** — README section; details require deeper verification.
-- **Revision Log** — README section; details require deeper verification.
-- **LICENSE** — README section; details require deeper verification.
+**GitHub:** [https://github.com/anoopkunchukuttan/indic_nlp_library](https://github.com/anoopkunchukuttan/indic_nlp_library)  
+**Category:** Indian-language and multilingual technology / NLP libraries  
+**Default branch:** `master`  
+**Audit status:** Manual static review of project documentation and Python packaging metadata. No package installation or language-resource download was performed.
 
 ## Technology stack
-- Technologies/models/languages mentioned by README: Python, PyTorch, TensorFlow, Fairseq, translation, Indic, Urdu.
-- Keyword matches only; manifest and actual runtime use are not yet confirmed.
 
-## Why / how it is useful
-Potentially useful for Indic speech, translation, NLP, developer integration or language-processing workflows as indicated in the README. Verify exact language coverage, model/data permissions and benchmarks before adopting.
+- **Language/runtime:** Python 3; `setup.py` declares Python 3.5+.
+- **Packaging:** Setuptools, requirements.txt and pip package `indic-nlp-library`.
+- **Declared dependencies:** Morfessor, NumPy, Pandas, Sphinx and Sphinx RTD theme.
+- **External resources:** The separate `anoopkunchukuttan/indic_nlp_resources` repository is required for some modules; users must configure `INDIC_RESOURCES_PATH`.
+- **Optional dependency:** UrduHack is required only for Urdu normalization, according to the README.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/anoopkunchukuttan/indic_nlp_library/blob/HEAD/README.md)
-- README length: 5307 characters
-- Headings sampled: Indic NLP Library; Pre-requisites; Configuration; Usage; Getting Started; Documentation; Citing; Website; Author; Companies, Organizations, Projects using IndicNLP Library
+## Core features
 
-## Verification limits
-No model weights, datasets, source code, benchmarks, language-by-language quality or license files were independently validated in this preliminary record.
+- Text normalization for Indian-language text.
+- Script metadata and script information utilities.
+- Word tokenization and detokenization.
+- Sentence splitting, word segmentation and syllabification.
+- Script conversion, romanization and indicization.
+- Python API and a unified command-line interface for common operations.
+- The repository points users to separate downloadable language resources.
+
+## Why and how it is useful
+
+Indic NLP Library is useful as a foundational preprocessing layer for Indic NLP applications: tokenization, normalization, script handling and segmentation can be shared across ASR post-processing, translation, search, text analytics and NLP pipelines. It is especially helpful when working with multiple Brahmi-derived scripts and common language-processing primitives.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/anoopkunchukuttan/indic_nlp_library/blob/master/README.md)
+- [setup.py](https://github.com/anoopkunchukuttan/indic_nlp_library/blob/master/setup.py)
+- [requirements.txt](https://github.com/anoopkunchukuttan/indic_nlp_library/blob/master/requirements.txt)
+- [LICENSE](https://github.com/anoopkunchukuttan/indic_nlp_library/blob/master/LICENSE)
+- Verified: feature list, package metadata, dependency declarations, external resource configuration and MIT license.
+- **Lifecycle warning:** README explicitly says the older Shatanuvadak translation and BrahmiNet transliteration APIs are no longer supported, directing users to newer IndicTrans and IndicXlit projects instead. Do not rely on those retired APIs.
+- Not verified: current release cadence, full language/module coverage, quality of the separate resource bundle, tests or compatibility with the latest Python ecosystem.
