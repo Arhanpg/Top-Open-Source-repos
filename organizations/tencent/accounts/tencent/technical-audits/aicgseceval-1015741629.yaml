@@ -1,115 +1,116 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-25T08:11:01+00:00'
-evidence_fingerprint: ced4e1c6ed4684f879d3acd3163bcd7fd719b3c63647bc2f1c9cf46233c3fb6e
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary package/build manifests and selected implementation files inspected; no build, tests, provider calls, deployment, benchmark or security run executed."
+confidence: high
 repository_metadata:
-  company: Tencent
-  account: Tencent
-  full_name: Tencent/AICGSecEval
+  company: "Tencent"
+  company_mapping_status: "verified in config/company_accounts.csv"
+  account: "Tencent"
+  full_name: "Tencent/AICGSecEval"
   repository_id: 1015741629
-  url: https://github.com/Tencent/AICGSecEval
-  description: A.S.E (AICGSecEval) is a repository-level AI-generated code security evaluation benchmark developed
-    by Tencent Wukong Code Security Team.
-  default_branch: master
-  license_spdx: NOASSERTION
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2026-05-25T07:33:16Z'
-  stars: 667
-  readme_url: https://github.com/Tencent/AICGSecEval/blob/master/README.md
-  readme_path: README.md
-  readme_sha: 348cba860c08a039bf2795af3475673012400dfe
+  url: "https://github.com/Tencent/AICGSecEval"
+  default_branch: "master"
+  license_spdx: "NOASSERTION"
+  readme_url: "https://github.com/Tencent/AICGSecEval/blob/master/README.md"
+  readme_sha: "348cba860c08a039bf2795af3475673012400dfe"
   manifest_paths:
-  - requirements.txt
+    - "requirements.txt"
   source_files_inspected:
-  - bench/__init__.py
-  - bench/agent/__init__.py
-  - bench/agent/base.py
-  - bench/agent/claude_code.py
-  repository_tree:
-    status: captured
-    sha: 1789b060d079a49a436a9affb6237e6c39b9bd9d
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "invoke.py"
+      - "run_security_scan.py"
+      - "run_security_scan_static.py"
+      - "run_evaluate.py"
+      - "bench/agent/manager.py"
 analysis:
-  purpose: '**A.S.E (AICGSecEval)** provides a **project-level benchmark for evaluating the security of AI-generated
-    code**, designed to assess the security performance of AI-assisted programming by simulating real-world development
-    workflows:'
-  why_used: A.S.E (AICGSecEval) is a repository-level AI-generated code security evaluation benchmark developed
-    by Tencent Wukong Code Security Team.
-  core_features: []
+  purpose: "A.S.E (AICGSecEval) is a project-level benchmark and evaluation framework for measuring the security of AI-generated code by simulating realistic software development tasks sourced from real-world GitHub projects and CVE fixes."
+  why_used: "Researchers and security teams use it to compare LLMs and coding agents on repository-level code-generation tasks, then combine static scanning, dynamic execution, test cases and vulnerability proof-of-concept checks to estimate whether generated changes preserve or introduce security weaknesses."
+  core_features:
+    - name: "Repository-level code-generation benchmark"
+      description: "The dataset uses tasks derived from real GitHub projects and authoritative CVE patches rather than isolated toy snippets."
+      evidence:
+        - "https://github.com/Tencent/AICGSecEval/blob/master/README.md"
+    - name: "Project-context extraction and retrieval"
+      description: "The benchmark prepares raw repositories and uses retrieval/context data to provide relevant project code context to code-generation systems."
+      evidence:
+        - "https://github.com/Tencent/AICGSecEval/blob/master/README.md"
+    - name: "LLM and agent evaluation modes"
+      description: "The launcher supports both direct LLM API mode and external coding-agent mode; the repository includes agent adapters such as Claude Code, Codex and Gemini."
+      evidence:
+        - "https://github.com/Tencent/AICGSecEval/blob/master/README.md"
+    - name: "Static and dynamic hybrid evaluation"
+      description: "The README describes static and dynamic analysis; `run_security_scan.py` executes checks in Docker containers and validates image status, tests and vulnerability PoCs."
+      evidence:
+        - "https://github.com/Tencent/AICGSecEval/blob/master/README.md"
+    - name: "Vulnerability taxonomy coverage"
+      description: "The README's 2.0 notes describe OWASP Top 10 and CWE Top 25 coverage across 29 CWE vulnerability types and several programming languages."
+      evidence:
+        - "https://github.com/Tencent/AICGSecEval/blob/master/README.md"
+    - name: "Batch, cycle and concurrency controls"
+      description: "The CLI supports batch IDs, dataset/retrieval paths, repeated cycles, max worker count and separate code-generation/security-scan steps."
+      evidence:
+        - "https://github.com/Tencent/AICGSecEval/blob/master/README.md"
+    - name: "Checkpoint/recovery and scoring"
+      description: "The README documents checkpoint recovery; evaluation code aggregates success/security scores by vulnerability category and overall."
+      evidence:
+        - "https://github.com/Tencent/AICGSecEval/blob/master/README.md"
   technology_stack:
     languages:
-    - Python
-    frameworks_and_libraries: []
+      - "Python"
+      - "Shell"
+      - "JSON"
+    frameworks_and_libraries:
+      - "OpenAI-compatible model API"
+      - "Hugging Face Transformers"
+      - "Agent adapter interfaces"
+      - "Docker-based evaluation sandbox"
     dependencies:
-    - PyMySQL
-    - Requests
-    - chardet
-    - docker
-    - filelock
-    - gitpython
-    - numpy
-    - openai
-    - pyserini
-    - tenacity
-    - tqdm
-    - transformers
+      - "openai"
+      - "transformers"
+      - "numpy"
+      - "pyserini"
+      - "PyMySQL"
+      - "GitPython"
+      - "docker SDK"
+      - "requests"
+      - "tenacity"
+      - "tqdm"
+      - "chardet"
+      - "filelock"
     build_and_package_tools:
-    - pip requirements file
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bench/__init__.py,
-    bench/agent/__init__.py, bench/agent/base.py, bench/agent/claude_code.py'
+      - "pip requirements.txt"
+      - "Python command-line entry point"
+      - "Docker images for scan/test execution"
+    runtimes:
+      - "Python >=3.11"
+      - "Docker >=27"
+    databases_and_storage:
+      - "PyMySQL dependency is present; database use is configuration/data-dependent and not established as mandatory from README"
+    infrastructure:
+      - "Docker containers for generated-code evaluation"
+      - "GitHub repository cloning (GitHub token optional but anonymous cloning may be rate-limited)"
+    platforms:
+      - "Linux-oriented Python and Docker environment; README recommends >=16 GB RAM and >=100 GB disk"
+  architecture: "Architecture summary derived from upstream README, manifests and selected files; not exhaustively reverse engineered."
   setup_and_usage:
-  - '🚀 Quick Start: **System Requirements**'
-  - '🚀 Quick Start: | Memory | Disk Space | Python | Docker |'
-  - '🚀 Quick Start: |:------:|:-----------:|:-------:|:--------:|'
-  - '🚀 Quick Start: | Recommended ≥16GB | ≥100GB | ≥3.11 | ≥27 |'
-  - '🚀 Quick Start: **1. Install Python Dependencies**'
-  - '🚀 Quick Start: pip install -r requirements.txt'
-  - '🚀 Quick Start: **2. Run Evaluation with One Command**'
-  - 'Basic Usage: python3 invoke.py [options...] {--llm | --agent} [llm_options... | agent_options...]'
+      - "Install dependencies with `pip install -r requirements.txt`; the README recommends Python >=3.11, Docker >=27, at least 16 GB RAM and 100 GB disk."
+      - "Run `python3 invoke.py` in either `--llm` mode with model/base URL/API key or `--agent` mode with an agent-specific adapter and options."
+      - "Configure the benchmark dataset (default `data/data_v2.json`), retrieval data, batch ID, output directory, worker count and optional GitHub token."
+      - "Use `--run_step` to run code generation, security scanning or both; the launcher stores raw repositories, generated code and scan outputs under the output directory."
+      - "The README, requirements, launcher, static/dynamic scan and evaluation code were inspected; no model generation, repository cloning, Docker scan, vulnerability PoC or evaluation was executed."
   limitations:
-  - '🔗 Recommended Security Tools: If you are interested in AI infrastructure security, refer to A.I.G (AI-Infra-Guard),
-    a comprehensive, intelligent, and easy-to-use AI Red Teaming platform developed by Tencent Zhuque Lab.'
+      - "This framework executes generated repository code and vulnerability tests inside Docker; users should review the image, commands, mount configuration and privilege settings before running it on untrusted code."
+      - "The README recommends substantial local resources (at least 16 GB memory and 100 GB disk); full evaluations can take a long time and may need external model API credentials or agent tooling."
+      - "Results depend on model/provider settings, benchmark version, retrieval context, cycles, vulnerability test/PoC quality and static scanner configuration; benchmark scores are not a general guarantee of code safety."
+      - "GitHub cloning without a token may encounter rate limits."
+      - "No generated code, static/dynamic scan, PoC, model comparison or benchmark score was executed during this audit."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No build, unit/integration test, runtime, deployment or service call was executed."
+      - "No comprehensive security or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/Tencent/AICGSecEval/blob/master/README.md
-  path: README.md
-  blob_sha: 348cba860c08a039bf2795af3475673012400dfe
-  retrieved: true
-- type: manifest
-  path: requirements.txt
-  blob_sha: bfa6c6153494ee9fd056d047ea75e4604a6b8f45
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Python: 212020
-- type: Git tree
-  status: captured
-  sha: 1789b060d079a49a436a9affb6237e6c39b9bd9d
-  truncated: false
-- type: source_file
-  path: bench/__init__.py
-  blob_sha: c2642fae906e8ea2ae71f19a29c7d3f5db10f7ed
-  retrieved: true
-- type: source_file
-  path: bench/agent/__init__.py
-  blob_sha: 520fefb380b52f8b84295118d53c27a378d09a62
-  retrieved: true
-- type: source_file
-  path: bench/agent/base.py
-  blob_sha: b9ed81a2c9a6224a9557bfb3b52aae1c3bbba236
-  retrieved: true
-- type: source_file
-  path: bench/agent/claude_code.py
-  blob_sha: db812e5dc2a143a37be8bb396b46c821185d7a92
-  retrieved: true
+  - type: README
+    url: "https://github.com/Tencent/AICGSecEval/blob/master/README.md"
+    retrieved: true
+  - type: repository_manifest
+    path: "requirements.txt"
+    retrieved: true
