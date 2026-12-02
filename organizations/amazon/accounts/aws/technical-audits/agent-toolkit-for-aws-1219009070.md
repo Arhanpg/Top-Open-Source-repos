@@ -1,64 +1,68 @@
 # aws/agent-toolkit-for-aws
 
-- Company: Amazon
-- Account: aws
+- Company: Amazon Web Services
+- GitHub account: [aws](https://github.com/aws)
 - Repository: https://github.com/aws/agent-toolkit-for-aws
-- Default branch: main
-- Audit status: evidence_only
-- Confidence: medium
-- Generated: 2026-11-29T14:43:56+00:00
+- Default branch inspected: main
+- Repository ID: 1219009070
+- License: Apache-2.0
+- Audit status: manual_reviewed
+- Manual review scope: upstream README, primary build/package configuration and selected relevant implementation files inspected; no build, tests, device/runtime integration, cloud operation or deployment executed.
+- Confidence: high for README/source-described features; medium for environment/dependency interpretation.
 
 ## Project purpose
 
-Help AI coding agents build, deploy, and manage applications on AWS.
+Agent Toolkit for AWS is a marketplace and distribution repository for AI coding-agent plugins, reusable agent skills, MCP server configurations and AWS guidance/rules. It integrates with coding agents such as Claude Code, Codex, Cursor, Devin, Kiro and others rather than acting as a standalone AWS service runtime.
 
 ## Why this project is used
 
-Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS
+Developers use the toolkit to extend coding agents with AWS-specific knowledge, documentation retrieval, service-operation tools, infrastructure and deployment guidance, AI-agent lifecycle skills, analytics workflows and operational/security practices.
 
 ## Core features
 
-No separately supported feature list extracted.
+- **Plugin marketplace:** The repository's marketplace manifest registers installable plugins including aws-core, aws-agents, aws-data-analytics, aws-agents-for-devsecops, aws-continuum, aws-context and aws-startup-advisor.
+- **AWS core service skills:** aws-core packages skills for AWS SDKs, IAM, Bedrock, CDK/CloudFormation, serverless, containers, storage, databases, networking, observability, billing, security and Well-Architected reviews.
+- **AWS MCP Server configuration:** The aws-core MCP configuration connects a local stdio proxy to the managed AWS MCP Server, exposing AWS documentation search, skill retrieval, authenticated AWS service calls and sandboxed script execution as described in the plugin README.
+- **AI agent lifecycle skills:** aws-agents provides skill workflows for starting, building, connecting, deploying, debugging, optimizing, hardening and enabling payment capabilities for agents built on Amazon Bedrock AgentCore.
+- **Framework and tool guidance:** The agent skills document frameworks such as Strands, LangGraph, Google ADK and OpenAI Agents, plus Gateway/MCP tool connections, memory, multi-agent/A2A orchestration and Cedar policies.
+- **Data engineering and analytics skills:** aws-data-analytics documents S3 Tables/Iceberg data lakes, Glue catalog/data ingestion, Athena, SageMaker Catalog governance, S3 Vectors, OpenSearch, Redshift, MWAA/Airflow, MSK/Kafka, Flink and Spark troubleshooting.
+- **Specialized operational/security plugins:** Other marketplace plugins provide DevSecOps investigation/UAT/security workflows, AWS Continuum lifecycle risk workflows, startup architecture/cost/security guidance and AWS-context support.
+- **Rules and coding-agent integrations:** The repository includes reusable AWS rules and plugin metadata/configuration for supported agent clients such as Claude Code, Codex, Cursor and Devin.
 
 ## Technology stack
 
-- Languages: Python, HTML, TypeScript, Shell, HCL, JavaScript, Go Template, Java, PowerShell, Dockerfile
-- Frameworks/libraries: Unknown / not established
-- Dependency names: annotated-types, anyio, bedrock-agentcore, boto3, botocore, certifi, click, h11, httpcore, httpx, idna, jmespath, langchain-anthropic, langchain-google-genai, langchain-openai, langgraph, marked, pydantic, pydantic-core, python-dateutil, requests, s3transfer, six, starlette, typing-inspection, urllib3, uvicorn, websockets
-- Build/package tools: Docker build configuration, npm-compatible manifest, pip requirements file
-- Runtimes: Unknown / not established
-- Databases/storage: Unknown / not established
-- Infrastructure: Unknown / not established
-- Platforms: Unknown / not established
-
-## Architecture
-
-Architecture is not interpreted in evidence-only mode. Sampled source files: plugins/aws-agents/skills/agents-pay/packages/openclaw/src/index.ts, plugins/aws-startup-advisor/fixtures/bma-scan-workloads-mixed/repo/app/main.py, plugins/aws-startup-advisor/skills/render-to-aws/fixtures/render-application/src/app.py, plugins/aws-startup-advisor/fixtures/bma-scan-agents-openai/repo/support/app.py
+- Languages: Markdown/Agent Skill files, JSON plugin/marketplace/MCP configuration, Shell, Python (embedded scripts and skill dependencies), TypeScript/JavaScript and Go in supporting tooling or examples
+- Frameworks/libraries: Model Context Protocol (MCP); Claude Code plugin format; Codex plugin marketplace; Cursor team marketplace; Devin plugins; Amazon Bedrock AgentCore guidance; Strands and LangGraph (documented agent frameworks)
+- Dependencies: mcp-proxy-for-aws-cli 2.0.0 for aws-core MCP stdio proxy, Plugin-specific Python/node/Go dependencies vary by skill and fixture; there is no single root application dependency set
+- Build/package tools: Plugin marketplace JSON manifests; Skill Markdown/reference files; npm package tooling in selected scripts; uvx for the AWS MCP proxy
+- Runtimes: Coding-agent host applications; Python 3.11+ and Node.js 20+ prerequisites for the aws-agents AgentCore CLI skills; AgentCore CLI >=0.9.0 for aws-agents get-started workflow
+- Databases/storage: Not established / not applicable
+- Infrastructure: Managed AWS MCP Server endpoint; AWS CLI / configured AWS credentials for authenticated service calls; Amazon Bedrock AgentCore and AWS service APIs as documented by skills
+- Platforms: Claude Code; Codex; Cursor; Devin; Kiro and other compatible coding-agent clients listed by the README
 
 ## Setup and usage
 
-No setup information established.
+- Use the README's `aws configure agent-toolkit` path for the AWS CLI integration, or add the repository marketplace and install the required plugin in the supported coding agent.
+- For Claude Code, the README documents commands such as `/plugin install aws-core@claude-plugins-official` and `/plugin install aws-agents@claude-plugins-official`; Codex and Cursor have separate marketplace installation flows.
+- aws-core uses an MCP stdio proxy (`uvx mcp-proxy-for-aws-cli==2.0.0`) to connect to the managed AWS MCP server; authenticated service operations require the user's configured AWS identity and permissions.
+- aws-agents requires Node.js 20+, Python 3.11+, AWS CLI credentials and AgentCore CLI v0.9.0+ for the documented scaffolding workflow.
+- Choose plugin/skills by task; individual skills include their own prerequisites, AWS service requirements and setup references. The repository does not define one global application build or a single universal plugin runtime.
+- README, marketplace and plugin manifests, aws-core MCP configuration, aws-core/aws-agents/aws-data-analytics plugin READMEs and agents-get-started SKILL.md were inspected; no plugin was installed, MCP server invoked or AWS resource operation executed.
 
 ## Limitations and caveats
 
-No explicit limitations extracted; this does not mean none exist.
+- This repository primarily distributes agent instructions, plugin metadata and MCP configuration; it is not itself the managed AWS MCP server or a complete AWS control plane.
+- Some functionality requires a compatible coding-agent host, installed plugin, AWS CLI credentials, service permissions, network connectivity and potentially separate AWS service enablement/billing.
+- The aws-core MCP configuration points to a managed remote AWS endpoint through a local proxy; remote server functionality is not contained in this source repository.
+- The AgentCore lifecycle skills and data/security workflows are guidance and integration workflows; their presence does not mean an agent has been deployed or an AWS account has been assessed.
+- Dependencies/runtime requirements are plugin- and skill-specific; do not interpret a nested requirements.txt or fixture as the repository-wide runtime.
+- No plugin installation, MCP connection, AWS API operation, agent deployment, security scan or infrastructure change was performed.
 
 ## Evidence and provenance
 
-- README: https://github.com/aws/agent-toolkit-for-aws/blob/main/README.md
-- README SHA: ccd48d4cf8f9a397039a464b728b4045f45f453c
-- Manifests: .github/scripts/package.json, plugins/aws-agents/skills/agents-pay/requirements.txt, plugins/aws-startup-advisor/fixtures/bma-scan-agents-independent/repo/requirements.txt, plugins/aws-startup-advisor/fixtures/bma-scan-agents-langgraph/repo/Dockerfile, plugins/aws-startup-advisor/fixtures/bma-scan-agents-langgraph/repo/requirements.txt, plugins/aws-startup-advisor/fixtures/bma-scan-agents-openai/repo/Dockerfile
-- Sampled source files: plugins/aws-agents/skills/agents-pay/packages/openclaw/src/index.ts, plugins/aws-startup-advisor/fixtures/bma-scan-workloads-mixed/repo/app/main.py, plugins/aws-startup-advisor/skills/render-to-aws/fixtures/render-application/src/app.py, plugins/aws-startup-advisor/fixtures/bma-scan-agents-openai/repo/support/app.py
-- Git tree state: captured
-- Evidence fingerprint: 4612d8ca599f67c5032062de8c093a5d392ba17e1f44f5ad5edb27bedce2c3bd
-
-## Unverified / unknown
-
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
-
-> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
-
----
-
-Generated from upstream repository evidence; verify source links before relying on interpretations.
+- Upstream README: https://github.com/aws/agent-toolkit-for-aws/blob/main/README.md
+- README blob SHA recorded in catalogue evidence: `ccd48d4cf8f9a397039a464b728b4045f45f453c`
+- Primary build/package documentation: .claude-plugin/marketplace.json, plugins/aws-core/plugin.json, plugins/aws-core/mcp.json, plugins/aws-agents/plugin.json, plugins/aws-data-analytics/plugin.json
+- Selected implementation/documentation files inspected: README.md,  .claude-plugin/marketplace.json, plugins/aws-core/README.md, plugins/aws-core/plugin.json, plugins/aws-core/mcp.json, plugins/aws-agents/README.md, plugins/aws-agents/plugin.json, plugins/aws-agents/skills/agents-get-started/SKILL.md, plugins/aws-data-analytics/README.md, rules/aws-starter-rules.md
+- Company/account mapping: verified in `config/company_accounts.csv`.
+- This is a manual documentation/manifest/selected-source review, not an exhaustive source-code, build, test, runtime, security, deployment or performance audit.
