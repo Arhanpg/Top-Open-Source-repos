@@ -4,52 +4,48 @@ url: https://github.com/meta-pytorch/torchtune
 category: ai-machine-learning
 subcategory: llm-fine-tuning
 source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
-audit_status: preliminary_readme_review
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README maintenance statement, pyproject.toml, LICENSE and recipe layout inspected
 ---
 
 # meta-pytorch/torchtune
 
-**Repository:** [meta-pytorch/torchtune](https://github.com/meta-pytorch/torchtune)  
-**Category:** ai-machine-learning / llm-fine-tuning  
-**Source:** Batch 1 discovery queue (unaudited before this pass).  
-**Dossier status:** Preliminary README review; no manifest or source-file audit performed.
-
-## What it does
-
-> ⚠️ **Torchtune is no longer actively maintained:** torchtune development wound down in 2025 — see [The future of torchtune](https://github.com/meta-pytorch/torchtune/issues/2883). Huge thanks to the 150+ contributors who made this library what it was. [**Overview**](#overview-) | [**Installation**](#installation-%EF%B8%8F) | [**Get Started**](#get-started-) | [**Documentation**](https://pytorch.org/torchtune/main/index.html) | [**Community**](#community-) | [**Citing torchtune**](#citing-torchtune-) | [**License**](#license) * *May 2025*: torchtune has added support for *Qwen3* models! Check out all the configs [here](recipes/configs/qwen3) * *April 2025*: **Llama4** is now available in torchtune! Try out our full and LoRA finetuning configs [here](recipes/configs/llama4)
-
-## Core features
-
-- **torchtune** (README section; details need a deeper pass)
-- **📣 Recent updates 📣** (README section; details need a deeper pass)
-- **Overview 📚** (README section; details need a deeper pass)
-- **Post-training recipes** (README section; details need a deeper pass)
-- **Models** (README section; details need a deeper pass)
-- **Memory and training speed** (README section; details need a deeper pass)
-- **Optimization flags** (README section; details need a deeper pass)
-- **Installation 🛠️** (README section; details need a deeper pass)
-- **Install stable release** (README section; details need a deeper pass)
-- **Install stable PyTorch, torchvision, torchao stable releases** (README section; details need a deeper pass)
-- **Install nightly release** (README section; details need a deeper pass)
-- **Install PyTorch, torchvision, torchao nightlies.** (README section; details need a deeper pass)
-- **Get Started 🚀** (README section; details need a deeper pass)
-- **Downloading a model** (README section; details need a deeper pass)
+**GitHub:** [https://github.com/meta-pytorch/torchtune](https://github.com/meta-pytorch/torchtune)  
+**Category:** AI and machine learning / LLM fine-tuning  
+**Default branch:** `main`  
+**Audit status:** Manual static review of project capabilities, package dependencies, recipes and license. No recipe was installed or executed.
 
 ## Technology stack
 
-- Technologies/frameworks mentioned by README: PyTorch, CUDA, ROCm, Hugging Face Transformers, PEFT.
-- This is a keyword extraction, not confirmation that every mentioned technology is a direct dependency or production runtime.
+- **Language/runtime:** Python 3.9+.
+- **Framework:** PyTorch-native post-training library.
+- **Data/model integrations:** TorchData, Hugging Face Datasets/Hub, Safetensors, Kaggle Hub, SentencePiece, Tiktoken, Blobfile and Tokenizers.
+- **Training configuration:** YAML recipes and OmegaConf.
+- **Optimization/runtime:** NumPy, tqdm, psutil; optional distributed/RL components include TorchRL, TensorDict, Ray and vLLM.
+- **CLI:** `tune` command entry point.
+- **License:** BSD 3-Clause.
 
-## Why / how it is useful
+## Core features
 
-A potential use is supported by the README purpose and feature sections above. Evaluate suitability against the intended workload, license, maintenance status and deployment model before adopting it.
+- Provides configurable recipes for supervised fine-tuning, knowledge distillation, DPO, PPO, GRPO and quantization-aware training.
+- Supports full fine-tuning and LoRA/QLoRA workflows for supported recipes.
+- Includes readable PyTorch implementations of model architectures such as Llama, Gemma, Mistral, Phi and Qwen.
+- Uses YAML configurations for training, evaluation, quantization and inference.
+- Includes multi-device and multi-node recipe support for selected methods and model families.
+- Publishes example memory/throughput measurements and optimization guidance in its documentation.
 
-## README evidence
+## Why and how it is useful
 
-- README path: [README.md](https://github.com/meta-pytorch/torchtune/blob/HEAD/README.md)
-- README length retrieved: 22892 characters
-- Section headings sampled: torchtune; 📣 Recent updates 📣; Overview 📚; Post-training recipes; Models; Memory and training speed; Optimization flags; Installation 🛠️; Install stable release; Install stable PyTorch, torchvision, torchao stable releases
+Torchtune was designed as a hackable, PyTorch-native post-training toolkit for researchers who want readable recipes and control over LLM fine-tuning. Its model implementations and recipe configurations can still be useful as reference material or in a maintained fork.
 
-## Verification boundary
+## Evidence and verification status
 
-Only the README was inspected. Build manifests, dependencies, source code, tests, releases, license text and security advisories were not independently reviewed.
+- [Upstream README](https://github.com/meta-pytorch/torchtune/blob/main/README.md)
+- [Package metadata](https://github.com/meta-pytorch/torchtune/blob/main/pyproject.toml)
+- [LICENSE](https://github.com/meta-pytorch/torchtune/blob/main/LICENSE)
+- Verified: package runtime/dependencies, recipe families, selected model coverage and BSD 3-Clause license.
+- **Critical maintenance status:** The current README explicitly states that torchtune is no longer actively maintained and that development wound down in 2025. This is the repository's own maintenance notice, not an inference from commit frequency.
+- **Adoption recommendation:** Treat the code as a reference or fork candidate, not as a default choice for a new production fine-tuning stack unless a team assumes maintenance responsibility and validates compatibility with its current PyTorch/runtime versions.
+- **Benchmark caveat:** README memory/throughput figures are project-published measurements under specified hardware/configurations; they were not reproduced in this audit.
+- Not verified: current compatibility with recent model releases, installation, distributed training, recipe correctness or security.
