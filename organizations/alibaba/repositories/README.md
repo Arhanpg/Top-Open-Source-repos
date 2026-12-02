@@ -8,6 +8,8 @@ Company account: [alibaba](https://github.com/alibaba)
 |---|---|---|
 | [alibaba/nacos](https://github.com/alibaba/nacos) | Dynamic service discovery, health checks, configuration, DNS routing and service metadata management. | [Manual technical dossier](../accounts/alibaba/technical-audits/nacos-137451403.md) |
 
+| [alibaba/arthas](https://github.com/alibaba/arthas) | Java/JVM live diagnostic tool for class loading, method tracing, metrics, heap inspection and profiling. | [Manual technical dossier](../accounts/alibaba/technical-audits/arthas-146633589.md) |
+
 ## Completeness
 
 Do not treat this file as exhaustive until the full public repository listing for the verified company account has been retrieved with pagination and reconciled against these README-audited records.
