@@ -3,49 +3,49 @@ repository: kestra-io/kestra
 url: https://github.com/kestra-io/kestra
 category: ai-automation-workflows
 subcategory: workflow-orchestration
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, Gradle project settings/build configuration and Apache-2.0 LICENSE inspected
 ---
+
 # kestra-io/kestra
 
-**Repository:** [kestra-io/kestra](https://github.com/kestra-io/kestra)  
-**Category:** ai-automation-workflows / workflow-orchestration  
-**Dossier status:** Preliminary README review only.
-
-## What it does
- Open-source orchestration platform for data, AI, and infrastructure workflows Kestra is an open-source, event-driven orchestration platform for data, AI, and infrastructure workflows. It unifies **scheduled** and **event-driven** automation behind a declarative, language-agnostic interface. By bringing **Infrastructure as Code** best practices to your data, process, and microservice pipelines, you can build reliable [workflows](https://kestra.io/docs/quickstart) directly from the UI in just a few lines of YAML, let the built-in [AI Copilot](https://kestra.io/docs/ai-tools/ai-copilot) write them for you, or generate them straight from your coding agent (Claude Code, Cursor, Windsurf, and others) with [Agent Skills](https://kestra.io/docs/ai-tools/agent-skills). **Key Features:** - **Everything as Code and from the UI:** keep **workflows as code** with a **Git Version Control** integration, even when building them from the UI. - **Three ways to build the same flow:** the **YAML editor**
-
-## Core features
-- **🌟 What is Kestra?** — README section; functionality needs deeper verification.
-- **📖 Table of Contents** — README section; functionality needs deeper verification.
-- **✨ What's New in 2.0** — README section; functionality needs deeper verification.
-- **🚀 Quick Start** — README section; functionality needs deeper verification.
-- **Launch on AWS (CloudFormation)** — README section; functionality needs deeper verification.
-- **Launch on Azure (Terraform deployment)** — README section; functionality needs deeper verification.
-- **Launch on Google Cloud (Terraform deployment)** — README section; functionality needs deeper verification.
-- **Get Started Locally in 5 Minutes** — README section; functionality needs deeper verification.
-- **🧩 Plugin Ecosystem** — README section; functionality needs deeper verification.
-- **📚 Key Concepts** — README section; functionality needs deeper verification.
-- **🎨 Build Workflows Visually** — README section; functionality needs deeper verification.
-- **🔧 Extensible and Developer-Friendly** — README section; functionality needs deeper verification.
-- **Plugin Development** — README section; functionality needs deeper verification.
-- **Infrastructure as Code** — README section; functionality needs deeper verification.
-- **CLI, SDKs, and Editors** — README section; functionality needs deeper verification.
-- **🌐 Join the Community** — README section; functionality needs deeper verification.
-- **🤝 Contributing** — README section; functionality needs deeper verification.
-- **📄 License** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/kestra-io/kestra](https://github.com/kestra-io/kestra)  
+**Category:** AI automation and workflow systems / event-driven orchestration  
+**Default branch:** `develop`  
+**Audit status:** Manual static review of the workflow model, Java/Gradle project structure, plugin ecosystem and license. No Kestra cluster or flow was deployed.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Python, JavaScript, Go, Java, PostgreSQL, Redis, Kafka, React, Node.js, Docker, Kubernetes, gRPC, S3, SQL, MCP.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README describes a project in this category; use it as a candidate for the workflows explained above, subject to license, maintenance and integration checks.
+- **Language/runtime:** Java; root Gradle build configures Java 25 toolchains in the inspected source snapshot.
+- **Framework/build:** Gradle multi-module project with Micronaut plugins and a Java application entry point.
+- **Core components:** CLI, core engine, scheduler, executor, worker, worker controller, queue, JDBC storage, webserver and UI.
+- **Workflow definition:** Declarative YAML, with UI/no-code editor, code editor and Git integration.
+- **Extensibility:** Plugin ecosystem for databases, cloud storage, APIs and scripts in multiple languages.
+- **AI integration:** AI Copilot, AI agent and RAG task types, agent skills and an MCP server that exposes flows as tools.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/kestra-io/kestra/blob/HEAD/README.md)
-- README length retrieved: 22520 characters
-- Headings sampled: 🌟 What is Kestra?; 📖 Table of Contents; ✨ What's New in 2.0; 🚀 Quick Start; Launch on AWS (CloudFormation); Launch on Azure (Terraform deployment); Launch on Google Cloud (Terraform deployment); Get Started Locally in 5 Minutes; 🧩 Plugin Ecosystem; 📚 Key Concepts; 🎨 Build Workflows Visually; 🔧 Extensible and Developer-Friendly
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Orchestrates scheduled and event-driven workflows using declarative YAML.
+- Offers a no-code editor, YAML editor and AI Copilot that all edit the same workflow representation.
+- Supports event triggers, scheduling, retries, task dependencies and distributed workers.
+- Integrates with databases, storage, cloud services, APIs and scripts in different languages.
+- Includes first-class AI agent and RAG task types, plus an MCP server to make workflows available to MCP-compatible agents.
+- Uses workers communicating with the control plane over gRPC; README describes multi-region worker deployment.
+
+## Why and how it is useful
+
+Kestra is useful for data, AI and infrastructure workflows that need to mix schedules, external events and multi-language tasks within one orchestration system. The declarative workflow representation is suitable for version control and review, while the UI, Copilot and MCP integration support both human and agent-driven workflow authoring.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/kestra-io/kestra/blob/develop/README.md)
+- [Gradle project settings](https://github.com/kestra-io/kestra/blob/develop/settings.gradle)
+- [Gradle root build](https://github.com/kestra-io/kestra/blob/develop/build.gradle)
+- [LICENSE](https://github.com/kestra-io/kestra/blob/develop/LICENSE)
+- Verified: current architecture, project modules, Java 25 toolchain, YAML/UI authoring, plugin and AI/MCP capabilities, Apache-2.0 license.
+- **Version caveat:** The reviewed default branch is `develop`; its Java toolchain and functionality should not be assumed to match every released version. Use the release-specific installation guide and compatibility matrix.
+- **Operational caveat:** Production execution requires planning for control-plane availability, worker capacity, queue/database storage, secrets, plugin isolation and versioned workflow deployment.
+- Not verified: multi-region execution, throughput, HA/fault-tolerance behavior, plugin compatibility, agent task quality or production deployment.
