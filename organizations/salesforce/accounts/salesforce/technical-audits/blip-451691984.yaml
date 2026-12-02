@@ -1,0 +1,79 @@
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "README inspected; project is explicitly deprecated; requirements manifest and source were not inspected."
+confidence: medium
+repository_metadata:
+  company: "Salesforce"
+  company_mapping_status: "mapping unverified in catalogue configuration"
+  account: "salesforce"
+  full_name: "salesforce/BLIP"
+  repository_id: 451691984
+  url: "https://github.com/salesforce/BLIP"
+  default_branch: "main"
+  readme_url: "https://github.com/salesforce/BLIP/blob/main/README.md"
+  manifest_url: "Not inspected"
+analysis:
+  purpose: "BLIP (Bootstrapping Language-Image Pre-training) is a PyTorch research codebase for unified vision-language understanding and generation, associated with the BLIP research paper."
+  why_used: "It provides research code, checkpoints and fine-tuning workflows for image-text tasks such as captioning, visual question answering, retrieval, matching and video-text retrieval."
+  core_features:
+    - name: "Image captioning"
+      description: "README lists an inference demo and fine-tuned checkpoints for image captioning."
+      evidence:
+        - "https://github.com/salesforce/BLIP/blob/main/README.md"
+    - name: "Visual question answering"
+      description: "The demo includes open-ended visual question answering and the repository lists VQA checkpoints."
+      evidence:
+        - "https://github.com/salesforce/BLIP/blob/main/README.md"
+    - name: "Image-text retrieval and matching"
+      description: "README lists image-text retrieval checkpoints for COCO and Flickr30k, as well as image-text matching."
+      evidence:
+        - "https://github.com/salesforce/BLIP/blob/main/README.md"
+    - name: "Multimodal/unimodal feature extraction"
+      description: "The inference demo includes feature extraction workflows."
+      evidence:
+        - "https://github.com/salesforce/BLIP/blob/main/README.md"
+    - name: "NLVR2 and video-text retrieval"
+      description: "README lists fine-tuning support for NLVR2 and zero-shot video-text retrieval."
+      evidence:
+        - "https://github.com/salesforce/BLIP/blob/main/README.md"
+    - name: "Pretraining and fine-tuning"
+      description: "The repository catalog lists pre-training code, fine-tuning code and bootstrapped pretraining dataset downloads."
+      evidence:
+        - "https://github.com/salesforce/BLIP/blob/main/README.md"
+  technology_stack:
+    languages:
+      - "Language: Python, as shown in the documented commands and code examples."
+    frameworks_and_libraries:
+      - "Framework: PyTorch; the README says the code was tested with PyTorch 1.10."
+    dependencies:
+      - "Dependencies: README refers to `requirements.txt`, but that file was not inspected."
+    build_and_package_tools:
+      - "Not established from inspected evidence"
+    runtimes:
+      - "See language and platform notes in the Markdown dossier"
+    databases_and_storage:
+      - "Not established from inspected evidence"
+    infrastructure:
+      - "Not established from inspected evidence"
+    platforms:
+      - "See documented targets in the Markdown dossier"
+  architecture: "Logical structure summarized from upstream README and any listed manifest; implementation internals were not source-reviewed."
+  setup_and_usage:
+    - "README documents installing dependencies with `pip install -r requirements.txt`."
+    - "README provides a Colab inference demo and training/evaluation commands, including a distributed PyTorch example."
+  limitations:
+    - "The README explicitly marks the repository deprecated and unsupported and recommends not using it for production or sensitive purposes."
+    - "The README announces that BLIP is integrated into Salesforce LAVIS; new work should consider that successor repository."
+    - "No model checkpoint was downloaded, no inference was run and no fine-tuning was executed."
+  unknowns:
+    - "Implementation source files were not exhaustively reviewed."
+    - "Build/test status and runtime behaviour were not verified."
+    - "Company-account mapping remains unverified in catalogue configuration."
+evidence_sources:
+  - type: README
+    url: "https://github.com/salesforce/BLIP/blob/main/README.md"
+    retrieved: true
+  - type: manifest
+    url: "Not inspected"
+    retrieved: false
