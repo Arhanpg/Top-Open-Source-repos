@@ -1,102 +1,83 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-25T08:19:29+00:00'
-evidence_fingerprint: e36b21ac8a9e8f7e51523110087b06082a3c0671d28e37f87cc2e2e84bb67f3e
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README and primary build/package manifest inspected; no build, test, live API call or runtime integration executed."
+confidence: high
 repository_metadata:
-  company: Alphabet (Google)
-  account: google
-  full_name: google/Accessibility-Test-Framework-for-Android
+  company: "Alphabet (Google)"
+  company_mapping_status: "verified in config/company_accounts.csv"
+  account: "google"
+  full_name: "google/Accessibility-Test-Framework-for-Android"
   repository_id: 42338931
-  url: https://github.com/google/Accessibility-Test-Framework-for-Android
-  description: Accessibility checks for automated Android testing
-  default_branch: master
-  license_spdx: Apache-2.0
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2024-04-03T11:08:51Z'
-  stars: 528
-  readme_url: https://github.com/google/Accessibility-Test-Framework-for-Android/blob/master/README.md
-  readme_path: README.md
-  readme_sha: 90a2a886cca0dddf08da677487919b6f8ec2ea1b
+  url: "https://github.com/google/Accessibility-Test-Framework-for-Android"
+  default_branch: "master"
+  license_spdx: "Apache-2.0"
+  readme_url: "https://github.com/google/Accessibility-Test-Framework-for-Android/blob/master/README.md"
+  readme_sha: "90a2a886cca0dddf08da677487919b6f8ec2ea1b"
   manifest_paths:
-  - build.gradle
-  source_files_inspected:
-  - src/main/java/com/google/android/apps/common/testing/accessibility/framework/AccessibilityCheck.java
-  - src/main/java/com/google/android/apps/common/testing/accessibility/framework/AccessibilityCheckPreset.java
-  - src/main/java/com/google/android/apps/common/testing/accessibility/framework/AccessibilityCheckPresetAndroid.java
-  - src/main/java/com/google/android/apps/common/testing/accessibility/framework/AccessibilityCheckResult.java
-  repository_tree:
-    status: captured
-    sha: e8aaf59f0a6bc5db71b5c7c9b130adc9096051a0
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+    - "build.gradle"
 analysis:
-  purpose: To help people with disabilities access Android apps, developers of those apps need to consider how their
-    apps will be presented to accessibility services. Some good practices can be checked by automated tools, such
-    as if a View has a contentDescription. Other rules require human judgment, such as whether or not a contentDescription
-    makes sense to all users.
-  why_used: Accessibility checks for automated Android testing
-  core_features: []
+  purpose: "A Java Android library that collects automated accessibility checks for Android View hierarchies and AccessibilityNodeInfo objects, helping developers detect common accessibility issues."
+  why_used: "Android developers use it in automated tests to identify common accessibility problems, such as missing View content descriptions, while retaining human review for checks that require semantic judgment."
+  core_features:
+    - name: "View and accessibility-node checks"
+      description: "The library exposes checks over Android View objects and AccessibilityNodeInfo objects derived from views."
+      evidence:
+        - "https://github.com/google/Accessibility-Test-Framework-for-Android/blob/master/README.md"
+    - name: "Hierarchy inspection"
+      description: "AccessibilityHierarchyAndroid builds a representation of a View hierarchy for checks."
+      evidence:
+        - "https://github.com/google/Accessibility-Test-Framework-for-Android/blob/master/README.md"
+    - name: "Preset check collections"
+      description: "AccessibilityCheckPreset provides named collections of checks, including the LATEST preset."
+      evidence:
+        - "https://github.com/google/Accessibility-Test-Framework-for-Android/blob/master/README.md"
+    - name: "Structured results and error filtering"
+      description: "Checks return AccessibilityHierarchyCheckResult values; AccessibilityCheckResultUtils can filter results by type such as ERROR."
+      evidence:
+        - "https://github.com/google/Accessibility-Test-Framework-for-Android/blob/master/README.md"
+    - name: "Gradle build and Android library publishing"
+      description: "The project includes a Gradle wrapper and build.gradle configuration to build the Android library and publish its AAR."
+      evidence:
+        - "https://github.com/google/Accessibility-Test-Framework-for-Android/blob/master/README.md"
   technology_stack:
     languages:
-    - Java
-    frameworks_and_libraries: []
-    dependencies: []
+      - "Java"
+    frameworks_and_libraries:
+      - "Android SDK"
+      - "Android library APIs"
+    dependencies:
+      - "Protocol Buffers plugin/compiler configuration; full runtime dependency list not inferred from README"
     build_and_package_tools:
-    - Gradle build file
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/android/apps/common/testing/accessibility/framework/AccessibilityCheck.java,
-    src/main/java/com/google/android/apps/common/testing/accessibility/framework/AccessibilityCheckPreset.java,
-    src/main/java/com/google/android/apps/common/testing/accessibility/framework/AccessibilityCheckPresetAndroid.java,
-    src/main/java/com/google/android/apps/common/testing/accessibility/framework/AccessibilityCheckResult.java'
+      - "Gradle wrapper"
+      - "Android Gradle Plugin 3.5.4"
+      - "Protocol Buffers Gradle plugin 0.8.14"
+      - "Maven Publish"
+    runtimes:
+      - "Android runtime; Java source/target compatibility 1.8"
+    databases_and_storage:
+    infrastructure:
+    platforms:
+      - "Android min SDK 19"
+      - "compile SDK 34"
+      - "target SDK 34"
+  architecture: "Documented API/package architecture summarized from README; implementation internals were not exhaustively reviewed."
   setup_and_usage:
-  - 'Sample Usage: Given a view, the following code runs all accessibility checks on all views in'
-  - 'Sample Usage: the hierarchy rooted at that view and throws an exception if any errors are'
-  - 'Sample Usage: ImmutableSet checks ='
-  - 'Sample Usage: AccessibilityCheckPreset.getAccessibilityHierarchyChecksForPreset('
-  - 'Sample Usage: AccessibilityCheckPreset.LATEST);'
-  - 'Sample Usage: AccessibilityHierarchyAndroid hierarchy = AccessibilityHierarchyAndroid.newBuilder(view).build();'
-  - 'Sample Usage: List results = new ArrayList<>();'
-  - 'Sample Usage: for (AccessibilityHierarchyCheck check : checks) {'
-  limitations: []
+      - "Build with the supplied wrapper using `./gradlew build` or import the project into Android Studio."
+      - "For a View, construct an AccessibilityHierarchyAndroid instance, retrieve a check preset and run each check over the hierarchy."
+      - "Filter results for ERROR entries and surface them in the test when errors are present."
+  limitations:
+      - "Automated checks cannot judge whether the wording of a contentDescription makes sense to all users; the README explicitly says some checks require human judgment."
+      - "The committed Gradle file uses older Android Gradle Plugin 3.5.4 with compile/target SDK 34; compatibility with current toolchains was not tested."
+      - "No build or Android instrumentation tests were run in this review."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No build/test/runtime behaviour was verified."
+      - "No security, license-compliance or deployment audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/google/Accessibility-Test-Framework-for-Android/blob/master/README.md
-  path: README.md
-  blob_sha: 90a2a886cca0dddf08da677487919b6f8ec2ea1b
-  retrieved: true
-- type: manifest
-  path: build.gradle
-  blob_sha: 554bd09138564f46ab83bab5c2fecd1ac76e8bb6
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Java: 902283
-- type: Git tree
-  status: captured
-  sha: e8aaf59f0a6bc5db71b5c7c9b130adc9096051a0
-  truncated: false
-- type: source_file
-  path: src/main/java/com/google/android/apps/common/testing/accessibility/framework/AccessibilityCheck.java
-  blob_sha: c6decec568b2373678a7c70538838d9c19cf8dfb
-  retrieved: true
-- type: source_file
-  path: src/main/java/com/google/android/apps/common/testing/accessibility/framework/AccessibilityCheckPreset.java
-  blob_sha: dfc83b10c6bc3775810967b5f14c16d30a5981fd
-  retrieved: true
-- type: source_file
-  path: src/main/java/com/google/android/apps/common/testing/accessibility/framework/AccessibilityCheckPresetAndroid.java
-  blob_sha: a73c4839217f67364723c6876576b088ebb39691
-  retrieved: true
-- type: source_file
-  path: src/main/java/com/google/android/apps/common/testing/accessibility/framework/AccessibilityCheckResult.java
-  blob_sha: 250529cc3b830536013472a7fc7b0690898b0222
-  retrieved: true
+  - type: README
+    url: "https://github.com/google/Accessibility-Test-Framework-for-Android/blob/master/README.md"
+    retrieved: true
+  - type: manifest
+    url: "https://github.com/google/Accessibility-Test-Framework-for-Android/blob/master/build.gradle"
+    path: "build.gradle"
+    retrieved: true
