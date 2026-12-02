@@ -70,8 +70,8 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 
 ## Unverified / unknown
 
-- Semantic feature and architecture interpretation is pending.
-- Framework, database, runtime and infrastructure require direct evidence.
+- README-backed feature summaries have been added; complete source-code behaviour has not been exhaustively reviewed.
+- Build, runtime, deployment and security testing were not performed; unestablished stack categories remain unknown.
 
 > Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
 
