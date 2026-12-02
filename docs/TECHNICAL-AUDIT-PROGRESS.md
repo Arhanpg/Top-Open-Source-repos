@@ -43,10 +43,8 @@ Counts describe generated files, not a claim that every repository is fully audi
 - The enrichment list and ownership caveats are recorded in [COMPANY-BY-COMPANY-AUDIT-2026-12-02.md](COMPANY-BY-COMPANY-AUDIT-2026-12-02.md).
 - 100–200 repositories were not individually source-audited in this pass; the requested scale remains outstanding.
 
-## 500-repository batch configuration — 2026-12-02
+## Manual audit mode
 
-- The workflow cap has been raised from 200 to 500 technical-audit dossiers per run.
-- GitHub Actions run [#46](https://github.com/Arhanpg/Top-Open-Source-repos/actions/runs/46850633535) was triggered by the workflow update and is currently pending behind the earlier scheduled run [#45](https://github.com/Arhanpg/Top-Open-Source-repos/actions/runs/46820749889).
-- The push-triggered run skips the separate README/manifest collection phase and proceeds directly to the technical-audit queue.
-- The 500 count is a per-run limit, not a completed result. The progress counts above remain the last completed/committed counts until run #46 finishes and commits its outputs.
-- Semantic interpretation remains disabled until `AUDIT_LLM_API_KEY` (or `OPENROUTER_API_KEY`) and `AUDIT_LLM_MODEL` are configured. New records are therefore expected to remain `evidence_only`.
+- Repository reviews are being performed manually in bounded batches.
+- No Actions-based 500-repository audit configuration is part of the manual review scope.
+- Progress counts are increased only for dossiers actually inspected and updated.
