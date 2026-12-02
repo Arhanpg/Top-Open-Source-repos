@@ -38,19 +38,19 @@ analysis:
   - name: "App Store Server API client"
     description: "AppStoreServerAPIClient supports requests such as requesting a test notification."
     evidence:
-    - "Upstream README: organizations/apple/accounts/apple/technical-audits/app-store-server-library-java-647515601.md"
+    - "Upstream README: https://github.com/apple/app-store-server-library-java/blob/main/README.md"
   - name: "Notification verification"
     description: "SignedDataVerifier verifies and decodes signed notification payloads using Apple's root certificates."
     evidence:
-    - "Upstream README: organizations/apple/accounts/apple/technical-audits/app-store-server-library-java-647515601.md"
+    - "Upstream README: https://github.com/apple/app-store-server-library-java/blob/main/README.md"
   - name: "Receipt and signed-data support"
     description: "The README documents receipt usage and signed payload verification."
     evidence:
-    - "Upstream README: organizations/apple/accounts/apple/technical-audits/app-store-server-library-java-647515601.md"
+    - "Upstream README: https://github.com/apple/app-store-server-library-java/blob/main/README.md"
   - name: "Promotional-offer signing"
     description: "The library documents promotional-offer signature creation."
     evidence:
-    - "Upstream README: organizations/apple/accounts/apple/technical-audits/app-store-server-library-java-647515601.md"
+    - "Upstream README: https://github.com/apple/app-store-server-library-java/blob/main/README.md"
   technology_stack:
     languages:
     - Java
@@ -58,7 +58,8 @@ analysis:
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
-    - Gradle build file
+    - "Gradle"
+    - "Maven"
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -77,7 +78,7 @@ analysis:
   - 'API Usage: public class APIExample {'
   limitations: []
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
+  - Feature summaries were added from the upstream README; selected source files were not exhaustively reviewed and execution was not tested.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
 evidence_sources:
