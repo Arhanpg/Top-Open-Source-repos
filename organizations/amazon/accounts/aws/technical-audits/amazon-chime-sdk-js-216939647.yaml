@@ -1,188 +1,138 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-30T01:59:11+00:00'
-evidence_fingerprint: 7fb0b34179960cbd8424c36f94155188cf6db7f4814e00f451cd2736568cad13
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary manifests and selected implementation/documentation files inspected; no builds, tests, runtime operations, deployments or host changes executed."
+confidence: high
 repository_metadata:
-  company: Amazon
-  account: aws
-  full_name: aws/amazon-chime-sdk-js
+  company: "Amazon"
+  company_mapping_status: "verified catalogue account mapping; see provenance caveat in dossier where upstream publisher/maintainer differs"
+  account: "aws"
+  full_name: "aws/amazon-chime-sdk-js"
   repository_id: 216939647
-  url: https://github.com/aws/amazon-chime-sdk-js
-  description: A JavaScript client library for integrating multi-party communications powered by the Amazon Chime
-    service.
-  default_branch: main
-  license_spdx: Apache-2.0
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2026-11-27T20:58:58Z'
-  stars: 765
-  readme_url: https://github.com/aws/amazon-chime-sdk-js/blob/main/README.md
-  readme_path: README.md
-  readme_sha: 694057b60e609db1a8803c691bd1d512f1035b11
+  url: "https://github.com/aws/amazon-chime-sdk-js"
+  default_branch: "main"
+  license_spdx: "Apache-2.0"
+  readme_url: "https://github.com/aws/amazon-chime-sdk-js/blob/main/README.md"
+  readme_sha: "694057b60e609db1a8803c691bd1d512f1035b11"
   manifest_paths:
-  - package.json
-  - integration/package.json
-  - demos/browser/package.json
-  - demos/serverless/package.json
-  - demos/serverless/src/package.json
+    - "package.json"
+    - "integration/package.json"
+    - "demos/browser/package.json"
   source_files_inspected:
-  - src/index.ts
-  - demos/browser/app/meeting/app/DemoMeetingApp.ts
-  - demos/browser/app/meeting/app/pageElements.ts
-  - demos/browser/app/meeting/app/SessionEvents.ts
-  repository_tree:
-    status: captured
-    sha: 00e7c04fa078afd36a16b5838ee4d2b91f0fb32c
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "src/meetingsession/DefaultMeetingSession.ts"
+      - "src/devicecontroller/DefaultDeviceController.ts"
+      - "src/contentsharecontroller/DefaultContentShareController.ts"
+      - "src/audiovideofacade/DefaultAudioVideoFacade.ts"
+      - "package.json"
 analysis:
-  purpose: Amazon Chime SDK Project Board
-  why_used: A JavaScript client library for integrating multi-party communications powered by the Amazon Chime service.
-  core_features: []
+  purpose: "Amazon Chime SDK for JavaScript is a TypeScript/JavaScript client library for building web applications with real-time audio/video meetings, screen/content sharing and Amazon Chime SDK messaging. It connects browser clients to meeting and messaging resources provisioned in the developer's AWS account."
+  why_used: "Web application teams use it to integrate interactive meetings and communication features using the browser's media devices and WebRTC stack, while the SDK handles meeting-session signaling, media controls, reconnection, event reporting, device selection and content-share workflows."
+  core_features:
+    - name: "Meeting session and signaling"
+      description: "DefaultMeetingSession coordinates meeting configuration, the WebSocket-based signaling adapter, audio/video facade, event controller, reconnection controller and media-stream broker."
+      evidence:
+        - "https://github.com/aws/amazon-chime-sdk-js/blob/main/README.md"
+    - name: "Audio/video device management"
+      description: "DeviceController enumerates and selects microphones, cameras and speakers, handles browser media permissions/device changes, and manages audio/video stream acquisition and mute state."
+      evidence:
+        - "https://github.com/aws/amazon-chime-sdk-js/blob/main/README.md"
+    - name: "Local and remote video tiles"
+      description: "The SDK manages video tile bindings, local video publishing and remote attendee video subscriptions; it exposes video quality and downlink/uplink bandwidth policy controls."
+      evidence:
+        - "https://github.com/aws/amazon-chime-sdk-js/blob/main/README.md"
+    - name: "Screen/content sharing"
+      description: "ContentShareController starts/stops content-share streams, receives shared-content tiles and supports simulcast/SVC configuration for supported browser implementations."
+      evidence:
+        - "https://github.com/aws/amazon-chime-sdk-js/blob/main/README.md"
+    - name: "In-meeting data messages"
+      description: "Meeting sessions support topic-based data messages with sender/attendee metadata and message lifetime controls."
+      evidence:
+        - "https://github.com/aws/amazon-chime-sdk-js/blob/main/README.md"
+    - name: "Meeting and messaging client APIs"
+      description: "The README documents both meeting-session setup and a distinct messaging-session setup for Amazon Chime SDK messaging capabilities."
+      evidence:
+        - "https://github.com/aws/amazon-chime-sdk-js/blob/main/README.md"
+    - name: "Media processing and filters"
+      description: "Video processor interfaces allow frame-by-frame outgoing video processing and background filtering; the guide also covers Amazon Voice Focus and echo reduction integration."
+      evidence:
+        - "https://github.com/aws/amazon-chime-sdk-js/blob/main/README.md"
+    - name: "Quality, recovery and observability"
+      description: "The SDK exposes meeting events, connection/quality metrics, reconnect behaviour, meeting-readiness checks and troubleshooting hooks."
+      evidence:
+        - "https://github.com/aws/amazon-chime-sdk-js/blob/main/README.md"
+    - name: "Browser compatibility and examples"
+      description: "The repository includes browser demos, integration tests and developer guides for PSTN audio examples, meeting events, simulcast, bandwidth policies, content share and messaging."
+      evidence:
+        - "https://github.com/aws/amazon-chime-sdk-js/blob/main/README.md"
   technology_stack:
     languages:
-    - TypeScript
-    - JavaScript
-    - Shell
-    - Ruby
-    frameworks_and_libraries: []
+      - "TypeScript"
+      - "JavaScript"
+      - "HTML/CSS for demos"
+    frameworks_and_libraries:
+      - "Browser WebRTC APIs"
+      - "Web Audio API"
+      - "Amazon Chime SDK meeting/messaging APIs"
+      - "AWS SDK for JavaScript v3"
     dependencies:
-    - '@aws-crypto/sha256-js'
-    - '@aws-sdk/client-chime-sdk-media-pipelines'
-    - '@aws-sdk/client-chime-sdk-meetings'
-    - '@aws-sdk/client-chime-sdk-messaging'
-    - '@aws-sdk/client-cloudwatch-logs'
-    - '@aws-sdk/client-device-farm'
-    - '@aws-sdk/client-dynamodb'
-    - '@aws-sdk/client-ivs'
-    - '@aws-sdk/client-s3'
-    - '@aws-sdk/client-sts'
-    - '@aws-sdk/util-hex-encoding'
-    - '@eslint/js'
-    - '@fluffy-spoon/substitute'
-    - '@types/chai'
-    - '@types/chai-as-promised'
-    - '@types/mocha'
-    - '@types/node'
-    - '@types/sinon'
-    - '@types/ua-parser-js'
-    - '@types/uuid'
-    - '@typescript-eslint/eslint-plugin'
-    - '@typescript-eslint/parser'
-    - amazon-chime-sdk-js
-    - aws-embedded-metrics
-    - chai
-    - chai-as-promised
-    - chalk
-    - chokidar
-    - compression
-    - cross-env
-    - detect-browser
-    - eslint
-    - eslint-config-prettier
-    - eslint-plugin-prettier
-    - eslint-plugin-simple-import-sort
-    - fetch-mock
-    - fs-extra
-    - git-rev-sync
-    - longjohn
-    - lucide-static
-    - minimist
-    - mocha
-    - mocha-steps
-    - node-fetch
-    - nyc
-    - pako
-    - prettier
-    - protobufjs
-    - protobufjs-cli
-    - resize-observer
-    - rimraf
-    - selenium-webdriver
-    - sinon
-    - spawn-wrap
-    - terser
-    - ts-node
-    - typedoc
-    - typedoc-plugin-merge-modules
-    - typescript
-    - typescript-eslint
-    - ua-parser-js
-    - uuid
-    - vite
-    - vite-plugin-singlefile
+      - "@aws-sdk/client-chime-sdk-messaging 3.x"
+      - "@aws-crypto/sha256-js"
+      - "protobufjs"
+      - "pako"
+      - "ua-parser-js"
+      - "detect-browser"
+      - "resize-observer"
     build_and_package_tools:
-    - npm-compatible manifest
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, demos/browser/app/meeting/app/DemoMeetingApp.ts,
-    demos/browser/app/meeting/app/pageElements.ts, demos/browser/app/meeting/app/SessionEvents.ts'
+      - "Node.js >=20"
+      - "npm >=10"
+      - "TypeScript 5.8"
+      - "ESLint"
+      - "Mocha"
+      - "nyc"
+      - "Typedoc"
+      - "Ruby helper scripts for release/docs packaging"
+    runtimes:
+      - "Supported desktop/mobile browsers with WebRTC and media-device APIs"
+      - "Node.js >=20 for build/test/tooling"
+    databases_and_storage:
+    infrastructure:
+      - "Amazon Chime SDK meeting resources and messaging channels created through AWS APIs"
+      - "AWS signaling/media services"
+      - "Optional Amazon Voice Focus/Media Transform resources"
+    platforms:
+      - "Browser-based web applications; exact browser support depends on the published browser support matrix"
+  architecture: "Architecture summary derived from README, manifests and selected source files; not exhaustively reverse engineered."
   setup_and_usage:
-  - 'Installation: Make sure you have Node.js version 18 or higher. Node 20 is recommended and supported.'
-  - 'Installation: To add the Amazon Chime SDK for JavaScript into an existing application,'
-  - 'Installation: install the package directly from npm:'
-  - 'Installation: npm install amazon-chime-sdk-js --save'
-  - 'Installation: Note that the Amazon Chime SDK for JavaScript targets ES2015, which is fully compatible with'
-  - 'Installation: all supported browsers.'
-  - 'Usage: - Screen and content share'
-  - 'Usage: - Monitoring and alerts'
-  limitations: []
+      - "Install from npm with `npm install amazon-chime-sdk-js` (the inspected package is version 3.34.0 and declares Node.js >=20/npm >=10 for development tooling)."
+      - "Create meeting and attendee resources through a backend using AWS control-plane credentials; pass the meeting/attendee information to MeetingSessionConfiguration in the browser client."
+      - "Instantiate DefaultMeetingSession, select media devices through DeviceController, register AudioVideoObserver callbacks and call the audioVideo facade to start/stop the meeting."
+      - "Use ContentShareController for screen sharing, and use the SDK's separate messaging client/session setup for channel messaging."
+      - "For production, follow the README's browser compatibility, Content Security Policy, security and bandwidth guides; keep AWS credentials and meeting creation logic on the server side."
+      - "README, package.json, MeetingSession/DefaultMeetingSession, DefaultDeviceController and DefaultContentShareController sources were inspected; no npm install, TypeScript build, browser meeting or AWS API call was performed."
+  limitations:
+      - "The JavaScript SDK is a client library; meeting and attendee creation, identity authorization and credential issuance must be handled by a secure backend using AWS control-plane APIs."
+      - "Browser support and media capabilities vary by browser/device and can be limited by permissions, codecs, network, enterprise firewalls and WebRTC implementation differences."
+      - "Media processing/Voice Focus features may require compatible browser, WASM/WebAssembly or media-transform resources and may add CPU/network overhead."
+      - "Meeting, messaging, recording/media pipeline and PSTN services may incur AWS charges and require separate service configuration; the SDK alone does not provision them."
+      - "No browser support test, audio/video session, screen-share, network-loss/reconnect test, messaging exchange or performance measurement was run."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No build, test, production runtime, deployment or integration validation was performed."
+      - "No comprehensive security or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/aws/amazon-chime-sdk-js/blob/main/README.md
-  path: README.md
-  blob_sha: 694057b60e609db1a8803c691bd1d512f1035b11
-  retrieved: true
-- type: manifest
-  path: package.json
-  blob_sha: 07fa70ff35a1933fd6ac30e8100e54465ca9ba79
-  retrieved: true
-- type: manifest
-  path: integration/package.json
-  blob_sha: 546ca0e4ca5f9e6f82af66944e2d3f2c29e10c02
-  retrieved: true
-- type: manifest
-  path: demos/browser/package.json
-  blob_sha: 6be0ecbe38457d1542d65219640a29baef497a2d
-  retrieved: true
-- type: manifest
-  path: demos/serverless/package.json
-  blob_sha: 935685574c11b0a527fbf1d7966006ffe2b2c464
-  retrieved: true
-- type: manifest
-  path: demos/serverless/src/package.json
-  blob_sha: 2deb2490871802500a7896292a05cf852b990c8a
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    TypeScript: 5015140
-    JavaScript: 1127078
-    Shell: 7986
-    Ruby: 4870
-- type: Git tree
-  status: captured
-  sha: 00e7c04fa078afd36a16b5838ee4d2b91f0fb32c
-  truncated: false
-- type: source_file
-  path: src/index.ts
-  blob_sha: 819ddb7dbf7c7b48e932d86feb9c8d7fb6f7c48e
-  retrieved: true
-- type: source_file
-  path: demos/browser/app/meeting/app/DemoMeetingApp.ts
-  blob_sha: 9e3f7c749b7b266241c6836e2843824b3f64569c
-  retrieved: true
-- type: source_file
-  path: demos/browser/app/meeting/app/pageElements.ts
-  blob_sha: 53e8fa90afc207bf066cae4c504e5255ea919dec
-  retrieved: true
-- type: source_file
-  path: demos/browser/app/meeting/app/SessionEvents.ts
-  blob_sha: add0c359e9c15fbfe500768667d4b45115976586
-  retrieved: true
+  - type: README
+    url: "https://github.com/aws/amazon-chime-sdk-js/blob/main/README.md"
+    retrieved: true
+  - type: manifests_and_documentation
+    paths:
+      - "package.json"
+      - "integration/package.json"
+      - "demos/browser/package.json"
+    retrieved: true
+  - type: selected_source_files
+    paths:
+      - "src/meetingsession/DefaultMeetingSession.ts"
+      - "src/devicecontroller/DefaultDeviceController.ts"
+      - "src/contentsharecontroller/DefaultContentShareController.ts"
+      - "src/audiovideofacade/DefaultAudioVideoFacade.ts"
+      - "package.json"
+    retrieved: true
