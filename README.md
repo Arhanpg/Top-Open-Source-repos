@@ -348,7 +348,7 @@ The scheduled workflow defaults to 200 dossiers per run and interleaves accounts
 
 ## Batch 1 technical audit register — December 2, 2026
 
-The [Batch 1 audited repository register](docs/BATCH-1-AUDITED-REPOSITORIES-2026-12-02.md) links all **55 fully audited dossiers** across the 20 engineering categories to their canonical files under `categories/`. The register preserves the distinction between those 55 completed static reviews and the **237 additional repositories queued as unaudited candidates**.
+The [Batch 1 audited repository register](docs/BATCH-1-AUDITED-REPOSITORIES-2026-12-02.md) links all **55 fully audited dossiers** across the 20 engineering categories to their canonical files under `categories/`. The register preserves the distinction between those 55 completed static reviews and the **237 additional unaudited repository candidates**.
 
 ## Global open-source discovery catalogue — Batch 1 and manual Batch 2 audits
 
@@ -357,8 +357,9 @@ The category-first catalogue contains **292 repository dossiers across 20 engine
 - [Browse the 20 engineering categories](categories/README.md)
 - [Artificial Intelligence and Machine Learning — 10 Batch 2 manual reviews](categories/ai-machine-learning/README.md)
 - [Indian-Language and Multilingual Technology — 20 Batch 2 candidate reviews](categories/indian-multilingual-technology/README.md)
+- [LLMs and Foundation Models — 6 Batch 2 manual reviews](categories/llm-foundation-models/README.md)
 - [Batch 1 audited repository register — all 55 dossiers](docs/BATCH-1-AUDITED-REPOSITORIES-2026-12-02.md)
 
-For the two completed Batch 2 categories, 27 candidate dossiers received manifest/source-backed static reviews, 2 remain README-only because implementation or reproducibility evidence was unavailable, and 1 exact upstream URL returned HTTP 404. Other categories retain their previous preliminary README or README-pending status.
+For the three completed Batch 2 categories, 33 candidate dossiers received manifest/source-backed static reviews, 2 remain README-only because implementation or reproducibility evidence was unavailable, and 1 exact upstream URL returned HTTP 404. Other categories retain their previous preliminary README or README-pending status.
 
 Static inspection does not imply that a project was built, tested, deployed, benchmarked or security-audited.
