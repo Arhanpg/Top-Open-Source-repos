@@ -62,18 +62,9 @@ The primary catalogue is organized by company. Each link opens that company's pr
 | [VAT Group](organizations/vat-group/README.md) | [Wipro](organizations/wipro/README.md) | [Wolters Kluwer](organizations/wolters-kluwer/README.md) | [Xiaomi](organizations/xiaomi/README.md) |
 | [Z.AI (Zhipu AI)](organizations/z-ai-zhipu-ai/README.md) | [Zhongji Innolight](organizations/zhongji-innolight/README.md) | [ZTE](organizations/zte/README.md) |  |
 
-## Source-region indexes (secondary view)
+## Company-by-company audit status
 
-The original source document groups companies by region. These indexes are retained as a secondary view; use the A–Z directory above as the primary entry point.
-
-| Source group | Source entries | Index |
-|---|---:|---|
-| United States & Global | 50 | [Open index](companies/united-states-global/README.md) |
-| Europe | 50 | [Open index](companies/europe/README.md) |
-| China | 30 | [Open index](companies/china/README.md) |
-| India | 30 | [Open index](companies/india/README.md) |
-
-A company can appear in more than one source group. Regional indexes preserve those source-group appearances while each company has one consolidated directory under `organizations/`.
+The technical-audit coverage baseline, sampled findings and remaining review priorities are tracked in [the company audit report](docs/COMPANY-BY-COMPANY-AUDIT-2026-12-02.md). Company directories are the primary navigation model; regional folders are retained only for source provenance and are not used as the top-level index.
 
 ## Organization folders
 
