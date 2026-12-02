@@ -6,8 +6,10 @@ Company account: [alibaba](https://github.com/alibaba)
 
 | Repository | Purpose | Audit |
 |---|---|---|
-| — | No repository-level README audit has been added yet. | Pending |
+| [alibaba/nacos](https://github.com/alibaba/nacos) | Dynamic service discovery, health checks, configuration, DNS routing and service metadata management. | [Manual technical dossier](../accounts/alibaba/technical-audits/nacos-137451403.md) |
 
 ## Completeness
 
 Do not treat this file as exhaustive until the full public repository listing for the verified company account has been retrieved with pagination and reconciled against these README-audited records.
+
+> Attribution note: the GitHub owner is the account shown in the repository URL. The company-to-account mapping remains marked unverified in the catalogue configuration; see the dossier's attribution caveat.
