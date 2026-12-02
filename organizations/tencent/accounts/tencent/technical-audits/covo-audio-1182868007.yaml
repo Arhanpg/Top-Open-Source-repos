@@ -1,129 +1,136 @@
-schema_version: '1.0'
-audit_status: evidence_only
-generated_at: '2026-11-28T21:10:21+00:00'
-evidence_fingerprint: 4e01a2df914da0649bf8f32bb3af969cddd1d3479a026912002bee072e477277
+schema_version: "1.0"
+audit_status: manual_reviewed
+generated_at: "2026-12-02"
+review_scope: "Upstream README, primary build/dependency metadata and selected implementation files inspected; no build, tests, runtime, API calls, deployment or inference executed."
+confidence: high
 repository_metadata:
-  company: Tencent
-  account: Tencent
-  full_name: Tencent/Covo-Audio
+  company: "Tencent"
+  company_mapping_status: "verified account mapping; product-support status or special licensing is described in the dossier"
+  account: "Tencent"
+  full_name: "Tencent/Covo-Audio"
   repository_id: 1182868007
-  url: https://github.com/Tencent/Covo-Audio
-  description: Covo-Audio is a 7B-parameter end-to-end large audio language model that directly processes continuous
-    audio inputs and generates audio outputs within a single unified architecture.
-  default_branch: main
-  license_spdx: NOASSERTION
-  archived: false
-  fork: false
-  disabled: false
-  pushed_at: '2026-03-17T02:36:45Z'
-  stars: 188
-  readme_url: https://github.com/Tencent/Covo-Audio/blob/main/README.md
-  readme_path: README.md
-  readme_sha: 0f726094d1c3dd1143177d3feb25ae1e5101690e
+  url: "https://github.com/Tencent/Covo-Audio"
+  default_branch: "main"
+  license_spdx: "Tencent License Terms of Covo-Audio (academic/non-commercial only)"
+  readme_url: "https://github.com/Tencent/Covo-Audio/blob/main/README.md"
+  readme_sha: "0f726094d1c3dd1143177d3feb25ae1e5101690e"
   manifest_paths:
-  - requirements.txt
+    - "requirements.txt"
+    - "example.sh"
   source_files_inspected:
-  - covoaudio/configuration_covo_audio.py
-  - covoaudio/modeling_covo_audio.py
-  - example.py
-  - example.sh
-  repository_tree:
-    status: captured
-    sha: b220f55a95ef9e410ee7e2c68eeca80f3196ad7c
-    truncated: false
-  source_code_review: Selected source files only; not exhaustive.
+      - "covoaudio/configuration_covo_audio.py"
+      - "covoaudio/modeling_covo_audio.py"
+      - "example.py"
+      - "example.sh"
+      - "token2wav/decode.py"
+      - "requirements.txt"
+      - "LICENSE"
 analysis:
-  purpose: Covo-Audio Technical Report
-  why_used: Covo-Audio is a 7B-parameter end-to-end large audio language model that directly processes continuous
-    audio inputs and generates audio outputs within a single unified architecture.
+  purpose: "Covo-Audio is a 7-billion-parameter end-to-end large audio language model that accepts continuous audio input and generates audio output within one unified model architecture. The repository releases Covo-Audio-Chat and its inference code."
+  why_used: "Researchers use it to experiment with spoken dialogue, speech/audio understanding and voice interaction using a single audio-language model that combines acoustic features, speech tokens and natural-language text."
   core_features:
-  - name: '**Hierarchical Tri-modal Speech-Text Interleaving**: We propose a framework designed to achieve deep
-      alignment and fusion across modalities and scales. The Tri-'
-    description: '**Hierarchical Tri-modal Speech-Text Interleaving**: We propose a framework designed to achieve
-      deep alignment and fusion across modalities and scales. The Tri-modal aspect integrates continuous acoustic
-      features, discrete speech tokens, and natural language text within a unified sequence, effectively bridging
-      the gap between high-fidelity prosodic nuances and robust semantic structures.'
-    evidence:
-    - README.md#Key Features
-  - name: '**Mitigating Intelligence-Speaker Coupling**: We propose a intelligence-speaker decoupling technique
-      that decouples speaker from dialogue intelligence via multi'
-    description: '**Mitigating Intelligence-Speaker Coupling**: We propose a intelligence-speaker decoupling technique
-      that decouples speaker from dialogue intelligence via multi-speaker training, then develop a contextual adaptation
-      method to transfer and share high-quality TTS voice.'
-    evidence:
-    - README.md#Key Features
-  - name: '**Native Full-Duplex Voice Interaction**: We evolve Covo-Audio into Covo-Audio-Chat-FD, a variant with
-      native, low-latency full-duplex capability.'
-    description: '**Native Full-Duplex Voice Interaction**: We evolve Covo-Audio into Covo-Audio-Chat-FD, a variant
-      with native, low-latency full-duplex capability.'
-    evidence:
-    - README.md#Key Features
-  - name: '**Comprehensive State-of-the-Art Performance**: Achieving state-of-the-art or competitive performance
-      among models of comparable scale across a broad spectrum o'
-    description: '**Comprehensive State-of-the-Art Performance**: Achieving state-of-the-art or competitive performance
-      among models of comparable scale across a broad spectrum of tasks, including spoken dialogue, speech understanding,
-      audio understanding, and full-duplex voice interaction.'
-    evidence:
-    - README.md#Key Features
+    - name: "Tri-modal speech-text interleaving"
+      description: "The README describes integrating continuous acoustic features, discrete speech tokens and natural-language text in a unified sequence for audio/text alignment."
+      evidence:
+        - "https://github.com/Tencent/Covo-Audio/blob/main/README.md"
+    - name: "Audio-language backbone"
+      description: "The model configuration combines a Qwen2 language-model configuration with a Whisper encoder configuration; the README acknowledges Qwen2.5-7B and Whisper large-v3 as initialization sources."
+      evidence:
+        - "https://github.com/Tencent/Covo-Audio/blob/main/README.md"
+    - name: "Speech output decoding"
+      description: "The inference example extracts generated audio-token IDs and passes them to the `token2wav` decoder, which produces waveform samples written as WAV files."
+      evidence:
+        - "https://github.com/Tencent/Covo-Audio/blob/main/README.md"
+    - name: "Audio-to-text and audio-to-text-plus-audio modes"
+      description: "The example supports `a2t` text-only output and `a2ta` text-plus-audio output; the default shell script selects `a2ta`."
+      evidence:
+        - "https://github.com/Tencent/Covo-Audio/blob/main/README.md"
+    - name: "Multi-turn conversational context"
+      description: "The example carries the model's `past_key_values` between turns and appends the next audio prompt to the existing attention history."
+      evidence:
+        - "https://github.com/Tencent/Covo-Audio/blob/main/README.md"
+    - name: "Speaker and voice adaptation"
+      description: "The README describes multi-speaker training to decouple dialogue intelligence from speaker identity and contextual adaptation for sharing/transfer of TTS voice characteristics."
+      evidence:
+        - "https://github.com/Tencent/Covo-Audio/blob/main/README.md"
+    - name: "Full-duplex voice interaction variant"
+      description: "The README describes Covo-Audio-Chat-FD as a variant with native low-latency full-duplex capability."
+      evidence:
+        - "https://github.com/Tencent/Covo-Audio/blob/main/README.md"
+    - name: "Research evaluation scope"
+      description: "The paper/repository describes evaluation across spoken dialogue, speech understanding, general audio understanding and full-duplex interaction tasks."
+      evidence:
+        - "https://github.com/Tencent/Covo-Audio/blob/main/README.md"
   technology_stack:
     languages:
-    - Python
-    - Shell
-    frameworks_and_libraries: []
+      - "Python"
+      - "Shell"
+      - "JSON/JSON5"
+    frameworks_and_libraries:
+      - "PyTorch"
+      - "Hugging Face Transformers"
+      - "Qwen2 model components"
+      - "Whisper encoder"
+      - "torchaudio"
+      - "SoundFile"
     dependencies:
-    - einops
-    - json5
-    - librosa
-    - numpy
-    - soundfile
-    - torchaudio
-    - torchdiffeq
-    - transformers
+      - "torch"
+      - "torchaudio <=2.8.0"
+      - "transformers >=5.0.0rc2"
+      - "soundfile"
+      - "numpy"
+      - "einops"
+      - "librosa 0.11.0"
+      - "json5"
+      - "torchdiffeq"
+      - "safetensors (used in inference script)"
+      - "huggingface-hub (model download)"
     build_and_package_tools:
-    - pip requirements file
-    runtimes: []
-    databases_and_storage: []
-    infrastructure: []
-    platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: covoaudio/configuration_covo_audio.py,
-    covoaudio/modeling_covo_audio.py, example.py, example.sh'
-  setup_and_usage: []
-  limitations: []
+      - "pip requirements.txt"
+      - "Conda/venv environment"
+      - "Shell inference runner"
+    runtimes:
+      - "Python >=3.11"
+      - "CUDA GPU inference; example uses CUDA device 0 for the language model and device 1 for audio decoding in a2ta mode"
+    databases_and_storage:
+    infrastructure:
+      - "Hugging Face model download"
+      - "Local GPU inference"
+      - "Separate token2wav audio decoder and prompt assets"
+    platforms:
+      - "Linux-style shell/Conda inference environment; the checked-in example expects CUDA-capable GPU devices"
+  architecture: "Project architecture summarized from upstream documentation, build metadata and selected implementation files; not exhaustively reverse engineered."
+  setup_and_usage:
+      - "Create a Python 3.11 environment and install the repository's requirements; install `huggingface-hub` for downloading the released model."
+      - "Download `tencent/Covo-Audio-Chat` from Hugging Face to the configured local model directory."
+      - "Edit the model path and decoder configuration/checkpoint/prompt paths in `example.sh` or pass equivalent arguments to `example.py`."
+      - "Run `bash example.sh` after model assets, prompt files and sample audio are prepared. The example defaults to `a2ta` and uses CUDA device 0 for the audio-language model and CUDA device 1 for token-to-waveform decoding; `a2t` is the text-only mode."
+      - "The model config, modeling code, inference example, shell runner, token2wav decoder and requirements were inspected; no model download, CUDA inference, generated audio or evaluation benchmark was run."
+  limitations:
+      - "The repository's LICENSE file restricts use to academic purposes and expressly prohibits commercial or production use; this is not a permissive production deployment licence."
+      - "The example's default audio-plus-text generation path uses separate CUDA devices for the main model and token-to-waveform decoder; device memory and CUDA compatibility are practical constraints."
+      - "The model is 7B parameters and the inference script loads large model weights and audio decoder assets; sufficient GPU memory and local storage are required."
+      - "The README reports research performance but no speed, quality or accuracy results were independently reproduced in this audit."
+      - "No model was downloaded or run; no conversation, audio waveform, full-duplex session or benchmark was generated."
   unknowns:
-  - Semantic feature and architecture interpretation is pending.
-  - Framework, database, runtime and infrastructure require direct evidence.
-  confidence: medium
+      - "No complete build/test/runtime/deployment validation was performed."
+      - "No exhaustive security or performance audit was performed."
 evidence_sources:
-- type: README
-  url: https://github.com/Tencent/Covo-Audio/blob/main/README.md
-  path: README.md
-  blob_sha: 0f726094d1c3dd1143177d3feb25ae1e5101690e
-  retrieved: true
-- type: manifest
-  path: requirements.txt
-  blob_sha: 74c50f86b9556c3995d7d8885da023c3cd0e2dc5
-  retrieved: true
-- type: GitHub Languages API
-  values:
-    Python: 92035
-    Shell: 375
-- type: Git tree
-  status: captured
-  sha: b220f55a95ef9e410ee7e2c68eeca80f3196ad7c
-  truncated: false
-- type: source_file
-  path: covoaudio/configuration_covo_audio.py
-  blob_sha: cbac48d9899c4859ab1ab37c60e7e322317a57c2
-  retrieved: true
-- type: source_file
-  path: covoaudio/modeling_covo_audio.py
-  blob_sha: 676f5cef589b6ac53064f7580c450fb008e5d996
-  retrieved: true
-- type: source_file
-  path: example.py
-  blob_sha: c52f83d6b06938835d1bea0b4a610fb7c66aed48
-  retrieved: true
-- type: source_file
-  path: example.sh
-  blob_sha: 9b535d41861995f02b5d47851be1d8046d447867
-  retrieved: true
+  - type: README
+    url: "https://github.com/Tencent/Covo-Audio/blob/main/README.md"
+    retrieved: true
+  - type: manifests
+    paths:
+      - "requirements.txt"
+      - "example.sh"
+    retrieved: true
+  - type: selected_source_files
+    paths:
+      - "covoaudio/configuration_covo_audio.py"
+      - "covoaudio/modeling_covo_audio.py"
+      - "example.py"
+      - "example.sh"
+      - "token2wav/decode.py"
+      - "requirements.txt"
+      - "LICENSE"
+    retrieved: true
