@@ -32,10 +32,25 @@ repository_metadata:
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: The Java server library for the App Store Server API, App Store Server Notifications, Retention Messaging
-    API, and Advanced Commerce API. Also available in Swift, Python, and Node.js.
-  why_used: The Java server library for the App Store Server API and App Store Server Notifications.
-  core_features: []
+  purpose: "A Java server-side library for Apple's App Store Server API, App Store Server Notifications, Retention Messaging API and Advanced Commerce API."
+  why_used: "Use it in Java server applications to call App Store server APIs and verify/decode signed notification payloads."
+  core_features:
+  - name: "App Store Server API client"
+    description: "AppStoreServerAPIClient supports requests such as requesting a test notification."
+    evidence:
+    - "Upstream README: organizations/apple/accounts/apple/technical-audits/app-store-server-library-java-647515601.md"
+  - name: "Notification verification"
+    description: "SignedDataVerifier verifies and decodes signed notification payloads using Apple's root certificates."
+    evidence:
+    - "Upstream README: organizations/apple/accounts/apple/technical-audits/app-store-server-library-java-647515601.md"
+  - name: "Receipt and signed-data support"
+    description: "The README documents receipt usage and signed payload verification."
+    evidence:
+    - "Upstream README: organizations/apple/accounts/apple/technical-audits/app-store-server-library-java-647515601.md"
+  - name: "Promotional-offer signing"
+    description: "The library documents promotional-offer signature creation."
+    evidence:
+    - "Upstream README: organizations/apple/accounts/apple/technical-audits/app-store-server-library-java-647515601.md"
   technology_stack:
     languages:
     - Java
