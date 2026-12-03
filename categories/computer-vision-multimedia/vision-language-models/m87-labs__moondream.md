@@ -3,39 +3,47 @@ repository: m87-labs/moondream
 url: https://github.com/m87-labs/moondream
 category: computer-vision-multimedia
 subcategory: vision-language-models
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, requirements.txt, model/demo source layout and Apache-2.0 LICENSE inspected
 ---
+
 # m87-labs/moondream
 
-**Repository:** [m87-labs/moondream](https://github.com/m87-labs/moondream)  
-**Category:** computer-vision-multimedia / vision-language-models  
-**Dossier status:** Preliminary README review only.
-
-> The report records this as the canonical moved repository, formerly vikhyat/moondream.
-
-
-## What it does
-a tiny vision language model that kicks ass and runs anywhere | Image | Example | | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | | ![](assets/demo-1.jpg) | **What is the girl doing?**<br>The girl is sitting at a table and eating a large hamburger.<br><br>**What color is the girl's hair?**<br>The girl's hair is white. | | ![](assets/demo-2.jpg) | **What is this?**<br
-
-## Core features
-- **🌔 moondream** — README section; functionality requires deeper verification.
-- **Examples** — README section; functionality requires deeper verification.
-- **About** — README section; functionality requires deeper verification.
-- **How to use** — README section; functionality requires deeper verification.
-- **Special thanks** — README section; functionality requires deeper verification.
+**GitHub:** [https://github.com/m87-labs/moondream](https://github.com/m87-labs/moondream)  
+**Category:** Computer vision and multimedia / compact vision-language models  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the model variants, usage paths, Python requirements and license. No model weights were downloaded, loaded or benchmarked.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Python.
-- Keyword matches only; verify direct dependencies from manifests.
 
-## Why / how it is useful
-A candidate for engineering workflows in this category. Usefulness should be assessed against model/data formats, performance, deployment constraints, language coverage and license.
+- **Model family:** Moondream vision-language models; README describes 2B and 0.5B parameter variants.
+- **Runtime:** Python/PyTorch; `requirements.txt` pins Torch 2.8.0, Transformers 4.56.1, Accelerate 1.10.1, Pillow-SIMD, pyvips and Gradio 4.38.1.
+- **Examples:** Python examples, notebooks, Gradio/webcam demos, recipes and tests are included in the repository.
+- **Execution modes:** README says the model can run locally or in the cloud, with a hosted demo and separate getting-started documentation.
+- **License:** Apache-2.0 for the repository code.
 
-## Evidence
-- [Upstream README](https://github.com/m87-labs/moondream/blob/HEAD/README.md)
-- README length retrieved: 3718 characters
-- Headings sampled: 🌔 moondream; Examples; About; How to use; Special thanks
+## Core features
 
-## Verification limits
-No build manifests, source code, benchmarks, tests, runtime or license text were independently reviewed in this preliminary record.
+- Compact vision-language model family for image understanding.
+- README describes Moondream 2B for general-purpose image understanding such as image captioning, visual question answering and object detection.
+- README describes Moondream 0.5B as a smaller model intended as a distillation target for edge-device deployment.
+- Provides local example scripts and Gradio demos, alongside notebooks and recipes.
+- Supports research/developer workflows where a smaller VLM is preferred over a much larger general-purpose multimodal model.
+
+## Why and how it is useful
+
+Moondream is useful for experimentation with compact VLMs, especially for image captioning, VQA and visual grounding/object-detection-style tasks. Its smaller model variants make it relevant to edge/local inference research, though practical deployment still depends on model weights, runtime version, precision and hardware.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/m87-labs/moondream/blob/main/README.md)
+- [Python requirements](https://github.com/m87-labs/moondream/blob/main/requirements.txt)
+- [LICENSE](https://github.com/m87-labs/moondream/blob/main/LICENSE)
+- [Source/examples tree](https://github.com/m87-labs/moondream/tree/main)
+- Verified: documented 2B/0.5B model roles, task examples, PyTorch/Transformers dependencies, local/cloud positioning and Apache-2.0 repository license.
+- **Model-license caveat:** Apache-2.0 applies to the repository code. Confirm the license and terms attached to the actual model checkpoint/weights and any hosted inference service before redistribution or commercial use.
+- **Compatibility caveat:** The inspected requirements pin specific Torch, Transformers, Accelerate and image-processing packages. Use a compatible Python/PyTorch/CUDA environment rather than assuming the source runs on every edge device.
+- **Benchmark caveat:** “Runs anywhere” and capability descriptions in the README are project positioning; this audit did not measure latency, memory, accuracy or device coverage.
+- Not verified: model weight availability, hardware footprint, quantized inference, accuracy, image-size limits, throughput or production deployment.
