@@ -3,47 +3,49 @@ repository: weaviate/weaviate
 url: https://github.com/weaviate/weaviate
 category: rag-knowledge-systems
 subcategory: vector-databases
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, go.mod, root LICENSE and LICENSE-BSD inspected
 ---
+
 # weaviate/weaviate
 
-**Repository:** [weaviate/weaviate](https://github.com/weaviate/weaviate)  
-**Category:** rag-knowledge-systems / vector-databases  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-**Weaviate** is a cloud-native vector database that stores both objects and vectors, enabling semantic search at scale. It combines vector similarity search with keyword filtering, retrieval-augmented generation (RAG), and reranking in a single query interface. Common use cases include RAG systems, semantic and image search, recommendation engines, chatbots, and content classification. Weaviate supports two approaches to store vectors: automatic vectorization at import using [integrated models](https://docs.weaviate.io/weaviate/model-providers) (OpenAI, Cohere, HuggingFace, and others) or direct import of [pre-computed vector embeddings](https://docs.weaviate.io/weaviate/starter-guides/custom-vectors). Production deployments benefit from built-in multi-tenancy, replication, RBAC authorization, and [many other features](#weaviate-features). To get started quickly, have a look at one of these tutorials: Weaviate offers multiple installation and deployment options: See the [installation d
-
-## Core features
-- **Weaviate <img alt='Weaviate logo' src='https://weaviate.io/img/site/weaviate-logo-light.png' width='148' align='right' />** — README section; functionality needs deeper verification.
-- **Installation** — README section; functionality needs deeper verification.
-- **Getting started** — README section; functionality needs deeper verification.
-- **Connect to Weaviate** — README section; functionality needs deeper verification.
-- **Create a collection** — README section; functionality needs deeper verification.
-- **Insert objects and generate embeddings** — README section; functionality needs deeper verification.
-- **Perform semantic search** — README section; functionality needs deeper verification.
-- **Client libraries and APIs** — README section; functionality needs deeper verification.
-- **Weaviate features** — README section; functionality needs deeper verification.
-- **Useful resources** — README section; functionality needs deeper verification.
-- **AI Agent Skills** — README section; functionality needs deeper verification.
-- **Demo projects & recipes** — README section; functionality needs deeper verification.
-- **Blog posts** — README section; functionality needs deeper verification.
-- **Integrations** — README section; functionality needs deeper verification.
-- **Contributing** — README section; functionality needs deeper verification.
-- **License** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/weaviate/weaviate](https://github.com/weaviate/weaviate)  
+**Category:** RAG and knowledge systems / cloud-native vector database  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Go vector database, model integration, deployment options and directory-specific licensing. No Weaviate service or embedding model was launched.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Python, TypeScript, JavaScript, Go, Java, Docker, Kubernetes, gRPC, GraphQL, LangChain.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README describes a project in this category; use it as a candidate for the workflows explained above, subject to license, maintenance and integration checks.
+- **Primary implementation:** Go.
+- **Core data/search model:** Objects plus vectors, with similarity search, keyword filtering, hybrid search and reranking in a unified query interface.
+- **Vectorization:** Supports integrated model providers for generating embeddings during import or caller-supplied precomputed vectors.
+- **Deployment:** Docker, Kubernetes and Weaviate Cloud deployment paths are documented.
+- **Operations/security:** README describes multi-tenancy, replication and role-based access control.
+- **License:** Split license. Source outside `wl/` is BSD-3-Clause; code under `wl/` is enterprise-only under a separate Weaviate license.
 
-## Evidence
-- [Upstream README](https://github.com/weaviate/weaviate/blob/HEAD/README.md)
-- README length retrieved: 19620 characters
-- Headings sampled: Weaviate <img alt='Weaviate logo' src='https://weaviate.io/img/site/weaviate-logo-light.png' width='148' align='right' />; Installation; Getting started; Connect to Weaviate; Create a collection; Insert objects and generate embeddings; Perform semantic search; Client libraries and APIs; Weaviate features; Useful resources; AI Agent Skills; Demo projects & recipes
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Stores objects together with their vector representations for semantic search.
+- Combines vector similarity search with keyword filtering and hybrid queries.
+- Supports RAG, image/semantic search, recommendation, chatbot and content-classification workloads.
+- Can generate embeddings through integrated model-provider modules or accept vectors calculated externally.
+- Provides multi-tenancy, replication and RBAC for production deployments.
+- Supports Docker, Kubernetes and cloud-hosted operation.
+
+## Why and how it is useful
+
+Weaviate is useful for RAG and semantic retrieval systems that need vector similarity together with object metadata, keyword search and filtering. Integrated vectorizers can simplify ingestion, while custom vectors allow an application to retain control of its own embedding model and preprocessing pipeline.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/weaviate/weaviate/blob/main/README.md)
+- [Go module](https://github.com/weaviate/weaviate/blob/main/go.mod)
+- [Repository license map](https://github.com/weaviate/weaviate/blob/main/LICENSE)
+- [BSD-3-Clause license](https://github.com/weaviate/weaviate/blob/main/LICENSE-BSD)
+- [Official documentation](https://docs.weaviate.io/)
+- Verified: Go module identity/dependency families, object/vector query model, integrated/custom vectorization, deployment options and split licensing text.
+- **Critical license caveat:** The root `LICENSE` states that code outside `wl/` is BSD-3-Clause, while files under `wl/` are enterprise-only and require a separate enterprise license. Check the exact files and distribution before using or redistributing enterprise components.
+- **Data-security caveat:** Production deployments should configure authentication, RBAC, tenant isolation, backups and network boundaries. Model-provider modules may send source content to external services when enabled.
+- Not verified: vector recall, hybrid ranking quality, multi-tenant isolation, replication consistency, model-provider behavior or production security.
