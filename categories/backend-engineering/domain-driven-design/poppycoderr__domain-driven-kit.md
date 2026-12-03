@@ -3,47 +3,49 @@ repository: poppycoderr/domain-driven-kit
 url: https://github.com/poppycoderr/domain-driven-kit
 category: backend-engineering
 subcategory: domain-driven-design
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, Maven parent POM, module layout and Apache-2.0 LICENSE inspected
 ---
+
 # poppycoderr/domain-driven-kit
 
-**Repository:** [poppycoderr/domain-driven-kit](https://github.com/poppycoderr/domain-driven-kit)  
-**Category:** backend-engineering / domain-driven-design  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
---- - 🧱 **Domain building blocks**: `Identifier`, `ValueObject`, `Entity`, `AggregateRoot`, domain events and specifications, with zero framework dependencies enforced by tests - 🛡️ **Architecture rules that fail the build**: ArchUnit rules for three- and four-layer projects, included in every generated project - 🗄️ **Safe persistence**: a generic MyBatis-Plus repository with optimistic locking; missing or duplicate mappers fail at startup - ⚡ **Two-level cache**: Caffeine + Redis with cross-instance invalidation, Redis failure fallback and a deserialization allow-list
-
-## Core features
-- **Highlights** — README section; functionality needs deeper verification.
-- **Why DDK** — README section; functionality needs deeper verification.
-- **How it relates to COLA, Spring Modulith and jMolecules** — README section; functionality needs deeper verification.
-- **Quick Start** — README section; functionality needs deeper verification.
-- **Verifying artifacts** — README section; functionality needs deeper verification.
-- **Snapshots and older releases** — README section; functionality needs deeper verification.
-- **Modules** — README section; functionality needs deeper verification.
-- **Domain Model** — README section; functionality needs deeper verification.
-- **Architecture Guard** — README section; functionality needs deeper verification.
-- **Module Layout** — README section; functionality needs deeper verification.
-- **Roadmap** — README section; functionality needs deeper verification.
-- **Documentation** — README section; functionality needs deeper verification.
-- **Contributing** — README section; functionality needs deeper verification.
-- **Built With** — README section; functionality needs deeper verification.
-- **License** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/poppycoderr/domain-driven-kit](https://github.com/poppycoderr/domain-driven-kit)  
+**Category:** Backend engineering / Domain-Driven Design toolkit  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the DDD building blocks, starter modules, project-generation/architecture validation claims, Maven build and license. No generated project or integration test was run.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Go, Java, Spring Boot, Spring AI, Spring Modulith, PostgreSQL, Redis, Kafka, SQL, MCP, Gin, Bun, Vite, OpenAPI, Maven, Testcontainers.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a reusable backend or web engineering component in this category; assess integration, license, maintenance and security for the intended application.
+- **Language/runtime:** Java 21 and Java 25 are listed by the README; parent POM declares Java 21.
+- **Framework:** Spring Boot 4.1.2 in the inspected Maven parent.
+- **Build:** Maven multi-module project; parent artifact `domain-driven-kit`, version 1.1.0-SNAPSHOT.
+- **Core dependencies:** MyBatis-Plus, MapStruct, Caffeine, Redis, Spring Modulith, Spring AI and RocketMQ are versioned in the parent POM.
+- **Architecture tooling:** ArchUnit, Checkstyle, JaCoCo, Error Prone and NullAway appear in the build configuration.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/poppycoderr/domain-driven-kit/blob/HEAD/README.md)
-- README length retrieved: 22444 characters
-- Headings sampled: Highlights; Why DDK; How it relates to COLA, Spring Modulith and jMolecules; Quick Start; Verifying artifacts; Snapshots and older releases; Modules; Domain Model; Architecture Guard; Module Layout; Roadmap; Documentation
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Provides DDD building blocks such as Identifier, ValueObject, Entity, AggregateRoot, domain events and specifications.
+- Includes architecture rules for three- and four-layer projects and tests intended to keep domain code free of framework/persistence dependencies.
+- Provides a MyBatis-Plus repository abstraction with optimistic-locking support.
+- Includes Caffeine/Redis cache integration and fallback behavior described by the README.
+- Organizes Spring Boot starters under a `ddk.*` namespace for web, persistence, Redis/cache, datasource, tracing, domain events, MCP and other capabilities.
+- README describes generated agent instruction files (`AGENTS.md`, `CLAUDE.md`) and Claude Code Skills to help coding agents follow the architecture rules.
+- Includes examples, archetypes, compatibility documentation and CI enforcement.
+
+## Why and how it is useful
+
+Domain Driven Kit is useful for Java/Spring teams that want reusable DDD building blocks and automated architectural guardrails in a modular backend. Its combination of Maven starters, domain abstractions and CI-enforced rules is intended to make boundaries visible to developers and code agents. Review its conventions against the application's domain model before adopting the generated architecture wholesale.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/poppycoderr/domain-driven-kit/blob/main/README.md)
+- [Maven parent POM](https://github.com/poppycoderr/domain-driven-kit/blob/main/pom.xml)
+- [Module/source tree](https://github.com/poppycoderr/domain-driven-kit/tree/main)
+- [LICENSE](https://github.com/poppycoderr/domain-driven-kit/blob/main/LICENSE)
+- Verified: README technology claims, Java 21 parent-POM property, Spring Boot 4.1.2 parent, declared dependency versions, multi-module layout and Apache-2.0 license.
+- **Version caveat:** README badges list Java 21/25 and Spring Boot 4.1; the inspected parent is 1.1.0-SNAPSHOT and uses Boot 4.1.2. Validate the release artifact and compatibility matrix before pinning it.
+- **Adoption caveat:** The architecture and starter conventions reflect the project's chosen DDD style (including MyBatis-Plus). They are not universal DDD requirements and may not fit every persistence or domain model.
+- Not verified: build, generated-project behavior, architecture test coverage, cache fallback semantics, starter interoperability or production stability.
