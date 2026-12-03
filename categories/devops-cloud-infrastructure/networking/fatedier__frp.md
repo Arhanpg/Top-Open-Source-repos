@@ -3,46 +3,48 @@ repository: fatedier/frp
 url: https://github.com/fatedier/frp
 category: devops-cloud-infrastructure
 subcategory: networking
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, go.mod and Apache-2.0 LICENSE inspected
 ---
+
 # fatedier/frp
 
-**Repository:** [fatedier/frp](https://github.com/fatedier/frp)  
-**Category:** devops-cloud-infrastructure / networking  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-frp is an open source project with its ongoing development made possible entirely by the support of our awesome sponsors. If you'd like to join them, please consider [sponsoring frp's development](https://github.com/sponsors/fatedier). If you're looking for a meeting recording API, consider checking out [Recall.ai](https://www.recall.ai/?utm_source=github&utm_medium=sponsorship&utm_campaign=fatedier-frp), an API that records Zoom, Google Meet, Microsoft Teams, in-person meetings, and more. frp is a fast reverse proxy that allows you to expose a local server located behind a NAT or firewall to the Internet. It currently supports **TCP** and **UDP**, as well as **HTTP** and **HTTPS** protocols, enabling requests to be forwarded to internal services via domain name. frp also offers a P2P connect mode.
-
-## Core features
-- **frp** — README section; implementation details require deeper verification.
-- **Sponsors** — README section; implementation details require deeper verification.
-- **Recall.ai - API for meeting recordings** — README section; implementation details require deeper verification.
-- **What is frp?** — README section; implementation details require deeper verification.
-- **Table of Contents** — README section; implementation details require deeper verification.
-- **Development Status** — README section; implementation details require deeper verification.
-- **About V2** — README section; implementation details require deeper verification.
-- **Architecture** — README section; implementation details require deeper verification.
-- **Example Usage** — README section; implementation details require deeper verification.
-- **Access your computer in a LAN network via SSH** — README section; implementation details require deeper verification.
-- **Multiple SSH services sharing the same port** — README section; implementation details require deeper verification.
-- **Accessing Internal Web Services with Custom Domains in LAN** — README section; implementation details require deeper verification.
-- **Forward DNS query requests** — README section; implementation details require deeper verification.
-- **Forward Unix Domain Socket** — README section; implementation details require deeper verification.
-- **Expose a simple HTTP file server** — README section; implementation details require deeper verification.
+**GitHub:** [https://github.com/fatedier/frp](https://github.com/fatedier/frp)  
+**Category:** DevOps, cloud and infrastructure / reverse proxy and NAT traversal  
+**Default branch:** `dev`  
+**Audit status:** Manual static review of the Go reverse-proxy client/server design, protocol dependencies, configuration and license. No public tunnel or remote service exposure was configured.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Go, Rust, C, Docker, Prometheus, Nginx, Envoy, Linux, OCI, Bash, AI.
-- These are README keyword matches, not verified direct dependencies or a complete implementation stack.
 
-## Why / how it is useful
-Potentially useful for infrastructure, observability, networking, container management or defensive security workflows in the subcategory above. Review operational requirements and security posture before deployment.
+- **Language/runtime:** Go; `go.mod` declares Go 1.26.0.
+- **Architecture:** Client/server reverse proxy with separate `frpc` and `frps` processes.
+- **Networking:** TCP/UDP and HTTP/HTTPS proxying, multiplexed connections and transport options including QUIC/KCP/WireGuard-related dependencies.
+- **Integrations:** Prometheus metrics, OAuth/OIDC-related libraries, WebSocket support and Kubernetes client packages are present in the dependency manifest.
+- **Configuration:** TOML/YAML/INI and CLI configuration workflows are documented.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/fatedier/frp/blob/HEAD/README.md)
-- README length: 48322 characters
-- Headings sampled: frp; Sponsors; Recall.ai - API for meeting recordings; What is frp?; Table of Contents; Development Status; About V2; Architecture; Example Usage; Access your computer in a LAN network via SSH
+## Core features
 
-## Verification limits
-No manifests, source code, deployments, scans, benchmarks, tests or license text were independently validated in this preliminary record.
+- Exposes services running behind NAT or a firewall through a publicly reachable frp server.
+- Supports TCP and UDP forwarding as well as HTTP/HTTPS virtual-host routing.
+- Supports custom domains, subdomain-based routing, TLS and access-control/authentication options as described by the project.
+- Provides client/server configuration, dashboards and monitoring integrations.
+- Includes transport and multiplexing options to support different network environments.
+- Can be used for remote access to development services and private infrastructure without changing the internal service's network location.
+
+## Why and how it is useful
+
+frp is useful when a developer or operator needs to make a service behind NAT/firewall reachable from an external network. It is often used for temporary development access, remote administration and connectivity between private services. It is a networking tunnel/reverse-proxy tool, not a hosted identity or zero-trust access platform.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/fatedier/frp/blob/dev/README.md)
+- [Go module](https://github.com/fatedier/frp/blob/dev/go.mod)
+- [LICENSE](https://github.com/fatedier/frp/blob/dev/LICENSE)
+- [Configuration examples](https://github.com/fatedier/frp/tree/dev/conf)
+- Verified: reverse-proxy purpose, Go version, client/server structure, networking dependency families and Apache-2.0 license.
+- **Exposure caveat:** A configured tunnel makes an internal service reachable through the frp server. Protect the frp control channel, enable authentication/TLS, limit exposed ports and avoid forwarding admin/database services to the public internet.
+- **Branch caveat:** The inspected default branch is `dev`. Use the current signed release for production and review release-specific configuration changes.
+- Not verified: tunnel confidentiality, authentication strength, NAT traversal compatibility, throughput, reconnect behavior or production deployment.
