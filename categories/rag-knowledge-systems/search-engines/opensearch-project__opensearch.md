@@ -1,40 +1,50 @@
 ---
-repository: opensearch-project/OpenSearch
-url: https://github.com/opensearch-project/OpenSearch
+repository: opensearch-project/opensearch
+url: https://github.com/opensearch-project/opensearch
 category: rag-knowledge-systems
 subcategory: search-engines
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, build.gradle, gradle.properties and Apache-2.0 LICENSE.txt inspected
 ---
-# opensearch-project/OpenSearch
 
-**Repository:** [opensearch-project/OpenSearch](https://github.com/opensearch-project/OpenSearch)  
-**Category:** rag-knowledge-systems / search-engines  
-**Dossier status:** Preliminary README review only.
+# opensearch-project/opensearch
 
-## What it does
-OpenSearch is an open-source, enterprise-grade search and observability suite that brings order to unstructured data at scale. * Need help? Try [Forums](https://discuss.opendistrocommunity.dev/) or [Slack](https://opensearch.org/slack/) The project's [Code of Conduct](CODE_OF_CONDUCT.md) outlines our expectations for all participants in our community, based on the [OpenSearch Code of Conduct](https://opensearch.org/code-of-conduct/). Please contact [conduct@opensearch.foundation](mailto:conduct@opensearch.foundation) with any additional questions or comments. If you discover a potential security issue in this project we ask that you notify OpenSearch Security directly via email to security@opensearch.org. Please do **not** create a public GitHub issue. This project is licensed under the [Apache v2.0 License](LICENSE.txt).
-
-## Core features
-- **Welcome!** — README section; functionality needs deeper verification.
-- **Project Resources** — README section; functionality needs deeper verification.
-- **Code of Conduct** — README section; functionality needs deeper verification.
-- **Security** — README section; functionality needs deeper verification.
-- **License** — README section; functionality needs deeper verification.
-- **Copyright** — README section; functionality needs deeper verification.
-- **Trademark** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/opensearch-project/OpenSearch](https://github.com/opensearch-project/opensearch)  
+**Category:** RAG and knowledge systems / distributed search and observability engine  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the OpenSearch project, Gradle build and Apache license. No cluster, index, dashboard or search workload was deployed.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Go, OpenSearch, Elasticsearch.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README describes a project in this category; use it as a candidate for the workflows explained above, subject to license, maintenance and integration checks.
+- **Primary language/runtime:** Java on the JVM.
+- **Build:** Gradle multi-project build with OpenSearch-specific build plugins, test clusters and distribution tasks.
+- **Search engine:** Distributed search/analytics engine built on Lucene-derived search infrastructure.
+- **Ecosystem:** The broader OpenSearch suite includes dashboards, ingestion, observability and security-related projects; this repository is the core search engine.
+- **License:** Apache License 2.0.
 
-## Evidence
-- [Upstream README](https://github.com/opensearch-project/OpenSearch/blob/HEAD/README.md)
-- README length retrieved: 3044 characters
-- Headings sampled: Welcome!; Project Resources; Code of Conduct; Security; License; Copyright; Trademark
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Provides distributed full-text search and analytics over unstructured and structured data.
+- Supports indexing, query DSL, filtering, aggregations and relevance scoring.
+- Acts as the core search/analytics engine for the OpenSearch ecosystem.
+- Provides extensions and plugins for security, observability and data-source integrations.
+- Supports self-managed deployment and managed OpenSearch services from cloud providers.
+
+## Why and how it is useful
+
+OpenSearch is useful for applications and platforms that need a distributed search engine, log analytics and indexing at scale. It can support retrieval and observability workloads while remaining under Apache-2.0 licensing for the inspected repository source.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/opensearch-project/OpenSearch/blob/main/README.md)
+- [Gradle build](https://github.com/opensearch-project/OpenSearch/blob/main/build.gradle)
+- [Gradle properties](https://github.com/opensearch-project/OpenSearch/blob/main/gradle.properties)
+- [LICENSE.txt](https://github.com/opensearch-project/OpenSearch/blob/main/LICENSE.txt)
+- [Official documentation](https://docs.opensearch.org/)
+- Verified: README project purpose, Gradle project structure, Apache-2.0 license and OpenSearch ecosystem links.
+- **Component boundary:** This repository is the core engine, not the entire OpenSearch platform. Dashboards, ingestion and other ecosystem projects are separate repositories with their own release/licensing information.
+- **Compatibility caveat:** Java runtime, plugins, client libraries and cluster versions must align with the supported release matrix. Avoid treating `main` source as equivalent to a tagged production release.
+- **Security caveat:** Production clusters contain sensitive indexed data. Configure authentication, authorization, TLS, network boundaries, audit controls and least-privilege access before exposing the service.
+- Not verified: cluster behavior, vector search features in a specific release, query performance, plugin compatibility, security configuration or production readiness.
