@@ -1,41 +1,53 @@
 ---
-repository: Alpenj/sweepick
-url: https://github.com/Alpenj/sweepick
+repository: alpenj/sweepick
+url: https://github.com/alpenj/sweepick
 category: robotics-embedded-iot
 subcategory: robotics-automation
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, ARCHITECTURE.md, requirements-mujoco.txt, requirements-cowork.txt and root file inventory inspected; no root LICENSE found
 ---
-# Alpenj/sweepick
 
-**Repository:** [Alpenj/sweepick](https://github.com/Alpenj/sweepick)  
-**Category:** robotics-embedded-iot / robotics-automation  
-**Dossier status:** Preliminary README review only.
+# alpenj/sweepick
 
-## What it does
-한국어 · [English](README_EN.md) 청소를 시작하기 전에 바닥의 작은 물체부터 집어 옮기는 로봇을 만들었습니다. TurtleBot3 Waffle에 SO-101 양팔과 RGB-D 카메라, 손목 카메라를 달았습니다. 2026년 8~11월 동국대학교 DAPIER 1기 Physical AI 과정에서 4인 팀으로 개발했습니다. 이 저장소에는 양팔 코드, 시뮬레이션 데이터, ACT 학습·평가, 실물 연동 기록이 있습니다. 이동 베이스가 ROS 2로 양팔에 작업을 넘기는 과정도 기록했습니다. 이동 베이스의 Visual SLAM·Nav2·도킹 코드는 [팀원 저장소](https://github.com/shouttt1320/Dapier_project_visaul_slam)에서 볼 수 있습니다. | 학습에 쓰지 않은 별도 테스트 | 전체 평가 위치(학습 위치 포함) | |---|---|
-
-## Core features
-- **SWEEPICK · 바닥 물체를 치우는 저비용 양팔 모바일 매니퓰레이터** — README section; details require deeper verification.
-- **시뮬레이션 작업 완료율** — README section; details require deeper verification.
-- **프로젝트에서 확인한 결과** — README section; details require deeper verification.
-- **프로젝트에서 맡은 일** — README section; details require deeper verification.
-- **시연 구성** — README section; details require deeper verification.
-- **장비 없이 실행하는 테스트** — README section; details require deeper verification.
-- **저장소 구조** — README section; details require deeper verification.
-- **출처와 이력** — README section; details require deeper verification.
+**GitHub:** [https://github.com/alpenj/sweepick](https://github.com/alpenj/sweepick)  
+**Category:** Robotics, embedded systems and IoT / dual-arm mobile manipulation  
+**Default branch:** main  
+**Audit status:** Manual static review of the robot system README, software architecture, Python requirement lockfiles and repository layout. No simulation, training run or physical robot evaluation was executed.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Python, C++, C, MuJoCo, ROS 2, ROS, LeRobot.
-- README keyword matches only; inspect manifests and source before treating as a complete stack.
 
-## Why / how it is useful
-Potentially useful for robotics simulation/learning, research discovery, citation graph construction or scientific-paper workflows as indicated by the README. Verify data provenance, reproducibility, hardware and maintenance before use.
+- **Robot platform:** TurtleBot3 Waffle mobile base with two SO-101 arms, RGB-D camera and wrist cameras.
+- **Middleware/control:** ROS 2, Python research layer and C++ localization/control packages described in ARCHITECTURE.md.
+- **Simulation/data:** MuJoCo, RoboTwin, Gymnasium, Isaac Sim references, domain-randomized simulation demonstrations and LeRobot dataset conversion.
+- **Learning:** ACT imitation-learning policy; README also describes a custom ACT evaluation pipeline.
+- **Manipulation:** MuJoCo Jacobian-based damped least-squares inverse kinematics, trajectory generation and Feetech SO-101 servo integration.
+- **Perception/sensing:** RGB-D/depth data, camera-to-base calibration, wrist RGB views and gripper-load-based grasp detection.
+- **License:** No root LICENSE file was found in the inspected repository listing.
 
-## Evidence
-- [Upstream README](https://github.com/Alpenj/sweepick/blob/HEAD/README.md)
-- README length: 7025 characters
-- Headings sampled: SWEEPICK · 바닥 물체를 치우는 저비용 양팔 모바일 매니퓰레이터; 시뮬레이션 작업 완료율; 프로젝트에서 확인한 결과; 프로젝트에서 맡은 일; 시연 구성; 장비 없이 실행하는 테스트; 저장소 구조; 출처와 이력
+## Core features
 
-## Verification limits
-No robot hardware, simulation, model-training, scholarly dataset, API calls, benchmark, build or runtime tests were independently performed in this preliminary record.
+- Coordinates a mobile base and dual arms to pick up small objects from the floor and place them into a target container.
+- Provides simulation scenes, expert demonstration collection, dataset conversion, ACT training/evaluation scripts and physical-robot integration notes.
+- Uses domain randomization to vary object appearance and scene visual conditions in simulation.
+- Defines ROS 2 handoff topics and heartbeat/ready signals between the mobile base and manipulator.
+- Uses gripper servo load to detect whether an object was grasped and describes automatic recovery/re-approach after a failed grasp.
+- Includes a research/control architecture separating perception and policy work from the real-time control responsibilities.
+
+## Why and how it is useful
+
+SWEEPICK is useful as an end-to-end research example for sim-to-real mobile manipulation: simulation demonstrations, imitation-learning data, dual-arm control and coordination with a mobile base. It can help robotics teams study how a manipulation policy and ROS 2 base/arm handoff fit together in a complete physical-robot task.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/alpenj/sweepick/blob/main/README.md)
+- [English README](https://github.com/alpenj/sweepick/blob/main/README_EN.md)
+- [Architecture document](https://github.com/alpenj/sweepick/blob/main/ARCHITECTURE.md)
+- [MuJoCo requirements](https://github.com/alpenj/sweepick/blob/main/requirements-mujoco.txt)
+- [Cowork requirements](https://github.com/alpenj/sweepick/blob/main/requirements-cowork.txt)
+- Verified: robot hardware components, ROS 2 architecture, simulation/data dependencies, demonstration/evaluation workflow and architecture's separation of research/localization/control layers.
+- **Reported-results caveat:** README reports simulated location-completion percentages and a small number of real grasp trials. These are project-maintainer results; this audit did not reproduce them or independently assess statistical reliability.
+- **Branch/status caveat:** ARCHITECTURE.md says a reviewed physical-run implementation path was in a work branch and not yet merged into main at the time documented. Do not assume all described real-world execution paths are present in the default branch.
+- **License caveat:** No root LICENSE was found in the inspected listing. Confirm licensing and third-party/robot asset terms before copying or redistributing code, datasets, models or media.
+- Not verified: simulation results, ACT policy quality, hardware grasp success, safe stopping, mobile-base navigation, ROS 2 interoperability or deployment readiness.
