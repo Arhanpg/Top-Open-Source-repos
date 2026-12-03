@@ -1,39 +1,50 @@
 ---
-repository: ZacSweers/CatchUp
-url: https://github.com/ZacSweers/CatchUp
+repository: zacsweers/catchup
+url: https://github.com/zacsweers/catchup
 category: android-mobile-development
 subcategory: sample-applications
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, Gradle settings/version catalog and Apache-2.0 LICENSE.txt inspected
 ---
-# ZacSweers/CatchUp
 
-**Repository:** [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp)  
-**Category:** android-mobile-development / sample-applications  
-**Dossier status:** Preliminary README review only.
+# zacsweers/catchup
 
-## What it does
-CatchUp ======= An app for catching up on things. https://www.zacsweers.dev/catching-up-on-catchup-introduction/ There's a lot of services I like reading up on throughout the day. Most of these services have
-
-## Core features
-- **Motivations** — README section; details need source-level confirmation.
-- **Features** — README section; details need source-level confirmation.
-- **Technologies** — README section; details need source-level confirmation.
-- **Testing** — README section; details need source-level confirmation.
-- **Influences** — README section; details need source-level confirmation.
-- **Development** — README section; details need source-level confirmation.
+**GitHub:** [https://github.com/zacsweers/catchup](https://github.com/zacsweers/catchup)  
+**Category:** Android and mobile development / Kotlin sample application  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the application's service aggregation model, Kotlin/Compose stack, build metadata and license. No app build or third-party API integration was run.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Kotlin, Android, KSP, Coroutines, Retrofit, OkHttp, Coil, Dagger, Firebase, SQLDelight.
-- These are README keyword matches, not a substitute for build-manifest inspection.
 
-## Why / how it is useful
-Potentially useful as an Android/mobile reference, library or reusable component. Check API stability, supported Kotlin/Android versions, license and maintenance before integrating.
+- **Language/framework:** Kotlin, AndroidX/Jetpack and Compose Multiplatform components.
+- **Architecture/DI:** README describes a Dagger-powered service/plugin architecture using Metro.
+- **Data/storage:** SQLDelight and service-specific API integrations.
+- **Networking:** Apollo GraphQL, Okio, OkHttp, Retrofit and Moshi are listed in the README.
+- **Other libraries:** Coroutines, Firebase, Coil, KSP and developer/debug tooling such as LeakCanary.
+- **Build:** Gradle Kotlin DSL. The inspected version catalog declares JDK 25, Kotlin 2.5.0 and multiple recent AndroidX/Compose dependency snapshots.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/ZacSweers/CatchUp/blob/HEAD/README.md)
-- README length retrieved: 3992 characters
-- Headings sampled: Motivations; Features; Technologies; Testing; Influences; Development
+## Core features
 
-## Verification limits
-No Gradle manifest, source code, build, tests, device compatibility or runtime review is claimed in this preliminary record.
+- Aggregates short-form “front page” summaries from services such as Hacker News, Reddit, Medium, Product Hunt, Slashdot, Designer News, Dribbble and GitHub.
+- Offers infinite scrolling for supported services, a unified UI, night mode and deep links into dedicated apps.
+- README explicitly says it is not a full client for each service: it does not provide login or feed customization/filtering.
+- Uses separate service implementations, making the repository useful for studying API quirks and multi-service integration.
+- Some services require API keys; the README links to a wiki page describing which ones.
+
+## Why and how it is useful
+
+CatchUp is useful as an Android/Kotlin architecture example for aggregating multiple external content services into one concise interface. Its service/plugin design, local data layer and mixture of GraphQL/REST integrations can be studied separately from the user-facing app. The README also frames the project as a personal testing ground for architecture, libraries and API behavior.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/ZacSweers/CatchUp/blob/main/README.md)
+- [Gradle settings](https://github.com/ZacSweers/CatchUp/blob/main/settings.gradle.kts)
+- [Gradle version catalog](https://github.com/ZacSweers/CatchUp/blob/main/gradle/libs.versions.toml)
+- [LICENSE.txt](https://github.com/ZacSweers/CatchUp/blob/main/LICENSE.txt)
+- Verified: supported service list, limitations stated by the README, Kotlin/Android/Compose technology descriptions, version catalog and Apache-2.0 license.
+- **API/credential caveat:** Some content sources require API keys and upstream service APIs/rate limits can change. Check the linked wiki and current provider documentation before running the app.
+- **Toolchain caveat:** The inspected version catalog lists a recent JDK/Kotlin/AGP/Compose toolchain, which may require newer Android Studio/Gradle installations than older setup guides.
+- Not verified: current API availability, service-by-service correctness, build success, login (explicitly unsupported), performance or production readiness.
