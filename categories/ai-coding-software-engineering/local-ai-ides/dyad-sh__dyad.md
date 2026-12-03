@@ -3,39 +3,48 @@ repository: dyad-sh/dyad
 url: https://github.com/dyad-sh/dyad
 category: ai-coding-software-engineering
 subcategory: local-ai-ides
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, package.json, root LICENSE and src/pro/LICENSE inspected
 ---
+
 # dyad-sh/dyad
 
-**Repository:** [dyad-sh/dyad](https://github.com/dyad-sh/dyad)  
-**Category:** ai-coding-software-engineering / local-ai-ides  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
-Dyad is a local, open-source AI app builder. It's fast, private, and fully under your control — like Lovable, v0, or Bolt, but running right on your machine. More info at: [https://dyad.sh/](https://dyad.sh/) - ⚡️ **Local**: Fast, private and no lock-in. - 🛠 **Bring your own keys**: Use your own AI API keys — no vendor lock-in. - 🖥️ **Cross-platform**: Easy to run on Mac or Windows.
-
-## Core features
-- **Dyad** — README section; functionality needs deeper verification.
-- **🚀 Features** — README section; functionality needs deeper verification.
-- **📦 Download** — README section; functionality needs deeper verification.
-- **[👉 Download for your platform](https://www.dyad.sh/#download)** — README section; functionality needs deeper verification.
-- **🤝 Community** — README section; functionality needs deeper verification.
-- **🛠️ Contributing** — README section; functionality needs deeper verification.
-- **License** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/dyad-sh/dyad](https://github.com/dyad-sh/dyad)  
+**Category:** AI coding and software engineering / local AI app builders  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the desktop app architecture, package metadata, README and dual-license structure. No installer, model provider, code-generation workflow or local app build was run.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Go.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a tool in this category; potential value is in automating or simplifying the workflow described above. Verify fit, license, security and maintenance before adoption.
+- **Application:** Cross-platform Electron desktop app; root package version 1.25.0-beta.2 in the inspected manifest.
+- **Frontend/tooling:** TypeScript, Vite, React ecosystem and Electron Forge packaging; Drizzle ORM and Supabase-related dependencies appear in the application codebase.
+- **AI integration:** Bring-your-own-key model/provider setup and an agent-engine endpoint configurable for development/staging.
+- **Testing:** Vitest, Node test runner and Playwright e2e scripts.
+- **License:** Split license per root `LICENSE`: code outside `src/pro/` is Apache-2.0; `src/pro/` uses Functional Source License 1.1 with Apache-2.0 future license.
 
-## Evidence
-- [Upstream README](https://github.com/dyad-sh/dyad/blob/HEAD/README.md)
-- README length retrieved: 1334 characters
-- Headings sampled: Dyad; 🚀 Features; 📦 Download; [👉 Download for your platform](https://www.dyad.sh/#download); 🤝 Community; 🛠️ Contributing; License
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Local desktop environment for generating AI applications from prompts.
+- README positions it as a local alternative to hosted AI app builders such as Lovable, v0 and Bolt.
+- Supports user-supplied AI API keys rather than requiring a single model vendor.
+- Cross-platform desktop distribution is documented for macOS and Windows.
+- Includes application scaffolding, code-explorer tooling, local project workflows and a desktop UI.
+- Includes a separate Pro code area governed by a different license.
+
+## Why and how it is useful
+
+Dyad is useful for developers who want a desktop app-builder workflow while keeping generated project work on their own machine and selecting their own model provider. Its local workflow can be useful for prototyping and editing applications without committing to one hosted builder, though model/API requests may still go to external providers when configured.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/dyad-sh/dyad/blob/main/README.md)
+- [Root package.json](https://github.com/dyad-sh/dyad/blob/main/package.json)
+- [Root LICENSE](https://github.com/dyad-sh/dyad/blob/main/LICENSE)
+- [Pro-folder license](https://github.com/dyad-sh/dyad/blob/main/src/pro/LICENSE)
+- Verified: app type, package version, Electron/build/test tooling, BYOK positioning and root/Pro license files.
+- **Important license discrepancy:** The root `package.json` declares `MIT`, but the README and root LICENSE define a split Apache-2.0 / FSL-1.1-ALv2 structure. Do not rely on the package metadata alone. Review the relevant file path's license before copying or redistributing code.
+- **Pro license caveat:** `src/pro/LICENSE` is FSL-1.1-ALv2 with an Apache-2.0 future license two years after the date the specific software version is made available; current competing-use restrictions may apply before that date.
+- **Privacy caveat:** “Local” describes the app/project workflow, not necessarily the model inference path. External AI providers receive prompts/context according to the provider configuration and terms.
+- Not verified: installation, generated-app quality, model/API privacy, local project isolation, Pro feature parity or security.
