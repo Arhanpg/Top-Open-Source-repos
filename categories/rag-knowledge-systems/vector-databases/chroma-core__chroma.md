@@ -3,41 +3,50 @@ repository: chroma-core/chroma
 url: https://github.com/chroma-core/chroma
 category: rag-knowledge-systems
 subcategory: vector-databases
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, pyproject.toml, Cargo.toml and Apache-2.0 LICENSE inspected
 ---
+
 # chroma-core/chroma
 
-**Repository:** [chroma-core/chroma](https://github.com/chroma-core/chroma)  
-**Category:** rag-knowledge-systems / vector-databases  
-**Dossier status:** Preliminary README review only.
-
-## What it does
- Docs Homepage pip install chromadb # python client Our hosted service, Chroma Cloud, powers serverless vector, hybrid, and full-text search. It's extremely fast, cost-effective, scalable and painless. Create a DB and try it out in under 30 seconds with $5 of free credits. The core API is only 4 functions (run our [💡 Google Colab](https://colab.research.google.com/drive/1QEzFyqnoFxq7LUGyP1vzR4iLt9PpCDXv?usp=sharing)):
-
-## Core features
-- **for javascript, npm install chromadb!** — README section; functionality needs deeper verification.
-- **for client-server mode, chroma run --path /chroma_db_path** — README section; functionality needs deeper verification.
-- **Chroma Cloud** — README section; functionality needs deeper verification.
-- **API** — README section; functionality needs deeper verification.
-- **setup Chroma in-memory, for easy prototyping. Can add persistence easily!** — README section; functionality needs deeper verification.
-- **Create collection. get_collection, get_or_create_collection, delete_collection also available!** — README section; functionality needs deeper verification.
-- **Add docs to the collection. Can also update and delete. Row-based API coming soon!** — README section; functionality needs deeper verification.
-- **Query/search 2 most similar results. You can also .get by id** — README section; functionality needs deeper verification.
-- **Get involved** — README section; functionality needs deeper verification.
-- **License** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/chroma-core/chroma](https://github.com/chroma-core/chroma)  
+**Category:** RAG and knowledge systems / embedding and vector database  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Python/Rust codebase, API model, package metadata and license. No collection, embedding function or persistence workload was run.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Python, JavaScript, Go, Java, Chroma.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README describes a project in this category; use it as a candidate for the workflows explained above, subject to license, maintenance and integration checks.
+- **Python package:** `chromadb`, with dynamic version metadata and Python 3.9+.
+- **Native implementation:** Rust workspace with a Python binding built using Maturin/PyO3.
+- **Python dependencies:** Pydantic, NumPy, ONNX Runtime, tokenizers, Uvicorn, gRPC, OpenTelemetry, HTTPX and related API/runtime packages.
+- **Rust components:** Indexing, storage, log, system, query, WAL, cache and API-related crates.
+- **Interfaces:** Python and JavaScript clients; embedded/in-memory and client-server usage paths are shown in the README.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/chroma-core/chroma/blob/HEAD/README.md)
-- README length retrieved: 3267 characters
-- Headings sampled: for javascript, npm install chromadb!; for client-server mode, chroma run --path /chroma_db_path; Chroma Cloud; API; setup Chroma in-memory, for easy prototyping. Can add persistence easily!; Create collection. get_collection, get_or_create_collection, delete_collection also available!; Add docs to the collection. Can also update and delete. Row-based API coming soon!; Query/search 2 most similar results. You can also .get by id; Get involved; License
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Provides a database abstraction for storing documents, metadata and embeddings in collections.
+- Supports adding, updating, deleting and retrieving records by ID.
+- Provides similarity search over query text or caller-supplied embeddings.
+- README says Chroma can handle tokenization, embedding and indexing automatically, while also allowing custom embeddings.
+- Supports metadata and document-content filters.
+- Can be used in-memory for prototyping, with persistent storage or through a local server/client-server mode.
+- Chroma Cloud is described separately as a hosted vector, hybrid and full-text search service.
+
+## Why and how it is useful
+
+Chroma is useful for building RAG prototypes and applications that need to store document chunks and retrieve semantically similar content. Its simple collection API and optional integrated embedding path reduce initial setup, while custom embeddings and client-server mode allow teams to adapt the retrieval layer as their system grows.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/chroma-core/chroma/blob/main/README.md)
+- [Python package metadata](https://github.com/chroma-core/chroma/blob/main/pyproject.toml)
+- [Rust workspace](https://github.com/chroma-core/chroma/blob/main/Cargo.toml)
+- [LICENSE](https://github.com/chroma-core/chroma/blob/main/LICENSE)
+- [Official documentation](https://docs.trychroma.com/)
+- Verified: Python floor, package/runtime dependencies, Rust workspace, Maturin/PyO3 build, collection API and Apache-2.0 license.
+- **Deployment caveat:** In-memory local use, persistent single-node use, self-hosted server mode and Chroma Cloud are distinct deployment models. Select and secure the intended mode before relying on it in production.
+- **Embedding caveat:** Automatic embedding depends on the configured embedding function/model and its runtime dependencies. Custom embeddings must use compatible dimensions and distance semantics.
+- Not verified: vector recall, persistence guarantees, concurrency behavior, multi-node scalability, performance or production security.
