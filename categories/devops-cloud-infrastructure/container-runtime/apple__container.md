@@ -3,40 +3,48 @@ repository: apple/container
 url: https://github.com/apple/container
 category: devops-cloud-infrastructure
 subcategory: container-runtime
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, Package.swift, Apache-2.0 LICENSE and macOS/Apple Silicon requirements inspected
 ---
+
 # apple/container
 
-**Repository:** [apple/container](https://github.com/apple/container)  
-**Category:** devops-cloud-infrastructure / container-runtime  
-**Dossier status:** Preliminary README review only.
-
-## What it does
- &nbsp;container `container` is a tool that you can use to create and run Linux containers as lightweight virtual machines on your Mac. It's written in Swift, and optimized for Apple silicon. The tool consumes and produces [OCI-compatible container images](https://github.com/opencontainers/image-spec), so you can pull and run images from any standard container registry. You can push images that you build to those registries as well, and run the images in any other OCI-compatible application. `container` uses the [Containerization](https://github.com/apple/containerization) Swift package for low-level container, image, and process management. You need a Mac with Apple silicon to run `container`. To build it, see the [BUILDING](./BUILDING.md) document.
-
-## Core features
-- **Get started** — README section; implementation details require deeper verification.
-- **Requirements** — README section; implementation details require deeper verification.
-- **Initial install** — README section; implementation details require deeper verification.
-- **Run your first container** — README section; implementation details require deeper verification.
-- **Upgrade or downgrade** — README section; implementation details require deeper verification.
-- **Uninstall** — README section; implementation details require deeper verification.
-- **Next steps** — README section; implementation details require deeper verification.
-- **Contributing** — README section; implementation details require deeper verification.
-- **Project Status** — README section; implementation details require deeper verification.
+**GitHub:** [https://github.com/apple/container](https://github.com/apple/container)  
+**Category:** DevOps, cloud and infrastructure / lightweight Linux container VMs for macOS  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Swift package layout, platform requirements, OCI image workflow and license. No macOS VM, container image or CLI command was run.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Go, C, Linux, OCI, Bash, AI.
-- These are README keyword matches, not verified direct dependencies or a complete implementation stack.
 
-## Why / how it is useful
-Potentially useful for infrastructure, observability, networking, container management or defensive security workflows in the subcategory above. Review operational requirements and security posture before deployment.
+- **Primary language:** Swift; `Package.swift` declares Swift tools version 6.2.
+- **Platform:** macOS on Apple silicon; upstream README says the runtime is designed for macOS 26 or later.
+- **Container model:** Linux containers run inside lightweight virtual machines on the Mac.
+- **Image compatibility:** Consumes and produces OCI-compatible container images and works with standard container registries.
+- **Low-level runtime:** Uses Apple's [Containerization](https://github.com/apple/containerization) Swift package for container, image and process management.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/apple/container/blob/HEAD/README.md)
-- README length: 5455 characters
-- Headings sampled: Get started; Requirements; Initial install; Run your first container; Upgrade or downgrade; Uninstall; Next steps; Contributing; Project Status
+## Core features
 
-## Verification limits
-No manifests, source code, deployments, scans, benchmarks, tests or license text were independently validated in this preliminary record.
+- Creates and runs Linux containers as lightweight virtual machines on Apple silicon Macs.
+- Pulls and runs OCI-compatible images from standard registries.
+- Builds container images and can push them to registries.
+- Provides a CLI and system service for managing container execution.
+- Offers APIs and Swift packages for container commands, image management, networking, clusters, logging, persistence and runtime clients.
+- Supports tutorial workflows for building and publishing container images.
+
+## Why and how it is useful
+
+Apple's `container` is useful for developers who need Linux container workflows on Apple silicon Macs while retaining a VM isolation boundary. It can serve as a local development alternative to traditional Docker Desktop/daemon-based setups for the supported macOS platform, especially when OCI image compatibility is important.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/apple/container/blob/main/README.md)
+- [Swift package manifest](https://github.com/apple/container/blob/main/Package.swift)
+- [LICENSE](https://github.com/apple/container/blob/main/LICENSE)
+- [BUILDING guide](https://github.com/apple/container/blob/main/BUILDING.md)
+- Verified: Swift tools version, package products, Containerization dependency, OCI image support, Apple silicon requirement and Apache-2.0 license.
+- **Platform caveat:** The README explicitly requires a Mac with Apple silicon and says the runtime is designed for macOS 26 or later; older macOS versions are not supported by maintainers. The Package.swift deployment platform declaration alone should not be used to infer the full runtime support matrix.
+- **Product boundary:** This is not a general Linux container runtime for arbitrary hosts. On macOS it manages Linux VMs, so its behavior and resource model differ from a native Linux Podman/Docker engine.
+- Not verified: build success, VM isolation, networking, filesystem sharing, performance, image build behavior or compatibility with a particular Mac.
