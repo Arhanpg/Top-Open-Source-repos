@@ -7,50 +7,46 @@ subcategory: ros-navigation
 source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
 audit_status: batch2_verified
 audit_date: 2026-12-04
-verification_scope: Canonical repository README, LICENSE, nav2_bt_navigator/package.xml, nav2_controller/package.xml and nav2_bringup/package.xml inspected
+verification_scope: Canonical repository README, package.xml for nav2_bringup, root LICENSE and package/module inventory inspected
 ---
 
 # ros-navigation/navigation2
 
 **Current canonical repository:** [https://github.com/ros-navigation/navigation2](https://github.com/ros-navigation/navigation2)  
-**Original catalogue candidate:** ros-planning/navigation2  
-**Category:** Robotics, embedded systems and IoT / ROS 2 mobile robot navigation stack  
-**Default branch:** main  
-**Audit status:** Manual static review after the repository path/organization moved. Package manifests and the root license map were inspected; no ROS 2 workspace, map, robot or navigation stack was built or launched.
+**Original catalogue candidate:** `ros-planning/navigation2`  
+**Category:** Robotics, embedded systems and IoT / ROS 2 navigation stack  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the current ROS Navigation 2 repository, package layout and package-specific licensing. No ROS workspace was built and no robot navigation stack was launched.
 
 ## Technology stack
 
-- **Middleware:** ROS 2 with a multi-package ament/CMake workspace.
-- **Languages:** Primarily C++ with ROS 2 nodes, plugins, configuration and launch files; related packages and tools include Python.
-- **Core dependencies/interfaces:** ROS 2 client libraries, lifecycle nodes, TF, geometry/nav messages, pluginlib and BehaviorTree.CPP integration.
-- **Core packages:** AMCL/localization, behavior tree navigator, controllers, costmaps, planners, smoother, map server, waypoint follower, velocity smoother and docking.
-- **Simulation/bringup:** Bring-up packages and configurations integrate Nav2 with ROS 2 simulation and robot stacks.
-- **License:** Per-package/per-file. Root LICENSE lists LGPL-2.1-or-later, Apache-2.0 and BSD-3-Clause combinations; unmarked files default to Apache-2.0. Check each package.xml and file header.
+- **Middleware:** ROS 2 with ament/colcon package structure.
+- **Languages/build:** C++ and Python ROS packages; package metadata declares `ament_cmake` and ROS package dependencies.
+- **Architecture:** Multiple composable packages including bringup, behavior-tree navigator, controller, planner, costmap, map server, lifecycle manager, velocity smoother, waypoint follower, docking and RViz plugins.
+- **Plugin model:** Navigation behaviors, controllers, planners and other capabilities are extensible through ROS 2 plugin interfaces, with tutorials and API documentation linked from the README.
+- **Distribution:** ROS distribution support and source/binary build status are documented on the project site.
+- **License:** Mixed package-level licensing: Apache-2.0, LGPL-2.1-or-later, BSD-3-Clause and combinations. The root LICENSE says unmarked files default to Apache-2.0 and directs users to each package.xml for its exact license.
 
 ## Core features
 
-- Provides autonomous navigation capabilities for ROS 2 mobile robots.
-- Uses global and local planners, controller plugins and layered costmaps to generate and track paths.
-- Supports localization through AMCL and integrates with robot TF and sensor topics.
-- Uses behavior trees to orchestrate navigation tasks and recovery behaviors.
-- Includes waypoint following, route support, collision monitoring, velocity smoothing and docking packages.
-- Provides configurable plugins and bring-up launch files for different robot platforms.
+- Provides the ROS 2 navigation system for autonomous mobile robots.
+- Organizes mapping/localization inputs, costmaps, path planning, motion control, behavior trees, recovery behaviors and lifecycle-managed bringup across dedicated packages.
+- Includes multiple controller/planner packages, waypoint following, velocity smoothing, collision monitoring and docking functionality in the source tree.
+- Provides tutorials, configuration guides, plugin references, migration guides, API documentation and Docker/build instructions through its README.
+- Supports multiple ROS distributions, with current source/binary build status linked from the README.
 
 ## Why and how it is useful
 
-Nav2 is useful for building autonomous mobile robots that need to localize, plan paths, avoid obstacles and execute navigation tasks using ROS 2. Its plugin and behavior-tree architecture lets developers select planners, controllers and recovery behaviors for the robot and environment, rather than implementing the complete navigation stack themselves.
+Nav2 is useful for building autonomous mobile robots that need reusable ROS 2 navigation infrastructure. It provides a modular stack for turning maps, localization and goal requests into paths and controller commands, while allowing teams to select or implement planner/controller/behavior plugins for their robot and environment.
 
 ## Evidence and verification status
 
 - [Canonical upstream README](https://github.com/ros-navigation/navigation2/blob/main/README.md)
-- [Root LICENSE map](https://github.com/ros-navigation/navigation2/blob/main/LICENSE)
-- [BT Navigator package manifest](https://github.com/ros-navigation/navigation2/blob/main/nav2_bt_navigator/package.xml)
-- [Controller package manifest](https://github.com/ros-navigation/navigation2/blob/main/nav2_controller/package.xml)
-- [Bringup package manifest](https://github.com/ros-navigation/navigation2/blob/main/nav2_bringup/package.xml)
-- [Official documentation](https://docs.nav2.org/)
-- Verified: canonical repository identity, package families, ROS 2 build system and package-specific license declarations.
-- **Repository transfer caveat:** The original ros-planning/navigation2 path redirects to the current ros-navigation/navigation2 organization. The dossier preserves the original path in frontmatter while using the canonical location.
-- **License caveat:** The root license file explicitly lists multiple licenses. The inspected core package manifests declare Apache-2.0, but every Nav2 package/source file should be checked individually before reuse or redistribution.
-- **Platform caveat:** Nav2 is tied to ROS 2 distributions and their package/dependency versions. Select a supported ROS distribution and matching Nav2 release; the main branch is development source.
-- **Safety caveat:** Autonomous navigation is safety-relevant. Validate robot footprint, sensor frames, costmaps, velocity limits, stopping behavior and recovery configuration on the target platform in a controlled environment.
-- Not verified: map localization quality, planner/controller behavior, obstacle avoidance, ROS distribution compatibility, multi-robot operation or physical navigation safety.
+- [Root license map](https://github.com/ros-navigation/navigation2/blob/main/LICENSE)
+- [nav2_bringup package metadata](https://github.com/ros-navigation/navigation2/blob/main/nav2_bringup/package.xml)
+- [Navigation 2 documentation](https://docs.nav2.org/)
+- Verified: current canonical organization, package/module inventory, ROS 2 build metadata, build/docs entry points and package-level license scheme.
+- **Repository identity caveat:** The original `ros-planning/navigation2` address now redirects to the canonical `ros-navigation/navigation2` repository. The dossier keeps the legacy slug for Batch 1 traceability.
+- **License caveat:** Do not assume every package uses Apache-2.0. Review the package.xml for the exact Nav2 package being copied or redistributed.
+- **Robot-safety caveat:** Navigation output is not by itself a complete functional-safety system. Validate stopping distances, sensor-failure handling, costmap behavior, controller limits, emergency-stop paths and hardware interlocks for the target robot.
+- Not verified: build, ROS distribution compatibility, robot-specific tuning, navigation success rate, obstacle avoidance, dynamic environments, docking accuracy or production safety.
