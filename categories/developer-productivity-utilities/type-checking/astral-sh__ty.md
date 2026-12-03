@@ -3,39 +3,47 @@ repository: astral-sh/ty
 url: https://github.com/astral-sh/ty
 category: developer-productivity-utilities
 subcategory: type-checking
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, MIT LICENSE and supported language-server/editor documentation inspected
 ---
+
 # astral-sh/ty
 
-**Repository:** [astral-sh/ty](https://github.com/astral-sh/ty)  
-**Category:** developer-productivity-utilities / type-checking  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-An extremely fast Python type checker and language server, written in Rust. ty is backed by [Astral](https://astral.sh), the creators of - 10x - 100x faster than mypy and Pyright - Comprehensive [diagnostics](https://docs.astral.sh/ty/features/diagnostics/) with rich contextual information - Configurable [rule levels](https://docs.astral.sh/ty/rules/), [per-file overrides](https://docs.astral.sh/ty/reference/configuration/#overrides), [suppression comments](https://docs.astral.sh/ty/suppression/), and first-class project support
-
-## Core features
-- **ty** — README section; functionality needs deeper verification.
-- **Highlights** — README section; functionality needs deeper verification.
-- **Getting started** — README section; functionality needs deeper verification.
-- **Installation** — README section; functionality needs deeper verification.
-- **Getting help** — README section; functionality needs deeper verification.
-- **Contributing** — README section; functionality needs deeper verification.
-- **FAQ** — README section; functionality needs deeper verification.
-- **License** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/astral-sh/ty](https://github.com/astral-sh/ty)  
+**Category:** Developer productivity and utilities / Python type checker and language server  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Rust-based type checker, diagnostics, editor/LSP features and license. No Python project was type-checked and no editor session was run.
 
 ## Technology stack
-- Technologies/tools mentioned by README: Python, Go, Rust, C, Ruff, Mypy, Pyright, Ty, JSON, Git, Shell.
-- These are README keyword matches; confirm actual implementation and direct dependencies from manifests.
 
-## Why / how it is useful
-Potentially useful for developer workflows in the category above, such as code quality, terminal navigation, supply-chain integrity or secrets management. Evaluate workflow fit and maintenance before adopting.
+- **Implementation:** Rust.
+- **Target language:** Python.
+- **Interfaces:** CLI checker, editor language server and browser playground.
+- **Editor integrations:** README links to VS Code, PyCharm, Neovim and other editors.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/astral-sh/ty/blob/HEAD/README.md)
-- README length: 5244 characters
-- Headings sampled: ty; Highlights; Getting started; Installation; Getting help; Contributing; FAQ; License
+## Core features
 
-## Verification limits
-No manifests, source, tests, benchmark or security checks were independently validated in this preliminary record.
+- Performs static type checking on Python projects.
+- Provides contextual diagnostics, configurable rule levels, per-file overrides and suppression comments.
+- Supports partially typed code and redeclarations to ease adoption in existing projects.
+- Provides a language server with navigation, completion, code actions, auto-imports, inlay hints and hover documentation.
+- Uses incremental analysis to update editor feedback as files change.
+- Includes advanced typing features such as intersection types, type narrowing and reachability-based analysis.
+
+## Why and how it is useful
+
+ty is useful for Python teams that want static type checking and IDE feedback as part of everyday development. Its language-server design brings diagnostics and navigation directly into the editor, while project-level checks can be added to CI.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/astral-sh/ty/blob/main/README.md)
+- [MIT LICENSE](https://github.com/astral-sh/ty/blob/main/LICENSE)
+- [Official documentation](https://docs.astral.sh/ty/)
+- [Editor integration guide](https://docs.astral.sh/ty/editors/)
+- Verified: Rust implementation, Python type-checking scope, language-server/editor capabilities, type-system feature descriptions and MIT license.
+- **Performance caveat:** README advertises 10x–100x speed over mypy and Pyright. These are project claims and depend on repository size, cache state, configuration and hardware; no benchmark was reproduced here.
+- **Maturity caveat:** ty is a newer type checker with an evolving type system and configuration surface. Validate its diagnostics against the project's expected typing semantics before replacing an established checker.
+- Not verified: diagnostic soundness, type-system compatibility, editor performance, benchmark claims or CI behavior.
