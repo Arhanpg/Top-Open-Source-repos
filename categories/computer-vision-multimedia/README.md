@@ -2,18 +2,19 @@
 
 **Repositories in this category:** 8  
 **Static report-audited dossiers:** 1  
-**Preliminary README reviews:** 7  
+**Batch 2 manually verified:** 7  
+**README-only reviews:** 0  
 **README pending:** 0
 
-Each repository has an individual Markdown dossier. The dossier status reflects the evidence level imported from Batch 1; preliminary README review is not a full source-code audit.
+Each repository has an individual Markdown dossier. The one Batch 1 static report-audited dossier remains unchanged. The other seven candidates now have manual Batch 2 reviews using upstream README, package/build metadata and license evidence where available. These are static reviews; no CV model, media download, renderer or video workflow was executed.
 
 | Repository | Subcategory | Status |
 |---|---|---|
-| [opencv/opencv](computer-vision/opencv__opencv.md) | computer-vision | Preliminary README review |
-| [sparkjsdev/spark](gaussian-splatting/sparkjsdev__spark.md) | gaussian-splatting | Preliminary README review |
-| [yt-dlp/yt-dlp](media-downloading/yt-dlp__yt-dlp.md) | media-downloading | Preliminary README review |
-| [paddlepaddle/paddleocr](ocr/paddlepaddle__paddleocr.md) | ocr | Preliminary README review |
-| [project-anuvaad/anuvaad-ocr-model](ocr/project-anuvaad__anuvaad-ocr-model.md) | ocr | Preliminary README review |
-| [openmontageinc/openmontage](video-editing/openmontageinc__openmontage.md) | video-editing | Preliminary README review |
+| [opencv/opencv](computer-vision/opencv__opencv.md) | computer-vision | Batch 2 manual audit (5.x branch) |
+| [sparkjsdev/spark](gaussian-splatting/sparkjsdev__spark.md) | gaussian-splatting | Batch 2 manual audit |
+| [yt-dlp/yt-dlp](media-downloading/yt-dlp__yt-dlp.md) | media-downloading | Batch 2 manual audit (Unlicense) |
+| [paddlepaddle/paddleocr](ocr/paddlepaddle__paddleocr.md) | ocr | Batch 2 manual audit |
+| [project-anuvaad/anuvaad-ocr-model](ocr/project-anuvaad__anuvaad-ocr-model.md) | ocr | Batch 2 manual audit (model links) |
+| [openmontageinc/openmontage](video-editing/openmontageinc__openmontage.md) | video-editing | Batch 2 manual audit (AGPL-3.0) |
 | [zhouxiaoka/autoclip](video-editing/zhouxiaoka__autoclip.md) | video-editing | Static report audit (55) |
-| [m87-labs/moondream](vision-language-models/m87-labs__moondream.md) | vision-language-models | Preliminary README review |
+| [m87-labs/moondream](vision-language-models/m87-labs__moondream.md) | vision-language-models | Batch 2 manual audit |
