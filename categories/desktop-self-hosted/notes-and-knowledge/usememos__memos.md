@@ -3,40 +3,48 @@ repository: usememos/memos
 url: https://github.com/usememos/memos
 category: desktop-self-hosted
 subcategory: notes-and-knowledge
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, go.mod, MIT LICENSE and deployment model inspected
 ---
+
 # usememos/memos
 
-**Repository:** [usememos/memos](https://github.com/usememos/memos)  
-**Category:** desktop-self-hosted / notes-and-knowledge  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-> ✨ Featured sponsor: [CodeRabbit — Industry-leading AI code reviews](https://coderabbit.link/usememos). Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share. Memos is an open-source, self-hosted note-taking app for your everyday thoughts. - **Everyday writing.** A single sentence can be a whole memo, or you can take your time with a longer entry, using Markdown to give your words more structure. - **A personal timeline.** Each memo stays with the day you wrote it, bringing your thoughts together in a timeline you can look back through. Tags connect related thoughts across those days, making it easy to pick up a topic again or find something you remember writing.
-
-## Core features
-- **Simple note-taking for your everyday thoughts.** — README section; detailed behaviour requires deeper verification.
-- **About Memos** — README section; detailed behaviour requires deeper verification.
-- **Quick start** — README section; detailed behaviour requires deeper verification.
-- **Upgrading** — README section; detailed behaviour requires deeper verification.
-- **Around Memos** — README section; detailed behaviour requires deeper verification.
-- **Sponsors** — README section; detailed behaviour requires deeper verification.
-- **Help and contributing** — README section; detailed behaviour requires deeper verification.
-- **Star History** — README section; detailed behaviour requires deeper verification.
-- **License** — README section; detailed behaviour requires deeper verification.
+**GitHub:** [https://github.com/usememos/memos](https://github.com/usememos/memos)  
+**Category:** Desktop and self-hosted software / personal note-taking and knowledge management  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the self-hosted notes application, Go dependency manifest and license. No Memos instance or synchronization workflow was deployed.
 
 ## Technology stack
-- Technologies/platforms mentioned by README: Go, C, Docker, Docker Compose, Kubernetes, Self-hosted.
-- Keyword matches only; verify actual implementation and direct dependencies in manifests.
 
-## Why / how it is useful
-Potentially useful as a self-hosted application, desktop service or productivity replacement in its category. Evaluate operational requirements, data portability, authentication, backups and license before deployment.
+- **Language/runtime:** Go 1.27.4 in the inspected `go.mod`.
+- **Backend:** Go application with database adapters for SQLite, PostgreSQL and MySQL.
+- **Frontend:** Web application with Markdown editing and timeline interface.
+- **Integrations:** S3-compatible object storage, OAuth/JWT, OpenAI/Anthropic/Google GenAI SDKs and an MCP SDK appear in the dependency manifest.
+- **Deployment:** Docker image and Docker Compose/Kubernetes/binary installation paths are documented.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/usememos/memos/blob/HEAD/README.md)
-- README length: 6414 characters
-- Headings sampled: Simple note-taking for your everyday thoughts.; About Memos; Quick start; Upgrading; Around Memos; Sponsors; Help and contributing; Star History; License
+## Core features
 
-## Verification limits
-No builds, deployments, backups, multi-user tests, platform checks, security review or license-file inspection were independently performed for this preliminary record.
+- Self-hosted note-taking app for short memos and longer Markdown entries.
+- Organizes notes in a personal timeline and links related memos through tags.
+- Supports private and shared notes, including controlled public sharing.
+- Stores its data on the user's own server; README identifies the persistent data directory for backup.
+- Offers a minimal interface and deployment choices ranging from Docker to Kubernetes/plain binary.
+- Current source includes connectors for databases, object storage and AI/MCP integrations.
+
+## Why and how it is useful
+
+Memos is useful for lightweight personal or team knowledge capture when users want a simple timeline rather than a complex workspace/wiki. Its self-hosted model gives the operator control over the data location and backup process.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/usememos/memos/blob/main/README.md)
+- [Go module](https://github.com/usememos/memos/blob/main/go.mod)
+- [MIT LICENSE](https://github.com/usememos/memos/blob/main/LICENSE)
+- [Deployment documentation](https://usememos.com/docs/deploy)
+- Verified: Go version, database/object-storage/AI SDK dependencies, Docker quick start, personal timeline/sharing features and MIT license.
+- **Data ownership caveat:** Self-hosting moves responsibility for backups, updates, access control and storage security to the operator. The README highlights the persistent data directory as the key backup location.
+- **Privacy caveat:** Optional AI integrations and external object storage can move content or metadata outside the local instance. Review enabled providers and configuration before storing sensitive notes.
+- Not verified: backup/restore, access control, synchronization, data export, AI feature behavior or production security.
