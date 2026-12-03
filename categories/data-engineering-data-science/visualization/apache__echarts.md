@@ -3,48 +3,48 @@ repository: apache/echarts
 url: https://github.com/apache/echarts
 category: data-engineering-data-science
 subcategory: visualization
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, package.json, Apache LICENSE and build/test scripts inspected
 ---
+
 # apache/echarts
 
-**Repository:** [apache/echarts](https://github.com/apache/echarts)  
-**Category:** data-engineering-data-science / visualization  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
-Apache ECharts is a free, powerful charting and visualization library offering easy ways to add intuitive, interactive, and highly customizable charts to your commercial products. It is written in pure JavaScript and based on <a href="https://github.com/ecomfe/zrender">zrender</a>, which is a whole new lightweight canvas library. **[中文官网](https://echarts.apache.org/zh/index.html)** | **[ENGLISH HOMEPAGE](https://echarts.apache.org/en/index.html)** You may choose one of the following methods: + Download from the [official website](https://echarts.apache.org/download.html) + `npm install echarts --save`
-
-## Core features
-- **Apache ECharts** — README section; functionality requires deeper verification.
-- **Get Apache ECharts** — README section; functionality requires deeper verification.
-- **Docs** — README section; functionality requires deeper verification.
-- **Get Help** — README section; functionality requires deeper verification.
-- **Build** — README section; functionality requires deeper verification.
-- **Install the dependencies from NPM:** — README section; functionality requires deeper verification.
-- **Rebuild source code immediately in watch mode when changing the source code.** — README section; functionality requires deeper verification.
-- **It opens the `./test` directory, and you may open `-cases.html` to get the list** — README section; functionality requires deeper verification.
-- **of all test cases.** — README section; functionality requires deeper verification.
-- **If you wish to create a test case, run `npm run mktest:help` to learn more.** — README section; functionality requires deeper verification.
-- **Check the correctness of TypeScript code.** — README section; functionality requires deeper verification.
-- **If intending to build and get all types of the "production" files:** — README section; functionality requires deeper verification.
-- **Contribution** — README section; functionality requires deeper verification.
-- **Resources** — README section; functionality requires deeper verification.
-- **Awesome ECharts** — README section; functionality requires deeper verification.
-- **Extensions** — README section; functionality requires deeper verification.
+**GitHub:** [https://github.com/apache/echarts](https://github.com/apache/echarts)  
+**Category:** Data engineering and data science / JavaScript data visualization  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the charting library, npm package metadata, render/build configuration and license. No chart bundle, SSR render or browser visual test was run.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: TypeScript, JavaScript, Go, Java, Vue.
-- Keyword matches only; verify direct dependencies from manifests.
 
-## Why / how it is useful
-A candidate for engineering workflows in this category. Usefulness should be assessed against model/data formats, performance, deployment constraints, language coverage and license.
+- **Language:** JavaScript/TypeScript with TypeScript declaration output.
+- **Rendering layer:** Apache ECharts is built on `zrender`, a lightweight rendering library; package metadata declares `zrender` 6.1.0.
+- **Distribution:** npm package `echarts`, version 6.1.0 in the inspected manifest.
+- **Rendering modes:** Canvas and SVG are listed in the package keywords/README ecosystem.
+- **Build/test:** Node.js build scripts, Jest unit tests, visual tests, TypeScript checks and ESLint.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/apache/echarts/blob/HEAD/README.md)
-- README length retrieved: 4162 characters
-- Headings sampled: Apache ECharts; Get Apache ECharts; Docs; Get Help; Build; Install the dependencies from NPM:; Rebuild source code immediately in watch mode when changing the source code.; It opens the `./test` directory, and you may open `-cases.html` to get the list; of all test cases.; If you wish to create a test case, run `npm run mktest:help` to learn more.; Check the correctness of TypeScript code.; If intending to build and get all types of the "production" files:
+## Core features
 
-## Verification limits
-No build manifests, source code, benchmarks, tests, runtime or license text were independently reviewed in this preliminary record.
+- Provides interactive, customizable charts and data visualizations for browser applications.
+- Offers chart configuration through a declarative options object and supports dynamic data updates.
+- Supports a broad collection of visualization types, from standard charts to specialized and geospatial visualizations.
+- Provides browser and CDN distribution through npm and prebuilt bundles.
+- Includes extension, theme, localization, server-side rendering and visual-test infrastructure in the repository.
+- Supports both lightweight Canvas/SVG-based rendering paths through the underlying renderer.
+
+## Why and how it is useful
+
+Apache ECharts is useful for dashboards, analytics interfaces and data-rich web applications that need interactive visualizations without building chart rendering from scratch. It provides a broad chart catalogue and a customizable option model, while keeping rendering and chart logic in a reusable JavaScript library.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/apache/echarts/blob/master/README.md)
+- [npm package manifest](https://github.com/apache/echarts/blob/master/package.json)
+- [LICENSE](https://github.com/apache/echarts/blob/master/LICENSE)
+- [Official handbook](https://echarts.apache.org/handbook/en/get-started/)
+- Verified: package name/version, dependency on zrender, README functionality, build/test scripts and Apache-2.0 license.
+- **Version caveat:** The inspected package manifest declares ECharts 6.1.0 and zrender 6.1.0. Use the package's release-specific docs and avoid mixing source files with artifacts from a different major version.
+- **Rendering caveat:** Canvas/SVG rendering and server-side rendering have different browser/runtime requirements. Validate the selected renderer and SSR path in the target application.
+- Not verified: browser compatibility, chart accessibility, visual fidelity, large-data performance, SSR correctness or production deployment.
