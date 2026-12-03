@@ -3,39 +3,46 @@ repository: ecosyste-ms/packages
 url: https://github.com/ecosyste-ms/packages
 category: developer-productivity-utilities
 subcategory: package-metadata
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, Gemfile, AGPL-3.0 LICENSE and data-license statement inspected
 ---
+
 # ecosyste-ms/packages
 
-**Repository:** [ecosyste-ms/packages](https://github.com/ecosyste-ms/packages)  
-**Category:** developer-productivity-utilities / package-metadata  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-An open API service providing package, version and dependency metadata of many open source software ecosystems and registries. This project is part of [Ecosyste.ms](https://ecosyste.ms): Tools and open datasets to support, sustain, and secure critical digital infrastructure. Documentation for the REST API is available here: [https://packages.ecosyste.ms/docs](https://packages.ecosyste.ms/docs) The default rate limit for the API is 5000/req per hour based on your IP address, get in contact if you need to to increase your rate limit. For development and deployment documentation, check out [DEVELOPMENT.md](DEVELOPMENT.md)
-
-## Core features
-- **[Ecosyste.ms: Packages](https://packages.ecosyste.ms)** — README section; details need deeper verification.
-- **API** — README section; details need deeper verification.
-- **Development** — README section; details need deeper verification.
-- **Contribute** — README section; details need deeper verification.
-- **Note on Patches/Pull Requests** — README section; details need deeper verification.
-- **Vulnerability disclosure** — README section; details need deeper verification.
-- **Code of Conduct** — README section; details need deeper verification.
-- **Copyright** — README section; details need deeper verification.
+**GitHub:** [https://github.com/ecosyste-ms/packages](https://github.com/ecosyste-ms/packages)  
+**Category:** Developer productivity and utilities / package and dependency metadata API  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Rails API, package/registry integration dependencies and code/data licensing. No package-registry crawl, API request or local deployment was run.
 
 ## Technology stack
-- Technologies/tools mentioned by README: C, API.
-- These are README keyword matches only; inspect manifests and source before treating them as the full implementation stack.
 
-## Why / how it is useful
-Potentially useful as a developer utility, terminal environment, API client or open-source ecosystem metadata tool. Evaluate platform fit, integrations and maintenance before adopting.
+- **Language/framework:** Ruby 4.0.10 and Rails 8.1.1 in the inspected Gemfile.
+- **Database/background jobs:** PostgreSQL, SQLite for selected workflows, Redis and Sidekiq.
+- **Package ecosystem parsing:** Dependencies include Bibliothecary, SPDX, semantic version parsing, package URL and registry-related tooling.
+- **API:** REST API with OpenAPI/Swagger documentation.
+- **License:** AGPL-3.0 for the code; API data is separately licensed CC BY-SA 4.0 according to the README.
 
-## Evidence
-- [Upstream README](https://github.com/ecosyste-ms/packages/blob/HEAD/README.md)
-- README length: 2496 characters
-- Headings sampled: [Ecosyste.ms: Packages](https://packages.ecosyste.ms); API; Development; Contribute; Note on Patches/Pull Requests; Vulnerability disclosure; Code of Conduct; Copyright
+## Core features
 
-## Verification limits
-No manifests, source code, binaries, platform compatibility, benchmarks, tests or license text were independently validated in this preliminary record.
+- Provides package, version and dependency metadata across open-source ecosystems and registries.
+- Exposes package records and dependency relationships through a hosted API.
+- Supports ecosystem-specific parsing and resolution through a collection of package/registry libraries.
+- Provides documentation and example integrations for querying package metadata.
+- Is part of the wider Ecosyste.ms services for open-source infrastructure analysis.
+
+## Why and how it is useful
+
+The packages API is useful for software supply-chain analysis, dependency discovery, package comparison and research into open-source registries. It can be combined with the Ecosyste.ms repositories API to connect package information with source repository metadata.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/ecosyste-ms/packages/blob/main/README.md)
+- [Gemfile](https://github.com/ecosyste-ms/packages/blob/main/Gemfile)
+- [AGPL-3.0 LICENSE](https://github.com/ecosyste-ms/packages/blob/main/LICENSE)
+- [REST API documentation](https://packages.ecosyste.ms/docs)
+- Verified: Rails/Ruby dependencies, package/registry metadata focus, hosted API boundary and separate code/data licensing statement.
+- **Critical license caveat:** README says source code is AGPL-3.0 while API data is CC BY-SA 4.0. Preserve attribution and review share-alike terms when reusing datasets; separately review AGPL obligations for modified service code.
+- **Coverage caveat:** Registry availability, metadata completeness and update cadence depend on the service's collectors and external registry APIs. No package count or completeness claim was independently measured.
+- Not verified: registry coverage, package/version normalization, dependency accuracy, API latency, data freshness or production deployment.
