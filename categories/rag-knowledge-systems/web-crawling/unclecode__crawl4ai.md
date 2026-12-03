@@ -3,49 +3,49 @@ repository: unclecode/crawl4ai
 url: https://github.com/unclecode/crawl4ai
 category: rag-knowledge-systems
 subcategory: web-crawling
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, pyproject.toml and Apache-2.0 LICENSE inspected
 ---
+
 # unclecode/crawl4ai
 
-**Repository:** [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai)  
-**Category:** rag-knowledge-systems / web-crawling  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-**Crawl4AI Cloud is a hosted web scraping, extraction, and search API for AI agents and data pipelines.** Turn pages into clean Markdown for RAG, extract structured JSON, or search the live web with one API key. Crawl4AI runs the browsers and manages the proxies. **[Get a free API key](https://crawl4ai.com/signin/?ref=readme)** · 1,000 free credits every month. No credit card required. This repository is home to the Apache-2.0 crawler that powers Crawl4AI Cloud. [Run it yourself](#run-crawl4ai-yourself) with Python or Docker. Hosted API base URL: `https://api.crawl4ai.com`. Set `CRAWL4AI_KEY` to your API key, then scrape a page as Markdown:
-
-## Core features
-- **Cloud quickstart** — README section; functionality needs deeper verification.
-- **Hacker News** — README section; functionality needs deeper verification.
-- **Run Crawl4AI yourself** — README section; functionality needs deeper verification.
-- **Which one?** — README section; functionality needs deeper verification.
-- **✨ Features** — README section; functionality needs deeper verification.
-- **🛠️ Installation** — README section; functionality needs deeper verification.
-- **A page as Markdown** — README section; functionality needs deeper verification.
-- **Deep crawl, breadth first, at most 10 pages** — README section; functionality needs deeper verification.
-- **Ask a question about a page (needs an LLM key: crwl config)** — README section; functionality needs deeper verification.
-- **🔬 Advanced usage examples** — README section; functionality needs deeper verification.
-- **📖 Documentation** — README section; functionality needs deeper verification.
-- **🤝 Contributing** — README section; functionality needs deeper verification.
-- **📄 License & Attribution** — README section; functionality needs deeper verification.
-- **Attribution Requirements** — README section; functionality needs deeper verification.
-- **📚 Citation** — README section; functionality needs deeper verification.
-- **🗾 Mission** — README section; functionality needs deeper verification.
-- **💖 Support Crawl4AI** — README section; functionality needs deeper verification.
-- **🌟 Current Sponsors** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/unclecode/crawl4ai](https://github.com/unclecode/crawl4ai)  
+**Category:** RAG and knowledge systems / LLM-friendly web crawler and scraper  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Python crawler package, browser automation dependencies, extraction integrations and license. No browser crawl or hosted API request was executed.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Python, JavaScript, Go, Java, Pydantic, OpenAI, MCP, Playwright, Docker, Node.js, Crawl4AI.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README describes a project in this category; use it as a candidate for the workflows explained above, subject to license, maintenance and integration checks.
+- **Language/runtime:** Python 3.10+.
+- **Package:** `Crawl4AI` Python package with dynamic version metadata and a setuptools build.
+- **Browser/HTML processing:** Playwright and Patchright, lxml, BeautifulSoup, aiohttp and HTTPX.
+- **Extraction/LLM integrations:** Pydantic, LiteLLM-derived package, BM25 ranking, NLTK and optional Transformers/SentenceTransformers/Torch extras.
+- **CLI:** `crwl` plus setup/doctor/model-loader commands.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/unclecode/crawl4ai/blob/HEAD/README.md)
-- README length retrieved: 28250 characters
-- Headings sampled: Cloud quickstart; Hacker News; Run Crawl4AI yourself; Which one?; ✨ Features; 🛠️ Installation; A page as Markdown; Deep crawl, breadth first, at most 10 pages; Ask a question about a page (needs an LLM key: crwl config); 🔬 Advanced usage examples; 📖 Documentation; 🤝 Contributing
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Crawls websites and converts browser-visible content into clean Markdown for LLM/RAG pipelines.
+- Supports structured JSON extraction with Pydantic-style schemas.
+- Uses browser automation for JavaScript-heavy pages, with support for stealth/browser options through its dependencies.
+- Provides asynchronous crawling and extraction workflows.
+- Supports optional PDF, transformer and embedding-related dependency groups.
+- Provides a self-hostable Python/Docker crawler and a separate hosted Crawl4AI Cloud API for scraping, extraction and search.
+
+## Why and how it is useful
+
+Crawl4AI is useful for RAG pipelines and AI agents that need to collect web content, convert it into a model-friendly representation and optionally extract structured fields. Its local Python API and Docker workflows let developers control the crawling pipeline, while the hosted API is a separate option for managed crawling.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/unclecode/crawl4ai/blob/main/README.md)
+- [Python package metadata](https://github.com/unclecode/crawl4ai/blob/main/pyproject.toml)
+- [LICENSE](https://github.com/unclecode/crawl4ai/blob/main/LICENSE)
+- [Official documentation](https://docs.crawl4ai.com/)
+- Verified: Python minimum, browser/network dependencies, optional extras, CLI entry points, beta classifier and Apache-2.0 license.
+- **Maturity caveat:** The inspected `pyproject.toml` classifies the package as Beta. Validate API and dependency changes against the version you pin.
+- **Cloud boundary:** The README now presents Crawl4AI Cloud as a hosted API, while this repository contains the Apache-2.0 crawler. Cloud service availability, API limits and terms are separate from the local open-source code.
+- **Crawling caveat:** Browser-based crawling can execute page scripts and follow links. Use domain allowlists, request/rate limits, isolated browser environments and appropriate legal authorization.
+- Not verified: extraction quality, browser stability, JavaScript coverage, structured output accuracy, crawl throughput or production deployment.
