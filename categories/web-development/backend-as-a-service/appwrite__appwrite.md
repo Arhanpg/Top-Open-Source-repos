@@ -3,48 +3,50 @@ repository: appwrite/appwrite
 url: https://github.com/appwrite/appwrite
 category: web-development
 subcategory: backend-as-a-service
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, LICENSE, composer.json, package.json and self-hosting/agent platform descriptions inspected
 ---
+
 # appwrite/appwrite
 
-**Repository:** [appwrite/appwrite](https://github.com/appwrite/appwrite)  
-**Category:** web-development / backend-as-a-service  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
-English | [简体中文](README-CN.md) Appwrite is an MCP and agent-first, open-source platform for building and scaling apps. MCP is included, so coding agents can operate on a live Appwrite project. Appwrite is available as a managed cloud platform and can also be self-hosted on infrastructure you control. It is designed for the AI agents in your workflow as well as for developers. Connect Cursor, Claude Code, Codex, and other agents through the hosted MCP server, or integrate an SDK into your app. Modular products stay unified from the first prototype to production scale. Find out more at [https://appwrite.io](https://appwrite.io). Table of Contents:
-
-## Core features
-- **Products** — README section; functionality needs deeper verification.
-- **Installation & Setup** — README section; functionality needs deeper verification.
-- **Self-Hosting** — README section; functionality needs deeper verification.
-- **Unix** — README section; functionality needs deeper verification.
-- **Windows** — README section; functionality needs deeper verification.
-- **Docker API version mismatch** — README section; functionality needs deeper verification.
-- **Upgrade from an Older Version** — README section; functionality needs deeper verification.
-- **One-Click Setups** — README section; functionality needs deeper verification.
-- **Getting Started** — README section; functionality needs deeper verification.
-- **Agents** — README section; functionality needs deeper verification.
-- **SDKs** — README section; functionality needs deeper verification.
-- **Architecture** — README section; functionality needs deeper verification.
-- **Contributing** — README section; functionality needs deeper verification.
-- **Security** — README section; functionality needs deeper verification.
-- **Follow Us** — README section; functionality needs deeper verification.
-- **License** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/appwrite/appwrite](https://github.com/appwrite/appwrite)  
+**Category:** Web development / backend-as-a-service platform  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Appwrite backend platform, PHP package metadata, repository tooling and license. No Docker stack, SDK, project or MCP connection was deployed.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Python, Rust, Go, Kotlin, PostgreSQL, React, Next.js, Node.js, Docker, SQL, GraphQL, MCP, Gin, OAuth, Svelte, Vue, Angular, Astro.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a reusable backend or web engineering component in this category; assess integration, license, maintenance and security for the intended application.
+- **Backend:** PHP application with Composer package/autoload structure; root package identifies `appwrite/server-ce`.
+- **Repository tooling:** Private npm workspace for formatting/configuration plus Docker Compose and Dockerfiles for local/self-hosted deployment.
+- **Architecture:** Large multi-package server repository with application, services and reusable Utopia packages.
+- **Client ecosystem:** Appwrite client/server SDKs and web APIs; the README describes hosted MCP access for coding agents.
+- **License:** BSD-3-Clause in the repository's LICENSE and Composer metadata.
 
-## Evidence
-- [Upstream README](https://github.com/appwrite/appwrite/blob/HEAD/README.md)
-- README length retrieved: 17797 characters
-- Headings sampled: Products; Installation & Setup; Self-Hosting; Unix; Windows; Docker API version mismatch; Upgrade from an Older Version; One-Click Setups; Getting Started; Agents; SDKs; Architecture
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Provides authentication and authorization for application users.
+- Offers database services, including Appwrite databases and managed PostgreSQL/MySQL paths described in the README.
+- Provides file storage with access control, image transformations and encryption-related capabilities.
+- Supports serverless/event-driven functions, realtime subscriptions, messaging and site hosting.
+- Offers generated REST APIs and GraphQL access.
+- README positions Appwrite as an MCP/agent-first platform, allowing supported coding agents to work against a live Appwrite project through hosted MCP or application SDKs.
+- Supports both managed Appwrite Cloud and self-hosted deployment.
+
+## Why and how it is useful
+
+Appwrite is useful when developers want a unified backend platform for web/mobile applications rather than independently assembling authentication, database, storage, functions, realtime and messaging services. Its managed and self-hosted paths support teams that want a BaaS workflow while retaining control over their deployment model.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/appwrite/appwrite/blob/main/README.md)
+- [LICENSE](https://github.com/appwrite/appwrite/blob/main/LICENSE)
+- [Composer metadata](https://github.com/appwrite/appwrite/blob/main/composer.json)
+- [Root package.json](https://github.com/appwrite/appwrite/blob/main/package.json)
+- [Official documentation](https://appwrite.io/docs)
+- Verified: PHP server package, BSD-3-Clause declaration, root workspace, product feature list and cloud/self-hosting/agent-facing positioning.
+- **License caveat:** This dossier records the root LICENSE and Composer project's BSD-3-Clause declaration. Review any separately bundled or third-party components before redistribution.
+- **Operational caveat:** Self-hosting requires managing Docker services, database/storage persistence, secrets, updates, backups, network access and authentication configuration.
+- **Product boundary:** Managed Appwrite Cloud and a self-hosted deployment have different operational responsibilities and potentially different service limits/features.
+- Not verified: stack deployment, SDK correctness, MCP permissions, database isolation, function sandboxing, storage access-control behavior, performance or production security.
