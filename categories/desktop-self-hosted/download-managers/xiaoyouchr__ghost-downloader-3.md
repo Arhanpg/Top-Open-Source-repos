@@ -1,48 +1,51 @@
 ---
-repository: XiaoYouChR/Ghost-Downloader-3
-url: https://github.com/XiaoYouChR/Ghost-Downloader-3
+repository: xiaoyouchr/ghost-downloader-3
+url: https://github.com/xiaoyouchr/ghost-downloader-3
 category: desktop-self-hosted
 subcategory: download-managers
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, pyproject.toml, GPL-3.0 LICENSE and platform/runtime dependencies inspected
 ---
-# XiaoYouChR/Ghost-Downloader-3
 
-**Repository:** [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)  
-**Category:** desktop-self-hosted / download-managers  
-**Dossier status:** Preliminary README review only.
+# xiaoyouchr/ghost-downloader-3
 
-## What it does
- Swiftproxy provides 90M+ real residential IPs across 220+ locations worldwide, helping users access global content and manage location-specific network connections. With rotating and static residential proxies, flexible geo-targeting, and HTTP(S)/SOCKS5 support, Swiftproxy is ideal for cross-region downloads, network testing, and browser automation. Free testing available, with 10% off using code <code>PROXY90</code>. * **Fast where it matters.** Every downloader is fast on a good connection. The real test is a bad one. Smart chunking without file merging. Auto-detects bandwidth. Real-browser TLS fingerprints, invisible to anti-bot checks. * **One app instead of five.** Everything in one place, nothing watered down. `HTTP`, `Magnet/BT`, `FTP`, `M3U8`, `MPEG-DASH`, `eD2k`. `YouTube` and `Bilibili` with clip selection, any quality and subtitles, playlists and multi-part episodes. `GitHub`
-
-## Core features
-- **The only downloader you need** — README section; detailed behaviour requires deeper verification.
-- **Features** — README section; detailed behaviour requires deeper verification.
-- **About The Project** — README section; detailed behaviour requires deeper verification.
-- **Screenshots** — README section; detailed behaviour requires deeper verification.
-- **Translation** — README section; detailed behaviour requires deeper verification.
-- **Command Line** — README section; detailed behaviour requires deeper verification.
-- **see which files the torrent contains** — README section; detailed behaviour requires deeper verification.
-- **download only files 0 and 3 into ./downloads** — README section; detailed behaviour requires deeper verification.
-- **wait until the download finishes** — README section; detailed behaviour requires deeper verification.
-- **Roadmap** — README section; detailed behaviour requires deeper verification.
-- **Sponsor** — README section; detailed behaviour requires deeper verification.
-- **Contributing** — README section; detailed behaviour requires deeper verification.
-- **Translation Contributors** — README section; detailed behaviour requires deeper verification.
-- **License** — README section; detailed behaviour requires deeper verification.
-- **Contact** — README section; detailed behaviour requires deeper verification.
+**GitHub:** [https://github.com/xiaoyouchr/ghost-downloader-3](https://github.com/xiaoyouchr/ghost-downloader-3)  
+**Category:** Desktop and self-hosted software / cross-platform download manager  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the download-manager UI, supported protocols, Python package metadata and license. No download, browser extension or external service was tested.
 
 ## Technology stack
-- Technologies/platforms mentioned by README: Python, Go, JavaScript, Java, C++, C, FFmpeg, Qt, Android.
-- Keyword matches only; verify actual implementation and direct dependencies in manifests.
 
-## Why / how it is useful
-Potentially useful as a self-hosted application, desktop service or productivity replacement in its category. Evaluate operational requirements, data portability, authentication, backups and license before deployment.
+- **Language/runtime:** Python 3.13+; package version 4.6.2 in the inspected `pyproject.toml`.
+- **Desktop UI:** PySide6 6.10 and PySide6 Fluent Widgets.
+- **Networking/download engines:** aioftp, libtorrent, WebSockets and a project-specific request/TLS dependency.
+- **Packaging:** Nuitka and platform-specific integrations for Windows, macOS and non-Windows platforms.
+- **Supported clients:** README describes desktop application and browser-extension workflows, with Android support also mentioned.
+- **License:** GNU General Public License v3.0 (GPL-3.0).
 
-## Evidence
-- [Upstream README](https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/HEAD/README.md)
-- README length: 19761 characters
-- Headings sampled: The only downloader you need; Features; About The Project; Screenshots; Translation; Command Line; see which files the torrent contains; download only files 0 and 3 into ./downloads; wait until the download finishes; Roadmap
+## Core features
 
-## Verification limits
-No builds, deployments, backups, multi-user tests, platform checks, security review or license-file inspection were independently performed for this preliminary record.
+- Combines multiple download workflows in one desktop application, including HTTP, magnet/torrent, FTP, M3U8, MPEG-DASH and eD2k.
+- README lists YouTube and Bilibili video/audio downloads with quality, playlist, subtitle and clip-selection options.
+- Includes GitHub and Hugging Face download/mirror workflows.
+- Browser extension can discover media on a page and hand the selected resource to the desktop app.
+- Offers chunked downloads, bandwidth detection, pause/resume and an aria2-compatible RPC interface.
+- README describes native experiences across four platform families.
+
+## Why and how it is useful
+
+Ghost Downloader 3 is useful for users who need a unified GUI for multiple download protocols and media sources. It can also be studied as a sizeable Python/Qt desktop application with browser integration, native packaging and concurrent download management.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/main/README.md)
+- [Python package metadata](https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/main/pyproject.toml)
+- [GPL-3.0 LICENSE](https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/main/LICENSE)
+- [Application/browser extension source](https://github.com/XiaoYouChR/Ghost-Downloader-3/tree/main)
+- Verified: package version/Python floor, Qt UI dependencies, named protocols, browser extension and GPL-3.0 license.
+- **Compatibility caveat:** Python 3.13+ is required by the inspected manifest. Several dependencies are platform-specific; use the project's supported release/build instructions for the target OS.
+- **Service/legal caveat:** Support for a site or protocol does not grant permission to download copyrighted content or disregard a site's terms. Users are responsible for applicable law, copyright and service policies.
+- **Security caveat:** Browser extension integration and authentication/session handoff require careful permission review. Do not share credentials or session data with untrusted extensions or download endpoints.
+- Not verified: actual site compatibility, download integrity, speed, TLS behavior, browser-extension permissions, installer safety or runtime reliability.
