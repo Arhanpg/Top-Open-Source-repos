@@ -3,47 +3,43 @@ repository: kk-amit/jetcompose
 url: https://github.com/kk-amit/jetcompose
 category: android-mobile-development
 subcategory: compose-samples
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, build.gradle.kts and Apache-2.0 LICENSE inspected
 ---
+
 # kk-amit/jetcompose
 
-**Repository:** [kk-amit/jetcompose](https://github.com/kk-amit/jetcompose)  
-**Category:** android-mobile-development / compose-samples  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-**JetCompose** is a library providing a suite of custom UI components designed for Jetpack Compose applications. These components aim to simplify and accelerate the development of rich, interactive, and customizable user interfaces. --- 1. [Custom UI Components](#custom-ui-components) - [CustomToast](#1-customtoast) - [CustomBottomSheet](#2-custombottomsheet)
-
-## Core features
-- **JetCompose Library** — README section; details need source-level confirmation.
-- **Table of Contents** — README section; details need source-level confirmation.
-- **Custom UI Components** — README section; details need source-level confirmation.
-- **1. **CustomToast**** — README section; details need source-level confirmation.
-- **2. **CustomBottomSheet**** — README section; details need source-level confirmation.
-- **3. **CustomDatePicker**** — README section; details need source-level confirmation.
-- **4. **CustomDialog**** — README section; details need source-level confirmation.
-- **5. **CustomProgressDialog**** — README section; details need source-level confirmation.
-- **6. **CustomSnackBar**** — README section; details need source-level confirmation.
-- **7. **CustomTimePicker**** — README section; details need source-level confirmation.
-- **Installation** — README section; details need source-level confirmation.
-- **Compatibility** — README section; details need source-level confirmation.
-- **Usage** — README section; details need source-level confirmation.
-- **Quick Start Example** — README section; details need source-level confirmation.
-- **License** — README section; details need source-level confirmation.
-- **Contributions** — README section; details need source-level confirmation.
+**GitHub:** [https://github.com/kk-amit/jetcompose](https://github.com/kk-amit/jetcompose)  
+**Category:** Android and mobile development / reusable Compose UI components  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the component catalogue, Android build configuration and license. No sample app or published artifact was installed.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Go, Java, Kotlin, Jetpack Compose, Android, Gradle.
-- These are README keyword matches, not a substitute for manifest inspection.
 
-## Why / how it is useful
-Potentially useful as a mobile engineering reference or reusable library. Verify version compatibility, license and actual behaviour before adoption.
+- **Language/framework:** Kotlin and Jetpack Compose.
+- **Build:** Gradle Kotlin DSL with Android application and Android library plugins.
+- **Distribution:** README documents JitPack dependency coordinates `com.github.kk-amit:jetcompose:1.0.0`.
+- **Minimum Android API:** README states API 26 (Android 8.0) or later.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/kk-amit/jetcompose/blob/HEAD/README.md)
-- README length retrieved: 23782 characters
-- Headings sampled: JetCompose Library; Table of Contents; Custom UI Components; 1. **CustomToast**; 2. **CustomBottomSheet**; 3. **CustomDatePicker**; 4. **CustomDialog**; 5. **CustomProgressDialog**; 6. **CustomSnackBar**; 7. **CustomTimePicker**; Installation; Compatibility
+## Core features
 
-## Verification limits
-No build manifests, source files, tests, runtime or license text were independently reviewed in this preliminary record.
+- Provides reusable Compose UI components intended to speed up common interface work.
+- README lists CustomToast, CustomBottomSheet, CustomDatePicker, CustomDialog, CustomProgressDialog, CustomSnackBar and CustomTimePicker.
+- Documents customization of text, colors, labels, buttons, animation and interaction behavior.
+- Includes a sample app and demo material for seeing the components in use.
+
+## Why and how it is useful
+
+JetCompose is useful as a small component reference or as a source of reusable UI patterns for Compose applications. It can be evaluated when an app needs the specific dialog, picker, snackbar or bottom-sheet patterns exposed by the project. Check the implementation and maintenance status before depending on it for a production design system.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/kk-amit/jetcompose/blob/main/README.md)
+- [Root Gradle build](https://github.com/kk-amit/jetcompose/blob/main/build.gradle.kts)
+- [LICENSE](https://github.com/kk-amit/jetcompose/blob/main/LICENSE)
+- Verified: listed component set, JitPack coordinate, minimum API statement, Gradle plugin setup and Apache-2.0 license.
+- **Compatibility caveat:** The README's published dependency example is `1.0.0`; confirm the current JitPack release and its Compose/Kotlin/AGP compatibility before adding it to a newer app.
+- Not verified: artifact publication, installability, accessibility, UI behavior, tests or compatibility with current Compose releases.
