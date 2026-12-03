@@ -376,6 +376,7 @@ The category-first catalogue contains **292 repository dossiers across 20 engine
 - [Robotics, Embedded Systems and IoT — 8 Batch 2 candidate reviews](categories/robotics-embedded-iot/README.md)
 - [Web Development — 10 Batch 2 manual reviews](categories/web-development/README.md)
 - [Batch 1 audited repository register — all 55 dossiers](docs/BATCH-1-AUDITED-REPOSITORIES-2026-12-02.md)
+- [Batch 2 Codex manual audit prompt guide](docs/BATCH-2-CODEX-MANUAL-AUDIT-PROMPT.md)
 
 Across all twenty completed Batch 2 categories, **225 candidate dossiers received source/manifest/build/license-backed static reviews, 11 remain README/data-only because implementation or license evidence was unavailable, and 1 exact upstream URL returned HTTP 404**. All 237 candidates have a dossier and category status entry.
 
