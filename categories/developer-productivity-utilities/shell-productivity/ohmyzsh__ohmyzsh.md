@@ -3,46 +3,47 @@ repository: ohmyzsh/ohmyzsh
 url: https://github.com/ohmyzsh/ohmyzsh
 category: developer-productivity-utilities
 subcategory: shell-productivity
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, shell framework loader and MIT LICENSE.txt inspected
 ---
+
 # ohmyzsh/ohmyzsh
 
-**Repository:** [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh)  
-**Category:** developer-productivity-utilities / shell-productivity  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-Oh My Zsh is an open source, community-driven framework for managing your [zsh](https://www.zsh.org/) configuration. Sounds boring. Let's try again. **Oh My Zsh will not make you a 10x developer...but you may feel like one.** Once installed, your terminal shell will become the talk of the town _or your money back!_ With each keystroke
-
-## Core features
-- **Getting Started** — README section; details need deeper verification.
-- **Operating System Compatibility** — README section; details need deeper verification.
-- **Prerequisites** — README section; details need deeper verification.
-- **Basic Installation** — README section; details need deeper verification.
-- **Using Oh My Zsh** — README section; details need deeper verification.
-- **Plugins** — README section; details need deeper verification.
-- **Themes** — README section; details need deeper verification.
-- **see https://github.com/ohmyzsh/ohmyzsh/wiki/Themes#agnoster** — README section; details need deeper verification.
-- **Shellsavers** — README section; details need deeper verification.
-- **FAQ** — README section; details need deeper verification.
-- **Advanced Topics** — README section; details need deeper verification.
-- **Advanced Installation** — README section; details need deeper verification.
-- **Installation Problems** — README section; details need deeper verification.
-- **Custom Plugins And Themes** — README section; details need deeper verification.
-- **Enable GNU ls In macOS And FreeBSD Systems** — README section; details need deeper verification.
+**GitHub:** [https://github.com/ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh)  
+**Category:** Developer productivity and utilities / Zsh configuration framework  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the shell framework, plugin/theme collection and license. No Zsh configuration was installed or sourced.
 
 ## Technology stack
-- Technologies/tools mentioned by README: Go, C, Terminal, Shell, Zsh, Bash.
-- These are README keyword matches only; inspect manifests and source before treating them as the full implementation stack.
 
-## Why / how it is useful
-Potentially useful as a developer utility, terminal environment, API client or open-source ecosystem metadata tool. Evaluate platform fit, integrations and maintenance before adopting.
+- **Shell/runtime:** Zsh and POSIX-compatible shell bootstrap logic.
+- **Implementation:** Shell scripts, plugin directories, theme files and custom configuration templates.
+- **Framework entrypoint:** `oh-my-zsh.sh` configures plugin/theme paths, cache settings and framework loading.
+- **Content:** Hundreds of community plugins and themes, with contribution and testing workflows.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/ohmyzsh/ohmyzsh/blob/HEAD/README.md)
-- README length: 23861 characters
-- Headings sampled: Getting Started; Operating System Compatibility; Prerequisites; Basic Installation; Using Oh My Zsh; Plugins; Themes; see https://github.com/ohmyzsh/ohmyzsh/wiki/Themes#agnoster; Shellsavers; FAQ
+## Core features
 
-## Verification limits
-No manifests, source code, binaries, platform compatibility, benchmarks, tests or license text were independently validated in this preliminary record.
+- Provides a community-driven framework for managing Zsh configuration.
+- Loads themes and plugins to add prompt customization, aliases, completions and command helpers.
+- Supports custom plugin/theme directories and user-level configuration.
+- Includes an installation script and a large collection of community-maintained shell extensions.
+- Integrates with the Zsh shell rather than replacing it or providing a separate terminal emulator.
+
+## Why and how it is useful
+
+Oh My Zsh is useful for developers who want a maintained starting point for Zsh configuration and a straightforward way to enable shell plugins and themes. It reduces manual setup, while allowing users to keep custom configuration in their own shell profile.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/ohmyzsh/ohmyzsh/blob/master/README.md)
+- [Framework loader](https://github.com/ohmyzsh/ohmyzsh/blob/master/oh-my-zsh.sh)
+- [MIT LICENSE.txt](https://github.com/ohmyzsh/ohmyzsh/blob/master/LICENSE.txt)
+- [Plugin catalogue](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins)
+- [Theme catalogue](https://github.com/ohmyzsh/ohmyzsh/tree/master/themes)
+- Verified: Zsh framework purpose, loader behavior, plugin/theme layout, installation guidance and MIT license.
+- **Shell security caveat:** Plugins and themes are executable shell scripts. Review third-party plugin code and updates before enabling them, especially on systems that hold credentials or production access.
+- **Configuration caveat:** Installation modifies shell startup/configuration files. Back up existing dotfiles and understand plugin ordering and startup-time impacts before replacing an established Zsh setup.
+- Not verified: plugin quality, compatibility across Zsh versions, startup performance, installation behavior or third-party script safety.
