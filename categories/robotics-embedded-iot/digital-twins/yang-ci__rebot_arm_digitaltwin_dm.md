@@ -1,48 +1,53 @@
 ---
-repository: Yang-Ci/ReBot_Arm_DigitalTwin_DM
-url: https://github.com/Yang-Ci/ReBot_Arm_DigitalTwin_DM
+repository: yang-ci/rebot_arm_digitaltwin_dm
+url: https://github.com/yang-ci/rebot_arm_digitaltwin_dm
 category: robotics-embedded-iot
 subcategory: digital-twins
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, PROJECT_ARCHITECTURE_ZH.md, requirements.txt and CERN-OHL-W LICENSE inspected
 ---
-# Yang-Ci/ReBot_Arm_DigitalTwin_DM
 
-**Repository:** [Yang-Ci/ReBot_Arm_DigitalTwin_DM](https://github.com/Yang-Ci/ReBot_Arm_DigitalTwin_DM)  
-**Category:** robotics-embedded-iot / digital-twins  
-**Dossier status:** Preliminary README review only.
+# yang-ci/rebot_arm_digitaltwin_dm
 
-## What it does
-> 中文文档：[README_zh.md](./README_zh.md) A ROS 2 + MuJoCo simulation and web control project for the reBot Arm B601-DM (Damiao motor edition). This repository covers the full software stack: arm ROS 2 interface, real-robot driver, Fake Driver, MuJoCo dynamics and grasping, real2sim sync, torque comparison, virtual camera, color detection, Three.js web console, and LLM/MCP control. - **Arm**: reBot Arm B601-DM - **Motors**: Damiao 4340P (joint1-3) + 4310 (joint4-6 + gripper)
-
-## Core features
-- **ReBot Arm Digital Twin & Control Stack — B601-DM** — README section; details require deeper verification.
-- **Hardware Requirements** — README section; details require deeper verification.
-- **Software Prerequisites** — README section; details require deeper verification.
-- **Dependencies** — README section; details require deeper verification.
-- **In-Workspace (bundled)** — README section; details require deeper verification.
-- **External Dependencies (installed separately)** — README section; details require deeper verification.
-- **Installation** — README section; details require deeper verification.
-- **1. System Prerequisites** — README section; details require deeper verification.
-- **ROS 2 (Jazzy or Humble, if not installed)** — README section; details require deeper verification.
-- **Node.js (web console)** — README section; details require deeper verification.
-- **Verify** — README section; details require deeper verification.
-- **2. Install reBotArm_control_py SDK** — README section; details require deeper verification.
-- **3. Run the Install Script** — README section; details require deeper verification.
-- **Project Structure** — README section; details require deeper verification.
-- **Simulation Modes** — README section; details require deeper verification.
+**GitHub:** [https://github.com/yang-ci/rebot_arm_digitaltwin_dm](https://github.com/yang-ci/rebot_arm_digitaltwin_dm)  
+**Category:** Robotics, embedded systems and IoT / ROS 2 and MuJoCo digital twin  
+**Default branch:** main  
+**Audit status:** Manual static review of the ROS 2 workspace, MuJoCo dependency set, hardware interface and browser console architecture. No robot, motor bus, simulation or LLM control session was run.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Python, Go, C, Node.js, X11, ROS 2, ROS, MuJoCo, URDF, MoveIt.
-- These are README keyword matches only; direct dependencies and actual runtime use require manifest/source inspection.
 
-## Why / how it is useful
-Potentially useful as a self-hosted collaboration, documentation or robotics/embedded reference. Assess compatibility, deployment, hardware requirements and maintenance before adoption.
+- **Robot/software target:** reBot Arm B601-DM, a six-degree-of-freedom arm with gripper and Damiao motor drivers.
+- **Middleware:** ROS 2 Jazzy on Ubuntu 24.04/Python 3.12 or ROS 2 Humble on Ubuntu 22.04/Python 3.10.
+- **Simulation/kinematics:** MuJoCo 3.10+, Pinocchio 4.1+, ROS 2 robot-description packages, URDF/STL assets and model XML.
+- **Hardware interface:** MotorBridge 0.5+ over USB-CAN for the Damiao actuators.
+- **Web console:** Node.js 18+ and Three.js/HTML/CSS/JavaScript, connected to ROS via rosbridge.
+- **Agent integration:** FastMCP and OpenAI package dependencies for natural-language control and MCP tools.
+- **Other Python dependencies:** NumPy, PyYAML, transforms3d, Tornado and psutil.
+- **License:** Root LICENSE declares CERN Open Hardware Licence v2 – Weakly Reciprocal (CERN-OHL-W); check file-level notices and the covered-source definition before reusing individual code/assets.
 
-## Evidence
-- [Upstream README](https://github.com/Yang-Ci/ReBot_Arm_DigitalTwin_DM/blob/HEAD/README.md)
-- README length: 17384 characters
-- Headings sampled: ReBot Arm Digital Twin & Control Stack — B601-DM; Hardware Requirements; Software Prerequisites; Dependencies; In-Workspace (bundled); External Dependencies (installed separately); Installation; 1. System Prerequisites; ROS 2 (Jazzy or Humble, if not installed); Node.js (web console)
+## Core features
 
-## Verification limits
-No build, simulation, robot hardware, deployment, multi-user, security or license-file testing is claimed in this preliminary record.
+- Provides ROS 2 interfaces for the arm, including messages, services, actions, controller and bring-up packages.
+- Includes real-hardware and Fake Driver modes with a shared ROS interface.
+- Provides MuJoCo simulation for kinematics, dynamics, contact/grasping and virtual camera workflows.
+- Describes real-to-simulation synchronization, torque comparison and color-detection workflows.
+- Includes a browser console for visualization, ROS control, camera preview and LLM-based interactions.
+- Exposes ROS capabilities through an agent/MCP interface rather than coupling the browser directly to the motor driver.
+
+## Why and how it is useful
+
+This project is useful as a hardware-specific digital-twin and teaching stack for the B601-DM arm. It connects the robot's real ROS 2 interface to a MuJoCo simulation and browser-based control surface, allowing developers to explore arm control, grasping and perception workflows before connecting to physical motors.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/yang-ci/rebot_arm_digitaltwin_dm/blob/main/README.md)
+- [Architecture and component map](https://github.com/yang-ci/rebot_arm_digitaltwin_dm/blob/main/PROJECT_ARCHITECTURE_ZH.md)
+- [Python requirements](https://github.com/yang-ci/rebot_arm_digitaltwin_dm/blob/main/requirements.txt)
+- [LICENSE](https://github.com/yang-ci/rebot_arm_digitaltwin_dm/blob/main/LICENSE)
+- Verified: target robot, ROS 2/Ubuntu/Python combinations, dependencies, five ROS packages described in the architecture document, browser-console role and declared CERN-OHL-W license.
+- **Hardware caveat:** The dependency and control stack is tailored to the named B601-DM/Damiao actuator configuration. Do not assume it works unchanged with other arms or motor buses.
+- **License caveat:** CERN-OHL-W is a hardware-oriented weakly reciprocal license. Review exactly which source/design files are marked as covered source; do not assume the root notice makes every third-party dependency or external SDK part of the same license.
+- **Safety caveat:** Real motor control, gravity compensation and motion commands require physical limits, emergency stop, enable-state checks and safe test procedures. Static inspection does not establish safety certification.
+- Not verified: installation, motor communication, real-time control stability, collision handling, simulation fidelity, browser/agent integration or physical robot operation.
