@@ -1,52 +1,51 @@
 ---
-repository: affaan-m/ECC
+repository: affaan-m/ecc
 url: https://github.com/affaan-m/ECC
 category: ai-coding-software-engineering
 subcategory: agent-skills
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, npm package.json, pyproject.toml and root LICENSE inspected
 ---
-# affaan-m/ECC
 
-**Repository:** [affaan-m/ECC](https://github.com/affaan-m/ECC)  
-**Category:** ai-coding-software-engineering / agent-skills  
-**Dossier status:** Preliminary README review only.
+# affaan-m/ecc
 
-
-## What it does
-> [!WARNING] > **Official sources only.** Install ECC only from verified channels: the GitHub repository [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC), the npm packages [`ecc-universal`](https://www.npmjs.com/package/ecc-universal) and [`ecc-agentshield`](https://www.npmjs.com/package/ecc-agentshield), the [GitHub App](https://github.com/apps/ecc-tools), the plugin slug `ecc@ecc`, and the project website [ecc.tools](https://ecc.tools). Third-party re-uploads and unofficial mirrors are not maintained or reviewed by the project and may contain malware. Use the [guided setup](#install-ecc) or [native plugin commands](#claude-code-details). Both install the same `ecc@ecc` plugin. Choose one and do not stack a full manual Claude install on top. Your agent can write code, but ECC gives it a coordinated engineering system and toolbox: it plans before it builds, verifies changes with tests, reviews its own work from a fresh context, remembers what matters, and turns repeated wins 
-
-## Core features
-- **Install with Claude Code** — README section; functionality needs deeper verification.
-- **ECC** — README section; functionality needs deeper verification.
-- **Install ECC** — README section; functionality needs deeper verification.
-- **Recommended: universal guided setup** — README section; functionality needs deeper verification.
-- **Pick one path only (per harness)** — README section; functionality needs deeper verification.
-- **Claude Code details** — README section; functionality needs deeper verification.
-- **Codex App and CLI** — README section; functionality needs deeper verification.
-- **Qoder CLI and IDE** — README section; functionality needs deeper verification.
-- **Other agents and editors** — README section; functionality needs deeper verification.
-- **Advanced Install Options** — README section; functionality needs deeper verification.
-- **Low-context / no-hooks path** — README section; functionality needs deeper verification.
-- **Find the right components first** — README section; functionality needs deeper verification.
-- **Just agents** — README section; functionality needs deeper verification.
-- **Rules directories (common + language-specific)** — README section; functionality needs deeper verification.
-- **Core/general skills only (Claude Code loads skills from direct children** — README section; functionality needs deeper verification.
-- **of ~/.claude/skills; do not nest manual installs under ~/.claude/skills/ecc/)** — README section; functionality needs deeper verification.
-- **Optional: maintained slash-command compatibility during migration** — README section; functionality needs deeper verification.
-- **Reset / Uninstall ECC** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/affaan-m/ECC](https://github.com/affaan-m/ECC)  
+**Category:** AI coding and software engineering / cross-agent harness and skills toolkit  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the agent-harness feature set, npm distribution metadata, Python subproject metadata and license. No installer, plugin host, GitHub App or agent workflow was run.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Python, TypeScript, JavaScript, Rust, Go, Java, Kotlin, C++, PyTorch, FastAPI, Django, Spring Boot, PostgreSQL, Redis, React, Next.js, Node.js, Docker.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a project in this category; potential value lies in the specific web/application workflow described above. Verify integration, license and security before adoption.
+- **Distribution:** npm package `ecc-universal`, version 2.2.3 in the inspected manifest; package is published as an ES module.
+- **Languages / tools:** Shell, JavaScript/TypeScript, Python, Go, Java, Perl and Markdown are represented in the repository.
+- **Agent-host integration:** Dedicated configuration and plugin directories for Codex, OpenCode, Cursor, Gemini CLI, Claude Code and other supported agent harnesses.
+- **Toolkit components:** Agent Skills, hooks, rules, commands, MCP configuration, schemas, install/update scripts, health checks and evaluation utilities.
+- **Python subproject:** Root `pyproject.toml` separately declares an alpha package named `llm-abstraction`, requiring Python 3.11+ and depending on Anthropic/OpenAI SDKs. This is distinct from the npm package.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/affaan-m/ECC/blob/HEAD/README.md)
-- README length retrieved: 118348 characters
-- Headings sampled: Install with Claude Code; ECC; Install ECC; Recommended: universal guided setup; Pick one path only (per harness); Claude Code details; Codex App and CLI; Qoder CLI and IDE; Other agents and editors; Advanced Install Options; Low-context / no-hooks path; Find the right components first
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Provides a reusable “agent harness” toolkit rather than a standalone coding model.
+- Distributes portable skills, hooks, rules, commands and MCP conventions across multiple coding-agent hosts.
+- Includes guided installation, configuration merging, health checks and host compatibility validation.
+- Provides workflows for planning, TDD, code review, security, debugging, orchestration, memory and release checks.
+- Includes scripts for auditing the local agent platform, evaluating harness behavior and checking installed components.
+- Offers a separate ECC Tools GitHub App/hosted Pro service; the README describes paid private-repository features, while the repository itself remains MIT-licensed.
+
+## Why and how it is useful
+
+ECC is useful when a developer wants consistent engineering practices and shared agent capabilities across several coding assistants instead of maintaining unrelated prompt/skill collections for each host. Its scripts and install packages provide a more structured harness layer than a single `AGENTS.md` or `CLAUDE.md` file.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/affaan-m/ECC/blob/main/README.md)
+- [npm package manifest](https://github.com/affaan-m/ECC/blob/main/package.json)
+- [Python subproject metadata](https://github.com/affaan-m/ECC/blob/main/pyproject.toml)
+- [LICENSE](https://github.com/affaan-m/ECC/blob/main/LICENSE)
+- Verified: npm package identity/version, package contents, language/tool footprint, separate Python package metadata, documented host integrations and MIT license.
+- **Distribution caveat:** The Python `llm-abstraction` project described by `pyproject.toml` is a separate package within the repository; do not conflate its runtime/API with the main `ecc-universal` npm toolkit.
+- **Supply-chain caveat:** The project warns users to install only from its official GitHub repository, npm packages, Marketplace app or official website. Do not use unofficial mirrors or copy-pasted binaries.
+- **Service boundary:** ECC Pro/GitHub App is a hosted product and has its own pricing/account requirements; it is not implied by the MIT-licensed repository alone.
+- Not verified: installation in any agent host, hook/skill activation, MCP behavior, local security posture, GitHub App functionality or benchmarked improvements to coding quality.
