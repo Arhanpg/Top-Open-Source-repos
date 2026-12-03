@@ -6,48 +6,45 @@ subcategory: robotics-simulation
 source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
 audit_status: batch2_verified
 audit_date: 2026-12-04
-verification_scope: README, requirements-dev.txt, requirements-win.txt, requirements-server.txt, pytest.ini and MIT LICENSE inspected
+verification_scope: README, MIT LICENSE, simulation/policy pipeline and test descriptions inspected
 ---
 
 # wonyoungjacob/so101-sim
 
 **GitHub:** [https://github.com/wonyoungjacob/so101-sim](https://github.com/wonyoungjacob/so101-sim)  
 **Category:** Robotics, embedded systems and IoT / SO-101 imitation-learning simulation  
-**Default branch:** main  
-**Audit status:** Manual static review of the MuJoCo/Gymnasium environment, data-collection and policy-training workflow, dependency files and license. No dataset collection, policy training or evaluation was run.
+**Default branch:** `main`  
+**Audit status:** Manual static review of the MuJoCo environment, imitation-learning pipeline, dataset-generation plan and MIT license. No expert demonstration, policy training, evaluation rollout or robot hardware test was run.
 
 ## Technology stack
 
-- **Robot model:** SO-101 five-axis arm with gripper; README says the simulation uses the SO-ARM100 model from MuJoCo Menagerie as a proxy.
-- **Simulation:** MuJoCo 3.4.0 and Gymnasium 1.0+.
-- **Numerical/image stack:** NumPy 2.0+ and Pillow 10.0+ in the Windows environment requirements.
-- **Learning/data:** LeRobot dataset conversion and training/rollout scripts; README describes ACT, Diffusion, SmolVLA and π0.5 policy paths.
-- **Testing:** pytest-based tests for scene setup, IK and task-specific masonry placement metrics.
+- **Robot model:** SO-101 5-axis arm with gripper; README says the simulation uses the MuJoCo Menagerie SO-ARM100 MJCF as a proxy.
+- **Simulation:** MuJoCo and a Gymnasium environment.
+- **Observation/action:** Three cameras (two front, one wrist) plus six joint values; six absolute joint-angle actions.
+- **Learning pipeline:** IK expert demonstration collection, LeRobot dataset conversion, training and rollout scripts.
+- **Policies planned:** ACT, Diffusion, SmolVLA and π₀.5.
 - **License:** MIT.
 
 ## Core features
 
-- Reconstructs a laboratory SO-101 placement task in a MuJoCo environment with three cameras and two concrete blocks.
-- Collects inverse-kinematics expert demonstrations and converts them to a LeRobot dataset.
-- Provides scripts for policy training, rollouts and comparison across four imitation-learning policies.
-- Defines placement accuracy using block-face/corner geometry rather than only center-point distance.
-- Uses camera observations and joint state as policy inputs, with joint-angle actions aligned to the physical servo command space.
-- Separates Windows data collection/simulation requirements from the GPU-server training requirements.
+- Recreates a lab SO-101 placement setup with cameras, concrete blocks and target cells in MuJoCo.
+- Includes Damped Least Squares IK and expert demonstration collection with quality gates.
+- Defines masonry-style placement metrics using block-corner/gauge error rather than only center-point distance.
+- Provides dataset conversion, training, rollout and four-policy comparison scripts.
+- Uses fixed training/evaluation seed ranges so models can be compared on non-overlapping placements.
+- Includes camera calibration application scripts and wrist-camera mounting assets.
 
 ## Why and how it is useful
 
-SO101-Sim is useful as a reproducible research environment for studying imitation learning and sim-to-real transfer on a small, low-cost manipulator. It offers a task-specific benchmark, demonstration-generation pipeline and a consistent evaluation setup for comparing several policy families.
+SO101 Sim is useful for studying sim-to-real imitation-learning workflows for precise object placement with a low-cost arm. Its task-specific geometric metrics, camera calibration and dataset pipeline are relevant to researchers who want to evaluate policy behavior against physical placement tolerances rather than a generic end-effector distance.
 
 ## Evidence and verification status
 
 - [Upstream README](https://github.com/wonyoungjacob/so101-sim/blob/main/README.md)
-- [Windows requirements](https://github.com/wonyoungjacob/so101-sim/blob/main/requirements-win.txt)
-- [Server requirements](https://github.com/wonyoungjacob/so101-sim/blob/main/requirements-server.txt)
-- [Development requirements](https://github.com/wonyoungjacob/so101-sim/blob/main/requirements-dev.txt)
-- [pytest configuration](https://github.com/wonyoungjacob/so101-sim/blob/main/pytest.ini)
-- [LICENSE](https://github.com/wonyoungjacob/so101-sim/blob/main/LICENSE)
-- Verified: task definition, model proxy, MuJoCo/Gymnasium/NumPy requirements, four policy paths, test layout and MIT license.
-- **Critical results caveat:** The README explicitly says the four policy training/comparison results are not yet available and are planned for a GPU server. Do not present the repository as having completed policy benchmarking.
-- **Model caveat:** The simulation uses the SO-ARM100 MJCF as a proxy for SO-101. Differences between the simulated model and the physical setup can influence measured placement performance.
-- **Evaluation caveat:** The README defines held-out seeds and custom tolerance metrics, but the training/evaluation claims were not independently reproduced in this audit.
-- Not verified: environment tests, expert demonstration quality, policy training, sim-to-real performance, metric validity or robot deployment.
+- [MIT LICENSE](https://github.com/wonyoungjacob/so101-sim/blob/main/LICENSE)
+- [Pipeline documentation](https://github.com/wonyoungjacob/so101-sim/tree/main/docs)
+- [Source tree](https://github.com/wonyoungjacob/so101-sim/tree/main)
+- Verified: task setup, model proxy, three-camera/six-joint observation, action representation, policy pipeline, evaluation protocol and MIT license.
+- **Critical experiment-status caveat:** README explicitly says policy training and the four-policy comparison results are not yet available; they are planned for a GPU server. The repository does not publish completed policy performance metrics.
+- **Model fidelity caveat:** The SO-ARM100 MJCF is used as a proxy for SO-101. Physical joint calibration, camera calibration, gripper behavior and actuator matching require separate validation.
+- Not verified: environment execution, expert trajectories, LeRobot conversion, model training, policy results, physical placement accuracy or sim-to-real transfer.
