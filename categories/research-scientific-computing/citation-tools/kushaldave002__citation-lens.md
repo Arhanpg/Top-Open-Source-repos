@@ -3,41 +3,49 @@ repository: kushaldave002/citation-lens
 url: https://github.com/kushaldave002/citation-lens
 category: research-scientific-computing
 subcategory: citation-tools
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, package.json, API route source and Vercel configuration inspected; no root LICENSE found
 ---
+
 # kushaldave002/citation-lens
 
-**Repository:** [kushaldave002/citation-lens](https://github.com/kushaldave002/citation-lens)  
-**Category:** research-scientific-computing / citation-tools  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-Pin a paper to the board and follow the red string: what it builds on, and what builds on it. Citation Lens turns a single Semantic Scholar lookup into a small citation family tree — search a title, get the paper's most influential references and citations pinned around it, then click any of them to walk the graph one hop at a time. The same lookup is also exposed as an [MCP](https://modelcontextprotocol.io) tool, so an agent can pull a paper's lineage the same way a person clicks through it. Semantic Scholar's unauthenticated API is a single pool shared by everyone hitting it without a key, and it throttles hard and unpredictably (a real `429` came back mid-build of this project). A multi-hop crawl fans out fast and dies under that pool, so Citation Lens keeps every lookup to a **fixed, small cost regardless of how popular the paper is**: one call for the paper itself, one for its top r
-
-## Core features
-- **Citation Lens** — README section; details require deeper verification.
-- **Why it's not a naive citation-graph crawler** — README section; details require deeper verification.
-- **Using it** — README section; details require deeper verification.
-- **Using it as an MCP tool** — README section; details require deeper verification.
-- **List tools** — README section; details require deeper verification.
-- **Search papers** — README section; details require deeper verification.
-- **Get a paper's citation lineage** — README section; details require deeper verification.
-- **Configuration** — README section; details require deeper verification.
-- **Run locally** — README section; details require deeper verification.
-- **Deploy** — README section; details require deeper verification.
+**GitHub:** [https://github.com/kushaldave002/citation-lens](https://github.com/kushaldave002/citation-lens)  
+**Category:** Research and scientific computing / citation lineage web app and MCP tool  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the Node/Vercel application, Semantic Scholar API routes and MCP interface. No API request or deployment was executed; no root LICENSE file was found in the inspected repository listing.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: C, Semantic Scholar, MCP.
-- README keyword matches only; inspect manifests and source before treating as a complete stack.
 
-## Why / how it is useful
-Potentially useful for robotics simulation/learning, research discovery, citation graph construction or scientific-paper workflows as indicated by the README. Verify data provenance, reproducibility, hardware and maintenance before use.
+- **Runtime:** Node.js 18+ using JavaScript ES modules.
+- **Package:** `citation-lens`, version 2.0.0 in the inspected `package.json`.
+- **Hosting/configuration:** Vercel-style serverless API routes; root `vercel.json` is empty/default configuration.
+- **External data:** Semantic Scholar API, with a configurable optional `S2_API_KEY`.
+- **MCP interface:** JSON-RPC 2.0 over HTTP POST at `/api/mcp`.
+- **License:** No root LICENSE file was present in the inspected root listing; reuse/redistribution terms are not established by the reviewed files.
 
-## Evidence
-- [Upstream README](https://github.com/kushaldave002/citation-lens/blob/HEAD/README.md)
-- README length: 2552 characters
-- Headings sampled: Citation Lens; Why it's not a naive citation-graph crawler; Using it; Using it as an MCP tool; List tools; Search papers; Get a paper's citation lineage; Configuration; Run locally; Deploy
+## Core features
 
-## Verification limits
-No robot hardware, simulation, model-training, scholarly dataset, API calls, benchmark, build or runtime tests were independently performed in this preliminary record.
+- Searches academic papers by title through Semantic Scholar.
+- Displays a selected paper's citation lineage: its influential references (“builds on”) and citing papers (“cited by”).
+- Supports walking the citation graph one hop at a time rather than recursively crawling an unbounded network.
+- Exposes MCP tools `search_papers` and `get_citation_lineage` for AI agents.
+- Uses bounded result counts for paper search and reference/citation retrieval, as shown in the API code.
+- Provides a web interface and serverless API routes.
+
+## Why and how it is useful
+
+Citation Lens is useful for researchers who want to inspect the citation family around a paper or let an AI agent retrieve a paper's lineage through MCP. Its one-hop interaction model is designed to limit external API usage compared with an unrestricted multi-hop crawl.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/kushaldave002/citation-lens/blob/master/README.md)
+- [Package manifest](https://github.com/kushaldave002/citation-lens/blob/master/package.json)
+- [MCP API route](https://github.com/kushaldave002/citation-lens/blob/master/api/mcp.js)
+- [Search API route](https://github.com/kushaldave002/citation-lens/blob/master/api/search.js)
+- [Vercel configuration](https://github.com/kushaldave002/citation-lens/blob/master/vercel.json)
+- Verified: Node engine floor, package version, Vercel-style project structure, MCP method/tool names and Semantic Scholar query flow.
+- **License caveat:** No root LICENSE was found in the inspected listing. Do not infer permission to reuse or redistribute the code from its public visibility; obtain clarification from the author before incorporating it into another project.
+- **API caveat:** Results depend on Semantic Scholar coverage, rate limits and title matching. The README explains that unauthenticated requests share a rate-limited pool; an API key may improve quotas.
+- Not verified: external API availability, citation accuracy, MCP interoperability, UI behavior, deployment or maintenance status.
