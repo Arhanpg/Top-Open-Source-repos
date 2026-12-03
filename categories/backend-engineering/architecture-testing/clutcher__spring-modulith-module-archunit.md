@@ -3,50 +3,46 @@ repository: clutcher/spring-modulith-module-archunit
 url: https://github.com/clutcher/spring-modulith-module-archunit
 category: backend-engineering
 subcategory: architecture-testing
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, Gradle build and MIT LICENSE inspected
 ---
+
 # clutcher/spring-modulith-module-archunit
 
-**Repository:** [clutcher/spring-modulith-module-archunit](https://github.com/clutcher/spring-modulith-module-archunit)  
-**Category:** backend-engineering / architecture-testing  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
-A utility library for enforcing architectural standards within Spring Modulith modules using ArchUnit, with a focus on hexagonal architecture. --- 1. [Overview](#overview) 2. [Project Structure](#project-structure) 3. [Getting Started](#getting-started)
-
-## Core features
-- **Spring Modulith Module ArchUnit** — README section; functionality needs deeper verification.
-- **Table of Contents** — README section; functionality needs deeper verification.
-- **Overview** — README section; functionality needs deeper verification.
-- **Design Background** — README section; functionality needs deeper verification.
-- **Project Structure** — README section; functionality needs deeper verification.
-- **Getting Started** — README section; functionality needs deeper verification.
-- **Installation** — README section; functionality needs deeper verification.
-- **Basic Usage** — README section; functionality needs deeper verification.
-- **Rule Groups** — README section; functionality needs deeper verification.
-- **Default Rules for Hexagonal Architecture** — README section; functionality needs deeper verification.
-- **Package Structure** — README section; functionality needs deeper verification.
-- **Layers Structure** — README section; functionality needs deeper verification.
-- **Layer Dependency Rules** — README section; functionality needs deeper verification.
-- **Layer and Package Structure** — README section; functionality needs deeper verification.
-- **Development Standards** — README section; functionality needs deeper verification.
-- **Code Conventions** — README section; functionality needs deeper verification.
-- **Configuring Default Rules** — README section; functionality needs deeper verification.
-- **Classes with these annotations are excluded from the no-impl-postfix rule; the default is empty, so no class is excluded** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/clutcher/spring-modulith-module-archunit](https://github.com/clutcher/spring-modulith-module-archunit)  
+**Category:** Backend engineering / modular architecture testing  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the ArchUnit rule library, Spring Modulith integration, Gradle build and license. No architecture rule suite was executed against a consuming application.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Go, Java, Spring Boot, Spring Modulith, SQL, GraphQL, Gin, JUnit, Maven, Gradle.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a reusable backend or web engineering component in this category; assess integration, license, maintenance and security for the intended application.
+- **Language/runtime:** Java 17+.
+- **Build:** Gradle Kotlin DSL with separate library and Spring Boot starter modules.
+- **Architecture/testing:** ArchUnit rules integrated with Spring Modulith module verification.
+- **Versions in inspected root build:** Project version 2.1.0, Spring Modulith 2.2.0, Spring Boot 4.2.0 and ArchUnit 1.5.1.
+- **Publishing:** Maven Central/Sonatype release setup with JReleaser and PGP signing.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/clutcher/spring-modulith-module-archunit/blob/HEAD/README.md)
-- README length retrieved: 21062 characters
-- Headings sampled: Spring Modulith Module ArchUnit; Table of Contents; Overview; Design Background; Project Structure; Getting Started; Installation; Basic Usage; Rule Groups; Default Rules for Hexagonal Architecture; Package Structure; Layers Structure
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Provides predefined ArchUnit rules for hexagonal architecture within Spring Modulith modules.
+- Checks package/layer boundaries, ports, adapters and service dependencies inside each module.
+- Includes configurable groups of default architecture rules, with options to toggle individual rules.
+- Offers a core rule library and a Spring Boot starter that preconfigures rules for test-time architecture verification.
+- README describes use alongside Spring Modulith's own cross-module dependency verification.
+
+## Why and how it is useful
+
+This project is useful for Java/Spring teams building modular monoliths that want to enforce internal module structure, not just verify dependencies between modules. It can catch violations where application/domain code reaches into persistence or adapter packages instead of using declared ports and boundaries.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/clutcher/spring-modulith-module-archunit/blob/main/README.md)
+- [Root Gradle build](https://github.com/clutcher/spring-modulith-module-archunit/blob/main/build.gradle.kts)
+- [LICENSE](https://github.com/clutcher/spring-modulith-module-archunit/blob/main/LICENSE)
+- Verified: two-module structure, rule groups, Java 17 toolchain, declared Spring/ArchUnit versions, publishing configuration and MIT license.
+- **Compatibility caveat:** README says Java 17+ and Spring Boot 4+. Use the version-specific setup instructions and align the Spring Modulith, Spring Boot and ArchUnit versions rather than assuming compatibility with Boot 3 projects.
+- **Testing caveat:** The library can only enforce the architecture rules it is configured to apply. Teams should review the defaults and add project-specific rules for their own package/module conventions.
+- Not verified: rule coverage, false-positive rate, generated architecture reports, Maven Central publication or compatibility with an actual production codebase.
