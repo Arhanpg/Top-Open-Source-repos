@@ -3,45 +3,50 @@ repository: metabase/metabase
 url: https://github.com/metabase/metabase
 category: data-engineering-data-science
 subcategory: business-intelligence
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, deps.edn, package.json and root AGPL/commercial/embedding license notices inspected
 ---
+
 # metabase/metabase
 
-**Repository:** [metabase/metabase](https://github.com/metabase/metabase)  
-**Category:** data-engineering-data-science / business-intelligence  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
-The easiest way to get started with Metabase is to sign up for a free trial of [Metabase Cloud](https://store.metabase.com/checkout). You get expert support, backups, upgrades, an SMTP server, SSL certificate, SoC2 Type 2 security auditing, and more (plus your money goes toward improving a major open-source project). Check out our quick overview of [cloud vs self-hosting](https://www.metabase.com/docs/latest/cloud/cloud-vs-self-hosting). If you need to, you can always switch to [self-hosting](https://www.metabase.com/docs/latest/installation-and-operation/installing-metabase) Metabase at any time (or vice versa). - [Set up in five minutes](https://www.metabase.com/docs/latest/getting-started/setting-up-metabase) (we're not kidding), or have us [host Metabase for you](https://www.metabase.com/cloud) so you don't even need to think about it. - Let anyone on your team [ask questions](https:
-
-## Core features
-- **Metabase** — README section; functionality requires deeper verification.
-- **Get started** — README section; functionality requires deeper verification.
-- **Key Features** — README section; functionality requires deeper verification.
-- **Supported databases** — README section; functionality requires deeper verification.
-- **Installation** — README section; functionality requires deeper verification.
-- **Documentation** — README section; functionality requires deeper verification.
-- **Contributing** — README section; functionality requires deeper verification.
-- **Extending Metabase** — README section; functionality requires deeper verification.
-- **Internationalization** — README section; functionality requires deeper verification.
-- **Security Disclosure** — README section; functionality requires deeper verification.
-- **License** — README section; functionality requires deeper verification.
-- **Community** — README section; functionality requires deeper verification.
-- **Metabase Experts** — README section; functionality requires deeper verification.
+**GitHub:** [https://github.com/metabase/metabase](https://github.com/metabase/metabase)  
+**Category:** Data engineering and data science / business intelligence and embedded analytics  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the BI product, Clojure/Java and frontend dependency manifests, product capabilities and split licensing. No Metabase application was launched or connected to a database.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Rust, Go, Docker, SQL.
-- Keyword matches only; verify direct dependencies from manifests.
 
-## Why / how it is useful
-A candidate for engineering workflows in this category. Usefulness should be assessed against model/data formats, performance, deployment constraints, language coverage and license.
+- **Backend:** Clojure/JVM application with dependencies declared in `deps.edn`, JDBC/database access, server middleware and application services.
+- **Frontend:** JavaScript/TypeScript and React-based web application; root `package.json` declares Node.js 22+ and Bun 1.0+ for frontend/tooling workflows.
+- **Data connectivity:** JDBC and database-specific drivers, with community drivers documented separately.
+- **Product surfaces:** Query builder, SQL editor, dashboards, data modeling/transforms, alerts, subscriptions, semantic layer, APIs and embedded analytics.
+- **License:** Split license. Source outside the top-level `enterprise` directory is AGPL-3.0; files inside `enterprise` are under the Metabase Commercial License unless otherwise noted. Embedding software has a separate license notice.
 
-## Evidence
-- [Upstream README](https://github.com/metabase/metabase/blob/HEAD/README.md)
-- README length retrieved: 5921 characters
-- Headings sampled: Metabase; Get started; Key Features; Supported databases; Installation; Documentation; Contributing; Extending Metabase; Internationalization; Security Disclosure; License; Community
+## Core features
 
-## Verification limits
-No build manifests, source code, benchmarks, tests, runtime or license text were independently reviewed in this preliminary record.
+- Lets business users ask questions of connected data without writing SQL, while providing a SQL editor for advanced analysis.
+- Builds interactive dashboards with filters, subscriptions, alerts and scheduled delivery.
+- Supports data modeling and transforms for preparing analytics-ready tables and canonical metrics.
+- Provides AI-assisted Metabot features and an Agent API, according to the README.
+- Supports permissions for internal users and embedded analytics use cases.
+- Provides Git-based synchronization for supported semantic-layer content and API access for integrations.
+
+## Why and how it is useful
+
+Metabase is useful for teams that want a self-hosted or hosted BI layer with both no-code exploration and direct SQL access. It supports internal dashboards, operational reporting and customer-facing embedded analytics, while offering a simpler end-user workflow than requiring every user to write queries.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/metabase/metabase/blob/master/README.md)
+- [Clojure dependency manifest](https://github.com/metabase/metabase/blob/master/deps.edn)
+- [Frontend package manifest](https://github.com/metabase/metabase/blob/master/package.json)
+- [Root license map](https://github.com/metabase/metabase/blob/master/LICENSE.txt)
+- [AGPL-3.0 license](https://github.com/metabase/metabase/blob/master/LICENSE-AGPL.txt)
+- [Metabase Commercial License notice](https://github.com/metabase/metabase/blob/master/LICENSE-MCL.txt)
+- [Embedding license agreement](https://github.com/metabase/metabase/blob/master/LICENSE-EMBEDDING.txt)
+- Verified: product features, Clojure dependency stack, Node/Bun tooling requirements and explicit AGPL/commercial/embedding license boundaries.
+- **Critical license caveat:** The top-level license map says code outside `enterprise/` is AGPL, while the `enterprise/` tree is generally under the Metabase Commercial License. The embedding software has a separate agreement. Do not characterize the entire repository or all product binaries as AGPL-only.
+- **Product boundary:** Metabase Cloud, open-source self-hosted editions, Enterprise features and embedding software have different support and license terms. Confirm the selected distribution before building a commercial product around it.
+- Not verified: database connectivity, query correctness, permission isolation, embedded analytics behavior, AI features, performance or production security.
