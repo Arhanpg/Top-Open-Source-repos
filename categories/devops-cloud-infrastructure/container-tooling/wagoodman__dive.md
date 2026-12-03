@@ -3,45 +3,45 @@ repository: wagoodman/dive
 url: https://github.com/wagoodman/dive
 category: devops-cloud-infrastructure
 subcategory: container-tooling
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, go.mod and MIT LICENSE inspected
 ---
+
 # wagoodman/dive
 
-**Repository:** [wagoodman/dive](https://github.com/wagoodman/dive)  
-**Category:** devops-cloud-infrastructure / container-tooling  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-**A tool for exploring a Docker image, layer contents, and discovering ways to shrink the size of your Docker/OCI image.** To analyze a Docker image simply run dive with an image tag/id/digest: dive <your-image-tag> or you can dive with Docker directly: alias dive="docker run -ti --rm -v /var/run/docker.sock:/var/run/docker.sock docker.io/wagoodman/dive"
-
-## Core features
-- **dive** — README section; implementation details require deeper verification.
-- **for example** — README section; implementation details require deeper verification.
-- **Basic Features** — README section; implementation details require deeper verification.
-- **Installation** — README section; implementation details require deeper verification.
-- **or alternatively** — README section; implementation details require deeper verification.
-- **CI Integration** — README section; implementation details require deeper verification.
-- **KeyBindings** — README section; implementation details require deeper verification.
-- **UI Configuration** — README section; implementation details require deeper verification.
-- **where to load an image without a scheme from: docker, podman, docker-archive, oci-archive, oci-dir, registry,** — README section; implementation details require deeper verification.
-- **containerd, containers-storage or auto** — README section; implementation details require deeper verification.
-- **platform to select from a multi-platform image (e.g. linux/arm64), empty means the source's default** — README section; implementation details require deeper verification.
-- **deprecated and has no effect (kept so existing configs still load), same for the --ignore-errors flag** — README section; implementation details require deeper verification.
-- **Note: you can specify multiple bindings by separating values with a comma.** — README section; implementation details require deeper verification.
-- **Note: UI hinting is derived from the first binding** — README section; implementation details require deeper verification.
+**GitHub:** [https://github.com/wagoodman/dive](https://github.com/wagoodman/dive)  
+**Category:** DevOps, cloud and infrastructure / container image inspection and optimization  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Go CLI, Docker/OCI image inspection model, CI mode and license. No image was analyzed and no size-efficiency score was calculated.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Go, C, Docker, Nginx, Linux, Containerd, OCI, Shell, Bash, AI.
-- These are README keyword matches, not verified direct dependencies or a complete implementation stack.
 
-## Why / how it is useful
-Potentially useful for infrastructure, observability, networking, container management or defensive security workflows in the subcategory above. Review operational requirements and security posture before deployment.
+- **Language/runtime:** Go; `go.mod` declares Go 1.26.8.
+- **CLI/UI:** Terminal UI built with the Charmbracelet Bubble Tea ecosystem and supporting Go CLI packages.
+- **Image analysis:** Uses container-image parsing and Docker/OCI client libraries to inspect image layers and file-system changes.
+- **Inputs:** Existing image tags/IDs/digests or images built from a local Dockerfile/context.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/wagoodman/dive/blob/HEAD/README.md)
-- README length: 15101 characters
-- Headings sampled: dive; for example; Basic Features; Installation; or alternatively; CI Integration; KeyBindings; UI Configuration; where to load an image without a scheme from: docker, podman, docker-archive, oci-archive, oci-dir, registry,; containerd, containers-storage or auto
+## Core features
 
-## Verification limits
-No manifests, source code, deployments, scans, benchmarks, tests or license text were independently validated in this preliminary record.
+- Displays the contents of a container image grouped by image layer.
+- Shows files added, modified or removed by each layer and the accumulated image filesystem.
+- Estimates image efficiency and highlights possible wasted space from duplicated or moved files.
+- Supports direct image inspection and a build-then-inspect workflow.
+- Includes a non-interactive CI mode that can be used to track image-size waste in build pipelines.
+
+## Why and how it is useful
+
+Dive is useful for diagnosing unexpectedly large Docker/OCI images. It helps developers see which layer introduced large files, identify duplication and understand how Dockerfile layer ordering affects final image size. Its estimate can guide optimization but should not be interpreted as a precise measurement of reclaimable bytes.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/wagoodman/dive/blob/main/README.md)
+- [Go module](https://github.com/wagoodman/dive/blob/main/go.mod)
+- [LICENSE](https://github.com/wagoodman/dive/blob/main/LICENSE)
+- Verified: image-layer inspection model, CI mode, build-and-inspect flow, Go version and MIT license.
+- **Maturity caveat:** README labels the tool “beta quality”; treat the image-efficiency estimate and UI behavior accordingly.
+- **Container access caveat:** The documented Docker socket mount grants the tool access to the Docker daemon. Use the minimum required privileges and do not mount a sensitive host Docker socket into untrusted containers.
+- Not verified: image parsing edge cases, CI exit-code behavior, size-estimation accuracy, Docker/Podman compatibility or performance.
