@@ -1,45 +1,48 @@
 ---
-repository: Thunder-App/Thunder
-url: https://github.com/Thunder-App/Thunder
+repository: thunder-app/thunder
+url: https://github.com/thunder-app/thunder
 category: android-mobile-development
 subcategory: open-source-apps
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, pubspec.yaml and AGPL-3.0 LICENSE inspected
 ---
-# Thunder-App/Thunder
 
-**Repository:** [Thunder-App/Thunder](https://github.com/Thunder-App/Thunder)  
-**Category:** android-mobile-development / open-source-apps  
-**Dossier status:** Preliminary README review only.
+# thunder-app/thunder
 
-## What it does
- An open source, cross-platform (iOS & Android) Lemmy client built with <a href="https://flutter.dev/" target="_blank">Flutter</a> Hey there! Just wanted to let you know that this repo is currently my personal side project to build something cool while learning about Dart and Flutter. Contributions to this project are always welcomed, and in fact, even strongly encouraged here! Since I am only able to work on this during my spare time, any contributions from the community is valuable. If you are a developer, feel free to tackle any issues present. Your passion, contributions, and ideas would be greatly appreciated! Together, let's make this project shine. 🚀 💻 General releases can be obtained officially through [Google Play Store](https://play.google.com/store/apps/details?id=com.hjiangsu.thunder), [IzzyOnDroid](https://apt.izzysoft.de/f
-
-## Core features
-- **Releases** — README section; details need source-level confirmation.
-- **Android** — README section; details need source-level confirmation.
-- **iOS** — README section; details need source-level confirmation.
-- **Features** — README section; details need source-level confirmation.
-- **Roadmap** — README section; details need source-level confirmation.
-- **Contributing** — README section; details need source-level confirmation.
-- **Translations** — README section; details need source-level confirmation.
-- **Building From Source** — README section; details need source-level confirmation.
-- **Installing Flutter and Related Dependencies** — README section; details need source-level confirmation.
-- **Troubleshooting** — README section; details need source-level confirmation.
-- **Database** — README section; details need source-level confirmation.
-- **Conventions** — README section; details need source-level confirmation.
+**GitHub:** [https://github.com/thunder-app/thunder](https://github.com/thunder-app/thunder)  
+**Category:** Android and mobile development / cross-platform social client  
+**Default branch:** `develop`  
+**Audit status:** Manual static review of the Flutter/Lemmy client, package manifest, maintenance notice and license. No iOS/Android build or Lemmy instance connection was run.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Kotlin, Java, Android.
-- These are README keyword matches, not a substitute for build-manifest inspection.
 
-## Why / how it is useful
-Potentially useful as an Android/mobile reference, library or reusable component. Check API stability, supported Kotlin/Android versions, license and maintenance before integrating.
+- **Framework/runtime:** Flutter and Dart; the inspected `pubspec.yaml` declares Dart 3.14+ and Flutter 3.50.1+.
+- **Platforms:** Android and iOS.
+- **Architecture/state:** Flutter application using BLoC/Cubit patterns and related state-management packages.
+- **Persistence/networking:** Drift/SQLite, HTTP, connectivity, image caching, deep links, media playback and other plugins listed in the package manifest.
+- **Localization:** Flutter localization generation and multilingual strings.
+- **License:** GNU Affero General Public License v3.0 (AGPL-3.0).
 
-## Evidence
-- [Upstream README](https://github.com/Thunder-App/Thunder/blob/HEAD/README.md)
-- README length retrieved: 8875 characters
-- Headings sampled: Releases; Android; iOS; Features; Roadmap; Contributing; Translations; Building From Source; Installing Flutter and Related Dependencies; Troubleshooting; Database; Conventions
+## Core features
 
-## Verification limits
-No Gradle manifest, source code, build, tests, device compatibility or runtime review is claimed in this preliminary record.
+- Open-source client for Lemmy communities on Android and iOS.
+- Provides general/local/subscribed feeds, community and user views, searching and moderation controls.
+- Supports instance information, posts/comments browsing and configurable gestures.
+- README links to Google Play, Apple App Store, IzzyOnDroid and GitHub releases.
+- Maintainer describes the application as a personal side project and explicitly labels development as active alpha, warning that significant breaking changes may occur.
+
+## Why and how it is useful
+
+Thunder is useful as a Flutter reference for a cross-platform social client with feed browsing, threaded discussions, local persistence, localization and media handling. It can also be studied as an example of integrating a third-party federated social platform into a mobile UI.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/thunder-app/thunder/blob/develop/README.md)
+- [Dart/Flutter package manifest](https://github.com/thunder-app/thunder/blob/develop/pubspec.yaml)
+- [AGPL-3.0 LICENSE](https://github.com/thunder-app/thunder/blob/develop/LICENSE)
+- Verified: application purpose, Flutter/Dart version requirements, dependency families, distribution links, stated alpha status and AGPL-3.0 license.
+- **Maturity caveat:** The README explicitly says the app is in active alpha development and significant breaking changes may occur between versions. Pin a release/commit rather than assuming the development branch is stable.
+- **License caveat:** AGPL-3.0 has source-offer obligations for modified versions used over a network; review its terms before distributing or operating modified versions.
+- Not verified: current store release parity, iOS/Android build success, Lemmy server compatibility, security, performance or feature completeness.
