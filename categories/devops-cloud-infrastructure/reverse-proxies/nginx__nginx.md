@@ -3,46 +3,47 @@ repository: nginx/nginx
 url: https://github.com/nginx/nginx
 category: devops-cloud-infrastructure
 subcategory: reverse-proxies
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, LICENSE, source/build directory structure and upstream documentation references inspected
 ---
+
 # nginx/nginx
 
-**Repository:** [nginx/nginx](https://github.com/nginx/nginx)  
-**Category:** devops-cloud-infrastructure / reverse-proxies  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-NGINX (pronounced "engine x" or "en-jin-eks") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache. NGINX is free and open source software, distributed under the terms of a simplified [2-clause BSD-like license](LICENSE). Enterprise distributions, commercial support and training are available from [F5, Inc](https://www.f5.com/products/nginx). > [!IMPORTANT] > The goal of this README is to provide a basic, structured introduction to NGINX for novice users. Please refer to the [full NGINX documentation](https://nginx.org/en/docs/) for detailed information on [installing](https://nginx.org/en/docs/install.html), [building](https://nginx.org/en/docs/configure.html), [configuring](https://nginx.org/en/docs/dirindex.html), [debugging](https://nginx.org/en/docs/debugging_log.html), and more. These documentation pages also contain a
-
-## Core features
-- **Table of contents** — README section; implementation details require deeper verification.
-- **How it works** — README section; implementation details require deeper verification.
-- **Modules** — README section; implementation details require deeper verification.
-- **Configurations** — README section; implementation details require deeper verification.
-- **Runtime** — README section; implementation details require deeper verification.
-- **Downloading and installing** — README section; implementation details require deeper verification.
-- **Stable and Mainline binaries** — README section; implementation details require deeper verification.
-- **Linux binary installation process** — README section; implementation details require deeper verification.
-- **Upgrades** — README section; implementation details require deeper verification.
-- **FreeBSD installation process** — README section; implementation details require deeper verification.
-- **Windows executables** — README section; implementation details require deeper verification.
-- **Dynamic modules** — README section; implementation details require deeper verification.
-- **Getting started with NGINX** — README section; implementation details require deeper verification.
-- **Installing SSL certificates and enabling TLS encryption** — README section; implementation details require deeper verification.
-- **Load Balancing** — README section; implementation details require deeper verification.
+**GitHub:** [https://github.com/nginx/nginx](https://github.com/nginx/nginx)  
+**Category:** DevOps, cloud and infrastructure / web server and reverse proxy  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the NGINX server source, main feature description, module/configuration layout and BSD-2-Clause license. No NGINX server or reverse-proxy configuration was launched.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Go, JavaScript, Java, C, Nginx, Linux.
-- These are README keyword matches, not verified direct dependencies or an exhaustive stack.
 
-## Why / how it is useful
-Potentially useful as a database, storage or infrastructure component. Assess durability, consistency, operational complexity, migration, security and license requirements before deployment.
+- **Primary language:** C.
+- **Build system:** Autoconf-style `./configure` process with generated build configuration and native compilation.
+- **Architecture:** Event-driven, asynchronous worker processes with a modular configuration and module system.
+- **Source layout:** `src`, `conf`, `auto`, `docs` and `contrib` directories are present in the repository.
+- **License:** Simplified 2-clause BSD-like license (BSD-2-Clause), per the README and LICENSE.
 
-## Evidence
-- [Upstream README](https://github.com/nginx/nginx/blob/HEAD/README.md)
-- README length: 14567 characters
-- Headings sampled: Table of contents; How it works; Modules; Configurations; Runtime; Downloading and installing; Stable and Mainline binaries; Linux binary installation process; Upgrades; FreeBSD installation process
+## Core features
 
-## Verification limits
-No manifests, source code, deployments, cluster tests, benchmarks, security or license-file review are claimed in this preliminary record.
+- Serves static and dynamic web content as an HTTP server.
+- Acts as a reverse proxy and load balancer for upstream application servers.
+- Provides API gateway and content caching roles.
+- Supports configurable modules and directives for HTTP/TLS, request routing, access control, logging and proxy behavior.
+- Can be configured for multiple virtual hosts and upstream services.
+- Offers stable and mainline distribution/release channels as described by the upstream documentation.
+
+## Why and how it is useful
+
+NGINX is useful for terminating client connections, routing requests to backend services, balancing traffic and caching responses at the edge of an application. It is commonly deployed in front of Java/Spring Boot services, web applications and container workloads as a reverse proxy or ingress component.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/nginx/nginx/blob/master/README.md)
+- [LICENSE](https://github.com/nginx/nginx/blob/master/LICENSE)
+- [Source tree](https://github.com/nginx/nginx/tree/master/src)
+- [Official documentation](https://nginx.org/en/docs/)
+- Verified: project role, reverse proxy/load balancer/API gateway/cache positioning, active status badge, C source layout and BSD-2-Clause license.
+- **Edition caveat:** This dossier describes the open-source NGINX repository. NGINX commercial/enterprise distributions and support offerings may contain additional functionality and terms.
+- **Configuration caveat:** Incorrect proxy headers, TLS, buffering, timeouts, request-size and access-control settings can affect security and reliability. Validate the effective configuration before exposing it to the internet.
+- Not verified: HTTP behavior, TLS configuration, performance, module compatibility, load-balancing correctness or production security.
