@@ -3,50 +3,44 @@ repository: spring-ai-community/awesome-spring-ai
 url: https://github.com/spring-ai-community/awesome-spring-ai
 category: backend-engineering
 subcategory: java-ai-resources
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, Apache-2.0 LICENSE and curated resource taxonomy inspected
 ---
+
 # spring-ai-community/awesome-spring-ai
 
-**Repository:** [spring-ai-community/awesome-spring-ai](https://github.com/spring-ai-community/awesome-spring-ai)  
-**Category:** backend-engineering / java-ai-resources  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
-A curated list of awesome resources, tools, tutorials, and projects for building generative AI applications using Spring AI. This repository aims to help developers leverage the power of Large Language Models (LLMs) within the Spring ecosystem. Spring AI is a project from the Spring team that provides a familiar and consistent Spring-style developer experience for building AI applications. It simplifies the integration of Large Language Models and other AI capabilities into Spring applications, offering: - Consistent abstractions across different AI providers - Support for popular LLM providers - Robust prompt engineering capabilities
-
-## Core features
-- **Awesome Spring AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)** — README section; functionality needs deeper verification.
-- **Contents** — README section; functionality needs deeper verification.
-- **What is Spring AI?** — README section; functionality needs deeper verification.
-- **Official Resources** — README section; functionality needs deeper verification.
-- **Documentation** — README section; functionality needs deeper verification.
-- **Spring AI Blogs** — README section; functionality needs deeper verification.
-- **Learning Resources** — README section; functionality needs deeper verification.
-- **Books** — README section; functionality needs deeper verification.
-- **Articles** — README section; functionality needs deeper verification.
-- **Online Training** — README section; functionality needs deeper verification.
-- **Udemy Courses** — README section; functionality needs deeper verification.
-- **Workshops** — README section; functionality needs deeper verification.
-- **Non-English Resources** — README section; functionality needs deeper verification.
-- **Articles (Other Languages)** — README section; functionality needs deeper verification.
-- **Videos (Other Languages)** — README section; functionality needs deeper verification.
-- **Code & Examples** — README section; functionality needs deeper verification.
-- **Comprehensive Example Collections** — README section; functionality needs deeper verification.
-- **Code Examples** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/spring-ai-community/awesome-spring-ai](https://github.com/spring-ai-community/awesome-spring-ai)  
+**Category:** Backend engineering / Spring AI resource catalogue  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the curated resource categories and license. This is an Awesome list, not an executable Spring AI framework; linked projects were not individually audited.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: JavaScript, Go, Java, Kotlin, Spring Boot, Spring AI, PostgreSQL, React, Docker, SQL, MCP, Gin, OAuth, Bun, OpenAPI, Maven.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a reusable backend or web engineering component in this category; assess integration, license, maintenance and security for the intended application.
+- **Project type:** Markdown resource directory for building generative AI applications with Spring AI.
+- **Content:** Documentation, Spring blogs, books, articles, online training, videos, podcasts, workshops, non-English learning materials, code examples, UI clients, CLI tools and extensions.
+- **Specialized topics:** MCP servers and integrations, domain-specific MCP implementations, community contributors and performance/benchmark resources.
+- **Runtime/build system:** No root application runtime or software dependency manifest was present in the inspected root listing.
+- **License:** Apache-2.0 for the catalogue repository.
 
-## Evidence
-- [Upstream README](https://github.com/spring-ai-community/awesome-spring-ai/blob/HEAD/README.md)
-- README length retrieved: 41380 characters
-- Headings sampled: Awesome Spring AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re); Contents; What is Spring AI?; Official Resources; Documentation; Spring AI Blogs; Learning Resources; Books; Articles; Online Training; Udemy Courses; Workshops
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Links the official Spring AI project, reference documentation, API documentation and release announcements.
+- Curates learning resources in English and other languages.
+- Lists example collections, code samples, UI clients, command-line apps, extensions and developer tools.
+- Includes a structured MCP section with core resources and Spring-specific/domain-specific integrations.
+- Tracks contributors and performance/benchmark links related to the Spring AI ecosystem.
+
+## Why and how it is useful
+
+This repository is useful as an entry point for Java developers surveying the Spring AI ecosystem. It can help discover current guides, tutorials, MCP projects, sample applications and community tooling without treating every item as an official Spring project.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/spring-ai-community/awesome-spring-ai/blob/main/README.md)
+- [LICENSE](https://github.com/spring-ai-community/awesome-spring-ai/blob/main/LICENSE)
+- Verified: resource taxonomy, official Spring links, non-English resource sections, MCP resource grouping and Apache-2.0 license.
+- **Freshness caveat:** The README includes links and release references with different dates. Verify the version and compatibility at the destination before using an example, especially for Spring AI 1.x versus 2.x.
+- **Catalogue caveat:** Inclusion in the list does not imply official Spring endorsement, security review or current maintenance by the upstream project.
+- Not verified: link health, completeness, quality or active status of individual linked resources.
