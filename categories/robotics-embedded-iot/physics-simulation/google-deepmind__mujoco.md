@@ -6,47 +6,45 @@ subcategory: physics-simulation
 source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
 audit_status: batch2_verified
 audit_date: 2026-12-04
-verification_scope: README, CMakeLists.txt, Python pyproject.toml and Apache-2.0 LICENSE inspected
+verification_scope: README, CMakeLists.txt, LICENSE and native/Python/Unity/WASM interfaces inspected
 ---
 
 # google-deepmind/mujoco
 
 **GitHub:** [https://github.com/google-deepmind/mujoco](https://github.com/google-deepmind/mujoco)  
-**Category:** Robotics, embedded systems and IoT / articulated-body physics simulation  
-**Default branch:** main  
-**Audit status:** Manual static review of the C/C++ simulation engine, CMake build, Python bindings and license. No robot model, simulation or benchmark was executed.
+**Category:** Robotics, embedded systems and IoT / physics and robot simulation  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the physics-engine purpose, native build configuration, language interfaces and Apache-2.0 license. No simulation, model compilation or benchmark was run.
 
 ## Technology stack
 
-- **Core engine:** C and C++ physics library for articulated rigid-body dynamics and contact.
-- **Build:** CMake 3.16+; the inspected CMake project identifies MuJoCo 4.1.1.
-- **Model representation:** XML-based MuJoCo model descriptions compiled into preallocated runtime structures.
-- **Interfaces:** C API and official Python bindings; README also links a Unity plug-in and browser/WebAssembly Studio.
-- **Python package:** mujoco-core 4.1.1; Python 3.11+ and NumPy are the declared core requirements, with optional rendering/system-identification extras.
-- **Visualization:** Native desktop viewer, interactive visualization and browser-based WebAssembly workflows.
+- **Primary implementation:** C and C++ native physics engine.
+- **Build:** CMake; the inspected root build requires CMake 3.16 or later and identifies MuJoCo 4.1.1.
+- **Model representation:** XML-based model descriptions compiled into preallocated low-level simulation data structures.
+- **Interfaces:** C API, Python bindings and a Unity plug-in are documented by the README.
+- **Visualization:** Native desktop visualization and browser/WebAssembly visualization are part of the project ecosystem.
 - **License:** Apache-2.0.
 
 ## Core features
 
-- Simulates articulated structures interacting with environments, including contacts and constraints.
-- Exposes fast simulation and physics-related utility functions through a low-level C API.
-- Provides a model compiler and preallocated data structures for efficient simulation steps.
-- Includes visualization tools, examples, tests and Python tutorials.
-- Supports research and development in robotics, biomechanics, graphics/animation and machine learning.
-- Provides optional components for rendering, system identification and USD-related workflows.
+- Provides a general-purpose physics engine for articulated structures interacting with their environment.
+- Targets robotics, biomechanics, graphics/animation and machine-learning research.
+- Includes contact dynamics, simulation utilities and a native runtime optimized for preallocated data structures.
+- Provides interactive visualization and tools for inspecting models.
+- Includes Python tutorials and notebooks for model creation/editing and simulation workflows.
+- Supports native and WebAssembly-related build paths.
 
 ## Why and how it is useful
 
-MuJoCo is useful for robot dynamics simulation, control algorithm development, policy training/evaluation, biomechanics and physics-based interactive applications. Its performance-oriented runtime and programmatic APIs make it suitable for repeatable simulation environments and reinforcement-learning workflows.
+MuJoCo is useful for robotics research, model-based control, reinforcement learning, manipulation, locomotion, biomechanics and sim-to-real experimentation. Its XML model format, native engine and Python bindings make it possible to create repeatable simulation experiments and connect them to learning/control pipelines.
 
 ## Evidence and verification status
 
 - [Upstream README](https://github.com/google-deepmind/mujoco/blob/main/README.md)
-- [CMake build](https://github.com/google-deepmind/mujoco/blob/main/CMakeLists.txt)
-- [Python package metadata](https://github.com/google-deepmind/mujoco/blob/main/python/pyproject.toml)
+- [Root CMake configuration](https://github.com/google-deepmind/mujoco/blob/main/CMakeLists.txt)
 - [LICENSE](https://github.com/google-deepmind/mujoco/blob/main/LICENSE)
 - [Official documentation](https://mujoco.readthedocs.io/)
-- Verified: C/C++ engine, MuJoCo version 4.1.1, CMake baseline, Python 3.11+ binding package and Apache-2.0 license.
-- **Model caveat:** Simulation fidelity depends on model geometry, inertial parameters, contact settings, solver choices and calibration. An XML model compiling successfully is not proof that it matches a physical robot.
-- **Runtime caveat:** Python bindings, optional rendering extras and WebAssembly have distinct platform/runtime constraints. Match the package version and documentation for the desired platform.
-- Not verified: numerical fidelity for a robot model, contact accuracy, simulation speed, GPU support, Python binding behavior or policy-transfer quality.
+- Verified: engine purpose, C API, Python/Unity interfaces, visualization paths, CMake minimum version, version 4.1.1 and Apache-2.0 license.
+- **Version caveat:** The current source CMake file identifies version 4.1.1; select a tagged release intentionally rather than assuming the moving `main` branch is the stable version used by a particular project.
+- **Simulation caveat:** Fidelity depends on model geometry, inertial parameters, contact settings, friction and solver configuration. A simulation result is not a physical safety certification.
+- Not verified: compilation, contact-solver accuracy, model fidelity, hardware parity, simulation throughput or physical robot behavior.
