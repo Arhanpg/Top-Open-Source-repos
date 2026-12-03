@@ -362,10 +362,11 @@ The category-first catalogue contains **292 repository dossiers across 20 engine
 - [Artificial Intelligence and Machine Learning — 10 Batch 2 manual reviews](categories/ai-machine-learning/README.md)
 - [Backend Engineering — 11 Batch 2 manual reviews](categories/backend-engineering/README.md)
 - [Computer Vision and Multimedia — 7 Batch 2 manual reviews](categories/computer-vision-multimedia/README.md)
+- [Cybersecurity and Defensive Security — 16 Batch 2 candidate reviews](categories/cybersecurity-defensive-security/README.md)
 - [Indian-Language and Multilingual Technology — 20 Batch 2 candidate reviews](categories/indian-multilingual-technology/README.md)
 - [LLMs and Foundation Models — 6 Batch 2 manual reviews](categories/llm-foundation-models/README.md)
 - [Batch 1 audited repository register — all 55 dossiers](docs/BATCH-1-AUDITED-REPOSITORIES-2026-12-02.md)
 
-For the nine completed Batch 2 categories, **107 candidate dossiers received source/manifest/build/license-backed static reviews, 4 remain README-only because implementation or license evidence was unavailable, and 1 exact upstream URL returned HTTP 404**. Other categories retain their previous preliminary README or README-pending status.
+For the ten completed Batch 2 categories, **122 candidate dossiers received source/manifest/build/license-backed static reviews, 5 remain README-only or data-only because implementation or license evidence was unavailable, and 1 exact upstream URL returned HTTP 404**. Other categories retain their previous preliminary README or README-pending status.
 
 Static inspection does not imply that a project was built, tested, deployed, benchmarked or security-audited.
