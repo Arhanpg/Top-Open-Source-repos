@@ -3,42 +3,47 @@ repository: OWASP/www-project-promptme
 url: https://github.com/OWASP/www-project-promptme
 category: cybersecurity-defensive-security
 subcategory: llm-security
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, requirements.txt, Apache-2.0 LICENSE and intentionally vulnerable challenge structure inspected
 ---
+
 # OWASP/www-project-promptme
 
-**Repository:** [OWASP/www-project-promptme](https://github.com/OWASP/www-project-promptme)  
-**Category:** cybersecurity-defensive-security / llm-security  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-PromptMe is an educational project that showcases security vulnerabilities in large language models (LLMs) and their web integrations. It includes 10 hands-on challenges inspired by the OWASP LLM Top 10, demonstrating how these vulnerabilities can be discovered and exploited in real-world scenarios. This project is intended for AI Security professionals to explore potential security risks in LLMs and learn effective mitigation strategies. The project is primarily developed using Python and the Ollama framework, with the open source LLM models. The exercises are structured in the form of **CTF (Capture The Flag) challenges**, each with a clear objective, optional hints, and a flag awarded upon successful completion. This guide provides instructions for setting up and running the challenges. * Python 3.10 or higher
-
-## Core features
-- **PromptMe - A Vulnerable LLM Application** — README section; details require implementation-level verification.
-- **A vulnerable application designed to demonstrate the OWASP Top 10 for Large Language Model (LLM) Applications.** — README section; details require implementation-level verification.
-- **Overview (No API Key required)** — README section; details require implementation-level verification.
-- **Gettting started** — README section; details require implementation-level verification.
-- **Prerequisites** — README section; details require implementation-level verification.
-- **Setup** — README section; details require implementation-level verification.
-- **Tests** — README section; details require implementation-level verification.
-- **Compatibility** — README section; details require implementation-level verification.
-- **Spoilers** — README section; details require implementation-level verification.
-- **Connect** — README section; details require implementation-level verification.
-- **Disclaimer** — README section; details require implementation-level verification.
+**GitHub:** [https://github.com/OWASP/www-project-promptme](https://github.com/OWASP/www-project-promptme)  
+**Category:** Cybersecurity and defensive security / LLM application security training lab  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the educational challenge app, Python dependencies, disclaimers and license. No vulnerable challenge was launched or tested.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Python, Go, C, Docker, LLM, AI, OWASP.
-- README keyword matches only; confirm direct dependencies and runtime use from manifests and source.
 
-## Why / how it is useful
-Potentially useful for defensive security, application assurance, AI red-teaming or software supply-chain protection. Test only within authorized systems and verify rule coverage and false-positive handling before operational use.
+- **Language/runtime:** Python 3.10+.
+- **Web application:** Flask 3.1.1, Flask-CORS and Flask-SQLAlchemy.
+- **LLM/local model layer:** Ollama with LangChain integrations, Transformers and sentence-transformers.
+- **Vector/document processing:** FAISS CPU, PyPDF and Hugging Face embedding/model packages.
+- **Authentication/forms:** Flask-Bcrypt, Flask-Login and Flask-WTF dependencies.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/OWASP/www-project-promptme/blob/HEAD/README.md)
-- README length: 3763 characters
-- Headings sampled: PromptMe - A Vulnerable LLM Application; A vulnerable application designed to demonstrate the OWASP Top 10 for Large Language Model (LLM) Applications.; Overview (No API Key required); Gettting started; Prerequisites; Setup; Tests; Compatibility; Spoilers; Connect
+## Core features
 
-## Verification limits
-No scanners were run. No rules, signatures, vulnerabilities, source files, CI pipelines, test results or license terms were independently validated in this preliminary record.
+- Intentionally vulnerable LLM application designed to demonstrate OWASP Top 10 for LLM application risks.
+- Provides ten hands-on CTF-style challenges, each with an objective, optional hints and a success flag.
+- Uses local Ollama-hosted models; README says no external API key is required.
+- Provides challenge solutions and regression tests for educational use.
+- Includes a Flask web interface, model-backed interactions and document/RAG-related components.
+
+## Why and how it is useful
+
+PromptMe is useful as a controlled training environment for learning how weaknesses can emerge when LLMs are connected to web applications, tools and data. It gives security learners a local lab in which to examine vulnerabilities and then study the associated mitigations.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/OWASP/www-project-promptme/blob/main/README.md)
+- [Python requirements](https://github.com/OWASP/www-project-promptme/blob/main/requirements.txt)
+- [LICENSE](https://github.com/OWASP/www-project-promptme/blob/main/LICENSE)
+- [Challenge sources](https://github.com/OWASP/www-project-promptme/tree/main/challenges)
+- Verified: intentionally vulnerable purpose, ten-challenge description, local Ollama requirement, dependency versions, OS support note and Apache-2.0 license.
+- **Critical isolation caveat:** The project is deliberately vulnerable. Run it only in an isolated local lab/container with no production credentials or sensitive data; do not expose its service to the public internet or connect it to privileged systems.
+- **Compatibility caveat:** README says macOS and Linux are supported, with Windows compatibility still in progress. Its requirements pin particular versions of Flask, Torch, Transformers and LangChain packages; validate compatibility before installation.
+- Not verified: challenge completion, test results, mitigation coverage, local-model behavior, security of the lab environment or production suitability.
