@@ -1,50 +1,49 @@
 ---
-repository: thuml/Time-Series-Library
+repository: thuml/time-series-library
 url: https://github.com/thuml/Time-Series-Library
 category: data-engineering-data-science
 subcategory: time-series
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, requirements.txt, MIT LICENSE and maintainer maintenance notice inspected
 ---
-# thuml/Time-Series-Library
 
-**Repository:** [thuml/Time-Series-Library](https://github.com/thuml/Time-Series-Library)  
-**Category:** data-engineering-data-science / time-series  
-**Dossier status:** Preliminary README review only.
+# thuml/time-series-library
 
-
-## What it does
-TSLib is an open-source library for deep learning researchers, especially for deep time series analysis. > **中文文档**：[README_zh.md](./README_zh.md) We provide a neat code base to evaluate advanced deep time series models or develop your model, which covers five mainstream tasks: **long- and short-term forecasting, imputation, anomaly detection, and classification.** :triangular_flag_on_post:**News** (2026.04) Due to the limited bandwidth of the current maintainers, we will not be actively adding new features to this library. Since the library was originally released three years ago, many of its benchmarks may no longer be meaningful for evaluating the effectiveness or progress of current research. However, the baseline implementations remain correct. We therefore recommend seeking out newer benchmarks. :triangular_flag_on_post:**News** (2025.12) Many thanks to the great work from [ailuntz
-
-## Core features
-- **Time Series Library (TSLib)** — README section; functionality requires deeper verification.
-- **Leaderboard for Time Series Analysis** — README section; functionality requires deeper verification.
-- **Getting Started** — README section; functionality requires deeper verification.
-- **Prepare Data** — README section; functionality requires deeper verification.
-- **Installation** — README section; functionality requires deeper verification.
-- **Docker Deployment** — README section; functionality requires deeper verification.
-- **Build and start the Docker container in detached mode** — README section; functionality requires deeper verification.
-- **Download / place the dataset into a newly created folder ./dataset at the repository root** — README section; functionality requires deeper verification.
-- **Copy the local dataset into the container at /workspace/dataset** — README section; functionality requires deeper verification.
-- **Enter the running container to continue training / evaluation** — README section; functionality requires deeper verification.
-- **Switch to the workspace directory inside the container** — README section; functionality requires deeper verification.
-- **Run zero-shot forecasting with the pre-trained Moirai model** — README section; functionality requires deeper verification.
-- **Quick Test** — README section; functionality requires deeper verification.
-- **Run quick tests for all 5 tasks** — README section; functionality requires deeper verification.
-- **1. Long-term forecasting** — README section; functionality requires deeper verification.
-- **2. Short-term forecasting (using ETT dataset with shorter prediction length)** — README section; functionality requires deeper verification.
+**GitHub:** [https://github.com/thuml/Time-Series-Library](https://github.com/thuml/Time-Series-Library)  
+**Category:** Data engineering and data science / deep time-series research library  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the model benchmark/library, Python dependencies, task coverage and maintainer notice. No forecasting model, dataset preparation or benchmark was run.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Python, Go, PyTorch, CUDA, Docker, Transformers, Hugging Face.
-- Keyword matches only; verify direct dependencies from manifests.
 
-## Why / how it is useful
-A candidate for engineering workflows in this category. Usefulness should be assessed against model/data formats, performance, deployment constraints, language coverage and license.
+- **Language/framework:** Python with deep-learning and time-series packages.
+- **Core dependencies:** NumPy, SciPy, scikit-learn, pandas, matplotlib, PyWavelets, Hugging Face Transformers and datasets.
+- **Model integrations:** Requirements include Chronos, TiRex, TimesFM and uni2ts/GluonTS-related dependencies, alongside model-specific packages.
+- **Project layout:** Data providers, models, layers, experiments, utilities, scripts and tutorial notebooks.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/thuml/Time-Series-Library/blob/HEAD/README.md)
-- README length retrieved: 30234 characters
-- Headings sampled: Time Series Library (TSLib); Leaderboard for Time Series Analysis; Getting Started; Prepare Data; Installation; Docker Deployment; Build and start the Docker container in detached mode; Download / place the dataset into a newly created folder ./dataset at the repository root; Copy the local dataset into the container at /workspace/dataset; Enter the running container to continue training / evaluation; Switch to the workspace directory inside the container; Run zero-shot forecasting with the pre-trained Moirai model
+## Core features
 
-## Verification limits
-No build manifests, source code, benchmarks, tests, runtime or license text were independently reviewed in this preliminary record.
+- Provides model implementations and experiment scripts for long-term forecasting, short-term forecasting, imputation, anomaly detection and classification.
+- Includes deep time-series architectures such as Autoformer, TimesNet, iTransformer, TimeMixer and TimeXer, with newer zero-shot forecasting integrations described in the README.
+- Provides standardized data providers, experiment runners and scripts for comparing model implementations.
+- Includes a published leaderboard and tutorial material.
+- Supports research workflows in which a user can train/evaluate baseline models or add a new architecture to the common codebase.
+
+## Why and how it is useful
+
+TSLib is useful as a research codebase for comparing deep-learning approaches across common time-series tasks. It provides reusable baseline implementations and experiment scripts, making it easier to prototype a new architecture against existing research models. It is less suitable as a current, authoritative benchmark without updating the evaluation protocol and datasets.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/thuml/Time-Series-Library/blob/main/README.md)
+- [Requirements](https://github.com/thuml/Time-Series-Library/blob/main/requirements.txt)
+- [LICENSE](https://github.com/thuml/Time-Series-Library/blob/main/LICENSE)
+- [Repository model/source tree](https://github.com/thuml/Time-Series-Library/tree/main/models)
+- Verified: task taxonomy, listed architectures, Python dependency set, model integrations, MIT license and maintainer notice.
+- **Critical maintenance caveat:** The README's April 2026 notice says maintainers will not actively add new features due to limited bandwidth. It also warns that many original benchmark comparisons may no longer be meaningful for evaluating current research, while stating that baseline implementations remain correct.
+- **Benchmark caveat:** The README leaderboard is dated March 2024. Do not treat it as a current model ranking or compare results without aligning datasets, splits, look-back windows, metrics and model versions.
+- **Dependency caveat:** The requirements file includes many large model/runtime packages (including JAX and model-specific libraries). Installing everything may be unnecessary for a single experiment; use the minimal dependencies for the model being evaluated.
+- Not verified: model reproduction, numerical accuracy, dataset availability, benchmark fairness, environment compatibility or GPU performance.
