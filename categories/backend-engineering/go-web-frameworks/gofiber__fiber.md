@@ -3,50 +3,45 @@ repository: gofiber/fiber
 url: https://github.com/gofiber/fiber
 category: backend-engineering
 subcategory: go-web-frameworks
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, go.mod and MIT LICENSE inspected
 ---
+
 # gofiber/fiber
 
-**Repository:** [gofiber/fiber](https://github.com/gofiber/fiber)  
-**Category:** backend-engineering / go-web-frameworks  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
---- &nbsp; &nbsp; --- Fiber requires **Go version `1.26` or higher** to run. If you need to install or upgrade Go, visit the [official Go download page](https://go.dev/dl/). To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal:
-
-## Core features
-- **⚙️ Installation** — README section; functionality needs deeper verification.
-- **🚚 Migrate** — README section; functionality needs deeper verification.
-- **⚡️ Quickstart** — README section; functionality needs deeper verification.
-- **Zero Allocation** — README section; functionality needs deeper verification.
-- **🤖 Benchmarks** — README section; functionality needs deeper verification.
-- **🎯 Features** — README section; functionality needs deeper verification.
-- **💡 Philosophy** — README section; functionality needs deeper verification.
-- **⚠️ Limitations** — README section; functionality needs deeper verification.
-- **net/http compatibility** — README section; functionality needs deeper verification.
-- **Express-style handlers** — README section; functionality needs deeper verification.
-- **👀 Examples** — README section; functionality needs deeper verification.
-- **📖 [**Basic Routing**](https://docs.gofiber.io/#basic-routing)** — README section; functionality needs deeper verification.
-- **Views Engines** — README section; functionality needs deeper verification.
-- **Grouping Routes into Chains** — README section; functionality needs deeper verification.
-- **Middleware Logger** — README section; functionality needs deeper verification.
-- **Cross-Origin Resource Sharing (CORS)** — README section; functionality needs deeper verification.
-- **Custom 404 Response** — README section; functionality needs deeper verification.
-- **JSON Response** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/gofiber/fiber](https://github.com/gofiber/fiber)  
+**Category:** Backend engineering / Go web frameworks  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the v3 web framework API, Go module dependencies and license. No HTTP server, benchmark or sample application was run.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: JavaScript, Rust, Go, Java, Node.js, Gin, Fiber.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a reusable backend or web engineering component in this category; assess integration, license, maintenance and security for the intended application.
+- **Language/runtime:** Go; `go.mod` declares Go 1.26.0.
+- **Framework:** Fiber v3, an Express-inspired web framework built on `fasthttp`.
+- **Core dependencies:** Fiber schema/utilities packages, fasthttp, bytebufferpool, UUID and serialization/compression helpers.
+- **Middleware/add-ons:** Repository contains middleware and add-on directories for common HTTP, security, monitoring and integration needs.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/gofiber/fiber/blob/HEAD/README.md)
-- README length retrieved: 38624 characters
-- Headings sampled: ⚙️ Installation; 🚚 Migrate; ⚡️ Quickstart; Zero Allocation; 🤖 Benchmarks; 🎯 Features; 💡 Philosophy; ⚠️ Limitations; net/http compatibility; Express-style handlers; 👀 Examples; 📖 [**Basic Routing**](https://docs.gofiber.io/#basic-routing)
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Provides routing, middleware, request contexts, handlers and HTTP response helpers for Go services.
+- Offers familiar Express-style patterns while using fasthttp for the HTTP engine.
+- Includes request binding/validation, static file handling, session and security-related middleware, templating and WebSocket-related integrations through its ecosystem.
+- Provides a modular middleware/add-on directory and API documentation.
+- README emphasizes a low-allocation/performance-oriented API and publishes benchmark references.
+
+## Why and how it is useful
+
+Fiber is useful for Go teams that want a lightweight, Express-inspired API surface for HTTP services. Its familiar routing/middleware approach can shorten the learning curve for developers coming from Node.js/Express, while its Go-native runtime and fasthttp dependency provide a different performance/compatibility trade-off from net/http-based frameworks.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/gofiber/fiber/blob/main/README.md)
+- [Go module](https://github.com/gofiber/fiber/blob/main/go.mod)
+- [LICENSE](https://github.com/gofiber/fiber/blob/main/LICENSE)
+- Verified: Go 1.26 requirement, Fiber v3 module identity, fasthttp dependency, README API positioning and MIT license.
+- **Compatibility caveat:** Fiber v3 is built on fasthttp rather than Go's standard `net/http` server. Middleware and libraries written specifically for `net/http` may require adapters or may not be compatible.
+- **Performance caveat:** The README advertises zero-allocation/performance characteristics and links benchmark charts. These are project claims and were not independently benchmarked in this audit.
+- Not verified: request behavior, middleware correctness, benchmark results, HTTP compatibility, memory usage or production suitability.
