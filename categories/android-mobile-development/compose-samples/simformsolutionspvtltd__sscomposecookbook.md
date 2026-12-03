@@ -1,45 +1,46 @@
 ---
-repository: SimformSolutionsPvtLtd/SSComposeCookBook
+repository: simformsolutionspvtltd/sscomposecookbook
 url: https://github.com/SimformSolutionsPvtLtd/SSComposeCookBook
 category: android-mobile-development
 subcategory: compose-samples
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, root build.gradle and MIT LICENSE inspected
 ---
-# SimformSolutionsPvtLtd/SSComposeCookBook
 
-**Repository:** [SimformSolutionsPvtLtd/SSComposeCookBook](https://github.com/SimformSolutionsPvtLtd/SSComposeCookBook)  
-**Category:** android-mobile-development / compose-samples  
-**Dossier status:** Preliminary README review only.
+# simformsolutionspvtltd/sscomposecookbook
 
-## What it does
-A Collection of major Jetpack compose UI components which are commonly used. In this repository, there are number of UI components demonstrated which can be useful in regular development through Jetpack Compose. - [UI Components] - Contains App Bar, Bottom Navigation, Button, Checkbox, Dialog, Dropdown, FAB, Modal Drawer, Bottom Drawer, Radio Button, Slider, Text, TextField, Theme, ZoomView, MagnifierView, TabBar, DatePicker, TimePicker, ImagePicker, ParallaxEffect, Compose viewXml and XML views in Compose examples. - [List] - Contains LazyRow/Column, LazyVerticalGrid and Advance List examples. - [Pull To refresh] - Contains Simple Pull To Refresh, Custom Background Pull To Refresh and Custom View Pull To Refresh examples.
-
-## Core features
-- **SSComposeCookBook** — README section; details need source-level confirmation.
-- **Introduction** — README section; details need source-level confirmation.
-- **Content** — README section; details need source-level confirmation.
-- **What you'll need** — README section; details need source-level confirmation.
-- **Our Libraries in JetPackCompose** — README section; details need source-level confirmation.
-- **Official Documentations** — README section; details need source-level confirmation.
-- **Find this samples useful? ❤️** — README section; details need source-level confirmation.
-- **How to Contribute🤝** — README section; details need source-level confirmation.
-- **Bugs and Feedback** — README section; details need source-level confirmation.
-- **Awesome Mobile Libraries** — README section; details need source-level confirmation.
-- **Main Contributors** — README section; details need source-level confirmation.
-- **License** — README section; details need source-level confirmation.
+**GitHub:** [https://github.com/SimformSolutionsPvtLtd/SSComposeCookBook](https://github.com/SimformSolutionsPvtLtd/SSComposeCookBook)  
+**Category:** Android and mobile development / Jetpack Compose cookbook  
+**Default branch:** `feature/integrate_sonar_qube`  
+**Audit status:** Manual static review of the cookbook contents, dependency versions and license. No Android build or demo screen was run.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Go, Kotlin, Jetpack Compose, Android.
-- These are README keyword matches, not a substitute for manifest inspection.
 
-## Why / how it is useful
-Potentially useful as a mobile engineering reference or reusable library. Verify version compatibility, license and actual behaviour before adoption.
+- **Language/framework:** Kotlin and Jetpack Compose for Android.
+- **Build:** Gradle project; root build uses Android Gradle Plugin 8.6.1.
+- **README dependency snapshot:** Kotlin 1.6.21, Compose 1.2.0-beta03 and Compose Navigation 2.4.2.
+- **Platform target:** README badge states Android API 21+.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/SimformSolutionsPvtLtd/SSComposeCookBook/blob/HEAD/README.md)
-- README length retrieved: 8058 characters
-- Headings sampled: SSComposeCookBook; Introduction; Content; What you'll need; Our Libraries in JetPackCompose; Official Documentations; Find this samples useful? ❤️; How to Contribute🤝; Bugs and Feedback; Awesome Mobile Libraries; Main Contributors; License
+## Core features
 
-## Verification limits
-No build manifests, source files, tests, runtime or license text were independently reviewed in this preliminary record.
+- Collects reusable Compose UI examples such as app bars, buttons, checkboxes, dialogs, dropdowns, drawers, sliders, text fields, themes, date/time pickers and image pickers.
+- Includes LazyRow/LazyColumn, grids, pull-to-refresh, swipe-to-delete and ConstraintLayout examples.
+- Demonstrates animations, Canvas drawing, ViewPager/pager patterns and a sample Instagram-style UI.
+- Includes Google Maps examples for markers, polylines, polygons and overlays.
+- README links to related Simform Compose libraries, including progress buttons, swipeable views, OTP input and information bars.
+
+## Why and how it is useful
+
+SSComposeCookBook is useful as a collection of UI implementation examples when learning Compose or looking for a common interaction pattern. It can also help developers discover related Simform libraries. Treat it as a cookbook/reference rather than a maintained production component dependency unless its specific examples are validated against the app's current toolchain.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/SimformSolutionsPvtLtd/SSComposeCookBook/blob/feature/integrate_sonar_qube/README.md)
+- [Root build.gradle](https://github.com/SimformSolutionsPvtLtd/SSComposeCookBook/blob/feature/integrate_sonar_qube/build.gradle)
+- [LICENSE](https://github.com/SimformSolutionsPvtLtd/SSComposeCookBook/blob/feature/integrate_sonar_qube/LICENSE)
+- Verified: cookbook topics, README API badge, declared Kotlin/Compose versions, Gradle plugin version and MIT license.
+- **Compatibility caveat:** The README declares Compose 1.2.0-beta03 and Kotlin 1.6.21, which are older than current Compose/Kotlin toolchains. Do not copy snippets directly into a modern project without checking API changes and dependency compatibility.
+- Not verified: build success on current Android Studio, functionality of all examples, dependency security or production suitability.
