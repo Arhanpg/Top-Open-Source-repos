@@ -3,47 +3,48 @@ repository: spring-ai-community/spring-ai-agent-utils
 url: https://github.com/spring-ai-community/spring-ai-agent-utils
 category: backend-engineering
 subcategory: agent-utilities
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, Maven parent POM, module layout and Apache-2.0 LICENSE inspected
 ---
+
 # spring-ai-community/spring-ai-agent-utils
 
-**Repository:** [spring-ai-community/spring-ai-agent-utils](https://github.com/spring-ai-community/spring-ai-agent-utils)  
-**Category:** backend-engineering / agent-utilities  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
-A [Spring AI](https://docs.spring.io/spring-ai/reference/2.0-SNAPSHOT/index.html) library that brings [Claude Code](https://code.claude.com/docs/en/settings#tools-available-to-claude)-inspired tools and agent skills to your AI applications. Spring AI Agent Utils reimplements core Claude Code capabilities as Spring AI tools, enabling sophisticated agentic workflows with file operations, shell execution, web access, task management, and extensible agent skills. This project demonstrates how to reverse-engineer and reimplement Claude Code's powerful features within the Spring AI ecosystem, making them available to Java developers building AI agents. spring-ai-agent-utils/ ├── spring-ai-agent-utils-common/ # Shared subagent SPI (interfaces & records)
-
-## Core features
-- **Spring AI Agent Utils** — README section; functionality needs deeper verification.
-- **Overview** — README section; functionality needs deeper verification.
-- **Project Structure** — README section; functionality needs deeper verification.
-- **Agentic Utils** — README section; functionality needs deeper verification.
-- **Detailed Documentation** — README section; functionality needs deeper verification.
-- **Quick Start** — README section; functionality needs deeper verification.
-- **References** — README section; functionality needs deeper verification.
-- **Requirements** — README section; functionality needs deeper verification.
-- **Building** — README section; functionality needs deeper verification.
-- **Build the entire project** — README section; functionality needs deeper verification.
-- **Run an example** — README section; functionality needs deeper verification.
-- **Examples** — README section; functionality needs deeper verification.
-- **License** — README section; functionality needs deeper verification.
-- **Links** — README section; functionality needs deeper verification.
-- **Contributing** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/spring-ai-community/spring-ai-agent-utils](https://github.com/spring-ai-community/spring-ai-agent-utils)  
+**Category:** Backend engineering / Spring AI agent utilities  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the library APIs described by the README, Maven multi-module structure and license. No Maven build, tool invocation or agent was run.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Go, Java, Spring Boot, Spring AI, Docker, Gin, Bun, Maven.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a reusable backend or web engineering component in this category; assess integration, license, maintenance and security for the intended application.
+- **Language/runtime:** Java 17+ according to the Maven parent POM.
+- **Framework:** Spring AI 2.1.0 and Spring Framework 7.1.0 are declared in the inspected parent POM.
+- **Build:** Maven multi-module project; parent artifact `spring-ai-agent-utils-parent`, snapshot version 0.15.0-SNAPSHOT.
+- **Modules:** Common SPI, core utilities, A2A subagent implementation and a Bill of Materials, plus numerous example applications.
+- **Integrations:** Spring AI tools/advisors, Agent-to-Agent (A2A) protocol support, file and shell tools, web access and task/memory examples.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/spring-ai-community/spring-ai-agent-utils/blob/HEAD/README.md)
-- README length retrieved: 14262 characters
-- Headings sampled: Spring AI Agent Utils; Overview; Project Structure; Agentic Utils; Detailed Documentation; Quick Start; References; Requirements; Building; Build the entire project; Run an example; Examples
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Reimplements selected Claude Code-inspired capabilities as Spring AI tools that can be embedded in Java agent applications.
+- Provides filesystem read/write/search tools, shell/command execution and web access as described in the README.
+- Includes task-management tools, skill loading, context/environment helpers and subagent support.
+- Provides an A2A subagent implementation and Markdown-defined local subagent examples.
+- Includes demos for coding agents, interactive user questions, skills, subagents, task management and long-term memory.
+- Separates shared interfaces and records from core implementation and protocol-specific implementations.
+
+## Why and how it is useful
+
+Spring AI Agent Utils is useful for Java teams building tool-using agents with Spring AI who want a reusable starting point for file operations, shell commands, skills, task tracking and subagent orchestration. It provides agent-runtime building blocks rather than a hosted coding agent or general-purpose model.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/spring-ai-community/spring-ai-agent-utils/blob/main/README.md)
+- [Maven parent POM](https://github.com/spring-ai-community/spring-ai-agent-utils/blob/main/pom.xml)
+- [Module/source tree](https://github.com/spring-ai-community/spring-ai-agent-utils/tree/main)
+- [LICENSE.txt](https://github.com/spring-ai-community/spring-ai-agent-utils/blob/main/LICENSE.txt)
+- Verified: Java 17 requirement, Spring AI/Spring Framework version properties, Maven modules, README tool categories and Apache-2.0 license.
+- **Security caveat:** Filesystem and shell tools can expose or modify files and run commands. Restrict tool permissions, working directories, command allowlists and agent credentials before connecting these tools to an untrusted model/user.
+- **Version caveat:** POM identifies the inspected parent as 0.15.0-SNAPSHOT; do not assume snapshot dependencies and APIs match the currently released Maven artifact.
+- Not verified: compilation, individual tool correctness, prompt-injection resistance, shell isolation, A2A interoperability or production safety.
