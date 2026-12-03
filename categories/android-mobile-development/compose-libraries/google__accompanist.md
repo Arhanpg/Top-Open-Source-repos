@@ -3,44 +3,45 @@ repository: google/accompanist
 url: https://github.com/google/accompanist
 category: android-mobile-development
 subcategory: compose-libraries
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, root Gradle build and Apache-2.0 LICENSE inspected
 ---
+
 # google/accompanist
 
-**Repository:** [google/accompanist](https://github.com/google/accompanist)  
-**Category:** android-mobile-development / compose-libraries  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-Accompanist is a group of libraries that aim to supplement [Jetpack Compose][compose] with features that are commonly required by developers but not yet available. Accompanist is a labs like environment for new Compose APIs. We use it to help fill known gaps in the Compose toolkit, experiment with new APIs and to gather insight into the development experience of developing a Compose library. The goal of these libraries is to upstream them into the official toolkit, at which point they will be deprecated and removed from Accompanist. For more details like, why does this library exist? Why is it not part of AndroidX? Will you be releasing more libraries? Check out our [Accompanist FAQ](https://medium.com/p/b55117b02712). Each [release](https://github.com/google/accompanist/releases) outlines what version of the Compose UI libraries it depends on. We are currently releasing multiple version
-
-## Core features
-- **Compose versions** — README section; details need source-level confirmation.
-- **Libraries** — README section; details need source-level confirmation.
-- **📫 [Permissions](./permissions/)** — README section; details need source-level confirmation.
-- **🖌️ [Drawable Painter](./drawablepainter/)** — README section; details need source-level confirmation.
-- **📜 [Adaptive](./adaptive/)** — README section; details need source-level confirmation.
-- **🧭✨[Navigation-Animation](./navigation-animation/) (Deprecated & Removed)** — README section; details need source-level confirmation.
-- **🧭🎨️ [Navigation-Material](./navigation-material/) (Deprecated & Removed)** — README section; details need source-level confirmation.
-- **🍫 [System UI Controller](./systemuicontroller/) (Deprecated & Removed)** — README section; details need source-level confirmation.
-- **Future?** — README section; details need source-level confirmation.
-- **Snapshots** — README section; details need source-level confirmation.
-- **Why the name?** — README section; details need source-level confirmation.
-- **Contributions** — README section; details need source-level confirmation.
-- **License** — README section; details need source-level confirmation.
+**GitHub:** [https://github.com/google/accompanist](https://github.com/google/accompanist)  
+**Category:** Android and mobile development / Jetpack Compose supplementary libraries  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the library catalogue, build configuration and migration/deprecation statements. No sample app or library module was built.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Go, Kotlin, Jetpack Compose, Android, Navigation Compose.
-- These are README keyword matches, not a substitute for manifest inspection.
 
-## Why / how it is useful
-Potentially useful as a mobile engineering reference or reusable library. Verify version compatibility, license and actual behaviour before adoption.
+- **Primary language/build:** Kotlin and Gradle in an AndroidX/Jetpack Compose-oriented multi-module project.
+- **Main dependencies:** AndroidX Compose UI and related Android libraries; each Accompanist release is tied to specific Compose versions.
+- **Modules:** README lists permissions, drawable painter and adaptive utilities among the libraries; the repository also retains modules and migration documentation for older APIs.
+- **Publishing:** Gradle/Maven publishing configuration is present in the root build.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/google/accompanist/blob/HEAD/README.md)
-- README length retrieved: 6113 characters
-- Headings sampled: Compose versions; Libraries; 📫 [Permissions](./permissions/); 🖌️ [Drawable Painter](./drawablepainter/); 📜 [Adaptive](./adaptive/); 🧭✨[Navigation-Animation](./navigation-animation/) (Deprecated & Removed); 🧭🎨️ [Navigation-Material](./navigation-material/) (Deprecated & Removed); 🍫 [System UI Controller](./systemuicontroller/) (Deprecated & Removed); Future?; Snapshots; Why the name?; Contributions
+## Core features
 
-## Verification limits
-No build manifests, source files, tests, runtime or license text were independently reviewed in this preliminary record.
+- Provides supplementary libraries for Compose APIs or developer needs not yet available in the official toolkit.
+- Includes Compose permissions, Android Drawable painters and adaptive layout utilities.
+- Historically included navigation animation/material and system UI controller helpers.
+- Serves as a “labs” environment for APIs that may later be moved into official AndroidX/Compose libraries.
+- Includes release-specific Compose compatibility information and migration guidance.
+
+## Why and how it is useful
+
+Accompanist is useful for understanding or adopting supplementary Compose functionality where an official AndroidX API is not yet sufficient. It is also useful as historical reference material for APIs that have since moved into official libraries. For new development, compare each module with the recommended AndroidX replacement before adopting it.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/google/accompanist/blob/main/README.md)
+- [Root Gradle build](https://github.com/google/accompanist/blob/main/build.gradle)
+- [LICENSE](https://github.com/google/accompanist/blob/main/LICENSE)
+- Verified: purpose as a Compose “labs” group, named modules, release/Compose version guidance, migration notices and Apache-2.0 license.
+- **Maintenance/API caveat:** README labels Navigation-Animation, Navigation-Material and System UI Controller as deprecated and removed, and points to built-in Compose Navigation/edge-to-edge alternatives. Do not start a new implementation with those removed modules.
+- **Version compatibility caveat:** The README explicitly warns that Accompanist versions must match the Compose UI version because transitive dependencies can update Compose libraries. Use the release notes for the precise version pair.
+- Not verified: compatibility of each retained module with every Compose release, Android runtime behavior, performance or production stability.
