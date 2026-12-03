@@ -3,41 +3,48 @@ repository: honojs/hono
 url: https://github.com/honojs/hono
 category: web-development
 subcategory: web-frameworks
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, package.json and MIT LICENSE inspected
 ---
+
 # honojs/hono
 
-**Repository:** [honojs/hono](https://github.com/honojs/hono)  
-**Category:** web-development / web-frameworks  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
-Hono - _**means flame🔥 in Japanese**_ - is a small, simple, and ultrafast web framework built on Web Standards. It works on any JavaScript runtime: Cloudflare Workers, Fastly Compute, Deno, Bun, Vercel, AWS Lambda, Lambda@Edge, and Node.js. Fast, but not only fast. import { Hono } from 'hono' const app = new Hono() app.get('/', (c) => c.text('Hono!'))
-
-## Core features
-- **Quick Start** — README section; functionality needs deeper verification.
-- **Features** — README section; functionality needs deeper verification.
-- **Documentation** — README section; functionality needs deeper verification.
-- **Migration** — README section; functionality needs deeper verification.
-- **Communication** — README section; functionality needs deeper verification.
-- **Contributing** — README section; functionality needs deeper verification.
-- **Contributors** — README section; functionality needs deeper verification.
-- **Authors** — README section; functionality needs deeper verification.
-- **License** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/honojs/hono](https://github.com/honojs/hono)  
+**Category:** Web development / lightweight multi-runtime JavaScript web framework  
+**Default branch:** main  
+**Audit status:** Manual static review of the TypeScript framework, npm package metadata, routing/runtime architecture and license. No API server or benchmark was run.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: TypeScript, JavaScript, Go, Java, Node.js, Hono, Bun.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a project in this category; potential value lies in the specific web/application workflow described above. Verify integration, license and security before adoption.
+- **Language:** TypeScript/JavaScript built on Web Standards APIs.
+- **Package:** npm package hono; the inspected manifest identifies version 4.13.23.
+- **Runtime support:** Cloudflare Workers, Fastly Compute, Deno, Bun, Vercel, AWS Lambda, Lambda@Edge and Node.js are listed in the README.
+- **Architecture:** Lightweight router with middleware and adapter patterns that target the Fetch API request/response model.
+- **Dependencies:** The README states that the core framework has zero runtime dependencies.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/honojs/hono/blob/HEAD/README.md)
-- README length retrieved: 3656 characters
-- Headings sampled: Quick Start; Features; Documentation; Migration; Communication; Contributing; Contributors; Authors; License
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Provides routing and middleware for web APIs and server-rendered applications.
+- Uses Web Standards APIs to make application code portable across JavaScript runtimes.
+- Includes built-in middleware and support for custom/third-party middleware.
+- Offers TypeScript-first request, response and route typing.
+- Provides a lightweight preset called hono/tiny and a set of runtime-specific adapters.
+- Includes examples and integrations for serverless/edge and conventional Node-style deployments.
+
+## Why and how it is useful
+
+Hono is useful for building lightweight HTTP APIs and edge/serverless applications in TypeScript. Its runtime-neutral design allows teams to share route handlers across Cloudflare Workers, Deno, Bun, Node.js and other supported environments, reducing the need to adopt a separate framework for each platform.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/honojs/hono/blob/main/README.md)
+- [npm package manifest](https://github.com/honojs/hono/blob/main/package.json)
+- [LICENSE](https://github.com/honojs/hono/blob/main/LICENSE)
+- [Official documentation](https://hono.dev/)
+- Verified: package version, Web Standards foundation, multi-runtime list, middleware/router positioning and MIT license.
+- **Runtime caveat:** Although the same application code can target multiple runtimes, each platform has different deployment, networking, streaming and API limits. Validate the required features on the target runtime.
+- **Performance caveat:** README claims an ultrafast router and under-12-kB hono/tiny preset; these are project statements and were not independently benchmarked here.
+- Not verified: route behavior, runtime compatibility for a particular deployment, request throughput, middleware correctness or production security.
