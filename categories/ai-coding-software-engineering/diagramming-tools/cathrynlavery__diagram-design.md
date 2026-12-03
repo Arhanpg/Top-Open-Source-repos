@@ -3,50 +3,47 @@ repository: cathrynlavery/diagram-design
 url: https://github.com/cathrynlavery/diagram-design
 category: ai-coding-software-engineering
 subcategory: diagramming-tools
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, skill manifest/SKILL.md, LICENSE and privacy/security documentation inventory inspected
 ---
+
 # cathrynlavery/diagram-design
 
-**Repository:** [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)  
-**Category:** ai-coding-software-engineering / diagramming-tools  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
-**An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.<br>54 diagram types. No shadows. No Mermaid slop.** **[Website](https://diagramdesign.dev) · [Gallery](https://cathrynlavery.github.io/diagram-design/) · [Changelog](CHANGELOG.md)** Ask your agent in plain words: - *"Make me an architecture diagram of my app: frontend, backend, database, Redis cache."* - *"I need a quadrant showing Q2 projects by impact vs effort."*
-
-## Core features
-- **Install** — README section; functionality needs deeper verification.
-- **Pi: register the checkout as a local package** — README section; functionality needs deeper verification.
-- **Claude Code: symlink the inner skill** — README section; functionality needs deeper verification.
-- **Other Agent Skills hosts: create only the roots you use** — README section; functionality needs deeper verification.
-- **How it compares** — README section; functionality needs deeper verification.
-- **Why I built it** — README section; functionality needs deeper verification.
-- **What it makes** — README section; functionality needs deeper verification.
-- **Onboarding: make it look like *your* brand** — README section; functionality needs deeper verification.
-- **The flow** — README section; functionality needs deeper verification.
-- **What gets extracted** — README section; functionality needs deeper verification.
-- **Contrast checks happen automatically** — README section; functionality needs deeper verification.
-- **Accessible by default** — README section; functionality needs deeper verification.
-- **Offline fonts** — README section; functionality needs deeper verification.
-- **Manual override** — README section; functionality needs deeper verification.
-- **First-run gate** — README section; functionality needs deeper verification.
-- **Working with multiple clients** — README section; functionality needs deeper verification.
-- **Quickstart** — README section; functionality needs deeper verification.
-- **From a cloned checkout, open the gallery to see every diagram** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)  
+**Category:** AI coding and software engineering / agent-assisted diagramming  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Agent Skill contract, supported visual types, import/export workflows and MIT license. No agent host or diagram-rendering script was executed.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Python, JavaScript, Go, Java, Redis, React, Docker, Kubernetes, MCP, OAuth, Bun.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a project in this category; potential value lies in the specific web/application workflow described above. Verify integration, license and security before adoption.
+- **Project type:** Agent Skills-standard plugin/skill for generating branded diagrams; not a standalone graphical editor or hosted diagram model.
+- **Output format:** Self-contained HTML with inline SVG; README documents PNG and SVG export.
+- **Import formats:** Draw.io, Mermaid, Excalidraw and PlantUML.
+- **Skill distribution:** `npx skills`, Claude Code plugin marketplace and other Agent Skills-compatible hosts including Cursor, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp.
+- **Skill manifest:** `skills/diagram-design/SKILL.md` declares MIT license and version 2.6.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/cathrynlavery/diagram-design/blob/HEAD/README.md)
-- README length retrieved: 62297 characters
-- Headings sampled: Install; Pi: register the checkout as a local package; Claude Code: symlink the inner skill; Other Agent Skills hosts: create only the roots you use; How it compares; Why I built it; What it makes; Onboarding: make it look like *your* brand; The flow; What gets extracted; Contrast checks happen automatically; Accessible by default
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Generates 54 documented diagram/chart types, including architecture, sequence, state machine, ER/data model, swimlane, Gantt, Sankey, Wardley map, deployment, dependency, schedule and procedure diagrams.
+- Creates one self-contained HTML file with inline SVG and an editorial design system.
+- Supports a first-use style-guide gate, project-specific branding, saved style profiles and website/design-system palette extraction.
+- Imports existing Draw.io, Mermaid, Excalidraw and PlantUML diagrams for redesign workflows.
+- Exports diagrams as PNG or SVG and provides examples/templates.
+- Provides agent commands and prompt guidance for creating, revising and maintaining diagrams.
+
+## Why and how it is useful
+
+Diagram Design is useful when a coding agent needs to turn an architecture or process description into a polished, editable diagram without relying solely on generic Mermaid output. It also helps maintain consistent branding across diagrams by reading or storing a project's design tokens. The output is HTML/SVG that the user can inspect and open, not a proprietary diagram file format.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/cathrynlavery/diagram-design/blob/main/README.md)
+- [Diagram Design skill](https://github.com/cathrynlavery/diagram-design/blob/main/skills/diagram-design/SKILL.md)
+- [LICENSE](https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE)
+- Verified: documented 54 types, output/import/export formats, skill version/license metadata and MIT license.
+- **Host dependency:** The repository supplies instructions and assets; a compatible agent host must load the skill and perform the generation. No independent AI model or rendering service is bundled as the primary product.
+- **Network/privacy caveat:** The README points to `PRIVACY.md` for network data sent by the skill. Review that document before using the website/palette onboarding or any external import workflow on sensitive design material.
+- Not verified: rendering quality, accuracy of generated relationships, export fidelity, compatibility with each listed host or data-handling behavior in a live session.
