@@ -3,49 +3,49 @@ repository: meilisearch/meilisearch
 url: https://github.com/meilisearch/meilisearch
 category: rag-knowledge-systems
 subcategory: search-engines
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, Cargo.toml and MIT/BUSL/OpenLDAP license files inspected
 ---
+
 # meilisearch/meilisearch
 
-**Repository:** [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch)  
-**Category:** rag-knowledge-systems / search-engines  
-**Dossier status:** Preliminary README review only.
-
-## What it does
- 🚀 <strong>We’re launching Searchandising on Product Hunt!</strong> Pin, boost and hide results with search rules. We’d love your feedback and a follow. | | What you get | Get started | | --- | --- | --- | | **Meilisearch Cloud** (recommended) | Managed Meilisearch: no servers to deploy or upgrade, plus monitoring, search analytics, and team management. Available in [9 regions](https://www.meilisearch.com/docs/capabilities/platform/infrastructure/regions?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=ways-to-run) across Europe, the Americas, and Asia-Pacific. 14-day trial. | [Create a project](https://cloud.meilisearch.com/register?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=ways-to-run) | | **Self-hosted, Community Edition** | The open-source engine under the MIT license, on your own infrastructure. | [Quick start](#-quick-start) |
-
-## Core features
-- **☁️ Ways to run Meilisearch** — README section; functionality needs deeper verification.
-- **🚀 Quick start** — README section; functionality needs deeper verification.
-- **1. Get a Meilisearch instance** — README section; functionality needs deeper verification.
-- **2. Add documents** — README section; functionality needs deeper verification.
-- **3. Search, typo included** — README section; functionality needs deeper verification.
-- **✨ Features** — README section; functionality needs deeper verification.
-- **🖥 Examples** — README section; functionality needs deeper verification.
-- **🧰 SDKs & integration tools** — README section; functionality needs deeper verification.
-- **🤖 AI & LLM integrations** — README section; functionality needs deeper verification.
-- **📖 Documentation** — README section; functionality needs deeper verification.
-- **❓ FAQ** — README section; functionality needs deeper verification.
-- **🧾 Editions & Licensing** — README section; functionality needs deeper verification.
-- **🧪 Community Edition (CE)** — README section; functionality needs deeper verification.
-- **🏢 Enterprise Edition (EE)** — README section; functionality needs deeper verification.
-- **📦 External crates** — README section; functionality needs deeper verification.
-- **📊 Telemetry** — README section; functionality needs deeper verification.
-- **📫 Get in touch!** — README section; functionality needs deeper verification.
-- **👩‍💻 Contributing** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/meilisearch/meilisearch](https://github.com/meilisearch/meilisearch)  
+**Category:** RAG and knowledge systems / developer-focused search engine  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Rust workspace, search capability descriptions and component-level licensing. No Meilisearch server or search index was run.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Python, JavaScript, Rust, Go, Java, PostgreSQL, Qdrant, OpenSearch, Elasticsearch, React, Docker, S3, SQL, LangChain, MCP.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README describes a project in this category; use it as a candidate for the workflows explained above, subject to license, maintenance and integration checks.
+- **Primary language:** Rust 2021 edition.
+- **Build/workspace:** Cargo multi-crate workspace; inspected package version is 1.60.0.
+- **Core components:** HTTP server, indexing/search engine, filter parser, scheduler, authentication/types, dump and snapshot utilities, file store and route layers.
+- **Search capabilities:** Full-text search, typo tolerance, ranking, sorting, faceting/filtering, vector/semantic and hybrid search are described by the README.
+- **License:** Split/composite. The root license states that most code is MIT; Enterprise Edition code in the designated enterprise folders is under Business Source License 1.1; the `heed` LMDB connector carries an OpenLDAP Public License notice.
 
-## Evidence
-- [Upstream README](https://github.com/meilisearch/meilisearch/blob/HEAD/README.md)
-- README length retrieved: 26972 characters
-- Headings sampled: ☁️ Ways to run Meilisearch; 🚀 Quick start; 1. Get a Meilisearch instance; 2. Add documents; 3. Search, typo included; ✨ Features; 🖥 Examples; 🧰 SDKs & integration tools; 🤖 AI & LLM integrations; 📖 Documentation; ❓ FAQ; 🧾 Editions & Licensing
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Provides a fast search engine that can be embedded into applications through an HTTP API.
+- Supports typo-tolerant full-text search with configurable ranking and sortable/filterable/facetable fields.
+- Includes semantic/vector and hybrid search paths for AI retrieval.
+- Provides federated search across multiple indexes and geospatial search, according to the README.
+- Supports indexing and search workflows with a Rust-based server and client ecosystem.
+- Offers managed cloud services separately from the self-hosted open-source server.
+
+## Why and how it is useful
+
+Meilisearch is useful when an application needs fast, typo-tolerant search with simple API integration and relevant results by default. Its semantic and hybrid features can extend the same search service to retrieval use cases, while the developer-focused setup can be simpler than administering a more complex search cluster.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/meilisearch/meilisearch/blob/main/README.md)
+- [Cargo workspace manifest](https://github.com/meilisearch/meilisearch/blob/main/Cargo.toml)
+- [Root license map](https://github.com/meilisearch/meilisearch/blob/main/LICENSE)
+- [MIT license](https://github.com/meilisearch/meilisearch/blob/main/LICENSE-MIT)
+- [Enterprise BSL 1.1 terms](https://github.com/meilisearch/meilisearch/blob/main/LICENSE-EE)
+- [OpenLDAP license](https://github.com/meilisearch/meilisearch/blob/main/LICENSE-OPENLDAP)
+- Verified: Rust package/version, workspace modules, README search features and each named license component.
+- **Critical license caveat:** The root notice reports multiple licensing components. MIT applies to non-EE code; specifically marked Enterprise Edition code is under BUSL 1.1, whose inspected additional grant allows non-production use and requires a commercial agreement for production use. The `heed` connector has an OpenLDAP license. Check file headers and the license map for redistributed builds.
+- **Search-quality caveat:** Typo tolerance, ranking and semantic relevance depend on schema, tokenizer, settings, corpus and query distribution. No relevance benchmark was run.
+- Not verified: index consistency, search relevance, vector recall, performance, enterprise feature licensing or production deployment.
