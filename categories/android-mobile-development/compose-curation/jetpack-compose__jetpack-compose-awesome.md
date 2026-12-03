@@ -3,47 +3,41 @@ repository: jetpack-compose/jetpack-compose-awesome
 url: https://github.com/jetpack-compose/jetpack-compose-awesome
 category: android-mobile-development
 subcategory: compose-curation
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README and root file inventory inspected
 ---
+
 # jetpack-compose/jetpack-compose-awesome
 
-**Repository:** [jetpack-compose/jetpack-compose-awesome](https://github.com/jetpack-compose/jetpack-compose-awesome)  
-**Category:** android-mobile-development / compose-curation  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-📝 A curated list of awesome JetpackCompose libraries, projects, articles and resources. **See also:** [Android Developer Reference](https://github.com/ImangazalievM/android-developer-reference) - [News/Updates](#-newsupdates) - [Official documentation](#docs) - [Articles](#articles)
-
-## Core features
-- **Contents** — README section; details need source-level confirmation.
-- **🔥 News/Updates** — README section; details need source-level confirmation.
-- **Docs** — README section; details need source-level confirmation.
-- **Tools** — README section; details need source-level confirmation.
-- **Articles** — README section; details need source-level confirmation.
-- **Getting started** — README section; details need source-level confirmation.
-- **Modifiers** — README section; details need source-level confirmation.
-- **Styling** — README section; details need source-level confirmation.
-- **Navigation** — README section; details need source-level confirmation.
-- **UI Components** — README section; details need source-level confirmation.
-- **Lists/RecyclerView** — README section; details need source-level confirmation.
-- **Animations/Transitions** — README section; details need source-level confirmation.
-- **Interop** — README section; details need source-level confirmation.
-- **Migration** — README section; details need source-level confirmation.
-- **Architecture** — README section; details need source-level confirmation.
-- **Dependency Injection** — README section; details need source-level confirmation.
+**GitHub:** [https://github.com/jetpack-compose/jetpack-compose-awesome](https://github.com/jetpack-compose/jetpack-compose-awesome)  
+**Category:** Android and mobile development / Jetpack Compose resource catalogue  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the curated resources and dated README entries. This is a resource index rather than an executable library; linked resources were not individually audited.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Kotlin, Jetpack Compose, Compose, Android, Kotlin Multiplatform, Coroutines, Flow, Coil, Hilt, Koin, Dagger.
-- These are README keyword matches, not a substitute for build-manifest inspection.
 
-## Why / how it is useful
-Potentially useful as an Android/mobile reference, library or reusable component. Check API stability, supported Kotlin/Android versions, license and maintenance before integrating.
+- **Project type:** Markdown catalogue of Jetpack Compose libraries, projects, articles, tutorials and videos.
+- **Content areas:** Official documentation, news/updates, styling, navigation, animation, interop, migration, tools, libraries, sample apps, Compose Desktop projects and other resources.
+- **Runtime/build system:** No Android application or root Gradle project was present in the inspected root listing.
+- **License:** No root LICENSE file was present in the inspected root listing; reuse permissions for the catalogue content are not established by the reviewed files.
 
-## Evidence
-- [Upstream README](https://github.com/jetpack-compose/jetpack-compose-awesome/blob/HEAD/README.md)
-- README length retrieved: 30987 characters
-- Headings sampled: Contents; 🔥 News/Updates; Docs; Tools; Articles; Getting started; Modifiers; Styling; Navigation; UI Components; Lists/RecyclerView; Animations/Transitions
+## Core features
 
-## Verification limits
-No Gradle manifest, source code, build, tests, device compatibility or runtime review is claimed in this preliminary record.
+- Organizes official Compose documentation and learning links alongside community articles and examples.
+- Lists tools such as Compose playgrounds, screenshot testing and UI inspection utilities.
+- Curates libraries, Android app projects and Compose Desktop examples.
+- Provides a broad discovery map for developers exploring Compose capabilities and related ecosystem projects.
+
+## Why and how it is useful
+
+This repository is useful as a broad index when learning Jetpack Compose or searching for a library, sample or article about a particular UI topic. It is best used as a discovery aid, then followed by the official documentation and the current upstream repository for each linked resource.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/jetpack-compose/jetpack-compose-awesome/blob/master/README.md)
+- Verified: README taxonomy and examples across documentation, tools, articles, libraries, apps and Compose Desktop projects.
+- **Freshness caveat:** The README's visible news list includes entries dated as far back as 2021–2023. Treat it as a curated archive/discovery index, not as a current Compose release feed.
+- **License caveat:** No root LICENSE file was found in the inspected listing. Public visibility of a resource list does not itself establish permission to redistribute its contents.
+- Not verified: completeness, link health, maintenance status or current API compatibility of each linked resource.
