@@ -4,43 +4,46 @@ url: https://github.com/tile-ai/tilelang.github.io
 category: research-scientific-computing
 subcategory: gpu-kernel-research
 source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
-audit_status: batch2_readme_only
+audit_status: batch2_docs_only
 audit_date: 2026-12-04
-verification_scope: Root file inventory and generated index.html inspected; no README, source/build manifest or LICENSE found
+verification_scope: GitHub root inventory and generated Sphinx index/installation HTML inspected; no source documentation, build manifest or root LICENSE found
 ---
 
 # tile-ai/tilelang.github.io
 
 **GitHub:** [https://github.com/tile-ai/tilelang.github.io](https://github.com/tile-ai/tilelang.github.io)  
-**Category:** Research and scientific computing / TileLang documentation website  
+**Category:** Research and scientific computing / TileLang compiler documentation  
 **Default branch:** `main`  
-**Audit status:** Documentation-only review. The repository root contains a generated static documentation site; no root README, application source/build manifest or LICENSE was found in the inspected listing.
+**Audit status:** Static documentation-site review. The inspected repository contains generated Sphinx HTML for TileLang 0.1.16; it does not contain the TileLang compiler implementation or the original documentation source/build configuration.
 
 ## Technology stack
 
-- **Project type:** Published static documentation site for TileLang.
-- **Generated documentation:** Root `index.html` identifies Sphinx 8.1.3 and Furo 2025.12.19 as the documentation generator/theme.
-- **Documented version:** The generated home page identifies TileLang 0.1.16 documentation.
-- **Content areas:** Getting started, installation, developer guides, compiler internals, runtime internals, programming guides, tutorials and API references.
-- **Runtime/build manifest:** No software runtime or build/package manifest was present in the inspected root listing.
-- **License:** No root LICENSE was found; redistribution terms for the generated site and its assets are not established by the files reviewed.
+- **Project type:** Published static documentation website.
+- **Documentation generator/theme:** Generated with Sphinx 8.1.3 and the Furo 2025.12.19 theme, as stated in the HTML pages.
+- **Documentation version:** Site title identifies TileLang 0.1.16.
+- **Artifacts:** Static HTML, search index, generated API pages, images, stylesheets and tutorials.
+- **License/build:** No root LICENSE, README, Sphinx configuration, requirements file or Makefile was found in the inspected root inventory.
+- **Related implementation:** The compiler/runtime source is maintained in the separate [TileLang repository](https://github.com/tile-ai/TileLang).
 
 ## Core features
 
-- Hosts the generated documentation for the TileLang GPU-kernel programming language/compiler project.
-- Organizes installation guides, programming examples, tutorials and developer/compiler/runtime internals.
-- Provides static search/index pages and generated API documentation.
-- Serves as a documentation companion to the TileLang implementation repository; it is not the compiler/runtime itself.
+- Publishes TileLang installation instructions and getting-started material.
+- Includes programming guides, tutorials, developer/compiler internals, runtime internals and generated API references.
+- Organizes documentation for GPU kernel programming and TileLang's language/compiler workflow.
+- Provides a version-labelled reference site for the TileLang project.
+- Acts as a user/developer documentation front end; it is not a compiler binary, kernel runtime or source-code repository.
 
 ## Why and how it is useful
 
-This repository is useful as a published reference for learning and using TileLang, including kernel programming and compiler/runtime concepts. Developers looking for executable compiler code should use the main TileLang repository; this repository is the rendered documentation output.
+This repository is useful as a versioned reference when learning how to install and use TileLang, author GPU kernels and understand compiler/runtime internals. The installation page and programming guides can support research into GPU DSLs and kernel generation, while implementation or reproducible experiments should be based on the separate TileLang source repository.
 
 ## Evidence and verification status
 
-- [Repository root](https://github.com/tile-ai/tilelang.github.io/tree/main)
-- [Generated documentation home page](https://github.com/tile-ai/tilelang.github.io/blob/main/index.html)
-- [TileLang implementation repository](https://github.com/tile-ai/tilelang)
-- Verified: static documentation inventory, Sphinx/Furo generator metadata and TileLang documentation version shown in the generated HTML.
-- **License caveat:** No root LICENSE was found in the inspected listing. Do not assume the generated HTML, images, bundled JavaScript or documentation text inherits the implementation repository's license without checking their notices.
-- Not verified: source documentation build, link health, content completeness, compatibility with current TileLang releases or deployment process.
+- [Published documentation index](https://github.com/tile-ai/tilelang.github.io/blob/main/index.html)
+- [Installation guide](https://github.com/tile-ai/tilelang.github.io/blob/main/get_started/Installation.html)
+- [Related TileLang source repository](https://github.com/tile-ai/TileLang)
+- Verified: generated Sphinx/Furo metadata, documentation version 0.1.16, static site artifacts and topic hierarchy visible in the generated documentation.
+- **Source boundary:** Only generated HTML/assets were found in the root listing; the Sphinx source tree, build manifest and license were not present in the inspected snapshot.
+- **Version caveat:** The site labels its content TileLang 0.1.16. Confirm that the selected compiler/runtime checkout matches this documentation version.
+- **License caveat:** No site-repository license was found. Do not infer reuse permission for the docs or assets; also check the source project's license for copied implementation examples.
+- Not verified: documentation completeness, build reproducibility, source/API parity, installation success, compiler correctness or GPU performance.
