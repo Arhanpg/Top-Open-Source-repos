@@ -1,46 +1,48 @@
 ---
-repository: NVIDIA-NeMo/Guardrails
+repository: NVIDIA/NeMo-Guardrails
 url: https://github.com/NVIDIA-NeMo/Guardrails
 category: cybersecurity-defensive-security
 subcategory: llm-guardrails
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, pyproject.toml, Apache-2.0 LICENSE and migration notice inspected
 ---
-# NVIDIA-NeMo/Guardrails
 
-**Repository:** [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)  
-**Category:** cybersecurity-defensive-security / llm-guardrails  
-**Dossier status:** Preliminary README review only.
+# NVIDIA/NeMo-Guardrails
 
-## What it does
-NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications. Agents run commands, call APIs, query your data, and read the web. Conversational applications apply input and output checks; retrieval-augmented generation (RAG) systems filter retrieved content and check answers against evidence. You use the NeMo Guardrails library to declare what each agent may do in a policy, combining low-latency local rules with model-backed checks for jailbreaks, injected instructions, and unsafe tool calls. Your application or agent harness runs these checks and uses their results to decide whether to continue. pip install nemoguardrails Requires Python 3.11–3.13. Refer to the [installation guide](https://docs.nvidia.com/nemo/guardrails/latest/get-started/installation-guide) for optional packages and setup. > [!NOTE]
-
-## Core features
-- **NVIDIA NeMo Guardrails Library** — README section; details require implementation-level verification.
-- **What You Can Build** — README section; details require implementation-level verification.
-- **How It Works** — README section; details require implementation-level verification.
-- **Check Mode** — README section; details require implementation-level verification.
-- **Proxy Mode** — README section; details require implementation-level verification.
-- **Why NeMo Guardrails** — README section; details require implementation-level verification.
-- **Quickstart** — README section; details require implementation-level verification.
-- **Choose Your Integration** — README section; details require implementation-level verification.
-- **Guardrail Catalog** — README section; details require implementation-level verification.
-- **Benchmarking Guardrails Performance** — README section; details require implementation-level verification.
-- **Community Usage** — README section; details require implementation-level verification.
-- **Telemetry and Privacy** — README section; details require implementation-level verification.
-- **Contributing and Support** — README section; details require implementation-level verification.
+**GitHub:** [https://github.com/NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)  
+**Category:** Cybersecurity and defensive security / LLM application guardrails  
+**Default branch:** `develop`  
+**Audit status:** Manual static review of the programmable guardrails model, Python package metadata and API migration notice. No guardrail policy, LLM target or tool-call flow was executed.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Python, Go, C, LLM, AI, jailbreak, Guardrails, NIST.
-- README keyword matches only; confirm direct dependencies and runtime use from manifests and source.
 
-## Why / how it is useful
-Potentially useful for defensive security, application assurance, AI red-teaming or software supply-chain protection. Test only within authorized systems and verify rule coverage and false-positive handling before operational use.
+- **Language/runtime:** Python 3.11–3.13 in the inspected package manifest; package `nemoguardrails` version 0.25.0.
+- **Core libraries:** Pydantic, JSON Schema, Jinja2, Lark, ONNX Runtime, FastEmbed, aiohttp, NumPy and Typer.
+- **Optional integrations:** FastAPI/Uvicorn server, OpenAI API, OpenTelemetry, Presidio PII detection, YARA, Google Cloud Language, multilingual detection and evaluation UI.
+- **Policy authoring:** Colang and declarative/configuration-driven guardrails, with local rule checks and model-backed checks.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/NVIDIA-NeMo/Guardrails/blob/HEAD/README.md)
-- README length: 19217 characters
-- Headings sampled: NVIDIA NeMo Guardrails Library; What You Can Build; How It Works; Check Mode; Proxy Mode; Why NeMo Guardrails; Quickstart; Choose Your Integration; Guardrail Catalog; Benchmarking Guardrails Performance
+## Core features
 
-## Verification limits
-No scanners were run. No rules, signatures, vulnerabilities, source files, CI pipelines, test results or license terms were independently validated in this preliminary record.
+- Applies programmable safety/security controls to LLM and agent applications.
+- Supports input/output checks, dialog-flow constraints, retrieval/RAG checks and controls around tool execution.
+- Provides checks for jailbreaks, prompt injection and unsafe tool calls, as described by the README.
+- Allows applications to combine low-latency local rules with model-backed checks.
+- Includes integrations, examples, server options, tracing and evaluation tooling.
+
+## Why and how it is useful
+
+NeMo Guardrails is useful when building LLM applications that need policy checks around user input, generated output, retrieved content or tool actions. It provides an enforcement layer that an application can use before continuing an interaction. It does not replace application authorization, secure tool design or human oversight.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/NVIDIA-NeMo/Guardrails/blob/develop/README.md)
+- [Package metadata](https://github.com/NVIDIA-NeMo/Guardrails/blob/develop/pyproject.toml)
+- [LICENSE](https://github.com/NVIDIA-NeMo/Guardrails/blob/develop/LICENSE.md)
+- [Migration guide](https://github.com/NVIDIA-NeMo/Guardrails/blob/develop/docs/migration/0.25.mdx)
+- Verified: package version, Python range, optional extras, guardrail use cases, Apache-2.0 license and migration notice.
+- **API migration caveat:** README states that version 0.25.0 deprecates `LLMRails`, with removal planned no earlier than 0.27.0. New integrations should use the `Guardrails` API and follow the migration guide.
+- **Security caveat:** Guardrails only enforce checks that the application configures and runs. They cannot by themselves prevent prompt injection, data disclosure or unsafe actions if callers bypass the policy layer or grant overbroad tool access.
+- Not verified: guardrail effectiveness, attack detection rate, false positives, latency overhead, provider compatibility or safe operation in a production agent.
