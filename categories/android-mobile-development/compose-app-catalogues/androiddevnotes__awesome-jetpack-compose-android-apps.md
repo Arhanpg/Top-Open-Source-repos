@@ -3,39 +3,42 @@ repository: androiddevnotes/awesome-jetpack-compose-android-apps
 url: https://github.com/androiddevnotes/awesome-jetpack-compose-android-apps
 category: android-mobile-development
 subcategory: compose-app-catalogues
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README and root file inventory inspected
 ---
+
 # androiddevnotes/awesome-jetpack-compose-android-apps
 
-**Repository:** [androiddevnotes/awesome-jetpack-compose-android-apps](https://github.com/androiddevnotes/awesome-jetpack-compose-android-apps)  
-**Category:** android-mobile-development / compose-app-catalogues  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-:eyeglasses: A curated list of awesome Jetpack Compose android apps by open-source contributors. **Awesome Jetpack Compose Android Apps** aims to be the starting point for developers to find an Android app with a Jetpack Compose suite of libraries. :art: [**Pattern**](https://github.com/androiddevnotes/awesome-jetpack-compose-android-apps#art-pattern) - [Model View ViewModel (MVVM)](https://github.com/androiddevnotes/awesome-jetpack-compose-android-apps#mvvm) - [Model View Intent (MVI)](https://github.com/androiddevnotes/awesome-jetpack-compose-android-apps#mvi)
-
-## Core features
-- **Contents** — README section; details need source-level confirmation.
-- **:art: Pattern** — README section; details need source-level confirmation.
-- **MVVM** — README section; details need source-level confirmation.
-- **MVI** — README section; details need source-level confirmation.
-- **Other** — README section; details need source-level confirmation.
-- **:books: Tech Stack/Libraries** — README section; details need source-level confirmation.
-- **:memo: Contributing** — README section; details need source-level confirmation.
-- **:computer: Find us on** — README section; details need source-level confirmation.
+**GitHub:** [https://github.com/androiddevnotes/awesome-jetpack-compose-android-apps](https://github.com/androiddevnotes/awesome-jetpack-compose-android-apps)  
+**Category:** Android and mobile development / Jetpack Compose app catalogue  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the curated list and its taxonomy. This is a discovery catalogue, not an Android library or sample application; linked projects were not individually audited.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Kotlin, Java, Jetpack Compose, Compose, Android, Gradle, Kotlin Multiplatform, Coroutines, Flow, Room, Retrofit, OkHttp, Coil, Hilt, Koin, Dagger, Paging, WorkManager.
-- These are README keyword matches, not a substitute for build-manifest inspection.
 
-## Why / how it is useful
-Potentially useful as an Android/mobile reference, library or reusable component. Check API stability, supported Kotlin/Android versions, license and maintenance before integrating.
+- **Project type:** Markdown “Awesome” list of Android applications built with Jetpack Compose.
+- **Content format:** Curated repository links, short project descriptions and stated technology-stack notes.
+- **Taxonomy:** Groups projects by architecture/pattern (including MVVM and MVI) and by libraries/technologies used.
+- **Runtime/build system:** No application runtime, root Gradle build or dependency manifest was present in the inspected root listing.
+- **License:** No root LICENSE file was present in the inspected root listing; reuse permissions are not established by the files reviewed.
 
-## Evidence
-- [Upstream README](https://github.com/androiddevnotes/awesome-jetpack-compose-android-apps/blob/HEAD/README.md)
-- README length retrieved: 24287 characters
-- Headings sampled: Contents; :art: Pattern; MVVM; MVI; Other; :books: Tech Stack/Libraries; :memo: Contributing; :computer: Find us on
+## Core features
 
-## Verification limits
-No Gradle manifest, source code, build, tests, device compatibility or runtime review is claimed in this preliminary record.
+- Collects open-source Android apps that use Jetpack Compose.
+- Provides examples across architecture styles and common Android libraries such as Hilt, Coroutines/Flow, Retrofit, Room, Paging, Navigation and Coil, as stated by individual catalogue entries.
+- Helps developers discover codebases that can be studied for UI patterns, app architecture and library integration.
+- README badge reports 58 applications in the inspected snapshot; this is a catalogue-maintainer count and may change.
+
+## Why and how it is useful
+
+This repository is useful as a starting point for finding real Android applications that use Compose rather than relying only on isolated component demos. Developers can follow the linked projects to study how UI, navigation, persistence, networking and state management are combined in larger apps.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/androiddevnotes/awesome-jetpack-compose-android-apps/blob/master/README.md)
+- Verified: catalogue purpose, MVVM/MVI grouping, examples of technology annotations and the README's 58-app count.
+- **Freshness caveat:** The count and entries are a snapshot of the README. Check each upstream repository's latest commit, build configuration and Compose version before copying an implementation.
+- **License caveat:** No root LICENSE was found in the inspected listing. The catalogue does not establish the licensing of the projects it links to; check each linked repository independently.
+- Not verified: completeness of the catalogue, status or compatibility of all 58 listed apps, accuracy of every stack annotation or permission to redistribute linked code.
