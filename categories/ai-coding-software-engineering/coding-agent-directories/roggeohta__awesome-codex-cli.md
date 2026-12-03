@@ -1,52 +1,45 @@
 ---
-repository: RoggeOhta/awesome-codex-cli
+repository: roggeohta/awesome-codex-cli
 url: https://github.com/RoggeOhta/awesome-codex-cli
 category: ai-coding-software-engineering
 subcategory: coding-agent-directories
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, CC0 LICENSE and catalogue sections inspected
 ---
-# RoggeOhta/awesome-codex-cli
 
-**Repository:** [RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-codex-cli)  
-**Category:** ai-coding-software-engineering / coding-agent-directories  
-**Dossier status:** Preliminary README review only.
+# roggeohta/awesome-codex-cli
 
-
-## What it does
-> A curated list of awesome tools, skills, subagents, plugins, and resources for [OpenAI Codex CLI](https://github.com/openai/codex) - the open-source AI coding agent that runs in your terminal. Codex CLI is OpenAI's open-source terminal-based coding agent. It lets you use GPT models to write, refactor, debug, and reason about code directly from the command line - with sandboxed execution, multi-agent orchestration, MCP support, and a growing ecosystem of skills and plugins. Think of it as an AI pair programmer that lives in your terminal. **Why this list?** The Codex CLI ecosystem is fragmented across dozens of repos - subagents here, skills there, plugins somewhere else. This list consolidates **271 resources** into one place, organized by feature category, with opinionated descriptions so you know what's actually worth your time. **Looking for Claude Code or Gemini CLI?** Check the [comparison table](#codex-cli-vs-claude-code-vs-gemini-cli) below. If you find this useful, please giv
-
-## Core features
-- **Contents** — README section; functionality needs deeper verification.
-- **Official Resources** — README section; functionality needs deeper verification.
-- **Getting Started** — README section; functionality needs deeper verification.
-- **AGENTS.md Templates** — README section; functionality needs deeper verification.
-- **Subagents** — README section; functionality needs deeper verification.
-- **Collections** — README section; functionality needs deeper verification.
-- **Specialized Subagents** — README section; functionality needs deeper verification.
-- **Multi-Agent Orchestration** — README section; functionality needs deeper verification.
-- **Skills** — README section; functionality needs deeper verification.
-- **Collections** — README section; functionality needs deeper verification.
-- **Specialized Skills** — README section; functionality needs deeper verification.
-- **Skills Management** — README section; functionality needs deeper verification.
-- **Domain-Specific Skills** — README section; functionality needs deeper verification.
-- **Plugins** — README section; functionality needs deeper verification.
-- **Hooks** — README section; functionality needs deeper verification.
-- **MCP Servers** — README section; functionality needs deeper verification.
-- **Codex as MCP Client** — README section; functionality needs deeper verification.
-- **Codex as MCP Server** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-codex-cli)  
+**Category:** AI coding and software engineering / Codex CLI ecosystem directory  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the curated resource directory and CC0 license. This is a catalogue, not a Codex implementation; linked projects were not individually audited here.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Python, TypeScript, Rust, Go, React, Docker, SQL, MCP, OAuth, SQLite, Bun, Electron.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a project in this category; potential value lies in the specific web/application workflow described above. Verify integration, license and security before adoption.
+- **Project type:** Curated Awesome-list and resource index.
+- **Content:** Markdown catalogue with sections for official resources, getting started, `AGENTS.md` templates, subagents, skills, plugins, hooks, MCP servers, IDE/GUI integrations, model providers, CI/CD, monitoring, Docker/sandboxing, tutorials and community resources.
+- **Runtime dependencies:** No coding-agent runtime or application package was identified in the inspected root listing.
+- **License:** CC0 1.0 Universal for the catalogue content.
 
-## Evidence
-- [Upstream README](https://github.com/RoggeOhta/awesome-codex-cli/blob/HEAD/README.md)
-- README length retrieved: 75753 characters
-- Headings sampled: Contents; Official Resources; Getting Started; AGENTS.md Templates; Subagents; Collections; Specialized Subagents; Multi-Agent Orchestration; Skills; Collections; Specialized Skills; Skills Management
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Consolidates Codex CLI ecosystem tools, skills, plugins, hooks, MCP servers and related resources.
+- Includes official Codex documentation links and the authoritative OpenAI skills catalogue.
+- Organizes tools by capability area, including multi-agent workflows, editor integrations, CI/CD, model routing, security/sandboxing and remote access.
+- Provides descriptions intended to help users understand what each linked resource does.
+- README reports 271 listed resources in the inspected snapshot; the count can change as the list is maintained.
+
+## Why and how it is useful
+
+This repository is useful for discovering add-ons and workflows around Codex CLI without searching many disconnected repositories. It can support tool selection and ecosystem mapping, but inclusion in the list is not proof of quality, security, active maintenance or official affiliation.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/RoggeOhta/awesome-codex-cli/blob/main/README.md)
+- [CC0 LICENSE](https://github.com/RoggeOhta/awesome-codex-cli/blob/main/LICENSE)
+- Verified: directory taxonomy, official resource section, listed-resource count stated by README and CC0 license.
+- **Catalogue caveat:** The descriptions and 271-resource count are snapshot claims from the README. Individual links, release status and security must be checked at their upstream sources before adoption.
+- **License caveat:** CC0 applies to the catalogue's own eligible content; it does not relicense linked tools, model weights or documentation.
+- Not verified: completeness, correctness or current safety/maintenance state of every linked resource.
