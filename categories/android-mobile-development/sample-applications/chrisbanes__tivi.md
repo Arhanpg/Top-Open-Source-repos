@@ -3,47 +3,48 @@ repository: chrisbanes/tivi
 url: https://github.com/chrisbanes/tivi
 category: android-mobile-development
 subcategory: sample-applications
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+upstream_status: archived_deprecated
+verification_scope: README, Gradle version catalog and Apache-2.0 LICENSE inspected
 ---
+
 # chrisbanes/tivi
 
-**Repository:** [chrisbanes/tivi](https://github.com/chrisbanes/tivi)  
-**Category:** android-mobile-development / sample-applications  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-After roughly 9 years of development, I've decided that now (12th November 2024) is the time for Tivi to be 'complete'. After releasing 1.0.0 recently, I unfortunately just don't have the time or inclination to keep developing the app. Another reason which has prompted this change is that I have no intention of allowing Google Play to publish my home address (through it's '[verification](https://support.google.com/googleplay/android-developer/answer/14177239?hl=en)' process), therefore my developer account has been restricted and locked. C'est la vie. I've also delisted the app on the iOS App Store. Thanks to everyone who has used and tested the app. I hope that it's been useful to learn from. 🫡
-
-## Core features
-- **Tivi has now deprecated** — README section; details need source-level confirmation.
-- **Download** — README section; details need source-level confirmation.
-- **Platforms** — README section; details need source-level confirmation.
-- **Android** — README section; details need source-level confirmation.
-- **iOS** — README section; details need source-level confirmation.
-- **Desktop JVM** — README section; details need source-level confirmation.
-- **Development Setup** — README section; details need source-level confirmation.
-- **Android and Desktop** — README section; details need source-level confirmation.
-- **iOS** — README section; details need source-level confirmation.
-- **Download Ruby 3.3.4 and set it as the global version** — README section; details need source-level confirmation.
-- **Install bundler** — README section; details need source-level confirmation.
-- **Install all of the Ruby dependencies** — README section; details need source-level confirmation.
-- **Install pods** — README section; details need source-level confirmation.
-- **Code style** — README section; details need source-level confirmation.
-- **API keys** — README section; details need source-level confirmation.
-- **Get these from Trakt.tv** — README section; details need source-level confirmation.
+**GitHub:** [https://github.com/chrisbanes/tivi](https://github.com/chrisbanes/tivi)  
+**Category:** Android and mobile development / Kotlin Multiplatform sample application  
+**Default branch:** `main`  
+**Repository status:** GitHub marks the repository archived. The maintainer's README explicitly says Tivi is deprecated/complete as of 12 November 2024.  
+**Audit status:** Manual static review of the app architecture, platform setup and license. No Android/iOS/Desktop build was run.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Kotlin, Java, Compose, Android, Gradle, KSP, Kotlin Multiplatform.
-- These are README keyword matches, not a substitute for build-manifest inspection.
 
-## Why / how it is useful
-Potentially useful as an Android/mobile reference, library or reusable component. Check API stability, supported Kotlin/Android versions, license and maintenance before integrating.
+- **Language/framework:** Kotlin Multiplatform and Compose Multiplatform.
+- **Targets:** Android, iOS and Desktop JVM are described in the README.
+- **Architecture:** Multi-module project separating app, shared, core, data, domain, UI and task areas.
+- **Libraries:** README/version catalog include Coroutines, SQLDelight, Ktor, OkHttp, Coil, Circuit, Kotlin Inject, Moko permissions, Firebase and related Compose Multiplatform tooling.
+- **Build:** Gradle Kotlin DSL; iOS project uses Xcode and CocoaPods according to the README.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/chrisbanes/tivi/blob/HEAD/README.md)
-- README length retrieved: 5801 characters
-- Headings sampled: Tivi has now deprecated; Download; Platforms; Android; iOS; Desktop JVM; Development Setup; Android and Desktop; iOS; Download Ruby 3.3.4 and set it as the global version; Install bundler; Install all of the Ruby dependencies
+## Core features
 
-## Verification limits
-No Gradle manifest, source code, build, tests, device compatibility or runtime review is claimed in this preliminary record.
+- TV-show tracking application connected to Trakt.tv.
+- Began as an Android app and later moved to Kotlin Multiplatform/Compose Multiplatform to share substantial code across platforms.
+- Includes Android, iOS and Desktop JVM application targets.
+- Provides an example of shared UI, data/domain boundaries and multiplatform dependency integration.
+- README explains the required Trakt.tv and TMDb API/client keys for a working development setup.
+
+## Why and how it is useful
+
+Tivi remains a useful historical codebase for studying Kotlin Multiplatform and Compose Multiplatform architecture in a multi-platform application. It should be treated as a learning/reference project, not as a currently maintained starter app or production dependency.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/chrisbanes/tivi/blob/main/README.md)
+- [Gradle version catalog](https://github.com/chrisbanes/tivi/blob/main/gradle/libs.versions.toml)
+- [LICENSE](https://github.com/chrisbanes/tivi/blob/main/LICENSE)
+- Verified: maintainer's deprecation statement and date, GitHub archive status, platform targets, technology list and Apache-2.0 license.
+- **Maintenance caveat:** The README says development was concluded after the 1.0.0 release on 12 November 2024; the maintainer also says the Play Store developer account was restricted and the iOS listing was removed. Treat current binaries/listings as historical unless verified independently.
+- **Credential caveat:** Development setup requires Trakt.tv and TMDb API/client keys; the README links to their developer documentation.
+- Not verified: current service API compatibility, reproducible build, app-store availability, security or runtime behavior on current Android/iOS versions.
