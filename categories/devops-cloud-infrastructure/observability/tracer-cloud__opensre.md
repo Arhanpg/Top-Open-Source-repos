@@ -1,47 +1,50 @@
 ---
-repository: Tracer-Cloud/opensre
+repository: tracer-cloud/opensre
 url: https://github.com/Tracer-Cloud/opensre
 category: devops-cloud-infrastructure
 subcategory: observability
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, pyproject.toml, Apache-2.0 LICENSE and alpha-status/provider integrations inspected
 ---
-# Tracer-Cloud/opensre
 
-**Repository:** [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)  
-**Category:** devops-cloud-infrastructure / observability  
-**Dossier status:** Preliminary README review only.
+# tracer-cloud/opensre
 
-## What it does
- src="https://trendshift.io/api/badge/repositories/25889" alt="Tracer-Cloud%2Fopensre | Trendshift" style="height: 30px; width: auto;" height="30" />
-
-## Core features
-- **Before you begin** — README section; implementation details require deeper verification.
-- **Step 1: Install and start opensre** — README section; implementation details require deeper verification.
-- **Table of Contents** — README section; implementation details require deeper verification.
-- **Why OpenSRE?** — README section; implementation details require deeper verification.
-- **Quick Start** — README section; implementation details require deeper verification.
-- **``answered`` is true for any reply text, including a failed model call.** — README section; implementation details require deeper verification.
-- **That failure sets accounting_status to "not_run" and stop_reason to "error".** — README section; implementation details require deeper verification.
-- **Deployment** — README section; implementation details require deeper verification.
-- **How OpenSRE Works** — README section; implementation details require deeper verification.
-- **Integrations** — README section; implementation details require deeper verification.
-- **Security** — README section; implementation details require deeper verification.
-- **Telemetry** — README section; implementation details require deeper verification.
-- **License** — README section; implementation details require deeper verification.
-- **Citations** — README section; implementation details require deeper verification.
+**GitHub:** [https://github.com/Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)  
+**Category:** DevOps, cloud and infrastructure / AI-assisted SRE and CI/CD reliability  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Python CLI agent, provider integrations, package requirements and maturity/license notices. No CI failure, alert, deployment or incident was investigated.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Go, Rust, Python, C, Docker, Kubernetes, Helm, Grafana, Linux, PostgreSQL, Redis, MySQL, Shell, Bash, MCP, LLM, AI.
-- These are README keyword matches, not verified direct dependencies or a complete implementation stack.
 
-## Why / how it is useful
-Potentially useful for infrastructure, observability, networking, container management or defensive security workflows in the subcategory above. Review operational requirements and security posture before deployment.
+- **Language/runtime:** Python 3.12+; package `opensre` version 0.1.
+- **Agent/model integrations:** Anthropic, OpenAI and LiteLLM, with MCP protocol support.
+- **Backend/services:** FastAPI/Uvicorn, Pydantic settings, Kubernetes client and integrations for cloud services.
+- **Observability/communications:** OpenTelemetry, Slack SDK, Discord, AWS SDK, Google APIs, MongoDB, Redis and ClickHouse clients appear in the package manifest.
+- **Interface:** CLI-oriented agent with self-hosted configuration and deployment support.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/Tracer-Cloud/opensre/blob/HEAD/README.md)
-- README length: 22399 characters
-- Headings sampled: Before you begin; Step 1: Install and start opensre; Table of Contents; Why OpenSRE?; Quick Start; ``answered`` is true for any reply text, including a failed model call.; That failure sets accounting_status to "not_run" and stop_reason to "error".; Deployment; How OpenSRE Works; Integrations
+## Core features
 
-## Verification limits
-No manifests, source code, deployments, scans, benchmarks, tests or license text were independently validated in this preliminary record.
+- README describes an SRE agent that inspects failed CI/CD runs, traces likely causes and proposes/pushes a fix for human review.
+- Connects to monitoring and communication systems such as Slack, Grafana and Datadog through the documented integration model.
+- Provides a CLI workflow for incident/CI investigation and root-cause analysis.
+- Supports bring-your-own model/provider configuration and self-hosted operation.
+- Uses tool integrations and structured application configuration to investigate build/deployment failures.
+
+## Why and how it is useful
+
+OpenSRE is useful as an experimental AI-assisted reliability workflow for teams that want help understanding failed CI/CD runs and turning diagnostic findings into a reviewable change. It aims to reduce the time spent collecting logs and tracing failure causes, while leaving the final decision to a developer/operator.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/Tracer-Cloud/opensre/blob/main/README.md)
+- [Python package metadata](https://github.com/Tracer-Cloud/opensre/blob/main/pyproject.toml)
+- [LICENSE](https://github.com/Tracer-Cloud/opensre/blob/main/LICENSE)
+- [CI and deployment documentation](https://github.com/Tracer-Cloud/opensre/tree/main)
+- Verified: public-alpha badge, Python requirement, model/MCP integrations, observability dependencies, CLI positioning and Apache-2.0 license.
+- **Maturity caveat:** README labels OpenSRE as public alpha. Treat the feature surface and interfaces as experimental; do not make it an unsupervised production incident responder.
+- **Automation caveat:** The README says it can push fixes for review. Ensure repository permissions are scoped to branches/PR creation, require human review and tests, and avoid granting direct production deployment permissions to the agent.
+- **Data caveat:** CI logs, traces and alert payloads can contain secrets or personal data. Review what is sent to external model providers and redact credentials before analysis.
+- Not verified: root-cause accuracy, provider integrations, patch correctness, secrets handling, tool permission isolation or production reliability.
