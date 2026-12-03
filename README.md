@@ -352,7 +352,7 @@ The [Batch 1 audited repository register](docs/BATCH-1-AUDITED-REPOSITORIES-2026
 
 ## Global open-source discovery catalogue — Batch 1 and manual Batch 2 audits
 
-The category-first catalogue contains **292 repository dossiers across 20 engineering categories**. The Batch 1 register documents 55 static primary-source reviews. Batch 2 manual reviews are being recorded directly in the existing repository dossiers.
+The category-first catalogue contains **292 repository dossiers across 20 engineering categories**. The Batch 1 register documents 55 static primary-source reviews. Batch 2 manual reviews are recorded directly in the existing repository dossiers.
 
 - [Browse the 20 engineering categories](categories/README.md)
 - [AI Agents and Agentic Systems — 10 Batch 2 manual reviews](categories/ai-agents-agentic-systems/README.md)
@@ -374,8 +374,9 @@ The category-first catalogue contains **292 repository dossiers across 20 engine
 - [RAG and Knowledge Systems — 15 Batch 2 manual reviews](categories/rag-knowledge-systems/README.md)
 - [Research and Scientific Computing — 7 Batch 2 candidate reviews](categories/research-scientific-computing/README.md)
 - [Robotics, Embedded Systems and IoT — 8 Batch 2 candidate reviews](categories/robotics-embedded-iot/README.md)
+- [Web Development — 10 Batch 2 manual reviews](categories/web-development/README.md)
 - [Batch 1 audited repository register — all 55 dossiers](docs/BATCH-1-AUDITED-REPOSITORIES-2026-12-02.md)
 
-For the nineteen completed Batch 2 categories, **215 candidate dossiers received source/manifest/build/license-backed static reviews, 11 remain README/data-only because implementation or license evidence was unavailable, and 1 exact upstream URL returned HTTP 404**. Other categories retain their previous preliminary README or README-pending status.
+Across all twenty completed Batch 2 categories, **225 candidate dossiers received source/manifest/build/license-backed static reviews, 11 remain README/data-only because implementation or license evidence was unavailable, and 1 exact upstream URL returned HTTP 404**. All 237 candidates have a dossier and category status entry.
 
 Static inspection does not imply that a project was built, tested, deployed, benchmarked or security-audited.
