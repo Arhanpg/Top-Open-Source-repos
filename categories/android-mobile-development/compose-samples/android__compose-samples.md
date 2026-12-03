@@ -3,44 +3,42 @@ repository: android/compose-samples
 url: https://github.com/android/compose-samples
 category: android-mobile-development
 subcategory: compose-samples
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, Apache-2.0 LICENSE and top-level sample-project layout inspected
 ---
+
 # android/compose-samples
 
-**Repository:** [android/compose-samples](https://github.com/android/compose-samples)  
-**Category:** android-mobile-development / compose-samples  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-This repository contains a set of individual Android Studio projects to help you learn about Compose in Android. Each sample demonstrates different use cases, complexity levels and APIs. For more information, please [read the documentation](https://developer.android.com/jetpack/compose). 💻 Requirements ------------
-
-## Core features
-- **Jetpack Compose Samples** — README section; details need source-level confirmation.
-- **High level features** — README section; details need source-level confirmation.
-- **Custom Layouts** — README section; details need source-level confirmation.
-- **Theming** — README section; details need source-level confirmation.
-- **Animations** — README section; details need source-level confirmation.
-- **Text** — README section; details need source-level confirmation.
-- **Large Screens** — README section; details need source-level confirmation.
-- **TV** — README section; details need source-level confirmation.
-- **Wear** — README section; details need source-level confirmation.
-- **Formatting** — README section; details need source-level confirmation.
-- **Updates** — README section; details need source-level confirmation.
-- **Obsolete Sample Projects** — README section; details need source-level confirmation.
-- **License** — README section; details need source-level confirmation.
+**GitHub:** [https://github.com/android/compose-samples](https://github.com/android/compose-samples)  
+**Category:** Android and mobile development / official Jetpack Compose sample projects  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the sample index and repository layout. Individual sample projects were not built or run.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Kotlin, Java, Jetpack Compose, Compose, Android, Gradle, Coroutines, Room, Material 3.
-- These are README keyword matches, not a substitute for build-manifest inspection.
 
-## Why / how it is useful
-Potentially useful as an Android/mobile reference, library or reusable component. Check API stability, supported Kotlin/Android versions, license and maintenance before integrating.
+- **Language/framework:** Kotlin and Jetpack Compose for Android.
+- **Build environment:** Multiple independent Android Studio/Gradle projects in one repository.
+- **Sample areas:** Material theming, UI state, navigation, animations, local persistence, image loading, adaptive layouts and testing.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/android/compose-samples/blob/HEAD/README.md)
-- README length retrieved: 10213 characters
-- Headings sampled: Jetpack Compose Samples; High level features; Custom Layouts; Theming; Animations; Text; Large Screens; TV; Wear; Formatting; Updates; Obsolete Sample Projects
+## Core features
 
-## Verification limits
-No Gradle manifest, source code, build, tests, device compatibility or runtime review is claimed in this preliminary record.
+- Provides individual Android Studio projects for learning Compose at different complexity levels.
+- Named examples in the README include JetNews, Jetchat, Jetsnack, Jetcaster, Reply and JetLagged.
+- Demonstrates real-world architecture, Material 3, dynamic color, dark/light themes, resource loading, Room, Coroutines, adaptive layouts and UI testing.
+- Includes additional sample links such as Now in Android, allowing learners to move from small examples to broader application codebases.
+
+## Why and how it is useful
+
+This repository is useful as an official-source learning reference for Compose patterns. Rather than providing one application or a packaged component library, it contains several independent projects that can be opened and studied separately. It is particularly useful for comparing implementation approaches at different levels of complexity.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/android/compose-samples/blob/main/README.md)
+- [LICENSE](https://github.com/android/compose-samples/blob/main/LICENSE)
+- Verified: project-per-sample structure, named examples, README feature descriptions and Apache-2.0 license.
+- **Build caveat:** The README requires Android Studio; samples can have separate dependency/toolchain requirements. Select one project and follow its own Gradle configuration rather than assuming all samples share an identical setup.
+- **Version caveat:** Samples evolve independently. Verify the Compose, Android Gradle Plugin, Kotlin and SDK versions in the selected sample before integrating code into an application.
+- Not verified: build success, runtime behavior, feature parity, benchmark results or compatibility of every sample with a current Android Studio installation.
