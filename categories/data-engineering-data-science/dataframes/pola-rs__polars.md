@@ -3,42 +3,48 @@ repository: pola-rs/polars
 url: https://github.com/pola-rs/polars
 category: data-engineering-data-science
 subcategory: dataframes
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, Cargo.toml, Rust workspace metadata and MIT LICENSE inspected
 ---
+
 # pola-rs/polars
 
-**Repository:** [pola-rs/polars](https://github.com/pola-rs/polars)  
-**Category:** data-engineering-data-science / dataframes  
-**Dossier status:** Preliminary README review only.
-
-## What it does
- - - - - |
-
-## Core features
-- **Polars: Extremely fast Query Engine for DataFrames and SQL** — README section; details need source-level confirmation.
-- **Polars in action** — README section; details need source-level confirmation.
-- **DataFrame API** — README section; details need source-level confirmation.
-- **SQL** — README section; details need source-level confirmation.
-- **Mix both** — README section; details need source-level confirmation.
-- **Performance** — README section; details need source-level confirmation.
-- **Installation** — README section; details need source-level confirmation.
-- **Python** — README section; details need source-level confirmation.
-- **Contributing** — README section; details need source-level confirmation.
-- **Distributed Polars** — README section; details need source-level confirmation.
-- **License** — README section; details need source-level confirmation.
+**GitHub:** [https://github.com/pola-rs/polars](https://github.com/pola-rs/polars)  
+**Category:** Data engineering and data science / DataFrame query engine  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Rust query engine, language APIs, workspace metadata and license. No DataFrame workload, GPU query or benchmark was run.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Python, Rust, Go, Polars, Apache Arrow, Parquet, SQL.
-- These are README keyword matches, not a substitute for manifest inspection.
 
-## Why / how it is useful
-Potentially useful as a data engineering / analytics component. Verify version compatibility, license and actual behaviour before adoption.
+- **Core implementation:** Rust workspace; inspected workspace package version 0.55.1 and Rust 2024 edition.
+- **Interfaces:** Python, Rust, Node.js, R and SQL APIs are linked from the README.
+- **Execution engine:** Multi-threaded, vectorized/SIMD query processing, with a shared optimizer for DataFrame expressions and SQL.
+- **Interoperability:** Apache Arrow columnar format and integrations for external data systems.
+- **Advanced capabilities:** Lazy query planning, streaming/out-of-core execution, optional disk spilling and optional NVIDIA GPU acceleration.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/pola-rs/polars/blob/HEAD/README.md)
-- README length retrieved: 7202 characters
-- Headings sampled: Polars: Extremely fast Query Engine for DataFrames and SQL; Polars in action; DataFrame API; SQL; Mix both; Performance; Installation; Python; Contributing; Distributed Polars; License
+## Core features
 
-## Verification limits
-No build manifests, source files, tests, runtime or license text were independently reviewed in this preliminary record.
+- Provides an analytical query engine for working with tabular data through DataFrame expressions or SQL.
+- Uses a common optimizer and execution engine for both query styles.
+- Offers lazy execution, expression composition and parallel/vectorized processing.
+- Supports extending I/O and expressions through native plugins.
+- Can spill operations to disk when they exceed available memory.
+- Offers optional GPU acceleration and Arrow-based data interchange.
+
+## Why and how it is useful
+
+Polars is useful for data cleaning, feature engineering, analytical transformations and ETL workloads where a fast columnar DataFrame engine is preferred. Its Rust implementation and lazy optimizer can make it suitable for larger-than-memory workflows, while Python and SQL interfaces fit into common data-science and analytics stacks.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/pola-rs/polars/blob/main/README.md)
+- [Rust workspace manifest](https://github.com/pola-rs/polars/blob/main/Cargo.toml)
+- [LICENSE](https://github.com/pola-rs/polars/blob/main/LICENSE)
+- [Python API documentation](https://docs.pola.rs/api/python/stable/reference/index.html)
+- Verified: workspace version/edition, Rust implementation, Python/R/Node/Rust/SQL APIs, optimizer, SIMD/parallel execution, spill-to-disk and GPU positioning, MIT license.
+- **Performance caveat:** “Extremely fast” and GPU acceleration are project positioning; the actual outcome depends on workload, dataset, hardware and selected engine features. No benchmarks were reproduced.
+- **GPU caveat:** GPU execution is optional and hardware/backend dependent; it is not implied by a standard CPU installation.
+- Not verified: query correctness for a specific dataset, GPU support on a target system, spill behavior, memory footprint or throughput.
