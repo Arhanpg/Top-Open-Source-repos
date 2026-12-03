@@ -3,40 +3,47 @@ repository: alacritty/alacritty
 url: https://github.com/alacritty/alacritty
 category: developer-productivity-utilities
 subcategory: terminal-emulators
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, Cargo workspace, alacritty/Cargo.toml and Apache-2.0 license file inspected
 ---
+
 # alacritty/alacritty
 
-**Repository:** [alacritty/alacritty](https://github.com/alacritty/alacritty)  
-**Category:** developer-productivity-utilities / terminal-emulators  
-**Dossier status:** Preliminary README review only.
-
-## What it does
- src="https://raw.githubusercontent.com/alacritty/alacritty/master/extra/promo/alacritty-readme.png"> Alacritty is a modern terminal emulator that comes with sensible defaults, but allows for extensive [configuration](#configuration). By integrating with other applications, rather than reimplementing their functionality, it manages to provide a flexible set of [features](./docs/features.md) with high performance.
-
-## Core features
-- **About** — README section; details need deeper verification.
-- **Features** — README section; details need deeper verification.
-- **Further information** — README section; details need deeper verification.
-- **Installation** — README section; details need deeper verification.
-- **Requirements** — README section; details need deeper verification.
-- **Configuration** — README section; details need deeper verification.
-- **Contributing** — README section; details need deeper verification.
-- **FAQ** — README section; details need deeper verification.
-- **License** — README section; details need deeper verification.
+**GitHub:** [https://github.com/alacritty/alacritty](https://github.com/alacritty/alacritty)  
+**Category:** Developer productivity and utilities / GPU-accelerated terminal emulator  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the Rust terminal emulator, OpenGL requirements, configuration model and license metadata. No terminal build or graphics benchmark was run.
 
 ## Technology stack
-- Technologies/tools mentioned by README: Rust, Go, C, OpenGL, Terminal.
-- These are README keyword matches only; inspect manifests and source before treating them as the full implementation stack.
 
-## Why / how it is useful
-Potentially useful as a developer utility, terminal environment, API client or open-source ecosystem metadata tool. Evaluate platform fit, integrations and maintenance before adopting.
+- **Language/runtime:** Rust 2024; workspace requires Rust 1.85.0.
+- **Application package:** `alacritty`, version 0.18.0-dev in the inspected package manifest.
+- **Rendering:** OpenGL-based terminal rendering through the cross-platform windowing and graphics stack.
+- **Workspace:** Alacritty application, terminal core, configuration and derive crates.
+- **Platform support:** BSD, Linux, macOS and Windows.
+- **License:** Apache-2.0 as declared in the application package manifest and the repository's Apache license file.
 
-## Evidence
-- [Upstream README](https://github.com/alacritty/alacritty/blob/HEAD/README.md)
-- README length: 4365 characters
-- Headings sampled: About; Features; Further information; Installation; Requirements; Configuration; Contributing; FAQ; License
+## Core features
 
-## Verification limits
-No manifests, source code, binaries, platform compatibility, benchmarks, tests or license text were independently validated in this preliminary record.
+- Provides a fast, cross-platform terminal emulator with sensible defaults and configurable behavior.
+- Uses GPU-accelerated rendering and integrates with external applications rather than reimplementing shell, multiplexing or command-line tools.
+- Supports configurable fonts, colors, window behavior, scrollback and keyboard bindings.
+- Provides precompiled releases and package-manager installation options.
+- Uses a TOML configuration file with documented search locations.
+
+## Why and how it is useful
+
+Alacritty is useful for developers who want a lightweight terminal emulator with GPU rendering and a relatively focused feature set. It is designed to work alongside shell multiplexers, editors and other terminal tools rather than providing all terminal workflow functions itself.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/alacritty/alacritty/blob/master/README.md)
+- [Cargo workspace](https://github.com/alacritty/alacritty/blob/master/Cargo.toml)
+- [Application package manifest](https://github.com/alacritty/alacritty/blob/master/alacritty/Cargo.toml)
+- [Apache license file](https://github.com/alacritty/alacritty/blob/master/LICENSE-APACHE)
+- Verified: README beta status, Rust workspace/toolchain, package version snapshot, supported operating systems, OpenGL ES 2.0 baseline and Apache-2.0 package license.
+- **Maturity caveat:** README labels Alacritty as beta software, noting that some features are missing and bugs remain despite daily-driver use by many people.
+- **Version caveat:** The inspected source branch labels the application 0.18.0-dev. Use release builds for stable deployment and review the current feature/support documentation before switching from another terminal.
+- Not verified: rendering performance, text/font compatibility, GPU driver behavior, terminal-protocol compatibility or build success on any specific OS.
