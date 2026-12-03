@@ -3,44 +3,48 @@ repository: milvus-io/milvus
 url: https://github.com/milvus-io/milvus
 category: rag-knowledge-systems
 subcategory: vector-databases
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, go.mod and Apache-2.0 LICENSE inspected
 ---
+
 # milvus-io/milvus
 
-**Repository:** [milvus-io/milvus](https://github.com/milvus-io/milvus)  
-**Category:** rag-knowledge-systems / vector-databases  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-🐦 [Milvus](https://milvus.io/) is a high-performance vector database built for scale. It powers AI applications by efficiently organizing and searching vast amounts of unstructured data, such as text, images, and multi-modal information. 🧑‍💻 Written in Go and C++, Milvus implements hardware acceleration for CPU/GPU to achieve best-in-class vector search performance. Thanks to its [fully-distributed and K8s-native architecture](https://milvus.io/docs/overview.md#What-Makes-Milvus-so-Scalable), Milvus can scale horizontally, handle tens of thousands of search queries on billions of vectors, and keep data fresh with real-time streaming updates. Milvus also supports [Standalone mode](https://milvus.io/docs/install_standalone-docker.md) for single machine deployment. [Milvus Lite](https://milvus.io/docs/milvus_lite.md) is a lightweight version good for quickstart in python with `pip install`. Want to use Milvus with zero setup? Try out [Zilliz Cloud ☁️](https://cloud.zilliz.com/signup?ut
-
-## Core features
-- **What is Milvus?** — README section; functionality needs deeper verification.
-- **Quickstart** — README section; functionality needs deeper verification.
-- **Why Milvus** — README section; functionality needs deeper verification.
-- **Demos and Tutorials** — README section; functionality needs deeper verification.
-- **Ecosystem and Integration** — README section; functionality needs deeper verification.
-- **Documentation** — README section; functionality needs deeper verification.
-- **Contributing** — README section; functionality needs deeper verification.
-- **Build Milvus from Source Code** — README section; functionality needs deeper verification.
-- **Clone github repository.** — README section; functionality needs deeper verification.
-- **Install third-party dependencies.** — README section; functionality needs deeper verification.
-- **Compile Milvus.** — README section; functionality needs deeper verification.
-- **Community** — README section; functionality needs deeper verification.
-- **Reference** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/milvus-io/milvus](https://github.com/milvus-io/milvus)  
+**Category:** RAG and knowledge systems / distributed vector database  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the Go/C++ vector database, dependency architecture, deployment modes and license. No Milvus cluster, vector collection or benchmark was deployed.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Python, Rust, Go, Java, C++, Milvus, Kafka, Docker, LangChain.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README describes a project in this category; use it as a candidate for the workflows explained above, subject to license, maintenance and integration checks.
+- **Primary languages:** Go and C++.
+- **Go module:** Root `go.mod` declares Go 1.26.11.
+- **Architecture:** Distributed, Kubernetes-native service architecture with a standalone mode and a lightweight Milvus Lite option.
+- **Supporting infrastructure:** Dependencies include etcd, object storage clients, Pulsar, gRPC, Prometheus/OpenTelemetry and cloud-storage integrations.
+- **Acceleration:** README describes CPU and GPU hardware acceleration.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/milvus-io/milvus/blob/HEAD/README.md)
-- README length retrieved: 70759 characters
-- Headings sampled: What is Milvus?; Quickstart; Why Milvus; Demos and Tutorials; Ecosystem and Integration; Documentation; Contributing; Build Milvus from Source Code; Clone github repository.; Install third-party dependencies.; Compile Milvus.; Community
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Stores and indexes embeddings for large-scale similarity search.
+- Supports vector search over text, images and other unstructured/multimodal data.
+- Offers distributed deployments that scale horizontally, plus standalone and Lite modes for smaller environments.
+- Provides real-time data ingestion/update paths and search over large vector collections.
+- Integrates with common AI application and RAG frameworks through clients and APIs.
+- Provides deployment manifests and container/Kubernetes-oriented operations.
+
+## Why and how it is useful
+
+Milvus is useful for AI systems that need a dedicated vector database for large embedding collections, high-throughput similarity search and horizontally scalable retrieval. It supports the vector retrieval layer for RAG, semantic search, image retrieval and recommendation systems, while its standalone/Lite modes can support development and smaller deployments.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/milvus-io/milvus/blob/master/README.md)
+- [Go module](https://github.com/milvus-io/milvus/blob/master/go.mod)
+- [LICENSE](https://github.com/milvus-io/milvus/blob/master/LICENSE)
+- [Official documentation](https://milvus.io/docs)
+- Verified: Go version, Go/C++ implementation, distributed/Kubernetes-native positioning, standalone/Lite modes, acceleration statements and Apache-2.0 license.
+- **Deployment caveat:** Distributed Milvus relies on supporting components such as metadata, object storage and message/streaming infrastructure. The operational complexity differs significantly between Lite, standalone and distributed modes.
+- **Benchmark caveat:** README performance/scale claims are project statements; no latency, recall or throughput benchmark was reproduced.
+- Not verified: vector recall, index correctness, GPU compatibility, distributed failover, storage durability, query latency or production operations.
