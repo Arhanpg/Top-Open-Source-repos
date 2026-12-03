@@ -3,50 +3,48 @@ repository: google-gemini/gemini-cli
 url: https://github.com/google-gemini/gemini-cli
 category: ai-coding-software-engineering
 subcategory: coding-agents
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, package.json and Apache-2.0 LICENSE inspected
 ---
+
 # google-gemini/gemini-cli
 
-**Repository:** [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)  
-**Category:** ai-coding-software-engineering / coding-agents  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
-> [!IMPORTANT] > **Read before installing — Gemini CLI status & tool guide** > > - **Enterprise Code Assist only:** Designed for **Gemini Code Assist Standard / Enterprise** licenses and **Code Assist for GitHub** on Google Cloud (your access remains unchanged). > - **No free tier or Google AI plans:** Free individual access and **Google AI Pro / Ultra** (Google One) moved to [Antigravity CLI](https://antigravity.google/product/antigravity-cli) on June 18, 2026 ([transition post](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/)).
-
-## Core features
-- **Gemini CLI** — README section; functionality needs deeper verification.
-- **📦 Installation** — README section; functionality needs deeper verification.
-- **Quick Install** — README section; functionality needs deeper verification.
-- **Using npx (no installation required)** — README section; functionality needs deeper verification.
-- **Create and activate a new environment** — README section; functionality needs deeper verification.
-- **Install Gemini CLI globally via npm (inside the environment)** — README section; functionality needs deeper verification.
-- **Release Channels** — README section; functionality needs deeper verification.
-- **Preview** — README section; functionality needs deeper verification.
-- **Stable** — README section; functionality needs deeper verification.
-- **Nightly** — README section; functionality needs deeper verification.
-- **📋 Key Features** — README section; functionality needs deeper verification.
-- **Code Understanding & Generation** — README section; functionality needs deeper verification.
-- **Automation & Integration** — README section; functionality needs deeper verification.
-- **🔐 Authentication Options** — README section; functionality needs deeper verification.
-- **Option 1: Sign in with Google (OAuth login using your Google Account)** — README section; functionality needs deeper verification.
-- **Set your Google Cloud Project** — README section; functionality needs deeper verification.
-- **Option 2: Gemini API Key** — README section; functionality needs deeper verification.
-- **Get your key from https://aistudio.google.com/apikey** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)  
+**Category:** AI coding and software engineering / terminal coding agents  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the CLI's current positioning, npm workspace metadata, access notice and license. No install, Google Cloud identity setup or coding-agent session was run.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Rust, Go, MCP, OAuth.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a project in this category; potential value lies in the specific web/application workflow described above. Verify integration, license and security before adoption.
+- **Runtime:** Node.js 20+ in the inspected root `package.json`.
+- **Distribution:** npm package `@google/gemini-cli`; version 0.73.0 nightly snapshot in the inspected manifest.
+- **Codebase:** TypeScript/JavaScript monorepo with workspaces under `packages/*`.
+- **Application features:** Terminal coding agent, tool integrations, settings/configuration system, IDE companion, Docker/Podman sandbox and evaluation/test harnesses.
+- **Build/test:** npm workspace scripts, esbuild, Vitest, integration tests, performance/memory test suites and sandbox build scripts.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/google-gemini/gemini-cli/blob/HEAD/README.md)
-- README length retrieved: 13456 characters
-- Headings sampled: Gemini CLI; 📦 Installation; Quick Install; Using npx (no installation required); Create and activate a new environment; Install Gemini CLI globally via npm (inside the environment); Release Channels; Preview; Stable; Nightly; 📋 Key Features; Code Understanding & Generation
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Terminal agent for querying and editing large codebases.
+- Can run tools and commands, use model-backed workflows and connect to developer environments.
+- Includes an IDE companion, sandboxed integration-test options and evaluation tooling.
+- Supports stable, preview and nightly npm release channels, documented in the README.
+- The current README directs users to Antigravity CLI for newer Gemini models and personal/free Google AI access.
+
+## Why and how it is useful
+
+Gemini CLI remains relevant as a terminal coding agent for organizations using the supported Google Cloud Code Assist products or legacy paid API/Vertex credentials. However, its current access and model positioning differ substantially from older guides that presented it as a free personal Gemini CLI.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/google-gemini/gemini-cli/blob/main/README.md)
+- [Root package.json](https://github.com/google-gemini/gemini-cli/blob/main/package.json)
+- [LICENSE](https://github.com/google-gemini/gemini-cli/blob/main/LICENSE)
+- [Google's CLI transition notice](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/)
+- Verified: Node requirement, npm package/version snapshot, monorepo/scripts, Apache-2.0 license and current access/model notice in README.
+- **Critical availability caveat (README dated status checked 3 December 2026):** The README says the project is designed for Gemini Code Assist Standard/Enterprise and Code Assist for GitHub on Google Cloud; free individual and Google AI Pro/Ultra access moved to Antigravity CLI on 18 June 2026.
+- **Model caveat:** The README says Gemini CLI is not tuned for Gemini 4+ and should not be used to benchmark those models. It directs users to Antigravity CLI for Gemini 4+ workflows.
+- **Compatibility caveat:** The inspected package version is a nightly snapshot. Use the stable release and official setup guide for a supported production environment.
+- Not verified: entitlement activation, API access, sandbox isolation, model behavior, coding quality, benchmark validity or deployment reliability.
