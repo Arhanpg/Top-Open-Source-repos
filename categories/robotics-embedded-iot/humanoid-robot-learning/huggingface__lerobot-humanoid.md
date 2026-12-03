@@ -6,45 +6,45 @@ subcategory: humanoid-robot-learning
 source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
 audit_status: batch2_readme_only
 audit_date: 2026-12-04
-verification_scope: README, .gitmodules and root file inventory inspected; no root application manifest or LICENSE found
+verification_scope: README and .gitmodules inspected; root contains a submodule workspace rather than a unified application, and no root LICENSE/build manifest was found
 ---
 
 # huggingface/lerobot-humanoid
 
 **GitHub:** [https://github.com/huggingface/lerobot-humanoid](https://github.com/huggingface/lerobot-humanoid)  
-**Category:** Robotics, embedded systems and IoT / low-cost humanoid robotics workspace  
-**Default branch:** main  
-**Audit status:** README and submodule-index review only. The repository is a workspace/aggregator of several independent repositories; it has no single root package/build manifest or root LICENSE in the inspected listing.
+**Category:** Robotics, embedded systems and IoT / humanoid robot learning workspace  
+**Default branch:** `main`  
+**Audit status:** README/submodule-inventory review. The root repository is a workspace that links five separate Git repositories; those subprojects were not individually audited as part of this dossier.
 
 ## Technology stack
 
-- **Project type:** Git submodule workspace connecting humanoid robot design, hardware, model assets, runtime and system identification.
-- **Robot/model formats:** URDF and MJCF robot descriptions, STL/mechanical assets and shared Python model helpers are listed in the README.
-- **Simulation/learning:** README describes simulation-based system identification, MJWarp replay, CMA-ES parameter fitting and LeRobot policy execution.
-- **Runtime scope:** Controllers, calibration, data acquisition, policy execution and deployment across simulation and real hardware.
-- **Workspace mechanism:** Git submodules; .gitmodules records five separate component repositories.
-- **License:** No root LICENSE was found. Each submodule has its own history, remote and potentially independent license.
+- **Project type:** Multi-repository humanoid robotics workspace rather than one integrated source package.
+- **Submodules:** Design, hardware, model, runtime and system-identification repositories are listed by the README and configured in `.gitmodules`.
+- **Robot description:** MJCF/URDF model assets and shared constants.
+- **Simulation/identification:** README describes simulation-based parameter identification using MJWarp replay and CMA-ES.
+- **Learning/runtime:** LeRobot integration, calibration, policy execution and real-robot/simulation runtime are described at the workspace level.
+- **License/build:** No root LICENSE or unified build/dependency manifest was found in the inspected listing; each submodule may have its own license and build instructions.
 
 ## Core features
 
-- Organizes mechanical/control co-design, robot hardware assets, shared robot models, real/simulation runtime and parameter identification in one workspace.
-- Provides a design stage for geometry/control assumptions and feasibility experiments.
-- Documents a hardware stage with bill of materials, printable parts, wiring and commissioning.
-- Separates versioned MJCF/URDF assets and constants from runtime code.
-- Connects real-robot logs to simulation parameter fitting through replay and optimization.
-- Describes a feedback loop from design and hardware through model, runtime and identification.
+- Groups mechanical/control co-design, printable hardware assets, robot models, runtime deployment and simulation-based identification.
+- Defines design and feasibility work before hardware choices.
+- Organizes BOM, STL exports, wiring and commissioning documentation in a hardware subproject.
+- Separates shared MJCF/URDF robot assets from real-robot/simulation runtime.
+- Includes a parameter-identification subproject intended to fit simulation parameters from real data.
+- README gives a hardware cost target below USD 5,000, dependent on component sourcing, shipping and taxes; this is a target, not a verified bill of materials total.
 
 ## Why and how it is useful
 
-This repository is useful as a navigation point for a reproducible, lower-cost humanoid robotics effort. It helps developers find the correct component repository for design, hardware fabrication, robot models, runtime deployment or sim-to-real parameter identification, rather than treating these concerns as one codebase.
+LeRobot Humanoid Workspace is useful as a navigation point for studying a reproducible humanoid-robot development workflow from mechanical design through hardware, robot descriptions, runtime and system identification. Its submodule architecture keeps specialist components separate, but users need to clone/update the submodules and follow the instructions of each individual project.
 
 ## Evidence and verification status
 
 - [Upstream README](https://github.com/huggingface/lerobot-humanoid/blob/main/README.md)
-- [Git submodule map](https://github.com/huggingface/lerobot-humanoid/blob/main/.gitmodules)
-- [Repository root](https://github.com/huggingface/lerobot-humanoid/tree/main)
-- Verified: five workspace areas and the roles documented in the README; .gitmodules confirms five separate remotes.
-- **Repository-map caveat:** The README's repository table names huggingface/lerobot-humanoid-* remotes, but the inspected .gitmodules points to Virgileboat/lerobot-humanoid-* remotes. Confirm the intended canonical upstreams before cloning/updating submodules.
-- **License caveat:** No root LICENSE was found and submodules are separate repositories. Review each submodule's own license and notices before copying assets or redistributing a combined build.
-- **Maturity/cost caveat:** The README presents a hardware cost target under USD 5,000, not a verified bill of materials or guaranteed procurement cost.
-- Not verified: submodule availability, humanoid assembly, calibration, controller behavior, system-identification quality, hardware operation or complete end-to-end reproducibility.
+- [.gitmodules](https://github.com/huggingface/lerobot-humanoid/blob/main/.gitmodules)
+- [Workspace tree](https://github.com/huggingface/lerobot-humanoid/tree/main)
+- Verified: five subproject roles, submodule paths/remotes, workflow description and hardware cost target as stated by the README.
+- **Source boundary:** The root repository is an aggregator; it does not itself contain one unified humanoid application source tree. The nested repositories have their own code, histories, remotes and licenses.
+- **License caveat:** No root license was found. Check each submodule's LICENSE and terms before reusing hardware designs, robot assets or source code.
+- **Completeness caveat:** The README names Hugging Face project paths while `.gitmodules` currently records GitHub remotes under the Virgileboat account. Follow the actual submodule configuration when initializing the workspace.
+- Not verified: cloning all submodules, BOM cost, robot fabrication, calibration, policy execution, simulation identification or physical robot performance.
