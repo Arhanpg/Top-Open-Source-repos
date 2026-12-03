@@ -3,36 +3,44 @@ repository: cursor/plugins
 url: https://github.com/cursor/plugins
 category: ai-coding-software-engineering
 subcategory: editor-plugins
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, plugin catalogue and root file inventory inspected; individual third-party plugin licenses not audited
 ---
+
 # cursor/plugins
 
-**Repository:** [cursor/plugins](https://github.com/cursor/plugins)  
-**Category:** ai-coding-software-engineering / editor-plugins  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
-Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest. | `name` | Plugin | Author | Category | `description` (from marketplace) | |:-------|:-------|:-------|:---------|:-------------------------------------| | `teaching` | [Teaching](teaching/) | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. | | `continual-learning` | [Continual Learning](continual-learning/) | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. |
-
-## Core features
-- **Cursor plugins** — README section; functionality needs deeper verification.
-- **Plugins** — README section; functionality needs deeper verification.
-- **Repository structure** — README section; functionality needs deeper verification.
-- **License** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/cursor/plugins](https://github.com/cursor/plugins)  
+**Category:** AI coding and software engineering / editor plugins and integrations  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the official plugin directory and its manifest structure. This repository is a collection of plugin bundles, not a single agent application.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: TypeScript, Go, SQL, MCP.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a tool in this category; potential value is in automating or simplifying the workflow described above. Verify fit, license, security and maintenance before adoption.
+- **Project type:** Official Cursor plugin catalogue containing standalone plugin directories.
+- **Plugin format:** Each plugin has its own `.cursor-plugin/plugin.json` manifest and can package skills, rules, MCP servers, commands or supporting code.
+- **Plugin categories:** Developer tools, productivity and integrations, including code review, orchestration, team workflows, GitHub, Google Workspace, Salesforce, analytics and other services.
+- **Distribution:** Cursor plugin marketplace/repository; users select and install individual bundles.
+- **Root build/runtime:** No single root application package or root LICENSE file was present in the inspected top-level listing.
 
-## Evidence
-- [Upstream README](https://github.com/cursor/plugins/blob/HEAD/README.md)
-- README length retrieved: 27214 characters
-- Headings sampled: Cursor plugins; Plugins; Repository structure; License
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Curates Cursor-authored and community-authored plugins for common development tools and SaaS products.
+- Includes developer workflows for PR review, documentation canvases, agent orchestration, compatibility checks, CLI design and coding methodology.
+- Includes productivity/integration plugins for email, calendar, documents, spreadsheets, ads, analytics, CRM and browser automation.
+- Uses per-plugin manifests so each bundle can be installed and maintained independently.
+- Provides a plugin SDK entry in the catalogue for developers building Cursor integrations.
+
+## Why and how it is useful
+
+This repository is useful as a discovery and installation source for extending Cursor with reusable agent workflows and external-tool integrations. It is particularly useful for finding plugins that bridge code agents to source control, project tools and SaaS systems. A plugin's presence in the repository does not mean all its capabilities are provided by Cursor itself; many rely on separate APIs, OAuth grants or third-party services.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/cursor/plugins/blob/main/README.md)
+- [Repository plugin directories](https://github.com/cursor/plugins/tree/main)
+- Verified: per-plugin manifest architecture, catalogue taxonomy and examples of bundled first-party/third-party integrations.
+- **License caveat:** No root LICENSE file was found in the inspected listing. Individual plugin directories may have their own notices/licenses or third-party content; review the selected plugin and its dependencies before redistribution.
+- **Credential/security caveat:** Plugins that connect to Gmail, Drive, Salesforce, GitHub or other services may request OAuth scopes or access external data. Review each manifest, tool implementation and permission scope before enabling.
+- Not verified: every plugin's functionality, third-party API access, security posture, maintenance cadence or compatibility across Cursor versions.
