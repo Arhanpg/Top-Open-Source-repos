@@ -3,47 +3,46 @@ repository: 1buran/fdroidrepo
 url: https://github.com/1buran/fdroidrepo
 category: android-mobile-development
 subcategory: f-droid
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, go.mod and MIT LICENSE inspected
 ---
+
 # 1buran/fdroidrepo
 
-**Repository:** [1buran/fdroidrepo](https://github.com/1buran/fdroidrepo)  
-**Category:** android-mobile-development / f-droid  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-Build, sign and publish a private [F-Droid](https://f-droid.org) repository for one Android app, from the command line. The command reads the release APK — `versionCode`, `versionName`, the package name, the permissions, the native code and the signing certificate all come out of the APK itself, so the index cannot drift away from the app — and writes
-
-## Core features
-- **fdroidrepo** — README section; details need source-level confirmation.
-- **Install** — README section; details need source-level confirmation.
-- **Requirements** — README section; details need source-level confirmation.
-- **Tasks** — README section; details need source-level confirmation.
-- **build** — README section; details need source-level confirmation.
-- **test** — README section; details need source-level confirmation.
-- **lint** — README section; details need source-level confirmation.
-- **Usage** — README section; details need source-level confirmation.
-- **The repository description** — README section; details need source-level confirmation.
-- **Secrets** — README section; details need source-level confirmation.
-- **The host** — README section; details need source-level confirmation.
-- **The listing** — README section; details need source-level confirmation.
-- **What the F-Droid client requires** — README section; details need source-level confirmation.
-- **Checking a published repository** — README section; details need source-level confirmation.
-- **Where it comes from** — README section; details need source-level confirmation.
-- **License** — README section; details need source-level confirmation.
+**GitHub:** [https://github.com/1buran/fdroidrepo](https://github.com/1buran/fdroidrepo)  
+**Category:** Android and mobile development / private F-Droid repository publishing  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the APK inspection, index signing/publishing workflow, Go module and license. No APK was built, signed or uploaded.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Go, Android, Gradle.
-- These are README keyword matches, not a substitute for manifest inspection.
 
-## Why / how it is useful
-Potentially useful as a mobile engineering reference or reusable library. Verify version compatibility, license and actual behaviour before adoption.
+- **Language/runtime:** Go; `go.mod` declares Go 1.27.0.
+- **Dependencies:** The README describes a single Go module with no dependencies beyond the standard library.
+- **Android tooling:** Uses Android SDK build-tools including `aapt2` and `apksigner`; also requires JDK `jarsigner`. `qrencode` is optional.
+- **Publishing protocol:** Produces F-Droid index-v1/index-v2 JSON and signed JAR files, then publishes them to a plain HTTP host.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/1buran/fdroidrepo/blob/HEAD/README.md)
-- README length retrieved: 11269 characters
-- Headings sampled: fdroidrepo; Install; Requirements; Tasks; build; test; lint; Usage; The repository description; Secrets; The host; The listing
+## Core features
 
-## Verification limits
-No build manifests, source files, tests, runtime or license text were independently reviewed in this preliminary record.
+- Builds, signs and publishes a private F-Droid repository for one Android app.
+- Reads package name, version code/name, permissions, native code and signing-certificate information from the release APK itself.
+- Generates F-Droid index files and signed repository metadata.
+- Uploads repository assets before the final entry JAR, avoiding an index that points to an asset not yet uploaded.
+- Provides local-only build mode, repository serving and a check command to validate a published repository.
+- Uses a configurable project root, APK, keystore properties, app listing and publish environment file.
+
+## Why and how it is useful
+
+fdroidrepo is useful for app developers or organizations that need to distribute an Android app through a private F-Droid-compatible repository rather than a public app store. It automates metadata generation and signing around an already-built release APK, while allowing the repository to be hosted on a general-purpose HTTP server.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/1buran/fdroidrepo/blob/main/README.md)
+- [Go module](https://github.com/1buran/fdroidrepo/blob/main/go.mod)
+- [LICENSE](https://github.com/1buran/fdroidrepo/blob/main/LICENSE)
+- Verified: Go version declaration, standard-library-only claim in README, Android signing/tooling requirements, index generation/publishing flow and MIT license.
+- **Signing-key caveat:** The tool handles keystore paths and publishing credentials. Keep signing keys and publish environment files outside source control, restrict access and back them up securely.
+- **Release-process caveat:** Publishing a repository does not validate the app's legal compliance, F-Droid inclusion criteria or APK correctness beyond the metadata/signing checks implemented by the tool.
+- Not verified: repository interoperability with F-Droid clients, signature verification, server hosting, upload failure recovery or release reproducibility.
