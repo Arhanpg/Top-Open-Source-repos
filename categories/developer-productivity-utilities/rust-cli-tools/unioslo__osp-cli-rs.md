@@ -3,41 +3,47 @@ repository: unioslo/osp-cli-rs
 url: https://github.com/unioslo/osp-cli-rs
 category: developer-productivity-utilities
 subcategory: rust-cli-tools
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, Cargo.toml, GPL-3.0 LICENSE and library/API structure inspected
 ---
+
 # unioslo/osp-cli-rs
 
-**Repository:** [unioslo/osp-cli-rs](https://github.com/unioslo/osp-cli-rs)  
-**Category:** developer-productivity-utilities / rust-cli-tools  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-`osp-cli` is a Rust command-line tool and interactive REPL for working with structured data. You can also use it as a library to build a CLI with your own commands, defaults, and integrations. It combines:
-
-## Core features
-- **osp-cli** — README section; details need deeper verification.
-- **As A Library** — README section; details need deeper verification.
-- **Install** — README section; details need deeper verification.
-- **Quick Start** — README section; details need deeper verification.
-- **Capabilities** — README section; details need deeper verification.
-- **Configuration And Output** — README section; details need deeper verification.
-- **Plugins** — README section; details need deeper verification.
-- **Documentation** — README section; details need deeper verification.
-- **Development** — README section; details need deeper verification.
-- **License** — README section; details need deeper verification.
+**GitHub:** [https://github.com/unioslo/osp-cli-rs](https://github.com/unioslo/osp-cli-rs)  
+**Category:** Developer productivity and utilities / structured-data CLI and REPL framework  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Rust CLI/REPL, crate metadata, embedded-library API and license. No OSP data source or shell workflow was queried.
 
 ## Technology stack
-- Technologies/tools mentioned by README: Rust, Go, Python, C, CLI, Shell, Bash, Cargo.
-- These are README keyword matches only; inspect manifests and source before treating them as the full implementation stack.
 
-## Why / how it is useful
-Potentially useful as a developer utility, terminal environment, API client or open-source ecosystem metadata tool. Evaluate platform fit, integrations and maintenance before adopting.
+- **Language/runtime:** Rust 2024; `Cargo.toml` declares Rust 1.99 and crate version 1.5.1.
+- **Distribution:** Crates.io package `osp-cli`, executable `osp`.
+- **CLI/REPL:** Clap, Reedline, Crossterm, terminal rendering and completion dependencies.
+- **Data/query:** Serde/JSON, TOML, jaq JSON-query libraries and a small pipeline DSL.
+- **Library support:** Exposes a Rust library for building site-specific command-line tools.
+- **License:** GNU General Public License v3.0 (GPL-3.0).
 
-## Evidence
-- [Upstream README](https://github.com/unioslo/osp-cli-rs/blob/HEAD/README.md)
-- README length: 5024 characters
-- Headings sampled: osp-cli; As A Library; Install; Quick Start; Capabilities; Configuration And Output; Plugins; Documentation; Development; License
+## Core features
 
-## Verification limits
-No manifests, source code, binaries, platform compatibility, benchmarks, tests or license text were independently validated in this preliminary record.
+- Provides a command-line tool and interactive REPL for querying and managing structured data.
+- Combines command execution, interactive history, completion and inline help.
+- Supports layered configuration, multiple output/render formats and a small pipeline DSL.
+- Includes external command plugins and examples for extending the CLI.
+- Can be used directly as an `osp` executable or embedded as a library to build a custom CLI.
+
+## Why and how it is useful
+
+OSP CLI is useful for developers who need a reusable interactive command-line shell around structured infrastructure data. Its command/configuration model and REPL components can also be embedded into specialized site or organization tooling.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/unioslo/osp-cli-rs/blob/main/README.md)
+- [Cargo manifest](https://github.com/unioslo/osp-cli-rs/blob/main/Cargo.toml)
+- [GPL-3.0 LICENSE](https://github.com/unioslo/osp-cli-rs/blob/main/LICENSE)
+- [API documentation](https://docs.rs/osp-cli)
+- Verified: crate version, Rust edition/toolchain, dependency families, CLI/REPL features, library mode and GPL-3.0 license.
+- **Toolchain caveat:** The inspected manifest declares Rust 1.99, a recent compiler requirement. Check the release's stated MSRV and your toolchain before installing or embedding the crate.
+- **License caveat:** GPL-3.0 applies to this project; review its terms before incorporating the library into a proprietary distributed application.
+- Not verified: CLI execution, plugin loading, shell completion, data pipeline semantics, embedding compatibility or performance.
