@@ -1,45 +1,48 @@
 ---
-repository: meta-llama/PurpleLlama
+repository: meta-llama/purplellama
 url: https://github.com/meta-llama/PurpleLlama
 category: cybersecurity-defensive-security
 subcategory: ai-safety
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, CybersecurityBenchmarks README/license and component-level license table inspected
 ---
-# meta-llama/PurpleLlama
 
-**Repository:** [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama)  
-**Category:** cybersecurity-defensive-security / ai-safety  
-**Dossier status:** Preliminary README review only.
+# meta-llama/purplellama
 
-## What it does
- 🤗 <a href="https://huggingface.co/meta-Llama"> Models on Hugging Face</a>&nbsp | <a href="https://ai.meta.com/blog/purple-llama-open-trust-safety-generative-ai"> Blog</a>&nbsp | <a href="https://ai.meta.com/llama/purple-llama">Website</a>&nbsp | <a href="https://ai.meta.com/research/publications/purple-llama-cyberseceval-a-benchmark-for-evaluating-the-cybersecurity-risks-of-large-language-models/">CyberSec Eval Paper</a>&nbsp&nbsp | <a href="https://ai.meta.com/research/publications/llama-guard-llm-based-input-output-safeguard-for-human-ai-conversations/">Llama Guard Paper</a>&nbsp --- Purple Llama is an umbrella project that over time will bring together tools and evals to help the community build responsibly with open generative AI models. The initial release will include tools and evals for Cyber Security and
-
-## Core features
-- **Purple Llama** — README section; details require implementation-level verification.
-- **Why purple?** — README section; details require implementation-level verification.
-- **License** — README section; details require implementation-level verification.
-- **System-Level Safeguards** — README section; details require implementation-level verification.
-- **Llama Guard** — README section; details require implementation-level verification.
-- **Prompt Guard** — README section; details require implementation-level verification.
-- **Code Shield** — README section; details require implementation-level verification.
-- **Evals & Benchmarks** — README section; details require implementation-level verification.
-- **Cybersecurity** — README section; details require implementation-level verification.
-- **Getting Started** — README section; details require implementation-level verification.
-- **FAQ** — README section; details require implementation-level verification.
-- **Join the Purple Llama community** — README section; details require implementation-level verification.
+**GitHub:** [https://github.com/meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama)  
+**Category:** Cybersecurity and defensive security / generative-AI safety and security evaluations  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the umbrella project, CyberSecEval benchmark documentation and component license boundaries. No benchmark harness or safeguard model was executed.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Go, Rust, C, LLM, AI, prompt injection, jailbreak, PurpleLlama, NIST.
-- README keyword matches only; confirm direct dependencies and runtime use from manifests and source.
 
-## Why / how it is useful
-Potentially useful for defensive security, application assurance, AI red-teaming or software supply-chain protection. Test only within authorized systems and verify rule coverage and false-positive handling before operational use.
+- **Project type:** Umbrella repository for tools and evaluations intended to support responsible development with generative-AI models.
+- **Benchmark tooling:** `CybersecurityBenchmarks` includes Python-based evaluation workflows for model security and defensive capabilities.
+- **Safeguards:** Repository includes Llama Guard and Prompt Guard model/code components, alongside related evaluation assets.
+- **Evaluation scope:** README describes tests for cybersecurity risk, secure code generation, false-refusal behavior and defensive capabilities.
+- **License:** Component-specific. CybersecurityBenchmarks has an MIT LICENSE; safeguard/model components use the corresponding Llama Community Licenses listed in the root README. The root LICENSE is the Llama 3.2 Community License, not a blanket MIT license for every folder.
 
-## Evidence
-- [Upstream README](https://github.com/meta-llama/PurpleLlama/blob/HEAD/README.md)
-- README length: 7970 characters
-- Headings sampled: Purple Llama; Why purple?; License; System-Level Safeguards; Llama Guard; Prompt Guard; Code Shield; Evals & Benchmarks; Cybersecurity; Getting Started
+## Core features
 
-## Verification limits
-No scanners were run. No rules, signatures, vulnerabilities, source files, CI pipelines, test results or license terms were independently validated in this preliminary record.
+- Provides CyberSecEval benchmarks for evaluating cybersecurity risks and defensive performance of LLM systems.
+- Includes tests for model behavior around security-related prompts, secure code generation and false refusal.
+- CyberSecEval 4 adds CyberSOCEval evaluations for malware-analysis and threat-intelligence reasoning, plus AutoPatchBench for security-fix capability, as described by the benchmark README.
+- Includes safeguard components such as Llama Guard and Prompt Guard, with model-specific usage/license terms.
+- Links papers, model releases and implementation material for evaluation and safeguard workflows.
+
+## Why and how it is useful
+
+Purple Llama is useful as a collection of AI safety and cybersecurity evaluation components rather than one end-user security product. It can help teams assess model behavior, compare safeguards and explore how defensive controls fit into generative-AI applications. Benchmark results must be interpreted against the tested model version, prompt set and evaluation protocol.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/meta-llama/PurpleLlama/blob/main/README.md)
+- [CybersecurityBenchmarks README](https://github.com/meta-llama/PurpleLlama/blob/main/CybersecurityBenchmarks/README.md)
+- [CybersecurityBenchmarks MIT license](https://github.com/meta-llama/PurpleLlama/blob/main/CybersecurityBenchmarks/LICENSE)
+- [Root Llama 3.2 Community License](https://github.com/meta-llama/PurpleLlama/blob/main/LICENSE)
+- Verified: project purpose, named safeguard components, CyberSecEval 4 benchmark areas and explicit component-level licensing table.
+- **Critical license caveat:** The README states that evaluations/benchmarks are MIT, while Llama Guard and other model safeguards use different Llama Community Licenses. Review the license for the exact component and checkpoint you intend to use; do not apply the root Llama license to the MIT benchmark folder or vice versa.
+- **Benchmark caveat:** The README describes what the evaluations measure. Results and comparative claims depend on model, prompt, environment and benchmark version; this audit did not reproduce them.
+- Not verified: benchmark execution, model downloads, safety efficacy, model rankings, deployment compatibility or the behavior of any safeguard in a production application.
