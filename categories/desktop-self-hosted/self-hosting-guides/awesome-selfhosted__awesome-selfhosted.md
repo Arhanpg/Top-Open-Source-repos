@@ -3,46 +3,47 @@ repository: awesome-selfhosted/awesome-selfhosted
 url: https://github.com/awesome-selfhosted/awesome-selfhosted
 category: desktop-self-hosted
 subcategory: self-hosting-guides
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, CC-BY-SA-3.0 LICENSE and curated software catalogue model inspected
 ---
+
 # awesome-selfhosted/awesome-selfhosted
 
-**Repository:** [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)  
-**Category:** desktop-self-hosted / self-hosting-guides  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-Self-hosting is the practice of hosting and managing applications on your own server(s) instead of consuming from [SaaSS](https://www.gnu.org/philosophy/who-does-that-server-really-serve.html) providers. This is a list of [Free](https://en.wikipedia.org/wiki/Free_software) Software [network services](https://en.wikipedia.org/wiki/Network_service) and [web applications](https://en.wikipedia.org/wiki/Web_application) which can be hosted on your own server(s). Non-Free software is listed on the [Non-Free](https://github.com/awesome-selfhosted/awesome-selfhosted/blob/master/non-free.md) page. **[HTML version](https://awesome-selfhosted.net/) (recommended)**, [Markdown version](https://github.com/awesome-selfhosted/awesome-selfhosted) (legacy). See [Contributing](#contributing). --------------------
-
-## Core features
-- **Awesome-Selfhosted** — README section; details require deeper verification.
-- **Table of contents** — README section; details require deeper verification.
-- **Software** — README section; details require deeper verification.
-- **Analytics** — README section; details require deeper verification.
-- **Archiving and Digital Preservation (DP)** — README section; details require deeper verification.
-- **Automation** — README section; details require deeper verification.
-- **Backup** — README section; details require deeper verification.
-- **Blogging Platforms** — README section; details require deeper verification.
-- **Booking and Scheduling** — README section; details require deeper verification.
-- **Bookmarks and Link Sharing** — README section; details require deeper verification.
-- **Calendar & Contacts** — README section; details require deeper verification.
-- **Communication - Custom Communication Systems** — README section; details require deeper verification.
-- **Communication - Email - Complete Solutions** — README section; details require deeper verification.
-- **Communication - Email - Mail Delivery Agents** — README section; details require deeper verification.
-- **Communication - Email - Mail Transfer Agents** — README section; details require deeper verification.
+**GitHub:** [https://github.com/awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)  
+**Category:** Desktop and self-hosted software / self-hosting software directory  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the curated software directory, non-free software boundary, link-check maintenance badges and content license. Listed applications were not individually audited.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Python, Rust, Go, TypeScript, JavaScript, Java, C++, C, Dart, React, Svelte, Vue, Electron, Docker, Docker Compose, Kubernetes, PostgreSQL, SQLite.
-- These are README keyword matches only; direct dependencies and actual runtime use require manifest/source inspection.
 
-## Why / how it is useful
-Potentially useful as a self-hosted collaboration, documentation or robotics/embedded reference. Assess compatibility, deployment, hardware requirements and maintenance before adoption.
+- **Project type:** Curated catalogue of free/open-source network services and web applications that can be self-hosted.
+- **Content format:** Markdown directory with a generated/maintained HTML presentation at awesome-selfhosted.net.
+- **Organisation:** Entries are grouped by application category; a separate `non-free.md` page lists non-free products.
+- **Maintenance signals:** README badges link to separate data-repository workflows for checking dead links and unmaintained projects.
+- **License:** Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0) for the catalogue content.
 
-## Evidence
-- [Upstream README](https://github.com/awesome-selfhosted/awesome-selfhosted/blob/HEAD/README.md)
-- README length: 331160 characters
-- Headings sampled: Awesome-Selfhosted; Table of contents; Software; Analytics; Archiving and Digital Preservation (DP); Automation; Backup; Blogging Platforms; Booking and Scheduling; Bookmarks and Link Sharing
+## Core features
 
-## Verification limits
-No build, simulation, robot hardware, deployment, multi-user, security or license-file testing is claimed in this preliminary record.
+- Collects self-hostable web applications and network services across many categories.
+- Focuses on Free Software, with a separate page for non-free offerings.
+- Provides project descriptions and upstream links so readers can compare deployment options.
+- Offers both a recommended HTML website and a legacy Markdown catalogue.
+- Links to contribution guidelines and validation workflows for link and maintenance checks.
+
+## Why and how it is useful
+
+Awesome Selfhosted is useful as a discovery index when looking for alternatives to SaaS products or assembling a self-hosted stack. It can help identify candidates, but it is not itself a deployment system, security certification or quality ranking of each listed application.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/awesome-selfhosted/awesome-selfhosted/blob/master/README.md)
+- [CC BY-SA 3.0 LICENSE](https://github.com/awesome-selfhosted/awesome-selfhosted/blob/master/LICENSE)
+- [Non-free software index](https://github.com/awesome-selfhosted/awesome-selfhosted/blob/master/non-free.md)
+- [HTML catalogue](https://awesome-selfhosted.net/)
+- Verified: free-software catalogue purpose, separate non-free list, HTML/Markdown versions, link-maintenance workflow references and CC BY-SA 3.0 license.
+- **License caveat:** CC BY-SA 3.0 applies to the catalogue's own selection/arrangement/content. It does not change the licenses of the individual projects linked from the list.
+- **Freshness caveat:** The catalogue is maintained over time; check each project's upstream repository, release history, issue activity and license before deploying it.
+- **Security caveat:** Inclusion does not constitute security review. Review container images, update policy, exposed ports, authentication and backup/restore before self-hosting a listed service.
+- Not verified: every entry's link health, maintenance status, installation process, security or compatibility.
