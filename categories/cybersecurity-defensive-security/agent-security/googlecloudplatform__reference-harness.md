@@ -1,48 +1,50 @@
 ---
-repository: GoogleCloudPlatform/reference-harness
-url: https://github.com/GoogleCloudPlatform/reference-harness
+repository: googlecloudplatform/reference-harness
+url: https://github.com/googlecloudplatform/reference-harness
 category: cybersecurity-defensive-security
 subcategory: agent-security
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, pyproject.toml, Apache-2.0 LICENSE and scanner/agent architecture inspected
 ---
-# GoogleCloudPlatform/reference-harness
 
-**Repository:** [GoogleCloudPlatform/reference-harness](https://github.com/GoogleCloudPlatform/reference-harness)  
-**Category:** cybersecurity-defensive-security / agent-security  
-**Dossier status:** Preliminary README review only.
+# googlecloudplatform/reference-harness
 
-## What it does
-A generalist software vulnerability scanning agent built on It pairs the deterministic strengths of mature open-source scanners (Semgrep, Trivy, Gitleaks, Bandit) with an **AI-driven discovery agent** that explores the codebase directly and reasons about vulnerabilities — including logic flaws, broken auth, and multi-step exploit setups that signature-based scanners miss.
-
-## Core features
-- **Reference Harness** — README section; details require implementation-level verification.
-- **How it works** — README section; details require implementation-level verification.
-- **Deployment & Integration Architecture** — README section; details require implementation-level verification.
-- **Distribution and Deployment Options** — README section; details require implementation-level verification.
-- **IAM & Authentication Policy** — README section; details require implementation-level verification.
-- **Storage & Telemetry Configurations** — README section; details require implementation-level verification.
-- **Setup** — README section; details require implementation-level verification.
-- **1. Choose Authentication Method** — README section; details require implementation-level verification.
-- **Auth via gcloud SDK (Install: https://cloud.google.com/sdk/docs/install)** — README section; details require implementation-level verification.
-- **2. Install uv + CLI tools** — README section; details require implementation-level verification.
-- **Install uv + CLI tools** — README section; details require implementation-level verification.
-- **📦 Recommended: Isolated Virtual-Environment Installation (Zero-Sudo)** — README section; details require implementation-level verification.
-- **Install Semgrep SAST package** — README section; details require implementation-level verification.
-- **Install Gitleaks binary (macOS Apple Silicon arm64 example)** — README section; details require implementation-level verification.
-- **🌐 System-Wide Installation (Optional)** — README section; details require implementation-level verification.
+**GitHub:** [https://github.com/googlecloudplatform/reference-harness](https://github.com/googlecloudplatform/reference-harness)  
+**Category:** Cybersecurity and defensive security / AI-assisted application security testing  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the Python package, Google ADK agent pipeline, scanner integrations and license. No target repository was scanned, exploit-validation environment launched or remediation patch applied.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Python, Go, Rust, TypeScript, JavaScript, Java, C++, C, Semgrep, Trivy, Gitleaks, Docker, GitHub Actions, LLM, AI, OWASP, NIST, SARIF.
-- README keyword matches only; confirm direct dependencies and runtime use from manifests and source.
 
-## Why / how it is useful
-Potentially useful for defensive security, application assurance, AI red-teaming or software supply-chain protection. Test only within authorized systems and verify rule coverage and false-positive handling before operational use.
+- **Language/runtime:** Python 3.11 to below 3.14; package/CLI name `rh`, version 1.4 in the inspected `pyproject.toml`.
+- **Agent framework:** Google Agent Development Kit (ADK), with Google GenAI instrumentation and Tree-sitter language parsers.
+- **Static scanners:** README describes parallel integration with Semgrep, Trivy, Bandit and Gitleaks.
+- **Pipeline:** Scanner findings and agent-discovered findings are triaged, sandbox-validated, reported and optionally converted into remediation proposals.
+- **Sandbox options:** README names Docker, macOS sandbox-exec and Linux firejail for validation.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/GoogleCloudPlatform/reference-harness/blob/HEAD/README.md)
-- README length: 52067 characters
-- Headings sampled: Reference Harness; How it works; Deployment & Integration Architecture; Distribution and Deployment Options; IAM & Authentication Policy; Storage & Telemetry Configurations; Setup; 1. Choose Authentication Method; Auth via gcloud SDK (Install: https://cloud.google.com/sdk/docs/install); 2. Install uv + CLI tools
+## Core features
 
-## Verification limits
-No scanners were run. No rules, signatures, vulnerabilities, source files, CI pipelines, test results or license terms were independently validated in this preliminary record.
+- Combines conventional SAST, dependency/image scanning and secret detection with an AI-guided codebase review.
+- Uses language-aware parsing and playbook skills to organize vulnerability discovery.
+- Includes downstream finding deduplication/triage and a validation stage before remediation proposals.
+- README describes AST-grounded patches, review choices and optional pull-request creation.
+- Provides a Python CLI and deployment documentation for local/cloud execution.
+
+## Why and how it is useful
+
+Reference Harness is useful as an experimental architecture for combining deterministic security scanners with an AI agent that reviews application logic and helps triage findings. It demonstrates a pipeline in which scanners, agent reasoning, sandbox validation and human-reviewed remediation are separated rather than relying on a single LLM response.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/googlecloudplatform/reference-harness/blob/master/README.md)
+- [Package metadata](https://github.com/googlecloudplatform/reference-harness/blob/master/pyproject.toml)
+- [LICENSE](https://github.com/googlecloudplatform/reference-harness/blob/master/LICENSE)
+- [Design specification](https://github.com/googlecloudplatform/reference-harness/blob/master/DESIGN_SPEC.md)
+- Verified: Python range, Google ADK and Tree-sitter dependencies, named scanner integrations, sandbox options and Apache-2.0 license.
+- **Claim caveat:** README calls the project a production-ready release candidate and reports 100% recall/0% false positives on OWASP NodeGoat and a synthetic corpus. These are repository-maintainer claims; they were not independently reproduced in this audit and should not be generalized to arbitrary codebases.
+- **Authorization/safety caveat:** Run scans and validation only against repositories and systems you own or are explicitly authorized to assess. Sandbox validation reduces risk but does not itself prove complete isolation.
+- **Human review caveat:** AI-generated patches and findings can be incorrect. Review every proposed code change and test it before merging.
+- Not verified: build, scanner coverage, true-positive/false-positive rates, sandbox containment, vulnerability discovery quality or safe patch application.
