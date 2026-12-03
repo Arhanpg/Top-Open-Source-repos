@@ -1,48 +1,49 @@
 ---
-repository: Mehrdoost/devsecops-radar
-url: https://github.com/Mehrdoost/devsecops-radar
+repository: mehrdoost/devsecops-radar
+url: https://github.com/mehrdoost/devsecops-radar
 category: cybersecurity-defensive-security
 subcategory: devsecops
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, pyproject.toml, Business Source License 1.1 and scanner plugin metadata inspected
 ---
-# Mehrdoost/devsecops-radar
 
-**Repository:** [Mehrdoost/devsecops-radar](https://github.com/Mehrdoost/devsecops-radar)  
-**Category:** cybersecurity-defensive-security / devsecops  
-**Dossier status:** Preliminary README review only.
+# mehrdoost/devsecops-radar
 
-## What it does
-> 📖 **Read this in:** [Русский](README_ru.md) | [中文](README_zh.md) | [العربية](README_ar.md) *Severity doughnut, trend line chart, attack‑path graph (clickable nodes), topology view, executive summary, and attack simulation panel — all fully offline.* --- 1. [What Is Pipeline Sentinel? (Simple Explanation)](#-what-is-pipeline-sentinel-simple-explanation) 2. [Why You Need It](#-why-you-need-it)
-
-## Core features
-- **🛡️ Pipeline Sentinel** — README section; details require implementation-level verification.
-- ***The Open‑Source DevSecOps Command Center — Unify, Analyse, Remediate.*** — README section; details require implementation-level verification.
-- **👨‍👩‍👧 What Is Pipeline Sentinel? (Simple Explanation)** — README section; details require implementation-level verification.
-- **💥 Why You Need It** — README section; details require implementation-level verification.
-- **📍 Where to Run It in Your Network** — README section; details require implementation-level verification.
-- **🔍 Network Flow & Topology** — README section; details require implementation-level verification.
-- **🔄 Logical Data Lifecycle** — README section; details require implementation-level verification.
-- **🌐 Operational Infrastructure Mapping** — README section; details require implementation-level verification.
-- **📸 Dashboard Preview** — README section; details require implementation-level verification.
-- **🚀 Quick Start** — README section; details require implementation-level verification.
-- **1. Install from PyPI** — README section; details require implementation-level verification.
-- **🔐 Optional Database Encryption** — README section; details require implementation-level verification.
-- **2. Feed scanner data (sample data is included in the repo)** — README section; details require implementation-level verification.
-- **3. Launch the dashboard** — README section; details require implementation-level verification.
-- **📦 Installation** — README section; details require implementation-level verification.
+**GitHub:** [https://github.com/mehrdoost/devsecops-radar](https://github.com/mehrdoost/devsecops-radar)  
+**Category:** Cybersecurity and defensive security / DevSecOps dashboard and scanner aggregation  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Python package, scanner plugin entry points, dashboard positioning and license. No CI/CD environment, repository, container or attack simulation was scanned.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Python, Go, C, Semgrep, Rego, OPA, Trivy, Gitleaks, SBOM, Docker, GitHub Actions, LLM, AI, SARIF.
-- README keyword matches only; confirm direct dependencies and runtime use from manifests and source.
 
-## Why / how it is useful
-Potentially useful for defensive security, application assurance, AI red-teaming or software supply-chain protection. Test only within authorized systems and verify rule coverage and false-positive handling before operational use.
+- **Language/runtime:** Python 3.11 to below 4.0; package `devsecops-radar` version 0.5.0.
+- **Application:** Flask/Waitress dashboard and CLI; SQLAlchemy, Pydantic and ChromaDB dependencies.
+- **Scanner plugins:** Entry points for Trivy, Semgrep, Poutine, Zizmor and Gitleaks.
+- **Optional features:** LiteLLM/tiktoken AI integration, Semgrep extras, dependency-confusion checks and optional encrypted storage.
+- **Build/package:** Setuptools; CLI entry points `devsecops-radar` and `devsecops-radar-web`.
+- **License:** Business Source License 1.1 (BSL-1.1), with a non-production-only additional use grant and stated change license Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/Mehrdoost/devsecops-radar/blob/HEAD/README.md)
-- README length: 29907 characters
-- Headings sampled: 🛡️ Pipeline Sentinel; *The Open‑Source DevSecOps Command Center — Unify, Analyse, Remediate.*; 👨‍👩‍👧 What Is Pipeline Sentinel? (Simple Explanation); 💥 Why You Need It; 📍 Where to Run It in Your Network; 🔍 Network Flow & Topology; 🔄 Logical Data Lifecycle; 🌐 Operational Infrastructure Mapping; 📸 Dashboard Preview; 🚀 Quick Start
+## Core features
 
-## Verification limits
-No scanners were run. No rules, signatures, vulnerabilities, source files, CI pipelines, test results or license terms were independently validated in this preliminary record.
+- Aggregates security findings from multiple DevSecOps tools into a dashboard.
+- README describes severity charts, trends, attack-path graphs, topology views and executive summaries.
+- Provides scanner plugin interfaces for importing results from external SAST, vulnerability, secret and CI workflow tools.
+- Includes policy/analysis and “what-if” simulation functionality described by the README.
+- Supports local/offline operation claims and optional AI-based analysis integrations.
+
+## Why and how it is useful
+
+Pipeline Sentinel is useful as a dashboard/aggregation layer for organizations that already use multiple security scanners and want a consolidated view of CI/CD risk. It is not a replacement for the underlying scanners; the quality of its findings depends on their results, configuration and the way findings are normalized.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/mehrdoost/devsecops-radar/blob/main/README.md)
+- [Package metadata](https://github.com/mehrdoost/devsecops-radar/blob/main/pyproject.toml)
+- [LICENSE](https://github.com/mehrdoost/devsecops-radar/blob/main/LICENSE)
+- Verified: Python range, dependencies, plugin entry points, CLI/web commands, package status classifier and BSL-1.1 terms.
+- **Critical license caveat:** The inspected LICENSE grants non-production use (development, testing, education and personal use) and expressly prohibits use in production environments—including active CI/CD pipelines, organizational security scanning or commercial service delivery—without a separate commercial agreement. The stated change date is 21 June 2030, when the change license becomes Apache-2.0. Review the exact BSL text for the version you intend to use.
+- **Claim caveat:** README says the dashboard is fully offline and describes scanner/attack-path features. This audit did not run the application or independently test its network behavior and security findings.
+- **Security caveat:** Imported scanner outputs can contain source paths, package information, secrets and vulnerability details. Protect the dashboard database, reports and web access accordingly.
+- Not verified: scanner integrations, attack-path simulation, offline mode, AI summaries, dashboard security, false-positive handling or production operation.
