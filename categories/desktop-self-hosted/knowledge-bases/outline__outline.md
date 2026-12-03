@@ -3,44 +3,48 @@ repository: outline/outline
 url: https://github.com/outline/outline
 category: desktop-self-hosted
 subcategory: knowledge-bases
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, package.json, BSL-1.1 LICENSE and application architecture inspected
 ---
+
 # outline/outline
 
-**Repository:** [outline/outline](https://github.com/outline/outline)  
-**Category:** desktop-self-hosted / knowledge-bases  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-This is the source code that runs [**Outline**](https://www.getoutline.com) and all the associated services. If you want to use Outline then you don't need to run this code, A hosted version of the app is offered at [getoutline.com](https://www.getoutline.com). You can also find documentation on using Outline in [our guide](https://docs.getoutline.com/s/guide). If you'd like to run your own copy of Outline then this is the place for you. Please see the [documentation](https://docs.getoutline.com/s/hosting/) for running your own copy of Outline in a production configuration. Available container images: * [![Container Image Release](https://img.shields.io/docker/v/outlinewiki/outline?sort=semver&label=Latest%20release)](https://hub.docker.com/r/outlinewiki/outline)
-
-## Core features
-- **Installation** — README section; details require deeper verification.
-- **Translation** — README section; details require deeper verification.
-- **Development** — README section; details require deeper verification.
-- **Architecture** — README section; details require deeper verification.
-- **Debugging** — README section; details require deeper verification.
-- **Tests** — README section; details require deeper verification.
-- **To run all tests** — README section; details require deeper verification.
-- **To run backend tests in watch mode** — README section; details require deeper verification.
-- **To run backend tests** — README section; details require deeper verification.
-- **To run a specific backend test in watch mode** — README section; details require deeper verification.
-- **To run frontend tests** — README section; details require deeper verification.
-- **Migrations** — README section; details require deeper verification.
-- **License** — README section; details require deeper verification.
+**GitHub:** [https://github.com/outline/outline](https://github.com/outline/outline)  
+**Category:** Desktop and self-hosted software / collaborative team knowledge base  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the full-stack knowledge-base application, Node runtime/build manifest and license restrictions. No Outline server, identity provider or storage backend was deployed.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Go, TypeScript, C, React, Node.js, Docker, Unity.
-- These are README keyword matches only; direct dependencies and actual runtime use require manifest/source inspection.
 
-## Why / how it is useful
-Potentially useful as a self-hosted collaboration, documentation or robotics/embedded reference. Assess compatibility, deployment, hardware requirements and maintenance before adoption.
+- **Frontend:** React and TypeScript web application.
+- **Backend:** Node.js server with API, collaboration, websocket, worker and scheduled services.
+- **Build/runtime:** Yarn workspace; inspected `package.json` requires selected Node 22, 24 or 26 patch-level ranges.
+- **Infrastructure:** Production deployment docs describe database, object/file storage, authentication and container-based installation.
+- **License:** Business Source License 1.1 (BSL-1.1), with Apache-2.0 change license.
 
-## Evidence
-- [Upstream README](https://github.com/outline/outline/blob/HEAD/README.md)
-- README length: 4507 characters
-- Headings sampled: Installation; Translation; Development; Architecture; Debugging; Tests; To run all tests; To run backend tests in watch mode; To run backend tests; To run a specific backend test in watch mode
+## Core features
 
-## Verification limits
-No build, simulation, robot hardware, deployment, multi-user, security or license-file testing is claimed in this preliminary record.
+- Collaborative team knowledge base and document/wiki workspace.
+- Supports team documents, collections, rich editing and collaborative workflows.
+- Provides search, user authentication, permissions, API integrations and translation/localization.
+- Offers hosted Outline and self-hosting via container images and documented production deployment.
+- Includes server-side collaboration, background jobs and websocket services.
+- Supports integrations and extensions through the application API and plugin architecture.
+
+## Why and how it is useful
+
+Outline is useful for organizations that want a structured internal knowledge base with team collaboration, document permissions and search. The public source is the application behind Outline's hosted/self-hosted product, but the current BSL terms restrict some commercial service uses.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/outline/outline/blob/main/README.md)
+- [package.json](https://github.com/outline/outline/blob/main/package.json)
+- [BSL-1.1 LICENSE](https://github.com/outline/outline/blob/main/LICENSE)
+- [Self-hosting documentation](https://docs.getoutline.com/s/hosting/)
+- Verified: React/Node architecture, required Node version ranges, deployment surfaces and license terms for Outline 1.13.0.
+- **Critical license caveat:** The inspected BSL-1.1 Additional Use Grant excludes use for a “Document Service”—a commercial offering that lets third parties create teams and documents controlled by those third parties. The Change Date is 15 November 2030, when this licensed work changes to Apache-2.0. Review the exact license for the version being used.
+- **Product boundary:** Hosted Outline, self-hosted Outline and enterprise/commercial licensing are not interchangeable; confirm whether the intended deployment and business model fit the current grant.
+- **Operational caveat:** Production self-hosting requires correctly configured identity/authentication, database, object storage, backups and network security.
+- Not verified: deployment, encryption/auth flows, collaboration concurrency, search correctness, API security or production readiness.
