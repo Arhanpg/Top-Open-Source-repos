@@ -4,48 +4,68 @@ url: https://github.com/marimo-team/marimo
 category: data-engineering-data-science
 subcategory: python-notebooks
 source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
-audit_status: batch2_verified
-audit_date: 2026-12-03
-verification_scope: README, pyproject.toml, Apache-2.0 LICENSE and frontend workspace metadata inspected
+capture_date: 2026-12-02
+audit_status: report_static_primary_source_review
+maturity_as_reported: P2 / T1 / E1 / Production-oriented.
 ---
 
 # marimo-team/marimo
 
 **GitHub:** [https://github.com/marimo-team/marimo](https://github.com/marimo-team/marimo)  
-**Category:** Data engineering and data science / reactive Python notebooks and apps  
-**Default branch:** `main`  
-**Audit status:** Manual static review of the notebook execution model, Python package manifest, frontend workspace and license. No notebook, editor server or deployed app was run.
+**Category:** data-engineering-data-science / python-notebooks  
+**Source-report category:** 10. Data Engineering and Data Science  
+**Stars in report (2026-12-02):** 23,800  
+**License in report:** Apache-2.0  
+**Audit status:** Static primary-source review as recorded in the uploaded Batch 1 report; no local compile or runtime test is claimed.  
 
-## Technology stack
 
-- **Language/runtime:** Python 3.11+; package version 0.26.0 in the inspected `pyproject.toml`.
-- **Backend:** Python package with Starlette/Uvicorn, reactive dependency management, SQL/dataframe integration and CLI.
-- **Frontend:** JavaScript/TypeScript frontend workspace built with pnpm.
-- **Data stack:** Narwhals, SQL support, dataframe integrations and interactive UI elements.
-- **Execution modes:** Interactive editor, executable Python scripts, deployable web apps, slides and browser/WebAssembly workflows are described by the README.
-- **License:** Apache-2.0.
+
+## What it does
+
+Reactive Python and SQL notebook stored as clean, Git-diffable pure .py files—eliminating Jupyter's hidden state, out-of-order execution errors, and JSON diff conflicts.
+
+## Why it is useful
+
+One pure-Python file serves four roles: reproducible research notebook, DuckDB/Polars SQL workbench, CLI Python script, and interactive deployed web app (or browser Pyodide/WASM notebook via molab).
 
 ## Core features
 
-- Provides reactive Python notebooks where running a cell updates dependent cells and tracks stale results.
-- Stores notebooks as pure Python `.py` files, making them reviewable and Git-friendly.
-- Supports SQL queries against dataframes, databases, warehouses and lakehouses.
-- Includes interactive UI elements such as sliders, tables and plots that can be bound to Python.
-- Supports reproducible execution, package management, parameterized scripts and pytest-based notebook tests.
-- Allows notebooks to be deployed as interactive apps/slides or executed in the browser through WebAssembly.
-- Includes AI-assisted editor features and workflows for pairing with coding agents.
+Static-analysis DAG execution (auto-runs dependent cells or marks stale in lazy mode, scrubs deleted variables); synchronized zero-callback UI widgets (mo.ui.slider, mo.ui.table); first-class mo.sql() executing DuckDB over dataframes, CSVs, Parquet, and lakehouses; PEP 723 inline dependency serialization + isolated venv sandboxes (uv compatible); marimo pair collaboration with Claude Code/Codex/OpenCode; one-command Jupyter .ipynb converter.
 
-## Why and how it is useful
+## Technology stack
 
-Marimo is useful for data scientists and engineers who want notebook interactivity while keeping work in ordinary Python files suitable for code review and version control. Its reactive execution model and script/app deployment options help bridge exploratory analysis and reusable data applications.
+Pure Python (marimo/), React/TS frontend (frontend/), Pyodide (pyodide/), DuckDB, Polars, Narwhals, Altair, Ruff; inline PEP 723 metadata directly sampled in examples/sql/duckdb_example.py (python>=3.12, altair==5.5.0, polars[pyarrow]==1.27.1, duckdb==1.2.2, sqlglot==26.13.0).
 
-## Evidence and verification status
+## Architecture
 
-- [Upstream README](https://github.com/marimo-team/marimo/blob/main/README.md)
-- [Python package metadata](https://github.com/marimo-team/marimo/blob/main/pyproject.toml)
-- [LICENSE](https://github.com/marimo-team/marimo/blob/main/LICENSE)
-- [Frontend package manifest](https://github.com/marimo-team/marimo/blob/main/package.json)
-- Verified: Python minimum, package version, backend/frontend architecture, pure-Python notebook format, reactivity, SQL/app/script features and Apache-2.0 license.
-- **Compatibility caveat:** The inspected release requires Python 3.11+. Optional integrations and frontend tooling have their own requirements; consult the release-specific installation guide.
-- **Deployment caveat:** A notebook run locally and an app exposed on the web have different security boundaries. Review authentication, network exposure, secrets and data-access permissions before publishing an interactive app.
-- Not verified: reactive execution correctness, notebook reproducibility, browser/WASM parity, AI features, access controls or production deployment.
+AST static dependency analyzer builds a reactive execution graph across @app.cell functions, coordinating Python kernel state with a WebSocket UI and embedded DuckDB SQL driver.
+
+## Installation and quick start
+
+pip install "marimo[recommended]" (or conda install -c conda- forge marimo); run marimo tutorial intro.
+
+## Practical use cases and integration
+
+Reproducible ML experimentation, interactive DuckDB+Polars data exploration, self-contained internal analytics apps, and Git-reviewed data pipelines.
+
+## Community and trend evidence
+
+NumFOCUS affiliated project; featured in official DuckDB 1.5 docs; 23.8k stars and active open-source course ecosystem (marimo.io/for- learners).
+
+## License and security
+
+Apache-2.0; isolated sandbox venvs for script dependencies.
+
+## Limitations and risks
+
+Enforces single variable definition across cells (requires refactoring habits from Jupyter); UI table rendering of lazy DuckDBPyRelation objects currently relies on PyArrow via Narwhals (tracked in issue #9082).
+
+## Engineering value score
+
+9.37 / 10 (Usefulness: 9.5 | Popularity: P2 (C:9.0) | Trend: T1 (A:9.8) — U:9.5 P:9.6 I:9.3 Q:9.2 D:9.5 C:9.0 A:9.8 N:9.2 G:9.3 R:9.0).
+
+## Evidence and audit status
+
+Directly browsed GitHub repo, raw examples/sql/duckdb_example.py, issues, discussions, and DuckDB docs (github.com/marimo-team/marimo). README, source script, and PEP 723 dependencies verified; runtime untested.
+
+**Verification boundary:** this dossier preserves static findings from the Batch 1 report. It does not imply an independent re-run of builds, tests, benchmarks, deployment, or security scans.
