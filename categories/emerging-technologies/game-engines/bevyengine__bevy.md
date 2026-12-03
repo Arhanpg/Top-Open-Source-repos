@@ -3,46 +3,46 @@ repository: bevyengine/bevy
 url: https://github.com/bevyengine/bevy
 category: emerging-technologies
 subcategory: game-engines
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, Cargo.toml, MIT and Apache-2.0 license files inspected
 ---
+
 # bevyengine/bevy
 
-**Repository:** [bevyengine/bevy](https://github.com/bevyengine/bevy)  
-**Category:** emerging-technologies / game-engines  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-Bevy is a refreshingly simple data-driven game engine built in Rust. It is free and open-source forever! Bevy is still in the early stages of development. Important features are missing. Documentation is sparse. A new version of Bevy containing breaking changes to the API is released [approximately once every 3 months](https://bevy.org/news/bevy-0-6/#the-train-release-schedule). We provide [migration guides](https://bevy.org/learn/migration-guides/), but we can't guarantee migrations will always be easy. Use only if you are willing to work in this environment. **MSRV:** Bevy relies heavily on improvements in the Rust language and compiler. As a result, the Minimum Supported Rust Version (MSRV) is generally close to "the latest stable release" of Rust. * **Capable**: Offer a complete 2D and 3D feature set
-
-## Core features
-- **[![Bevy](https://bevy.org/assets/bevy_logo_light_dark_and_dimmed.svg)](https://bevy.org)** — README section; functionality requires deeper verification.
-- **What is Bevy?** — README section; functionality requires deeper verification.
-- **WARNING** — README section; functionality requires deeper verification.
-- **Design Goals** — README section; functionality requires deeper verification.
-- **About** — README section; functionality requires deeper verification.
-- **Docs** — README section; functionality requires deeper verification.
-- **Community** — README section; functionality requires deeper verification.
-- **Contributing** — README section; functionality requires deeper verification.
-- **Getting Started** — README section; functionality requires deeper verification.
-- **Switch to the correct version (latest release, default is main development branch)** — README section; functionality requires deeper verification.
-- **Runs the "breakout" example** — README section; functionality requires deeper verification.
-- **Fast Compiles** — README section; functionality requires deeper verification.
-- **[Bevy Cargo Features][cargo_features]** — README section; functionality requires deeper verification.
-- **Thanks** — README section; functionality requires deeper verification.
-- **License** — README section; functionality requires deeper verification.
+**GitHub:** [https://github.com/bevyengine/bevy](https://github.com/bevyengine/bevy)  
+**Category:** Emerging technologies / Rust game engine  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Rust workspace, package version/MSRV, engine design goals and dual license. No game, renderer or benchmark was built or run.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Rust, Go, C, Bevy, HIP.
-- README keyword matches only; verify build manifests, dependencies and actual runtime use.
 
-## Why / how it is useful
-Potentially useful for game development, GPU kernel learning, geospatial distribution, confidential computation, privacy-aware applications or authorized reverse-engineering workflows, depending on the project description above. Verify the licence, platform requirements and limitations before adoption.
+- **Primary language:** Rust, using the Entity Component System (ECS) model.
+- **Build/package:** Cargo workspace; inspected root package version is `0.20.0-dev`.
+- **Rust requirement:** Root manifest declares Rust 1.100.0 as the minimum supported Rust version for this development snapshot.
+- **Architecture:** Modular crates for ECS, app scheduling, rendering, assets, UI, input, windowing and platform support.
+- **License:** Dual-licensed under MIT OR Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/bevyengine/bevy/blob/HEAD/README.md)
-- README length: 7650 characters
-- Headings sampled: [![Bevy](https://bevy.org/assets/bevy_logo_light_dark_and_dimmed.svg)](https://bevy.org); What is Bevy?; WARNING; Design Goals; About; Docs; Community; Contributing; Getting Started; Switch to the correct version (latest release, default is main development branch)
+## Core features
 
-## Verification limits
-No game builds, GPU kernels, cryptographic correctness, map serving, APK/AAB analysis, runtime tests or licence text were independently validated in this preliminary record.
+- Data-driven game and application framework built around ECS.
+- Design goals include 2D and 3D game features, modular components, parallel application logic and fast iteration.
+- Includes renderer, asset handling, input/windowing, UI and platform integrations in a multi-crate workspace.
+- Provides official runnable examples, API docs and migration guides.
+- Supports building applications from only the engine modules/features needed by a project.
+
+## Why and how it is useful
+
+Bevy is useful for developers who want to build games or real-time interactive applications in Rust. Its ECS-oriented architecture and modular crates are relevant to simulations, visualization and performance-sensitive applications, while its examples provide a starting point for learning the engine's evolving APIs.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/bevyengine/bevy/blob/main/README.md)
+- [Cargo workspace manifest](https://github.com/bevyengine/bevy/blob/main/Cargo.toml)
+- [MIT license](https://github.com/bevyengine/bevy/blob/main/LICENSE-MIT)
+- [Apache-2.0 license](https://github.com/bevyengine/bevy/blob/main/LICENSE-APACHE)
+- Verified: Rust engine positioning, ECS/data-driven design, workspace/package version, Rust MSRV and dual licensing.
+- **Critical maturity caveat:** The README explicitly says Bevy is in early development, important features are missing, documentation is sparse and breaking API changes are released on a regular cadence. It is best suited to developers comfortable tracking changes and migrating code.
+- **Version caveat:** The inspected branch reports `0.20.0-dev`. It is not a stable release artifact; use a tagged release and its matching Rust toolchain for a production project.
+- Not verified: rendering correctness, platform matrix, game performance, production stability or API compatibility with any particular release.
