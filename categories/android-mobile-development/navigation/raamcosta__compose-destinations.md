@@ -3,44 +3,46 @@ repository: raamcosta/compose-destinations
 url: https://github.com/raamcosta/compose-destinations
 category: android-mobile-development
 subcategory: navigation
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, Gradle version catalog and Apache-2.0 LICENSE.txt inspected
 ---
+
 # raamcosta/compose-destinations
 
-**Repository:** [raamcosta/compose-destinations](https://github.com/raamcosta/compose-destinations)  
-**Category:** android-mobile-development / navigation  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-A KSP library that processes annotations and generates code that uses Official Jetpack Compose Navigation under the hood. It hides the complex, non-type-safe and boilerplate code you would have to write otherwise. </br> No need to learn a whole new framework to navigate - most APIs are either the same as with the Jetpack Components or inspired by them. Please consider migrating to it and leaving feedback as GH issue or on our slack channel [#compose-destinations](https://kotlinlang.slack.com/archives/C06CS4UCQ10)! * Migration guide: https://composedestinations.rafaelcosta.xyz/migrating-to-v2 * V2 docs: https://composedestinations.rafaelcosta.xyz/v2
-
-## Core features
-- **V2 is here! 🙌** — README section; details need source-level confirmation.
-- **Main features 🧭** — README section; details need source-level confirmation.
-- **Basic Usage 🧑‍💻** — README section; details need source-level confirmation.
-- **1. Annotate your screen Composables with `@Destination<RootGraph>`:** — README section; details need source-level confirmation.
-- **2. Add navigation arguments to the function declaration:** — README section; details need source-level confirmation.
-- **3. Build the project** — README section; details need source-level confirmation.
-- **4. Use the generated `[ComposableName]Destination`'s invoke method to navigate to it.** — README section; details need source-level confirmation.
-- **5. Finally, add the NavHost call:** — README section; details need source-level confirmation.
-- **Setup 🧩** — README section; details need source-level confirmation.
-- **⚠️ WARNING - `1.11.3-alpha` / `2.1.0-beta02` and above (Compose 1.7)** — README section; details need source-level confirmation.
-- **- **DO NOT call `NavController.navigate` function** anywhere** — README section; details need source-level confirmation.
-- **- **DO NOT depend on jetpack compose navigation directly**** — README section; details need source-level confirmation.
-- **Community 💬** — README section; details need source-level confirmation.
+**GitHub:** [https://github.com/raamcosta/compose-destinations](https://github.com/raamcosta/compose-destinations)  
+**Category:** Android and mobile development / type-safe Compose navigation  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the KSP/code-generation architecture, version catalog, migration guidance and license. No sample application or KSP task was run.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Go, Kotlin, Jetpack Compose, Android, Gradle, KSP.
-- These are README keyword matches, not a substitute for manifest inspection.
 
-## Why / how it is useful
-Potentially useful as a mobile engineering reference or reusable library. Verify version compatibility, license and actual behaviour before adoption.
+- **Language/framework:** Kotlin and Jetpack Compose.
+- **Code generation:** Kotlin Symbol Processing (KSP) generates destination and navigation code from annotations.
+- **Underlying navigation:** Uses official Jetpack Compose Navigation rather than replacing it with a separate navigation runtime.
+- **Build:** Gradle Kotlin DSL with Kotlin 2.2.20, KSP 2.2.20-2.0.2 and Compose 1.9.3 in the inspected version catalog.
+- **Android compatibility:** Version catalog specifies min SDK 21, compile/target SDK 35 for the inspected source snapshot.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/raamcosta/compose-destinations/blob/HEAD/README.md)
-- README length retrieved: 14085 characters
-- Headings sampled: V2 is here! 🙌; Main features 🧭; Basic Usage 🧑‍💻; 1. Annotate your screen Composables with `@Destination<RootGraph>`:; 2. Add navigation arguments to the function declaration:; 3. Build the project; 4. Use the generated `[ComposableName]Destination`'s invoke method to navigate to it.; 5. Finally, add the NavHost call:; Setup 🧩; ⚠️ WARNING - `1.11.3-alpha` / `2.1.0-beta02` and above (Compose 1.7); - **DO NOT call `NavController.navigate` function** anywhere; - **DO NOT depend on jetpack compose navigation directly**
+## Core features
 
-## Verification limits
-No build manifests, source files, tests, runtime or license text were independently reviewed in this preliminary record.
+- Generates type-safe navigation destinations from annotated Composable functions.
+- Provides type-safe navigation arguments and result passing.
+- Simplifies navigation graph construction and destination reuse.
+- Supports deep links, bottom-sheet destinations, navigation animations and Wear OS.
+- README recommends V2 for new users and provides a migration guide from V1.
+
+## Why and how it is useful
+
+Compose Destinations is useful for Android apps that use Compose Navigation but want generated, type-safe destination APIs and less navigation boilerplate. It keeps the underlying official Navigation components while using KSP to create strongly typed wrappers around screens and arguments.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/raamcosta/compose-destinations/blob/main/README.md)
+- [Gradle version catalog](https://github.com/raamcosta/compose-destinations/blob/main/gradle/libs.versions.toml)
+- [LICENSE.txt](https://github.com/raamcosta/compose-destinations/blob/main/LICENSE.txt)
+- Verified: V2 recommendation, KSP-based generation, major navigation features, SDK/toolchain declarations and Apache-2.0 license.
+- **Migration caveat:** README describes V2 as the current major version and strongly recommends it for new apps. Legacy V1 examples may not match current APIs; use the V2 docs and migration guide.
+- **Compatibility caveat:** Keep the Compose Destinations, Kotlin, KSP and Jetpack Navigation versions aligned according to the release documentation.
+- Not verified: generated code correctness for a particular project, build success, deep-link behavior, saved-state/result edge cases or runtime performance.
