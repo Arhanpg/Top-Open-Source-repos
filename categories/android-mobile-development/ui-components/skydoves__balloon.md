@@ -3,47 +3,46 @@ repository: skydoves/balloon
 url: https://github.com/skydoves/balloon
 category: android-mobile-development
 subcategory: ui-components
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, Gradle version catalog and Apache-2.0 LICENSE inspected
 ---
+
 # skydoves/balloon
 
-**Repository:** [skydoves/balloon](https://github.com/skydoves/balloon)  
-**Category:** android-mobile-development / ui-components  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-:balloon: Modernized and sophisticated tooltips for Compose Multiplatform, fully customizable with an arrow and animations. **👉 [Check out who's using Balloon](/usecases.md)** Balloon hits **+800,000 downloads every month** around the globe! :balloon: Balloon 2.0.0 is a full rewrite on **Compose Multiplatform**. One artifact now runs on Android, iOS, Desktop (JVM), and Web (Wasm), and everything is drawn by Compose instead of a
-
-## Core features
-- **Who's using Balloon?** — README section; details need source-level confirmation.
-- **What's new in 2.0.0** — README section; details need source-level confirmation.
-- **💝 Sponsors** — README section; details need source-level confirmation.
-- **Including in your project** — README section; details need source-level confirmation.
-- **Gradle** — README section; details need source-level confirmation.
-- **How to Use** — README section; details need source-level confirmation.
-- **Balloon composable** — README section; details need source-level confirmation.
-- **Modifier.balloon** — README section; details need source-level confirmation.
-- **Showing and dismissing** — README section; details need source-level confirmation.
-- **Positioning** — README section; details need source-level confirmation.
-- **Arrow** — README section; details need source-level confirmation.
-- **Size and spacing** — README section; details need source-level confirmation.
-- **Colors and border** — README section; details need source-level confirmation.
-- **Overlay** — README section; details need source-level confirmation.
-- **Animations** — README section; details need source-level confirmation.
-- **Highlight animations** — README section; details need source-level confirmation.
+**GitHub:** [https://github.com/skydoves/balloon](https://github.com/skydoves/balloon)  
+**Category:** Android and mobile development / Compose tooltip and popup UI  
+**Default branch:** `main`  
+**Audit status:** Manual static review of the Compose Multiplatform rewrite, supported targets, build configuration and license. No sample app or platform target was built.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Go, Kotlin, Android, Gradle, Room.
-- These are README keyword matches, not a substitute for manifest inspection.
 
-## Why / how it is useful
-Potentially useful as a mobile engineering reference or reusable library. Verify version compatibility, license and actual behaviour before adoption.
+- **Language/framework:** Kotlin and Compose Multiplatform.
+- **Targets:** README lists Android, iOS, Desktop JVM and Web/WASM support for the 2.x line.
+- **UI:** Custom tooltips/popups with arrows, animations and Compose-drawn content.
+- **Build:** Gradle Kotlin DSL; the inspected version catalog declares Kotlin 2.4.10 and Compose Multiplatform 1.10.3 for that source snapshot.
+- **License:** Apache-2.0.
 
-## Evidence
-- [Upstream README](https://github.com/skydoves/balloon/blob/HEAD/README.md)
-- README length retrieved: 16675 characters
-- Headings sampled: Who's using Balloon?; What's new in 2.0.0; 💝 Sponsors; Including in your project; Gradle; How to Use; Balloon composable; Modifier.balloon; Showing and dismissing; Positioning; Arrow; Size and spacing
+## Core features
 
-## Verification limits
-No build manifests, source files, tests, runtime or license text were independently reviewed in this preliminary record.
+- Provides fully customizable tooltip/popup components for Compose.
+- Supports arrows, configurable placement and animation.
+- The 2.0 rewrite removes the former Android `PopupWindow`/View-based API in favor of Compose rendering.
+- Supports Android, iOS, Desktop and Web/WASM targets as described by the README.
+- Retains documentation for the earlier 1.x View-based implementation at version 1.7.6.
+- Provides examples, samples and benchmark modules.
+
+## Why and how it is useful
+
+Balloon is useful when an app needs contextual tooltips or anchored popup UI with more customization than a basic tooltip. The 2.x Compose Multiplatform version is relevant for shared UI across targets; the older 1.x branch/documentation remains useful for Android View-based applications that have not migrated to Compose.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/skydoves/balloon/blob/main/README.md)
+- [Gradle version catalog](https://github.com/skydoves/balloon/blob/main/gradle/libs.versions.toml)
+- [LICENSE](https://github.com/skydoves/balloon/blob/main/LICENSE)
+- Verified: 2.0 Compose Multiplatform rewrite, supported-target claims, 1.x legacy version reference, version catalog and Apache-2.0 license.
+- **Migration caveat:** The 2.x API is a full rewrite. Existing 1.x View-based integrations should follow the migration guide or remain pinned to the documented 1.x line rather than assuming drop-in compatibility.
+- **Compatibility caveat:** Compose Multiplatform target support and Kotlin/Compose versions need to match the selected published artifact and target platform.
+- Not verified: rendering parity across platforms, accessibility, tooltip placement behavior, performance, or production stability.
