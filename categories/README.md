@@ -3,7 +3,7 @@
 This category-first catalogue imports all **292 canonical repository candidates** in Batch 1 of the Global Open-Source Discovery and Engineering Intelligence Report.
 
 - **55** dossiers retain the Batch 1 static primary-source review findings.
-- Batch 2 manual reviews have completed **158 candidate dossiers across thirteen categories**. Indian-Language and Multilingual Technology: 17 source/manifest-backed static reviews, 2 README-only reviews and 1 inaccessible upstream URL (HTTP 404). Artificial Intelligence and Machine Learning: 10 source/manifest-backed static reviews. LLMs and Foundation Models: 6 source/manifest-backed static reviews. AI Agents and Agentic Systems: 10 source/manifest-backed static reviews. AI Automation and Workflow Systems: 14 source/manifest-backed static reviews. AI Coding and Software Engineering Tools: 14 source/manifest-backed static reviews. Android and Mobile Development: 18 source/build/license-backed static reviews and 2 README-only catalogue reviews. Backend Engineering: 11 source/manifest-backed static reviews, including one source-only Spring AI examples entry. Computer Vision and Multimedia: 7 README/manifest/license-backed static reviews. Cybersecurity and Defensive Security: 15 source/manifest/license-backed static reviews and 1 README/data-only review. Data Engineering and Data Science: 10 source/build/license-backed static reviews and 1 README-only roadmap review. Databases and Storage: 5 source/build/license-backed static reviews. Desktop and Self-Hosted Software: 14 source/manifest/license-backed static reviews.
+- Batch 2 manual reviews have completed **175 candidate dossiers across fourteen categories**. Indian-Language and Multilingual Technology: 17 source/manifest-backed static reviews, 2 README-only reviews and 1 inaccessible upstream URL (HTTP 404). Artificial Intelligence and Machine Learning: 10 source/manifest-backed static reviews. LLMs and Foundation Models: 6 source/manifest-backed static reviews. AI Agents and Agentic Systems: 10 source/manifest-backed static reviews. AI Automation and Workflow Systems: 14 source/manifest-backed static reviews. AI Coding and Software Engineering Tools: 14 source/manifest-backed static reviews. Android and Mobile Development: 18 source/build/license-backed static reviews and 2 README-only catalogue reviews. Backend Engineering: 11 source/manifest-backed static reviews, including one source-only Spring AI examples entry. Computer Vision and Multimedia: 7 README/manifest/license-backed static reviews. Cybersecurity and Defensive Security: 15 source/manifest/license-backed static reviews and 1 README/data-only review. Data Engineering and Data Science: 10 source/build/license-backed static reviews and 1 README-only roadmap review. Databases and Storage: 5 source/build/license-backed static reviews. Desktop and Self-Hosted Software: 14 source/manifest/license-backed static reviews. Developer Productivity and Utilities: 16 source/manifest/package/license-backed static reviews and 1 README/data-only catalogue review.
 - Other categories retain their previous preliminary README or README-pending status; no additional category is represented as manually completed.
 - No dossier is described as locally built, tested, deployed or benchmarked unless its evidence section explicitly documents that work.
 
@@ -14,13 +14,13 @@ This category-first catalogue imports all **292 canonical repository candidates*
 | [AI Coding and Software Engineering Tools](./ai-coding-software-engineering/README.md) | 16 | 2 | 0 |
 | [Artificial Intelligence and Machine Learning](./ai-machine-learning/README.md) | 11 | 1 | 0 |
 | [Android and Mobile Development](./android-mobile-development/README.md) | 22 | 2 | 0 |
-| [Backend Engineering](./backend-engineering/README.md) | 14 | 3 | 3 |
+| [Backend Engineering](./backend-engineering/README.md) | 14 | 3 | 0 |
 | [Computer Vision and Multimedia](./computer-vision-multimedia/README.md) | 8 | 1 | 0 |
 | [Cybersecurity and Defensive Security](./cybersecurity-defensive-security/README.md) | 21 | 5 | 0 |
-| [Data Engineering and Data Science](./data-engineering-data-science/README.md) | 13 | 2 | 1 |
+| [Data Engineering and Data Science](./data-engineering-data-science/README.md) | 13 | 2 | 0 |
 | [Databases and Storage](./databases-storage/README.md) | 6 | 1 | 0 |
 | [Desktop and Self-Hosted Software](./desktop-self-hosted/README.md) | 16 | 2 | 0 |
-| [Developer Productivity and Utilities](./developer-productivity-utilities/README.md) | 20 | 3 | 3 |
+| [Developer Productivity and Utilities](./developer-productivity-utilities/README.md) | 20 | 3 | 0 |
 | [DevOps, Cloud and Infrastructure](./devops-cloud-infrastructure/README.md) | 18 | 2 | 1 |
 | [Emerging and Other Valuable Technologies](./emerging-technologies/README.md) | 9 | 3 | 0 |
 | [Indian-Language and Multilingual Technology](./indian-multilingual-technology/README.md) | 27 | 7 | 0 |
