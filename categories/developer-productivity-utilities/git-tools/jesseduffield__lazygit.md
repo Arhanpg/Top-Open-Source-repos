@@ -3,46 +3,46 @@ repository: jesseduffield/lazygit
 url: https://github.com/jesseduffield/lazygit
 category: developer-productivity-utilities
 subcategory: git-tools
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, go.mod, MIT LICENSE and terminal UI command model inspected
 ---
+
 # jesseduffield/lazygit
 
-**Repository:** [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit)  
-**Category:** developer-productivity-utilities / git-tools  
-**Dossier status:** Preliminary README review only.
-
-## What it does
-A simple terminal UI for git commands Maintenance of this project is made possible by all the <a href="https://github.com/jesseduffield/lazygit/graphs/contributors">contributors</a> and <a href="https://github.com/sponsors/jesseduffield">sponsors</a>. If you'd like to sponsor this project and have your avatar or company logo appear below <a href="https://github.com/sponsors/jesseduffield">click here</a>. 💙 Rant time: You've heard it before, git is _powerful_, but what good is that power when everything is so damn hard to do? Interactive rebasing requires you to edit a goddamn TODO file in your editor? _Are you kidding me?_ To stage part of a file you need to use a command line program to step through each hunk and if a hunk can't be split down any further but contains code you don't want to stage, you have to edit an arcane patch file _by hand_? _Are you KIDDING me?!_ Sometimes you get 
-
-## Core features
-- **Sponsors** — README section; functionality needs deeper verification.
-- **Elevator Pitch** — README section; functionality needs deeper verification.
-- **Table of contents** — README section; functionality needs deeper verification.
-- **Features** — README section; functionality needs deeper verification.
-- **Stage hunks or individual lines** — README section; functionality needs deeper verification.
-- **Interactive Rebase** — README section; functionality needs deeper verification.
-- **Cherry-pick** — README section; functionality needs deeper verification.
-- **Bisect** — README section; functionality needs deeper verification.
-- **Nuke the working tree** — README section; functionality needs deeper verification.
-- **Amend an old commit** — README section; functionality needs deeper verification.
-- **Filter** — README section; functionality needs deeper verification.
-- **Invoke a custom command** — README section; functionality needs deeper verification.
-- **Worktrees** — README section; functionality needs deeper verification.
-- **Rebase magic (custom patches)** — README section; functionality needs deeper verification.
-- **Rebase from marked base commit** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/jesseduffield/lazygit](https://github.com/jesseduffield/lazygit)  
+**Category:** Developer productivity and utilities / terminal Git interface  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the Git TUI, Go module, release/build tooling and license. No repository history was modified and no Git operation was executed.
 
 ## Technology stack
-- Technologies/tools mentioned by README: Go, Rust, C, Ty, Git, TUI, Terminal, Shell.
-- These are README keyword matches; confirm actual implementation and direct dependencies from manifests.
 
-## Why / how it is useful
-Potentially useful for developer workflows in the category above, such as code quality, terminal navigation, supply-chain integrity or secrets management. Evaluate workflow fit and maintenance before adopting.
+- **Language/runtime:** Go 1.26.7 in the inspected `go.mod`.
+- **Terminal UI:** Go TUI built using terminal rendering, input and layout libraries.
+- **Git integration:** Uses Git through local process/repository operations rather than replacing Git's underlying object model.
+- **Build/distribution:** Go module, Makefile, GoReleaser and release binaries for common platforms.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/jesseduffield/lazygit/blob/HEAD/README.md)
-- README length: 39327 characters
-- Headings sampled: Sponsors; Elevator Pitch; Table of contents; Features; Stage hunks or individual lines; Interactive Rebase; Cherry-pick; Bisect; Nuke the working tree; Amend an old commit
+## Core features
 
-## Verification limits
-No manifests, source, tests, benchmark or security checks were independently validated in this preliminary record.
+- Provides a terminal UI for common Git workflows.
+- Supports staging/unstaging, commits, branches, tags, stash, remotes, cherry-pick, rebase, merge and interactive conflict workflows.
+- Shows repository status and diffs in a navigable multi-panel interface.
+- Supports custom keybindings and configurable workflows.
+- Helps users discover and run Git commands without memorizing every CLI option.
+
+## Why and how it is useful
+
+Lazygit is useful for developers who prefer a visual, keyboard-driven Git workflow in the terminal. It can make staging, branch management and reviewing diffs easier while continuing to use normal Git repositories and commands.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/jesseduffield/lazygit/blob/master/README.md)
+- [Go module](https://github.com/jesseduffield/lazygit/blob/master/go.mod)
+- [MIT LICENSE](https://github.com/jesseduffield/lazygit/blob/master/LICENSE)
+- [Documentation](https://github.com/jesseduffield/lazygit/tree/master/docs)
+- Verified: Go module/toolchain version, README feature scope, release/build configuration references and MIT license.
+- **Git safety caveat:** Lazygit exposes operations that can rewrite history or discard changes. Understand the selected branch/working tree and create backups before destructive operations such as reset, rebase or force-push.
+- **Version caveat:** The inspected `master` branch declares Go 1.26.7; published binaries may have been built from a different tagged release. Use the matching release documentation when packaging or building.
+- Not verified: Git-operation correctness, platform-specific terminal behavior, keybinding conflicts, performance or compatibility with every Git hosting provider.
