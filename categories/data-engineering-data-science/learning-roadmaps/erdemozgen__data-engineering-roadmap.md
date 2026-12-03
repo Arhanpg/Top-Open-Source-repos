@@ -1,50 +1,48 @@
 ---
-repository: ErdemOzgen/Data-Engineering-Roadmap
-url: https://github.com/ErdemOzgen/Data-Engineering-Roadmap
+repository: erdemozgen/data-engineering-roadmap
+url: https://github.com/ErdemOzgen/data-engineering-roadmap
 category: data-engineering-data-science
 subcategory: learning-roadmaps
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_readme_only
+audit_date: 2026-12-03
+verification_scope: README, 2026 roadmap Markdown and root file inventory inspected; no application source, build manifest or LICENSE found
 ---
-# ErdemOzgen/Data-Engineering-Roadmap
 
-**Repository:** [ErdemOzgen/Data-Engineering-Roadmap](https://github.com/ErdemOzgen/Data-Engineering-Roadmap)  
-**Category:** data-engineering-data-science / learning-roadmaps  
-**Dossier status:** Preliminary README review only.
+# erdemozgen/data-engineering-roadmap
 
-
-## What it does
-> The purpose of this roadmap is to give you an idea about the landscape. The road map will guide you if you are confused about what to learn next, rather than encouraging you to pick what is hype and trendy. You should grow some understanding of why one tool would be better suited for some cases than the other and remember hype and trendy does not always mean best suited for the job. If you like or are using this project to learn or start your solution, please give it a star. Thanks! For a modern, production-focused learning and implementation plan, see [Data Engineering Roadmap 2026](./DATA_ENGINEERING_ROADMAP_2026.md). * [Python Roadmap](https://github.com/ErdemOzgen/Python-developer-roadmap) * [Java Roadmap](https://github.com/s4kibs4mi/java-developer-roadmap)
-
-## Core features
-- **Disclaimer** — README section; functionality requires deeper verification.
-- **Give a Star! :star:** — README section; functionality requires deeper verification.
-- **Roadmap** — README section; functionality requires deeper verification.
-- **2026 Production Roadmap** — README section; functionality requires deeper verification.
-- **Programming Languages** — README section; functionality requires deeper verification.
-- **Learn Linux** — README section; functionality requires deeper verification.
-- **Data Structures and Algorithms / System Design** — README section; functionality requires deeper verification.
-- **SQL** — README section; functionality requires deeper verification.
-- **Testing** — README section; functionality requires deeper verification.
-- **CI/CD and Virtualization** — README section; functionality requires deeper verification.
-- **Database Fundamentals** — README section; functionality requires deeper verification.
-- **Relational Database** — README section; functionality requires deeper verification.
-- **Non-Relational Databases** — README section; functionality requires deeper verification.
-- **Data Processing** — README section; functionality requires deeper verification.
-- **Messaging** — README section; functionality requires deeper verification.
-- **Cluster Computing Fundamentals** — README section; functionality requires deeper verification.
+**GitHub:** [https://github.com/ErdemOzgen/data-engineering-roadmap](https://github.com/ErdemOzgen/data-engineering-roadmap)  
+**Category:** Data engineering and data science / learning roadmap  
+**Default branch:** `main`  
+**Audit status:** README/documentation-only review. The root contains roadmap Markdown, PNG and XML files, not a runnable application or package; no root LICENSE was found in the inspected listing.
 
 ## Technology stack
-- Technologies/frameworks mentioned by README: Python, Go, Java, PyTorch, TensorFlow, OCR, Spark, Flink, Kafka, dbt, Pandas, NumPy, PostgreSQL, Redis, Docker, Kubernetes, SQL.
-- Keyword matches only; verify direct dependencies from manifests.
 
-## Why / how it is useful
-A candidate for engineering workflows in this category. Usefulness should be assessed against model/data formats, performance, deployment constraints, language coverage and license.
+- **Project type:** Curated learning roadmap and resource index.
+- **Primary content:** `DATA_ENGINEERING_ROADMAP_2026.md`, `DataEngRoadmap.png` and `DataEngRoadmap.xml`.
+- **Topics:** Engineering foundations, Python/SQL, databases, warehouses, lakehouse formats, transformation, orchestration, batch/stream processing, data quality, observability, governance, cloud and infrastructure.
+- **Runtime/build system:** No application runtime, dependency manifest or build system was present in the inspected root listing.
+- **License:** No root LICENSE was found; redistribution terms for the roadmap and diagram assets are not established by the reviewed files.
 
-## Evidence
-- [Upstream README](https://github.com/ErdemOzgen/Data-Engineering-Roadmap/blob/HEAD/README.md)
-- README length retrieved: 16077 characters
-- Headings sampled: Disclaimer; Give a Star! :star:; Roadmap; 2026 Production Roadmap; Programming Languages; Learn Linux; Data Structures and Algorithms / System Design; SQL; Testing; CI/CD and Virtualization; Database Fundamentals; Relational Database
+## Core features
 
-## Verification limits
-No build manifests, source code, benchmarks, tests, runtime or license text were independently reviewed in this preliminary record.
+- Provides a visual roadmap and written 2026 production-focused learning plan.
+- Separates must-know, good-to-know, optional and outdated/lower-priority topics.
+- Emphasizes production data-platform work such as ingestion, lakehouse storage, orchestration, SQL transformation, data quality, observability, cloud security and cost-aware operation.
+- Links to additional language, Linux, SQL, algorithms and system-design learning resources.
+- README explicitly says the roadmap is intended to guide learning choices rather than encourage trend chasing.
+
+## Why and how it is useful
+
+This repository is useful as a structured checklist for surveying the data-engineering landscape and organizing a learning sequence. It is a human-curated roadmap, not an authoritative certification syllabus or executable tutorial; verify each tool's current documentation and choose technologies based on the workload and platform requirements.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/ErdemOzgen/data-engineering-roadmap/blob/main/README.md)
+- [2026 roadmap source](https://github.com/ErdemOzgen/data-engineering-roadmap/blob/main/DATA_ENGINEERING_ROADMAP_2026.md)
+- [PNG roadmap](https://github.com/ErdemOzgen/data-engineering-roadmap/blob/main/DataEngRoadmap.png)
+- [XML diagram source](https://github.com/ErdemOzgen/data-engineering-roadmap/blob/main/DataEngRoadmap.xml)
+- Verified: root content inventory, roadmap topic taxonomy, prioritization columns, README disclaimer and 2026 document existence.
+- **Freshness caveat:** The roadmap is dated 2026 and contains prioritized technology opinions. Tool maturity and employer/platform preferences vary; it should not be treated as universally applicable.
+- **License caveat:** No root LICENSE was found in the inspected listing. Public visibility does not itself establish permission to redistribute the roadmap text or diagram.
+- Not verified: factual completeness, link health, external resource quality or appropriateness for a particular organization's architecture.
