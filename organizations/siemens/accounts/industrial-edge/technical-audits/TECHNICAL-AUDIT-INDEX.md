@@ -1,10 +1,10 @@
 # Technical audits — industrial-edge
 
-Updated: 2026-12-01T23:31:31+00:00
+Updated: 2026-12-03T14:48:18+00:00
 
 ## Status counts
 
-- evidence_only: 61
+- evidence_only: 67
 
 ## Repository dossiers
 
@@ -66,8 +66,14 @@ Updated: 2026-12-01T23:31:31+00:00
 | performance-analytics-408793816 | evidence_only | [performance-analytics-408793816.md](performance-analytics-408793816.md) | [performance-analytics-408793816.yaml](performance-analytics-408793816.yaml) |
 | performance-insight-clean-in-place-demo-1134830646 | evidence_only | [performance-insight-clean-in-place-demo-1134830646.md](performance-insight-clean-in-place-demo-1134830646.md) | [performance-insight-clean-in-place-demo-1134830646.yaml](performance-insight-clean-in-place-demo-1134830646.yaml) |
 | performance-insight-custom-widgets-1028853767 | evidence_only | [performance-insight-custom-widgets-1028853767.md](performance-insight-custom-widgets-1028853767.md) | [performance-insight-custom-widgets-1028853767.yaml](performance-insight-custom-widgets-1028853767.yaml) |
+| performance-insight-getting-started-337124834 | evidence_only | [performance-insight-getting-started-337124834.md](performance-insight-getting-started-337124834.md) | [performance-insight-getting-started-337124834.yaml](performance-insight-getting-started-337124834.yaml) |
 | performance-insight-oee-dashboard-374545237 | evidence_only | [performance-insight-oee-dashboard-374545237.md](performance-insight-oee-dashboard-374545237.md) | [performance-insight-oee-dashboard-374545237.yaml](performance-insight-oee-dashboard-374545237.yaml) |
+| pingpong-c-334957705 | evidence_only | [pingpong-c-334957705.md](pingpong-c-334957705.md) | [pingpong-c-334957705.yaml](pingpong-c-334957705.yaml) |
+| pingpong-csharp-330919773 | evidence_only | [pingpong-csharp-330919773.md](pingpong-csharp-330919773.md) | [pingpong-csharp-330919773.yaml](pingpong-csharp-330919773.yaml) |
+| pingpong-nodejs-330958941 | evidence_only | [pingpong-nodejs-330958941.md](pingpong-nodejs-330958941.md) | [pingpong-nodejs-330958941.yaml](pingpong-nodejs-330958941.yaml) |
+| pingpong-python-327304679 | evidence_only | [pingpong-python-327304679.md](pingpong-python-327304679.md) | [pingpong-python-327304679.yaml](pingpong-python-327304679.yaml) |
 | pn-io-connectivity-with-bosch-mlc-984732762 | evidence_only | [pn-io-connectivity-with-bosch-mlc-984732762.md](pn-io-connectivity-with-bosch-mlc-984732762.md) | [pn-io-connectivity-with-bosch-mlc-984732762.yaml](pn-io-connectivity-with-bosch-mlc-984732762.yaml) |
+| profibus-to-edge-connection-getting-started-599080716 | evidence_only | [profibus-to-edge-connection-getting-started-599080716.md](profibus-to-edge-connection-getting-started-599080716.md) | [profibus-to-edge-connection-getting-started-599080716.yaml](profibus-to-edge-connection-getting-started-599080716.yaml) |
 | s7-1500v-getting-started-900761338 | evidence_only | [s7-1500v-getting-started-900761338.md](s7-1500v-getting-started-900761338.md) | [s7-1500v-getting-started-900761338.yaml](s7-1500v-getting-started-900761338.yaml) |
 | s7-connector-data-handling-getting-started-365960789 | evidence_only | [s7-connector-data-handling-getting-started-365960789.md](s7-connector-data-handling-getting-started-365960789.md) | [s7-connector-data-handling-getting-started-365960789.yaml](s7-connector-data-handling-getting-started-365960789.yaml) |
 | shopfloor-to-cloud-connectivity-408732160 | evidence_only | [shopfloor-to-cloud-connectivity-408732160.md](shopfloor-to-cloud-connectivity-408732160.md) | [shopfloor-to-cloud-connectivity-408732160.yaml](shopfloor-to-cloud-connectivity-408732160.yaml) |

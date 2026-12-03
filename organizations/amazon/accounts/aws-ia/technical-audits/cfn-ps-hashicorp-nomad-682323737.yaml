@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:38:56+00:00'
+evidence_fingerprint: fc21337cfb226922a4472a9cc7eacdf13a77dcf18b9d735b2034f9b65edd575e
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cfn-ps-hashicorp-nomad
+  repository_id: 682323737
+  url: https://github.com/aws-ia/cfn-ps-hashicorp-nomad
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:54:43Z'
+  stars: 5
+  readme_url: https://github.com/aws-ia/cfn-ps-hashicorp-nomad/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b8a7807675422934964d920260abd43186fd5501
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .project_automation/deprecation/entrypoint.sh
+  - .project_automation/deprovision/entrypoint.sh
+  - .project_automation/functional_tests/entrypoint.sh
+  - .project_automation/init/noop.sh
+  repository_tree:
+    status: captured
+    sha: dbff721e9c443c5d9e8e4d7d543e2795515cae47
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Shell
+    - Python
+    - Dockerfile
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .project_automation/deprecation/entrypoint.sh,
+    .project_automation/deprovision/entrypoint.sh, .project_automation/functional_tests/entrypoint.sh, .project_automation/init/noop.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cfn-ps-hashicorp-nomad/blob/main/README.md
+  path: README.md
+  blob_sha: b8a7807675422934964d920260abd43186fd5501
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 6ed770737f66fce33a512b38308ad61bfd87e5dc
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 5294774881be1b9eb3680dd8d8e63b5575487172
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: bf8f5df07afba4a616b18e473866c947266c7c92
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 69254
+    Shell: 8183
+    Python: 1978
+    Dockerfile: 778
+    HCL: 604
+- type: Git tree
+  status: captured
+  sha: dbff721e9c443c5d9e8e4d7d543e2795515cae47
+  truncated: false
+- type: source_file
+  path: .project_automation/deprecation/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/deprovision/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/functional_tests/entrypoint.sh
+  blob_sha: 11185c7e015112c3f64904ab23d0d1764a40b76b
+  retrieved: true
+- type: source_file
+  path: .project_automation/init/noop.sh
+  blob_sha: 052b47d94e59d8c2c622e6c1749b6235213f9b73
+  retrieved: true

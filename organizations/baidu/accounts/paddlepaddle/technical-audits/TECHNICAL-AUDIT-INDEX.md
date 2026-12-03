@@ -1,10 +1,10 @@
 # Technical audits — paddlepaddle
 
-Updated: 2026-12-01T23:31:21+00:00
+Updated: 2026-12-03T14:48:22+00:00
 
 ## Status counts
 
-- evidence_only: 61
+- evidence_only: 68
 
 ## Repository dossiers
 
@@ -64,7 +64,14 @@ Updated: 2026-12-01T23:31:21+00:00
 | paddlerobotics-319575342 | evidence_only | [paddlerobotics-319575342.md](paddlerobotics-319575342.md) | [paddlerobotics-319575342.yaml](paddlerobotics-319575342.yaml) |
 | paddlers-515526146 | evidence_only | [paddlers-515526146.md](paddlers-515526146.md) | [paddlers-515526146.yaml](paddlers-515526146.yaml) |
 | paddlescience-426046572 | evidence_only | [paddlescience-426046572.md](paddlescience-426046572.md) | [paddlescience-426046572.yaml](paddlescience-426046572.yaml) |
+| paddlesecuritytest-854648081 | evidence_only | [paddlesecuritytest-854648081.md](paddlesecuritytest-854648081.md) | [paddlesecuritytest-854648081.yaml](paddlesecuritytest-854648081.yaml) |
+| paddleseg-204380779 | evidence_only | [paddleseg-204380779.md](paddleseg-204380779.md) | [paddleseg-204380779.yaml](paddleseg-204380779.yaml) |
+| paddlesleeve-365999954 | evidence_only | [paddlesleeve-365999954.md](paddlesleeve-365999954.md) | [paddlesleeve-365999954.yaml](paddlesleeve-365999954.yaml) |
+| paddleslim-228290594 | evidence_only | [paddleslim-228290594.md](paddleslim-228290594.md) | [paddleslim-228290594.yaml](paddleslim-228290594.yaml) |
 | paddlesot-622926337 | evidence_only | [paddlesot-622926337.md](paddlesot-622926337.md) | [paddlesot-622926337.yaml](paddlesot-622926337.yaml) |
+| paddlespatial-385199026 | evidence_only | [paddlespatial-385199026.md](paddlespatial-385199026.md) | [paddlespatial-385199026.yaml](paddlespatial-385199026.yaml) |
+| paddlespeech-110688239 | evidence_only | [paddlespeech-110688239.md](paddlespeech-110688239.md) | [paddlespeech-110688239.yaml](paddlespeech-110688239.yaml) |
+| paddlesports-520095016 | evidence_only | [paddlesports-520095016.md](paddlesports-520095016.md) | [paddlesports-520095016.yaml](paddlesports-520095016.yaml) |
 | padiff-583199561 | evidence_only | [padiff-583199561.md](padiff-583199561.md) | [padiff-583199561.yaml](padiff-583199561.yaml) |
 | palm-210520127 | evidence_only | [palm-210520127.md](palm-210520127.md) | [palm-210520127.yaml](palm-210520127.yaml) |
 | parl-131044128 | evidence_only | [parl-131044128.md](parl-131044128.md) | [parl-131044128.yaml](parl-131044128.yaml) |

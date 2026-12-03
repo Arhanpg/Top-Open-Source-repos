@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:24:59+00:00'
+evidence_fingerprint: 2ea9caab2e3ff0174f947befe12bd7bda709b9a4e7be1ef97f5289529ee90756
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/gpuci-tools
+  repository_id: 239848571
+  url: https://github.com/rapidsai/gpuci-tools
+  description: User tools for use within the gpuCI environment
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-01T16:57:23Z'
+  stars: 2
+  readme_url: https://github.com/rapidsai/gpuci-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 41838410867831a960eb6de73087dc8c29388c40
+  manifest_paths: []
+  source_files_inspected:
+  - ci/gpuci/run.sh
+  - conda/recipe/build.sh
+  - install.sh
+  repository_tree:
+    status: captured
+    sha: 74f2e42734d608aa5820de73005eb0c77f0e0143
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: User tools for use within the gpuCI environment
+  why_used: User tools for use within the gpuCI environment
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/gpuci/run.sh, conda/recipe/build.sh,
+    install.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/gpuci-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 41838410867831a960eb6de73087dc8c29388c40
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 22402
+- type: Git tree
+  status: captured
+  sha: 74f2e42734d608aa5820de73005eb0c77f0e0143
+  truncated: false
+- type: source_file
+  path: ci/gpuci/run.sh
+  blob_sha: fedc48a392c509ff28fa4f273ae47b7007e249ae
+  retrieved: true
+- type: source_file
+  path: conda/recipe/build.sh
+  blob_sha: abc045bb426f2c604b5a11073de9e7aa7a5cf259
+  retrieved: true
+- type: source_file
+  path: install.sh
+  blob_sha: 96d235072e1a391934ea1324572c8296109a87b0
+  retrieved: true

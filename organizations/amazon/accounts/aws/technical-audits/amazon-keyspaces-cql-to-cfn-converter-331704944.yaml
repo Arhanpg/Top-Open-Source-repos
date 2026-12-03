@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:34:32+00:00'
+evidence_fingerprint: 7dff5ce6d3d62d6bd8f95d874906a42e09d61a6061cf4c2ef3950fef2629ce0d
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-keyspaces-cql-to-cfn-converter
+  repository_id: 331704944
+  url: https://github.com/aws/amazon-keyspaces-cql-to-cfn-converter
+  description: Command-line tool for converting Apache Cassandra Query Language (CQL) scripts to AWS CloudFormation
+    (CFN) templates, so Amazon Keyspaces (for Apache Cassandra) schema can be easily managed in AWS CloudFormation
+    stacks.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-10T09:18:12Z'
+  stars: 7
+  readme_url: https://github.com/aws/amazon-keyspaces-cql-to-cfn-converter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 840d37cc7f3ef5c91942b60b153cf1808feb88be
+  manifest_paths:
+  - build.gradle.kts
+  source_files_inspected:
+  - src/main/kotlin/software/aws/mcs/cql2cfn/cfn/CfnTemplateGenerator.kt
+  - src/main/kotlin/software/aws/mcs/cql2cfn/cfn/CreateKeyspaceHandler.kt
+  - src/main/kotlin/software/aws/mcs/cql2cfn/cfn/CreateTableHandler.kt
+  - src/main/kotlin/software/aws/mcs/cql2cfn/cfn/StatementHandler.kt
+  repository_tree:
+    status: captured
+    sha: 3cafdd1fc7da5943169274970b6a988a625833dc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The current version is 1.0.0. Please see the changelog for details on version history.
+  why_used: Command-line tool for converting Apache Cassandra Query Language (CQL) scripts to AWS CloudFormation
+    (CFN) templates, so Amazon Keyspaces (for Apache Cassandra) schema can be easily managed in AWS CloudFormation
+    stacks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    - GAP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/kotlin/software/aws/mcs/cql2cfn/cfn/CfnTemplateGenerator.kt,
+    src/main/kotlin/software/aws/mcs/cql2cfn/cfn/CreateKeyspaceHandler.kt, src/main/kotlin/software/aws/mcs/cql2cfn/cfn/CreateTableHandler.kt,
+    src/main/kotlin/software/aws/mcs/cql2cfn/cfn/StatementHandler.kt'
+  setup_and_usage:
+  - 'Example Usage: Given a CQL script named my_cql_script.cql'
+  - 'Example Usage: CREATE KEYSPACE my_keyspace WITH replication = {''class'': ''SingleRegionStrategy''};'
+  - 'Example Usage: CREATE TABLE my_table (pk int PRIMARY KEY);'
+  - 'Example Usage: run the tool by executing'
+  - 'Example Usage: $ cql2cfn my_cql_script.cql my_cfn_template.json'
+  - 'Example Usage: this will produce a CFN template named my_cfn_template.json'
+  - 'Example Usage: "Type": "AWS::Cassandra::Keyspace",'
+  - 'Example Usage: "KeyspaceName": "my_keyspace"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-keyspaces-cql-to-cfn-converter/blob/main/README.md
+  path: README.md
+  blob_sha: 840d37cc7f3ef5c91942b60b153cf1808feb88be
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: bc6e8c8ae0383a3896037ae87b7ef876f6eb2033
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 39844
+    GAP: 15967
+- type: Git tree
+  status: captured
+  sha: 3cafdd1fc7da5943169274970b6a988a625833dc
+  truncated: false
+- type: source_file
+  path: src/main/kotlin/software/aws/mcs/cql2cfn/cfn/CfnTemplateGenerator.kt
+  blob_sha: d1553ec63d4cca5b64d0afa14a6b51905729afec
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/software/aws/mcs/cql2cfn/cfn/CreateKeyspaceHandler.kt
+  blob_sha: a76ecee9f258ba8222447262c446e5b4214292a0
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/software/aws/mcs/cql2cfn/cfn/CreateTableHandler.kt
+  blob_sha: c6f5840eafd68670b03b3b6d9457ba31b0f05bf9
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/software/aws/mcs/cql2cfn/cfn/StatementHandler.kt
+  blob_sha: ef6994003bd41c14c4a8fe2db6da42ced54608c0
+  retrieved: true

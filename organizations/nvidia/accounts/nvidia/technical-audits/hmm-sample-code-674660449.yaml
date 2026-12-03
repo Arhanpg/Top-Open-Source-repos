@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:40:47+00:00'
+evidence_fingerprint: c77a2a5bc3adcd26cac84cce3bcf5ed2a3f905120251e17a7f1ae4a9f63f922f
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/HMM_sample_code
+  repository_id: 674660449
+  url: https://github.com/NVIDIA/HMM_sample_code
+  description: CUDA 12.2 HMM demos
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-26T22:44:34Z'
+  stars: 21
+  readme_url: https://github.com/NVIDIA/HMM_sample_code/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f6158bab5280bc87fcba333015aaedea3f6ebc2c
+  manifest_paths:
+  - miniapp/Makefile
+  source_files_inspected:
+  - src/atomic_flag.cpp
+  - src/file_after.cpp
+  - src/file_before.cpp
+  - src/ticket_lock.cpp
+  repository_tree:
+    status: captured
+    sha: 29fc7cb496172f73e248a5fb7d50074ceb652488
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CUDA 12.2 Heterogeneous Memory Management (HMM) demos ===
+  why_used: CUDA 12.2 HMM demos
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - C++
+    - Python
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/atomic_flag.cpp,
+    src/file_after.cpp, src/file_before.cpp, src/ticket_lock.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/HMM_sample_code/blob/main/README.md
+  path: README.md
+  blob_sha: f6158bab5280bc87fcba333015aaedea3f6ebc2c
+  retrieved: true
+- type: manifest
+  path: miniapp/Makefile
+  blob_sha: 2e0cea48c273b0acd12de6544550c3faff0c62c2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 11837
+    C++: 10386
+    Python: 2080
+    Shell: 351
+    Makefile: 293
+- type: Git tree
+  status: captured
+  sha: 29fc7cb496172f73e248a5fb7d50074ceb652488
+  truncated: false
+- type: source_file
+  path: src/atomic_flag.cpp
+  blob_sha: 4803aa858e3ded94b18beb919363415a7535cd6a
+  retrieved: true
+- type: source_file
+  path: src/file_after.cpp
+  blob_sha: 9e4a88175eeca3c999f1f5ac6cf65db112884e04
+  retrieved: true
+- type: source_file
+  path: src/file_before.cpp
+  blob_sha: 80e9c94c92ae31232de3041c022f38e99f4d2778
+  retrieved: true
+- type: source_file
+  path: src/ticket_lock.cpp
+  blob_sha: 51dbf92642989fb9d6c349be8e93090e4e2a3fbd
+  retrieved: true

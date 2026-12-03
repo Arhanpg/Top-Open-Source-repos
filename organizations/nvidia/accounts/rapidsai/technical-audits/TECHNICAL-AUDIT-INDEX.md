@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-12-01T23:31:24+00:00
+Updated: 2026-12-03T14:48:17+00:00
 
 ## Status counts
 
-- evidence_only: 58
+- evidence_only: 64
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -70,3 +70,9 @@ Updated: 2026-12-01T23:31:24+00:00
 | gpu-bdb-249531822 | evidence_only | [gpu-bdb-249531822.md](gpu-bdb-249531822.md) | [gpu-bdb-249531822.yaml](gpu-bdb-249531822.yaml) |
 | gpuci-build-environment-143346122 | evidence_only | [gpuci-build-environment-143346122.md](gpuci-build-environment-143346122.md) | [gpuci-build-environment-143346122.yaml](gpuci-build-environment-143346122.yaml) |
 | gpuci-mgmt-198697151 | evidence_only | [gpuci-mgmt-198697151.md](gpuci-mgmt-198697151.md) | [gpuci-mgmt-198697151.yaml](gpuci-mgmt-198697151.yaml) |
+| gpuci-tools-239848571 | evidence_only | [gpuci-tools-239848571.md](gpuci-tools-239848571.md) | [gpuci-tools-239848571.yaml](gpuci-tools-239848571.yaml) |
+| gputreeshap-288813409 | evidence_only | [gputreeshap-288813409.md](gputreeshap-288813409.md) | [gputreeshap-288813409.yaml](gputreeshap-288813409.yaml) |
+| gqe-1114787652 | evidence_only | [gqe-1114787652.md](gqe-1114787652.md) | [gqe-1114787652.yaml](gqe-1114787652.yaml) |
+| gqe-bench-1162834360 | evidence_only | [gqe-bench-1162834360.md](gqe-bench-1162834360.md) | [gqe-bench-1162834360.yaml](gqe-bench-1162834360.yaml) |
+| helm-chart-241937020 | evidence_only | [helm-chart-241937020.md](helm-chart-241937020.md) | [helm-chart-241937020.yaml](helm-chart-241937020.yaml) |
+| integration-214518485 | evidence_only | [integration-214518485.md](integration-214518485.md) | [integration-214518485.yaml](integration-214518485.yaml) |

@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:31:52+00:00'
+evidence_fingerprint: 02422a31b68061a5ef9843f2e33091136d1cf3c5eb01bb17093e262f02602217
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-lmdb
+  repository_id: 416819312
+  url: https://github.com/swiftlang/swift-lmdb
+  description: Read-only mirror of official repo on openldap.org. Issues and pull requests here are ignored. Use
+    OpenLDAP ITS for issues.
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-11-27T14:02:10Z'
+  stars: 40
+  readme_url: https://github.com/swiftlang/swift-lmdb/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3f880857f6431f1f94e0a3a216c907608bb9e971
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - libraries/liblmdb/Makefile
+  - Sources/CLMDB/CMakeLists.txt
+  source_files_inspected:
+  - libraries/liblmdb/lmdb.h
+  - libraries/liblmdb/mdb_copy.c
+  - libraries/liblmdb/mdb_drop.c
+  - libraries/liblmdb/mdb_dump.c
+  repository_tree:
+    status: captured
+    sha: e1ad02512fc6136b04dac3d43eceb8d246aa4ada
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'CLMDB is a SwiftPM package wrapper for LMDB, a key-value database storage solution created for fast
+    read and write processes. You can read more about this project at: .'
+  why_used: Read-only mirror of official repo on openldap.org. Issues and pull requests here are ignored. Use OpenLDAP
+    ITS for issues.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Roff
+    - Makefile
+    - CMake
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: libraries/liblmdb/lmdb.h,
+    libraries/liblmdb/mdb_copy.c, libraries/liblmdb/mdb_drop.c, libraries/liblmdb/mdb_dump.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-lmdb/blob/main/README.md
+  path: README.md
+  blob_sha: 3f880857f6431f1f94e0a3a216c907608bb9e971
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 9dcb4ddea6c9e5d8e4afd41055e40e4dedebf328
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: d572410d2fcc2aa0c07d7f4e146e649316eb8a26
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: 9c69bea482834962837bc9fa1e676983dc10a4ac
+  retrieved: true
+- type: manifest
+  path: libraries/liblmdb/Makefile
+  blob_sha: 942d0dbe4c81d7796bb149bf0d90da2a0cd9ca6e
+  retrieved: true
+- type: manifest
+  path: Sources/CLMDB/CMakeLists.txt
+  blob_sha: 71c0cedef0b10bffc2382b87472574aaa709a17f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 468504
+    Roff: 9581
+    Makefile: 3422
+    CMake: 2524
+    Swift: 1264
+- type: Git tree
+  status: captured
+  sha: e1ad02512fc6136b04dac3d43eceb8d246aa4ada
+  truncated: false
+- type: source_file
+  path: libraries/liblmdb/lmdb.h
+  blob_sha: 28cfc36f53825f4850ca31005c83b2a72fa7369d
+  retrieved: true
+- type: source_file
+  path: libraries/liblmdb/mdb_copy.c
+  blob_sha: ecc9beeff07680221a72c758df659056a6a416d7
+  retrieved: true
+- type: source_file
+  path: libraries/liblmdb/mdb_drop.c
+  blob_sha: c6b82dd269556391eb86e80150185147caa3832e
+  retrieved: true
+- type: source_file
+  path: libraries/liblmdb/mdb_dump.c
+  blob_sha: 36058df723c81defe647236e88e3fdbf3fccd73c
+  retrieved: true

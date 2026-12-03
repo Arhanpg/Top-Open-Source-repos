@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:47:36+00:00'
+evidence_fingerprint: 2d468b5dc6b418115f1d6bcf52b87cf8f22b5287c8adee016463f956b6efc6fb
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-enterprise-iac
+  repository_id: 522550800
+  url: https://github.com/cdklabs/cdk-enterprise-iac
+  description: Utilities for using CDK within enterprise constraints
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T07:59:25Z'
+  stars: 37
+  readme_url: https://github.com/cdklabs/cdk-enterprise-iac/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 45002ac69ddd9381a6ebe2d2c12d5f88c3da9dbe
+  manifest_paths:
+  - package.json
+  - test/constructs/ecsIsoServiceAutoscaler/resources/Dockerfile
+  source_files_inspected:
+  - src/index.ts
+  - src/constructs/ecsIsoServiceAutoscaler/ecsIsoServiceAutoscaler.ts
+  - src/constructs/enterpriseDnsResolver/enterpriseDnsResolver.ts
+  - src/constructs/populateProvidedVpc/populateProvidedVpc.ts
+  repository_tree:
+    status: captured
+    sha: 0907726dd3c28783779ab711f81cd07414680fdb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. SPDX-License-Identifier: Apache-2.0
+    -->'
+  why_used: Utilities for using CDK within enterprise constraints
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@aws-sdk/client-cloudformation'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - eslint-plugin-security
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - natural-compare-lite
+    - prettier
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/constructs/ecsIsoServiceAutoscaler/ecsIsoServiceAutoscaler.ts,
+    src/constructs/enterpriseDnsResolver/enterpriseDnsResolver.ts, src/constructs/populateProvidedVpc/populateProvidedVpc.ts'
+  setup_and_usage:
+  - 'Usage: There are many tools available, all detailed in API.md.'
+  - 'Usage: A few examples of these tools below:'
+  - 'Usage: There are many tools available, all detailed in API.md.'
+  - 'Usage: A few examples of these tools below:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-enterprise-iac/blob/main/README.md
+  path: README.md
+  blob_sha: 45002ac69ddd9381a6ebe2d2c12d5f88c3da9dbe
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 04601bfb72f4951423551e18a590d9a065ce96c6
+  retrieved: true
+- type: manifest
+  path: test/constructs/ecsIsoServiceAutoscaler/resources/Dockerfile
+  blob_sha: a10a0514be48f1e8d86e5c43baaf0e0e00073481
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 186741
+    Python: 25654
+    Shell: 1648
+    Dockerfile: 311
+- type: Git tree
+  status: captured
+  sha: 0907726dd3c28783779ab711f81cd07414680fdb
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 2597a6cc5854e69cf5e2bd639fa3c0ce9612c38b
+  retrieved: true
+- type: source_file
+  path: src/constructs/ecsIsoServiceAutoscaler/ecsIsoServiceAutoscaler.ts
+  blob_sha: 26a25271a068a799d15d3d68e990c0889535f4ee
+  retrieved: true
+- type: source_file
+  path: src/constructs/enterpriseDnsResolver/enterpriseDnsResolver.ts
+  blob_sha: 956be8bd6fdb9b9e9d94839d5ab6cdaaec5daf30
+  retrieved: true
+- type: source_file
+  path: src/constructs/populateProvidedVpc/populateProvidedVpc.ts
+  blob_sha: a62b6d91fffcdeb5f3a5526e0ac097b51670b8ff
+  retrieved: true

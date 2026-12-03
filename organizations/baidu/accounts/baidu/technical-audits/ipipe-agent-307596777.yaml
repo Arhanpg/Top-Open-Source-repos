@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:32:00+00:00'
+evidence_fingerprint: 04ab6dbb8b1582c06fb9e92e1dcdadbb431ccf8209b74946b36a6157e731d486
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/ipipe-agent
+  repository_id: 307596777
+  url: https://github.com/baidu/ipipe-agent
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-27T05:47:21Z'
+  stars: 37
+  readme_url: https://github.com/baidu/ipipe-agent/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ea5930ea7ecc9444fc021aa14f66383ed29835cc
+  manifest_paths:
+  - pom.xml
+  - agent-core/pom.xml
+  source_files_inspected:
+  - agent-core/src/main/java/com/baidu/agile/agent/Main.java
+  - agent-core/src/main/java/com/baidu/agile/agent/AgentEvent.java
+  - agent-core/src/main/java/com/baidu/agile/agent/AgentException.java
+  - agent-core/src/main/java/com/baidu/agile/agent/AgentHttpException.java
+  repository_tree:
+    status: captured
+    sha: bdd6cf9bbcc2aa857c228bd0119e3ad72d3df0d5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 效率云iPipe Agent是效率云高性能、高效率的任务调度执行引擎的客户端。核心能力是管理宿主机器资源，接受CICD任务并在宿主上执行。
+  why_used: 效率云iPipe Agent是效率云高性能、高效率的任务调度执行引擎的客户端。核心能力是管理宿主机器资源，接受CICD任务并在宿主上执行。
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Groovy
+    frameworks_and_libraries: []
+    dependencies:
+    - agent
+    - agent-all
+    - ant
+    - bce-java-sdk
+    - cobertura-maven-plugin
+    - commons-collections
+    - commons-compress
+    - commons-io
+    - commons-lang
+    - commons-net
+    - groovy-all
+    - httpclient
+    - httpmime
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - jackson-dataformat-yaml
+    - jcommander
+    - jedis
+    - jna
+    - jna-posix
+    - jnr-posix
+    - junit
+    - libpam4j
+    - logback-classic
+    - maven-assembly-plugin
+    - maven-compiler-plugin
+    - maven-surefire-plugin
+    - mockito-all
+    - powermock-api-mockito
+    - powermock-module-junit4
+    - server-api
+    - spring-context-support
+    - validation-api
+    - velocity
+    - winp
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agent-core/src/main/java/com/baidu/agile/agent/Main.java,
+    agent-core/src/main/java/com/baidu/agile/agent/AgentEvent.java, agent-core/src/main/java/com/baidu/agile/agent/AgentException.java,
+    agent-core/src/main/java/com/baidu/agile/agent/AgentHttpException.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/ipipe-agent/blob/master/README.md
+  path: README.md
+  blob_sha: ea5930ea7ecc9444fc021aa14f66383ed29835cc
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 9eb8edbae3855d0f56e5ae31fc800a1346c9d982
+  retrieved: true
+- type: manifest
+  path: agent-core/pom.xml
+  blob_sha: d44134ee2f8824ad195fc4cd48ec8e27e309ef75
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 421493
+    Groovy: 527
+- type: Git tree
+  status: captured
+  sha: bdd6cf9bbcc2aa857c228bd0119e3ad72d3df0d5
+  truncated: false
+- type: source_file
+  path: agent-core/src/main/java/com/baidu/agile/agent/Main.java
+  blob_sha: 4c317298456b9bd4a7199ed58fdfcedbbe97b738
+  retrieved: true
+- type: source_file
+  path: agent-core/src/main/java/com/baidu/agile/agent/AgentEvent.java
+  blob_sha: 44c0e5334f039f46f6e78ae5ab1fb3322763c7b5
+  retrieved: true
+- type: source_file
+  path: agent-core/src/main/java/com/baidu/agile/agent/AgentException.java
+  blob_sha: ecd57c7fbff812f5da22f2f52712d86c4253eeef
+  retrieved: true
+- type: source_file
+  path: agent-core/src/main/java/com/baidu/agile/agent/AgentHttpException.java
+  blob_sha: 38bbe15e54dec6fc13a44cc3199c13f3955e1aaf
+  retrieved: true

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-30T02:15:37+00:00'
-evidence_fingerprint: dcfc4f30df02dd4f6fca487deb5cfaeeade7bb7e156a8e86ea80dd68cbe628e5
+generated_at: '2026-12-03T14:25:55+00:00'
+evidence_fingerprint: 90f476edc6f0deb47dd9e11d998846c2f5fc3c6b9ccae021f541e84c92f50e12
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -28,7 +28,7 @@ repository_metadata:
   - GoogleUtilities/AppDelegateSwizzler/Internal/GULSceneDelegateSwizzler_Private.h
   repository_tree:
     status: captured
-    sha: 0c787c6f2e7e05daebf42964a29078548f926645
+    sha: 0a3e9ccefa9dbc1d435ffc8b3fcd9d09a109db15
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -36,7 +36,11 @@ analysis:
   why_used: GoogleUtilities provides a set of utilities for Firebase and other Google SDKs for Apple platform development.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Objective-C
+    - Swift
+    - Ruby
+    - Shell
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -65,14 +69,18 @@ evidence_sources:
   blob_sha: 653224ac88ec87dffd0009d1df1130868781c72c
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Objective-C: 647197
+    Swift: 10267
+    Ruby: 5870
+    Shell: 776
 - type: Git tree
   status: captured
-  sha: 0c787c6f2e7e05daebf42964a29078548f926645
+  sha: 0a3e9ccefa9dbc1d435ffc8b3fcd9d09a109db15
   truncated: false
 - type: source_file
   path: GoogleUtilities/AppDelegateSwizzler/GULAppDelegateSwizzler.m
-  blob_sha: f540ecf93c388c308e511fc542dd05f183fb97db
+  blob_sha: 79de9bf96d6b13f7468737a046da83e172500ddb
   retrieved: true
 - type: source_file
   path: GoogleUtilities/AppDelegateSwizzler/GULSceneDelegateSwizzler.m

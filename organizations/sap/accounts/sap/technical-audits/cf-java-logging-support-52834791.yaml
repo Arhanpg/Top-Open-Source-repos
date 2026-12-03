@@ -1,0 +1,177 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:33:20+00:00'
+evidence_fingerprint: 295a28cd9d4ea61157889f6e4cc7886ab8f3314473d3870c843b5a067f62aa6d
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cf-java-logging-support
+  repository_id: 52834791
+  url: https://github.com/SAP/cf-java-logging-support
+  description: The Java Logging Support for Cloud Foundry supports the creation of structured log messages and the
+    collection of request metrics
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T01:17:17Z'
+  stars: 81
+  readme_url: https://github.com/SAP/cf-java-logging-support/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ec93bec5d992cdc3e2bc893a07219b6f77944dde
+  manifest_paths:
+  - pom.xml
+  - cf-java-logging-support-bom/pom.xml
+  - cf-java-logging-support-core/pom.xml
+  - cf-java-logging-support-log4j2/pom.xml
+  - cf-java-logging-support-logback/pom.xml
+  - cf-java-logging-support-opentelemetry-agent-extension/pom.xml
+  source_files_inspected:
+  - cf-java-logging-support-core/src/main/java/com/sap/hcp/cf/logging/common/converter/LineWriter.java
+  - cf-java-logging-support-core/src/main/java/com/sap/hcp/cf/logging/common/converter/StacktraceLines.java
+  - cf-java-logging-support-core/src/main/java/com/sap/hcp/cf/logging/common/customfields/CustomField.java
+  - cf-java-logging-support-core/src/main/java/com/sap/hcp/cf/logging/common/Defaults.java
+  repository_tree:
+    status: captured
+    sha: 73c28acf9041d4ccc545055f621fdb320829f8de
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Warning: The main branch was force-pushed on October 30th, 2025.**'
+  why_used: The Java Logging Support for Cloud Foundry supports the creation of structured log messages and the
+    collection of request metrics
+  core_features:
+  - name: Make up your mind which features you actually need.
+    description: Make up your mind which features you actually need.
+    evidence:
+    - README.md#Features and dependencies
+  - name: Adjust your Maven dependencies accordingly.
+    description: Adjust your Maven dependencies accordingly.
+    evidence:
+    - README.md#Features and dependencies
+  - name: Pick your favorite logging implementation.
+    description: Pick your favorite logging implementation.
+    evidence:
+    - README.md#Features and dependencies
+  - name: Adjust your logging configuration accordingly.
+    description: Adjust your logging configuration accordingly.
+    evidence:
+    - README.md#Features and dependencies
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - assertj-core
+    - build-helper-maven-plugin
+    - buildnumber-maven-plugin
+    - central-publishing-maven-plugin
+    - cf-java-logging-support-bom
+    - cf-java-logging-support-core
+    - cf-java-logging-support-log4j2
+    - cf-java-logging-support-logback
+    - cf-java-logging-support-opentelemetry-agent-extension
+    - cf-java-logging-support-parent
+    - cf-java-logging-support-servlet
+    - cf-java-logging-support-servlet-dynlog-jwt
+    - exec-maven-plugin
+    - jackson-bom
+    - jackson-core
+    - jackson-jr-objects
+    - jmh-core
+    - jmh-generator-annprocess
+    - junit-jupiter-api
+    - junit-jupiter-params
+    - kotlin-stdlib
+    - log4j-api
+    - log4j-core
+    - log4j-slf4j2-impl
+    - logback-classic
+    - maven-compiler-plugin
+    - maven-enforcer-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-shade-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - mockito-junit-jupiter
+    - okhttp
+    - opentelemetry-bom
+    - opentelemetry-bom-alpha
+    - opentelemetry-cloudfoundry-resources
+    - opentelemetry-exporter-otlp
+    - opentelemetry-sdk-common
+    - opentelemetry-sdk-extension-autoconfigure
+    - slf4j-api
+    - system-stubs-jupiter
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cf-java-logging-support-core/src/main/java/com/sap/hcp/cf/logging/common/converter/LineWriter.java,
+    cf-java-logging-support-core/src/main/java/com/sap/hcp/cf/logging/common/converter/StacktraceLines.java, cf-java-logging-support-core/src/main/java/com/sap/hcp/cf/logging/common/customfields/CustomField.java,
+    cf-java-logging-support-core/src/main/java/com/sap/hcp/cf/logging/common/Defaults.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cf-java-logging-support/blob/main/README.md
+  path: README.md
+  blob_sha: ec93bec5d992cdc3e2bc893a07219b6f77944dde
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 3ed6dd4a4e9c0f7bcb9bbaba1a67f942f2507481
+  retrieved: true
+- type: manifest
+  path: cf-java-logging-support-bom/pom.xml
+  blob_sha: 385fe0013ed369574d911b8578ce1b2422eb5711
+  retrieved: true
+- type: manifest
+  path: cf-java-logging-support-core/pom.xml
+  blob_sha: 3b24965053575727dbf2c084abd1b2c3aff3220a
+  retrieved: true
+- type: manifest
+  path: cf-java-logging-support-log4j2/pom.xml
+  blob_sha: db204c625106c59e136742150f749695748cfa15
+  retrieved: true
+- type: manifest
+  path: cf-java-logging-support-logback/pom.xml
+  blob_sha: b0d92fe78edf9aacd680e1c22db13f3b52395981
+  retrieved: true
+- type: manifest
+  path: cf-java-logging-support-opentelemetry-agent-extension/pom.xml
+  blob_sha: 8af08eb7ae1fb4cc1cc059ed7caff503efa9de43
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 795262
+- type: Git tree
+  status: captured
+  sha: 73c28acf9041d4ccc545055f621fdb320829f8de
+  truncated: false
+- type: source_file
+  path: cf-java-logging-support-core/src/main/java/com/sap/hcp/cf/logging/common/converter/LineWriter.java
+  blob_sha: c1b9d4eba0a66024cb8f5bb12fb7a85405908829
+  retrieved: true
+- type: source_file
+  path: cf-java-logging-support-core/src/main/java/com/sap/hcp/cf/logging/common/converter/StacktraceLines.java
+  blob_sha: a0c0a6dff98caa59988605dda06ad833bb2dae75
+  retrieved: true
+- type: source_file
+  path: cf-java-logging-support-core/src/main/java/com/sap/hcp/cf/logging/common/customfields/CustomField.java
+  blob_sha: 3755761f6a0fad20b2f3edc2b0ef08b52b9fa856
+  retrieved: true
+- type: source_file
+  path: cf-java-logging-support-core/src/main/java/com/sap/hcp/cf/logging/common/Defaults.java
+  blob_sha: 70c2458fc17d92e248cea96a016fd6e23d65b105
+  retrieved: true

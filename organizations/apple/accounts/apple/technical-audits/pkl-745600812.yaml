@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:31:44+00:00'
+evidence_fingerprint: 35c4d3d9854771f01ad8de78ac766606b15b44c5bb9ac092297a0e3861b184be
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/pkl
+  repository_id: 745600812
+  url: https://github.com/apple/pkl
+  description: A configuration as code language with rich validation and tooling.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T16:38:30Z'
+  stars: 11595
+  readme_url: https://github.com/apple/pkl/blob/main/README.adoc
+  readme_path: README.adoc
+  readme_sha: f509466ffa92c1ee21f452a11b71f1505537bb57
+  manifest_paths:
+  - build.gradle.kts
+  - CMakeLists.txt
+  - build-logic/build.gradle.kts
+  source_files_inspected:
+  - bench/src/jmh/java/org/pkl/core/Fibonacci.java
+  - bench/src/jmh/java/org/pkl/core/ListSort.java
+  - bench/src/jmh/java/org/pkl/core/parser/ParserBenchmark.java
+  - build-logic/src/main/kotlin/BuildInfo.kt
+  repository_tree:
+    status: captured
+    sha: d71e6fe43c83e5fbd41659092a457363d5c02bc2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: = image:.idea/icon.svg[Pkl,30] Pkl
+  why_used: A configuration as code language with rich validation and tooling.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Kotlin
+    - Pkl
+    - JavaScript
+    - C
+    - CSS
+    - Shell
+    - Batchfile
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bench/src/jmh/java/org/pkl/core/Fibonacci.java,
+    bench/src/jmh/java/org/pkl/core/ListSort.java, bench/src/jmh/java/org/pkl/core/parser/ParserBenchmark.java,
+    build-logic/src/main/kotlin/BuildInfo.kt'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/pkl/blob/main/README.adoc
+  path: README.adoc
+  blob_sha: f509466ffa92c1ee21f452a11b71f1505537bb57
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: c6a7b40caa0c4ddb44ec4af0a0763642e41a9ce7
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 9eeb309a3efcc61307c4c28fd46d438bf8930ad1
+  retrieved: true
+- type: manifest
+  path: build-logic/build.gradle.kts
+  blob_sha: d3e67ccfeded433fad8a8f6d9cb059af2ff81185
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 4059619
+    Kotlin: 1804057
+    Pkl: 310381
+    JavaScript: 33405
+    C: 13176
+    CSS: 12625
+    Shell: 3945
+    Batchfile: 3608
+    CMake: 795
+- type: Git tree
+  status: captured
+  sha: d71e6fe43c83e5fbd41659092a457363d5c02bc2
+  truncated: false
+- type: source_file
+  path: bench/src/jmh/java/org/pkl/core/Fibonacci.java
+  blob_sha: abdaa2bf9eeb04904e0764f8d44eae27eb71ddcd
+  retrieved: true
+- type: source_file
+  path: bench/src/jmh/java/org/pkl/core/ListSort.java
+  blob_sha: e98aa68598293d9f92d076c12455f61e80a23f28
+  retrieved: true
+- type: source_file
+  path: bench/src/jmh/java/org/pkl/core/parser/ParserBenchmark.java
+  blob_sha: d283b30e82fa2adc20068ac109a10cdb6b93d64a
+  retrieved: true
+- type: source_file
+  path: build-logic/src/main/kotlin/BuildInfo.kt
+  blob_sha: 7425d4f7df1ebc7f57a4a6d7b31093ba71ce34ef
+  retrieved: true

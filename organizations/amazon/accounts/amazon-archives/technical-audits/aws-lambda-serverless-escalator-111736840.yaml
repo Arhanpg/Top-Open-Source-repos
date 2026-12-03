@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:42:15+00:00'
+evidence_fingerprint: ba0846811cd4786b783ac3edc878a17de72bb5434dd0093225fb61ce049ca4e6
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-lambda-serverless-escalator
+  repository_id: 111736840
+  url: https://github.com/amazon-archives/aws-lambda-serverless-escalator
+  description: A page escalation system using AWS Lambda, Step Functions, and API Gateway.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-05-12T16:56:08Z'
+  stars: 26
+  readme_url: https://github.com/amazon-archives/aws-lambda-serverless-escalator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 639fb48c41739093c9aa661845df48997a307d08
+  manifest_paths: []
+  source_files_inspected:
+  - src/checkack.py
+  - src/incomingemail.py
+  - src/registerpage.py
+  - src/sendpage.py
+  repository_tree:
+    status: captured
+    sha: 7e1c57a65e5e8638e2ebe7b04a685b272d07eb31
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: serverless-escalator is a page escalation tool using AWS SAM
+  why_used: A page escalation system using AWS Lambda, Step Functions, and API Gateway.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/checkack.py, src/incomingemail.py,
+    src/registerpage.py, src/sendpage.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-lambda-serverless-escalator/blob/master/README.md
+  path: README.md
+  blob_sha: 639fb48c41739093c9aa661845df48997a307d08
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10616
+- type: Git tree
+  status: captured
+  sha: 7e1c57a65e5e8638e2ebe7b04a685b272d07eb31
+  truncated: false
+- type: source_file
+  path: src/checkack.py
+  blob_sha: 842995287e43259e8b62ae82898c917dd114b053
+  retrieved: true
+- type: source_file
+  path: src/incomingemail.py
+  blob_sha: 1b0ec840933a31ed7e8637178557694cedb98347
+  retrieved: true
+- type: source_file
+  path: src/registerpage.py
+  blob_sha: 890e89a5ad5b0b88abd3490edf40639f8357bb66
+  retrieved: true
+- type: source_file
+  path: src/sendpage.py
+  blob_sha: 48d0186f3b8a920580670c70ee928f1805bd9550
+  retrieved: true

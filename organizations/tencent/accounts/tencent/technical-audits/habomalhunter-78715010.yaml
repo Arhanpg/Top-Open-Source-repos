@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:29:52+00:00'
+evidence_fingerprint: bdf1f5e65d70097bf6e18c55d31153e6ab6e3035cd93aae1281b7b03ad135d20
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/HaboMalHunter
+  repository_id: 78715010
+  url: https://github.com/Tencent/HaboMalHunter
+  description: HaboMalHunter is a sub-project of Habo Malware Analysis System (https://habo.qq.com), which can be
+    used for automated malware analysis and security assessment on the Linux system.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-07T11:40:32Z'
+  stars: 750
+  readme_url: https://github.com/Tencent/HaboMalHunter/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0f22591ca45b09f490b4f81d41f2b3593d23f244
+  manifest_paths:
+  - test/mini_elf/Makefile
+  - util/target_loader/Makefile
+  source_files_inspected:
+  - util/target_loader/main.c
+  - AnalyzeControl.py
+  - base/__init__.py
+  - base/base_analyzer.py
+  repository_tree:
+    status: captured
+    sha: 6d3e4092e5174dfd4503c84346cbf601f319652d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: (中文版本请参看这里)
+  why_used: HaboMalHunter is a sub-project of Habo Malware Analysis System (https://habo.qq.com), which can be used
+    for automated malware analysis and security assessment on the Linux system.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Lua
+    - C
+    - Shell
+    - CSS
+    - YARA
+    - Makefile
+    - Assembly
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: util/target_loader/main.c,
+    AnalyzeControl.py, base/__init__.py, base/base_analyzer.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/HaboMalHunter/blob/master/README.md
+  path: README.md
+  blob_sha: 0f22591ca45b09f490b4f81d41f2b3593d23f244
+  retrieved: true
+- type: manifest
+  path: test/mini_elf/Makefile
+  blob_sha: b46bded9cccb945a545059dc15fcba550096f3cb
+  retrieved: true
+- type: manifest
+  path: util/target_loader/Makefile
+  blob_sha: 55fb7b2ea67f76263b469a04a0d7e725497a9965
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 277749
+    Lua: 26472
+    C: 14169
+    Shell: 11704
+    CSS: 7596
+    YARA: 2348
+    Makefile: 1751
+    Assembly: 1172
+- type: Git tree
+  status: captured
+  sha: 6d3e4092e5174dfd4503c84346cbf601f319652d
+  truncated: false
+- type: source_file
+  path: util/target_loader/main.c
+  blob_sha: 84feb5f451389a9f633800edebb03f13fecfe4eb
+  retrieved: true
+- type: source_file
+  path: AnalyzeControl.py
+  blob_sha: e725541160ec45c39771a80f58d12f3c864e9285
+  retrieved: true
+- type: source_file
+  path: base/__init__.py
+  blob_sha: dd1cdd41b75c4d4fa8ab48530e80f7418dda0601
+  retrieved: true
+- type: source_file
+  path: base/base_analyzer.py
+  blob_sha: 2840b1643829e417ea3a98c125ec79d6d8da7c87
+  retrieved: true

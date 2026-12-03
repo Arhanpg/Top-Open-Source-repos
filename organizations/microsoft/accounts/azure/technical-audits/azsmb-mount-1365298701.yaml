@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:48:15+00:00'
+evidence_fingerprint: 3be997f1004df306f43055d362090e1cb340a24c6066368bf24cbb9fc7b4c62f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AZSMB-mount
+  repository_id: 1365298701
+  url: https://github.com/Azure/AZSMB-mount
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-16T13:00:58Z'
+  stars: 0
+  readme_url: https://github.com/Azure/AZSMB-mount/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 262ef081376a1d72fa1adff1bd496f5a47e8ac12
+  manifest_paths: []
+  source_files_inspected:
+  - lib/common.sh
+  - src/mount.azsmb.c
+  - src/mountscript.sh
+  - generate_package.sh
+  repository_tree:
+    status: captured
+    sha: bd55d0f39631feee24d58d499952898169ae90df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AZSMB is a Linux mount helper for Azure Files SMB shares. It delegates to the standard CIFS mount path
+    while applying Azure Files defaults and supporting storage-account-key and managed-identity authentication.
+  why_used: AZSMB is a Linux mount helper for Azure Files SMB shares. It delegates to the standard CIFS mount path
+    while applying Azure Files defaults and supporting storage-account-key and managed-identity authentication.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/common.sh, src/mount.azsmb.c,
+    src/mountscript.sh, generate_package.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AZSMB-mount/blob/main/README.md
+  path: README.md
+  blob_sha: 262ef081376a1d72fa1adff1bd496f5a47e8ac12
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 57151
+    C: 622
+- type: Git tree
+  status: captured
+  sha: bd55d0f39631feee24d58d499952898169ae90df
+  truncated: false
+- type: source_file
+  path: lib/common.sh
+  blob_sha: 67c3eec2c92a541ace0d8001e2824d24d9f1c6c8
+  retrieved: true
+- type: source_file
+  path: src/mount.azsmb.c
+  blob_sha: 378cc0a1bc95f5a47841f551aceb2158297f2e3d
+  retrieved: true
+- type: source_file
+  path: src/mountscript.sh
+  blob_sha: bb7038e01244552cc68a0be4cd7b66c2ee6c3040
+  retrieved: true
+- type: source_file
+  path: generate_package.sh
+  blob_sha: 001a19a17122ab474075b9223a44c5fb2db1cd12
+  retrieved: true

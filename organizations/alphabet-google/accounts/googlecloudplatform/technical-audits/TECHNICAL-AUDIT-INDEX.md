@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-01T23:31:24+00:00
+Updated: 2026-12-03T14:48:21+00:00
 
 ## Status counts
 
-- evidence_only: 55
+- evidence_only: 62
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -40,6 +40,13 @@ Updated: 2026-12-01T23:31:24+00:00
 | ai-ml-recipes-700511465 | evidence_only | [ai-ml-recipes-700511465.md](ai-ml-recipes-700511465.md) | [ai-ml-recipes-700511465.yaml](ai-ml-recipes-700511465.yaml) |
 | ai-notebooks-extended-156253926 | evidence_only | [ai-notebooks-extended-156253926.md](ai-notebooks-extended-156253926.md) | [ai-notebooks-extended-156253926.yaml](ai-notebooks-extended-156253926.yaml) |
 | ai-on-gke-650796703 | evidence_only | [ai-on-gke-650796703.md](ai-on-gke-650796703.md) | [ai-on-gke-650796703.yaml](ai-on-gke-650796703.yaml) |
+| ai-platform-samples-182338648 | evidence_only | [ai-platform-samples-182338648.md](ai-platform-samples-182338648.md) | [ai-platform-samples-182338648.yaml](ai-platform-samples-182338648.yaml) |
+| ai-platform-text-classifier-shap-183086044 | evidence_only | [ai-platform-text-classifier-shap-183086044.md](ai-platform-text-classifier-shap-183086044.md) | [ai-platform-text-classifier-shap-183086044.yaml](ai-platform-text-classifier-shap-183086044.yaml) |
+| aicoe-554905695 | evidence_only | [aicoe-554905695.md](aicoe-554905695.md) | [aicoe-554905695.yaml](aicoe-554905695.yaml) |
+| air-draw-demo-185054404 | evidence_only | [air-draw-demo-185054404.md](air-draw-demo-185054404.md) | [air-draw-demo-185054404.yaml](air-draw-demo-185054404.yaml) |
+| aira-653728266 | evidence_only | [aira-653728266.md](aira-653728266.md) | [aira-653728266.yaml](aira-653728266.yaml) |
+| airflow-operator-141745756 | evidence_only | [airflow-operator-141745756.md](airflow-operator-141745756.md) | [airflow-operator-141745756.yaml](airflow-operator-141745756.yaml) |
+| alertmanager-523114486 | evidence_only | [alertmanager-523114486.md](alertmanager-523114486.md) | [alertmanager-523114486.yaml](alertmanager-523114486.yaml) |
 | allstar-557646473 | evidence_only | [allstar-557646473.md](allstar-557646473.md) | [allstar-557646473.yaml](allstar-557646473.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |

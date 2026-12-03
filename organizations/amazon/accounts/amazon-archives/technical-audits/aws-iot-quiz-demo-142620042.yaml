@@ -1,0 +1,172 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:30:16+00:00'
+evidence_fingerprint: 9fff1fa7e3b07c324f55203bc5c8a5be1fa028bfaabf5ff296a4febd3750ac21
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-iot-quiz-demo
+  repository_id: 142620042
+  url: https://github.com/amazon-archives/aws-iot-quiz-demo
+  description: AWS IoT Demo shows how to create a conversational Quiz using AWS IoT services and Serverless solutions.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-04-06T08:06:03Z'
+  stars: 1
+  readme_url: https://github.com/amazon-archives/aws-iot-quiz-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 833658aaff1047a0b05701b26e3595a63fff6dfb
+  manifest_paths:
+  - dashboard/package.json
+  - functions/device-registration/package.json
+  source_files_inspected:
+  - dashboard/src/router/index.js
+  - dashboard/config/index.js
+  - functions/device-registration/index.js
+  - dashboard/src/main.js
+  repository_tree:
+    status: captured
+    sha: 8fb264c8299b7828e2646870183cfb066ae48d91
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The purpose of this demo is to showcase the capabilities of IoT by developing a quiz game using Microcontrollers,
+    connected to the cloud. Each player has a "buzzer" device, in which they can select the answer to a given question,
+    by tapping one or other button. The cloud orchestrates all the game and the responses from the participants.
+  why_used: AWS IoT Demo shows how to create a conversational Quiz using AWS IoT services and Serverless solutions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Vue
+    - JavaScript
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - async
+    - autoprefixer
+    - aws-iot-device-sdk
+    - aws-sdk
+    - babel-core
+    - babel-eslint
+    - babel-helper-vue-jsx-merge-props
+    - babel-loader
+    - babel-plugin-istanbul
+    - babel-plugin-syntax-jsx
+    - babel-plugin-transform-runtime
+    - babel-plugin-transform-vue-jsx
+    - babel-preset-env
+    - babel-preset-stage-2
+    - chai
+    - chalk
+    - copy-webpack-plugin
+    - cross-env
+    - css-loader
+    - eslint
+    - eslint-config-standard
+    - eslint-friendly-formatter
+    - eslint-loader
+    - eslint-plugin-import
+    - eslint-plugin-node
+    - eslint-plugin-promise
+    - eslint-plugin-standard
+    - eslint-plugin-vue
+    - extract-text-webpack-plugin
+    - file-loader
+    - friendly-errors-webpack-plugin
+    - html-webpack-plugin
+    - inject-loader
+    - jwt-decode
+    - karma
+    - karma-coverage
+    - karma-mocha
+    - karma-phantomjs-launcher
+    - karma-phantomjs-shim
+    - karma-sinon-chai
+    - karma-sourcemap-loader
+    - karma-spec-reporter
+    - karma-webpack
+    - mocha
+    - node-notifier
+    - node-sass
+    - optimize-css-assets-webpack-plugin
+    - ora
+    - phantomjs-prebuilt
+    - portfinder
+    - postcss-import
+    - postcss-loader
+    - postcss-url
+    - rimraf
+    - sass-loader
+    - semver
+    - shelljs
+    - sinon
+    - sinon-chai
+    - uglifyjs-webpack-plugin
+    - url-loader
+    - vue
+    - vue-loader
+    - vue-router
+    - vue-style-loader
+    - vue-template-compiler
+    - webpack
+    - webpack-bundle-analyzer
+    - webpack-dev-server
+    - webpack-merge
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dashboard/src/router/index.js,
+    dashboard/config/index.js, functions/device-registration/index.js, dashboard/src/main.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-iot-quiz-demo/blob/master/README.md
+  path: README.md
+  blob_sha: 833658aaff1047a0b05701b26e3595a63fff6dfb
+  retrieved: true
+- type: manifest
+  path: dashboard/package.json
+  blob_sha: eb71ff9ed8dd16ebd4c7731151d98ad06a56d0aa
+  retrieved: true
+- type: manifest
+  path: functions/device-registration/package.json
+  blob_sha: 9be1f3e3936a46291feb724dc9721f1176e67d69
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Vue: 29296
+    JavaScript: 26050
+    Shell: 2939
+    HTML: 600
+- type: Git tree
+  status: captured
+  sha: 8fb264c8299b7828e2646870183cfb066ae48d91
+  truncated: false
+- type: source_file
+  path: dashboard/src/router/index.js
+  blob_sha: 240a25f9ec0fe6ea380b1ad41699508ae5f79e33
+  retrieved: true
+- type: source_file
+  path: dashboard/config/index.js
+  blob_sha: bfdb3d7e003211e99bbe68d0c70935b363fcd990
+  retrieved: true
+- type: source_file
+  path: functions/device-registration/index.js
+  blob_sha: b5207094403c23c077dd5efce657d1d394b3152a
+  retrieved: true
+- type: source_file
+  path: dashboard/src/main.js
+  blob_sha: 417390e2862c8510f8b42dd01014e88d4136a449
+  retrieved: true

@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:24:44+00:00'
+evidence_fingerprint: 9a884db18fcbfea3c01bb8b423b05f0c01fd340847ccddc4a1ba0e2367852d64
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/GUSLI
+  repository_id: 1052843997
+  url: https://github.com/NVIDIA/GUSLI
+  description: User space Block device access API
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-25T11:27:25Z'
+  stars: 14
+  readme_url: https://github.com/NVIDIA/GUSLI/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 59916b9bf8e308051ee42580d24cb918e61e41d6
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - 07examples/server/fail_server_ram.hpp
+  - 07examples/server/read_only_ram.hpp
+  - 07examples/server/spdk_app_1server.hpp
+  - 07examples/server/spdk_server_ram.hpp
+  repository_tree:
+    status: captured
+    sha: 4ef3d9bc1bd042fbfca8016bbbfb7deb2b4f26c4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2024-2025 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+    SPDX-License-Identifier: Apache-2.0'
+  why_used: User space Block device access API
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 07examples/server/fail_server_ram.hpp,
+    07examples/server/read_only_ram.hpp, 07examples/server/spdk_app_1server.hpp, 07examples/server/spdk_server_ram.hpp'
+  setup_and_usage:
+  - 'Installation & Usage: - For production make clean all BUILD_RELEASE=1 BUILD_FOR_UNITEST=0 VERBOSE=1 ALLOW_USE_URING=0;
+    ls /usr/lib/libg*; ls /usr/include/gus*;'
+  - 'Installation & Usage: - executables of unit-tests will be created in project root dir (same as makefile)'
+  - 'Installation & Usage: - use the command above to build and install production libraries into /usr (/usr/lib,
+    /usr/include)'
+  - 'Installation & Usage: - make file does installation of binaries, see its output:'
+  - 'Installation & Usage: - Deliverables: **.so/.hpp** files pair for server side and .so/.hpp files pair for client'
+  - 'Installation & Usage: - More info: type make help To see more info of how to compile'
+  - 'Installation & Usage: - Compilation: Both g++ and clang++ are supported. clang example: make USE_CLANG=1 all'
+  limitations:
+  - 'Large known issues ⚠️: 1. **Proper client server disconnect-reconnect while io is in air**. Examples:'
+  - 'Large known issues ⚠️: - Unmap/Remap mem buffers destroys io buffers! Think how to solve it'
+  - 'Large known issues ⚠️: - Client disconnect while Server backend returning completions - don''t free io and
+    executor'
+  - 'Large known issues ⚠️: - Properly handling ghost remaining ios after cancel or disconnect'
+  - 'Large known issues ⚠️: - This harms server upgradability. Server restarting while IO is in air will not resubmit
+    the ios automatically.'
+  - 'Large known issues ⚠️: 2. **Proper Design for IO canceling**.'
+  - 'Large known issues ⚠️: - For now IO canceling is implemented as cancel and blocking wait for all after effects
+    of io to finish. This can lead to unbounded wait. We need to better understand how users will use the cancel
+    and design appropriately'
+  - 'Large known issues ⚠️: - Possible change: Don''t block on canceled io but block on stop_all_ios() or unregister
+    memory which those ios use.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/GUSLI/blob/main/README.md
+  path: README.md
+  blob_sha: 59916b9bf8e308051ee42580d24cb918e61e41d6
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 5a5011ce46cee580d8f0b612eb32e69ce4123e42
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 322411
+    Makefile: 13419
+    Shell: 11101
+- type: Git tree
+  status: captured
+  sha: 4ef3d9bc1bd042fbfca8016bbbfb7deb2b4f26c4
+  truncated: false
+- type: source_file
+  path: 07examples/server/fail_server_ram.hpp
+  blob_sha: 54dbdc4b7d5e30cb29bbe9fa8385afd11ef998fd
+  retrieved: true
+- type: source_file
+  path: 07examples/server/read_only_ram.hpp
+  blob_sha: 4dc5c22c8a99911e5772c473483b31b2cefbe058
+  retrieved: true
+- type: source_file
+  path: 07examples/server/spdk_app_1server.hpp
+  blob_sha: 2ebc3f8146113c09f197154077ce7d1967a73860
+  retrieved: true
+- type: source_file
+  path: 07examples/server/spdk_server_ram.hpp
+  blob_sha: 7c783f7d0844fe5320943b3a82475f4045e60631
+  retrieved: true

@@ -1,0 +1,226 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:46:09+00:00'
+evidence_fingerprint: 85bfec5afac5b17aece6bce672320776b4294283432cdd0dd0a6714108402a8c
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/alertmanager
+  repository_id: 523114486
+  url: https://github.com/GoogleCloudPlatform/alertmanager
+  description: null
+  default_branch: release-0.27.0-gmp
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T20:23:07Z'
+  stars: 17
+  readme_url: https://github.com/GoogleCloudPlatform/alertmanager/blob/release-0.27.0-gmp/README.md
+  readme_path: README.md
+  readme_sha: e27af77727d06793356ab681a4bcee49a32ef11b
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - template/Makefile
+  - ui/Dockerfile
+  - doc/alertmanager-mixin/Makefile
+  source_files_inspected:
+  - cmd/alertmanager/main.go
+  - cmd/amtool/main.go
+  - cmd/alertmanager/main_test.go
+  - pkg/labels/matcher.go
+  repository_tree:
+    status: captured
+    sha: e1a5b68ae0e75f3cdb511c56e5e54454381397e9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> NOTICE: This repository is a slim fork of github.com/prometheus/alertmanager used in GMP.'
+  why_used: '> NOTICE: This repository is a slim fork of github.com/prometheus/alertmanager used in GMP.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Elm
+    - Go Template
+    - TypeScript
+    - HTML
+    - Makefile
+    - JavaScript
+    - Shell
+    - Dockerfile
+    - CSS
+    - Procfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/alecthomas/kingpin/v2
+    - github.com/alecthomas/units
+    - github.com/armon/go-metrics
+    - github.com/asaskevich/govalidator
+    - github.com/aws/aws-sdk-go
+    - github.com/benbjohnson/clock
+    - github.com/beorn7/perks
+    - github.com/cenkalti/backoff/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/coreos/go-systemd/v22
+    - github.com/davecgh/go-spew
+    - github.com/docker/go-units
+    - github.com/go-kit/log
+    - github.com/go-logfmt/logfmt
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-openapi/analysis
+    - github.com/go-openapi/errors
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/loads
+    - github.com/go-openapi/runtime
+    - github.com/go-openapi/spec
+    - github.com/go-openapi/strfmt
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/validate
+    - github.com/gofrs/uuid
+    - github.com/gogo/protobuf
+    - github.com/golang/protobuf
+    - github.com/google/btree
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-immutable-radix
+    - github.com/hashicorp/go-msgpack
+    - github.com/hashicorp/go-multierror
+    - github.com/hashicorp/go-sockaddr
+    - github.com/hashicorp/golang-lru
+    - github.com/hashicorp/golang-lru/v2
+    - github.com/hashicorp/memberlist
+    - github.com/jessevdk/go-flags
+    - github.com/jmespath/go-jmespath
+    - github.com/josharian/intern
+    - github.com/jpillora/backoff
+    - github.com/julienschmidt/httprouter
+    - github.com/kylelemons/godebug
+    - github.com/mailru/easyjson
+    - github.com/matttproud/golang_protobuf_extensions
+    - github.com/miekg/dns
+    - github.com/mitchellh/mapstructure
+    - github.com/mwitkow/go-conntrack
+    - github.com/oklog/run
+    - github.com/oklog/ulid
+    - github.com/opentracing/opentracing-go
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/common/assets
+    - github.com/prometheus/common/sigv4
+    - github.com/prometheus/exporter-toolkit
+    - github.com/prometheus/procfs
+    - github.com/rs/cors
+    - github.com/sean-/seed
+    - github.com/shurcooL/httpfs
+    - github.com/shurcooL/vfsgen
+    - github.com/stretchr/testify
+    - github.com/xhit/go-str2duration/v2
+    - github.com/xlab/treeprint
+    - go.mongodb.org/mongo-driver
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/trace
+    - go.uber.org/atomic
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/telemetry
+    - golang.org/x/text
+    - golang.org/x/tools
+    - golang.org/x/tools/godoc
+    - google.golang.org/protobuf
+    - gopkg.in/telebot.v3
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/alertmanager/main.go,
+    cmd/amtool/main.go, cmd/alertmanager/main_test.go, pkg/labels/matcher.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/alertmanager/blob/release-0.27.0-gmp/README.md
+  path: README.md
+  blob_sha: e27af77727d06793356ab681a4bcee49a32ef11b
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 139222957d3648983ce07fa5fc32ea2d47c33865
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 675ad0f60aa4719336b0e01d0681fcbf663bbef1
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 74aa47a58c4e253e741349311dc7c55e3150696c
+  retrieved: true
+- type: manifest
+  path: template/Makefile
+  blob_sha: 93e0d4985baed6a6abd15c8d519fc3464791bfc6
+  retrieved: true
+- type: manifest
+  path: ui/Dockerfile
+  blob_sha: 8cdf0dd230015e31c7713e8a38c28ddb1228b8d9
+  retrieved: true
+- type: manifest
+  path: doc/alertmanager-mixin/Makefile
+  blob_sha: 9ce9a9f43200a5b0eda5c9bb17e811d82bbeb9e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1158246
+    Elm: 224180
+    Go Template: 20741
+    TypeScript: 15132
+    HTML: 12371
+    Makefile: 6206
+    JavaScript: 2957
+    Shell: 2750
+    Dockerfile: 2456
+    CSS: 2085
+    Procfile: 621
+- type: Git tree
+  status: captured
+  sha: e1a5b68ae0e75f3cdb511c56e5e54454381397e9
+  truncated: false
+- type: source_file
+  path: cmd/alertmanager/main.go
+  blob_sha: 6f18a780d2029fc9e4f0b1c599b8fd8c4415a1f3
+  retrieved: true
+- type: source_file
+  path: cmd/amtool/main.go
+  blob_sha: 9e36fb9d39d2ffcf0b02856de8da4150a392d944
+  retrieved: true
+- type: source_file
+  path: cmd/alertmanager/main_test.go
+  blob_sha: 8939853608e0cff52e636854a224a5f56e10e60a
+  retrieved: true
+- type: source_file
+  path: pkg/labels/matcher.go
+  blob_sha: f37fcb2173fb47f8e7370a4373a67f6b9488d3f1
+  retrieved: true

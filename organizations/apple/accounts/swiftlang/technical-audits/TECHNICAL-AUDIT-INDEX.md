@@ -1,10 +1,10 @@
 # Technical audits — swiftlang
 
-Updated: 2026-12-01T23:31:26+00:00
+Updated: 2026-12-03T14:48:22+00:00
 
 ## Status counts
 
-- evidence_only: 50
+- evidence_only: 57
 
 ## Repository dossiers
 
@@ -60,3 +60,10 @@ Updated: 2026-12-01T23:31:26+00:00
 | swift-integration-tests-47450638 | evidence_only | [swift-integration-tests-47450638.md](swift-integration-tests-47450638.md) | [swift-integration-tests-47450638.yaml](swift-integration-tests-47450638.yaml) |
 | swift-java-862476999 | evidence_only | [swift-java-862476999.md](swift-java-862476999.md) | [swift-java-862476999.yaml](swift-java-862476999.yaml) |
 | swift-java-jni-core-1170961478 | evidence_only | [swift-java-jni-core-1170961478.md](swift-java-jni-core-1170961478.md) | [swift-java-jni-core-1170961478.yaml](swift-java-jni-core-1170961478.yaml) |
+| swift-llbuild-44838988 | evidence_only | [swift-llbuild-44838988.md](swift-llbuild-44838988.md) | [swift-llbuild-44838988.yaml](swift-llbuild-44838988.yaml) |
+| swift-llvm-bindings-512922295 | evidence_only | [swift-llvm-bindings-512922295.md](swift-llvm-bindings-512922295.md) | [swift-llvm-bindings-512922295.yaml](swift-llvm-bindings-512922295.yaml) |
+| swift-lmdb-416819312 | evidence_only | [swift-lmdb-416819312.md](swift-lmdb-416819312.md) | [swift-lmdb-416819312.yaml](swift-lmdb-416819312.yaml) |
+| swift-markdown-387532152 | evidence_only | [swift-markdown-387532152.md](swift-markdown-387532152.md) | [swift-markdown-387532152.yaml](swift-markdown-387532152.yaml) |
+| swift-matter-examples-798512546 | evidence_only | [swift-matter-examples-798512546.md](swift-matter-examples-798512546.md) | [swift-matter-examples-798512546.yaml](swift-matter-examples-798512546.yaml) |
+| swift-migration-guide-762396398 | evidence_only | [swift-migration-guide-762396398.md](swift-migration-guide-762396398.md) | [swift-migration-guide-762396398.yaml](swift-migration-guide-762396398.yaml) |
+| swift-networking-types-1370269878 | evidence_only | [swift-networking-types-1370269878.md](swift-networking-types-1370269878.md) | [swift-networking-types-1370269878.yaml](swift-networking-types-1370269878.yaml) |

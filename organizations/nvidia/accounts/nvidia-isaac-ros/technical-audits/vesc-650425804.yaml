@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:44:56+00:00'
+evidence_fingerprint: 5557aa1ce69e54c1879b893e7b91e4a6cf48152852f883684fd2f3062fc18981
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/vesc
+  repository_id: 650425804
+  url: https://github.com/NVIDIA-ISAAC-ROS/vesc
+  description: Repository for the VESC Controller (ROS1 and ROS2)
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2023-04-11T21:04:59Z'
+  stars: 1
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/vesc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 959c0dde567945f2780dd476420b246c35892557
+  manifest_paths:
+  - vesc/CMakeLists.txt
+  - vesc_ackermann/CMakeLists.txt
+  - vesc_driver/CMakeLists.txt
+  - vesc_msgs/CMakeLists.txt
+  source_files_inspected:
+  - vesc_ackermann/src/ackermann_to_vesc.cpp
+  - vesc_ackermann/src/ackermann_to_vesc_node.cpp
+  - vesc_ackermann/src/ackermann_to_vesc_nodelet.cpp
+  - vesc_ackermann/src/vesc_to_odom.cpp
+  repository_tree:
+    status: captured
+    sha: c532d7bc53d18528bc15f60de454a2fbd922357d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Packages to interface with Veddar VESC motor controllers. See https://vesc-project.com/ for details
+  why_used: Repository for the VESC Controller (ROS1 and ROS2)
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: vesc_ackermann/src/ackermann_to_vesc.cpp,
+    vesc_ackermann/src/ackermann_to_vesc_node.cpp, vesc_ackermann/src/ackermann_to_vesc_nodelet.cpp, vesc_ackermann/src/vesc_to_odom.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/vesc/blob/main/README.md
+  path: README.md
+  blob_sha: 959c0dde567945f2780dd476420b246c35892557
+  retrieved: true
+- type: manifest
+  path: vesc/CMakeLists.txt
+  blob_sha: 13b2b81ac722b467559c8bfb7e377d6d1c71438a
+  retrieved: true
+- type: manifest
+  path: vesc_ackermann/CMakeLists.txt
+  blob_sha: 166d2019598d3ee7ffd971ac0763f142326b3867
+  retrieved: true
+- type: manifest
+  path: vesc_driver/CMakeLists.txt
+  blob_sha: 50221d318af9f501a77b212afc537f36efa84bf8
+  retrieved: true
+- type: manifest
+  path: vesc_msgs/CMakeLists.txt
+  blob_sha: d1365bd0db7f844141478c0cfd113f19ae030257
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 164064
+    CMake: 5461
+- type: Git tree
+  status: captured
+  sha: c532d7bc53d18528bc15f60de454a2fbd922357d
+  truncated: false
+- type: source_file
+  path: vesc_ackermann/src/ackermann_to_vesc.cpp
+  blob_sha: c8c057f4f751d8e80f2324d2efa9f2caa5fefb67
+  retrieved: true
+- type: source_file
+  path: vesc_ackermann/src/ackermann_to_vesc_node.cpp
+  blob_sha: d7fcec0e00cccf056e613e3a3cb795f0e5b4b600
+  retrieved: true
+- type: source_file
+  path: vesc_ackermann/src/ackermann_to_vesc_nodelet.cpp
+  blob_sha: 5b72582fffa9ef335fe56e227f44e5a21cefe97c
+  retrieved: true
+- type: source_file
+  path: vesc_ackermann/src/vesc_to_odom.cpp
+  blob_sha: cca7d11a1e30627e820394cb91385b2796d88b75
+  retrieved: true

@@ -1,10 +1,11 @@
 # Technical audits — kyma-project
 
-Updated: 2026-12-01T23:31:29+00:00
+Updated: 2026-12-03T14:48:20+00:00
 
 ## Status counts
 
-- evidence_only: 53
+- evidence_only: 58
+- insufficient_evidence: 1
 
 ## Repository dossiers
 
@@ -63,3 +64,9 @@ Updated: 2026-12-01T23:31:29+00:00
 | networking-dev-tools-801463617 | evidence_only | [networking-dev-tools-801463617.md](networking-dev-tools-801463617.md) | [networking-dev-tools-801463617.yaml](networking-dev-tools-801463617.yaml) |
 | opentelemetry-collector-components-810840464 | evidence_only | [opentelemetry-collector-components-810840464.md](opentelemetry-collector-components-810840464.md) | [opentelemetry-collector-components-810840464.yaml](opentelemetry-collector-components-810840464.yaml) |
 | policy-manager-999592688 | evidence_only | [policy-manager-999592688.md](policy-manager-999592688.md) | [policy-manager-999592688.yaml](policy-manager-999592688.yaml) |
+| price-calculator-657649832 | evidence_only | [price-calculator-657649832.md](price-calculator-657649832.md) | [price-calculator-657649832.yaml](price-calculator-657649832.yaml) |
+| qa-toolkit-706722637 | insufficient_evidence | [qa-toolkit-706722637.md](qa-toolkit-706722637.md) | [qa-toolkit-706722637.yaml](qa-toolkit-706722637.yaml) |
+| registry-cache-1059290662 | evidence_only | [registry-cache-1059290662.md](registry-cache-1059290662.md) | [registry-cache-1059290662.yaml](registry-cache-1059290662.yaml) |
+| registry-proxy-1052722444 | evidence_only | [registry-proxy-1052722444.md](registry-proxy-1052722444.md) | [registry-proxy-1052722444.yaml](registry-proxy-1052722444.yaml) |
+| rt-bootstrapper-1098903908 | evidence_only | [rt-bootstrapper-1098903908.md](rt-bootstrapper-1098903908.md) | [rt-bootstrapper-1098903908.yaml](rt-bootstrapper-1098903908.yaml) |
+| runtime-watcher-509405101 | evidence_only | [runtime-watcher-509405101.md](runtime-watcher-509405101.md) | [runtime-watcher-509405101.yaml](runtime-watcher-509405101.yaml) |

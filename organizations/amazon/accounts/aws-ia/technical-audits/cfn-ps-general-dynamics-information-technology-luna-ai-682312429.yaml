@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:22:44+00:00'
+evidence_fingerprint: b196279776e62657fd7b362ebc7efc3562e30f0aaaf40af14c89060e8a96b84b
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cfn-ps-general-dynamics-information-technology-luna-ai
+  repository_id: 682312429
+  url: https://github.com/aws-ia/cfn-ps-general-dynamics-information-technology-luna-ai
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:54:34Z'
+  stars: 1
+  readme_url: https://github.com/aws-ia/cfn-ps-general-dynamics-information-technology-luna-ai/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5cd480d00888205a0706ac494bd018b4d765543f
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - src/handlers/comprehendComplete.py
+  - src/handlers/comprehendStart.py
+  - src/handlers/dominantlanguageComplete.py
+  - src/handlers/dominantlanguageStart.py
+  repository_tree:
+    status: captured
+    sha: 330ec4cbd9c867830307e76de0573225e1b29c67
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/handlers/comprehendComplete.py,
+    src/handlers/comprehendStart.py, src/handlers/dominantlanguageComplete.py, src/handlers/dominantlanguageStart.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cfn-ps-general-dynamics-information-technology-luna-ai/blob/main/README.md
+  path: README.md
+  blob_sha: 5cd480d00888205a0706ac494bd018b4d765543f
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 6ed770737f66fce33a512b38308ad61bfd87e5dc
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 5294774881be1b9eb3680dd8d8e63b5575487172
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: e683b0760de6842b071aed4f7910f8b92e6fbd8c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 108814
+    HTML: 58321
+    Shell: 8013
+    Dockerfile: 899
+- type: Git tree
+  status: captured
+  sha: 330ec4cbd9c867830307e76de0573225e1b29c67
+  truncated: false
+- type: source_file
+  path: src/handlers/comprehendComplete.py
+  blob_sha: cf986c379110c939b4c505a6f16865c958e9282c
+  retrieved: true
+- type: source_file
+  path: src/handlers/comprehendStart.py
+  blob_sha: afd2cfae05c005c2ee6c9593914c7c106075c676
+  retrieved: true
+- type: source_file
+  path: src/handlers/dominantlanguageComplete.py
+  blob_sha: 19afeeb2e07c76099195c18898ec9f887ef6cbf2
+  retrieved: true
+- type: source_file
+  path: src/handlers/dominantlanguageStart.py
+  blob_sha: 1bb4cb0d8b91851392beb8fb52ed70eb059813a1
+  retrieved: true

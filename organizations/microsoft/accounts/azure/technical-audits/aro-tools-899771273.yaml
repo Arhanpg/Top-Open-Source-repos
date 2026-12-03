@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T18:53:13+00:00'
-evidence_fingerprint: fc691867c7eff5fc1fbfc723f3c0c9b19b32a96e111e4e0dfc9d5e2520ced71f
+generated_at: '2026-12-03T14:28:21+00:00'
+evidence_fingerprint: 4a4b60cb58b2daded12a3d8b2b87abd856621d6c6e0dc2425606dafc5b0454df
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -33,7 +33,7 @@ repository_metadata:
   - tools/grafanactl/cmd/base/options_test.go
   repository_tree:
     status: captured
-    sha: f394e59b66fd50675d21499266cc3619dc37398d
+    sha: 186e4f6760915a0ed4b7a6837bac8b8bff5ad30d
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -42,7 +42,10 @@ analysis:
   why_used: Azure Red Hat OpenShift utility library and tool
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - Shell
+    - Makefile
     frameworks_and_libraries: []
     dependencies:
     - 4d63.com/gocheckcompilerdirectives
@@ -210,10 +213,13 @@ evidence_sources:
   blob_sha: 71375ec545399fb4f9690d9754f00fcf07f8707f
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 1355900
+    Shell: 29548
+    Makefile: 3832
 - type: Git tree
   status: captured
-  sha: f394e59b66fd50675d21499266cc3619dc37398d
+  sha: 186e4f6760915a0ed4b7a6837bac8b8bff5ad30d
   truncated: false
 - type: source_file
   path: config/ev2config/sanitizer/main.go

@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:35:28+00:00'
+evidence_fingerprint: 9828b38af786ec95076d0a4521875be20e3c2a2f6823ac29326955b43c30f221
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ai-video-super-resolution
+  repository_id: 419269620
+  url: https://github.com/awslabs/ai-video-super-resolution
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-24T09:41:28Z'
+  stars: 49
+  readme_url: https://github.com/awslabs/ai-video-super-resolution/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8e4d9d54341d7d6123f59f82230448d34e2c217e
+  manifest_paths:
+  - package.json
+  - requirements.txt
+  - setup.py
+  - lambda/requirements.txt
+  - layers/Dockerfile
+  - assets/compute-task/Dockerfile
+  source_files_inspected:
+  - app.py
+  - assets/compute-task/app/entrypoint.sh
+  - assets/compute-task/app/inference.py
+  - assets/compute-task/app/utils.py
+  repository_tree:
+    status: captured
+    sha: 51e32f85264f3e793da80756b9b42a0bad6209df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Upscale video resolution quality with advanced AI algorithms
+  why_used: Upscale video resolution quality with advanced AI algorithms
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-apigateway'
+    - '@aws-cdk/aws-ec2'
+    - '@aws-cdk/aws-lambda'
+    - '@aws-cdk/aws-s3'
+    - '@aws-cdk/core'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - cdk-assets
+    - cdk-bootstrapless-synthesizer
+    - eslint
+    - eslint-import-resolver-node
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - ffmpeg-python
+    - jest
+    - jest-junit
+    - json-schema
+    - pac-resolver
+    - standard-version
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, assets/compute-task/app/entrypoint.sh,
+    assets/compute-task/app/inference.py, assets/compute-task/app/utils.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ai-video-super-resolution/blob/main/README.md
+  path: README.md
+  blob_sha: 8e4d9d54341d7d6123f59f82230448d34e2c217e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7aefe522ad39603b32a7f4f882a6a713b984d5ab
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: d6e1198b1ab1f5a7f19c6f1fc2ba7338438cf718
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 1f64b54b1e5881b061a14784f86638e7e66815d9
+  retrieved: true
+- type: manifest
+  path: lambda/requirements.txt
+  blob_sha: 248b33d2686702eb8218858df89d506649e638a0
+  retrieved: true
+- type: manifest
+  path: layers/Dockerfile
+  blob_sha: b46ebe376bc3572f5ed2619446119457f10467c5
+  retrieved: true
+- type: manifest
+  path: assets/compute-task/Dockerfile
+  blob_sha: fcd265e1ec13730bdcd01c5f14d7bf2225f52763
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 37434
+    Shell: 3865
+    Dockerfile: 1817
+- type: Git tree
+  status: captured
+  sha: 51e32f85264f3e793da80756b9b42a0bad6209df
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: 68e431c80b2ea400969c2f467e0acf77bb2e05fa
+  retrieved: true
+- type: source_file
+  path: assets/compute-task/app/entrypoint.sh
+  blob_sha: 4966999e440fbca364bdef65452ebe063640655f
+  retrieved: true
+- type: source_file
+  path: assets/compute-task/app/inference.py
+  blob_sha: 07b95660f507b72bf90e02b2107eaddb34bf14b0
+  retrieved: true
+- type: source_file
+  path: assets/compute-task/app/utils.py
+  blob_sha: add5226114cb9f470646dd212a214fbc4fe3604b
+  retrieved: true

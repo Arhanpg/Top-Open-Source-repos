@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:26:12+00:00'
+evidence_fingerprint: 6f3f49866ad4d1398212df8ee8e24ad03e0b1aa9f4bb31736b4a1fbd8e2d5413
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-iot-mqtt-load-generator
+  repository_id: 49595781
+  url: https://github.com/amazon-archives/aws-iot-mqtt-load-generator
+  description: Configurable load generator for MQTT messages
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:11:02Z'
+  stars: 17
+  readme_url: https://github.com/amazon-archives/aws-iot-mqtt-load-generator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8c932cdfebab707989072de19956ba8a06d147de
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/webapp/js/app.js
+  - src/main/java/com/amazonaws/service/iot/mqttloadapp/ApplicationConfig.java
+  - src/main/java/com/amazonaws/service/iot/mqttloadapp/model/ExpressionFunction.java
+  - src/main/java/com/amazonaws/service/iot/mqttloadapp/model/Function.java
+  repository_tree:
+    status: captured
+    sha: 8932f6b5c1264a76ad9a112409c4fe7e2b529d94
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Configurable load generator for MQTT messages
+  why_used: Configurable load generator for MQTT messages
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - HTML
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-iot-mqtt-load-generator
+    - aws-java-sdk-s3
+    - bcprov-jdk16
+    - exp4j
+    - guava
+    - javaee-endorsed-api
+    - javaee-web-api
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-war-plugin
+    - org.eclipse.paho.client.mqttv3
+    - webservices-rt
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/webapp/js/app.js,
+    src/main/java/com/amazonaws/service/iot/mqttloadapp/ApplicationConfig.java, src/main/java/com/amazonaws/service/iot/mqttloadapp/model/ExpressionFunction.java,
+    src/main/java/com/amazonaws/service/iot/mqttloadapp/model/Function.java'
+  setup_and_usage:
+  - 'Installation: There is a AWS CloudFormation template available that will spin up an AWS ElasticBeanstalk environment,
+    in the default VPC of the account. The Beanstalk environment will be a single-instance configuration to keep
+    the cost to a minimum. The template will have the following parameters:'
+  - 'Installation: * location of the built version of the application'
+  - 'Installation: * config_root - Specify the s3 folder location under which the mqtt.properties configuration
+    file can be found'
+  - 'Installation: * template_root - using default value, leave blank'
+  - 'Installation: * loadconfig_root - using default value, leave blank'
+  - 'Installation: Output parameters will be the URL at which the environment is accessible'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-iot-mqtt-load-generator/blob/master/README.md
+  path: README.md
+  blob_sha: 8c932cdfebab707989072de19956ba8a06d147de
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 6852b0cfd7e479391b5aa897c075452d6114245c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 94398
+    HTML: 15752
+    JavaScript: 9699
+    CSS: 9617
+- type: Git tree
+  status: captured
+  sha: 8932f6b5c1264a76ad9a112409c4fe7e2b529d94
+  truncated: false
+- type: source_file
+  path: src/main/webapp/js/app.js
+  blob_sha: cf0ed1af41eacd46c1d12bba3838fe1f4c51e26b
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/service/iot/mqttloadapp/ApplicationConfig.java
+  blob_sha: b7500b0ec3b9470d9bd620be863546c81425c825
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/service/iot/mqttloadapp/model/ExpressionFunction.java
+  blob_sha: d4f099f5446413e205ddb2e1c21266c6b5c01986
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/service/iot/mqttloadapp/model/Function.java
+  blob_sha: 244af610d7bfd613c2e87ecb0ab90d37eb860b1d
+  retrieved: true

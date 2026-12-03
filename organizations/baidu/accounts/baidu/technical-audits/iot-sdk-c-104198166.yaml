@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:23:56+00:00'
+evidence_fingerprint: c4fce162b4a2611a09fed9abb5925ac12469eebc09c4772fe257a0034631fc47
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/iot-sdk-c
+  repository_id: 104198166
+  url: https://github.com/baidu/iot-sdk-c
+  description: device sdk for baidu IoT Core service, in c. Including MQTT client
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-04-14T08:29:51Z'
+  stars: 116
+  readme_url: https://github.com/baidu/iot-sdk-c/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a5b8f34e929a1cf8ddf4a57f898d86d2a3e37a79
+  manifest_paths:
+  - CMakeLists.txt
+  - c-utility/CMakeLists.txt
+  - iotcore_client/CMakeLists.txt
+  - serializer/CMakeLists.txt
+  - build_all/esp32/Makefile
+  - c-utility/samples/CMakeLists.txt
+  source_files_inspected:
+  - build_all/esp32/main/main.c
+  - c-utility/samples/socketio_connect/main.c
+  - c-utility/samples/tlsio_connect/main.c
+  - c-utility/testtools/micromock/unittests/micromocktest/main.c
+  repository_tree:
+    status: captured
+    sha: 80a894b751418f45dd46a7044f6ae3b74ca38d86
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 此代码库包含以下组件：
+  why_used: device sdk for baidu IoT Core service, in c. Including MQTT client
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - CMake
+    - C#
+    - Batchfile
+    - Shell
+    - Makefile
+    - Roff
+    - sed
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build_all/esp32/main/main.c,
+    c-utility/samples/socketio_connect/main.c, c-utility/samples/tlsio_connect/main.c, c-utility/testtools/micromock/unittests/micromocktest/main.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/iot-sdk-c/blob/master/README.md
+  path: README.md
+  blob_sha: a5b8f34e929a1cf8ddf4a57f898d86d2a3e37a79
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 28414866ce4ff769c224c1004b63823d7f12ef40
+  retrieved: true
+- type: manifest
+  path: c-utility/CMakeLists.txt
+  blob_sha: 7208b2e55bdbc29e425165821ee017f182810f4e
+  retrieved: true
+- type: manifest
+  path: iotcore_client/CMakeLists.txt
+  blob_sha: 830702af3d69f6f7d7829abe3083dbdfe2f1075f
+  retrieved: true
+- type: manifest
+  path: serializer/CMakeLists.txt
+  blob_sha: a7be6656453ace142289d271db6e06c5fc1b0c19
+  retrieved: true
+- type: manifest
+  path: build_all/esp32/Makefile
+  blob_sha: 9b2849796e8a07289db4d1c3a160c65158dc6c41
+  retrieved: true
+- type: manifest
+  path: c-utility/samples/CMakeLists.txt
+  blob_sha: d6f00ca9c42ded079da175211b82aef4f0d27851
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 10747510
+    C++: 1834525
+    CMake: 182577
+    C#: 102108
+    Batchfile: 64237
+    Shell: 37005
+    Makefile: 21922
+    Roff: 7245
+    sed: 693
+- type: Git tree
+  status: captured
+  sha: 80a894b751418f45dd46a7044f6ae3b74ca38d86
+  truncated: false
+- type: source_file
+  path: build_all/esp32/main/main.c
+  blob_sha: b19d30faf879e57d4d4ab04e52e69c961a077de1
+  retrieved: true
+- type: source_file
+  path: c-utility/samples/socketio_connect/main.c
+  blob_sha: acfe514f7f2e488329a39a6bc01987905086023f
+  retrieved: true
+- type: source_file
+  path: c-utility/samples/tlsio_connect/main.c
+  blob_sha: 9158c8b1b1a1e01a7eb90097b2633d27c16752b7
+  retrieved: true
+- type: source_file
+  path: c-utility/testtools/micromock/unittests/micromocktest/main.c
+  blob_sha: 2c1b50284fd7ffe2bac17a5a1d6cbb3355ab4293
+  retrieved: true

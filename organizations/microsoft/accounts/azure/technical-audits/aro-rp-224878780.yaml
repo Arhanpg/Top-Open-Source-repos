@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T18:48:53+00:00'
-evidence_fingerprint: 12c1ee3525faad658f37a89a97f52eda14064de4764e7768f16cfcd25d92fc3f
+generated_at: '2026-12-03T14:24:13+00:00'
+evidence_fingerprint: 6f3afa8723141ce481f8ce44ec0a03e0b6f25c9c83ef1e2bb209df9078462544
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -33,7 +33,7 @@ repository_metadata:
   - hack/resourceskus-smoke/main.go
   repository_tree:
     status: captured
-    sha: 7552bff7881019de295a6895123431fba271b25b
+    sha: aa10218bcfde9f55536a8fc1e30212adde69a473
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -42,7 +42,17 @@ analysis:
   why_used: Azure Red Hat OpenShift RP
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - Shell
+    - TypeScript
+    - Go Template
+    - Makefile
+    - TypeSpec
+    - Open Policy Agent
+    - JavaScript
+    - HTML
+    - Bicep
     frameworks_and_libraries: []
     dependencies:
     - '@azure-tools/typespec-autorest'
@@ -213,13 +223,23 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: portal/v2/package.json
-  blob_sha: 58521b91699e5f4140df5c42cefb4a23430bb388
+  blob_sha: 37dd775c1580cc20b028cb9157aa99362713f93b
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 8920928
+    Shell: 264361
+    TypeScript: 156552
+    Go Template: 43620
+    Makefile: 33189
+    TypeSpec: 25675
+    Open Policy Agent: 23476
+    JavaScript: 1949
+    HTML: 1622
+    Bicep: 457
 - type: Git tree
   status: captured
-  sha: 7552bff7881019de295a6895123431fba271b25b
+  sha: aa10218bcfde9f55536a8fc1e30212adde69a473
   truncated: false
 - type: source_file
   path: cmd/aro/main.go

@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:22:11+00:00'
+evidence_fingerprint: 415b642d522fe2258f2af4e9049b2447ebcead8c5cd9e479754f83dc6e8e8c50
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/MemInsight
+  repository_id: 1056956799
+  url: https://github.com/amazon-science/MemInsight
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-15T05:17:13Z'
+  stars: 9
+  readme_url: https://github.com/amazon-science/MemInsight/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3f48db070332a260a420fb882c61ef3929f38902
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - data/LLMREDIAL_dataset.py
+  - memory/get_augmentations.py
+  - memory/global_methods.py
+  repository_tree:
+    status: captured
+    sha: 04c84786e03fbdc64557594e105f01f1ce921c1f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Authors: Rana Salama, Jason Cai, Michelle Yuan, Anna Currey, Monica Sunkara, Yi Zhang, Yassine Benajiba'
+  why_used: 'Authors: Rana Salama, Jason Cai, Michelle Yuan, Anna Currey, Monica Sunkara, Yi Zhang, Yassine Benajiba'
+  core_features:
+  - name: '**Attribute Mining**: Extracts entity- and conversation-centric attributes from dialogues'
+    description: '**Attribute Mining**: Extracts entity- and conversation-centric attributes from dialogues'
+    evidence:
+    - README.md#🧩 Key Features
+  - name: '**Memory Annotation**: Supports both turn-level and session-level augmentation'
+    description: '**Memory Annotation**: Supports both turn-level and session-level augmentation'
+    evidence:
+    - README.md#🧩 Key Features
+  - name: '**Retrieval Methods**:'
+    description: '**Retrieval Methods**:'
+    evidence:
+    - README.md#🧩 Key Features
+  - name: Attribute-Based Filtering
+    description: Attribute-Based Filtering
+    evidence:
+    - README.md#🧩 Key Features
+  - name: Embedding-Based Similarity (FAISS)
+    description: Embedding-Based Similarity (FAISS)
+    evidence:
+    - README.md#🧩 Key Features
+  - name: '**Task Support**:'
+    description: '**Task Support**:'
+    evidence:
+    - README.md#🧩 Key Features
+  - name: Conversational Recommendation
+    description: Conversational Recommendation
+    evidence:
+    - README.md#🧩 Key Features
+  - name: Question Answering
+    description: Question Answering
+    evidence:
+    - README.md#🧩 Key Features
+  - name: Event Summarization
+    description: Event Summarization
+    evidence:
+    - README.md#🧩 Key Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - argparse
+    - bert-score
+    - boto3
+    - botocore
+    - faiss-cpu
+    - huggingface_hub
+    - nltk
+    - numpy
+    - openai
+    - pandas
+    - regex
+    - retry
+    - rouge-score
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, data/LLMREDIAL_dataset.py,
+    memory/get_augmentations.py, memory/global_methods.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/MemInsight/blob/main/README.md
+  path: README.md
+  blob_sha: 3f48db070332a260a420fb882c61ef3929f38902
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: dd97345f8850398b33ca8ff93aedc67ebc544fb1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 217672
+- type: Git tree
+  status: captured
+  sha: 04c84786e03fbdc64557594e105f01f1ce921c1f
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: f73f384092e2447b9dc0d3a837ed9de7856192d1
+  retrieved: true
+- type: source_file
+  path: data/LLMREDIAL_dataset.py
+  blob_sha: 7cb7dbb27454d303b373eab2d5b516c20291977b
+  retrieved: true
+- type: source_file
+  path: memory/get_augmentations.py
+  blob_sha: 2f5109c871bb7afc6278cd10d13c96fdb23296d1
+  retrieved: true
+- type: source_file
+  path: memory/global_methods.py
+  blob_sha: 73c4156cb5e4247c11e38158513f4a8de3fabb2e
+  retrieved: true

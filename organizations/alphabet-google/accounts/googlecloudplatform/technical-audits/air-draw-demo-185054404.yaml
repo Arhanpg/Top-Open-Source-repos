@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:34:08+00:00'
+evidence_fingerprint: 61f0e07e9d4ca489d5ad062fad9663e58c70dcb8bd9a94d2f2b1a5202c652286
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/air-draw-demo
+  repository_id: 185054404
+  url: https://github.com/GoogleCloudPlatform/air-draw-demo
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-11-06T15:52:30Z'
+  stars: 16
+  readme_url: https://github.com/GoogleCloudPlatform/air-draw-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4441faa0f3832627e8e494fa0150d2423dbcbac9
+  manifest_paths:
+  - build.gradle.kts
+  - android/build.gradle.kts
+  - common/build.gradle.kts
+  - server/build.gradle.kts
+  - web/build.gradle.kts
+  source_files_inspected:
+  - android/src/main/kotlin/com/jamesward/airdraw/BaseApplication.kt
+  - android/src/main/kotlin/com/jamesward/airdraw/MainActivity.kt
+  - common/src/commonMain/kotlin/com/jamesward/airdraw/data/Data.kt
+  - server/src/main/kotlin/com/jamesward/airdraw/WebApp.kt
+  repository_tree:
+    status: captured
+    sha: ec25bc90d903e3fc083b8690d0d8247862cc3fed
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Run the web server: ./gradlew -t :server:run'
+  why_used: 'Run the web server: ./gradlew -t :server:run'
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: android/src/main/kotlin/com/jamesward/airdraw/BaseApplication.kt,
+    android/src/main/kotlin/com/jamesward/airdraw/MainActivity.kt, common/src/commonMain/kotlin/com/jamesward/airdraw/data/Data.kt,
+    server/src/main/kotlin/com/jamesward/airdraw/WebApp.kt'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/air-draw-demo/blob/main/README.md
+  path: README.md
+  blob_sha: 4441faa0f3832627e8e494fa0150d2423dbcbac9
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 1770d7028380d9332932b37764d8349ee2a5bf8f
+  retrieved: true
+- type: manifest
+  path: android/build.gradle.kts
+  blob_sha: a278c0415872a9a08774f161c4527f7e373d4e47
+  retrieved: true
+- type: manifest
+  path: common/build.gradle.kts
+  blob_sha: 518c52c5ca9d9b8d67e06ed099ee23c852692eae
+  retrieved: true
+- type: manifest
+  path: server/build.gradle.kts
+  blob_sha: 23a7c13358401de273a1a771f47f4d7eb17eb6ef
+  retrieved: true
+- type: manifest
+  path: web/build.gradle.kts
+  blob_sha: 11d32194042a26b8c4ccb279569e99cfd88ab633
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 19563
+    JavaScript: 1029
+    CSS: 975
+    HTML: 250
+- type: Git tree
+  status: captured
+  sha: ec25bc90d903e3fc083b8690d0d8247862cc3fed
+  truncated: false
+- type: source_file
+  path: android/src/main/kotlin/com/jamesward/airdraw/BaseApplication.kt
+  blob_sha: 9b85fec4d74ae6baccf821468918c583e3dbb653
+  retrieved: true
+- type: source_file
+  path: android/src/main/kotlin/com/jamesward/airdraw/MainActivity.kt
+  blob_sha: 512fef0c65b904300bcb1f012760616acca6d943
+  retrieved: true
+- type: source_file
+  path: common/src/commonMain/kotlin/com/jamesward/airdraw/data/Data.kt
+  blob_sha: 13ee5b014edfead44801f8d0919e2730570023ea
+  retrieved: true
+- type: source_file
+  path: server/src/main/kotlin/com/jamesward/airdraw/WebApp.kt
+  blob_sha: 68d6ea5d70a9f0038791bef1d9c50ff0892db79d
+  retrieved: true

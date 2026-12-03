@@ -1,0 +1,159 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:45:12+00:00'
+evidence_fingerprint: f63af15e1e199bbcdfe3ff0c8828d8fd544ebb0fde4807f82797b910897216c1
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/runtime-watcher
+  repository_id: 509405101
+  url: https://github.com/kyma-project/runtime-watcher
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-29T01:58:17Z'
+  stars: 1
+  readme_url: https://github.com/kyma-project/runtime-watcher/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3ead284a60ee79c8e538466098a106f17d65d3be
+  manifest_paths:
+  - Makefile
+  - listener/go.mod
+  - listener/Makefile
+  - runtime-watcher/Dockerfile
+  - runtime-watcher/go.mod
+  - runtime-watcher/Makefile
+  source_files_inspected:
+  - runtime-watcher/main.go
+  - listener/pkg/metrics/metrics.go
+  - listener/pkg/v2/certificate/parse_certificate.go
+  - listener/pkg/v2/certificate/parse_certificate_test.go
+  repository_tree:
+    status: captured
+    sha: e14a9253350c6d3e0f6897a5508e48d216ea261a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Runtime Watcher is mostly a validation webhook deployed by Lifecycle Manager in a Kyma cluster. It watches
+    changes in the resources, configured by Watcher custom resources (CRs) in Kyma Control Plane (KCP).
+  why_used: Runtime Watcher is mostly a validation webhook deployed by Lifecycle Manager in a Kyma cluster. It watches
+    changes in the resources, configured by Watcher custom resources (CRs) in Kyma Control Plane (KCP).
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/json-iterator/go
+    - github.com/kyma-project/runtime-watcher/listener
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/sethgrid/pester
+    - github.com/stretchr/testify
+    - github.com/x448/float16
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - retract
+    - sigs.k8s.io/json
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v6
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: runtime-watcher/main.go,
+    listener/pkg/metrics/metrics.go, listener/pkg/v2/certificate/parse_certificate.go, listener/pkg/v2/certificate/parse_certificate_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/runtime-watcher/blob/main/README.md
+  path: README.md
+  blob_sha: 3ead284a60ee79c8e538466098a106f17d65d3be
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 68ef78455f7ddfc4dd8e67c39b73f21cca5ba877
+  retrieved: true
+- type: manifest
+  path: listener/go.mod
+  blob_sha: f538cf9c76c6b822a3d61df7c7777ec5f55cbec2
+  retrieved: true
+- type: manifest
+  path: listener/Makefile
+  blob_sha: 7d7b951777fda9f187a96dff7e0abdbaa9431038
+  retrieved: true
+- type: manifest
+  path: runtime-watcher/Dockerfile
+  blob_sha: 279850d6c5eb9fe35c1f20cb217b9946b2928ca0
+  retrieved: true
+- type: manifest
+  path: runtime-watcher/go.mod
+  blob_sha: 8eb1cf1093849ad93dc3dba3c0df5651eb90e850
+  retrieved: true
+- type: manifest
+  path: runtime-watcher/Makefile
+  blob_sha: 7df1d4f4cb4c12621f015eb6e2260d405b611142
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 110655
+    Makefile: 8920
+    Shell: 1348
+    Dockerfile: 779
+- type: Git tree
+  status: captured
+  sha: e14a9253350c6d3e0f6897a5508e48d216ea261a
+  truncated: false
+- type: source_file
+  path: runtime-watcher/main.go
+  blob_sha: 57e5b44ef28a6b13578445cfb66f0478f5eb7a22
+  retrieved: true
+- type: source_file
+  path: listener/pkg/metrics/metrics.go
+  blob_sha: 0baaeb0f8e2e344979324872d252a9208bc5619e
+  retrieved: true
+- type: source_file
+  path: listener/pkg/v2/certificate/parse_certificate.go
+  blob_sha: 8f49cf7d354076095c23e9407db56f55e0f59946
+  retrieved: true
+- type: source_file
+  path: listener/pkg/v2/certificate/parse_certificate_test.go
+  blob_sha: f9738cf6b3f5dd36340be8729cf567b09faee389
+  retrieved: true

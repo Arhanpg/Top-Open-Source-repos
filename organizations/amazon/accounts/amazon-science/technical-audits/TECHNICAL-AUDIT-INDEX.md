@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-01T23:31:23+00:00
+Updated: 2026-12-03T14:48:17+00:00
 
 ## Status counts
 
-- evidence_only: 75
+- evidence_only: 82
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -85,5 +85,12 @@ Updated: 2026-12-01T23:31:23+00:00
 | massive-amr-791914895 | evidence_only | [massive-amr-791914895.md](massive-amr-791914895.md) | [massive-amr-791914895.yaml](massive-amr-791914895.yaml) |
 | mdseval-1058263483 | evidence_only | [mdseval-1058263483.md](mdseval-1058263483.md) | [mdseval-1058263483.yaml](mdseval-1058263483.yaml) |
 | memerag-956501191 | evidence_only | [memerag-956501191.md](memerag-956501191.md) | [memerag-956501191.yaml](memerag-956501191.yaml) |
+| meminsight-1056956799 | evidence_only | [meminsight-1056956799.md](meminsight-1056956799.md) | [meminsight-1056956799.yaml](meminsight-1056956799.yaml) |
+| migrationbench-983765841 | evidence_only | [migrationbench-983765841.md](migrationbench-983765841.md) | [migrationbench-983765841.yaml](migrationbench-983765841.yaml) |
 | mile-897918884 | evidence_only | [mile-897918884.md](mile-897918884.md) | [mile-897918884.yaml](mile-897918884.yaml) |
+| mixtureofadapters-1022341466 | evidence_only | [mixtureofadapters-1022341466.md](mixtureofadapters-1022341466.md) | [mixtureofadapters-1022341466.yaml](mixtureofadapters-1022341466.yaml) |
 | mo-lightgbm-930635731 | evidence_only | [mo-lightgbm-930635731.md](mo-lightgbm-930635731.md) | [mo-lightgbm-930635731.yaml](mo-lightgbm-930635731.yaml) |
+| multi-agent-sycophancy-1091917957 | evidence_only | [multi-agent-sycophancy-1091917957.md](multi-agent-sycophancy-1091917957.md) | [multi-agent-sycophancy-1091917957.yaml](multi-agent-sycophancy-1091917957.yaml) |
+| multiturnagentattack-1085221988 | evidence_only | [multiturnagentattack-1085221988.md](multiturnagentattack-1085221988.md) | [multiturnagentattack-1085221988.yaml](multiturnagentattack-1085221988.yaml) |
+| narvl-901164958 | evidence_only | [narvl-901164958.md](narvl-901164958.md) | [narvl-901164958.yaml](narvl-901164958.yaml) |
+| nlpactivetesting-1350058053 | evidence_only | [nlpactivetesting-1350058053.md](nlpactivetesting-1350058053.md) | [nlpactivetesting-1350058053.yaml](nlpactivetesting-1350058053.yaml) |

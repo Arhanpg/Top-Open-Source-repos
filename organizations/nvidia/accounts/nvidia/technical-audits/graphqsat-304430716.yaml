@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:32:48+00:00'
+evidence_fingerprint: b3f4f2aff63deab9e40d2cb86b0ff413d1dcaad017558fe0e1ad30e5078c00b6
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/GraphQSat
+  repository_id: 304430716
+  url: https://github.com/NVIDIA/GraphQSat
+  description: Using GNN and DQN to find a baetter branching heuristic for a CDCL Solver
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-20T23:20:10Z'
+  stars: 54
+  readme_url: https://github.com/NVIDIA/GraphQSat/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4de100b0c2bff137bf2934ed0ce332e2df17eab2
+  manifest_paths:
+  - Dockerfile
+  - minisat/CMakeLists.txt
+  - minisat/Makefile
+  source_files_inspected:
+  - minisat/minisat/core/Dimacs.h
+  - minisat/minisat/core/Main.cc
+  - minisat/minisat/core/Solver.cc
+  - minisat/minisat/core/Solver.h
+  repository_tree:
+    status: captured
+    sha: 302c4a6469130a2b2bbd9ea461d74efc23d429e9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Can Q-learning with Graph Networks learn a Generalizable Branching Heuristic for a SAT solver?
+  why_used: Using GNN and DQN to find a baetter branching heuristic for a CDCL Solver
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Makefile
+    - CMake
+    - Shell
+    - C
+    - SWIG
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: minisat/minisat/core/Dimacs.h,
+    minisat/minisat/core/Main.cc, minisat/minisat/core/Solver.cc, minisat/minisat/core/Solver.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/GraphQSat/blob/main/README.md
+  path: README.md
+  blob_sha: 4de100b0c2bff137bf2934ed0ce332e2df17eab2
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 30ce84f914cb41bd7140151b95580a993c7cf783
+  retrieved: true
+- type: manifest
+  path: minisat/CMakeLists.txt
+  blob_sha: 2e65a3b0e6062190eb7ce73ed519eb262e72db54
+  retrieved: true
+- type: manifest
+  path: minisat/Makefile
+  blob_sha: e9efda5323b392b371c4191ec5e7173bc230b2f2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 357176
+    Python: 77554
+    Makefile: 11638
+    CMake: 4454
+    Shell: 4020
+    C: 2290
+    SWIG: 2206
+    Dockerfile: 1865
+- type: Git tree
+  status: captured
+  sha: 302c4a6469130a2b2bbd9ea461d74efc23d429e9
+  truncated: false
+- type: source_file
+  path: minisat/minisat/core/Dimacs.h
+  blob_sha: 7cffa7eab9812827dd7ccf9b9b8d735462e74e4f
+  retrieved: true
+- type: source_file
+  path: minisat/minisat/core/Main.cc
+  blob_sha: e99bbb26cdff379af526544f3e500d5ee6e3f30b
+  retrieved: true
+- type: source_file
+  path: minisat/minisat/core/Solver.cc
+  blob_sha: 9c7705773269a61b017d60ecdd9107a622caf5ca
+  retrieved: true
+- type: source_file
+  path: minisat/minisat/core/Solver.h
+  blob_sha: ec52e26478de4045c25664ef3b82df02918a0971
+  retrieved: true

@@ -1,0 +1,157 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:32:09+00:00'
+evidence_fingerprint: 4663ffe250067f87ebc2283a5bf16c3722ef246cf62aa3aa36c6d33a5f636456
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleSleeve
+  repository_id: 365999954
+  url: https://github.com/PaddlePaddle/PaddleSleeve
+  description: PaddleSleeve
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-03T07:08:47Z'
+  stars: 78
+  readme_url: https://github.com/PaddlePaddle/PaddleSleeve/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d1e6f4e1bfad06c12c01533adb21f4270a5c1802
+  manifest_paths:
+  - PrivBox/setup.py
+  - Robustness/setup.py
+  - AdvBox/attack_defence_text/requirements.txt
+  - AdvBox/obj_detection/requirements.txt
+  - Robustness/LaneDetection_Evaluation/requirements.txt
+  - CodeSecurity/fuzzing/op_fuzzing/Dockerfile
+  source_files_inspected:
+  - TEE/Paddle-LiTEE/TEE/encrypt_model-rs/host/src/lib.rs
+  - TEE/Paddle-LiTEE/TEE/encrypt_model-rs/proto/src/lib.rs
+  - TEE/Paddle-LiTEE/TEE/encrypt_model-rs/ta/src/main.rs
+  - TEE/Paddle-LiTEE/TEE/tee_compute-rs/anyhow/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: 883ce4002e9d422fd43446daffda34f1c2ab35bb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: PaddleSleeve ===
+  why_used: PaddleSleeve
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Rust
+    - C
+    - Cuda
+    - CodeQL
+    - Linker Script
+    - Makefile
+    - CMake
+    - Shell
+    - Cython
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - matplotlib
+    - numpy
+    - opencv-python
+    - paddlepaddle_gpu
+    - pandas
+    - pycocotools
+    - pygame
+    - pypinyin
+    - scikit_learn
+    - scipy
+    - tensorflow
+    - torch
+    - torchvision
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: TEE/Paddle-LiTEE/TEE/encrypt_model-rs/host/src/lib.rs,
+    TEE/Paddle-LiTEE/TEE/encrypt_model-rs/proto/src/lib.rs, TEE/Paddle-LiTEE/TEE/encrypt_model-rs/ta/src/main.rs,
+    TEE/Paddle-LiTEE/TEE/tee_compute-rs/anyhow/src/lib.rs'
+  setup_and_usage: []
+  limitations:
+  - '代码安全审计 CodeSecurity: CodeSecurity为飞桨深度学习框架提供了代码漏洞挖掘的方法与相关示例。飞桨等深度学习框架主要由Python和C++编写，可能存在堆栈溢出、数组越界等代码安全缺陷，会对框架的安全性与稳定性产生重要影响。CodeSecurity模块通过分析源代码、模糊测试等方式，充分挖掘框架中存在的安全缺陷以及规范性缺陷，并将漏洞挖掘方案贡献开源社区，以期与社区众多开发者和安全研究者一同提升飞桨框架代码的代码质量与安全性。'
+  - '代码安全审计 CodeSecurity: 目前，CodeSecurity模块包含两个部分：'
+  - '代码安全审计 CodeSecurity: - Fuzzing：采用atheris+libfuzzer，对PaddlePaddle API进行模糊测试，动态、快速地发现框架在运行中存在的漏洞；'
+  - '代码安全审计 CodeSecurity: - 代码审计：基于静态分析框架CodeQL，实现针对特定漏洞类型的QL，高效、一次性地找出同类型所有漏洞。'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleSleeve/blob/main/README.md
+  path: README.md
+  blob_sha: d1e6f4e1bfad06c12c01533adb21f4270a5c1802
+  retrieved: true
+- type: manifest
+  path: PrivBox/setup.py
+  blob_sha: 1ec7a0f6f4417b6bd4c10b7f11ca9c5e8ed4f9af
+  retrieved: true
+- type: manifest
+  path: Robustness/setup.py
+  blob_sha: 476ecdec6c5e27234e122a31154a4d187c5cebca
+  retrieved: true
+- type: manifest
+  path: AdvBox/attack_defence_text/requirements.txt
+  blob_sha: fa87d0f51706db90dae1845bbb0eafbdf9eefdee
+  retrieved: true
+- type: manifest
+  path: AdvBox/obj_detection/requirements.txt
+  blob_sha: 2f0ac972197166273670a36673c863687de4077a
+  retrieved: true
+- type: manifest
+  path: Robustness/LaneDetection_Evaluation/requirements.txt
+  blob_sha: 5fc37673fd84d350348e9fb01f96fbf86a3f5c5f
+  retrieved: true
+- type: manifest
+  path: CodeSecurity/fuzzing/op_fuzzing/Dockerfile
+  blob_sha: 3649a8a7dd5f1939999301881ba5b0341c1a6e98
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 9814615
+    C++: 1784191
+    Rust: 220603
+    C: 31459
+    Cuda: 27776
+    CodeQL: 12291
+    Linker Script: 10600
+    Makefile: 9082
+    CMake: 4794
+    Shell: 2686
+    Cython: 2576
+    Dockerfile: 1906
+- type: Git tree
+  status: captured
+  sha: 883ce4002e9d422fd43446daffda34f1c2ab35bb
+  truncated: false
+- type: source_file
+  path: TEE/Paddle-LiTEE/TEE/encrypt_model-rs/host/src/lib.rs
+  blob_sha: cb5d79ecafe8d860a0ebd2a28e285e9307933f7a
+  retrieved: true
+- type: source_file
+  path: TEE/Paddle-LiTEE/TEE/encrypt_model-rs/proto/src/lib.rs
+  blob_sha: c017a1e39adad7c698c32b16fb0399556d89cad7
+  retrieved: true
+- type: source_file
+  path: TEE/Paddle-LiTEE/TEE/encrypt_model-rs/ta/src/main.rs
+  blob_sha: 138aa8c9b16bcf5f19ecbd3a1335ceee9e27d106
+  retrieved: true
+- type: source_file
+  path: TEE/Paddle-LiTEE/TEE/tee_compute-rs/anyhow/src/lib.rs
+  blob_sha: b5564fd8c4fda7d806467441c38d9c2a86d9a9f7
+  retrieved: true

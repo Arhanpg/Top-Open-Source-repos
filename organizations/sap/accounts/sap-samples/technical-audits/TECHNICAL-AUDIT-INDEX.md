@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-01T23:31:28+00:00
+Updated: 2026-12-03T14:48:20+00:00
 
 ## Status counts
 
-- evidence_only: 60
+- evidence_only: 66
 
 ## Repository dossiers
 
@@ -68,5 +68,11 @@ Updated: 2026-12-01T23:31:28+00:00
 | btp-aws-monitron-696577783 | evidence_only | [btp-aws-monitron-696577783.md](btp-aws-monitron-696577783.md) | [btp-aws-monitron-696577783.yaml](btp-aws-monitron-696577783.yaml) |
 | btp-cap-dox-invoice-validation-751692480 | evidence_only | [btp-cap-dox-invoice-validation-751692480.md](btp-cap-dox-invoice-validation-751692480.md) | [btp-cap-dox-invoice-validation-751692480.yaml](btp-cap-dox-invoice-validation-751692480.yaml) |
 | btp-cap-genai-rag-691464050 | evidence_only | [btp-cap-genai-rag-691464050.md](btp-cap-genai-rag-691464050.md) | [btp-cap-genai-rag-691464050.yaml](btp-cap-genai-rag-691464050.yaml) |
+| btp-cap-genai-semantic-search-790595140 | evidence_only | [btp-cap-genai-semantic-search-790595140.md](btp-cap-genai-semantic-search-790595140.md) | [btp-cap-genai-semantic-search-790595140.yaml](btp-cap-genai-semantic-search-790595140.yaml) |
+| btp-cap-university-introduction-1150343664 | evidence_only | [btp-cap-university-introduction-1150343664.md](btp-cap-university-introduction-1150343664.md) | [btp-cap-university-introduction-1150343664.yaml](btp-cap-university-introduction-1150343664.yaml) |
+| btp-cf-uis-1113777164 | evidence_only | [btp-cf-uis-1113777164.md](btp-cf-uis-1113777164.md) | [btp-cf-uis-1113777164.yaml](btp-cf-uis-1113777164.yaml) |
+| btp-cloud-connector-setup-automation-757275266 | evidence_only | [btp-cloud-connector-setup-automation-757275266.md](btp-cloud-connector-setup-automation-757275266.md) | [btp-cloud-connector-setup-automation-757275266.yaml](btp-cloud-connector-setup-automation-757275266.yaml) |
+| btp-dc-jl-samples-1130389902 | evidence_only | [btp-dc-jl-samples-1130389902.md](btp-dc-jl-samples-1130389902.md) | [btp-dc-jl-samples-1130389902.yaml](btp-dc-jl-samples-1130389902.yaml) |
+| btp-developer-guide-cap-697704476 | evidence_only | [btp-developer-guide-cap-697704476.md](btp-developer-guide-cap-697704476.md) | [btp-developer-guide-cap-697704476.yaml](btp-developer-guide-cap-697704476.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:33:28+00:00'
+evidence_fingerprint: 53a20f975a461efe11bc99a5d8fcafe1a66ee72d200e77a8e50e7c253f933b8d
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-cf-uis
+  repository_id: 1113777164
+  url: https://github.com/SAP-samples/btp-cf-uis
+  description: Sample applications used as demo apps in a user guide for SAP BTP Cockpit UIs.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-24T15:06:05Z'
+  stars: 2
+  readme_url: https://github.com/SAP-samples/btp-cf-uis/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 976ca304d4d5296aa11fb5d698e179f3cc940bde
+  manifest_paths:
+  - java-backend/pom.xml
+  - node-backend/package.json
+  source_files_inspected:
+  - node-backend/app.js
+  - node-backend/routes/index.js
+  - java-backend/src/main/java/com/example/demo/AppController.java
+  - java-backend/src/main/java/com/example/demo/DemoApplication.java
+  repository_tree:
+    status: captured
+    sha: 62e765fb85ddb749baa42f2c856e8281f2a5a43c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This project contains two separate full-stack applications that serve the same purpose but are implemented
+    in different technologies:'
+  why_used: Sample applications used as demo apps in a user guide for SAP BTP Cockpit UIs.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - Java
+    - HTML
+    - Pug
+    frameworks_and_libraries: []
+    dependencies:
+    - cookie-parser
+    - debug
+    - express
+    - http-errors
+    - java-demo-app
+    - morgan
+    - pug
+    - spring-boot-maven-plugin
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-thymeleaf
+    - spring-boot-starter-web
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: node-backend/app.js,
+    node-backend/routes/index.js, java-backend/src/main/java/com/example/demo/AppController.java, java-backend/src/main/java/com/example/demo/DemoApplication.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-cf-uis/blob/main/README.md
+  path: README.md
+  blob_sha: 976ca304d4d5296aa11fb5d698e179f3cc940bde
+  retrieved: true
+- type: manifest
+  path: java-backend/pom.xml
+  blob_sha: a476055419d9157fe0785c2ecb0d40ea5963cd9e
+  retrieved: true
+- type: manifest
+  path: node-backend/package.json
+  blob_sha: afb18b2bb1a11cc13d58a43b0dc4a5c16a561678
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 7067
+    CSS: 4305
+    Java: 1860
+    HTML: 601
+    Pug: 437
+- type: Git tree
+  status: captured
+  sha: 62e765fb85ddb749baa42f2c856e8281f2a5a43c
+  truncated: false
+- type: source_file
+  path: node-backend/app.js
+  blob_sha: cf697ad778b81841ac5f8ca0d0bd29ff60bd60d6
+  retrieved: true
+- type: source_file
+  path: node-backend/routes/index.js
+  blob_sha: 6e3b5de1fead12b8316fbef3147ded22544ea883
+  retrieved: true
+- type: source_file
+  path: java-backend/src/main/java/com/example/demo/AppController.java
+  blob_sha: fec297a0f9246994cbeb252c40a9ad9cb54edf40
+  retrieved: true
+- type: source_file
+  path: java-backend/src/main/java/com/example/demo/DemoApplication.java
+  blob_sha: 1bc95549336c207c62446a781924aef9c96a8176
+  retrieved: true

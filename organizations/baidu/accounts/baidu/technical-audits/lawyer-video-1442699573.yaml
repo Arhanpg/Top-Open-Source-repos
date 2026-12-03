@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:43:59+00:00'
+evidence_fingerprint: 0c27bce045746d9c5e064ead6fbf7ff41a5ce31788f77b36f6b8ab0e3edd363b
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/lawyer-video
+  repository_id: 1442699573
+  url: https://github.com/baidu/lawyer-video
+  description: Faxingbao Agent Skills that turn talking-head scripts into AI digital-human videos of licensed lawyers,
+    right inside your AI agent.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-02T11:53:00Z'
+  stars: 2
+  readme_url: https://github.com/baidu/lawyer-video/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d3f3421e344849c647972d8ace561455ce887286
+  manifest_paths: []
+  source_files_inspected:
+  - skills/lawyer-video/scripts/lawyer_video.py
+  - tools/check_commit_msg.py
+  - tools/check_skills.py
+  repository_tree:
+    status: captured
+    sha: ace2512cea8bf57b3306a01e46aa623ce0d9f2d2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Agent Skills for legal professionals, maintained by Baidu.
+  why_used: Faxingbao Agent Skills that turn talking-head scripts into AI digital-human videos of licensed lawyers,
+    right inside your AI agent.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: skills/lawyer-video/scripts/lawyer_video.py,
+    tools/check_commit_msg.py, tools/check_skills.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: Skills in this repository never contain credentials. When a skill needs an API key, the agent asks'
+  - 'Security: you for it and saves it on your machine in a file only your user can read (or reads it from an'
+  - 'Security: environment variable you set). The skill''s scripts never print it.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/lawyer-video/blob/master/README.md
+  path: README.md
+  blob_sha: d3f3421e344849c647972d8ace561455ce887286
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 33096
+    Shell: 230
+- type: Git tree
+  status: captured
+  sha: ace2512cea8bf57b3306a01e46aa623ce0d9f2d2
+  truncated: false
+- type: source_file
+  path: skills/lawyer-video/scripts/lawyer_video.py
+  blob_sha: 6b677f5d72e8ed186c2baf18e0d6c658ba6615df
+  retrieved: true
+- type: source_file
+  path: tools/check_commit_msg.py
+  blob_sha: 03f333fce03bf08def0820d4359a853b8174cea8
+  retrieved: true
+- type: source_file
+  path: tools/check_skills.py
+  blob_sha: 5036cee84b4efe02ab26577cf2a93d3cb86f5e87
+  retrieved: true

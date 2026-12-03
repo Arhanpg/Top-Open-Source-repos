@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:45:03+00:00'
+evidence_fingerprint: f062355ca7c7ab5ac4614bcaa62dd1f0d9a2f43f153f3e9a943d92333b384e8b
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/integration
+  repository_id: 214518485
+  url: https://github.com/rapidsai/integration
+  description: RAPIDS - combined conda package & integration tests for all of RAPIDS libraries
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T16:40:01Z'
+  stars: 17
+  readme_url: https://github.com/rapidsai/integration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bd41fc2fcb02f8470d3b087f9edffb3358042b69
+  manifest_paths: []
+  source_files_inspected:
+  - ci/build_python.sh
+  - ci/check_conda_nightly_env.py
+  - ci/conda-pack.sh
+  - ci/pytorch/test_pytorch_pip.sh
+  repository_tree:
+    status: captured
+    sha: 520e6a8712e4f155d655d27c2ecaffa23fe3a7f3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: RAPIDS - combined conda package for all of RAPIDS libraries
+  why_used: RAPIDS - combined conda package & integration tests for all of RAPIDS libraries
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/build_python.sh,
+    ci/check_conda_nightly_env.py, ci/conda-pack.sh, ci/pytorch/test_pytorch_pip.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/integration/blob/main/README.md
+  path: README.md
+  blob_sha: bd41fc2fcb02f8470d3b087f9edffb3358042b69
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 19209
+    Python: 4237
+- type: Git tree
+  status: captured
+  sha: 520e6a8712e4f155d655d27c2ecaffa23fe3a7f3
+  truncated: false
+- type: source_file
+  path: ci/build_python.sh
+  blob_sha: 93488693a97fd26025d9336e8bc3089df919b7d5
+  retrieved: true
+- type: source_file
+  path: ci/check_conda_nightly_env.py
+  blob_sha: 75875867027b9244929f5b9b748627a0f8b0d124
+  retrieved: true
+- type: source_file
+  path: ci/conda-pack.sh
+  blob_sha: 1568e32271bd37633311533eca7979d8203eaa51
+  retrieved: true
+- type: source_file
+  path: ci/pytorch/test_pytorch_pip.sh
+  blob_sha: 95e719d379feb373d997baecf05f1ba49078b27f
+  retrieved: true

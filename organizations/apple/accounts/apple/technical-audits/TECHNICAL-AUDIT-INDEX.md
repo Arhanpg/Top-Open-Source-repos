@@ -1,21 +1,22 @@
 # Technical audits — apple
 
-Updated: 2026-12-01T23:31:20+00:00
+Updated: 2026-12-03T14:48:18+00:00
 
 ## Status counts
 
 - evidence_only: 68
 - insufficient_evidence: 1
+- manual_reviewed: 7
 
 ## Repository dossiers
 
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
 | app-store-server-library-java-647515601 | evidence_only | [app-store-server-library-java-647515601.md](app-store-server-library-java-647515601.md) | [app-store-server-library-java-647515601.yaml](app-store-server-library-java-647515601.yaml) |
-| app-store-server-library-node-647515890 | evidence_only | [app-store-server-library-node-647515890.md](app-store-server-library-node-647515890.md) | [app-store-server-library-node-647515890.yaml](app-store-server-library-node-647515890.yaml) |
-| app-store-server-library-python-647516032 | evidence_only | [app-store-server-library-python-647516032.md](app-store-server-library-python-647516032.md) | [app-store-server-library-python-647516032.yaml](app-store-server-library-python-647516032.yaml) |
-| app-store-server-library-swift-647516197 | evidence_only | [app-store-server-library-swift-647516197.md](app-store-server-library-swift-647516197.md) | [app-store-server-library-swift-647516197.yaml](app-store-server-library-swift-647516197.yaml) |
-| apple-ads-platform-api-java-1334323442 | evidence_only | [apple-ads-platform-api-java-1334323442.md](apple-ads-platform-api-java-1334323442.md) | [apple-ads-platform-api-java-1334323442.yaml](apple-ads-platform-api-java-1334323442.yaml) |
+| app-store-server-library-node-647515890 | manual_reviewed | [app-store-server-library-node-647515890.md](app-store-server-library-node-647515890.md) | [app-store-server-library-node-647515890.yaml](app-store-server-library-node-647515890.yaml) |
+| app-store-server-library-python-647516032 | manual_reviewed | [app-store-server-library-python-647516032.md](app-store-server-library-python-647516032.md) | [app-store-server-library-python-647516032.yaml](app-store-server-library-python-647516032.yaml) |
+| app-store-server-library-swift-647516197 | manual_reviewed | [app-store-server-library-swift-647516197.md](app-store-server-library-swift-647516197.md) | [app-store-server-library-swift-647516197.yaml](app-store-server-library-swift-647516197.yaml) |
+| apple-ads-platform-api-java-1334323442 | manual_reviewed | [apple-ads-platform-api-java-1334323442.md](apple-ads-platform-api-java-1334323442.md) | [apple-ads-platform-api-java-1334323442.yaml](apple-ads-platform-api-java-1334323442.yaml) |
 | apple-ads-platform-api-node-1235836066 | evidence_only | [apple-ads-platform-api-node-1235836066.md](apple-ads-platform-api-node-1235836066.md) | [apple-ads-platform-api-node-1235836066.yaml](apple-ads-platform-api-node-1235836066.yaml) |
 | apple-ads-platform-api-python-1235836801 | evidence_only | [apple-ads-platform-api-python-1235836801.md](apple-ads-platform-api-python-1235836801.md) | [apple-ads-platform-api-python-1235836801.yaml](apple-ads-platform-api-python-1235836801.yaml) |
 | apple-ads-platform-api-swift-1309241569 | evidence_only | [apple-ads-platform-api-swift-1309241569.md](apple-ads-platform-api-swift-1309241569.md) | [apple-ads-platform-api-swift-1309241569.yaml](apple-ads-platform-api-swift-1309241569.yaml) |
@@ -23,7 +24,7 @@ Updated: 2026-12-01T23:31:20+00:00
 | apple-root-program-1161430788 | evidence_only | [apple-root-program-1161430788.md](apple-root-program-1161430788.md) | [apple-root-program-1161430788.yaml](apple-root-program-1161430788.yaml) |
 | apple-rules-lint-294468697 | evidence_only | [apple-rules-lint-294468697.md](apple-rules-lint-294468697.md) | [apple-rules-lint-294468697.yaml](apple-rules-lint-294468697.yaml) |
 | audiounit-examples-550512036 | evidence_only | [audiounit-examples-550512036.md](audiounit-examples-550512036.md) | [audiounit-examples-550512036.yaml](audiounit-examples-550512036.yaml) |
-| audiounitsdk-373606198 | evidence_only | [audiounitsdk-373606198.md](audiounitsdk-373606198.md) | [audiounitsdk-373606198.yaml](audiounitsdk-373606198.yaml) |
+| audiounitsdk-373606198 | manual_reviewed | [audiounitsdk-373606198.md](audiounitsdk-373606198.md) | [audiounitsdk-373606198.yaml](audiounitsdk-373606198.yaml) |
 | axlearn-606266313 | evidence_only | [axlearn-606266313.md](axlearn-606266313.md) | [axlearn-606266313.yaml](axlearn-606266313.yaml) |
 | batch-processing-gateway-521371906 | evidence_only | [batch-processing-gateway-521371906.md](batch-processing-gateway-521371906.md) | [batch-processing-gateway-521371906.yaml](batch-processing-gateway-521371906.yaml) |
 | ccs-caldavclientlibrary-64889654 | evidence_only | [ccs-caldavclientlibrary-64889654.md](ccs-caldavclientlibrary-64889654.md) | [ccs-caldavclientlibrary-64889654.yaml](ccs-caldavclientlibrary-64889654.yaml) |
@@ -43,7 +44,7 @@ Updated: 2026-12-01T23:31:20+00:00
 | coreai-optimization-1250651755 | evidence_only | [coreai-optimization-1250651755.md](coreai-optimization-1250651755.md) | [coreai-optimization-1250651755.yaml](coreai-optimization-1250651755.yaml) |
 | coreai-torch-1250651738 | evidence_only | [coreai-torch-1250651738.md](coreai-torch-1250651738.md) | [coreai-torch-1250651738.yaml](coreai-torch-1250651738.yaml) |
 | corecrypto-1246797971 | evidence_only | [corecrypto-1246797971.md](corecrypto-1246797971.md) | [corecrypto-1246797971.yaml](corecrypto-1246797971.yaml) |
-| coremltools-95862535 | evidence_only | [coremltools-95862535.md](coremltools-95862535.md) | [coremltools-95862535.yaml](coremltools-95862535.yaml) |
+| coremltools-95862535 | manual_reviewed | [coremltools-95862535.md](coremltools-95862535.md) | [coremltools-95862535.yaml](coremltools-95862535.yaml) |
 | corenet-788562361 | evidence_only | [corenet-788562361.md](corenet-788562361.md) | [corenet-788562361.yaml](corenet-788562361.yaml) |
 | creator-studio-doc-format-1460315090 | evidence_only | [creator-studio-doc-format-1460315090.md](creator-studio-doc-format-1460315090.md) | [creator-studio-doc-format-1460315090.yaml](creator-studio-doc-format-1460315090.yaml) |
 | cups-44137852 | evidence_only | [cups-44137852.md](cups-44137852.md) | [cups-44137852.yaml](cups-44137852.yaml) |
@@ -70,12 +71,19 @@ Updated: 2026-12-01T23:31:20+00:00
 | llvm-project-v5-215682169 | evidence_only | [llvm-project-v5-215682169.md](llvm-project-v5-215682169.md) | [llvm-project-v5-215682169.yaml](llvm-project-v5-215682169.yaml) |
 | llvm-project-v5-split-215682441 | evidence_only | [llvm-project-v5-split-215682441.md](llvm-project-v5-split-215682441.md) | [llvm-project-v5-split-215682441.yaml](llvm-project-v5-split-215682441.yaml) |
 | mapkit-loader-1078529095 | evidence_only | [mapkit-loader-1078529095.md](mapkit-loader-1078529095.md) | [mapkit-loader-1078529095.yaml](mapkit-loader-1078529095.yaml) |
-| metal-cpp-1260738999 | evidence_only | [metal-cpp-1260738999.md](metal-cpp-1260738999.md) | [metal-cpp-1260738999.yaml](metal-cpp-1260738999.yaml) |
+| metal-cpp-1260738999 | manual_reviewed | [metal-cpp-1260738999.md](metal-cpp-1260738999.md) | [metal-cpp-1260738999.yaml](metal-cpp-1260738999.yaml) |
 | music-feed-examples-827526295 | evidence_only | [music-feed-examples-827526295.md](music-feed-examples-827526295.md) | [music-feed-examples-827526295.yaml](music-feed-examples-827526295.yaml) |
 | openjdk-270758912 | evidence_only | [openjdk-270758912.md](openjdk-270758912.md) | [openjdk-270758912.yaml](openjdk-270758912.yaml) |
 | pass-builder-1260752166 | evidence_only | [pass-builder-1260752166.md](pass-builder-1260752166.md) | [pass-builder-1260752166.yaml](pass-builder-1260752166.yaml) |
 | password-manager-resources-248599368 | evidence_only | [password-manager-resources-248599368.md](password-manager-resources-248599368.md) | [password-manager-resources-248599368.yaml](password-manager-resources-248599368.yaml) |
 | pcc-vre-pir-service-1311217525 | evidence_only | [pcc-vre-pir-service-1311217525.md](pcc-vre-pir-service-1311217525.md) | [pcc-vre-pir-service-1311217525.yaml](pcc-vre-pir-service-1311217525.yaml) |
+| pfl-research-732198873 | evidence_only | [pfl-research-732198873.md](pfl-research-732198873.md) | [pfl-research-732198873.yaml](pfl-research-732198873.yaml) |
+| pir-service-example-820256432 | evidence_only | [pir-service-example-820256432.md](pir-service-example-820256432.md) | [pir-service-example-820256432.yaml](pir-service-example-820256432.yaml) |
+| pkl-745600812 | evidence_only | [pkl-745600812.md](pkl-745600812.md) | [pkl-745600812.yaml](pkl-745600812.yaml) |
+| pkl-evolution-775660175 | evidence_only | [pkl-evolution-775660175.md](pkl-evolution-775660175.md) | [pkl-evolution-775660175.yaml](pkl-evolution-775660175.yaml) |
+| pkl-go-745600827 | evidence_only | [pkl-go-745600827.md](pkl-go-745600827.md) | [pkl-go-745600827.yaml](pkl-go-745600827.yaml) |
+| pkl-go-examples-745600839 | evidence_only | [pkl-go-examples-745600839.md](pkl-go-examples-745600839.md) | [pkl-go-examples-745600839.yaml](pkl-go-examples-745600839.yaml) |
+| pkl-intellij-745600847 | evidence_only | [pkl-intellij-745600847.md](pkl-intellij-745600847.md) | [pkl-intellij-745600847.yaml](pkl-intellij-745600847.yaml) |
 | streamingsession-1159427075 | evidence_only | [streamingsession-1159427075.md](streamingsession-1159427075.md) | [streamingsession-1159427075.yaml](streamingsession-1159427075.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |

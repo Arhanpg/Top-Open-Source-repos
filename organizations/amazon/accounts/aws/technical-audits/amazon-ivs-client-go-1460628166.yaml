@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:26:28+00:00'
+evidence_fingerprint: 94d2efe6c407f4afec5af73c516cfda1281b019134a0b71b68cb06302fec1b07
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-ivs-client-go
+  repository_id: 1460628166
+  url: https://github.com/aws/amazon-ivs-client-go
+  description: Go bindings for the Amazon Interactive Video Service (IVS) client SDKs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T15:54:37Z'
+  stars: 0
+  readme_url: https://github.com/aws/amazon-ivs-client-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 741d2e0c25508723b3372a4b0cef2069ef2e1f31
+  manifest_paths:
+  - realtime/go.mod
+  source_files_inspected:
+  - realtime/audio.go
+  - realtime/audio_source.go
+  - realtime/audio_test.go
+  - realtime/capi_cgo_gen.go
+  repository_tree:
+    status: captured
+    sha: 37435e4af3ee2ffef7576d8a18de85c677599209
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Go bindings for the Amazon Interactive Video Service (IVS) client SDKs.
+  why_used: Go bindings for the Amazon Interactive Video Service (IVS) client SDKs
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: realtime/audio.go,
+    realtime/audio_source.go, realtime/audio_test.go, realtime/capi_cgo_gen.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-ivs-client-go/blob/main/README.md
+  path: README.md
+  blob_sha: 741d2e0c25508723b3372a4b0cef2069ef2e1f31
+  retrieved: true
+- type: manifest
+  path: realtime/go.mod
+  blob_sha: 06c6e029c8b9b364bdd319fb12a48c57429e8bc0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 115439
+- type: Git tree
+  status: captured
+  sha: 37435e4af3ee2ffef7576d8a18de85c677599209
+  truncated: false
+- type: source_file
+  path: realtime/audio.go
+  blob_sha: f7b07aeebd6ba7bf07497d576e1552fb4376779d
+  retrieved: true
+- type: source_file
+  path: realtime/audio_source.go
+  blob_sha: fbd411d7f8ca5c858ef5d940f2379c022d7a35ba
+  retrieved: true
+- type: source_file
+  path: realtime/audio_test.go
+  blob_sha: 99d16fcb2635ba14d4e2ad80adbeb01a97590a37
+  retrieved: true
+- type: source_file
+  path: realtime/capi_cgo_gen.go
+  blob_sha: 927400268f51dc79dba36399abde7d4bb8a6e6c4
+  retrieved: true

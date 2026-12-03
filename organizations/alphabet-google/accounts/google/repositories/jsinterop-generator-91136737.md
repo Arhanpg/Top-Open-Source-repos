@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:31:43+00:00
+- Captured: 2026-12-03T10:53:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,11 +49,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 367,749 |
-| Starlark | 42,748 |
-| JavaScript | 41,208 |
-| Shell | 13,569 |
-| Python | 3,042 |
+| Java | 388,389 |
+| JavaScript | 54,002 |
+| Starlark | 48,082 |
+| Shell | 14,266 |
+| Python | 4,898 |
 
 ## Build and dependency manifest paths
 
@@ -73,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 85
 - Forks at capture: 24
 - Last updated: 2026-11-12T07:59:37Z
-- Last pushed: 2026-11-23T17:57:01Z
+- Last pushed: 2026-11-26T06:57:22Z
 - Topics: closure, extern, gwt, j2cl, java, jsinterop
 
 ## Required manual review

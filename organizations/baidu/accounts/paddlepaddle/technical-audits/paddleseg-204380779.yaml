@@ -1,0 +1,161 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:28:13+00:00'
+evidence_fingerprint: 142180264a6df09b68659d4772aec121ba84995a35a3a75609e9fcb589392963
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleSeg
+  repository_id: 204380779
+  url: https://github.com/PaddlePaddle/PaddleSeg
+  description: Easy-to-use image segmentation library with awesome pre-trained model zoo, supporting wide-range
+    of practical tasks in Semantic Segmentation, Interactive Segmentation, Panoptic Segmentation, Image Matting,
+    3D Segmentation, etc.
+  default_branch: release/2.10
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-05T16:49:17Z'
+  stars: 9419
+  readme_url: https://github.com/PaddlePaddle/PaddleSeg/blob/release/2.10/README.md
+  readme_path: README.md
+  readme_sha: e8f014f6ffd25f0aa8def66981770b71841f39c9
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  - docs/requirements.txt
+  - EISeg/requirements.txt
+  - EISeg/setup.py
+  source_files_inspected:
+  - test_tipc/cpp/src/main.cpp
+  - deploy/fastdeploy/semantic_segmentation/serving/simple_serving/server.py
+  - deploy/web/example/index.ts
+  - EISeg/eiseg/__main__.py
+  repository_tree:
+    status: captured
+    sha: 70e6699b2253acae55546edc31c45d1ca20e94f8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: README_CN.md
+  why_used: Easy-to-use image segmentation library with awesome pre-trained model zoo, supporting wide-range of
+    practical tasks in Semantic Segmentation, Interactive Segmentation, Panoptic Segmentation, Image Matting, 3D
+    Segmentation, etc.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Java
+    - Shell
+    - C++
+    - Cuda
+    - CMake
+    - Cython
+    - C
+    - Jupyter Notebook
+    - JavaScript
+    - HTML
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - albumentations
+    - cython
+    - easydict
+    - filelock
+    - opencv-python
+    - paddleseg
+    - prettytable
+    - protobuf
+    - pyqt5
+    - pyyaml
+    - qtpy
+    - recommonmark
+    - requests
+    - scikit-image
+    - scikit-learn
+    - scipy
+    - sphinx
+    - sphinx-markdown-tables
+    - tqdm
+    - visualdl
+    - wget
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: test_tipc/cpp/src/main.cpp,
+    deploy/fastdeploy/semantic_segmentation/serving/simple_serving/server.py, deploy/web/example/index.ts, EISeg/eiseg/__main__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleSeg/blob/release/2.10/README.md
+  path: README.md
+  blob_sha: e8f014f6ffd25f0aa8def66981770b71841f39c9
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e4cc1b7c689d45e54352861a686a611646a6cf65
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 5a00ccfcedd31dd70d9058c8002e635eee37f4f6
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: ba5e62e8dda2b5848569b0f9805197e47ef75f8f
+  retrieved: true
+- type: manifest
+  path: EISeg/requirements.txt
+  blob_sha: e0319f2efc7b72623145f258519a6c10f3a8e1e8
+  retrieved: true
+- type: manifest
+  path: EISeg/setup.py
+  blob_sha: f2d0999eabade504475f6f3e2b59c4c15007a9c0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5662484
+    Java: 164910
+    Shell: 164220
+    C++: 109446
+    Cuda: 63100
+    CMake: 37049
+    Cython: 11440
+    C: 10484
+    Jupyter Notebook: 8143
+    JavaScript: 6959
+    HTML: 2167
+    TypeScript: 1200
+- type: Git tree
+  status: captured
+  sha: 70e6699b2253acae55546edc31c45d1ca20e94f8
+  truncated: false
+- type: source_file
+  path: test_tipc/cpp/src/main.cpp
+  blob_sha: 924ec3709a02af08d36dcccccd1bc5d243ef854b
+  retrieved: true
+- type: source_file
+  path: deploy/fastdeploy/semantic_segmentation/serving/simple_serving/server.py
+  blob_sha: 2ae2df09cc2de831dbec58562228eae57768f8a2
+  retrieved: true
+- type: source_file
+  path: deploy/web/example/index.ts
+  blob_sha: 7428d018d2d354ee21219affc7adb8cdf9ebb701
+  retrieved: true
+- type: source_file
+  path: EISeg/eiseg/__main__.py
+  blob_sha: 4ab26716fc2271399f48c75bd25e99a26271741c
+  retrieved: true

@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:22:03+00:00'
+evidence_fingerprint: 6b5f3e28028eb990e24c858bcbc1f9cf9f5ae3230d64c6dfe922945b5cebeb8c
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-iot-ml-security-system-raspberry-pi-demo
+  repository_id: 254294384
+  url: https://github.com/amazon-archives/aws-iot-ml-security-system-raspberry-pi-demo
+  description: null
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-27T16:23:14Z'
+  stars: 2
+  readme_url: https://github.com/amazon-archives/aws-iot-ml-security-system-raspberry-pi-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: faae9795798062aebc5308075ee75a181b5ce928
+  manifest_paths:
+  - PiCamera/requirements.txt
+  source_files_inspected:
+  - PiCamera/s3cam.py
+  repository_tree:
+    status: captured
+    sha: adce5759b06ef9c4ba56de5d669a70b1900eb7f1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Create a realtime face detection security system. Leveraging consumer hardware and AWS services you can
+    create a fully functioning security system to show authorized visitors in near real time.
+  why_used: Create a realtime face detection security system. Leveraging consumer hardware and AWS services you
+    can create a fully functioning security system to show authorized visitors in near real time.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - AWSIoTPythonSDK
+    - PyYAML
+    - certifi
+    - chardet
+    - futures
+    - idna
+    - requests
+    - tinys3
+    - urllib3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: PiCamera/s3cam.py'
+  setup_and_usage: []
+  limitations:
+  - 'aws-iot-ml-security-system-raspberry-pi-demo: Create a realtime face detection security system. Leveraging
+    consumer hardware and AWS services you can create a fully functioning security system to show authorized visitors
+    in near real time.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-iot-ml-security-system-raspberry-pi-demo/blob/master/README.md
+  path: README.md
+  blob_sha: faae9795798062aebc5308075ee75a181b5ce928
+  retrieved: true
+- type: manifest
+  path: PiCamera/requirements.txt
+  blob_sha: 70c515c05736da63de9051d59601ba836a5f3526
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2281
+- type: Git tree
+  status: captured
+  sha: adce5759b06ef9c4ba56de5d669a70b1900eb7f1
+  truncated: false
+- type: source_file
+  path: PiCamera/s3cam.py
+  blob_sha: 0c04724f2a2ec61fe85d52898cf00fecbc251869
+  retrieved: true

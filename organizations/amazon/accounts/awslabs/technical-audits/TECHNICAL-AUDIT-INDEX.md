@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-01T23:31:28+00:00
+Updated: 2026-12-03T14:48:21+00:00
 
 ## Status counts
 
-- evidence_only: 55
+- evidence_only: 62
 
 ## Repository dossiers
 
@@ -32,6 +32,13 @@ Updated: 2026-12-01T23:31:28+00:00
 | ai-ml-observability-reference-architecture-955058025 | evidence_only | [ai-ml-observability-reference-architecture-955058025.md](ai-ml-observability-reference-architecture-955058025.md) | [ai-ml-observability-reference-architecture-955058025.yaml](ai-ml-observability-reference-architecture-955058025.yaml) |
 | ai-on-eks-952578139 | evidence_only | [ai-on-eks-952578139.md](ai-on-eks-952578139.md) | [ai-on-eks-952578139.yaml](ai-on-eks-952578139.yaml) |
 | ai-on-eks-charts-1089726826 | evidence_only | [ai-on-eks-charts-1089726826.md](ai-on-eks-charts-1089726826.md) | [ai-on-eks-charts-1089726826.yaml](ai-on-eks-charts-1089726826.yaml) |
+| ai-on-sagemaker-hyperpod-1054241911 | evidence_only | [ai-on-sagemaker-hyperpod-1054241911.md](ai-on-sagemaker-hyperpod-1054241911.md) | [ai-on-sagemaker-hyperpod-1054241911.yaml](ai-on-sagemaker-hyperpod-1054241911.yaml) |
+| ai-powered-health-data-masking-200712181 | evidence_only | [ai-powered-health-data-masking-200712181.md](ai-powered-health-data-masking-200712181.md) | [ai-powered-health-data-masking-200712181.yaml](ai-powered-health-data-masking-200712181.yaml) |
+| ai-surrogate-models-in-engineering-on-aws-968488771 | evidence_only | [ai-surrogate-models-in-engineering-on-aws-968488771.md](ai-surrogate-models-in-engineering-on-aws-968488771.md) | [ai-surrogate-models-in-engineering-on-aws-968488771.yaml](ai-surrogate-models-in-engineering-on-aws-968488771.yaml) |
+| ai-video-super-resolution-419269620 | evidence_only | [ai-video-super-resolution-419269620.md](ai-video-super-resolution-419269620.md) | [ai-video-super-resolution-419269620.yaml](ai-video-super-resolution-419269620.yaml) |
+| aidlc-workflows-1096054771 | evidence_only | [aidlc-workflows-1096054771.md](aidlc-workflows-1096054771.md) | [aidlc-workflows-1096054771.yaml](aidlc-workflows-1096054771.yaml) |
+| aiops-modules-739004967 | evidence_only | [aiops-modules-739004967.md](aiops-modules-739004967.md) | [aiops-modules-739004967.yaml](aiops-modules-739004967.yaml) |
+| amazon-accessible-rl-sdk-526043695 | evidence_only | [amazon-accessible-rl-sdk-526043695.md](amazon-accessible-rl-sdk-526043695.md) | [amazon-accessible-rl-sdk-526043695.yaml](amazon-accessible-rl-sdk-526043695.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |

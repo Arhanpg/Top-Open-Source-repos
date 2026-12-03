@@ -1,10 +1,10 @@
 # Technical audits — cdklabs
 
-Updated: 2026-12-01T23:31:25+00:00
+Updated: 2026-12-03T14:48:17+00:00
 
 ## Status counts
 
-- evidence_only: 48
+- evidence_only: 55
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -59,4 +59,11 @@ Updated: 2026-12-01T23:31:25+00:00
 | cdk-drift-monitor-366375156 | evidence_only | [cdk-drift-monitor-366375156.md](cdk-drift-monitor-366375156.md) | [cdk-drift-monitor-366375156.yaml](cdk-drift-monitor-366375156.yaml) |
 | cdk-dynamo-table-viewer-153631465 | evidence_only | [cdk-dynamo-table-viewer-153631465.md](cdk-dynamo-table-viewer-153631465.md) | [cdk-dynamo-table-viewer-153631465.yaml](cdk-dynamo-table-viewer-153631465.yaml) |
 | cdk-dynamo-table-viewer-go-526535883 | evidence_only | [cdk-dynamo-table-viewer-go-526535883.md](cdk-dynamo-table-viewer-go-526535883.md) | [cdk-dynamo-table-viewer-go-526535883.yaml](cdk-dynamo-table-viewer-go-526535883.yaml) |
+| cdk-ecr-deployment-357544887 | evidence_only | [cdk-ecr-deployment-357544887.md](cdk-ecr-deployment-357544887.md) | [cdk-ecr-deployment-357544887.yaml](cdk-ecr-deployment-357544887.yaml) |
+| cdk-ecr-deployment-go-654160239 | evidence_only | [cdk-ecr-deployment-go-654160239.md](cdk-ecr-deployment-go-654160239.md) | [cdk-ecr-deployment-go-654160239.yaml](cdk-ecr-deployment-go-654160239.yaml) |
+| cdk-ecs-codedeploy-569454594 | evidence_only | [cdk-ecs-codedeploy-569454594.md](cdk-ecs-codedeploy-569454594.md) | [cdk-ecs-codedeploy-569454594.yaml](cdk-ecs-codedeploy-569454594.yaml) |
+| cdk-ecs-codedeploy-go-577943851 | evidence_only | [cdk-ecs-codedeploy-go-577943851.md](cdk-ecs-codedeploy-go-577943851.md) | [cdk-ecs-codedeploy-go-577943851.yaml](cdk-ecs-codedeploy-go-577943851.yaml) |
+| cdk-ecs-service-extensions-479406988 | evidence_only | [cdk-ecs-service-extensions-479406988.md](cdk-ecs-service-extensions-479406988.md) | [cdk-ecs-service-extensions-479406988.yaml](cdk-ecs-service-extensions-479406988.yaml) |
+| cdk-ecs-service-extensions-go-584998825 | evidence_only | [cdk-ecs-service-extensions-go-584998825.md](cdk-ecs-service-extensions-go-584998825.md) | [cdk-ecs-service-extensions-go-584998825.yaml](cdk-ecs-service-extensions-go-584998825.yaml) |
+| cdk-enterprise-iac-522550800 | evidence_only | [cdk-enterprise-iac-522550800.md](cdk-enterprise-iac-522550800.md) | [cdk-enterprise-iac-522550800.yaml](cdk-enterprise-iac-522550800.yaml) |
 | github-744758625 | insufficient_evidence | [github-744758625.md](github-744758625.md) | [github-744758625.yaml](github-744758625.yaml) |

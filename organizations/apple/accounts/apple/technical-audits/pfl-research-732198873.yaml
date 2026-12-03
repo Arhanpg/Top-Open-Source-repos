@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:23:40+00:00'
+evidence_fingerprint: e74f87159467d9efff47c3a9bed506d8b0a3866b3af36050e31a5db2e68ef867
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/pfl-research
+  repository_id: 732198873
+  url: https://github.com/apple/pfl-research
+  description: Simulation framework for accelerating research in Private Federated Learning
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-29T22:14:14Z'
+  stars: 357
+  readme_url: https://github.com/apple/pfl-research/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 5020d785eef46d872d3c4f2a5432eaae5addd98e
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - pyproject.toml
+  - benchmarks/pyproject.toml
+  - docs/Makefile
+  source_files_inspected:
+  - publications/pfl/fedml/cifar10/main.py
+  - publications/pfl/flower/cifar10/main.py
+  - publications/pfl/tff/cifar10/main.py
+  repository_tree:
+    status: captured
+    sha: 6d399fa7d75e20cc34fe3509db28a2364a0c8170
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Documentation website:** https://apple.github.io/pfl-research'
+  why_used: Simulation framework for accelerating research in Private Federated Learning
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - awscli
+    - datasets
+    - dp-accounting
+    - h5py
+    - mlx
+    - multiprocess
+    - numpy
+    - packaging
+    - pfl
+    - pillow
+    - prv-accountant
+    - scikit-learn
+    - scipy
+    - tensorflow
+    - tensorflow-probability
+    - torch
+    - torchvision
+    - tqdm
+    - werkzeug
+    - wheel
+    - xgboost
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: publications/pfl/fedml/cifar10/main.py,
+    publications/pfl/flower/cifar10/main.py, publications/pfl/tff/cifar10/main.py, benchmarks/dataset/__init__.py'
+  setup_and_usage:
+  - 'Installation: Installation instructions can be found here.'
+  - 'Installation: pfl is available on PyPI and a full installation be done with pip:'
+  - 'Installation: pip install ''pfl[tf,pytorch,trees]'''
+  - 'Getting started - tutorial notebooks: To try out pfl immediately without installation, we provide several colab
+    notebooks for learning the different components in pfl hands-on.'
+  - 'Getting started - tutorial notebooks: * [](https://colab.research.google.com/github/apple/pfl-research/blob/develop/tutorials/Introduction%20to%20Federated%20Learning%20with%20CIFAR10%20and%20TensorFlow.ipynb)
+    Introduction to Federated Learning with CIFAR10 and TensorFlow.'
+  - 'Getting started - tutorial notebooks: * [](https://colab.research.google.com/github/apple/pfl-research/blob/develop/tutorials/Introduction%20to%20PFL%20research%20with%20FLAIR.ipynb)
+    Introduction to PFL research with FLAIR and PyTorch.'
+  - 'Getting started - tutorial notebooks: * [](https://colab.research.google.com/github/apple/pfl-research/blob/develop/tutorials/Introduction%20to%20Differential%20Privacy%20with%20Federated%20Learning.ipynb)
+    Introduction to Differential Privacy (DP) with Federated Learning.'
+  - 'Getting started - tutorial notebooks: * [](https://colab.research.google.com/github/apple/pfl-research/blob/develop/tutorials/Creating%20Federated%20Dataset%20for%20PFL%20Experiment.ipynb)
+    Creating Federated Dataset for PFL Experiment.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/pfl-research/blob/develop/README.md
+  path: README.md
+  blob_sha: 5020d785eef46d872d3c4f2a5432eaae5addd98e
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f8fdffb0ba91372ec8aa9ab79284023461257a22
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 474c42f1b816a01dd84ec8acddc0563fab9f4583
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 13216db3e40cbbf370f9d2e6cf948cb978c53eb8
+  retrieved: true
+- type: manifest
+  path: benchmarks/pyproject.toml
+  blob_sha: 08209a8b3b21cb1dc29a8025bebfff7bca6743f9
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 2106229
+    Python: 1788404
+    Shell: 7478
+    Dockerfile: 2575
+    Makefile: 1478
+- type: Git tree
+  status: captured
+  sha: 6d399fa7d75e20cc34fe3509db28a2364a0c8170
+  truncated: false
+- type: source_file
+  path: publications/pfl/fedml/cifar10/main.py
+  blob_sha: aa432a55edd26d181813e95c007199a710a8139a
+  retrieved: true
+- type: source_file
+  path: publications/pfl/flower/cifar10/main.py
+  blob_sha: 95442fed6ad1a844163aefaaf68f3d8b8397e0bd
+  retrieved: true
+- type: source_file
+  path: publications/pfl/tff/cifar10/main.py
+  blob_sha: 2f94aee3b65354058fc3bff8570da9a61fbabeac
+  retrieved: true
+- type: source_file
+  path: benchmarks/dataset/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

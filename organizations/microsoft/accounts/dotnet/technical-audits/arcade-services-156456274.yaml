@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:44:24+00:00'
+evidence_fingerprint: 4a218b0d0cf154db4a183fdc654aa1f37ba5afaca7850b9cb9a9b4efacb29250
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/arcade-services
+  repository_id: 156456274
+  url: https://github.com/dotnet/arcade-services
+  description: Home to .NET's dependency flow system & tooling
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T08:49:43Z'
+  stars: 87
+  readme_url: https://github.com/dotnet/arcade-services/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 75a86bf1625f961d6746be433aa206e4a5ff9b78
+  manifest_paths:
+  - src/ProductConstructionService/ProductConstructionService.Api/Dockerfile
+  source_files_inspected:
+  - src/Maestro/Maestro.Common/BuildUrlUtils.cs
+  - src/Maestro/Maestro.Common/CompactConsoleLoggerFormatter.cs
+  - src/Maestro/Maestro.Common/ConfigurationExtension.cs
+  - src/Maestro/Maestro.Common/GitRepoUrlUtils.cs
+  repository_tree:
+    status: captured
+    sha: 1080423fe06419c4bba7c9e9c80bdf134b014946
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo is home of the services that help us construct .NET. Mainly, you can find the **Product Construction
+    Service** (previously *Maestro*) dependency flow system and the Darc CLI tool.
+  why_used: Home to .NET's dependency flow system & tooling
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - HTML
+    - Shell
+    - Bicep
+    - Python
+    - CMake
+    - CSS
+    - Dockerfile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Maestro/Maestro.Common/BuildUrlUtils.cs,
+    src/Maestro/Maestro.Common/CompactConsoleLoggerFormatter.cs, src/Maestro/Maestro.Common/ConfigurationExtension.cs,
+    src/Maestro/Maestro.Common/GitRepoUrlUtils.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/arcade-services/blob/main/README.md
+  path: README.md
+  blob_sha: 75a86bf1625f961d6746be433aa206e4a5ff9b78
+  retrieved: true
+- type: manifest
+  path: src/ProductConstructionService/ProductConstructionService.Api/Dockerfile
+  blob_sha: f4bdca1766dc9f5520d7a8a605eff418e33f792a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 5241967
+    PowerShell: 238141
+    HTML: 158200
+    Shell: 157996
+    Bicep: 57750
+    Python: 17004
+    CMake: 15510
+    CSS: 6696
+    Dockerfile: 5486
+    Batchfile: 892
+- type: Git tree
+  status: captured
+  sha: 1080423fe06419c4bba7c9e9c80bdf134b014946
+  truncated: false
+- type: source_file
+  path: src/Maestro/Maestro.Common/BuildUrlUtils.cs
+  blob_sha: 7e114d36f730cdaa2c2ed37ee52c8ec828c4b1e4
+  retrieved: true
+- type: source_file
+  path: src/Maestro/Maestro.Common/CompactConsoleLoggerFormatter.cs
+  blob_sha: ebcd5e2a22df60ec801ff68cb7eb5ec8b463f832
+  retrieved: true
+- type: source_file
+  path: src/Maestro/Maestro.Common/ConfigurationExtension.cs
+  blob_sha: 27455a2138b24ba5f4c36cdfb8af4b950f88fa48
+  retrieved: true
+- type: source_file
+  path: src/Maestro/Maestro.Common/GitRepoUrlUtils.cs
+  blob_sha: 2c6f99f149c17c903998b2a320a5147899412043
+  retrieved: true

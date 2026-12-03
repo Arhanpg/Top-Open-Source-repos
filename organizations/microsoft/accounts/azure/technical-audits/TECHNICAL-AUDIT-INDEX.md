@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-01T23:31:21+00:00
+Updated: 2026-12-03T14:48:20+00:00
 
 ## Status counts
 
-- evidence_only: 61
+- evidence_only: 66
 
 ## Repository dossiers
 
@@ -69,5 +69,10 @@ Updated: 2026-12-01T23:31:21+00:00
 | aro-tools-899771273 | evidence_only | [aro-tools-899771273.md](aro-tools-899771273.md) | [aro-tools-899771273.yaml](aro-tools-899771273.yaml) |
 | aropbmmpubsec-421061849 | evidence_only | [aropbmmpubsec-421061849.md](aropbmmpubsec-421061849.md) | [aropbmmpubsec-421061849.yaml](aropbmmpubsec-421061849.yaml) |
 | asc-go-libs-408366494 | evidence_only | [asc-go-libs-408366494.md](asc-go-libs-408366494.md) | [asc-go-libs-408366494.yaml](asc-go-libs-408366494.yaml) |
+| ase-automation-for-ap5gc-742141381 | evidence_only | [ase-automation-for-ap5gc-742141381.md](ase-automation-for-ap5gc-742141381.md) | [ase-automation-for-ap5gc-742141381.yaml](ase-automation-for-ap5gc-742141381.yaml) |
+| asemigrationhelper-881263507 | evidence_only | [asemigrationhelper-881263507.md](asemigrationhelper-881263507.md) | [asemigrationhelper-881263507.yaml](asemigrationhelper-881263507.yaml) |
+| avdsessionhostreplacer-741428486 | evidence_only | [avdsessionhostreplacer-741428486.md](avdsessionhostreplacer-741428486.md) | [avdsessionhostreplacer-741428486.yaml](avdsessionhostreplacer-741428486.yaml) |
+| aznfs-mount-582305699 | evidence_only | [aznfs-mount-582305699.md](aznfs-mount-582305699.md) | [aznfs-mount-582305699.yaml](aznfs-mount-582305699.yaml) |
+| azsmb-mount-1365298701 | evidence_only | [azsmb-mount-1365298701.md](azsmb-mount-1365298701.md) | [azsmb-mount-1365298701.yaml](azsmb-mount-1365298701.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

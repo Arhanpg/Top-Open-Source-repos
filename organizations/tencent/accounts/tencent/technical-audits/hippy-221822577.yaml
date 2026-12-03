@@ -1,0 +1,167 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:41:53+00:00'
+evidence_fingerprint: 1874e8dedc93c476b5deda1a38ab6c6c71ad3d6964c60a2e089120a4a9ec5d38
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Hippy
+  repository_id: 221822577
+  url: https://github.com/Tencent/Hippy
+  description: Hippy is designed to easily build cross-platform dynamic apps. 👏
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T03:43:07Z'
+  stars: 8556
+  readme_url: https://github.com/Tencent/Hippy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b7f82f06a49ff1407dc112ee40551993457c001b
+  manifest_paths:
+  - build.gradle
+  - package.json
+  - dom/CMakeLists.txt
+  - devtools/devtools-backend/CMakeLists.txt
+  - devtools/devtools-integration/CMakeLists.txt
+  - dom/tests/CMakeLists.txt
+  source_files_inspected:
+  - driver/js/packages/hippy-react-web/src/index.ts
+  - driver/js/packages/hippy-react-web/src/modules/use-responder-events/index.ts
+  - driver/js/packages/hippy-react-web/src/types/index.ts
+  - driver/js/packages/hippy-react-web/src/utils/index.ts
+  repository_tree:
+    status: captured
+    sha: f08c5c673ead91c6920bf1b90345d1dab990a941
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Homepage
+  why_used: Hippy is designed to easily build cross-platform dynamic apps. 👏
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Java
+    - TypeScript
+    - Dart
+    - Objective-C
+    - Objective-C++
+    - JavaScript
+    - Vue
+    - CMake
+    - Kotlin
+    - Python
+    - C
+    - Ruby
+    - HTML
+    - Shell
+    - Swift
+    - EJS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@commitlint/lint'
+    - '@commitlint/prompt-cli'
+    - ansi-regex
+    - commitlint-plugin-function-rules
+    - docsify-cli
+    - husky
+    - is-ci
+    - markdown-it
+    - markdownlint-cli
+    - marked
+    - minimist
+    - prismjs
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: driver/js/packages/hippy-react-web/src/index.ts,
+    driver/js/packages/hippy-react-web/src/modules/use-responder-events/index.ts, driver/js/packages/hippy-react-web/src/types/index.ts,
+    driver/js/packages/hippy-react-web/src/utils/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Hippy Cross Platform Framework: [](https://github.com/Tencent/Hippy/blob/master/LICENSE) [](https://github.com/Tencent/Hippy/pulls)
+    [](https://github.com/Tencent/Hippy/actions) [](https://codecov.io/gh/Tencent/Hippy) [](https://github.com/Tencent/Hippy/releases)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Hippy/blob/main/README.md
+  path: README.md
+  blob_sha: b7f82f06a49ff1407dc112ee40551993457c001b
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: cc8819983d125971bda2c2c302bc34f1a6d47207
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 6314b71cc34bb64b95cf6a764428c25f548fa35d
+  retrieved: true
+- type: manifest
+  path: dom/CMakeLists.txt
+  blob_sha: af4d0ebcb071bfa2d3ec7f4bc536e0f94289660e
+  retrieved: true
+- type: manifest
+  path: devtools/devtools-backend/CMakeLists.txt
+  blob_sha: b9154ef88e42a89986407896bf90fb726c4e2831
+  retrieved: true
+- type: manifest
+  path: devtools/devtools-integration/CMakeLists.txt
+  blob_sha: 32c7b6dfdc01008af708dc623d503405150ad601
+  retrieved: true
+- type: manifest
+  path: dom/tests/CMakeLists.txt
+  blob_sha: 055eb285da9f21b948cbcad6f7abff9bc58d1d86
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 4401003
+    Java: 2313121
+    TypeScript: 1686907
+    Dart: 1131699
+    Objective-C: 1121613
+    Objective-C++: 924618
+    JavaScript: 766574
+    Vue: 446454
+    CMake: 213117
+    Kotlin: 65659
+    Python: 23795
+    C: 23434
+    Ruby: 18842
+    HTML: 5586
+    Shell: 5271
+    Swift: 2300
+    EJS: 1717
+    Dockerfile: 1634
+- type: Git tree
+  status: captured
+  sha: f08c5c673ead91c6920bf1b90345d1dab990a941
+  truncated: false
+- type: source_file
+  path: driver/js/packages/hippy-react-web/src/index.ts
+  blob_sha: dc92f9e1501acc44a0d9d062cfc2aa938b983651
+  retrieved: true
+- type: source_file
+  path: driver/js/packages/hippy-react-web/src/modules/use-responder-events/index.ts
+  blob_sha: 80a614b71b2d46340edf96a975c80a5f8cb28b44
+  retrieved: true
+- type: source_file
+  path: driver/js/packages/hippy-react-web/src/types/index.ts
+  blob_sha: 2c669bdd5551d8682be918e856a472fdba6d6756
+  retrieved: true
+- type: source_file
+  path: driver/js/packages/hippy-react-web/src/utils/index.ts
+  blob_sha: 7066f4e46b981175c65d66804168774ef4493a5a
+  retrieved: true

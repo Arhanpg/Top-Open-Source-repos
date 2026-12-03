@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:43:03+00:00'
+evidence_fingerprint: 862a66353b08fc70c056680005eaf648996706b2de8a328d4f9c420a77786b97
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-duo-mfa
+  repository_id: 164793761
+  url: https://github.com/aws-quickstart/quickstart-duo-mfa
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:49:50Z'
+  stars: 4
+  readme_url: https://github.com/aws-quickstart/quickstart-duo-mfa/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e935c59fdad7bd6456e023770b401ef1e5a0da10
+  manifest_paths:
+  - scripts/source/docker/Dockerfile
+  source_files_inspected:
+  - functions/source/lambda_function.py
+  - scripts/source/docker/run_duo.sh
+  repository_tree:
+    status: captured
+    sha: 4cec2d892eb213416631e6622316c5fd36085568
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: functions/source/lambda_function.py,
+    scripts/source/docker/run_duo.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-duo-mfa/blob/main/README.md
+  path: README.md
+  blob_sha: e935c59fdad7bd6456e023770b401ef1e5a0da10
+  retrieved: true
+- type: manifest
+  path: scripts/source/docker/Dockerfile
+  blob_sha: bf4cf7d53b7d304c6013580992caf1e641c00861
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6286
+    Shell: 1498
+    Dockerfile: 847
+- type: Git tree
+  status: captured
+  sha: 4cec2d892eb213416631e6622316c5fd36085568
+  truncated: false
+- type: source_file
+  path: functions/source/lambda_function.py
+  blob_sha: d6d509950a364cd8953f99432da5a149a90257ba
+  retrieved: true
+- type: source_file
+  path: scripts/source/docker/run_duo.sh
+  blob_sha: 9f6ed559d6102b894d1db8003ae279b435abc7a5
+  retrieved: true

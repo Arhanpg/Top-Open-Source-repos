@@ -1,29 +1,30 @@
 # Technical audits — google
 
-Updated: 2026-12-01T23:31:27+00:00
+Updated: 2026-12-03T14:48:18+00:00
 
 ## Status counts
 
-- evidence_only: 72
+- evidence_only: 69
+- manual_reviewed: 8
 
 ## Repository dossiers
 
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
 | 0x0g-2018-badge-143044068 | evidence_only | [0x0g-2018-badge-143044068.md](0x0g-2018-badge-143044068.md) | [0x0g-2018-badge-143044068.yaml](0x0g-2018-badge-143044068.yaml) |
-| accessibility-test-framework-for-android-42338931 | evidence_only | [accessibility-test-framework-for-android-42338931.md](accessibility-test-framework-for-android-42338931.md) | [accessibility-test-framework-for-android-42338931.yaml](accessibility-test-framework-for-android-42338931.yaml) |
+| accessibility-test-framework-for-android-42338931 | manual_reviewed | [accessibility-test-framework-for-android-42338931.md](accessibility-test-framework-for-android-42338931.md) | [accessibility-test-framework-for-android-42338931.yaml](accessibility-test-framework-for-android-42338931.yaml) |
 | aeux-92198563 | evidence_only | [aeux-92198563.md](aeux-92198563.md) | [aeux-92198563.yaml](aeux-92198563.yaml) |
 | afl-198869255 | evidence_only | [afl-198869255.md](afl-198869255.md) | [afl-198869255.yaml](afl-198869255.yaml) |
 | allstar-460600860 | evidence_only | [allstar-460600860.md](allstar-460600860.md) | [allstar-460600860.yaml](allstar-460600860.yaml) |
-| androidforegroundcompat-214567896 | evidence_only | [androidforegroundcompat-214567896.md](androidforegroundcompat-214567896.md) | [androidforegroundcompat-214567896.yaml](androidforegroundcompat-214567896.yaml) |
+| androidforegroundcompat-214567896 | manual_reviewed | [androidforegroundcompat-214567896.md](androidforegroundcompat-214567896.md) | [androidforegroundcompat-214567896.yaml](androidforegroundcompat-214567896.yaml) |
 | appspeedindex-27512198 | evidence_only | [appspeedindex-27512198.md](appspeedindex-27512198.md) | [appspeedindex-27512198.yaml](appspeedindex-27512198.yaml) |
 | appupdatetrackerlib-51965847 | evidence_only | [appupdatetrackerlib-51965847.md](appupdatetrackerlib-51965847.md) | [appupdatetrackerlib-51965847.yaml](appupdatetrackerlib-51965847.yaml) |
 | arc-gen-920759800 | evidence_only | [arc-gen-920759800.md](arc-gen-920759800.md) | [arc-gen-920759800.yaml](arc-gen-920759800.yaml) |
-| begin-dataset-372906577 | evidence_only | [begin-dataset-372906577.md](begin-dataset-372906577.md) | [begin-dataset-372906577.yaml](begin-dataset-372906577.yaml) |
-| big-bench-330044683 | evidence_only | [big-bench-330044683.md](big-bench-330044683.md) | [big-bench-330044683.yaml](big-bench-330044683.yaml) |
+| begin-dataset-372906577 | manual_reviewed | [begin-dataset-372906577.md](begin-dataset-372906577.md) | [begin-dataset-372906577.yaml](begin-dataset-372906577.yaml) |
+| big-bench-330044683 | manual_reviewed | [big-bench-330044683.md](big-bench-330044683.md) | [big-bench-330044683.yaml](big-bench-330044683.yaml) |
 | bucketserver-151745332 | evidence_only | [bucketserver-151745332.md](bucketserver-151745332.md) | [bucketserver-151745332.yaml](bucketserver-151745332.yaml) |
 | callbuilder-33280870 | evidence_only | [callbuilder-33280870.md](callbuilder-33280870.md) | [callbuilder-33280870.yaml](callbuilder-33280870.yaml) |
-| causalimpact-22765467 | evidence_only | [causalimpact-22765467.md](causalimpact-22765467.md) | [causalimpact-22765467.yaml](causalimpact-22765467.yaml) |
+| causalimpact-22765467 | manual_reviewed | [causalimpact-22765467.md](causalimpact-22765467.md) | [causalimpact-22765467.yaml](causalimpact-22765467.yaml) |
 | cfu-playground-346151420 | evidence_only | [cfu-playground-346151420.md](cfu-playground-346151420.md) | [cfu-playground-346151420.yaml](cfu-playground-346151420.yaml) |
 | channelplate-5511393 | evidence_only | [channelplate-5511393.md](channelplate-5511393.md) | [channelplate-5511393.yaml](channelplate-5511393.yaml) |
 | chrome-docs-41880252 | evidence_only | [chrome-docs-41880252.md](chrome-docs-41880252.md) | [chrome-docs-41880252.yaml](chrome-docs-41880252.yaml) |
@@ -41,7 +42,7 @@ Updated: 2026-12-01T23:31:27+00:00
 | earlgrey-51094210 | evidence_only | [earlgrey-51094210.md](earlgrey-51094210.md) | [earlgrey-51094210.yaml](earlgrey-51094210.yaml) |
 | etwtopprof-267113923 | evidence_only | [etwtopprof-267113923.md](etwtopprof-267113923.md) | [etwtopprof-267113923.yaml](etwtopprof-267113923.yaml) |
 | exegesis-76657412 | evidence_only | [exegesis-76657412.md](exegesis-76657412.md) | [exegesis-76657412.yaml](exegesis-76657412.yaml) |
-| exoplayer-20818126 | evidence_only | [exoplayer-20818126.md](exoplayer-20818126.md) | [exoplayer-20818126.yaml](exoplayer-20818126.yaml) |
+| exoplayer-20818126 | manual_reviewed | [exoplayer-20818126.md](exoplayer-20818126.md) | [exoplayer-20818126.yaml](exoplayer-20818126.yaml) |
 | fakemaker-16993072 | evidence_only | [fakemaker-16993072.md](fakemaker-16993072.md) | [fakemaker-16993072.yaml](fakemaker-16993072.yaml) |
 | fluidnet-74393827 | evidence_only | [fluidnet-74393827.md](fluidnet-74393827.md) | [fluidnet-74393827.yaml](fluidnet-74393827.yaml) |
 | gcp-deployment-scripts-for-pi-core-335070914 | evidence_only | [gcp-deployment-scripts-for-pi-core-335070914.md](gcp-deployment-scripts-for-pi-core-335070914.md) | [gcp-deployment-scripts-for-pi-core-335070914.yaml](gcp-deployment-scripts-for-pi-core-335070914.yaml) |
@@ -64,9 +65,9 @@ Updated: 2026-12-01T23:31:27+00:00
 | idlewakeups-444133310 | evidence_only | [idlewakeups-444133310.md](idlewakeups-444133310.md) | [idlewakeups-444133310.yaml](idlewakeups-444133310.yaml) |
 | idris-dev-23174117 | evidence_only | [idris-dev-23174117.md](idris-dev-23174117.md) | [idris-dev-23174117.yaml](idris-dev-23174117.yaml) |
 | inspire-1331017034 | evidence_only | [inspire-1331017034.md](inspire-1331017034.md) | [inspire-1331017034.yaml](inspire-1331017034.yaml) |
-| jacquardsdkandroid-363991019 | evidence_only | [jacquardsdkandroid-363991019.md](jacquardsdkandroid-363991019.md) | [jacquardsdkandroid-363991019.yaml](jacquardsdkandroid-363991019.yaml) |
+| jacquardsdkandroid-363991019 | manual_reviewed | [jacquardsdkandroid-363991019.md](jacquardsdkandroid-363991019.md) | [jacquardsdkandroid-363991019.yaml](jacquardsdkandroid-363991019.yaml) |
 | jacquardsdkios-363991006 | evidence_only | [jacquardsdkios-363991006.md](jacquardsdkios-363991006.md) | [jacquardsdkios-363991006.yaml](jacquardsdkios-363991006.yaml) |
-| kotlin-firviewer-336363036 | evidence_only | [kotlin-firviewer-336363036.md](kotlin-firviewer-336363036.md) | [kotlin-firviewer-336363036.yaml](kotlin-firviewer-336363036.yaml) |
+| kotlin-firviewer-336363036 | manual_reviewed | [kotlin-firviewer-336363036.md](kotlin-firviewer-336363036.md) | [kotlin-firviewer-336363036.yaml](kotlin-firviewer-336363036.yaml) |
 | legilimency-105667838 | evidence_only | [legilimency-105667838.md](legilimency-105667838.md) | [legilimency-105667838.yaml](legilimency-105667838.yaml) |
 | liquidfunpaint-20580961 | evidence_only | [liquidfunpaint-20580961.md](liquidfunpaint-20580961.md) | [liquidfunpaint-20580961.yaml](liquidfunpaint-20580961.yaml) |
 | llpatch-397345350 | evidence_only | [llpatch-397345350.md](llpatch-397345350.md) | [llpatch-397345350.yaml](llpatch-397345350.yaml) |
@@ -82,3 +83,8 @@ Updated: 2026-12-01T23:31:27+00:00
 | opensk-228682115 | evidence_only | [opensk-228682115.md](opensk-228682115.md) | [opensk-228682115.yaml](opensk-228682115.yaml) |
 | orfconverter-48065366 | evidence_only | [orfconverter-48065366.md](orfconverter-48065366.md) | [orfconverter-48065366.yaml](orfconverter-48065366.yaml) |
 | pint-377875647 | evidence_only | [pint-377875647.md](pint-377875647.md) | [pint-377875647.yaml](pint-377875647.yaml) |
+| ps3controllerautosleep-45580744 | evidence_only | [ps3controllerautosleep-45580744.md](ps3controllerautosleep-45580744.md) | [ps3controllerautosleep-45580744.yaml](ps3controllerautosleep-45580744.yaml) |
+| rb-modulation-846783309 | evidence_only | [rb-modulation-846783309.md](rb-modulation-846783309.md) | [rb-modulation-846783309.yaml](rb-modulation-846783309.yaml) |
+| reaper-28365309 | evidence_only | [reaper-28365309.md](reaper-28365309.md) | [reaper-28365309.yaml](reaper-28365309.yaml) |
+| red-98235819 | evidence_only | [red-98235819.md](red-98235819.md) | [red-98235819.yaml](red-98235819.yaml) |
+| refaster-17068340 | evidence_only | [refaster-17068340.md](refaster-17068340.md) | [refaster-17068340.yaml](refaster-17068340.yaml) |

@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:33:52+00:00'
+evidence_fingerprint: af48198c5d470f0999f1fe438d3533b85c4dfc772d907b2edfdbde3105970134
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/HaploVLM
+  repository_id: 947000460
+  url: https://github.com/Tencent/HaploVLM
+  description: ICML2025
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-28T11:02:07Z'
+  stars: 62
+  readme_url: https://github.com/Tencent/HaploVLM/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1e55ac6b817b06051345624105b7c9334a22eb8e
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - haploomni/requirements.txt
+  - haploomni/setup.py
+  source_files_inspected:
+  - demo.py
+  - haplo/__init__.py
+  - haplo/model/__init__.py
+  - haplo/model/haplo/__init__.py
+  repository_tree:
+    status: captured
+    sha: 6cb4d2a7f82c62d1964083810fffd7e270c9c06b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: HaploVL is a multimodal understanding foundation model that delivers comprehensive cross-modal understanding
+    capabilities for text, images, and video inputs through a single transformer architecture.
+  why_used: ICML2025
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - av
+    - gradio
+    - pyav
+    - torch
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demo.py, haplo/__init__.py,
+    haplo/model/__init__.py, haplo/model/haplo/__init__.py'
+  setup_and_usage:
+  - 'Quick Start: from haplo import HaploProcessor, HaploForConditionalGeneration'
+  - 'Quick Start: processor = HaploProcessor.from_pretrained(''stevengrove/Haplo-7B-Pro'')'
+  - 'Quick Start: model = HaploForConditionalGeneration.from_pretrained('
+  - 'Quick Start: ''stevengrove/Haplo-7B-Pro'','
+  - 'Quick Start: torch_dtype=torch.bfloat16'
+  - 'Quick Start: {''role'': ''user'', ''content'': ['
+  - 'Quick Start: {''type'': ''text'', ''text'': ''Describe this image.''},'
+  - 'Quick Start: {''type'': ''image'', ''path'': ''assets/example-image.png''}'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/HaploVLM/blob/main/README.md
+  path: README.md
+  blob_sha: 1e55ac6b817b06051345624105b7c9334a22eb8e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7c1fb96253f87e6cf92599daae17f61374ff9e40
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 4a3e78c1a98a9cfb6067f9ff193ae571a7f48867
+  retrieved: true
+- type: manifest
+  path: haploomni/requirements.txt
+  blob_sha: 863785a4403e61e6239f6683cc814257f330ba76
+  retrieved: true
+- type: manifest
+  path: haploomni/setup.py
+  blob_sha: 8bdba053fdbe22b4b4a4e1fc2bc56db8a3e0c068
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 327945
+- type: Git tree
+  status: captured
+  sha: 6cb4d2a7f82c62d1964083810fffd7e270c9c06b
+  truncated: false
+- type: source_file
+  path: demo.py
+  blob_sha: 5962a3bd3b5d4b5ead09215051370ba975229241
+  retrieved: true
+- type: source_file
+  path: haplo/__init__.py
+  blob_sha: e09e6eabf84b9fd9a2624c5c2aececb7d336b07a
+  retrieved: true
+- type: source_file
+  path: haplo/model/__init__.py
+  blob_sha: 8e771afa630446f24051868fe6eca118b06e8013
+  retrieved: true
+- type: source_file
+  path: haplo/model/haplo/__init__.py
+  blob_sha: 22dab3358c3145662aa381a0cbc67c8213b68f60
+  retrieved: true

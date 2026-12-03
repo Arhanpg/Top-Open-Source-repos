@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:40:55+00:00'
+evidence_fingerprint: 3961f95056ddf3b34f14269d0b096169e69292279d0f4f9f3578d70a4853a6ff
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/topic_based_ros2_control
+  repository_id: 1062167252
+  url: https://github.com/NVIDIA-ISAAC-ROS/topic_based_ros2_control
+  description: ros2_control hardware interface that uses topics to command the robot and publish its state
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-09-03T22:36:50Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/topic_based_ros2_control/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 793d884cc87a49c9e82db6d23df1d534450bb9bf
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  source_files_inspected:
+  - src/topic_based_system.cpp
+  - include/topic_based_ros2_control/topic_based_system.hpp
+  repository_tree:
+    status: captured
+    sha: 95cea6656c65c806dd127aad28ad6c71ac34c623
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Description: This is a ROS 2 package for integrating the ros2_control with any system that uses topics
+    to command the robot and publish its state.'
+  why_used: ros2_control hardware interface that uses topics to command the robot and publish its state
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/topic_based_system.cpp,
+    include/topic_based_ros2_control/topic_based_system.hpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/topic_based_ros2_control/blob/main/README.md
+  path: README.md
+  blob_sha: 793d884cc87a49c9e82db6d23df1d534450bb9bf
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 2f3ed42b6c1a038858083eac30b29c80fe7f7f7f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8d38d3472c7963cd2c068c2c885df200eb9098fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 22078
+    Python: 13963
+    CMake: 3905
+    JavaScript: 144
+- type: Git tree
+  status: captured
+  sha: 95cea6656c65c806dd127aad28ad6c71ac34c623
+  truncated: false
+- type: source_file
+  path: src/topic_based_system.cpp
+  blob_sha: b31e5bf8c043e0a5017d7c1ecb546a613e207e1d
+  retrieved: true
+- type: source_file
+  path: include/topic_based_ros2_control/topic_based_system.hpp
+  blob_sha: ee48a72fe4151af5bc7041cf52c8d1b49a9e1f76
+  retrieved: true

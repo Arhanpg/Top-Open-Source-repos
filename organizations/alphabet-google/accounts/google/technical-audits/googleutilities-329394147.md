@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:15:37+00:00
+- Generated: 2026-12-03T14:25:55+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Objective-C, Swift, Ruby, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Bundler manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile
 - Sampled source files: GoogleUtilities/AppDelegateSwizzler/GULAppDelegateSwizzler.m, GoogleUtilities/AppDelegateSwizzler/GULSceneDelegateSwizzler.m, GoogleUtilities/AppDelegateSwizzler/Internal/GULAppDelegateSwizzler_Private.h, GoogleUtilities/AppDelegateSwizzler/Internal/GULSceneDelegateSwizzler_Private.h
 - Git tree state: captured
-- Evidence fingerprint: dcfc4f30df02dd4f6fca487deb5cfaeeade7bb7e156a8e86ea80dd68cbe628e5
+- Evidence fingerprint: 90f476edc6f0deb47dd9e11d998846c2f5fc3c6b9ccae021f541e84c92f50e12
 
 ## Unverified / unknown
 

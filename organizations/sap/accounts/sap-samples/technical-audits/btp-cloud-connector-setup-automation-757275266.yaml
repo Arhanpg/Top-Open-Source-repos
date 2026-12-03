@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:37:28+00:00'
+evidence_fingerprint: 3cbabbae05475a8ebdd780d0863c49aaa919891987cfee10402524b9c1aece9a
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-cloud-connector-setup-automation
+  repository_id: 757275266
+  url: https://github.com/SAP-samples/btp-cloud-connector-setup-automation
+  description: Automates the Cloud Connector and generates destination files for SAP BTP subaccounts.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-28T07:12:30Z'
+  stars: 3
+  readme_url: https://github.com/SAP-samples/btp-cloud-connector-setup-automation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 49256579ba679a23b92eb1076e8bac1f7d5fd45f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - generators/app/index.js
+  - generators/app/btp.destination.js
+  - generators/app/cloud.connector.js
+  - generators/app/xs.advanced.js
+  repository_tree:
+    status: captured
+    sha: cd94bda588c4f580d487b082b1aef27a2d793362
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This Yeoman generator helps you connect to a SAP BTP Subaccount in Cloud connector, add necessary System
+    Mappings and resources to work access XS Advanced Systems in SAP Business Application Studio (BAS), and generate
+    files for import in SAP BTP Destinations.
+  why_used: Automates the Cloud Connector and generates destination files for SAP BTP subaccounts.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - axios
+    - yeoman-environment
+    - yeoman-generator
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: generators/app/index.js,
+    generators/app/btp.destination.js, generators/app/cloud.connector.js, generators/app/xs.advanced.js'
+  setup_and_usage:
+  - 'Download and Installation: First, build and install the generator using npm:'
+  - 'Download and Installation: npm install && npm link'
+  - 'Usage: To start the generator, navigate to the directory where you want to generate your project and run:'
+  - 'Usage: yo bas-xsa-connectivity'
+  - 'Usage: You will be prompted to enter the following information:'
+  - 'Usage: 1. Cloud Connector Login Url'
+  - 'Usage: 2. Cloud Connector Username'
+  - 'Usage: 3. Cloud Connector Password'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-cloud-connector-setup-automation/blob/main/README.md
+  path: README.md
+  blob_sha: 49256579ba679a23b92eb1076e8bac1f7d5fd45f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5c936a4888141be464388d0d7e396b3dc62be70b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 16989
+- type: Git tree
+  status: captured
+  sha: cd94bda588c4f580d487b082b1aef27a2d793362
+  truncated: false
+- type: source_file
+  path: generators/app/index.js
+  blob_sha: 9eb5e8cd8dd10efd0224095db1994516dcec556d
+  retrieved: true
+- type: source_file
+  path: generators/app/btp.destination.js
+  blob_sha: e7e71fed58ef7ef68b0942963af80c918cb461bb
+  retrieved: true
+- type: source_file
+  path: generators/app/cloud.connector.js
+  blob_sha: ad0282618233bd4081a39d3c14f0cc5646d250fe
+  retrieved: true
+- type: source_file
+  path: generators/app/xs.advanced.js
+  blob_sha: a4459e50c2de4fce10c3c67ea37a51ee6bd18172
+  retrieved: true

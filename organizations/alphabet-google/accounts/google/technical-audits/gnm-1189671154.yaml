@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:35:56+00:00'
-evidence_fingerprint: a2052131e3c452582373bf8aa2511365ac250a4027e6d9045f9eeb0900d7a118
+generated_at: '2026-12-03T14:21:47+00:00'
+evidence_fingerprint: 8f4e70af68709a3beaad3af7c5fbb70104d6efcda6e3db7b5fed3538862651ce
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -22,13 +22,13 @@ repository_metadata:
   manifest_paths:
   - pyproject.toml
   source_files_inspected:
+  - conftest.py
   - gnm/gnm_specs.py
   - gnm/shape/__init__.py
-  - gnm/shape/data/versions/gnm_models_catalog.py
-  - gnm/shape/data/versions/gnm_specs.py
+  - gnm/shape/data/__init__.py
   repository_tree:
     status: captured
-    sha: 55783b9cd283f53bc204d41caec400bc1766d7b3
+    sha: 80fc670a2dd5e8da53a0f88f94e909a6e03592df
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -37,7 +37,9 @@ analysis:
   why_used: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Jupyter Notebook
     frameworks_and_libraries: []
     dependencies:
     - absl-py
@@ -64,8 +66,8 @@ analysis:
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gnm/gnm_specs.py,
-    gnm/shape/__init__.py, gnm/shape/data/versions/gnm_models_catalog.py, gnm/shape/data/versions/gnm_specs.py'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: conftest.py, gnm/gnm_specs.py,
+    gnm/shape/__init__.py, gnm/shape/data/__init__.py'
   setup_and_usage: []
   limitations: []
   unknowns:
@@ -80,14 +82,20 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 3a276498a19cbe24ed646952b991f8cf1fe552b4
+  blob_sha: 11392bca907b8424760b26d26c198da4e9cbd9c4
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 753968
+    Jupyter Notebook: 30080
 - type: Git tree
   status: captured
-  sha: 55783b9cd283f53bc204d41caec400bc1766d7b3
+  sha: 80fc670a2dd5e8da53a0f88f94e909a6e03592df
   truncated: false
+- type: source_file
+  path: conftest.py
+  blob_sha: cc09761fd3d22b5a6210cf78b2ad1fb6f065f8c4
+  retrieved: true
 - type: source_file
   path: gnm/gnm_specs.py
   blob_sha: aa1587bc911549979954d67f0677c7f6af7268cb
@@ -97,10 +105,6 @@ evidence_sources:
   blob_sha: efe45e8cc0ac10563ee7fad364ab911dc65ba58f
   retrieved: true
 - type: source_file
-  path: gnm/shape/data/versions/gnm_models_catalog.py
-  blob_sha: b0b0febc38839864a0ec07dc99897ef3e42f9993
-  retrieved: true
-- type: source_file
-  path: gnm/shape/data/versions/gnm_specs.py
-  blob_sha: 719127e358d66be025f722922c4fc55a5b50c0fb
+  path: gnm/shape/data/__init__.py
+  blob_sha: 75edc9bba7f3e7ec22e8282aa66852a536959013
   retrieved: true

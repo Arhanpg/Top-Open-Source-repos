@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-01T23:31:30+00:00
+Updated: 2026-12-03T14:48:16+00:00
 
 ## Status counts
 
-- evidence_only: 76
+- evidence_only: 83
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -80,6 +80,13 @@ Updated: 2026-12-01T23:31:30+00:00
 | aws-geotagging-logs-111735538 | evidence_only | [aws-geotagging-logs-111735538.md](aws-geotagging-logs-111735538.md) | [aws-geotagging-logs-111735538.yaml](aws-geotagging-logs-111735538.yaml) |
 | aws-hal-client-java-13995640 | evidence_only | [aws-hal-client-java-13995640.md](aws-hal-client-java-13995640.md) | [aws-hal-client-java-13995640.yaml](aws-hal-client-java-13995640.yaml) |
 | aws-hangouts-15329740 | evidence_only | [aws-hangouts-15329740.md](aws-hangouts-15329740.md) | [aws-hangouts-15329740.yaml](aws-hangouts-15329740.yaml) |
+| aws-iot-ml-security-system-raspberry-pi-demo-254294384 | evidence_only | [aws-iot-ml-security-system-raspberry-pi-demo-254294384.md](aws-iot-ml-security-system-raspberry-pi-demo-254294384.md) | [aws-iot-ml-security-system-raspberry-pi-demo-254294384.yaml](aws-iot-ml-security-system-raspberry-pi-demo-254294384.yaml) |
+| aws-iot-mqtt-load-generator-49595781 | evidence_only | [aws-iot-mqtt-load-generator-49595781.md](aws-iot-mqtt-load-generator-49595781.md) | [aws-iot-mqtt-load-generator-49595781.yaml](aws-iot-mqtt-load-generator-49595781.yaml) |
+| aws-iot-quiz-demo-142620042 | evidence_only | [aws-iot-quiz-demo-142620042.md](aws-iot-quiz-demo-142620042.md) | [aws-iot-quiz-demo-142620042.yaml](aws-iot-quiz-demo-142620042.yaml) |
+| aws-lambda-container-image-converter-165331563 | evidence_only | [aws-lambda-container-image-converter-165331563.md](aws-lambda-container-image-converter-165331563.md) | [aws-lambda-container-image-converter-165331563.yaml](aws-lambda-container-image-converter-165331563.yaml) |
+| aws-lambda-java-awshealth-check-170180132 | evidence_only | [aws-lambda-java-awshealth-check-170180132.md](aws-lambda-java-awshealth-check-170180132.md) | [aws-lambda-java-awshealth-check-170180132.yaml](aws-lambda-java-awshealth-check-170180132.yaml) |
+| aws-lambda-serverless-escalator-111736840 | evidence_only | [aws-lambda-serverless-escalator-111736840.md](aws-lambda-serverless-escalator-111736840.md) | [aws-lambda-serverless-escalator-111736840.yaml](aws-lambda-serverless-escalator-111736840.yaml) |
+| aws-lambda-zombie-workshop-53536939 | evidence_only | [aws-lambda-zombie-workshop-53536939.md](aws-lambda-zombie-workshop-53536939.md) | [aws-lambda-zombie-workshop-53536939.yaml](aws-lambda-zombie-workshop-53536939.yaml) |
 | aws-mimic-iiitoomop-91026662 | evidence_only | [aws-mimic-iiitoomop-91026662.md](aws-mimic-iiitoomop-91026662.md) | [aws-mimic-iiitoomop-91026662.yaml](aws-mimic-iiitoomop-91026662.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |

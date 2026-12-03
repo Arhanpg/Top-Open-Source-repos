@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:37:52+00:00'
+evidence_fingerprint: e49c07d53e1719bcebd93270fdd0dc74896c8e5ff4ccca7ae70545777234e138
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Hardcoder
+  repository_id: 211025728
+  url: https://github.com/Tencent/Hardcoder
+  description: Hardcoder is a solution which allows Android APP and Android System to communicate with each other
+    directly, solving the problem that Android APP could only use system standard API rather than the hardware resource
+    of system.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-17T08:55:28Z'
+  stars: 2195
+  readme_url: https://github.com/Tencent/Hardcoder/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c7c64eaed1ea880380eac63db74cc05696b2d95e
+  manifest_paths:
+  - build.gradle
+  - libapp2sys/build.gradle
+  - libapp2sys/CMakeLists.txt
+  - testapp/build.gradle
+  source_files_inspected:
+  - libapp2sys/src/main/cpp/c2java.h
+  - libapp2sys/src/main/cpp/cjson/cJSON.c
+  - libapp2sys/src/main/cpp/cjson/cJSON.h
+  - libapp2sys/src/main/cpp/client.h
+  repository_tree:
+    status: captured
+    sha: 4f9516ab447aafc413e2e67de0648af63305b9ac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 中文版请见这里。
+  why_used: Hardcoder is a solution which allows Android APP and Android System to communicate with each other directly,
+    solving the problem that Android APP could only use system standard API rather than the hardware resource of
+    system.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Java
+    - C
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: libapp2sys/src/main/cpp/c2java.h,
+    libapp2sys/src/main/cpp/cjson/cJSON.c, libapp2sys/src/main/cpp/cjson/cJSON.h, libapp2sys/src/main/cpp/client.h'
+  setup_and_usage:
+  - 'Getting started: 1. Read “Product introduction of Hardcoder” to learn about Hardcoder.'
+  - 'Getting started: 2. Read “Technical introduction of Hardcoder” to know the implementation philosophy and technical
+    framework.'
+  - 'Getting started: 3. Use the testapp to quickly verify the performance of Hardcoder. For the further detail,
+    please check ”Hardcoder testapp testing instruction“ and “Hardcoder Benchmark”.'
+  - 'Getting started: 4. Please check the “Hardcoder Application Instruction” to learn how to use Hardcoder.'
+  - 'Getting started: 1. Download Hardcoder repo and compline Hardcoder aar.'
+  - 'Getting started: 2. Apply Hardcoder aar to “build.gradle”.'
+  - 'Getting started: 3. Call initHardCoder to establish socket connection when process initializes (Generally,
+    it needs to request resource when process initializes. That is the reason why to call initHardCoder when process
+    initializes). Every process is individual and they all need to call initHardCoder to establish socket connection.
+    Every process keeps a socket afte'
+  - 'Getting started: 4. Call checkPermission after the success of InitHardCoder call-back and transfer authentication
+    values which are applied from different mobile brands by APP.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Hardcoder/blob/master/README.md
+  path: README.md
+  blob_sha: c7c64eaed1ea880380eac63db74cc05696b2d95e
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 29e1edf1e525fbe956bda89dbef9a3a81b54263a
+  retrieved: true
+- type: manifest
+  path: libapp2sys/build.gradle
+  blob_sha: 308617371ccde353817bc11cb381db416ca8cd9f
+  retrieved: true
+- type: manifest
+  path: libapp2sys/CMakeLists.txt
+  blob_sha: 19ead4633fa9354bb53c20a5cfb2e81bb9fd1321
+  retrieved: true
+- type: manifest
+  path: testapp/build.gradle
+  blob_sha: ac7aba104caa7f58f3e439286913b5b877bb8fbe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1593140
+    Java: 151425
+    C: 106398
+    CMake: 3193
+- type: Git tree
+  status: captured
+  sha: 4f9516ab447aafc413e2e67de0648af63305b9ac
+  truncated: false
+- type: source_file
+  path: libapp2sys/src/main/cpp/c2java.h
+  blob_sha: 52c1d60352868d0c5e7c8fb34d7c9e0512933c07
+  retrieved: true
+- type: source_file
+  path: libapp2sys/src/main/cpp/cjson/cJSON.c
+  blob_sha: 2516923bb0493ad1ac343aca8a8e286a6aaabeee
+  retrieved: true
+- type: source_file
+  path: libapp2sys/src/main/cpp/cjson/cJSON.h
+  blob_sha: 3279f6ba5d80373625992b860e78d1aba5081183
+  retrieved: true
+- type: source_file
+  path: libapp2sys/src/main/cpp/client.h
+  blob_sha: ed992937a880f5e394ce07d8ef97a9e575d7a823
+  retrieved: true

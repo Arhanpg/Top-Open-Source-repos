@@ -1,0 +1,178 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:23:08+00:00'
+evidence_fingerprint: 22263b14c6fbeefd80bf843afccb34a6fb5d159a32e3b56ea2a6ee8bc69360b8
+repository_metadata:
+  company: Amazon
+  account: aws-solutions
+  full_name: aws-solutions/virtual-waiting-room-on-aws
+  repository_id: 386770738
+  url: https://github.com/aws-solutions/virtual-waiting-room-on-aws
+  description: Virtual Waiting Room on AWS solution helps absorb and control incoming user requests to your website
+    during an unusually large burst of traffic, usually due to a large-scale event.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-03T22:05:15Z'
+  stars: 118
+  readme_url: https://github.com/aws-solutions/virtual-waiting-room-on-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f88a495da05dd8cf7146dea68c210adf258ce7c8
+  manifest_paths:
+  - deployment/Dockerfile
+  - deployment/pyproject.toml
+  - source/control-panel/package.json
+  - source/sample-inlet-strategies/pyproject.toml
+  - source/sample-inlet-strategies/requirements.txt
+  - source/sample-waiting-room-site/package.json
+  source_files_inspected:
+  - source/sample-waiting-room-site/src/router/index.js
+  - source/core-api-authorizers-sample/chalice/app.py
+  - source/openid-waitingroom/chalice/app.py
+  - source/token-authorizer/chalice/app.py
+  repository_tree:
+    status: captured
+    sha: d03312646a6cab563fd301283a86eec541edd5eb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ⚠️🚨⚠️ Virtual Waiting Room on AWS has been deprecated and will not be receiving any additional features
+    or updates. We encourage customers to explore enterprise-supported alternatives in AWS Marketplace (additional
+    fees may apply), or implement their own solution using guidance from our Visitor Prioritization on e-Commerce
+    Websites with CloudFront and CloudFront Functions blog post. ⚠️🚨⚠️
+  why_used: Virtual Waiting Room on AWS solution helps absorb and control incoming user requests to your website
+    during an unusually large burst of traffic, usually due to a large-scale event.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Vue
+    - Shell
+    - JavaScript
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@vue/babel-preset-app'
+    - '@vue/cli-plugin-babel'
+    - '@vue/cli-plugin-eslint'
+    - '@vue/cli-plugin-router'
+    - '@vue/cli-service'
+    - '@vue/compiler-sfc'
+    - '@vue/component-compiler-utils'
+    - aws-requests-auth
+    - aws4fetch
+    - awscli
+    - axios
+    - axios-retry
+    - bootstrap
+    - boto3
+    - botocore
+    - build
+    - certifi
+    - cfn-lint
+    - chalice
+    - charset-normalizer
+    - core-js
+    - coverage
+    - crhelper
+    - cryptography
+    - eslint
+    - eslint-plugin-vue
+    - idna
+    - jwcrypto
+    - lodash
+    - moment
+    - naive-ui
+    - postcss
+    - python-dateutil
+    - redis
+    - requests
+    - setuptools
+    - simple-statistics
+    - testresources
+    - urllib3
+    - vfonts
+    - virtual_waiting_room_on_aws_common
+    - vue
+    - vue-router
+    - vue-timers
+    - vuex
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/sample-waiting-room-site/src/router/index.js,
+    source/core-api-authorizers-sample/chalice/app.py, source/openid-waitingroom/chalice/app.py, source/token-authorizer/chalice/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-solutions/virtual-waiting-room-on-aws/blob/main/README.md
+  path: README.md
+  blob_sha: f88a495da05dd8cf7146dea68c210adf258ce7c8
+  retrieved: true
+- type: manifest
+  path: deployment/Dockerfile
+  blob_sha: 341674f5f86157d2b019e69eab3715d0c65759cc
+  retrieved: true
+- type: manifest
+  path: deployment/pyproject.toml
+  blob_sha: 7f063eb68973d7c94f2cdcc47f7a7b8b8c11cf61
+  retrieved: true
+- type: manifest
+  path: source/control-panel/package.json
+  blob_sha: 115cf77eaca6d609395630c41aacda74c7c11b83
+  retrieved: true
+- type: manifest
+  path: source/sample-inlet-strategies/pyproject.toml
+  blob_sha: fa25499c79f25f28c3a913b058ce540ea77d6191
+  retrieved: true
+- type: manifest
+  path: source/sample-inlet-strategies/requirements.txt
+  blob_sha: b4f39fb410b10afeaa5f5f34d4858822c59c1538
+  retrieved: true
+- type: manifest
+  path: source/sample-waiting-room-site/package.json
+  blob_sha: d06c60e4d4301a74b8a5db0378072734e5487dbd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 187592
+    Vue: 65288
+    Shell: 22849
+    JavaScript: 6044
+    HTML: 5835
+    Dockerfile: 138
+- type: Git tree
+  status: captured
+  sha: d03312646a6cab563fd301283a86eec541edd5eb
+  truncated: false
+- type: source_file
+  path: source/sample-waiting-room-site/src/router/index.js
+  blob_sha: da4c737f09dc5cffd7001a7d749d70e7cf27b202
+  retrieved: true
+- type: source_file
+  path: source/core-api-authorizers-sample/chalice/app.py
+  blob_sha: 4968f096a361e2468a29868746cc0ee740a79442
+  retrieved: true
+- type: source_file
+  path: source/openid-waitingroom/chalice/app.py
+  blob_sha: 8c375cb02ea8763d3a8ebf24c946569431b29e3b
+  retrieved: true
+- type: source_file
+  path: source/token-authorizer/chalice/app.py
+  blob_sha: 461c2fc675c7f4d3e48283814674edd5b8fcd6a5
+  retrieved: true

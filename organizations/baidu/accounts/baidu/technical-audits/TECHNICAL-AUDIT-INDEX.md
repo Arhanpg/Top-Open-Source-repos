@@ -1,39 +1,40 @@
 # Technical audits — baidu
 
-Updated: 2026-12-01T23:31:31+00:00
+Updated: 2026-12-03T14:48:19+00:00
 
 ## Status counts
 
-- evidence_only: 67
+- evidence_only: 66
+- manual_reviewed: 8
 
 ## Repository dossiers
 
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
-| amis-183874244 | evidence_only | [amis-183874244.md](amis-183874244.md) | [amis-183874244.yaml](amis-183874244.yaml) |
+| amis-183874244 | manual_reviewed | [amis-183874244.md](amis-183874244.md) | [amis-183874244.yaml](amis-183874244.yaml) |
 | anyq-139385775 | evidence_only | [anyq-139385775.md](anyq-139385775.md) | [anyq-139385775.yaml](anyq-139385775.yaml) |
 | ar-sdk-99781329 | evidence_only | [ar-sdk-99781329.md](ar-sdk-99781329.md) | [ar-sdk-99781329.yaml](ar-sdk-99781329.yaml) |
 | ark-140906275 | evidence_only | [ark-140906275.md](ark-140906275.md) | [ark-140906275.yaml](ark-140906275.yaml) |
 | babylon-791729011 | evidence_only | [babylon-791729011.md](babylon-791729011.md) | [babylon-791729011.yaml](babylon-791729011.yaml) |
 | baidu-iot-samples-109917694 | evidence_only | [baidu-iot-samples-109917694.md](baidu-iot-samples-109917694.md) | [baidu-iot-samples-109917694.yaml](baidu-iot-samples-109917694.yaml) |
 | baiduads-sdk-446718177 | evidence_only | [baiduads-sdk-446718177.md](baiduads-sdk-446718177.md) | [baiduads-sdk-446718177.yaml](baiduads-sdk-446718177.yaml) |
-| baiducloud-sdk-go-156812558 | evidence_only | [baiducloud-sdk-go-156812558.md](baiducloud-sdk-go-156812558.md) | [baiducloud-sdk-go-156812558.yaml](baiducloud-sdk-go-156812558.yaml) |
-| baikaldb-143436277 | evidence_only | [baikaldb-143436277.md](baikaldb-143436277.md) | [baikaldb-143436277.yaml](baikaldb-143436277.yaml) |
+| baiducloud-sdk-go-156812558 | manual_reviewed | [baiducloud-sdk-go-156812558.md](baiducloud-sdk-go-156812558.md) | [baiducloud-sdk-go-156812558.yaml](baiducloud-sdk-go-156812558.yaml) |
+| baikaldb-143436277 | manual_reviewed | [baikaldb-143436277.md](baikaldb-143436277.md) | [baikaldb-143436277.yaml](baikaldb-143436277.yaml) |
 | bce-fpga-dev-kit-131366448 | evidence_only | [bce-fpga-dev-kit-131366448.md](bce-fpga-dev-kit-131366448.md) | [bce-fpga-dev-kit-131366448.yaml](bce-fpga-dev-kit-131366448.yaml) |
-| bfe-book-362668356 | evidence_only | [bfe-book-362668356.md](bfe-book-362668356.md) | [bfe-book-362668356.yaml](bfe-book-362668356.yaml) |
+| bfe-book-362668356 | manual_reviewed | [bfe-book-362668356.md](bfe-book-362668356.md) | [bfe-book-362668356.yaml](bfe-book-362668356.yaml) |
 | bfs-26562172 | evidence_only | [bfs-26562172.md](bfs-26562172.md) | [bfs-26562172.yaml](bfs-26562172.yaml) |
 | bigflow-110657073 | evidence_only | [bigflow-110657073.md](bigflow-110657073.md) | [bigflow-110657073.yaml](bigflow-110657073.yaml) |
 | biplatform-93741577 | evidence_only | [biplatform-93741577.md](biplatform-93741577.md) | [biplatform-93741577.yaml](biplatform-93741577.yaml) |
 | boteye-109113339 | evidence_only | [boteye-109113339.md](boteye-109113339.md) | [boteye-109113339.yaml](boteye-109113339.yaml) |
 | boteye-driver-117533306 | evidence_only | [boteye-driver-117533306.md](boteye-driver-117533306.md) | [boteye-driver-117533306.yaml](boteye-driver-117533306.yaml) |
 | boteye-sensor-110835370 | evidence_only | [boteye-sensor-110835370.md](boteye-sensor-110835370.md) | [boteye-sensor-110835370.yaml](boteye-sensor-110835370.yaml) |
-| braft-120606279 | evidence_only | [braft-120606279.md](braft-120606279.md) | [braft-120606279.yaml](braft-120606279.yaml) |
+| braft-120606279 | manual_reviewed | [braft-120606279.md](braft-120606279.md) | [braft-120606279.yaml](braft-120606279.yaml) |
 | brcc-335558838 | evidence_only | [brcc-335558838.md](brcc-335558838.md) | [brcc-335558838.yaml](brcc-335558838.yaml) |
-| brcc-go-sdk-411162520 | evidence_only | [brcc-go-sdk-411162520.md](brcc-go-sdk-411162520.md) | [brcc-go-sdk-411162520.yaml](brcc-go-sdk-411162520.yaml) |
+| brcc-go-sdk-411162520 | manual_reviewed | [brcc-go-sdk-411162520.md](brcc-go-sdk-411162520.md) | [brcc-go-sdk-411162520.yaml](brcc-go-sdk-411162520.yaml) |
 | broc-47801143 | evidence_only | [broc-47801143.md](broc-47801143.md) | [broc-47801143.yaml](broc-47801143.yaml) |
 | cafe-4155910 | evidence_only | [cafe-4155910.md](cafe-4155910.md) | [cafe-4155910.yaml](cafe-4155910.yaml) |
 | carbongraph-452175796 | evidence_only | [carbongraph-452175796.md](carbongraph-452175796.md) | [carbongraph-452175796.yaml](carbongraph-452175796.yaml) |
-| cluster-api-provider-baiducloud-155509282 | evidence_only | [cluster-api-provider-baiducloud-155509282.md](cluster-api-provider-baiducloud-155509282.md) | [cluster-api-provider-baiducloud-155509282.yaml](cluster-api-provider-baiducloud-155509282.yaml) |
+| cluster-api-provider-baiducloud-155509282 | manual_reviewed | [cluster-api-provider-baiducloud-155509282.md](cluster-api-provider-baiducloud-155509282.md) | [cluster-api-provider-baiducloud-155509282.yaml](cluster-api-provider-baiducloud-155509282.yaml) |
 | common-39899715 | evidence_only | [common-39899715.md](common-39899715.md) | [common-39899715.yaml](common-39899715.yaml) |
 | cosui-1117230886 | evidence_only | [cosui-1117230886.md](cosui-1117230886.md) | [cosui-1117230886.yaml](cosui-1117230886.yaml) |
 | cppcheck-226070324 | evidence_only | [cppcheck-226070324.md](cppcheck-226070324.md) | [cppcheck-226070324.yaml](cppcheck-226070324.yaml) |
@@ -66,8 +67,15 @@ Updated: 2026-12-01T23:31:31+00:00
 | ins-35104997 | evidence_only | [ins-35104997.md](ins-35104997.md) | [ins-35104997.yaml](ins-35104997.yaml) |
 | iot-66996046 | evidence_only | [iot-66996046.md](iot-66996046.md) | [iot-66996046.yaml](iot-66996046.yaml) |
 | iot-edge-sdk-for-iot-parser-66128214 | evidence_only | [iot-edge-sdk-for-iot-parser-66128214.md](iot-edge-sdk-for-iot-parser-66128214.md) | [iot-edge-sdk-for-iot-parser-66128214.yaml](iot-edge-sdk-for-iot-parser-66128214.yaml) |
+| iot-sdk-c-104198166 | evidence_only | [iot-sdk-c-104198166.md](iot-sdk-c-104198166.md) | [iot-sdk-c-104198166.yaml](iot-sdk-c-104198166.yaml) |
+| iotcore-sdk-java-335826091 | evidence_only | [iotcore-sdk-java-335826091.md](iotcore-sdk-java-335826091.md) | [iotcore-sdk-java-335826091.yaml](iotcore-sdk-java-335826091.yaml) |
+| ipipe-agent-307596777 | evidence_only | [ipipe-agent-307596777.md](ipipe-agent-307596777.md) | [ipipe-agent-307596777.yaml](ipipe-agent-307596777.yaml) |
 | itest-14324719 | evidence_only | [itest-14324719.md](itest-14324719.md) | [itest-14324719.yaml](itest-14324719.yaml) |
-| jprotobuf-rpc-socket-26525663 | evidence_only | [jprotobuf-rpc-socket-26525663.md](jprotobuf-rpc-socket-26525663.md) | [jprotobuf-rpc-socket-26525663.yaml](jprotobuf-rpc-socket-26525663.yaml) |
+| jprotobuf-rpc-socket-26525663 | manual_reviewed | [jprotobuf-rpc-socket-26525663.md](jprotobuf-rpc-socket-26525663.md) | [jprotobuf-rpc-socket-26525663.yaml](jprotobuf-rpc-socket-26525663.yaml) |
+| knowledge-driven-dialogue-174497515 | evidence_only | [knowledge-driven-dialogue-174497515.md](knowledge-driven-dialogue-174497515.md) | [knowledge-driven-dialogue-174497515.yaml](knowledge-driven-dialogue-174497515.yaml) |
+| lac-139385800 | evidence_only | [lac-139385800.md](lac-139385800.md) | [lac-139385800.yaml](lac-139385800.yaml) |
+| lawyer-video-1442699573 | evidence_only | [lawyer-video-1442699573.md](lawyer-video-1442699573.md) | [lawyer-video-1442699573.yaml](lawyer-video-1442699573.yaml) |
+| logcover-14794259 | evidence_only | [logcover-14794259.md](logcover-14794259.md) | [logcover-14794259.yaml](logcover-14794259.yaml) |
 | noahv-174317828 | evidence_only | [noahv-174317828.md](noahv-174317828.md) | [noahv-174317828.yaml](noahv-174317828.yaml) |
 | oasp-94851916 | evidence_only | [oasp-94851916.md](oasp-94851916.md) | [oasp-94851916.yaml](oasp-94851916.yaml) |
 | qcompute-293708494 | evidence_only | [qcompute-293708494.md](qcompute-293708494.md) | [qcompute-293708494.yaml](qcompute-293708494.yaml) |

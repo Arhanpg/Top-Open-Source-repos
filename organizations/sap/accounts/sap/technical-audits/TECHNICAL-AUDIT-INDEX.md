@@ -1,22 +1,23 @@
 # Technical audits — sap
 
-Updated: 2026-12-01T23:31:19+00:00
+Updated: 2026-12-03T14:48:16+00:00
 
 ## Status counts
 
-- evidence_only: 46
+- evidence_only: 44
+- manual_reviewed: 8
 
 ## Repository dossiers
 
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
 | a-multidimensional-analysis-of-bug-density-in-sap-hana-840343159 | evidence_only | [a-multidimensional-analysis-of-bug-density-in-sap-hana-840343159.md](a-multidimensional-analysis-of-bug-density-in-sap-hana-840343159.md) | [a-multidimensional-analysis-of-bug-density-in-sap-hana-840343159.yaml](a-multidimensional-analysis-of-bug-density-in-sap-hana-840343159.yaml) |
-| aas-mcp-server-1237483517 | evidence_only | [aas-mcp-server-1237483517.md](aas-mcp-server-1237483517.md) | [aas-mcp-server-1237483517.yaml](aas-mcp-server-1237483517.yaml) |
+| aas-mcp-server-1237483517 | manual_reviewed | [aas-mcp-server-1237483517.md](aas-mcp-server-1237483517.md) | [aas-mcp-server-1237483517.yaml](aas-mcp-server-1237483517.yaml) |
 | abap-atc-cr-cv-s4hc-317195767 | evidence_only | [abap-atc-cr-cv-s4hc-317195767.md](abap-atc-cr-cv-s4hc-317195767.md) | [abap-atc-cr-cv-s4hc-317195767.yaml](abap-atc-cr-cv-s4hc-317195767.yaml) |
 | abap-atc-cr-cv-s4hc-tools-1118251353 | evidence_only | [abap-atc-cr-cv-s4hc-tools-1118251353.md](abap-atc-cr-cv-s4hc-tools-1118251353.md) | [abap-atc-cr-cv-s4hc-tools-1118251353.yaml](abap-atc-cr-cv-s4hc-tools-1118251353.yaml) |
-| abap-cleaner-630896010 | evidence_only | [abap-cleaner-630896010.md](abap-cleaner-630896010.md) | [abap-cleaner-630896010.yaml](abap-cleaner-630896010.yaml) |
-| abap-file-formats-339325036 | evidence_only | [abap-file-formats-339325036.md](abap-file-formats-339325036.md) | [abap-file-formats-339325036.yaml](abap-file-formats-339325036.yaml) |
-| abap-file-formats-tools-459651539 | evidence_only | [abap-file-formats-tools-459651539.md](abap-file-formats-tools-459651539.md) | [abap-file-formats-tools-459651539.yaml](abap-file-formats-tools-459651539.yaml) |
+| abap-cleaner-630896010 | manual_reviewed | [abap-cleaner-630896010.md](abap-cleaner-630896010.md) | [abap-cleaner-630896010.yaml](abap-cleaner-630896010.yaml) |
+| abap-file-formats-339325036 | manual_reviewed | [abap-file-formats-339325036.md](abap-file-formats-339325036.md) | [abap-file-formats-339325036.yaml](abap-file-formats-339325036.yaml) |
+| abap-file-formats-tools-459651539 | manual_reviewed | [abap-file-formats-tools-459651539.md](abap-file-formats-tools-459651539.md) | [abap-file-formats-tools-459651539.yaml](abap-file-formats-tools-459651539.yaml) |
 | abap-open-source-namespaces-834063632 | evidence_only | [abap-open-source-namespaces-834063632.md](abap-open-source-namespaces-834063632.md) | [abap-open-source-namespaces-834063632.yaml](abap-open-source-namespaces-834063632.yaml) |
 | abap-to-json-629583220 | evidence_only | [abap-to-json-629583220.md](abap-to-json-629583220.md) | [abap-to-json-629583220.yaml](abap-to-json-629583220.yaml) |
 | accessibility-design-tools-670200094 | evidence_only | [accessibility-design-tools-670200094.md](accessibility-design-tools-670200094.md) | [accessibility-design-tools-670200094.yaml](accessibility-design-tools-670200094.yaml) |
@@ -27,7 +28,7 @@ Updated: 2026-12-01T23:31:19+00:00
 | ai-sdk-945861499 | evidence_only | [ai-sdk-945861499.md](ai-sdk-945861499.md) | [ai-sdk-945861499.yaml](ai-sdk-945861499.yaml) |
 | ai-sdk-java-829468847 | evidence_only | [ai-sdk-java-829468847.md](ai-sdk-java-829468847.md) | [ai-sdk-java-829468847.yaml](ai-sdk-java-829468847.yaml) |
 | ai-sdk-js-817686552 | evidence_only | [ai-sdk-js-817686552.md](ai-sdk-js-817686552.md) | [ai-sdk-js-817686552.yaml](ai-sdk-js-817686552.yaml) |
-| ai-sdk-python-1160617207 | evidence_only | [ai-sdk-python-1160617207.md](ai-sdk-python-1160617207.md) | [ai-sdk-python-1160617207.yaml](ai-sdk-python-1160617207.yaml) |
+| ai-sdk-python-1160617207 | manual_reviewed | [ai-sdk-python-1160617207.md](ai-sdk-python-1160617207.md) | [ai-sdk-python-1160617207.yaml](ai-sdk-python-1160617207.yaml) |
 | ai-skills-library-1231995778 | evidence_only | [ai-skills-library-1231995778.md](ai-skills-library-1231995778.md) | [ai-skills-library-1231995778.yaml](ai-skills-library-1231995778.yaml) |
 | alert-notification-node-client-309932479 | evidence_only | [alert-notification-node-client-309932479.md](alert-notification-node-client-309932479.md) | [alert-notification-node-client-309932479.yaml](alert-notification-node-client-309932479.yaml) |
 | alm-plug-in-for-grafana-341493599 | evidence_only | [alm-plug-in-for-grafana-341493599.md](alm-plug-in-for-grafana-341493599.md) | [alm-plug-in-for-grafana-341493599.yaml](alm-plug-in-for-grafana-341493599.yaml) |
@@ -45,14 +46,20 @@ Updated: 2026-12-01T23:31:19+00:00
 | btp-environment-variable-access-467901696 | evidence_only | [btp-environment-variable-access-467901696.md](btp-environment-variable-access-467901696.md) | [btp-environment-variable-access-467901696.yaml](btp-environment-variable-access-467901696.yaml) |
 | btp-solution-diagrams-726061954 | evidence_only | [btp-solution-diagrams-726061954.md](btp-solution-diagrams-726061954.md) | [btp-solution-diagrams-726061954.yaml](btp-solution-diagrams-726061954.yaml) |
 | business-partner-sample-app-s4hana-cloud-364516724 | evidence_only | [business-partner-sample-app-s4hana-cloud-364516724.md](business-partner-sample-app-s4hana-cloud-364516724.md) | [business-partner-sample-app-s4hana-cloud-364516724.yaml](business-partner-sample-app-s4hana-cloud-364516724.yaml) |
-| cap-operator-664629707 | evidence_only | [cap-operator-664629707.md](cap-operator-664629707.md) | [cap-operator-664629707.yaml](cap-operator-664629707.yaml) |
-| cap-operator-lifecycle-680218549 | evidence_only | [cap-operator-lifecycle-680218549.md](cap-operator-lifecycle-680218549.md) | [cap-operator-lifecycle-680218549.yaml](cap-operator-lifecycle-680218549.yaml) |
+| cap-operator-664629707 | manual_reviewed | [cap-operator-664629707.md](cap-operator-664629707.md) | [cap-operator-664629707.yaml](cap-operator-664629707.yaml) |
+| cap-operator-lifecycle-680218549 | manual_reviewed | [cap-operator-lifecycle-680218549.md](cap-operator-lifecycle-680218549.md) | [cap-operator-lifecycle-680218549.yaml](cap-operator-lifecycle-680218549.yaml) |
 | cds-textmate-grammar-467450823 | evidence_only | [cds-textmate-grammar-467450823.md](cds-textmate-grammar-467450823.md) | [cds-textmate-grammar-467450823.yaml](cds-textmate-grammar-467450823.yaml) |
 | cert-manager-cop-652954269 | evidence_only | [cert-manager-cop-652954269.md](cert-manager-cop-652954269.md) | [cert-manager-cop-652954269.yaml](cert-manager-cop-652954269.yaml) |
 | cf-cli-defaultenv-plugin-782474111 | evidence_only | [cf-cli-defaultenv-plugin-782474111.md](cf-cli-defaultenv-plugin-782474111.md) | [cf-cli-defaultenv-plugin-782474111.yaml](cf-cli-defaultenv-plugin-782474111.yaml) |
+| cf-cli-java-plugin-84809110 | evidence_only | [cf-cli-java-plugin-84809110.md](cf-cli-java-plugin-84809110.md) | [cf-cli-java-plugin-84809110.yaml](cf-cli-java-plugin-84809110.yaml) |
+| cf-html5-apps-repo-cli-plugin-162453115 | evidence_only | [cf-html5-apps-repo-cli-plugin-162453115.md](cf-html5-apps-repo-cli-plugin-162453115.md) | [cf-html5-apps-repo-cli-plugin-162453115.yaml](cf-html5-apps-repo-cli-plugin-162453115.yaml) |
+| cf-java-logging-support-52834791 | evidence_only | [cf-java-logging-support-52834791.md](cf-java-logging-support-52834791.md) | [cf-java-logging-support-52834791.yaml](cf-java-logging-support-52834791.yaml) |
+| cf-nodejs-logging-support-62895673 | evidence_only | [cf-nodejs-logging-support-62895673.md](cf-nodejs-logging-support-62895673.md) | [cf-nodejs-logging-support-62895673.yaml](cf-nodejs-logging-support-62895673.yaml) |
+| cf-python-logging-support-110748370 | evidence_only | [cf-python-logging-support-110748370.md](cf-python-logging-support-110748370.md) | [cf-python-logging-support-110748370.yaml](cf-python-logging-support-110748370.yaml) |
+| cf-service-operator-649562910 | evidence_only | [cf-service-operator-649562910.md](cf-service-operator-649562910.md) | [cf-service-operator-649562910.yaml](cf-service-operator-649562910.yaml) |
 | github-358244620 | evidence_only | [github-358244620.md](github-358244620.md) | [github-358244620.yaml](github-358244620.yaml) |
 | infrabox-126344645 | evidence_only | [infrabox-126344645.md](infrabox-126344645.md) | [infrabox-126344645.yaml](infrabox-126344645.yaml) |
 | infrabox-cli-129266255 | evidence_only | [infrabox-cli-129266255.md](infrabox-cli-129266255.md) | [infrabox-cli-129266255.yaml](infrabox-cli-129266255.yaml) |
 | sapmachine-110605490 | evidence_only | [sapmachine-110605490.md](sapmachine-110605490.md) | [sapmachine-110605490.yaml](sapmachine-110605490.yaml) |
 | sapmachine-infrastructure-112484587 | evidence_only | [sapmachine-infrastructure-112484587.md](sapmachine-infrastructure-112484587.md) | [sapmachine-infrastructure-112484587.yaml](sapmachine-infrastructure-112484587.yaml) |
-| stars-895962779 | evidence_only | [stars-895962779.md](stars-895962779.md) | [stars-895962779.yaml](stars-895962779.yaml) |
+| stars-895962779 | manual_reviewed | [stars-895962779.md](stars-895962779.md) | [stars-895962779.yaml](stars-895962779.yaml) |

@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:30:23+00:00'
+evidence_fingerprint: ec6b89582d4a0759a7d9b7723d996c891acdd79b2c00626b0d7b062ef28d3cde
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/MixtureOfAdapters
+  repository_id: 1022341466
+  url: https://github.com/amazon-science/MixtureOfAdapters
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-18T22:51:59Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/MixtureOfAdapters/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2dcfa8d8168151e9708d04943b3ec2ec9ec12945
+  manifest_paths:
+  - baselines/c-sts/requirements.txt
+  source_files_inspected:
+  - baselines/sim-kgc/main.py
+  - src/mixture_of_adapters/__init__.py
+  - src/mixture_of_adapters/adapters.py
+  - src/mixture_of_adapters/callbacks.py
+  repository_tree:
+    status: captured
+    sha: 2c71ef5c493df73a15d80551c6e15bddcf2c4503
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains code for reproducing the experiments in our paper and using our proposed architecture.
+  why_used: This repo contains code for reproducing the experiments in our paper and using our proposed architecture.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - datasets
+    - huggingface_hub
+    - openai
+    - pandas
+    - scipy
+    - torch
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: baselines/sim-kgc/main.py,
+    src/mixture_of_adapters/__init__.py, src/mixture_of_adapters/adapters.py, src/mixture_of_adapters/callbacks.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/MixtureOfAdapters/blob/main/README.md
+  path: README.md
+  blob_sha: 2dcfa8d8168151e9708d04943b3ec2ec9ec12945
+  retrieved: true
+- type: manifest
+  path: baselines/c-sts/requirements.txt
+  blob_sha: 110a05bdcef1a360dd632e63f91591a5504900b6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 6222250
+    Python: 349710
+    Shell: 12618
+- type: Git tree
+  status: captured
+  sha: 2c71ef5c493df73a15d80551c6e15bddcf2c4503
+  truncated: false
+- type: source_file
+  path: baselines/sim-kgc/main.py
+  blob_sha: 9b4417b9369d6cd9a53c44c74b2861ad78e5b732
+  retrieved: true
+- type: source_file
+  path: src/mixture_of_adapters/__init__.py
+  blob_sha: 1ce4dc983738bc51061dcd8d00e2ae878bc3ffa6
+  retrieved: true
+- type: source_file
+  path: src/mixture_of_adapters/adapters.py
+  blob_sha: f3a44ab32547a5b05294ef0ca7dbecc2f8c5dc37
+  retrieved: true
+- type: source_file
+  path: src/mixture_of_adapters/callbacks.py
+  blob_sha: 66015b6bfafbace416d07436d13c47bfb1770893
+  retrieved: true

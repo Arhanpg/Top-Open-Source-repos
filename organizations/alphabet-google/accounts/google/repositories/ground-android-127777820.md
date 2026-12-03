@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T05:18:19+00:00
+- Captured: 2026-12-03T10:42:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 299
 - Forks at capture: 157
 - Last updated: 2026-11-18T05:57:16Z
-- Last pushed: 2026-11-20T22:28:05Z
+- Last pushed: 2026-11-23T22:24:40Z
 - Topics: environmental-monitoring, field-data-collection, field-survey, household-surveys, mobile-data-collection, natural-resources, offline-first, public-health, sustainability
 
 ## Required manual review

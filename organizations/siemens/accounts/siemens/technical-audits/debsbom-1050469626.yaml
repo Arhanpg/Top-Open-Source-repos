@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:29:44+00:00'
+evidence_fingerprint: ddcfaf36762fc36ff9abf07bd0f46620bcf12b42b0a0bd7349f61f75bde8d379
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/debsbom
+  repository_id: 1050469626
+  url: https://github.com/siemens/debsbom
+  description: SBOM tooling for Debian-based distributions
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T12:50:43Z'
+  stars: 49
+  readme_url: https://github.com/siemens/debsbom/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4606510e8350332f344015a2b980ead669682448
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - docs/Makefile
+  source_files_inspected:
+  - src/debsbom/cli.py
+  - src/debsbom/__init__.py
+  - src/debsbom/apt/archive.py
+  - src/debsbom/apt/cache.py
+  repository_tree:
+    status: captured
+    sha: c19e21bb93fa124a4b411ce237cc34ceb3e0bfff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: debsbom generates SBOMs (Software Bill of Materials) for distributions based on Debian in the two standard
+    formats SPDX and CycloneDX.
+  why_used: SBOM tooling for Debian-based distributions
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - license-expression
+    - packageurl-python
+    - python-debian
+    - zstandard
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/debsbom/cli.py,
+    src/debsbom/__init__.py, src/debsbom/apt/archive.py, src/debsbom/apt/cache.py'
+  setup_and_usage:
+  - 'Usage: Please refer to the debsbom documentation.'
+  - 'Usage: usage: debsbom [-h] [--version] [-v] [--progress | --json] [--print-completion {bash,zsh,tcsh}] {generate,merge,download,source-merge,repack,export,delta,trace-path,filter,sec-scan}
+    ...'
+  - 'Usage: SBOM tool for Debian systems.'
+  - 'Usage: positional arguments:'
+  - 'Usage: {generate,merge,download,source-merge,repack,export,delta,trace-path,filter,sec-scan}'
+  - 'Usage: generate generate a SBOM for a Debian system'
+  - 'Usage: merge merge multiple SBOMs'
+  - 'Usage: download download referenced packages'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/debsbom/blob/main/README.md
+  path: README.md
+  blob_sha: 4606510e8350332f344015a2b980ead669682448
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 3c7d6ba2fc59d5fa6a1f04f5b3d0ed76bcd2dd97
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2e72cec7f5b16bc6085e35a6215b5ba557e73f13
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 0cf66c91664b47347ceb67309d584937eb11784b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 542900
+    Dockerfile: 2797
+- type: Git tree
+  status: captured
+  sha: c19e21bb93fa124a4b411ce237cc34ceb3e0bfff
+  truncated: false
+- type: source_file
+  path: src/debsbom/cli.py
+  blob_sha: a786ad28dde7b62d9371c75a17733a700726aa3c
+  retrieved: true
+- type: source_file
+  path: src/debsbom/__init__.py
+  blob_sha: a2adb251b3f2d943bca2480ce40c8e32c452c439
+  retrieved: true
+- type: source_file
+  path: src/debsbom/apt/archive.py
+  blob_sha: 25de10562f18eb23cd48db0445952a3272ae055b
+  retrieved: true
+- type: source_file
+  path: src/debsbom/apt/cache.py
+  blob_sha: fd24a087a9698f30f84462e379c63f1010dfc6c7
+  retrieved: true

@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:23:25+00:00'
+evidence_fingerprint: c4e9cc495d83015f06e16b27f2d1fc4eb3009936342799f7086f902125f94baf
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/ai-on-sagemaker-hyperpod
+  repository_id: 1054241911
+  url: https://github.com/awslabs/ai-on-sagemaker-hyperpod
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T09:31:03Z'
+  stars: 15
+  readme_url: https://github.com/awslabs/ai-on-sagemaker-hyperpod/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dca03717baa5d5d93b63a23758732ba5edc7b1ae
+  manifest_paths:
+  - requirements.txt
+  - website/package.json
+  - cdk/cross-region-observability/requirements.txt
+  - website/static/scripts/helm-injector-build/Dockerfile
+  - website/static/scripts/helm-injector-build/lambda_function/requirements.txt
+  source_files_inspected:
+  - cdk/cross-region-observability/app.py
+  - website/src/components/CardCarousel/index.tsx
+  - website/src/components/HomepageFeatures/index.tsx
+  - website/src/components/StatsCounter/index.tsx
+  repository_tree:
+    status: captured
+    sha: a96d6f391db638fc801d3f001cc27ac5245b64e7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Your home for deploying high performance clusters to Train, Fine Tune, and Host models on **Amazon SageMaker
+    HyperPod**.
+  why_used: Your home for deploying high performance clusters to Train, Fine Tune, and Host models on **Amazon SageMaker
+    HyperPod**.
+  core_features: []
+  technology_stack:
+    languages:
+    - MDX
+    - Python
+    - Shell
+    - TypeScript
+    - CSS
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@docusaurus/core'
+    - '@docusaurus/module-type-aliases'
+    - '@docusaurus/preset-classic'
+    - '@docusaurus/tsconfig'
+    - '@docusaurus/types'
+    - '@mdx-js/react'
+    - PyYAML
+    - aws-cdk-lib
+    - boto3
+    - cfnresponse
+    - clsx
+    - constructs
+    - docusaurus-lunr-search
+    - prism-react-renderer
+    - react
+    - react-dom
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdk/cross-region-observability/app.py,
+    website/src/components/CardCarousel/index.tsx, website/src/components/HomepageFeatures/index.tsx, website/src/components/StatsCounter/index.tsx'
+  setup_and_usage:
+  - 'Getting Started: Before delighting yourself with the features and examples provided here, we suggest you work
+    through the setup of your Sagemaker Hyperpod cluster. On that initial step, we provide examples on how to do
+    it using different methods (GUI, CLI scripts, Infrastructure as a Code - IaC, etc). After the deploying, we
+    recommend running a few basic tests to v'
+  - 'Getting Started: Then you can select which of the scenarios you want to work on. On every scenario we have
+    two possible orchestration choices: using SLURM or EKS. You should select the specific example you want to go
+    through and the specific orchestration engine you are using on your cluster.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/ai-on-sagemaker-hyperpod/blob/main/README.md
+  path: README.md
+  blob_sha: dca03717baa5d5d93b63a23758732ba5edc7b1ae
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 30ddf823b87c17f4bc8ab389649385f682173e38
+  retrieved: true
+- type: manifest
+  path: website/package.json
+  blob_sha: 81d7664d5e717f5611ac64bcc1f4fd1e7dad8ea3
+  retrieved: true
+- type: manifest
+  path: cdk/cross-region-observability/requirements.txt
+  blob_sha: 77978a3a5bfee3caea0ebfc9cd0fad418f43a2ed
+  retrieved: true
+- type: manifest
+  path: website/static/scripts/helm-injector-build/Dockerfile
+  blob_sha: 1e3eb6ab829b083fbf870e61a10eb79b0c568c45
+  retrieved: true
+- type: manifest
+  path: website/static/scripts/helm-injector-build/lambda_function/requirements.txt
+  blob_sha: 246dc06524a362a1a287d2ada666e495a01c0ffc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    MDX: 67929
+    Python: 61539
+    Shell: 38987
+    TypeScript: 35656
+    CSS: 32322
+    JavaScript: 7254
+    Dockerfile: 241
+- type: Git tree
+  status: captured
+  sha: a96d6f391db638fc801d3f001cc27ac5245b64e7
+  truncated: false
+- type: source_file
+  path: cdk/cross-region-observability/app.py
+  blob_sha: d56ab6153d3eb5e7c835650644e1fafee3824368
+  retrieved: true
+- type: source_file
+  path: website/src/components/CardCarousel/index.tsx
+  blob_sha: 1d14c166749291173acd5dca8cfe02686b13bbe5
+  retrieved: true
+- type: source_file
+  path: website/src/components/HomepageFeatures/index.tsx
+  blob_sha: f940f8e67437a9c4c1061f6d4b919f688f7a1c26
+  retrieved: true
+- type: source_file
+  path: website/src/components/StatsCounter/index.tsx
+  blob_sha: 3ce1b0d6a61ff3c56581797f9e5492c9290eb604
+  retrieved: true

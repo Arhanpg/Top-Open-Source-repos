@@ -1,0 +1,163 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:28:04+00:00'
+evidence_fingerprint: fd3aa14b4a03c8c525ae5256c4ae5076c16707e418ffe0af862aef8101cd501b
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/iotcore-sdk-java
+  repository_id: 335826091
+  url: https://github.com/baidu/iotcore-sdk-java
+  description: 'Java SDK  for baidu IoT Core service '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-13T05:40:51Z'
+  stars: 8
+  readme_url: https://github.com/baidu/iotcore-sdk-java/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1a5b59162073ba68ffb329edf464f4314970c71f
+  manifest_paths:
+  - pom.xml
+  - iotcore-device-avatar/pom.xml
+  - iotcore-file-delivery/pom.xml
+  - iotcore-logger/pom.xml
+  - iotcore-mqtt-common/pom.xml
+  - iotcore-device-avatar/iotcore-device-avatar-common/pom.xml
+  source_files_inspected:
+  - iotcore-logger/iotcore-logger-standalone/src/main/java/com/baidu/iot/logger/standalone/Main.java
+  - iotcore-device-avatar/iotcore-device-avatar-common/src/main/java/com/baidu/iot/device/sdk/avatar/common/AvatarId.java
+  - iotcore-device-avatar/iotcore-device-avatar-common/src/main/java/com/baidu/iot/device/sdk/avatar/common/Constants.java
+  - iotcore-device-avatar/iotcore-device-avatar-common/src/main/java/com/baidu/iot/device/sdk/avatar/common/EntityId.java
+  repository_tree:
+    status: captured
+    sha: 6d3f187ce1c952f0e07faa73385a523993f4a2ab
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is for easy and better interaction with IoTCore Service over MQTT protocol. Currently,
+    there are 3 modules.
+  why_used: Java SDK  for baidu IoT Core service
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - bcprov-jdk16
+    - checkstyle
+    - commons-lang3
+    - disruptor
+    - findsecbugs-plugin
+    - guava
+    - iotcore-device-avatar
+    - iotcore-device-avatar-common
+    - iotcore-device-avatar-controlside
+    - iotcore-device-avatar-deviceside
+    - iotcore-device-avatar-model-definition
+    - iotcore-device-avatar-samples
+    - iotcore-file-delivery
+    - iotcore-file-delivery-message-definition
+    - iotcore-file-delivery-sdk
+    - iotcore-logger
+    - iotcore-logger-definition
+    - iotcore-logger-sdk
+    - iotcore-logger-standalone
+    - iotcore-mqtt-common
+    - iotcore-sdk-java
+    - iotcore-shared-sub-transport
+    - jackson-databind
+    - jacoco-maven-plugin
+    - jcommander
+    - jmockit
+    - junit
+    - lombok
+    - maven-changelog-plugin
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-project-info-reports-plugin
+    - maven-site-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - netty-common
+    - nexus-staging-maven-plugin
+    - org.eclipse.paho.client.mqttv3
+    - protobuf-java
+    - rxjava
+    - slf4j-api
+    - spotbugs-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: iotcore-logger/iotcore-logger-standalone/src/main/java/com/baidu/iot/logger/standalone/Main.java,
+    iotcore-device-avatar/iotcore-device-avatar-common/src/main/java/com/baidu/iot/device/sdk/avatar/common/AvatarId.java,
+    iotcore-device-avatar/iotcore-device-avatar-common/src/main/java/com/baidu/iot/device/sdk/avatar/common/Constants.java,
+    iotcore-device-avatar/iotcore-device-avatar-common/src/main/java/com/baidu/iot/device/sdk/avatar/common/EntityId.java'
+  setup_and_usage:
+  - 'Getting Started: To get started with a specific module SDK, see the corresponding **README.md** file located
+    in the module folder. Also, detailed explanations are presented in it.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/iotcore-sdk-java/blob/main/README.md
+  path: README.md
+  blob_sha: 1a5b59162073ba68ffb329edf464f4314970c71f
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: c1ce60dd997f3f7e20f9a3e259d8bef25dcf3f49
+  retrieved: true
+- type: manifest
+  path: iotcore-device-avatar/pom.xml
+  blob_sha: 4935c7242db7d1a0538791f6fc2a5c6b067662d3
+  retrieved: true
+- type: manifest
+  path: iotcore-file-delivery/pom.xml
+  blob_sha: 1bb988dfa1fcd667669fb62a982b2f33353ef337
+  retrieved: true
+- type: manifest
+  path: iotcore-logger/pom.xml
+  blob_sha: e23194c5fcfd53c2d6c781ff50624960b1b8a0b2
+  retrieved: true
+- type: manifest
+  path: iotcore-mqtt-common/pom.xml
+  blob_sha: 56727a4c661c5efdd5ef4d369409569d1d7f8434
+  retrieved: true
+- type: manifest
+  path: iotcore-device-avatar/iotcore-device-avatar-common/pom.xml
+  blob_sha: a09c56b7626dadca8a59f1d1ab21a48d6b5d84dd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 487490
+- type: Git tree
+  status: captured
+  sha: 6d3f187ce1c952f0e07faa73385a523993f4a2ab
+  truncated: false
+- type: source_file
+  path: iotcore-logger/iotcore-logger-standalone/src/main/java/com/baidu/iot/logger/standalone/Main.java
+  blob_sha: ef680730500c85bde9f08da685881c76bb3b6ca8
+  retrieved: true
+- type: source_file
+  path: iotcore-device-avatar/iotcore-device-avatar-common/src/main/java/com/baidu/iot/device/sdk/avatar/common/AvatarId.java
+  blob_sha: e61339e477f21056db300cefb855f6d55e1d2990
+  retrieved: true
+- type: source_file
+  path: iotcore-device-avatar/iotcore-device-avatar-common/src/main/java/com/baidu/iot/device/sdk/avatar/common/Constants.java
+  blob_sha: 5c3a15b294134f9f4631e5889ca48b91a021c330
+  retrieved: true
+- type: source_file
+  path: iotcore-device-avatar/iotcore-device-avatar-common/src/main/java/com/baidu/iot/device/sdk/avatar/common/EntityId.java
+  blob_sha: 186ea82b49a04e1172feb099436d0b4a9934861b
+  retrieved: true

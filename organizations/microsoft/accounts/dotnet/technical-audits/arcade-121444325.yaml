@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:32:24+00:00'
+evidence_fingerprint: 2929c2d05aa5295c7a179cf0eb7c6a69f47836486495dc3a4fe9e1db9bc378b2
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/arcade
+  repository_id: 121444325
+  url: https://github.com/dotnet/arcade
+  description: Tools that provide common build infrastructure for multiple .NET Foundation projects.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-28T02:02:37Z'
+  stars: 734
+  readme_url: https://github.com/dotnet/arcade/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 23acdfb1d63ac839efff34a9604214d717c7c102
+  manifest_paths: []
+  source_files_inspected:
+  - src/Common/Internal/AbsolutePathExtensions.cs
+  - src/Common/Internal/DisposeAction.cs
+  - src/Common/Internal/EnumerableExtensions.cs
+  - src/Common/Internal/EnumExtensions.cs
+  repository_tree:
+    status: captured
+    sha: 2063ca09321ab44bbabd2476f4a51b26b11d1b88
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Arcade is intended to provide well-understood and consistent mechanisms for consuming, updating, and
+    sharing infrastructure across the .NET Core team. For more details about Arcade, please see the Overview documentation.
+  why_used: Tools that provide common build infrastructure for multiple .NET Foundation projects.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    - Python
+    - Rich Text Format
+    - Harbour
+    - XSLT
+    - CMake
+    - JavaScript
+    - Batchfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Common/Internal/AbsolutePathExtensions.cs,
+    src/Common/Internal/DisposeAction.cs, src/Common/Internal/EnumerableExtensions.cs, src/Common/Internal/EnumExtensions.cs'
+  setup_and_usage:
+  - 'Getting Started: Documentation, tutorials, and guides on how to use Arcade may be found in the Documentation
+    index.'
+  - 'Getting Started: Packages are published daily to our tools feed: https://pkgs.dev.azure.com/dnceng/public/_packaging/dotnet-eng/nuget/v3/index.json'
+  - 'Getting Started: This feed is browsable from here: https://dev.azure.com/dnceng/public/_packaging?_a=feed&feed=dotnet-eng'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/arcade/blob/main/README.md
+  path: README.md
+  blob_sha: 23acdfb1d63ac839efff34a9604214d717c7c102
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 5704536
+    PowerShell: 255870
+    Shell: 184929
+    Python: 111951
+    Rich Text Format: 95542
+    Harbour: 39759
+    XSLT: 22054
+    CMake: 14295
+    JavaScript: 2509
+    Batchfile: 1263
+    Makefile: 227
+- type: Git tree
+  status: captured
+  sha: 2063ca09321ab44bbabd2476f4a51b26b11d1b88
+  truncated: false
+- type: source_file
+  path: src/Common/Internal/AbsolutePathExtensions.cs
+  blob_sha: a281dbdb8b93769b9c14cf4deb098aca86cc2287
+  retrieved: true
+- type: source_file
+  path: src/Common/Internal/DisposeAction.cs
+  blob_sha: b16780dfff2a2d3d3aeae5dbac9bb1c89eeebe05
+  retrieved: true
+- type: source_file
+  path: src/Common/Internal/EnumerableExtensions.cs
+  blob_sha: d2bb68b1a2b794c2e3f72bb771597ccbea8368ca
+  retrieved: true
+- type: source_file
+  path: src/Common/Internal/EnumExtensions.cs
+  blob_sha: c13200f19b95f2122ca424a5adb9374554a996bb
+  retrieved: true

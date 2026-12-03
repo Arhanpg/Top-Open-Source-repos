@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-01T23:31:23+00:00
+Updated: 2026-12-03T14:48:19+00:00
 
 ## Status counts
 
-- evidence_only: 73
+- evidence_only: 80
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -84,4 +84,11 @@ Updated: 2026-12-01T23:31:23+00:00
 | cfn-ps-f5-big-ip-virtual-edition-ha-682314095 | evidence_only | [cfn-ps-f5-big-ip-virtual-edition-ha-682314095.md](cfn-ps-f5-big-ip-virtual-edition-ha-682314095.md) | [cfn-ps-f5-big-ip-virtual-edition-ha-682314095.yaml](cfn-ps-f5-big-ip-virtual-edition-ha-682314095.yaml) |
 | cfn-ps-freeradius-mfa-workspaces-682312449 | evidence_only | [cfn-ps-freeradius-mfa-workspaces-682312449.md](cfn-ps-freeradius-mfa-workspaces-682312449.md) | [cfn-ps-freeradius-mfa-workspaces-682312449.yaml](cfn-ps-freeradius-mfa-workspaces-682312449.yaml) |
 | cfn-ps-fsx-windows-file-server-682300621 | evidence_only | [cfn-ps-fsx-windows-file-server-682300621.md](cfn-ps-fsx-windows-file-server-682300621.md) | [cfn-ps-fsx-windows-file-server-682300621.yaml](cfn-ps-fsx-windows-file-server-682300621.yaml) |
+| cfn-ps-general-dynamics-information-technology-luna-ai-682312429 | evidence_only | [cfn-ps-general-dynamics-information-technology-luna-ai-682312429.md](cfn-ps-general-dynamics-information-technology-luna-ai-682312429.md) | [cfn-ps-general-dynamics-information-technology-luna-ai-682312429.yaml](cfn-ps-general-dynamics-information-technology-luna-ai-682312429.yaml) |
+| cfn-ps-git2s3-671984092 | evidence_only | [cfn-ps-git2s3-671984092.md](cfn-ps-git2s3-671984092.md) | [cfn-ps-git2s3-671984092.yaml](cfn-ps-git2s3-671984092.yaml) |
+| cfn-ps-github-enterprise-682310499 | evidence_only | [cfn-ps-github-enterprise-682310499.md](cfn-ps-github-enterprise-682310499.md) | [cfn-ps-github-enterprise-682310499.yaml](cfn-ps-github-enterprise-682310499.yaml) |
+| cfn-ps-hashicorp-consul-682331416 | evidence_only | [cfn-ps-hashicorp-consul-682331416.md](cfn-ps-hashicorp-consul-682331416.md) | [cfn-ps-hashicorp-consul-682331416.yaml](cfn-ps-hashicorp-consul-682331416.yaml) |
+| cfn-ps-hashicorp-nomad-682323737 | evidence_only | [cfn-ps-hashicorp-nomad-682323737.md](cfn-ps-hashicorp-nomad-682323737.md) | [cfn-ps-hashicorp-nomad-682323737.yaml](cfn-ps-hashicorp-nomad-682323737.yaml) |
+| cfn-ps-hashicorp-vault-682316614 | evidence_only | [cfn-ps-hashicorp-vault-682316614.md](cfn-ps-hashicorp-vault-682316614.md) | [cfn-ps-hashicorp-vault-682316614.yaml](cfn-ps-hashicorp-vault-682316614.yaml) |
+| cfn-ps-hvr-682312998 | evidence_only | [cfn-ps-hvr-682312998.md](cfn-ps-hvr-682312998.md) | [cfn-ps-hvr-682312998.yaml](cfn-ps-hvr-682312998.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

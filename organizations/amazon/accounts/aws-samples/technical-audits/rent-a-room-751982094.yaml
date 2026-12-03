@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:39:11+00:00'
+evidence_fingerprint: 41db1c6fbfd9ca6f9303cd1a91d0ebd3d7870d44e6992a440f5ae812d678d98a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Rent-A-Room
+  repository_id: 751982094
+  url: https://github.com/aws-samples/Rent-A-Room
+  description: 'Single-page application with 4 pages: home, rooms, login, and register.'
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-13T05:24:14Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/Rent-A-Room/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1cb4afab3cf3c0fdcee810ca2a798db5c2cda2b2
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/App.js
+  - src/index.js
+  - src/components/home/Home.js
+  - src/components/login/Login.js
+  repository_tree:
+    status: captured
+    sha: 14c9652d72d28d07cace7fbf2812b555abffca5b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is a repository bootstraped with React. It is a single-page application with 4 pages: home, rooms,
+    login, and register. A single-page application is an app that works inside a browser and does not require the
+    page to be reloaded when used.'
+  why_used: 'Single-page application with 4 pages: home, rooms, login, and register.'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/plugin-proposal-class-properties'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - amazon-cognito-identity-js
+    - axios
+    - bootstrap
+    - formik
+    - jest
+    - jest-environment-jsdom
+    - jest-junit
+    - react
+    - react-bootstrap
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - web-vitals
+    - yup
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/App.js, src/index.js,
+    src/components/home/Home.js, src/components/login/Login.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Rent-A-Room/blob/main/README.md
+  path: README.md
+  blob_sha: 1cb4afab3cf3c0fdcee810ca2a798db5c2cda2b2
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: aa0adab0242e822e48222c26c20c738e2d743c73
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 14c9652d72d28d07cace7fbf2812b555abffca5b
+  truncated: false
+- type: source_file
+  path: src/App.js
+  blob_sha: 5c0e2f3122e8b27924b878092d6e323e5f717028
+  retrieved: true
+- type: source_file
+  path: src/index.js
+  blob_sha: cb50753f10374f0776d3543ab093744ebe327a8f
+  retrieved: true
+- type: source_file
+  path: src/components/home/Home.js
+  blob_sha: 624c37b270c0c31030e5c804271ce5f1aa4a2165
+  retrieved: true
+- type: source_file
+  path: src/components/login/Login.js
+  blob_sha: 5ba6a9c6665d1642ac0f39b8d55fcfa6d428dc8f
+  retrieved: true

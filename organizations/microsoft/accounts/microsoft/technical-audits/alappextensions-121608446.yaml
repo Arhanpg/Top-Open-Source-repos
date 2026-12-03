@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:40:32+00:00'
+evidence_fingerprint: 5c6608f1d2e4dc6efc970196d319a915be6a8700de407f7fcbabdfefd5041c92
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ALAppExtensions
+  repository_id: 121608446
+  url: https://github.com/microsoft/ALAppExtensions
+  description: Business Central extensibility requests only. New pull requests are no longer accepted; application
+    contributions have moved to BCApps.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-19T13:42:50Z'
+  stars: 985
+  readme_url: https://github.com/microsoft/ALAppExtensions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0cf8137c31f33e428e270924188b51df9730df61
+  manifest_paths: []
+  source_files_inspected:
+  - Apps/GB/UKMakingTaxDigital/app/src/FraudPrevention/MTDFPHeaders.js
+  - Apps/W1/ClientAddIns/app/src/oauth/js/OAuthIntegration.js
+  - Apps/W1/INTaxEngine/app/TaxEngine-TaxTypeHandler/src/TaxInformation/ControlAddin/scripts/TaxInformation.js
+  - Apps/W1/INTaxEngine/app/TaxEngine-TaxTypeHandler/src/TaxInformation/ControlAddin/scripts/TaxInformationStartup.js
+  repository_tree:
+    status: captured
+    sha: 1d3d04a0b9457b39c617614932cc894f5bd4fff7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > **This repository was retired on 19 October 2026.** > > - **New issues and pull requests
+    are no longer accepted here.** Business Central application contributions and extensibility requests, including
+    event requests, now belong in BCApps. > - **The final backlog has been closed.** Accepted work still in progress
+    continues through its existing internal tracking or BCApps pull request. Retirement does not cancel that work.
+    > - This repository is retained for historical reference. Existing code, issues, comments, and links remain
+    available. > > See the retirement announcement for details. Thank you to everyone who contributed to ALAppExtensions.'
+  why_used: Business Central extensibility requests only. New pull requests are no longer accepted; application
+    contributions have moved to BCApps.
+  core_features: []
+  technology_stack:
+    languages:
+    - AL
+    - PowerShell
+    - Perl
+    - HTML
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Apps/GB/UKMakingTaxDigital/app/src/FraudPrevention/MTDFPHeaders.js,
+    Apps/W1/ClientAddIns/app/src/oauth/js/OAuthIntegration.js, Apps/W1/INTaxEngine/app/TaxEngine-TaxTypeHandler/src/TaxInformation/ControlAddin/scripts/TaxInformation.js,
+    Apps/W1/INTaxEngine/app/TaxEngine-TaxTypeHandler/src/TaxInformation/ControlAddin/scripts/TaxInformationStartup.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ALAppExtensions/blob/main/README.md
+  path: README.md
+  blob_sha: 0cf8137c31f33e428e270924188b51df9730df61
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    AL: 85503954
+    PowerShell: 104449
+    Perl: 73072
+    HTML: 40674
+    JavaScript: 14545
+    CSS: 679
+- type: Git tree
+  status: captured
+  sha: 1d3d04a0b9457b39c617614932cc894f5bd4fff7
+  truncated: false
+- type: source_file
+  path: Apps/GB/UKMakingTaxDigital/app/src/FraudPrevention/MTDFPHeaders.js
+  blob_sha: 99e412b3bc548e0b693926dd795580881d634d6b
+  retrieved: true
+- type: source_file
+  path: Apps/W1/ClientAddIns/app/src/oauth/js/OAuthIntegration.js
+  blob_sha: 84abc11092759ee9c5dc6dca1cf018aed8f0d1b2
+  retrieved: true
+- type: source_file
+  path: Apps/W1/INTaxEngine/app/TaxEngine-TaxTypeHandler/src/TaxInformation/ControlAddin/scripts/TaxInformation.js
+  blob_sha: eb2853ef415bb88e4b4b8ccb7ca562c43cafbaa3
+  retrieved: true
+- type: source_file
+  path: Apps/W1/INTaxEngine/app/TaxEngine-TaxTypeHandler/src/TaxInformation/ControlAddin/scripts/TaxInformationStartup.js
+  blob_sha: 55f8592ebdb6cb8115cb5838061ab6c08a4fbe31
+  retrieved: true

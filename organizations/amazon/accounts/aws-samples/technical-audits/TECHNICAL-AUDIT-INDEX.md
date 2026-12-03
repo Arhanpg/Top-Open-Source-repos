@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-01T23:31:19+00:00
+Updated: 2026-12-03T14:48:19+00:00
 
 ## Status counts
 
-- evidence_only: 62
+- evidence_only: 69
 
 ## Repository dossiers
 
@@ -72,3 +72,10 @@ Updated: 2026-12-01T23:31:19+00:00
 | multi-interface-chatbot-using-amazon-q-and-slack-with-cloudfront-clickable-references-904448432 | evidence_only | [multi-interface-chatbot-using-amazon-q-and-slack-with-cloudfront-clickable-references-904448432.md](multi-interface-chatbot-using-amazon-q-and-slack-with-cloudfront-clickable-references-904448432.md) | [multi-interface-chatbot-using-amazon-q-and-slack-with-cloudfront-clickable-references-904448432.yaml](multi-interface-chatbot-using-amazon-q-and-slack-with-cloudfront-clickable-references-904448432.yaml) |
 | multi-modal-assistant-with-advanced-rag-and-amazon-bedrock-866214722 | evidence_only | [multi-modal-assistant-with-advanced-rag-and-amazon-bedrock-866214722.md](multi-modal-assistant-with-advanced-rag-and-amazon-bedrock-866214722.md) | [multi-modal-assistant-with-advanced-rag-and-amazon-bedrock-866214722.yaml](multi-modal-assistant-with-advanced-rag-and-amazon-bedrock-866214722.yaml) |
 | nyse-cloud-streaming-sample-app-823116591 | evidence_only | [nyse-cloud-streaming-sample-app-823116591.md](nyse-cloud-streaming-sample-app-823116591.md) | [nyse-cloud-streaming-sample-app-823116591.yaml](nyse-cloud-streaming-sample-app-823116591.yaml) |
+| oracle-monitoring-tool-with-amazon-cloudwatch-549362850 | evidence_only | [oracle-monitoring-tool-with-amazon-cloudwatch-549362850.md](oracle-monitoring-tool-with-amazon-cloudwatch-549362850.md) | [oracle-monitoring-tool-with-amazon-cloudwatch-549362850.yaml](oracle-monitoring-tool-with-amazon-cloudwatch-549362850.yaml) |
+| overcome-your-kafka-connect-challenges-with-amazon-data-firehose-856518790 | evidence_only | [overcome-your-kafka-connect-challenges-with-amazon-data-firehose-856518790.md](overcome-your-kafka-connect-challenges-with-amazon-data-firehose-856518790.md) | [overcome-your-kafka-connect-challenges-with-amazon-data-firehose-856518790.yaml](overcome-your-kafka-connect-challenges-with-amazon-data-firehose-856518790.yaml) |
+| redhat-openshift-to-aws-eks-migration-845892310 | evidence_only | [redhat-openshift-to-aws-eks-migration-845892310.md](redhat-openshift-to-aws-eks-migration-845892310.md) | [redhat-openshift-to-aws-eks-migration-845892310.yaml](redhat-openshift-to-aws-eks-migration-845892310.yaml) |
+| reducing-hallucinations-in-llm-agents-with-a-verified-semantic-cache-924862252 | evidence_only | [reducing-hallucinations-in-llm-agents-with-a-verified-semantic-cache-924862252.md](reducing-hallucinations-in-llm-agents-with-a-verified-semantic-cache-924862252.md) | [reducing-hallucinations-in-llm-agents-with-a-verified-semantic-cache-924862252.yaml](reducing-hallucinations-in-llm-agents-with-a-verified-semantic-cache-924862252.yaml) |
+| rent-a-room-751982094 | evidence_only | [rent-a-room-751982094.md](rent-a-room-751982094.md) | [rent-a-room-751982094.yaml](rent-a-room-751982094.yaml) |
+| sagemaker-seq2seq-wordpronunciation-125123613 | evidence_only | [sagemaker-seq2seq-wordpronunciation-125123613.md](sagemaker-seq2seq-wordpronunciation-125123613.md) | [sagemaker-seq2seq-wordpronunciation-125123613.yaml](sagemaker-seq2seq-wordpronunciation-125123613.yaml) |
+| sales-opportunity-classifier-with-amazon-bedrock-866296477 | evidence_only | [sales-opportunity-classifier-with-amazon-bedrock-866296477.md](sales-opportunity-classifier-with-amazon-bedrock-866296477.md) | [sales-opportunity-classifier-with-amazon-bedrock-866296477.yaml](sales-opportunity-classifier-with-amazon-bedrock-866296477.yaml) |

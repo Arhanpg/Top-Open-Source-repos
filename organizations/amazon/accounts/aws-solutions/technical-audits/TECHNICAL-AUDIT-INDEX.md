@@ -1,10 +1,10 @@
 # Technical audits — aws-solutions
 
-Updated: 2026-12-01T23:31:30+00:00
+Updated: 2026-12-03T14:48:20+00:00
 
 ## Status counts
 
-- evidence_only: 68
+- evidence_only: 70
 
 ## Repository dossiers
 
@@ -78,3 +78,5 @@ Updated: 2026-12-01T23:31:30+00:00
 | streaming-data-solution-for-amazon-kinesis-and-amazon-msk-287125206 | evidence_only | [streaming-data-solution-for-amazon-kinesis-and-amazon-msk-287125206.md](streaming-data-solution-for-amazon-kinesis-and-amazon-msk-287125206.md) | [streaming-data-solution-for-amazon-kinesis-and-amazon-msk-287125206.yaml](streaming-data-solution-for-amazon-kinesis-and-amazon-msk-287125206.yaml) |
 | unified-profile-for-travellers-and-guests-on-aws-585695623 | evidence_only | [unified-profile-for-travellers-and-guests-on-aws-585695623.md](unified-profile-for-travellers-and-guests-on-aws-585695623.md) | [unified-profile-for-travellers-and-guests-on-aws-585695623.yaml](unified-profile-for-travellers-and-guests-on-aws-585695623.yaml) |
 | verifiable-controls-evidence-store-461697878 | evidence_only | [verifiable-controls-evidence-store-461697878.md](verifiable-controls-evidence-store-461697878.md) | [verifiable-controls-evidence-store-461697878.yaml](verifiable-controls-evidence-store-461697878.yaml) |
+| virtual-waiting-room-on-aws-386770738 | evidence_only | [virtual-waiting-room-on-aws-386770738.md](virtual-waiting-room-on-aws-386770738.md) | [virtual-waiting-room-on-aws-386770738.yaml](virtual-waiting-room-on-aws-386770738.yaml) |
+| workload-discovery-on-aws-262392572 | evidence_only | [workload-discovery-on-aws-262392572.md](workload-discovery-on-aws-262392572.md) | [workload-discovery-on-aws-262392572.yaml](workload-discovery-on-aws-262392572.yaml) |

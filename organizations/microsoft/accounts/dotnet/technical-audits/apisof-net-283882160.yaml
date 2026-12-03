@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:28:29+00:00'
+evidence_fingerprint: 3b1737138c8372e398cd7c18aeee71b65f40cfc2a40922216255ff90b3981c78
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/apisof.net
+  repository_id: 283882160
+  url: https://github.com/dotnet/apisof.net
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T16:38:24Z'
+  stars: 127
+  readme_url: https://github.com/dotnet/apisof.net/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f5de014f7f162ef839a0d4b1ed44de6a234c7e13
+  manifest_paths: []
+  source_files_inspected:
+  - src/apisof.net/Controllers/AzureStorageWebHookController.cs
+  - src/apisof.net/Controllers/DiffDownloadController.cs
+  - src/apisof.net/Controllers/DownloadController.cs
+  - src/apisof.net/Controllers/GenCatalogWebHookController.cs
+  repository_tree:
+    status: captured
+    sha: ee2a3d1b45ccfde109924dfe4ef340e3b92c533a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The site [apisof.net] is exposing which .NET platform APIs exist, which packages are needed to use them,
+    whether they are obsolete, and which operating system they are supported for.
+  why_used: The site [apisof.net] is exposing which .NET platform APIs exist, which packages are needed to use them,
+    whether they are obsolete, and which operating system they are supported for.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - CSS
+    - PowerShell
+    - JavaScript
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/apisof.net/Controllers/AzureStorageWebHookController.cs,
+    src/apisof.net/Controllers/DiffDownloadController.cs, src/apisof.net/Controllers/DownloadController.cs, src/apisof.net/Controllers/GenCatalogWebHookController.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/apisof.net/blob/main/README.md
+  path: README.md
+  blob_sha: f5de014f7f162ef839a0d4b1ed44de6a234c7e13
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1297186
+    HTML: 59544
+    CSS: 13917
+    PowerShell: 3485
+    JavaScript: 3054
+    Batchfile: 749
+- type: Git tree
+  status: captured
+  sha: ee2a3d1b45ccfde109924dfe4ef340e3b92c533a
+  truncated: false
+- type: source_file
+  path: src/apisof.net/Controllers/AzureStorageWebHookController.cs
+  blob_sha: 9e735961598ab737b3016baa1c6e7a8d442d46de
+  retrieved: true
+- type: source_file
+  path: src/apisof.net/Controllers/DiffDownloadController.cs
+  blob_sha: 62519ae44c5bd572dd25746fab2d287275a42038
+  retrieved: true
+- type: source_file
+  path: src/apisof.net/Controllers/DownloadController.cs
+  blob_sha: 8180ebe8b286591bbc5ad7062a07afce33b8b554
+  retrieved: true
+- type: source_file
+  path: src/apisof.net/Controllers/GenCatalogWebHookController.cs
+  blob_sha: c84e0e1df839413539d0ec7213d773b646d877a3
+  retrieved: true

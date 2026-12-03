@@ -1,10 +1,10 @@
 # Technical audits — aws-cloudformation
 
-Updated: 2026-12-01T23:31:21+00:00
+Updated: 2026-12-03T14:48:18+00:00
 
 ## Status counts
 
-- evidence_only: 74
+- evidence_only: 81
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -85,4 +85,11 @@ Updated: 2026-12-01T23:31:21+00:00
 | aws-cloudformation-resource-providers-m2-509210144 | evidence_only | [aws-cloudformation-resource-providers-m2-509210144.md](aws-cloudformation-resource-providers-m2-509210144.md) | [aws-cloudformation-resource-providers-m2-509210144.yaml](aws-cloudformation-resource-providers-m2-509210144.yaml) |
 | aws-cloudformation-resource-providers-macie-238047938 | evidence_only | [aws-cloudformation-resource-providers-macie-238047938.md](aws-cloudformation-resource-providers-macie-238047938.md) | [aws-cloudformation-resource-providers-macie-238047938.yaml](aws-cloudformation-resource-providers-macie-238047938.yaml) |
 | aws-cloudformation-resource-providers-memorydb-335752798 | evidence_only | [aws-cloudformation-resource-providers-memorydb-335752798.md](aws-cloudformation-resource-providers-memorydb-335752798.md) | [aws-cloudformation-resource-providers-memorydb-335752798.yaml](aws-cloudformation-resource-providers-memorydb-335752798.yaml) |
+| aws-cloudformation-resource-providers-msk-replicator-569904097 | evidence_only | [aws-cloudformation-resource-providers-msk-replicator-569904097.md](aws-cloudformation-resource-providers-msk-replicator-569904097.md) | [aws-cloudformation-resource-providers-msk-replicator-569904097.yaml](aws-cloudformation-resource-providers-msk-replicator-569904097.yaml) |
+| aws-cloudformation-resource-providers-msk-serverless-494600253 | evidence_only | [aws-cloudformation-resource-providers-msk-serverless-494600253.md](aws-cloudformation-resource-providers-msk-serverless-494600253.md) | [aws-cloudformation-resource-providers-msk-serverless-494600253.yaml](aws-cloudformation-resource-providers-msk-serverless-494600253.yaml) |
+| aws-cloudformation-resource-providers-mwaa-289391902 | evidence_only | [aws-cloudformation-resource-providers-mwaa-289391902.md](aws-cloudformation-resource-providers-mwaa-289391902.md) | [aws-cloudformation-resource-providers-mwaa-289391902.yaml](aws-cloudformation-resource-providers-mwaa-289391902.yaml) |
+| aws-cloudformation-resource-providers-networkfirewall-306181068 | evidence_only | [aws-cloudformation-resource-providers-networkfirewall-306181068.md](aws-cloudformation-resource-providers-networkfirewall-306181068.md) | [aws-cloudformation-resource-providers-networkfirewall-306181068.yaml](aws-cloudformation-resource-providers-networkfirewall-306181068.yaml) |
+| aws-cloudformation-resource-providers-networkmanager-234401267 | evidence_only | [aws-cloudformation-resource-providers-networkmanager-234401267.md](aws-cloudformation-resource-providers-networkmanager-234401267.md) | [aws-cloudformation-resource-providers-networkmanager-234401267.yaml](aws-cloudformation-resource-providers-networkmanager-234401267.yaml) |
+| aws-cloudformation-resource-providers-nimblestudio-314028252 | evidence_only | [aws-cloudformation-resource-providers-nimblestudio-314028252.md](aws-cloudformation-resource-providers-nimblestudio-314028252.md) | [aws-cloudformation-resource-providers-nimblestudio-314028252.yaml](aws-cloudformation-resource-providers-nimblestudio-314028252.yaml) |
+| aws-cloudformation-resource-providers-omics-576401618 | evidence_only | [aws-cloudformation-resource-providers-omics-576401618.md](aws-cloudformation-resource-providers-omics-576401618.md) | [aws-cloudformation-resource-providers-omics-576401618.yaml](aws-cloudformation-resource-providers-omics-576401618.yaml) |
 | github-171341618 | insufficient_evidence | [github-171341618.md](github-171341618.md) | [github-171341618.yaml](github-171341618.yaml) |

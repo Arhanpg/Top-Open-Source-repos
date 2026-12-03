@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:35:59+00:00'
+evidence_fingerprint: 334d79220af9a906497d1969413e764eda286d24f08c8b752e70b35d844c5d8e
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/knowledge-driven-dialogue
+  repository_id: 174497515
+  url: https://github.com/baidu/knowledge-driven-dialogue
+  description: baseline system of knowledge driven dialogue competition
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-06-06T02:29:17Z'
+  stars: 269
+  readme_url: https://github.com/baidu/knowledge-driven-dialogue/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ee455cc7683e7a2cdcb4d2d44a9115d2ebb4167d
+  manifest_paths: []
+  source_files_inspected:
+  - generative_paddle/network.py
+  - generative_paddle/run_test.sh
+  - generative_paddle/run_train.sh
+  - generative_paddle/source/__init__.py
+  repository_tree:
+    status: captured
+    sha: 3f246c016f00886eb275e94fd7141eb8a3b2ec36
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: knowledge-driven-dialogue =============================
+  why_used: baseline system of knowledge driven dialogue competition
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: generative_paddle/network.py,
+    generative_paddle/run_test.sh, generative_paddle/run_train.sh, generative_paddle/source/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/knowledge-driven-dialogue/blob/master/README.md
+  path: README.md
+  blob_sha: ee455cc7683e7a2cdcb4d2d44a9115d2ebb4167d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 410743
+    Shell: 32244
+- type: Git tree
+  status: captured
+  sha: 3f246c016f00886eb275e94fd7141eb8a3b2ec36
+  truncated: false
+- type: source_file
+  path: generative_paddle/network.py
+  blob_sha: cd3f85c8ee61d6a1256733a62b790d41f8363542
+  retrieved: true
+- type: source_file
+  path: generative_paddle/run_test.sh
+  blob_sha: 90d49e04b760c3da7059b6dd22eed6d2200e48a8
+  retrieved: true
+- type: source_file
+  path: generative_paddle/run_train.sh
+  blob_sha: f317ed695bc7ce803a83a0f69c8ad39632d3ddff
+  retrieved: true
+- type: source_file
+  path: generative_paddle/source/__init__.py
+  blob_sha: c97406f8c8cabe37059af944ff962e34fba6c19c
+  retrieved: true

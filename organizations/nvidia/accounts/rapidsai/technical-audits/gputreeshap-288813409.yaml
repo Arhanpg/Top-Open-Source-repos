@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:29:07+00:00'
+evidence_fingerprint: 4153c5fcfa03e9c4f1dfc7bc4a9937d09d1e44f638283d9dc3548f370b79e350
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/gputreeshap
+  repository_id: 288813409
+  url: https://github.com/rapidsai/gputreeshap
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T14:40:27Z'
+  stars: 112
+  readme_url: https://github.com/rapidsai/gputreeshap/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e7f1aff7dbaf4af863d389d2305f821d6b15d199
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - benchmark/benchmark.py
+  - benchmark/format_results.py
+  - build.sh
+  - ci/build_and_test.sh
+  repository_tree:
+    status: captured
+    sha: 584c16212aed598b94eb749d6616ce4c49588430
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: GPUTreeShap is a cuda implementation of the TreeShap algorithm by Lundberg et al. [1] for Nvidia GPUs.
+    It is a header only module designed to be included in decision tree libraries as a fast backend for model interpretability
+    using SHAP values. GPUTreeShap also implements variants of TreeShap based on Taylor-Shapley interaction indices
+    [2], and interventional probability instead of conditional probability [3].
+  why_used: GPUTreeShap is a cuda implementation of the TreeShap algorithm by Lundberg et al. [1] for Nvidia GPUs.
+    It is a header only module designed to be included in decision tree libraries as a fast backend for model interpretability
+    using SHAP values. GPUTreeShap also implements variants of TreeShap based on Taylor-Shapley interaction indices
+    [2], and interventional probability instead of conditional probability [3].
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - CMake
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmark/benchmark.py,
+    benchmark/format_results.py, build.sh, ci/build_and_test.sh'
+  setup_and_usage:
+  - 'Memory usage: GPUTreeShap uses very little working GPU memory, only allocating space proportional to the model
+    size. An application is far more likely to be constrained by the size of the dataset.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/gputreeshap/blob/main/README.md
+  path: README.md
+  blob_sha: e7f1aff7dbaf4af863d389d2305f821d6b15d199
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: dd1b48a3e234e548af5a4ab90c4226bd5df2c6e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 69584
+    Cuda: 49590
+    CMake: 10262
+    Python: 9343
+    Shell: 4861
+- type: Git tree
+  status: captured
+  sha: 584c16212aed598b94eb749d6616ce4c49588430
+  truncated: false
+- type: source_file
+  path: benchmark/benchmark.py
+  blob_sha: dc916b802d11a27cb01198ffff3d586a1254f5c6
+  retrieved: true
+- type: source_file
+  path: benchmark/format_results.py
+  blob_sha: a3ac819269741df9640285e9c606a079511baa81
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: b4d69f5a275cf9c068b17bccd540b5818de1088b
+  retrieved: true
+- type: source_file
+  path: ci/build_and_test.sh
+  blob_sha: 249b615468a642a85e212636b29dbfafe5bd998b
+  retrieved: true

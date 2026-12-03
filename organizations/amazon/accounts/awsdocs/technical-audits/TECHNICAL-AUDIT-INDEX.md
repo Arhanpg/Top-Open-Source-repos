@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-01T23:31:30+00:00
+Updated: 2026-12-03T14:48:22+00:00
 
 ## Status counts
 
-- evidence_only: 69
+- evidence_only: 76
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -78,6 +78,13 @@ Updated: 2026-12-01T23:31:30+00:00
 | amazon-lumberyard-release-notes-207594662 | evidence_only | [amazon-lumberyard-release-notes-207594662.md](amazon-lumberyard-release-notes-207594662.md) | [amazon-lumberyard-release-notes-207594662.yaml](amazon-lumberyard-release-notes-207594662.yaml) |
 | amazon-lumberyard-user-guide-191993469 | evidence_only | [amazon-lumberyard-user-guide-191993469.md](amazon-lumberyard-user-guide-191993469.md) | [amazon-lumberyard-user-guide-191993469.yaml](amazon-lumberyard-user-guide-191993469.yaml) |
 | amazon-machinelearning-developer-guide-121415222 | evidence_only | [amazon-machinelearning-developer-guide-121415222.md](amazon-machinelearning-developer-guide-121415222.md) | [amazon-machinelearning-developer-guide-121415222.yaml](amazon-machinelearning-developer-guide-121415222.yaml) |
+| amazon-managed-blockchain-ethereum-developer-guide-323699494 | evidence_only | [amazon-managed-blockchain-ethereum-developer-guide-323699494.md](amazon-managed-blockchain-ethereum-developer-guide-323699494.md) | [amazon-managed-blockchain-ethereum-developer-guide-323699494.yaml](amazon-managed-blockchain-ethereum-developer-guide-323699494.yaml) |
+| amazon-managed-blockchain-hyperledger-fabric-developer-guide-323699068 | evidence_only | [amazon-managed-blockchain-hyperledger-fabric-developer-guide-323699068.md](amazon-managed-blockchain-hyperledger-fabric-developer-guide-323699068.md) | [amazon-managed-blockchain-hyperledger-fabric-developer-guide-323699068.yaml](amazon-managed-blockchain-hyperledger-fabric-developer-guide-323699068.yaml) |
+| amazon-managed-blockchain-management-guide-246431135 | evidence_only | [amazon-managed-blockchain-management-guide-246431135.md](amazon-managed-blockchain-management-guide-246431135.md) | [amazon-managed-blockchain-management-guide-246431135.yaml](amazon-managed-blockchain-management-guide-246431135.yaml) |
+| amazon-migrationhub-user-guide-114841782 | evidence_only | [amazon-migrationhub-user-guide-114841782.md](amazon-migrationhub-user-guide-114841782.md) | [amazon-migrationhub-user-guide-114841782.yaml](amazon-migrationhub-user-guide-114841782.yaml) |
+| amazon-monitron-admin-guide-489514613 | evidence_only | [amazon-monitron-admin-guide-489514613.md](amazon-monitron-admin-guide-489514613.md) | [amazon-monitron-admin-guide-489514613.yaml](amazon-monitron-admin-guide-489514613.yaml) |
+| amazon-mq-developer-guide-123036021 | evidence_only | [amazon-mq-developer-guide-123036021.md](amazon-mq-developer-guide-123036021.md) | [amazon-mq-developer-guide-123036021.yaml](amazon-mq-developer-guide-123036021.yaml) |
+| amazon-mq-migration-guide-322693496 | evidence_only | [amazon-mq-migration-guide-322693496.md](amazon-mq-migration-guide-322693496.md) | [amazon-mq-migration-guide-322693496.yaml](amazon-mq-migration-guide-322693496.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

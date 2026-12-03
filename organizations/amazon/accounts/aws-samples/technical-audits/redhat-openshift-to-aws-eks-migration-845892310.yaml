@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:31:11+00:00'
+evidence_fingerprint: 761779807eb27ff729adbdf09789c45e120b385bcdc98c86e1d0d6917cd7ba94
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/RedHat-Openshift-to-AWS-EKS-migration
+  repository_id: 845892310
+  url: https://github.com/aws-samples/RedHat-Openshift-to-AWS-EKS-migration
+  description: Automated toolset for migrating containerized applications from OpenShift to Amazon EKS, featuring
+    deployment conversion utilities and CI/CD templates for seamless cloud transition.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-23T10:09:11Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/RedHat-Openshift-to-AWS-EKS-migration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 635b1d6ec0fab0e33e95f9bf4d1aee167633b61d
+  manifest_paths: []
+  source_files_inspected:
+  - convert_ose_to_eks.py
+  - migration.sh
+  repository_tree:
+    status: captured
+    sha: a3659138e6935c190026ad1086dd644450ca2692
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: During the cloud adoption and modernization process, numerous customers are transitioning their on-premises
+    containerized applications from OpenShift to AWS Elastic Kubernetes Service (EKS). This migration frequently
+    necessitates the manual conversion of OpenShift deployment files into Helm charts compatible with EKS, a process
+    that can be time-consuming and susceptible to errors. Ensuring a seamless transition without modifying the applications
+    demands significant manual effort, often involving meticulous attention to detail to guarantee that applications
+    are onboarded correctly without any unintended alterations.
+  why_used: Automated toolset for migrating containerized applications from OpenShift to Amazon EKS, featuring deployment
+    conversion utilities and CI/CD templates for seamless cloud transition.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: convert_ose_to_eks.py,
+    migration.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/RedHat-Openshift-to-AWS-EKS-migration/blob/main/README.md
+  path: README.md
+  blob_sha: 635b1d6ec0fab0e33e95f9bf4d1aee167633b61d
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: a3659138e6935c190026ad1086dd644450ca2692
+  truncated: false
+- type: source_file
+  path: convert_ose_to_eks.py
+  blob_sha: 5ad525067ec625c6187cc5daa742c5c0fc3f3b22
+  retrieved: true
+- type: source_file
+  path: migration.sh
+  blob_sha: faf294b466f15b23997c8825635f53af4551e3d8
+  retrieved: true

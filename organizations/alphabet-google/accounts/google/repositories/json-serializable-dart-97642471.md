@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T19:35:43+00:00
+- Captured: 2026-12-03T10:54:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,10 +68,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 1620
-- Forks at capture: 465
-- Last updated: 2026-11-19T18:16:54Z
-- Last pushed: 2026-11-09T21:59:37Z
+- Stars at capture: 1621
+- Forks at capture: 466
+- Last updated: 2026-11-28T08:35:51Z
+- Last pushed: 2026-11-26T04:23:35Z
 - Topics: dart-build-system, dartlang, json, source-gen
 
 ## Required manual review

@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:47:43+00:00'
+evidence_fingerprint: 87993aa0c60288c5143a484e6300210433849fcad9d7c35ef56e4539ffa69f9d
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/pkl-intellij
+  repository_id: 745600847
+  url: https://github.com/apple/pkl-intellij
+  description: JetBrains editor plugins providing Pkl language support
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-14T23:22:30Z'
+  stars: 81
+  readme_url: https://github.com/apple/pkl-intellij/blob/main/README.adoc
+  readme_path: README.adoc
+  readme_sha: d0df7cf32fc338e56d5bb23a6a12edcb6179f390
+  manifest_paths:
+  - build.gradle.kts
+  source_files_inspected:
+  - src/main/kotlin/org/pkl/intellij/action/PklCreateFileAction.kt
+  - src/main/kotlin/org/pkl/intellij/action/PklCreateProjectAction.kt
+  - src/main/kotlin/org/pkl/intellij/action/PklDownloadDependencySourcesAction.kt
+  - src/main/kotlin/org/pkl/intellij/action/PklDownloadPackageAction.kt
+  repository_tree:
+    status: captured
+    sha: 817adf94e746cf4a40090804a8879fbab6174529
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: = Pkl IntelliJ Plugin
+  why_used: JetBrains editor plugins providing Pkl language support
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    - Lex
+    - Pkl
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/kotlin/org/pkl/intellij/action/PklCreateFileAction.kt,
+    src/main/kotlin/org/pkl/intellij/action/PklCreateProjectAction.kt, src/main/kotlin/org/pkl/intellij/action/PklDownloadDependencySourcesAction.kt,
+    src/main/kotlin/org/pkl/intellij/action/PklDownloadPackageAction.kt'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/pkl-intellij/blob/main/README.adoc
+  path: README.adoc
+  blob_sha: d0df7cf32fc338e56d5bb23a6a12edcb6179f390
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 73b37cd72a48d80aca9e3d8675be3d187a61fe1d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 1127069
+    Lex: 12476
+    Pkl: 2014
+    HTML: 486
+- type: Git tree
+  status: captured
+  sha: 817adf94e746cf4a40090804a8879fbab6174529
+  truncated: false
+- type: source_file
+  path: src/main/kotlin/org/pkl/intellij/action/PklCreateFileAction.kt
+  blob_sha: 969fc5b9a1350e69d59133b3038c08df3f3fd449
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/org/pkl/intellij/action/PklCreateProjectAction.kt
+  blob_sha: cf4169e0a8c314c10393c0f5f638213adc545d10
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/org/pkl/intellij/action/PklDownloadDependencySourcesAction.kt
+  blob_sha: c4fb065341d66a1b4cc5d62e4dd35b75fdd456c7
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/org/pkl/intellij/action/PklDownloadPackageAction.kt
+  blob_sha: 02a1c8da788f7685047fc86d6e5baad88c1bcfbf
+  retrieved: true

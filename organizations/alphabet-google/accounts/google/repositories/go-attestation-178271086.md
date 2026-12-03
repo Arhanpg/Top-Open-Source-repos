@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T03:05:17+00:00
+- Captured: 2026-12-03T10:32:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 453
 - Forks at capture: 119
 - Last updated: 2026-11-19T18:32:52Z
-- Last pushed: 2026-11-22T22:52:45Z
+- Last pushed: 2026-11-26T14:23:17Z
 - Topics: attestation, device-identifier, tpm, tpm2
 
 ## Required manual review

@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:24:51+00:00'
+evidence_fingerprint: 2689aba0fe6f4177f9e4c60852f3aab8d462a441ef97620570b5dc3733020fe7
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/sensor_mounting_rig
+  repository_id: 1148496486
+  url: https://github.com/NVIDIA-ISAAC-ROS/sensor_mounting_rig
+  description: URDF and other files associated with hardware mounting of sensors onto Jetson Developer Kits
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T06:57:28Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/sensor_mounting_rig/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 430a226d5ced67552d7c9f52e07bc3b1a919ff6c
+  manifest_paths:
+  - thor_devkit_realsense_rig_description/CMakeLists.txt
+  source_files_inspected:
+  - thor_devkit_realsense_rig_description/launch/thor_devkit_realsense_rig_description.launch.py
+  repository_tree:
+    status: captured
+    sha: dbe27bc94d138f80d631c0d38f852a3f7d70235e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the URDF descriptions, meshes, and launch files for mounting sensors onto NVIDIA
+    Jetson Developer Kits.
+  why_used: URDF and other files associated with hardware mounting of sensors onto Jetson Developer Kits
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: thor_devkit_realsense_rig_description/launch/thor_devkit_realsense_rig_description.launch.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/sensor_mounting_rig/blob/main/README.md
+  path: README.md
+  blob_sha: 430a226d5ced67552d7c9f52e07bc3b1a919ff6c
+  retrieved: true
+- type: manifest
+  path: thor_devkit_realsense_rig_description/CMakeLists.txt
+  blob_sha: 37478461ad8892161cad1ab4623c12f99caf23c3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2357
+    CMake: 1334
+- type: Git tree
+  status: captured
+  sha: dbe27bc94d138f80d631c0d38f852a3f7d70235e
+  truncated: false
+- type: source_file
+  path: thor_devkit_realsense_rig_description/launch/thor_devkit_realsense_rig_description.launch.py
+  blob_sha: 41c4d81305e043ff71d5c9972bd5b56feddeca93
+  retrieved: true

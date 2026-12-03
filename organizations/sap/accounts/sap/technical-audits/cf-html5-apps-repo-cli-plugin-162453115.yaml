@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:29:20+00:00'
+evidence_fingerprint: 10ef46edcec97340283d2ffc4b84f0a9b8f3890a24a9cbfc4ac28fb0bfaba21a
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cf-html5-apps-repo-cli-plugin
+  repository_id: 162453115
+  url: https://github.com/SAP/cf-html5-apps-repo-cli-plugin
+  description: Cloud Foundry CLI plugin to work with SAP Cloud HTML5 Applications Repository
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-05T11:51:54Z'
+  stars: 45
+  readme_url: https://github.com/SAP/cf-html5-apps-repo-cli-plugin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a7f08b38356539194746cd11fb1f61bf43bedd26
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - cache/memory.go
+  - clients/create_service_instance.go
+  - clients/create_service_instance_destination.go
+  - clients/create_service_key.go
+  repository_tree:
+    status: captured
+    sha: 03917e2f0582cdf8ddb9d34f985fc846680d9d3a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: https://sap.github.io/cf-html5-apps-repo-cli-plugin
+  why_used: Cloud Foundry CLI plugin to work with SAP Cloud HTML5 Applications Repository
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cache/memory.go, clients/create_service_instance.go,
+    clients/create_service_instance_destination.go, clients/create_service_key.go'
+  setup_and_usage:
+  - 'Installation: If you want to __use__ the latest released version and don''t want to modify it, you'
+  - 'Installation: can install the plugin directly from the Cloud Foundry Community plugins repository:'
+  - 'Installation: cf install-plugin -r CF-Community "html5-plugin"'
+  - 'Installation: Alternatively, you can install latest release from GitHub Releases with one of the following
+    commands, depending on you operational system:'
+  - 'Usage: The CF HTML5 Applications Repository CLI Plugin supports the following commands:'
+  limitations:
+  - 'Limitations: Currently, you can''t use the CF HTML5 Applications Repository CLI Plugin with'
+  - 'Limitations: global -v flag due to limitations of cf curl that is used internally'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cf-html5-apps-repo-cli-plugin/blob/master/README.md
+  path: README.md
+  blob_sha: a7f08b38356539194746cd11fb1f61bf43bedd26
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 3954673de22c122bd1ca96e920fb342900000ef0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 224700
+    Makefile: 2543
+- type: Git tree
+  status: captured
+  sha: 03917e2f0582cdf8ddb9d34f985fc846680d9d3a
+  truncated: false
+- type: source_file
+  path: cache/memory.go
+  blob_sha: 910f299399109420f4a41b018b8d5c3db802fc35
+  retrieved: true
+- type: source_file
+  path: clients/create_service_instance.go
+  blob_sha: fd8f4d9ec526b0b43b3c7d094f41edf97b0e1835
+  retrieved: true
+- type: source_file
+  path: clients/create_service_instance_destination.go
+  blob_sha: afcb4aa2236f496e2b36142c7b9817312f252641
+  retrieved: true
+- type: source_file
+  path: clients/create_service_key.go
+  blob_sha: 5d42562c6449251bd068915421586a312b0f07df
+  retrieved: true

@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:46:32+00:00'
+evidence_fingerprint: 7e02dec1f3f5da0c0a3cc299fea1b657186395b2b95e8dc0ab3df4735d93c582
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-kinesis-video-streams-parser-library
+  repository_id: 111009803
+  url: https://github.com/aws/amazon-kinesis-video-streams-parser-library
+  description: Amazon Kinesis Video Streams parser library is for developers to include in their applications that
+    makes it easy to work with the output of video streams such as retrieving frame-level objects, metadata for
+    fragments, and more.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-30T04:43:33Z'
+  stars: 110
+  readme_url: https://github.com/aws/amazon-kinesis-video-streams-parser-library/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 93357e170bbac5f7c9488a879a3030b4557d1c64
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/kinesisvideo/parser/ebml/EBMLElementMetaData.java
+  - src/main/java/com/amazonaws/kinesisvideo/parser/ebml/EBMLParser.java
+  - src/main/java/com/amazonaws/kinesisvideo/parser/ebml/EBMLParserCallbacks.java
+  - src/main/java/com/amazonaws/kinesisvideo/parser/ebml/EBMLParserInternalElement.java
+  repository_tree:
+    status: captured
+    sha: ab2dcfddd97f2c902e0ae3101c10c9118a0227fb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library is licensed under the Apache 2.0 License.
+  why_used: Amazon Kinesis Video Streams parser library is for developers to include in their applications that
+    makes it easy to work with the output of video streams such as retrieving frame-level objects, metadata for
+    fragments, and more.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-kinesis-client
+    - amazon-kinesis-video-streams-parser-library
+    - amazon-kinesis-video-streams-producer-sdk-java
+    - aws-java-sdk-bom
+    - aws-java-sdk-dynamodb
+    - aws-java-sdk-kinesis
+    - aws-java-sdk-kinesisvideo
+    - aws-java-sdk-rekognition
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - aws-lambda-java-log4j2
+    - commons-lang3
+    - jackson-databind
+    - jackson-dataformat-cbor
+    - jcodec
+    - jcodec-javase
+    - junit
+    - log4j-slf4j-impl
+    - lombok
+    - lombok-maven-plugin
+    - maven-compiler-plugin
+    - maven-javadoc-plugin
+    - maven-shade-plugin
+    - maven-source-plugin
+    - powermock-mockito-release-full
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/kinesisvideo/parser/ebml/EBMLElementMetaData.java,
+    src/main/java/com/amazonaws/kinesisvideo/parser/ebml/EBMLParser.java, src/main/java/com/amazonaws/kinesisvideo/parser/ebml/EBMLParserCallbacks.java,
+    src/main/java/com/amazonaws/kinesisvideo/parser/ebml/EBMLParserInternalElement.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-kinesis-video-streams-parser-library/blob/master/README.md
+  path: README.md
+  blob_sha: 93357e170bbac5f7c9488a879a3030b4557d1c64
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 2a42ec9136633f7d135597756577845893269513
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 611868
+- type: Git tree
+  status: captured
+  sha: ab2dcfddd97f2c902e0ae3101c10c9118a0227fb
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/kinesisvideo/parser/ebml/EBMLElementMetaData.java
+  blob_sha: 046eb776cdfda73fb0002fd2552db8df9f33c161
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/kinesisvideo/parser/ebml/EBMLParser.java
+  blob_sha: dcf7c29155cc910046859f6b6e305ee53ee31bbd
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/kinesisvideo/parser/ebml/EBMLParserCallbacks.java
+  blob_sha: 73ae52c5ab7dfb8222f5fddb2dbcc504ac075950
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/kinesisvideo/parser/ebml/EBMLParserInternalElement.java
+  blob_sha: 47725a2d89407537e8d7932e5b4788722166295d
+  retrieved: true

@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:35:36+00:00'
+evidence_fingerprint: ccd90f1481db5c515fd733c83450ff3bc39ce3d6d61423135586224a835eb37e
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-ecs-codedeploy-go
+  repository_id: 577943851
+  url: https://github.com/cdklabs/cdk-ecs-codedeploy-go
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-26T20:42:37Z'
+  stars: 1
+  readme_url: https://github.com/cdklabs/cdk-ecs-codedeploy-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3609052566aadf9d522641d17f522195a120d3bd
+  manifest_paths:
+  - cdklabscdkecscodedeploy/go.mod
+  source_files_inspected:
+  - cdklabscdkecscodedeploy/main.go
+  - cdklabscdkecscodedeploy/ApiCanary.go
+  - cdklabscdkecscodedeploy/ApiCanary__checks.go
+  - cdklabscdkecscodedeploy/ApiCanary__no_checks.go
+  repository_tree:
+    status: captured
+    sha: 7a83955dce0dc4a681d7245e1af93f88e7dc42ba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository included Go bindings for cdklabs/cdk-ecs-codedeploy.
+  why_used: This repository included Go bindings for cdklabs/cdk-ecs-codedeploy.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-cdk-go/awscdk/v2
+    - github.com/aws/constructs-go/constructs/v10
+    - github.com/aws/jsii-runtime-go
+    - github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2
+    - github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2
+    - github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v48
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdklabscdkecscodedeploy/main.go,
+    cdklabscdkecscodedeploy/ApiCanary.go, cdklabscdkecscodedeploy/ApiCanary__checks.go, cdklabscdkecscodedeploy/ApiCanary__no_checks.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See Security Issue Notifications for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-ecs-codedeploy-go/blob/main/README.md
+  path: README.md
+  blob_sha: 3609052566aadf9d522641d17f522195a120d3bd
+  retrieved: true
+- type: manifest
+  path: cdklabscdkecscodedeploy/go.mod
+  blob_sha: fc5b57e3c8315a0070c36d9e7cc899133cc2570b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 81689
+- type: Git tree
+  status: captured
+  sha: 7a83955dce0dc4a681d7245e1af93f88e7dc42ba
+  truncated: false
+- type: source_file
+  path: cdklabscdkecscodedeploy/main.go
+  blob_sha: 5aaf6a03e71de8f576d69a7197a88016df57c458
+  retrieved: true
+- type: source_file
+  path: cdklabscdkecscodedeploy/ApiCanary.go
+  blob_sha: 4c557bd79f70d5d68f9f04d7588ce2f059243d66
+  retrieved: true
+- type: source_file
+  path: cdklabscdkecscodedeploy/ApiCanary__checks.go
+  blob_sha: 5ee467026c1329c2c3f07a039f58ce70e3d3232c
+  retrieved: true
+- type: source_file
+  path: cdklabscdkecscodedeploy/ApiCanary__no_checks.go
+  blob_sha: c0aaf102711bdf61c1d01ea5a2d54ed8f0c4ec62
+  retrieved: true

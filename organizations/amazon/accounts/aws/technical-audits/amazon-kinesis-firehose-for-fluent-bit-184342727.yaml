@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:38:32+00:00'
+evidence_fingerprint: 01b15e9b9ad9ae8b15380fc4586eb85a3dbf66ea8fb910bf88637e200b1564dd
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-kinesis-firehose-for-fluent-bit
+  repository_id: 184342727
+  url: https://github.com/aws/amazon-kinesis-firehose-for-fluent-bit
+  description: A Fluent Bit output plugin for Amazon Kinesis Data Firehose
+  default_branch: mainline
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-31T01:12:46Z'
+  stars: 82
+  readme_url: https://github.com/aws/amazon-kinesis-firehose-for-fluent-bit/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: b27f64c2a7abc3bbec80cbd9003f8fa36e468e25
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - firehose/firehose.go
+  - firehose/firehose_test.go
+  - firehose/generate_mock.go
+  - firehose/mock_firehose/mock.go
+  repository_tree:
+    status: captured
+    sha: 1c6d40c1559f51ad30ac079341ec8a289cd85b80
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**NOTE: A new higher performance Fluent Bit Firehose Plugin has been released.** Check out our official
+    guidance.'
+  why_used: A Fluent Bit output plugin for Amazon Kinesis Data Firehose
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go
+    - github.com/davecgh/go-spew
+    - github.com/fluent/fluent-bit-go
+    - github.com/golang/mock
+    - github.com/jmespath/go-jmespath
+    - github.com/json-iterator/go
+    - github.com/lestrrat-go/strftime
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/pmezard/go-difflib
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/testify
+    - github.com/ugorji/go/codec
+    - golang.org/x/sys
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: firehose/firehose.go,
+    firehose/firehose_test.go, firehose/generate_mock.go, firehose/mock_firehose/mock.go'
+  setup_and_usage:
+  - 'Usage: Run make to build ./bin/firehose.so. Then use with Fluent Bit:'
+  - 'Usage: ./fluent-bit -e ./firehose.so -i cpu \'
+  - 'Usage: -p "region=us-west-2" \'
+  - 'Usage: -p "delivery_stream=example-stream"'
+  - 'Usage: For building Windows binaries, we need to install mingw-64w for cross-compilation. The same can be done
+    using-'
+  - 'Usage: sudo apt-get install -y gcc-multilib gcc-mingw-w64'
+  - 'Usage: After this step, run make windows-release to build ./bin/firehose.dll. Then use with Fluent Bit on Windows:'
+  - 'Usage: ./fluent-bit.exe -e ./firehose.dll -i dummy'
+  limitations:
+  - 'Security disclosures: If you think you’ve found a potential security issue, please do not post it in the Issues.
+    Instead, please follow the instructions here or email AWS security directly at aws-security@amazon.com.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-kinesis-firehose-for-fluent-bit/blob/mainline/README.md
+  path: README.md
+  blob_sha: b27f64c2a7abc3bbec80cbd9003f8fa36e468e25
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 71763ee0fb2ceab8b3ac536213dd049df5d49261
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: c5da8b6e94e32aa233460627ea516d91f5fc6803
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 35611
+    Makefile: 1634
+    Shell: 1513
+- type: Git tree
+  status: captured
+  sha: 1c6d40c1559f51ad30ac079341ec8a289cd85b80
+  truncated: false
+- type: source_file
+  path: firehose/firehose.go
+  blob_sha: 6bd097d41dba8fbefd0ca3a679d9054400617755
+  retrieved: true
+- type: source_file
+  path: firehose/firehose_test.go
+  blob_sha: 36681f7cb76920d0718093cb484ef024f238291f
+  retrieved: true
+- type: source_file
+  path: firehose/generate_mock.go
+  blob_sha: 0e85b83ac6ad9bca30972084d4b6b7549bb7a895
+  retrieved: true
+- type: source_file
+  path: firehose/mock_firehose/mock.go
+  blob_sha: 5e9094e0c9cd005182c9ad15ab0285f15d14cb5a
+  retrieved: true

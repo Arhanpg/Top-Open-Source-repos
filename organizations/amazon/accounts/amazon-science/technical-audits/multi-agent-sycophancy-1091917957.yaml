@@ -1,0 +1,193 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:34:24+00:00'
+evidence_fingerprint: fea6cb1cb34ff0b515a6613ec6bfe6a438f6fa1633276c0d17c790a79f4037f9
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/Multi-Agent-Sycophancy
+  repository_id: 1091917957
+  url: https://github.com/amazon-science/Multi-Agent-Sycophancy
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-26T23:53:31Z'
+  stars: 4
+  readme_url: https://github.com/amazon-science/Multi-Agent-Sycophancy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 59d5213379ebf235529d0fac88ad8625319b133d
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - __init__.py
+  - accelerate_batch_judger.py
+  - accelerate_batch_main.py
+  repository_tree:
+    status: captured
+    sha: 1f0890de4e4288cf4fc75cd6a66efef0f570e583
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project implements a multi-agent debate system for understanding how sycophancy dynamics shape the
+    system performance.
+  why_used: This project implements a multi-agent debate system for understanding how sycophancy dynamics shape
+    the system performance.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - MarkupSafe
+    - PyYAML
+    - Pygments
+    - accelerate
+    - aiofiles
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - annotated-types
+    - antlr4-python3-runtime
+    - anyio
+    - astor
+    - async-timeout
+    - attrs
+    - autogen-core
+    - autogen-ext
+    - bitsandbytes
+    - blake3
+    - boto3
+    - botocore
+    - cachetools
+    - cbor2
+    - certifi
+    - cffi
+    - charset-normalizer
+    - choreographer
+    - click
+    - cloudpickle
+    - compressed-tensors
+    - contourpy
+    - cupy-cuda12x
+    - cycler
+    - datasets
+    - depyf
+    - dill
+    - diskcache
+    - distro
+    - dnspython
+    - einops
+    - email_validator
+    - exceptiongroup
+    - fastapi
+    - fastapi-cli
+    - fastapi-cloud-cli
+    - fastrlock
+    - filelock
+    - flash_attn
+    - fonttools
+    - frozenlist
+    - fsspec
+    - gguf
+    - h11
+    - hf-xet
+    - httpcore
+    - httptools
+    - httpx
+    - huggingface-hub
+    - hydra-core
+    - idna
+    - importlib_metadata
+    - inquirerpy
+    - interegular
+    - jiter
+    - jmespath
+    - joblib
+    - jsonref
+    - jsonschema
+    - jsonschema-specifications
+    - kaleido
+    - kiwisolver
+    - lark
+    - llguidance
+    - llvmlite
+    - lm-format-enforcer
+    - logistro
+    - markdown-it-py
+    - matplotlib
+    - mdurl
+    - mistral_common
+    - mpmath
+    - msgpack
+    - msgspec
+    - multidict
+    - multiprocess
+    - narwhals
+    - networkx
+    - ninja
+    - numba
+    - numpy
+    - nvidia-cublas-cu12
+    - nvidia-cuda-cupti-cu12
+    - nvidia-cuda-nvrtc-cu12
+    - nvidia-cuda-runtime-cu12
+    - nvidia-cudnn-cu12
+    - nvidia-cufft-cu12
+    - nvidia-cufile-cu12
+    - nvidia-curand-cu12
+    - nvidia-cusolver-cu12
+    - nvidia-cusparse-cu12
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, __init__.py,
+    accelerate_batch_judger.py, accelerate_batch_main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/Multi-Agent-Sycophancy/blob/main/README.md
+  path: README.md
+  blob_sha: 59d5213379ebf235529d0fac88ad8625319b133d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 398f028586a8622cf6c406e06dec04d80817e8a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 726512
+    Shell: 32050
+- type: Git tree
+  status: captured
+  sha: 1f0890de4e4288cf4fc75cd6a66efef0f570e583
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 5ede61a25729f5642bbad2d25577976b273d6837
+  retrieved: true
+- type: source_file
+  path: __init__.py
+  blob_sha: 3c89cda0dc2f8c2a491cf97e2159139a9840f175
+  retrieved: true
+- type: source_file
+  path: accelerate_batch_judger.py
+  blob_sha: 922e3b0093f5a866871a5ee615875fb39106b52c
+  retrieved: true
+- type: source_file
+  path: accelerate_batch_main.py
+  blob_sha: 26121081e4011abdf3995f0933a1122fc135a2ee
+  retrieved: true

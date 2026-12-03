@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:33:04+00:00'
+evidence_fingerprint: e1aa9c9c6639e2067b148abcb26912dc812a3620be98c6421a746bc7380f9983
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/gqe
+  repository_id: 1114787652
+  url: https://github.com/rapidsai/gqe
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T01:57:39Z'
+  stars: 67
+  readme_url: https://github.com/rapidsai/gqe/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a48e69448dda76736ee0a35433b2d1daa54eb169
+  manifest_paths:
+  - CMakeLists.txt
+  - Dockerfile
+  - .devcontainer/Dockerfile
+  - benchmark/CMakeLists.txt
+  - include/CMakeLists.txt
+  - proto/CMakeLists.txt
+  source_files_inspected:
+  - rust/gqe-cli/src/flight_ext/mod.rs
+  - rust/gqe-cli/src/lib.rs
+  - rust/gqe-cli/src/main.rs
+  - rust/gqe-cli/src/substrait_ext/mod.rs
+  repository_tree:
+    status: captured
+    sha: db7f3e644050cad9765bb674a512a01a80787946
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: GQE is a proof-of-concept SQL query engine for running data analytics queries on GPUs. Its purpose is
+    to achieve speed-of-light performance and serve as a blueprint to inform your database engine design.
+  why_used: GQE is a proof-of-concept SQL query engine for running data analytics queries on GPUs. Its purpose is
+    to achieve speed-of-light performance and serve as a blueprint to inform your database engine design.
+  core_features:
+  - name: '**Offline Substrait plan producer** — generates Substrait binary plans from SQL outside the client-server
+      flow. See docs/substrait_producer/README.md.'
+    description: '**Offline Substrait plan producer** — generates Substrait binary plans from SQL outside the client-server
+      flow. See docs/substrait_producer/README.md.'
+    evidence:
+    - README.md#Experimental features
+  - name: '**Customized Parquet reader** — a prototype reader that is more performant but limited in functionality.
+      See docs/customized_parquet_reader/README.md.'
+    description: '**Customized Parquet reader** — a prototype reader that is more performant but limited in functionality.
+      See docs/customized_parquet_reader/README.md.'
+    evidence:
+    - README.md#Experimental features
+  - name: '**Query compiler** — MLIR-based JIT that compiles relational operators into used NVVM IR kernels. See
+      docs/compiler/README.md for the design and test/compiler/R'
+    description: '**Query compiler** — MLIR-based JIT that compiles relational operators into used NVVM IR kernels.
+      See docs/compiler/README.md for the design and test/compiler/README.md for building and running the MLIR tests.'
+    evidence:
+    - README.md#Experimental features
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - CMake
+    - Rust
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rust/gqe-cli/src/flight_ext/mod.rs,
+    rust/gqe-cli/src/lib.rs, rust/gqe-cli/src/main.rs, rust/gqe-cli/src/substrait_ext/mod.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/gqe/blob/main/README.md
+  path: README.md
+  blob_sha: a48e69448dda76736ee0a35433b2d1daa54eb169
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 920cd6b3f9259838da5aa6330f569b190e3e05f2
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 0c6e195bedcc67567d486b8f5773bad7c81d3faa
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: c740e2b9eb49bb0e9d74c82823886c4247176c11
+  retrieved: true
+- type: manifest
+  path: benchmark/CMakeLists.txt
+  blob_sha: 7fff7c43e7b3c0819f3f0f2db029f39e7e6fa44b
+  retrieved: true
+- type: manifest
+  path: include/CMakeLists.txt
+  blob_sha: e13cdccfbbd332c9ce546a6a21199dbaba8307b8
+  retrieved: true
+- type: manifest
+  path: proto/CMakeLists.txt
+  blob_sha: 68f9abd56e5ce77103c2a9399326f7856ded0f73
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 7372747
+    Cuda: 676478
+    CMake: 144441
+    Rust: 121283
+    Python: 53686
+    Shell: 34167
+    Dockerfile: 5347
+- type: Git tree
+  status: captured
+  sha: db7f3e644050cad9765bb674a512a01a80787946
+  truncated: false
+- type: source_file
+  path: rust/gqe-cli/src/flight_ext/mod.rs
+  blob_sha: dd19ef300eb5a31c9212c2be544a463acd03b8c2
+  retrieved: true
+- type: source_file
+  path: rust/gqe-cli/src/lib.rs
+  blob_sha: 3d0e389cea4fa32c78e0624ed797c2a76cc2b6ee
+  retrieved: true
+- type: source_file
+  path: rust/gqe-cli/src/main.rs
+  blob_sha: 57e0996a382d75fb9c0ad6d6a30b205852c11572
+  retrieved: true
+- type: source_file
+  path: rust/gqe-cli/src/substrait_ext/mod.rs
+  blob_sha: 21d749fa75883754bf9270e39665689af7123960
+  retrieved: true

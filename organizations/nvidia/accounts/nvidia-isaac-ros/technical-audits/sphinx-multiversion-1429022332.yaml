@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:32:56+00:00'
+evidence_fingerprint: 84c57decb887960bc6fab38055e7d455f86a5da5f4463984cf1cf122906a5ceb
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/sphinx-multiversion
+  repository_id: 1429022332
+  url: https://github.com/NVIDIA-ISAAC-ROS/sphinx-multiversion
+  description: Sphinx extension for building self-hosted versioned docs.
+  default_branch: master
+  license_spdx: BSD-2-Clause
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2025-11-06T08:18:39Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/sphinx-multiversion/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a5925db150b72abf350ca504b17a769f1fe71f6e
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - sphinx_multiversion/__main__.py
+  - sphinx_multiversion/main.py
+  - .pre-commit/version_check.py
+  - setup.py
+  repository_tree:
+    status: captured
+    sha: 5c040b4e1662366e009956ec2edc1f47151eb57b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Sphinx extension for building self-hosted versioned docs.
+  why_used: Sphinx extension for building self-hosted versioned docs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - sphinx
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sphinx_multiversion/__main__.py,
+    sphinx_multiversion/main.py, .pre-commit/version_check.py, setup.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/sphinx-multiversion/blob/master/README.md
+  path: README.md
+  blob_sha: a5925db150b72abf350ca504b17a769f1fe71f6e
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: a8f43fefdf149ecbf2415952cba59074a3027744
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6966869c7054c18810eb323772b93ba5a42cefc5
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: d05bf8eb4d6888f160eacd93dd15b0e925aa0d99
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 39280
+    HTML: 379
+- type: Git tree
+  status: captured
+  sha: 5c040b4e1662366e009956ec2edc1f47151eb57b
+  truncated: false
+- type: source_file
+  path: sphinx_multiversion/__main__.py
+  blob_sha: e506e1dd5dce3afc94bc087bd5d1dc6356d11b04
+  retrieved: true
+- type: source_file
+  path: sphinx_multiversion/main.py
+  blob_sha: cab1bece36fc4555baa76bdb428c13f287fc3af8
+  retrieved: true
+- type: source_file
+  path: .pre-commit/version_check.py
+  blob_sha: 382a08e0979e07665c7cdfdfe03e19cc0509d0b8
+  retrieved: true
+- type: source_file
+  path: setup.py
+  blob_sha: d05bf8eb4d6888f160eacd93dd15b0e925aa0d99
+  retrieved: true

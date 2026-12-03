@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:39:53+00:00'
+evidence_fingerprint: 5d0acfec76cce3440507073813e9c2c02d7de127e31fd31a34527da0fc2c6cc9
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-matter-examples
+  repository_id: 798512546
+  url: https://github.com/swiftlang/swift-matter-examples
+  description: An Embedded Swift Matter application running on ESP32-C6
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-09T17:32:03Z'
+  stars: 405
+  readme_url: https://github.com/swiftlang/swift-matter-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 897b70f2927f6c4cf01c19ae2c1ace0a6cadf020
+  manifest_paths:
+  - Dockerfile
+  - empty-template/CMakeLists.txt
+  - led-blink/CMakeLists.txt
+  - smart-light/CMakeLists.txt
+  - empty-template/main/CMakeLists.txt
+  - led-blink/main/CMakeLists.txt
+  source_files_inspected:
+  - empty-template/main/BridgingHeader.h
+  - empty-template/main/Main.swift
+  - led-blink/main/BridgingHeader.h
+  - led-blink/main/LED.swift
+  repository_tree:
+    status: captured
+    sha: 1f1829d4ef14da54528a905d2e403f87df697453
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Build a Matter accessory using Embedded Swift
+  why_used: An Embedded Swift Matter application running on ESP32-C6
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - CMake
+    - Shell
+    - C
+    - C++
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: empty-template/main/BridgingHeader.h,
+    empty-template/main/Main.swift, led-blink/main/BridgingHeader.h, led-blink/main/LED.swift'
+  setup_and_usage:
+  - 'Quick Start Guide: > We highly recommend following the provided tutorials.'
+  - 'Quick Start Guide: Ensure your shell has access to the tools listed above, see Get started on macOS or Get
+    started on Linux with Docker for additional setup instructions.'
+  - 'Quick Start Guide: 1. Clone the repository and navigate to one of the examples.'
+  - 'Quick Start Guide: $ git clone https://github.com/swiftlang/swift-matter-examples.git'
+  - 'Quick Start Guide: $ cd swift-matter-examples/smart-light'
+  - 'Quick Start Guide: 2. Configure the build system for your microcontroller, the smart-light example should also
+    be runnable on esp32c3.'
+  - 'Quick Start Guide: $ idf.py set-target esp32c6'
+  - 'Quick Start Guide: 3. Build and deploy the application to your device.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-matter-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 897b70f2927f6c4cf01c19ae2c1ace0a6cadf020
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 8918d6b5df7244196e2a0558938f13428eb1caec
+  retrieved: true
+- type: manifest
+  path: empty-template/CMakeLists.txt
+  blob_sha: efcd187914ca3c5d9cac1ac7f1e95925eb2695bc
+  retrieved: true
+- type: manifest
+  path: led-blink/CMakeLists.txt
+  blob_sha: efcd187914ca3c5d9cac1ac7f1e95925eb2695bc
+  retrieved: true
+- type: manifest
+  path: smart-light/CMakeLists.txt
+  blob_sha: 41b3aa40878ef575ad11ddbe3cb8f16be616395e
+  retrieved: true
+- type: manifest
+  path: empty-template/main/CMakeLists.txt
+  blob_sha: d3926f84e4e275d4787c732e638d8140112dae21
+  retrieved: true
+- type: manifest
+  path: led-blink/main/CMakeLists.txt
+  blob_sha: 042b03bdcaec7c6639e3ac78c2a3e6e67179dacb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 42430
+    CMake: 15661
+    Shell: 9212
+    C: 4884
+    C++: 2805
+    Dockerfile: 1842
+- type: Git tree
+  status: captured
+  sha: 1f1829d4ef14da54528a905d2e403f87df697453
+  truncated: false
+- type: source_file
+  path: empty-template/main/BridgingHeader.h
+  blob_sha: c81b9c9fa02b8d36612085ca9e0be741937250fb
+  retrieved: true
+- type: source_file
+  path: empty-template/main/Main.swift
+  blob_sha: 294525ee3c4ec39338f4d9e5eb2de8fade74b2e2
+  retrieved: true
+- type: source_file
+  path: led-blink/main/BridgingHeader.h
+  blob_sha: c81b9c9fa02b8d36612085ca9e0be741937250fb
+  retrieved: true
+- type: source_file
+  path: led-blink/main/LED.swift
+  blob_sha: 1132c8aaf09facca32d2e2a2e9187a296a8f3adc
+  retrieved: true

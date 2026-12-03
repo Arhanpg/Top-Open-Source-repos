@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:35:11+00:00'
+evidence_fingerprint: 53f2249085cf11470b68a65c1a9de4e08834c758300494c447d5a76030f89818
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/Reducing-Hallucinations-in-LLM-Agents-with-a-Verified-Semantic-Cache
+  repository_id: 924862252
+  url: https://github.com/aws-samples/Reducing-Hallucinations-in-LLM-Agents-with-a-Verified-Semantic-Cache
+  description: This repository contains sample code demonstrating how to implement a verified semantic cache using
+    Amazon Bedrock Knowledge Bases to prevent hallucinations in Large Language Model (LLM) responses while improving
+    latency and reducing costs.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-03T17:45:47Z'
+  stars: 15
+  readme_url: https://github.com/aws-samples/Reducing-Hallucinations-in-LLM-Agents-with-a-Verified-Semantic-Cache/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8ff8cba110773a905ace1518ea42241530d4a93f
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - agent.py
+  - knowledge_base.py
+  repository_tree:
+    status: captured
+    sha: 59680359fed5f1de007ce1b01b19ed6d770da73c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sample code demonstrating how to implement a verified semantic cache using Amazon
+    Bedrock Knowledge Bases to prevent hallucinations in Large Language Model (LLM) responses while improving latency
+    and reducing costs.
+  why_used: This repository contains sample code demonstrating how to implement a verified semantic cache using
+    Amazon Bedrock Knowledge Bases to prevent hallucinations in Large Language Model (LLM) responses while improving
+    latency and reducing costs.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - awscli
+    - boto3
+    - botocore
+    - iprogress
+    - ipywidgets
+    - opensearch-py
+    - retrying
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agent.py, knowledge_base.py'
+  setup_and_usage:
+  - 'Getting Started: 1. Clone this repository.'
+  - 'Getting Started: git clone https://github.com/aws-samples/Reducing-Hallucinations-in-LLM-Agents-with-a-Verified-Semantic-Cache.git
+    && cd Reducing-Hallucinations-in-LLM-Agents-with-a-Verified-Semantic-Cache'
+  - 'Getting Started: 2. Deploy the provided AWS CloudFormation template to setup an Amazon SageMaker notebook.'
+  - 'Getting Started: aws cloudformation deploy \'
+  - 'Getting Started: --template-file ./sagemaker_notebook.yaml \'
+  - 'Getting Started: --stack-name ReducingHallucinationsDemoStack \'
+  - 'Getting Started: --capabilities CAPABILITY_NAMED_IAM'
+  - 'Getting Started: 3. Navigate to the Amazon SageMaker AI console (https://console.aws.amazon.com/sagemaker),
+    and click on "Notebooks."'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/Reducing-Hallucinations-in-LLM-Agents-with-a-Verified-Semantic-Cache/blob/main/README.md
+  path: README.md
+  blob_sha: 8ff8cba110773a905ace1518ea42241530d4a93f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2f95f5e95c3e81b81ab3d54eba5feb158217c50b
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 59680359fed5f1de007ce1b01b19ed6d770da73c
+  truncated: false
+- type: source_file
+  path: agent.py
+  blob_sha: f46478d995d85d46870608a88dd5e5d8156d68ee
+  retrieved: true
+- type: source_file
+  path: knowledge_base.py
+  blob_sha: 6137813527a739aefae75f47f2729f179a329241
+  retrieved: true

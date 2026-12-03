@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T03:12:18+00:00
+- Captured: 2026-12-03T10:33:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,478,096 |
+| Go | 1,498,093 |
 | Shell | 17,186 |
 | Dockerfile | 118 |
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4144
-- Forks at capture: 720
-- Last updated: 2026-11-23T18:22:24Z
-- Last pushed: 2026-11-18T02:33:54Z
+- Stars at capture: 4151
+- Forks at capture: 723
+- Last updated: 2026-11-27T10:35:21Z
+- Last pushed: 2026-11-25T22:26:01Z
 - Topics: container, container-registry, docker, registry
 
 ## Required manual review

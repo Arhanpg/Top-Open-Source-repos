@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:27:56+00:00'
+evidence_fingerprint: de229fac5b42dbe4dca4ced6c41d889783e80848fe54ab37d7d540acd1a14b41
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-llvm-bindings
+  repository_id: 512922295
+  url: https://github.com/swiftlang/swift-llvm-bindings
+  description: Swift Bindings for LLVM Project APIs
+  default_branch: llvm.org/main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T18:41:34Z'
+  stars: 110
+  readme_url: https://github.com/swiftlang/swift-llvm-bindings/blob/llvm.org/main/README.md
+  readme_path: README.md
+  readme_sha: 6512de029fb4ec72915c7c9a56a3279099e1e2bb
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - Sources/Clang/CMakeLists.txt
+  - Sources/LLVM/CMakeLists.txt
+  source_files_inspected:
+  - Package.swift
+  - Sources/LLVM/LLVM_Utils.swift
+  repository_tree:
+    status: captured
+    sha: 42a9d65d46f2a879b9f18027ccad83e522ddb569
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Swift Bindings for LLVM is a part of the Swift project, and aims to make it easier and more convenient
+    to use LLVM APIs from Swift code. It relies on the experimental Swift/C++ Interoperability, which allows calling
+    C++ APIs directly from Swift, removing the need for a C bridging layer.
+  why_used: Swift Bindings for LLVM Project APIs
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/LLVM/LLVM_Utils.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-llvm-bindings/blob/llvm.org/main/README.md
+  path: README.md
+  blob_sha: 6512de029fb4ec72915c7c9a56a3279099e1e2bb
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: dae9c24a62e064541bba7a66a3e1606a0305e21f
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 0665767ca72905fb9eeeeacb1ad4f5212a10d604
+  retrieved: true
+- type: manifest
+  path: Sources/Clang/CMakeLists.txt
+  blob_sha: ada33bd7c216d2f31032c32d8650692d9bdda0af
+  retrieved: true
+- type: manifest
+  path: Sources/LLVM/CMakeLists.txt
+  blob_sha: ea4b33d890a2720b1c0ccf3fed561a7eac99d404
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 3540
+    CMake: 1313
+- type: Git tree
+  status: captured
+  sha: 42a9d65d46f2a879b9f18027ccad83e522ddb569
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: e97fa551f541ad78baf8e9a352e2cd405a8dd882
+  retrieved: true
+- type: source_file
+  path: Sources/LLVM/LLVM_Utils.swift
+  blob_sha: 67baeb03943b2d60c58a87878aed9b8a16ac0ba0
+  retrieved: true

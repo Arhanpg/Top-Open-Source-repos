@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:39:36+00:00'
+evidence_fingerprint: 1b37afaa1e364c73833838720b82c564e6f63dd9f91a4801326c8f6d2bb8bed6
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-ecs-service-extensions
+  repository_id: 479406988
+  url: https://github.com/cdklabs/cdk-ecs-service-extensions
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T11:34:05Z'
+  stars: 67
+  readme_url: https://github.com/cdklabs/cdk-ecs-service-extensions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ac421daadab12c4e7a826f0cceec9d83afd8b589
+  manifest_paths:
+  - package.json
+  - test/queue-handler/Dockerfile
+  source_files_inspected:
+  - src/extensions/assign-public-ip/index.ts
+  - src/extensions/index.ts
+  - src/extensions/queue/index.ts
+  - src/index.ts
+  repository_tree:
+    status: captured
+    sha: 01f3d8d7c28b8a4fd28f9fd829890518e7377d8e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: '---'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/extensions/assign-public-ip/index.ts,
+    src/extensions/index.ts, src/extensions/queue/index.ts, src/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-ecs-service-extensions/blob/main/README.md
+  path: README.md
+  blob_sha: ac421daadab12c4e7a826f0cceec9d83afd8b589
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 47cea8bd755201969303d699a69842fba97023a2
+  retrieved: true
+- type: manifest
+  path: test/queue-handler/Dockerfile
+  blob_sha: 8c87ab2f7179d5ca9c0b8e9226b30695ddeefcb4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 206534
+    Python: 62887
+    Shell: 548
+    Dockerfile: 157
+- type: Git tree
+  status: captured
+  sha: 01f3d8d7c28b8a4fd28f9fd829890518e7377d8e
+  truncated: false
+- type: source_file
+  path: src/extensions/assign-public-ip/index.ts
+  blob_sha: 81a5e787e9ab9924ca5ae24b0ecc1b539109cd0e
+  retrieved: true
+- type: source_file
+  path: src/extensions/index.ts
+  blob_sha: 612464d3a9b50ad7009304c41096a838c2046629
+  retrieved: true
+- type: source_file
+  path: src/extensions/queue/index.ts
+  blob_sha: 1abfa1e06c35903a3935d2d96cdb17d575221843
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: 04a891f556dd70c0216a743f0334e77b766d879d
+  retrieved: true

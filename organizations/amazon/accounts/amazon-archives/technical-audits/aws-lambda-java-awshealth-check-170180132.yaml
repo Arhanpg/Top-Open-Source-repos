@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:38:16+00:00'
+evidence_fingerprint: 66a97167937f78eb43eaa2f37e7083f6d53c342f6142e96c4c5ba200119f45d4
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-lambda-java-AWSHealth-check
+  repository_id: 170180132
+  url: https://github.com/amazon-archives/aws-lambda-java-AWSHealth-check
+  description: Java SAM Lambda module for periodically checking AWS Health API for both general AWS Service issues
+    and customer specific system maintenance events and notify via SES if updates are found.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-01T18:43:50Z'
+  stars: 11
+  readme_url: https://github.com/amazon-archives/aws-lambda-java-AWSHealth-check/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 455b950c0d09835f9877e162b7b079525d203061
+  manifest_paths:
+  - Dockerfile
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/AWSHealthCheck/AWSHelper.java
+  - src/main/java/AWSHealthCheck/Config.java
+  - src/main/java/AWSHealthCheck/Lambda.java
+  - build.sh
+  repository_tree:
+    status: captured
+    sha: ba1deb9d436b670c89b1542893e33ad8fc2f1fb3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Java SAM Lambda module for periodical checking of AWS Health API for new events and notify via SES if
+    updates are found.
+  why_used: Java SAM Lambda module for periodically checking AWS Health API for both general AWS Service issues
+    and customer specific system maintenance events and notify via SES if updates are found.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - AWSHealthCheck
+    - aws-java-sdk-bom
+    - aws-java-sdk-cloudwatch
+    - aws-java-sdk-core
+    - aws-java-sdk-health
+    - aws-java-sdk-lambda
+    - aws-java-sdk-logs
+    - aws-java-sdk-organizations
+    - aws-java-sdk-s3
+    - aws-java-sdk-ses
+    - aws-java-sdk-sts
+    - aws-lambda-java-core
+    - aws-lambda-java-log4j2
+    - commons-io
+    - javax.mail
+    - javax.mail-api
+    - log4j-api
+    - log4j-core
+    - maven-shade-plugin
+    - maven-shade-plugin.log4j2-cachefile-transformer
+    - snakeyaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/AWSHealthCheck/AWSHelper.java,
+    src/main/java/AWSHealthCheck/Config.java, src/main/java/AWSHealthCheck/Lambda.java, build.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-lambda-java-AWSHealth-check/blob/master/README.md
+  path: README.md
+  blob_sha: 455b950c0d09835f9877e162b7b079525d203061
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 5c750685e750ed41a9de16c0dc27526d97904eb7
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: af98e22216323972538a14a68ddecf9a069ddf27
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 41666
+    Shell: 1245
+    Dockerfile: 438
+- type: Git tree
+  status: captured
+  sha: ba1deb9d436b670c89b1542893e33ad8fc2f1fb3
+  truncated: false
+- type: source_file
+  path: src/main/java/AWSHealthCheck/AWSHelper.java
+  blob_sha: 4712ef46e5fdde01f7ea3c149642742059d4f959
+  retrieved: true
+- type: source_file
+  path: src/main/java/AWSHealthCheck/Config.java
+  blob_sha: 5d0572940036df453e31abd83693999a311431ba
+  retrieved: true
+- type: source_file
+  path: src/main/java/AWSHealthCheck/Lambda.java
+  blob_sha: c62b930fa81787be58800ca645833c5e0c3885b3
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: 06ed77af787fb6f2bd0c830a3f7b5ab12c8bd195
+  retrieved: true

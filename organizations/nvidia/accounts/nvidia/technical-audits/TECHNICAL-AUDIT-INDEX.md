@@ -1,10 +1,11 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-01T23:31:32+00:00
+Updated: 2026-12-03T14:48:17+00:00
 
 ## Status counts
 
-- evidence_only: 55
+- evidence_only: 56
+- manual_reviewed: 5
 
 ## Repository dossiers
 
@@ -19,10 +20,10 @@ Updated: 2026-12-01T23:31:32+00:00
 | amgx-105789598 | evidence_only | [amgx-105789598.md](amgx-105789598.md) | [amgx-105789598.yaml](amgx-105789598.yaml) |
 | audio2face-3d-1058223147 | evidence_only | [audio2face-3d-1058223147.md](audio2face-3d-1058223147.md) | [audio2face-3d-1058223147.yaml](audio2face-3d-1058223147.yaml) |
 | audio2face-3d-samples-897654836 | evidence_only | [audio2face-3d-samples-897654836.md](audio2face-3d-samples-897654836.md) | [audio2face-3d-samples-897654836.yaml](audio2face-3d-samples-897654836.yaml) |
-| audio2face-3d-sdk-1034647520 | evidence_only | [audio2face-3d-sdk-1034647520.md](audio2face-3d-sdk-1034647520.md) | [audio2face-3d-sdk-1034647520.yaml](audio2face-3d-sdk-1034647520.yaml) |
+| audio2face-3d-sdk-1034647520 | manual_reviewed | [audio2face-3d-sdk-1034647520.md](audio2face-3d-sdk-1034647520.md) | [audio2face-3d-sdk-1034647520.yaml](audio2face-3d-sdk-1034647520.yaml) |
 | audio2face-3d-training-framework-1034347645 | evidence_only | [audio2face-3d-training-framework-1034347645.md](audio2face-3d-training-framework-1034347645.md) | [audio2face-3d-training-framework-1034347645.yaml](audio2face-3d-training-framework-1034347645.yaml) |
 | autofa-1461338888 | evidence_only | [autofa-1461338888.md](autofa-1461338888.md) | [autofa-1461338888.yaml](autofa-1461338888.yaml) |
-| bigvgan-500933346 | evidence_only | [bigvgan-500933346.md](bigvgan-500933346.md) | [bigvgan-500933346.yaml](bigvgan-500933346.yaml) |
+| bigvgan-500933346 | manual_reviewed | [bigvgan-500933346.md](bigvgan-500933346.md) | [bigvgan-500933346.yaml](bigvgan-500933346.yaml) |
 | bionemo-1072429218 | evidence_only | [bionemo-1072429218.md](bionemo-1072429218.md) | [bionemo-1072429218.yaml](bionemo-1072429218.yaml) |
 | bobber-336076085 | evidence_only | [bobber-336076085.md](bobber-336076085.md) | [bobber-336076085.yaml](bobber-336076085.yaml) |
 | broadcast-skills-1355631811 | evidence_only | [broadcast-skills-1355631811.md](broadcast-skills-1355631811.md) | [broadcast-skills-1355631811.yaml](broadcast-skills-1355631811.yaml) |
@@ -34,8 +35,8 @@ Updated: 2026-12-01T23:31:32+00:00
 | contrastivelosses4vrd-176369298 | evidence_only | [contrastivelosses4vrd-176369298.md](contrastivelosses4vrd-176369298.md) | [contrastivelosses4vrd-176369298.yaml](contrastivelosses4vrd-176369298.yaml) |
 | cosmos-tokenizer-881054702 | evidence_only | [cosmos-tokenizer-881054702.md](cosmos-tokenizer-881054702.md) | [cosmos-tokenizer-881054702.yaml](cosmos-tokenizer-881054702.yaml) |
 | cuda-fortran-2ed-874417210 | evidence_only | [cuda-fortran-2ed-874417210.md](cuda-fortran-2ed-874417210.md) | [cuda-fortran-2ed-874417210.yaml](cuda-fortran-2ed-874417210.yaml) |
-| cudalibrarysamples-185834676 | evidence_only | [cudalibrarysamples-185834676.md](cudalibrarysamples-185834676.md) | [cudalibrarysamples-185834676.yaml](cudalibrarysamples-185834676.yaml) |
-| dali-135768037 | evidence_only | [dali-135768037.md](dali-135768037.md) | [dali-135768037.yaml](dali-135768037.yaml) |
+| cudalibrarysamples-185834676 | manual_reviewed | [cudalibrarysamples-185834676.md](cudalibrarysamples-185834676.md) | [cudalibrarysamples-185834676.yaml](cudalibrarysamples-185834676.yaml) |
+| dali-135768037 | manual_reviewed | [dali-135768037.md](dali-135768037.md) | [dali-135768037.yaml](dali-135768037.yaml) |
 | dali-deps-348020227 | evidence_only | [dali-deps-348020227.md](dali-deps-348020227.md) | [dali-deps-348020227.yaml](dali-deps-348020227.yaml) |
 | dali-extra-153647177 | evidence_only | [dali-extra-153647177.md](dali-extra-153647177.md) | [dali-extra-153647177.yaml](dali-extra-153647177.yaml) |
 | dataset-synthesizer-139643430 | evidence_only | [dataset-synthesizer-139643430.md](dataset-synthesizer-139643430.md) | [dataset-synthesizer-139643430.yaml](dataset-synthesizer-139643430.yaml) |
@@ -44,7 +45,7 @@ Updated: 2026-12-01T23:31:32+00:00
 | deep-learning-accelerator-sw-576345374 | evidence_only | [deep-learning-accelerator-sw-576345374.md](deep-learning-accelerator-sw-576345374.md) | [deep-learning-accelerator-sw-576345374.yaml](deep-learning-accelerator-sw-576345374.yaml) |
 | deeplearningexamples-131881622 | evidence_only | [deeplearningexamples-131881622.md](deeplearningexamples-131881622.md) | [deeplearningexamples-131881622.yaml](deeplearningexamples-131881622.yaml) |
 | deeprecommender-102903284 | evidence_only | [deeprecommender-102903284.md](deeprecommender-102903284.md) | [deeprecommender-102903284.yaml](deeprecommender-102903284.yaml) |
-| deepstream-1232558464 | evidence_only | [deepstream-1232558464.md](deepstream-1232558464.md) | [deepstream-1232558464.yaml](deepstream-1232558464.yaml) |
+| deepstream-1232558464 | manual_reviewed | [deepstream-1232558464.md](deepstream-1232558464.md) | [deepstream-1232558464.yaml](deepstream-1232558464.yaml) |
 | dependency-patterns-1067858516 | evidence_only | [dependency-patterns-1067858516.md](dependency-patterns-1067858516.md) | [dependency-patterns-1067858516.yaml](dependency-patterns-1067858516.yaml) |
 | digits-32403967 | evidence_only | [digits-32403967.md](digits-32403967.md) | [digits-32403967.yaml](digits-32403967.yaml) |
 | diversity-sampling-734092499 | evidence_only | [diversity-sampling-734092499.md](diversity-sampling-734092499.md) | [diversity-sampling-734092499.yaml](diversity-sampling-734092499.yaml) |
@@ -59,9 +60,15 @@ Updated: 2026-12-01T23:31:32+00:00
 | forma-64423949 | evidence_only | [forma-64423949.md](forma-64423949.md) | [forma-64423949.yaml](forma-64423949.yaml) |
 | fuser-612216943 | evidence_only | [fuser-612216943.md](fuser-612216943.md) | [fuser-612216943.yaml](fuser-612216943.yaml) |
 | g-assist-917854168 | evidence_only | [g-assist-917854168.md](g-assist-917854168.md) | [g-assist-917854168.yaml](g-assist-917854168.yaml) |
+| generativeaiexamples-707237272 | evidence_only | [generativeaiexamples-707237272.md](generativeaiexamples-707237272.md) | [generativeaiexamples-707237272.yaml](generativeaiexamples-707237272.yaml) |
 | gfmbench-api-1164561650 | evidence_only | [gfmbench-api-1164561650.md](gfmbench-api-1164561650.md) | [gfmbench-api-1164561650.yaml](gfmbench-api-1164561650.yaml) |
 | gmat-465077362 | evidence_only | [gmat-465077362.md](gmat-465077362.md) | [gmat-465077362.yaml](gmat-465077362.yaml) |
 | gpupowertest-500521872 | evidence_only | [gpupowertest-500521872.md](gpupowertest-500521872.md) | [gpupowertest-500521872.yaml](gpupowertest-500521872.yaml) |
 | gpustresstest-314058168 | evidence_only | [gpustresstest-314058168.md](gpustresstest-314058168.md) | [gpustresstest-314058168.yaml](gpustresstest-314058168.yaml) |
 | gr00t-dreams-999149797 | evidence_only | [gr00t-dreams-999149797.md](gr00t-dreams-999149797.md) | [gr00t-dreams-999149797.yaml](gr00t-dreams-999149797.yaml) |
+| graphqsat-304430716 | evidence_only | [graphqsat-304430716.md](graphqsat-304430716.md) | [graphqsat-304430716.yaml](graphqsat-304430716.yaml) |
+| greenlit-1197020770 | evidence_only | [greenlit-1197020770.md](greenlit-1197020770.md) | [greenlit-1197020770.yaml](greenlit-1197020770.yaml) |
 | gtc-2021-a31202-code-426425282 | evidence_only | [gtc-2021-a31202-code-426425282.md](gtc-2021-a31202-code-426425282.md) | [gtc-2021-a31202-code-426425282.yaml](gtc-2021-a31202-code-426425282.yaml) |
+| gusli-1052843997 | evidence_only | [gusli-1052843997.md](gusli-1052843997.md) | [gusli-1052843997.yaml](gusli-1052843997.yaml) |
+| hmm-sample-code-674660449 | evidence_only | [hmm-sample-code-674660449.md](hmm-sample-code-674660449.md) | [hmm-sample-code-674660449.yaml](hmm-sample-code-674660449.yaml) |
+| imageinary-308750502 | evidence_only | [imageinary-308750502.md](imageinary-308750502.md) | [imageinary-308750502.yaml](imageinary-308750502.yaml) |

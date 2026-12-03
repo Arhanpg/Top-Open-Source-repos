@@ -1,10 +1,11 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-01T23:31:29+00:00
+Updated: 2026-12-03T14:48:16+00:00
 
 ## Status counts
 
-- evidence_only: 67
+- evidence_only: 70
+- manual_reviewed: 3
 
 ## Repository dossiers
 
@@ -18,7 +19,7 @@ Updated: 2026-12-01T23:31:29+00:00
 | 30daysof-514348074 | evidence_only | [30daysof-514348074.md](30daysof-514348074.md) | [30daysof-514348074.yaml](30daysof-514348074.yaml) |
 | 3dtelecommunications-790468692 | evidence_only | [3dtelecommunications-790468692.md](3dtelecommunications-790468692.md) | [3dtelecommunications-790468692.yaml](3dtelecommunications-790468692.yaml) |
 | 50businessassignmentslog-514408713 | evidence_only | [50businessassignmentslog-514408713.md](50businessassignmentslog-514408713.md) | [50businessassignmentslog-514408713.yaml](50businessassignmentslog-514408713.yaml) |
-| a-clip-675644093 | evidence_only | [a-clip-675644093.md](a-clip-675644093.md) | [a-clip-675644093.yaml](a-clip-675644093.yaml) |
+| a-clip-675644093 | manual_reviewed | [a-clip-675644093.md](a-clip-675644093.md) | [a-clip-675644093.yaml](a-clip-675644093.yaml) |
 | a-tale-of-three-cities-265093175 | evidence_only | [a-tale-of-three-cities-265093175.md](a-tale-of-three-cities-265093175.md) | [a-tale-of-three-cities-265093175.yaml](a-tale-of-three-cities-265093175.yaml) |
 | aadb2c-migration-1093581650 | evidence_only | [aadb2c-migration-1093581650.md](aadb2c-migration-1093581650.md) | [aadb2c-migration-1093581650.yaml](aadb2c-migration-1093581650.yaml) |
 | aadconnectconfigdocumenter-57305206 | evidence_only | [aadconnectconfigdocumenter-57305206.md](aadconnectconfigdocumenter-57305206.md) | [aadconnectconfigdocumenter-57305206.yaml](aadconnectconfigdocumenter-57305206.yaml) |
@@ -40,8 +41,8 @@ Updated: 2026-12-01T23:31:29+00:00
 | ai-chat-app-hack-731707118 | evidence_only | [ai-chat-app-hack-731707118.md](ai-chat-app-hack-731707118.md) | [ai-chat-app-hack-731707118.yaml](ai-chat-app-hack-731707118.yaml) |
 | ai-developer-plugin-for-eclipse-704975441 | evidence_only | [ai-developer-plugin-for-eclipse-704975441.md](ai-developer-plugin-for-eclipse-704975441.md) | [ai-developer-plugin-for-eclipse-704975441.yaml](ai-developer-plugin-for-eclipse-704975441.yaml) |
 | ai-engineering-coach-1231291764 | evidence_only | [ai-engineering-coach-1231291764.md](ai-engineering-coach-1231291764.md) | [ai-engineering-coach-1231291764.yaml](ai-engineering-coach-1231291764.yaml) |
-| ai-for-beginners-344190478 | evidence_only | [ai-for-beginners-344190478.md](ai-for-beginners-344190478.md) | [ai-for-beginners-344190478.yaml](ai-for-beginners-344190478.yaml) |
-| ai-for-operations-framework-897890479 | evidence_only | [ai-for-operations-framework-897890479.md](ai-for-operations-framework-897890479.md) | [ai-for-operations-framework-897890479.yaml](ai-for-operations-framework-897890479.yaml) |
+| ai-for-beginners-344190478 | manual_reviewed | [ai-for-beginners-344190478.md](ai-for-beginners-344190478.md) | [ai-for-beginners-344190478.yaml](ai-for-beginners-344190478.yaml) |
+| ai-for-operations-framework-897890479 | manual_reviewed | [ai-for-operations-framework-897890479.md](ai-for-operations-framework-897890479.md) | [ai-for-operations-framework-897890479.yaml](ai-for-operations-framework-897890479.yaml) |
 | ai-immersion-workshop-88499076 | evidence_only | [ai-immersion-workshop-88499076.md](ai-immersion-workshop-88499076.md) | [ai-immersion-workshop-88499076.yaml](ai-immersion-workshop-88499076.yaml) |
 | ai-in-one-dashboard-1078212908 | evidence_only | [ai-in-one-dashboard-1078212908.md](ai-in-one-dashboard-1078212908.md) | [ai-in-one-dashboard-1078212908.yaml](ai-in-one-dashboard-1078212908.yaml) |
 | ai-in-one-dashboard-extended-1166823365 | evidence_only | [ai-in-one-dashboard-extended-1166823365.md](ai-in-one-dashboard-extended-1166823365.md) | [ai-in-one-dashboard-extended-1166823365.yaml](ai-in-one-dashboard-extended-1166823365.yaml) |
@@ -74,6 +75,12 @@ Updated: 2026-12-01T23:31:29+00:00
 | aks-lab-githubcopilot-1238809683 | evidence_only | [aks-lab-githubcopilot-1238809683.md](aks-lab-githubcopilot-1238809683.md) | [aks-lab-githubcopilot-1238809683.yaml](aks-lab-githubcopilot-1238809683.yaml) |
 | aksdeploymenttutorial-126002580 | evidence_only | [aksdeploymenttutorial-126002580.md](aksdeploymenttutorial-126002580.md) | [aksdeploymenttutorial-126002580.yaml](aksdeploymenttutorial-126002580.yaml) |
 | al-74768993 | evidence_only | [al-74768993.md](al-74768993.md) | [al-74768993.yaml](al-74768993.yaml) |
+| al-go-413794983 | evidence_only | [al-go-413794983.md](al-go-413794983.md) | [al-go-413794983.yaml](al-go-413794983.yaml) |
+| al-go-actions-413795125 | evidence_only | [al-go-actions-413795125.md](al-go-actions-413795125.md) | [al-go-actions-413795125.yaml](al-go-actions-413795125.yaml) |
+| al-go-appsource-413795370 | evidence_only | [al-go-appsource-413795370.md](al-go-appsource-413795370.md) | [al-go-appsource-413795370.yaml](al-go-appsource-413795370.yaml) |
+| al-go-pte-413795253 | evidence_only | [al-go-pte-413795253.md](al-go-pte-413795253.md) | [al-go-pte-413795253.yaml](al-go-pte-413795253.yaml) |
+| alappextensions-121608446 | evidence_only | [alappextensions-121608446.md](alappextensions-121608446.md) | [alappextensions-121608446.yaml](alappextensions-121608446.yaml) |
+| alex-252628949 | evidence_only | [alex-252628949.md](alex-252628949.md) | [alex-252628949.yaml](alex-252628949.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

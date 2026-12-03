@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:42:25+00:00'
+evidence_fingerprint: 79a763b81df73b60d9aebf4777c75a0a24bd6d81409a89e1809c6e2eb2b42864
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/NARVL
+  repository_id: 901164958
+  url: https://github.com/amazon-science/NARVL
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-12T07:39:23Z'
+  stars: 5
+  readme_url: https://github.com/amazon-science/NARVL/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 249bf663ee269f4e5edb358985d45647213ce787
+  manifest_paths:
+  - requirements.txt
+  - fairseq/pyproject.toml
+  - fairseq/setup.py
+  - fairseq/docs/Makefile
+  - fairseq/docs/requirements.txt
+  - fairseq/fairseq/modules/dynamicconv_layer/setup.py
+  source_files_inspected:
+  - criterions/__init__.py
+  - criterions/clip_scst_loss.py
+  - criterions/label_smoothed_cross_entropy.py
+  - criterions/label_smoothed_encouraging_loss.py
+  repository_tree:
+    status: captured
+    sha: d5f13e33ff510c666b714549cdd9d79cef84e706
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo shares the code for CVPR 2024 paper https://arxiv.org/abs/2403.02249.
+  why_used: This repo shares the code for CVPR 2024 paper https://arxiv.org/abs/2403.02249.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Cuda
+    - C++
+    - Cython
+    - Lua
+    - Batchfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - einops
+    - ftfy
+    - numba
+    - numpy
+    - opencv-python
+    - pycocoevalcap
+    - pytorch_lightning
+    - rouge_score
+    - sphinx
+    - sphinx-argparse
+    - tensorboard
+    - tensorboardX
+    - timm
+    - transformers
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: criterions/__init__.py,
+    criterions/clip_scst_loss.py, criterions/label_smoothed_cross_entropy.py, criterions/label_smoothed_encouraging_loss.py'
+  setup_and_usage:
+  - 'Installation: conda create --name narvl python=3.9 -y'
+  - 'Installation: pip install -r requirements.txt'
+  - 'Installation: pip install -e ./fairseq/'
+  - 'Installation: pip install torch torchvision -y'
+  - 'Installation: export PYTHONPATH=/path/to/NARVL/fairseq'
+  - 'Installation: ctcdecode pakcage can be found here: https://github.com/parlance/ctcdecode'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/NARVL/blob/main/README.md
+  path: README.md
+  blob_sha: 249bf663ee269f4e5edb358985d45647213ce787
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: aa238fbc63673c00593ca76f58d1884ef963d301
+  retrieved: true
+- type: manifest
+  path: fairseq/pyproject.toml
+  blob_sha: 6d1b4c5b6fb56a63069147e3a1de922ce71a45d8
+  retrieved: true
+- type: manifest
+  path: fairseq/setup.py
+  blob_sha: d84ddf6815caf39f1311f0b1cd7c5c12b76b8db8
+  retrieved: true
+- type: manifest
+  path: fairseq/docs/Makefile
+  blob_sha: c2f5b1a89cfc9e02d1bb09027d9e1e520ba53d53
+  retrieved: true
+- type: manifest
+  path: fairseq/docs/requirements.txt
+  blob_sha: c734a1f04f1c108d84d3a07643ac93adf6485f13
+  retrieved: true
+- type: manifest
+  path: fairseq/fairseq/modules/dynamicconv_layer/setup.py
+  blob_sha: 6a21f7e2ee0840a3b251522275a0b32a856951d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5778256
+    Shell: 258021
+    Cuda: 38166
+    C++: 23972
+    Cython: 13294
+    Lua: 4210
+    Batchfile: 769
+    Makefile: 607
+- type: Git tree
+  status: captured
+  sha: d5f13e33ff510c666b714549cdd9d79cef84e706
+  truncated: false
+- type: source_file
+  path: criterions/__init__.py
+  blob_sha: 70a5ee3e4f99607c0c7fff445a4d1cf2d7c19d48
+  retrieved: true
+- type: source_file
+  path: criterions/clip_scst_loss.py
+  blob_sha: 5e2c5bbd804e55cb7f4e51ba1a6a1c0e5392c1a7
+  retrieved: true
+- type: source_file
+  path: criterions/label_smoothed_cross_entropy.py
+  blob_sha: 651756775ad75a8aca4ddce1c2e26fed0a84dc01
+  retrieved: true
+- type: source_file
+  path: criterions/label_smoothed_encouraging_loss.py
+  blob_sha: c55ea9eb93bc57356fe0be78c74b4d5233744548
+  retrieved: true

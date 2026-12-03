@@ -1,10 +1,10 @@
 # Technical audits — nvidia-isaac-ros
 
-Updated: 2026-12-01T23:31:26+00:00
+Updated: 2026-12-03T14:48:16+00:00
 
 ## Status counts
 
-- evidence_only: 64
+- evidence_only: 70
 
 ## Repository dossiers
 
@@ -72,5 +72,11 @@ Updated: 2026-12-01T23:31:26+00:00
 | ros2-examples-506369211 | evidence_only | [ros2-examples-506369211.md](ros2-examples-506369211.md) | [ros2-examples-506369211.yaml](ros2-examples-506369211.yaml) |
 | ros2-framework-perf-1034635472 | evidence_only | [ros2-framework-perf-1034635472.md](ros2-framework-perf-1034635472.md) | [ros2-framework-perf-1034635472.yaml](ros2-framework-perf-1034635472.yaml) |
 | ros2-robotiq-gripper-827985097 | evidence_only | [ros2-robotiq-gripper-827985097.md](ros2-robotiq-gripper-827985097.md) | [ros2-robotiq-gripper-827985097.yaml](ros2-robotiq-gripper-827985097.yaml) |
+| sensor-mounting-rig-1148496486 | evidence_only | [sensor-mounting-rig-1148496486.md](sensor-mounting-rig-1148496486.md) | [sensor-mounting-rig-1148496486.yaml](sensor-mounting-rig-1148496486.yaml) |
+| sphinx-markdown-builder-1429022464 | evidence_only | [sphinx-markdown-builder-1429022464.md](sphinx-markdown-builder-1429022464.md) | [sphinx-markdown-builder-1429022464.yaml](sphinx-markdown-builder-1429022464.yaml) |
+| sphinx-multiversion-1429022332 | evidence_only | [sphinx-multiversion-1429022332.md](sphinx-multiversion-1429022332.md) | [sphinx-multiversion-1429022332.yaml](sphinx-multiversion-1429022332.yaml) |
+| teleop-tools-650426165 | evidence_only | [teleop-tools-650426165.md](teleop-tools-650426165.md) | [teleop-tools-650426165.yaml](teleop-tools-650426165.yaml) |
+| topic-based-ros2-control-1062167252 | evidence_only | [topic-based-ros2-control-1062167252.md](topic-based-ros2-control-1062167252.md) | [topic-based-ros2-control-1062167252.yaml](topic-based-ros2-control-1062167252.yaml) |
 | universal-robots-client-library-986625231 | evidence_only | [universal-robots-client-library-986625231.md](universal-robots-client-library-986625231.md) | [universal-robots-client-library-986625231.yaml](universal-robots-client-library-986625231.yaml) |
 | universal-robots-ros2-driver-986623879 | evidence_only | [universal-robots-ros2-driver-986623879.md](universal-robots-ros2-driver-986623879.md) | [universal-robots-ros2-driver-986623879.yaml](universal-robots-ros2-driver-986623879.yaml) |
+| vesc-650425804 | evidence_only | [vesc-650425804.md](vesc-650425804.md) | [vesc-650425804.yaml](vesc-650425804.yaml) |

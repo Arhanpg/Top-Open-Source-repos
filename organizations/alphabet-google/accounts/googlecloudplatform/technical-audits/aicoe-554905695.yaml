@@ -1,0 +1,138 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:30:08+00:00'
+evidence_fingerprint: bd0b559ed340e87131669847af177b173767258b7b4086c853a6faa01f429b71
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/aicoe
+  repository_id: 554905695
+  url: https://github.com/GoogleCloudPlatform/aicoe
+  description: This repository contains an end-to-end walkthrough to leverage Google Cloud services to demonstrate
+    Solution Accelerators for few business domains
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T11:26:38Z'
+  stars: 4
+  readme_url: https://github.com/GoogleCloudPlatform/aicoe/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 69702794903cb4601aedbd854a22278642b984d2
+  manifest_paths:
+  - solution-accelerators/security-analytics/src/01_realtime_ingestion/containers-security/requirements.txt
+  - solution-accelerators/security-analytics/src/02_enrichment_dataflow/ddos/requirements.txt
+  - solution-accelerators/security-analytics/src/02_enrichment_dataflow/syn/requirements.txt
+  - solution-accelerators/security-analytics/src/03_feature_store/containersec/requirements.txt
+  - solution-accelerators/security-analytics/src/04_anomaly_detection/ddos/requirements.txt
+  - solution-accelerators/security-analytics/src/05_bqml/containersec/requirements.txt
+  source_files_inspected:
+  - solution-accelerators/security-analytics/src/00_bootstrap/setup.sh
+  - solution-accelerators/security-analytics/src/01_realtime_ingestion/containers-security/clustering_data_simulator.py
+  - solution-accelerators/security-analytics/src/01_realtime_ingestion/containers-security/containersec_streaming.py
+  - solution-accelerators/security-analytics/src/02_enrichment_dataflow/ddos/ddos_streaming.py
+  repository_tree:
+    status: captured
+    sha: f097ba9c199db33473c53437c9bcd47ad1337f71
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is no longer actively developed or maintained.
+  why_used: This repository contains an end-to-end walkthrough to leverage Google Cloud services to demonstrate
+    Solution Accelerators for few business domains
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Shell
+    - Smarty
+    - PureBasic
+    frameworks_and_libraries: []
+    dependencies:
+    - envbash
+    - google-cloud-aiplatform
+    - google-cloud-pipeline-components
+    - google-cloud-pubsub
+    - google-cloud-storage
+    - kfp
+    - pandas
+    - protobuf
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: solution-accelerators/security-analytics/src/00_bootstrap/setup.sh,
+    solution-accelerators/security-analytics/src/01_realtime_ingestion/containers-security/clustering_data_simulator.py,
+    solution-accelerators/security-analytics/src/01_realtime_ingestion/containers-security/containersec_streaming.py,
+    solution-accelerators/security-analytics/src/02_enrichment_dataflow/ddos/ddos_streaming.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security Analytics: This repository contains an end-to-end walkthrough to leverage Google Cloud services to
+    demonstrate a Solution Accelerator for Security Analytics. The Solution Accelerator starts from - ingesting
+    real-time / streaming and batch data into BigQuery, developing models using Vertex AI and BQML to detect and
+    report anomalies of security attacks and usin'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/aicoe/blob/main/README.md
+  path: README.md
+  blob_sha: 69702794903cb4601aedbd854a22278642b984d2
+  retrieved: true
+- type: manifest
+  path: solution-accelerators/security-analytics/src/01_realtime_ingestion/containers-security/requirements.txt
+  blob_sha: 02b958cae39f8caefdbd6e1e8322494b74602856
+  retrieved: true
+- type: manifest
+  path: solution-accelerators/security-analytics/src/02_enrichment_dataflow/ddos/requirements.txt
+  blob_sha: 02b958cae39f8caefdbd6e1e8322494b74602856
+  retrieved: true
+- type: manifest
+  path: solution-accelerators/security-analytics/src/02_enrichment_dataflow/syn/requirements.txt
+  blob_sha: 02b958cae39f8caefdbd6e1e8322494b74602856
+  retrieved: true
+- type: manifest
+  path: solution-accelerators/security-analytics/src/03_feature_store/containersec/requirements.txt
+  blob_sha: 7ff35f4c29bf5405bba047ef92f641c5e0c52b36
+  retrieved: true
+- type: manifest
+  path: solution-accelerators/security-analytics/src/04_anomaly_detection/ddos/requirements.txt
+  blob_sha: c0c7b2876398f03e25edfae021a48260e80b5d2c
+  retrieved: true
+- type: manifest
+  path: solution-accelerators/security-analytics/src/05_bqml/containersec/requirements.txt
+  blob_sha: 5ee44117ac0a38b69dfe8c0357a4e2027e68876f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 155167
+    HCL: 77248
+    Shell: 33942
+    Smarty: 31089
+    PureBasic: 1572
+- type: Git tree
+  status: captured
+  sha: f097ba9c199db33473c53437c9bcd47ad1337f71
+  truncated: false
+- type: source_file
+  path: solution-accelerators/security-analytics/src/00_bootstrap/setup.sh
+  blob_sha: f5816ed49573fc8de2193997c39980bd181d382e
+  retrieved: true
+- type: source_file
+  path: solution-accelerators/security-analytics/src/01_realtime_ingestion/containers-security/clustering_data_simulator.py
+  blob_sha: e4d695ded1583174ad95d9d9ffc5f19de11731ce
+  retrieved: true
+- type: source_file
+  path: solution-accelerators/security-analytics/src/01_realtime_ingestion/containers-security/containersec_streaming.py
+  blob_sha: c2e6dfa05f94b9e650665dddd616fe642c8b4717
+  retrieved: true
+- type: source_file
+  path: solution-accelerators/security-analytics/src/02_enrichment_dataflow/ddos/ddos_streaming.py
+  blob_sha: 0ca8483c96bc639b63a928bf70cb992b6f64f66f
+  retrieved: true

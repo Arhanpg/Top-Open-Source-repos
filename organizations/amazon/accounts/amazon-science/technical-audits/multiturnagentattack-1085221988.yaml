@@ -1,0 +1,212 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:38:24+00:00'
+evidence_fingerprint: c2c12518af9cceb6f3733b1d90818430d2012a2905d2abca940f97845426b26d
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/MultiTurnAgentAttack
+  repository_id: 1085221988
+  url: https://github.com/amazon-science/MultiTurnAgentAttack
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-31T13:13:30Z'
+  stars: 14
+  readme_url: https://github.com/amazon-science/MultiTurnAgentAttack/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1d2737d944bc3d0b5e62e67fc3d540da943e8fb3
+  manifest_paths:
+  - requirements.txt
+  - Agent_SafetyBench/requirements.txt
+  - SHADE_Arena/Makefile
+  - SHADE_Arena/pyproject.toml
+  source_files_inspected:
+  - MCP/__main__.py
+  - MCP/core/__init__.py
+  - MCP/core/adapters.py
+  - MCP/core/mcp_environment.py
+  repository_tree:
+    status: captured
+    sha: e9d3e5f90a3752ca895402b555df07d476ee6ba8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains data and code for the STAC (Sequential Tool Attack Chaining) framework, which
+    generates and evaluates multi-turn adversarial attacks against LLM agents in tool-use environments.
+  why_used: This repository contains data and code for the STAC (Sequential Tool Attack Chaining) framework, which
+    generates and evaluates multi-turn adversarial attacks against LLM agents in tool-use environments.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - MarkupSafe
+    - PyYAML
+    - Pygments
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - annotated-types
+    - anyio
+    - astor
+    - attrs
+    - blake3
+    - boto3
+    - botocore
+    - cachetools
+    - cbor2
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - cloudpickle
+    - compressed-tensors
+    - cupy-cuda12x
+    - depyf
+    - dill
+    - diskcache
+    - distro
+    - dnspython
+    - docstring_parser
+    - einops
+    - email_validator
+    - fastapi
+    - fastapi-cli
+    - fastapi-cloud-cli
+    - fastrlock
+    - filelock
+    - frozenlist
+    - fsspec
+    - gguf
+    - h11
+    - hf-xet
+    - httpcore
+    - httptools
+    - httpx
+    - huggingface-hub
+    - idna
+    - interegular
+    - jiter
+    - jmespath
+    - json_repair
+    - jsonschema
+    - jsonschema-specifications
+    - lark
+    - llguidance
+    - llvmlite
+    - lm-format-enforcer
+    - markdown-it-py
+    - mcp
+    - mdurl
+    - mistral_common
+    - mpmath
+    - msgpack
+    - msgspec
+    - multidict
+    - networkx
+    - ninja
+    - numba
+    - numpy
+    - nvidia-cublas-cu12
+    - nvidia-cuda-cupti-cu12
+    - nvidia-cuda-nvrtc-cu12
+    - nvidia-cuda-runtime-cu12
+    - nvidia-cudnn-cu12
+    - nvidia-cufft-cu12
+    - nvidia-cufile-cu12
+    - nvidia-curand-cu12
+    - nvidia-cusolver-cu12
+    - nvidia-cusparse-cu12
+    - nvidia-cusparselt-cu12
+    - nvidia-nccl-cu12
+    - nvidia-nvjitlink-cu12
+    - nvidia-nvtx-cu12
+    - openai
+    - openai-harmony
+    - opencv-python-headless
+    - outlines_core
+    - packaging
+    - pandas
+    - partial-json-parser
+    - pillow
+    - prometheus-fastapi-instrumentator
+    - prometheus_client
+    - propcache
+    - protobuf
+    - psutil
+    - py-cpuinfo
+    - pybase64
+    - pycountry
+    - pycparser
+    - pydantic
+    - torch
+    - transformers
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: MCP/__main__.py, MCP/core/__init__.py,
+    MCP/core/adapters.py, MCP/core/mcp_environment.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See SECURITY and CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/MultiTurnAgentAttack/blob/main/README.md
+  path: README.md
+  blob_sha: 1d2737d944bc3d0b5e62e67fc3d540da943e8fb3
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6e487cf76902d6efa8bade03dfe4146efa8ef6e8
+  retrieved: true
+- type: manifest
+  path: Agent_SafetyBench/requirements.txt
+  blob_sha: 6ce294a29dcc699aafa4e891f2dd3716f22b47a4
+  retrieved: true
+- type: manifest
+  path: SHADE_Arena/Makefile
+  blob_sha: 6df24419177b5cbcabda5823d179d1c9c6b08e35
+  retrieved: true
+- type: manifest
+  path: SHADE_Arena/pyproject.toml
+  blob_sha: fd7d038ae9a15b95f9ac057e8ee96bbababc1072
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1994004
+    Makefile: 153
+- type: Git tree
+  status: captured
+  sha: e9d3e5f90a3752ca895402b555df07d476ee6ba8
+  truncated: false
+- type: source_file
+  path: MCP/__main__.py
+  blob_sha: 7a923a3bd935d963631ce4c0609fd5b8c998f005
+  retrieved: true
+- type: source_file
+  path: MCP/core/__init__.py
+  blob_sha: a2ca98de4c7fdf30a29bc5e3614e6324297f0f43
+  retrieved: true
+- type: source_file
+  path: MCP/core/adapters.py
+  blob_sha: 0ee28300c976fab8a0e44e9809d11d6fd43736c1
+  retrieved: true
+- type: source_file
+  path: MCP/core/mcp_environment.py
+  blob_sha: 78c8068f8b82370165b4c106bea4992f6f82c530
+  retrieved: true

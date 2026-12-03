@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:44:31+00:00'
+evidence_fingerprint: 704e1f26c6f2a96eefb4dbe8a99cd2b09d07d7abcc0afa1303fda66e136d70d4
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ALEX
+  repository_id: 252628949
+  url: https://github.com/microsoft/ALEX
+  description: A library for building an in-memory, Adaptive Learned indEX
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-12T14:51:31Z'
+  stars: 705
+  readme_url: https://github.com/microsoft/ALEX/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 281d60b441b1dfe34c946fb3080d723824537b33
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - src/benchmark/main.cpp
+  - src/benchmark/flags.h
+  - src/benchmark/utils.h
+  - src/benchmark/zipf.h
+  repository_tree:
+    status: captured
+    sha: 641e871fab47d466ba9505de1244fa9c71f63f99
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ALEX is a ML-enhanced range index, similar in functionality to a B+ Tree. Our implementation is a near
+    drop-in replacement for std::map or std::multimap. You can learn more about ALEX in our SIGMOD 2020 paper.
+  why_used: A library for building an in-memory, Adaptive Learned indEX
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/benchmark/main.cpp,
+    src/benchmark/flags.h, src/benchmark/utils.h, src/benchmark/zipf.h'
+  setup_and_usage:
+  - 'Getting Started: ALEX can be used as a header-only library.'
+  - 'Getting Started: All relevant header files are found in src/core.'
+  - 'Getting Started: You will need to compile your program with at least the C++14 standard (e.g., -std=c++14).'
+  - 'Getting Started: In this repository, we include three programs that you can compile and run:'
+  - 'Getting Started: - An example program of how to use ALEX.'
+  - 'Getting Started: - A simple benchmark that measures the throughput of running point lookups and inserts on
+    ALEX (explained in detail below).'
+  - 'Getting Started: On Windows, simply load this repository into Visual Studio as a CMake project.'
+  - 'Getting Started: On Linux/Mac, use the following commands:'
+  limitations:
+  - 'Limitations and Future Research Directions: ALEX currently operates in memory, single threaded, and on numerical
+    keys.'
+  - 'Limitations and Future Research Directions: We are considering ways to add support for persistence, concurrency,
+    and string keys to ALEX.'
+  - 'Limitations and Future Research Directions: In terms of performance, ALEX has a couple of known limitations:'
+  - 'Limitations and Future Research Directions: - The premise of ALEX is to model the key distribution using a
+    collection of linear regressions.'
+  - 'Limitations and Future Research Directions: Therefore, ALEX performs poorly when the key distribution is difficult
+    to model with linear regressions, i.e., when the key distribution is highly nonlinear at small scales.'
+  - 'Limitations and Future Research Directions: A possible future research direction is to use a broader class
+    of modeling techniques (e.g., also consider polynomial regression models).'
+  - 'Limitations and Future Research Directions: - ALEX can have poor performance in the presence of extreme outlier
+    keys, which can cause the key domain and ALEX''s tree depth to become unnecessarily large'
+  - 'Limitations and Future Research Directions: (see Section 5.1 of our paper).'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ALEX/blob/master/README.md
+  path: README.md
+  blob_sha: 281d60b441b1dfe34c946fb3080d723824537b33
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: cfeb50e7bf4ebaf7f7043efa4a58b72e3a95ef8e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 293812
+    CMake: 1017
+    Shell: 242
+- type: Git tree
+  status: captured
+  sha: 641e871fab47d466ba9505de1244fa9c71f63f99
+  truncated: false
+- type: source_file
+  path: src/benchmark/main.cpp
+  blob_sha: 7c91fff2a21fb90a8af4ab034563971c89a755cb
+  retrieved: true
+- type: source_file
+  path: src/benchmark/flags.h
+  blob_sha: 125ce186f5aa0705fa440ec87ea4d004b95c37ae
+  retrieved: true
+- type: source_file
+  path: src/benchmark/utils.h
+  blob_sha: fa18fbc580253e2c9c44ced63d572683b7653fcc
+  retrieved: true
+- type: source_file
+  path: src/benchmark/zipf.h
+  blob_sha: 5266fa4105f0a7f47627120b3e6f330a8022505e
+  retrieved: true

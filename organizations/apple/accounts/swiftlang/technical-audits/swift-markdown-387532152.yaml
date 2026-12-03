@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:35:52+00:00'
+evidence_fingerprint: 18997f5bd743523106de0aaabbca02eedac1d7f63543c8043ab4175fa3f19590
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-markdown
+  repository_id: 387532152
+  url: https://github.com/swiftlang/swift-markdown
+  description: A Swift package for parsing, building, editing, and analyzing Markdown documents.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T14:02:21Z'
+  stars: 3461
+  readme_url: https://github.com/swiftlang/swift-markdown/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9cf1bb9af4a6a1191d1a96d9df06ce37ab5a8128
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - Sources/CAtomic/CMakeLists.txt
+  - Sources/Markdown/CMakeLists.txt
+  source_files_inspected:
+  - Package.swift
+  - Package@swift-5.7.swift
+  - Snippets/Formatting/CondenseAutolinks.swift
+  - Snippets/Formatting/CustomLinePrefix.swift
+  repository_tree:
+    status: captured
+    sha: d32a6399206d45833a0227f5ed1bed01f192d3d1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Swift Markdown is a Swift package for parsing, building, editing, and analyzing Markdown documents.
+  why_used: A Swift package for parsing, building, editing, and analyzing Markdown documents.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - CMake
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Package@swift-5.7.swift,
+    Snippets/Formatting/CondenseAutolinks.swift, Snippets/Formatting/CustomLinePrefix.swift'
+  setup_and_usage:
+  - 'Getting Started Using Markup: In your Package.swift Swift Package Manager manifest, add the following dependency
+    to your dependencies argument:'
+  - 'Getting Started Using Markup: .package(url: "https://github.com/swiftlang/swift-markdown.git", branch: "main"),'
+  - 'Getting Started Using Markup: Add the dependency to any targets you''ve declared in your manifest:'
+  - 'Getting Started Using Markup: .product(name: "Markdown", package: "swift-markdown"),'
+  - 'Getting Started Using Markup: To parse a document, use Document(parsing:), supplying a String or URL:'
+  - 'Getting Started Using Markup: let source = "This is a markup *document*."'
+  - 'Getting Started Using Markup: let document = Document(parsing: source)'
+  - 'Getting Started Using Markup: print(document.debugDescription())'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-markdown/blob/main/README.md
+  path: README.md
+  blob_sha: 9cf1bb9af4a6a1191d1a96d9df06ce37ab5a8128
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 96e2b6f95ce5c42ce1e68744a4d03f2ef69ba833
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: f1dc272a7ad9512a2551499b32c8dcef0f42c895
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: 9f9ad594435e3617b72db48bb1d97361bfa32728
+  retrieved: true
+- type: manifest
+  path: Sources/CAtomic/CMakeLists.txt
+  blob_sha: e8c236d8ead1b0403b885f15c2f8cb8a1aa88f00
+  retrieved: true
+- type: manifest
+  path: Sources/Markdown/CMakeLists.txt
+  blob_sha: 4985d675343874305b55b482d57d495529fc3faa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 635728
+    CMake: 11896
+    Shell: 8754
+    C: 1115
+- type: Git tree
+  status: captured
+  sha: d32a6399206d45833a0227f5ed1bed01f192d3d1
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: a58a61873fec98bac26da01efa8b5c9277cb2d7a
+  retrieved: true
+- type: source_file
+  path: Package@swift-5.7.swift
+  blob_sha: 29958eefc3b438e6ac33c8c816330f485e4263c1
+  retrieved: true
+- type: source_file
+  path: Snippets/Formatting/CondenseAutolinks.swift
+  blob_sha: 13e0fc12470ce963a2f2b5eb117637671f4e95d4
+  retrieved: true
+- type: source_file
+  path: Snippets/Formatting/CustomLinePrefix.swift
+  blob_sha: e70a515fbf6991cd6faad2cfaeef69b8e2d94436
+  retrieved: true

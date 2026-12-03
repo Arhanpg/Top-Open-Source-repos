@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:33:35+00:00'
+evidence_fingerprint: 4b094047e8020e6c3718980b078b69f3a48a24a5bdaa983688ff128ff43b4b92
+repository_metadata:
+  company: Siemens
+  account: industrial-edge
+  full_name: industrial-edge/pingpong-csharp
+  repository_id: 330919773
+  url: https://github.com/industrial-edge/pingpong-csharp
+  description: C# implementation of the Databus Ping Pong example
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-27T08:36:51Z'
+  stars: 3
+  readme_url: https://github.com/industrial-edge/pingpong-csharp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e6078d65d35d49ae3fb3f8930c443094bbeb07a5
+  manifest_paths: []
+  source_files_inspected:
+  - src/PingPong.cs
+  repository_tree:
+    status: captured
+    sha: 365dbab4256d600933b053697d7cc02d37ada3c3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This application example contains the source files to build a Databus Ping Pong application implemented
+    in C#.
+  why_used: C# implementation of the Databus Ping Pong example
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/PingPong.cs'
+  setup_and_usage:
+  - 'Installation: Please refer to the Installation section on how to build and deploy the application to an IED:'
+  - 'Installation: - Configuring the Industrial Edge Databus'
+  - 'Installation: - Create configuration for the application'
+  - 'Installation: - Upload the application to the Industrial Edge Management'
+  - 'Installation: - Configuring and deploying the application to a Industrial Edge Device'
+  - 'Usage: Once the application is successfully deployed to the IED, it can be tested using the Flow Creator.'
+  - 'Usage: On the IED restart the PingPong application, to ensure the right configuration is used. Then open the
+    app Flow Creator and set it up as following:'
+  - 'Usage: - Connect an "inject" node with a "mqtt out" node'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/industrial-edge/pingpong-csharp/blob/main/README.md
+  path: README.md
+  blob_sha: e6078d65d35d49ae3fb3f8930c443094bbeb07a5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 8288
+- type: Git tree
+  status: captured
+  sha: 365dbab4256d600933b053697d7cc02d37ada3c3
+  truncated: false
+- type: source_file
+  path: src/PingPong.cs
+  blob_sha: 6d31bb48dcb72726476e332cd9a069d7e98b64eb
+  retrieved: true

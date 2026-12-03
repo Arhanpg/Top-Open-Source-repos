@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:47:59+00:00'
+evidence_fingerprint: 15fd38d0c679820042ed08b78158c6238e5a0a2a76116b40a273925a2336389e
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/logcover
+  repository_id: 14794259
+  url: https://github.com/baidu/logcover
+  description: 轻量级异常日志测试覆盖率度量工具
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2017-02-15T09:25:45Z'
+  stars: 55
+  readme_url: https://github.com/baidu/logcover/blob/master/README
+  readme_path: README
+  readme_sha: c725bc163ea2bad40687f8e3aa7ba2a20d999616
+  manifest_paths: []
+  source_files_inspected:
+  - analyse_remote_log.sh
+  - build.sh
+  - checklog.sh
+  - diff_one_line.sh
+  repository_tree:
+    status: captured
+    sha: 99917ab5a6d456d2ebe470f904e57352346cac60
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 背景： 异常测试是软件测试中非常重要的一环，异常测试充分与否直接影响到测试质量和产品线上稳定性。 logcover是Baidu质量部推出的一款专门用于度量异常测试覆盖率的轻量级工具，通过度量异常日志的测试覆盖率来反应异常测试覆盖率，因为打印异常日志的程序分支往往更需要测试覆盖的异常分支。
+  why_used: 轻量级异常日志测试覆盖率度量工具
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Perl
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: analyse_remote_log.sh,
+    build.sh, checklog.sh, diff_one_line.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/logcover/blob/master/README
+  path: README
+  blob_sha: c725bc163ea2bad40687f8e3aa7ba2a20d999616
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 76535
+    Shell: 30243
+    Perl: 4377
+    C++: 2236
+- type: Git tree
+  status: captured
+  sha: 99917ab5a6d456d2ebe470f904e57352346cac60
+  truncated: false
+- type: source_file
+  path: analyse_remote_log.sh
+  blob_sha: 26adc5380e9fce7f1f19b882e62d73e20f6f75c7
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: 70b842d5e05c68bc5e9bd88d71000ac84740e48a
+  retrieved: true
+- type: source_file
+  path: checklog.sh
+  blob_sha: 217a482c7cad814ff705eef69d69132c48aebed5
+  retrieved: true
+- type: source_file
+  path: diff_one_line.sh
+  blob_sha: c3a7d6d06516c59be064cb69159fc73b7bb842de
+  retrieved: true

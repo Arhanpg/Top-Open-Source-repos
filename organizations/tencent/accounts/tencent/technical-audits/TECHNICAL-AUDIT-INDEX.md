@@ -1,10 +1,11 @@
 # Technical audits — tencent
 
-Updated: 2026-12-01T23:31:25+00:00
+Updated: 2026-12-03T14:48:16+00:00
 
 ## Status counts
 
-- evidence_only: 54
+- evidence_only: 55
+- manual_reviewed: 5
 
 ## Repository dossiers
 
@@ -15,15 +16,15 @@ Updated: 2026-12-01T23:31:25+00:00
 | adaskill-1264818119 | evidence_only | [adaskill-1264818119.md](adaskill-1264818119.md) | [adaskill-1264818119.yaml](adaskill-1264818119.yaml) |
 | agentlymail-1256004258 | evidence_only | [agentlymail-1256004258.md](agentlymail-1256004258.md) | [agentlymail-1256004258.yaml](agentlymail-1256004258.yaml) |
 | ai-infra-guard-908108028 | evidence_only | [ai-infra-guard-908108028.md](ai-infra-guard-908108028.md) | [ai-infra-guard-908108028.yaml](ai-infra-guard-908108028.yaml) |
-| aicgseceval-1015741629 | evidence_only | [aicgseceval-1015741629.md](aicgseceval-1015741629.md) | [aicgseceval-1015741629.yaml](aicgseceval-1015741629.yaml) |
+| aicgseceval-1015741629 | manual_reviewed | [aicgseceval-1015741629.md](aicgseceval-1015741629.md) | [aicgseceval-1015741629.yaml](aicgseceval-1015741629.yaml) |
 | ailightgame-1288038160 | evidence_only | [ailightgame-1288038160.md](ailightgame-1288038160.md) | [ailightgame-1288038160.yaml](ailightgame-1288038160.yaml) |
 | anchornavpage-1434083790 | evidence_only | [anchornavpage-1434083790.md](anchornavpage-1434083790.md) | [anchornavpage-1434083790.yaml](anchornavpage-1434083790.yaml) |
-| angelslim-1013493454 | evidence_only | [angelslim-1013493454.md](angelslim-1013493454.md) | [angelslim-1013493454.yaml](angelslim-1013493454.yaml) |
-| angelspec-1309681855 | evidence_only | [angelspec-1309681855.md](angelspec-1309681855.md) | [angelspec-1309681855.yaml](angelspec-1309681855.yaml) |
+| angelslim-1013493454 | manual_reviewed | [angelslim-1013493454.md](angelslim-1013493454.md) | [angelslim-1013493454.yaml](angelslim-1013493454.yaml) |
+| angelspec-1309681855 | manual_reviewed | [angelspec-1309681855.md](angelspec-1309681855.md) | [angelspec-1309681855.yaml](angelspec-1309681855.yaml) |
 | anomalydetection-real-iad-823505979 | evidence_only | [anomalydetection-real-iad-823505979.md](anomalydetection-real-iad-823505979.md) | [anomalydetection-real-iad-823505979.yaml](anomalydetection-real-iad-823505979.yaml) |
 | apex-sql-project-1241975714 | evidence_only | [apex-sql-project-1241975714.md](apex-sql-project-1241975714.md) | [apex-sql-project-1241975714.yaml](apex-sql-project-1241975714.yaml) |
 | biny-104989026 | evidence_only | [biny-104989026.md](biny-104989026.md) | [biny-104989026.yaml](biny-104989026.yaml) |
-| blazerml-tvm-464327715 | evidence_only | [blazerml-tvm-464327715.md](blazerml-tvm-464327715.md) | [blazerml-tvm-464327715.yaml](blazerml-tvm-464327715.yaml) |
+| blazerml-tvm-464327715 | manual_reviewed | [blazerml-tvm-464327715.md](blazerml-tvm-464327715.md) | [blazerml-tvm-464327715.yaml](blazerml-tvm-464327715.yaml) |
 | blockfusion-813473905 | evidence_only | [blockfusion-813473905.md](blockfusion-813473905.md) | [blockfusion-813473905.yaml](blockfusion-813473905.yaml) |
 | bqlog-837543581 | evidence_only | [bqlog-837543581.md](bqlog-837543581.md) | [bqlog-837543581.yaml](bqlog-837543581.yaml) |
 | browserskill-1276665883 | evidence_only | [browserskill-1276665883.md](browserskill-1276665883.md) | [browserskill-1276665883.yaml](browserskill-1276665883.yaml) |
@@ -35,7 +36,7 @@ Updated: 2026-12-01T23:31:25+00:00
 | cogkernel-904512613 | evidence_only | [cogkernel-904512613.md](cogkernel-904512613.md) | [cogkernel-904512613.yaml](cogkernel-904512613.yaml) |
 | cognitivekernel-pro-1030036185 | evidence_only | [cognitivekernel-pro-1030036185.md](cognitivekernel-pro-1030036185.md) | [cognitivekernel-pro-1030036185.yaml](cognitivekernel-pro-1030036185.yaml) |
 | contextpilot-1347104725 | evidence_only | [contextpilot-1347104725.md](contextpilot-1347104725.md) | [contextpilot-1347104725.yaml](contextpilot-1347104725.yaml) |
-| covo-audio-1182868007 | evidence_only | [covo-audio-1182868007.md](covo-audio-1182868007.md) | [covo-audio-1182868007.yaml](covo-audio-1182868007.yaml) |
+| covo-audio-1182868007 | manual_reviewed | [covo-audio-1182868007.md](covo-audio-1182868007.md) | [covo-audio-1182868007.yaml](covo-audio-1182868007.yaml) |
 | cuarewardbench-1244147963 | evidence_only | [cuarewardbench-1244147963.md](cuarewardbench-1244147963.md) | [cuarewardbench-1244147963.yaml](cuarewardbench-1244147963.yaml) |
 | dcache-177738321 | evidence_only | [dcache-177738321.md](dcache-177738321.md) | [dcache-177738321.yaml](dcache-177738321.yaml) |
 | depthcrafter-852027111 | evidence_only | [depthcrafter-852027111.md](depthcrafter-852027111.md) | [depthcrafter-852027111.yaml](depthcrafter-852027111.yaml) |
@@ -63,4 +64,10 @@ Updated: 2026-12-01T23:31:25+00:00
 | gamersiharnessdemo-1468393622 | evidence_only | [gamersiharnessdemo-1468393622.md](gamersiharnessdemo-1468393622.md) | [gamersiharnessdemo-1468393622.yaml](gamersiharnessdemo-1468393622.yaml) |
 | gautomator-75371470 | evidence_only | [gautomator-75371470.md](gautomator-75371470.md) | [gautomator-75371470.yaml](gautomator-75371470.yaml) |
 | github-1010860903 | evidence_only | [github-1010860903.md](github-1010860903.md) | [github-1010860903.yaml](github-1010860903.yaml) |
+| groupassistbench-1445586242 | evidence_only | [groupassistbench-1445586242.md](groupassistbench-1445586242.md) | [groupassistbench-1445586242.yaml](groupassistbench-1445586242.yaml) |
 | gt-49566965 | evidence_only | [gt-49566965.md](gt-49566965.md) | [gt-49566965.yaml](gt-49566965.yaml) |
+| habomalhunter-78715010 | evidence_only | [habomalhunter-78715010.md](habomalhunter-78715010.md) | [habomalhunter-78715010.yaml](habomalhunter-78715010.yaml) |
+| haplovlm-947000460 | evidence_only | [haplovlm-947000460.md](haplovlm-947000460.md) | [haplovlm-947000460.yaml](haplovlm-947000460.yaml) |
+| hardcoder-211025728 | evidence_only | [hardcoder-211025728.md](hardcoder-211025728.md) | [hardcoder-211025728.yaml](hardcoder-211025728.yaml) |
+| hippy-221822577 | evidence_only | [hippy-221822577.md](hippy-221822577.md) | [hippy-221822577.yaml](hippy-221822577.yaml) |
+| hunyuan-turbos-939353129 | evidence_only | [hunyuan-turbos-939353129.md](hunyuan-turbos-939353129.md) | [hunyuan-turbos-939353129.yaml](hunyuan-turbos-939353129.yaml) |

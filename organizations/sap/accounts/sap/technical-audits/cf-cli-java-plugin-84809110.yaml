@@ -1,0 +1,184 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:25:16+00:00'
+evidence_fingerprint: 0fe0efef2370ccd28cd3e7cb36ae70006de186ed6ac82bbee0a6f53cf725a095
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cf-cli-java-plugin
+  repository_id: 84809110
+  url: https://github.com/SAP/cf-cli-java-plugin
+  description: Cloud Foundry CLI Plugin to troubleshoot Java apps
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-02T13:18:09Z'
+  stars: 24
+  readme_url: https://github.com/SAP/cf-cli-java-plugin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 14b0894a036f2c7ae961d80d29d9608fdcd6820e
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - test/pyproject.toml
+  - test/requirements.txt
+  source_files_inspected:
+  - cmd/cmd.go
+  - .github/workflows/build.py
+  - .github/workflows/generate_plugin_repo.py
+  - .github/workflows/test_release_workflow.py
+  repository_tree:
+    status: captured
+    sha: fbac39331eba66438211d29908a3ce35d38b0920
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This plugin for the Cloud Foundry Command Line provides convenience utilities to work with Java applications
+    deployed on Cloud Foundry by the SapMachine team.
+  why_used: Cloud Foundry CLI Plugin to troubleshoot Java apps
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Go
+    - Shell
+    - Java
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - black
+    - click
+    - code.cloudfoundry.org/bytefmt
+    - code.cloudfoundry.org/cli
+    - code.cloudfoundry.org/jsonry
+    - code.cloudfoundry.org/tlsconfig
+    - colorama
+    - flake8
+    - github.com/SermoDigital/jose
+    - github.com/blang/semver/v4
+    - github.com/bmatcuk/doublestar
+    - github.com/charlievieth/fs
+    - github.com/cloudfoundry/bosh-cli
+    - github.com/cloudfoundry/bosh-utils
+    - github.com/cppforlife/go-patch
+    - github.com/fatih/color
+    - github.com/google/shlex
+    - github.com/google/uuid
+    - github.com/jessevdk/go-flags
+    - github.com/kr/pretty
+    - github.com/lithammer/fuzzysearch
+    - github.com/lunixbochs/vtclean
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/rivo/uniseg
+    - github.com/rogpeppe/go-internal
+    - github.com/simonleung8/flags
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/testify
+    - github.com/vito/go-interact
+    - golang.org/x/crypto
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - gopkg.in/check.v1
+    - gopkg.in/cheggaaa/pb.v1
+    - gopkg.in/yaml.v2
+    - isort
+    - pytest
+    - pytest-html
+    - pytest-xdist
+    - python-Levenshtein
+    - pyyaml
+    - tabulate
+    build_and_package_tools:
+    - Go module manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/cmd.go, .github/workflows/build.py,
+    .github/workflows/generate_plugin_repo.py, .github/workflows/test_release_workflow.py'
+  setup_and_usage:
+  - 'Installation via CF Community Repository: Make sure you have the CF Community plugin repository configured
+    (or add it via'
+  - 'Installation via CF Community Repository: cf add-plugin-repo CF-Community http://plugins.cloudfoundry.org)'
+  - 'Installation via CF Community Repository: Trigger installation of the plugin via'
+  - 'Installation via CF Community Repository: cf install-plugin java'
+  - 'Installation via CF Community Repository: The releases in the community repository are older than the actual
+    releases on GitHub, that you can install manually, so'
+  - 'Installation via CF Community Repository: we recommend the manual installation.'
+  - 'Manual Installation: Download the latest release from GitHub.'
+  - 'Manual Installation: To install a new version of the plugin, run the following:'
+  limitations:
+  - 'Security Note on --args: The --args parameter passes values directly into remote shell commands via cf ssh.
+    This is by design to support'
+  - 'Security Note on --args: shell features like environment variable expansion and piping. **Do not pass untrusted
+    input to --args** — treat it'
+  - 'Security Note on --args: with the same caution as a shell command.'
+  - 'Limitations: Some commands depend on writable filesystem space inside the application container. In particular,
+    cf java heap-dump,'
+  - 'Limitations: cf java asprof-stop, and cf java jfr-stop first create a file in the container, then stream that
+    file back over SSH,'
+  - 'Limitations: and finally remove it again unless the --keep flag is set.'
+  - 'Limitations: The available container filesystem space is controlled by the Cloud Foundry landscape configuration
+    and may be limited.'
+  - 'Limitations: Heap dumps can be large, roughly scaling with heap usage, and profile files can also grow substantially
+    depending on'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cf-cli-java-plugin/blob/master/README.md
+  path: README.md
+  blob_sha: 14b0894a036f2c7ae961d80d29d9608fdcd6820e
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: be323acfc8b1e7286ec1851a2130a2965b7bdabd
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 053ea86faa5a2e029c63f6812308ba6da8fb0e28
+  retrieved: true
+- type: manifest
+  path: test/pyproject.toml
+  blob_sha: 7ed3d020329b2bdc6e11b0ad51bf5a9f1af06617
+  retrieved: true
+- type: manifest
+  path: test/requirements.txt
+  blob_sha: 6c1719633dd9bc5bda25a0dde6e61a187f2c1e63
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 253237
+    Go: 146325
+    Shell: 36087
+    Java: 7572
+    Makefile: 4583
+- type: Git tree
+  status: captured
+  sha: fbac39331eba66438211d29908a3ce35d38b0920
+  truncated: false
+- type: source_file
+  path: cmd/cmd.go
+  blob_sha: 9455529db66ca3e9c91ee7aec0e44e4aa6c23e0d
+  retrieved: true
+- type: source_file
+  path: .github/workflows/build.py
+  blob_sha: 90d3d17a68b7ab00955ba002252ecb7a6cc5870e
+  retrieved: true
+- type: source_file
+  path: .github/workflows/generate_plugin_repo.py
+  blob_sha: a3189a4a2fb09282de62310aec0f2388b45eda4b
+  retrieved: true
+- type: source_file
+  path: .github/workflows/test_release_workflow.py
+  blob_sha: a3c6795489e2b5fbc3295224b32070da32062dd0
+  retrieved: true

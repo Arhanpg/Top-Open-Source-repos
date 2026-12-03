@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:46:24+00:00'
+evidence_fingerprint: a766011c39f392554044a0deb07cc128095fdcb0b11f757ffa8908757fafcd15
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/NLPActiveTesting
+  repository_id: 1350058053
+  url: https://github.com/amazon-science/NLPActiveTesting
+  description: 'Repository containing the results of the paper: Select, Label, Evaluate: Active Testing in NLP,
+    accepted at EMNLP 2026 Main Conference.'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-29T09:23:48Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/NLPActiveTesting/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 11f887b0696f0f513c5ad7806f2786570956d62b
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - active_testing/active.py
+  - active_testing/agreement.py
+  repository_tree:
+    status: captured
+    sha: cc26d105cf69a8f95f451dc8484e9bb7406569f1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Additional plots of the paper can be found at this link!
+  why_used: 'Repository containing the results of the paper: Select, Label, Evaluate: Active Testing in NLP, accepted
+    at EMNLP 2026 Main Conference.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - conllu
+    - datasets
+    - evaluate
+    - matplotlib
+    - numpy
+    - rouge_score
+    - scikit-learn
+    - scipy
+    - seaborn
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, active_testing/__init__.py,
+    active_testing/active.py, active_testing/agreement.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  - 'Security: This code is being released solely for academic and scientific reproducibility purposes, in support
+    of the methods and findings described in the associated publication. Pull requests are not being accepted in
+    order to maintain the code exactly as it was used in the paper.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/NLPActiveTesting/blob/main/README.md
+  path: README.md
+  blob_sha: 11f887b0696f0f513c5ad7806f2786570956d62b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 082f4bd5fd7df3f15131fb7671c0d43cedc358cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 269636
+    Shell: 45718
+- type: Git tree
+  status: captured
+  sha: cc26d105cf69a8f95f451dc8484e9bb7406569f1
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 8674334ddfdc8fee9ecd9afc0ff467471fc4120a
+  retrieved: true
+- type: source_file
+  path: active_testing/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: active_testing/active.py
+  blob_sha: 53c0371e430810412567010e45e2f4e4fdc19022
+  retrieved: true
+- type: source_file
+  path: active_testing/agreement.py
+  blob_sha: cbedf86a88b96da6384368615107342d041c3780
+  retrieved: true

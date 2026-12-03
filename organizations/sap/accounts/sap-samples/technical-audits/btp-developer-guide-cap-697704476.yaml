@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:45:28+00:00'
+evidence_fingerprint: 95d7b4b53d5371ca6761b3d99a813a394cc7a8f227f759847685f266518460c8
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-developer-guide-cap
+  repository_id: 697704476
+  url: https://github.com/SAP-samples/btp-developer-guide-cap
+  description: SAP BTP Developer’s Guide offers developer guidance to software developers on how to implement business
+    applications using SAP Cloud Application Programming Model on SAP BTP Cloud Foundry and SAP BTP Kyma Runtime
+    following the best practices.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T06:59:54Z'
+  stars: 105
+  readme_url: https://github.com/SAP-samples/btp-developer-guide-cap/blob/main/README.md
+  readme_path: README.md
+  readme_sha: df168d4f7e656dc9e53f4a23febab6ac026b8c62
+  manifest_paths:
+  - documentation/mock-server-application/package.json
+  source_files_inspected:
+  - documentation/mock-server-application/server.js
+  - documentation/mock-server-application/create-destination.sh
+  - documentation/mock-server-application/customIndex.js
+  - documentation/mock-server-application/srv/external/API_BUSINESS_PARTNER.js
+  repository_tree:
+    status: captured
+    sha: 80569d9a5665faacc9742eb9022eac8bc14d2116
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The goal of the SAP BTP Developer’s Guide is to help you implement business applications on SAP BTP.
+    The SAP BTP Developer's Guide explains the building blocks for developing, delivering, and integrating business
+    applications. Development projects for business applications have similar characteristics. Standardized development
+    guidance is driving developer efficiency. The Incident Management sample application is a showcase of the SAP
+    Cloud Application Programming Model (CAP) and adheres to the development recommendations set out in the SAP
+    BTP Developer’s Guide. Best practices are documented in step-by-step tutorials based on the Incident Management
+    application for learning how to develop, deploy, and operate a full-stack application using CAP and SAP Fiori.
+    The tutorials also show how to use a set of important services in a CAP application.
+  why_used: SAP BTP Developer’s Guide offers developer guidance to software developers on how to implement business
+    applications using SAP Cloud Application Programming Model on SAP BTP Cloud Foundry and SAP BTP Kyma Runtime
+    following the best practices.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js-community/odata-v2-adapter'
+    - '@cap-js/sqlite'
+    - '@sap/cds'
+    - '@sap/xb-msg-amqp-v100'
+    - cds-swagger-ui-express
+    - express
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: documentation/mock-server-application/server.js,
+    documentation/mock-server-application/create-destination.sh, documentation/mock-server-application/customIndex.js,
+    documentation/mock-server-application/srv/external/API_BUSINESS_PARTNER.js'
+  setup_and_usage:
+  - 'Getting Started: 1. Introduction to Application Development Using CAP'
+  - 'Getting Started: 2. Set Up SAP Business Application Studio'
+  - 'Getting Started: 3. Build a CAP Application'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-developer-guide-cap/blob/main/README.md
+  path: README.md
+  blob_sha: df168d4f7e656dc9e53f4a23febab6ac026b8c62
+  retrieved: true
+- type: manifest
+  path: documentation/mock-server-application/package.json
+  blob_sha: 7557dc5bf1a4255209d45e5114f7ea10f8007661
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 80569d9a5665faacc9742eb9022eac8bc14d2116
+  truncated: false
+- type: source_file
+  path: documentation/mock-server-application/server.js
+  blob_sha: 326b441c7b66e9d67c305516f49a46e5b7456a1b
+  retrieved: true
+- type: source_file
+  path: documentation/mock-server-application/create-destination.sh
+  blob_sha: 997c6f76c08c7a74b6e74d3f8bc9d3e2bcef2990
+  retrieved: true
+- type: source_file
+  path: documentation/mock-server-application/customIndex.js
+  blob_sha: 03009df10aa94e32d1436d5cd23d3ddbfafed37a
+  retrieved: true
+- type: source_file
+  path: documentation/mock-server-application/srv/external/API_BUSINESS_PARTNER.js
+  blob_sha: dae51a107bc64e54c050c1d115436b7a09ad198d
+  retrieved: true

@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:34:16+00:00'
+evidence_fingerprint: f6b2feb3d3233f1d92fec05bf8d08e58ec54a44b7ac6e8f0c7c5f2c76cfddac8
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-lambda-container-image-converter
+  repository_id: 165331563
+  url: https://github.com/amazon-archives/aws-lambda-container-image-converter
+  description: The AWS Lambda container image converter tool (img2lambda) repackages container images (such as Docker
+    images) into AWS Lambda function deployment packages and Lambda layers.
+  default_branch: mainline
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-12-01T23:19:44Z'
+  stars: 1318
+  readme_url: https://github.com/amazon-archives/aws-lambda-container-image-converter/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: e70735f3db51096927d8bc1f173fbb962d0fc640
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - example/Dockerfile
+  source_files_inspected:
+  - img2lambda/cli/main.go
+  - example/function/src/goodbye.php
+  - example/function/src/hello.php
+  - demo.sh
+  repository_tree:
+    status: captured
+    sha: d8d3e7d593f225fadc0ea72898f051ed6e7a64b5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Note: this project is now archived!** AWS Lambda now natively supports packaging your function code
+    as a container image and providing the image directly to Lambda. https://aws.amazon.com/about-aws/whats-new/2020/12/aws-lambda-now-supports-container-images-as-a-packaging-format/'
+  why_used: The AWS Lambda container image converter tool (img2lambda) repackages container images (such as Docker
+    images) into AWS Lambda function deployment packages and Lambda layers.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Dockerfile
+    - PHP
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go
+    - github.com/containers/image/v5
+    - github.com/dsnet/compress
+    - github.com/frankban/quicktest
+    - github.com/golang/mock
+    - github.com/golang/snappy
+    - github.com/mattn/go-zglob
+    - github.com/mholt/archiver
+    - github.com/nwaples/rardecode
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/pierrec/lz4
+    - github.com/pkg/errors
+    - github.com/stretchr/testify
+    - github.com/urfave/cli
+    - github.com/xi2/xz
+    - gopkg.in/yaml.v2
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: img2lambda/cli/main.go,
+    example/function/src/goodbye.php, example/function/src/hello.php, demo.sh'
+  setup_and_usage:
+  - 'Usage: --image value, -i value Name or path of the source container image. For example, ''my-docker-image:latest''
+    or ''./my-oci-image-archive''. The image must be pulled locally already.'
+  - 'Usage: --image-type value, -t value Type of the source container image. Valid values: ''docker'' (Docker image
+    from the local Docker daemon), ''oci'' (OCI image archive at the given path and optional tag) (default: "docker")'
+  - 'Usage: --region value, -r value AWS region (default: "us-east-1")'
+  - 'Usage: --profile value, -p value AWS credentials profile. Credentials will default to the same chain as the
+    AWS CLI: environment variables, default profile, container credentials, EC2 instance credentials'
+  - 'Usage: --output-directory value, -o value Destination directory for output: function deployment package (function.zip)
+    and list of published layers (layers.json, layers.yaml) (default: "./output")'
+  - 'Usage: --layer-namespace value, -n value Prefix for the layers published to Lambda (default: "img2lambda")'
+  - 'Usage: --dry-run, -d Conduct a dry-run: Repackage the image, but only write the Lambda layers to local disk
+    (do not publish to Lambda)'
+  - 'Usage: --description value, --desc value The description of this layer version (default: "created by img2lambda
+    from image ")'
+  limitations:
+  - 'Security Disclosures: If you would like to report a potential security issue in this project, please do not
+    create a GitHub issue. Instead, please follow the instructions here or email AWS security directly.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-lambda-container-image-converter/blob/mainline/README.md
+  path: README.md
+  blob_sha: e70735f3db51096927d8bc1f173fbb962d0fc640
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: e5d771bdac01884a56f929a5d3f1902a5c0cebe2
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 972e2d53d0655a69ae67e42c62194f812426a2e4
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 2ee87735dca74212b4083398856fe622064cabc5
+  retrieved: true
+- type: manifest
+  path: example/Dockerfile
+  blob_sha: c56396e3180524ae0102d81d0c6da195eb09132b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 42054
+    Shell: 5398
+    Makefile: 3373
+    Dockerfile: 2595
+    PHP: 2172
+- type: Git tree
+  status: captured
+  sha: d8d3e7d593f225fadc0ea72898f051ed6e7a64b5
+  truncated: false
+- type: source_file
+  path: img2lambda/cli/main.go
+  blob_sha: 6fae382a10a91e908dd789428d5d54b1f59d536f
+  retrieved: true
+- type: source_file
+  path: example/function/src/goodbye.php
+  blob_sha: a7a0c2a4778a38258892e6b1cf991d20b68152b4
+  retrieved: true
+- type: source_file
+  path: example/function/src/hello.php
+  blob_sha: a6d0f960711cef89b79b84d876db90d257873da2
+  retrieved: true
+- type: source_file
+  path: demo.sh
+  blob_sha: f9dd295a6a59dc033c9f68557dbeaa033f68bb77
+  retrieved: true

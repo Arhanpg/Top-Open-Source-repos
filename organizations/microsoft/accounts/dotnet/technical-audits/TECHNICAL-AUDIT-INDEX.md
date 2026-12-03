@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-01T23:31:20+00:00
+Updated: 2026-12-03T14:48:19+00:00
 
 ## Status counts
 
-- evidence_only: 56
+- evidence_only: 62
 
 ## Repository dossiers
 
@@ -21,6 +21,12 @@ Updated: 2026-12-01T23:31:20+00:00
 | android-tools-61571042 | evidence_only | [android-tools-61571042.md](android-tools-61571042.md) | [android-tools-61571042.yaml](android-tools-61571042.yaml) |
 | announcements-85252569 | evidence_only | [announcements-85252569.md](announcements-85252569.md) | [announcements-85252569.yaml](announcements-85252569.yaml) |
 | api-docs-sync-193951280 | evidence_only | [api-docs-sync-193951280.md](api-docs-sync-193951280.md) | [api-docs-sync-193951280.yaml](api-docs-sync-193951280.yaml) |
+| apireviews-28941958 | evidence_only | [apireviews-28941958.md](apireviews-28941958.md) | [apireviews-28941958.yaml](apireviews-28941958.yaml) |
+| apisof-net-283882160 | evidence_only | [apisof-net-283882160.md](apisof-net-283882160.md) | [apisof-net-283882160.yaml](apisof-net-283882160.yaml) |
+| arcade-121444325 | evidence_only | [arcade-121444325.md](arcade-121444325.md) | [arcade-121444325.yaml](arcade-121444325.yaml) |
+| arcade-extensions-159877173 | evidence_only | [arcade-extensions-159877173.md](arcade-extensions-159877173.md) | [arcade-extensions-159877173.yaml](arcade-extensions-159877173.yaml) |
+| arcade-pool-provider-179324820 | evidence_only | [arcade-pool-provider-179324820.md](arcade-pool-provider-179324820.md) | [arcade-pool-provider-179324820.yaml](arcade-pool-provider-179324820.yaml) |
+| arcade-services-156456274 | evidence_only | [arcade-services-156456274.md](arcade-services-156456274.md) | [arcade-services-156456274.yaml](arcade-services-156456274.yaml) |
 | aspnetapidocs-44024822 | evidence_only | [aspnetapidocs-44024822.md](aspnetapidocs-44024822.md) | [aspnetapidocs-44024822.yaml](aspnetapidocs-44024822.yaml) |
 | aspnetcore-docs-28239455 | evidence_only | [aspnetcore-docs-28239455.md](aspnetcore-docs-28239455.md) | [aspnetcore-docs-28239455.yaml](aspnetcore-docs-28239455.yaml) |
 | aspnetcore-docs-automation-1380224983 | evidence_only | [aspnetcore-docs-automation-1380224983.md](aspnetcore-docs-automation-1380224983.md) | [aspnetcore-docs-automation-1380224983.yaml](aspnetcore-docs-automation-1380224983.yaml) |

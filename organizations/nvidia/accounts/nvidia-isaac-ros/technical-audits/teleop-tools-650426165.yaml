@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:36:56+00:00'
+evidence_fingerprint: 32a0efe21e1085e26ee0ba92ce778c82ebba9c600b67463c8289df74a870a488
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/teleop_tools
+  repository_id: 650426165
+  url: https://github.com/NVIDIA-ISAAC-ROS/teleop_tools
+  description: A set of generic teleoperation tools for any robot.
+  default_branch: foxy-devel
+  license_spdx: null
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2022-01-26T00:16:12Z'
+  stars: 2
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/teleop_tools/blob/foxy-devel/README.md
+  readme_path: README.md
+  readme_sha: d0e6bb8e060fb7e956aad842e59b70e3a160d6e7
+  manifest_paths:
+  - joy_teleop/setup.py
+  - key_teleop/setup.py
+  - mouse_teleop/setup.py
+  - teleop_tools/CMakeLists.txt
+  - teleop_tools_msgs/CMakeLists.txt
+  source_files_inspected:
+  - joy_teleop/joy_teleop/incrementer_server.py
+  - joy_teleop/joy_teleop/joy_teleop.py
+  - joy_teleop/launch/example.launch.py
+  repository_tree:
+    status: captured
+    sha: 6e466e71f025d628d11a6cf7ba9f706d817c6c3a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: teleop_tools ============
+  why_used: A set of generic teleoperation tools for any robot.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: joy_teleop/joy_teleop/__init__.py,
+    joy_teleop/joy_teleop/incrementer_server.py, joy_teleop/joy_teleop/joy_teleop.py, joy_teleop/launch/example.launch.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/teleop_tools/blob/foxy-devel/README.md
+  path: README.md
+  blob_sha: d0e6bb8e060fb7e956aad842e59b70e3a160d6e7
+  retrieved: true
+- type: manifest
+  path: joy_teleop/setup.py
+  blob_sha: e57da9318797c01e92038fd6b57eafeccbdc0ff3
+  retrieved: true
+- type: manifest
+  path: key_teleop/setup.py
+  blob_sha: 3fadf1a01e8b8e3be783bae7faa58ff9814d8461
+  retrieved: true
+- type: manifest
+  path: mouse_teleop/setup.py
+  blob_sha: 6eb46d01f18d56162bf94cc56b8df3d344125b7f
+  retrieved: true
+- type: manifest
+  path: teleop_tools/CMakeLists.txt
+  blob_sha: a18e1934e1b44f9fb6efe7ab9b6f167f4a73b646
+  retrieved: true
+- type: manifest
+  path: teleop_tools_msgs/CMakeLists.txt
+  blob_sha: c061cb6e4b1a8bc00e7fd13fe0cd0fadb30305e2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 101015
+    CMake: 824
+- type: Git tree
+  status: captured
+  sha: 6e466e71f025d628d11a6cf7ba9f706d817c6c3a
+  truncated: false
+- type: source_file
+  path: joy_teleop/joy_teleop/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: joy_teleop/joy_teleop/incrementer_server.py
+  blob_sha: 5746fedfab1fcaed3c76e763efcc1391fbea00fa
+  retrieved: true
+- type: source_file
+  path: joy_teleop/joy_teleop/joy_teleop.py
+  blob_sha: ac17ff3a196a076a208f98974fa7752a5e457fea
+  retrieved: true
+- type: source_file
+  path: joy_teleop/launch/example.launch.py
+  blob_sha: 32d0ae6106c13cb13305ee8ec220d4458509f6bb
+  retrieved: true

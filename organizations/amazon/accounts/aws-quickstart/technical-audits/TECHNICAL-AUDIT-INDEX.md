@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-01T23:31:22+00:00
+Updated: 2026-12-03T14:48:21+00:00
 
 ## Status counts
 
-- evidence_only: 72
+- evidence_only: 79
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -85,3 +85,10 @@ Updated: 2026-12-01T23:31:22+00:00
 | quickstart-docker-59598558 | evidence_only | [quickstart-docker-59598558.md](quickstart-docker-59598558.md) | [quickstart-docker-59598558.yaml](quickstart-docker-59598558.yaml) |
 | quickstart-documentation-example-261643547 | evidence_only | [quickstart-documentation-example-261643547.md](quickstart-documentation-example-261643547.md) | [quickstart-documentation-example-261643547.yaml](quickstart-documentation-example-261643547.yaml) |
 | quickstart-dotnet-devenvironment-setup-392800898 | evidence_only | [quickstart-dotnet-devenvironment-setup-392800898.md](quickstart-dotnet-devenvironment-setup-392800898.md) | [quickstart-dotnet-devenvironment-setup-392800898.yaml](quickstart-dotnet-devenvironment-setup-392800898.yaml) |
+| quickstart-dotnet-lambda-cicd-392801114 | evidence_only | [quickstart-dotnet-lambda-cicd-392801114.md](quickstart-dotnet-lambda-cicd-392801114.md) | [quickstart-dotnet-lambda-cicd-392801114.yaml](quickstart-dotnet-lambda-cicd-392801114.yaml) |
+| quickstart-dotnet-serverless-cicd-192413997 | evidence_only | [quickstart-dotnet-serverless-cicd-192413997.md](quickstart-dotnet-serverless-cicd-192413997.md) | [quickstart-dotnet-serverless-cicd-192413997.yaml](quickstart-dotnet-serverless-cicd-192413997.yaml) |
+| quickstart-dotnetcore-cicd-238059560 | evidence_only | [quickstart-dotnetcore-cicd-238059560.md](quickstart-dotnetcore-cicd-238059560.md) | [quickstart-dotnetcore-cicd-238059560.yaml](quickstart-dotnetcore-cicd-238059560.yaml) |
+| quickstart-dotnetcore-fargate-cicd-392801212 | evidence_only | [quickstart-dotnetcore-fargate-cicd-392801212.md](quickstart-dotnetcore-fargate-cicd-392801212.md) | [quickstart-dotnetcore-fargate-cicd-392801212.yaml](quickstart-dotnetcore-fargate-cicd-392801212.yaml) |
+| quickstart-dotnetfx-ecs-cicd-355601182 | evidence_only | [quickstart-dotnetfx-ecs-cicd-355601182.md](quickstart-dotnetfx-ecs-cicd-355601182.md) | [quickstart-dotnetfx-ecs-cicd-355601182.yaml](quickstart-dotnetfx-ecs-cicd-355601182.yaml) |
+| quickstart-duo-mfa-164793761 | evidence_only | [quickstart-duo-mfa-164793761.md](quickstart-duo-mfa-164793761.md) | [quickstart-duo-mfa-164793761.yaml](quickstart-duo-mfa-164793761.yaml) |
+| quickstart-eks-rafay-systems-298064666 | evidence_only | [quickstart-eks-rafay-systems-298064666.md](quickstart-eks-rafay-systems-298064666.md) | [quickstart-eks-rafay-systems-298064666.yaml](quickstart-eks-rafay-systems-298064666.yaml) |

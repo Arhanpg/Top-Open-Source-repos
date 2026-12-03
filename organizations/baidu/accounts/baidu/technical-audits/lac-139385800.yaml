@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:40:00+00:00'
+evidence_fingerprint: 5b7cb192c815343206be86fa3b07b83c64f96fc9438c53fbcd9aa7fb0b3e1bdf
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/lac
+  repository_id: 139385800
+  url: https://github.com/baidu/lac
+  description: 百度NLP：分词，词性标注，命名实体识别，词重要性
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-25T10:46:36Z'
+  stars: 3992
+  readme_url: https://github.com/baidu/lac/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fdda58b0e7e9de38a874864814673f24cfb3b57e
+  manifest_paths:
+  - CMakeLists.txt
+  - python/setup.py
+  - Android/testlac/build.gradle
+  - Android/testlac/app/build.gradle
+  - Android/testlac/app/src/main/cpp/CMakeLists.txt
+  source_files_inspected:
+  - Android/testlac/app/src/androidTest/java/com/example/testlac/ExampleInstrumentedTest.java
+  - Android/testlac/app/src/main/cpp/lac.cpp
+  - Android/testlac/app/src/main/cpp/lac.h
+  - Android/testlac/app/src/main/cpp/lac_util.cpp
+  repository_tree:
+    status: captured
+    sha: e7dd7ed770ebbf43101c102384c44d2aa0700d45
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: LAC全称Lexical Analysis of Chinese，是百度自然语言处理部研发的一款联合的词法分析工具，实现中文分词、词性标注、专名识别等功能。该工具具有以下特点与优势：
+  why_used: 百度NLP：分词，词性标注，命名实体识别，词重要性
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Java
+    - CMake
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Android/testlac/app/src/androidTest/java/com/example/testlac/ExampleInstrumentedTest.java,
+    Android/testlac/app/src/main/cpp/lac.cpp, Android/testlac/app/src/main/cpp/lac.h, Android/testlac/app/src/main/cpp/lac_util.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/lac/blob/master/README.md
+  path: README.md
+  blob_sha: fdda58b0e7e9de38a874864814673f24cfb3b57e
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: ca5e96efb1a33d0362c801d126a3d060d6337ad0
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: 0896e8c418392bedd8e3979cce0e947ba6976d58
+  retrieved: true
+- type: manifest
+  path: Android/testlac/build.gradle
+  blob_sha: 659b03c26fcd1ee9e4c1041e72c3ecaf3baeab6a
+  retrieved: true
+- type: manifest
+  path: Android/testlac/app/build.gradle
+  blob_sha: 1d8fa299742e3b254e42c89c349a5239923c874c
+  retrieved: true
+- type: manifest
+  path: Android/testlac/app/src/main/cpp/CMakeLists.txt
+  blob_sha: 1d8c9a57376b6ddbc70cab436f3c644b83e04775
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 83525
+    Python: 71468
+    Java: 11578
+    CMake: 10747
+    C: 10600
+- type: Git tree
+  status: captured
+  sha: e7dd7ed770ebbf43101c102384c44d2aa0700d45
+  truncated: false
+- type: source_file
+  path: Android/testlac/app/src/androidTest/java/com/example/testlac/ExampleInstrumentedTest.java
+  blob_sha: d23bad2bcdb41176259901a8b2f7605ca482c08a
+  retrieved: true
+- type: source_file
+  path: Android/testlac/app/src/main/cpp/lac.cpp
+  blob_sha: 5a705d13ddf6dcff762d20108071c54ce0f3e841
+  retrieved: true
+- type: source_file
+  path: Android/testlac/app/src/main/cpp/lac.h
+  blob_sha: 82ae9cf4e1edb799f48d88893c738b2a708bae81
+  retrieved: true
+- type: source_file
+  path: Android/testlac/app/src/main/cpp/lac_util.cpp
+  blob_sha: 089cf8998da4ef601f74cd07bf6d567493d6f120
+  retrieved: true

@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:29:00+00:00'
+evidence_fingerprint: 4e4bcac34e7e05a53acbd91c7a900a0d7aa0a8ef31093ba2d53a4d27eab21884
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/sphinx-markdown-builder
+  repository_id: 1429022464
+  url: https://github.com/NVIDIA-ISAAC-ROS/sphinx-markdown-builder
+  description: A Sphinx extension to add markdown generation support.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2023-10-17T23:44:50Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/sphinx-markdown-builder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8989d2a0a2e4d0aba3f051f9e2424ea6bafabeb4
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  source_files_inspected:
+  - sphinx_markdown_builder/__init__.py
+  - sphinx_markdown_builder/builder.py
+  - sphinx_markdown_builder/contexts.py
+  - sphinx_markdown_builder/escape.py
+  repository_tree:
+    status: captured
+    sha: f21d21983d897c47112f75b690fc311fef27f35d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Sphinx extension to add markdown generation support.
+  why_used: A Sphinx extension to add markdown generation support.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - docutils
+    - sphinx
+    - tabulate
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sphinx_markdown_builder/__init__.py,
+    sphinx_markdown_builder/builder.py, sphinx_markdown_builder/contexts.py, sphinx_markdown_builder/escape.py'
+  setup_and_usage:
+  - 'Usage: Add the extension to your conf.py file:'
+  - 'Usage: "sphinx_markdown_builder",'
+  - 'Usage: Build markdown files with sphinx-build command'
+  - 'Usage: sphinx-build -M markdown ./docs ./build'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/sphinx-markdown-builder/blob/main/README.md
+  path: README.md
+  blob_sha: 8989d2a0a2e4d0aba3f051f9e2424ea6bafabeb4
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: abdf47c4f5198378890e506ee598fb7d9c00fef7
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 84a06366e9904c239e5e536a6a250696e7b3e098
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 50880
+    Makefile: 1758
+- type: Git tree
+  status: captured
+  sha: f21d21983d897c47112f75b690fc311fef27f35d
+  truncated: false
+- type: source_file
+  path: sphinx_markdown_builder/__init__.py
+  blob_sha: fb3f6f32757b10a734f5118996a548d5e642861b
+  retrieved: true
+- type: source_file
+  path: sphinx_markdown_builder/builder.py
+  blob_sha: 013ce3f7cd39ad2a869b718822938fb70c6962a0
+  retrieved: true
+- type: source_file
+  path: sphinx_markdown_builder/contexts.py
+  blob_sha: b7ddd92049bfaf9944965daf13d132aac04dc9e2
+  retrieved: true
+- type: source_file
+  path: sphinx_markdown_builder/escape.py
+  blob_sha: 2fd704ee13b925f27fc9ae4d9ce64aa68df98b37
+  retrieved: true

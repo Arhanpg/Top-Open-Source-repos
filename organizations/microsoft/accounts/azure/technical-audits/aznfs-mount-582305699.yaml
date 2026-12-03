@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:44:16+00:00'
+evidence_fingerprint: acf42d0ef579392f89d8de747335630a8b81a4f08dc11ebc09a163c4e8464fbd
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AZNFS-mount
+  repository_id: 582305699
+  url: https://github.com/Azure/AZNFS-mount
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T11:47:53Z'
+  stars: 25
+  readme_url: https://github.com/Azure/AZNFS-mount/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a3839e927c7806e751b100adf3b21ab0a8cd36a0
+  manifest_paths:
+  - turbonfs/CMakeLists.txt
+  source_files_inspected:
+  - turbonfs/src/main.cpp
+  - lib/common.sh
+  - src/mount.aznfs.c
+  - src/mountscript.sh
+  repository_tree:
+    status: captured
+    sha: cb882b6c2362f8f5298e4ca610d1d2402848fc11
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The mount helper discussed here is designed to work seamlessly with both NFSv3 and NFSv4 protocols.
+    Its functionality spans across use cases that ensure robust handling of endpoint IP address changes for Azure
+    Blob NFSv3 mounts and provision of a secure communication channel for Azure File NFSv4 mounts:'
+  why_used: 'The mount helper discussed here is designed to work seamlessly with both NFSv3 and NFSv4 protocols.
+    Its functionality spans across use cases that ensure robust handling of endpoint IP address changes for Azure
+    Blob NFSv3 mounts and provision of a secure communication channel for Azure File NFSv4 mounts:'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Shell
+    - C
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: turbonfs/src/main.cpp,
+    lib/common.sh, src/mount.aznfs.c, src/mountscript.sh'
+  setup_and_usage:
+  - 'Non-Interactive Installation: - If your setup requires a noninteractive install, set the following environment
+    variables before installing AZNFS:'
+  - 'Non-Interactive Installation: For all distros, you can use:'
+  - 'Non-Interactive Installation: export AZNFS_NONINTERACTIVE_INSTALL=1'
+  - 'Non-Interactive Installation: For DEBIAN based distos, you can additionally use:'
+  - 'Non-Interactive Installation: export DEBIAN_FRONTEND=noninteractive'
+  - 'Non-Interactive Installation: > Installing noninteractively will set AUTO_UPDATE_AZNFS=true by default.'
+  limitations:
+  - 'Limitations: - Lazy unmount doesn''t work as expected. Lazy unmount allows a share to be unmounted even if
+    it''s in use by some application and the way it works is that kernel detaches the mounted filesystem from the
+    file hierarchy and performs other cleanup lazily when the filesystem is not busy anymore. This means applications
+    which have files opened on the fil'
+  - 'Limitations: Unmount cleanup can be disabled by setting the env variable AZNFS_SKIP_UNMOUNT_CLEANUP to 1 and
+    restarting the'
+  - 'Limitations: aznfswatchdog service.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AZNFS-mount/blob/main/README.md
+  path: README.md
+  blob_sha: a3839e927c7806e751b100adf3b21ab0a8cd36a0
+  retrieved: true
+- type: manifest
+  path: turbonfs/CMakeLists.txt
+  blob_sha: d5b8f119c9835ce790c41246c8795b5319c55af7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1170572
+    Shell: 240672
+    C: 32486
+    CMake: 20548
+- type: Git tree
+  status: captured
+  sha: cb882b6c2362f8f5298e4ca610d1d2402848fc11
+  truncated: false
+- type: source_file
+  path: turbonfs/src/main.cpp
+  blob_sha: e5d7fb28046792131a5de0084bcec1406a751379
+  retrieved: true
+- type: source_file
+  path: lib/common.sh
+  blob_sha: e64af64f1a1099a6f8c4f3872ec10f9df6db6b86
+  retrieved: true
+- type: source_file
+  path: src/mount.aznfs.c
+  blob_sha: be6139c64e90b19c7204106255bdb8b4be2b41fb
+  retrieved: true
+- type: source_file
+  path: src/mountscript.sh
+  blob_sha: 1fbf0138f5433c926ea6d0ac50ab0d7f17567aa2
+  retrieved: true

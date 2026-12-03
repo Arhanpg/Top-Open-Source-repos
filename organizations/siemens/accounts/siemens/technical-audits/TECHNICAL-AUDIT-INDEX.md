@@ -1,16 +1,17 @@
 # Technical audits — siemens
 
-Updated: 2026-12-01T23:31:27+00:00
+Updated: 2026-12-03T14:48:18+00:00
 
 ## Status counts
 
-- evidence_only: 54
+- evidence_only: 58
+- manual_reviewed: 2
 
 ## Repository dossiers
 
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
-| agent-router-1451620891 | evidence_only | [agent-router-1451620891.md](agent-router-1451620891.md) | [agent-router-1451620891.yaml](agent-router-1451620891.yaml) |
+| agent-router-1451620891 | manual_reviewed | [agent-router-1451620891.md](agent-router-1451620891.md) | [agent-router-1451620891.yaml](agent-router-1451620891.yaml) |
 | amazon2023-cis-734020906 | evidence_only | [amazon2023-cis-734020906.md](amazon2023-cis-734020906.md) | [amazon2023-cis-734020906.yaml](amazon2023-cis-734020906.yaml) |
 | android-x86-siemens-6140215 | evidence_only | [android-x86-siemens-6140215.md](android-x86-siemens-6140215.md) | [android-x86-siemens-6140215.yaml](android-x86-siemens-6140215.yaml) |
 | androit-external-iproute2-41416555 | evidence_only | [androit-external-iproute2-41416555.md](androit-external-iproute2-41416555.md) | [androit-external-iproute2-41416555.yaml](androit-external-iproute2-41416555.yaml) |
@@ -18,7 +19,7 @@ Updated: 2026-12-01T23:31:27+00:00
 | androit-shmem-41414269 | evidence_only | [androit-shmem-41414269.md](androit-shmem-41414269.md) | [androit-shmem-41414269.yaml](androit-shmem-41414269.yaml) |
 | angular-407153197 | evidence_only | [angular-407153197.md](angular-407153197.md) | [angular-407153197.yaml](angular-407153197.yaml) |
 | angular-builders-758458938 | evidence_only | [angular-builders-758458938.md](angular-builders-758458938.md) | [angular-builders-758458938.yaml](angular-builders-758458938.yaml) |
-| ansible-collection-hardening-403624380 | evidence_only | [ansible-collection-hardening-403624380.md](ansible-collection-hardening-403624380.md) | [ansible-collection-hardening-403624380.yaml](ansible-collection-hardening-403624380.yaml) |
+| ansible-collection-hardening-403624380 | manual_reviewed | [ansible-collection-hardening-403624380.md](ansible-collection-hardening-403624380.md) | [ansible-collection-hardening-403624380.yaml](ansible-collection-hardening-403624380.yaml) |
 | argo-cd-1456286998 | evidence_only | [argo-cd-1456286998.md](argo-cd-1456286998.md) | [argo-cd-1456286998.yaml](argo-cd-1456286998.yaml) |
 | aslanppconnector-10500137 | evidence_only | [aslanppconnector-10500137.md](aslanppconnector-10500137.md) | [aslanppconnector-10500137.yaml](aslanppconnector-10500137.yaml) |
 | asn1-conv-817669207 | evidence_only | [asn1-conv-817669207.md](asn1-conv-817669207.md) | [asn1-conv-817669207.yaml](asn1-conv-817669207.yaml) |
@@ -44,8 +45,14 @@ Updated: 2026-12-01T23:31:27+00:00
 | cshargextcap-656753651 | evidence_only | [cshargextcap-656753651.md](cshargextcap-656753651.md) | [cshargextcap-656753651.yaml](cshargextcap-656753651.yaml) |
 | csharp-language-server-protocol-234025896 | evidence_only | [csharp-language-server-protocol-234025896.md](csharp-language-server-protocol-234025896.md) | [csharp-language-server-protocol-234025896.yaml](csharp-language-server-protocol-234025896.yaml) |
 | ctrlppcheck-577744078 | evidence_only | [ctrlppcheck-577744078.md](ctrlppcheck-577744078.md) | [ctrlppcheck-577744078.yaml](ctrlppcheck-577744078.yaml) |
+| cyclonedx-property-taxonomy-555249435 | evidence_only | [cyclonedx-property-taxonomy-555249435.md](cyclonedx-property-taxonomy-555249435.md) | [cyclonedx-property-taxonomy-555249435.yaml](cyclonedx-property-taxonomy-555249435.yaml) |
 | debian12-cis-932117375 | evidence_only | [debian12-cis-932117375.md](debian12-cis-932117375.md) | [debian12-cis-932117375.yaml](debian12-cis-932117375.yaml) |
 | debian13-cis-1265182729 | evidence_only | [debian13-cis-1265182729.md](debian13-cis-1265182729.md) | [debian13-cis-1265182729.yaml](debian13-cis-1265182729.yaml) |
+| debsbom-1050469626 | evidence_only | [debsbom-1050469626.md](debsbom-1050469626.md) | [debsbom-1050469626.yaml](debsbom-1050469626.yaml) |
+| develop-319922488 | evidence_only | [develop-319922488.md](develop-319922488.md) | [develop-319922488.yaml](develop-319922488.yaml) |
+| developer-portal-partners-938772946 | evidence_only | [developer-portal-partners-938772946.md](developer-portal-partners-938772946.md) | [developer-portal-partners-938772946.yaml](developer-portal-partners-938772946.yaml) |
+| django-dingos-14419277 | evidence_only | [django-dingos-14419277.md](django-dingos-14419277.md) | [django-dingos-14419277.yaml](django-dingos-14419277.yaml) |
+| django-dingos-authoring-20918794 | evidence_only | [django-dingos-authoring-20918794.md](django-dingos-authoring-20918794.md) | [django-dingos-authoring-20918794.yaml](django-dingos-authoring-20918794.yaml) |
 | github-491935418 | evidence_only | [github-491935418.md](github-491935418.md) | [github-491935418.yaml](github-491935418.yaml) |
 | goscans-333107942 | evidence_only | [goscans-333107942.md](goscans-333107942.md) | [goscans-333107942.yaml](goscans-333107942.yaml) |
 | innersourcepatterns-951149338 | evidence_only | [innersourcepatterns-951149338.md](innersourcepatterns-951149338.md) | [innersourcepatterns-951149338.yaml](innersourcepatterns-951149338.yaml) |

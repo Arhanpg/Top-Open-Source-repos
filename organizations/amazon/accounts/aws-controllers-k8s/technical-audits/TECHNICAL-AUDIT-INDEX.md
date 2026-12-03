@@ -1,10 +1,10 @@
 # Technical audits — aws-controllers-k8s
 
-Updated: 2026-12-01T23:31:22+00:00
+Updated: 2026-12-03T14:48:22+00:00
 
 ## Status counts
 
-- evidence_only: 62
+- evidence_only: 69
 
 ## Repository dossiers
 
@@ -72,3 +72,10 @@ Updated: 2026-12-01T23:31:22+00:00
 | keyspaces-controller-727332884 | evidence_only | [keyspaces-controller-727332884.md](keyspaces-controller-727332884.md) | [keyspaces-controller-727332884.yaml](keyspaces-controller-727332884.yaml) |
 | kinesis-controller-546970602 | evidence_only | [kinesis-controller-546970602.md](kinesis-controller-546970602.md) | [kinesis-controller-546970602.yaml](kinesis-controller-546970602.yaml) |
 | kms-controller-335379718 | evidence_only | [kms-controller-335379718.md](kms-controller-335379718.md) | [kms-controller-335379718.yaml](kms-controller-335379718.yaml) |
+| lakeformation-controller-1346585491 | evidence_only | [lakeformation-controller-1346585491.md](lakeformation-controller-1346585491.md) | [lakeformation-controller-1346585491.yaml](lakeformation-controller-1346585491.yaml) |
+| lambda-controller-368898867 | evidence_only | [lambda-controller-368898867.md](lambda-controller-368898867.md) | [lambda-controller-368898867.yaml](lambda-controller-368898867.yaml) |
+| lambdacore-controller-1280533452 | evidence_only | [lambdacore-controller-1280533452.md](lambdacore-controller-1280533452.md) | [lambdacore-controller-1280533452.yaml](lambdacore-controller-1280533452.yaml) |
+| lambdamicrovms-controller-1278545669 | evidence_only | [lambdamicrovms-controller-1278545669.md](lambdamicrovms-controller-1278545669.md) | [lambdamicrovms-controller-1278545669.yaml](lambdamicrovms-controller-1278545669.yaml) |
+| memorydb-controller-430855576 | evidence_only | [memorydb-controller-430855576.md](memorydb-controller-430855576.md) | [memorydb-controller-430855576.yaml](memorydb-controller-430855576.yaml) |
+| mq-controller-335394808 | evidence_only | [mq-controller-335394808.md](mq-controller-335394808.md) | [mq-controller-335394808.yaml](mq-controller-335394808.yaml) |
+| mwaa-controller-1140172848 | evidence_only | [mwaa-controller-1140172848.md](mwaa-controller-1140172848.md) | [mwaa-controller-1140172848.yaml](mwaa-controller-1140172848.yaml) |

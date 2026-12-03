@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:43:35+00:00'
+evidence_fingerprint: 57009ea08e46650d09a69d0bf4d4fcbfd1d4ba88beb2a639503d267ab121e223
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-ecs-service-extensions-go
+  repository_id: 584998825
+  url: https://github.com/cdklabs/cdk-ecs-service-extensions-go
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-28T08:49:33Z'
+  stars: 1
+  readme_url: https://github.com/cdklabs/cdk-ecs-service-extensions-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 847260ca5152a8bc296dc62b079cd4828de63e8a
+  manifest_paths:
+  - awscdkcontainersecsserviceextensions/go.mod
+  source_files_inspected:
+  - awscdkcontainersecsserviceextensions/main.go
+  - awscdkcontainersecsserviceextensions/AliasedPortExtension.go
+  - awscdkcontainersecsserviceextensions/AliasedPortExtension__checks.go
+  - awscdkcontainersecsserviceextensions/AliasedPortExtension__no_checks.go
+  repository_tree:
+    status: captured
+    sha: 785b0ba4e4fcd56359fe5e6fc0fefa33b34b0c78
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'TODO: Fill this README out!'
+  why_used: 'TODO: Fill this README out!'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-cdk-go/awscdk/v2
+    - github.com/aws/constructs-go/constructs/v10
+    - github.com/aws/jsii-runtime-go
+    - github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2
+    - github.com/cdklabs/awscdk-asset-kubectl-go/kubectlv20/v2
+    - github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv5/v2
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: awscdkcontainersecsserviceextensions/main.go,
+    awscdkcontainersecsserviceextensions/AliasedPortExtension.go, awscdkcontainersecsserviceextensions/AliasedPortExtension__checks.go,
+    awscdkcontainersecsserviceextensions/AliasedPortExtension__no_checks.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-ecs-service-extensions-go/blob/main/README.md
+  path: README.md
+  blob_sha: 847260ca5152a8bc296dc62b079cd4828de63e8a
+  retrieved: true
+- type: manifest
+  path: awscdkcontainersecsserviceextensions/go.mod
+  blob_sha: 76439c889b9aee67b2541fc45d2bea880eed2c42
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 293821
+- type: Git tree
+  status: captured
+  sha: 785b0ba4e4fcd56359fe5e6fc0fefa33b34b0c78
+  truncated: false
+- type: source_file
+  path: awscdkcontainersecsserviceextensions/main.go
+  blob_sha: 944efb574b1c004e9c65cc26b30696ca5800d338
+  retrieved: true
+- type: source_file
+  path: awscdkcontainersecsserviceextensions/AliasedPortExtension.go
+  blob_sha: 7cf34af8bc9a578d05523999cc861a5e4d531167
+  retrieved: true
+- type: source_file
+  path: awscdkcontainersecsserviceextensions/AliasedPortExtension__checks.go
+  blob_sha: a929bd2b05d66f6787a35a650e3444a2daedb88c
+  retrieved: true
+- type: source_file
+  path: awscdkcontainersecsserviceextensions/AliasedPortExtension__no_checks.go
+  blob_sha: 3a26ce22a6f235ef0bd096666b0d3eaa404c8403
+  retrieved: true

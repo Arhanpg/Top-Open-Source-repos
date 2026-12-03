@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T04:49:18+00:00
+- Captured: 2026-12-03T10:40:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Objective-C | 638,010 |
+| Objective-C | 647,197 |
 | Swift | 10,267 |
 | Ruby | 5,870 |
 | Shell | 776 |
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 136
 - Forks at capture: 85
 - Last updated: 2026-10-13T18:33:02Z
-- Last pushed: 2026-11-13T17:51:22Z
+- Last pushed: 2026-11-28T01:28:55Z
 - Topics: Not supplied
 
 ## Required manual review

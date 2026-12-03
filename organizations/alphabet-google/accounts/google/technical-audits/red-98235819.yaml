@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:41:59+00:00'
+evidence_fingerprint: a0fa510c6c8d2d6b58631a64d8d93f148432f1b7790dd54a5b6fe04fe56bf2dd
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/RED
+  repository_id: 98235819
+  url: https://github.com/google/RED
+  description: RED - Regularization by Denoising
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-04T19:36:04Z'
+  stars: 116
+  readme_url: https://github.com/google/RED/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5ce67dd9ba9d14d0935c408821003dc460259304
+  manifest_paths: []
+  source_files_inspected:
+  - helper_functions/Blur.m
+  - helper_functions/ComputePSNR.m
+  - helper_functions/CostFunc.m
+  - helper_functions/CreateBlurAndDecimationOperator.m
+  repository_tree:
+    status: captured
+    sha: 0474fb5042cba2c327b2fe5e3b3263320898d592
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Demonstration of the image restoration experiments conducted in Y. Romano, M. Elad, and P. Milanfar,
+    "[The Little Engine that Could: Regularization by Denoising (RED)](https://epubs.siam.org/doi/10.1137/16M1102884)",
+    SIAM Journal on Imaging Sciences, 10(4), 1804–1844, 2017 [arXiv].'
+  why_used: RED - Regularization by Denoising
+  core_features: []
+  technology_stack:
+    languages:
+    - MATLAB
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: helper_functions/Blur.m,
+    helper_functions/ComputePSNR.m, helper_functions/CostFunc.m, helper_functions/CreateBlurAndDecimationOperator.m'
+  setup_and_usage:
+  - 'Quick start: 1. Clone or download this repository.'
+  - 'Quick start: 2. Download a lightweight version of TNRD denoising from'
+  - 'Quick start: https://drive.google.com/file/d/0B9L0NyTobx_3NHdJLUtPQWJmc2c/view?usp=sharing&resourcekey=0-nelqm_IDgT2cT3E6P-TKdw.'
+  - 'Quick start: 3. Unzip the file tnrd_denoising.zip (containing 7 files in total) to the folder'
+  - 'Quick start: located in YOUR_LOCAL_PATH/RED/tnrd_denoising.'
+  - 'Quick start: 4. Download test images from'
+  - 'Quick start: https://drive.google.com/drive/folders/0BzCe024Ewz8aZ3pNQXNqYXJseTQ?resourcekey=0-ZCqOZsrdjG-YNRJtrureOA&usp=sharing'
+  - 'Quick start: and copy to the folder located in YOUR_LOCAL_PATH/RED/test_images.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/RED/blob/master/README.md
+  path: README.md
+  blob_sha: 5ce67dd9ba9d14d0935c408821003dc460259304
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    MATLAB: 41564
+- type: Git tree
+  status: captured
+  sha: 0474fb5042cba2c327b2fe5e3b3263320898d592
+  truncated: false
+- type: source_file
+  path: helper_functions/Blur.m
+  blob_sha: a9611a1de9e459fbb2128f463448f81f2bfd228f
+  retrieved: true
+- type: source_file
+  path: helper_functions/ComputePSNR.m
+  blob_sha: 7665d5253288f8f582ceaddbdd2c34d3c5054a67
+  retrieved: true
+- type: source_file
+  path: helper_functions/CostFunc.m
+  blob_sha: 42d23743f0a09d31aae632688e284aaa05c04ce6
+  retrieved: true
+- type: source_file
+  path: helper_functions/CreateBlurAndDecimationOperator.m
+  blob_sha: 645cf6d804102cdb5c35c33957bbf4258fc72b1a
+  retrieved: true

@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:37:59+00:00'
+evidence_fingerprint: ad56c21b5cc25783a31eef9e8f7dc1f8307a12f99939980686e4c618e0720ae9
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/REAPER
+  repository_id: 28365309
+  url: https://github.com/google/REAPER
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-11-30T16:24:47Z'
+  stars: 410
+  readme_url: https://github.com/google/REAPER/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fa3b441cc5f806260a9c582bf11cdfae171c6214
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - core/file_resource.cc
+  - core/file_resource.h
+  - core/float_matrix-inl.h
+  - core/float_matrix.cc
+  repository_tree:
+    status: captured
+    sha: 154a81de406206801ff6468279e27ef49e612a06
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a speech processing system. The _reaper_ program uses the EpochTracker class to simultaneously
+    estimate the location of voiced-speech "epochs" or glottal closure instants (GCI), voicing state (voiced or
+    unvoiced) and fundamental frequency (F0 or "pitch"). We define the local (instantaneous) F0 as the inverse of
+    the time between successive GCI.
+  why_used: This is a speech processing system. The _reaper_ program uses the EpochTracker class to simultaneously
+    estimate the location of voiced-speech "epochs" or glottal closure instants (GCI), voicing state (voiced or
+    unvoiced) and fundamental frequency (F0 or "pitch"). We define the local (instantaneous) F0 as the inverse of
+    the time between successive GCI.
+  core_features:
+  - name: 'Linear Prediction residual:'
+    description: 'Linear Prediction residual:'
+    evidence:
+    - README.md#Feature Extraction
+  - name: 'Amplitude-normalized prediction residual:'
+    description: 'Amplitude-normalized prediction residual:'
+    evidence:
+    - README.md#Feature Extraction
+  - name: 'Pseudo-probability of voicing:'
+    description: 'Pseudo-probability of voicing:'
+    evidence:
+    - README.md#Feature Extraction
+  - name: 'Pseudo-probability of voicing onset:'
+    description: 'Pseudo-probability of voicing onset:'
+    evidence:
+    - README.md#Feature Extraction
+  - name: 'Pseudo-probability of voicing offset:'
+    description: 'Pseudo-probability of voicing offset:'
+    evidence:
+    - README.md#Feature Extraction
+  - name: 'Graded GCI candidates:'
+    description: 'Graded GCI candidates:'
+    evidence:
+    - README.md#Feature Extraction
+  - name: 'Normalized cross-correlation functions (NCCF) for each GCI candidate:'
+    description: 'Normalized cross-correlation functions (NCCF) for each GCI candidate:'
+    evidence:
+    - README.md#Feature Extraction
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core/file_resource.cc,
+    core/file_resource.h, core/float_matrix-inl.h, core/float_matrix.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/REAPER/blob/master/README.md
+  path: README.md
+  blob_sha: fa3b441cc5f806260a9c582bf11cdfae171c6214
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 58d95b6e17b5f45223f8c2654913c4f05b4e004d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 195059
+    CMake: 1409
+- type: Git tree
+  status: captured
+  sha: 154a81de406206801ff6468279e27ef49e612a06
+  truncated: false
+- type: source_file
+  path: core/file_resource.cc
+  blob_sha: aea9fa87e8364d53cc17d51b3d33e46ec6d82c58
+  retrieved: true
+- type: source_file
+  path: core/file_resource.h
+  blob_sha: 271e9ce660700eb64de8281ccc14d95f16fa5f3c
+  retrieved: true
+- type: source_file
+  path: core/float_matrix-inl.h
+  blob_sha: 86cb13fce94a2fdaf1c556f21f31bac846278dd9
+  retrieved: true
+- type: source_file
+  path: core/float_matrix.cc
+  blob_sha: ab163ee6b43ccaa117d07100fb604797f08825e5
+  retrieved: true

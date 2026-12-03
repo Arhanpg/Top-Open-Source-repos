@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-03T14:40:08+00:00'
+evidence_fingerprint: 70ee66e9d3f752e397f86181a2424be122d51fa52c0b396dd97f0456a30c43bc
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleSpatial
+  repository_id: 385199026
+  url: https://github.com/PaddlePaddle/PaddleSpatial
+  description: 'PaddleSpatial is an open-source spatial-temporal computing tool based on PaddlePaddle. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-07T08:55:43Z'
+  stars: 378
+  readme_url: https://github.com/PaddlePaddle/PaddleSpatial/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6454625aac2f5a24d0e260bc33125c7fe9caeef5
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  - apps/arche-act/Makefile
+  - apps/arche-act/pyproject.toml
+  - research/Conformer/requirements.txt
+  source_files_inspected:
+  - paddlespatial/__main__.py
+  - paddlespatial/modelzoo/road_representation/main.py
+  - research/D3VAE/main.py
+  - apps/__init__.py
+  repository_tree:
+    status: captured
+    sha: 2a45a0a0b3940f09236f8afa52f89321c62a3264
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文
+  why_used: PaddleSpatial is an open-source spatial-temporal computing tool based on PaddlePaddle.
+  core_features: []
+  technology_stack:
+    languages:
+    - GLSL
+    - Python
+    - Jupyter Notebook
+    - Edge
+    - Shell
+    - Makefile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyMuPDF
+    - accelerate
+    - bs4
+    - colorama
+    - datasets
+    - diffusers
+    - docx2txt
+    - gradio
+    - jsonschema
+    - loguru
+    - matplotlib
+    - numpy
+    - openai
+    - opencv-python
+    - paddlepaddle
+    - paddlepaddlee
+    - pandas
+    - pathlib
+    - pgl
+    - protobuf
+    - scikit_learn
+    - sentencepiece
+    - setuptools
+    - soundfile
+    - tenacity
+    - tiktoken
+    - torch
+    - transformers
+    - types-colorama
+    - types-requests
+    - wikipedia
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: paddlespatial/__main__.py,
+    paddlespatial/modelzoo/road_representation/main.py, research/D3VAE/main.py, apps/__init__.py'
+  setup_and_usage:
+  - 'Installation Guide: PaddleSpatial is an open source spatial-temporal computing tool based on PaddlePaddle.
+    The installation prerequisites and guide can be found here.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleSpatial/blob/main/README.md
+  path: README.md
+  blob_sha: 6454625aac2f5a24d0e260bc33125c7fe9caeef5
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: eb77cc8ddd333607ff1abb360111fda1b2bf17ef
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 043f7af99c3849cf0ca8452aff32139ac3e24ca4
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: manifest
+  path: apps/arche-act/Makefile
+  blob_sha: f36b1c764ec8669074cc93df27e5817a58c42df0
+  retrieved: true
+- type: manifest
+  path: apps/arche-act/pyproject.toml
+  blob_sha: b3c0ae67f253da7d1713b6bb7210472471c106d2
+  retrieved: true
+- type: manifest
+  path: research/Conformer/requirements.txt
+  blob_sha: 47e21a8062ac9ed476860c5c64b4ae1693708539
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    GLSL: 4962314
+    Python: 1697413
+    Jupyter Notebook: 498220
+    Edge: 21976
+    Shell: 5185
+    Makefile: 4499
+    Batchfile: 765
+- type: Git tree
+  status: captured
+  sha: 2a45a0a0b3940f09236f8afa52f89321c62a3264
+  truncated: false
+- type: source_file
+  path: paddlespatial/__main__.py
+  blob_sha: c577e413874a50ab69931b13036c27f464473dd4
+  retrieved: true
+- type: source_file
+  path: paddlespatial/modelzoo/road_representation/main.py
+  blob_sha: 66d89fce6b8226499984b4d4fa6c3b086f1ae2fa
+  retrieved: true
+- type: source_file
+  path: research/D3VAE/main.py
+  blob_sha: 548c86470de499f80d02595606fe6ee055c170fa
+  retrieved: true
+- type: source_file
+  path: apps/__init__.py
+  blob_sha: 4c50b25ae54c22d0b1f418343b0ac8dc5840b8a5
+  retrieved: true
