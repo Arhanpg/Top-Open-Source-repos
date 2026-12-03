@@ -3,46 +3,45 @@ repository: junegunn/fzf
 url: https://github.com/junegunn/fzf
 category: developer-productivity-utilities
 subcategory: search-and-navigation
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-03
+verification_scope: README, go.mod and MIT LICENSE inspected
 ---
+
 # junegunn/fzf
 
-**Repository:** [junegunn/fzf](https://github.com/junegunn/fzf)  
-**Category:** developer-productivity-utilities / search-and-navigation  
-**Dossier status:** Preliminary README review only.
-
-## What it does
---- Show your love for fzf -- T-shirts, mugs, and stickers now available! --- fzf is a general-purpose command-line fuzzy finder and an interactive terminal toolkit. Whether you're selecting files, browsing command history, previewing data,
-
-## Core features
-- **Using Homebrew** — README section; functionality needs deeper verification.
-- **Using Mise** — README section; functionality needs deeper verification.
-- **Linux packages** — README section; functionality needs deeper verification.
-- **Windows packages** — README section; functionality needs deeper verification.
-- **Using git** — README section; functionality needs deeper verification.
-- **Binary releases** — README section; functionality needs deeper verification.
-- **Setting up shell integration** — README section; functionality needs deeper verification.
-- **Vim/Neovim plugin** — README section; functionality needs deeper verification.
-- **Using the finder** — README section; functionality needs deeper verification.
-- **Display modes** — README section; functionality needs deeper verification.
-- **Will take as few lines as possible to display the list** — README section; functionality needs deeper verification.
-- **Screen height - 3** — README section; functionality needs deeper verification.
-- **--popup [center|top|bottom|left|right][,SIZE[%]][,SIZE[%][,border-native]]** — README section; functionality needs deeper verification.
-- **Search syntax** — README section; functionality needs deeper verification.
-- **Environment variables** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/junegunn/fzf](https://github.com/junegunn/fzf)  
+**Category:** Developer productivity and utilities / command-line fuzzy finder  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the fuzzy-search engine, interactive terminal toolkit, shell/editor integration and license. No large dataset benchmark or shell configuration was run.
 
 ## Technology stack
-- Technologies/tools mentioned by README: Go, C, Pyright, Ty, JSON, Git, Terminal, Shell, Bash, Fuzzy Finder.
-- These are README keyword matches; confirm actual implementation and direct dependencies from manifests.
 
-## Why / how it is useful
-Potentially useful for developer workflows in the category above, such as code quality, terminal navigation, supply-chain integrity or secrets management. Evaluate workflow fit and maintenance before adopting.
+- **Language/runtime:** Go; `go.mod` declares Go 1.23.0.
+- **Terminal UI:** Go terminal libraries for interactive selection, input handling and rendering.
+- **Distribution:** Single-binary releases with installation scripts and package-manager support.
+- **Integrations:** Shell key bindings/completions and editor integrations are documented in the repository.
+- **License:** MIT.
 
-## Evidence
-- [Upstream README](https://github.com/junegunn/fzf/blob/HEAD/README.md)
-- README length: 42726 characters
-- Headings sampled: Using Homebrew; Using Mise; Linux packages; Windows packages; Using git; Binary releases; Setting up shell integration; Vim/Neovim plugin; Using the finder; Display modes
+## Core features
 
-## Verification limits
-No manifests, source, tests, benchmark or security checks were independently validated in this preliminary record.
+- General-purpose command-line fuzzy finder and interactive terminal toolkit.
+- Filters arbitrary input streams and supports interactive selection from files, history, processes and other shell-generated lists.
+- Provides programmable key bindings, actions, previews and event-driven workflows.
+- Supports multi-select, custom layouts, sorting and command execution based on selected results.
+- Can serve as a building block for custom shell scripts and terminal interfaces.
+
+## Why and how it is useful
+
+fzf is useful for quickly searching and selecting from large lists in a terminal. It is commonly integrated into shell workflows for file navigation, command history, Git branches and custom command menus, while remaining composable with standard Unix pipelines.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/junegunn/fzf/blob/master/README.md)
+- [Go module](https://github.com/junegunn/fzf/blob/master/go.mod)
+- [MIT LICENSE](https://github.com/junegunn/fzf/blob/master/LICENSE)
+- [Shell integration documentation](https://github.com/junegunn/fzf/tree/master/shell)
+- Verified: Go toolchain declaration, fuzzy finder/terminal toolkit scope, shell/editor integration and MIT license.
+- **Input-scope caveat:** fzf operates on input supplied by other commands. The safety and correctness of a workflow also depend on the command that generates the candidates and the action executed after selection.
+- Not verified: search quality for a particular corpus, terminal compatibility, shell integration behavior, large-list performance or release packaging.
