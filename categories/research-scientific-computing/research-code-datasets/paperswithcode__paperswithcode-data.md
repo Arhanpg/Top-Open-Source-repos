@@ -6,41 +6,43 @@ subcategory: research-code-datasets
 source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
 audit_status: batch2_readme_only
 audit_date: 2026-12-04
-verification_scope: README and root file inventory inspected; repository contains download pointers only, no source/build manifest or separate LICENSE file
+verification_scope: README-only repository; no code, dataset payload, build manifest or root LICENSE found in the inspected listing
 ---
 
 # paperswithcode/paperswithcode-data
 
 **GitHub:** [https://github.com/paperswithcode/paperswithcode-data](https://github.com/paperswithcode/paperswithcode-data)  
-**Category:** Research and scientific computing / research-paper and code-link dataset  
+**Category:** Research and scientific computing / research-paper and code-link datasets  
 **Default branch:** `master`  
-**Audit status:** README/data-catalogue review only. The repository contains a README pointing to hosted dataset dumps; no local dataset files, application code, build manifest or separate LICENSE file were found in the inspected root listing.
+**Audit status:** README-only review. The inspected repository contains only a README that links to data dumps hosted on Hugging Face; the dataset payloads are not stored in this repository.
 
 ## Technology stack
 
-- **Project type:** Dataset discovery and download index for Papers with Code data.
-- **Hosted data:** README links to Hugging Face datasets for papers and abstracts, paper-to-code links, evaluation tables, methods and datasets.
-- **Data format/loading:** README says the methods/datasets data dump uses the SOTA Extractor JSON format and can be loaded using the associated Python classes.
-- **Runtime/build:** No application runtime, dependency manifest or build system was present in the inspected root listing.
-- **License:** README states that all data is licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0); no separate root LICENSE file was found.
+- **Project type:** Dataset distribution index for Papers with Code.
+- **Linked datasets:** Papers with abstracts, paper-to-code links, evaluation tables, methods and datasets.
+- **Data format:** README says one JSON dump uses the `sota-extractor` format and can be loaded using that project's Python classes.
+- **Update claim:** README says the source data is regenerated daily.
+- **License stated in README:** CC BY-SA 4.0 for all data.
+- **Runtime/build:** No application source, package manifest or build system was present in the inspected repository.
 
 ## Core features
 
-- Provides discovery links to downloadable Papers with Code dataset snapshots.
-- Covers research papers/abstracts, links between papers and code, evaluation tables, methods and datasets.
-- Points users to the SOTA Extractor format/code for loading part of the exported data.
-- README says the data was regenerated daily at the time of that repository documentation snapshot.
+- Points users to the full datasets behind Papers with Code.
+- Separates paper metadata, links between papers and implementations, evaluation results, methods and benchmark datasets.
+- Describes the expected JSON format for the SOTA extraction dataset.
+- Links to the `sota-extractor` repository for loading the JSON data.
 
 ## Why and how it is useful
 
-This repository is useful as a starting point for building research metadata datasets, analyzing paper-to-code links, studying evaluation tables or connecting methods and datasets to their associated literature. It is a pointer/index rather than a data-processing toolkit; the actual files are hosted separately.
+This repository is useful as a pointer to research metadata and benchmark/code-link datasets. It can help build a literature-to-implementation catalogue or connect a paper's claimed result to a code repository and evaluation table. The actual data must be obtained from the linked Hugging Face datasets.
 
 ## Evidence and verification status
 
 - [Upstream README](https://github.com/paperswithcode/paperswithcode-data/blob/master/README.md)
 - [Papers with Code dataset archive](https://huggingface.co/datasets/pwc-archive)
 - [SOTA Extractor](https://github.com/paperswithcode/sota-extractor)
-- Verified: listed dataset dump categories, SOTA Extractor format reference, README refresh statement and CC BY-SA 4.0 data-license statement.
-- **Freshness caveat:** README says the data is regenerated daily, but this audit did not verify the current update cadence or the last-modified date of each Hugging Face dataset.
-- **License caveat:** The CC BY-SA 4.0 statement applies to the data described in the README. Check dataset cards and upstream source terms for each actual hosted dump and linked third-party material.
-- Not verified: dataset completeness, current availability, row counts, update timestamps, data accuracy or license metadata on every hosted artifact.
+- [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Verified: linked dataset categories, described JSON format, daily-regeneration statement and CC BY-SA 4.0 declaration in the README.
+- **Source boundary:** No data files were present in the repository root listing. This audit does not inspect the external Hugging Face payloads or their record-level completeness.
+- **License caveat:** The README states CC BY-SA 4.0 for the data; attribution and share-alike terms should be reviewed for downstream redistribution. No separate root LICENSE file was found.
+- Not verified: dataset size, freshness, link availability, schema consistency, paper/code matching accuracy or completeness of evaluation results.
