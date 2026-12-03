@@ -3,38 +3,49 @@ repository: supabase/supabase
 url: https://github.com/supabase/supabase
 category: web-development
 subcategory: backend-as-a-service
-source_report: Batch 1 discovery queue
-audit_status: preliminary_readme_review
+source_report: Global Open-Source Discovery and Engineering Intelligence Report: Batch 1
+audit_status: batch2_verified
+audit_date: 2026-12-04
+verification_scope: README, root LICENSE, package.json, monorepo and product architecture descriptions inspected
 ---
+
 # supabase/supabase
 
-**Repository:** [supabase/supabase](https://github.com/supabase/supabase)  
-**Category:** web-development / backend-as-a-service  
-**Dossier status:** Preliminary README review only.
-
-
-## What it does
-Watch "releases" of this repo to get notified of major updates. For full documentation, visit [supabase.com/docs](https://supabase.com/docs) To see how to Contribute, visit [Getting Started](./DEVELOPERS.md) Supabase is a combination of open source tools. We’re building the features of Firebase using enterprise-grade, open source products. If the tools and communities exist, with an MIT, Apache 2, or equivalent open license, we will use and support that tool. If the tool doesn't exist, we build and open source it ourselves. Supabase is not a 1-to-1 mapping of Firebase. Our aim is to give developers a Firebase-like developer experience using open source tools. **Architecture**
-
-## Core features
-- **Supabase** — README section; functionality needs deeper verification.
-- **Documentation** — README section; functionality needs deeper verification.
-- **Community & Support** — README section; functionality needs deeper verification.
-- **How it works** — README section; functionality needs deeper verification.
-- **Badges** — README section; functionality needs deeper verification.
-- **Translations** — README section; functionality needs deeper verification.
+**GitHub:** [https://github.com/supabase/supabase](https://github.com/supabase/supabase)  
+**Category:** Web development / Postgres-centered backend platform  
+**Default branch:** `master`  
+**Audit status:** Manual static review of the Supabase product description, monorepo tooling and root license. No Supabase local stack, project, database or Edge Function was deployed.
 
 ## Technology stack
-- Technologies and frameworks mentioned by README: Python, TypeScript, JavaScript, Rust, Go, Java, Kotlin, PostgreSQL, SQL, GraphQL, Gin, Bun.
-- These are README keyword matches; direct dependencies and actual use still require manifest inspection.
 
-## Why / how it is useful
-The README identifies a reusable backend or web engineering component in this category; assess integration, license, maintenance and security for the intended application.
+- **Platform model:** Postgres-centered backend platform composed of database, authentication, API, realtime, storage, functions and dashboard services.
+- **Repository structure:** Large pnpm workspace/Turborepo monorepo with apps, packages, blocks, scripts, examples and Docker configuration.
+- **Frontend/tooling:** JavaScript/TypeScript packages; root scripts include builds and tests for Studio, documentation, knowledge base, UI and design system.
+- **Database/API:** PostgreSQL, auto-generated REST and GraphQL APIs, database functions and realtime subscriptions are described by the README.
+- **AI features:** README links to vector/embedding and AI toolkit capabilities.
+- **Root license:** Apache-2.0 in the root LICENSE and package metadata; individual integrated projects/tools may carry their own licenses.
 
-## Evidence
-- [Upstream README](https://github.com/supabase/supabase/blob/HEAD/README.md)
-- README length retrieved: 16587 characters
-- Headings sampled: Supabase; Documentation; Community & Support; How it works; Badges; Translations
+## Core features
 
-## Verification limits
-No manifest, source-code, tests, runtime, release, security or license-file review is claimed in this preliminary record.
+- Provides hosted PostgreSQL and self-hostable database infrastructure.
+- Includes authentication and authorization for applications.
+- Generates REST and GraphQL APIs from database schema.
+- Supports realtime data subscriptions and database/Edge Functions.
+- Provides file storage, dashboard and an AI/vector embeddings toolkit.
+- Uses a combination of open-source components and Supabase-developed services rather than one single backend binary.
+
+## Why and how it is useful
+
+Supabase is useful for developers who want a Postgres-first backend with authentication, generated APIs, storage and realtime features in one developer platform. It suits prototypes and production application backends, while still allowing teams to use PostgreSQL directly and self-host the open-source stack.
+
+## Evidence and verification status
+
+- [Upstream README](https://github.com/supabase/supabase/blob/master/README.md)
+- [Root LICENSE](https://github.com/supabase/supabase/blob/master/LICENSE)
+- [Root package.json](https://github.com/supabase/supabase/blob/master/package.json)
+- [Repository tree](https://github.com/supabase/supabase/tree/master)
+- [Official documentation](https://supabase.com/docs)
+- Verified: PostgreSQL development-platform positioning, listed product services, pnpm/Turborepo monorepo structure and root Apache-2.0 licensing.
+- **License caveat:** Supabase is a collection of open-source components. The root Apache-2.0 notice is not a blanket substitute for inspecting the license of each bundled/integrated component before redistribution.
+- **Service boundary:** Supabase Cloud is a managed service; the open-source repository and self-hosted stack do not by themselves provide the managed service's operational guarantees.
+- Not verified: local deployment, RLS policies, Auth security, realtime delivery, storage durability, Edge Function behavior, AI/vector quality or production reliability.
