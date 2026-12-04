@@ -31,3 +31,13 @@ This category-first catalogue imports all **292 canonical repository candidates*
 | [Web Development](./web-development/README.md) | 11 | 1 | 0 |
 
 See the [Batch 1 audited repository register](../docs/BATCH-1-AUDITED-REPOSITORIES-2026-12-02.md) for the source boundary and original 55 static-review records. Batch 2 manual-review findings are recorded in the relevant existing repository dossiers.
+
+## Cross-catalogue navigation
+
+- [Main catalogue — browse by technical domain](../README.md#1-browse-by-technical-domain)
+- [Main catalogue — browse companies A–Z](../README.md#2-browse-companies-a–z)
+- [Company audit coverage](../README.md#3-company-audit-coverage)
+- [Account-level technical-audit indexes](../docs/TECHNICAL-AUDIT-INDEX.md)
+- [Research reports and operating documentation](../README.md#5-research-reports-and-operating-documentation)
+
+The category dossiers are the curated cross-company domain view. Company/account technical-audit dossiers remain under `organizations/` and are indexed separately; their totals should not be added together.
