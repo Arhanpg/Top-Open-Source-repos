@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:03:27+00:00
+- Generated: 2026-12-04T13:03:45+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: centralize-org-ta-recs.py
 - Git tree state: captured
-- Evidence fingerprint: 8c1483138aef4b37e07559d622a3dbb16e80ff7cbe115bf2d2d382aff292bc82
+- Evidence fingerprint: 6f29145ed7b18f7fbeb6270290c219b4852ccb4e1046924fc3d92053dcd54723
 
 ## Unverified / unknown
 

@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:04:25+00:00'
+evidence_fingerprint: 134b736bd6e1d123832d96bbbdbf7b444589182d7fc5c0a49f4a504664c32f09
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-sdk-generator
+  repository_id: 596282217
+  url: https://github.com/swiftlang/swift-sdk-generator
+  description: Generate Swift SDKs for cross-compilation
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T12:35:57Z'
+  stars: 242
+  readme_url: https://github.com/swiftlang/swift-sdk-generator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9ea36ba57d787424c33799314d67ffe1dfa3ba09
+  manifest_paths:
+  - Docker/Dockerfile
+  - Sources/SwiftSDKGenerator/Dockerfiles/Ubuntu/22.04/Dockerfile
+  source_files_inspected:
+  - Package.swift
+  - Sources/AsyncProcess/ChunkSequence.swift
+  - Sources/AsyncProcess/EOFSequence.swift
+  - Sources/AsyncProcess/FileContentStream.swift
+  repository_tree:
+    status: captured
+    sha: a1d95ccd07367be030b260c84fb24cdf1544ca57
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: With Swift supporting many different platforms, cross-compilation can boost developer productivity. In
+    certain cases it's the only way to build a Swift package.
+  why_used: Generate Swift SDKs for cross-compilation
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C
+    - Dockerfile
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/AsyncProcess/ChunkSequence.swift,
+    Sources/AsyncProcess/EOFSequence.swift, Sources/AsyncProcess/FileContentStream.swift'
+  setup_and_usage: []
+  limitations:
+  - 'Supported platforms and minimum versions: FreeBSD and Linux are supported as both host and target platforms.
+    macOS is only supported as a host platform.'
+  - 'Supported platforms and minimum versions: The generator also allows cross-compiling between most Linux distributions
+    officially supported by the Swift project.'
+  - 'Supported platforms and minimum versions: | Platform | Supported Version as Host | Supported Version as Target
+    |'
+  - 'Supported platforms and minimum versions: | macOS (arm64) | ✅ macOS 13.0+ | ❌ |'
+  - 'Supported platforms and minimum versions: | macOS (x86_64) | ✅ macOS 13.0+[^1] | ❌ |'
+  - 'Supported platforms and minimum versions: | FreeBSD | ✅ 14.3+ | ✅ 14.3+ |'
+  - 'Supported platforms and minimum versions: | Ubuntu | ✅ 20.04+ | ✅ 20.04+ |'
+  - 'Supported platforms and minimum versions: | Debian | ✅ 11, 12, 13[^2] | ✅ 11, 12, 13[^2] |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-sdk-generator/blob/main/README.md
+  path: README.md
+  blob_sha: 9ea36ba57d787424c33799314d67ffe1dfa3ba09
+  retrieved: true
+- type: manifest
+  path: Docker/Dockerfile
+  blob_sha: ba606a49a05c30f1c851461c795c8dcf40ad19ca
+  retrieved: true
+- type: manifest
+  path: Sources/SwiftSDKGenerator/Dockerfiles/Ubuntu/22.04/Dockerfile
+  blob_sha: 3436ab4a0d87bc897e9e1b13c473c028f6edce97
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 459356
+    C: 18580
+    Dockerfile: 656
+    Ruby: 48
+- type: Git tree
+  status: captured
+  sha: a1d95ccd07367be030b260c84fb24cdf1544ca57
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: ce68d24388cfa9baafe292d46950872a6095def6
+  retrieved: true
+- type: source_file
+  path: Sources/AsyncProcess/ChunkSequence.swift
+  blob_sha: eadf140bcaf3462079545291b25d661b6a87ce7f
+  retrieved: true
+- type: source_file
+  path: Sources/AsyncProcess/EOFSequence.swift
+  blob_sha: 341dcc48d61e999981b83c84ce8278091274f387
+  retrieved: true
+- type: source_file
+  path: Sources/AsyncProcess/FileContentStream.swift
+  blob_sha: e8d7bc30183513a9f249e7c05f16bcbaaec38659
+  retrieved: true

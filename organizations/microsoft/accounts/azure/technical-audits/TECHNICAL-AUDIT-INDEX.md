@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-03T14:48:20+00:00
+Updated: 2026-12-04T13:05:53+00:00
 
 ## Status counts
 
-- evidence_only: 66
+- evidence_only: 73
 
 ## Repository dossiers
 
@@ -15,6 +15,9 @@ Updated: 2026-12-03T14:48:20+00:00
 | 3dpinballai-271687501 | evidence_only | [3dpinballai-271687501.md](3dpinballai-271687501.md) | [3dpinballai-271687501.yaml](3dpinballai-271687501.yaml) |
 | aad-fs-267681032 | evidence_only | [aad-fs-267681032.md](aad-fs-267681032.md) | [aad-fs-267681032.yaml](aad-fs-267681032.yaml) |
 | abap-cloud-sdk-for-azure-1317068670 | evidence_only | [abap-cloud-sdk-for-azure-1317068670.md](abap-cloud-sdk-for-azure-1317068670.md) | [abap-cloud-sdk-for-azure-1317068670.yaml](abap-cloud-sdk-for-azure-1317068670.yaml) |
+| accelerator-gaming-545711559 | evidence_only | [accelerator-gaming-545711559.md](accelerator-gaming-545711559.md) | [accelerator-gaming-545711559.yaml](accelerator-gaming-545711559.yaml) |
+| accelerator-power-apps-511950821 | evidence_only | [accelerator-power-apps-511950821.md](accelerator-power-apps-511950821.md) | [accelerator-power-apps-511950821.yaml](accelerator-power-apps-511950821.yaml) |
+| accord-net-142935983 | evidence_only | [accord-net-142935983.md](accord-net-142935983.md) | [accord-net-142935983.yaml](accord-net-142935983.yaml) |
 | ace-azure-ml-118836505 | evidence_only | [ace-azure-ml-118836505.md](ace-azure-ml-118836505.md) | [ace-azure-ml-118836505.yaml](ace-azure-ml-118836505.yaml) |
 | acs-78799422 | evidence_only | [acs-78799422.md](acs-78799422.md) | [acs-78799422.yaml](acs-78799422.yaml) |
 | acs-deployment-tutorial-88418799 | evidence_only | [acs-deployment-tutorial-88418799.md](acs-deployment-tutorial-88418799.md) | [acs-deployment-tutorial-88418799.yaml](acs-deployment-tutorial-88418799.yaml) |
@@ -26,6 +29,9 @@ Updated: 2026-12-03T14:48:20+00:00
 | adx-in-a-day-lab1-548753392 | evidence_only | [adx-in-a-day-lab1-548753392.md](adx-in-a-day-lab1-548753392.md) | [adx-in-a-day-lab1-548753392.yaml](adx-in-a-day-lab1-548753392.yaml) |
 | adx-in-a-day-lab2-548756529 | evidence_only | [adx-in-a-day-lab2-548756529.md](adx-in-a-day-lab2-548756529.md) | [adx-in-a-day-lab2-548756529.yaml](adx-in-a-day-lab2-548756529.yaml) |
 | adxiotanalytics-458194255 | evidence_only | [adxiotanalytics-458194255.md](adxiotanalytics-458194255.md) | [adxiotanalytics-458194255.yaml](adxiotanalytics-458194255.yaml) |
+| agentbaker-239001792 | evidence_only | [agentbaker-239001792.md](agentbaker-239001792.md) | [agentbaker-239001792.yaml](agentbaker-239001792.yaml) |
+| agenticaha-1126283141 | evidence_only | [agenticaha-1126283141.md](agenticaha-1126283141.md) | [agenticaha-1126283141.yaml](agenticaha-1126283141.yaml) |
+| agentverse-1224524691 | evidence_only | [agentverse-1224524691.md](agentverse-1224524691.md) | [agentverse-1224524691.yaml](agentverse-1224524691.yaml) |
 | ai-benchmarking-guide-855396056 | evidence_only | [ai-benchmarking-guide-855396056.md](ai-benchmarking-guide-855396056.md) | [ai-benchmarking-guide-855396056.yaml](ai-benchmarking-guide-855396056.yaml) |
 | ai-dev-days-hackathon-1138339526 | evidence_only | [ai-dev-days-hackathon-1138339526.md](ai-dev-days-hackathon-1138339526.md) | [ai-dev-days-hackathon-1138339526.yaml](ai-dev-days-hackathon-1138339526.yaml) |
 | ai-iac-prompts-770708937 | evidence_only | [ai-iac-prompts-770708937.md](ai-iac-prompts-770708937.md) | [ai-iac-prompts-770708937.yaml](ai-iac-prompts-770708937.yaml) |
@@ -74,5 +80,6 @@ Updated: 2026-12-03T14:48:20+00:00
 | avdsessionhostreplacer-741428486 | evidence_only | [avdsessionhostreplacer-741428486.md](avdsessionhostreplacer-741428486.md) | [avdsessionhostreplacer-741428486.yaml](avdsessionhostreplacer-741428486.yaml) |
 | aznfs-mount-582305699 | evidence_only | [aznfs-mount-582305699.md](aznfs-mount-582305699.md) | [aznfs-mount-582305699.yaml](aznfs-mount-582305699.yaml) |
 | azsmb-mount-1365298701 | evidence_only | [azsmb-mount-1365298701.md](azsmb-mount-1365298701.md) | [azsmb-mount-1365298701.yaml](azsmb-mount-1365298701.yaml) |
+| azverify-1198321564 | evidence_only | [azverify-1198321564.md](azverify-1198321564.md) | [azverify-1198321564.yaml](azverify-1198321564.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-03T14:48:21+00:00
+Updated: 2026-12-04T13:05:47+00:00
 
 ## Status counts
 
-- evidence_only: 52
+- evidence_only: 59
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -65,6 +65,13 @@ Updated: 2026-12-03T14:48:21+00:00
 | amazon-kinesis-firehose-for-fluent-bit-184342727 | evidence_only | [amazon-kinesis-firehose-for-fluent-bit-184342727.md](amazon-kinesis-firehose-for-fluent-bit-184342727.md) | [amazon-kinesis-firehose-for-fluent-bit-184342727.yaml](amazon-kinesis-firehose-for-fluent-bit-184342727.yaml) |
 | amazon-kinesis-streams-for-fluent-bit-184343230 | evidence_only | [amazon-kinesis-streams-for-fluent-bit-184343230.md](amazon-kinesis-streams-for-fluent-bit-184343230.md) | [amazon-kinesis-streams-for-fluent-bit-184343230.yaml](amazon-kinesis-streams-for-fluent-bit-184343230.yaml) |
 | amazon-kinesis-video-streams-parser-library-111009803 | evidence_only | [amazon-kinesis-video-streams-parser-library-111009803.md](amazon-kinesis-video-streams-parser-library-111009803.md) | [amazon-kinesis-video-streams-parser-library-111009803.yaml](amazon-kinesis-video-streams-parser-library-111009803.yaml) |
+| amazon-managed-grafana-roadmap-444482021 | evidence_only | [amazon-managed-grafana-roadmap-444482021.md](amazon-managed-grafana-roadmap-444482021.md) | [amazon-managed-grafana-roadmap-444482021.yaml](amazon-managed-grafana-roadmap-444482021.yaml) |
+| amazon-managed-service-for-prometheus-roadmap-444481125 | evidence_only | [amazon-managed-service-for-prometheus-roadmap-444481125.md](amazon-managed-service-for-prometheus-roadmap-444481125.md) | [amazon-managed-service-for-prometheus-roadmap-444481125.yaml](amazon-managed-service-for-prometheus-roadmap-444481125.yaml) |
+| amazon-mwaa-docker-images-731811186 | evidence_only | [amazon-mwaa-docker-images-731811186.md](amazon-mwaa-docker-images-731811186.md) | [amazon-mwaa-docker-images-731811186.yaml](amazon-mwaa-docker-images-731811186.yaml) |
+| amazon-neptune-csv-to-rdf-converter-226968157 | evidence_only | [amazon-neptune-csv-to-rdf-converter-226968157.md](amazon-neptune-csv-to-rdf-converter-226968157.md) | [amazon-neptune-csv-to-rdf-converter-226968157.yaml](amazon-neptune-csv-to-rdf-converter-226968157.yaml) |
+| amazon-neptune-for-graphql-687774198 | evidence_only | [amazon-neptune-for-graphql-687774198.md](amazon-neptune-for-graphql-687774198.md) | [amazon-neptune-for-graphql-687774198.yaml](amazon-neptune-for-graphql-687774198.yaml) |
+| amazon-neptune-gremlin-dotnet-sigv4-428407732 | evidence_only | [amazon-neptune-gremlin-dotnet-sigv4-428407732.md](amazon-neptune-gremlin-dotnet-sigv4-428407732.md) | [amazon-neptune-gremlin-dotnet-sigv4-428407732.yaml](amazon-neptune-gremlin-dotnet-sigv4-428407732.yaml) |
+| amazon-neptune-gremlin-java-sigv4-127595338 | evidence_only | [amazon-neptune-gremlin-java-sigv4-127595338.md](amazon-neptune-gremlin-java-sigv4-127595338.md) | [amazon-neptune-gremlin-java-sigv4-127595338.yaml](amazon-neptune-gremlin-java-sigv4-127595338.yaml) |
 | audit-plugin-for-mysql-491703714 | manual_reviewed | [audit-plugin-for-mysql-491703714.md](audit-plugin-for-mysql-491703714.md) | [audit-plugin-for-mysql-491703714.yaml](audit-plugin-for-mysql-491703714.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |

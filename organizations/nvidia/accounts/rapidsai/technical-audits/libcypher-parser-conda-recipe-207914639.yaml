@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:05:29+00:00'
+evidence_fingerprint: 1e25403ef54e604b2b967382dacf9761b6d7ff94f3d7630664878054b624c788
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/libcypher-parser-conda-recipe
+  repository_id: 207914639
+  url: https://github.com/rapidsai/libcypher-parser-conda-recipe
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-09T15:36:34Z'
+  stars: 0
+  readme_url: https://github.com/rapidsai/libcypher-parser-conda-recipe/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dee91e7eec5d130cae3861f0597264c7f492a49e
+  manifest_paths: []
+  source_files_inspected:
+  - build.sh
+  - recipe/libcypher-parser/build.sh
+  repository_tree:
+    status: captured
+    sha: d9960d523490b33314ee39060737bf877c3a1124
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Conda package for libcypher-parser.
+  why_used: Conda package for libcypher-parser.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build.sh, recipe/libcypher-parser/build.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/libcypher-parser-conda-recipe/blob/main/README.md
+  path: README.md
+  blob_sha: dee91e7eec5d130cae3861f0597264c7f492a49e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 1494
+- type: Git tree
+  status: captured
+  sha: d9960d523490b33314ee39060737bf877c3a1124
+  truncated: false
+- type: source_file
+  path: build.sh
+  blob_sha: ee47482898a742d76f7aa92768bbffc8d4426870
+  retrieved: true
+- type: source_file
+  path: recipe/libcypher-parser/build.sh
+  blob_sha: 8ae2f1ba34654ec00c111d3e0e23f58ec8b1236d
+  retrieved: true

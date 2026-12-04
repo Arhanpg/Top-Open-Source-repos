@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:40:17+00:00'
+evidence_fingerprint: 41440879f020c713cb007477a19c7a45931ccdd00de97cbc97d19db621e167a6
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-examples
+  repository_id: 72695833
+  url: https://github.com/aws-quickstart/quickstart-examples
+  description: Get started on building AWS Partner Solutions by using our examples.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-06T03:41:22Z'
+  stars: 328
+  readme_url: https://github.com/aws-quickstart/quickstart-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2e30345d9194049b87ec5f1f8684d0a602ce4434
+  manifest_paths:
+  - samples/cloudformation-codebuild-container/Dockerfile
+  source_files_inspected:
+  - blog-assets/eks-cluster-prework/scripts/pw-script.sh
+  - samples/cloudformation-codebuild-container/lambda_codebuild.py
+  - samples/cloudformation-cross-account/functions/source/CfnStackAssumeRole/lambda_function.py
+  - samples/cloudformation-stack-ttl/scripts/deploy-admin-stack.sh
+  repository_tree:
+    status: captured
+    sha: 054af2330adf4111185d94f503a2522ac8f77ec6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: Get started on building AWS Partner Solutions by using our examples.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: blog-assets/eks-cluster-prework/scripts/pw-script.sh,
+    samples/cloudformation-codebuild-container/lambda_codebuild.py, samples/cloudformation-cross-account/functions/source/CfnStackAssumeRole/lambda_function.py,
+    samples/cloudformation-stack-ttl/scripts/deploy-admin-stack.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 2e30345d9194049b87ec5f1f8684d0a602ce4434
+  retrieved: true
+- type: manifest
+  path: samples/cloudformation-codebuild-container/Dockerfile
+  blob_sha: f47da5842c76943a2cf754bc219eed9db3701779
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 824
+- type: Git tree
+  status: captured
+  sha: 054af2330adf4111185d94f503a2522ac8f77ec6
+  truncated: false
+- type: source_file
+  path: blog-assets/eks-cluster-prework/scripts/pw-script.sh
+  blob_sha: b2641648f9416cb75ae5f5b94b7cd24b63e78f69
+  retrieved: true
+- type: source_file
+  path: samples/cloudformation-codebuild-container/lambda_codebuild.py
+  blob_sha: 953c013e89328e3bbec8cb427212b0c27e729883
+  retrieved: true
+- type: source_file
+  path: samples/cloudformation-cross-account/functions/source/CfnStackAssumeRole/lambda_function.py
+  blob_sha: ca94b9dcdcd2bf5f5e6e404ae6ff92093027be88
+  retrieved: true
+- type: source_file
+  path: samples/cloudformation-stack-ttl/scripts/deploy-admin-stack.sh
+  blob_sha: eb27e2fe3de5a289495a5246ecbe16bb29910b96
+  retrieved: true

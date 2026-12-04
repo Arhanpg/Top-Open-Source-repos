@@ -1,0 +1,187 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:53:22+00:00'
+evidence_fingerprint: 26727e963dd3d15533c22cee4e237ffa22cedae4f6dcf59235bc948d2bc5e414
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/aspnetcore
+  repository_id: 17620347
+  url: https://github.com/dotnet/aspnetcore
+  description: ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications
+    on Windows, Mac, or Linux.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-28T18:12:19Z'
+  stars: 38550
+  readme_url: https://github.com/dotnet/aspnetcore/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9ec85f5c67f1e85be2c44c7604faaebcc784a308
+  manifest_paths:
+  - package.json
+  - .devcontainer/Dockerfile
+  - eng/skill-evals/evaluation-tools/package.json
+  - src/Components/dotnet-runtime-js/package.json
+  - src/Components/Web.JS/package.json
+  - src/Mvc/build/package.json
+  source_files_inspected:
+  - src/Components/benchmarkapps/Wasm.Performance/TestApp/wwwroot/benchmarks/index.js
+  - src/Components/Web.JS/src/JSInterop/index.ts
+  - src/Components/Web.JS/src/Validation/index.ts
+  - src/Identity/samples/IdentitySample.PasskeyUI/wwwroot/app.js
+  repository_tree:
+    status: captured
+    sha: 434991f77826786741362ffaba14f8990f05f231
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ASP.NET Core ============
+  why_used: ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on
+    Windows, Mac, or Linux.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - TypeScript
+    - C++
+    - Java
+    - PowerShell
+    - JavaScript
+    - Shell
+    - CSS
+    - C
+    - Batchfile
+    - Python
+    - CMake
+    - F#
+    - Lua
+    - Dockerfile
+    - ASP.NET
+    - Less
+    - SCSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@babel/preset-typescript'
+    - '@github/copilot'
+    - '@microsoft/dotnet-runtime'
+    - '@microsoft/signalr'
+    - '@microsoft/signalr-protocol-msgpack'
+    - '@microsoft/vally-cli'
+    - '@rollup/plugin-commonjs'
+    - '@rollup/plugin-node-resolve'
+    - '@rollup/plugin-replace'
+    - '@rollup/plugin-terser'
+    - '@rollup/plugin-typescript'
+    - '@types/jsdom'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - babel-jest
+    - eslint
+    - eslint-plugin-header
+    - jest
+    - jest-environment-jsdom
+    - jest-junit
+    - jquery-validation
+    - karma-sauce-launcher
+    - rimraf
+    - rollup
+    - rollup-plugin-filesize
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Components/benchmarkapps/Wasm.Performance/TestApp/wwwroot/benchmarks/index.js,
+    src/Components/Web.JS/src/JSInterop/index.ts, src/Components/Web.JS/src/Validation/index.ts, src/Identity/samples/IdentitySample.PasskeyUI/wwwroot/app.js'
+  setup_and_usage: []
+  limitations:
+  - 'Reporting security issues and bugs: Security issues and bugs should be reported privately to the Microsoft
+    Security Response Center (MSRC) via the MSRC Researcher Portal. You should receive a response within 24 hours.
+    Further information can be found in the MSRC Report an Issue FAQ. You can also find these instructions in this
+    repo''s Security doc.'
+  - 'Reporting security issues and bugs: Also see info about related Microsoft .NET Bounty Program.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/aspnetcore/blob/main/README.md
+  path: README.md
+  blob_sha: 9ec85f5c67f1e85be2c44c7604faaebcc784a308
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7aaf6614142b6711a237af583a72bdf701170c9b
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 8611f970692878770bb95feb8891dd79a13ff464
+  retrieved: true
+- type: manifest
+  path: eng/skill-evals/evaluation-tools/package.json
+  blob_sha: 22c7a31ee5216abcfdd148c4440df8f777089f90
+  retrieved: true
+- type: manifest
+  path: src/Components/dotnet-runtime-js/package.json
+  blob_sha: 1f9fd0b83dc126ff48ff054e0a9354f56bd82953
+  retrieved: true
+- type: manifest
+  path: src/Components/Web.JS/package.json
+  blob_sha: 228832c45fcf84b57c899111a7d8105a0d93ee77
+  retrieved: true
+- type: manifest
+  path: src/Mvc/build/package.json
+  blob_sha: 3367086617fd40a097f18df8a3f73549e257e11d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 71965831
+    HTML: 2174916
+    TypeScript: 1547111
+    C++: 1256586
+    Java: 577324
+    PowerShell: 468462
+    JavaScript: 278162
+    Shell: 205470
+    CSS: 165402
+    C: 124711
+    Batchfile: 26615
+    Python: 20582
+    CMake: 14295
+    F#: 7278
+    Lua: 4904
+    Dockerfile: 364
+    ASP.NET: 109
+    Less: 12
+    SCSS: 12
+- type: Git tree
+  status: captured
+  sha: 434991f77826786741362ffaba14f8990f05f231
+  truncated: false
+- type: source_file
+  path: src/Components/benchmarkapps/Wasm.Performance/TestApp/wwwroot/benchmarks/index.js
+  blob_sha: cf923ae08219b8680673ff3ff5e1f95927b24072
+  retrieved: true
+- type: source_file
+  path: src/Components/Web.JS/src/JSInterop/index.ts
+  blob_sha: 53819ab1bd6f61199db2ac869e083152925ca71d
+  retrieved: true
+- type: source_file
+  path: src/Components/Web.JS/src/Validation/index.ts
+  blob_sha: f80caf61af980664f9b458dc14de0af81f1f1fd2
+  retrieved: true
+- type: source_file
+  path: src/Identity/samples/IdentitySample.PasskeyUI/wwwroot/app.js
+  blob_sha: 43df207e5ace9794beaea5246406357ed52d5ca3
+  retrieved: true

@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:50:49+00:00'
+evidence_fingerprint: d1ca67960a16a1eb45de5753c159789a398b2913a241ca3c7ffebcb70625711b
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/IterSynth
+  repository_id: 1383308154
+  url: https://github.com/Tencent/IterSynth
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-25T03:01:02Z'
+  stars: 12
+  readme_url: https://github.com/Tencent/IterSynth/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bee37c57b57101b1bdcb227ef26187724bc10653
+  manifest_paths: []
+  source_files_inspected:
+  - patch/recipe/dapo/dapo_ray_trainer.py
+  - patch/recipe/dapo/main_dapo.py
+  - patch/recipe/retool/retool.py
+  - patch/verl/tools/search_tool.py
+  repository_tree:
+    status: captured
+    sha: bbe65613479f02737fe085892b12d7410ae3b02c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'IterSynth: Rethinking Deep Search Agents via Role-Decoupled Iterative Synthesis'
+  why_used: 'IterSynth: Rethinking Deep Search Agents via Role-Decoupled Iterative Synthesis'
+  core_features:
+  - name: 🧩 **Role-decoupled Planner–Synthesizer paradigm** — a single shared LLM alternates between two role-conditioned
+      sub-steps; role specialization comes purely from
+    description: 🧩 **Role-decoupled Planner–Synthesizer paradigm** — a single shared LLM alternates between two
+      role-conditioned sub-steps; role specialization comes purely from prompts, information access, and action-space
+      constraints.
+    evidence:
+    - README.md#✨ Highlights
+  - name: 🧠 **Summary as the persistent search state** — the active context is reconstructed from (query, summary)
+      at every iteration instead of the ever-growing raw hist
+    description: 🧠 **Summary as the persistent search state** — the active context is reconstructed from (query,
+      summary) at every iteration instead of the ever-growing raw history, bounding context length.
+    evidence:
+    - README.md#✨ Highlights
+  - name: ⚙️ **RDPO** — per-turn composite rewards (a globally broadcast outcome signal + role-specific rubric scores)
+      are partitioned into **two role-specific pools** an
+    description: ⚙️ **RDPO** — per-turn composite rewards (a globally broadcast outcome signal + role-specific rubric
+      scores) are partitioned into **two role-specific pools** and normalized independently before the standard
+      GRPO update.
+    evidence:
+    - README.md#✨ Highlights
+  - name: '📈 **State-of-the-art among ≤8B trained search agents** — IterSynth-8B reaches **50.7** average across
+      five long-horizon benchmarks, **+4.2** over the strongest '
+    description: 📈 **State-of-the-art among ≤8B trained search agents** — IterSynth-8B reaches **50.7** average
+      across five long-horizon benchmarks, **+4.2** over the strongest prior ≤8B agent, and remains competitive
+      with several 30B-scale agents at less than one third of the parameter budget.
+    evidence:
+    - README.md#✨ Highlights
+  - name: 🔁 **Also a training-free prompting workflow** — the same protocol improves Claude-4.5-Opus and DeepSeek-V3.1
+      with no parameter updates at all.
+    description: 🔁 **Also a training-free prompting workflow** — the same protocol improves Claude-4.5-Opus and
+      DeepSeek-V3.1 with no parameter updates at all.
+    evidence:
+    - README.md#✨ Highlights
+  - name: 🛡️ **Robust abnormal-trajectory handling** — environment failures (search API errors, overlong truncation)
+      are separated from model behavior issues (output dege
+    description: 🛡️ **Robust abnormal-trajectory handling** — environment failures (search API errors, overlong
+      truncation) are separated from model behavior issues (output degeneration, excessive tool calls) and handled
+      differently in the loss.
+    evidence:
+    - README.md#✨ Highlights
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: patch/recipe/dapo/dapo_ray_trainer.py,
+    patch/recipe/dapo/main_dapo.py, patch/recipe/retool/retool.py, patch/verl/tools/search_tool.py'
+  setup_and_usage: []
+  limitations:
+  - '🔒 Security & Compliance: * **Never commit LLM API keys or search-service credentials to git.** Every secret
+    field in this repo''s configs has been replaced with an environment-variable placeholder — inject real values
+    via environment variables or your own secrets manager.'
+  - '🔒 Security & Compliance: * If you plug in your own search / web-scraping service, respect the target site''s
+    robots.txt and terms of service, as well as Serper.dev''s and Jina Reader''s respective usage terms.'
+  - '🔒 Security & Compliance: * Deep-search agents built on this codebase are intended for beneficial research use.
+    Any deployment should respect applicable privacy regulations, the terms of service of underlying search engines
+    and websites, copyright and licensing constraints of retrieved content, and norms against producing or amplifying
+    disinformation. Treat agent outputs as'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/IterSynth/blob/main/README.md
+  path: README.md
+  blob_sha: bee37c57b57101b1bdcb227ef26187724bc10653
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1510822
+    Shell: 40722
+- type: Git tree
+  status: captured
+  sha: bbe65613479f02737fe085892b12d7410ae3b02c
+  truncated: false
+- type: source_file
+  path: patch/recipe/dapo/dapo_ray_trainer.py
+  blob_sha: 1f173673d8514cfb4ae31f5e6c5561f8b0391c77
+  retrieved: true
+- type: source_file
+  path: patch/recipe/dapo/main_dapo.py
+  blob_sha: a79357f0263d8c739000247a3cd767c4aefa9281
+  retrieved: true
+- type: source_file
+  path: patch/recipe/retool/retool.py
+  blob_sha: b9773b04bb67eb35dea2138625d2c4f1e9ec377f
+  retrieved: true
+- type: source_file
+  path: patch/verl/tools/search_tool.py
+  blob_sha: 03e4e917368e0cb0652f1982a925f19879b57501
+  retrieved: true

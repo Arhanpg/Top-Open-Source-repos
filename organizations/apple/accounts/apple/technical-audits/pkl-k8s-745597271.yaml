@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:44:57+00:00'
+evidence_fingerprint: 7cf7fb0aee59f92ecd14471981edf6f9dda75d6483a674bac637902402272a87
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/pkl-k8s
+  repository_id: 745597271
+  url: https://github.com/apple/pkl-k8s
+  description: Templates for using Pkl with Kubernetes
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-01T16:34:08Z'
+  stars: 150
+  readme_url: https://github.com/apple/pkl-k8s/blob/main/README.adoc
+  readme_path: README.adoc
+  readme_sha: 46dd225508c814b8816ba41c71f5f326c98c0adb
+  manifest_paths:
+  - build.gradle.kts
+  source_files_inspected:
+  - src/main/kotlin/org/pkl/k8s/templates/Main.kt
+  - src/main/kotlin/org/pkl/k8s/templates/Overrides.kt
+  - src/main/kotlin/org/pkl/k8s/templates/Utils.kt
+  repository_tree:
+    status: captured
+    sha: bce02e692eb1f2531f243f38fec5bd72a07b9f8c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: = pkl-k8s
+  why_used: Templates for using Pkl with Kubernetes
+  core_features: []
+  technology_stack:
+    languages:
+    - Pkl
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/kotlin/org/pkl/k8s/templates/Main.kt,
+    src/main/kotlin/org/pkl/k8s/templates/Overrides.kt, src/main/kotlin/org/pkl/k8s/templates/Utils.kt'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/pkl-k8s/blob/main/README.adoc
+  path: README.adoc
+  blob_sha: 46dd225508c814b8816ba41c71f5f326c98c0adb
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 1120b71cf5b3ae787562846f2dda02990fb1fcc2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Pkl: 1925867
+    Kotlin: 59572
+- type: Git tree
+  status: captured
+  sha: bce02e692eb1f2531f243f38fec5bd72a07b9f8c
+  truncated: false
+- type: source_file
+  path: src/main/kotlin/org/pkl/k8s/templates/Main.kt
+  blob_sha: e68f80987e248cde9f4250fd9562d58fce51989b
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/org/pkl/k8s/templates/Overrides.kt
+  blob_sha: 468bc77e37b6e6c410697d7358d62192c0b218d6
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/org/pkl/k8s/templates/Utils.kt
+  blob_sha: 87bffaf5d33c8199042d008adc7428c3e3ec7025
+  retrieved: true

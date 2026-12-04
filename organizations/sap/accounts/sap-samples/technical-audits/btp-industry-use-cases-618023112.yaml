@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:58:10+00:00'
+evidence_fingerprint: ecef7a73e806ddb8cf8148d23e219a4207334f786d3a738fa45f0d7f0fb6ff3b
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-industry-use-cases
+  repository_id: 618023112
+  url: https://github.com/SAP-samples/btp-industry-use-cases
+  description: Key SAP BTP components implemented in the proposed architecture of the BTP for Industries use cases.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-16T15:54:12Z'
+  stars: 25
+  readme_url: https://github.com/SAP-samples/btp-industry-use-cases/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a7faaa42f4ad1e9d83b5cc7fc91f6242606d9e8e
+  manifest_paths:
+  - 02-fleet-driver-tracking/package.json
+  - 03-workplace-management/package.json
+  - 01-intelligent-ticket-system/orchestrator/package.json
+  - 01-intelligent-ticket-system/sentiment-analysis/requirements.txt
+  - 03-workplace-management/approuter/package.json
+  - 04-customer-interaction-gpt4/gpt-api-samples/package.json
+  source_files_inspected:
+  - 07-ai-powered-pipeline-corrosion-analysis/src/cicd-pipeline-code/continuous-integration-delivery/server.py
+  - 08-ai-embedded-flexible-energy-grid/iot-hub-edge-deployment/modules/predictor/app/app.py
+  - 03-workplace-management/approuter/index.js
+  - 03-workplace-management/srv/server.js
+  repository_tree:
+    status: captured
+    sha: b28499f3a8320d18178270a773bdf20521e0e3fe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '2. The .reuse/dep5 file: The Reuse Tool must be used for your samples project. You can find the .reuse/dep5
+    in the project initial. Please replace the parts inside the single angle quotation marks by the specific information
+    for your repository.'
+  why_used: Key SAP BTP components implemented in the proposed architecture of the BTP for Industries use cases.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - JavaScript
+    - Python
+    - CAP CDS
+    - HTML
+    - PureBasic
+    - Dockerfile
+    - Go Template
+    - Shell
+    - Makefile
+    - Procfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/openai'
+    - '@sap-cloud-sdk/http-client'
+    - '@sap/approuter'
+    - '@sap/audit-logging'
+    - '@sap/cds'
+    - '@sap/cds-mtxs'
+    - '@sap/low-code-event-handler'
+    - '@sap/ux-specification'
+    - '@sap/xsenv'
+    - '@sap/xssec'
+    - Flask
+    - Flask_Cors
+    - axios
+    - azure-openai
+    - cfenv
+    - debug
+    - dotenv
+    - express
+    - hdb
+    - langchain
+    - passport
+    - rimraf
+    - sqlite3
+    - uwsgi
+    - vaderSentiment
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 07-ai-powered-pipeline-corrosion-analysis/src/cicd-pipeline-code/continuous-integration-delivery/server.py,
+    08-ai-embedded-flexible-energy-grid/iot-hub-edge-deployment/modules/predictor/app/app.py, 03-workplace-management/approuter/index.js,
+    03-workplace-management/srv/server.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-industry-use-cases/blob/main/README.md
+  path: README.md
+  blob_sha: a7faaa42f4ad1e9d83b5cc7fc91f6242606d9e8e
+  retrieved: true
+- type: manifest
+  path: 02-fleet-driver-tracking/package.json
+  blob_sha: a1d188482a9e96f44bc0bdbc60f14233e22c4f90
+  retrieved: true
+- type: manifest
+  path: 03-workplace-management/package.json
+  blob_sha: 5f1bc944388d9057eee1801a8d8b8993965cec3e
+  retrieved: true
+- type: manifest
+  path: 01-intelligent-ticket-system/orchestrator/package.json
+  blob_sha: 7582425c19c92849a2e56e30a81575f86e84db22
+  retrieved: true
+- type: manifest
+  path: 01-intelligent-ticket-system/sentiment-analysis/requirements.txt
+  blob_sha: 4c2406b19d6beca135cd91215c110a40965bc8b6
+  retrieved: true
+- type: manifest
+  path: 03-workplace-management/approuter/package.json
+  blob_sha: 77802a11b147f2f9890903ee74e9d450bebf975a
+  retrieved: true
+- type: manifest
+  path: 04-customer-interaction-gpt4/gpt-api-samples/package.json
+  blob_sha: b41d40251a2ebed6a339b733e55e076cf7896449
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 294420
+    JavaScript: 96654
+    Python: 94982
+    CAP CDS: 75968
+    HTML: 46678
+    PureBasic: 22852
+    Dockerfile: 4669
+    Go Template: 2894
+    Shell: 2101
+    Makefile: 288
+    Procfile: 83
+    CSS: 35
+- type: Git tree
+  status: captured
+  sha: b28499f3a8320d18178270a773bdf20521e0e3fe
+  truncated: false
+- type: source_file
+  path: 07-ai-powered-pipeline-corrosion-analysis/src/cicd-pipeline-code/continuous-integration-delivery/server.py
+  blob_sha: 670410e17ff7071c4f95828e9e4dfe8a9ab68919
+  retrieved: true
+- type: source_file
+  path: 08-ai-embedded-flexible-energy-grid/iot-hub-edge-deployment/modules/predictor/app/app.py
+  blob_sha: abf5232a3e621b6757402b54ac4b18a91a035943
+  retrieved: true
+- type: source_file
+  path: 03-workplace-management/approuter/index.js
+  blob_sha: 23c700e775ce6e7570afae6a4f4478901472e585
+  retrieved: true
+- type: source_file
+  path: 03-workplace-management/srv/server.js
+  blob_sha: 595bf37c20974aac38e137d8ea42f79f771e26c2
+  retrieved: true

@@ -1,0 +1,189 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:51:06+00:00'
+evidence_fingerprint: 218369e055a8ca063d188cd6be5fa238b48c0126d1860d8b7d0df70b3d61ba96
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/alloydb-java-connector
+  repository_id: 626135758
+  url: https://github.com/GoogleCloudPlatform/alloydb-java-connector
+  description: A Java library for connecting securely to your AlloyDB instances.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T19:34:58Z'
+  stars: 21
+  readme_url: https://github.com/GoogleCloudPlatform/alloydb-java-connector/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a3355ee48dfc3bbe7cb49769aab917a7d851e1cc
+  manifest_paths:
+  - pom.xml
+  - alloydb-jdbc-connector/pom.xml
+  - samples/pom.xml
+  - samples/install-without-bom/pom.xml
+  - samples/snapshot/pom.xml
+  - samples/snippets/pom.xml
+  source_files_inspected:
+  - alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AccessTokenSupplier.java
+  - alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AlloyDBAdminClientFactory.java
+  - alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AsyncRateLimiter.java
+  - alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AuthType.java
+  repository_tree:
+    status: captured
+    sha: 018f29ff9b1008caa8a966703ea4db11daf95aea
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[ci-badge]: https://github.com/GoogleCloudPlatform/alloydb-java-connector/actions/workflows/ci.yaml/badge.svg?event=push
+    [ci-build]: https://github.com/GoogleCloudPlatform/alloydb-java-connector/actions/workflows/ci.yaml?query=event%3Apush+branch%3Amain
+    [maven-version-image]: https://img.shields.io/maven-central/v/com.google.cloud/alloydb-jdbc-connector.svg [maven-version-link]:
+    https://central.sonatype.com/artifact/com.google.cloud/alloydb-jdbc-connector/'
+  why_used: A Java library for connecting securely to your AlloyDB instances.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Python
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - -install-without-bom
+    - -snapshot
+    - -snippets
+    - HikariCP
+    - alloydb-connector-parent
+    - alloydb-jdbc-connector
+    - api-common
+    - bcpkix-jdk18on
+    - bcprov-jdk18on
+    - build-helper-maven-plugin
+    - clirr-maven-plugin
+    - common
+    - error_prone_annotations
+    - error_prone_core
+    - exporter-metrics
+    - failureaccess
+    - flatten-maven-plugin
+    - gax
+    - gax-grpc
+    - google-auth-library-credentials
+    - google-auth-library-oauth2-http
+    - google-cloud--samples
+    - google-cloud-alloydb
+    - google-cloud-alloydb-bom
+    - google-cloud-alloydb-connectors-bom
+    - google-cloud-monitoring
+    - google-cloud-shared-config
+    - google-cloud-shared-dependencies
+    - grpc-api
+    - grpc-bom
+    - grpc-google-cloud-alloydb-v1alpha
+    - grpc-inprocess
+    - grpc-protobuf
+    - grpc-stub
+    - grpc-testing
+    - guava
+    - jacoco-maven-plugin
+    - jmock
+    - junit
+    - logback-classic
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-deploy-plugin
+    - nexus-staging-maven-plugin
+    - opentelemetry-api
+    - opentelemetry-sdk-common
+    - opentelemetry-sdk-metrics
+    - opentelemetry-semconv
+    - postgresql
+    - proto-google-cloud-alloydb-connectors-v1
+    - proto-google-cloud-alloydb-v1alpha
+    - proto-google-common-protos
+    - protobuf-java
+    - shared-configuration
+    - shared-resourcemapping
+    - slf4j-api
+    - truth
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AccessTokenSupplier.java,
+    alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AlloyDBAdminClientFactory.java, alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AsyncRateLimiter.java,
+    alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AuthType.java'
+  setup_and_usage:
+  - 'Usage: This library provides a [socket factory][socket-factory] for use with the'
+  - 'Usage: [JDBC Postgres Driver][postgres-driver]. At a high level, you will need to:'
+  - 'Usage: 1. Configure IAM permissions'
+  - 'Usage: 1. Add the Connector and Postgres driver as dependencies'
+  - 'Usage: 1. Configure a connection pool that configures the driver to use the Connector'
+  - 'Usage: For information on configuring a connection, see the [documentation][jdbc-doc].'
+  - 'Usage: If you''re using Spring Boot, consider using the [Spring Boot AlloyDB starter][spring-boot].'
+  - 'Usage: [socket-factory]: https://docs.oracle.com/javase/8/docs/api/javax/net/SocketFactory.html'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/alloydb-java-connector/blob/main/README.md
+  path: README.md
+  blob_sha: a3355ee48dfc3bbe7cb49769aab917a7d851e1cc
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: e2853d92787f27382233c533dd582fc0951da418
+  retrieved: true
+- type: manifest
+  path: alloydb-jdbc-connector/pom.xml
+  blob_sha: 5557d0e56ac6679e53dc6a80c5bd991b2155f66f
+  retrieved: true
+- type: manifest
+  path: samples/pom.xml
+  blob_sha: 6be2c12ea6ac2991282c511e51ece58d31c19407
+  retrieved: true
+- type: manifest
+  path: samples/install-without-bom/pom.xml
+  blob_sha: 8c087e221efd867252bf8e9ed710ee26b854a23f
+  retrieved: true
+- type: manifest
+  path: samples/snapshot/pom.xml
+  blob_sha: 1048772098c92e7f5a4122cc332e86c41d068dce
+  retrieved: true
+- type: manifest
+  path: samples/snippets/pom.xml
+  blob_sha: 14df669792cf3191f56d6aff2b6d9940d0787e77
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 387995
+    Shell: 6211
+    Python: 1009
+    Batchfile: 644
+- type: Git tree
+  status: captured
+  sha: 018f29ff9b1008caa8a966703ea4db11daf95aea
+  truncated: false
+- type: source_file
+  path: alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AccessTokenSupplier.java
+  blob_sha: b0de8ef460f2ffffa13292971ea8fedf14434d2c
+  retrieved: true
+- type: source_file
+  path: alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AlloyDBAdminClientFactory.java
+  blob_sha: 164bde1a4457a9d244048273a165bf5459407471
+  retrieved: true
+- type: source_file
+  path: alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AsyncRateLimiter.java
+  blob_sha: 987d7329d414f7b3994d57f26f98b0af40d63f18
+  retrieved: true
+- type: source_file
+  path: alloydb-jdbc-connector/src/main/java/com/google/cloud/alloydb/AuthType.java
+  blob_sha: d37cde94a7cce10bf764beb8007950edfaa30561
+  retrieved: true

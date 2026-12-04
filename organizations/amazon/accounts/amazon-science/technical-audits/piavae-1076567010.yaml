@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:51:21+00:00'
+evidence_fingerprint: 71c9cc6c128ca0244b87c4eefe49b2ad56ee6cc8b4fa36c1879a81872a5f960c
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/PIAVAE
+  repository_id: 1076567010
+  url: https://github.com/amazon-science/PIAVAE
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-22T03:49:06Z'
+  stars: 6
+  readme_url: https://github.com/amazon-science/PIAVAE/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 92832b65237bdbaedd5d8960b82c7851e8199347
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - data.py
+  - evaluation.py
+  - model.py
+  - plot_tsne.py
+  repository_tree:
+    status: captured
+    sha: 9f9fe8a4232cdef5806b65a0c5626f2236189757
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the official implementation of the ICLR 2026 paper **On the Mechanisms of Collaborative
+    Learning in VAE Recommenders**.
+  why_used: This repository contains the official implementation of the ICLR 2026 paper **On the Mechanisms of Collaborative
+    Learning in VAE Recommenders**.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - MarkupSafe
+    - certifi
+    - charset-normalizer
+    - einops
+    - filelock
+    - fsspec
+    - idna
+    - mpmath
+    - networkx
+    - numpy
+    - nvidia-cublas-cu12
+    - nvidia-cuda-cupti-cu12
+    - nvidia-cuda-nvrtc-cu12
+    - nvidia-cuda-runtime-cu12
+    - nvidia-cudnn-cu12
+    - nvidia-cufft-cu12
+    - nvidia-curand-cu12
+    - nvidia-cusolver-cu12
+    - nvidia-cusparse-cu12
+    - nvidia-nccl-cu12
+    - nvidia-nvjitlink-cu12
+    - nvidia-nvtx-cu12
+    - opt_einsum
+    - pandas
+    - pillow
+    - pip
+    - pyro-api
+    - pyro-ppl
+    - python-dateutil
+    - pytz
+    - requests
+    - scipy
+    - setuptools
+    - six
+    - sympy
+    - torch
+    - torchaudio
+    - torchvision
+    - tqdm
+    - triton
+    - typing_extensions
+    - tzdata
+    - urllib3
+    - wheel
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data.py, evaluation.py,
+    model.py, plot_tsne.py'
+  setup_and_usage:
+  - 'Quick start on Colab: The fastest way to try PIA is the demo notebook demo.ipynb — it downloads MovieLens-20M,
+    trains Multi-VAE + PIA for a few epochs on a free Colab GPU, evaluates Recall/NDCG, and shows live recommendations
+    for a held-out user. Click the Colab badge above to launch it.'
+  - 'Installation: pip install -r requirements.txt'
+  - 'Installation: The code was tested with Python 3.8, PyTorch 2.4, and CUDA 12.1.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/PIAVAE/blob/main/README.md
+  path: README.md
+  blob_sha: 92832b65237bdbaedd5d8960b82c7851e8199347
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 03a2086535a43757c90dbdc5093dfe69bad11f27
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 94178
+    Jupyter Notebook: 9614
+- type: Git tree
+  status: captured
+  sha: 9f9fe8a4232cdef5806b65a0c5626f2236189757
+  truncated: false
+- type: source_file
+  path: data.py
+  blob_sha: cb81727fd1d4919146cd84e19836700c2d929b87
+  retrieved: true
+- type: source_file
+  path: evaluation.py
+  blob_sha: d1898e259e9a7d585d126743b139987d507078fd
+  retrieved: true
+- type: source_file
+  path: model.py
+  blob_sha: 5a6ceacc419182afc41ce10c350c66a4656d9fd0
+  retrieved: true
+- type: source_file
+  path: plot_tsne.py
+  blob_sha: 11c32863b79dba161bf654df1ea09b7a8b42e748
+  retrieved: true

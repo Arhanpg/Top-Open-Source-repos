@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:54:33+00:00'
+evidence_fingerprint: d075c5c76bef922cbb153b2b58f547e433d1ac220a02da671ea181bd1133a829
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/django-mantis-iodef-importer
+  repository_id: 14894684
+  url: https://github.com/siemens/django-mantis-iodef-importer
+  description: A iodef importer for the  Mantis Cyber Threat Intelligence Mgmt. Framework.
+  default_branch: master
+  license_spdx: GPL-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-05-04T06:41:20Z'
+  stars: 0
+  readme_url: https://github.com/siemens/django-mantis-iodef-importer/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: 07e4e8edae99212523ac025a36ae6e981141558d
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  source_files_inspected:
+  - mantis_iodef_importer/__init__.py
+  - mantis_iodef_importer/importer.py
+  - mantis_iodef_importer/management/__init__.py
+  repository_tree:
+    status: captured
+    sha: 8f8dba42367928a798f0217a1603e9c0518600b6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ============================= Mantis IODEF Importer =============================
+  why_used: A iodef importer for the  Mantis Cyber Threat Intelligence Mgmt. Framework.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - django
+    - django-dingos
+    - django-mantis-core
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mantis_iodef_importer/__init__.py,
+    mantis_iodef_importer/importer.py, mantis_iodef_importer/management/__init__.py, mantis_iodef_importer/management/commands/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/django-mantis-iodef-importer/blob/master/README.rst
+  path: README.rst
+  blob_sha: 07e4e8edae99212523ac025a36ae6e981141558d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 76494730c5f4d005ce8d4a0c6a1707a5529c3cab
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 8fa3723c757bcece6ae716df10fb41dddf0aefe8
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 1005e265973ba976766d336b6c043d066e663d6e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 38395
+- type: Git tree
+  status: captured
+  sha: 8f8dba42367928a798f0217a1603e9c0518600b6
+  truncated: false
+- type: source_file
+  path: mantis_iodef_importer/__init__.py
+  blob_sha: eeef58fd36c072df71ee4a58e268d758d5325788
+  retrieved: true
+- type: source_file
+  path: mantis_iodef_importer/importer.py
+  blob_sha: cd0d370a90b180f883c259aac657c61d2cc56978
+  retrieved: true
+- type: source_file
+  path: mantis_iodef_importer/management/__init__.py
+  blob_sha: 139597f9cb07c5d48bed18984ec4747f4b4f3438
+  retrieved: true
+- type: source_file
+  path: mantis_iodef_importer/management/commands/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:01:29+00:00'
+evidence_fingerprint: e7ac6165e6f56f0eedc483949f321057efadb4f62feabc0507637e1b96b8f62b
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Judges-Verdict
+  repository_id: 1070799158
+  url: https://github.com/NVIDIA/Judges-Verdict
+  description: 'Judge''s Verdict: A Comprehensive Analysis of LLM Judge Capability Through Human Agreement'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-08T17:23:31Z'
+  stars: 15
+  readme_url: https://github.com/NVIDIA/Judges-Verdict/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 67d4111a380ec75289188d9fba593beaec984566
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - llm_judge_benchmark/__init__.py
+  - llm_judge_benchmark/judge_config.py
+  - llm_judge_benchmark/judge_config_manager.py
+  - llm_judge_benchmark/scoring/__init__.py
+  repository_tree:
+    status: captured
+    sha: 0e5f8bb79bfcc6670bc0d6d0c8dae944fb284a4d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A comprehensive framework for evaluating Large Language Models (LLMs) as judges for assessing the quality
+    of AI-generated responses.
+  why_used: 'Judge''s Verdict: A Comprehensive Analysis of LLM Judge Capability Through Human Agreement'
+  core_features:
+  - name: '**Flexible Judge Configuration**: YAML-based configuration system for managing multiple judge models'
+    description: '**Flexible Judge Configuration**: YAML-based configuration system for managing multiple judge
+      models'
+    evidence:
+    - README.md#Features
+  - name: '**Multiple Serving Frameworks**: Support for various LLM serving backends'
+    description: '**Multiple Serving Frameworks**: Support for various LLM serving backends'
+    evidence:
+    - README.md#Features
+  - name: '**Annotation Preparation**: Scripts for preparing and merging human annotations'
+    description: '**Annotation Preparation**: Scripts for preparing and merging human annotations'
+    evidence:
+    - README.md#Features
+  - name: '**Parallel Processing**: Efficient evaluation with configurable workers'
+    description: '**Parallel Processing**: Efficient evaluation with configurable workers'
+    evidence:
+    - README.md#Features
+  - name: '**Extensible Architecture**: Easy to add new judge models and metrics'
+    description: '**Extensible Architecture**: Easy to add new judge models and metrics'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - langchain_nvidia_ai_endpoints
+    - langchain_openai
+    - litellm
+    - pandas
+    - pyyaml
+    - ragas
+    - tqdm
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: llm_judge_benchmark/__init__.py,
+    llm_judge_benchmark/judge_config.py, llm_judge_benchmark/judge_config_manager.py, llm_judge_benchmark/scoring/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Judges-Verdict/blob/main/README.md
+  path: README.md
+  blob_sha: 67d4111a380ec75289188d9fba593beaec984566
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 1799e0dc8ca50d7213046a26b73ff7cb648d6595
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 50675
+    Jupyter Notebook: 238
+- type: Git tree
+  status: captured
+  sha: 0e5f8bb79bfcc6670bc0d6d0c8dae944fb284a4d
+  truncated: false
+- type: source_file
+  path: llm_judge_benchmark/__init__.py
+  blob_sha: 6ece2acee0e9656aca44eadf386b53289f1a1073
+  retrieved: true
+- type: source_file
+  path: llm_judge_benchmark/judge_config.py
+  blob_sha: a17b3b8674e63a8e60c62e11b15fb2c776f44057
+  retrieved: true
+- type: source_file
+  path: llm_judge_benchmark/judge_config_manager.py
+  blob_sha: aa23cdc5a3bfa2334405fba7c42bae0d95f44564
+  retrieved: true
+- type: source_file
+  path: llm_judge_benchmark/scoring/__init__.py
+  blob_sha: 50871c3bbcdadb3ed8883520465b6cd0396deb48
+  retrieved: true

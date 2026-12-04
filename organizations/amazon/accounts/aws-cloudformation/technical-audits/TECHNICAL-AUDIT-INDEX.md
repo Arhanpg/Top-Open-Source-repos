@@ -1,10 +1,10 @@
 # Technical audits — aws-cloudformation
 
-Updated: 2026-12-03T14:48:18+00:00
+Updated: 2026-12-04T13:05:46+00:00
 
 ## Status counts
 
-- evidence_only: 81
+- evidence_only: 88
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -92,4 +92,11 @@ Updated: 2026-12-03T14:48:18+00:00
 | aws-cloudformation-resource-providers-networkmanager-234401267 | evidence_only | [aws-cloudformation-resource-providers-networkmanager-234401267.md](aws-cloudformation-resource-providers-networkmanager-234401267.md) | [aws-cloudformation-resource-providers-networkmanager-234401267.yaml](aws-cloudformation-resource-providers-networkmanager-234401267.yaml) |
 | aws-cloudformation-resource-providers-nimblestudio-314028252 | evidence_only | [aws-cloudformation-resource-providers-nimblestudio-314028252.md](aws-cloudformation-resource-providers-nimblestudio-314028252.md) | [aws-cloudformation-resource-providers-nimblestudio-314028252.yaml](aws-cloudformation-resource-providers-nimblestudio-314028252.yaml) |
 | aws-cloudformation-resource-providers-omics-576401618 | evidence_only | [aws-cloudformation-resource-providers-omics-576401618.md](aws-cloudformation-resource-providers-omics-576401618.md) | [aws-cloudformation-resource-providers-omics-576401618.yaml](aws-cloudformation-resource-providers-omics-576401618.yaml) |
+| aws-cloudformation-resource-providers-opensearchserverless-465844726 | evidence_only | [aws-cloudformation-resource-providers-opensearchserverless-465844726.md](aws-cloudformation-resource-providers-opensearchserverless-465844726.md) | [aws-cloudformation-resource-providers-opensearchserverless-465844726.yaml](aws-cloudformation-resource-providers-opensearchserverless-465844726.yaml) |
+| aws-cloudformation-resource-providers-opsworkscm-193952587 | evidence_only | [aws-cloudformation-resource-providers-opsworkscm-193952587.md](aws-cloudformation-resource-providers-opsworkscm-193952587.md) | [aws-cloudformation-resource-providers-opsworkscm-193952587.yaml](aws-cloudformation-resource-providers-opsworkscm-193952587.yaml) |
+| aws-cloudformation-resource-providers-organizations-353442228 | evidence_only | [aws-cloudformation-resource-providers-organizations-353442228.md](aws-cloudformation-resource-providers-organizations-353442228.md) | [aws-cloudformation-resource-providers-organizations-353442228.yaml](aws-cloudformation-resource-providers-organizations-353442228.yaml) |
+| aws-cloudformation-resource-providers-panorama-344960052 | evidence_only | [aws-cloudformation-resource-providers-panorama-344960052.md](aws-cloudformation-resource-providers-panorama-344960052.md) | [aws-cloudformation-resource-providers-panorama-344960052.yaml](aws-cloudformation-resource-providers-panorama-344960052.yaml) |
+| aws-cloudformation-resource-providers-ram-193952622 | evidence_only | [aws-cloudformation-resource-providers-ram-193952622.md](aws-cloudformation-resource-providers-ram-193952622.md) | [aws-cloudformation-resource-providers-ram-193952622.yaml](aws-cloudformation-resource-providers-ram-193952622.yaml) |
+| aws-cloudformation-resource-providers-rds-193952642 | evidence_only | [aws-cloudformation-resource-providers-rds-193952642.md](aws-cloudformation-resource-providers-rds-193952642.md) | [aws-cloudformation-resource-providers-rds-193952642.yaml](aws-cloudformation-resource-providers-rds-193952642.yaml) |
+| aws-cloudformation-resource-providers-rds-proxy-238813443 | evidence_only | [aws-cloudformation-resource-providers-rds-proxy-238813443.md](aws-cloudformation-resource-providers-rds-proxy-238813443.md) | [aws-cloudformation-resource-providers-rds-proxy-238813443.yaml](aws-cloudformation-resource-providers-rds-proxy-238813443.yaml) |
 | github-171341618 | insufficient_evidence | [github-171341618.md](github-171341618.md) | [github-171341618.yaml](github-171341618.yaml) |

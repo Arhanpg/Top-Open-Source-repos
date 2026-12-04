@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:58:02+00:00'
+evidence_fingerprint: b49580efe3b7f860ec4bffc5f65fe9f39156f4fa32ed4608bf62f92089fd3207
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cloud-active-defense
+  repository_id: 774347865
+  url: https://github.com/SAP/cloud-active-defense
+  description: Add a layer of active defense to your cloud applications.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T13:12:35Z'
+  stars: 112
+  readme_url: https://github.com/SAP/cloud-active-defense/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 450656ae252e07c106c21f9ef869b6e85d9178f9
+  manifest_paths:
+  - clone/Dockerfile
+  - controlpanel-stub/Dockerfile
+  - deployment-manager/Dockerfile
+  - deployment-manager/package.json
+  - exhaust/Dockerfile
+  - keycloak/Dockerfile
+  source_files_inspected:
+  - controlpanel/cad/src/app/utils/index.ts
+  - controlpanel-stub/app.py
+  - controlpanel/api/models/index.js
+  - controlpanel/api/server.js
+  repository_tree:
+    status: captured
+    sha: 441bfb0fd8f698c4a3372566a05eba8d8f631410
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Add a layer of active defense to your cloud applications.
+  why_used: Add a layer of active defense to your cloud applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Go
+    - TypeScript
+    - Shell
+    - HTML
+    - SCSS
+    - Batchfile
+    - Dockerfile
+    - Java
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@kubernetes/client-node'
+    - dotenv
+    - express
+    - pg
+    - sequelize
+    - swagger-jsdoc
+    - swagger-ui-express
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: controlpanel/cad/src/app/utils/index.ts,
+    controlpanel-stub/app.py, controlpanel/api/models/index.js, controlpanel/api/server.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find a security bug, follow the instructions in our security policy. Do not open
+    a GitHub issue for security-related problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cloud-active-defense/blob/main/README.md
+  path: README.md
+  blob_sha: 450656ae252e07c106c21f9ef869b6e85d9178f9
+  retrieved: true
+- type: manifest
+  path: clone/Dockerfile
+  blob_sha: d7ac576dfaf56c127b1bc305c044fac0c27c1a29
+  retrieved: true
+- type: manifest
+  path: controlpanel-stub/Dockerfile
+  blob_sha: 40cd93148abea277c98b09f047b64992c524dda0
+  retrieved: true
+- type: manifest
+  path: deployment-manager/Dockerfile
+  blob_sha: 700c84aa759f2b60ea3d8c9aa793240bdf7c9da2
+  retrieved: true
+- type: manifest
+  path: deployment-manager/package.json
+  blob_sha: fc1b3f43cdaae406b3193146f49d316ca282fc7b
+  retrieved: true
+- type: manifest
+  path: exhaust/Dockerfile
+  blob_sha: 7e690ead0ec44b747beae2dddee266e3e48e3c06
+  retrieved: true
+- type: manifest
+  path: keycloak/Dockerfile
+  blob_sha: 929d219f3a69a8b1b1478abf1f29a16e0ff61b35
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 349760
+    Go: 150019
+    TypeScript: 142027
+    Shell: 75439
+    HTML: 71043
+    SCSS: 55459
+    Batchfile: 5895
+    Dockerfile: 3904
+    Java: 3094
+    Python: 2189
+- type: Git tree
+  status: captured
+  sha: 441bfb0fd8f698c4a3372566a05eba8d8f631410
+  truncated: false
+- type: source_file
+  path: controlpanel/cad/src/app/utils/index.ts
+  blob_sha: a65bf220a179de89de8422346ddca6a40a5c6fdd
+  retrieved: true
+- type: source_file
+  path: controlpanel-stub/app.py
+  blob_sha: 5252ffc0ad2885f64db23cf2673420cd2cc2b87f
+  retrieved: true
+- type: source_file
+  path: controlpanel/api/models/index.js
+  blob_sha: 9b5a8398102e523620a0adbf2078ba44b3f62825
+  retrieved: true
+- type: source_file
+  path: controlpanel/api/server.js
+  blob_sha: 39561b1180d2d989731541eefccbe7f2fcfc9401
+  retrieved: true

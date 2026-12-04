@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-03T14:48:21+00:00
+Updated: 2026-12-04T13:05:47+00:00
 
 ## Status counts
 
-- evidence_only: 62
+- evidence_only: 69
 
 ## Repository dossiers
 
@@ -39,6 +39,13 @@ Updated: 2026-12-03T14:48:21+00:00
 | aidlc-workflows-1096054771 | evidence_only | [aidlc-workflows-1096054771.md](aidlc-workflows-1096054771.md) | [aidlc-workflows-1096054771.yaml](aidlc-workflows-1096054771.yaml) |
 | aiops-modules-739004967 | evidence_only | [aiops-modules-739004967.md](aiops-modules-739004967.md) | [aiops-modules-739004967.yaml](aiops-modules-739004967.yaml) |
 | amazon-accessible-rl-sdk-526043695 | evidence_only | [amazon-accessible-rl-sdk-526043695.md](amazon-accessible-rl-sdk-526043695.md) | [amazon-accessible-rl-sdk-526043695.yaml](amazon-accessible-rl-sdk-526043695.yaml) |
+| amazon-apigateway-ingress-controller-175065228 | evidence_only | [amazon-apigateway-ingress-controller-175065228.md](amazon-apigateway-ingress-controller-175065228.md) | [amazon-apigateway-ingress-controller-175065228.yaml](amazon-apigateway-ingress-controller-175065228.yaml) |
+| amazon-app-runner-deploy-414780142 | evidence_only | [amazon-app-runner-deploy-414780142.md](amazon-app-runner-deploy-414780142.md) | [amazon-app-runner-deploy-414780142.yaml](amazon-app-runner-deploy-414780142.yaml) |
+| amazon-asdi-218382536 | evidence_only | [amazon-asdi-218382536.md](amazon-asdi-218382536.md) | [amazon-asdi-218382536.yaml](amazon-asdi-218382536.yaml) |
+| amazon-athena-cross-account-catalog-224262047 | evidence_only | [amazon-athena-cross-account-catalog-224262047.md](amazon-athena-cross-account-catalog-224262047.md) | [amazon-athena-cross-account-catalog-224262047.yaml](amazon-athena-cross-account-catalog-224262047.yaml) |
+| amazon-aurora-postgres-monitoring-279997231 | evidence_only | [amazon-aurora-postgres-monitoring-279997231.md](amazon-aurora-postgres-monitoring-279997231.md) | [amazon-aurora-postgres-monitoring-279997231.yaml](amazon-aurora-postgres-monitoring-279997231.yaml) |
+| amazon-bedrock-agent-samples-895224323 | evidence_only | [amazon-bedrock-agent-samples-895224323.md](amazon-bedrock-agent-samples-895224323.md) | [amazon-bedrock-agent-samples-895224323.yaml](amazon-bedrock-agent-samples-895224323.yaml) |
+| amazon-cloudwatch-publisher-237330787 | evidence_only | [amazon-cloudwatch-publisher-237330787.md](amazon-cloudwatch-publisher-237330787.md) | [amazon-cloudwatch-publisher-237330787.yaml](amazon-cloudwatch-publisher-237330787.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |

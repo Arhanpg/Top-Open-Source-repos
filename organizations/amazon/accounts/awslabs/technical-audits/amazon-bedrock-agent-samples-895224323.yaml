@@ -1,0 +1,164 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:00:10+00:00'
+evidence_fingerprint: 34deeff1c6ea6305336829e27824f3d205d07fdeaa240c5e792f11b78443d668
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-bedrock-agent-samples
+  repository_id: 895224323
+  url: https://github.com/awslabs/amazon-bedrock-agent-samples
+  description: Example Jupyter notebooks 📓 and code scripts 💻 for using Amazon Bedrock Agents 🤖 and its functionalities
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-05T20:02:56Z'
+  stars: 815
+  readme_url: https://github.com/awslabs/amazon-bedrock-agent-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: abbf9309a1cdac126ff2a554cf04c685c097e106
+  manifest_paths:
+  - src/requirements.txt
+  - src/InlineAgent/Makefile
+  - src/InlineAgent/pyproject.toml
+  - src/InlineAgent/requirements.txt
+  - src/InlineAgent/setup.py
+  - examples/agent_observability/deploy-langfuse-on-ecs-fargate-with-typescript-cdk/package.json
+  source_files_inspected:
+  - src/InlineAgent/hello_world.py
+  - src/InlineAgent/hello_world_mcp.py
+  - src/InlineAgent/setup.py
+  repository_tree:
+    status: captured
+    sha: cd8907d5e56b8741ba1347e67f1c10376a16d84c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':wave: :wave: Welcome to the Amazon Bedrock Agent Samples repository :wave: :wave:'
+  why_used: Example Jupyter notebooks 📓 and code scripts 💻 for using Amazon Bedrock Agents 🤖 and its functionalities
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - black
+    - boto3
+    - botocore
+    - cdk-ecr-deployment
+    - cdk-nag
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - ipython
+    - jest
+    - matplotlib
+    - mcp
+    - openinference-semantic-conventions
+    - opensearch-py
+    - opentelemetry-api
+    - opentelemetry-exporter-otlp
+    - opentelemetry-sdk
+    - prettier
+    - pydantic
+    - pydantic-settings
+    - pyyaml
+    - retrying
+    - rich
+    - setuptools
+    - streamlit
+    - termcolor
+    - ts-jest
+    - ts-node
+    - twine
+    - typescript
+    - wheel
+    - wrapt
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/InlineAgent/hello_world.py,
+    src/InlineAgent/hello_world_mcp.py, src/InlineAgent/setup.py'
+  setup_and_usage:
+  - 'Getting Started: 1. Navigate to src/ for more details.'
+  - 'Getting Started: 2. To get started, navigate to the example you want to deploy in the examples/* directory.'
+  - 'Getting Started: 3. Follow the deployment steps in the examples/*/*/README.md file of the example.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-bedrock-agent-samples/blob/main/README.md
+  path: README.md
+  blob_sha: abbf9309a1cdac126ff2a554cf04c685c097e106
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: 46dc053cba63ccb593b2b376ed203b06769772e3
+  retrieved: true
+- type: manifest
+  path: src/InlineAgent/Makefile
+  blob_sha: 1ec1aa58d2b146d2f7d38c6101801feb58e13169
+  retrieved: true
+- type: manifest
+  path: src/InlineAgent/pyproject.toml
+  blob_sha: d15c424de6a8e067a4ecb1eb73ef646612782d90
+  retrieved: true
+- type: manifest
+  path: src/InlineAgent/requirements.txt
+  blob_sha: 248a9bc5af4ff565c14ea48c51fc6e49024f0262
+  retrieved: true
+- type: manifest
+  path: src/InlineAgent/setup.py
+  blob_sha: 604e1f8988b1afd01f2a48f9e54ad1162481e751
+  retrieved: true
+- type: manifest
+  path: examples/agent_observability/deploy-langfuse-on-ecs-fargate-with-typescript-cdk/package.json
+  blob_sha: 12c0cd08117453e0e8055511b0ff4e5e1be9de18
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 677483
+    Makefile: 509
+    Dockerfile: 338
+- type: Git tree
+  status: captured
+  sha: cd8907d5e56b8741ba1347e67f1c10376a16d84c
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/InlineAgent/hello_world.py
+  blob_sha: 3d34a09024a71046ab3677bb45ed1a6268a9d253
+  retrieved: true
+- type: source_file
+  path: src/InlineAgent/hello_world_mcp.py
+  blob_sha: f12eff6120717c92b493e31f7acc848f65af74ee
+  retrieved: true
+- type: source_file
+  path: src/InlineAgent/setup.py
+  blob_sha: 604e1f8988b1afd01f2a48f9e54ad1162481e751
+  retrieved: true

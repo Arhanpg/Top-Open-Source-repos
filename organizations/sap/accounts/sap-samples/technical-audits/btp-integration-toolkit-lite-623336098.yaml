@@ -1,0 +1,157 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:02:01+00:00'
+evidence_fingerprint: d43f46f0d6ac80995cc37cecb6db4870d08977703a1389732d8641901fc397d6
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-integration-toolkit-lite
+  repository_id: 623336098
+  url: https://github.com/SAP-samples/btp-integration-toolkit-lite
+  description: This SAP BTP CAP application provides an alternate solution to replace the previously used SAP Ariba
+    Integration toolkit (ITK). You can use it to connect SAP Ariba solutions with third-party systems via SAP File
+    Transfer Protocol.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-14T02:28:09Z'
+  stars: 6
+  readme_url: https://github.com/SAP-samples/btp-integration-toolkit-lite/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7cf1970515bf2cecf29ee7f3a1af00923d1a7765
+  manifest_paths:
+  - package.json
+  - app/package.json
+  - examples/package.json
+  source_files_inspected:
+  - srv/server.js
+  - app/webapp/Component.js
+  - app/webapp/controller/App.controller.js
+  - app/webapp/controller/AribaAuthConfig.controller.js
+  repository_tree:
+    status: captured
+    sha: 43f0bdda4b7967472899d0a07635101455be4862
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the sample use case of the ITK Lite 4 Procurement application. This open source application
+    developed using the Cloud Application Programming Model (CAP) will help as refernece for customers developing
+    applications internally as a possible alternative to the current ITK running as command line utility to transfer
+    master, transactional, and spend data between your SAP Ariba system and your back-end ERP environment.
+  why_used: This SAP BTP CAP application provides an alternate solution to replace the previously used SAP Ariba
+    Integration toolkit (ITK). You can use it to connect SAP Ariba solutions with third-party systems via SAP File
+    Transfer Protocol.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CAP CDS
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '-'
+    - '@nestjs/common'
+    - '@openui5/sap.m'
+    - '@openui5/sap.tnt'
+    - '@openui5/sap.ui.core'
+    - '@openui5/sap.ui.layout'
+    - '@openui5/sap.uxap'
+    - '@openui5/themelib_sap_fiori_3'
+    - '@sap-cloud-sdk/util'
+    - '@sap/approuter'
+    - '@sap/audit-logging'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/cds-odata-v2-adapter-proxy'
+    - '@sap/grunt-sapui5-bestpractice-build'
+    - '@sap/grunt-sapui5-bestpractice-test'
+    - '@sap/hana-client'
+    - '@sap/xsenv'
+    - '@sap/xssec'
+    - '@ui5/cli'
+    - archiver
+    - axios
+    - buffer
+    - cds-dbm
+    - cds-pg
+    - cf-nodejs-logging-support
+    - cfenv
+    - concurrently
+    - dotenv
+    - express
+    - file-type
+    - form-data
+    - fs
+    - g
+    - jose
+    - jszip
+    - node-fetch
+    - node-jose
+    - passport
+    - path
+    - sap-cf-mailer
+    - socks
+    - sqlite3
+    - ssh2-sftp-client
+    - stream
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: srv/server.js, app/webapp/Component.js,
+    app/webapp/controller/App.controller.js, app/webapp/controller/AribaAuthConfig.controller.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-integration-toolkit-lite/blob/main/README.md
+  path: README.md
+  blob_sha: 7cf1970515bf2cecf29ee7f3a1af00923d1a7765
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b754e119462345ec0056a4090f9f42b2370446ce
+  retrieved: true
+- type: manifest
+  path: app/package.json
+  blob_sha: 52d4e49904477ef6809c266301888aba4a4bc0f7
+  retrieved: true
+- type: manifest
+  path: examples/package.json
+  blob_sha: b14e2036f5858abf7e51ce46d6a85cf0b485130d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 108712
+    CAP CDS: 5403
+    HTML: 771
+    CSS: 177
+- type: Git tree
+  status: captured
+  sha: 43f0bdda4b7967472899d0a07635101455be4862
+  truncated: false
+- type: source_file
+  path: srv/server.js
+  blob_sha: 559110d247fb5216bdad40259209ab1d549d7eba
+  retrieved: true
+- type: source_file
+  path: app/webapp/Component.js
+  blob_sha: 646d40a5642a69d450d1cf68b4cd4974e4e00b9e
+  retrieved: true
+- type: source_file
+  path: app/webapp/controller/App.controller.js
+  blob_sha: fd2b41d9bfa2da39587a8b68991c9b3e69e169d3
+  retrieved: true
+- type: source_file
+  path: app/webapp/controller/AribaAuthConfig.controller.js
+  blob_sha: e2b446f9f9a7ba7114046e3a8694cd25b8576163
+  retrieved: true

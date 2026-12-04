@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:49:13+00:00'
+evidence_fingerprint: ff1cf8d611892a81267514f5890db512442d5d5ca9212e845d039a9084fc6c0a
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleTransfer
+  repository_id: 490292598
+  url: https://github.com/PaddlePaddle/PaddleTransfer
+  description: 飞桨迁移学习算法库
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-20T07:15:20Z'
+  stars: 19
+  readme_url: https://github.com/PaddlePaddle/PaddleTransfer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 76c3581abc491cb858e9eb2baa930f052df405fc
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - backbones/__init__.py
+  - backbones/mobilenetv2.py
+  - backbones/resnet.py
+  - backbones/vit.py
+  repository_tree:
+    status: captured
+    sha: c9d710e6e04176b6a3fb80179d0040f8d30da563
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: PaddleTransfer, a transfer learning tool of PaddlePaddle, provides a variety of algorithms to transfer
+    the knowledge learned from source tasks to target task. It enables users to use the state-of-the-art transfer
+    learning algorithms on main-stream model archtechtures.
+  why_used: 飞桨迁移学习算法库
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backbones/__init__.py,
+    backbones/mobilenetv2.py, backbones/resnet.py, backbones/vit.py'
+  setup_and_usage:
+  - 'Quick Start: Users can run our demo code for a quick start'
+  - 'Quick Start: python finetune.py --name [experiment_name] --train_dir [path_to_train_dir] --eval_dir [path_to_eval_dir]
+    --model_arch [model_archtechture] --algo [finetune_algorithm] --gpu [device_for_experiment]'
+  - 'Quick Start: For model_arch argument, please choose one from "resnet18", "resnet34", "resnet50", "resnet101",
+    "resnet152", "mobilenet_v2" and "vit". And for algo argument, please choose one from "base", "mmd", "rifle",
+    "l2sp", "delta" and "cot". Mistyping may lead to unexpected behavior.'
+  - 'Quick Start: Please organize your dataset in the following format.'
+  - 'Quick Start: | | |_ image_10026.JPEG'
+  - 'Quick Start: If you want to finetune the ViT model, please make sure you have set the configuration file and
+    pretrained parameters file correctly, and remember to add the corresponding argumengts(--cfg and --model_path)
+    in your command. You can get the configuration file and pretrained model from PaddleVit.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleTransfer/blob/main/README.md
+  path: README.md
+  blob_sha: 76c3581abc491cb858e9eb2baa930f052df405fc
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: fd936e1d115878ede0f3fb01fef34ea2f2e4a3cd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 91109
+- type: Git tree
+  status: captured
+  sha: c9d710e6e04176b6a3fb80179d0040f8d30da563
+  truncated: false
+- type: source_file
+  path: backbones/__init__.py
+  blob_sha: cc306ca0bd7ec4acf3ae94cd4056b08a5fe84c85
+  retrieved: true
+- type: source_file
+  path: backbones/mobilenetv2.py
+  blob_sha: 0af6a66cfa4d3bcb351602bab66b11b64e3af150
+  retrieved: true
+- type: source_file
+  path: backbones/resnet.py
+  blob_sha: 044e26cca6dc2d0c403b8a67f1da743fac536ded
+  retrieved: true
+- type: source_file
+  path: backbones/vit.py
+  blob_sha: 8bcaa726ad7f442c8a39e7e88baa11aac08a67c4
+  retrieved: true

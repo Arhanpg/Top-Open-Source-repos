@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:58:33+00:00'
+evidence_fingerprint: 49c63f9bf33815d3a82347c8f61ba9f3d89f8ee4e4a39102afa3f7efa0eab2e6
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/KnowGPO
+  repository_id: 1444216101
+  url: https://github.com/Tencent/KnowGPO
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-11T07:00:36Z'
+  stars: 0
+  readme_url: https://github.com/Tencent/KnowGPO/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1bc5c622f69ea53f53eb543a083b14ac25080712
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - verl/model_merger/__main__.py
+  - scripts/train_knowgpo.sh
+  - verl/__init__.py
+  - verl/base_config.py
+  repository_tree:
+    status: captured
+    sha: 31d78098f64d6d7ba19dc01f1384545d4d12652b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'KnowGPO: Knowledge-Grouped Policy Optimization for Search Agents'
+  why_used: 'KnowGPO: Knowledge-Grouped Policy Optimization for Search Agents'
+  core_features:
+  - name: '**Knowledge-state abstraction instead of surface observation matching.** KnowGPO groups trajectories
+      by verified task-relevant knowledge conditions, achieving 9'
+    description: '**Knowledge-state abstraction instead of surface observation matching.** KnowGPO groups trajectories
+      by verified task-relevant knowledge conditions, achieving 97.8% effective step alignment vs. 51.8% for observation-based
+      grouping.'
+    evidence:
+    - README.md#🌟 Highlights
+  - name: '**Environment-grounded process rewards.** Incremental knowledge gain provides dense step-level supervision
+      without learned critics, observation matching, or rel'
+    description: '**Environment-grounded process rewards.** Incremental knowledge gain provides dense step-level
+      supervision without learned critics, observation matching, or reliance on model confidence.'
+    evidence:
+    - README.md#🌟 Highlights
+  - name: '**Strong deep search performance.** KnowGPO reaches 48.0% on Xbench-2505, 38.8% on BrowseComp-ZH, and
+      40.2% on GAIA with Qwen3-8B, matching or surpassing 32B op'
+    description: '**Strong deep search performance.** KnowGPO reaches 48.0% on Xbench-2505, 38.8% on BrowseComp-ZH,
+      and 40.2% on GAIA with Qwen3-8B, matching or surpassing 32B open-source systems.'
+    evidence:
+    - README.md#🌟 Highlights
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - cachetools
+    - codetiming
+    - datasets
+    - httpx
+    - hydra-core
+    - json-repair
+    - numpy
+    - openai
+    - packaging
+    - pandas
+    - psutil
+    - pyarrow
+    - pydantic
+    - pyyaml
+    - ray
+    - requests
+    - tensordict
+    - torch
+    - torchdata
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: verl/model_merger/__main__.py,
+    scripts/train_knowgpo.sh, verl/__init__.py, verl/base_config.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/KnowGPO/blob/main/README.md
+  path: README.md
+  blob_sha: 1bc5c622f69ea53f53eb543a083b14ac25080712
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 4512a401998a891754cabd9049c6576a96a0f887
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4507008
+    Shell: 78394
+    Jinja: 5927
+- type: Git tree
+  status: captured
+  sha: 31d78098f64d6d7ba19dc01f1384545d4d12652b
+  truncated: false
+- type: source_file
+  path: verl/model_merger/__main__.py
+  blob_sha: f3ab5b9c29b5d5114fc918042ea496848078d38a
+  retrieved: true
+- type: source_file
+  path: scripts/train_knowgpo.sh
+  blob_sha: 4be542176aff8665419b657256be49b97e6e23aa
+  retrieved: true
+- type: source_file
+  path: verl/__init__.py
+  blob_sha: 593f3dc61447972bf6ebb9c14ccd7a57704b7c9f
+  retrieved: true
+- type: source_file
+  path: verl/base_config.py
+  blob_sha: f425dd1464b0f13c83a0944249cd84d55903f120
+  retrieved: true

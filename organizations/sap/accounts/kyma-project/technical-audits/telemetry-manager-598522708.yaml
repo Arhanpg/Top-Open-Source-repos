@@ -1,0 +1,232 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:57:54+00:00'
+evidence_fingerprint: cdf2a5ea12c66dbdb98aaeeb6e302ec2fda03ba52f471bcb8482b35305f9d95d
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/telemetry-manager
+  repository_id: 598522708
+  url: https://github.com/kyma-project/telemetry-manager
+  description: Provides K8S APIs for a managed collector setup for log, trace, and metric ingestion and dispatching
+    into 3rd-party backend systems, in order to reduce the pain of orchestrating such setup on your own
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T14:05:57Z'
+  stars: 8
+  readme_url: https://github.com/kyma-project/telemetry-manager/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 413d45d2c6aadcc8706906212a42739c1f9ba1a3
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - dependencies/chown/Dockerfile
+  - dependencies/chown/go.mod
+  - dependencies/directory-size-exporter/Dockerfile
+  source_files_inspected:
+  - dependencies/chown/main.go
+  - dependencies/directory-size-exporter/main.go
+  - dependencies/fault-backend/main.go
+  - dependencies/populateimages/main.go
+  repository_tree:
+    status: captured
+    sha: 38b887e69db1cd51db2d9670f9345cf4713a86a5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Telemetry Manager is a Kubernetes operator that fulfils the Kyma module interface. It provides APIs for
+    a managed agent/gateway setup for log, trace, and metric ingestion and dispatching into 3rd-party backend systems,
+    in order to reduce the pain of orchestrating such setup on your own. Read more on the Architecture itself or
+    the general usage of the module.
+  why_used: Provides K8S APIs for a managed collector setup for log, trace, and metric ingestion and dispatching
+    into 3rd-party backend systems, in order to reduce the pain of orchestrating such setup on your own
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Python
+    - Go Template
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Masterminds/semver/v3
+    - github.com/alecthomas/participle/v2
+    - github.com/antchfx/xmlquery
+    - github.com/antchfx/xpath
+    - github.com/beorn7/perks
+    - github.com/caarlos0/env/v11
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/elastic/go-grok
+    - github.com/elastic/lunes
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/expr-lang/expr
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/go-viper/mapstructure/v2
+    - github.com/gobwas/glob
+    - github.com/goccy/go-json
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/hashicorp/go-version
+    - github.com/hashicorp/golang-lru
+    - github.com/hashicorp/golang-lru/v2
+    - github.com/iancoleman/strcase
+    - github.com/json-iterator/go
+    - github.com/klauspost/cpuid/v2
+    - github.com/knadh/koanf/maps
+    - github.com/knadh/koanf/providers/confmap
+    - github.com/knadh/koanf/v2
+    - github.com/kylelemons/godebug
+    - github.com/lightstep/go-expohisto
+    - github.com/magefile/mage
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/reflectwalk
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/gomega
+    - github.com/open-telemetry/opentelemetry-collector-contrib/internal/coreinternal
+    - github.com/open-telemetry/opentelemetry-collector-contrib/internal/filter
+    - github.com/open-telemetry/opentelemetry-collector-contrib/internal/pdatautil
+    - github.com/open-telemetry/opentelemetry-collector-contrib/pkg/expohisto
+    - github.com/open-telemetry/opentelemetry-collector-contrib/pkg/ottl
+    - github.com/open-telemetry/opentelemetry-collector-contrib/pkg/ottl/contexts/xprofile
+    - github.com/open-telemetry/opentelemetry-collector-contrib/pkg/ottl/xottl
+    - github.com/open-telemetry/opentelemetry-collector-contrib/processor/filterprocessor
+    - github.com/open-telemetry/opentelemetry-collector-contrib/processor/transformprocessor
+    - github.com/pandatix/go-abnf
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/spf13/pflag
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - github.com/twmb/murmur3
+    - github.com/ua-parser/uap-go
+    - github.com/x448/float16
+    - github.com/zeebo/xxh3
+    - go.opentelemetry.io/collector/client
+    - go.opentelemetry.io/collector/component
+    - go.opentelemetry.io/collector/confmap
+    - go.opentelemetry.io/collector/consumer
+    - go.opentelemetry.io/collector/consumer/xconsumer
+    - go.opentelemetry.io/collector/featuregate
+    - go.opentelemetry.io/collector/internal/componentalias
+    - go.opentelemetry.io/collector/pdata
+    - go.opentelemetry.io/collector/pdata/pprofile
+    - go.opentelemetry.io/collector/pdata/xpdata
+    - go.opentelemetry.io/collector/pipeline
+    - go.opentelemetry.io/collector/pipeline/xpipeline
+    - go.opentelemetry.io/collector/processor
+    - go.opentelemetry.io/collector/processor/processorhelper
+    - go.opentelemetry.io/collector/processor/processorhelper/xprocessorhelper
+    - go.opentelemetry.io/collector/processor/xprocessor
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dependencies/chown/main.go,
+    dependencies/directory-size-exporter/main.go, dependencies/fault-backend/main.go, dependencies/populateimages/main.go'
+  setup_and_usage:
+  - 'Installation: See the installation instruction.'
+  - 'Usage: See the user documentation.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/telemetry-manager/blob/main/README.md
+  path: README.md
+  blob_sha: 413d45d2c6aadcc8706906212a42739c1f9ba1a3
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 36217eaaa98eda3af35bd773e132ab3e200429f8
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 545b578f7e977669b5dbcf43b8f059d0b6c60b59
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 7f0cf2b677ecbb171035a8a0268b39faabbb8b7f
+  retrieved: true
+- type: manifest
+  path: dependencies/chown/Dockerfile
+  blob_sha: 9aaa47ac4466617469027ec32d9d1b848bca6f3e
+  retrieved: true
+- type: manifest
+  path: dependencies/chown/go.mod
+  blob_sha: 8cf17a8175ed1d2f1686e7130dc3739e59e8f025
+  retrieved: true
+- type: manifest
+  path: dependencies/directory-size-exporter/Dockerfile
+  blob_sha: ddfc8b1687f3f037befb348d43a5dc94cdda6ca3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 3414246
+    Shell: 71996
+    Makefile: 27728
+    Python: 13683
+    Go Template: 2682
+    Dockerfile: 1601
+- type: Git tree
+  status: captured
+  sha: 38b887e69db1cd51db2d9670f9345cf4713a86a5
+  truncated: false
+- type: source_file
+  path: dependencies/chown/main.go
+  blob_sha: 61f636c5e4bdbcde980882cff26466a2d3ac17e5
+  retrieved: true
+- type: source_file
+  path: dependencies/directory-size-exporter/main.go
+  blob_sha: 4fb0915272511f179cbe2c98cd10d779a66353bd
+  retrieved: true
+- type: source_file
+  path: dependencies/fault-backend/main.go
+  blob_sha: c60e86e342842a599061c0383d302d3df83f61e3
+  retrieved: true
+- type: source_file
+  path: dependencies/populateimages/main.go
+  blob_sha: d42432542ce2468650eb1abf5d2f1e9e3e68f6a9
+  retrieved: true

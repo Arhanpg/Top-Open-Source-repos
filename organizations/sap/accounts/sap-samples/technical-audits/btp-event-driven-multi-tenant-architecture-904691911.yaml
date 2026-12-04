@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:46:33+00:00'
+evidence_fingerprint: e402d71082be0764ef399465561c27e861da5a3b42f1fa08398383de41228a6b
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-event-driven-multi-tenant-architecture
+  repository_id: 904691911
+  url: https://github.com/SAP-samples/btp-event-driven-multi-tenant-architecture
+  description: This sample code aims to help SAP developers (customers or partners) to develop event-driven applications
+    on SAP Business Technology Platform using SAP Event Mesh as the event message broker with a SaaS Multi-Tenant
+    approach.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-16T15:49:21Z'
+  stars: 4
+  readme_url: https://github.com/SAP-samples/btp-event-driven-multi-tenant-architecture/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 09f8ec7ea04602c0ff1c6eee94d237d2bc206693
+  manifest_paths: []
+  source_files_inspected:
+  - event-consumer-mtx/srv/server.js
+  - event-consumer-mtx/app/event-consumer-mtx/webapp/Component.js
+  - event-consumer-mtx/eslint.config.js
+  - event-consumer-mtx/srv/service.js
+  repository_tree:
+    status: captured
+    sha: 52c9239bcdc1ecfc5eba903125a6c7f063b447d1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> All package.json and package-lock.json files in this repository have been renamed to package.txt and
+    package-lock.txt. After cloning the content, please rename them back to their original names and run an npm
+    audit fix --force after npm install.'
+  why_used: This sample code aims to help SAP developers (customers or partners) to develop event-driven applications
+    on SAP Business Technology Platform using SAP Event Mesh as the event message broker with a SaaS Multi-Tenant
+    approach.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CAP CDS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: event-consumer-mtx/srv/server.js,
+    event-consumer-mtx/app/event-consumer-mtx/webapp/Component.js, event-consumer-mtx/eslint.config.js, event-consumer-mtx/srv/service.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-event-driven-multi-tenant-architecture/blob/main/README.md
+  path: README.md
+  blob_sha: 09f8ec7ea04602c0ff1c6eee94d237d2bc206693
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 19034
+    HTML: 5374
+    CAP CDS: 3908
+- type: Git tree
+  status: captured
+  sha: 52c9239bcdc1ecfc5eba903125a6c7f063b447d1
+  truncated: false
+- type: source_file
+  path: event-consumer-mtx/srv/server.js
+  blob_sha: fa0056f4879267d2ce1a38d7dc4a26a64e1a67c2
+  retrieved: true
+- type: source_file
+  path: event-consumer-mtx/app/event-consumer-mtx/webapp/Component.js
+  blob_sha: 48bcd922de3335ff48cb33d2db04955701c0f036
+  retrieved: true
+- type: source_file
+  path: event-consumer-mtx/eslint.config.js
+  blob_sha: aaab009a73efa2f8506604e31ba6c03a7dc1858f
+  retrieved: true
+- type: source_file
+  path: event-consumer-mtx/srv/service.js
+  blob_sha: e0b6bcf1a291f7da0dba42c836af418b4590a3be
+  retrieved: true

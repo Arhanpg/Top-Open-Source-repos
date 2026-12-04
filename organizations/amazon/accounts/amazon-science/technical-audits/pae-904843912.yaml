@@ -1,0 +1,208 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:47:29+00:00'
+evidence_fingerprint: 64f29a00926b7f8045dbfd7c47e2b1ad7a0d5d8f489acc2efa9ed4699cf1cf8b
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/PAE
+  repository_id: 904843912
+  url: https://github.com/amazon-science/PAE
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-06T02:53:22Z'
+  stars: 71
+  readme_url: https://github.com/amazon-science/PAE/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5df7c5e34c07bab4ee06a2486e52e89e5448210c
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - pae/algorithms/__init__.py
+  - pae/algorithms/base/__init__.py
+  - pae/algorithms/base/base_trainer.py
+  repository_tree:
+    status: captured
+    sha: 4557a17e3f40ac321955a0e4c7b84893470ba1c7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: '---'
+  core_features:
+  - name: '**State-of-the-art open-source checkpoint for generalist VLM web agent**: follow our Quick Start guide
+      to load this checkpoint from huggingface!'
+    description: '**State-of-the-art open-source checkpoint for generalist VLM web agent**: follow our Quick Start
+      guide to load this checkpoint from huggingface!'
+    evidence:
+    - README.md#⚙️ Features
+  - name: '**High performance parallel environment for open-ended VLM web agent**: our implementation of web browser
+      environment supports parallel evaluations and data col'
+    description: '**High performance parallel environment for open-ended VLM web agent**: our implementation of
+      web browser environment supports parallel evaluations and data collection for up to 512 concurrent browsers
+      on 8x40 A100 node.'
+    evidence:
+    - README.md#⚙️ Features
+  - name: Supervised fine-tuning (SFT) pipeline for VLM web agent.
+    description: Supervised fine-tuning (SFT) pipeline for VLM web agent.
+    evidence:
+    - README.md#⚙️ Features
+  - name: '**Distributed Online RL pipeline for VLM web agent**: our online RL pipeline iterates between data collection
+      and policy improvement stages. It also supports di'
+    description: '**Distributed Online RL pipeline for VLM web agent**: our online RL pipeline iterates between
+      data collection and policy improvement stages. It also supports distributed data collection across multiple
+      servers.'
+    evidence:
+    - README.md#⚙️ Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Farama-Notifications
+    - Jinja2
+    - MarkupSafe
+    - Pillow
+    - PyMuPDF
+    - PySocks
+    - TatSu
+    - accelerate
+    - annotated-types
+    - appium-python-client
+    - beautifulsoup4
+    - blis
+    - boto3
+    - brotlipy
+    - catalogue
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - cloudpathlib
+    - cloudpickle
+    - confection
+    - contourpy
+    - cryptography
+    - cycler
+    - cymem
+    - fastapi
+    - fire
+    - fonttools
+    - google-generativeai
+    - gradio
+    - gym
+    - gym-notices
+    - gymnasium
+    - hashids
+    - hydra-core
+    - jericho
+    - jupyter
+    - kiwisolver
+    - langcodes
+    - matplotlib
+    - mementos
+    - memory_profiler
+    - more-itertools
+    - murmurhash
+    - networkx
+    - nltk
+    - numpy
+    - openai
+    - packaging
+    - paramiko
+    - peft
+    - pluggy
+    - preshed
+    - prompt-toolkit
+    - pyOpenSSL
+    - pycosat
+    - pycparser
+    - pydantic
+    - pydantic_core
+    - pyinstrument
+    - pyparsing
+    - python-dateutil
+    - requests
+    - ruamel.yaml
+    - ruamel.yaml.clib
+    - sentencepiece
+    - six
+    - smart-open
+    - spacy
+    - spacy-legacy
+    - spacy-loggers
+    - srsly
+    - tenacity
+    - termcolor
+    - thinc
+    - toolz
+    - torch
+    - tqdm
+    - transformers
+    - typer
+    - typing_extensions
+    - urllib3
+    - wandb
+    - wasabi
+    - wcwidth
+    - weasel
+    - zstandard
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, pae/algorithms/__init__.py,
+    pae/algorithms/base/__init__.py, pae/algorithms/base/base_trainer.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/PAE/blob/main/README.md
+  path: README.md
+  blob_sha: 5df7c5e34c07bab4ee06a2486e52e89e5448210c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1fd16cc8c0b264d78434cab6698dc35dfce0df1b
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: fa360ea7f5a8c66b71a276ce118600adfd35aab9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 210815
+    Shell: 2055
+- type: Git tree
+  status: captured
+  sha: 4557a17e3f40ac321955a0e4c7b84893470ba1c7
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: pae/algorithms/__init__.py
+  blob_sha: a869190d919a0ea86b1f64f1d213911301173ee9
+  retrieved: true
+- type: source_file
+  path: pae/algorithms/base/__init__.py
+  blob_sha: 5a05135931a080b4f2c5cad8ffde71db5c5b3b00
+  retrieved: true
+- type: source_file
+  path: pae/algorithms/base/base_trainer.py
+  blob_sha: b1ec5e638b37b930c3513a2a6b63d61b91e48ea5
+  retrieved: true

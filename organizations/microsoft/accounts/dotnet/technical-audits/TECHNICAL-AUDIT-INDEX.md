@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-03T14:48:19+00:00
+Updated: 2026-12-04T13:05:52+00:00
 
 ## Status counts
 
-- evidence_only: 62
+- evidence_only: 69
 
 ## Repository dossiers
 
@@ -27,13 +27,20 @@ Updated: 2026-12-03T14:48:19+00:00
 | arcade-extensions-159877173 | evidence_only | [arcade-extensions-159877173.md](arcade-extensions-159877173.md) | [arcade-extensions-159877173.yaml](arcade-extensions-159877173.yaml) |
 | arcade-pool-provider-179324820 | evidence_only | [arcade-pool-provider-179324820.md](arcade-pool-provider-179324820.md) | [arcade-pool-provider-179324820.yaml](arcade-pool-provider-179324820.yaml) |
 | arcade-services-156456274 | evidence_only | [arcade-services-156456274.md](arcade-services-156456274.md) | [arcade-services-156456274.yaml](arcade-services-156456274.yaml) |
+| arcade-skills-1178266404 | evidence_only | [arcade-skills-1178266404.md](arcade-skills-1178266404.md) | [arcade-skills-1178266404.yaml](arcade-skills-1178266404.yaml) |
+| arcade-validation-160234159 | evidence_only | [arcade-validation-160234159.md](arcade-validation-160234159.md) | [arcade-validation-160234159.yaml](arcade-validation-160234159.yaml) |
+| aspnet-api-versioning-64226740 | evidence_only | [aspnet-api-versioning-64226740.md](aspnet-api-versioning-64226740.md) | [aspnet-api-versioning-64226740.yaml](aspnet-api-versioning-64226740.yaml) |
 | aspnetapidocs-44024822 | evidence_only | [aspnetapidocs-44024822.md](aspnetapidocs-44024822.md) | [aspnetapidocs-44024822.yaml](aspnetapidocs-44024822.yaml) |
+| aspnetcore-17620347 | evidence_only | [aspnetcore-17620347.md](aspnetcore-17620347.md) | [aspnetcore-17620347.yaml](aspnetcore-17620347.yaml) |
 | aspnetcore-docs-28239455 | evidence_only | [aspnetcore-docs-28239455.md](aspnetcore-docs-28239455.md) | [aspnetcore-docs-28239455.yaml](aspnetcore-docs-28239455.yaml) |
 | aspnetcore-docs-automation-1380224983 | evidence_only | [aspnetcore-docs-automation-1380224983.md](aspnetcore-docs-automation-1380224983.md) | [aspnetcore-docs-automation-1380224983.yaml](aspnetcore-docs-automation-1380224983.yaml) |
 | aspnetcore-docs-samples-455380389 | evidence_only | [aspnetcore-docs-samples-455380389.md](aspnetcore-docs-samples-455380389.md) | [aspnetcore-docs-samples-455380389.yaml](aspnetcore-docs-samples-455380389.yaml) |
 | aspnetdocs-155624003 | evidence_only | [aspnetdocs-155624003.md](aspnetdocs-155624003.md) | [aspnetdocs-155624003.yaml](aspnetdocs-155624003.yaml) |
 | azcopynet-296705329 | evidence_only | [azcopynet-296705329.md](azcopynet-296705329.md) | [azcopynet-296705329.yaml](azcopynet-296705329.yaml) |
+| beginner-series-590589374 | evidence_only | [beginner-series-590589374.md](beginner-series-590589374.md) | [beginner-series-590589374.yaml](beginner-series-590589374.yaml) |
 | benchmarkdotnet-12191244 | evidence_only | [benchmarkdotnet-12191244.md](benchmarkdotnet-12191244.md) | [benchmarkdotnet-12191244.yaml](benchmarkdotnet-12191244.yaml) |
+| binaryen-620010463 | evidence_only | [binaryen-620010463.md](binaryen-620010463.md) | [binaryen-620010463.yaml](binaryen-620010463.yaml) |
+| blazor-116160755 | evidence_only | [blazor-116160755.md](blazor-116160755.md) | [blazor-116160755.yaml](blazor-116160755.yaml) |
 | buildperformancetestassets-140595884 | evidence_only | [buildperformancetestassets-140595884.md](buildperformancetestassets-140595884.md) | [buildperformancetestassets-140595884.yaml](buildperformancetestassets-140595884.yaml) |
 | clangsharp-30737688 | evidence_only | [clangsharp-30737688.md](clangsharp-30737688.md) | [clangsharp-30737688.yaml](clangsharp-30737688.yaml) |
 | clicommandlineparser-83599430 | evidence_only | [clicommandlineparser-83599430.md](clicommandlineparser-83599430.md) | [clicommandlineparser-83599430.yaml](clicommandlineparser-83599430.yaml) |

@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:04:57+00:00'
+evidence_fingerprint: a17c5d875369950663c7fbd52ef4afea0f67ffabf29adf14d66cc9bac28a6f90
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/blazor
+  repository_id: 116160755
+  url: https://github.com/dotnet/blazor
+  description: Blazor moved to https://github.com/dotnet/aspnetcore
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-23T15:13:56Z'
+  stars: 9240
+  readme_url: https://github.com/dotnet/blazor/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 26b771fa7356ef261547fe5e473f5967f74f5c58
+  manifest_paths: []
+  source_files_inspected:
+  - src/Microsoft.AspNetCore.Blazor.BuildTools/Cli/Commands/CheckNodeJsInstalledCommand.cs
+  - src/Microsoft.AspNetCore.Blazor.BuildTools/Cli/Commands/ILWipeCommand.cs
+  - src/Microsoft.AspNetCore.Blazor.BuildTools/Cli/Program.cs
+  - src/Microsoft.AspNetCore.Blazor.BuildTools/Core/ILWipe/AssemblyItem.cs
+  repository_tree:
+    status: captured
+    sha: 62fe614952dc61f5170d92d39f37b9c76b485dc9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The sources and issues for Blazor have moved to the ASP.NET Core repo.
+  why_used: Blazor moved to https://github.com/dotnet/aspnetcore
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - C#
+    - Shell
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.AspNetCore.Blazor.BuildTools/Cli/Commands/CheckNodeJsInstalledCommand.cs,
+    src/Microsoft.AspNetCore.Blazor.BuildTools/Cli/Commands/ILWipeCommand.cs, src/Microsoft.AspNetCore.Blazor.BuildTools/Cli/Program.cs,
+    src/Microsoft.AspNetCore.Blazor.BuildTools/Core/ILWipe/AssemblyItem.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/blazor/blob/master/README.md
+  path: README.md
+  blob_sha: 26b771fa7356ef261547fe5e473f5967f74f5c58
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 144497
+    C#: 120791
+    Shell: 81247
+    CMake: 9153
+    Batchfile: 634
+- type: Git tree
+  status: captured
+  sha: 62fe614952dc61f5170d92d39f37b9c76b485dc9
+  truncated: false
+- type: source_file
+  path: src/Microsoft.AspNetCore.Blazor.BuildTools/Cli/Commands/CheckNodeJsInstalledCommand.cs
+  blob_sha: 64247a901aefa5c1b43c2a44c263925747ca0011
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.AspNetCore.Blazor.BuildTools/Cli/Commands/ILWipeCommand.cs
+  blob_sha: e2eccef17dda50a045e8cbbe513492d6b7385219
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.AspNetCore.Blazor.BuildTools/Cli/Program.cs
+  blob_sha: 661701ac16d84d396ab34b74fea91827762804f3
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.AspNetCore.Blazor.BuildTools/Core/ILWipe/AssemblyItem.cs
+  blob_sha: ae58899aa1cfbd6d33bbd2b39b04f8c3d3edadf9
+  retrieved: true

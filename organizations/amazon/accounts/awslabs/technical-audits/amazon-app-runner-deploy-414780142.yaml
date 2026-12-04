@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:44:41+00:00'
+evidence_fingerprint: ec21a45a284d6f39c7ede70a5c3b233d4a69865654326e51a947295063b1b64f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-app-runner-deploy
+  repository_id: 414780142
+  url: https://github.com/awslabs/amazon-app-runner-deploy
+  description: Registers an AWS AppRunner Service and deploys the application using the source code of a given GitHub
+    repository. Supports both source code and Docker image based service
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-17T21:49:41Z'
+  stars: 60
+  readme_url: https://github.com/awslabs/amazon-app-runner-deploy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f528438a266d45870cddc75dd5f7a9eca78e4bee
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/action-configuration.test.ts
+  - src/action-configuration.ts
+  - src/action-helper-functions.ts
+  repository_tree:
+    status: captured
+    sha: 59091ce32e327c3459af4de895c7b0b6e05c7fbc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Registers an AWS App Runner Service and deploys the application using the source code of a given GitHub
+    repository. Supports both source code and Docker image based service.
+  why_used: Registers an AWS AppRunner Service and deploys the application using the source code of a given GitHub
+    repository. Supports both source code and Docker image based service
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@aws-sdk/client-apprunner'
+    - '@aws-sdk/node-http-handler'
+    - '@tsconfig/node16'
+    - '@types/jest'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - esbuild
+    - eslint
+    - jest
+    - ts-jest
+    - ts-node
+    - type-fest
+    - typescript
+    - yaml
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/action-configuration.test.ts,
+    src/action-configuration.ts, src/action-helper-functions.ts'
+  setup_and_usage:
+  - 'Usage: This github action supports two types of App Runner services: source code based and docker image based.'
+  - 'Usage: See action.yml for the full documentation for this action''s inputs and outputs.'
+  limitations:
+  - 'Security Disclosures: If you would like to report a potential security issue in this project, please do not
+    create a GitHub issue. Instead, please follow the instructions here or email AWS security directly.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-app-runner-deploy/blob/main/README.md
+  path: README.md
+  blob_sha: f528438a266d45870cddc75dd5f7a9eca78e4bee
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 454e5532323ab2a8bcf591555b390e752d115d3b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 66902
+    JavaScript: 292
+- type: Git tree
+  status: captured
+  sha: 59091ce32e327c3459af4de895c7b0b6e05c7fbc
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 12814c7d63321da9445e09c5b294fc9ea1a58205
+  retrieved: true
+- type: source_file
+  path: src/action-configuration.test.ts
+  blob_sha: 5e0d62416e324ed1047ff7b02e361c7fde6dc99d
+  retrieved: true
+- type: source_file
+  path: src/action-configuration.ts
+  blob_sha: 70bc418530808fffed1e0db80646405d583853fb
+  retrieved: true
+- type: source_file
+  path: src/action-helper-functions.ts
+  blob_sha: 586ce13b5b69346ae1d221d6a0b5d6a879911108
+  retrieved: true

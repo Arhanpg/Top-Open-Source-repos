@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:57:46+00:00'
+evidence_fingerprint: 5c56606eaa6edb720b33f589f4c79096d64dbfd2ed112d252c007973653e7809
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/legate-dataframe
+  repository_id: 892674972
+  url: https://github.com/rapidsai/legate-dataframe
+  description: Distributed cuDF on Legate
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-10T22:15:23Z'
+  stars: 3
+  readme_url: https://github.com/rapidsai/legate-dataframe/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 67540765d595bffa7e93dbb990b3fb7f0deee703
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - cpp/CMakeLists.txt
+  - docs/Makefile
+  - python/CMakeLists.txt
+  - python/pyproject.toml
+  source_files_inspected:
+  - cpp/include/legate_dataframe/core/column.hpp
+  - cpp/include/legate_dataframe/core/library.hpp
+  - cpp/include/legate_dataframe/core/null_mask.hpp
+  - cpp/include/legate_dataframe/core/ranges.hpp
+  repository_tree:
+    status: captured
+    sha: b41da2ccef14ca885c384e4b39d9b7802f018f7d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A prototype of a legate-enabled version of libcudf. This is **not** a drop-in replacement of Pandas,
+    instead it follows the more low-level API of libcudf.
+  why_used: Distributed cuDF on Legate
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cuda
+    - Cython
+    - Shell
+    - CMake
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cudf
+    - legate
+    - libarrow-acero
+    - numpy
+    - pylibcudf
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp/include/legate_dataframe/core/column.hpp,
+    cpp/include/legate_dataframe/core/library.hpp, cpp/include/legate_dataframe/core/null_mask.hpp, cpp/include/legate_dataframe/core/ranges.hpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/legate-dataframe/blob/main/README.md
+  path: README.md
+  blob_sha: 67540765d595bffa7e93dbb990b3fb7f0deee703
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: cb8cc09c3c827e97112c2ba58b9ccb14b58640b3
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e715ddafd013f4788c0e6cce4cc5415328cc2cbc
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: 2e1441c9e536a727c4929dce3679c8478e2af2fa
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 39250bf43fae459f0cf4c1d990867f4037110064
+  retrieved: true
+- type: manifest
+  path: python/CMakeLists.txt
+  blob_sha: dfabdc728907a3d8d068222cdf949d759a5c08c2
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: b9a1cd67d73d495c0cca95623d7eddab53419a4a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 423010
+    Python: 301618
+    Cuda: 176608
+    Cython: 80818
+    Shell: 22841
+    CMake: 22155
+    Dockerfile: 1823
+- type: Git tree
+  status: captured
+  sha: b41da2ccef14ca885c384e4b39d9b7802f018f7d
+  truncated: false
+- type: source_file
+  path: cpp/include/legate_dataframe/core/column.hpp
+  blob_sha: 9b0e4a5b535ffde65d38eb15583ba93e9fdc96fc
+  retrieved: true
+- type: source_file
+  path: cpp/include/legate_dataframe/core/library.hpp
+  blob_sha: d1d06cc578a4a6348332f153e2e43689314a8535
+  retrieved: true
+- type: source_file
+  path: cpp/include/legate_dataframe/core/null_mask.hpp
+  blob_sha: 0926419e92fe923dc504317b96a17284ee1b9e54
+  retrieved: true
+- type: source_file
+  path: cpp/include/legate_dataframe/core/ranges.hpp
+  blob_sha: f8a1409ab4733b1a21cab2c3044276b5c2df6aa9
+  retrieved: true

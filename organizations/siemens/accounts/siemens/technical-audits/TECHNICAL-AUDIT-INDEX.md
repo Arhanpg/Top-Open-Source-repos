@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-03T14:48:18+00:00
+Updated: 2026-12-04T13:05:47+00:00
 
 ## Status counts
 
-- evidence_only: 58
+- evidence_only: 64
 - manual_reviewed: 2
 
 ## Repository dossiers
@@ -53,6 +53,12 @@ Updated: 2026-12-03T14:48:18+00:00
 | developer-portal-partners-938772946 | evidence_only | [developer-portal-partners-938772946.md](developer-portal-partners-938772946.md) | [developer-portal-partners-938772946.yaml](developer-portal-partners-938772946.yaml) |
 | django-dingos-14419277 | evidence_only | [django-dingos-14419277.md](django-dingos-14419277.md) | [django-dingos-14419277.yaml](django-dingos-14419277.yaml) |
 | django-dingos-authoring-20918794 | evidence_only | [django-dingos-authoring-20918794.md](django-dingos-authoring-20918794.md) | [django-dingos-authoring-20918794.yaml](django-dingos-authoring-20918794.yaml) |
+| django-mantis-actionables-33232595 | evidence_only | [django-mantis-actionables-33232595.md](django-mantis-actionables-33232595.md) | [django-mantis-actionables-33232595.yaml](django-mantis-actionables-33232595.yaml) |
+| django-mantis-authoring-20918828 | evidence_only | [django-mantis-authoring-20918828.md](django-mantis-authoring-20918828.md) | [django-mantis-authoring-20918828.yaml](django-mantis-authoring-20918828.yaml) |
+| django-mantis-core-14894663 | evidence_only | [django-mantis-core-14894663.md](django-mantis-core-14894663.md) | [django-mantis-core-14894663.yaml](django-mantis-core-14894663.yaml) |
+| django-mantis-iodef-importer-14894684 | evidence_only | [django-mantis-iodef-importer-14894684.md](django-mantis-iodef-importer-14894684.md) | [django-mantis-iodef-importer-14894684.yaml](django-mantis-iodef-importer-14894684.yaml) |
+| django-mantis-openioc-importer-14419361 | evidence_only | [django-mantis-openioc-importer-14419361.md](django-mantis-openioc-importer-14419361.md) | [django-mantis-openioc-importer-14419361.yaml](django-mantis-openioc-importer-14419361.yaml) |
+| django-mantis-stix-importer-14419378 | evidence_only | [django-mantis-stix-importer-14419378.md](django-mantis-stix-importer-14419378.md) | [django-mantis-stix-importer-14419378.yaml](django-mantis-stix-importer-14419378.yaml) |
 | github-491935418 | evidence_only | [github-491935418.md](github-491935418.md) | [github-491935418.yaml](github-491935418.yaml) |
 | goscans-333107942 | evidence_only | [goscans-333107942.md](goscans-333107942.md) | [goscans-333107942.yaml](goscans-333107942.yaml) |
 | innersourcepatterns-951149338 | evidence_only | [innersourcepatterns-951149338.md](innersourcepatterns-951149338.md) | [innersourcepatterns-951149338.yaml](innersourcepatterns-951149338.yaml) |

@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:57:38+00:00'
+evidence_fingerprint: da61f0088899c98a2d3299242f9f073d933fc085cee60ea6de81c0ff9af03f92
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/JAX-Toolbox
+  repository_id: 601182235
+  url: https://github.com/NVIDIA/JAX-Toolbox
+  description: JAX-Toolbox
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-29T08:49:25Z'
+  stars: 441
+  readme_url: https://github.com/NVIDIA/JAX-Toolbox/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2a4d3aaa193a82d6fbe4e7a7a823469b0c9c6be7
+  manifest_paths:
+  - Makefile
+  - package.json
+  - jax-inference-offloading/pyproject.toml
+  - jax-inference-offloading/setup.py
+  - .github/triage/pyproject.toml
+  - .github/container/nsys_jax/pyproject.toml
+  source_files_inspected:
+  - .github/triage/jax_toolbox_triage/main.py
+  - .github/actions/eks-jobset/read-pod-exit-code.sh
+  - .github/actions/with-post-step/main.js
+  - .github/container/alphafold_files/af3_inference_benchmark.py
+  repository_tree:
+    status: captured
+    sha: 4247b704e1a133300aeb0095a26b92c68063533e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: JAX Toolbox ===========================
+  why_used: JAX-Toolbox
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - cloudpickle
+    - cuda-python
+    - cupy-cuda13x
+    - fern-api
+    - flax
+    - grpcio
+    - ipython
+    - jax
+    - jaxtyping
+    - numpy
+    - packaging
+    - pandas
+    - prettytable
+    - protobuf
+    - psutil
+    - pyarrow
+    - requests
+    - uncertainties
+    - vllm
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/triage/jax_toolbox_triage/main.py,
+    .github/actions/eks-jobset/read-pod-exit-code.sh, .github/actions/with-post-step/main.js, .github/container/alphafold_files/af3_inference_benchmark.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/JAX-Toolbox/blob/main/README.md
+  path: README.md
+  blob_sha: 2a4d3aaa193a82d6fbe4e7a7a823469b0c9c6be7
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e32a86e75db646a958953d1807001e7703f55f3d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 65a9a0395aeb337208573593d6829eeb8d1d4cc9
+  retrieved: true
+- type: manifest
+  path: jax-inference-offloading/pyproject.toml
+  blob_sha: 3419d83cf693ede885b1ccd716e650bff7ab3165
+  retrieved: true
+- type: manifest
+  path: jax-inference-offloading/setup.py
+  blob_sha: c7f68af68653c5d163986dccf43e32e797ccadd3
+  retrieved: true
+- type: manifest
+  path: .github/triage/pyproject.toml
+  blob_sha: 292968b336ef775cbc9f86bbc89832fe69dfbc38
+  retrieved: true
+- type: manifest
+  path: .github/container/nsys_jax/pyproject.toml
+  blob_sha: b7b5645aac11d111f7796c761ea591b06a87a7ff
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 319670
+    Jupyter Notebook: 70055
+    Shell: 34035
+    Dockerfile: 3596
+    Makefile: 490
+- type: Git tree
+  status: captured
+  sha: 4247b704e1a133300aeb0095a26b92c68063533e
+  truncated: false
+- type: source_file
+  path: .github/triage/jax_toolbox_triage/main.py
+  blob_sha: 2720afdf18bad7f69cf97b870b0a1f069d1e5e39
+  retrieved: true
+- type: source_file
+  path: .github/actions/eks-jobset/read-pod-exit-code.sh
+  blob_sha: f9a4918a5dd8f458b584dcb73be618147657b86f
+  retrieved: true
+- type: source_file
+  path: .github/actions/with-post-step/main.js
+  blob_sha: 47a817cbcc742e4a4dc03cac1714b87a8aa6cfc0
+  retrieved: true
+- type: source_file
+  path: .github/container/alphafold_files/af3_inference_benchmark.py
+  blob_sha: 12978650559a8e341cd1c39a381b9466e054a2d4
+  retrieved: true

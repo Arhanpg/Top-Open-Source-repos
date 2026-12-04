@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:00:17+00:00'
+evidence_fingerprint: 5228ca7ac5a5e8d7164c619424c20f85c823437526b64187d28ebec6c2cc61fa
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-import
+  repository_id: 385289969
+  url: https://github.com/cdklabs/cdk-import
+  description: Generates CDK level 1 constructs for public CloudFormation Registry types and modules
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T22:06:09Z'
+  stars: 57
+  readme_url: https://github.com/cdklabs/cdk-import/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 78b53a40502b4df6dd1369c0d72caceda7ad60f8
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/aws.ts
+  - src/cfn-registry.ts
+  - src/cfn-resource-generator.ts
+  repository_tree:
+    status: captured
+    sha: 6f88e7fa0c98131c0150d0017d5373b2a3698df7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Generates CDK constructs from external sources such as public CloudFormation Registry types and modules
+    (L1s) as well as AWS Service Catalog product versions.
+  why_used: Generates CDK level 1 constructs for public CloudFormation Registry types and modules
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/minimist'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - aws-sdk
+    - case
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-srcmak
+    - json2jsii
+    - minimist
+    - minimist-subcommand
+    - projen
+    - proxy-agent
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/aws.ts,
+    src/cfn-registry.ts, src/cfn-resource-generator.ts'
+  setup_and_usage:
+  - 'Installation: npm install -g cdk-import'
+  - 'Usage: There are currently two sources that resources can be generated from. The subcommand'
+  - 'Usage: cfn is used to import from CloudFormation Registry,'
+  - 'Usage: sc is used to import AWS Service Catalog products.'
+  - 'Usage: There are shared general options for output directories and target language.'
+  - 'Usage: You will need AWS_REGION variable configured in your environment.'
+  - 'Usage: cdk-import SUBCOMMAND (cfn or sc) [parameters]'
+  - 'Usage: -l, --language Output programming language [string]'
+  limitations:
+  - 'Security: See CONTRIBUTING for more'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-import/blob/main/README.md
+  path: README.md
+  blob_sha: 78b53a40502b4df6dd1369c0d72caceda7ad60f8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 9e2761c25c67bbd8fc9f50d8a82ea330de213a55
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 76480
+- type: Git tree
+  status: captured
+  sha: 6f88e7fa0c98131c0150d0017d5373b2a3698df7
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: e96db969aa35480c2274165796361f83af449fb5
+  retrieved: true
+- type: source_file
+  path: src/aws.ts
+  blob_sha: 685a75d037234b522d4916fce2e87b7845ce2b14
+  retrieved: true
+- type: source_file
+  path: src/cfn-registry.ts
+  blob_sha: 00a18a64a9ae6ae5facbe20af95b724b304c3511
+  retrieved: true
+- type: source_file
+  path: src/cfn-resource-generator.ts
+  blob_sha: e58801e3a461e7558f12f53362ef59e949c1e719
+  retrieved: true

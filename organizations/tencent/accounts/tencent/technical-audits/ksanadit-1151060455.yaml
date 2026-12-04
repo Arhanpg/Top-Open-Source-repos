@@ -1,0 +1,161 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:02:25+00:00'
+evidence_fingerprint: 02b963c6365a64ea9fedec111cc398fbfa455a6972260d98f0bd7d951a83ee6d
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/KsanaDiT
+  repository_id: 1151060455
+  url: https://github.com/Tencent/KsanaDiT
+  description: 'KsanaDiT: High-Performance DiT (Diffusion Transformer) Inference Framework for Video & Image Generation'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-13T10:08:09Z'
+  stars: 64
+  readme_url: https://github.com/Tencent/KsanaDiT/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b5f533f22075ac8d549cbd797270b383a9e310b1
+  manifest_paths:
+  - pyproject.toml
+  - docker/ascend/Dockerfile
+  - docker/nvidia/Dockerfile
+  source_files_inspected:
+  - kdit/nodes/core/__init__.py
+  - kdit/nodes/core/base_node.py
+  - kdit/nodes/core/device_info.py
+  - kdit/nodes/core/node_context.py
+  repository_tree:
+    status: captured
+    sha: eac600218b2a0f5fdf16d4fefb6b0971c7cb53a7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**High-Performance DiT (Diffusion Transformer) Inference Framework for Video & Image Generation**'
+  why_used: 'KsanaDiT: High-Performance DiT (Diffusion Transformer) Inference Framework for Video & Image Generation'
+  core_features:
+  - name: '🚀 **High-Performance Inference**: FP8 quantization, QKV Fuse, Torch Compile, and various attention optimizations'
+    description: '🚀 **High-Performance Inference**: FP8 quantization, QKV Fuse, Torch Compile, and various attention
+      optimizations'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '🎯 **Multiple Attention Backends**: SLA Attention, Flash Attention, Sage Attention, Radial Sage Attention,
+      Torch SDPA'
+    description: '🎯 **Multiple Attention Backends**: SLA Attention, Flash Attention, Sage Attention, Radial Sage
+      Attention, Torch SDPA'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '🎬 **Multi-Modal Generation**: Text-to-Video (T2V), Image-to-Video (I2V), Video Controllable Editing (Vace),
+      Text-to-Image (T2I)'
+    description: '🎬 **Multi-Modal Generation**: Text-to-Video (T2V), Image-to-Video (I2V), Video Controllable Editing
+      (Vace), Text-to-Image (T2I)'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '💾 **Smart Caching**: Built-in caching strategies (DBCache, EasyCache, MagCache, TeaCache, CustomStepCache,
+      HybridCache)'
+    description: '💾 **Smart Caching**: Built-in caching strategies (DBCache, EasyCache, MagCache, TeaCache, CustomStepCache,
+      HybridCache)'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '🔧 **Flexible Configuration**: LoRA support, multiple samplers (Euler, UniPC, DPM++), custom sigma scheduling'
+    description: '🔧 **Flexible Configuration**: LoRA support, multiple samplers (Euler, UniPC, DPM++), custom sigma
+      scheduling'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '🌐 **Distributed Support**: Single-GPU, multi-GPU (torchrun), Ray distributed inference, Model Pool management'
+    description: '🌐 **Distributed Support**: Single-GPU, multi-GPU (torchrun), Ray distributed inference, Model
+      Pool management'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '🔌 **ComfyUI Integration**: ComfyUI node support (standalone submodule) for visual workflow design'
+    description: '🔌 **ComfyUI Integration**: ComfyUI node support (standalone submodule) for visual workflow design'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '🖥️ **Multi-Platform Support**: GPU, NPU, XPU (WIP)'
+    description: '🖥️ **Multi-Platform Support**: GPU, NPU, XPU (WIP)'
+    evidence:
+    - README.md#✨ Key Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - dataclasses
+    - diffusers
+    - einops
+    - gguf
+    - imageio
+    - imageio-ffmpeg
+    - numpy
+    - omegaconf
+    - peft
+    - pyinstrument
+    - strenum
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: kdit/nodes/core/__init__.py,
+    kdit/nodes/core/base_node.py, kdit/nodes/core/device_info.py, kdit/nodes/core/node_context.py'
+  setup_and_usage:
+  - 'Run the installation script (automatically handles all dependencies): bash scripts/install_public.sh'
+  - 'Run the installation script (automatically handles all dependencies): The installation script will automatically
+    detect your hardware environment and install the appropriate dependencies.'
+  - '🚀 Quick Start: For detailed code examples, refer to examples.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/KsanaDiT/blob/main/README.md
+  path: README.md
+  blob_sha: b5f533f22075ac8d549cbd797270b383a9e310b1
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: c2be3f66c0071b3731f5a343fbd5b45170c36f5c
+  retrieved: true
+- type: manifest
+  path: docker/ascend/Dockerfile
+  blob_sha: 706449103aa3f0c4e729fb8f5a46814ba84bd769
+  retrieved: true
+- type: manifest
+  path: docker/nvidia/Dockerfile
+  blob_sha: 706449103aa3f0c4e729fb8f5a46814ba84bd769
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1557582
+    Shell: 27603
+    Dockerfile: 12
+- type: Git tree
+  status: captured
+  sha: eac600218b2a0f5fdf16d4fefb6b0971c7cb53a7
+  truncated: false
+- type: source_file
+  path: kdit/nodes/core/__init__.py
+  blob_sha: 7f261a87d2b61522989bd91beaff97ef1c9cdc21
+  retrieved: true
+- type: source_file
+  path: kdit/nodes/core/base_node.py
+  blob_sha: 7787638e03e73fd19b944235cad489a273cb3b15
+  retrieved: true
+- type: source_file
+  path: kdit/nodes/core/device_info.py
+  blob_sha: 9ee06d1028c3c956fb4e97806a859436f707740f
+  retrieved: true
+- type: source_file
+  path: kdit/nodes/core/node_context.py
+  blob_sha: e6f35147e42d460085ac412ead9bfc1c47180f61
+  retrieved: true

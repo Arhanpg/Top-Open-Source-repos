@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:45:23+00:00'
+evidence_fingerprint: cf385150f12d910b174fd52c40897ea3ad74ff538fd748ed3906335084988b27
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleTest
+  repository_id: 383138186
+  url: https://github.com/PaddlePaddle/PaddleTest
+  description: PaddlePaddle TestSuite
+  default_branch: develop
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-20T11:40:08Z'
+  stars: 47
+  readme_url: https://github.com/PaddlePaddle/PaddleTest/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: a3e1ec396cff621bdf5fc102d38340cd8d1aa4d7
+  manifest_paths:
+  - publish_scripts/requirements.txt
+  - distributed/StrategyTest/requirements.txt
+  - inference/python_api_test/requirements.txt
+  - inference/serving_api_test/requirements.txt
+  - models/AutomaticTestSystem/requirements.txt
+  - models/PaddleClas_restruct/requirements.txt
+  source_files_inspected:
+  - framework/fdtest/core/__init__.py
+  - framework/fdtest/core/logger.py
+  - framework/fdtest/core/request_template.py
+  - framework/fdtest/core/test_compare_top_logprobs.py
+  repository_tree:
+    status: captured
+    sha: 7bd4df8cfe348a1ee7efb273f9263966fcc0b937
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: . -------------------------------------> 项目根目录 ├── README.md │ ├── distributed/ ------------------------->
+    分布式测试case │ ├── framework/ -------------------------> 主框架Paddle测试case │ ├── inference/ ------------------------->
+    预测相关测试case │ ├── lite/ -------------------------> Lite相关测试case │ └── models/ -------------------------> 模型相关的测试case
+  why_used: PaddlePaddle TestSuite
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Batchfile
+    - C++
+    frameworks_and_libraries: []
+    dependencies:
+    - allure-pytest
+    - bce-python-sdk
+    - chardet
+    - dataclasses
+    - future
+    - h5py
+    - matplotlib
+    - opencv-python
+    - psutil
+    - pycryptodome
+    - pynvml
+    - pytest
+    - pytest-assume
+    - pytest-html
+    - pytest-repeat
+    - pytest-rerunfailures
+    - pytest-timeout
+    - pyyaml
+    - requests
+    - sentencepiece
+    - wget
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: framework/fdtest/core/__init__.py,
+    framework/fdtest/core/logger.py, framework/fdtest/core/request_template.py, framework/fdtest/core/test_compare_top_logprobs.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleTest/blob/develop/README.md
+  path: README.md
+  blob_sha: a3e1ec396cff621bdf5fc102d38340cd8d1aa4d7
+  retrieved: true
+- type: manifest
+  path: publish_scripts/requirements.txt
+  blob_sha: 5df78d8c14e3a5b1f87413255c3b529b1a888b8b
+  retrieved: true
+- type: manifest
+  path: distributed/StrategyTest/requirements.txt
+  blob_sha: 489f2242ba82ea99327903df30929ae256fbf369
+  retrieved: true
+- type: manifest
+  path: inference/python_api_test/requirements.txt
+  blob_sha: 6cd96bf5dc68e8057afb6c6a9a9f8e5f342fa112
+  retrieved: true
+- type: manifest
+  path: inference/serving_api_test/requirements.txt
+  blob_sha: 0eb503efe9305779e8557dc3eda1d498fb55f714
+  retrieved: true
+- type: manifest
+  path: models/AutomaticTestSystem/requirements.txt
+  blob_sha: a831774bbec572370c317c3f296bfa6bd8ba384c
+  retrieved: true
+- type: manifest
+  path: models/PaddleClas_restruct/requirements.txt
+  blob_sha: 74180cc29e68ecb3d5a948464a9822257dd5725f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 200792101
+    Shell: 2873670
+    Batchfile: 382935
+    C++: 13424
+- type: Git tree
+  status: captured
+  sha: 7bd4df8cfe348a1ee7efb273f9263966fcc0b937
+  truncated: false
+- type: source_file
+  path: framework/fdtest/core/__init__.py
+  blob_sha: 1dc3d96ccd560bf9c09b09a94883d9440f34a95a
+  retrieved: true
+- type: source_file
+  path: framework/fdtest/core/logger.py
+  blob_sha: 8cedd2e61c3fe889aaf58874449e613f9a7b14df
+  retrieved: true
+- type: source_file
+  path: framework/fdtest/core/request_template.py
+  blob_sha: 249776610289d21054e8da8491e9fc372927947a
+  retrieved: true
+- type: source_file
+  path: framework/fdtest/core/test_compare_top_logprobs.py
+  blob_sha: 34c4cc09ae0902963b52e42228cedd468263b5b9
+  retrieved: true

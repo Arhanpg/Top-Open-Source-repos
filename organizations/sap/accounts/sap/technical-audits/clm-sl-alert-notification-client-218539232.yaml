@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:54:09+00:00'
+evidence_fingerprint: 956dfae51343ea30b696765b5de07326b6986c9d2a13e900d3f43ddf95678a5a
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/clm-sl-alert-notification-client
+  repository_id: 218539232
+  url: https://github.com/SAP/clm-sl-alert-notification-client
+  description: Extend your application with reliable real-time events. Be the first who detects any issues with
+    your solution.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T12:35:10Z'
+  stars: 15
+  readme_url: https://github.com/SAP/clm-sl-alert-notification-client/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 40a09b1e25e56eead19afa6177a7798b500a603d
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/sap/cloud/alert/notification/client/builder/ActionBuilder.java
+  - src/main/java/com/sap/cloud/alert/notification/client/builder/AffectedCustomerResourceBuilder.java
+  - src/main/java/com/sap/cloud/alert/notification/client/builder/AlertNotificationAsyncClientBuilder.java
+  - src/main/java/com/sap/cloud/alert/notification/client/builder/AlertNotificationClientBuilder.java
+  repository_tree:
+    status: captured
+    sha: 15d13e726132c8a9046c0c57c3b79f108b3035b2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '>*Java-based client library to support the usage of Alert Notification service*'
+  why_used: Extend your application with reliable real-time events. Be the first who detects any issues with your
+    solution.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - bc-fips
+    - bcpkix-fips
+    - central-publishing-maven-plugin
+    - clm-sl-alert-notification-client
+    - commons-codec
+    - commons-collections4
+    - commons-io
+    - dependency-check-maven
+    - httpclient
+    - jackson-databind
+    - java-cfenv
+    - junit-jupiter-engine
+    - junit-jupiter-params
+    - lombok
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - mockito-core
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/sap/cloud/alert/notification/client/builder/ActionBuilder.java,
+    src/main/java/com/sap/cloud/alert/notification/client/builder/AffectedCustomerResourceBuilder.java, src/main/java/com/sap/cloud/alert/notification/client/builder/AlertNotificationAsyncClientBuilder.java,
+    src/main/java/com/sap/cloud/alert/notification/client/builder/AlertNotificationClientBuilder.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/clm-sl-alert-notification-client/blob/master/README.md
+  path: README.md
+  blob_sha: 40a09b1e25e56eead19afa6177a7798b500a603d
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: abb0087421bd78581a6401939bbde0f4f3f7b86a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 537879
+- type: Git tree
+  status: captured
+  sha: 15d13e726132c8a9046c0c57c3b79f108b3035b2
+  truncated: false
+- type: source_file
+  path: src/main/java/com/sap/cloud/alert/notification/client/builder/ActionBuilder.java
+  blob_sha: 50c866d59bdfc90507c22777e4792da23daa33f2
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/sap/cloud/alert/notification/client/builder/AffectedCustomerResourceBuilder.java
+  blob_sha: 2f63a9b9681fa47892328da95c62eb8ec1333e13
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/sap/cloud/alert/notification/client/builder/AlertNotificationAsyncClientBuilder.java
+  blob_sha: d105b54f773e73e3bedf1d2d0404b734725984ec
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/sap/cloud/alert/notification/client/builder/AlertNotificationClientBuilder.java
+  blob_sha: 8e8dc08572b0f77698a44e0bdb8267e584101e24
+  retrieved: true

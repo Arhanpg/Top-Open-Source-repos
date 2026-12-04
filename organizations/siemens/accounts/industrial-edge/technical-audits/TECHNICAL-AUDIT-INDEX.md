@@ -1,10 +1,10 @@
 # Technical audits — industrial-edge
 
-Updated: 2026-12-03T14:48:18+00:00
+Updated: 2026-12-04T13:05:48+00:00
 
 ## Status counts
 
-- evidence_only: 67
+- evidence_only: 73
 
 ## Repository dossiers
 
@@ -74,6 +74,12 @@ Updated: 2026-12-03T14:48:18+00:00
 | pingpong-python-327304679 | evidence_only | [pingpong-python-327304679.md](pingpong-python-327304679.md) | [pingpong-python-327304679.yaml](pingpong-python-327304679.yaml) |
 | pn-io-connectivity-with-bosch-mlc-984732762 | evidence_only | [pn-io-connectivity-with-bosch-mlc-984732762.md](pn-io-connectivity-with-bosch-mlc-984732762.md) | [pn-io-connectivity-with-bosch-mlc-984732762.yaml](pn-io-connectivity-with-bosch-mlc-984732762.yaml) |
 | profibus-to-edge-connection-getting-started-599080716 | evidence_only | [profibus-to-edge-connection-getting-started-599080716.md](profibus-to-edge-connection-getting-started-599080716.md) | [profibus-to-edge-connection-getting-started-599080716.yaml](profibus-to-edge-connection-getting-started-599080716.yaml) |
+| profinet-io-connector-getting-started-364154558 | evidence_only | [profinet-io-connector-getting-started-364154558.md](profinet-io-connector-getting-started-364154558.md) | [profinet-io-connector-getting-started-364154558.yaml](profinet-io-connector-getting-started-364154558.yaml) |
+| redundancy-with-opcenter-and-iih-819795861 | evidence_only | [redundancy-with-opcenter-and-iih-819795861.md](redundancy-with-opcenter-and-iih-819795861.md) | [redundancy-with-opcenter-and-iih-819795861.yaml](redundancy-with-opcenter-and-iih-819795861.yaml) |
+| reference-architecture-for-industrial-ai-on-azure-872825209 | evidence_only | [reference-architecture-for-industrial-ai-on-azure-872825209.md](reference-architecture-for-industrial-ai-on-azure-872825209.md) | [reference-architecture-for-industrial-ai-on-azure-872825209.yaml](reference-architecture-for-industrial-ai-on-azure-872825209.yaml) |
+| rest-api-mass-device-onboarding-472807525 | evidence_only | [rest-api-mass-device-onboarding-472807525.md](rest-api-mass-device-onboarding-472807525.md) | [rest-api-mass-device-onboarding-472807525.yaml](rest-api-mass-device-onboarding-472807525.yaml) |
+| s7-1500v-crb-metrics-visualizer-1153425103 | evidence_only | [s7-1500v-crb-metrics-visualizer-1153425103.md](s7-1500v-crb-metrics-visualizer-1153425103.md) | [s7-1500v-crb-metrics-visualizer-1153425103.yaml](s7-1500v-crb-metrics-visualizer-1153425103.yaml) |
 | s7-1500v-getting-started-900761338 | evidence_only | [s7-1500v-getting-started-900761338.md](s7-1500v-getting-started-900761338.md) | [s7-1500v-getting-started-900761338.yaml](s7-1500v-getting-started-900761338.yaml) |
 | s7-connector-data-handling-getting-started-365960789 | evidence_only | [s7-connector-data-handling-getting-started-365960789.md](s7-connector-data-handling-getting-started-365960789.md) | [s7-connector-data-handling-getting-started-365960789.yaml](s7-connector-data-handling-getting-started-365960789.yaml) |
+| secure-storage-566231238 | evidence_only | [secure-storage-566231238.md](secure-storage-566231238.md) | [secure-storage-566231238.yaml](secure-storage-566231238.yaml) |
 | shopfloor-to-cloud-connectivity-408732160 | evidence_only | [shopfloor-to-cloud-connectivity-408732160.md](shopfloor-to-cloud-connectivity-408732160.md) | [shopfloor-to-cloud-connectivity-408732160.yaml](shopfloor-to-cloud-connectivity-408732160.yaml) |

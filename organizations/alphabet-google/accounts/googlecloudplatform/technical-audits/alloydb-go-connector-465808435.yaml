@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:47:13+00:00'
+evidence_fingerprint: bc4a7dda5ff9a6b8fe9f581dd15422e7ccb019edb974564f887e306edc6e0a5b
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/alloydb-go-connector
+  repository_id: 465808435
+  url: https://github.com/GoogleCloudPlatform/alloydb-go-connector
+  description: A Go library for connecting securely to your AlloyDB instances
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T18:51:02Z'
+  stars: 71
+  readme_url: https://github.com/GoogleCloudPlatform/alloydb-go-connector/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 568e3628958cd6f42e274ec3331853a14aad1472
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - credentials_test.go
+  - database_sql_public_ip_test.go
+  - database_sql_test.go
+  - debug/debug.go
+  repository_tree:
+    status: captured
+    sha: f54b2cd1aa4e2710847d44d7e516f6f4530a4d8c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[ci-badge]: https://github.com/GoogleCloudPlatform/alloydb-go-connector/actions/workflows/tests.yaml/badge.svg?event=push
+    [ci-build]: https://github.com/GoogleCloudPlatform/alloydb-go-connector/actions/workflows/tests.yaml?query=event%3Apush+branch%3Amain
+    [pkg-badge]: https://pkg.go.dev/badge/cloud.google.com/go/alloydbconn.svg [pkg-docs]: https://pkg.go.dev/cloud.google.com/go/alloydbconn'
+  why_used: A Go library for connecting securely to your AlloyDB instances
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go
+    - cloud.google.com/go/alloydb
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/longrunning
+    - cloud.google.com/go/monitoring
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping
+    - github.com/cespare/xxhash/v2
+    - github.com/felixge/httpsnoop
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/golang/groupcache
+    - github.com/google/go-cmp
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/jackc/pgpassfile
+    - github.com/jackc/pgservicefile
+    - github.com/jackc/pgx/v5
+    - github.com/jackc/puddle/v2
+    - go.opencensus.io
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/sdk/metric
+    - go.opentelemetry.io/otel/trace
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: credentials_test.go,
+    database_sql_public_ip_test.go, database_sql_test.go, debug/debug.go'
+  setup_and_usage:
+  - 'Quick Start: go get cloud.google.com/go/alloydbconn'
+  - 'Quick Start: Connect using the standard database/sql package:'
+  - 'Quick Start: "cloud.google.com/go/alloydbconn/driver/postgres"'
+  - 'Quick Start: // Register the AlloyDB driver with the name "alloydb"'
+  - 'Quick Start: // Uses Private IP by default. See Network Options below for details.'
+  - 'Quick Start: cleanup, err := postgres.RegisterDriver("alloydb")'
+  - 'Quick Start: // Instance URI format:'
+  - 'Quick Start: // projects/PROJECT/locations/REGION/clusters/CLUSTER/instances/INSTANCE'
+  limitations:
+  - 'Support Policy: This project follows semantic versioning. We release a new'
+  - 'Support Policy: version monthly with features, bug fixes, and security updates. If no new'
+  - 'Support Policy: features are added, we still release a PATCH version with updated dependencies.'
+  - 'Support Policy: We recommend always using the latest version.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/alloydb-go-connector/blob/main/README.md
+  path: README.md
+  blob_sha: 568e3628958cd6f42e274ec3331853a14aad1472
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: ae346a5fc4448f65811bc4ac0ac7404e94bcf58e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 307489
+    Shell: 3264
+- type: Git tree
+  status: captured
+  sha: f54b2cd1aa4e2710847d44d7e516f6f4530a4d8c
+  truncated: false
+- type: source_file
+  path: credentials_test.go
+  blob_sha: c7764d70c9156a604f51d487d6db8af185f7c748
+  retrieved: true
+- type: source_file
+  path: database_sql_public_ip_test.go
+  blob_sha: 34f2fb57fdb3e515f2f6e9a5acfa572603beebf8
+  retrieved: true
+- type: source_file
+  path: database_sql_test.go
+  blob_sha: f215b7260f1352050f6d79c36ddb07e0463249b2
+  retrieved: true
+- type: source_file
+  path: debug/debug.go
+  blob_sha: 1cc1306526f2f7a76e9ffb6b9b5fbe4daf660f2e
+  retrieved: true

@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:52:33+00:00'
+evidence_fingerprint: 5cb25f6f670fd2915e0fd7e0d6a4cace2bcbc5c044370db1abd92b31f0756913
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-golden-signals-dashboard
+  repository_id: 673976062
+  url: https://github.com/cdklabs/cdk-golden-signals-dashboard
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-17T12:01:39Z'
+  stars: 12
+  readme_url: https://github.com/cdklabs/cdk-golden-signals-dashboard/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7f9f6afc8136ae513589d008545fe1d829e8193c
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/autoscaling.ts
+  - src/constants.ts
+  - src/dynamodb.ts
+  repository_tree:
+    status: captured
+    sha: 0c10659d20d316779a4f94e0b12d81f2adea9a45
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Create Amazon CloudWatch Dashboards for monitoring CloudWatch Metrics of AWS Resources partitioned in
+    golden signals. *Latency, Traffic, Errors, Saturation*
+  why_used: Create Amazon CloudWatch Dashboards for monitoring CloudWatch Metrics of AWS Resources partitioned in
+    golden signals. *Latency, Traffic, Errors, Saturation*
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - eslint-plugin-security
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - natural-compare-lite
+    - prettier
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/autoscaling.ts,
+    src/constants.ts, src/dynamodb.ts'
+  setup_and_usage:
+  - 'Usage: Including in a CDK application'
+  - 'Usage: import { App, StackProps } from ''aws-cdk-lib'';'
+  - 'Usage: import { GoldenSignalDashboard } from ''cdk-golden-signals-dashboard'';'
+  - 'Usage: class MyStack extends Stack {'
+  - 'Usage: constructor(scope: Construct, id: string, props: StackProps = {}) {'
+  - 'Usage: super(scope, id, props);'
+  - 'Usage: new GoldenSignalDashboard(this, ''dynamodbDashboard'', {'
+  - 'Usage: resourceType: ''AWS::DynamoDB::Table'','
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-golden-signals-dashboard/blob/main/README.md
+  path: README.md
+  blob_sha: 7f9f6afc8136ae513589d008545fe1d829e8193c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 962f9c679ee8b6fa426e691adb766989668bc794
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 105312
+- type: Git tree
+  status: captured
+  sha: 0c10659d20d316779a4f94e0b12d81f2adea9a45
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 6efa7ce58b4c884275d8e6537d3c3832066aa85c
+  retrieved: true
+- type: source_file
+  path: src/autoscaling.ts
+  blob_sha: 81943db1442bbc870e7e621f5b44fb929f141eec
+  retrieved: true
+- type: source_file
+  path: src/constants.ts
+  blob_sha: 3c9c53f894eb913a78202fa5b4b6ce1541a4852c
+  retrieved: true
+- type: source_file
+  path: src/dynamodb.ts
+  blob_sha: b6a1b7c4e29ddbc4971cfc9e183b5b6a442c1932
+  retrieved: true

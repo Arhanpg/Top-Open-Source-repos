@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:04:01+00:00'
+evidence_fingerprint: de9eea500dbd372c33a59ec1091ad855389d01ec01c855699887aa6c4c73e49c
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-cloudwatch-publisher
+  repository_id: 237330787
+  url: https://github.com/awslabs/amazon-cloudwatch-publisher
+  description: Push metrics and logs to CloudWatch from any system that can run Python
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-12T02:46:42Z'
+  stars: 30
+  readme_url: https://github.com/awslabs/amazon-cloudwatch-publisher/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6e66844c22e3d38b89eca4ce4185c6e87050de3a
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - infrastructure/app.py
+  - deploy-cognito.py
+  repository_tree:
+    status: captured
+    sha: 4809a1e7df4e715465e594c1cb870425a27a7527
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon CloudWatch provides a wealth of tools for monitoring resources and applications in real-time.
+    However, out-of-the-box support is limited to AWS-native resources (e.g. EC2 instances) or systems compatible
+    with the CloudWatch Agent.
+  why_used: Push metrics and logs to CloudWatch from any system that can run Python
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - psutil
+    - requests
+    - timeloop
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: infrastructure/app.py,
+    deploy-cognito.py'
+  setup_and_usage:
+  - 'Installation: The publisher uses a JSON file to provide configuration. The format of this file is based on
+    the'
+  - 'Installation: used by the default CloudWatch Agent, but it does not support all those options, and it adds
+    its'
+  - 'Installation: own unique configuration items. There are example config files in the configs folder of the repository.'
+  - 'Installation: The location of the config file can be provided to the script via command line parameter, or
+    if'
+  - 'Installation: omitted it is assumed to be at /opt/aws/amazon-cloudwatch-publisher/etc/amazon-cloudwatch-publisher.json'
+  - 'Installation: (again to mimic the behavior of the default agent).'
+  - 'Installation: The config file has three top level keys: agent, metrics, and logs.'
+  limitations:
+  - 'Limitations: * The system must have a tail command to follow logs; this tool is used since it cleanly'
+  - 'Limitations: handles edge cases like rotation and files that don''t exist yet when the scripts starts.'
+  - 'Limitations: * No two parsed logs can have the same base filename'
+  - 'Limitations: * The periodic push from each log file must satisfy the constraints of'
+  - 'Limitations: adjust logs_collection_interval accordingly'
+  - 'Limitations: * Hard cap of 50 streamed logs per publisher (matches default query limit for log streams;'
+  - 'Limitations: we could make multiple calls, but 50 seems like a reasonable maximum for a single instance)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-cloudwatch-publisher/blob/main/README.md
+  path: README.md
+  blob_sha: 6e66844c22e3d38b89eca4ce4185c6e87050de3a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 0700400e3ab53a82bd0a66b92e1cb5f7cc8ef03e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 30315
+    Shell: 4832
+- type: Git tree
+  status: captured
+  sha: 4809a1e7df4e715465e594c1cb870425a27a7527
+  truncated: false
+- type: source_file
+  path: infrastructure/app.py
+  blob_sha: 16aa9ed1379311ebb28af3bc45660b527c3eb5e4
+  retrieved: true
+- type: source_file
+  path: deploy-cognito.py
+  blob_sha: 0a9154bbfbb05564c95cc2176c684fc45bdc8c23
+  retrieved: true

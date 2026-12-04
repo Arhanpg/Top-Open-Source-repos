@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:47:05+00:00'
+evidence_fingerprint: 5aa92ea99d7997116e558dd70e9037f5d1d14af9fc4507b3f0cd6685969f2198
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/Stereoscopic-Video-Generation-via-Denoising-Frame-Matrix
+  repository_id: 982550949
+  url: https://github.com/google/Stereoscopic-Video-Generation-via-Denoising-Frame-Matrix
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-13T04:30:29Z'
+  stars: 11
+  readme_url: https://github.com/google/Stereoscopic-Video-Generation-via-Denoising-Frame-Matrix/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fa39927c66f61517c1d58fc0170f9474f58743ae
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - create_frame_matrix.py
+  - run.sh
+  - svg.py
+  repository_tree:
+    status: captured
+    sha: b432280a36254234b7e742bc0e7ee0769e803b9a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**SVG: 3D Stereoscopic Video Generation via Denoising Frame Matrix** [Peng Dai], [Feitong Tan*], [Qiangeng
+    Xu*], [David Futschik], [Ruofei Du], [Sean Fanello], [Xiaojuan Qi], [Yinda Zhang]'
+  why_used: '**SVG: 3D Stereoscopic Video Generation via Denoising Frame Matrix** [Peng Dai], [Feitong Tan*], [Qiangeng
+    Xu*], [David Futschik], [Ruofei Du], [Sean Fanello], [Xiaojuan Qi], [Yinda Zhang]'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - diffusers
+    - huggingface_hub
+    - imageio
+    - opencv-python
+    - transformers
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: create_frame_matrix.py,
+    run.sh, svg.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/Stereoscopic-Video-Generation-via-Denoising-Frame-Matrix/blob/main/README.md
+  path: README.md
+  blob_sha: fa39927c66f61517c1d58fc0170f9474f58743ae
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e445e4fe9c35417c25693c95466966acb1e2fb8b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 54467
+    Shell: 3151
+- type: Git tree
+  status: captured
+  sha: b432280a36254234b7e742bc0e7ee0769e803b9a
+  truncated: false
+- type: source_file
+  path: create_frame_matrix.py
+  blob_sha: 9ae7d4700af8e4ab68faca345e769b98341a78c4
+  retrieved: true
+- type: source_file
+  path: run.sh
+  blob_sha: 2c28298ce7257ee83b871c19b63dd3c846b0c44c
+  retrieved: true
+- type: source_file
+  path: svg.py
+  blob_sha: 566f352ffa65d201c16fab0dac7f580866892f71
+  retrieved: true

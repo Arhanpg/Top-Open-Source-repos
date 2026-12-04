@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:41:22+00:00'
+evidence_fingerprint: 2abd64bbf48d4422f4e0e052f6dd3ada469b99dd702086528fb8b0f9c64b0be0
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleTS
+  repository_id: 493152580
+  url: https://github.com/PaddlePaddle/PaddleTS
+  description: Awesome Easy-to-Use Deep Time Series Modeling based on PaddlePaddle, including comprehensive functionality
+    modules like TSDataset, Analysis, Transform, Models, AutoTS, and Ensemble, etc., supporting versatile tasks
+    like time series forecasting, representation learning, and anomaly detection, etc., featured with quick tracking
+    of SOTA deep models.
+  default_branch: release_v1.1
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-17T03:43:24Z'
+  stars: 545
+  readme_url: https://github.com/PaddlePaddle/PaddleTS/blob/release_v1.1/README.md
+  readme_path: README.md
+  readme_sha: cfe998d7d640bb399fb28a4d88ff3f90bcf28fac
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  source_files_inspected:
+  - paddlets/__init__.py
+  - paddlets/analysis/__init__.py
+  - paddlets/analysis/analysis_report.py
+  - paddlets/analysis/base.py
+  repository_tree:
+    status: captured
+    sha: 53566e30f21cdaac35170320f26567c8a4b497d0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**简体中文** | English'
+  why_used: Awesome Easy-to-Use Deep Time Series Modeling based on PaddlePaddle, including comprehensive functionality
+    modules like TSDataset, Analysis, Transform, Models, AutoTS, and Ensemble, etc., supporting versatile tasks
+    like time series forecasting, representation learning, and anomaly detection, etc., featured with quick tracking
+    of SOTA deep models.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - ConfigSpace
+    - FLAML
+    - IPython
+    - PyWavelets
+    - chinese-calendar
+    - einops
+    - hpbandster
+    - jinja2
+    - matplotlib
+    - more-itertools
+    - numpy
+    - optuna
+    - packaging
+    - pandas
+    - protobuf
+    - pyod
+    - python-docx
+    - ray
+    - ruamel.yaml
+    - scikit-learn
+    - scipy
+    - seaborn
+    - shap
+    - statsmodels
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: paddlets/__init__.py,
+    paddlets/analysis/__init__.py, paddlets/analysis/analysis_report.py, paddlets/analysis/base.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleTS/blob/release_v1.1/README.md
+  path: README.md
+  blob_sha: cfe998d7d640bb399fb28a4d88ff3f90bcf28fac
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1ebe7bfb9fa109847ccf0e6bbaec23ec29ea70a4
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: b000f86290fd401f1d08bd3c10c702417fcc742f
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: ed88099027f775942fa65dce2314f1ae9675cb36
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2896275
+    Shell: 29225
+- type: Git tree
+  status: captured
+  sha: 53566e30f21cdaac35170320f26567c8a4b497d0
+  truncated: false
+- type: source_file
+  path: paddlets/__init__.py
+  blob_sha: b8eea6b795417658e24ac697eca733cf501219dc
+  retrieved: true
+- type: source_file
+  path: paddlets/analysis/__init__.py
+  blob_sha: fd17192f0011db3cb9cdcec4dd81f57ac774d952
+  retrieved: true
+- type: source_file
+  path: paddlets/analysis/analysis_report.py
+  blob_sha: b1d80e65026914f5a7df2f0ae207ebe614b54d81
+  retrieved: true
+- type: source_file
+  path: paddlets/analysis/base.py
+  blob_sha: 494bb58c4bf255165568347a85fe58f46ad97b90
+  retrieved: true

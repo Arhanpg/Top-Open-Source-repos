@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-03T14:48:20+00:00
+Updated: 2026-12-04T13:05:46+00:00
 
 ## Status counts
 
-- evidence_only: 66
+- evidence_only: 72
 
 ## Repository dossiers
 
@@ -74,5 +74,11 @@ Updated: 2026-12-03T14:48:20+00:00
 | btp-cloud-connector-setup-automation-757275266 | evidence_only | [btp-cloud-connector-setup-automation-757275266.md](btp-cloud-connector-setup-automation-757275266.md) | [btp-cloud-connector-setup-automation-757275266.yaml](btp-cloud-connector-setup-automation-757275266.yaml) |
 | btp-dc-jl-samples-1130389902 | evidence_only | [btp-dc-jl-samples-1130389902.md](btp-dc-jl-samples-1130389902.md) | [btp-dc-jl-samples-1130389902.yaml](btp-dc-jl-samples-1130389902.yaml) |
 | btp-developer-guide-cap-697704476 | evidence_only | [btp-developer-guide-cap-697704476.md](btp-developer-guide-cap-697704476.md) | [btp-developer-guide-cap-697704476.yaml](btp-developer-guide-cap-697704476.yaml) |
+| btp-developer-training-exam-1231899120 | evidence_only | [btp-developer-training-exam-1231899120.md](btp-developer-training-exam-1231899120.md) | [btp-developer-training-exam-1231899120.yaml](btp-developer-training-exam-1231899120.yaml) |
+| btp-event-driven-multi-tenant-architecture-904691911 | evidence_only | [btp-event-driven-multi-tenant-architecture-904691911.md](btp-event-driven-multi-tenant-architecture-904691911.md) | [btp-event-driven-multi-tenant-architecture-904691911.yaml](btp-event-driven-multi-tenant-architecture-904691911.yaml) |
+| btp-generative-ai-hub-use-cases-757162368 | evidence_only | [btp-generative-ai-hub-use-cases-757162368.md](btp-generative-ai-hub-use-cases-757162368.md) | [btp-generative-ai-hub-use-cases-757162368.yaml](btp-generative-ai-hub-use-cases-757162368.yaml) |
+| btp-global-center-of-excellence-samples-637767184 | evidence_only | [btp-global-center-of-excellence-samples-637767184.md](btp-global-center-of-excellence-samples-637767184.md) | [btp-global-center-of-excellence-samples-637767184.yaml](btp-global-center-of-excellence-samples-637767184.yaml) |
+| btp-industry-use-cases-618023112 | evidence_only | [btp-industry-use-cases-618023112.md](btp-industry-use-cases-618023112.md) | [btp-industry-use-cases-618023112.yaml](btp-industry-use-cases-618023112.yaml) |
+| btp-integration-toolkit-lite-623336098 | evidence_only | [btp-integration-toolkit-lite-623336098.md](btp-integration-toolkit-lite-623336098.md) | [btp-integration-toolkit-lite-623336098.yaml](btp-integration-toolkit-lite-623336098.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

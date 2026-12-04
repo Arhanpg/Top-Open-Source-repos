@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:48:33+00:00'
+evidence_fingerprint: 7e05b874677f88c1c86fa9eb066eacc5f2148cec3483366b1327d178b23092b0
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-asdi
+  repository_id: 218382536
+  url: https://github.com/awslabs/amazon-asdi
+  description: Docs and supporting material for the Amazon Sustainability Data Initiative.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-13T09:46:22Z'
+  stars: 90
+  readme_url: https://github.com/awslabs/amazon-asdi/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 266fafb92abb94b4f2af66b23277df91cf159da6
+  manifest_paths:
+  - examples/dask-worker/Dockerfile
+  - events/code-green-2019/notebooks/gfs/Dockerfile
+  - events/code-green-2019/notebooks/ghcn/Dockerfile
+  source_files_inspected:
+  - events/code-green-2019/workshop/code/lambda-code.py
+  repository_tree:
+    status: captured
+    sha: b2f256cedbc9202903a22b011f9228f18d81b00c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon Sustainability Data Initiative (ASDI) seeks to accelerate sustainability research and innovation
+    by minimizing the cost and time required to acquire and analyze large sustainability datasets. ASDI supports
+    innovators and researchers with the data, tools, and technical expertise they need to move sustainability to
+    the next level.
+  why_used: Docs and supporting material for the Amazon Sustainability Data Initiative.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HTML
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: events/code-green-2019/workshop/code/lambda-code.py'
+  setup_and_usage:
+  - 'Getting started: The Getting Started with the Amazon Sustainability Data Initiative (ASDI) has information
+    on setuping up an AWS account, relevant AWS services, accessing the datasets, and an overview of AWS basics
+    for working with data.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-asdi/blob/main/README.md
+  path: README.md
+  blob_sha: 266fafb92abb94b4f2af66b23277df91cf159da6
+  retrieved: true
+- type: manifest
+  path: examples/dask-worker/Dockerfile
+  blob_sha: 641feea591820cea85cdaceb1f60f6851e2dfcd6
+  retrieved: true
+- type: manifest
+  path: events/code-green-2019/notebooks/gfs/Dockerfile
+  blob_sha: c70d6e3b2ee602600a6c3b184ca715aa9c857478
+  retrieved: true
+- type: manifest
+  path: events/code-green-2019/notebooks/ghcn/Dockerfile
+  blob_sha: 6cb152dbecacd2e850e3df770bdf2254942b927f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 3931460
+    HTML: 15202
+    Python: 5407
+    Dockerfile: 388
+- type: Git tree
+  status: captured
+  sha: b2f256cedbc9202903a22b011f9228f18d81b00c
+  truncated: false
+- type: source_file
+  path: events/code-green-2019/workshop/code/lambda-code.py
+  blob_sha: df2035e5a74cfca802ce5e8a67120c613db74009
+  retrieved: true

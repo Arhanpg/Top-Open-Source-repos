@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:45:13+00:00'
+evidence_fingerprint: 20eac9161a5bf2ace3a8be913208b9a07041a6ab80ade6e412406c5e36fa87da
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/mapv
+  repository_id: 68887075
+  url: https://github.com/baidu/mapv
+  description: a library of geography visualization-地理信息可视化库
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2016-09-22T06:11:02Z'
+  stars: 59
+  readme_url: https://github.com/baidu/mapv/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ba6272dd2806e2cf532e9ed4d1c9a56e18697708
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/3d/index.js
+  - index.js
+  - src/3d/map/Earth.js
+  - src/3d/map/Flate.js
+  repository_tree:
+    status: captured
+    sha: 438630f70c619ea2128c211de7ab9ce4ebe7680f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Homepage: http://mapv.baidu.com/'
+  why_used: a library of geography visualization-地理信息可视化库
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - babel-preset-es2015-rollup
+    - npm-watch
+    - rollup
+    - rollup-plugin-babel
+    - uglify-js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/3d/index.js, index.js,
+    src/3d/map/Earth.js, src/3d/map/Flate.js'
+  setup_and_usage:
+  - 'Install And Usage: You can download the latest release. Or can use the version in examples.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/mapv/blob/master/README.md
+  path: README.md
+  blob_sha: ba6272dd2806e2cf532e9ed4d1c9a56e18697708
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 117320de41ed83f84ae89f50cb507490cdb52ba2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1183148
+    Shell: 328
+- type: Git tree
+  status: captured
+  sha: 438630f70c619ea2128c211de7ab9ce4ebe7680f
+  truncated: false
+- type: source_file
+  path: src/3d/index.js
+  blob_sha: 0d50652953d84206eccc233b8c52e1ccc7c2a1bc
+  retrieved: true
+- type: source_file
+  path: index.js
+  blob_sha: 4d10e9715cabe7493b2a9d66e8832c78319313ea
+  retrieved: true
+- type: source_file
+  path: src/3d/map/Earth.js
+  blob_sha: 39bb00ed7330a031a024ba59742a0bde2402f482
+  retrieved: true
+- type: source_file
+  path: src/3d/map/Flate.js
+  blob_sha: 290b0a752cfaca690b5acc9df235b44bf8a7e5ef
+  retrieved: true

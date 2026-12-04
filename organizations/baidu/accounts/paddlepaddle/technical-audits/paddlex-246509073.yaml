@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:56:58+00:00'
+evidence_fingerprint: 54831636bb81ec39c749fe4fd3df6b265f762c2acb266843b49c9265596318eb
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleX
+  repository_id: 246509073
+  url: https://github.com/PaddlePaddle/PaddleX
+  description: All-in-One Development Tool based on PaddlePaddle
+  default_branch: release/3.7
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T08:27:39Z'
+  stars: 6303
+  readme_url: https://github.com/PaddlePaddle/PaddleX/blob/release/3.7/README.md
+  readme_path: README.md
+  readme_sha: 190040d3f5ac5db77b953b8e6cde0a5c63197dfb
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  - deploy/genai_vllm_server_docker/Dockerfile
+  - deploy/ultra-infer/CMakeLists.txt
+  - paddlex/ops/setup.py
+  - deploy/hps/server_env/Dockerfile
+  source_files_inspected:
+  - main.py
+  - paddlex/__main__.py
+  - paddlex/inference/genai/server.py
+  - deploy/hps/sdk/paddlex-hps-client/src/paddlex_hps_client/__init__.py
+  repository_tree:
+    status: captured
+    sha: d378d6f564752e2a2fc7a50bee7dbc0416f591da
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: PaddleX 3.0 是基于飞桨框架构建的低代码开发工具，它集成了众多**开箱即用的预训练模型**，可以实现模型从训练到推理的**全流程开发**，支持国内外**多款主流硬件**，助力AI 开发者进行产业实践。
+  why_used: All-in-One Development Tool based on PaddlePaddle
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - CMake
+    - XSLT
+    - Cuda
+    - Shell
+    - C
+    - Batchfile
+    - Dockerfile
+    - HTML
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, paddlex/__main__.py,
+    paddlex/inference/genai/server.py, deploy/hps/sdk/paddlex-hps-client/src/paddlex_hps_client/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleX/blob/release/3.7/README.md
+  path: README.md
+  blob_sha: 190040d3f5ac5db77b953b8e6cde0a5c63197dfb
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3275c6a51934adf6a9cbfce6d9206359f68e8d03
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 66f23a2eb53ca6a2a0677186d95570278d3d03de
+  retrieved: true
+- type: manifest
+  path: deploy/genai_vllm_server_docker/Dockerfile
+  blob_sha: f761cc33689d836f8d4e564f75937901acdbb3f2
+  retrieved: true
+- type: manifest
+  path: deploy/ultra-infer/CMakeLists.txt
+  blob_sha: 4df6692d640847b02de9ef7d28ad03446d0c1f13
+  retrieved: true
+- type: manifest
+  path: paddlex/ops/setup.py
+  blob_sha: 1719e320e1b2aea4c10720a9e90c90554b8a1dbe
+  retrieved: true
+- type: manifest
+  path: deploy/hps/server_env/Dockerfile
+  blob_sha: 251ce9e91a3d237c1a630ada66def7ac8476cc76
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7298809
+    C++: 2765864
+    CMake: 155824
+    XSLT: 151707
+    Cuda: 125527
+    Shell: 29644
+    C: 10826
+    Batchfile: 9312
+    Dockerfile: 7856
+    HTML: 7091
+    Jinja: 4420
+- type: Git tree
+  status: captured
+  sha: d378d6f564752e2a2fc7a50bee7dbc0416f591da
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 6b1962aff792189e1abc52b3e63088078b2c56c2
+  retrieved: true
+- type: source_file
+  path: paddlex/__main__.py
+  blob_sha: a518edc4523af0065264cc8d710fdf960d2d51be
+  retrieved: true
+- type: source_file
+  path: paddlex/inference/genai/server.py
+  blob_sha: da4cba59576a389cccc9cda58dc581112e24b773
+  retrieved: true
+- type: source_file
+  path: deploy/hps/sdk/paddlex-hps-client/src/paddlex_hps_client/__init__.py
+  blob_sha: 3d9f6eee964fb6ff9d2fd5b7b592b7af14e6a464
+  retrieved: true

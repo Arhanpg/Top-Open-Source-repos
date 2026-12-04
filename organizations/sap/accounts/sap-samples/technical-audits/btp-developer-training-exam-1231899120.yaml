@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:42:41+00:00'
+evidence_fingerprint: ec8636ed3ec0654f429af36f5846f1b8744b0d1c4235adb98715ba33c1aa38d4
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-developer-training-exam
+  repository_id: 1231899120
+  url: https://github.com/SAP-samples/btp-developer-training-exam
+  description: Template for the course
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-08T08:12:59Z'
+  stars: 0
+  readme_url: https://github.com/SAP-samples/btp-developer-training-exam/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5d31f9a977aa62d45c88dcedcb637277d4ab8a79
+  manifest_paths:
+  - package.json
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 1f166c41d1a5d7685fe99ec0dd536a214e018afe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the basic template to continue working on the hands-on system.
+  why_used: Template for the course
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/hana'
+    - '@cap-js/sqlite'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/xssec'
+    - express
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Download and Installation: Please clone this repository and follow the instructions.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-developer-training-exam/blob/main/README.md
+  path: README.md
+  blob_sha: 5d31f9a977aa62d45c88dcedcb637277d4ab8a79
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b0f8add8cdda624a29c8ef0697c1b5e456b362e4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 83
+- type: Git tree
+  status: captured
+  sha: 1f166c41d1a5d7685fe99ec0dd536a214e018afe
+  truncated: false

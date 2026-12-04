@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:54:41+00:00'
+evidence_fingerprint: 2ce80561b73edda699a032d31fb397c5283780129d6bddc1b60f4b145d9225d7
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/KNVProtoEngine
+  repository_id: 49566906
+  url: https://github.com/Tencent/KNVProtoEngine
+  description: 'KNV(Key-N-Value) is a very fast protocol engine for manipulating protocol data without knowing the
+    detail of its contents.  KNV serves for 3 main purposes:  1, As a fast protocol engine, supporting 1M+ processes
+    per second;  2, As a schema-free protocol inspecter/modifier for general-purpose network server;  3, As a protocol
+    and data storage engine for general data storage server.'
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-10-24T03:44:53Z'
+  stars: 105
+  readme_url: https://github.com/Tencent/KNVProtoEngine/blob/master/ReadMe.md
+  readme_path: ReadMe.md
+  readme_sha: 2aeb61accab4fc95b37dc8bc8ae85b16311318ba
+  manifest_paths:
+  - src/Makefile
+  source_files_inspected:
+  - src/commands.cc
+  - src/commands.h
+  - src/knv_codec.h
+  - src/knv_codec_default.c
+  repository_tree:
+    status: captured
+    sha: 02a4949943437d0cee313dbf10f9b4c15d42e650
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 项目目前是存档状态，感谢您对腾讯开源项目的关注！您可以继续fork后更新迭代，感谢理解和支持；如果您有其他疑问，建议请发送邮件：tencentopen@tencent.com 与我们联系
+  why_used: 'KNV(Key-N-Value) is a very fast protocol engine for manipulating protocol data without knowing the
+    detail of its contents.  KNV serves for 3 main purposes:  1, As a fast protocol engine, supporting 1M+ processes
+    per second;  2, As a schema-free protocol inspecter/modifier for general-purpose network server;  3, As a protocol
+    and data storage engine for general data storage server.'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/commands.cc, src/commands.h,
+    src/knv_codec.h, src/knv_codec_default.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/KNVProtoEngine/blob/master/ReadMe.md
+  path: ReadMe.md
+  blob_sha: 2aeb61accab4fc95b37dc8bc8ae85b16311318ba
+  retrieved: true
+- type: manifest
+  path: src/Makefile
+  blob_sha: 3024eb93f5e10ebc7b5dbcea27d8d42f83d46eaa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 200199
+    C: 24691
+    Makefile: 2122
+- type: Git tree
+  status: captured
+  sha: 02a4949943437d0cee313dbf10f9b4c15d42e650
+  truncated: false
+- type: source_file
+  path: src/commands.cc
+  blob_sha: d14cef5093bebe388fb41f3994ef7238393fe82a
+  retrieved: true
+- type: source_file
+  path: src/commands.h
+  blob_sha: cf6c4656145c8c5911e5d2b137ea9c4cb22edcee
+  retrieved: true
+- type: source_file
+  path: src/knv_codec.h
+  blob_sha: 4ccfc093f71998e9de6b9c858fd10941b553d82c
+  retrieved: true
+- type: source_file
+  path: src/knv_codec_default.c
+  blob_sha: 5b7b1e5f761f24968833033c245e96cf0075b9e5
+  retrieved: true

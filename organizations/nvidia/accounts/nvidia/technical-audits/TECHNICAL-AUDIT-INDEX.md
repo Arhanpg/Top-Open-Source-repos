@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-03T14:48:17+00:00
+Updated: 2026-12-04T13:05:52+00:00
 
 ## Status counts
 
-- evidence_only: 56
+- evidence_only: 63
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -72,3 +72,10 @@ Updated: 2026-12-03T14:48:17+00:00
 | gusli-1052843997 | evidence_only | [gusli-1052843997.md](gusli-1052843997.md) | [gusli-1052843997.yaml](gusli-1052843997.yaml) |
 | hmm-sample-code-674660449 | evidence_only | [hmm-sample-code-674660449.md](hmm-sample-code-674660449.md) | [hmm-sample-code-674660449.yaml](hmm-sample-code-674660449.yaml) |
 | imageinary-308750502 | evidence_only | [imageinary-308750502.md](imageinary-308750502.md) | [imageinary-308750502.yaml](imageinary-308750502.yaml) |
+| isaac-gr00t-946829547 | evidence_only | [isaac-gr00t-946829547.md](isaac-gr00t-946829547.md) | [isaac-gr00t-946829547.yaml](isaac-gr00t-946829547.yaml) |
+| isaaccapture-1092046207 | evidence_only | [isaaccapture-1092046207.md](isaaccapture-1092046207.md) | [isaaccapture-1092046207.yaml](isaaccapture-1092046207.yaml) |
+| ising-1196753550 | evidence_only | [ising-1196753550.md](ising-1196753550.md) | [ising-1196753550.yaml](ising-1196753550.yaml) |
+| ising-decoding-1171196334 | evidence_only | [ising-decoding-1171196334.md](ising-decoding-1171196334.md) | [ising-decoding-1171196334.yaml](ising-decoding-1171196334.yaml) |
+| jax-toolbox-601182235 | evidence_only | [jax-toolbox-601182235.md](jax-toolbox-601182235.md) | [jax-toolbox-601182235.yaml](jax-toolbox-601182235.yaml) |
+| judges-verdict-1070799158 | evidence_only | [judges-verdict-1070799158.md](judges-verdict-1070799158.md) | [judges-verdict-1070799158.yaml](judges-verdict-1070799158.yaml) |
+| korgi-189627525 | evidence_only | [korgi-189627525.md](korgi-189627525.md) | [korgi-189627525.yaml](korgi-189627525.yaml) |

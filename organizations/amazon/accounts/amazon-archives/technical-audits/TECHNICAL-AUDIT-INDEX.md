@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-03T14:48:16+00:00
+Updated: 2026-12-04T13:05:51+00:00
 
 ## Status counts
 
-- evidence_only: 83
+- evidence_only: 90
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -87,7 +87,14 @@ Updated: 2026-12-03T14:48:16+00:00
 | aws-lambda-java-awshealth-check-170180132 | evidence_only | [aws-lambda-java-awshealth-check-170180132.md](aws-lambda-java-awshealth-check-170180132.md) | [aws-lambda-java-awshealth-check-170180132.yaml](aws-lambda-java-awshealth-check-170180132.yaml) |
 | aws-lambda-serverless-escalator-111736840 | evidence_only | [aws-lambda-serverless-escalator-111736840.md](aws-lambda-serverless-escalator-111736840.md) | [aws-lambda-serverless-escalator-111736840.yaml](aws-lambda-serverless-escalator-111736840.yaml) |
 | aws-lambda-zombie-workshop-53536939 | evidence_only | [aws-lambda-zombie-workshop-53536939.md](aws-lambda-zombie-workshop-53536939.md) | [aws-lambda-zombie-workshop-53536939.yaml](aws-lambda-zombie-workshop-53536939.yaml) |
+| aws-media-services-workflow-composer-154548852 | evidence_only | [aws-media-services-workflow-composer-154548852.md](aws-media-services-workflow-composer-154548852.md) | [aws-media-services-workflow-composer-154548852.yaml](aws-media-services-workflow-composer-154548852.yaml) |
 | aws-mimic-iiitoomop-91026662 | evidence_only | [aws-mimic-iiitoomop-91026662.md](aws-mimic-iiitoomop-91026662.md) | [aws-mimic-iiitoomop-91026662.yaml](aws-mimic-iiitoomop-91026662.yaml) |
+| aws-mobile-android-kotlin-notes-141534139 | evidence_only | [aws-mobile-android-kotlin-notes-141534139.md](aws-mobile-android-kotlin-notes-141534139.md) | [aws-mobile-android-kotlin-notes-141534139.yaml](aws-mobile-android-kotlin-notes-141534139.yaml) |
+| aws-mobile-android-kotlin-translator-app-141619740 | evidence_only | [aws-mobile-android-kotlin-translator-app-141619740.md](aws-mobile-android-kotlin-translator-app-141619740.md) | [aws-mobile-android-kotlin-translator-app-141619740.yaml](aws-mobile-android-kotlin-translator-app-141619740.yaml) |
+| aws-mobile-android-notes-tutorial-97754160 | evidence_only | [aws-mobile-android-notes-tutorial-97754160.md](aws-mobile-android-notes-tutorial-97754160.md) | [aws-mobile-android-notes-tutorial-97754160.yaml](aws-mobile-android-notes-tutorial-97754160.yaml) |
+| aws-mobile-angular-cognito-sample-98358665 | evidence_only | [aws-mobile-angular-cognito-sample-98358665.md](aws-mobile-angular-cognito-sample-98358665.md) | [aws-mobile-angular-cognito-sample-98358665.yaml](aws-mobile-angular-cognito-sample-98358665.yaml) |
+| aws-mobile-appsync-android-settings-131219516 | evidence_only | [aws-mobile-appsync-android-settings-131219516.md](aws-mobile-appsync-android-settings-131219516.md) | [aws-mobile-appsync-android-settings-131219516.yaml](aws-mobile-appsync-android-settings-131219516.yaml) |
+| aws-mobile-appsync-events-starter-android-110497631 | evidence_only | [aws-mobile-appsync-events-starter-android-110497631.md](aws-mobile-appsync-events-starter-android-110497631.md) | [aws-mobile-appsync-events-starter-android-110497631.yaml](aws-mobile-appsync-events-starter-android-110497631.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |

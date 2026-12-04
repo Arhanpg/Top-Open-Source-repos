@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:47:45+00:00'
+evidence_fingerprint: a60e33d979fbc58de586cc1d4707929a6bbf4c73b25160d42d4a5c8d39f1e483
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/aws-cloudformation-resource-providers-organizations
+  repository_id: 353442228
+  url: https://github.com/aws-cloudformation/aws-cloudformation-resource-providers-organizations
+  description: The CloudFormation Resource Provider Package For AWS Organizations
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-26T21:37:07Z'
+  stars: 8
+  readme_url: https://github.com/aws-cloudformation/aws-cloudformation-resource-providers-organizations/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f08f767c702bcb552bda16409d073af1df76c483
+  manifest_paths:
+  - aws-organizations-account/pom.xml
+  - aws-organizations-organization/pom.xml
+  - aws-organizations-organizationalunit/pom.xml
+  - aws-organizations-policy/pom.xml
+  - aws-organizations-resourcepolicy/pom.xml
+  source_files_inspected:
+  - aws-organizations-account/src/main/java/software/amazon/organizations/account/AccountConstants.java
+  - aws-organizations-account/src/main/java/software/amazon/organizations/account/BaseHandlerStd.java
+  - aws-organizations-account/src/main/java/software/amazon/organizations/account/CallbackContext.java
+  - aws-organizations-account/src/main/java/software/amazon/organizations/account/ClientBuilder.java
+  repository_tree:
+    status: captured
+    sha: a7004864b6a25edbd43706a0f6e5e89a6d4beed3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains AWS-owned resource providers for the AWS::Organizations::* namespace. The following
+    are the resources supported:'
+  why_used: The CloudFormation Resource Provider Package For AWS Organizations
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - assertj-core
+    - aws-cloudformation-rpdk-java-plugin
+    - aws-organizations-account-handler
+    - aws-organizations-organization-handler
+    - aws-organizations-organizationalunit-handler
+    - aws-organizations-policy-handler
+    - aws-organizations-resourcepolicy-handler
+    - bom
+    - build-helper-maven-plugin
+    - exec-maven-plugin
+    - jacoco-maven-plugin
+    - junit-jupiter
+    - log4j-api
+    - log4j-core
+    - log4j-slf4j-impl
+    - lombok
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-resources-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - mockito-junit-jupiter
+    - organizations
+    - spotbugs-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws-organizations-account/src/main/java/software/amazon/organizations/account/AccountConstants.java,
+    aws-organizations-account/src/main/java/software/amazon/organizations/account/BaseHandlerStd.java, aws-organizations-account/src/main/java/software/amazon/organizations/account/CallbackContext.java,
+    aws-organizations-account/src/main/java/software/amazon/organizations/account/ClientBuilder.java'
+  setup_and_usage:
+  - 'Usage: Instructions on repository setup and local development can be found in the Contributing Guidelines.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/aws-cloudformation-resource-providers-organizations/blob/main/README.md
+  path: README.md
+  blob_sha: f08f767c702bcb552bda16409d073af1df76c483
+  retrieved: true
+- type: manifest
+  path: aws-organizations-account/pom.xml
+  blob_sha: a84e0ec546ee4cf149cbb92691cb4996a31ebc73
+  retrieved: true
+- type: manifest
+  path: aws-organizations-organization/pom.xml
+  blob_sha: 2aaf0e3b41a7bfc89f31c5b3e7f020ba4322afaa
+  retrieved: true
+- type: manifest
+  path: aws-organizations-organizationalunit/pom.xml
+  blob_sha: 388f06f6216a8b67cf696a048c99756c851ece13
+  retrieved: true
+- type: manifest
+  path: aws-organizations-policy/pom.xml
+  blob_sha: c8ad9259f49609b712d2f3618b33119580cce79d
+  retrieved: true
+- type: manifest
+  path: aws-organizations-resourcepolicy/pom.xml
+  blob_sha: 63dcf8ee0e52f26270cf8add5141d9588b87852f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 747524
+- type: Git tree
+  status: captured
+  sha: a7004864b6a25edbd43706a0f6e5e89a6d4beed3
+  truncated: false
+- type: source_file
+  path: aws-organizations-account/src/main/java/software/amazon/organizations/account/AccountConstants.java
+  blob_sha: b59242d68079708529a9746bf3b1a1fa5ca5d199
+  retrieved: true
+- type: source_file
+  path: aws-organizations-account/src/main/java/software/amazon/organizations/account/BaseHandlerStd.java
+  blob_sha: aa8cd0b9313cd61b48fd8c11eb36a897dc08033d
+  retrieved: true
+- type: source_file
+  path: aws-organizations-account/src/main/java/software/amazon/organizations/account/CallbackContext.java
+  blob_sha: ae018ba7608303ba6858ea9d66e67a6a52b04aee
+  retrieved: true
+- type: source_file
+  path: aws-organizations-account/src/main/java/software/amazon/organizations/account/ClientBuilder.java
+  blob_sha: fa04c4a5551ef18dafe1e2dfcb64c68e6670a138
+  retrieved: true

@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:05:45+00:00'
+evidence_fingerprint: 940cd4d82f80714efdf80c8a17e3081abfc8ca92ae86650eb3aaa0d4657d88ab
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cloud-authorization-buildpack
+  repository_id: 281112275
+  url: https://github.com/SAP/cloud-authorization-buildpack
+  description: You can use the content of this repository to leverage the Open Policy Agent (https://www.openpolicyagent.org/)
+    for cloud foundry environments. If offers runtime support to make calls to the open policy server from a CF
+    application and support to manage and distribute Open Policy Agent bundles.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-10T13:52:45Z'
+  stars: 8
+  readme_url: https://github.com/SAP/cloud-authorization-buildpack/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 56e21c2899e32f3436f0f1a60d5fa1dc502a86d6
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - fixtures/node_with_buildpack/package.json
+  source_files_inspected:
+  - cmd/supply/main.go
+  - fixtures/node_with_buildpack/index.js
+  - pkg/common/services/amsCredentials.go
+  - pkg/common/services/log.go
+  repository_tree:
+    status: captured
+    sha: 11cd52c85ba152223d91943eceff7b8d24c895ac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is deprecated. Please migrate now.
+  why_used: You can use the content of this repository to leverage the Open Policy Agent (https://www.openpolicyagent.org/)
+    for cloud foundry environments. If offers runtime support to make calls to the open policy server from a CF
+    application and support to manage and distribute Open Policy Agent bundles.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Clean
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Masterminds/semver
+    - github.com/blang/semver
+    - github.com/cenkalti/backoff/v4
+    - github.com/cloudfoundry/libbuildpack
+    - github.com/davecgh/go-spew
+    - github.com/fsnotify/fsnotify
+    - github.com/gabriel-vasile/mimetype
+    - github.com/go-playground/locales
+    - github.com/go-playground/universal-translator
+    - github.com/go-playground/validator/v10
+    - github.com/golang/mock
+    - github.com/google/go-cmp
+    - github.com/kr/text
+    - github.com/leodido/go-urn
+    - github.com/nxadm/tail
+    - github.com/onsi/ginkgo
+    - github.com/onsi/gomega
+    - github.com/pmezard/go-difflib
+    - github.com/stretchr/testify
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - gopkg.in/check.v1
+    - gopkg.in/tomb.v1
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/supply/main.go,
+    fixtures/node_with_buildpack/index.js, pkg/common/services/amsCredentials.go, pkg/common/services/log.go'
+  setup_and_usage:
+  - 'Usage: Reference the latest released buildpack from your manifest.yml or the -b flag:'
+  - 'Usage: https://github.com/SAP/cloud-authorization-buildpack/releases/latest/download/opa_buildpack.zip'
+  - 'Usage: Avoid referencing a branch of this repo directly; doing so:'
+  - 'Usage: - adds a start-up dependency to buildpacks.cloudfoundry.org,'
+  - 'Usage: - significantly increases staging time, and'
+  - 'Usage: - may pull in unreleased breaking changes.'
+  - 'Usage: > ❗ Add this buildpack as the **first** buildpack (see the fixture manifest.yml) — it is a supply buildpack
+    and only contributes to the staging process. See also the CF docs about multi-buildpack usage.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cloud-authorization-buildpack/blob/main/README.md
+  path: README.md
+  blob_sha: 56e21c2899e32f3436f0f1a60d5fa1dc502a86d6
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 5a31fe1b4b802100a50a0e19e472010fe010a18a
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: b818a99fd7208c8164907b0cab1c4f7681408799
+  retrieved: true
+- type: manifest
+  path: fixtures/node_with_buildpack/package.json
+  blob_sha: 79f3d9973b90393ccbc081d31f9a41217b307fed
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 39570
+    Shell: 2847
+    Makefile: 455
+    Clean: 111
+    Dockerfile: 107
+    JavaScript: 61
+- type: Git tree
+  status: captured
+  sha: 11cd52c85ba152223d91943eceff7b8d24c895ac
+  truncated: false
+- type: source_file
+  path: cmd/supply/main.go
+  blob_sha: 7b0ab63ac6c10926bc3f36a93f2bab7bd1b93cee
+  retrieved: true
+- type: source_file
+  path: fixtures/node_with_buildpack/index.js
+  blob_sha: 98d451e0694d3709b2c6db16116bc45557c4c373
+  retrieved: true
+- type: source_file
+  path: pkg/common/services/amsCredentials.go
+  blob_sha: f1203e4d96bf7de7105270d0d774973c33e6ef61
+  retrieved: true
+- type: source_file
+  path: pkg/common/services/log.go
+  blob_sha: d1d65df5eb0a8f32873e87da59f28b8dbee409e1
+  retrieved: true

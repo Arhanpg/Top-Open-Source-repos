@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:46:02+00:00'
+evidence_fingerprint: 9cf4a43482ba6917c4ca262bf57ecb39dc41f78b96f159e4353974c34d9333cd
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/IsaacCapture
+  repository_id: 1092046207
+  url: https://github.com/NVIDIA/IsaacCapture
+  description: Shared capture infrastructure for teleoperation and egocentric data.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-28T00:16:08Z'
+  stars: 453
+  readme_url: https://github.com/NVIDIA/IsaacCapture/blob/main/README.md
+  readme_path: README.md
+  readme_sha: af7f3dd8f46c1e7f02ed63e3e3e382ab41e4c5ae
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - deps/CMakeLists.txt
+  - docs/Makefile
+  - docs/requirements.txt
+  - examples/CMakeLists.txt
+  source_files_inspected:
+  - src/plugins/camera_oak/app/main.cpp
+  - src/plugins/camera_synthetic/app/main.cpp
+  - src/plugins/camera_synthetic/tools/main.cpp
+  - src/plugins/camera_zed/app/main.cpp
+  repository_tree:
+    status: captured
+    sha: b019a590b1789625bf44099ad1f9467037f47b7b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2025-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+    SPDX-License-Identifier: Apache-2.0 -->'
+  why_used: Shared capture infrastructure for teleoperation and egocentric data.
+  core_features:
+  - name: Unified stack for sim & real teleoperation
+    description: Unified stack for sim & real teleoperation
+    evidence:
+    - README.md#Key Features
+  - name: Standardized device interface
+    description: Standardized device interface
+    evidence:
+    - README.md#Key Features
+  - name: Flexible retargeting framework
+    description: Flexible retargeting framework
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - CMake
+    - Shell
+    - JavaScript
+    - GLSL
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - isaacteleop
+    - numpy
+    - nvidia-sphinx-theme
+    - pyyaml
+    - sphinx
+    - sphinx-copybutton
+    - sphinx-design
+    - sphinx-multiversion
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/plugins/camera_oak/app/main.cpp,
+    src/plugins/camera_synthetic/app/main.cpp, src/plugins/camera_synthetic/tools/main.cpp, src/plugins/camera_zed/app/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/IsaacCapture/blob/main/README.md
+  path: README.md
+  blob_sha: af7f3dd8f46c1e7f02ed63e3e3e382ab41e4c5ae
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: bda2f04382392146b4f76ec69ea06feaa467fd7f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 143e1f5129e7944f91995398b7395bd77626b5d8
+  retrieved: true
+- type: manifest
+  path: deps/CMakeLists.txt
+  blob_sha: a1ae1aca63d4a5b1bc404d91320146ddb19a69a9
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 5cb07adbfdce54b8972b121fa39df892eaaa408a
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: d64436dbac722cd1d9cdf74363fc903c735a6588
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: 504cc87228697e683b5cd0ececa555f9eb798201
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6289773
+    C++: 3165056
+    CMake: 261422
+    Shell: 151404
+    JavaScript: 17972
+    GLSL: 2869
+    Jinja: 198
+- type: Git tree
+  status: captured
+  sha: b019a590b1789625bf44099ad1f9467037f47b7b
+  truncated: false
+- type: source_file
+  path: src/plugins/camera_oak/app/main.cpp
+  blob_sha: 49a2b677ce81c9b3e67b560f5a69e53a99426313
+  retrieved: true
+- type: source_file
+  path: src/plugins/camera_synthetic/app/main.cpp
+  blob_sha: 9e601c9c368e5909f68fa717bd5833fed5d4cefc
+  retrieved: true
+- type: source_file
+  path: src/plugins/camera_synthetic/tools/main.cpp
+  blob_sha: 5b03d8d34967f367cd09807b7a400651abe9592a
+  retrieved: true
+- type: source_file
+  path: src/plugins/camera_zed/app/main.cpp
+  blob_sha: af1d4efeb6b4f051a878db4f4fdad9e9f4c872e5
+  retrieved: true

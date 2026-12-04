@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:49:37+00:00'
+evidence_fingerprint: 6ef2835b3284d5773baff0048dc80837cb0d9d77bdd391951a8b42a00be040ff
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AML_Interpret_usecases
+  repository_id: 268601883
+  url: https://github.com/microsoft/AML_Interpret_usecases
+  description: AML Interpret usecases demo
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-11-23T16:55:20Z'
+  stars: 7
+  readme_url: https://github.com/microsoft/AML_Interpret_usecases/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 988f9529f4884b4fd3e15b54a6008cc018d034a6
+  manifest_paths: []
+  source_files_inspected:
+  - ImageClassification/aml-contrib-interpret-super-pixel/utils/utils.py
+  - ImageClassification/SHAP_pixel-to-pixel/utils/mnist_reader.py
+  repository_tree:
+    status: captured
+    sha: 69e681b0d107621733d12e05b604c694807cb10e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AML Interpret usecases demo
+  why_used: AML Interpret usecases demo
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ImageClassification/aml-contrib-interpret-super-pixel/utils/utils.py,
+    ImageClassification/SHAP_pixel-to-pixel/utils/mnist_reader.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AML_Interpret_usecases/blob/master/README.md
+  path: README.md
+  blob_sha: 988f9529f4884b4fd3e15b54a6008cc018d034a6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 12941236
+    Python: 3579
+- type: Git tree
+  status: captured
+  sha: 69e681b0d107621733d12e05b604c694807cb10e
+  truncated: false
+- type: source_file
+  path: ImageClassification/aml-contrib-interpret-super-pixel/utils/utils.py
+  blob_sha: 66fe83711ada0291be796c107183545c7e40154a
+  retrieved: true
+- type: source_file
+  path: ImageClassification/SHAP_pixel-to-pixel/utils/mnist_reader.py
+  blob_sha: 681f11a0f8b6f3b418a12834399f06c3876f66d3
+  retrieved: true

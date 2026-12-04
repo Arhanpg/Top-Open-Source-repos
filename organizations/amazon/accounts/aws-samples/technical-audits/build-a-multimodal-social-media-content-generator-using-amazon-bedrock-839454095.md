@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:38:57+00:00
+- Generated: 2026-12-04T12:52:09+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook, Python, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: boto3, opensearch-py, requests-aws4auth, sagemaker, streamlit
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: streamlit-app/requirements.txt
 - Sampled source files: streamlit-app/app.py, embedding-generation/utility.py, streamlit-app/cleanup.sh, streamlit-app/constants.py
 - Git tree state: captured
-- Evidence fingerprint: a76ffb08f5c6637d542f3a137a877a06bd0b3d4c620bcd5d35a6264203e85ab1
+- Evidence fingerprint: 1202fc490763d97c9599f9affafd63c4643f817baa1afa227920a3f3e8d01177
 
 ## Unverified / unknown
 

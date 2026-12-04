@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:00:25+00:00'
+evidence_fingerprint: 98df7308b9b3a7951b8ebe3adc03ca6bdd9d2047d975aa3523eef0ac740f535d
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/pkl-neovim
+  repository_id: 745600878
+  url: https://github.com/apple/pkl-neovim
+  description: Pkl language support for Neovim
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-11T21:07:01Z'
+  stars: 172
+  readme_url: https://github.com/apple/pkl-neovim/blob/main/README.adoc
+  readme_path: README.adoc
+  readme_sha: b03b13b0a8084c0b27ef1455cc75aece044ef52c
+  manifest_paths:
+  - Makefile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 7dea158536afaf6f5c5ca8e0749e11c055b84f49
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: = pkl-neovim
+  why_used: Pkl language support for Neovim
+  core_features: []
+  technology_stack:
+    languages:
+    - Lua
+    - Tree-sitter Query
+    - Vim Script
+    - Vim Snippet
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/pkl-neovim/blob/main/README.adoc
+  path: README.adoc
+  blob_sha: b03b13b0a8084c0b27ef1455cc75aece044ef52c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 5de2d532beeb7f1f9dac6df6616e6186a172e746
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Lua: 18467
+    Tree-sitter Query: 7696
+    Vim Script: 2466
+    Vim Snippet: 1160
+    Makefile: 71
+- type: Git tree
+  status: captured
+  sha: 7dea158536afaf6f5c5ca8e0749e11c055b84f49
+  truncated: false

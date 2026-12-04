@@ -1,10 +1,10 @@
 # Technical audits — cdklabs
 
-Updated: 2026-12-03T14:48:17+00:00
+Updated: 2026-12-04T13:05:53+00:00
 
 ## Status counts
 
-- evidence_only: 55
+- evidence_only: 62
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -66,4 +66,11 @@ Updated: 2026-12-03T14:48:17+00:00
 | cdk-ecs-service-extensions-479406988 | evidence_only | [cdk-ecs-service-extensions-479406988.md](cdk-ecs-service-extensions-479406988.md) | [cdk-ecs-service-extensions-479406988.yaml](cdk-ecs-service-extensions-479406988.yaml) |
 | cdk-ecs-service-extensions-go-584998825 | evidence_only | [cdk-ecs-service-extensions-go-584998825.md](cdk-ecs-service-extensions-go-584998825.md) | [cdk-ecs-service-extensions-go-584998825.yaml](cdk-ecs-service-extensions-go-584998825.yaml) |
 | cdk-enterprise-iac-522550800 | evidence_only | [cdk-enterprise-iac-522550800.md](cdk-enterprise-iac-522550800.md) | [cdk-enterprise-iac-522550800.yaml](cdk-enterprise-iac-522550800.yaml) |
+| cdk-ethereum-node-523776470 | evidence_only | [cdk-ethereum-node-523776470.md](cdk-ethereum-node-523776470.md) | [cdk-ethereum-node-523776470.yaml](cdk-ethereum-node-523776470.yaml) |
+| cdk-from-cfn-410353414 | evidence_only | [cdk-from-cfn-410353414.md](cdk-from-cfn-410353414.md) | [cdk-from-cfn-410353414.yaml](cdk-from-cfn-410353414.yaml) |
+| cdk-generate-synthetic-examples-435997334 | evidence_only | [cdk-generate-synthetic-examples-435997334.md](cdk-generate-synthetic-examples-435997334.md) | [cdk-generate-synthetic-examples-435997334.yaml](cdk-generate-synthetic-examples-435997334.yaml) |
+| cdk-golden-signals-dashboard-673976062 | evidence_only | [cdk-golden-signals-dashboard-673976062.md](cdk-golden-signals-dashboard-673976062.md) | [cdk-golden-signals-dashboard-673976062.yaml](cdk-golden-signals-dashboard-673976062.yaml) |
+| cdk-hyperledger-fabric-network-482057773 | evidence_only | [cdk-hyperledger-fabric-network-482057773.md](cdk-hyperledger-fabric-network-482057773.md) | [cdk-hyperledger-fabric-network-482057773.yaml](cdk-hyperledger-fabric-network-482057773.yaml) |
+| cdk-import-385289969 | evidence_only | [cdk-import-385289969.md](cdk-import-385289969.md) | [cdk-import-385289969.yaml](cdk-import-385289969.yaml) |
+| cdk-monitoring-constructs-462043866 | evidence_only | [cdk-monitoring-constructs-462043866.md](cdk-monitoring-constructs-462043866.md) | [cdk-monitoring-constructs-462043866.yaml](cdk-monitoring-constructs-462043866.yaml) |
 | github-744758625 | insufficient_evidence | [github-744758625.md](github-744758625.md) | [github-744758625.yaml](github-744758625.yaml) |

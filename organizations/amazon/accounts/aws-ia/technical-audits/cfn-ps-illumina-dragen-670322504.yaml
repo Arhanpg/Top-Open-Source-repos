@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:55:46+00:00'
+evidence_fingerprint: d7de14d58eef82b71f0df21eea6a0cc2731b47e664e9459400fe720b966999b9
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cfn-ps-illumina-dragen
+  repository_id: 670322504
+  url: https://github.com/aws-ia/cfn-ps-illumina-dragen
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:54:56Z'
+  stars: 4
+  readme_url: https://github.com/aws-ia/cfn-ps-illumina-dragen/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f35546b9857cd7fe74a7511762db21d92c06aa74
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  - app/source/dragen/Dockerfile
+  source_files_inspected:
+  - app/source/dragen/src/dragen_qs.py
+  - app/source/dragen/src/scheduler/aws_utils.py
+  - app/source/dragen/src/scheduler/logger.py
+  - app/source/dragen/src/scheduler/scheduler_utils.py
+  repository_tree:
+    status: captured
+    sha: 89165eb9b221081de5b807403963b7750d194a87
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/source/dragen/src/dragen_qs.py,
+    app/source/dragen/src/scheduler/aws_utils.py, app/source/dragen/src/scheduler/logger.py, app/source/dragen/src/scheduler/scheduler_utils.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cfn-ps-illumina-dragen/blob/main/README.md
+  path: README.md
+  blob_sha: f35546b9857cd7fe74a7511762db21d92c06aa74
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 6ed770737f66fce33a512b38308ad61bfd87e5dc
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 5294774881be1b9eb3680dd8d8e63b5575487172
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: e8d7c3202c6e2fb61ecf1f9eb168090e2e8c4d2e
+  retrieved: true
+- type: manifest
+  path: app/source/dragen/Dockerfile
+  blob_sha: da972856c9ea060c9f6e4d0ca1310b64a87ca91e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 79134
+    Python: 64790
+    Shell: 8013
+    Dockerfile: 2484
+- type: Git tree
+  status: captured
+  sha: 89165eb9b221081de5b807403963b7750d194a87
+  truncated: false
+- type: source_file
+  path: app/source/dragen/src/dragen_qs.py
+  blob_sha: 9fdaa14e62273e1b29cd56f008ef40daef7d619f
+  retrieved: true
+- type: source_file
+  path: app/source/dragen/src/scheduler/aws_utils.py
+  blob_sha: f74d3d5926733b49680eded0a7b2cfa1bfb34423
+  retrieved: true
+- type: source_file
+  path: app/source/dragen/src/scheduler/logger.py
+  blob_sha: e334b592ada33aeff5f71e7f907244e751a80c6d
+  retrieved: true
+- type: source_file
+  path: app/source/dragen/src/scheduler/scheduler_utils.py
+  blob_sha: 5ff52144249e0ecac57571c2d2d3ecfdbf17a6ab
+  retrieved: true

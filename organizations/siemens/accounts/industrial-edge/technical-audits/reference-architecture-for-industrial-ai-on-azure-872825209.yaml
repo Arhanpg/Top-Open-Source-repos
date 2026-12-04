@@ -1,0 +1,254 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:50:34+00:00'
+evidence_fingerprint: e31719a3716767bd0829228d574e909beb4cb193003c23fe2594ce866f697076
+repository_metadata:
+  company: Siemens
+  account: industrial-edge
+  full_name: industrial-edge/reference-architecture-for-industrial-ai-on-azure
+  repository_id: 872825209
+  url: https://github.com/industrial-edge/reference-architecture-for-industrial-ai-on-azure
+  description: This article presents a reference architecture to enhance the compatibility of Siemens Industrial
+    Artificial Intelligence (Industrial AI) products with Microsoft Azure.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-16T12:08:43Z'
+  stars: 5
+  readme_url: https://github.com/industrial-edge/reference-architecture-for-industrial-ai-on-azure/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5003e7d12f0a4c01f9f42ffe2985da9134c1544a
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  - .devcontainer/requirements.txt
+  - mlops/requirements.txt
+  - infrastructure/main/test/go.mod
+  - mlops/common/environment/Dockerfile
+  - mlops/image_classification/environment/Dockerfile
+  source_files_inspected:
+  - mlops/common/src/base_logger.py
+  - mlops/common/src/data_asset_creation_utils.py
+  - mlops/common/src/package_delivery.py
+  repository_tree:
+    status: captured
+    sha: df62a5bcdb2c220ddce00922b98c9afbae13c522
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright (C) 2023 Siemens AG
+  why_used: This article presents a reference architecture to enhance the compatibility of Siemens Industrial Artificial
+    Intelligence (Industrial AI) products with Microsoft Azure.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Shell
+    - Go
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - PyYAML
+    - azure-ai-ml
+    - azure-common
+    - azure-core
+    - azure-eventhub
+    - azure-functions
+    - azure-identity
+    - azure-iot-hub
+    - azure-keyvault
+    - azure-keyvault-secrets
+    - azure-monitor-ingestion
+    - azureml-core
+    - azureml-mlflow
+    - black
+    - cloud.google.com/go
+    - cloud.google.com/go/compute
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/storage
+    - cryptography
+    - flake8
+    - flake8-print
+    - github.com/Azure/azure-sdk-for-go
+    - github.com/Azure/go-autorest
+    - github.com/Azure/go-autorest/autorest
+    - github.com/Azure/go-autorest/autorest/adal
+    - github.com/Azure/go-autorest/autorest/azure/auth
+    - github.com/Azure/go-autorest/autorest/azure/cli
+    - github.com/Azure/go-autorest/autorest/date
+    - github.com/Azure/go-autorest/autorest/to
+    - github.com/Azure/go-autorest/autorest/validation
+    - github.com/Azure/go-autorest/logger
+    - github.com/Azure/go-autorest/tracing
+    - github.com/agext/levenshtein
+    - github.com/apparentlymart/go-textseg/v13
+    - github.com/aws/aws-sdk-go
+    - github.com/bgentry/go-netrc
+    - github.com/boombuler/barcode
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/davecgh/go-spew
+    - github.com/dimchansky/utfbom
+    - github.com/docker/spdystream
+    - github.com/go-errors/errors
+    - github.com/go-logr/logr
+    - github.com/go-sql-driver/mysql
+    - github.com/gogo/protobuf
+    - github.com/golang-jwt/jwt/v4
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/googleapis/gnostic
+    - github.com/gruntwork-io/go-commons
+    - github.com/gruntwork-io/terratest
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-cleanhttp
+    - github.com/hashicorp/go-getter
+    - github.com/hashicorp/go-multierror
+    - github.com/hashicorp/go-safetemp
+    - github.com/hashicorp/go-version
+    - github.com/hashicorp/hcl/v2
+    - github.com/hashicorp/terraform-json
+    - github.com/imdario/mergo
+    - github.com/jinzhu/copier
+    - github.com/jmespath/go-jmespath
+    - github.com/json-iterator/go
+    - github.com/klauspost/compress
+    - github.com/mattn/go-zglob
+    - github.com/mitchellh/go-homedir
+    - github.com/mitchellh/go-testing-interface
+    - github.com/mitchellh/go-wordwrap
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/pmezard/go-difflib
+    - github.com/pquerna/otp
+    - github.com/russross/blackfriday/v2
+    - github.com/satori/go.uuid
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/tmccombs/hcl2json
+    - github.com/ulikunitz/xz
+    - github.com/urfave/cli
+    - github.com/zclconf/go-cty
+    - go.opencensus.io
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/xerrors
+    - google.golang.org/api
+    - google.golang.org/appengine
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - html-testRunner
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/utils
+    - marshmallow
+    - matplotlib
+    - mlflow
+    - paho-mqtt
+    - pandas
+    - pre-commit
+    - psutil
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mlops/common/src/__init__.py,
+    mlops/common/src/base_logger.py, mlops/common/src/data_asset_creation_utils.py, mlops/common/src/package_delivery.py'
+  setup_and_usage:
+  - 'Getting started: Following the steps described in Getting Started document, you can learn how to connect your
+    Industrial AI Edge applications to the Azure Cloud services, and how to fulfill an MLOps workflow from ML Model
+    creation and training to the step of Monitoring your AI Model on the shopfloor.'
+  - 'Getting started: Our Getting Started document covers the steps of how to'
+  - 'Getting started: - Architecture Overview'
+  - 'Getting started: - Apply Azure Infrastructure'
+  - 'Getting started: - Execute MLOps pipelines'
+  - 'Getting started: - connect your Industrial AI Applications'
+  - 'Getting started: - AI Inference Server'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/industrial-edge/reference-architecture-for-industrial-ai-on-azure/blob/main/README.md
+  path: README.md
+  blob_sha: 5003e7d12f0a4c01f9f42ffe2985da9134c1544a
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: cd195ced342dbfae6e9c2912696c5e0765137e31
+  retrieved: true
+- type: manifest
+  path: .devcontainer/requirements.txt
+  blob_sha: 0bbc2d1ec38cbe321ca10b6fc1a03f293f9d4bb2
+  retrieved: true
+- type: manifest
+  path: mlops/requirements.txt
+  blob_sha: c3f47e6dd3fab60ec1150a57cb88c75855964c38
+  retrieved: true
+- type: manifest
+  path: infrastructure/main/test/go.mod
+  blob_sha: dea2b9ebc7d90ec82a4e252a45617e8b7881c4fd
+  retrieved: true
+- type: manifest
+  path: mlops/common/environment/Dockerfile
+  blob_sha: 8dd4d0b8dbe550eb85c784a596af4b6b61513624
+  retrieved: true
+- type: manifest
+  path: mlops/image_classification/environment/Dockerfile
+  blob_sha: 5bec0c59f19a4801e7ebc792d3ea6f9b21953472
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 200976
+    HCL: 103751
+    Shell: 41051
+    Go: 6037
+    Dockerfile: 3404
+- type: Git tree
+  status: captured
+  sha: df62a5bcdb2c220ddce00922b98c9afbae13c522
+  truncated: false
+- type: source_file
+  path: mlops/common/src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: mlops/common/src/base_logger.py
+  blob_sha: bbcb387c20ef67996e79e21f3fcdf25cea33f58c
+  retrieved: true
+- type: source_file
+  path: mlops/common/src/data_asset_creation_utils.py
+  blob_sha: 3dbde72da3ef2d547c5a5dc8569dd72e304e3be9
+  retrieved: true
+- type: source_file
+  path: mlops/common/src/package_delivery.py
+  blob_sha: e156033b05355eb2c8bd157d90040bc505ea9f8a
+  retrieved: true

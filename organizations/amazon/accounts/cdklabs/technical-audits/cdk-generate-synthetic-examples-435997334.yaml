@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:48:41+00:00'
+evidence_fingerprint: b25ccec27498a9e1c810c26caec3f209355eeef6f617b47cee6b9a957085619c
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-generate-synthetic-examples
+  repository_id: 435997334
+  url: https://github.com/cdklabs/cdk-generate-synthetic-examples
+  description: Find all classes in the JSII assembly that don't yet have any example code associated with them,
+    and generate a synthetic example that shows how to instantiate the type.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T22:11:39Z'
+  stars: 3
+  readme_url: https://github.com/cdklabs/cdk-generate-synthetic-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 222d5c16fa96608f1ae0aa2539c6a863e8eff7fa
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/assemblies.ts
+  - src/cdk-generate-synthetic-examples.ts
+  - src/code.ts
+  repository_tree:
+    status: captured
+    sha: b229a182a4607ad5a85a467d0e9b5707c12c98e3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This tool will find all classes in the JSII assembly that don''t yet have any example code associated
+    with them, and will generate a synthetic example that shows how to instantiate the type. This is a method of
+    last resort: we''d obviously prefer hand-written examples, but this will make sure all classes get something
+    usable (which otherwise would not have any examples at all). It is designed to run during the build of a CDK
+    Construct Library.'
+  why_used: Find all classes in the JSII assembly that don't yet have any example code associated with them, and
+    generate a synthetic example that shows how to instantiate the type.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/mixins-preview'
+    - '@jsii/spec'
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/semver'
+    - '@types/yargs'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-reflect
+    - jsii-rosetta
+    - projen
+    - semver
+    - ts-jest
+    - ts-node
+    - typescript
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/assemblies.ts,
+    src/cdk-generate-synthetic-examples.ts, src/code.ts'
+  setup_and_usage:
+  - 'Usage: Suppose you are in the base directory of your CDK construct, aws-construct.'
+  - 'Usage: After a successful build, you have a .jsii file.'
+  - 'Usage: cdk-generate-synthetic-examples will generate examples for types without'
+  - 'Usage: doc examples and directly modify the assembly.'
+  - 'Usage: As part of the command, a _generated.ts-fixture file will be added to your'
+  - 'Usage: project''s rosetta directory. This fixture contains the necessary imports'
+  - 'Usage: that will ensure compilation when rosetta:extract is run.'
+  - 'Usage: npx cdk-generate-synthetic-examples .jsii'
+  limitations:
+  - 'Security: See CONTRIBUTING for more'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-generate-synthetic-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 222d5c16fa96608f1ae0aa2539c6a863e8eff7fa
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: a6c78d4a1b7f39e2c420f589a156284c088c184d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 79076
+    JavaScript: 73
+- type: Git tree
+  status: captured
+  sha: b229a182a4607ad5a85a467d0e9b5707c12c98e3
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/assemblies.ts
+  blob_sha: 75fc4c2fcb552b030e68548d73e84b0ff7708f4c
+  retrieved: true
+- type: source_file
+  path: src/cdk-generate-synthetic-examples.ts
+  blob_sha: 01cd3a326820bb12c143335c6fbcbbf9a7f1771d
+  retrieved: true
+- type: source_file
+  path: src/code.ts
+  blob_sha: ae5e75082be19a9732401b72e6929b3dc1205737
+  retrieved: true

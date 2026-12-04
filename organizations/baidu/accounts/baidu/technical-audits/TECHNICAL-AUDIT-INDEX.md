@@ -1,10 +1,10 @@
 # Technical audits — baidu
 
-Updated: 2026-12-03T14:48:19+00:00
+Updated: 2026-12-04T13:05:54+00:00
 
 ## Status counts
 
-- evidence_only: 66
+- evidence_only: 73
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -76,6 +76,13 @@ Updated: 2026-12-03T14:48:19+00:00
 | lac-139385800 | evidence_only | [lac-139385800.md](lac-139385800.md) | [lac-139385800.yaml](lac-139385800.yaml) |
 | lawyer-video-1442699573 | evidence_only | [lawyer-video-1442699573.md](lawyer-video-1442699573.md) | [lawyer-video-1442699573.yaml](lawyer-video-1442699573.yaml) |
 | logcover-14794259 | evidence_only | [logcover-14794259.md](logcover-14794259.md) | [logcover-14794259.yaml](logcover-14794259.yaml) |
+| m-git-350624242 | evidence_only | [m-git-350624242.md](m-git-350624242.md) | [m-git-350624242.yaml](m-git-350624242.yaml) |
+| mapv-68887075 | evidence_only | [mapv-68887075.md](mapv-68887075.md) | [mapv-68887075.yaml](mapv-68887075.yaml) |
+| mcp-server-baidu-ai-guard-1032215475 | evidence_only | [mcp-server-baidu-ai-guard-1032215475.md](mcp-server-baidu-ai-guard-1032215475.md) | [mcp-server-baidu-ai-guard-1032215475.yaml](mcp-server-baidu-ai-guard-1032215475.yaml) |
+| minions-103360568 | evidence_only | [minions-103360568.md](minions-103360568.md) | [minions-103360568.yaml](minions-103360568.yaml) |
+| mix-img-371924062 | evidence_only | [mix-img-371924062.md](mix-img-371924062.md) | [mix-img-371924062.yaml](mix-img-371924062.yaml) |
+| mochow-mcp-server-python-979975930 | evidence_only | [mochow-mcp-server-python-979975930.md](mochow-mcp-server-python-979975930.md) | [mochow-mcp-server-python-979975930.yaml](mochow-mcp-server-python-979975930.yaml) |
+| mochow-sdk-go-861693575 | evidence_only | [mochow-sdk-go-861693575.md](mochow-sdk-go-861693575.md) | [mochow-sdk-go-861693575.yaml](mochow-sdk-go-861693575.yaml) |
 | noahv-174317828 | evidence_only | [noahv-174317828.md](noahv-174317828.md) | [noahv-174317828.yaml](noahv-174317828.yaml) |
 | oasp-94851916 | evidence_only | [oasp-94851916.md](oasp-94851916.md) | [oasp-94851916.yaml](oasp-94851916.yaml) |
 | qcompute-293708494 | evidence_only | [qcompute-293708494.md](qcompute-293708494.md) | [qcompute-293708494.yaml](qcompute-293708494.yaml) |

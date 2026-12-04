@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:59:13+00:00'
+evidence_fingerprint: 9b4dc8cea100cee62caac10f9735f3393f79199754b3c22d14ccc17bd1f7269b
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-neptune-gremlin-dotnet-sigv4
+  repository_id: 428407732
+  url: https://github.com/aws/amazon-neptune-gremlin-dotnet-sigv4
+  description: A custom library for Amazon Neptune that enables AWS Signature Version 4 signing by extending the
+    Apache TinkerPop Gremlin .NET client.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-25T11:07:14Z'
+  stars: 7
+  readme_url: https://github.com/aws/amazon-neptune-gremlin-dotnet-sigv4/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 743b9949d6350b701aeba866482730893620ada2
+  manifest_paths: []
+  source_files_inspected:
+  - src/SigV4RequestSigner.cs
+  - example/NeptuneGremlinNETSigV4Example.cs
+  repository_tree:
+    status: captured
+    sha: 2c6ad80aa03aec23c83ce7569c4bcd663f803535
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project provides a custom library that extends the Apache TinkerPop Gremlin.NET client to enable
+    AWS IAM Signature Version 4 signing for establishing authenticated connections to Amazon Neptune.
+  why_used: A custom library for Amazon Neptune that enables AWS Signature Version 4 signing by extending the Apache
+    TinkerPop Gremlin .NET client.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/SigV4RequestSigner.cs,
+    example/NeptuneGremlinNETSigV4Example.cs'
+  setup_and_usage:
+  - 'Usage: A snippet of the code from NeptuneGremlinNETSigV4Example.cs:'
+  - 'Usage: var neptune_host = "neptune-endpoint"; // ex: mycluster.cluster.us-east-1.neptune.amazonaws.com'
+  - 'Usage: var neptune_port = 8182;'
+  - 'Usage: var gremlinServer = new GremlinServer(neptune_host, neptune_port);'
+  - 'Usage: var gremlinClient = new GremlinClient(gremlinServer,'
+  - 'Usage: webSocketConfiguration: new SigV4RequestSigner().signRequest(neptune_host, neptune_port));'
+  - 'Usage: var remoteConnection = new DriverRemoteConnection(gremlinClient);'
+  - 'Usage: var g = Traversal().WithRemote(remoteConnection);'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-neptune-gremlin-dotnet-sigv4/blob/main/README.md
+  path: README.md
+  blob_sha: 743b9949d6350b701aeba866482730893620ada2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 9261
+- type: Git tree
+  status: captured
+  sha: 2c6ad80aa03aec23c83ce7569c4bcd663f803535
+  truncated: false
+- type: source_file
+  path: src/SigV4RequestSigner.cs
+  blob_sha: 4ae0a28d0ad6281bca7a3dd6a98ad2b339056a8c
+  retrieved: true
+- type: source_file
+  path: example/NeptuneGremlinNETSigV4Example.cs
+  blob_sha: c67ec8a5fda14305594dadf0a919c6c412513505
+  retrieved: true

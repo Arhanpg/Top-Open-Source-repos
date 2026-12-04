@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-12-03T14:48:17+00:00
+Updated: 2026-12-04T13:05:50+00:00
 
 ## Status counts
 
-- evidence_only: 64
+- evidence_only: 71
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -76,3 +76,10 @@ Updated: 2026-12-03T14:48:17+00:00
 | gqe-bench-1162834360 | evidence_only | [gqe-bench-1162834360.md](gqe-bench-1162834360.md) | [gqe-bench-1162834360.yaml](gqe-bench-1162834360.yaml) |
 | helm-chart-241937020 | evidence_only | [helm-chart-241937020.md](helm-chart-241937020.md) | [helm-chart-241937020.yaml](helm-chart-241937020.yaml) |
 | integration-214518485 | evidence_only | [integration-214518485.md](integration-214518485.md) | [integration-214518485.yaml](integration-214518485.yaml) |
+| jitify-174560853 | evidence_only | [jitify-174560853.md](jitify-174560853.md) | [jitify-174560853.yaml](jitify-174560853.yaml) |
+| jupyterlab-nvdashboard-201956456 | evidence_only | [jupyterlab-nvdashboard-201956456.md](jupyterlab-nvdashboard-201956456.md) | [jupyterlab-nvdashboard-201956456.yaml](jupyterlab-nvdashboard-201956456.yaml) |
+| kvikio-453147629 | evidence_only | [kvikio-453147629.md](kvikio-453147629.md) | [kvikio-453147629.yaml](kvikio-453147629.yaml) |
+| legate-boost-656733319 | evidence_only | [legate-boost-656733319.md](legate-boost-656733319.md) | [legate-boost-656733319.yaml](legate-boost-656733319.yaml) |
+| legate-dataframe-892674972 | evidence_only | [legate-dataframe-892674972.md](legate-dataframe-892674972.md) | [legate-dataframe-892674972.yaml](legate-dataframe-892674972.yaml) |
+| legate-raft-892673542 | evidence_only | [legate-raft-892673542.md](legate-raft-892673542.md) | [legate-raft-892673542.yaml](legate-raft-892673542.yaml) |
+| libcypher-parser-conda-recipe-207914639 | evidence_only | [libcypher-parser-conda-recipe-207914639.md](libcypher-parser-conda-recipe-207914639.md) | [libcypher-parser-conda-recipe-207914639.yaml](libcypher-parser-conda-recipe-207914639.yaml) |

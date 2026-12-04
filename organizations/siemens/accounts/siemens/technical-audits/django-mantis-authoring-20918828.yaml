@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:46:49+00:00'
+evidence_fingerprint: 319a5c855f1d21e6a70cd4dc05e145599b9f47075d7041a39e3956b300001b30
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/django-mantis-authoring
+  repository_id: 20918828
+  url: https://github.com/siemens/django-mantis-authoring
+  description: null
+  default_branch: development
+  license_spdx: GPL-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-05-04T06:41:44Z'
+  stars: 0
+  readme_url: https://github.com/siemens/django-mantis-authoring/blob/development/README.rst
+  readme_path: README.rst
+  readme_sha: aec2abda9dfd742412b8ea80cb14581c2e8c96e6
+  manifest_paths:
+  - Makefile
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  source_files_inspected:
+  - mantis_authoring/static/mantis_authoring/js/app/CampaignIndicators/BaseClass.js
+  - mantis_authoring/static/mantis_authoring/js/app/CampaignIndicators/CampaignsTab.js
+  - mantis_authoring/static/mantis_authoring/js/app/CampaignIndicators/IndicatorsTab.js
+  - mantis_authoring/static/mantis_authoring/js/app/CampaignIndicators/ObjectRelationsTab.js
+  repository_tree:
+    status: captured
+    sha: 0412020d78990c7f150f1ebf01f0e7218f32bc24
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ============================= Django Mantis Authoring =============================
+  why_used: ============================= Django Mantis Authoring =============================
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - HTML
+    - CSS
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - django
+    - wheel
+    - xlrd
+    - xlwt
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mantis_authoring/static/mantis_authoring/js/app/CampaignIndicators/BaseClass.js,
+    mantis_authoring/static/mantis_authoring/js/app/CampaignIndicators/CampaignsTab.js, mantis_authoring/static/mantis_authoring/js/app/CampaignIndicators/IndicatorsTab.js,
+    mantis_authoring/static/mantis_authoring/js/app/CampaignIndicators/ObjectRelationsTab.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/django-mantis-authoring/blob/development/README.rst
+  path: README.rst
+  blob_sha: aec2abda9dfd742412b8ea80cb14581c2e8c96e6
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e4199b3e92ef8e93b6a0bdc5c58da3d0dcc5a3c6
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 845c2f9a59c52a38a49577142b40e7cdb53fce09
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 9c83c22976e263d6102160fca58bab01e9c5f6cd
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 1005e265973ba976766d336b6c043d066e663d6e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 276320
+    Python: 223669
+    HTML: 19262
+    CSS: 11918
+    Makefile: 1285
+- type: Git tree
+  status: captured
+  sha: 0412020d78990c7f150f1ebf01f0e7218f32bc24
+  truncated: false
+- type: source_file
+  path: mantis_authoring/static/mantis_authoring/js/app/CampaignIndicators/BaseClass.js
+  blob_sha: 5eff0aec2704614c9533e364fd996117f8261a30
+  retrieved: true
+- type: source_file
+  path: mantis_authoring/static/mantis_authoring/js/app/CampaignIndicators/CampaignsTab.js
+  blob_sha: 4916b845ece2517370da8568a909fb357af1b109
+  retrieved: true
+- type: source_file
+  path: mantis_authoring/static/mantis_authoring/js/app/CampaignIndicators/IndicatorsTab.js
+  blob_sha: b4f22169e7129eed59319806d32b591946712701
+  retrieved: true
+- type: source_file
+  path: mantis_authoring/static/mantis_authoring/js/app/CampaignIndicators/ObjectRelationsTab.js
+  blob_sha: fbf168ba0b0d243c8aa3626835d20e6147bdf056
+  retrieved: true

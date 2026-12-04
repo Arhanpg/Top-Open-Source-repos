@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-03T14:48:22+00:00
+Updated: 2026-12-04T13:05:51+00:00
 
 ## Status counts
 
-- evidence_only: 69
+- evidence_only: 76
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -84,3 +84,10 @@ Updated: 2026-12-03T14:48:22+00:00
 | officedocs-o365seccomp-pr-es-es-143750618 | evidence_only | [officedocs-o365seccomp-pr-es-es-143750618.md](officedocs-o365seccomp-pr-es-es-143750618.md) | [officedocs-o365seccomp-pr-es-es-143750618.yaml](officedocs-o365seccomp-pr-es-es-143750618.yaml) |
 | officedocs-o365seccomp-pr-fr-fr-143750154 | evidence_only | [officedocs-o365seccomp-pr-fr-fr-143750154.md](officedocs-o365seccomp-pr-fr-fr-143750154.md) | [officedocs-o365seccomp-pr-fr-fr-143750154.yaml](officedocs-o365seccomp-pr-fr-fr-143750154.yaml) |
 | officedocs-o365seccomp-pr-it-it-143750324 | evidence_only | [officedocs-o365seccomp-pr-it-it-143750324.md](officedocs-o365seccomp-pr-it-it-143750324.md) | [officedocs-o365seccomp-pr-it-it-143750324.yaml](officedocs-o365seccomp-pr-it-it-143750324.yaml) |
+| officedocs-o365seccomp-pr-ja-jp-143750404 | evidence_only | [officedocs-o365seccomp-pr-ja-jp-143750404.md](officedocs-o365seccomp-pr-ja-jp-143750404.md) | [officedocs-o365seccomp-pr-ja-jp-143750404.yaml](officedocs-o365seccomp-pr-ja-jp-143750404.yaml) |
+| officedocs-o365seccomp-pr-ko-kr-143750482 | evidence_only | [officedocs-o365seccomp-pr-ko-kr-143750482.md](officedocs-o365seccomp-pr-ko-kr-143750482.md) | [officedocs-o365seccomp-pr-ko-kr-143750482.yaml](officedocs-o365seccomp-pr-ko-kr-143750482.yaml) |
+| officedocs-o365seccomp-pr-pt-br-143749944 | evidence_only | [officedocs-o365seccomp-pr-pt-br-143749944.md](officedocs-o365seccomp-pr-pt-br-143749944.md) | [officedocs-o365seccomp-pr-pt-br-143749944.yaml](officedocs-o365seccomp-pr-pt-br-143749944.yaml) |
+| officedocs-o365seccomp-pr-ru-ru-143750537 | evidence_only | [officedocs-o365seccomp-pr-ru-ru-143750537.md](officedocs-o365seccomp-pr-ru-ru-143750537.md) | [officedocs-o365seccomp-pr-ru-ru-143750537.yaml](officedocs-o365seccomp-pr-ru-ru-143750537.yaml) |
+| officedocs-o365seccomp-pr-zh-cn-143750019 | evidence_only | [officedocs-o365seccomp-pr-zh-cn-143750019.md](officedocs-o365seccomp-pr-zh-cn-143750019.md) | [officedocs-o365seccomp-pr-zh-cn-143750019.yaml](officedocs-o365seccomp-pr-zh-cn-143750019.yaml) |
+| officedocs-o365seccomp-pr-zh-tw-143750096 | evidence_only | [officedocs-o365seccomp-pr-zh-tw-143750096.md](officedocs-o365seccomp-pr-zh-tw-143750096.md) | [officedocs-o365seccomp-pr-zh-tw-143750096.yaml](officedocs-o365seccomp-pr-zh-tw-143750096.yaml) |
+| officedocs-officeonlineserver-test-loc-pr-de-de-132716819 | evidence_only | [officedocs-officeonlineserver-test-loc-pr-de-de-132716819.md](officedocs-officeonlineserver-test-loc-pr-de-de-132716819.md) | [officedocs-officeonlineserver-test-loc-pr-de-de-132716819.yaml](officedocs-officeonlineserver-test-loc-pr-de-de-132716819.yaml) |

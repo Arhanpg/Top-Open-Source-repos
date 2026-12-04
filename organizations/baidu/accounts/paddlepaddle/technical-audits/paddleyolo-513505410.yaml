@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:00:51+00:00'
+evidence_fingerprint: d64bb830b6b8b1cc82fd94a81a4b0e14ccbd31e6d05f021a9936e92062ce7c29
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PaddleYOLO
+  repository_id: 513505410
+  url: https://github.com/PaddlePaddle/PaddleYOLO
+  description: 🚀🚀🚀 YOLO series of PaddlePaddle implementation, PP-YOLOE+, RT-DETR, YOLOv5, YOLOv6, YOLOv7, YOLOv8,
+    YOLOv10, YOLO11, YOLOX, YOLOv5u, YOLOv7u, YOLOv6Lite, RTMDet and so on. 🚀🚀🚀
+  default_branch: develop
+  license_spdx: GPL-3.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-14T13:39:39Z'
+  stars: 666
+  readme_url: https://github.com/PaddlePaddle/PaddleYOLO/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 4015683cfa5969297febc12e7ca1264afabbc0b5
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - .travis/requirements.txt
+  - test_tipc/requirements.txt
+  - deploy/cpp/CMakeLists.txt
+  - deploy/lite/Makefile
+  source_files_inspected:
+  - deploy/third_engine/demo_mnn/main.cpp
+  - deploy/third_engine/demo_mnn_kpts/main.cpp
+  - deploy/third_engine/demo_ncnn/main.cpp
+  - deploy/third_engine/demo_openvino/main.cpp
+  repository_tree:
+    status: captured
+    sha: 3d1764fbd6f0ad3534aa3d00d782d2d46b2707a2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: README_cn.md
+  why_used: 🚀🚀🚀 YOLO series of PaddlePaddle implementation, PP-YOLOE+, RT-DETR, YOLOv5, YOLOv6, YOLOv7, YOLOv8,
+    YOLOv10, YOLO11, YOLOX, YOLOv5u, YOLOv7u, YOLOv6Lite, RTMDet and so on. 🚀🚀🚀
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    - Cuda
+    - CMake
+    - Makefile
+    - Linker Script
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - Cython
+    - GPUtil
+    - PyYAML
+    - cython
+    - llvmlite
+    - numba
+    - numpy
+    - onnx
+    - onnxruntime
+    - opencv-python
+    - paddle2onnx
+    - paddleslim
+    - psutil
+    - pycocotools
+    - pynvml
+    - scipy
+    - setuptools
+    - shapely
+    - terminaltables
+    - tqdm
+    - typeguard
+    - visualdl
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deploy/third_engine/demo_mnn/main.cpp,
+    deploy/third_engine/demo_mnn_kpts/main.cpp, deploy/third_engine/demo_ncnn/main.cpp, deploy/third_engine/demo_openvino/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PaddleYOLO/blob/develop/README.md
+  path: README.md
+  blob_sha: 4015683cfa5969297febc12e7ca1264afabbc0b5
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e5056d8ccca07c6a1ffe9313849c717a3bc9342f
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: bc057d393857177d717e51136a900926b39cf7bb
+  retrieved: true
+- type: manifest
+  path: .travis/requirements.txt
+  blob_sha: 27a340d8f53b1adf94d99b887c525984d53dfd4c
+  retrieved: true
+- type: manifest
+  path: test_tipc/requirements.txt
+  blob_sha: 1a1aa828406da3c5e884799339564e5c1672edec
+  retrieved: true
+- type: manifest
+  path: deploy/cpp/CMakeLists.txt
+  blob_sha: 34f8808d53e085c43048c4955a5715d663e4291e
+  retrieved: true
+- type: manifest
+  path: deploy/lite/Makefile
+  blob_sha: 9c439382acfafea440de93bb2f3fa91977ad3891
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2536258
+    C++: 508276
+    Shell: 100725
+    Cuda: 47270
+    CMake: 18466
+    Makefile: 9691
+    Linker Script: 8141
+    C: 4600
+- type: Git tree
+  status: captured
+  sha: 3d1764fbd6f0ad3534aa3d00d782d2d46b2707a2
+  truncated: false
+- type: source_file
+  path: deploy/third_engine/demo_mnn/main.cpp
+  blob_sha: 5737368d5473a75ced391ad2e28883427a942795
+  retrieved: true
+- type: source_file
+  path: deploy/third_engine/demo_mnn_kpts/main.cpp
+  blob_sha: f03e983c6271b6804cde2829604d4f3be369fdd4
+  retrieved: true
+- type: source_file
+  path: deploy/third_engine/demo_ncnn/main.cpp
+  blob_sha: 8f69af93b2de7f9404fb86d5112ce62056d936b4
+  retrieved: true
+- type: source_file
+  path: deploy/third_engine/demo_openvino/main.cpp
+  blob_sha: e24b6070fbcbe9b95a02a7cd07c68bea8afc165d
+  retrieved: true

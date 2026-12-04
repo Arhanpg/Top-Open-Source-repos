@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:41:06+00:00'
+evidence_fingerprint: 42dd1b75fe2de86914d461bc16fce6bebf856b7103f6fc8f9e40d9c7d4a978af
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-org-website
+  repository_id: 458322818
+  url: https://github.com/swiftlang/swift-org-website
+  description: Swift.org website
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T13:45:33Z'
+  stars: 559
+  readme_url: https://github.com/swiftlang/swift-org-website/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a2eba2c5345e0a6b57f17066e7417c4c1aa83f0e
+  manifest_paths:
+  - Dockerfile
+  - Gemfile
+  - Makefile
+  - package.json
+  source_files_inspected:
+  - _plugins/convert-header.rb
+  - _plugins/liquid-in-yaml.rb
+  - _plugins/packages.rb
+  - assets/blog/improving-usability-of-c-libraries-in-swift/webgpu_apinotes.swift
+  repository_tree:
+    status: captured
+    sha: b74ffdaa14ec8475ef1cc9b91cabba0841aa6365
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Swift.org website goals include:'
+  why_used: Swift.org website
+  core_features: []
+  technology_stack:
+    languages:
+    - SCSS
+    - JavaScript
+    - HTML
+    - Swift
+    - CSS
+    - Ruby
+    - Shell
+    - Makefile
+    - Dockerfile
+    - Liquid
+    - Procfile
+    frameworks_and_libraries: []
+    dependencies:
+    - animejs
+    - prettier
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: _plugins/convert-header.rb,
+    _plugins/liquid-in-yaml.rb, _plugins/packages.rb, assets/blog/improving-usability-of-c-libraries-in-swift/webgpu_apinotes.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-org-website/blob/main/README.md
+  path: README.md
+  blob_sha: a2eba2c5345e0a6b57f17066e7417c4c1aa83f0e
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 96731b224d0ece7a0cb741604fa68f12a497badd
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 4310ec5bc086a9b7be71110af3fbe546518a4f76
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 43155b129e02fd83bfcdba4a7853886d5c00403b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 718434e2d144597aa513a3931c35fbc3fc4d67fa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    SCSS: 161413
+    JavaScript: 83136
+    HTML: 81344
+    Swift: 21966
+    CSS: 6710
+    Ruby: 5839
+    Shell: 2894
+    Makefile: 1699
+    Dockerfile: 653
+    Liquid: 388
+    Procfile: 39
+- type: Git tree
+  status: captured
+  sha: b74ffdaa14ec8475ef1cc9b91cabba0841aa6365
+  truncated: false
+- type: source_file
+  path: _plugins/convert-header.rb
+  blob_sha: 557371c7f4a606b6b63192190cee3e23e7a82210
+  retrieved: true
+- type: source_file
+  path: _plugins/liquid-in-yaml.rb
+  blob_sha: 39d8e08ecbcbca1e677de6b7a6bc1ab4267eafbd
+  retrieved: true
+- type: source_file
+  path: _plugins/packages.rb
+  blob_sha: f63cdb35bee3ef6010af6e9e59566b95b454a7dc
+  retrieved: true
+- type: source_file
+  path: assets/blog/improving-usability-of-c-libraries-in-swift/webgpu_apinotes.swift
+  blob_sha: 95708db368f038387f03bfc27eb5cf6eda3ffa35
+  retrieved: true

@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:01:06+00:00'
+evidence_fingerprint: 51d980e9b5dfca9df25e3abc9c9c39bc2cc328b4bd456bc914e08fef1635bafd
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/binaryen
+  repository_id: 620010463
+  url: https://github.com/dotnet/binaryen
+  description: Optimizer and compiler/toolchain library for WebAssembly
+  default_branch: dotnet/main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-11-25T23:29:51Z'
+  stars: 3
+  readme_url: https://github.com/dotnet/binaryen/blob/dotnet/main/README.md
+  readme_path: README.md
+  readme_sha: 8198b49cc76333aa9f0bde64d9ba0e269849f8cf
+  manifest_paths:
+  - CMakeLists.txt
+  - third_party/CMakeLists.txt
+  - src/analysis/CMakeLists.txt
+  - src/asmjs/CMakeLists.txt
+  - src/cfg/CMakeLists.txt
+  - src/emscripten-optimizer/CMakeLists.txt
+  source_files_inspected:
+  - src/abi/js.h
+  - src/abi/stack.h
+  - src/analysis/cfg.cpp
+  - src/analysis/cfg.h
+  repository_tree:
+    status: captured
+    sha: bcc7b586cbc15799986516325326e3716dfa7529
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Binaryen is a compiler and toolchain infrastructure library for WebAssembly, written in C++. It aims
+    to make [compiling to WebAssembly] **easy, fast, and effective**:'
+  why_used: Optimizer and compiler/toolchain library for WebAssembly
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - JavaScript
+    - Shell
+    - PowerShell
+    - Python
+    - CMake
+    - WebAssembly
+    - C
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/abi/js.h, src/abi/stack.h,
+    src/analysis/cfg.cpp, src/analysis/cfg.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/binaryen/blob/dotnet/main/README.md
+  path: README.md
+  blob_sha: 8198b49cc76333aa9f0bde64d9ba0e269849f8cf
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 454d635005594bb96f86610fbbc89102ca7d166c
+  retrieved: true
+- type: manifest
+  path: third_party/CMakeLists.txt
+  blob_sha: 2888d8ec7b88d2daa58902ada064309a052fbd6e
+  retrieved: true
+- type: manifest
+  path: src/analysis/CMakeLists.txt
+  blob_sha: 8b843db5373e6199421bd3caa278c4bcaab949c2
+  retrieved: true
+- type: manifest
+  path: src/asmjs/CMakeLists.txt
+  blob_sha: 9f80aa7d39910fe6cb0ae907da74af6f27629f6d
+  retrieved: true
+- type: manifest
+  path: src/cfg/CMakeLists.txt
+  blob_sha: 175d5fbb7b9f3668d8907b4529dcff1ca8182aed
+  retrieved: true
+- type: manifest
+  path: src/emscripten-optimizer/CMakeLists.txt
+  blob_sha: 127954248d72d4a06f5ecb916584c4af318f6448
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 7226784
+    JavaScript: 235295
+    Shell: 167243
+    PowerShell: 156491
+    Python: 126445
+    CMake: 48160
+    WebAssembly: 30434
+    C: 3899
+    Batchfile: 880
+- type: Git tree
+  status: captured
+  sha: bcc7b586cbc15799986516325326e3716dfa7529
+  truncated: false
+- type: source_file
+  path: src/abi/js.h
+  blob_sha: 54394dd9f101e6d80c733e2ca975c466ec97f789
+  retrieved: true
+- type: source_file
+  path: src/abi/stack.h
+  blob_sha: ae488e8c2a2bbafa26610234edc9b4fbe61b09c2
+  retrieved: true
+- type: source_file
+  path: src/analysis/cfg.cpp
+  blob_sha: 5d939f7a622729598a21e554205f3053d5706fde
+  retrieved: true
+- type: source_file
+  path: src/analysis/cfg.h
+  blob_sha: b05f3c47c11bd2d5e8b8591c2eb76ab4de07d99d
+  retrieved: true

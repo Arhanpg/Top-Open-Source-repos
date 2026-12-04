@@ -1,0 +1,169 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:50:02+00:00'
+evidence_fingerprint: 570fd0b17bd12528b33855c3d615b4e2935e5ec4b2491b4adc9abc64cbd57185
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/kvikio
+  repository_id: 453147629
+  url: https://github.com/rapidsai/kvikio
+  description: KvikIO - High Performance File IO
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-29T04:25:18Z'
+  stars: 285
+  readme_url: https://github.com/rapidsai/kvikio/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 86df9730d2bc158690fe6f250627c9ca7fff8d94
+  manifest_paths:
+  - pyproject.toml
+  - .devcontainer/Dockerfile
+  - cpp/CMakeLists.txt
+  - docs/Makefile
+  - java/pom.xml
+  - cpp/benchmarks/CMakeLists.txt
+  source_files_inspected:
+  - cpp/src/azure.cpp
+  - cpp/src/batch.cpp
+  - cpp/src/bounce_buffer.cpp
+  - cpp/src/buffer.cpp
+  repository_tree:
+    status: captured
+    sha: 8a708efadceb95dead16b10553c4f54b520a484b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: KvikIO (pronounced "kuh-VICK-eye-oh", see here for pronunciation of kvik) is a Python and C++ library
+    for high performance file IO. It provides C++ and Python bindings to cuFile, which enables GPUDirect Storage
+    (GDS). KvikIO also works efficiently when GDS isn't available and can read/write both host and device data seamlessly.
+  why_used: KvikIO - High Performance File IO
+  core_features:
+  - name: Object oriented API of cuFile with C++/Python exception handling.
+    description: Object oriented API of cuFile with C++/Python exception handling.
+    evidence:
+    - README.md#Features
+  - name: A Python Zarr backend for reading and writing GPU data to file seamlessly.
+    description: A Python Zarr backend for reading and writing GPU data to file seamlessly.
+    evidence:
+    - README.md#Features
+  - name: Concurrent reads and writes using an internal thread pool.
+    description: Concurrent reads and writes using an internal thread pool.
+    evidence:
+    - README.md#Features
+  - name: Non-blocking API.
+    description: Non-blocking API.
+    evidence:
+    - README.md#Features
+  - name: Transparently handles reads and writes to/from memory on both host and device.
+    description: Transparently handles reads and writes to/from memory on both host and device.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cython
+    - CMake
+    - Shell
+    - Jupyter Notebook
+    - Java
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cmake-maven-plugin
+    - cufile
+    - jcuda
+    - jcuda-natives
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - junit-jupiter-params
+    - junit-platform-surefire-provider
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-surefire-plugin
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Maven project manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp/src/azure.cpp,
+    cpp/src/batch.cpp, cpp/src/bounce_buffer.cpp, cpp/src/buffer.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/kvikio/blob/main/README.md
+  path: README.md
+  blob_sha: 86df9730d2bc158690fe6f250627c9ca7fff8d94
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: c80387d7714b73a0ee5d13124f19eb817c48e307
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: b7cca7d4f361e4bb9354b53dbae57d71b13c7c4f
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: 50cac125ddf50c6bab0e22ec77baa895d231d9d0
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 79f529b67da161db6d2b1726e24b426498cd3d73
+  retrieved: true
+- type: manifest
+  path: java/pom.xml
+  blob_sha: 019e4a09666431877c08c0122af161eab48a3be1
+  retrieved: true
+- type: manifest
+  path: cpp/benchmarks/CMakeLists.txt
+  blob_sha: c6e227558ed97650c697cbeaf46f76691dfdaad4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 956195
+    Python: 246197
+    Cython: 68719
+    CMake: 35317
+    Shell: 35261
+    Jupyter Notebook: 24422
+    Java: 9916
+    HTML: 2066
+    Dockerfile: 1418
+- type: Git tree
+  status: captured
+  sha: 8a708efadceb95dead16b10553c4f54b520a484b
+  truncated: false
+- type: source_file
+  path: cpp/src/azure.cpp
+  blob_sha: 880d12feb259aeeae15b3ba0d512aedf3a726000
+  retrieved: true
+- type: source_file
+  path: cpp/src/batch.cpp
+  blob_sha: aeaa4e79f607cd70822e21759b9f6341bb6d1d18
+  retrieved: true
+- type: source_file
+  path: cpp/src/bounce_buffer.cpp
+  blob_sha: 25940b4e6854c3bf4ff803d4b6112847f6a23b4f
+  retrieved: true
+- type: source_file
+  path: cpp/src/buffer.cpp
+  blob_sha: c6716a1dd3260fdd15fbefe9dd385f2e8396aaf8
+  retrieved: true

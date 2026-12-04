@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:04:09+00:00'
+evidence_fingerprint: 9936eb99c5cb78aaaacff900c2b8977471cfd777bff7ce02db6d9609a0869bfa
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-monitoring-constructs
+  repository_id: 462043866
+  url: https://github.com/cdklabs/cdk-monitoring-constructs
+  description: Easy-to-use CDK constructs for monitoring your AWS infrastructure
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T00:36:19Z'
+  stars: 554
+  readme_url: https://github.com/cdklabs/cdk-monitoring-constructs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 348911637486e8161c07801392bb9ae3f16ece85
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/common/alarm/action/index.ts
+  - lib/common/alarm/index.ts
+  - lib/common/alarm/metric-adjuster/index.ts
+  - lib/common/index.ts
+  repository_tree:
+    status: captured
+    sha: 2c182441fedd7a226af32327a99025c922f504c2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Easy-to-use CDK constructs for monitoring your AWS infrastructure with Amazon CloudWatch.
+  why_used: Easy-to-use CDK constructs for monitoring your AWS infrastructure
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-redshift-alpha'
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - prettier
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/common/alarm/action/index.ts,
+    lib/common/alarm/index.ts, lib/common/alarm/metric-adjuster/index.ts, lib/common/index.ts'
+  setup_and_usage:
+  - 'Installation: In your package.json:'
+  - 'Installation: "cdk-monitoring-constructs": "^9.0.0",'
+  - 'Installation: // peer dependencies of cdk-monitoring-constructs'
+  - 'Installation: "aws-cdk-lib": "^2.160.0",'
+  - 'Installation: "constructs": "^10.0.5"'
+  - 'Installation: // ...your other dependencies...'
+  limitations:
+  - 'Security policy: See SECURITY for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-monitoring-constructs/blob/main/README.md
+  path: README.md
+  blob_sha: 348911637486e8161c07801392bb9ae3f16ece85
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 761a9267ae95e0bafcb26135e9345fc2a86117b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1292108
+    JavaScript: 4304
+- type: Git tree
+  status: captured
+  sha: 2c182441fedd7a226af32327a99025c922f504c2
+  truncated: false
+- type: source_file
+  path: lib/common/alarm/action/index.ts
+  blob_sha: 9b0e98bba86306fcf07667d7ebf6e9ca9308a708
+  retrieved: true
+- type: source_file
+  path: lib/common/alarm/index.ts
+  blob_sha: 8df1ff176606031dfb251556ef5ddec3b76b087b
+  retrieved: true
+- type: source_file
+  path: lib/common/alarm/metric-adjuster/index.ts
+  blob_sha: 865f29f58f5d3801bf2db5133b56c2dd2cfd780e
+  retrieved: true
+- type: source_file
+  path: lib/common/index.ts
+  blob_sha: 2bbc51d19b3dab899c4be1806615eca391586bdf
+  retrieved: true

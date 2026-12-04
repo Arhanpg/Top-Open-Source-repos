@@ -1,10 +1,10 @@
 # Technical audits — paddlepaddle
 
-Updated: 2026-12-03T14:48:22+00:00
+Updated: 2026-12-04T13:05:54+00:00
 
 ## Status counts
 
-- evidence_only: 68
+- evidence_only: 75
 
 ## Repository dossiers
 
@@ -72,8 +72,15 @@ Updated: 2026-12-03T14:48:22+00:00
 | paddlespatial-385199026 | evidence_only | [paddlespatial-385199026.md](paddlespatial-385199026.md) | [paddlespatial-385199026.yaml](paddlespatial-385199026.yaml) |
 | paddlespeech-110688239 | evidence_only | [paddlespeech-110688239.md](paddlespeech-110688239.md) | [paddlespeech-110688239.yaml](paddlespeech-110688239.yaml) |
 | paddlesports-520095016 | evidence_only | [paddlesports-520095016.md](paddlesports-520095016.md) | [paddlesports-520095016.yaml](paddlesports-520095016.yaml) |
+| paddletest-383138186 | evidence_only | [paddletest-383138186.md](paddletest-383138186.md) | [paddletest-383138186.yaml](paddletest-383138186.yaml) |
+| paddletransfer-490292598 | evidence_only | [paddletransfer-490292598.md](paddletransfer-490292598.md) | [paddletransfer-490292598.yaml](paddletransfer-490292598.yaml) |
+| paddlets-493152580 | evidence_only | [paddlets-493152580.md](paddlets-493152580.md) | [paddlets-493152580.yaml](paddlets-493152580.yaml) |
+| paddlevideo-312259012 | evidence_only | [paddlevideo-312259012.md](paddlevideo-312259012.md) | [paddlevideo-312259012.yaml](paddlevideo-312259012.yaml) |
+| paddlex-246509073 | evidence_only | [paddlex-246509073.md](paddlex-246509073.md) | [paddlex-246509073.yaml](paddlex-246509073.yaml) |
+| paddleyolo-513505410 | evidence_only | [paddleyolo-513505410.md](paddleyolo-513505410.md) | [paddleyolo-513505410.yaml](paddleyolo-513505410.yaml) |
 | padiff-583199561 | evidence_only | [padiff-583199561.md](padiff-583199561.md) | [padiff-583199561.yaml](padiff-583199561.yaml) |
 | palm-210520127 | evidence_only | [palm-210520127.md](palm-210520127.md) | [palm-210520127.yaml](palm-210520127.yaml) |
+| parakeet-243677660 | evidence_only | [parakeet-243677660.md](parakeet-243677660.md) | [parakeet-243677660.yaml](parakeet-243677660.yaml) |
 | parl-131044128 | evidence_only | [parl-131044128.md](parl-131044128.md) | [parl-131044128.yaml](parl-131044128.yaml) |
 | passl-333611338 | evidence_only | [passl-333611338.md](passl-333611338.md) | [passl-333611338.yaml](passl-333611338.yaml) |
 | pgl-191286408 | evidence_only | [pgl-191286408.md](pgl-191286408.md) | [pgl-191286408.yaml](pgl-191286408.yaml) |

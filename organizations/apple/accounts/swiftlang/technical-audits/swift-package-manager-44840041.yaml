@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:48:58+00:00'
+evidence_fingerprint: 3231ae8d9ddbc92337f2ecd5449c55a01e4e012df827b49ebd0afc889772ae99
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-package-manager
+  repository_id: 44840041
+  url: https://github.com/swiftlang/swift-package-manager
+  description: The Package Manager for the Swift Programming Language
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T13:59:52Z'
+  stars: 10256
+  readme_url: https://github.com/swiftlang/swift-package-manager/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 87e804608174eb8fa109188d92a7fc3ce9edebf0
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - BuildSupport/SwiftSyntax/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - Sources/_AsyncFileSystem/CMakeLists.txt
+  - Sources/Basics/CMakeLists.txt
+  source_files_inspected:
+  - Fixtures/CFamilyTargets/SwiftCMixed/Sources/CExec/main.c
+  - Fixtures/Miscellaneous/PkgConfig/SystemModuleUserClang/Sources/main.c
+  - Fixtures/Miscellaneous/TestableExe/Sources/TestableExe3/main.c
+  - Fixtures/XCBuild/ExecutableProducts/Bar/Sources/cbar/main.c
+  repository_tree:
+    status: captured
+    sha: 615dcadb808a271b2025fa7ebf2bcab7028ab815
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Swift Package Manager is a tool for managing distribution of source code, aimed at making it easy
+    to share your code and reuse others’ code. The tool directly addresses the challenges of compiling and linking
+    Swift packages, managing dependencies, versioning, and supporting flexible distribution and collaboration models.
+  why_used: The Package Manager for the Swift Programming Language
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C++
+    - CMake
+    - Python
+    - Shell
+    - C
+    - Objective-C
+    - Makefile
+    - Dockerfile
+    - Batchfile
+    - Objective-C++
+    - Metal
+    - Emacs Lisp
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Fixtures/CFamilyTargets/SwiftCMixed/Sources/CExec/main.c,
+    Fixtures/Miscellaneous/PkgConfig/SystemModuleUserClang/Sources/main.c, Fixtures/Miscellaneous/TestableExe/Sources/TestableExe3/main.c,
+    Fixtures/XCBuild/ExecutableProducts/Bar/Sources/cbar/main.c'
+  setup_and_usage:
+  - 'Getting Started: Please use this guide for learning package manager basics.'
+  - 'Installation: The package manager is available as part the Swift toolchains available on Swift.org including
+    snapshots for the latest versions built from main branch. For installation instructions for downloaded snapshots,
+    please see the Getting Started section of Swift.org.'
+  - 'Installation: The Swift Package Manager is also included in Xcode 8.0 and all subsequent releases.'
+  - 'Installation: You can verify your installation by typing swift package --version in a terminal:'
+  - 'Installation: $ swift package --version'
+  - 'Installation: Apple Swift Package Manager - ...'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-package-manager/blob/main/README.md
+  path: README.md
+  blob_sha: 87e804608174eb8fa109188d92a7fc3ce9edebf0
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: ea48c66d04631c10a0398316d40b5fad8c34ead9
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 4bcaaa0536ff0dfd415f68caf0a4e253efae030d
+  retrieved: true
+- type: manifest
+  path: BuildSupport/SwiftSyntax/CMakeLists.txt
+  blob_sha: ce15f75525c447214bdfd8b71adba8928852d0cc
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: c5c751bc81a695c77d99675efb845bfa4d4edf27
+  retrieved: true
+- type: manifest
+  path: Sources/_AsyncFileSystem/CMakeLists.txt
+  blob_sha: adf09b29cbce98eb10220564f5f70f6374fe93b4
+  retrieved: true
+- type: manifest
+  path: Sources/Basics/CMakeLists.txt
+  blob_sha: c5381a4138b4f79b0602f6adb6558a16692df54e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 14572416
+    C++: 210164
+    CMake: 70570
+    Python: 63714
+    Shell: 18388
+    C: 9240
+    Objective-C: 6990
+    Makefile: 4092
+    Dockerfile: 1472
+    Batchfile: 507
+    Objective-C++: 457
+    Metal: 384
+    Emacs Lisp: 216
+- type: Git tree
+  status: captured
+  sha: 615dcadb808a271b2025fa7ebf2bcab7028ab815
+  truncated: false
+- type: source_file
+  path: Fixtures/CFamilyTargets/SwiftCMixed/Sources/CExec/main.c
+  blob_sha: 0441a3eab146ac620f4836cfc6ff8e0c73d36d9c
+  retrieved: true
+- type: source_file
+  path: Fixtures/Miscellaneous/PkgConfig/SystemModuleUserClang/Sources/main.c
+  blob_sha: e7011de5a62832ad8c291ad78c2b138dfd8115c8
+  retrieved: true
+- type: source_file
+  path: Fixtures/Miscellaneous/TestableExe/Sources/TestableExe3/main.c
+  blob_sha: 00cb979a120fafe8eff7163456fab725aa59c096
+  retrieved: true
+- type: source_file
+  path: Fixtures/XCBuild/ExecutableProducts/Bar/Sources/cbar/main.c
+  blob_sha: e8cd73999cea9f58d6e2f03fa7accb84e91a4c97
+  retrieved: true

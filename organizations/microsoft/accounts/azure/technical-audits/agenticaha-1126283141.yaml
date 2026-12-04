@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:04:49+00:00'
+evidence_fingerprint: fb5153dd66b16ca06c73445901d3d8744b486a7d4c289f8f6d5123416fad87cf
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AgenticAha
+  repository_id: 1126283141
+  url: https://github.com/Azure/AgenticAha
+  description: Azure Agentic Aha (AAA) is a modular and flexible Infrastructure as Code (IaC) solution deployment
+    framework for Azure High-Performance Compute (HPC) Workloads and the Microsoft Discovery Agentic AI Managed
+    Platform.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-04T23:10:02Z'
+  stars: 1
+  readme_url: https://github.com/Azure/AgenticAha/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fd1219e0aeb43451b27565171faf59b420026acf
+  manifest_paths: []
+  source_files_inspected:
+  - 2.Image/functions.sh
+  - 2.Image/Linux/customize.sh
+  - 2.Image/Linux/terminate.sh
+  - 3.File.Storage/FileLoad/cse.sh
+  repository_tree:
+    status: captured
+    sha: 7d7a3aff5a19aab5538ed3ef254d588d00e85122
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure Agentic Aha (AAA) is a *modular and flexible* Infrastructure as Code (IaC) solution deployment
+    framework for Azure High-Performance Compute (HPC) Workloads and the Microsoft Discovery Agentic AI Managed
+    Platform.
+  why_used: Azure Agentic Aha (AAA) is a modular and flexible Infrastructure as Code (IaC) solution deployment framework
+    for Azure High-Performance Compute (HPC) Workloads and the Microsoft Discovery Agentic AI Managed Platform.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 2.Image/functions.sh,
+    2.Image/Linux/customize.sh, 2.Image/Linux/terminate.sh, 3.File.Storage/FileLoad/cse.sh'
+  setup_and_usage:
+  - 'Local Installation Process: The following local installation process is required for module deployment orchestration.'
+  - 'Local Installation Process: 1. Make sure the Azure CLI is installed locally and accessible in your PATH environment
+    variable.'
+  - 'Local Installation Process: 2. Make sure the Terraform CLI is installed locally and accessible in your PATH
+    environment variable.'
+  - 'Local Installation Process: 3. Clone this GitHub repository to your local workstation for module configuration
+    and deployment.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AgenticAha/blob/main/README.md
+  path: README.md
+  blob_sha: fd1219e0aeb43451b27565171faf59b420026acf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 405426
+    PowerShell: 17847
+    Shell: 8561
+- type: Git tree
+  status: captured
+  sha: 7d7a3aff5a19aab5538ed3ef254d588d00e85122
+  truncated: false
+- type: source_file
+  path: 2.Image/functions.sh
+  blob_sha: 56bc0361561a625da532de2df0771241c62db28c
+  retrieved: true
+- type: source_file
+  path: 2.Image/Linux/customize.sh
+  blob_sha: 8781c79c188816928966a1517834c2f77721d765
+  retrieved: true
+- type: source_file
+  path: 2.Image/Linux/terminate.sh
+  blob_sha: 60bf5863a1a6f6a080d074401070d68af9b7f482
+  retrieved: true
+- type: source_file
+  path: 3.File.Storage/FileLoad/cse.sh
+  blob_sha: 193103763c09911f302f38bbafe8e405f3fcc45a
+  retrieved: true

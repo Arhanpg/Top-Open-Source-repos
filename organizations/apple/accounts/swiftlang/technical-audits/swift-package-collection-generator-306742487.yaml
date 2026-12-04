@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:45:05+00:00'
+evidence_fingerprint: 1370810bd89c0d1c6d73362d22023e08f68b4eb5fbfa5c2b94b6e7b2e7f77199
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-package-collection-generator
+  repository_id: 306742487
+  url: https://github.com/swiftlang/swift-package-collection-generator
+  description: A collection of packages and tooling for generating and consuming package feeds.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-17T20:40:54Z'
+  stars: 120
+  readme_url: https://github.com/swiftlang/swift-package-collection-generator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4d3fe18f66d902974f583c9becfc60bd6e7dd01c
+  manifest_paths:
+  - docker/Dockerfile
+  source_files_inspected:
+  - Package.swift
+  - scripts/soundness.sh
+  - Sources/PackageCollectionDiff/PackageCollectionDiff.swift
+  - Sources/PackageCollectionGenerator/Models/PackageCollectionExtensions.swift
+  repository_tree:
+    status: captured
+    sha: 93006bd65259df48a031dfd5f21bca5bed835381
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A **package collection** (SE-0291) is a curated list of packages and associated metadata which makes
+    it easier to discover an existing package for a particular use case. SwiftPM will allow users to subscribe to
+    package collections and make their contents accessible to any clients of libSwiftPM.
+  why_used: A collection of packages and tooling for generating and consuming package feeds.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, scripts/soundness.sh,
+    Sources/PackageCollectionDiff/PackageCollectionDiff.swift, Sources/PackageCollectionGenerator/Models/PackageCollectionExtensions.swift'
+  setup_and_usage:
+  - 'Installation: Currently, the package collection generator is a standalone tool that''s not integrated with
+    the Swift toolchain. To use it from the command line, first build the project from source by cloning the repository
+    and running the following from the root directory:'
+  - 'Installation: swift build --configuration release'
+  - 'Installation: Then, either run the final executables directly (e.g., .build/release/package-collection-generate)
+    or install them on your system path:'
+  - 'Installation: install .build/release/package-collection-generate /usr/local/bin/package-collection-generate'
+  - 'Installation: install .build/release/package-collection-diff /usr/local/bin/package-collection-diff'
+  - 'Installation: install .build/release/package-collection-sign /usr/local/bin/package-collection-sign'
+  - 'Installation: install .build/release/package-collection-validate /usr/local/bin/package-collection-validate'
+  - 'Installation: Finally, another way to run the tool is via swift run, which builds and runs the specified executable.
+    For example:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-package-collection-generator/blob/main/README.md
+  path: README.md
+  blob_sha: 4d3fe18f66d902974f583c9becfc60bd6e7dd01c
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 3eb4c27ed5f45ee12c1fc0b066ffb0e8408ecf5a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 110350
+    Shell: 4935
+    Dockerfile: 1318
+- type: Git tree
+  status: captured
+  sha: 93006bd65259df48a031dfd5f21bca5bed835381
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: fcb48e929805e5809f8c5ce0c3593c6a9b52d682
+  retrieved: true
+- type: source_file
+  path: scripts/soundness.sh
+  blob_sha: 3ea1642e8c24e539d19c0e73b4e340829a3673a4
+  retrieved: true
+- type: source_file
+  path: Sources/PackageCollectionDiff/PackageCollectionDiff.swift
+  blob_sha: b93cee7cc817c7dc8bb0229d21d6092fcb446b18
+  retrieved: true
+- type: source_file
+  path: Sources/PackageCollectionGenerator/Models/PackageCollectionExtensions.swift
+  blob_sha: 1b3e54c6ad8ff3b57f9bb0580907f4664becaf6d
+  retrieved: true

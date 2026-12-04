@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-03T14:48:17+00:00
+Updated: 2026-12-04T13:05:48+00:00
 
 ## Status counts
 
-- evidence_only: 82
+- evidence_only: 89
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -93,4 +93,11 @@ Updated: 2026-12-03T14:48:17+00:00
 | multi-agent-sycophancy-1091917957 | evidence_only | [multi-agent-sycophancy-1091917957.md](multi-agent-sycophancy-1091917957.md) | [multi-agent-sycophancy-1091917957.yaml](multi-agent-sycophancy-1091917957.yaml) |
 | multiturnagentattack-1085221988 | evidence_only | [multiturnagentattack-1085221988.md](multiturnagentattack-1085221988.md) | [multiturnagentattack-1085221988.yaml](multiturnagentattack-1085221988.yaml) |
 | narvl-901164958 | evidence_only | [narvl-901164958.md](narvl-901164958.md) | [narvl-901164958.yaml](narvl-901164958.yaml) |
+| neoqa-888166284 | evidence_only | [neoqa-888166284.md](neoqa-888166284.md) | [neoqa-888166284.yaml](neoqa-888166284.yaml) |
+| network-usable-info-framework-767236028 | evidence_only | [network-usable-info-framework-767236028.md](network-usable-info-framework-767236028.md) | [network-usable-info-framework-767236028.yaml](network-usable-info-framework-767236028.yaml) |
 | nlpactivetesting-1350058053 | evidence_only | [nlpactivetesting-1350058053.md](nlpactivetesting-1350058053.md) | [nlpactivetesting-1350058053.yaml](nlpactivetesting-1350058053.yaml) |
+| pae-904843912 | evidence_only | [pae-904843912.md](pae-904843912.md) | [pae-904843912.yaml](pae-904843912.yaml) |
+| paraamr-793767614 | evidence_only | [paraamr-793767614.md](paraamr-793767614.md) | [paraamr-793767614.yaml](paraamr-793767614.yaml) |
+| piavae-1076567010 | evidence_only | [piavae-1076567010.md](piavae-1076567010.md) | [piavae-1076567010.yaml](piavae-1076567010.yaml) |
+| pixels-904462042 | evidence_only | [pixels-904462042.md](pixels-904462042.md) | [pixels-904462042.yaml](pixels-904462042.yaml) |
+| prof-grpo-1237013498 | evidence_only | [prof-grpo-1237013498.md](prof-grpo-1237013498.md) | [prof-grpo-1237013498.yaml](prof-grpo-1237013498.yaml) |

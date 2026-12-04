@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T07:13:33+00:00
+- Generated: 2026-12-04T12:44:26+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript, Shell, HTML, CSS, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @auth0/auth0-react, @aws-lambda-powertools/logger, @aws-lambda-powertools/metrics, @aws-lambda-powertools/tracer, @fortawesome/fontawesome-svg-core, @fortawesome/free-solid-svg-icons, @fortawesome/react-fontawesome, axios, chai, cors, express, express-oauth2-jwt-bearer, helmet, highlight.js, mocha, morgan, npm-run-all, react, react-dom, react-router-dom, react-scripts, reactstrap
 - Build/package tools: Docker build configuration, npm-compatible manifest
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: multi-region-authorizer/backend-function/package.json, multi-region-authorizer/custom-authorizer/package.json, multi-region-authorizer/failure-function/package.json, multi-region-authorizer/front-end/Dockerfile, multi-region-authorizer/front-end/package.json
 - Sampled source files: multi-region-authorizer/front-end/src/App.js, multi-region-authorizer/front-end/src/index.js, multi-region-authorizer/front-end/server.js, multi-region-authorizer/front-end/src/components/Content.js
 - Git tree state: captured
-- Evidence fingerprint: ff0b7b7ebff7a6dd4b5ed6040bfc4dd59628bce842b1af0abd0888ac85c13261
+- Evidence fingerprint: 3f366a894ce921f445cd6a0fa97380e4700a977c20fae308885fed1d5d899b74
 
 ## Unverified / unknown
 

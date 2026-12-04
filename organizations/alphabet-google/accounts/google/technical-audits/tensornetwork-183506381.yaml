@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:58:41+00:00'
+evidence_fingerprint: 9a37d61ac92667a75572968c426cb7b93d29e0d673c3c45c6092f629ded9aa13
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/TensorNetwork
+  repository_id: 183506381
+  url: https://github.com/google/TensorNetwork
+  description: A library for easy and efficient manipulation of tensor networks.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-04T14:48:58Z'
+  stars: 1868
+  readme_url: https://github.com/google/TensorNetwork/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 983b03ab698ba7aafbcc63df54aacf2fbf0bcf79
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - dev_tools/Dockerfile
+  - docs/Makefile
+  source_files_inspected:
+  - conftest.py
+  - setup.py
+  - tensornetwork/__init__.py
+  - tensornetwork/backend_contextmanager.py
+  repository_tree:
+    status: captured
+    sha: e0ff2835e0bcd0f33a25b45ab8d077de2647f963
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A tensor network wrapper for TensorFlow, JAX, PyTorch, and Numpy.
+  why_used: A library for easy and efficient manipulation of tensor networks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - graphviz
+    - h5py
+    - numpy
+    - opt_einsum
+    - scipy
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: conftest.py, setup.py,
+    tensornetwork/__init__.py, tensornetwork/backend_contextmanager.py'
+  setup_and_usage:
+  - 'Installation: pip3 install tensornetwork'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/TensorNetwork/blob/master/README.md
+  path: README.md
+  blob_sha: 983b03ab698ba7aafbcc63df54aacf2fbf0bcf79
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 61d2f4461fce6bb4a25593fbb0714c4294923873
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 236adb8c12e50736258a91ae7821d116bbe3ac20
+  retrieved: true
+- type: manifest
+  path: dev_tools/Dockerfile
+  blob_sha: 9048ab1ac4982af939dde0f430d109a73fb84cff
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1582811
+    Jupyter Notebook: 111821
+    Dockerfile: 730
+- type: Git tree
+  status: captured
+  sha: e0ff2835e0bcd0f33a25b45ab8d077de2647f963
+  truncated: false
+- type: source_file
+  path: conftest.py
+  blob_sha: 5e9348179655ceda3d2ba0c8682e90490512eb61
+  retrieved: true
+- type: source_file
+  path: setup.py
+  blob_sha: 236adb8c12e50736258a91ae7821d116bbe3ac20
+  retrieved: true
+- type: source_file
+  path: tensornetwork/__init__.py
+  blob_sha: ea06788099a863b5571cfad7263eb861145585f6
+  retrieved: true
+- type: source_file
+  path: tensornetwork/backend_contextmanager.py
+  blob_sha: 70b6a215e0d7b2425c321776eb1653dc4c0cf89c
+  retrieved: true

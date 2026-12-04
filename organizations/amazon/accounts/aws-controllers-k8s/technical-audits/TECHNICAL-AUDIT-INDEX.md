@@ -1,10 +1,10 @@
 # Technical audits — aws-controllers-k8s
 
-Updated: 2026-12-03T14:48:22+00:00
+Updated: 2026-12-04T13:05:50+00:00
 
 ## Status counts
 
-- evidence_only: 69
+- evidence_only: 76
 
 ## Repository dossiers
 
@@ -79,3 +79,10 @@ Updated: 2026-12-03T14:48:22+00:00
 | memorydb-controller-430855576 | evidence_only | [memorydb-controller-430855576.md](memorydb-controller-430855576.md) | [memorydb-controller-430855576.yaml](memorydb-controller-430855576.yaml) |
 | mq-controller-335394808 | evidence_only | [mq-controller-335394808.md](mq-controller-335394808.md) | [mq-controller-335394808.yaml](mq-controller-335394808.yaml) |
 | mwaa-controller-1140172848 | evidence_only | [mwaa-controller-1140172848.md](mwaa-controller-1140172848.md) | [mwaa-controller-1140172848.yaml](mwaa-controller-1140172848.yaml) |
+| mwaaserverless-controller-1273729611 | evidence_only | [mwaaserverless-controller-1273729611.md](mwaaserverless-controller-1273729611.md) | [mwaaserverless-controller-1273729611.yaml](mwaaserverless-controller-1273729611.yaml) |
+| networkfirewall-controller-553800305 | evidence_only | [networkfirewall-controller-553800305.md](networkfirewall-controller-553800305.md) | [networkfirewall-controller-553800305.yaml](networkfirewall-controller-553800305.yaml) |
+| networkmanager-controller-1191867894 | evidence_only | [networkmanager-controller-1191867894.md](networkmanager-controller-1191867894.md) | [networkmanager-controller-1191867894.yaml](networkmanager-controller-1191867894.yaml) |
+| opensearchserverless-controller-978558730 | evidence_only | [opensearchserverless-controller-978558730.md](opensearchserverless-controller-978558730.md) | [opensearchserverless-controller-978558730.yaml](opensearchserverless-controller-978558730.yaml) |
+| opensearchservice-controller-411372478 | evidence_only | [opensearchservice-controller-411372478.md](opensearchservice-controller-411372478.md) | [opensearchservice-controller-411372478.yaml](opensearchservice-controller-411372478.yaml) |
+| organizations-controller-581654962 | evidence_only | [organizations-controller-581654962.md](organizations-controller-581654962.md) | [organizations-controller-581654962.yaml](organizations-controller-581654962.yaml) |
+| pipes-controller-605293621 | evidence_only | [pipes-controller-605293621.md](pipes-controller-605293621.md) | [pipes-controller-605293621.yaml](pipes-controller-605293621.yaml) |

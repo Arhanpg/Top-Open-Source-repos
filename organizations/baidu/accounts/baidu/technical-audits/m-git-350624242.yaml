@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:41:14+00:00'
+evidence_fingerprint: d70945a1493a85ae46c91931c2b7eb7afc0cc939093ac93bd33bcc0941df49f3
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/m-git
+  repository_id: 350624242
+  url: https://github.com/baidu/m-git
+  description: MGit 是一款基于 Git 的多仓库管理工具，可以安全的、高效的管理多个 Git 仓库； 适合于在多个仓库中进行关联开发的项目，实现批量的版本管理功能，提高 Git 操作的效率，避免逐个执行
+    Git 命令带来的误操作风险。
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-12T04:16:08Z'
+  stars: 185
+  readme_url: https://github.com/baidu/m-git/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 95eb218f7934ec19b1fff9c1f4a6423ec8be9f88
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - lib/m-git.rb
+  - lib/m-git/argv.rb
+  - lib/m-git/argv/opt.rb
+  - lib/m-git/argv/opt_list.rb
+  repository_tree:
+    status: captured
+    sha: b63a4886f59ebbbbc814c6df0c20f696bcb962f1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: MGit 是一款 Ruby 封装的基于 Git 的多仓库管理工具，可以高效的、同时的对多个 Git 仓库执行 Git 命令。 适合于在多个仓库中进行关联开发的项目，提高 Git 操作的效率，避免逐个执行
+    Git 命令带来的误操作风险。
+  why_used: MGit 是一款基于 Git 的多仓库管理工具，可以安全的、高效的管理多个 Git 仓库； 适合于在多个仓库中进行关联开发的项目，实现批量的版本管理功能，提高 Git 操作的效率，避免逐个执行 Git
+    命令带来的误操作风险。
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/m-git.rb, lib/m-git/argv.rb,
+    lib/m-git/argv/opt.rb, lib/m-git/argv/opt_list.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/m-git/blob/master/README.md
+  path: README.md
+  blob_sha: 95eb218f7934ec19b1fff9c1f4a6423ec8be9f88
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 867830ca640cb8adfcd20a35ab645014dfa20987
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 335971
+    Shell: 1119
+- type: Git tree
+  status: captured
+  sha: b63a4886f59ebbbbc814c6df0c20f696bcb962f1
+  truncated: false
+- type: source_file
+  path: lib/m-git.rb
+  blob_sha: df9dc0adb36132a7ff87d9caf9de3e9bf2947301
+  retrieved: true
+- type: source_file
+  path: lib/m-git/argv.rb
+  blob_sha: 353e5a44c695b98ad3a8af6ed8daf1455bb074d2
+  retrieved: true
+- type: source_file
+  path: lib/m-git/argv/opt.rb
+  blob_sha: 1e1aa569788824239bc30fadf7fcfbf032f37e9d
+  retrieved: true
+- type: source_file
+  path: lib/m-git/argv/opt_list.rb
+  blob_sha: 8eda49da1a63be2c833b78a85cd35b55a29272be
+  retrieved: true

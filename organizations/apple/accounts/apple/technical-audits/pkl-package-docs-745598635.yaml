@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:04:17+00:00'
+evidence_fingerprint: d8c096f5743dc966df7d3e21976f765545313d7817cb85fa41922265b9d7cce8
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/pkl-package-docs
+  repository_id: 745598635
+  url: https://github.com/apple/pkl-package-docs
+  description: Documentation for Pkl packages
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T19:31:47Z'
+  stars: 20
+  readme_url: https://github.com/apple/pkl-package-docs/blob/main/README.adoc
+  readme_path: README.adoc
+  readme_sha: 1517063209193c89a1f7580947abc82c4ce50e6a
+  manifest_paths:
+  - build.gradle.kts
+  source_files_inspected:
+  - src/main/kotlin/org/pkl/package_docs/GitHubClient.kt
+  - src/main/kotlin/org/pkl/package_docs/Main.kt
+  - src/main/kotlin/org/pkl/package_docs/PackageDocs.kt
+  repository_tree:
+    status: captured
+    sha: 0440754f6f70c4023775a6dc3e0b404ffb25e2ab
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: = Package Docs
+  why_used: Documentation for Pkl packages
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    - Pkl
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/kotlin/org/pkl/package_docs/GitHubClient.kt,
+    src/main/kotlin/org/pkl/package_docs/Main.kt, src/main/kotlin/org/pkl/package_docs/PackageDocs.kt'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/pkl-package-docs/blob/main/README.adoc
+  path: README.adoc
+  blob_sha: 1517063209193c89a1f7580947abc82c4ce50e6a
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 03b3fb377148ec2861dd5cf09408404f79f8e6ec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 15232
+    Pkl: 906
+- type: Git tree
+  status: captured
+  sha: 0440754f6f70c4023775a6dc3e0b404ffb25e2ab
+  truncated: false
+- type: source_file
+  path: src/main/kotlin/org/pkl/package_docs/GitHubClient.kt
+  blob_sha: 4d9470dfb034df7bd2c4183fa7bfa7e3c7a90f7f
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/org/pkl/package_docs/Main.kt
+  blob_sha: 061da5a14f92d6eac316ba570053861e00bf2f58
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/org/pkl/package_docs/PackageDocs.kt
+  blob_sha: b5f6e009e6356d804657b5b587a9248b07e7aac8
+  retrieved: true

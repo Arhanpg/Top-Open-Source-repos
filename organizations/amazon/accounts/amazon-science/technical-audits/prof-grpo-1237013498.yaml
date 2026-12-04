@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:59:05+00:00'
+evidence_fingerprint: 746c6aa8fe8fec7f89dcf354eb9ccc8ff6ecf0e6c472a3354e01098a08cdb22c
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/PROF-GRPO
+  repository_id: 1237013498
+  url: https://github.com/amazon-science/PROF-GRPO
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-17T16:25:51Z'
+  stars: 4
+  readme_url: https://github.com/amazon-science/PROF-GRPO/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 950872c3593a62ec7b49d613d2a70e09919771e9
+  manifest_paths:
+  - prof_grpo/requirements.txt
+  - prof_grpo/setup.py
+  source_files_inspected:
+  - prof_grpo/blend_grpo/main_prof.py
+  - prof_grpo/blend_grpo/prof_ray_trainer.py
+  - prof_grpo/data/download_numina.py
+  repository_tree:
+    status: captured
+    sha: 98c27054ea3342e38c38b33876da20dcfec84964
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Current Reinforcement learning with verifiable rewards (RLVR) faces a challenge:'
+  why_used: 'Current Reinforcement learning with verifiable rewards (RLVR) faces a challenge:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - codetiming
+    - datasets
+    - dill
+    - fastapi
+    - flash-attn
+    - hydra-core
+    - liger-kernel
+    - numpy
+    - packaging
+    - pandas
+    - peft
+    - pre-commit
+    - pyarrow
+    - pybind11
+    - pylatexenc
+    - ray
+    - tensordict
+    - torchdata
+    - transformers
+    - uvicorn
+    - vllm
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: prof_grpo/__init__.py,
+    prof_grpo/blend_grpo/main_prof.py, prof_grpo/blend_grpo/prof_ray_trainer.py, prof_grpo/data/download_numina.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/PROF-GRPO/blob/main/README.md
+  path: README.md
+  blob_sha: 950872c3593a62ec7b49d613d2a70e09919771e9
+  retrieved: true
+- type: manifest
+  path: prof_grpo/requirements.txt
+  blob_sha: aaed835cf1896233afb5068f08870e8ebbf44ae0
+  retrieved: true
+- type: manifest
+  path: prof_grpo/setup.py
+  blob_sha: 87cc414715636d02224afbfa583beace94c46e87
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2038870
+    Jupyter Notebook: 94432
+    Shell: 16135
+- type: Git tree
+  status: captured
+  sha: 98c27054ea3342e38c38b33876da20dcfec84964
+  truncated: false
+- type: source_file
+  path: prof_grpo/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: prof_grpo/blend_grpo/main_prof.py
+  blob_sha: c9bdd2d037b97b177221d1936e93ea274482dd27
+  retrieved: true
+- type: source_file
+  path: prof_grpo/blend_grpo/prof_ray_trainer.py
+  blob_sha: 92dc11b2de7cb286e478e13d2f86e4e41e7b5755
+  retrieved: true
+- type: source_file
+  path: prof_grpo/data/download_numina.py
+  blob_sha: 7a4af2f0a76919bf3d512f0c1abd8aea6982c19f
+  retrieved: true

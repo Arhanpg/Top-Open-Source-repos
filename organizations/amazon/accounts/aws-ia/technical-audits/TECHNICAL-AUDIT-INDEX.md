@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-03T14:48:19+00:00
+Updated: 2026-12-04T13:05:49+00:00
 
 ## Status counts
 
-- evidence_only: 80
+- evidence_only: 87
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -91,4 +91,11 @@ Updated: 2026-12-03T14:48:19+00:00
 | cfn-ps-hashicorp-nomad-682323737 | evidence_only | [cfn-ps-hashicorp-nomad-682323737.md](cfn-ps-hashicorp-nomad-682323737.md) | [cfn-ps-hashicorp-nomad-682323737.yaml](cfn-ps-hashicorp-nomad-682323737.yaml) |
 | cfn-ps-hashicorp-vault-682316614 | evidence_only | [cfn-ps-hashicorp-vault-682316614.md](cfn-ps-hashicorp-vault-682316614.md) | [cfn-ps-hashicorp-vault-682316614.yaml](cfn-ps-hashicorp-vault-682316614.yaml) |
 | cfn-ps-hvr-682312998 | evidence_only | [cfn-ps-hvr-682312998.md](cfn-ps-hvr-682312998.md) | [cfn-ps-hvr-682312998.yaml](cfn-ps-hvr-682312998.yaml) |
+| cfn-ps-ibm-cloud-pak-for-security-682315984 | evidence_only | [cfn-ps-ibm-cloud-pak-for-security-682315984.md](cfn-ps-ibm-cloud-pak-for-security-682315984.md) | [cfn-ps-ibm-cloud-pak-for-security-682315984.yaml](cfn-ps-ibm-cloud-pak-for-security-682315984.yaml) |
+| cfn-ps-ibm-liberty-eks-659377103 | evidence_only | [cfn-ps-ibm-liberty-eks-659377103.md](cfn-ps-ibm-liberty-eks-659377103.md) | [cfn-ps-ibm-liberty-eks-659377103.yaml](cfn-ps-ibm-liberty-eks-659377103.yaml) |
+| cfn-ps-ibm-mq-623187072 | evidence_only | [cfn-ps-ibm-mq-623187072.md](cfn-ps-ibm-mq-623187072.md) | [cfn-ps-ibm-mq-623187072.yaml](cfn-ps-ibm-mq-623187072.yaml) |
+| cfn-ps-ibm-security-guardium-insights-682301009 | evidence_only | [cfn-ps-ibm-security-guardium-insights-682301009.md](cfn-ps-ibm-security-guardium-insights-682301009.md) | [cfn-ps-ibm-security-guardium-insights-682301009.yaml](cfn-ps-ibm-security-guardium-insights-682301009.yaml) |
+| cfn-ps-illumina-dragen-670322504 | evidence_only | [cfn-ps-illumina-dragen-670322504.md](cfn-ps-illumina-dragen-670322504.md) | [cfn-ps-illumina-dragen-670322504.yaml](cfn-ps-illumina-dragen-670322504.yaml) |
+| cfn-ps-inductive-automation-ignition-659393589 | evidence_only | [cfn-ps-inductive-automation-ignition-659393589.md](cfn-ps-inductive-automation-ignition-659393589.md) | [cfn-ps-inductive-automation-ignition-659393589.yaml](cfn-ps-inductive-automation-ignition-659393589.yaml) |
+| cfn-ps-intersystems-iris-682224642 | evidence_only | [cfn-ps-intersystems-iris-682224642.md](cfn-ps-intersystems-iris-682224642.md) | [cfn-ps-intersystems-iris-682224642.yaml](cfn-ps-intersystems-iris-682224642.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

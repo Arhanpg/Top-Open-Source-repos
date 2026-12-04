@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:55:22+00:00'
+evidence_fingerprint: 5e03b54f27504c9e82206c03eb08538d6f430a202786b7ca491b406300a17fbc
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-neptune-for-graphql
+  repository_id: 687774198
+  url: https://github.com/aws/amazon-neptune-for-graphql
+  description: Amazon Neptune utility for GraphQL™ schemas and resolvers
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-21T21:14:41Z'
+  stars: 29
+  readme_url: https://github.com/aws/amazon-neptune-for-graphql/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 137742e6a6e30e78272ddf150e084ffd89f1bf9a
+  manifest_paths:
+  - package.json
+  - test/package.json
+  - templates/ApolloServer/package.json
+  - templates/Lambda4AppSyncGraphSDK/package.json
+  - templates/Lambda4AppSyncHTTP/package.json
+  - templates/Lambda4AppSyncSDK/package.json
+  source_files_inspected:
+  - src/CDKPipelineApp.js
+  - src/changes.js
+  - src/graphdb.js
+  - src/help.js
+  repository_tree:
+    status: captured
+    sha: a2b17abd512975936fec8f0556063e4247acb083
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon Neptune utility for GraphQL&trade; is a Node.js command-line utility to help with the creation
+    and maintenance of a GraphQL API for the Amazon Neptune Database or Neptune Analytics graph. It is a no-code
+    solution for a GraphQL resolver when GraphQL queries have a variable number of input parameters and return a
+    variable number of nested fields.
+  why_used: Amazon Neptune utility for GraphQL™ schemas and resolvers
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@apollo/server'
+    - '@apollo/subgraph'
+    - '@aws-sdk/client-appsync'
+    - '@aws-sdk/client-iam'
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/client-neptune'
+    - '@aws-sdk/client-neptune-graph'
+    - '@aws-sdk/client-neptunedata'
+    - '@aws-sdk/credential-providers'
+    - '@eslint/js'
+    - '@jest/test-sequencer'
+    - adm-zip
+    - archiver
+    - aws4-axios
+    - axios
+    - dotenv
+    - eslint
+    - globals
+    - graphql
+    - graphql-tag
+    - jest
+    - ora
+    - pino
+    - pino-pretty
+    - prettier
+    - retry-axios
+    - semver
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/CDKPipelineApp.js,
+    src/changes.js, src/graphdb.js, src/help.js'
+  setup_and_usage: []
+  limitations:
+  - 'Known limitations: - @graphQuery using Gremlin works only if the query returns a scalar value, one'
+  - 'Known limitations: elementMap(), or list as elementMap().fold(), this feature is under'
+  - 'Known limitations: - Neptune RDF database and SPARQL language is not supported.'
+  - 'Known limitations: - Querying Neptune via SDK is not yet supported for Apollo Server, only HTTPS is'
+  - 'Known limitations: - Schemas specified by --input-schema-file with --create-update-aws-pipeline'
+  - 'Known limitations: may not contain custom scalars.'
+  - 'Known limitations: See AWS App Sync Scalar types in GraphQL'
+  - 'Known limitations: for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-neptune-for-graphql/blob/main/README.md
+  path: README.md
+  blob_sha: 137742e6a6e30e78272ddf150e084ffd89f1bf9a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 094aa4287e4b93b69a1a9788d99764d40ba1a406
+  retrieved: true
+- type: manifest
+  path: test/package.json
+  blob_sha: 31894dd84e9c322028f39c15c57a2f2d9da0999d
+  retrieved: true
+- type: manifest
+  path: templates/ApolloServer/package.json
+  blob_sha: 324550e1f7f9d8099f467ed3f0196816d359907f
+  retrieved: true
+- type: manifest
+  path: templates/Lambda4AppSyncGraphSDK/package.json
+  blob_sha: 18f626081e2140ce5a466a5d09b5d7794a474abd
+  retrieved: true
+- type: manifest
+  path: templates/Lambda4AppSyncHTTP/package.json
+  blob_sha: 03f5f17370e541badf9e7489f1821e562ef5d342
+  retrieved: true
+- type: manifest
+  path: templates/Lambda4AppSyncSDK/package.json
+  blob_sha: 4c6e094ebca16f715606c15e5445c49563e0d3f7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 460077
+- type: Git tree
+  status: captured
+  sha: a2b17abd512975936fec8f0556063e4247acb083
+  truncated: false
+- type: source_file
+  path: src/CDKPipelineApp.js
+  blob_sha: efa4ee381d71c3720ba1d75a8192a52cc0272d9e
+  retrieved: true
+- type: source_file
+  path: src/changes.js
+  blob_sha: 9659c479f6b22d31ab6dee4dd3acd24861ee7969
+  retrieved: true
+- type: source_file
+  path: src/graphdb.js
+  blob_sha: 528ca1e80397759677ea485eaf2c166bca612517
+  retrieved: true
+- type: source_file
+  path: src/help.js
+  blob_sha: 584d8dada13f53e26ebd6829b1cefb7b8ddd7b3e
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-03T14:48:21+00:00
+Updated: 2026-12-04T13:05:46+00:00
 
 ## Status counts
 
-- evidence_only: 62
+- evidence_only: 69
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -47,6 +47,13 @@ Updated: 2026-12-03T14:48:21+00:00
 | aira-653728266 | evidence_only | [aira-653728266.md](aira-653728266.md) | [aira-653728266.yaml](aira-653728266.yaml) |
 | airflow-operator-141745756 | evidence_only | [airflow-operator-141745756.md](airflow-operator-141745756.md) | [airflow-operator-141745756.yaml](airflow-operator-141745756.yaml) |
 | alertmanager-523114486 | evidence_only | [alertmanager-523114486.md](alertmanager-523114486.md) | [alertmanager-523114486.yaml](alertmanager-523114486.yaml) |
+| alloydb-ai-demos-1124790675 | evidence_only | [alloydb-ai-demos-1124790675.md](alloydb-ai-demos-1124790675.md) | [alloydb-ai-demos-1124790675.yaml](alloydb-ai-demos-1124790675.yaml) |
+| alloydb-auth-proxy-465813029 | evidence_only | [alloydb-auth-proxy-465813029.md](alloydb-auth-proxy-465813029.md) | [alloydb-auth-proxy-465813029.yaml](alloydb-auth-proxy-465813029.yaml) |
+| alloydb-go-connector-465808435 | evidence_only | [alloydb-go-connector-465808435.md](alloydb-go-connector-465808435.md) | [alloydb-go-connector-465808435.yaml](alloydb-go-connector-465808435.yaml) |
+| alloydb-java-connector-626135758 | evidence_only | [alloydb-java-connector-626135758.md](alloydb-java-connector-626135758.md) | [alloydb-java-connector-626135758.yaml](alloydb-java-connector-626135758.yaml) |
+| alloydb-omni-plugin-1170799411 | evidence_only | [alloydb-omni-plugin-1170799411.md](alloydb-omni-plugin-1170799411.md) | [alloydb-omni-plugin-1170799411.yaml](alloydb-omni-plugin-1170799411.yaml) |
+| alloydb-omni-samples-706966661 | evidence_only | [alloydb-omni-samples-706966661.md](alloydb-omni-samples-706966661.md) | [alloydb-omni-samples-706966661.yaml](alloydb-omni-samples-706966661.yaml) |
+| alloydb-plugin-1055653136 | evidence_only | [alloydb-plugin-1055653136.md](alloydb-plugin-1055653136.md) | [alloydb-plugin-1055653136.yaml](alloydb-plugin-1055653136.yaml) |
 | allstar-557646473 | evidence_only | [allstar-557646473.md](allstar-557646473.md) | [allstar-557646473.yaml](allstar-557646473.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |

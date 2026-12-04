@@ -1,0 +1,64 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:46:25+00:00'
+evidence_fingerprint: 701bee04e3ab640669b1a3f7379c6304945068fa6caf112496a6e200cd686539
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cf-service-operator-helm
+  repository_id: 649562976
+  url: https://github.com/SAP/cf-service-operator-helm
+  description: Helm chart for https://github.com/sap/cf-service-operator
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-28T12:17:44Z'
+  stars: 3
+  readme_url: https://github.com/SAP/cf-service-operator-helm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6bc6d1b5745732e46c4cf8e116cacc7e3187e888
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 820fced89dc061c9a65058dc63be898d98feff21
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Disclaimer: Cloud Foundry is a registered trademark of THE LINUX FOUNDATION. Any rights therein are
+    reserved to THE LINUX FOUNDATION. Any use by this project is for referential purposes only and does not indicate
+    any sponsorship, endorsement or affiliation between CloudFoundry and this project.'
+  why_used: Helm chart for https://github.com/sap/cf-service-operator
+  core_features: []
+  technology_stack:
+    languages:
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cf-service-operator-helm/blob/main/README.md
+  path: README.md
+  blob_sha: 6bc6d1b5745732e46c4cf8e116cacc7e3187e888
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go Template: 1942
+- type: Git tree
+  status: captured
+  sha: 820fced89dc061c9a65058dc63be898d98feff21
+  truncated: false

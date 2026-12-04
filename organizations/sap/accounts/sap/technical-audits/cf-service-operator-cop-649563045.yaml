@@ -1,0 +1,210 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:42:33+00:00'
+evidence_fingerprint: d23d4c6c490f1c7ce48174edb5050d8d1c2436d2003bd753372a5384b7e89768
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cf-service-operator-cop
+  repository_id: 649563045
+  url: https://github.com/SAP/cf-service-operator-cop
+  description: Component operator (usable with Kyma) for https://github.com/sap/cf-service-operator
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-28T17:45:44Z'
+  stars: 3
+  readme_url: https://github.com/SAP/cf-service-operator-cop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3b9203bab8ba636c059192338c547711bd58090a
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - main.go
+  - pkg/operator/operator.go
+  - api/v1alpha1/groupversion_info.go
+  - api/v1alpha1/types.go
+  repository_tree:
+    status: captured
+    sha: ba855e00f606df37f5312ee030b8641452757968
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Disclaimer: Cloud Foundry is a registered trademark of THE LINUX FOUNDATION. Any rights therein are
+    reserved to THE LINUX FOUNDATION. Any use by this project is for referential purposes only and does not indicate
+    any sponsorship, endorsement or affiliation between CloudFoundry and this project.'
+  why_used: Component operator (usable with Kyma) for https://github.com/sap/cf-service-operator
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Go Template
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - dario.cat/mergo
+    - github.com/Masterminds/goutils
+    - github.com/Masterminds/semver/v3
+    - github.com/Masterminds/sprig/v3
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/drone/envsubst
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/fatih/color
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-errors/errors
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/gobuffalo/flect
+    - github.com/gobwas/glob
+    - github.com/google/gnostic-models
+    - github.com/google/uuid
+    - github.com/huandu/xstrings
+    - github.com/iancoleman/strcase
+    - github.com/inconshreveable/mousetrap
+    - github.com/json-iterator/go
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/reflectwalk
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/monochromegane/go-gitignore
+    - github.com/munnerz/goautoneg
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/sap/component-operator-runtime
+    - github.com/sap/go-generics
+    - github.com/shopspring/decimal
+    - github.com/spf13/afero
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/x448/float16
+    - github.com/xlab/treeprint
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/code-generator
+    - k8s.io/gengo/v2
+    - k8s.io/klog/v2
+    - k8s.io/kube-aggregator
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/cli-utils
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/controller-runtime/tools/setup-envtest
+    - sigs.k8s.io/controller-tools
+    - sigs.k8s.io/json
+    - sigs.k8s.io/kustomize/api
+    - sigs.k8s.io/kustomize/kyaml
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v6
+    - sigs.k8s.io/structured-merge-diff/v7
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, pkg/operator/operator.go,
+    api/v1alpha1/groupversion_info.go, api/v1alpha1/types.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cf-service-operator-cop/blob/main/README.md
+  path: README.md
+  blob_sha: 3b9203bab8ba636c059192338c547711bd58090a
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 382bb6f307dbacfbdd134df25c89e3e0afb00780
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: cc85c809dc22d2b1d452e5a63e059042e602890d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 39c3985e153d6b41cf80481e56a2dbcc2327c0f3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 11157
+    Makefile: 5173
+    Go Template: 3550
+    Shell: 2093
+    Dockerfile: 1017
+- type: Git tree
+  status: captured
+  sha: ba855e00f606df37f5312ee030b8641452757968
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: ad56f433c8a845d1d528ebd849c6dd3f8ba55e5e
+  retrieved: true
+- type: source_file
+  path: pkg/operator/operator.go
+  blob_sha: 932cca5462dd57cc09261e5d038e62cabc468376
+  retrieved: true
+- type: source_file
+  path: api/v1alpha1/groupversion_info.go
+  blob_sha: bf0a1186b8a5c04966a940fbdf6ac97648b27af5
+  retrieved: true
+- type: source_file
+  path: api/v1alpha1/types.go
+  blob_sha: 2b11f52532b2bd810f2f5a8140adcb59322b3879
+  retrieved: true

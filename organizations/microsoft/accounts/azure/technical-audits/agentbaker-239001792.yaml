@@ -1,0 +1,177 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:57:06+00:00'
+evidence_fingerprint: 51a2819290ff88da35e40765ec22c13f84362fbb08273915284f0408c6992f87
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AgentBaker
+  repository_id: 239001792
+  url: https://github.com/Azure/AgentBaker
+  description: Agent Baker is aiming to provide a centralized, portable k8s agent node provisioning lib as well
+    as rich support on different OS image with optimized k8s binaries.
+  default_branch: dev
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-28T17:47:56Z'
+  stars: 162
+  readme_url: https://github.com/Azure/AgentBaker/blob/dev/README.md
+  readme_path: README.md
+  readme_sha: 1e44a1837aa835fbb6e0fc797f8c28c90068aaf4
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - aks-live-patching/go.mod
+  - aks-live-patching/Makefile
+  - aks-node-controller/go.mod
+  - aks-node-controller/Makefile
+  source_files_inspected:
+  - cmd/main.go
+  - vhdbuilder/prefetch/cmd/main.go
+  - aks-node-controller/main.go
+  - e2e/kubelet/main.go
+  repository_tree:
+    status: captured
+    sha: e0132d76673f0d8ae768e8a747ee39157c284d0a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AgentBaker provides components that build VM images and provision Kubernetes nodes in Azure.
+  why_used: Agent Baker is aiming to provide a centralized, portable k8s agent node provisioning lib as well as
+    rich support on different OS image with optimized k8s binaries.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - PowerShell
+    - Python
+    - Groovy
+    - Makefile
+    - Roff
+    - CUE
+    - Dockerfile
+    - C#
+    - Batchfile
+    - HCL
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Azure/agentbaker/aks-live-patching
+    - github.com/Azure/azure-sdk-for-go/sdk/azcore
+    - github.com/Azure/go-autorest
+    - github.com/Azure/go-autorest/autorest/to
+    - github.com/Masterminds/semver/v3
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/barkimedes/go-deepcopy
+    - github.com/clarketm/json
+    - github.com/coreos/butane
+    - github.com/coreos/go-json
+    - github.com/coreos/go-semver
+    - github.com/coreos/go-systemd/v22
+    - github.com/coreos/ignition/v2
+    - github.com/coreos/vcontext
+    - github.com/fsnotify/fsnotify
+    - github.com/google/go-cmp
+    - github.com/inconshreveable/mousetrap
+    - github.com/kr/pretty
+    - github.com/nxadm/tail
+    - github.com/onsi/ginkgo
+    - github.com/onsi/gomega
+    - github.com/pkg/errors
+    - github.com/rogpeppe/go-internal
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/urfave/cli/v3
+    - github.com/vincent-petithory/dataurl
+    - go.yaml.in/yaml/v3
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/check.v1
+    - gopkg.in/tomb.v1
+    - gopkg.in/yaml.v3
+    - mvdan.cc/sh/v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/main.go, vhdbuilder/prefetch/cmd/main.go,
+    aks-node-controller/main.go, e2e/kubelet/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AgentBaker/blob/dev/README.md
+  path: README.md
+  blob_sha: 1e44a1837aa835fbb6e0fc797f8c28c90068aaf4
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 979b0b8fbbfcfae22d95be1fc259e2f31b93d842
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: deb1212a20342c04cdef5599aa3b44ea718c1558
+  retrieved: true
+- type: manifest
+  path: aks-live-patching/go.mod
+  blob_sha: a5a63818b21a606c267525593d1acf09925d0191
+  retrieved: true
+- type: manifest
+  path: aks-live-patching/Makefile
+  blob_sha: 949f3cb1d1598f22803ecf5088eb89353ec7bf4f
+  retrieved: true
+- type: manifest
+  path: aks-node-controller/go.mod
+  blob_sha: 5e25c3229148515b736899b2c7d061dc903f48aa
+  retrieved: true
+- type: manifest
+  path: aks-node-controller/Makefile
+  blob_sha: 6cb520a7f4d8a8b6775dcda8769ef072670f4da7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 3460251
+    Shell: 2813315
+    PowerShell: 1278144
+    Python: 136117
+    Groovy: 24210
+    Makefile: 19330
+    Roff: 8399
+    CUE: 7669
+    Dockerfile: 5890
+    C#: 1678
+    Batchfile: 1627
+    HCL: 127
+- type: Git tree
+  status: captured
+  sha: e0132d76673f0d8ae768e8a747ee39157c284d0a
+  truncated: false
+- type: source_file
+  path: cmd/main.go
+  blob_sha: 64df3e1cb6bca9a7d1c9b4ee8ef59d22c258204f
+  retrieved: true
+- type: source_file
+  path: vhdbuilder/prefetch/cmd/main.go
+  blob_sha: cda75f89df10390a15460a8039402f50e1775740
+  retrieved: true
+- type: source_file
+  path: aks-node-controller/main.go
+  blob_sha: 8f96d1f27df88be35b7447575c7bea06304d4221
+  retrieved: true
+- type: source_file
+  path: e2e/kubelet/main.go
+  blob_sha: 6ddda73712749f96f6fc756b94aee108ac83af02
+  retrieved: true

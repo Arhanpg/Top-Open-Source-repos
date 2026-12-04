@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:51:29+00:00'
+evidence_fingerprint: 0fb752cf8dc22cada8dad3bb1cf7274c3ed362b0ca012aa4f01bf2586b685406
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-neptune-csv-to-rdf-converter
+  repository_id: 226968157
+  url: https://github.com/aws/amazon-neptune-csv-to-rdf-converter
+  description: Amazon Neptune CSV to RDF Converter is a tool for Amazon Neptune that converts property graphs stored
+    as comma separated values into RDF graphs.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-30T06:49:56Z'
+  stars: 35
+  readme_url: https://github.com/aws/amazon-neptune-csv-to-rdf-converter/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 050ac890a5470649437b506dd4cb79db939b5308
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/software/amazon/neptune/csv2rdf/Csv2Rdf.java
+  - src/main/java/software/amazon/neptune/csv2rdf/Csv2RdfException.java
+  - src/main/java/software/amazon/neptune/csv2rdf/NeptuneCsvHeader.java
+  - src/main/java/software/amazon/neptune/csv2rdf/NeptuneCsvInputParser.java
+  repository_tree:
+    status: captured
+    sha: 7a81a75771da30d451587064ee0c8423f7b2e212
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A tool for Amazon Neptune that converts property graphs stored as comma separated values into RDF graphs.
+  why_used: Amazon Neptune CSV to RDF Converter is a tool for Amazon Neptune that converts property graphs stored
+    as comma separated values into RDF graphs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-neptune-csv2rdf
+    - commons-csv
+    - exec-maven-plugin
+    - jackson-databind
+    - jackson-dataformat-properties
+    - junit-jupiter-api
+    - log4j-slf4j-impl
+    - lombok
+    - maven-deploy-plugin
+    - maven-enforcer-plugin
+    - maven-failsafe-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-project-info-reports-plugin
+    - maven-release-plugin
+    - maven-shade-plugin
+    - maven-site-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - nexus-staging-maven-plugin
+    - picocli
+    - rdf4j-rio-api
+    - rdf4j-rio-nquads
+    - slf4j-api
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/software/amazon/neptune/csv2rdf/Csv2Rdf.java,
+    src/main/java/software/amazon/neptune/csv2rdf/Csv2RdfException.java, src/main/java/software/amazon/neptune/csv2rdf/NeptuneCsvHeader.java,
+    src/main/java/software/amazon/neptune/csv2rdf/NeptuneCsvInputParser.java'
+  setup_and_usage:
+  - 'Usage: Amazon Neptune CSV to RDF Converter is a Java library for converting a property graph stored in'
+  - 'Usage: CSV files to RDF. It expects an input directory containing the CSV files, an output directory, and an'
+  - 'Usage: optional configuration file. The output directory will be created if it does not exist.'
+  - 'Usage: See Gremlin Load Data Format'
+  - 'Usage: about the input and RDF 1.1 N-Quads about the output format.'
+  - 'Usage: The input files need to be UTF-8 encoded. The same encoding is used for the output files.'
+  - 'Usage: The library is available as executable Jar file and can be run from the command line by java -jar amazon-neptune-csv2rdf.jar
+    -i -o . Use java -jar amazon-neptune-csv2rdf.jar -h to see all options:'
+  - 'Usage: Usage: java -jar amazon-neptune-csv2rdf.jar [-hV] [-c= ]'
+  limitations:
+  - 'Known Limitations: The general mapping from property graph vertices and edges is done individually for each
+    CSV line in order to avoid'
+  - 'Known Limitations: loading the whole CSV file into memory. However, that means that properties being defined
+    on different lines are not joined'
+  - 'Known Limitations: and cardinality constraints cannot be checked. For example, the RDF mapping (using the simplified
+    namespaces from the small'
+  - 'Known Limitations: example above) of the following property graph'
+  - 'Known Limitations: * should reject the statement "tomorrow" because edge properties have *single*'
+  - 'Known Limitations: * should contain only one statement (however, RDF joins multiple equal'
+  - 'Known Limitations: statements into one), and'
+  - 'Known Limitations: * should not generate the statement because'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-neptune-csv-to-rdf-converter/blob/master/README.md
+  path: README.md
+  blob_sha: 050ac890a5470649437b506dd4cb79db939b5308
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 7584125a17a849607e149259d36a82a4423a189c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 215287
+- type: Git tree
+  status: captured
+  sha: 7a81a75771da30d451587064ee0c8423f7b2e212
+  truncated: false
+- type: source_file
+  path: src/main/java/software/amazon/neptune/csv2rdf/Csv2Rdf.java
+  blob_sha: efb34c8f4e52125b5d4a17743aa45e32cec485b8
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/neptune/csv2rdf/Csv2RdfException.java
+  blob_sha: 8238f00ab8766daf9d4a6cab3ced021f37614173
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/neptune/csv2rdf/NeptuneCsvHeader.java
+  blob_sha: 9625c0f784995d83b0e13d4d23d1cf59bd433c8f
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/neptune/csv2rdf/NeptuneCsvInputParser.java
+  blob_sha: 5cdfdf6577534ec1d0840373a971a85f267db5f9
+  retrieved: true

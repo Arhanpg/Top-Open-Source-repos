@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-26T07:13:33+00:00'
-evidence_fingerprint: ff0b7b7ebff7a6dd4b5ed6040bfc4dd59628bce842b1af0abd0888ac85c13261
+generated_at: '2026-12-04T12:44:26+00:00'
+evidence_fingerprint: 3f366a894ce921f445cd6a0fa97380e4700a977c20fae308885fed1d5d899b74
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -44,7 +44,12 @@ analysis:
     strategies for improving the resiliency of serverless architectures.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - Shell
+    - HTML
+    - CSS
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - '@auth0/auth0-react'
@@ -116,7 +121,12 @@ evidence_sources:
   blob_sha: 29c0dd2c9e08e0c94da7b0c4ded9ea369915aa5d
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 32336
+    Shell: 9547
+    HTML: 1497
+    CSS: 891
+    Dockerfile: 756
 - type: Git tree
   status: captured
   sha: c371ac89ce17187e9f3c11ecb5c402eea5d60631

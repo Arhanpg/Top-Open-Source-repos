@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:02:41+00:00'
+evidence_fingerprint: afc10baea3d2819e344b3b4ffa987eef09f8ba3e325fd7686991a87bd62a7900
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/alloydb-plugin
+  repository_id: 1055653136
+  url: https://github.com/GoogleCloudPlatform/alloydb-plugin
+  description: Skills for AlloyDB
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T20:32:55Z'
+  stars: 25
+  readme_url: https://github.com/GoogleCloudPlatform/alloydb-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cfde9cf1a53b174934cc75a6f8084214b0646f15
+  manifest_paths:
+  - skills/alloydb-agent-mode-quickstart/scripts/requirements.txt
+  - skills/alloydb-agent-mode-quickstart/assets/agent_workspace/service/Dockerfile
+  - skills/alloydb-agent-mode-quickstart/assets/agent_workspace/service/requirements.txt
+  source_files_inspected:
+  - skills/alloydb-agent-mode-quickstart/assets/agent_workspace/service/server.py
+  - evals/alloydb-agent-mode-quickstart/setup.sh
+  - evals/alloydb-agent-mode-quickstart/teardown.sh
+  - evals/substitute_env.py
+  repository_tree:
+    status: captured
+    sha: 167967880fb52d99fd58b062fbd26c2e18f95261
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > Currently in beta (pre-v1.0), and may see breaking changes until the first stable release
+    (v1.0).'
+  why_used: Skills for AlloyDB
+  core_features: []
+  technology_stack:
+    languages:
+    - PLpgSQL
+    - Python
+    - HCL
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - cloudpickle
+    - google-adk
+    - google-auth
+    - google-cloud-aiplatform
+    - google-genai
+    - httpx2
+    - matplotlib
+    - mcp
+    - psycopg
+    - pydantic
+    - requests
+    - starlette
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: skills/alloydb-agent-mode-quickstart/assets/agent_workspace/service/server.py,
+    evals/alloydb-agent-mode-quickstart/setup.sh, evals/alloydb-agent-mode-quickstart/teardown.sh, evals/substitute_env.py'
+  setup_and_usage:
+  - 'Installation & Usage: To start interacting with your database, install the extension for your preferred AI
+    agent, then launch the agent and use natural language to ask questions or perform tasks.'
+  - 'Installation & Usage: For the latest version, check the [releases page][releases].'
+  - 'Installation & Usage: [releases]: https://github.com/GoogleCloudPlatform/alloydb-plugin/releases'
+  - 'Installation & Usage: You can use either of these two agents for Antigravity:'
+  - 'Installation & Usage: - Antigravity CLI version **v1.6.0** or higher'
+  - 'Installation & Usage: - Antigravity 2.0 version **v2.0.0** or higher.'
+  - 'Installation & Usage: 💡 Tip — Migrating from Gemini CLI?'
+  - 'Installation & Usage: If you previously installed this extension with gemini extensions install , you can convert
+    it to an Antigravity plugin instead of reinstalling from scratch:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/alloydb-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: cfde9cf1a53b174934cc75a6f8084214b0646f15
+  retrieved: true
+- type: manifest
+  path: skills/alloydb-agent-mode-quickstart/scripts/requirements.txt
+  blob_sha: c89e5458f83babf5f1ebe3377f91d2b18b1bb290
+  retrieved: true
+- type: manifest
+  path: skills/alloydb-agent-mode-quickstart/assets/agent_workspace/service/Dockerfile
+  blob_sha: cbafedc74ee66b76faf432cbc2ed50e4ac7241c8
+  retrieved: true
+- type: manifest
+  path: skills/alloydb-agent-mode-quickstart/assets/agent_workspace/service/requirements.txt
+  blob_sha: a6fe02cdd52fd1de664ff83a88b97cf42c2cf6d1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PLpgSQL: 475780
+    Python: 140349
+    HCL: 23734
+    Shell: 13129
+    Dockerfile: 900
+- type: Git tree
+  status: captured
+  sha: 167967880fb52d99fd58b062fbd26c2e18f95261
+  truncated: false
+- type: source_file
+  path: skills/alloydb-agent-mode-quickstart/assets/agent_workspace/service/server.py
+  blob_sha: 68aac5c2ce5386954603446e62f17d34c4f53589
+  retrieved: true
+- type: source_file
+  path: evals/alloydb-agent-mode-quickstart/setup.sh
+  blob_sha: 772e595dfc9f8e4fb86638e3637269564885991f
+  retrieved: true
+- type: source_file
+  path: evals/alloydb-agent-mode-quickstart/teardown.sh
+  blob_sha: bb5930e9545303367ec56cd0ca94beb7a0b80687
+  retrieved: true
+- type: source_file
+  path: evals/substitute_env.py
+  blob_sha: 8505fc9a4102a1ceaca55a58980e8686c13fb8e2
+  retrieved: true

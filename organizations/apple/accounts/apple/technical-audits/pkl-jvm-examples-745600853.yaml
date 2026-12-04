@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:40:58+00:00'
+evidence_fingerprint: ee1b6da1bd521accfd85f41b9c50996664bde5a75cb44ae3cf7860a519fff944
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/pkl-jvm-examples
+  repository_id: 745600853
+  url: https://github.com/apple/pkl-jvm-examples
+  description: Examples for using Pkl within JVM applications
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-01T15:38:19Z'
+  stars: 70
+  readme_url: https://github.com/apple/pkl-jvm-examples/blob/main/README.adoc
+  readme_path: README.adoc
+  readme_sha: 6fe84d86ca59a864d90fdea5e86dcfeb2f7c7843
+  manifest_paths:
+  - build.gradle.kts
+  - build-eval/build.gradle.kts
+  - buildSrc/build.gradle.kts
+  - codegen-java/build.gradle.kts
+  - codegen-kotlin/build.gradle.kts
+  - config-java-build-time-eval/build.gradle.kts
+  source_files_inspected:
+  - buildSrc/src/main/kotlin/PklFormatterSpotless.kt
+  - codegen-java/src/main/java/example/JavaCodeGeneratorExample.java
+  - codegen-kotlin/src/main/kotlin/example/KotlinCodeGeneratorExample.kt
+  - config-java-build-time-eval/src/main/java/example/JavaConfigBuildTimeEvalExample.java
+  repository_tree:
+    status: captured
+    sha: fb1ecf8e02f54e62f08b060178857860e3dd0a2c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: = Pkl JVM Examples
+  why_used: Examples for using Pkl within JVM applications
+  core_features: []
+  technology_stack:
+    languages:
+    - Pkl
+    - Java
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: buildSrc/src/main/kotlin/PklFormatterSpotless.kt,
+    codegen-java/src/main/java/example/JavaCodeGeneratorExample.java, codegen-kotlin/src/main/kotlin/example/KotlinCodeGeneratorExample.kt,
+    config-java-build-time-eval/src/main/java/example/JavaConfigBuildTimeEvalExample.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/pkl-jvm-examples/blob/main/README.adoc
+  path: README.adoc
+  blob_sha: 6fe84d86ca59a864d90fdea5e86dcfeb2f7c7843
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: b69edbc7192d1b120c1a995f3cd46a49c6a03e99
+  retrieved: true
+- type: manifest
+  path: build-eval/build.gradle.kts
+  blob_sha: beecdfba1882129c825209131d546f2de27654a7
+  retrieved: true
+- type: manifest
+  path: buildSrc/build.gradle.kts
+  blob_sha: 8534de603d6822b0d6dcb08cbe0e4f7d3c574887
+  retrieved: true
+- type: manifest
+  path: codegen-java/build.gradle.kts
+  blob_sha: d0a005714d9c92bc4b9ce51f8f63beace71d5e61
+  retrieved: true
+- type: manifest
+  path: codegen-kotlin/build.gradle.kts
+  blob_sha: b1525ceb433f32d450729b1c2a2e024a6d9d0d50
+  retrieved: true
+- type: manifest
+  path: config-java-build-time-eval/build.gradle.kts
+  blob_sha: 7c612b466182b8936cab6a84b3af6173f71cd13e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Pkl: 13166
+    Java: 10473
+    Kotlin: 7567
+- type: Git tree
+  status: captured
+  sha: fb1ecf8e02f54e62f08b060178857860e3dd0a2c
+  truncated: false
+- type: source_file
+  path: buildSrc/src/main/kotlin/PklFormatterSpotless.kt
+  blob_sha: 3d40dc6a1e221ae19d1302ba726b7fd8dd22372d
+  retrieved: true
+- type: source_file
+  path: codegen-java/src/main/java/example/JavaCodeGeneratorExample.java
+  blob_sha: 6bf7e6149370b601de03c3033b6358911f772206
+  retrieved: true
+- type: source_file
+  path: codegen-kotlin/src/main/kotlin/example/KotlinCodeGeneratorExample.kt
+  blob_sha: 0d5fb0588ce6450d2f7492bee6d55f7ba361bde5
+  retrieved: true
+- type: source_file
+  path: config-java-build-time-eval/src/main/java/example/JavaConfigBuildTimeEvalExample.java
+  blob_sha: 8a7ed328d40809fcb90f5eec7015077fcb0f2207
+  retrieved: true

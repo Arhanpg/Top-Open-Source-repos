@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:52:41+00:00'
+evidence_fingerprint: 8ed02e82e872a43fe0f6370a3fc1fd5e2467408ec2dc9cf4b60651d531e026c9
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/pkl-lang.org
+  repository_id: 745606343
+  url: https://github.com/apple/pkl-lang.org
+  description: The pkl-lang.org website
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T19:36:30Z'
+  stars: 94
+  readme_url: https://github.com/apple/pkl-lang.org/blob/main/README.adoc
+  readme_path: README.adoc
+  readme_sha: 54f0b23994356d9d990b267a4c5b45c4e48b22d4
+  manifest_paths:
+  - build.gradle.kts
+  - package.json
+  - buildSrc/build.gradle.kts
+  - pkl-html-highlighter/Cargo.toml
+  source_files_inspected:
+  - pkl-html-highlighter/src/main.rs
+  - src/feed/index.ts
+  - src/highlighter/index.ts
+  - src/macros/index.ts
+  repository_tree:
+    status: captured
+    sha: f435763f58303ba9b14b3d132a33096a64cdeb2e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: = Pkl Documentation Website image:https://github.com/apple/pkl-lang.org/actions/workflows/main.yml/badge.svg[Build
+    (main), link=https://github.com/apple/pkl-lang.org/actions/workflows/main.yml]
+  why_used: The pkl-lang.org website
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - JavaScript
+    - TypeScript
+    - Handlebars
+    - Rust
+    - Tree-sitter Query
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@antora/asciidoc-loader'
+    - '@antora/cli'
+    - '@antora/collector-extension'
+    - '@antora/content-aggregator'
+    - '@antora/content-classifier'
+    - '@antora/document-converter'
+    - '@antora/lunr-extension'
+    - '@antora/navigation-builder'
+    - '@antora/page-composer'
+    - '@antora/playbook-builder'
+    - '@antora/redirect-producer'
+    - '@antora/site-generator'
+    - '@antora/site-mapper'
+    - '@antora/site-publisher'
+    - '@antora/ui-loader'
+    - '@asciidoctor/tabs'
+    - '@types/highlight.js'
+    - '@types/lodash'
+    - '@types/node'
+    - '@types/vinyl'
+    - asciidoctor
+    - clap
+    - fancy-ansi
+    - feed
+    - highlight.js
+    - lodash
+    - tree-sitter-highlight
+    - tree-sitter-pkl
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Cargo manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pkl-html-highlighter/src/main.rs,
+    src/feed/index.ts, src/highlighter/index.ts, src/macros/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/pkl-lang.org/blob/main/README.adoc
+  path: README.adoc
+  blob_sha: 54f0b23994356d9d990b267a4c5b45c4e48b22d4
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 399183a4373a6f0a91917cf53716642f8776df31
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b8673ba556b81972c607ee72f072fdf9c3b3ee85
+  retrieved: true
+- type: manifest
+  path: buildSrc/build.gradle.kts
+  blob_sha: 69d76bd4e934d6bb4f267edabea2b6eab6cae696
+  retrieved: true
+- type: manifest
+  path: pkl-html-highlighter/Cargo.toml
+  blob_sha: e0a677372722de74c7704f1a8b3bed99b70fcf85
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 22586
+    JavaScript: 18916
+    TypeScript: 16335
+    Handlebars: 6924
+    Rust: 4867
+    Tree-sitter Query: 2778
+    HTML: 59
+- type: Git tree
+  status: captured
+  sha: f435763f58303ba9b14b3d132a33096a64cdeb2e
+  truncated: false
+- type: source_file
+  path: pkl-html-highlighter/src/main.rs
+  blob_sha: 59d4035056045ae7b3a33fd630044c502cc49cc3
+  retrieved: true
+- type: source_file
+  path: src/feed/index.ts
+  blob_sha: 3c31f678c63dd2e7c89ed71c499f59ae7ed7a5be
+  retrieved: true
+- type: source_file
+  path: src/highlighter/index.ts
+  blob_sha: 004b0218946ddb6e8db5b1873664d132de6b19da
+  retrieved: true
+- type: source_file
+  path: src/macros/index.ts
+  blob_sha: d70531e43dcf030ff5f2b361f61236b0bb9c0555
+  retrieved: true

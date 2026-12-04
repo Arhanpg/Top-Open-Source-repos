@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-03T14:48:16+00:00
+Updated: 2026-12-04T13:05:51+00:00
 
 ## Status counts
 
-- evidence_only: 55
+- evidence_only: 61
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -71,3 +71,9 @@ Updated: 2026-12-03T14:48:16+00:00
 | hardcoder-211025728 | evidence_only | [hardcoder-211025728.md](hardcoder-211025728.md) | [hardcoder-211025728.yaml](hardcoder-211025728.yaml) |
 | hippy-221822577 | evidence_only | [hippy-221822577.md](hippy-221822577.md) | [hippy-221822577.yaml](hippy-221822577.yaml) |
 | hunyuan-turbos-939353129 | evidence_only | [hunyuan-turbos-939353129.md](hunyuan-turbos-939353129.md) | [hunyuan-turbos-939353129.yaml](hunyuan-turbos-939353129.yaml) |
+| injectfix-206516093 | evidence_only | [injectfix-206516093.md](injectfix-206516093.md) | [injectfix-206516093.yaml](injectfix-206516093.yaml) |
+| issueshoot-1059209478 | evidence_only | [issueshoot-1059209478.md](issueshoot-1059209478.md) | [issueshoot-1059209478.yaml](issueshoot-1059209478.yaml) |
+| itersynth-1383308154 | evidence_only | [itersynth-1383308154.md](itersynth-1383308154.md) | [itersynth-1383308154.yaml](itersynth-1383308154.yaml) |
+| knowgpo-1444216101 | evidence_only | [knowgpo-1444216101.md](knowgpo-1444216101.md) | [knowgpo-1444216101.yaml](knowgpo-1444216101.yaml) |
+| knvprotoengine-49566906 | evidence_only | [knvprotoengine-49566906.md](knvprotoengine-49566906.md) | [knvprotoengine-49566906.yaml](knvprotoengine-49566906.yaml) |
+| ksanadit-1151060455 | evidence_only | [ksanadit-1151060455.md](ksanadit-1151060455.md) | [ksanadit-1151060455.yaml](ksanadit-1151060455.yaml) |

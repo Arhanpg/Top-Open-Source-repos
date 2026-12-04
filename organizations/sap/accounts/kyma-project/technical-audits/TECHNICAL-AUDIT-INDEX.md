@@ -1,10 +1,10 @@
 # Technical audits — kyma-project
 
-Updated: 2026-12-03T14:48:20+00:00
+Updated: 2026-12-04T13:05:48+00:00
 
 ## Status counts
 
-- evidence_only: 58
+- evidence_only: 65
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -70,3 +70,10 @@ Updated: 2026-12-03T14:48:20+00:00
 | registry-proxy-1052722444 | evidence_only | [registry-proxy-1052722444.md](registry-proxy-1052722444.md) | [registry-proxy-1052722444.yaml](registry-proxy-1052722444.yaml) |
 | rt-bootstrapper-1098903908 | evidence_only | [rt-bootstrapper-1098903908.md](rt-bootstrapper-1098903908.md) | [rt-bootstrapper-1098903908.yaml](rt-bootstrapper-1098903908.yaml) |
 | runtime-watcher-509405101 | evidence_only | [runtime-watcher-509405101.md](runtime-watcher-509405101.md) | [runtime-watcher-509405101.yaml](runtime-watcher-509405101.yaml) |
+| serverless-563346860 | evidence_only | [serverless-563346860.md](serverless-563346860.md) | [serverless-563346860.yaml](serverless-563346860.yaml) |
+| setup-kyma-cli-1072879384 | evidence_only | [setup-kyma-cli-1072879384.md](setup-kyma-cli-1072879384.md) | [setup-kyma-cli-1072879384.yaml](setup-kyma-cli-1072879384.yaml) |
+| slack-bot-467985774 | evidence_only | [slack-bot-467985774.md](slack-bot-467985774.md) | [slack-bot-467985774.yaml](slack-bot-467985774.yaml) |
+| subscription-cleanup-job-738017486 | evidence_only | [subscription-cleanup-job-738017486.md](subscription-cleanup-job-738017486.md) | [subscription-cleanup-job-738017486.yaml](subscription-cleanup-job-738017486.yaml) |
+| telemetry-manager-598522708 | evidence_only | [telemetry-manager-598522708.md](telemetry-manager-598522708.md) | [telemetry-manager-598522708.yaml](telemetry-manager-598522708.yaml) |
+| template-operator-563034732 | evidence_only | [template-operator-563034732.md](template-operator-563034732.md) | [template-operator-563034732.yaml](template-operator-563034732.yaml) |
+| template-repository-475006252 | evidence_only | [template-repository-475006252.md](template-repository-475006252.md) | [template-repository-475006252.yaml](template-repository-475006252.yaml) |

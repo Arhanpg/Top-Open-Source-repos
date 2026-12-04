@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:03:05+00:00'
+evidence_fingerprint: 4ad7797d8b3d7f391b1ce85d88916d2a22ffc20170a4cdc4a44b076c94a8a911
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-neptune-gremlin-java-sigv4
+  repository_id: 127595338
+  url: https://github.com/aws/amazon-neptune-gremlin-java-sigv4
+  description: A Gremlin client for Amazon Neptune that includes AWS Signature Version 4 signing.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-16T18:14:33Z'
+  stars: 28
+  readme_url: https://github.com/aws/amazon-neptune-gremlin-java-sigv4/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 40030baf8a080ec12212bcd0fe2324516ebdcaf9
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazon/neptune/gremlin/driver/example/NeptuneGremlinSigV4Example.java
+  - src/main/java/com/amazon/neptune/gremlin/driver/example/package-info.java
+  - src/main/java/com/amazon/neptune/gremlin/driver/exception/package-info.java
+  - src/main/java/com/amazon/neptune/gremlin/driver/exception/SigV4PropertiesNotFoundException.java
+  repository_tree:
+    status: captured
+    sha: 26f8bda4157c16a76cb7103a3dd4ff239aa1fcbe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This library is deprecated and no longer needed.** It was built in 2018 to work around a limitation
+    in Apache TinkerPop''s Gremlin Java driver: there was no public extension point for injecting custom (e.g. SigV4-signed)
+    headers into the WebSocket handshake, so this package shipped a custom Channelizer and WebSocketClientHandshaker
+    to do it.'
+  why_used: A Gremlin client for Amazon Neptune that includes AWS Signature Version 4 signing.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-neptune-gremlin-java-sigv4
+    - amazon-neptune-sigv4-signer
+    - auth
+    - aws-java-sdk-core
+    - commons-cli
+    - gremlin-driver
+    - http-auth-aws
+    - jackson-databind
+    - jackson-dataformat-cbor
+    - junit
+    - lombok
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - nexus-staging-maven-plugin
+    - slf4j-api
+    - utils
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazon/neptune/gremlin/driver/example/NeptuneGremlinSigV4Example.java,
+    src/main/java/com/amazon/neptune/gremlin/driver/example/package-info.java, src/main/java/com/amazon/neptune/gremlin/driver/exception/package-info.java,
+    src/main/java/com/amazon/neptune/gremlin/driver/exception/SigV4PropertiesNotFoundException.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-neptune-gremlin-java-sigv4/blob/master/README.md
+  path: README.md
+  blob_sha: 40030baf8a080ec12212bcd0fe2324516ebdcaf9
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: b418c5b4eb145dc69e550f40ad0901c0e0ae1730
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 32979
+- type: Git tree
+  status: captured
+  sha: 26f8bda4157c16a76cb7103a3dd4ff239aa1fcbe
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazon/neptune/gremlin/driver/example/NeptuneGremlinSigV4Example.java
+  blob_sha: 9eaa82d9b3788ab3a32dfe6d932080758214c275
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/neptune/gremlin/driver/example/package-info.java
+  blob_sha: bf88aa0ae6906e5b8f5506aefedf07983011c4c1
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/neptune/gremlin/driver/exception/package-info.java
+  blob_sha: 7614efc30f9f76827fb32cdb21745c06a66d9149
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/neptune/gremlin/driver/exception/SigV4PropertiesNotFoundException.java
+  blob_sha: 76acd584144d8dc82e2b7dbd107d0b6e6814278a
+  retrieved: true

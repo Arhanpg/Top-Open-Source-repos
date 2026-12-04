@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:43:37+00:00'
+evidence_fingerprint: ac2fc9db1f24c77c1007d8f2dd49c5fd0ebe31e63a08819b787e9bbf59e3cc32
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/Network-Usable-Info-Framework
+  repository_id: 767236028
+  url: https://github.com/amazon-science/Network-Usable-Info-Framework
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-10T20:30:32Z'
+  stars: 5
+  readme_url: https://github.com/amazon-science/Network-Usable-Info-Framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3803101a05308b33739066052f11016dbe83eef2
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/main.py
+  - src/data/__init__.py
+  - src/data/synthetic.py
+  - src/data/utils.py
+  repository_tree:
+    status: captured
+    sha: 45e274d47cab9c1d2297e70aefc1020e5e329b23
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Lee, M.C., Yu, H., Zhang, J., Ioannidis, V.N., Song, X., Adeshina, S., Zheng, D., and Faloutsos, C.,
+    “NetInfoF Framework: Measuring and Exploiting Network Usable Information”. International Conference on Learning
+    Representations (ICLR), 2024. (Spotlight)'
+  why_used: 'Lee, M.C., Yu, H., Zhang, J., Ioannidis, V.N., Song, X., Adeshina, S., Zheng, D., and Faloutsos, C.,
+    “NetInfoF Framework: Measuring and Exploiting Network Usable Information”. International Conference on Learning
+    Representations (ICLR), 2024. (Spotlight)'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - dgl
+    - gdown
+    - numpy
+    - ogb
+    - pandas
+    - pybind11
+    - scikit_learn
+    - scipy
+    - torch
+    - torch_geometric
+    - torch_scatter
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/data/__init__.py,
+    src/data/synthetic.py, src/data/utils.py'
+  setup_and_usage:
+  - 'Usage: 1. Install required packages:'
+  - 'Usage: pip install -r requirements.txt'
+  - 'Usage: 2. Compile C++ random walk code:'
+  - 'Usage: g++ -O3 -Wall -shared -std=c++11 -fPIC $(python3 -m pybind11 --includes) src/rwcpp.cpp -o src/rwcpp$(python3-config
+    --extension-suffix)'
+  - 'Usage: python src/main.py --dataset cora --hitK 100 --T 200 --print_probe True'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/Network-Usable-Info-Framework/blob/main/README.md
+  path: README.md
+  blob_sha: 3803101a05308b33739066052f11016dbe83eef2
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: bcae19eba6dc97d31a342333dce1315e3dc60cc6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 46152
+    C++: 5069
+    Shell: 875
+- type: Git tree
+  status: captured
+  sha: 45e274d47cab9c1d2297e70aefc1020e5e329b23
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: 91f24301326fad7c26fad57b6f9505fb47be4aac
+  retrieved: true
+- type: source_file
+  path: src/data/__init__.py
+  blob_sha: acd69e04512156705257bd0bb01351f5cd4e2ee4
+  retrieved: true
+- type: source_file
+  path: src/data/synthetic.py
+  blob_sha: a98fe7b9a6fe273fce0df68f6057bacf6d899c9c
+  retrieved: true
+- type: source_file
+  path: src/data/utils.py
+  blob_sha: d9b1f66e35f152337e127d0bbd148007fb857077
+  retrieved: true

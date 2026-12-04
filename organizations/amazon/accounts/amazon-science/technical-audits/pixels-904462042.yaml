@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:55:13+00:00'
+evidence_fingerprint: 4979c1de3879ddd6e6a371b1ce6ea071585fe8595073b1b0ffd94cd8a6e34814
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/PIXELS
+  repository_id: 904462042
+  url: https://github.com/amazon-science/PIXELS
+  description: Official implementation for the AAAI2025 paper "PIXELS - Progressive Image Xemplar-based Editing
+    with Latent Surgery"
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-17T19:47:50Z'
+  stars: 11
+  readme_url: https://github.com/amazon-science/PIXELS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 37b8daafb01fd1fa72ac35c31cc2b8f613e15c56
+  manifest_paths: []
+  source_files_inspected:
+  - Kandinsky/diffusion_pipe.py
+  - Kandinsky/inference.py
+  - SD2/diffusion_pipe.py
+  - SD2/inference.py
+  repository_tree:
+    status: captured
+    sha: bd338f7f6d18c31f329e8a6819a5418580eb6bf8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> Shristi Das Biswas, Matthew Shreve, Xuelu Li, Prateek Singhal, Kaushik Roy > Purdue University, Amazon.com
+    > Recent advancements in language-guided diffusion models for image editing are often bottle-necked by cumbersome
+    prompt engineering to precisely articulate desired changes. A more intuitive alternative calls on guidance from
+    in-the-wild exemplars to help users draw inspiration and bring their imagined edits to life. Contemporary exemplar-based
+    editing methods shy away from leveraging the rich latent space learnt by pre-existing large text-to-image (TTI)
+    models and fall back on training with curated objective functions to achieve the task, which though somewhat
+    effective, demands significant computational resources and lacks compatibility with diverse base models and
+    arbitrary exemplar count. On further investigation, we also find that these techniques enable user control over
+    the'
+  why_used: Official implementation for the AAAI2025 paper "PIXELS - Progressive Image Xemplar-based Editing with
+    Latent Surgery"
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Kandinsky/diffusion_pipe.py,
+    Kandinsky/inference.py, SD2/diffusion_pipe.py, SD2/inference.py'
+  setup_and_usage:
+  - 'Installation: - Create a virtual environment (optional but recommended):'
+  - 'Installation: conda create --name pixels'
+  - 'Installation: - Activate the virtual environment:'
+  - 'Installation: conda activate pixels'
+  - 'Installation: - Install the required dependencies:'
+  - 'Installation: pip install -r requirements.txt'
+  - 'Usage: - Ensure that your virtual environment is activated.'
+  - 'Usage: - Make sure that your GPU is properly set up and accessible.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/PIXELS/blob/main/README.md
+  path: README.md
+  blob_sha: 37b8daafb01fd1fa72ac35c31cc2b8f613e15c56
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 121766
+- type: Git tree
+  status: captured
+  sha: bd338f7f6d18c31f329e8a6819a5418580eb6bf8
+  truncated: false
+- type: source_file
+  path: Kandinsky/diffusion_pipe.py
+  blob_sha: 75fd744dd5289b46bea6cd105e526d4aa7f130c3
+  retrieved: true
+- type: source_file
+  path: Kandinsky/inference.py
+  blob_sha: c36c0bc01006bb4b38d99fb0631e4f63ae70fd5b
+  retrieved: true
+- type: source_file
+  path: SD2/diffusion_pipe.py
+  blob_sha: 52f061432bbb211da3a682da6bc25aae3220008e
+  retrieved: true
+- type: source_file
+  path: SD2/inference.py
+  blob_sha: 8ed8255ea9bc8041908455f3bccb39eb58b87831
+  retrieved: true

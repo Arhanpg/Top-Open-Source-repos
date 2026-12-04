@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:04:41+00:00'
+evidence_fingerprint: ba7f4c0debf7d1cbe0e14514460010364208d860848a873de219acd0d101697c
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/Parakeet
+  repository_id: 243677660
+  url: https://github.com/PaddlePaddle/Parakeet
+  description: 'PAddle PARAllel text-to-speech toolKIT (supporting Tacotron2, Transformer TTS, FastSpeech2/FastPitch,
+    SpeedySpeech, WaveFlow  and Parallel WaveGAN) '
+  default_branch: develop
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-11-19T02:21:01Z'
+  stars: 630
+  readme_url: https://github.com/PaddlePaddle/Parakeet/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 0453e9325a72afd4426b5766f3c9d47db6811c60
+  manifest_paths:
+  - setup.py
+  - docs/Makefile
+  - docs/requirements.txt
+  source_files_inspected:
+  - parakeet/training/cli.py
+  - parakeet/__init__.py
+  - parakeet/audio/__init__.py
+  - parakeet/audio/audio.py
+  repository_tree:
+    status: captured
+    sha: c33e5b0d8182b5aa05bd31fa052f4d23e83ec6a7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Parakeet aims to provide a flexible, efficient and state-of-the-art text-to-speech toolkit for the open-source
+    community. It is built on PaddlePaddle dynamic graph and includes many influential TTS models.
+  why_used: PAddle PARAllel text-to-speech toolKIT (supporting Tacotron2, Transformer TTS, FastSpeech2/FastPitch,
+    SpeedySpeech, WaveFlow  and Parallel WaveGAN)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - myst-parser
+    - recommonmark
+    - sphinx
+    - sphinx-autobuild
+    - sphinx-markdown-tables
+    - sphinx_rtd_theme
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: parakeet/training/cli.py,
+    parakeet/__init__.py, parakeet/audio/__init__.py, parakeet/audio/audio.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/Parakeet/blob/develop/README.md
+  path: README.md
+  blob_sha: 0453e9325a72afd4426b5766f3c9d47db6811c60
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 34dcd919585faa4f52670ea8a2210dd5c113ad8d
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: c7c069650413524628df0bc1394c28949d6e5fd8
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 76ec335f16a3186b9f020e323d2aecb14594a765
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 725526
+    Shell: 22908
+- type: Git tree
+  status: captured
+  sha: c33e5b0d8182b5aa05bd31fa052f4d23e83ec6a7
+  truncated: false
+- type: source_file
+  path: parakeet/training/cli.py
+  blob_sha: a6309941dea7021ded718c164df8498500110a3a
+  retrieved: true
+- type: source_file
+  path: parakeet/__init__.py
+  blob_sha: 8b99260edb27a16c8179fbda50ada3af8c70966c
+  retrieved: true
+- type: source_file
+  path: parakeet/audio/__init__.py
+  blob_sha: 23e378fde7b0914a21cae4ee68a3b0c72fd0dfde
+  retrieved: true
+- type: source_file
+  path: parakeet/audio/audio.py
+  blob_sha: ab9a45d359937963276e9922f8d38bfbd1c46738
+  retrieved: true

@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:50:41+00:00'
+evidence_fingerprint: 4739cefa8cf31faddc6c98492c2eecb67e739477048596e5a9649d85256c197f
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/django-mantis-core
+  repository_id: 14894663
+  url: https://github.com/siemens/django-mantis-core
+  description: A wrapper around the Django Dingos app for the Mantis Cyber Threat Intelligence Mgmt. Framework.
+  default_branch: master
+  license_spdx: GPL-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-05-04T06:40:23Z'
+  stars: 1
+  readme_url: https://github.com/siemens/django-mantis-core/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: 50c6e51881969cf1a2c3cc4a8207e631b5775069
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  source_files_inspected:
+  - mantis_core/__init__.py
+  - mantis_core/import_handling.py
+  - mantis_core/migrations/0001_initial.py
+  repository_tree:
+    status: captured
+    sha: dff955bfb574c325012ad0fffc24dc747e8be20c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ================== Django Mantis Core ==================
+  why_used: A wrapper around the Django Dingos app for the Mantis Cyber Threat Intelligence Mgmt. Framework.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - django-dingos
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mantis_core/__init__.py,
+    mantis_core/import_handling.py, mantis_core/migrations/0001_initial.py, mantis_core/migrations/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/django-mantis-core/blob/master/README.rst
+  path: README.rst
+  blob_sha: 50c6e51881969cf1a2c3cc4a8207e631b5775069
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 60672425f50e7ba0736096b312c0d94399682ef1
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 0ef842181bbc044af2971cf515e0ac902085d00f
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 1005e265973ba976766d336b6c043d066e663d6e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 13878
+- type: Git tree
+  status: captured
+  sha: dff955bfb574c325012ad0fffc24dc747e8be20c
+  truncated: false
+- type: source_file
+  path: mantis_core/__init__.py
+  blob_sha: 44185361ed8f66d602342f283d723c22bf4537b3
+  retrieved: true
+- type: source_file
+  path: mantis_core/import_handling.py
+  blob_sha: ad7f5fd9cb938e5db3e706094707947fc700136e
+  retrieved: true
+- type: source_file
+  path: mantis_core/migrations/0001_initial.py
+  blob_sha: e6e765b35354fd5578b6ec2f183780c0cac9ff8d
+  retrieved: true
+- type: source_file
+  path: mantis_core/migrations/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

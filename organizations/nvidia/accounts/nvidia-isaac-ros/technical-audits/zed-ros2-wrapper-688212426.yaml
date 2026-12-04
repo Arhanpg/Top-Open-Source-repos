@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:42:09+00:00'
+evidence_fingerprint: 58bf36a76d240b2c441a17f575b324bdf7e19e8c526e6f0dab7cd1b2e78668c2
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA-ISAAC-ROS
+  full_name: NVIDIA-ISAAC-ROS/zed-ros2-wrapper
+  repository_id: 688212426
+  url: https://github.com/NVIDIA-ISAAC-ROS/zed-ros2-wrapper
+  description: ROS 2 wrapper for the ZED SDK
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2023-09-06T15:49:47Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA-ISAAC-ROS/zed-ros2-wrapper/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 019bf80524aa23f6d2ae79973bb042c18197e775
+  manifest_paths:
+  - zed_components/CMakeLists.txt
+  - zed_ros2/CMakeLists.txt
+  - zed_wrapper/CMakeLists.txt
+  source_files_inspected:
+  - zed_components/src/include/visibility_control.hpp
+  - zed_components/src/tools/include/sl_logging.hpp
+  - zed_components/src/tools/include/sl_tools.hpp
+  - zed_components/src/tools/include/sl_win_avg.hpp
+  repository_tree:
+    status: captured
+    sha: 0b68b0fd57fd85838718bafd5f9bd9865354737e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This package lets you use the ZED stereo cameras with ROS2. It provides access to the following data:'
+  why_used: ROS 2 wrapper for the ZED SDK
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: zed_components/src/include/visibility_control.hpp,
+    zed_components/src/tools/include/sl_logging.hpp, zed_components/src/tools/include/sl_tools.hpp, zed_components/src/tools/include/sl_win_avg.hpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA-ISAAC-ROS/zed-ros2-wrapper/blob/master/README.md
+  path: README.md
+  blob_sha: 019bf80524aa23f6d2ae79973bb042c18197e775
+  retrieved: true
+- type: manifest
+  path: zed_components/CMakeLists.txt
+  blob_sha: f74a18b676be53ec98860f116e9c6b91ff5796a0
+  retrieved: true
+- type: manifest
+  path: zed_ros2/CMakeLists.txt
+  blob_sha: 25684c5fb10697daa65499b51c81e0d3282cf037
+  retrieved: true
+- type: manifest
+  path: zed_wrapper/CMakeLists.txt
+  blob_sha: 2d3cff16066c3ff22d1d55ce0f139b85ef7a0744
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 412000
+    Python: 17672
+    CMake: 13007
+    Shell: 10430
+- type: Git tree
+  status: captured
+  sha: 0b68b0fd57fd85838718bafd5f9bd9865354737e
+  truncated: false
+- type: source_file
+  path: zed_components/src/include/visibility_control.hpp
+  blob_sha: 77fbadffdfc951a617a13db97202e67aae7371fe
+  retrieved: true
+- type: source_file
+  path: zed_components/src/tools/include/sl_logging.hpp
+  blob_sha: e152afd4f4cdd0be695812e5419aa56ba489b5c0
+  retrieved: true
+- type: source_file
+  path: zed_components/src/tools/include/sl_tools.hpp
+  blob_sha: 90acac339c61c6079fc40f8bd7377483e6deda26
+  retrieved: true
+- type: source_file
+  path: zed_components/src/tools/include/sl_win_avg.hpp
+  blob_sha: 8f69f0a993896bf0d0566d47eb2e23bc3f055386
+  retrieved: true

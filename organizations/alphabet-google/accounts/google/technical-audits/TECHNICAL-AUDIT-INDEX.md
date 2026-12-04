@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-03T14:48:18+00:00
+Updated: 2026-12-04T13:05:54+00:00
 
 ## Status counts
 
-- evidence_only: 69
+- evidence_only: 76
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -88,3 +88,10 @@ Updated: 2026-12-03T14:48:18+00:00
 | reaper-28365309 | evidence_only | [reaper-28365309.md](reaper-28365309.md) | [reaper-28365309.yaml](reaper-28365309.yaml) |
 | red-98235819 | evidence_only | [red-98235819.md](red-98235819.md) | [red-98235819.yaml](red-98235819.yaml) |
 | refaster-17068340 | evidence_only | [refaster-17068340.md](refaster-17068340.md) | [refaster-17068340.yaml](refaster-17068340.yaml) |
+| safelight-42418065 | evidence_only | [safelight-42418065.md](safelight-42418065.md) | [safelight-42418065.yaml](safelight-42418065.yaml) |
+| serberus-815366834 | evidence_only | [serberus-815366834.md](serberus-815366834.md) | [serberus-815366834.yaml](serberus-815366834.yaml) |
+| stereoscopic-video-generation-via-denoising-frame-matrix-982550949 | evidence_only | [stereoscopic-video-generation-via-denoising-frame-matrix-982550949.md](stereoscopic-video-generation-via-denoising-frame-matrix-982550949.md) | [stereoscopic-video-generation-via-denoising-frame-matrix-982550949.yaml](stereoscopic-video-generation-via-denoising-frame-matrix-982550949.yaml) |
+| strawnet-262209460 | evidence_only | [strawnet-262209460.md](strawnet-262209460.md) | [strawnet-262209460.yaml](strawnet-262209460.yaml) |
+| tensornetwork-183506381 | evidence_only | [tensornetwork-183506381.md](tensornetwork-183506381.md) | [tensornetwork-183506381.yaml](tensornetwork-183506381.yaml) |
+| testparameterinjector-339537434 | evidence_only | [testparameterinjector-339537434.md](testparameterinjector-339537434.md) | [testparameterinjector-339537434.yaml](testparameterinjector-339537434.yaml) |
+| tpm-339553482 | evidence_only | [tpm-339553482.md](tpm-339553482.md) | [tpm-339553482.yaml](tpm-339553482.yaml) |

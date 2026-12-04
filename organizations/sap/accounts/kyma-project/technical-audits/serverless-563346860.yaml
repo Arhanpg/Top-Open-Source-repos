@@ -1,0 +1,238 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:42:26+00:00'
+evidence_fingerprint: 8e5cc8517ab1d466722aa96332a0e9b54bbfefe02f6e981ee77558a214094752
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/serverless
+  repository_id: 563346860
+  url: https://github.com/kyma-project/serverless
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T07:34:40Z'
+  stars: 6
+  readme_url: https://github.com/kyma-project/serverless/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a702ae9e19848e4afe6c829ba0048bced78af057
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - hack/Makefile
+  - components/buildless-serverless/Dockerfile
+  - components/buildless-serverless/Makefile
+  - components/operator/Dockerfile
+  source_files_inspected:
+  - components/buildless-serverless/cmd/jobinit/main.go
+  - components/buildless-serverless/cmd/main.go
+  - components/operator/main.go
+  - components/runtimes/nodejs26/sdk/index.js
+  repository_tree:
+    status: captured
+    sha: 97c2cd2cade8f6eb548a6b0d94b81100c0cceb02
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Serverless Operator allows deploying the Serverless component in the Kyma cluster in compatibility with
+    Lifecycle Manager.
+  why_used: Serverless Operator allows deploying the Serverless component in the Kyma cluster in compatibility with
+    Lifecycle Manager.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - JavaScript
+    - Makefile
+    - Python
+    - Shell
+    - Dockerfile
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - dario.cat/mergo
+    - github.com/Azure/go-ansiterm
+    - github.com/BurntSushi/toml
+    - github.com/MakeNowJust/heredoc
+    - github.com/Masterminds/goutils
+    - github.com/Masterminds/semver/v3
+    - github.com/Masterminds/sprig/v3
+    - github.com/Masterminds/squirrel
+    - github.com/Microsoft/go-winio
+    - github.com/ProtonMail/go-crypto
+    - github.com/asaskevich/govalidator
+    - github.com/avast/retry-go
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/chai2010/gettext-go
+    - github.com/cloudevents/sdk-go/v2
+    - github.com/cloudflare/circl
+    - github.com/cyphar/filepath-securejoin
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/emirpasic/gods
+    - github.com/evanphx/json-patch
+    - github.com/evanphx/json-patch/v5
+    - github.com/exponent-io/jsonpath
+    - github.com/fatih/color
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-errors/errors
+    - github.com/go-git/gcfg
+    - github.com/go-git/go-billy/v5
+    - github.com/go-git/go-git/v5
+    - github.com/go-gorp/gorp/v3
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/go-task/slim-sprig/v3
+    - github.com/gobwas/glob
+    - github.com/golang/groupcache
+    - github.com/google/btree
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/gorilla/mux
+    - github.com/gosuri/uitable
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/huandu/xstrings
+    - github.com/inconshreveable/mousetrap
+    - github.com/jbenet/go-context
+    - github.com/jmoiron/sqlx
+    - github.com/json-iterator/go
+    - github.com/kevinburke/ssh_config
+    - github.com/kylelemons/godebug
+    - github.com/kyma-project/manager-toolkit/installation/base
+    - github.com/kyma-project/manager-toolkit/installation/chart
+    - github.com/kyma-project/manager-toolkit/logging
+    - github.com/lann/builder
+    - github.com/lann/ps
+    - github.com/lib/pq
+    - github.com/liggitt/tabwriter
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/go-wordwrap
+    - github.com/mitchellh/reflectwalk
+    - github.com/moby/term
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/monochromegane/go-gitignore
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/peterbourgon/diskv
+    - github.com/pjbgf/sha1cd
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/rivo/uniseg
+    - github.com/rubenv/sql-migrate
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: components/buildless-serverless/cmd/jobinit/main.go,
+    components/buildless-serverless/cmd/main.go, components/operator/main.go, components/runtimes/nodejs26/sdk/index.js'
+  setup_and_usage:
+  - 'Installation in the k3d Cluster Using Make Targets: 1. Clone the project.'
+  - 'Installation in the k3d Cluster Using Make Targets: git clone https://github.com/kyma-project/serverless.git
+    && cd serverless/'
+  - 'Installation in the k3d Cluster Using Make Targets: 2. Create a new k3d cluster and run Serverless from the
+    main branch:'
+  - 'Installation in the k3d Cluster Using Make Targets: > **NOTE:** To clean up the k3d cluster, use the make delete-k3d
+    make target.'
+  - 'Installation in the k3d Cluster Using Make Targets: > **NOTE:** If you have k3d already running, you can use
+    the install-* targets to install Serverless in different flavors.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/serverless/blob/main/README.md
+  path: README.md
+  blob_sha: a702ae9e19848e4afe6c829ba0048bced78af057
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 23088558289ed05fc223ecedbdf50dd99284b1c2
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 3b945b1b80bfdf6f0c052f11fdb45b0f1160f606
+  retrieved: true
+- type: manifest
+  path: hack/Makefile
+  blob_sha: 73b82a3cd6fe313655a287eb1d0e65d142451847
+  retrieved: true
+- type: manifest
+  path: components/buildless-serverless/Dockerfile
+  blob_sha: cf825b106687936a8f6727ed29be17502e5c5338
+  retrieved: true
+- type: manifest
+  path: components/buildless-serverless/Makefile
+  blob_sha: 95eb255299a9a1c03e01c2c698ebbafa6ab60267
+  retrieved: true
+- type: manifest
+  path: components/operator/Dockerfile
+  blob_sha: 71d721ccbe42fafcf69ed6cce297cc50e3637bb4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 754428
+    JavaScript: 53550
+    Makefile: 34972
+    Python: 22458
+    Shell: 13817
+    Dockerfile: 9192
+    Go Template: 1909
+- type: Git tree
+  status: captured
+  sha: 97c2cd2cade8f6eb548a6b0d94b81100c0cceb02
+  truncated: false
+- type: source_file
+  path: components/buildless-serverless/cmd/jobinit/main.go
+  blob_sha: 84a57e966923135a2a9253a331ad290cf6ce4058
+  retrieved: true
+- type: source_file
+  path: components/buildless-serverless/cmd/main.go
+  blob_sha: f732f385dd8a90ef270bab7d185971c52eb4d6bd
+  retrieved: true
+- type: source_file
+  path: components/operator/main.go
+  blob_sha: e8ffb76db0d3fda1f83a93be44e2973f28918c62
+  retrieved: true
+- type: source_file
+  path: components/runtimes/nodejs26/sdk/index.js
+  blob_sha: 54dc0cfc946cc25cb165d33a6f9d2c80b6b9604e
+  retrieved: true

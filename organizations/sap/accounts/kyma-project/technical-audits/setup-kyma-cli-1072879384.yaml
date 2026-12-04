@@ -1,0 +1,63 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:46:17+00:00'
+evidence_fingerprint: b4a12fdad1ed98e7a35e4256e2589bf6cbff9919039444ef41506fae3874d280
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/setup-kyma-cli
+  repository_id: 1072879384
+  url: https://github.com/kyma-project/setup-kyma-cli
+  description: Sets up Kyma CLI in your GitHub Actions workflow.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-11T06:59:21Z'
+  stars: 1
+  readme_url: https://github.com/kyma-project/setup-kyma-cli/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4cf18865a8d0d8a1e75f420b768a76a6e074e7e7
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 787d404534da93544072117dff64caf887d91219
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Setup Kyma CLI is an GitHub Action that installs Kyma CLI.
+  why_used: Sets up Kyma CLI in your GitHub Actions workflow.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: This action downloads the Kyma CLI binary, and caches the result.'
+  - 'Usage: This action can be used in a GitHub Actions workflow file as follows:'
+  - 'Usage: - uses: kyma-project/setup-kyma-cli@v1'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/setup-kyma-cli/blob/main/README.md
+  path: README.md
+  blob_sha: 4cf18865a8d0d8a1e75f420b768a76a6e074e7e7
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 787d404534da93544072117dff64caf887d91219
+  truncated: false

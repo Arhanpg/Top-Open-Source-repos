@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:56:33+00:00'
+evidence_fingerprint: ad384c70eee40cfa51ed7d2600a7e9b64e12860d7245fcd3ca659b9c021874b8
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/pkl-lsp
+  repository_id: 831117024
+  url: https://github.com/apple/pkl-lsp
+  description: Language server for Pkl, implementing the server-side of the Language Server Protocol.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-29T02:22:29Z'
+  stars: 93
+  readme_url: https://github.com/apple/pkl-lsp/blob/main/README.adoc
+  readme_path: README.adoc
+  readme_sha: f9d75dbd7867ccc0736ff4585e691783a0137647
+  manifest_paths:
+  - build.gradle.kts
+  - buildSrc/build.gradle.kts
+  source_files_inspected:
+  - buildSrc/src/main/kotlin/BuildInfo.kt
+  - buildSrc/src/main/kotlin/BuildSourceBundle.kt
+  - buildSrc/src/main/kotlin/ExecutableJar.kt
+  - buildSrc/src/main/kotlin/ExecutableSpec.kt
+  repository_tree:
+    status: captured
+    sha: a8bb9d8bb9d07447a2535311502567056a06a36b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: = Pkl LSP
+  why_used: Language server for Pkl, implementing the server-side of the Language Server Protocol.
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    - Pkl
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: buildSrc/src/main/kotlin/BuildInfo.kt,
+    buildSrc/src/main/kotlin/BuildSourceBundle.kt, buildSrc/src/main/kotlin/ExecutableJar.kt, buildSrc/src/main/kotlin/ExecutableSpec.kt'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/pkl-lsp/blob/main/README.adoc
+  path: README.adoc
+  blob_sha: f9d75dbd7867ccc0736ff4585e691783a0137647
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 07356b46f579862f49dad8c3151ed37e10e7ec62
+  retrieved: true
+- type: manifest
+  path: buildSrc/build.gradle.kts
+  blob_sha: 6fd5cf74b446d770e58c3b0dce8a9cd8946128cf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 953182
+    Pkl: 11275
+    Shell: 1835
+- type: Git tree
+  status: captured
+  sha: a8bb9d8bb9d07447a2535311502567056a06a36b
+  truncated: false
+- type: source_file
+  path: buildSrc/src/main/kotlin/BuildInfo.kt
+  blob_sha: 8db708c5c5f28410e40d9ddee7b3d71d879e5d3c
+  retrieved: true
+- type: source_file
+  path: buildSrc/src/main/kotlin/BuildSourceBundle.kt
+  blob_sha: e396068a3400fbc293391fc03ed0cac3981dbfaf
+  retrieved: true
+- type: source_file
+  path: buildSrc/src/main/kotlin/ExecutableJar.kt
+  blob_sha: 6195c7e2724b4c06d222778375fde8a8451e22e5
+  retrieved: true
+- type: source_file
+  path: buildSrc/src/main/kotlin/ExecutableSpec.kt
+  blob_sha: acf60f8e313dd04ac70a1bfb170e9674310e0de5
+  retrieved: true

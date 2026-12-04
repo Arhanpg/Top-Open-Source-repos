@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T06:50:55+00:00
+- Generated: 2026-12-04T12:56:01+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript, HTML, CSS, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-amplify/ui-react, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, aws-amplify, base64-arraybuffer, react, react-dom, react-icons, react-scripts, react-webcam
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: webapp/package.json
 - Sampled source files: webapp/src/App.js, webapp/src/index.js, webapp/src/Camera/CameraComponent.js, build_lambda_layer.sh
 - Git tree state: captured
-- Evidence fingerprint: efed7e59befc189169780fc7871b68a077c5ef0314fda020a67f1fa044f160c6
+- Evidence fingerprint: 6e04b3938e07b9db2d7008d2c2b203bc9fb2448bf12bc06615f6da225b4d3a63
 
 ## Unverified / unknown
 

@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-03T14:48:21+00:00
+Updated: 2026-12-04T13:05:52+00:00
 
 ## Status counts
 
-- evidence_only: 79
+- evidence_only: 86
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -92,3 +92,10 @@ Updated: 2026-12-03T14:48:21+00:00
 | quickstart-dotnetfx-ecs-cicd-355601182 | evidence_only | [quickstart-dotnetfx-ecs-cicd-355601182.md](quickstart-dotnetfx-ecs-cicd-355601182.md) | [quickstart-dotnetfx-ecs-cicd-355601182.yaml](quickstart-dotnetfx-ecs-cicd-355601182.yaml) |
 | quickstart-duo-mfa-164793761 | evidence_only | [quickstart-duo-mfa-164793761.md](quickstart-duo-mfa-164793761.md) | [quickstart-duo-mfa-164793761.yaml](quickstart-duo-mfa-164793761.yaml) |
 | quickstart-eks-rafay-systems-298064666 | evidence_only | [quickstart-eks-rafay-systems-298064666.md](quickstart-eks-rafay-systems-298064666.md) | [quickstart-eks-rafay-systems-298064666.yaml](quickstart-eks-rafay-systems-298064666.yaml) |
+| quickstart-examples-72695833 | evidence_only | [quickstart-examples-72695833.md](quickstart-examples-72695833.md) | [quickstart-examples-72695833.yaml](quickstart-examples-72695833.yaml) |
+| quickstart-f5-big-ip-virtual-edition-ha-137532682 | evidence_only | [quickstart-f5-big-ip-virtual-edition-ha-137532682.md](quickstart-f5-big-ip-virtual-edition-ha-137532682.md) | [quickstart-f5-big-ip-virtual-edition-ha-137532682.yaml](quickstart-f5-big-ip-virtual-edition-ha-137532682.yaml) |
+| quickstart-freeradius-mfa-workspaces-388511949 | evidence_only | [quickstart-freeradius-mfa-workspaces-388511949.md](quickstart-freeradius-mfa-workspaces-388511949.md) | [quickstart-freeradius-mfa-workspaces-388511949.yaml](quickstart-freeradius-mfa-workspaces-388511949.yaml) |
+| quickstart-fsx-windows-file-server-170334813 | evidence_only | [quickstart-fsx-windows-file-server-170334813.md](quickstart-fsx-windows-file-server-170334813.md) | [quickstart-fsx-windows-file-server-170334813.yaml](quickstart-fsx-windows-file-server-170334813.yaml) |
+| quickstart-general-dynamics-information-technology-luna-ai-484176074 | evidence_only | [quickstart-general-dynamics-information-technology-luna-ai-484176074.md](quickstart-general-dynamics-information-technology-luna-ai-484176074.md) | [quickstart-general-dynamics-information-technology-luna-ai-484176074.yaml](quickstart-general-dynamics-information-technology-luna-ai-484176074.yaml) |
+| quickstart-git2s3-82721804 | evidence_only | [quickstart-git2s3-82721804.md](quickstart-git2s3-82721804.md) | [quickstart-git2s3-82721804.yaml](quickstart-git2s3-82721804.yaml) |
+| quickstart-github-enterprise-69507910 | evidence_only | [quickstart-github-enterprise-69507910.md](quickstart-github-enterprise-69507910.md) | [quickstart-github-enterprise-69507910.yaml](quickstart-github-enterprise-69507910.yaml) |

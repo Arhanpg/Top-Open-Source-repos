@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:47:38+00:00'
+evidence_fingerprint: 7dafff41707ec06c298a2a3c49170370a726e873730ef1f886a60543928a3657
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-mwaa-docker-images
+  repository_id: 731811186
+  url: https://github.com/aws/amazon-mwaa-docker-images
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T21:58:39Z'
+  stars: 111
+  readme_url: https://github.com/aws/amazon-mwaa-docker-images/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9fc5e24f569630ad809f0d7051e8057496813424
+  manifest_paths:
+  - requirements.txt
+  - images/airflow/2.10.1/requirements.txt
+  - images/airflow/2.10.3/requirements.txt
+  - images/airflow/2.11.0/requirements.txt
+  - images/airflow/2.11.2/requirements.txt
+  - images/airflow/2.9.2/requirements.txt
+  source_files_inspected:
+  - create_venvs.py
+  - images/airflow/2.10.1/airflow_local_settings.py
+  - images/airflow/2.10.1/bootstrap-dev/001-devonly-install-dev-tools.sh
+  - images/airflow/2.10.1/bootstrap/01-root-firstpass/001-init.sh
+  repository_tree:
+    status: captured
+    sha: 7161ef66457e2bea42ea81929bad1a3032c14510
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the Docker Images that [Amazon MWAA](https://aws.amazon.com/managed-workflows-for-apache-airflow/)
+    uses to run Airflow.
+  why_used: This repository contains the Docker Images that [Amazon MWAA](https://aws.amazon.com/managed-workflows-for-apache-airflow/)
+    uses to run Airflow.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - PowerShell
+    - Jinja
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - MarkupSafe
+    - apache-airflow
+    - apache-airflow-providers-amazon
+    - boto3-stubs
+    - celery
+    - diff-cover
+    - fluent-logger
+    - jinja2
+    - nodeenv
+    - pip
+    - psycopg2
+    - psycopg2-binary
+    - pycurl
+    - pydocstyle
+    - pyright
+    - pytest
+    - pytest-asyncio
+    - pytest-cov
+    - pytest-mock
+    - ruff
+    - setuptools
+    - snowballstemmer
+    - sqlalchemy-stubs
+    - watchtower
+    - wheel
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: create_venvs.py, images/airflow/2.10.1/airflow_local_settings.py,
+    images/airflow/2.10.1/bootstrap-dev/001-devonly-install-dev-tools.sh, images/airflow/2.10.1/bootstrap/01-root-firstpass/001-init.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-mwaa-docker-images/blob/main/README.md
+  path: README.md
+  blob_sha: 9fc5e24f569630ad809f0d7051e8057496813424
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 107124d85c437513961a6373cbb264ba729272c9
+  retrieved: true
+- type: manifest
+  path: images/airflow/2.10.1/requirements.txt
+  blob_sha: 42b750120a856c6142a240e3678865b4dc29233a
+  retrieved: true
+- type: manifest
+  path: images/airflow/2.10.3/requirements.txt
+  blob_sha: abcca4beec372eca2f45c763a02b1e0084b5bb64
+  retrieved: true
+- type: manifest
+  path: images/airflow/2.11.0/requirements.txt
+  blob_sha: 493831249d84531024d2a2817b2d911bd1cdb8ec
+  retrieved: true
+- type: manifest
+  path: images/airflow/2.11.2/requirements.txt
+  blob_sha: b9d836e7b84e5ac3520b0845267fcda7cc4d8137
+  retrieved: true
+- type: manifest
+  path: images/airflow/2.9.2/requirements.txt
+  blob_sha: c4d97208c9aceb3974393f44ed560d661f69dfa8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5304141
+    Shell: 306569
+    PowerShell: 134893
+    Jinja: 56828
+    Dockerfile: 2402
+- type: Git tree
+  status: captured
+  sha: 7161ef66457e2bea42ea81929bad1a3032c14510
+  truncated: false
+- type: source_file
+  path: create_venvs.py
+  blob_sha: df2c78924260003bac944f918e88dce169dcf825
+  retrieved: true
+- type: source_file
+  path: images/airflow/2.10.1/airflow_local_settings.py
+  blob_sha: ed82c2ed11e5e72e47bce0e2c31f2f29a334c7fd
+  retrieved: true
+- type: source_file
+  path: images/airflow/2.10.1/bootstrap-dev/001-devonly-install-dev-tools.sh
+  blob_sha: aabc129494457dd533c5f43bb1fe57135bb9a7e5
+  retrieved: true
+- type: source_file
+  path: images/airflow/2.10.1/bootstrap/01-root-firstpass/001-init.sh
+  blob_sha: d6297ff64ad6b482a482373a62b2aa87f6f71693
+  retrieved: true

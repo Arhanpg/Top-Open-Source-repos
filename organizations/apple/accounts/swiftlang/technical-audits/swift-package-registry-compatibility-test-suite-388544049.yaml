@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:52:49+00:00'
+evidence_fingerprint: 03069cd2bf935136032c74f6eccc67a2c45ea4fc0abedca2e9583a1bd2405508
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-package-registry-compatibility-test-suite
+  repository_id: 388544049
+  url: https://github.com/swiftlang/swift-package-registry-compatibility-test-suite
+  description: Tools for building and testing Swift package registry server that implements SE-0292 and SE-0321
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-22T21:07:57Z'
+  stars: 11
+  readme_url: https://github.com/swiftlang/swift-package-registry-compatibility-test-suite/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ffa3b6cba824978809c318355f9b4f741a572d10
+  manifest_paths:
+  - docker/Dockerfile
+  - deployment/local/Dockerfile
+  source_files_inspected:
+  - Package.swift
+  - scripts/soundness.sh
+  - Sources/DatabaseMigrations/DatabaseMigrations.swift
+  - Sources/PackageRegistryClient/PackageRegistryClient.swift
+  repository_tree:
+    status: captured
+    sha: 000c20d118d8ccc506fe0d75ad7344ef9c67b9eb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Contains tools for building and testing Swift package registry server that implements SE-0292 and SE-0321.
+  why_used: Tools for building and testing Swift package registry server that implements SE-0292 and SE-0321
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, scripts/soundness.sh,
+    Sources/DatabaseMigrations/DatabaseMigrations.swift, Sources/PackageRegistryClient/PackageRegistryClient.swift'
+  setup_and_usage: []
+  limitations:
+  - 'Swift Package Registry Compatibility Test Suite: Contains tools for building and testing Swift package registry
+    server that implements'
+  - 'Compatibility Test Suite: The PackageRegistryCompatibilityTestSuite module provides the'
+  - 'Compatibility Test Suite: package-registry-compatibility command-line tool for testing all APIs defined in
+    the'
+  - 'Compatibility Test Suite: service specification.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-package-registry-compatibility-test-suite/blob/main/README.md
+  path: README.md
+  blob_sha: ffa3b6cba824978809c318355f9b4f741a572d10
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: f1f11c1a67e8c9d3cee23adf6939c45529de3955
+  retrieved: true
+- type: manifest
+  path: deployment/local/Dockerfile
+  blob_sha: cf54daaf971fef9b873c392435099710f7df26c6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 348559
+    Shell: 4764
+    Dockerfile: 1123
+- type: Git tree
+  status: captured
+  sha: 000c20d118d8ccc506fe0d75ad7344ef9c67b9eb
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 5eb86a8ab486dc1db417506f866e0e55548bfacf
+  retrieved: true
+- type: source_file
+  path: scripts/soundness.sh
+  blob_sha: 15915ccfe0fa2343656ea40fa2a7671c18d1cc0d
+  retrieved: true
+- type: source_file
+  path: Sources/DatabaseMigrations/DatabaseMigrations.swift
+  blob_sha: 59ffed670d6fc9bc7c9d6349cfce8badc3a667a2
+  retrieved: true
+- type: source_file
+  path: Sources/PackageRegistryClient/PackageRegistryClient.swift
+  blob_sha: 461190413af6b25fdbb9c1f552f29d7f2291fce9
+  retrieved: true

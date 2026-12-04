@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:01:38+00:00'
+evidence_fingerprint: bca098826d70a479f50a28aa00a6aaa98b085bd0795bd5f178564c572470aeca
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/legate-raft
+  repository_id: 892673542
+  url: https://github.com/rapidsai/legate-raft
+  description: Distributed RAFT on Legate
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-27T15:38:13Z'
+  stars: 1
+  readme_url: https://github.com/rapidsai/legate-raft/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1bc6d4d2dfb0801a295e34bf511f373a24988e51
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - docs/Makefile
+  - cpp/src/CMakeLists.txt
+  source_files_inspected:
+  - cpp/src/common/gpu_task_context.hpp
+  - cpp/src/common/utils.hpp
+  - cpp/src/legate_library.cc
+  - cpp/src/legate_library.h
+  repository_tree:
+    status: captured
+    sha: fab2afbac8b639d19e56858866ac8054ee6e94b3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: legate-raft is a legate-enabled version of libraft. The project is still in an experimental state and
+    mainly contains prototype versions of naive bayes, knn, and kmeans.
+  why_used: Distributed RAFT on Legate
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - Python
+    - C++
+    - CMake
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - cupy-cuda12x
+    - legate
+    - legate-dataframe
+    - libraft
+    - librmm
+    - numpy
+    - scipy
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp/src/common/gpu_task_context.hpp,
+    cpp/src/common/utils.hpp, cpp/src/legate_library.cc, cpp/src/legate_library.h'
+  setup_and_usage:
+  - 'Usage: The main exposed algorithm are currently:'
+  - 'Usage: * kNN via from legate_raft.knn import run_knn'
+  - 'Usage: * kmeans via from legate_raft.sklearn.cluster import KMeans working similar'
+  - 'Usage: to the sklearn version.'
+  - 'Usage: * naive bayes via from legate_raft.sklearn.naive_bayes import MultinomialNB'
+  - 'Usage: All of these and especially any further functionality should be considered'
+  - 'Usage: to be in a prototype or exploratory stage.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/legate-raft/blob/main/README.md
+  path: README.md
+  blob_sha: 1bc6d4d2dfb0801a295e34bf511f373a24988e51
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 302324eb8b9fcd489481832c96eb62432adb157f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 5b1a62766de962cb637717c1f64cc294d2a1a17d
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 39250bf43fae459f0cf4c1d990867f4037110064
+  retrieved: true
+- type: manifest
+  path: cpp/src/CMakeLists.txt
+  blob_sha: 5554c5420b1b1b7f7b2f0a17f850e0eb8481acea
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 169259
+    Python: 97830
+    C++: 28306
+    CMake: 8784
+    Shell: 8665
+    C: 1158
+- type: Git tree
+  status: captured
+  sha: fab2afbac8b639d19e56858866ac8054ee6e94b3
+  truncated: false
+- type: source_file
+  path: cpp/src/common/gpu_task_context.hpp
+  blob_sha: 5ffd602e54c64775cbab43588c3cf3aeee0aa04d
+  retrieved: true
+- type: source_file
+  path: cpp/src/common/utils.hpp
+  blob_sha: 73ba650e1438473e7874b9229088e900c7e8e981
+  retrieved: true
+- type: source_file
+  path: cpp/src/legate_library.cc
+  blob_sha: f4a4ee0825fc46b43bf3b2b2635f35010007fbc0
+  retrieved: true
+- type: source_file
+  path: cpp/src/legate_library.h
+  blob_sha: 5d82c990cdb76cf689b11ce1a3c77d3d51a9b19d
+  retrieved: true

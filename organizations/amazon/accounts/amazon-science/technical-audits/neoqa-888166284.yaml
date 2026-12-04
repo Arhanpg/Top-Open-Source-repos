@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:39:37+00:00'
+evidence_fingerprint: 11a8464c628b2ad4b42e7c4b19f658a5a5269d18d8712f518d1e54827137a10e
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/NeoQA
+  repository_id: 888166284
+  url: https://github.com/amazon-science/NeoQA
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-28T17:10:57Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/NeoQA/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 16a2187d9521a0c66f6c929c6c3ae41a13b27cb3
+  manifest_paths: []
+  source_files_inspected:
+  - dataset-generation/data_gen/llm/cache/llm_hash_cache.py
+  repository_tree:
+    status: captured
+    sha: 5db13c16ab053ae8a7d61d1af733f3fe9da09373
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the code to reproduce the results from the publication *NeoQA: Evidence-based
+    Question Answering with Generated News Events*.'
+  why_used: 'This repository contains the code to reproduce the results from the publication *NeoQA: Evidence-based
+    Question Answering with Generated News Events*.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dataset-generation/data_gen/__init__.py,
+    dataset-generation/data_gen/llm/__init__.py, dataset-generation/data_gen/llm/cache/__init__.py, dataset-generation/data_gen/llm/cache/llm_hash_cache.py'
+  setup_and_usage:
+  - '🔨 Installation: To set up the required environment, run the following commands:'
+  - '🔨 Installation: conda env create -f environment.yml'
+  - '🔨 Installation: conda activate timeless-experiments-env'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/NeoQA/blob/main/README.md
+  path: README.md
+  blob_sha: 16a2187d9521a0c66f6c929c6c3ae41a13b27cb3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 744807
+- type: Git tree
+  status: captured
+  sha: 5db13c16ab053ae8a7d61d1af733f3fe9da09373
+  truncated: false
+- type: source_file
+  path: dataset-generation/data_gen/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: dataset-generation/data_gen/llm/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: dataset-generation/data_gen/llm/cache/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: dataset-generation/data_gen/llm/cache/llm_hash_cache.py
+  blob_sha: 3ca661bae86143555e76c934dd2dcbdb55121bcc
+  retrieved: true

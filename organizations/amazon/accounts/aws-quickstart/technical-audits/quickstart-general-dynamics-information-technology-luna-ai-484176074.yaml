@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:55:53+00:00'
+evidence_fingerprint: 6fb8ab4d9e8e8a9aa97c5cdcea62cce587ea7da3d9a730ce508e7c3302af2101
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-general-dynamics-information-technology-luna-ai
+  repository_id: 484176074
+  url: https://github.com/aws-quickstart/quickstart-general-dynamics-information-technology-luna-ai
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:50:01Z'
+  stars: 0
+  readme_url: https://github.com/aws-quickstart/quickstart-general-dynamics-information-technology-luna-ai/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 21a4814c619f5981cb59b5ddc1a0acf7c299eeb6
+  manifest_paths: []
+  source_files_inspected:
+  - src/handlers/comprehendComplete.py
+  - src/handlers/comprehendStart.py
+  - src/handlers/dominantlanguageComplete.py
+  - src/handlers/dominantlanguageStart.py
+  repository_tree:
+    status: captured
+    sha: bbfa29c2cd60555bd4a57b3cd0d710d3610f1164
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/handlers/comprehendComplete.py,
+    src/handlers/comprehendStart.py, src/handlers/dominantlanguageComplete.py, src/handlers/dominantlanguageStart.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-general-dynamics-information-technology-luna-ai/blob/main/README.md
+  path: README.md
+  blob_sha: 21a4814c619f5981cb59b5ddc1a0acf7c299eeb6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 106836
+- type: Git tree
+  status: captured
+  sha: bbfa29c2cd60555bd4a57b3cd0d710d3610f1164
+  truncated: false
+- type: source_file
+  path: src/handlers/comprehendComplete.py
+  blob_sha: cf986c379110c939b4c505a6f16865c958e9282c
+  retrieved: true
+- type: source_file
+  path: src/handlers/comprehendStart.py
+  blob_sha: afd2cfae05c005c2ee6c9593914c7c106075c676
+  retrieved: true
+- type: source_file
+  path: src/handlers/dominantlanguageComplete.py
+  blob_sha: 19afeeb2e07c76099195c18898ec9f887ef6cbf2
+  retrieved: true
+- type: source_file
+  path: src/handlers/dominantlanguageStart.py
+  blob_sha: 1bb4cb0d8b91851392beb8fb52ed70eb059813a1
+  retrieved: true

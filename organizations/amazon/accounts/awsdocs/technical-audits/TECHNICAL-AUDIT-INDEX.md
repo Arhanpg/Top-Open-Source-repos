@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-03T14:48:22+00:00
+Updated: 2026-12-04T13:05:47+00:00
 
 ## Status counts
 
-- evidence_only: 76
+- evidence_only: 83
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -85,6 +85,13 @@ Updated: 2026-12-03T14:48:22+00:00
 | amazon-monitron-admin-guide-489514613 | evidence_only | [amazon-monitron-admin-guide-489514613.md](amazon-monitron-admin-guide-489514613.md) | [amazon-monitron-admin-guide-489514613.yaml](amazon-monitron-admin-guide-489514613.yaml) |
 | amazon-mq-developer-guide-123036021 | evidence_only | [amazon-mq-developer-guide-123036021.md](amazon-mq-developer-guide-123036021.md) | [amazon-mq-developer-guide-123036021.yaml](amazon-mq-developer-guide-123036021.yaml) |
 | amazon-mq-migration-guide-322693496 | evidence_only | [amazon-mq-migration-guide-322693496.md](amazon-mq-migration-guide-322693496.md) | [amazon-mq-migration-guide-322693496.yaml](amazon-mq-migration-guide-322693496.yaml) |
+| amazon-msk-developer-guide-470779004 | evidence_only | [amazon-msk-developer-guide-470779004.md](amazon-msk-developer-guide-470779004.md) | [amazon-msk-developer-guide-470779004.yaml](amazon-msk-developer-guide-470779004.yaml) |
+| amazon-mwaa-user-guide-339782459 | evidence_only | [amazon-mwaa-user-guide-339782459.md](amazon-mwaa-user-guide-339782459.md) | [amazon-mwaa-user-guide-339782459.yaml](amazon-mwaa-user-guide-339782459.yaml) |
+| amazon-omics-developer-guide-564436570 | evidence_only | [amazon-omics-developer-guide-564436570.md](amazon-omics-developer-guide-564436570.md) | [amazon-omics-developer-guide-564436570.yaml](amazon-omics-developer-guide-564436570.yaml) |
+| amazon-opensearch-service-developer-guide-120938402 | evidence_only | [amazon-opensearch-service-developer-guide-120938402.md](amazon-opensearch-service-developer-guide-120938402.md) | [amazon-opensearch-service-developer-guide-120938402.yaml](amazon-opensearch-service-developer-guide-120938402.yaml) |
+| amazon-personalize-developer-guide-217159642 | evidence_only | [amazon-personalize-developer-guide-217159642.md](amazon-personalize-developer-guide-217159642.md) | [amazon-personalize-developer-guide-217159642.yaml](amazon-personalize-developer-guide-217159642.yaml) |
+| amazon-pinpoint-developer-guide-115225149 | evidence_only | [amazon-pinpoint-developer-guide-115225149.md](amazon-pinpoint-developer-guide-115225149.md) | [amazon-pinpoint-developer-guide-115225149.yaml](amazon-pinpoint-developer-guide-115225149.yaml) |
+| amazon-pinpoint-user-guide-115159247 | evidence_only | [amazon-pinpoint-user-guide-115159247.md](amazon-pinpoint-user-guide-115159247.md) | [amazon-pinpoint-user-guide-115159247.yaml](amazon-pinpoint-user-guide-115159247.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

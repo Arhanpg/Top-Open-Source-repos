@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:41:29+00:00'
+evidence_fingerprint: 01d1f05f3991b630c930f35225f951e9eef96d37143e18062976a55ed71da0db
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AZVerify
+  repository_id: 1198321564
+  url: https://github.com/Azure/AZVerify
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T09:15:57Z'
+  stars: 101
+  readme_url: https://github.com/Azure/AZVerify/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dba8514e69fccfbeb4e9c667382f719a10e764ea
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 57c896302b2136e8ec36ba98cca17c563152597f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Your Azure diagram, your Bicep templates, and your live environment are three separate sources of truth.
+    They can drift apart.
+  why_used: Your Azure diagram, your Bicep templates, and your live environment are three separate sources of truth.
+    They can drift apart.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Quick Start: 1. Sign in to GitHub Copilot Chat in VS Code (requires GitHub Copilot subscription) (or use the
+    CopilotCLI, see Getting Started)'
+  - 'Quick Start: 2. Install the Draw.io VS Code extension'
+  - 'Quick Start: 3. For best results, Install MCP servers: Draw.io MCP and Azure MCP in VS Code'
+  - 'Quick Start: 4. Clone this repo: git clone https://github.com/Ba4bes/AzVerify.git'
+  - 'Quick Start: 5. Run a skill: Open Copilot Chat and try:'
+  - 'Quick Start: /azv-azure-to-diagram run Resource Group , Subscription'
+  - 'Quick Start: See docs/getting-started.md for the full walkthrough.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AZVerify/blob/main/README.md
+  path: README.md
+  blob_sha: dba8514e69fccfbeb4e9c667382f719a10e764ea
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 57c896302b2136e8ec36ba98cca17c563152597f
+  truncated: false

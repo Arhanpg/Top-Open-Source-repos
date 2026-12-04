@@ -1,10 +1,10 @@
 # Technical audits — swiftlang
 
-Updated: 2026-12-03T14:48:22+00:00
+Updated: 2026-12-04T13:05:50+00:00
 
 ## Status counts
 
-- evidence_only: 57
+- evidence_only: 64
 
 ## Repository dossiers
 
@@ -67,3 +67,10 @@ Updated: 2026-12-03T14:48:22+00:00
 | swift-matter-examples-798512546 | evidence_only | [swift-matter-examples-798512546.md](swift-matter-examples-798512546.md) | [swift-matter-examples-798512546.yaml](swift-matter-examples-798512546.yaml) |
 | swift-migration-guide-762396398 | evidence_only | [swift-migration-guide-762396398.md](swift-migration-guide-762396398.md) | [swift-migration-guide-762396398.yaml](swift-migration-guide-762396398.yaml) |
 | swift-networking-types-1370269878 | evidence_only | [swift-networking-types-1370269878.md](swift-networking-types-1370269878.md) | [swift-networking-types-1370269878.yaml](swift-networking-types-1370269878.yaml) |
+| swift-org-website-458322818 | evidence_only | [swift-org-website-458322818.md](swift-org-website-458322818.md) | [swift-org-website-458322818.yaml](swift-org-website-458322818.yaml) |
+| swift-package-collection-generator-306742487 | evidence_only | [swift-package-collection-generator-306742487.md](swift-package-collection-generator-306742487.md) | [swift-package-collection-generator-306742487.yaml](swift-package-collection-generator-306742487.yaml) |
+| swift-package-manager-44840041 | evidence_only | [swift-package-manager-44840041.md](swift-package-manager-44840041.md) | [swift-package-manager-44840041.yaml](swift-package-manager-44840041.yaml) |
+| swift-package-registry-compatibility-test-suite-388544049 | evidence_only | [swift-package-registry-compatibility-test-suite-388544049.md](swift-package-registry-compatibility-test-suite-388544049.md) | [swift-package-registry-compatibility-test-suite-388544049.yaml](swift-package-registry-compatibility-test-suite-388544049.yaml) |
+| swift-platform-executors-1003239682 | evidence_only | [swift-platform-executors-1003239682.md](swift-platform-executors-1003239682.md) | [swift-platform-executors-1003239682.yaml](swift-platform-executors-1003239682.yaml) |
+| swift-playdate-examples-738224041 | evidence_only | [swift-playdate-examples-738224041.md](swift-playdate-examples-738224041.md) | [swift-playdate-examples-738224041.yaml](swift-playdate-examples-738224041.yaml) |
+| swift-sdk-generator-596282217 | evidence_only | [swift-sdk-generator-596282217.md](swift-sdk-generator-596282217.md) | [swift-sdk-generator-596282217.yaml](swift-sdk-generator-596282217.yaml) |

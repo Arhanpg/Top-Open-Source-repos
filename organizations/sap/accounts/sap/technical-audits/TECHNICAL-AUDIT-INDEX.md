@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-03T14:48:16+00:00
+Updated: 2026-12-04T13:05:52+00:00
 
 ## Status counts
 
-- evidence_only: 44
+- evidence_only: 51
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -57,6 +57,13 @@ Updated: 2026-12-03T14:48:16+00:00
 | cf-nodejs-logging-support-62895673 | evidence_only | [cf-nodejs-logging-support-62895673.md](cf-nodejs-logging-support-62895673.md) | [cf-nodejs-logging-support-62895673.yaml](cf-nodejs-logging-support-62895673.yaml) |
 | cf-python-logging-support-110748370 | evidence_only | [cf-python-logging-support-110748370.md](cf-python-logging-support-110748370.md) | [cf-python-logging-support-110748370.yaml](cf-python-logging-support-110748370.yaml) |
 | cf-service-operator-649562910 | evidence_only | [cf-service-operator-649562910.md](cf-service-operator-649562910.md) | [cf-service-operator-649562910.yaml](cf-service-operator-649562910.yaml) |
+| cf-service-operator-cop-649563045 | evidence_only | [cf-service-operator-cop-649563045.md](cf-service-operator-cop-649563045.md) | [cf-service-operator-cop-649563045.yaml](cf-service-operator-cop-649563045.yaml) |
+| cf-service-operator-helm-649562976 | evidence_only | [cf-service-operator-helm-649562976.md](cf-service-operator-helm-649562976.md) | [cf-service-operator-helm-649562976.yaml](cf-service-operator-helm-649562976.yaml) |
+| cicd-actions-for-sap-integration-suite-1121628350 | evidence_only | [cicd-actions-for-sap-integration-suite-1121628350.md](cicd-actions-for-sap-integration-suite-1121628350.md) | [cicd-actions-for-sap-integration-suite-1121628350.yaml](cicd-actions-for-sap-integration-suite-1121628350.yaml) |
+| clm-sl-alert-notification-client-218539232 | evidence_only | [clm-sl-alert-notification-client-218539232.md](clm-sl-alert-notification-client-218539232.md) | [clm-sl-alert-notification-client-218539232.yaml](clm-sl-alert-notification-client-218539232.yaml) |
+| cloud-active-defense-774347865 | evidence_only | [cloud-active-defense-774347865.md](cloud-active-defense-774347865.md) | [cloud-active-defense-774347865.yaml](cloud-active-defense-774347865.yaml) |
+| cloud-active-defense-operator-1264801032 | evidence_only | [cloud-active-defense-operator-1264801032.md](cloud-active-defense-operator-1264801032.md) | [cloud-active-defense-operator-1264801032.yaml](cloud-active-defense-operator-1264801032.yaml) |
+| cloud-authorization-buildpack-281112275 | evidence_only | [cloud-authorization-buildpack-281112275.md](cloud-authorization-buildpack-281112275.md) | [cloud-authorization-buildpack-281112275.yaml](cloud-authorization-buildpack-281112275.yaml) |
 | github-358244620 | evidence_only | [github-358244620.md](github-358244620.md) | [github-358244620.yaml](github-358244620.yaml) |
 | infrabox-126344645 | evidence_only | [infrabox-126344645.md](infrabox-126344645.md) | [infrabox-126344645.yaml](infrabox-126344645.yaml) |
 | infrabox-cli-129266255 | evidence_only | [infrabox-cli-129266255.md](infrabox-cli-129266255.md) | [infrabox-cli-129266255.yaml](infrabox-cli-129266255.yaml) |

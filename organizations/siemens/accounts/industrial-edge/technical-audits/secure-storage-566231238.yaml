@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:02:09+00:00'
+evidence_fingerprint: 8bc541eda71d58cf95e610dc59cd9a225e3d43993892d0c4949ddb6c70536fc5
+repository_metadata:
+  company: Siemens
+  account: industrial-edge
+  full_name: industrial-edge/secure-storage
+  repository_id: 566231238
+  url: https://github.com/industrial-edge/secure-storage
+  description: This example describes the IE devices local secure storage database that enables users to encrypt,
+    store, access and manage app data and demonstrates its use on a simple web application.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-28T19:49:36Z'
+  stars: 0
+  readme_url: https://github.com/industrial-edge/secure-storage/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3114325ac750d1f2bd9d73bd3c59194232cd7262
+  manifest_paths:
+  - src/requirements.txt
+  source_files_inspected:
+  - src/main.py
+  - src/templates/static/script.js
+  repository_tree:
+    status: captured
+    sha: f725a03e01d9c3e5b1f6bb215987a3c99a92b13e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This example describes the IED secure storage database that enables users to encrypt, store, access and
+    manage app data and demonstrates its use on a simple web application.
+  why_used: This example describes the IE devices local secure storage database that enables users to encrypt, store,
+    access and manage app data and demonstrates its use on a simple web application.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Requests
+    - protobuf
+    - spiffe
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/templates/static/script.js'
+  setup_and_usage:
+  - 'Installation: You can find the installation steps in the docs.'
+  - 'Usage: Login to Industrial Edge Device and click on the icon of the Secure Storage Application to open its
+    web UI. The webpage contains a form to put in new data, a button to commit this data to secure storage (with
+    feedback whether this was successful or not), and a way to view the existing key-value pairs.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/industrial-edge/secure-storage/blob/main/README.md
+  path: README.md
+  blob_sha: 3114325ac750d1f2bd9d73bd3c59194232cd7262
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: 07a930ea2cff53c64bb6eafaa2a0b77e384865d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4032
+    JavaScript: 2556
+    CSS: 2359
+    HTML: 2124
+- type: Git tree
+  status: captured
+  sha: f725a03e01d9c3e5b1f6bb215987a3c99a92b13e
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: fff7533fdf748129376555817829dd1f5e485e72
+  retrieved: true
+- type: source_file
+  path: src/templates/static/script.js
+  blob_sha: 3a8995b023b7fabca1ec1c5bd5eb79fde0078cc9
+  retrieved: true

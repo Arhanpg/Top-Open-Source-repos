@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:02:49+00:00'
+evidence_fingerprint: 112ce41b763e38196d38082b53e24b196c0a516f3e8ed8b2be03aea8faf14a27
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-mobile-appsync-events-starter-android
+  repository_id: 110497631
+  url: https://github.com/amazon-archives/aws-mobile-appsync-events-starter-android
+  description: GraphQL starter application using AWS AppSync
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-11T15:58:51Z'
+  stars: 57
+  readme_url: https://github.com/amazon-archives/aws-mobile-appsync-events-starter-android/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d329db9350d1cca3e249b77ec42ca35c3a095de4
+  manifest_paths:
+  - build.gradle
+  - app/build.gradle
+  source_files_inspected:
+  - app/src/androidTest/java/com/amazonaws/demo/appsync/ExampleInstrumentedTest.java
+  - app/src/main/java/com/amazonaws/demo/appsync/AddEventActivity.java
+  - app/src/main/java/com/amazonaws/demo/appsync/ClientFactory.java
+  - app/src/main/java/com/amazonaws/demo/appsync/EventsAdapter.java
+  repository_tree:
+    status: captured
+    sha: ff8dee2d722fbf0460b6f90330774f387c5e280b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Mobile App Sync Starter App for Android
+  why_used: GraphQL starter application using AWS AppSync
+  core_features:
+  - name: GraphQL Mutations
+    description: GraphQL Mutations
+    evidence:
+    - README.md#Features
+  - name: Create new events
+    description: Create new events
+    evidence:
+    - README.md#Features
+  - name: Create comments on existing events
+    description: Create comments on existing events
+    evidence:
+    - README.md#Features
+  - name: GraphQL Queries
+    description: GraphQL Queries
+    evidence:
+    - README.md#Features
+  - name: Get all events
+    description: Get all events
+    evidence:
+    - README.md#Features
+  - name: Get an event by Id
+    description: Get an event by Id
+    evidence:
+    - README.md#Features
+  - name: Authorization
+    description: Authorization
+    evidence:
+    - README.md#Features
+  - name: The app uses API Key as the authorization mechanism
+    description: The app uses API Key as the authorization mechanism
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/src/androidTest/java/com/amazonaws/demo/appsync/ExampleInstrumentedTest.java,
+    app/src/main/java/com/amazonaws/demo/appsync/AddEventActivity.java, app/src/main/java/com/amazonaws/demo/appsync/ClientFactory.java,
+    app/src/main/java/com/amazonaws/demo/appsync/EventsAdapter.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-mobile-appsync-events-starter-android/blob/master/README.md
+  path: README.md
+  blob_sha: d329db9350d1cca3e249b77ec42ca35c3a095de4
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: fe8458910da53ab55be7382fb5e439fdb5acfdad
+  retrieved: true
+- type: manifest
+  path: app/build.gradle
+  blob_sha: 10b6a656fc55f1a0dd95af3372162f3c71b36da2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 23820
+- type: Git tree
+  status: captured
+  sha: ff8dee2d722fbf0460b6f90330774f387c5e280b
+  truncated: false
+- type: source_file
+  path: app/src/androidTest/java/com/amazonaws/demo/appsync/ExampleInstrumentedTest.java
+  blob_sha: 6e9c86d40cf28475c2b3d8b5eb96b0302b71f194
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/amazonaws/demo/appsync/AddEventActivity.java
+  blob_sha: 3a4d9679b879d5bd101ca247b507cd2e4c731ca4
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/amazonaws/demo/appsync/ClientFactory.java
+  blob_sha: e04284d5e7a41f6d43dbef43fc881460e67579db
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/amazonaws/demo/appsync/EventsAdapter.java
+  blob_sha: f779944e2dedfcba46ecb29181ce7baa0297b2ab
+  retrieved: true

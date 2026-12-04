@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:53:45+00:00'
+evidence_fingerprint: e2e28ffcb181816bd78928fd2842ac82e31bda5c1b7c8327922da2681e9ba3aa
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Ising-Decoding
+  repository_id: 1171196334
+  url: https://github.com/NVIDIA/Ising-Decoding
+  description: A set of training recipes for AI Quantum Error Correction Decoders
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T23:37:19Z'
+  stars: 124
+  readme_url: https://github.com/NVIDIA/Ising-Decoding/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 88ec9aaf2ca79109b1202a2debea917eb066d684
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - code/benchmarks/bench_color_baseline.py
+  - code/benchmarks/bench_color_datapipe_throughput.py
+  - code/benchmarks/bench_color_inference_postproc.py
+  - code/benchmarks/bench_color_memory_circuit_construction.py
+  repository_tree:
+    status: captured
+    sha: c46922396ef439adf36deb94bb2018a9c0a3adf3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repo offers AI training recipes to build, customize and deploy scalable quantum error correction
+    **decoders**:'
+  why_used: A set of training recipes for AI Quantum Error Correction Decoders
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/benchmarks/bench_color_baseline.py,
+    code/benchmarks/bench_color_datapipe_throughput.py, code/benchmarks/bench_color_inference_postproc.py, code/benchmarks/bench_color_memory_circuit_construction.py'
+  setup_and_usage:
+  - 'Quick start (train + inference): - code/scripts/local_run.sh'
+  - 'Quick start (train + inference): This script runs the Hydra workflow locally (no SLURM required) and reads
+    **one** user-facing config file:'
+  - 'Quick start (train + inference): - conf/config_public.yaml'
+  limitations:
+  - 'Color-code limitations in this release: - The narrow conf/config_public.yaml covers single-point color'
+  - 'Color-code limitations in this release: train/inference (code: color); threshold/SDR/timing sweeps and explicit'
+  - 'Color-code limitations in this release: test/train/val overrides still require the standalone configs above.'
+  - 'Color-code limitations in this release: - The augmented DEM precompute path covers X and Z bases. Y decomposition
+    is not yet implemented for color codes.'
+  - 'Color-code limitations in this release: - Color-code training data is generated at a fixed physical error rate
+    p (the augmented DEM bundle is fixed-p); the surface-code path''s [p_min, p_max] linspace sweep is not yet available
+    for color.'
+  - 'Color-code limitations in this release: - **Offline decoding from .dets files** (above) is not yet wired for
+    color codes. The sample I/O layer is code-agnostic, but the color inference path only generates syndromes in-memory
+    and decodes with Chromobius. Making it consume .dets files needs: a QCDataPipePreDecoder_ColorCode_from_stim_file
+    datapipe, PREDECODER_STIM_SAMPLES_DIR dispatch in c'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Ising-Decoding/blob/main/README.md
+  path: README.md
+  blob_sha: 88ec9aaf2ca79109b1202a2debea917eb066d684
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: d12601009999474f9285780077e42c82acfa4258
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2474266
+    Jupyter Notebook: 1818307
+    Shell: 53981
+    Dockerfile: 2647
+- type: Git tree
+  status: captured
+  sha: c46922396ef439adf36deb94bb2018a9c0a3adf3
+  truncated: false
+- type: source_file
+  path: code/benchmarks/bench_color_baseline.py
+  blob_sha: 6d23391b06debed678a2422ab87de391de4a4862
+  retrieved: true
+- type: source_file
+  path: code/benchmarks/bench_color_datapipe_throughput.py
+  blob_sha: fcb15c1e96abf92384bf2d21571ba3130327f073
+  retrieved: true
+- type: source_file
+  path: code/benchmarks/bench_color_inference_postproc.py
+  blob_sha: 6238ee918552cdbedaab1941fa839c1fc28871a5
+  retrieved: true
+- type: source_file
+  path: code/benchmarks/bench_color_memory_circuit_construction.py
+  blob_sha: b506e0fd3fab1102eba318b52fb4bc45d08851bd
+  retrieved: true

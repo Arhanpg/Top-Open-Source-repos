@@ -1,10 +1,10 @@
 # Technical audits — nvidia-isaac-ros
 
-Updated: 2026-12-03T14:48:16+00:00
+Updated: 2026-12-04T13:05:49+00:00
 
 ## Status counts
 
-- evidence_only: 70
+- evidence_only: 71
 
 ## Repository dossiers
 
@@ -80,3 +80,4 @@ Updated: 2026-12-03T14:48:16+00:00
 | universal-robots-client-library-986625231 | evidence_only | [universal-robots-client-library-986625231.md](universal-robots-client-library-986625231.md) | [universal-robots-client-library-986625231.yaml](universal-robots-client-library-986625231.yaml) |
 | universal-robots-ros2-driver-986623879 | evidence_only | [universal-robots-ros2-driver-986623879.md](universal-robots-ros2-driver-986623879.md) | [universal-robots-ros2-driver-986623879.yaml](universal-robots-ros2-driver-986623879.yaml) |
 | vesc-650425804 | evidence_only | [vesc-650425804.md](vesc-650425804.md) | [vesc-650425804.yaml](vesc-650425804.yaml) |
+| zed-ros2-wrapper-688212426 | evidence_only | [zed-ros2-wrapper-688212426.md](zed-ros2-wrapper-688212426.md) | [zed-ros2-wrapper-688212426.yaml](zed-ros2-wrapper-688212426.yaml) |

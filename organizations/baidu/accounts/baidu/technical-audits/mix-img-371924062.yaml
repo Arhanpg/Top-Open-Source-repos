@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:56:49+00:00'
+evidence_fingerprint: a5cc1969cee523141d56a1cf4f242a38a690d561faf316cc19c7a45bd723eeb4
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/mix-img
+  repository_id: 371924062
+  url: https://github.com/baidu/mix-img
+  description: A fast mix image javascript tool libary
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-07-09T06:50:06Z'
+  stars: 330
+  readme_url: https://github.com/baidu/mix-img/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9684be40aa79cb3d5a5589c927ba0acd80741a73
+  manifest_paths:
+  - package.json
+  - toolkit/package.json
+  source_files_inspected:
+  - src/index.js
+  - toolkit/src/components/layout/default/index.js
+  - toolkit/src/router/index.js
+  - toolkit/src/template/dynamicFe/index.js
+  repository_tree:
+    status: captured
+    sha: b1679f61348d7dfd8d9b2b31d2ec098098b385ee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: mix-img图片合成工具，通过调用canvas API实现包括图片和文字的合成并最终生成图片base64，合成成功后向用户展示和分享。
+  why_used: A fast mix image javascript tool libary
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Vue
+    - Less
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/eslint-parser'
+    - '@babel/eslint-plugin'
+    - '@babel/plugin-proposal-async-generator-functions'
+    - '@babel/plugin-proposal-optional-chaining'
+    - '@babel/plugin-proposal-pipeline-operator'
+    - '@babel/plugin-transform-modules-commonjs'
+    - '@babel/preset-env'
+    - '@ecomfe/eslint-config'
+    - '@ecomfe/stylelint-config'
+    - '@vue/cli-plugin-babel'
+    - '@vue/cli-service'
+    - babel-eslint
+    - clipboard
+    - core-js
+    - cross-env
+    - eslint
+    - husky
+    - internal-ip
+    - jest
+    - jest-canvas-mock
+    - jsoneditor
+    - less
+    - less-loader
+    - lint-staged
+    - md5
+    - mix-img
+    - qrcodejs2-fixes
+    - rollup
+    - rollup-plugin-babel
+    - rollup-plugin-commonjs
+    - rollup-plugin-node-resolve
+    - rollup-plugin-serve
+    - rollup-plugin-terser
+    - san
+    - stylelint
+    - view-design
+    - vue
+    - vue-router
+    - vue-template-compiler
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.js, toolkit/src/components/layout/default/index.js,
+    toolkit/src/router/index.js, toolkit/src/template/dynamicFe/index.js'
+  setup_and_usage:
+  - 'Quick Start: import {mixImg} from ''mix-img'';'
+  - 'Quick Start: import {mixConfig} from ''./mixConfig''; // 配置文件路径自定义'
+  - 'Quick Start: async function getImg() {'
+  - 'Quick Start: const res = await mixImg(mixConfig);'
+  - 'Quick Start: console.log(''图片合成结束'', res);'
+  - 'Quick Start: > mixConfig参数配置可参见参数说明文档；Lib库使用者可以通过调试工具在本地进行预览调试，生成配置。'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/mix-img/blob/master/README.md
+  path: README.md
+  blob_sha: 9684be40aa79cb3d5a5589c927ba0acd80741a73
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 295dbc0a4bb8025a913327fa780a7755e7d135fd
+  retrieved: true
+- type: manifest
+  path: toolkit/package.json
+  blob_sha: a3f8708bc565f4fcef8cd6f5bd07709ea44a305c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 37308
+    Vue: 11667
+    Less: 6708
+    HTML: 1785
+    Shell: 402
+- type: Git tree
+  status: captured
+  sha: b1679f61348d7dfd8d9b2b31d2ec098098b385ee
+  truncated: false
+- type: source_file
+  path: src/index.js
+  blob_sha: fa0390189751dc57ccf5f5171a61650ed8446b82
+  retrieved: true
+- type: source_file
+  path: toolkit/src/components/layout/default/index.js
+  blob_sha: a35ccd93c0c9391bc86b4428f39b6dc05f4c99b7
+  retrieved: true
+- type: source_file
+  path: toolkit/src/router/index.js
+  blob_sha: 4c427df7d3928f83710a965511ffefc62e557018
+  retrieved: true
+- type: source_file
+  path: toolkit/src/template/dynamicFe/index.js
+  blob_sha: a6c5132eaa88859ed473c461677bb24750c3fe2c
+  retrieved: true

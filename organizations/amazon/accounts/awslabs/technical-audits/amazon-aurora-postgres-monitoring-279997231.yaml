@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:56:17+00:00'
+evidence_fingerprint: 6ebdcce9567c1e1fe9b182d8368834d278b1381279dd43c9fffed8493021152d
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-aurora-postgres-monitoring
+  repository_id: 279997231
+  url: https://github.com/awslabs/amazon-aurora-postgres-monitoring
+  description: An advanced monitoring system for Amazon Aurora PostgreSQL that is completely serverless, based on
+    AWS Lambda and Amazon CloudWatch
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-28T02:57:20Z'
+  stars: 39
+  readme_url: https://github.com/awslabs/amazon-aurora-postgres-monitoring/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 88bcf916a6adfb2872cfd94c1a068b6fb80a335a
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - lib/pg8000/__init__.py
+  - lib/pg8000/_version.py
+  - lib/pg8000/core.py
+  - lib/pgpasslib.py
+  repository_tree:
+    status: captured
+    sha: 845b5d578add40f373b86f3b35eb428cd711bfa6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Aurora is a MySQL and PostgreSQL-compatible relational database built for the cloud, that combines
+    the performance and availability of traditional enterprise databases with the simplicity and cost-effectiveness
+    of open source databases. This GitHub project provides an advanced monitoring system for Amazon Aurora Postgres
+    that is completely serverless, based on AWS Lambda and Amazon CloudWatch. A serverless Lambda function runs
+    on a schedule, connects to the configured Aurora Postgres cluster, and generates CloudWatch custom metrics that
+    are visualized on a custom dashboard. You can create alarms based on these metrics to gain additional visibility
+    and improve incident response capabilities for your database.
+  why_used: An advanced monitoring system for Amazon Aurora PostgreSQL that is completely serverless, based on AWS
+    Lambda and Amazon CloudWatch
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - pg8000
+    - pgpasslib
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/pg8000/__init__.py,
+    lib/pg8000/_version.py, lib/pg8000/core.py, lib/pgpasslib.py'
+  setup_and_usage:
+  - 'Installation: This solution can be automatically deployed using a Serverless Application Model (SAM) in CloudFormation.'
+  - 'Installation: The SAM stack will create:'
+  - 'Installation: * An IAM Role called LambdaAuroraPostgresMonitoringRole'
+  - 'Installation: * A single IAM Policy called LambdaAuroraPostgresMonitoringPolicy that is linked to the IAM Role
+    and can:'
+  - 'Installation: * Decrypt the KMS Key used to encrypt the cluster password (kms::Decrypt)'
+  - 'Installation: * Emit CloudWatch metrics (cloudwatch::PutMetricData)'
+  - 'Installation: * A dashboard to display the custom metrics'
+  - 'Installation: Use the links below to walk through the CloudFormation deployment model.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-aurora-postgres-monitoring/blob/master/README.md
+  path: README.md
+  blob_sha: 88bcf916a6adfb2872cfd94c1a068b6fb80a335a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: bf3adc992adf2a559696befbc59ca8a99961ddb8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 139975
+    Shell: 2660
+- type: Git tree
+  status: captured
+  sha: 845b5d578add40f373b86f3b35eb428cd711bfa6
+  truncated: false
+- type: source_file
+  path: lib/pg8000/__init__.py
+  blob_sha: f7df46b58dedaad17edbe12d761879d94c400f9d
+  retrieved: true
+- type: source_file
+  path: lib/pg8000/_version.py
+  blob_sha: 13cb9954674ede53b216ac81e47bf7826f0f1ae0
+  retrieved: true
+- type: source_file
+  path: lib/pg8000/core.py
+  blob_sha: d358cd4e1c827ee4caf7e0e9c70d9afb806b4c51
+  retrieved: true
+- type: source_file
+  path: lib/pgpasslib.py
+  blob_sha: 654d47ace99a50b8e3eb50244054c4dec0bccb3a
+  retrieved: true

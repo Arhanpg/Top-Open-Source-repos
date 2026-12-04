@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T13:00:33+00:00'
+evidence_fingerprint: 2810c65fa3aafd9d7761cdebb6c47d546f6b646428b349a2c51246921f873e0d
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-playdate-examples
+  repository_id: 738224041
+  url: https://github.com/swiftlang/swift-playdate-examples
+  description: An Embedded Swift game running on Playdate by Panic
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-24T04:09:12Z'
+  stars: 453
+  readme_url: https://github.com/swiftlang/swift-playdate-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 05d11a785952e822cb4082b7d19ae1fa9b59a43d
+  manifest_paths:
+  - Examples/Life/Makefile
+  - Examples/SwiftBreak/Makefile
+  - Examples/Template/Makefile
+  source_files_inspected:
+  - Package.swift
+  - Sources/CPlaydate/include/CPlaydate.h
+  - Sources/CPlaydate/playdate.c
+  - Sources/Playdate/Display.swift
+  repository_tree:
+    status: captured
+    sha: 03d1ad85ce49e6e7644efc282915ce2dc4e4d2da
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A technical demonstration of Embedded Swift running on Playdate by Panic
+  why_used: An Embedded Swift game running on Playdate by Panic
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/CPlaydate/include/CPlaydate.h,
+    Sources/CPlaydate/playdate.c, Sources/Playdate/Display.swift'
+  setup_and_usage:
+  - 'Getting Started: To start using Swift with the Playdate SDK, you can find guides, articles, and API documentation
+    via the [Package''s documentation on the Web][docs] or in Xcode.'
+  - 'Getting Started: - Exploring the Examples'
+  - 'Getting Started: - Downloading the Tools'
+  - 'Getting Started: - Building the Examples'
+  - 'Getting Started: - Creating Your Own Game'
+  - 'Getting Started: > Disclaimer: The examples included in this repository are not reference implementations for
+    creating games.'
+  - 'Getting Started: [docs]: https://swiftlang.github.io/swift-playdate-examples/documentation/playdate'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-playdate-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 05d11a785952e822cb4082b7d19ae1fa9b59a43d
+  retrieved: true
+- type: manifest
+  path: Examples/Life/Makefile
+  blob_sha: 009ec42156137fb17ab131433949d67079379e55
+  retrieved: true
+- type: manifest
+  path: Examples/SwiftBreak/Makefile
+  blob_sha: 6e928ac0b9d8a1d3505517d07c84661fd638736b
+  retrieved: true
+- type: manifest
+  path: Examples/Template/Makefile
+  blob_sha: 8b949f6e23b281d6867a2ba76f771f58aed8068d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 42394
+    C: 303
+- type: Git tree
+  status: captured
+  sha: 03d1ad85ce49e6e7644efc282915ce2dc4e4d2da
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 01a75c42e4845c008a735577e0b86e9b7c3de7a4
+  retrieved: true
+- type: source_file
+  path: Sources/CPlaydate/include/CPlaydate.h
+  blob_sha: 8666a943809c0bab3643f5d242f785fa59ce78f9
+  retrieved: true
+- type: source_file
+  path: Sources/CPlaydate/playdate.c
+  blob_sha: e4c19966385f068a481a4f6998329f1168783b7c
+  retrieved: true
+- type: source_file
+  path: Sources/Playdate/Display.swift
+  blob_sha: f41db324ac8497a58b21c83e43b941155185605f
+  retrieved: true

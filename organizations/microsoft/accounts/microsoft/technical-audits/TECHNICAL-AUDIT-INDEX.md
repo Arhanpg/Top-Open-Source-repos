@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-03T14:48:16+00:00
+Updated: 2026-12-04T13:05:53+00:00
 
 ## Status counts
 
-- evidence_only: 70
+- evidence_only: 77
 - manual_reviewed: 3
 
 ## Repository dossiers
@@ -81,6 +81,13 @@ Updated: 2026-12-03T14:48:16+00:00
 | al-go-pte-413795253 | evidence_only | [al-go-pte-413795253.md](al-go-pte-413795253.md) | [al-go-pte-413795253.yaml](al-go-pte-413795253.yaml) |
 | alappextensions-121608446 | evidence_only | [alappextensions-121608446.md](alappextensions-121608446.md) | [alappextensions-121608446.yaml](alappextensions-121608446.yaml) |
 | alex-252628949 | evidence_only | [alex-252628949.md](alex-252628949.md) | [alex-252628949.yaml](alex-252628949.yaml) |
+| aml-interpret-usecases-268601883 | evidence_only | [aml-interpret-usecases-268601883.md](aml-interpret-usecases-268601883.md) | [aml-interpret-usecases-268601883.yaml](aml-interpret-usecases-268601883.yaml) |
+| amlsdkrmodelsoperationalization-176307089 | evidence_only | [amlsdkrmodelsoperationalization-176307089.md](amlsdkrmodelsoperationalization-176307089.md) | [amlsdkrmodelsoperationalization-176307089.yaml](amlsdkrmodelsoperationalization-176307089.yaml) |
+| amlworkshop-87104276 | evidence_only | [amlworkshop-87104276.md](amlworkshop-87104276.md) | [amlworkshop-87104276.yaml](amlworkshop-87104276.yaml) |
+| amos-468583421 | evidence_only | [amos-468583421.md](amos-468583421.md) | [amos-468583421.yaml](amos-468583421.yaml) |
+| amrl-iclr2020-541764530 | evidence_only | [amrl-iclr2020-541764530.md](amrl-iclr2020-541764530.md) | [amrl-iclr2020-541764530.yaml](amrl-iclr2020-541764530.yaml) |
+| ance-269444008 | evidence_only | [ance-269444008.md](ance-269444008.md) | [ance-269444008.yaml](ance-269444008.yaml) |
+| anz2026ppbootcamp-1337882981 | evidence_only | [anz2026ppbootcamp-1337882981.md](anz2026ppbootcamp-1337882981.md) | [anz2026ppbootcamp-1337882981.yaml](anz2026ppbootcamp-1337882981.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

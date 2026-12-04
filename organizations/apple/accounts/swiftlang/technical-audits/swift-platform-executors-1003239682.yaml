@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-04T12:56:41+00:00'
+evidence_fingerprint: 0cc89218b2812884daa620b34eb632cbdd1d4471c04930baad1cd9bbaf8f234c
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-platform-executors
+  repository_id: 1003239682
+  url: https://github.com/swiftlang/swift-platform-executors
+  description: This package provides platform-native executors for Swift Concurrency.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-28T07:02:18Z'
+  stars: 112
+  readme_url: https://github.com/swiftlang/swift-platform-executors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3d8a2c55a653e3961c21bc7ab0f4e5aad07e88ba
+  manifest_paths: []
+  source_files_inspected:
+  - Benchmarks/Benchmarks/IOBenchmarks/Benchmarks.swift
+  - Benchmarks/Benchmarks/IOBenchmarks/ExecutorEnqueue.swift
+  - Benchmarks/Benchmarks/IOBenchmarks/FileIO.swift
+  - Benchmarks/Benchmarks/IOBenchmarks/TCPConnect.swift
+  repository_tree:
+    status: captured
+    sha: 2d3760a87a9faec4dab50aefe4f8de9cdff4f5d7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!WARNING] > This package is currently still under active development.'
+  why_used: This package provides platform-native executors for Swift Concurrency.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Benchmarks/Benchmarks/IOBenchmarks/Benchmarks.swift,
+    Benchmarks/Benchmarks/IOBenchmarks/ExecutorEnqueue.swift, Benchmarks/Benchmarks/IOBenchmarks/FileIO.swift, Benchmarks/Benchmarks/IOBenchmarks/TCPConnect.swift'
+  setup_and_usage:
+  - 'Usage: Once the relevant Swift Evolution proposal lands,'
+  - 'Usage: it will be possible to replace the default main and global executors with'
+  - 'Usage: executors from this package.'
+  - 'Usage: To use the provided executors as the default executors in your application, add'
+  - 'Usage: the following type alias to the file including your appliation''s main entry point.'
+  - 'Usage: import PlatformExecutors'
+  - 'Usage: typealias DefaultExecutorFactory = PlatformExecutorFactory'
+  - 'Usage: Be aware that if you take advantage of this option, the Dispatch main'
+  limitations:
+  - 'Swift Platform Executors: > This package is currently still under active development.'
+  - 'Swift Platform Executors: This package provides platform-native executors for Swift Concurrency.'
+  - 'Swift Platform Executors: 🚀 Swift package for Swift Concurrency executors'
+  - 'Swift Platform Executors: 📦 Compatible with Swift Package Manager'
+  - 'Swift Platform Executors: 📱 Supports Linux, Windows, iOS, macOS, watchOS, tvOS, visionOS, and WebAssembly (wasi-threads)'
+  - 'Swift Platform Executors: 🔧 Built with Swift 6.2+, Xcode 26+'
+  - '🔐 Security: If you discover a security vulnerability, please follow our'
+  - '🔐 Security: for responsible disclosure.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-platform-executors/blob/main/README.md
+  path: README.md
+  blob_sha: 3d8a2c55a653e3961c21bc7ab0f4e5aad07e88ba
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 657591
+    C: 9319
+    Shell: 640
+- type: Git tree
+  status: captured
+  sha: 2d3760a87a9faec4dab50aefe4f8de9cdff4f5d7
+  truncated: false
+- type: source_file
+  path: Benchmarks/Benchmarks/IOBenchmarks/Benchmarks.swift
+  blob_sha: 4a8edf42d236dd3c02d2d56e29c8c1e973b2c6a2
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Benchmarks/IOBenchmarks/ExecutorEnqueue.swift
+  blob_sha: 26fab2612f2b1a4596d0a9c7b5fba0bcb873e432
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Benchmarks/IOBenchmarks/FileIO.swift
+  blob_sha: f83fc8a9c355dc187c5fd1e467bc949e2b7b986e
+  retrieved: true
+- type: source_file
+  path: Benchmarks/Benchmarks/IOBenchmarks/TCPConnect.swift
+  blob_sha: a0fc3054dae1c2eca65c9325b7067081eff21aca
+  retrieved: true
