@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:14:48+00:00'
+evidence_fingerprint: 94c2a5239a162cc9cd5de061d540b579f67e82e444b2eb29b15fc539267dbb42
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/drace
+  repository_id: 171455011
+  url: https://github.com/siemens/drace
+  description: Data-race detector for windows applications - built on top of DynamoRIO
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2021-06-29T15:29:38Z'
+  stars: 44
+  readme_url: https://github.com/siemens/drace/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1ffe68f2d958ef185cf2fac0266784097c44cc62
+  manifest_paths:
+  - CMakeLists.txt
+  - bench/CMakeLists.txt
+  - common/CMakeLists.txt
+  - contrib/package.json
+  - drace-client/CMakeLists.txt
+  - HowTo/CMakeLists.txt
+  source_files_inspected:
+  - ManagedResolver/src/main.cpp
+  - bench/apps/stream/main.c
+  - bench/main.cpp
+  - tools/DRaceGUI/qt/main.cpp
+  repository_tree:
+    status: captured
+    sha: db8e7dac4f323db41d877aa9ba3d39805eb8c6e2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DRace is a data-race detector for Windows applications which uses DynamoRIO to dynamically instrument
+    a binary at runtime. It does not require any preparations like instrumentation of the binary to check. While
+    the detector should work with all binaries that use the Windows synchronization API, we focus on applications
+    written in C and C++. Experimental support for hybrid applications containing native and Dotnet parts is implemented
+    as well.
+  why_used: Data-race detector for windows applications - built on top of DynamoRIO
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - CMake
+    - Python
+    - CSS
+    - C#
+    - Shell
+    - Batchfile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - generate-changelog
+    build_and_package_tools:
+    - CMake configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ManagedResolver/src/main.cpp,
+    bench/apps/stream/main.c, bench/main.cpp, tools/DRaceGUI/qt/main.cpp'
+  setup_and_usage: []
+  limitations:
+  - 'see limitations for -no_follow_children option: **Command Line Options**'
+  - 'see limitations for -no_follow_children option: drace-client.dll [-c ] [-d [ ]...] [-s ]'
+  - 'see limitations for -no_follow_children option: [-i ] [--lossy [--lossy-flush]] [--excl-traces] [--excl-stack]'
+  - 'see limitations for -no_follow_children option: [--excl-master] [--stacksz ] [--no-annotations] [--delay-syms]'
+  - 'see limitations for -no_follow_children option: [--suplevel ] [--sup-races ] [--xml-file ]'
+  - 'see limitations for -no_follow_children option: [--out-file ] [--logfile ] [--extctrl] [--brkonrace]'
+  - 'see limitations for -no_follow_children option: [--stats] [--version] [-h] [--heap-only]'
+  - 'see limitations for -no_follow_children option: config file (default: drace.ini)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/drace/blob/master/README.md
+  path: README.md
+  blob_sha: 1ffe68f2d958ef185cf2fac0266784097c44cc62
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: a99caf6bd8f235c3cf8a715edf626cf9f22c237e
+  retrieved: true
+- type: manifest
+  path: bench/CMakeLists.txt
+  blob_sha: 0fce847636425e9373bab19f57f0d1646a9d23c7
+  retrieved: true
+- type: manifest
+  path: common/CMakeLists.txt
+  blob_sha: 8657104198f9ddadd561a100f68cfadc29ee1e9c
+  retrieved: true
+- type: manifest
+  path: contrib/package.json
+  blob_sha: b897fca13ce0e0404bf9de0dbc6325bc1272bba0
+  retrieved: true
+- type: manifest
+  path: drace-client/CMakeLists.txt
+  blob_sha: 385c3075578ac1744bffe56cb7fd798187616329
+  retrieved: true
+- type: manifest
+  path: HowTo/CMakeLists.txt
+  blob_sha: c3b5959f67bc967a8b9200adfae8036ce9a3dc78
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 2671054
+    C: 59395
+    CMake: 48938
+    Python: 39185
+    CSS: 15038
+    C#: 3131
+    Shell: 1565
+    Batchfile: 946
+    Dockerfile: 310
+- type: Git tree
+  status: captured
+  sha: db8e7dac4f323db41d877aa9ba3d39805eb8c6e2
+  truncated: false
+- type: source_file
+  path: ManagedResolver/src/main.cpp
+  blob_sha: 323822476e0a63a6079b013ff99fde122738c118
+  retrieved: true
+- type: source_file
+  path: bench/apps/stream/main.c
+  blob_sha: 027b33e4605a8ac9607a569b2ef1404e3f31480b
+  retrieved: true
+- type: source_file
+  path: bench/main.cpp
+  blob_sha: 26f0eccf251da8e15440abf2e1e764cb969c71f8
+  retrieved: true
+- type: source_file
+  path: tools/DRaceGUI/qt/main.cpp
+  blob_sha: 489eb0a338f316755fac5f86ea7ec9e57cdddf50
+  retrieved: true

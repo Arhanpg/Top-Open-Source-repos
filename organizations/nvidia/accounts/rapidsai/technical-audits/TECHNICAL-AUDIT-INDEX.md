@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-12-04T13:05:50+00:00
+Updated: 2026-12-05T02:30:12+00:00
 
 ## Status counts
 
-- evidence_only: 71
+- evidence_only: 78
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -83,3 +83,10 @@ Updated: 2026-12-04T13:05:50+00:00
 | legate-dataframe-892674972 | evidence_only | [legate-dataframe-892674972.md](legate-dataframe-892674972.md) | [legate-dataframe-892674972.yaml](legate-dataframe-892674972.yaml) |
 | legate-raft-892673542 | evidence_only | [legate-raft-892673542.md](legate-raft-892673542.md) | [legate-raft-892673542.yaml](legate-raft-892673542.yaml) |
 | libcypher-parser-conda-recipe-207914639 | evidence_only | [libcypher-parser-conda-recipe-207914639.md](libcypher-parser-conda-recipe-207914639.md) | [libcypher-parser-conda-recipe-207914639.yaml](libcypher-parser-conda-recipe-207914639.yaml) |
+| libgdf-91843389 | evidence_only | [libgdf-91843389.md](libgdf-91843389.md) | [libgdf-91843389.yaml](libgdf-91843389.yaml) |
+| librtcx-1263191342 | evidence_only | [librtcx-1263191342.md](librtcx-1263191342.md) | [librtcx-1263191342.yaml](librtcx-1263191342.yaml) |
+| manylinux-522678846 | evidence_only | [manylinux-522678846.md](manylinux-522678846.md) | [manylinux-522678846.yaml](manylinux-522678846.yaml) |
+| merlinci-mgmt-562994385 | evidence_only | [merlinci-mgmt-562994385.md](merlinci-mgmt-562994385.md) | [merlinci-mgmt-562994385.yaml](merlinci-mgmt-562994385.yaml) |
+| miniforge-cuda-488994993 | evidence_only | [miniforge-cuda-488994993.md](miniforge-cuda-488994993.md) | [miniforge-cuda-488994993.yaml](miniforge-cuda-488994993.yaml) |
+| multi-gpu-tools-390503139 | evidence_only | [multi-gpu-tools-390503139.md](multi-gpu-tools-390503139.md) | [multi-gpu-tools-390503139.yaml](multi-gpu-tools-390503139.yaml) |
+| nccl-feedstock-619937890 | evidence_only | [nccl-feedstock-619937890.md](nccl-feedstock-619937890.md) | [nccl-feedstock-619937890.yaml](nccl-feedstock-619937890.yaml) |

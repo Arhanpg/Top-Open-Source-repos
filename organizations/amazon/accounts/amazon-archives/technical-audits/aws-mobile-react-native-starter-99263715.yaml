@@ -1,0 +1,173 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:26:55+00:00'
+evidence_fingerprint: 9cf1e3745cd57044c367e3f6e6e37feee27713147577f471dc1ccfc2fc421ae1
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-mobile-react-native-starter
+  repository_id: 99263715
+  url: https://github.com/amazon-archives/aws-mobile-react-native-starter
+  description: AWS Mobile React Native Starter App     https://aws.amazon.com/mobile
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-08T15:38:45Z'
+  stars: 2212
+  readme_url: https://github.com/amazon-archives/aws-mobile-react-native-starter/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f8d4371d9797622811c1eb3715d26f5e796268c5
+  manifest_paths:
+  - backend/package.json
+  - client/package.json
+  - client/android/build.gradle
+  - backend/lambdas/crud/package.json
+  - client/android/app/build.gradle
+  source_files_inspected:
+  - client/lib/Categories/Auth/Components/index.js
+  - client/lib/Categories/LocalStorage/index.js
+  - backend/lambdas/crud/app.js
+  - backend/lambdas/crud/index.js
+  repository_tree:
+    status: captured
+    sha: 00399f6cb1a74b11e4fb7375502a68adac71f82d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This sample application has been archived in favor of Amplify JS Samples. While the archived repository
+    will still work, please go +1 this feature request for Serverless Pet Tracker sample if you are looking to use
+    this sample.**'
+  why_used: AWS Mobile React Native Starter App     https://aws.amazon.com/mobile
+  core_features:
+  - name: Create a new React Native App (CRNA) using create-react-native-app
+    description: Create a new React Native App (CRNA) using create-react-native-app
+    evidence:
+    - README.md#Use features in your app.
+  - name: cd into your new app dir.
+    description: cd into your new app dir.
+    evidence:
+    - README.md#Use features in your app.
+  - name: Eject your react native app (in our examples call it "myapp")
+    description: Eject your react native app (in our examples call it "myapp")
+    evidence:
+    - README.md#Use features in your app.
+  - name: Download the aws-exports.js file from your AWS MobileHub project as outlined earlier in the Getting started
+      section. Place it in the root of your new CRNA direc
+    description: Download the aws-exports.js file from your AWS MobileHub project as outlined earlier in the Getting
+      started section. Place it in the root of your new CRNA directory.
+    evidence:
+    - README.md#Use features in your app.
+  technology_stack:
+    languages:
+    - JavaScript
+    - Objective-C
+    - Starlark
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-amplify
+    - aws-amplify-react-native
+    - aws-lambda-build
+    - aws-sdk
+    - aws-serverless-express
+    - babel-jest
+    - babel-preset-es2015
+    - babel-preset-react-native
+    - bestzip
+    - body-parser
+    - buffer
+    - eslint
+    - eslint-config-airbnb
+    - eslint-plugin-import
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-react
+    - express
+    - flow-bin
+    - jest
+    - mime-type
+    - node-uuid
+    - path
+    - prop-types
+    - react
+    - react-devtools
+    - react-native
+    - react-native-elements
+    - react-native-fetch-blob
+    - react-native-prompt
+    - react-native-uuid
+    - react-native-vector-icons
+    - react-navigation
+    - react-test-renderer
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: client/lib/Categories/Auth/Components/index.js,
+    client/lib/Categories/LocalStorage/index.js, backend/lambdas/crud/app.js, backend/lambdas/crud/index.js'
+  setup_and_usage:
+  - 'Getting Started: 1. Create your backend resources and download the sample code inside of my-project folder.'
+  - 'Getting Started: $ awsmobile start my-project react-native'
+  - 'Getting Started: 2. Finally run the app:'
+  - 'Getting Started: $ npm run ios #npm run android'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-mobile-react-native-starter/blob/master/README.md
+  path: README.md
+  blob_sha: f8d4371d9797622811c1eb3715d26f5e796268c5
+  retrieved: true
+- type: manifest
+  path: backend/package.json
+  blob_sha: ce64e144362ec314751681537d864de263dc2142
+  retrieved: true
+- type: manifest
+  path: client/package.json
+  blob_sha: 3b0c4f311419a85cf2187b5678165de1f9581a2a
+  retrieved: true
+- type: manifest
+  path: client/android/build.gradle
+  blob_sha: eed9972b5c13ea781f87b5aa6c065900984713ad
+  retrieved: true
+- type: manifest
+  path: backend/lambdas/crud/package.json
+  blob_sha: eca9b4f9eb0f0bffa9b6b2c0850c9555afe4b5e3
+  retrieved: true
+- type: manifest
+  path: client/android/app/build.gradle
+  blob_sha: d379371303684653bff3685ec006893fd10bb30a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 80268
+    Objective-C: 4465
+    Starlark: 1762
+    Java: 1622
+- type: Git tree
+  status: captured
+  sha: 00399f6cb1a74b11e4fb7375502a68adac71f82d
+  truncated: false
+- type: source_file
+  path: client/lib/Categories/Auth/Components/index.js
+  blob_sha: 9238275cd87c0fe8220fe4a0bc550c531a7fc8c8
+  retrieved: true
+- type: source_file
+  path: client/lib/Categories/LocalStorage/index.js
+  blob_sha: 6349c70096b9b49c4f2141af8ecfae655b43705c
+  retrieved: true
+- type: source_file
+  path: backend/lambdas/crud/app.js
+  blob_sha: b2ef854625e1b9945e12c689046c8eb621579daa
+  retrieved: true
+- type: source_file
+  path: backend/lambdas/crud/index.js
+  blob_sha: f2d4e16682e1301ff3ddd90aa821f1eda1826cb3
+  retrieved: true

@@ -1,0 +1,241 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:24:47+00:00'
+evidence_fingerprint: 3595f68b987ac1e3feb8308db8aafc864d07f6769ca7f847a9fa15e6194169e9
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/openrasp
+  repository_id: 99914450
+  url: https://github.com/baidu/openrasp
+  description: 🔥Open source RASP solution
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-02T11:34:31Z'
+  stars: 2989
+  readme_url: https://github.com/baidu/openrasp/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 890ceb82921d86a68b8f09af28658d1608eeb79c
+  manifest_paths:
+  - rasp-vue/package.json
+  - agent/java/pom.xml
+  - docker/tomcat/Dockerfile
+  - rasp-install/java/pom.xml
+  - agent/java/boot/pom.xml
+  - agent/java/engine/pom.xml
+  source_files_inspected:
+  - cloud/src/rasp-cloud/main.go
+  - rasp-vue/src/mixins/index.js
+  - rasp-vue/src/router/index.js
+  - rasp-vue/src/store/index.js
+  repository_tree:
+    status: captured
+    sha: 9679c6bee71208ac431ce293275e73a649b96390
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Unlike perimeter control solutions like WAF, OpenRASP directly integrates its protection engine into
+    the application server by instrumentation. It can monitor various events including database queries, file operations
+    and network requests etc.
+  why_used: 🔥Open source RASP solution
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Java
+    - Go
+    - PHP
+    - CSS
+    - HTML
+    - Vue
+    - JavaScript
+    - C
+    - Shell
+    - M4
+    - GDB
+    - Smarty
+    - Batchfile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - autoprefixer
+    - axios
+    - babel-core
+    - babel-eslint
+    - babel-helper-vue-jsx-merge-props
+    - babel-loader
+    - babel-plugin-syntax-jsx
+    - babel-plugin-transform-runtime
+    - babel-plugin-transform-vue-jsx
+    - babel-preset-env
+    - babel-preset-stage-2
+    - babel-runtime
+    - bootbox
+    - bootstrap
+    - bootstrap-vue
+    - buildnumber-maven-plugin
+    - c3
+    - chalk
+    - commons-cli
+    - commons-io
+    - commons-lang3
+    - copy-webpack-plugin
+    - css-loader
+    - daterangepicker
+    - eslint
+    - eslint-friendly-formatter
+    - eslint-loader
+    - eslint-plugin-vue
+    - eslint-utils
+    - expose-loader
+    - extract-text-webpack-plugin
+    - file-loader
+    - friendly-errors-webpack-plugin
+    - git-commit-id-plugin
+    - gson
+    - html-webpack-plugin
+    - is-ip
+    - jacoco-maven-plugin
+    - javassist
+    - jdk.tools
+    - jnotify
+    - jquery
+    - js-cookie
+    - js-yaml
+    - jsoniter
+    - junit
+    - lodash
+    - lodash.defaultsdeep
+    - lodash.mergewith
+    - log4j
+    - maven-compiler-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mem
+    - moment
+    - node-notifier
+    - openrasp
+    - optimize-css-assets-webpack-plugin
+    - ora
+    - popper.js
+    - portfinder
+    - postcss-import
+    - postcss-loader
+    - postcss-url
+    - procyon-compilertools
+    - procyon-core
+    - procyon-expressions
+    - procyon-reflection
+    - rasp
+    - rasp-boot
+    - rasp-engine
+    - rimraf
+    - semver
+    - shelljs
+    - snakeyaml
+    - uglifyjs-webpack-plugin
+    - url-loader
+    - v8
+    - vue
+    - vue-c3
+    - vue-clipboard2
+    - vue-loader
+    - vue-loading-template
+    - vue-router
+    - vue-style-loader
+    - vue-template-compiler
+    - vuex
+    - webpack
+    - webpack-bundle-analyzer
+    - webpack-dev-server
+    - webpack-merge
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloud/src/rasp-cloud/main.go,
+    rasp-vue/src/mixins/index.js, rasp-vue/src/router/index.js, rasp-vue/src/store/index.js'
+  setup_and_usage:
+  - 'Quick Start: See detailed installation instructions here'
+  - 'Quick Start: We also provide a few test cases that are corresponding to OWASP TOP 10 attacks, download here'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/openrasp/blob/master/README.md
+  path: README.md
+  blob_sha: 890ceb82921d86a68b8f09af28658d1608eeb79c
+  retrieved: true
+- type: manifest
+  path: rasp-vue/package.json
+  blob_sha: bb0596e3020862ba9b43cda877d36adf495c295c
+  retrieved: true
+- type: manifest
+  path: agent/java/pom.xml
+  blob_sha: 77a468e355c153d13896e47a89003a3cb55ae302
+  retrieved: true
+- type: manifest
+  path: docker/tomcat/Dockerfile
+  blob_sha: cfd82dad4dcb43d49ea398fb3f5b84e76c6eaedf
+  retrieved: true
+- type: manifest
+  path: rasp-install/java/pom.xml
+  blob_sha: 520532fc60718d0347258c3c076e07b9a1a39e73
+  retrieved: true
+- type: manifest
+  path: agent/java/boot/pom.xml
+  blob_sha: fcb4c5921ec91acf32952dfb675d202dd99149a7
+  retrieved: true
+- type: manifest
+  path: agent/java/engine/pom.xml
+  blob_sha: d228a3414dfd53b3114dcec26ce0c8d73507b940
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1691225
+    Java: 1097386
+    Go: 560594
+    PHP: 532449
+    CSS: 367162
+    HTML: 349738
+    Vue: 272778
+    JavaScript: 249329
+    C: 86597
+    Shell: 49301
+    M4: 32634
+    GDB: 26948
+    Smarty: 6306
+    Batchfile: 6178
+    Dockerfile: 636
+- type: Git tree
+  status: captured
+  sha: 9679c6bee71208ac431ce293275e73a649b96390
+  truncated: false
+- type: source_file
+  path: cloud/src/rasp-cloud/main.go
+  blob_sha: 0202106568ce1a4bdf08dd1b61e87d293cc9a25c
+  retrieved: true
+- type: source_file
+  path: rasp-vue/src/mixins/index.js
+  blob_sha: 80c57a8e35b7bdc05a41567ac31ca5e47103b71c
+  retrieved: true
+- type: source_file
+  path: rasp-vue/src/router/index.js
+  blob_sha: 139c3e54a832d36579f6a424e2186309a4534d47
+  retrieved: true
+- type: source_file
+  path: rasp-vue/src/store/index.js
+  blob_sha: 4f2ba912e3ce26dd2c54302887d6699058dfe5a4
+  retrieved: true

@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:29:34+00:00'
+evidence_fingerprint: c76af828092b95e8e5809a5c9637a76e6653b602908fccabf7ec1e7d24c00c2c
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/nccl-feedstock
+  repository_id: 619937890
+  url: https://github.com/rapidsai/nccl-feedstock
+  description: A conda-smithy repository for nccl.
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2023-02-06T11:59:19Z'
+  stars: 0
+  readme_url: https://github.com/rapidsai/nccl-feedstock/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d5283de45a65d96700ff230d2f6fbf2966f5030d
+  manifest_paths: []
+  source_files_inspected:
+  - .scripts/build_steps.sh
+  - .scripts/logging_utils.sh
+  - .scripts/run_docker_build.sh
+  - build-locally.py
+  repository_tree:
+    status: captured
+    sha: 825d8b927f107042c4a7bbdc7f52e47b6e55fc73
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: About nccl ==========
+  why_used: A conda-smithy repository for nccl.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .scripts/build_steps.sh,
+    .scripts/logging_utils.sh, .scripts/run_docker_build.sh, build-locally.py'
+  setup_and_usage: []
+  limitations:
+  - 'Search all versions available on your platform:: mamba repoquery search nccl --channel conda-forge'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/nccl-feedstock/blob/main/README.md
+  path: README.md
+  blob_sha: d5283de45a65d96700ff230d2f6fbf2966f5030d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 732
+- type: Git tree
+  status: captured
+  sha: 825d8b927f107042c4a7bbdc7f52e47b6e55fc73
+  truncated: false
+- type: source_file
+  path: .scripts/build_steps.sh
+  blob_sha: 595f8b5ef1f1ec7d702886d98118a78536e49c2a
+  retrieved: true
+- type: source_file
+  path: .scripts/logging_utils.sh
+  blob_sha: 57bc95c2421b4508cf8ec99e9b31ed7994a1990c
+  retrieved: true
+- type: source_file
+  path: .scripts/run_docker_build.sh
+  blob_sha: 923623983b6c11c20548d2d95f3000a788fea8bb
+  retrieved: true
+- type: source_file
+  path: build-locally.py
+  blob_sha: 3f4b7a794fcfde4c25659b0e8ea18ade4077cc12
+  retrieved: true

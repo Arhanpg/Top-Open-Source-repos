@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:30:31+00:00
+- Generated: 2026-12-05T02:16:13+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: boto3, langchain, langchain-aws, langgraph, streamlit
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt
 - Sampled source files: main.py
 - Git tree state: captured
-- Evidence fingerprint: ddaca15188812e81d25948cfc6cd92a827a7c58cc515f549e1e02fbb7710865c
+- Evidence fingerprint: dfe4641df7762c5807c71d0aedfb037c3a5872d8a224b09edadd56764e40cf5b
 
 ## Unverified / unknown
 

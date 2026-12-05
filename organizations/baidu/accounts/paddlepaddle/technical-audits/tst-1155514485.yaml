@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:28:46+00:00'
+evidence_fingerprint: ec2add875b58a35836751aa43d72300f8d86a2a17ab9f61159fecb133a7177ff
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/TST
+  repository_id: 1155514485
+  url: https://github.com/PaddlePaddle/TST
+  description: Temporal-Space-Tensor
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-13T05:15:01Z'
+  stars: 1
+  readme_url: https://github.com/PaddlePaddle/TST/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: cff9c018934971fdb6fdc8adf0ee00b37608f334
+  manifest_paths: []
+  source_files_inspected:
+  - tst/__init__.py
+  - tst/alloc.py
+  - tst/config.py
+  - tst/eager/alloc_impl.py
+  repository_tree:
+    status: captured
+    sha: f0d7574cfefb9b24149c9f0acff0135a52787b54
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Temporal-Space-Tensor
+  why_used: Temporal-Space-Tensor
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tst/__init__.py, tst/alloc.py,
+    tst/config.py, tst/eager/alloc_impl.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/TST/blob/develop/README.md
+  path: README.md
+  blob_sha: cff9c018934971fdb6fdc8adf0ee00b37608f334
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 127062
+- type: Git tree
+  status: captured
+  sha: f0d7574cfefb9b24149c9f0acff0135a52787b54
+  truncated: false
+- type: source_file
+  path: tst/__init__.py
+  blob_sha: 2da1a3fa8154668e05941ed74c55e724f4d71714
+  retrieved: true
+- type: source_file
+  path: tst/alloc.py
+  blob_sha: cb197a5ebd5b96bc7c762014ec8d7019b77bbaff
+  retrieved: true
+- type: source_file
+  path: tst/config.py
+  blob_sha: 59bdb01b9cb0aaeaedd4bc556bc20dd37ff4c9db
+  retrieved: true
+- type: source_file
+  path: tst/eager/alloc_impl.py
+  blob_sha: 1c5b27e12605537716345637017cdabf7bd8b240
+  retrieved: true

@@ -1,0 +1,171 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:13:58+00:00'
+evidence_fingerprint: 3d817331c29682d74654d23228e02d1570113ab3d25d0b10cb435963fbfc2d54
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/LogSage
+  repository_id: 1095945157
+  url: https://github.com/NVIDIA/LogSage
+  description: LogSage is an LLM-based system that analyzes AI training logs to extract errors, find root causes,
+    and suggest recovery actions, reducing downtime and manual intervention in large GPU clusters.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-14T13:58:50Z'
+  stars: 6
+  readme_url: https://github.com/NVIDIA/LogSage/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 98359336de74765a29ff56d68f75cd8b718d2952
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - requirements.txt
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - logsage/auto_resume_policy/main.py
+  - logsage/__init__.py
+  - logsage/auto_resume_policy/attribution_classes.py
+  - logsage/auto_resume_policy/config.py
+  repository_tree:
+    status: captured
+    sha: 0837c055c9c27f42a31f450a4bb6d6cade7a957d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'LogSage is an LLM-powered toolkit that analyzes AI training job logs, attributes root causes, and recommends
+    an auto-resume policy to reduce wasted GPU time. It provides:'
+  why_used: LogSage is an LLM-based system that analyzes AI training logs to extract errors, find root causes, and
+    suggest recovery actions, reducing downtime and manual intervention in large GPU clusters.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - annotated-types
+    - anyio
+    - attrs
+    - cachetools
+    - certifi
+    - charset-normalizer
+    - click
+    - colorama
+    - drain3
+    - fastapi
+    - filetype
+    - frozenlist
+    - greenlet
+    - h11
+    - httpcore
+    - httpx
+    - idna
+    - jsonpatch
+    - jsonpickle
+    - jsonpointer
+    - langchain
+    - langchain-core
+    - langchain-nvidia-ai-endpoints
+    - langchain-text-splitters
+    - langsmith
+    - multidict
+    - nh3
+    - numpy
+    - orjson
+    - packaging
+    - pandas
+    - propcache
+    - pydantic
+    - pydantic-core
+    - pydantic-settings
+    - python-dateutil
+    - python-dotenv
+    - pytz
+    - pyyaml
+    - requests
+    - requests-toolbelt
+    - six
+    - sniffio
+    - sqlalchemy
+    - starlette
+    - tenacity
+    - typing-extensions
+    - typing-inspection
+    - tzdata
+    - urllib3
+    - uvicorn
+    - yarl
+    - zstandard
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: logsage/auto_resume_policy/main.py,
+    logsage/__init__.py, logsage/auto_resume_policy/attribution_classes.py, logsage/auto_resume_policy/config.py'
+  setup_and_usage:
+  - 'Quickstart: - Poetry (recommended) or pip'
+  - 'Quickstart: Setup (using Poetry):'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/LogSage/blob/main/README.md
+  path: README.md
+  blob_sha: 98359336de74765a29ff56d68f75cd8b718d2952
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 4ba4369341b7ed1dbeedce3b996d277a49f78402
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8b654e09f58a32b326ecb9fe5d9ecc93b123709d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6c81bd98cd3394d5f7dc8b97503021195acc5403
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: be954e7dac666dfb11244ffb39cb4073fdbfcf25
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 326347
+    Makefile: 8730
+    Dockerfile: 99
+- type: Git tree
+  status: captured
+  sha: 0837c055c9c27f42a31f450a4bb6d6cade7a957d
+  truncated: false
+- type: source_file
+  path: logsage/auto_resume_policy/main.py
+  blob_sha: 5b80269f7dc698c62c876b121ac147126c570f57
+  retrieved: true
+- type: source_file
+  path: logsage/__init__.py
+  blob_sha: c584a61aec8577b2872e8f4224746c51392e3b93
+  retrieved: true
+- type: source_file
+  path: logsage/auto_resume_policy/attribution_classes.py
+  blob_sha: 003a4e2d6895741d1520203603883f7938ef4f00
+  retrieved: true
+- type: source_file
+  path: logsage/auto_resume_policy/config.py
+  blob_sha: 497dc9926e6b968e84dcb232a974756760c4e819
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-04T13:05:54+00:00
+Updated: 2026-12-05T02:30:01+00:00
 
 ## Status counts
 
-- evidence_only: 76
+- evidence_only: 83
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -94,4 +94,11 @@ Updated: 2026-12-04T13:05:54+00:00
 | strawnet-262209460 | evidence_only | [strawnet-262209460.md](strawnet-262209460.md) | [strawnet-262209460.yaml](strawnet-262209460.yaml) |
 | tensornetwork-183506381 | evidence_only | [tensornetwork-183506381.md](tensornetwork-183506381.md) | [tensornetwork-183506381.yaml](tensornetwork-183506381.yaml) |
 | testparameterinjector-339537434 | evidence_only | [testparameterinjector-339537434.md](testparameterinjector-339537434.md) | [testparameterinjector-339537434.yaml](testparameterinjector-339537434.yaml) |
+| touchtime-27779062 | evidence_only | [touchtime-27779062.md](touchtime-27779062.md) | [touchtime-27779062.yaml](touchtime-27779062.yaml) |
 | tpm-339553482 | evidence_only | [tpm-339553482.md](tpm-339553482.md) | [tpm-339553482.yaml](tpm-339553482.yaml) |
+| trustscore-147228805 | evidence_only | [trustscore-147228805.md](trustscore-147228805.md) | [trustscore-147228805.yaml](trustscore-147228805.yaml) |
+| uiforetw-33694418 | evidence_only | [uiforetw-33694418.md](uiforetw-33694418.md) | [uiforetw-33694418.yaml](uiforetw-33694418.yaml) |
+| voltair-21591766 | evidence_only | [voltair-21591766.md](voltair-21591766.md) | [voltair-21591766.yaml](voltair-21591766.yaml) |
+| vrd-105286778 | evidence_only | [vrd-105286778.md](vrd-105286778.md) | [vrd-105286778.yaml](vrd-105286778.yaml) |
+| vulkan-errata-672945977 | evidence_only | [vulkan-errata-672945977.md](vulkan-errata-672945977.md) | [vulkan-errata-672945977.yaml](vulkan-errata-672945977.yaml) |
+| webfundamentals-19249835 | evidence_only | [webfundamentals-19249835.md](webfundamentals-19249835.md) | [webfundamentals-19249835.yaml](webfundamentals-19249835.yaml) |

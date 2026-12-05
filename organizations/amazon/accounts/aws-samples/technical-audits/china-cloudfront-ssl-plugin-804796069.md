@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:09:28+00:00
+- Generated: 2026-12-05T02:04:39+00:00
 
 ## Project purpose
 
@@ -29,7 +29,7 @@
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, TypeScript, Shell, JavaScript, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @types/jest, @types/node, aws-cdk, aws-cdk-lib, aws-sdk, boto3, certbot, certbot-dns-route53, constructs, express, jest, serverless-http, swagger-ui-express, ts-jest, ts-node, typescript
 - Build/package tools: Docker build configuration, npm-compatible manifest, pip requirements file
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: cdk/package.json, lambda/api-explorer/Dockerfile, lambda/api-explorer/package.json, lambda/CertBot/certbot/Dockerfile, lambda/CertBot/certbot/requirements.txt, lambda/ManageCert/DeleteCert/Dockerfile
 - Sampled source files: lambda/api-explorer/app.js, lambda/CertBot/certbot/app.py, lambda/ManageCert/DeleteCert/app.py, lambda/ManageCert/ListCert/app.py
 - Git tree state: captured
-- Evidence fingerprint: df6af540d800db7ef14ac2736303959e519a90e699730c49b9d48e26ddc9adf7
+- Evidence fingerprint: f3456c948839d605a609fec4fb5c747eb7d76c37470401d305e3e329dbb07c0a
 
 ## Unverified / unknown
 

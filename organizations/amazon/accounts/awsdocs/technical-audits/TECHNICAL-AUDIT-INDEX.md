@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-04T13:05:47+00:00
+Updated: 2026-12-05T02:30:00+00:00
 
 ## Status counts
 
-- evidence_only: 83
+- evidence_only: 90
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -92,6 +92,13 @@ Updated: 2026-12-04T13:05:47+00:00
 | amazon-personalize-developer-guide-217159642 | evidence_only | [amazon-personalize-developer-guide-217159642.md](amazon-personalize-developer-guide-217159642.md) | [amazon-personalize-developer-guide-217159642.yaml](amazon-personalize-developer-guide-217159642.yaml) |
 | amazon-pinpoint-developer-guide-115225149 | evidence_only | [amazon-pinpoint-developer-guide-115225149.md](amazon-pinpoint-developer-guide-115225149.md) | [amazon-pinpoint-developer-guide-115225149.yaml](amazon-pinpoint-developer-guide-115225149.yaml) |
 | amazon-pinpoint-user-guide-115159247 | evidence_only | [amazon-pinpoint-user-guide-115159247.md](amazon-pinpoint-user-guide-115159247.md) | [amazon-pinpoint-user-guide-115159247.yaml](amazon-pinpoint-user-guide-115159247.yaml) |
+| amazon-polly-developer-guide-115057387 | evidence_only | [amazon-polly-developer-guide-115057387.md](amazon-polly-developer-guide-115057387.md) | [amazon-polly-developer-guide-115057387.yaml](amazon-polly-developer-guide-115057387.yaml) |
+| amazon-rds-on-vmware-user-guide-216933538 | evidence_only | [amazon-rds-on-vmware-user-guide-216933538.md](amazon-rds-on-vmware-user-guide-216933538.md) | [amazon-rds-on-vmware-user-guide-216933538.yaml](amazon-rds-on-vmware-user-guide-216933538.yaml) |
+| amazon-rds-user-guide-114793151 | evidence_only | [amazon-rds-user-guide-114793151.md](amazon-rds-user-guide-114793151.md) | [amazon-rds-user-guide-114793151.yaml](amazon-rds-user-guide-114793151.yaml) |
+| amazon-redshift-developer-guide-115982595 | evidence_only | [amazon-redshift-developer-guide-115982595.md](amazon-redshift-developer-guide-115982595.md) | [amazon-redshift-developer-guide-115982595.yaml](amazon-redshift-developer-guide-115982595.yaml) |
+| amazon-redshift-getting-started-guide-117173318 | evidence_only | [amazon-redshift-getting-started-guide-117173318.md](amazon-redshift-getting-started-guide-117173318.md) | [amazon-redshift-getting-started-guide-117173318.yaml](amazon-redshift-getting-started-guide-117173318.yaml) |
+| amazon-redshift-management-guide-117173209 | evidence_only | [amazon-redshift-management-guide-117173209.md](amazon-redshift-management-guide-117173209.md) | [amazon-redshift-management-guide-117173209.yaml](amazon-redshift-management-guide-117173209.yaml) |
+| amazon-rekognition-custom-labels-developer-guide-236628236 | evidence_only | [amazon-rekognition-custom-labels-developer-guide-236628236.md](amazon-rekognition-custom-labels-developer-guide-236628236.md) | [amazon-rekognition-custom-labels-developer-guide-236628236.yaml](amazon-rekognition-custom-labels-developer-guide-236628236.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

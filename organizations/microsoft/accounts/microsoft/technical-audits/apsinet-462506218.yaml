@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:17:34+00:00'
+evidence_fingerprint: 207ee9e264c16d0e4f7d8efd7ccb728f837948fb95eaede0fed736d6a21350e4
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/APSINet
+  repository_id: 462506218
+  url: https://github.com/microsoft/APSINet
+  description: .Net wrappers for APSI
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-28T19:07:51Z'
+  stars: 4
+  readme_url: https://github.com/microsoft/APSINet/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eeeebde0a5f457524e531dccee696d16c31bb029
+  manifest_paths: []
+  source_files_inspected:
+  - dotnet/APSIClient/APSIClient.cs
+  - dotnet/APSIClient/NativeMethods.cs
+  - dotnet/APSICommon/DisposableObject.cs
+  - dotnet/APSICommon/HRESULT.cs
+  repository_tree:
+    status: captured
+    sha: 61562893a22494705863f4557a8bd41856c9400d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: APSINet is a set of C# wrappers for the APSI library. It contains a wrapper for the Server and the Client
+    parts of APSI. Unlike the original APSI, it does not contain any networking implementation. The library transforms
+    queries and query responses into byte buffers that the user should transmit between Client and Server in the
+    most appropriate manner for their particular use-case.
+  why_used: .Net wrappers for APSI
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - C++
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dotnet/APSIClient/APSIClient.cs,
+    dotnet/APSIClient/NativeMethods.cs, dotnet/APSICommon/DisposableObject.cs, dotnet/APSICommon/HRESULT.cs'
+  setup_and_usage:
+  - 'Getting Started: Currently compiling APSINet is only supported in Windows. You will need Visual Studio 2019
+    or newer to compile APSINet.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/APSINet/blob/main/README.md
+  path: README.md
+  blob_sha: eeeebde0a5f457524e531dccee696d16c31bb029
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 117749
+    C++: 33770
+    C: 4557
+- type: Git tree
+  status: captured
+  sha: 61562893a22494705863f4557a8bd41856c9400d
+  truncated: false
+- type: source_file
+  path: dotnet/APSIClient/APSIClient.cs
+  blob_sha: 20332f38ff41ebb6ec453bddbd9e8471599eb9a2
+  retrieved: true
+- type: source_file
+  path: dotnet/APSIClient/NativeMethods.cs
+  blob_sha: 059d7b1d3dc573f99fccfc0ca86afc5b37a2003e
+  retrieved: true
+- type: source_file
+  path: dotnet/APSICommon/DisposableObject.cs
+  blob_sha: 6cfcc8b45911f4aaa3e4d987887a7d02b50ab2eb
+  retrieved: true
+- type: source_file
+  path: dotnet/APSICommon/HRESULT.cs
+  blob_sha: a71cd4f50bc2112c2707e0a434fa1b603aebddfb
+  retrieved: true

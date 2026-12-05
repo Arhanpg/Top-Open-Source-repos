@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:07:03+00:00'
+evidence_fingerprint: fcc4963a903290a4a691bcf65b1e6e1f2bac670c3b846885438b2f983461ab45
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/django-notifications
+  repository_id: 436976974
+  url: https://github.com/siemens/django-notifications
+  description: GitHub notifications alike app for Django
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2021-12-10T12:50:22Z'
+  stars: 0
+  readme_url: https://github.com/siemens/django-notifications/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: 0f2181f6abe0488fefebef6362434c37fb5f9d5b
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - manage.py
+  - notifications/__init__.py
+  - notifications/admin.py
+  - notifications/apps.py
+  repository_tree:
+    status: captured
+    sha: 78505260c4bc808dcae9d48cfba952bdb379813a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: django-notifications Documentation =======================================
+  why_used: GitHub notifications alike app for Django
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: manage.py, notifications/__init__.py,
+    notifications/admin.py, notifications/apps.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/django-notifications/blob/master/README.rst
+  path: README.rst
+  blob_sha: 0f2181f6abe0488fefebef6362434c37fb5f9d5b
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 9f4e29b94b25dfed41ef1aca013274cb7b131ba4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 71348
+    JavaScript: 2767
+    HTML: 1494
+- type: Git tree
+  status: captured
+  sha: 78505260c4bc808dcae9d48cfba952bdb379813a
+  truncated: false
+- type: source_file
+  path: manage.py
+  blob_sha: be880b5de55e89831a01db62b23435fbaca049a8
+  retrieved: true
+- type: source_file
+  path: notifications/__init__.py
+  blob_sha: 1c5f009089f38ba6fa1a01874034f14441d3e05b
+  retrieved: true
+- type: source_file
+  path: notifications/admin.py
+  blob_sha: 3d9c172cdf45e48d4bba40e2e534e06e3508ba13
+  retrieved: true
+- type: source_file
+  path: notifications/apps.py
+  blob_sha: 2a1a38713d57e92eeebf8ed339e4b2dc4b360a13
+  retrieved: true

@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:10:55+00:00'
+evidence_fingerprint: 05ed955f90d17c5ff5caede57634eb547bcc239b44b8587a2b8f1801fb48620f
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/dockerfiles
+  repository_id: 237923225
+  url: https://github.com/siemens/dockerfiles
+  description: Collection of lightweight and ready-to-use docker images
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2020-02-03T10:48:06Z'
+  stars: 3
+  readme_url: https://github.com/siemens/dockerfiles/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3162ba218b7740c3fd69f66dd5a9e348d06b63e0
+  manifest_paths:
+  - beanstalkd-console/Dockerfile
+  - beanstalkd/Dockerfile
+  - hugin/Dockerfile
+  - jekyll/Dockerfile
+  - latex/Dockerfile
+  - mailcatcher/Dockerfile
+  source_files_inspected:
+  - beanstalkd-console/config.php
+  - beanstalkd-console/install.sh
+  - beanstalkd/install.sh
+  - hugin/install.sh
+  repository_tree:
+    status: captured
+    sha: b6dc710640b641d4d6c26487dbae06fe1021ccaa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: dockerfiles [](https://travis-ci.org/schickling/dockerfiles) ===========
+  why_used: Collection of lightweight and ready-to-use docker images
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    - PHP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: beanstalkd-console/config.php,
+    beanstalkd-console/install.sh, beanstalkd/install.sh, hugin/install.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/dockerfiles/blob/master/README.md
+  path: README.md
+  blob_sha: 3162ba218b7740c3fd69f66dd5a9e348d06b63e0
+  retrieved: true
+- type: manifest
+  path: beanstalkd-console/Dockerfile
+  blob_sha: 92c62575cfd8e1c74e977c18561b98b5efa6a7b7
+  retrieved: true
+- type: manifest
+  path: beanstalkd/Dockerfile
+  blob_sha: b58a7ff075b576444a68ddc9f5ce9b11bceab4e4
+  retrieved: true
+- type: manifest
+  path: hugin/Dockerfile
+  blob_sha: 6b4c6b1959aaa8489ceb0c22ad74c655d7b6d317
+  retrieved: true
+- type: manifest
+  path: jekyll/Dockerfile
+  blob_sha: 530d3956f11528962702901268dde63030fd45d9
+  retrieved: true
+- type: manifest
+  path: latex/Dockerfile
+  blob_sha: 09379a60f589c0a7f817668cd64c139075f0ac2f
+  retrieved: true
+- type: manifest
+  path: mailcatcher/Dockerfile
+  blob_sha: 14ba1c8c97b7f84020dad8cd838156f37006c26b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 14159
+    Dockerfile: 9696
+    PHP: 675
+- type: Git tree
+  status: captured
+  sha: b6dc710640b641d4d6c26487dbae06fe1021ccaa
+  truncated: false
+- type: source_file
+  path: beanstalkd-console/config.php
+  blob_sha: 10ceed4cd5f6febf6d06dbe0c203386e70cd2cbe
+  retrieved: true
+- type: source_file
+  path: beanstalkd-console/install.sh
+  blob_sha: bf962064a730e53400ff75062dc10e4e3104eee3
+  retrieved: true
+- type: source_file
+  path: beanstalkd/install.sh
+  blob_sha: 211e8bbd31734a48e5be038acc7715454268f9cd
+  retrieved: true
+- type: source_file
+  path: hugin/install.sh
+  blob_sha: aa47837b6582d10e477add856b0a8304c2b71f65
+  retrieved: true

@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:20:38+00:00'
+evidence_fingerprint: 31c7928a4b837f11fd6cba25ae8cc4e98062c287a9f413aca61d97b9fad23d68
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/pkl-swift
+  repository_id: 745600901
+  url: https://github.com/apple/pkl-swift
+  description: Pkl bindings for the Swift programming language
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T22:14:51Z'
+  stars: 202
+  readme_url: https://github.com/apple/pkl-swift/blob/main/README.adoc
+  readme_path: README.adoc
+  readme_sha: 2b0614acdc745c33888cc3b911fb9ce0aa1d6d62
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - codegen/snippet-tests/output/Classes.pkl.swift
+  - codegen/snippet-tests/output/com_example_ExtendedSimple.pkl.swift
+  - codegen/snippet-tests/output/com_example_Simple.pkl.swift
+  - codegen/snippet-tests/output/EmptyOpenModule.pkl.swift
+  repository_tree:
+    status: captured
+    sha: 9ef0c13bce5350ac5e3bf7e06023d19ae8a18271
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: = pkl-swift
+  why_used: Pkl bindings for the Swift programming language
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Pkl
+    - C++
+    - C
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: codegen/snippet-tests/output/Classes.pkl.swift,
+    codegen/snippet-tests/output/com_example_ExtendedSimple.pkl.swift, codegen/snippet-tests/output/com_example_Simple.pkl.swift,
+    codegen/snippet-tests/output/EmptyOpenModule.pkl.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/pkl-swift/blob/main/README.adoc
+  path: README.adoc
+  blob_sha: 2b0614acdc745c33888cc3b911fb9ce0aa1d6d62
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: a9dffeed72d07840f9fe856a5f1981f4868ed796
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 532186
+    Pkl: 117033
+    C++: 12468
+    C: 3606
+    Shell: 2858
+    Makefile: 2248
+- type: Git tree
+  status: captured
+  sha: 9ef0c13bce5350ac5e3bf7e06023d19ae8a18271
+  truncated: false
+- type: source_file
+  path: codegen/snippet-tests/output/Classes.pkl.swift
+  blob_sha: 05dd50b5bd11ab403acebc3a6532bfb7b38e3ec8
+  retrieved: true
+- type: source_file
+  path: codegen/snippet-tests/output/com_example_ExtendedSimple.pkl.swift
+  blob_sha: a600317b1055516e10669d356db1c53426cf1803
+  retrieved: true
+- type: source_file
+  path: codegen/snippet-tests/output/com_example_Simple.pkl.swift
+  blob_sha: 16a587d91979b7548ffc215c336196d7f61332ee
+  retrieved: true
+- type: source_file
+  path: codegen/snippet-tests/output/EmptyOpenModule.pkl.swift
+  blob_sha: 3c58dde6cd92ce967fc629887562e9e3633c0f8c
+  retrieved: true

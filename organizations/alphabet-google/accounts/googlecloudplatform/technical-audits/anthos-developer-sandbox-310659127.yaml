@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:26:46+00:00'
+evidence_fingerprint: c741c5721ae49814e8402032cdf1d780cdfa7a8e0114347c97e38ff897ef4f40
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/anthos-developer-sandbox
+  repository_id: 310659127
+  url: https://github.com/GoogleCloudPlatform/anthos-developer-sandbox
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-19T21:17:00Z'
+  stars: 25
+  readme_url: https://github.com/GoogleCloudPlatform/anthos-developer-sandbox/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a7df14e9c22d5e03fdccd9b18ce75aa4299e4e53
+  manifest_paths:
+  - src/Dockerfile
+  - src/requirements.txt
+  source_files_inspected:
+  - src/main.py
+  repository_tree:
+    status: captured
+    sha: 645e7b37edcdffee1c7187389d7e124357b9cbbf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This tutorial allows you to get your feet wet with Anthos development practices like continuous/iterative
+    development, local builds and local deployments.
+  why_used: This tutorial allows you to get your feet wet with Anthos development practices like continuous/iterative
+    development, local builds and local deployments.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    - Procfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - gunicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/anthos-developer-sandbox/blob/master/README.md
+  path: README.md
+  blob_sha: a7df14e9c22d5e03fdccd9b18ce75aa4299e4e53
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: 02a4757e7d3b8a458f522b36656f2ef374ae8864
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: 2bd376c8c33991f9ed758cf17065ba5752bc8d2c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2203
+    Dockerfile: 1016
+    Procfile: 56
+- type: Git tree
+  status: captured
+  sha: 645e7b37edcdffee1c7187389d7e124357b9cbbf
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: 123af017313d34e55e4cc5d552c0d56604f63b43
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — aws-cloudformation
 
-Updated: 2026-12-04T13:05:46+00:00
+Updated: 2026-12-05T02:30:01+00:00
 
 ## Status counts
 
-- evidence_only: 88
+- evidence_only: 95
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -99,4 +99,11 @@ Updated: 2026-12-04T13:05:46+00:00
 | aws-cloudformation-resource-providers-ram-193952622 | evidence_only | [aws-cloudformation-resource-providers-ram-193952622.md](aws-cloudformation-resource-providers-ram-193952622.md) | [aws-cloudformation-resource-providers-ram-193952622.yaml](aws-cloudformation-resource-providers-ram-193952622.yaml) |
 | aws-cloudformation-resource-providers-rds-193952642 | evidence_only | [aws-cloudformation-resource-providers-rds-193952642.md](aws-cloudformation-resource-providers-rds-193952642.md) | [aws-cloudformation-resource-providers-rds-193952642.yaml](aws-cloudformation-resource-providers-rds-193952642.yaml) |
 | aws-cloudformation-resource-providers-rds-proxy-238813443 | evidence_only | [aws-cloudformation-resource-providers-rds-proxy-238813443.md](aws-cloudformation-resource-providers-rds-proxy-238813443.md) | [aws-cloudformation-resource-providers-rds-proxy-238813443.yaml](aws-cloudformation-resource-providers-rds-proxy-238813443.yaml) |
+| aws-cloudformation-resource-providers-redshift-193952674 | evidence_only | [aws-cloudformation-resource-providers-redshift-193952674.md](aws-cloudformation-resource-providers-redshift-193952674.md) | [aws-cloudformation-resource-providers-redshift-193952674.yaml](aws-cloudformation-resource-providers-redshift-193952674.yaml) |
+| aws-cloudformation-resource-providers-redshift-serverless-454176409 | evidence_only | [aws-cloudformation-resource-providers-redshift-serverless-454176409.md](aws-cloudformation-resource-providers-redshift-serverless-454176409.md) | [aws-cloudformation-resource-providers-redshift-serverless-454176409.yaml](aws-cloudformation-resource-providers-redshift-serverless-454176409.yaml) |
+| aws-cloudformation-resource-providers-rekognition-404829651 | evidence_only | [aws-cloudformation-resource-providers-rekognition-404829651.md](aws-cloudformation-resource-providers-rekognition-404829651.md) | [aws-cloudformation-resource-providers-rekognition-404829651.yaml](aws-cloudformation-resource-providers-rekognition-404829651.yaml) |
+| aws-cloudformation-resource-providers-resiliencehub-421208476 | evidence_only | [aws-cloudformation-resource-providers-resiliencehub-421208476.md](aws-cloudformation-resource-providers-resiliencehub-421208476.md) | [aws-cloudformation-resource-providers-resiliencehub-421208476.yaml](aws-cloudformation-resource-providers-resiliencehub-421208476.yaml) |
+| aws-cloudformation-resource-providers-resource-explorer-507096105 | evidence_only | [aws-cloudformation-resource-providers-resource-explorer-507096105.md](aws-cloudformation-resource-providers-resource-explorer-507096105.md) | [aws-cloudformation-resource-providers-resource-explorer-507096105.yaml](aws-cloudformation-resource-providers-resource-explorer-507096105.yaml) |
+| aws-cloudformation-resource-providers-rolesanywhere-456720268 | evidence_only | [aws-cloudformation-resource-providers-rolesanywhere-456720268.md](aws-cloudformation-resource-providers-rolesanywhere-456720268.md) | [aws-cloudformation-resource-providers-rolesanywhere-456720268.yaml](aws-cloudformation-resource-providers-rolesanywhere-456720268.yaml) |
+| aws-cloudformation-resource-providers-route53-recovery-control-289393964 | evidence_only | [aws-cloudformation-resource-providers-route53-recovery-control-289393964.md](aws-cloudformation-resource-providers-route53-recovery-control-289393964.md) | [aws-cloudformation-resource-providers-route53-recovery-control-289393964.yaml](aws-cloudformation-resource-providers-route53-recovery-control-289393964.yaml) |
 | github-171341618 | insufficient_evidence | [github-171341618.md](github-171341618.md) | [github-171341618.yaml](github-171341618.yaml) |

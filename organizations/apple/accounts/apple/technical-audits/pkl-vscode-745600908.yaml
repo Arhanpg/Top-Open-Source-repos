@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:28:22+00:00'
+evidence_fingerprint: 389e91867ef8c01ad4b588de9dbe62710a75183b2a380af02c0c129902117874
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/pkl-vscode
+  repository_id: 745600908
+  url: https://github.com/apple/pkl-vscode
+  description: Pkl language support for VS Code
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T22:57:29Z'
+  stars: 156
+  readme_url: https://github.com/apple/pkl-vscode/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2ab6e58d6ad5e128bc73756dcd405b9362f4a134
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/ts/clients/logger.ts
+  - src/ts/clients/maven.ts
+  - src/ts/config.ts
+  - src/ts/consts.ts
+  repository_tree:
+    status: captured
+    sha: 52d82de5648ed19f5eabcce79551781a3755e871
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Pkl language support for Visual Studio Code.
+  why_used: Pkl language support for VS Code
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Tree-sitter Query
+    - Pkl
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@apple/tree-sitter-pkl'
+    - '@types/node'
+    - '@types/vscode'
+    - '@vscode/test-electron'
+    - '@vscode/vsce'
+    - prettier
+    - shx
+    - tree-sitter
+    - tree-sitter-cli
+    - tslint
+    - tsx
+    - typescript
+    - vscode-languageclient
+    - web-tree-sitter
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ts/clients/logger.ts,
+    src/ts/clients/maven.ts, src/ts/config.ts, src/ts/consts.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/pkl-vscode/blob/main/README.md
+  path: README.md
+  blob_sha: 2ab6e58d6ad5e128bc73756dcd405b9362f4a134
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 9147b46717fe722b4f19343c208be697b76e0132
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 82393
+    Tree-sitter Query: 4106
+    Pkl: 1808
+    Shell: 761
+- type: Git tree
+  status: captured
+  sha: 52d82de5648ed19f5eabcce79551781a3755e871
+  truncated: false
+- type: source_file
+  path: src/ts/clients/logger.ts
+  blob_sha: 5145570f4661118429c77d4729076ffde21303ad
+  retrieved: true
+- type: source_file
+  path: src/ts/clients/maven.ts
+  blob_sha: 25d2a29b43c300e6e2c7b578c56b115b2a7a15dc
+  retrieved: true
+- type: source_file
+  path: src/ts/config.ts
+  blob_sha: 2f91477ed62d52283c452530cfd243fd2e9a6105
+  retrieved: true
+- type: source_file
+  path: src/ts/consts.ts
+  blob_sha: 5dec1d856473fba083b9b7b349b22d78be46cd7d
+  retrieved: true

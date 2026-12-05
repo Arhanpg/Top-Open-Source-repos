@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:06:38+00:00'
+evidence_fingerprint: ed669d89a2181b909477e52680a1126ce0cb86244c842267452a9ab9dd201684
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cloud-identity-authorizations-golang-library
+  repository_id: 960370516
+  url: https://github.com/SAP/cloud-identity-authorizations-golang-library
+  description: This library enables applications running on SAP BTP written in GoLang to make use of the SAP Cloud
+    Identity Authorization Management Service. It can be used together with the  [GoLang Library for Identity Authentication](https://github.com/SAP/cloud-security-client-go)
+    for user authentication.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T12:54:26Z'
+  stars: 4
+  readme_url: https://github.com/SAP/cloud-identity-authorizations-golang-library/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9673723a0679bcc224616789a245c56e6709b40e
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - pkg/ams/api_test.go
+  - pkg/ams/authorizationmanager.go
+  - pkg/ams/authorizationmanager_concurrency_test.go
+  - pkg/ams/authorizations.go
+  repository_tree:
+    status: captured
+    sha: 8369c7c9db0830031f9c5a8a2dc9fcec8e1e7be7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library enables applications running on SAP BTP written in GoLang to make use of the SAP Cloud Identity
+    Authorization Management Service. It can be used together with the GoLang Library for Identity Authentication
+    for user authentication.
+  why_used: This library enables applications running on SAP BTP written in GoLang to make use of the SAP Cloud
+    Identity Authorization Management Service. It can be used together with the  [GoLang Library for Identity Authentication](https://github.com/SAP/cloud-security-client-go)
+    for user authentication.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Clean
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pkg/ams/api_test.go,
+    pkg/ams/authorizationmanager.go, pkg/ams/authorizationmanager_concurrency_test.go, pkg/ams/authorizations.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cloud-identity-authorizations-golang-library/blob/main/README.md
+  path: README.md
+  blob_sha: 9673723a0679bcc224616789a245c56e6709b40e
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 668a0824316b942bc85fade6d209e4191370673e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 257929
+    Clean: 132268
+- type: Git tree
+  status: captured
+  sha: 8369c7c9db0830031f9c5a8a2dc9fcec8e1e7be7
+  truncated: false
+- type: source_file
+  path: pkg/ams/api_test.go
+  blob_sha: e7ea0127a5d6800bcdaefc68dcda972eee97fc5c
+  retrieved: true
+- type: source_file
+  path: pkg/ams/authorizationmanager.go
+  blob_sha: f7833cbb030e317f0af8728d34f88b2906997725
+  retrieved: true
+- type: source_file
+  path: pkg/ams/authorizationmanager_concurrency_test.go
+  blob_sha: 819726770b53f9906d853a8f290b5d9a2e2bce51
+  retrieved: true
+- type: source_file
+  path: pkg/ams/authorizations.go
+  blob_sha: 7fee9b02f327bfda8356468157de8a1bed1aa276
+  retrieved: true

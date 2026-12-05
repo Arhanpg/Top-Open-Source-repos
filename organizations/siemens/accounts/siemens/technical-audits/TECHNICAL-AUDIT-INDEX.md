@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-04T13:05:47+00:00
+Updated: 2026-12-05T02:30:03+00:00
 
 ## Status counts
 
-- evidence_only: 64
+- evidence_only: 70
 - manual_reviewed: 2
 
 ## Repository dossiers
@@ -59,6 +59,12 @@ Updated: 2026-12-04T13:05:47+00:00
 | django-mantis-iodef-importer-14894684 | evidence_only | [django-mantis-iodef-importer-14894684.md](django-mantis-iodef-importer-14894684.md) | [django-mantis-iodef-importer-14894684.yaml](django-mantis-iodef-importer-14894684.yaml) |
 | django-mantis-openioc-importer-14419361 | evidence_only | [django-mantis-openioc-importer-14419361.md](django-mantis-openioc-importer-14419361.md) | [django-mantis-openioc-importer-14419361.yaml](django-mantis-openioc-importer-14419361.yaml) |
 | django-mantis-stix-importer-14419378 | evidence_only | [django-mantis-stix-importer-14419378.md](django-mantis-stix-importer-14419378.md) | [django-mantis-stix-importer-14419378.yaml](django-mantis-stix-importer-14419378.yaml) |
+| django-notifications-436976974 | evidence_only | [django-notifications-436976974.md](django-notifications-436976974.md) | [django-notifications-436976974.yaml](django-notifications-436976974.yaml) |
+| dockerfiles-237923225 | evidence_only | [dockerfiles-237923225.md](dockerfiles-237923225.md) | [dockerfiles-237923225.yaml](dockerfiles-237923225.yaml) |
+| drace-171455011 | evidence_only | [drace-171455011.md](drace-171455011.md) | [drace-171455011.yaml](drace-171455011.yaml) |
+| dtasm-362846589 | evidence_only | [dtasm-362846589.md](dtasm-362846589.md) | [dtasm-362846589.yaml](dtasm-362846589.yaml) |
+| edgeshark-656753586 | evidence_only | [edgeshark-656753586.md](edgeshark-656753586.md) | [edgeshark-656753586.yaml](edgeshark-656753586.yaml) |
+| efibootguard-95456977 | evidence_only | [efibootguard-95456977.md](efibootguard-95456977.md) | [efibootguard-95456977.yaml](efibootguard-95456977.yaml) |
 | github-491935418 | evidence_only | [github-491935418.md](github-491935418.md) | [github-491935418.yaml](github-491935418.yaml) |
 | goscans-333107942 | evidence_only | [goscans-333107942.md](goscans-333107942.md) | [goscans-333107942.yaml](goscans-333107942.yaml) |
 | innersourcepatterns-951149338 | evidence_only | [innersourcepatterns-951149338.md](innersourcepatterns-951149338.md) | [innersourcepatterns-951149338.yaml](innersourcepatterns-951149338.yaml) |

@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:11:26+00:00'
+evidence_fingerprint: 578abb56e77172ca100d597012f4674f14aaa702d866a58578098eb6c3ec725e
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-mobile-appsync-ios-settings
+  repository_id: 129981607
+  url: https://github.com/amazon-archives/aws-mobile-appsync-ios-settings
+  description: An iOS quickstart app demonstrating user settings sync in the cloud using AWS AppSync to persist
+    user profile settings in DynamoDB.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-04-09T08:58:07Z'
+  stars: 6
+  readme_url: https://github.com/amazon-archives/aws-mobile-appsync-ios-settings/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8ee35ec7ab52c3db532921add6422e7574946998
+  manifest_paths: []
+  source_files_inspected:
+  - UserSettingsSync/API.swift
+  - UserSettingsSync/AppDelegate.swift
+  - UserSettingsSync/Constants.swift
+  - UserSettingsSync/ViewController.swift
+  repository_tree:
+    status: captured
+    sha: eecaa67d66260249753da05ba3095c89eec3888b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An iOS quickstart app demonstrating user settings sync in the cloud using AWS AppSync to persist user
+    profile settings in DynamoDB.
+  why_used: An iOS quickstart app demonstrating user settings sync in the cloud using AWS AppSync to persist user
+    profile settings in DynamoDB.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: UserSettingsSync/API.swift,
+    UserSettingsSync/AppDelegate.swift, UserSettingsSync/Constants.swift, UserSettingsSync/ViewController.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-mobile-appsync-ios-settings/blob/master/README.md
+  path: README.md
+  blob_sha: 8ee35ec7ab52c3db532921add6422e7574946998
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 13396
+    Ruby: 403
+- type: Git tree
+  status: captured
+  sha: eecaa67d66260249753da05ba3095c89eec3888b
+  truncated: false
+- type: source_file
+  path: UserSettingsSync/API.swift
+  blob_sha: 5c5a8dd5dcf27f2eb1f3edde40bfa8950f12e6bb
+  retrieved: true
+- type: source_file
+  path: UserSettingsSync/AppDelegate.swift
+  blob_sha: 1466067268907db62f5345ecf9bd043c4aa6cc54
+  retrieved: true
+- type: source_file
+  path: UserSettingsSync/Constants.swift
+  blob_sha: cf2a1ad2de9884c62ef2c9bff57d8e24b71224ee
+  retrieved: true
+- type: source_file
+  path: UserSettingsSync/ViewController.swift
+  blob_sha: cd9d2ab89d64c47666e2cc33e630597885bbcd35
+  retrieved: true

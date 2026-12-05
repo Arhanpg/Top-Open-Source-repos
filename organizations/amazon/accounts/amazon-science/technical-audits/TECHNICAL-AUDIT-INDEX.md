@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-04T13:05:48+00:00
+Updated: 2026-12-05T02:30:13+00:00
 
 ## Status counts
 
-- evidence_only: 89
+- evidence_only: 96
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -98,6 +98,13 @@ Updated: 2026-12-04T13:05:48+00:00
 | nlpactivetesting-1350058053 | evidence_only | [nlpactivetesting-1350058053.md](nlpactivetesting-1350058053.md) | [nlpactivetesting-1350058053.yaml](nlpactivetesting-1350058053.yaml) |
 | pae-904843912 | evidence_only | [pae-904843912.md](pae-904843912.md) | [pae-904843912.yaml](pae-904843912.yaml) |
 | paraamr-793767614 | evidence_only | [paraamr-793767614.md](paraamr-793767614.md) | [paraamr-793767614.yaml](paraamr-793767614.yaml) |
+| patientagentbench-1296717138 | evidence_only | [patientagentbench-1296717138.md](patientagentbench-1296717138.md) | [patientagentbench-1296717138.yaml](patientagentbench-1296717138.yaml) |
+| personalens-993159995 | evidence_only | [personalens-993159995.md](personalens-993159995.md) | [personalens-993159995.yaml](personalens-993159995.yaml) |
+| personalized-chat-interaction-autocomplete-1127711101 | evidence_only | [personalized-chat-interaction-autocomplete-1127711101.md](personalized-chat-interaction-autocomplete-1127711101.md) | [personalized-chat-interaction-autocomplete-1127711101.yaml](personalized-chat-interaction-autocomplete-1127711101.yaml) |
+| phrasesumm-short-phrase-summarization-692535200 | evidence_only | [phrasesumm-short-phrase-summarization-692535200.md](phrasesumm-short-phrase-summarization-692535200.md) | [phrasesumm-short-phrase-summarization-692535200.yaml](phrasesumm-short-phrase-summarization-692535200.yaml) |
 | piavae-1076567010 | evidence_only | [piavae-1076567010.md](piavae-1076567010.md) | [piavae-1076567010.yaml](piavae-1076567010.yaml) |
 | pixels-904462042 | evidence_only | [pixels-904462042.md](pixels-904462042.md) | [pixels-904462042.yaml](pixels-904462042.yaml) |
+| poly-migrationbench-1092004779 | evidence_only | [poly-migrationbench-1092004779.md](poly-migrationbench-1092004779.md) | [poly-migrationbench-1092004779.yaml](poly-migrationbench-1092004779.yaml) |
+| prefeval-917990175 | evidence_only | [prefeval-917990175.md](prefeval-917990175.md) | [prefeval-917990175.yaml](prefeval-917990175.yaml) |
 | prof-grpo-1237013498 | evidence_only | [prof-grpo-1237013498.md](prof-grpo-1237013498.md) | [prof-grpo-1237013498.yaml](prof-grpo-1237013498.yaml) |
+| proxsparse-1007335520 | evidence_only | [proxsparse-1007335520.md](proxsparse-1007335520.md) | [proxsparse-1007335520.yaml](proxsparse-1007335520.yaml) |

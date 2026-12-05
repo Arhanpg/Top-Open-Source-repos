@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:18:30+00:00'
+evidence_fingerprint: f0d8d48565969fb62cb079f35a3f1c9f56980c1de67230bf47236c2b0eeeb3e4
+repository_metadata:
+  company: Siemens
+  account: industrial-edge
+  full_name: industrial-edge/upload-app-to-iem-with-iectl
+  repository_id: 364840989
+  url: https://github.com/industrial-edge/upload-app-to-iem-with-iectl
+  description: Automate process of uploading apps to IEM using IE Publisher CLI.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-16T09:37:22Z'
+  stars: 4
+  readme_url: https://github.com/industrial-edge/upload-app-to-iem-with-iectl/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c39e29d7b356072246895c90d45ae0e9a9785abd
+  manifest_paths: []
+  source_files_inspected:
+  - src/script.sh
+  - src/script/getAppId.py
+  - src/script/getAppVersion.py
+  - src/script/getDeviceId.py
+  repository_tree:
+    status: captured
+    sha: 79b6e084bec761c3320fefd69b84fb22bf5bac5c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Automate process of uploading apps to IEM using IECTL.
+  why_used: Automate process of uploading apps to IEM using IE Publisher CLI.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/script.sh, src/script/getAppId.py,
+    src/script/getAppVersion.py, src/script/getDeviceId.py'
+  setup_and_usage:
+  - 'Installation steps: To create shell script with IECTL commands to automatically upload app to IEM, follow the
+    steps in docs. The documentation describes how to install IECTL on Ubuntu distribution version of Linux and
+    how to run a shell script to upload new application version to your IEM. The application used for this example
+    is a simple web server hosting by nginx.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/industrial-edge/upload-app-to-iem-with-iectl/blob/master/README.md
+  path: README.md
+  blob_sha: c39e29d7b356072246895c90d45ae0e9a9785abd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 2703
+    Python: 971
+    HTML: 343
+- type: Git tree
+  status: captured
+  sha: 79b6e084bec761c3320fefd69b84fb22bf5bac5c
+  truncated: false
+- type: source_file
+  path: src/script.sh
+  blob_sha: c718241273d9a1829692cd3581c14eaf870cff04
+  retrieved: true
+- type: source_file
+  path: src/script/getAppId.py
+  blob_sha: 5c4db841751305512ab9db87afdb851d9d5bcc24
+  retrieved: true
+- type: source_file
+  path: src/script/getAppVersion.py
+  blob_sha: 4e669171b74a93607cf5c71889ca3d9820e027f9
+  retrieved: true
+- type: source_file
+  path: src/script/getDeviceId.py
+  blob_sha: cb25c5295589a62fa71c282f303d535917d4c360
+  retrieved: true

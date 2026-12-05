@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:28:38+00:00'
+evidence_fingerprint: 492a3054c79a74a81ddd40529b7fb2eb67553ab8c5a21bd97a598fb25fda8cdf
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/ote-stack
+  repository_id: 194602581
+  url: https://github.com/baidu/ote-stack
+  description: OTE-Stack is an edge computing platform for 5G and AI
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-07T02:23:22Z'
+  stars: 97
+  readme_url: https://github.com/baidu/ote-stack/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b4265107380114fbdd88423cc8940445aa31498c
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - cmd/clustercontroller/app/app.go
+  - cmd/clustercontroller/clustercontroller.go
+  - cmd/edgecontroller/app/app.go
+  - cmd/edgecontroller/edgecontroller.go
+  repository_tree:
+    status: captured
+    sha: e93a768ad67462fa798508211322db29647359d6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: OTE-Stack is an edge computing platform for 5G and AI. By virtualization it can shield heterogeneous
+    characteristics and gives a unified access of cloud edge, mobile edge and private edge. For AI it provides low-latency,
+    high-reliability and cost-optimal computing support at the edge through the cluster management and intelligent
+    scheduling of multi-tier clusters. And at the same time OTE-Stack makes device-edge-cloud collaborative computing
+    possible.
+  why_used: OTE-Stack is an edge computing platform for 5G and AI
+  core_features:
+  - name: Hierarchical cluster management
+    description: Hierarchical cluster management
+    evidence:
+    - README.md#Current Features
+  - name: Support kubernetes and k3s cluster by given shim
+    description: Support kubernetes and k3s cluster by given shim
+    evidence:
+    - README.md#Current Features
+  - name: Duplex channel from center to edge cluster
+    description: Duplex channel from center to edge cluster
+    evidence:
+    - README.md#Current Features
+  - name: Cluster autonomy
+    description: Cluster autonomy
+    evidence:
+    - README.md#Current Features
+  - name: Automatic disaster recovery(Previous topology is not yet restored)
+    description: Automatic disaster recovery(Previous topology is not yet restored)
+    evidence:
+    - README.md#Current Features
+  - name: Kubernetes native support and it's optional choice
+    description: Kubernetes native support and it's optional choice
+    evidence:
+    - README.md#Current Features
+  - name: Accurate routing of messages between clusters
+    description: Accurate routing of messages between clusters
+    evidence:
+    - README.md#Current Features
+  technology_stack:
+    languages:
+    - Go
+    - Smarty
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Azure/go-autorest
+    - github.com/emicklei/go-restful
+    - github.com/evanphx/json-patch
+    - github.com/golang/protobuf
+    - github.com/gorilla/mux
+    - github.com/gorilla/websocket
+    - github.com/pborman/uuid
+    - github.com/pkg/errors
+    - github.com/rancher/dynamiclistener
+    - github.com/segmentio/ksuid
+    - github.com/spf13/cobra
+    - github.com/stretchr/testify
+    - github.com/syndtr/goleveldb
+    - golang.org/x/net
+    - google.golang.org/grpc
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/code-generator
+    - k8s.io/component-base
+    - k8s.io/gengo
+    - k8s.io/klog
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/clustercontroller/app/app.go,
+    cmd/clustercontroller/clustercontroller.go, cmd/edgecontroller/app/app.go, cmd/edgecontroller/edgecontroller.go'
+  setup_and_usage:
+  - 'Getting Started: Use for edge autonomy'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/ote-stack/blob/master/README.md
+  path: README.md
+  blob_sha: b4265107380114fbdd88423cc8940445aa31498c
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 8438629ee67b8169af34400fc07bb542adcfff7b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 699788
+    Smarty: 70959
+    Shell: 17306
+- type: Git tree
+  status: captured
+  sha: e93a768ad67462fa798508211322db29647359d6
+  truncated: false
+- type: source_file
+  path: cmd/clustercontroller/app/app.go
+  blob_sha: e5476a4189ce4804b08022d8ef1ebbe91a1f9da3
+  retrieved: true
+- type: source_file
+  path: cmd/clustercontroller/clustercontroller.go
+  blob_sha: 8504d867919752c1ab25bf372230740a413cc1c7
+  retrieved: true
+- type: source_file
+  path: cmd/edgecontroller/app/app.go
+  blob_sha: 1472b07a0aab017394f70e77307ed8181c88ab1e
+  retrieved: true
+- type: source_file
+  path: cmd/edgecontroller/edgecontroller.go
+  blob_sha: 4dca0e3a14deb07ef360e8671b69dcf84d4295a7
+  retrieved: true

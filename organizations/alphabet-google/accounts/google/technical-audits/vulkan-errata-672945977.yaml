@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:22:46+00:00'
+evidence_fingerprint: 17e9ac6ae2a92ab405696a6a734c7b019fb89dfaaad7f5086162e74b4b074d54
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/Vulkan-Errata
+  repository_id: 672945977
+  url: https://github.com/google/Vulkan-Errata
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-30T02:56:00Z'
+  stars: 5
+  readme_url: https://github.com/google/Vulkan-Errata/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c69761ba06a65899898743cd8fe098d6f29e2272
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - src/vulkan-errata.c
+  - src/vulkan-errata.cpp
+  - src/vulkan-errata.h
+  - src/vulkan-errata.hpp
+  repository_tree:
+    status: captured
+    sha: bd704ad2fb703cfa2714a0d6adeb03568b8273b9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Vulkan graphics API empowers software to perform a great variety of operations, and developer ingenuity
+    always finds new ways the API can be used that were not originally foreseen. While the [Vulkan Conformance Test
+    Suite][CTS] strives to extensively test Vulkan drivers for correctness, the shear number of possibilities the
+    API can be used leads to test gaps and unfortunate driver bugs.
+  why_used: The Vulkan graphics API empowers software to perform a great variety of operations, and developer ingenuity
+    always finds new ways the API can be used that were not originally foreseen. While the [Vulkan Conformance Test
+    Suite][CTS] strives to extensively test Vulkan drivers for correctness, the shear number of possibilities the
+    API can be used leads to test gaps and unfortunate driver bugs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - C
+    - Shell
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/vulkan-errata.c,
+    src/vulkan-errata.cpp, src/vulkan-errata.h, src/vulkan-errata.hpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/Vulkan-Errata/blob/main/README.md
+  path: README.md
+  blob_sha: c69761ba06a65899898743cd8fe098d6f29e2272
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 5e58d6923726a8b60c63561ec7bcb62b16603187
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 22722
+    C++: 22509
+    C: 9403
+    Shell: 1379
+    CMake: 852
+- type: Git tree
+  status: captured
+  sha: bd704ad2fb703cfa2714a0d6adeb03568b8273b9
+  truncated: false
+- type: source_file
+  path: src/vulkan-errata.c
+  blob_sha: 6bcd465f8e46af2364bc8dbf3ee3435d48a96c26
+  retrieved: true
+- type: source_file
+  path: src/vulkan-errata.cpp
+  blob_sha: 26c4f24fec8f8cba8c90271885ad3f5b6bfdd47c
+  retrieved: true
+- type: source_file
+  path: src/vulkan-errata.h
+  blob_sha: f3bb223d31baa5d1920b2dabcf9265f914c51965
+  retrieved: true
+- type: source_file
+  path: src/vulkan-errata.hpp
+  blob_sha: 212f2d62e230769165737c1eff9774454921c6dd
+  retrieved: true

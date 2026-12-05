@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:10:07+00:00'
+evidence_fingerprint: 89b65893343eb4a350f9bffc60653d8b0597f19ceb3827f3051b74835b8db751
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/LDDL
+  repository_id: 516437663
+  url: https://github.com/NVIDIA/LDDL
+  description: Distributed preprocessing and data loading for language datasets
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-10T16:06:32Z'
+  stars: 40
+  readme_url: https://github.com/NVIDIA/LDDL/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 39e2c948f60ee581c47f71e0ea9804b6114bfd36
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - benchmarks/make_training_seqlen_plots.py
+  - benchmarks/paddle_train.py
+  - benchmarks/torch_train.py
+  - docker/build.sh
+  repository_tree:
+    status: captured
+    sha: cc1c5fff3d61f7e3b292cfc8593df28d31bca471
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Language Datasets and Data Loaders (LDDL) is a utility library that minimizes the friction during dataset
+    retrieval, preprocessing and loading for the language models in _NVIDIA Deep Learning Examples_.
+  why_used: Distributed preprocessing and data loading for language datasets
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmarks/make_training_seqlen_plots.py,
+    benchmarks/paddle_train.py, benchmarks/torch_train.py, docker/build.sh'
+  setup_and_usage:
+  - 'Installation: The steps to install LDDL are listed below:'
+  - 'Installation: **Step 1 [optional but recommended]:** The jemalloc'
+  - 'Installation: memory allocator is an alternative (to the glibc memory allocator) that might'
+  - 'Installation: offer better performance during data preprocessing. On Debian-based Linux distributions (e.g.,
+    Ubuntu),'
+  - 'Installation: you can install jemalloc via:'
+  - 'Installation: apt-get install libjemalloc-dev'
+  - 'Installation: **Step 2 [required]:** LDDL can be installed from the source by running'
+  - 'Installation: pip install where is the project root directory of LDDL or'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/LDDL/blob/main/README.md
+  path: README.md
+  blob_sha: 39e2c948f60ee581c47f71e0ea9804b6114bfd36
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: aa7db8a257ff050de15a5a39b40cf4c83569fe60
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 272946
+    Dockerfile: 1306
+    Shell: 696
+- type: Git tree
+  status: captured
+  sha: cc1c5fff3d61f7e3b292cfc8593df28d31bca471
+  truncated: false
+- type: source_file
+  path: benchmarks/make_training_seqlen_plots.py
+  blob_sha: cdc5ed755daa7f2522e2552996ac58c5b1c75487
+  retrieved: true
+- type: source_file
+  path: benchmarks/paddle_train.py
+  blob_sha: c424cc6ad520ff3c0a0cc669e9e7e771cd054fbc
+  retrieved: true
+- type: source_file
+  path: benchmarks/torch_train.py
+  blob_sha: 125432972588e0269274a40a789ade4c645afabd
+  retrieved: true
+- type: source_file
+  path: docker/build.sh
+  blob_sha: a09c9ca1b821fd78237578c430b10224d20c7588
+  retrieved: true

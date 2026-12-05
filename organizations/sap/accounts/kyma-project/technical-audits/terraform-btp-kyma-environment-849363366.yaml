@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:06:30+00:00'
+evidence_fingerprint: 0786fb0898e25087ae44813ca0299074f35881ca5d303cd7fea3e7ae9833b188
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/terraform-btp-kyma-environment
+  repository_id: 849363366
+  url: https://github.com/kyma-project/terraform-btp-kyma-environment
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T13:55:48Z'
+  stars: 0
+  readme_url: https://github.com/kyma-project/terraform-btp-kyma-environment/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f1233a8bf20579a843165782dd5815ea0be9220d
+  manifest_paths: []
+  source_files_inspected:
+  - .github/actions/create-sap-btp-kyma/extract_subaccount_id.sh
+  - .github/actions/force-delete-sap-btp-subaccount/force_delete_subaccount.sh
+  - scripts/fetch_clusterid_and_domain.sh
+  repository_tree:
+    status: captured
+    sha: 11ebe0a3ed8a7de28bf3d41decf8fc21c887ec1b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Terraform module that creates Kyma runtime in SAP BTP platform. This includes the creation of the following
+    resources:'
+  why_used: 'Terraform module that creates Kyma runtime in SAP BTP platform. This includes the creation of the following
+    resources:'
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/actions/create-sap-btp-kyma/extract_subaccount_id.sh,
+    .github/actions/force-delete-sap-btp-subaccount/force_delete_subaccount.sh, scripts/fetch_clusterid_and_domain.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/terraform-btp-kyma-environment/blob/main/README.md
+  path: README.md
+  blob_sha: f1233a8bf20579a843165782dd5815ea0be9220d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 23864
+    Shell: 12238
+    PowerShell: 2110
+- type: Git tree
+  status: captured
+  sha: 11ebe0a3ed8a7de28bf3d41decf8fc21c887ec1b
+  truncated: false
+- type: source_file
+  path: .github/actions/create-sap-btp-kyma/extract_subaccount_id.sh
+  blob_sha: c078d34d84b157913644b5f63fb8a7b56236ff1b
+  retrieved: true
+- type: source_file
+  path: .github/actions/force-delete-sap-btp-subaccount/force_delete_subaccount.sh
+  blob_sha: 75f75ec10a7ee0c6483faff6b3d36695fa08526e
+  retrieved: true
+- type: source_file
+  path: scripts/fetch_clusterid_and_domain.sh
+  blob_sha: c8efaa33e1955718bffa419772f2844078866e47
+  retrieved: true

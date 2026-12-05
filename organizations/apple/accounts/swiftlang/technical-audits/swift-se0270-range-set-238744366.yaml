@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:05:17+00:00'
+evidence_fingerprint: 179540f74b2eef0218f2322b4ac53d76608d458f95e5a56d0d25aecedf3d63a7
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-se0270-range-set
+  repository_id: 238744366
+  url: https://github.com/swiftlang/swift-se0270-range-set
+  description: Swift Evolution preview package for SE-0270.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-17T21:22:21Z'
+  stars: 21
+  readme_url: https://github.com/swiftlang/swift-se0270-range-set/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 73664599f1edf090dd33f7abd61dc32d354f9d44
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Sources/SE0270_RangeSet/CollectionExtensions.swift
+  - Sources/SE0270_RangeSet/DiscontiguousSlice.swift
+  - Sources/SE0270_RangeSet/Pair.swift
+  repository_tree:
+    status: captured
+    sha: fd281923858e43660fe1767534a5c476b98c1723
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**SE0270_RangeSet** is a standalone library that implements the Swift Evolution proposal [SE-0270: Add
+    Collection Operations on Noncontiguous Elements][proposal]. You can use this package independently, or as part
+    of the [standard library preview package][stdlib-preview].'
+  why_used: Swift Evolution preview package for SE-0270.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/SE0270_RangeSet/CollectionExtensions.swift,
+    Sources/SE0270_RangeSet/DiscontiguousSlice.swift, Sources/SE0270_RangeSet/Pair.swift'
+  setup_and_usage:
+  - 'Usage: You can add this library as a dependency to any Swift package.'
+  - 'Usage: Add this line to the dependencies parameter in your Package.swift file:'
+  - 'Usage: url: "https://github.com/apple/swift-se0270-range-set",'
+  - 'Usage: Next, add the module as a dependency for your targets that will use the library:'
+  - 'Usage: .product(name: "SE0270_RangeSet", package: "swift-se0270-range-set"),'
+  - 'Usage: You can now use import SE0270_RangeSet to make the library available in any Swift file.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-se0270-range-set/blob/main/README.md
+  path: README.md
+  blob_sha: 73664599f1edf090dd33f7abd61dc32d354f9d44
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 66850
+- type: Git tree
+  status: captured
+  sha: fd281923858e43660fe1767534a5c476b98c1723
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: f84eb0de23135d0ea2097b8244643f4ad9258dc4
+  retrieved: true
+- type: source_file
+  path: Sources/SE0270_RangeSet/CollectionExtensions.swift
+  blob_sha: 822c418542c9f85f39b699db671bfb88e11cc6d3
+  retrieved: true
+- type: source_file
+  path: Sources/SE0270_RangeSet/DiscontiguousSlice.swift
+  blob_sha: bb0e4c628acfc8d3c40ba00b2e4e55c42497ae7a
+  retrieved: true
+- type: source_file
+  path: Sources/SE0270_RangeSet/Pair.swift
+  blob_sha: 5e6aa1342436aff8e644b25546f94d8f8c4d78cb
+  retrieved: true

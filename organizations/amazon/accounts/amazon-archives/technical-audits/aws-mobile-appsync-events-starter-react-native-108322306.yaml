@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:07:34+00:00'
+evidence_fingerprint: aabcfa6bb95533bc9dd498638c81f27d15334cd2ab7bbf6a8b9f5d8e2b680980
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-mobile-appsync-events-starter-react-native
+  repository_id: 108322306
+  url: https://github.com/amazon-archives/aws-mobile-appsync-events-starter-react-native
+  description: GraphQL starter application with Realtime and Offline functionality using AWS AppSync
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-12T23:21:08Z'
+  stars: 150
+  readme_url: https://github.com/amazon-archives/aws-mobile-appsync-events-starter-react-native/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 113a6c3fcd349fc0701e8fb9dd0ea3b58a9176f4
+  manifest_paths:
+  - package.json
+  - android/build.gradle
+  - android/app/build.gradle
+  source_files_inspected:
+  - App.js
+  - index.js
+  - android/app/src/main/java/com/awsappsyncevents/MainActivity.java
+  - android/app/src/main/java/com/awsappsyncevents/MainApplication.java
+  repository_tree:
+    status: captured
+    sha: 3ec214dc0a9c9102c947aa27e6000215ffae5685
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a Starter React Native application for using the Sample app in the AWS AppSync console when building
+    your GraphQL API. The Sample app creates a GraphQL schema and provisions Amazon DynamoDB resources, then connects
+    them appropriately with Resolvers. The application demonstrates GraphQL Mutations, Queries and Subscriptions
+    using AWS AppSync. You can use this for learning purposes or adapt either the application or the GraphQL Schema
+    to meet your needs.
+  why_used: GraphQL starter application with Realtime and Offline functionality using AWS AppSync
+  core_features:
+  - name: GraphQL Mutations
+    description: GraphQL Mutations
+    evidence:
+    - README.md#Features
+  - name: Create new events
+    description: Create new events
+    evidence:
+    - README.md#Features
+  - name: Create comments on existing events
+    description: Create comments on existing events
+    evidence:
+    - README.md#Features
+  - name: GraphQL Queries
+    description: GraphQL Queries
+    evidence:
+    - README.md#Features
+  - name: Get all events (w/ pagination support)
+    description: Get all events (w/ pagination support)
+    evidence:
+    - README.md#Features
+  - name: Get an event by Id
+    description: Get an event by Id
+    evidence:
+    - README.md#Features
+  - name: GraphQL Subscriptions
+    description: GraphQL Subscriptions
+    evidence:
+    - README.md#Features
+  - name: Real time updates for comments on an event
+    description: Real time updates for comments on an event
+    evidence:
+    - README.md#Features
+  - name: Authorization
+    description: Authorization
+    evidence:
+    - README.md#Features
+  - name: The app uses API Key as the authoriation mechanism
+    description: The app uses API Key as the authoriation mechanism
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - JavaScript
+    - Objective-C
+    - Starlark
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-appsync
+    - aws-appsync-react
+    - aws-sdk
+    - babel-preset-react-native-stage-0
+    - graphql-tag
+    - jest-expo
+    - moment
+    - react
+    - react-apollo
+    - react-native
+    - react-native-modal-datetime-picker
+    - react-native-swipeout
+    - react-navigation
+    - react-test-renderer
+    - uuid
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: App.js, index.js,
+    android/app/src/main/java/com/awsappsyncevents/MainActivity.java, android/app/src/main/java/com/awsappsyncevents/MainApplication.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-mobile-appsync-events-starter-react-native/blob/master/README.md
+  path: README.md
+  blob_sha: 113a6c3fcd349fc0701e8fb9dd0ea3b58a9176f4
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 30008141bfa5b0fcaaf2b0f389b06b22a0920c53
+  retrieved: true
+- type: manifest
+  path: android/build.gradle
+  blob_sha: eed9972b5c13ea781f87b5aa6c065900984713ad
+  retrieved: true
+- type: manifest
+  path: android/app/build.gradle
+  blob_sha: 7308e3fcebb0b127eb78d47ecccb2740a2dcdf06
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 22582
+    Objective-C: 4431
+    Starlark: 1742
+    Java: 1429
+- type: Git tree
+  status: captured
+  sha: 3ec214dc0a9c9102c947aa27e6000215ffae5685
+  truncated: false
+- type: source_file
+  path: App.js
+  blob_sha: 0ac6cdcfddae6fd1d145a4975eb7cb1e65ffcf99
+  retrieved: true
+- type: source_file
+  path: index.js
+  blob_sha: f219dedd87223e3d124df1da0071ca5ad1ce9ca5
+  retrieved: true
+- type: source_file
+  path: android/app/src/main/java/com/awsappsyncevents/MainActivity.java
+  blob_sha: 4b1dc532857117bc628a8a4723f36b4196af6cba
+  retrieved: true
+- type: source_file
+  path: android/app/src/main/java/com/awsappsyncevents/MainApplication.java
+  blob_sha: 6013a0e83df209c25075fac2ae9f634fa8583d54
+  retrieved: true

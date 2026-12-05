@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:13:43+00:00'
+evidence_fingerprint: ae1d04d1b13a6a3d14f02a446a2d87c3d7edb65420251183a8d513e4b15b23ea
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/APSI
+  repository_id: 352732012
+  url: https://github.com/microsoft/APSI
+  description: APSI is a C++ library for Asymmetric (unlabeled or labeled) Private Set Intersection.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-21T19:56:50Z'
+  stars: 217
+  readme_url: https://github.com/microsoft/APSI/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4b038f0be5382d3c10b921fa4a46497ffafbdd23
+  manifest_paths:
+  - CMakeLists.txt
+  - cli/common/CMakeLists.txt
+  - cli/pd_tool/CMakeLists.txt
+  - cli/receiver/CMakeLists.txt
+  - cli/sender/CMakeLists.txt
+  - common/apsi/CMakeLists.txt
+  source_files_inspected:
+  - cli/common/base_clp.h
+  - cli/common/common_utils.cpp
+  - cli/common/common_utils.h
+  - cli/common/csv_reader.cpp
+  repository_tree:
+    status: captured
+    sha: 4d697cdf500b22e7b993cdabccfe4367d3714fa3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Private Set Intersection (PSI) refers to a functionality where two parties, each holding a private set
+    of *items*, can check which items they have in common without revealing anything else to each other. Upper bounds
+    on the sizes of the sets are assumed to be public information and are not protected.
+  why_used: APSI is a C++ library for Asymmetric (unlabeled or labeled) Private Set Intersection.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Python
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cli/common/base_clp.h,
+    cli/common/common_utils.cpp, cli/common/common_utils.h, cli/common/csv_reader.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/APSI/blob/main/README.md
+  path: README.md
+  blob_sha: 4b038f0be5382d3c10b921fa4a46497ffafbdd23
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 4cf5a8255b9719f2835b692ec77344ac283bea0e
+  retrieved: true
+- type: manifest
+  path: cli/common/CMakeLists.txt
+  blob_sha: beeb55c2263907a67860fe054316110f55aaf922
+  retrieved: true
+- type: manifest
+  path: cli/pd_tool/CMakeLists.txt
+  blob_sha: 80936789e49cc8e0c7f74b9554275ce28c1fb877
+  retrieved: true
+- type: manifest
+  path: cli/receiver/CMakeLists.txt
+  blob_sha: 3806b33be9a2f7dde4ac545ad548205858fe7bed
+  retrieved: true
+- type: manifest
+  path: cli/sender/CMakeLists.txt
+  blob_sha: f93d42fdabea197d234643f36cb22fff938bb4b9
+  retrieved: true
+- type: manifest
+  path: common/apsi/CMakeLists.txt
+  blob_sha: 60e246ee8f31e29e1a6090fe01a1471952cda5f2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 2345058
+    CMake: 49579
+    Python: 1771
+    Shell: 429
+    C: 320
+- type: Git tree
+  status: captured
+  sha: 4d697cdf500b22e7b993cdabccfe4367d3714fa3
+  truncated: false
+- type: source_file
+  path: cli/common/base_clp.h
+  blob_sha: 5a9871ca028e464b8758c93d46c9f9259e7e5b38
+  retrieved: true
+- type: source_file
+  path: cli/common/common_utils.cpp
+  blob_sha: 773a6d4b14bb7046845e59e26c7931f5b28c0c61
+  retrieved: true
+- type: source_file
+  path: cli/common/common_utils.h
+  blob_sha: 8575682201805d56dcfcd33975ad1ba650a56db4
+  retrieved: true
+- type: source_file
+  path: cli/common/csv_reader.cpp
+  blob_sha: f000bcab1a05498bafcff003a6633ff7c5b9b21c
+  retrieved: true

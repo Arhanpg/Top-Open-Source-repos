@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:12:14+00:00'
+evidence_fingerprint: c2378c79a99c88f5dd48ff4e39211dc1830f1dfbc5a7ab92735b3a90d018c531
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-hashicorp-vault
+  repository_id: 68962380
+  url: https://github.com/aws-quickstart/quickstart-hashicorp-vault
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-01T17:13:52Z'
+  stars: 123
+  readme_url: https://github.com/aws-quickstart/quickstart-hashicorp-vault/blob/main/README.md
+  readme_path: README.md
+  readme_sha: efa181c2fa2ea454facff02f9503c6365f64cd2b
+  manifest_paths: []
+  source_files_inspected:
+  - functions/source/ClusterBootstrap/lambda_function.py
+  - functions/source/LeaderElection/lambda_function.py
+  - scripts/bootstrap_client.sh
+  - scripts/bootstrap_server.sh
+  repository_tree:
+    status: captured
+    sha: acfcb57b9974a74c91f16b91f22883ba325ac328
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '***We will archive this repository and keep it publicly available until May 1, 2024.***'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: functions/source/ClusterBootstrap/lambda_function.py,
+    functions/source/LeaderElection/lambda_function.py, scripts/bootstrap_client.sh, scripts/bootstrap_server.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-hashicorp-vault/blob/main/README.md
+  path: README.md
+  blob_sha: efa181c2fa2ea454facff02f9503c6365f64cd2b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 28421
+    Python: 7030
+- type: Git tree
+  status: captured
+  sha: acfcb57b9974a74c91f16b91f22883ba325ac328
+  truncated: false
+- type: source_file
+  path: functions/source/ClusterBootstrap/lambda_function.py
+  blob_sha: 9edab922e107c197b9d19a9c198031be0c5baa5b
+  retrieved: true
+- type: source_file
+  path: functions/source/LeaderElection/lambda_function.py
+  blob_sha: 1394e0492af41bfb3f72b826778d88361b376f3a
+  retrieved: true
+- type: source_file
+  path: scripts/bootstrap_client.sh
+  blob_sha: 48d851f7ad1f0a08a30a2adaa00be4571a491395
+  retrieved: true
+- type: source_file
+  path: scripts/bootstrap_server.sh
+  blob_sha: b9d273e461556492ec25b5438bb46e38dc171a44
+  retrieved: true

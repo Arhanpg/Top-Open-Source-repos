@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:19:26+00:00'
+evidence_fingerprint: 019e95fbb9901ecf9050844855f4eb0ef5f76e29a46c91574812e02d595ae047
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-q-connectjs
+  repository_id: 487011313
+  url: https://github.com/aws/amazon-q-connectjs
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T21:45:31Z'
+  stars: 14
+  readme_url: https://github.com/aws/amazon-q-connectjs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 45df126230239e70625fd9e77550fb5438f620c7
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/commands/index.ts
+  - src/index.ts
+  - src/bundle.ts
+  - src/client.spec.ts
+  repository_tree:
+    status: captured
+    sha: 44f2417a69f451d28cef03e44a7bd0cb22910b23
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Q in Connect is a generative AI customer service assistant. It is an LLM-enhanced evolution of
+    Amazon Connect Wisdom that delivers real-time recommendations to help contact center agents resolve customer
+    issues quickly and accurately. The Amazon Q in Connect JavaScript library (QConnectJS) gives you the power to
+    build your own Amazon Q in Connect widget.
+  why_used: Amazon Q in Connect is a generative AI customer service assistant. It is an LLM-enhanced evolution of
+    Amazon Connect Wisdom that delivers real-time recommendations to help contact center agents resolve customer
+    issues quickly and accurately. The Amazon Q in Connect JavaScript library (QConnectJS) gives you the power to
+    build your own Amazon Q in Connect widget.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-connect'
+    - '@aws-sdk/client-qconnect'
+    - '@aws-sdk/types'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - eslint
+    - jest
+    - jest-environment-jsdom
+    - js-logger
+    - terser-webpack-plugin
+    - ts-jest
+    - ts-loader
+    - tslib
+    - typescript
+    - webpack
+    - webpack-cli
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/commands/index.ts,
+    src/index.ts, src/bundle.ts, src/client.spec.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-q-connectjs/blob/main/README.md
+  path: README.md
+  blob_sha: 45df126230239e70625fd9e77550fb5438f620c7
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c8745cf3c939a9f911e6c4d2297f5461374a64b6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1592815
+    TypeScript: 206676
+- type: Git tree
+  status: captured
+  sha: 44f2417a69f451d28cef03e44a7bd0cb22910b23
+  truncated: false
+- type: source_file
+  path: src/commands/index.ts
+  blob_sha: b20301aad3b332b427c996bc335c02638c1c3459
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: 9001c77ea8f43c85875d6031a994474e49c288f5
+  retrieved: true
+- type: source_file
+  path: src/bundle.ts
+  blob_sha: d5dd25a78ac186e977b87664e19cd52cd9dd24ab
+  retrieved: true
+- type: source_file
+  path: src/client.spec.ts
+  blob_sha: f398e25bef53d68b38ed25f691ae59bbde29718e
+  retrieved: true

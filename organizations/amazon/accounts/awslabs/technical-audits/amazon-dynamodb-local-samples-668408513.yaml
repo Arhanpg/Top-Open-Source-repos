@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:16:29+00:00'
+evidence_fingerprint: 6e641a26355ded898c0b988100ec5b14d90370ada0f5e9fefeb0169d1523615d
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-dynamodb-local-samples
+  repository_id: 668408513
+  url: https://github.com/awslabs/amazon-dynamodb-local-samples
+  description: This is a sample Java project that demonstrates how to use DynamoDB Local for local development and
+    testing
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-18T17:14:21Z'
+  stars: 28
+  readme_url: https://github.com/awslabs/amazon-dynamodb-local-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7f364e55917ed831cacca5a01066b6603db9d1db
+  manifest_paths:
+  - DynamoDBLocal/pom.xml
+  source_files_inspected:
+  - DynamoDBLocal/src/main/java/aws/example/Main.java
+  repository_tree:
+    status: captured
+    sha: c62918b27c5c4676abb2347895ff4e234a534b8f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a sample Java project that demonstrates how to use DynamoDB Local for local development and testing.
+    DynamoDB Local is a downloadable version of DynamoDB that enables you to develop and test applications without
+    connecting to the actual DynamoDB service provided by AWS. This project showcases multiple approaches to set
+    up and use DynamoDB Local, including downloading JAR files, running it as a Docker image, and using it as a
+    Maven dependency.
+  why_used: This is a sample Java project that demonstrates how to use DynamoDB Local for local development and
+    testing
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - DynamoDBLocal
+    - maven-compiler-plugin
+    - url-connection-client
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: DynamoDBLocal/src/main/java/aws/example/Main.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-dynamodb-local-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 7f364e55917ed831cacca5a01066b6603db9d1db
+  retrieved: true
+- type: manifest
+  path: DynamoDBLocal/pom.xml
+  blob_sha: 72b3eaec1dc6d977c0941f4e95328e7194f4eecb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 9266
+- type: Git tree
+  status: captured
+  sha: c62918b27c5c4676abb2347895ff4e234a534b8f
+  truncated: false
+- type: source_file
+  path: DynamoDBLocal/src/main/java/aws/example/Main.java
+  blob_sha: d90f757dedd0914d70d3c03a88f4732da79f6996
+  retrieved: true

@@ -1,0 +1,218 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:25:51+00:00'
+evidence_fingerprint: ca3e230da89fa6c600b55aba2a065b69220ddeb624f951d0f67c051c7861de84
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/website
+  repository_id: 139847219
+  url: https://github.com/kyma-project/website
+  description: Kyma landing page with blog, documentation and roadmap
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-31T13:46:23Z'
+  stars: 71
+  readme_url: https://github.com/kyma-project/website/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3fb2e9dbce661b68777bc43f7c4bf4c23955c261
+  manifest_paths:
+  - Makefile
+  - package.json
+  - plugins/kyma-project-robots-txt-plugin/package.json
+  - tools/content-loader/Makefile
+  - tools/content-loader/package.json
+  source_files_inspected:
+  - src/common/hooks/index.ts
+  - src/common/i18n/index.ts
+  - src/common/state/index.ts
+  - src/common/styled/index.ts
+  repository_tree:
+    status: captured
+    sha: 4b961065e13b3a1eb2d81ce3172c5ded0653d93d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains website source for kyma-project.io. The website uses GatsbyJS for static site
+    generation and is deployed by Netlify.
+  why_used: Kyma landing page with blog, documentation and roadmap
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - CSS
+    - JavaScript
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/preset-typescript'
+    - '@fortawesome/fontawesome-svg-core'
+    - '@fortawesome/free-brands-svg-icons'
+    - '@fortawesome/free-regular-svg-icons'
+    - '@fortawesome/free-solid-svg-icons'
+    - '@fortawesome/react-fontawesome'
+    - '@kyma-project/dc-markdown-render-engine'
+    - '@kyma-project/dc-open-api-render-engine'
+    - '@kyma-project/documentation-component'
+    - '@octokit/graphql'
+    - '@octokit/rest'
+    - '@rooks/use-timeout'
+    - '@types/aws-lambda'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/js-yaml'
+    - '@types/lodash'
+    - '@types/lodash.chunk'
+    - '@types/lodash.throttle'
+    - '@types/node-fetch'
+    - '@types/qs'
+    - '@types/react-copy-to-clipboard'
+    - '@types/react-helmet'
+    - '@types/react-intl'
+    - '@types/react-modal'
+    - '@types/react-sticky'
+    - '@types/react-youtube'
+    - '@types/semver'
+    - '@types/styled-components'
+    - '@types/typography'
+    - '@types/verror'
+    - await-to-js
+    - axios
+    - babel-plugin-styled-components
+    - babel-preset-gatsby
+    - compare-versions
+    - constate
+    - encoding
+    - front-matter
+    - fs-extra
+    - gatsby
+    - gatsby-plugin-env-variables
+    - gatsby-plugin-feed
+    - gatsby-plugin-google-analytics
+    - gatsby-plugin-lodash
+    - gatsby-plugin-manifest
+    - gatsby-plugin-netlify
+    - gatsby-plugin-netlify-cache
+    - gatsby-plugin-react-helmet
+    - gatsby-plugin-sitemap
+    - gatsby-plugin-styled-components
+    - gatsby-plugin-typescript
+    - gatsby-plugin-typography
+    - gatsby-remark-embed-video
+    - gatsby-source-filesystem
+    - gatsby-transformer-remark
+    - generate-robotstxt
+    - github-webhook-event-types
+    - glob
+    - husky
+    - image-size
+    - jest
+    - js-yaml
+    - lazysizes
+    - lint-staged
+    - lodash
+    - lodash.chunk
+    - lodash.throttle
+    - markdownlint-cli
+    - netlify-lambda
+    - node-fetch
+    - prettier
+    - prism-react-renderer
+    - qs
+    - react
+    - react-alice-carousel
+    - react-cookie-banner
+    - react-copy-to-clipboard
+    - react-dom
+    - react-helmet
+    - react-intl
+    - react-markdown
+    - react-modal
+    - react-modal-hook
+    - react-sticky
+    - react-transition-group
+    - react-twitter-embed
+    - react-typography
+    - react-use
+    - react-youtube
+    - safe-buffer
+    - semver
+    - source-map-explorer
+    - styled-components
+    - ts-jest
+    - ts-node
+    - tslib
+    - tslint
+    - tslint-config-prettier
+    - tslint-consistent-codestyle
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/common/hooks/index.ts,
+    src/common/i18n/index.ts, src/common/state/index.ts, src/common/styled/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/website/blob/main/README.md
+  path: README.md
+  blob_sha: 3fb2e9dbce661b68777bc43f7c4bf4c23955c261
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 5e472ae86affec14440f065f6703feadbc23aba4
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5e58a164fbea64591f205e46437fb758ff3d6587
+  retrieved: true
+- type: manifest
+  path: plugins/kyma-project-robots-txt-plugin/package.json
+  blob_sha: bedda7de061b0f95d6a46544b408a99b9d7311ca
+  retrieved: true
+- type: manifest
+  path: tools/content-loader/Makefile
+  blob_sha: 5fc8cea1593a6b12329824db7b000e3179bf390f
+  retrieved: true
+- type: manifest
+  path: tools/content-loader/package.json
+  blob_sha: 9244d1d5bfbce01d573f3a7999039049c544a3fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 582232
+    CSS: 12996
+    JavaScript: 2923
+    Shell: 2080
+    Makefile: 1792
+- type: Git tree
+  status: captured
+  sha: 4b961065e13b3a1eb2d81ce3172c5ded0653d93d
+  truncated: false
+- type: source_file
+  path: src/common/hooks/index.ts
+  blob_sha: 58ebb5107f27061acf1804168ac9c8f0993b18a5
+  retrieved: true
+- type: source_file
+  path: src/common/i18n/index.ts
+  blob_sha: 614e56aacc5ee0d7c1bd4d6848c4227bd63298c6
+  retrieved: true
+- type: source_file
+  path: src/common/state/index.ts
+  blob_sha: 99a521f8c75c1ebd52a63efc08d95dfadcfa483f
+  retrieved: true
+- type: source_file
+  path: src/common/styled/index.ts
+  blob_sha: 4f06c0382266302a9a93f421e11d622f50c7c84b
+  retrieved: true

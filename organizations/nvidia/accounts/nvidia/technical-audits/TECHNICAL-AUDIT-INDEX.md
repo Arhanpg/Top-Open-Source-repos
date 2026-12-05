@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-04T13:05:52+00:00
+Updated: 2026-12-05T02:30:02+00:00
 
 ## Status counts
 
-- evidence_only: 63
+- evidence_only: 70
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -79,3 +79,10 @@ Updated: 2026-12-04T13:05:52+00:00
 | jax-toolbox-601182235 | evidence_only | [jax-toolbox-601182235.md](jax-toolbox-601182235.md) | [jax-toolbox-601182235.yaml](jax-toolbox-601182235.yaml) |
 | judges-verdict-1070799158 | evidence_only | [judges-verdict-1070799158.md](judges-verdict-1070799158.md) | [judges-verdict-1070799158.yaml](judges-verdict-1070799158.yaml) |
 | korgi-189627525 | evidence_only | [korgi-189627525.md](korgi-189627525.md) | [korgi-189627525.yaml](korgi-189627525.yaml) |
+| kumo-ts-1189925573 | evidence_only | [kumo-ts-1189925573.md](kumo-ts-1189925573.md) | [kumo-ts-1189925573.yaml](kumo-ts-1189925573.yaml) |
+| lddl-516437663 | evidence_only | [lddl-516437663.md](lddl-516437663.md) | [lddl-516437663.yaml](lddl-516437663.yaml) |
+| logsage-1095945157 | evidence_only | [logsage-1095945157.md](logsage-1095945157.md) | [logsage-1095945157.yaml](logsage-1095945157.yaml) |
+| magnumio-318635390 | evidence_only | [magnumio-318635390.md](magnumio-318635390.md) | [magnumio-318635390.yaml](magnumio-318635390.yaml) |
+| matx-406542788 | evidence_only | [matx-406542788.md](matx-406542788.md) | [matx-406542788.yaml](matx-406542788.yaml) |
+| mdl-sdk-144076899 | evidence_only | [mdl-sdk-144076899.md](mdl-sdk-144076899.md) | [mdl-sdk-144076899.yaml](mdl-sdk-144076899.yaml) |
+| mmlu-pro-max-958702377 | evidence_only | [mmlu-pro-max-958702377.md](mmlu-pro-max-958702377.md) | [mmlu-pro-max-958702377.yaml](mmlu-pro-max-958702377.yaml) |

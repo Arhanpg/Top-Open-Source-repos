@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:29:42+00:00'
+evidence_fingerprint: affdc5d6de579c86c5f305a3998939f9df08c4f6b1f80ec61c0f7df54dab3bb6
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cloud-metricswatcher
+  repository_id: 53504171
+  url: https://github.com/SAP/cloud-metricswatcher
+  description: Simple console Java notification application that will watch each metric for a critical state (of
+    an app running on HCP), will notify you via email or SMS when such metrics are received, and will take actions
+    to fix the issues caused by such metrics
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-27T14:12:12Z'
+  stars: 5
+  readme_url: https://github.com/SAP/cloud-metricswatcher/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2cc28252731e260bd189d226acc42925a09c8efa
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/sap/hana/cloud/samples/response/model/Application.java
+  - src/main/java/com/sap/hana/cloud/samples/mail/ApiClient.java
+  - src/main/java/com/sap/hana/cloud/samples/mail/Demo.java
+  - src/main/java/com/sap/hana/cloud/samples/mail/Mailsender.java
+  repository_tree:
+    status: captured
+    sha: 03e36367ebbcab3418c425469ad037c6a69e56c1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Intro -----------
+  why_used: Simple console Java notification application that will watch each metric for a critical state (of an
+    app running on HCP), will notify you via email or SMS when such metrics are received, and will take actions
+    to fix the issues caused by such metrics
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - commons-logging
+    - gson
+    - httpclient
+    - httpcore
+    - log4j
+    - mail
+    - maven-compiler-plugin
+    - watcher
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/sap/hana/cloud/samples/response/model/Application.java,
+    src/main/java/com/sap/hana/cloud/samples/mail/ApiClient.java, src/main/java/com/sap/hana/cloud/samples/mail/Demo.java,
+    src/main/java/com/sap/hana/cloud/samples/mail/Mailsender.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cloud-metricswatcher/blob/master/README.md
+  path: README.md
+  blob_sha: 2cc28252731e260bd189d226acc42925a09c8efa
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 4c89d26dd95d5fc6bfffc107d4ef01e1e45b8782
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 24085
+- type: Git tree
+  status: captured
+  sha: 03e36367ebbcab3418c425469ad037c6a69e56c1
+  truncated: false
+- type: source_file
+  path: src/main/java/com/sap/hana/cloud/samples/response/model/Application.java
+  blob_sha: 3d1a873828e5878d4754572e5383e5f9a138bae5
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/sap/hana/cloud/samples/mail/ApiClient.java
+  blob_sha: 5d8cde1e269d7e8e2879e4ed748c76e3477fb0f6
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/sap/hana/cloud/samples/mail/Demo.java
+  blob_sha: 18ea3bce050dcf7c3ed08692c9fbf91e1dfa1a25
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/sap/hana/cloud/samples/mail/Mailsender.java
+  blob_sha: d835c1b27b54dc5aed2d00750eb70e477518d0a1
+  retrieved: true

@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:18:39+00:00'
+evidence_fingerprint: 6a2cb2c1be92d1f635983f491f500f9f8b41d778ff0e3d450af7a9b89541b415
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/dtasm
+  repository_id: 362846589
+  url: https://github.com/siemens/dtasm
+  description: Digital Twin Assembly - A portable and sandboxed package format for executable simulation modules
+    based on WebAssembly
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-06T20:38:27Z'
+  stars: 48
+  readme_url: https://github.com/siemens/dtasm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 98be02ba6d0f61e483be82317ed2068f4dd13581
+  manifest_paths:
+  - Makefile
+  - .devcontainer/Dockerfile
+  - lib/dtasm_abi/Cargo.toml
+  - lib/dtasm_base_rs/Cargo.toml
+  - lib/dtasm_rs/Cargo.toml
+  - module/add_rs/Cargo.toml
+  source_files_inspected:
+  - lib/dtasm_abi/src/lib.rs
+  - lib/dtasm_base_rs/src/lib.rs
+  - lib/dtasm_rs/src/lib.rs
+  - module/add_rs/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: d77133fee444b680a10a86a461be747f61c68f69
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Digital Twin Assembly (_dtasm_) is a binary interface (ABI) for executable numerical simulators compiled
+    into WebAssembly modules. Such simulators implement methods for dynamically stepping forward in discrete time
+    steps, where in each step, the simulator takes values for its declared input variables, performs the time step
+    calculation, and emits values for its declared output variables at the end of the time step. _dtasm_ is based
+    on WebAssembly, WASI and FlatBuffers. See here for a specification of the ABI. An in-depth description of _dtasm_
+    with a discussion of advantages and drawbacks has been presented at the _Modelica 2021_ conference.
+  why_used: Digital Twin Assembly - A portable and sandboxed package format for executable simulation modules based
+    on WebAssembly
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - C++
+    - C
+    - Jupyter Notebook
+    - Makefile
+    - CMake
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - dtasm_abi
+    - dtasm_base
+    - dtasm_rs
+    - flatbuffers
+    - libc
+    - once_cell
+    - thiserror
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/dtasm_abi/src/lib.rs,
+    lib/dtasm_base_rs/src/lib.rs, lib/dtasm_rs/src/lib.rs, module/add_rs/src/lib.rs'
+  setup_and_usage:
+  - 'Getting started - Dev Containers: The easiest way to obtain all necessary dependencies for building and running
+    the code in this repo is using _Visual Studio Code_ with the _Dev Containers_ extension (this will also need
+    an installation of _Docker_). Clone the repo including submodules (git clone --recurse-submodules ...), then
+    open the repo folder in VS Code. It will prompt you to'
+  - 'Getting Started - Manual: The following prerequisites are needed:'
+  - 'Getting Started - Manual: - Linux or Windows OS on x86_64 or aarch64 platform (except for dtasm3 which also
+    supports many smaller platforms, see here)'
+  - 'Getting Started - Manual: - Rust, cargo and wasm32-wasi target for the active Rust toolchain (if using rustup,
+    this can be installed by running rustup target add wasm32-wasi)'
+  - 'Getting Started - Manual: - C/C++ compiler (e.g. gcc/g++)'
+  - 'Getting Started - Manual: - WASI SDK (version >= 12) installed into the default location at /opt/wasi-sdk'
+  - 'Getting Started - Manual: - xxd tool (e.g. sudo apt install xxd).'
+  - 'Getting Started - Manual: Once the prerequisites are installed, be sure to clone the repo including submodules
+    (git clone --recurse-submodules ...), then proceed with the build section.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/dtasm/blob/main/README.md
+  path: README.md
+  blob_sha: 98be02ba6d0f61e483be82317ed2068f4dd13581
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d6641fac50c898da726004e3d11db8465ebff647
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: ecddf1fe2f9996a57122cdd2722590b7271190b6
+  retrieved: true
+- type: manifest
+  path: lib/dtasm_abi/Cargo.toml
+  blob_sha: 06dab921e8ed7b4f02ee5636672b372a8d01d6ac
+  retrieved: true
+- type: manifest
+  path: lib/dtasm_base_rs/Cargo.toml
+  blob_sha: dc27f9da190197979e2f10d08c7d501fb30764da
+  retrieved: true
+- type: manifest
+  path: lib/dtasm_rs/Cargo.toml
+  blob_sha: 9579022159a97d721d0d64b6db569fb08ae31052
+  retrieved: true
+- type: manifest
+  path: module/add_rs/Cargo.toml
+  blob_sha: 0971a1db0c64baabf8708004ca1cdb335854726f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 106556
+    C++: 64290
+    C: 10393
+    Jupyter Notebook: 8094
+    Makefile: 5547
+    CMake: 4285
+    Dockerfile: 609
+- type: Git tree
+  status: captured
+  sha: d77133fee444b680a10a86a461be747f61c68f69
+  truncated: false
+- type: source_file
+  path: lib/dtasm_abi/src/lib.rs
+  blob_sha: 1a4bfaf371b06410ecd0ecbe774e6ed2afc53cbf
+  retrieved: true
+- type: source_file
+  path: lib/dtasm_base_rs/src/lib.rs
+  blob_sha: c0d8288b269810e61f1562fc2a56633cc95c64c6
+  retrieved: true
+- type: source_file
+  path: lib/dtasm_rs/src/lib.rs
+  blob_sha: b6140cf71da100da755a8f5a186c0080ad650165
+  retrieved: true
+- type: source_file
+  path: module/add_rs/src/lib.rs
+  blob_sha: 8da6ef092d3b596170ce1828f35a90184e4bb93b
+  retrieved: true

@@ -1,0 +1,296 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:20:32+00:00'
+evidence_fingerprint: deef7f7d657f3f7e6670a013c61663859282fa6f706d4f7a3f97482c29b32dbb
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-nextjs
+  repository_id: 867835014
+  url: https://github.com/cdklabs/cdk-nextjs
+  description: Deploy Next.js on AWS with CDK
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T18:49:37Z'
+  stars: 114
+  readme_url: https://github.com/cdklabs/cdk-nextjs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: aecb818b52e1d3d8a979706c039986b6abd0636d
+  manifest_paths:
+  - package.json
+  - examples/package.json
+  - examples/app-playground/package.json
+  - examples/bench-app/package.json
+  - examples/bring-your-own/package.json
+  - examples/e2e-tests/package.json
+  source_files_inspected:
+  - src/index.ts
+  - scripts/e2e-harness/app.js
+  - src/adapter/adapter.test.ts
+  - src/adapter/aws-cache-store.test.ts
+  repository_tree:
+    status: captured
+    sha: 666640951050bf69a427d3e5b5c22a7a0f454689
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: Deploy Next.js on AWS with CDK
+  core_features:
+  - name: Supports all features of Next.js App and Pages Router for Node.js Runtime.
+    description: Supports all features of Next.js App and Pages Router for Node.js Runtime.
+    evidence:
+    - README.md#Features
+  - name: 'Choose your AWS architecture for Next.js with the supported constructs: NextjsGlobalFunctions, NextjsGlobalWebFunctions,
+      NextjsGlobalContainers, NextjsRegionalC'
+    description: 'Choose your AWS architecture for Next.js with the supported constructs: NextjsGlobalFunctions,
+      NextjsGlobalWebFunctions, NextjsGlobalContainers, NextjsRegionalContainers, NextjsRegionalFunctions.'
+    evidence:
+    - README.md#Features
+  - name: Global Content Delivery Network (CDN) built with Amazon CloudFront to deliver content with low latency
+      and high transfer speeds.
+    description: Global Content Delivery Network (CDN) built with Amazon CloudFront to deliver content with low
+      latency and high transfer speeds.
+    evidence:
+    - README.md#Features
+  - name: Serverless functions powered by AWS Lambda or serverless containers powered by AWS Fargate.
+    description: Serverless functions powered by AWS Lambda or serverless containers powered by AWS Fargate.
+    evidence:
+    - README.md#Features
+  - name: Static assets (JS, CSS, public folder) are stored and served from Amazon Simple Storage Service (S3) for
+      all constructs (except NextjsRegionalContainers) to dec
+    description: Static assets (JS, CSS, public folder) are stored and served from Amazon Simple Storage Service
+      (S3) for all constructs (except NextjsRegionalContainers) to decrease latency and reduce compute costs by
+      serving directly from S3.
+    evidence:
+    - README.md#Features
+  - name: 'Optimized images, data cache, full route cache and ''use cache: remote'' are shared across compute with
+      Amazon Simple Storage Service (S3) with supporting metadat'
+    description: 'Optimized images, data cache, full route cache and ''use cache: remote'' are shared across compute
+      with Amazon Simple Storage Service (S3) with supporting metadata in Amazon DynamoDB, and revalidateTag/revalidatePath
+      reach plain ''use cache'' on every instance. See ''use cache'' and ''use cache: remote''.'
+    evidence:
+    - README.md#Features
+  - name: Customize every construct via overrides.
+    description: Customize every construct via overrides.
+    evidence:
+    - README.md#Features
+  - name: AWS security and operational best practices are utilized, guided by cdk-nag.
+    description: AWS security and operational best practices are utilized, guided by cdk-nag.
+    evidence:
+    - README.md#Features
+  - name: First class support for monorepos.
+    description: First class support for monorepos.
+    evidence:
+    - README.md#Features
+  - name: Bring Your Own Resources — import existing AWS resources (CloudFront distributions, ECS clusters, ALBs,
+      S3 buckets, DynamoDB tables).
+    description: Bring Your Own Resources — import existing AWS resources (CloudFront distributions, ECS clusters,
+      ALBs, S3 buckets, DynamoDB tables).
+    evidence:
+    - README.md#Features
+  - name: AWS GovCloud (US) compatible with NextjsRegionalFunctions and NextjsRegionalContainers.
+    description: AWS GovCloud (US) compatible with NextjsRegionalFunctions and NextjsRegionalContainers.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@aws-crypto/sha256-js'
+    - '@aws-sdk/client-api-gateway'
+    - '@aws-sdk/client-cloudfront'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-ssm'
+    - '@aws-sdk/lib-storage'
+    - '@heroicons/react'
+    - '@iconify-json/logos'
+    - '@mrgrain/jsii-struct-builder'
+    - '@next/routing'
+    - '@playwright/test'
+    - '@smithy/signature-v4'
+    - '@tailwindcss/forms'
+    - '@tailwindcss/typography'
+    - '@tsconfig/next'
+    - '@tsconfig/node24'
+    - '@tsconfig/strictest'
+    - '@types/aws-lambda'
+    - '@types/debug'
+    - '@types/jest'
+    - '@types/mime-types'
+    - '@types/ms'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/yauzl'
+    - '@types/yazl'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vercel/git-hooks'
+    - autoprefixer
+    - aws-cdk
+    - aws-cdk-lib
+    - babel-plugin-react-compiler
+    - cdk-nag
+    - cdk-nextjs
+    - cdk-pipelines-github
+    - cdklabs-projen-project-types
+    - clsx
+    - commit-and-tag-version
+    - constructs
+    - date-fns
+    - debug
+    - dinero.js
+    - dotenv-cli
+    - esbuild
+    - eslint
+    - eslint-config-next
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - lint-staged
+    - mime-types
+    - ms
+    - next
+    - postcss
+    - prettier
+    - prettier-plugin-tailwindcss
+    - projen
+    - react
+    - react-dom
+    - server-only
+    - styled-components
+    - tailwindcss
+    - ts-jest
+    - ts-node
+    - tsx
+    - typescript
+    - undici
+    - use-count-up
+    - yauzl
+    - yazl
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, scripts/e2e-harness/app.js,
+    src/adapter/adapter.test.ts, src/adapter/aws-cache-store.test.ts'
+  setup_and_usage:
+  - 'Getting Started: 1. Install cdk-nextjs in the package(s) containing your CDK and Next.js app with npm i cdk-nextjs'
+  - 'Getting Started: 2. Deploy your Next.js app to AWS: cdk deploy. Make sure you have AWS credentials configured.'
+  - 'Getting Started: 3. Visit URL printed in terminal (CloudFormation Output) to view your Next.js app!'
+  - 'Getting Started: No next.config change is needed: cdk-nextjs runs next build itself, and sets NEXT_ADAPTER_PATH
+    on that build so Next.js loads cdk-nextjs''s Deployment Adapter. If cdk-nextjs doesn''t run your build, see
+    Registering the adapter yourself.'
+  limitations:
+  - 'Limitations: - If using NextjsGlobalFunctions, NextjsGlobalWebFunctions or NextjsGlobalContainers (which use
+    CloudFront), each top level file/directory in public/ takes a CloudFront cache behavior, and a distribution''s
+    default quota is 75 behaviors (cdk-nextjs uses 3 to 6 itself). We recommend you put all of your public assets
+    into one top level directory (i.e.'
+  - 'Limitations: - If using NextjsGlobalFunctions, NextjsGlobalWebFunctions or NextjsGlobalContainers, on-demand
+    revalidation (revalidatePath, revalidateTag) creates the CloudFront invalidations for you (so does the Pages
+    Router''s res.revalidate(), for the page''s HTML and _next/data copies), but invalidations are eventually consistent:
+    until one completes (usually '
+  - 'Limitations: - **Burst limit.** CloudFront allows 15 wildcard invalidation paths in progress per distribution,
+    and each page cdk-nextjs invalidates is one wildcard path (/blog*). Next.js sends every revalidatePath/revalidateTag
+    from one request as a single call, one invalidation per cache-life profile, however many pages it covers. A
+    Pages Router res.revalidate'
+  - 'Limitations: - **For bulk updates** (a CMS webhook touching many pages), call revalidateTag with a tag the
+    pages share, or revalidatePath for each page within one request, rather than looping res.revalidate(). If you
+    need to know when invalidations are dropped, add a CloudWatch Logs metric filter on that log line.'
+  - 'Limitations: - **Purge or short edge TTL.** If pages change too often to purge one by one (thousands a day,
+    or webhooks close enough together that their wildcard paths exceed the 15 in progress and fall back to /*),
+    set invalidateCdnOnRevalidate: false and cap those pages'' edge TTL instead, with a short s-maxage or a behavior
+    with a low maxTtl. Revalidation sti'
+  - 'Limitations: - If using NextjsGlobalFunctions, a client-supplied Authorization header does not reach your app:
+    CloudFront signs each request to the Lambda Function URL with SigV4, which uses that header. Send credentials
+    under a different name (e.g. x-authorization) and read that header in your app. cdk-nextjs does not rename it
+    for you — it no longer uses AWS '
+  - 'Limitations: - If using NextjsGlobalFunctions, a POST or PUT with a request body must carry an x-amz-content-sha256
+    header holding the hex SHA-256 of that body. This is AWS behavior, not a cdk-nextjs choice: CloudFront signs
+    the origin request to the Lambda Function URL with SigV4 but does not hash the body, and Lambda rejects an unsigned
+    payload with 403 Inval'
+  - 'Limitations: - If using NextjsGlobalWebFunctions, the stack must deploy to a Region with Lambda Web Functions.
+    cdk-nextjs doesn''t check the Region at synth: elsewhere the deploy fails on the first AWS::Lambda::WebFunction.
+    Memory is fixed at 2 GB on Arm64, there are no WebSocket upgrades, and the endpoint stays IAM_AUTH in the stack''s
+    Region: an override that a'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-nextjs/blob/main/README.md
+  path: README.md
+  blob_sha: aecb818b52e1d3d8a979706c039986b6abd0636d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b0ae7b07d5b55b3c1cb69014b6fc0ccaabfd8c52
+  retrieved: true
+- type: manifest
+  path: examples/package.json
+  blob_sha: 13892e3311c9a18b724730d925739f423a8fbf6b
+  retrieved: true
+- type: manifest
+  path: examples/app-playground/package.json
+  blob_sha: 91a773f7a6f7bdac8fb8a4c1374ec4efe7e9faf5
+  retrieved: true
+- type: manifest
+  path: examples/bench-app/package.json
+  blob_sha: 44ca5ec5caea9d9912a048cf1b4030911ce6a3f6
+  retrieved: true
+- type: manifest
+  path: examples/bring-your-own/package.json
+  blob_sha: 77fa7236c4e9ea4416ce6ef50357490083c4a655
+  retrieved: true
+- type: manifest
+  path: examples/e2e-tests/package.json
+  blob_sha: 924dd5959cde185183a0df728e49813a5e1c6d16
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1971053
+    JavaScript: 86510
+    Shell: 68422
+    Dockerfile: 4316
+- type: Git tree
+  status: captured
+  sha: 666640951050bf69a427d3e5b5c22a7a0f454689
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: e512f877cd2fd926824f18b3bef79b7c04148c10
+  retrieved: true
+- type: source_file
+  path: scripts/e2e-harness/app.js
+  blob_sha: a293d1c5e034b33316dddde6a15ae9a228edcd19
+  retrieved: true
+- type: source_file
+  path: src/adapter/adapter.test.ts
+  blob_sha: 6a05a9abf0425f0638686a9e04e5c7cc10242859
+  retrieved: true
+- type: source_file
+  path: src/adapter/aws-cache-store.test.ts
+  blob_sha: 3bd5e34c12e80195fce618c7489e4a5015aa4c4e
+  retrieved: true

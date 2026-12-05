@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:45:09+00:00
+- Generated: 2026-12-05T02:23:57+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: src/lambda/CADRI-enhance-event.py, src/lambda/CADRI-send-notification.py
 - Git tree state: captured
-- Evidence fingerprint: 77453bcfb1083337e2cf0aaf705bd816bc3fca0a7acf602a2022ea40318becb1
+- Evidence fingerprint: 8b4b8c0506afb38d9faeeb95fe1b4bdd3ddf0d645353c3f846cd2ca154429bcc
 
 ## Unverified / unknown
 

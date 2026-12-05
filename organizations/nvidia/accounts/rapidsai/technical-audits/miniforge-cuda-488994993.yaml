@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:21:50+00:00'
+evidence_fingerprint: f5ea5536e1066915480454db7839e38ca6928371526251ab6a7460ca4617cedf
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/miniforge-cuda
+  repository_id: 488994993
+  url: https://github.com/rapidsai/miniforge-cuda
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-27T17:53:38Z'
+  stars: 12
+  readme_url: https://github.com/rapidsai/miniforge-cuda/blob/main/README.md
+  readme_path: README.md
+  readme_sha: edc9c1169be191ab4a88a8c6f5a3553df2de1e00
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - ci/compute-matrix.sh
+  - ci/create-multiarch-manifest.sh
+  - ci/remove-temp-images.sh
+  repository_tree:
+    status: captured
+    sha: d27b5bb9229669681d6dad631124d479ec83bbe3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > miniforge-cuda images are now generated in https://github.com/rapidsai/ci-imgs. Please
+    direct issues and pull requests to that repository. > > See https://github.com/rapidsai/build-planning/issues/48
+    for more information.'
+  why_used: '> [!IMPORTANT] > miniforge-cuda images are now generated in https://github.com/rapidsai/ci-imgs. Please
+    direct issues and pull requests to that repository. > > See https://github.com/rapidsai/build-planning/issues/48
+    for more information.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    - jq
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/compute-matrix.sh,
+    ci/create-multiarch-manifest.sh, ci/remove-temp-images.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/miniforge-cuda/blob/main/README.md
+  path: README.md
+  blob_sha: edc9c1169be191ab4a88a8c6f5a3553df2de1e00
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 2d22dfefe2409be707421567b73cc3cfce4ba80c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 2005
+    Dockerfile: 1935
+    jq: 1377
+- type: Git tree
+  status: captured
+  sha: d27b5bb9229669681d6dad631124d479ec83bbe3
+  truncated: false
+- type: source_file
+  path: ci/compute-matrix.sh
+  blob_sha: 03afcbac408cb3d0ada6f7216eb90fc85332c748
+  retrieved: true
+- type: source_file
+  path: ci/create-multiarch-manifest.sh
+  blob_sha: a3ef8e0daff2733076ddcfe8c14cc59d8f8a26d6
+  retrieved: true
+- type: source_file
+  path: ci/remove-temp-images.sh
+  blob_sha: 121192db8cdbd530a23b7b03449c0ff620fe49f9
+  retrieved: true

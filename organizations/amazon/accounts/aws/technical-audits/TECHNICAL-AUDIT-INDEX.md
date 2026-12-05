@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-04T13:05:47+00:00
+Updated: 2026-12-05T02:29:59+00:00
 
 ## Status counts
 
-- evidence_only: 59
+- evidence_only: 66
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -72,6 +72,13 @@ Updated: 2026-12-04T13:05:47+00:00
 | amazon-neptune-for-graphql-687774198 | evidence_only | [amazon-neptune-for-graphql-687774198.md](amazon-neptune-for-graphql-687774198.md) | [amazon-neptune-for-graphql-687774198.yaml](amazon-neptune-for-graphql-687774198.yaml) |
 | amazon-neptune-gremlin-dotnet-sigv4-428407732 | evidence_only | [amazon-neptune-gremlin-dotnet-sigv4-428407732.md](amazon-neptune-gremlin-dotnet-sigv4-428407732.md) | [amazon-neptune-gremlin-dotnet-sigv4-428407732.yaml](amazon-neptune-gremlin-dotnet-sigv4-428407732.yaml) |
 | amazon-neptune-gremlin-java-sigv4-127595338 | evidence_only | [amazon-neptune-gremlin-java-sigv4-127595338.md](amazon-neptune-gremlin-java-sigv4-127595338.md) | [amazon-neptune-gremlin-java-sigv4-127595338.yaml](amazon-neptune-gremlin-java-sigv4-127595338.yaml) |
+| amazon-neptune-jdbc-driver-422377003 | evidence_only | [amazon-neptune-jdbc-driver-422377003.md](amazon-neptune-jdbc-driver-422377003.md) | [amazon-neptune-jdbc-driver-422377003.yaml](amazon-neptune-jdbc-driver-422377003.yaml) |
+| amazon-neptune-sigv4-signer-128131209 | evidence_only | [amazon-neptune-sigv4-signer-128131209.md](amazon-neptune-sigv4-signer-128131209.md) | [amazon-neptune-sigv4-signer-128131209.yaml](amazon-neptune-sigv4-signer-128131209.yaml) |
+| amazon-neptune-sparql-java-sigv4-127472365 | evidence_only | [amazon-neptune-sparql-java-sigv4-127472365.md](amazon-neptune-sparql-java-sigv4-127472365.md) | [amazon-neptune-sparql-java-sigv4-127472365.yaml](amazon-neptune-sparql-java-sigv4-127472365.yaml) |
+| amazon-network-policy-controller-k8s-642985761 | evidence_only | [amazon-network-policy-controller-k8s-642985761.md](amazon-network-policy-controller-k8s-642985761.md) | [amazon-network-policy-controller-k8s-642985761.yaml](amazon-network-policy-controller-k8s-642985761.yaml) |
+| amazon-q-connectjs-487011313 | evidence_only | [amazon-q-connectjs-487011313.md](amazon-q-connectjs-487011313.md) | [amazon-q-connectjs-487011313.yaml](amazon-q-connectjs-487011313.yaml) |
+| amazon-q-developer-cli-861937484 | evidence_only | [amazon-q-developer-cli-861937484.md](amazon-q-developer-cli-861937484.md) | [amazon-q-developer-cli-861937484.yaml](amazon-q-developer-cli-861937484.yaml) |
+| amazon-q-developer-cli-autocomplete-983836520 | evidence_only | [amazon-q-developer-cli-autocomplete-983836520.md](amazon-q-developer-cli-autocomplete-983836520.md) | [amazon-q-developer-cli-autocomplete-983836520.yaml](amazon-q-developer-cli-autocomplete-983836520.yaml) |
 | audit-plugin-for-mysql-491703714 | manual_reviewed | [audit-plugin-for-mysql-491703714.md](audit-plugin-for-mysql-491703714.md) | [audit-plugin-for-mysql-491703714.yaml](audit-plugin-for-mysql-491703714.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |

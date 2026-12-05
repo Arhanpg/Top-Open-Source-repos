@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:22:07+00:00'
+evidence_fingerprint: f7acd879da483500242e9b02acccce1dde7da29ca51ef38091af9300eb8cbeb8
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cloud-integration-delivery-orchestrator-ui
+  repository_id: 1346087206
+  url: https://github.com/SAP/cloud-integration-delivery-orchestrator-ui
+  description: Vue 3 frontend for SAP Cloud Integration multi-tenant delivery orchestration — embedded into the
+    backend Docker image at build time.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T12:17:24Z'
+  stars: 1
+  readme_url: https://github.com/SAP/cloud-integration-delivery-orchestrator-ui/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9c68d676356bba8d3fddde5552eb3e55add74bad
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/router/index.ts
+  - src/bpmn/cpiCatalog.ts
+  - src/bpmn/cpiConnectionMarkers.ts
+  - src/bpmn/cpiIcons.ts
+  repository_tree:
+    status: captured
+    sha: 59b48ab7733f788ea77fcacebe91a27e209e920b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Vue 3 frontend for SAP Cloud Integration multi-tenant delivery orchestration. Its production build is
+    embedded into the backend Docker image, so it ships as part of a single deployable service.
+  why_used: Vue 3 frontend for SAP Cloud Integration multi-tenant delivery orchestration — embedded into the backend
+    Docker image at build time.
+  core_features: []
+  technology_stack:
+    languages:
+    - Vue
+    - TypeScript
+    - CSS
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@dagrejs/dagre'
+    - '@rushstack/eslint-patch'
+    - '@tsconfig/node20'
+    - '@types/bpmn-moddle'
+    - '@types/diff'
+    - '@types/node'
+    - '@ui5/webcomponents'
+    - '@ui5/webcomponents-fiori'
+    - '@vitejs/plugin-vue'
+    - '@vitejs/plugin-vue-jsx'
+    - '@vitest/ui'
+    - '@vue-flow/core'
+    - '@vue-flow/minimap'
+    - '@vue/eslint-config-prettier'
+    - '@vue/eslint-config-typescript'
+    - '@vue/test-utils'
+    - '@vue/tsconfig'
+    - axios
+    - bpmn-js
+    - bpmn-js-differ
+    - bpmn-moddle
+    - diff
+    - diff2html
+    - eslint
+    - eslint-plugin-vue
+    - jsdom
+    - npm-run-all2
+    - prettier
+    - typescript
+    - vite
+    - vitest
+    - vue
+    - vue-router
+    - vue-tsc
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/router/index.ts,
+    src/bpmn/cpiCatalog.ts, src/bpmn/cpiConnectionMarkers.ts, src/bpmn/cpiIcons.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cloud-integration-delivery-orchestrator-ui/blob/main/README.md
+  path: README.md
+  blob_sha: 9c68d676356bba8d3fddde5552eb3e55add74bad
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8c0743624769aa0aa2a858fdd4c923bab6141976
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Vue: 391311
+    TypeScript: 292600
+    CSS: 6109
+    HTML: 350
+    JavaScript: 333
+- type: Git tree
+  status: captured
+  sha: 59b48ab7733f788ea77fcacebe91a27e209e920b
+  truncated: false
+- type: source_file
+  path: src/router/index.ts
+  blob_sha: 14e467db39a72a2e514f680ef61cbd80f905c402
+  retrieved: true
+- type: source_file
+  path: src/bpmn/cpiCatalog.ts
+  blob_sha: 7e049325f64cf09da7cd4af5955e4c99797a5921
+  retrieved: true
+- type: source_file
+  path: src/bpmn/cpiConnectionMarkers.ts
+  blob_sha: 84c66e76374c3564d3bfc69d48f09b8af5c9f11c
+  retrieved: true
+- type: source_file
+  path: src/bpmn/cpiIcons.ts
+  blob_sha: 9c74606eb23e390fcbaf74e2c49dabab99340b3c
+  retrieved: true

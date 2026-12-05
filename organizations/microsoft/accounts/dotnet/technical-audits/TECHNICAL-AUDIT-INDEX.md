@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-04T13:05:52+00:00
+Updated: 2026-12-05T02:30:08+00:00
 
 ## Status counts
 
-- evidence_only: 69
+- evidence_only: 76
 
 ## Repository dossiers
 
@@ -41,8 +41,15 @@ Updated: 2026-12-04T13:05:52+00:00
 | benchmarkdotnet-12191244 | evidence_only | [benchmarkdotnet-12191244.md](benchmarkdotnet-12191244.md) | [benchmarkdotnet-12191244.yaml](benchmarkdotnet-12191244.yaml) |
 | binaryen-620010463 | evidence_only | [binaryen-620010463.md](binaryen-620010463.md) | [binaryen-620010463.yaml](binaryen-620010463.yaml) |
 | blazor-116160755 | evidence_only | [blazor-116160755.md](blazor-116160755.md) | [blazor-116160755.yaml](blazor-116160755.yaml) |
+| blazor-samples-454600882 | evidence_only | [blazor-samples-454600882.md](blazor-samples-454600882.md) | [blazor-samples-454600882.yaml](blazor-samples-454600882.yaml) |
+| brand-256338499 | evidence_only | [brand-256338499.md](brand-256338499.md) | [brand-256338499.yaml](brand-256338499.yaml) |
 | buildperformancetestassets-140595884 | evidence_only | [buildperformancetestassets-140595884.md](buildperformancetestassets-140595884.md) | [buildperformancetestassets-140595884.yaml](buildperformancetestassets-140595884.yaml) |
+| buildtools-26295349 | evidence_only | [buildtools-26295349.md](buildtools-26295349.md) | [buildtools-26295349.yaml](buildtools-26295349.yaml) |
+| cecil-4149293 | evidence_only | [cecil-4149293.md](cecil-4149293.md) | [cecil-4149293.yaml](cecil-4149293.yaml) |
 | clangsharp-30737688 | evidence_only | [clangsharp-30737688.md](clangsharp-30737688.md) | [clangsharp-30737688.yaml](clangsharp-30737688.yaml) |
+| cli-43568107 | evidence_only | [cli-43568107.md](cli-43568107.md) | [cli-43568107.yaml](cli-43568107.yaml) |
+| cli-deps-satellites-94385240 | evidence_only | [cli-deps-satellites-94385240.md](cli-deps-satellites-94385240.md) | [cli-deps-satellites-94385240.yaml](cli-deps-satellites-94385240.yaml) |
+| cli-lab-189080814 | evidence_only | [cli-lab-189080814.md](cli-lab-189080814.md) | [cli-lab-189080814.yaml](cli-lab-189080814.yaml) |
 | clicommandlineparser-83599430 | evidence_only | [clicommandlineparser-83599430.md](clicommandlineparser-83599430.md) | [clicommandlineparser-83599430.yaml](clicommandlineparser-83599430.yaml) |
 | comet-192122815 | evidence_only | [comet-192122815.md](comet-192122815.md) | [comet-192122815.yaml](comet-192122815.yaml) |
 | connect-event-in-a-box-106721683 | evidence_only | [connect-event-in-a-box-106721683.md](connect-event-in-a-box-106721683.md) | [connect-event-in-a-box-106721683.yaml](connect-event-in-a-box-106721683.yaml) |

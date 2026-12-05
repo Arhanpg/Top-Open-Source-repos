@@ -1,10 +1,10 @@
 # Technical audits — industrial-edge
 
-Updated: 2026-12-04T13:05:48+00:00
+Updated: 2026-12-05T02:30:09+00:00
 
 ## Status counts
 
-- evidence_only: 73
+- evidence_only: 80
 
 ## Repository dossiers
 
@@ -83,3 +83,10 @@ Updated: 2026-12-04T13:05:48+00:00
 | s7-connector-data-handling-getting-started-365960789 | evidence_only | [s7-connector-data-handling-getting-started-365960789.md](s7-connector-data-handling-getting-started-365960789.md) | [s7-connector-data-handling-getting-started-365960789.yaml](s7-connector-data-handling-getting-started-365960789.yaml) |
 | secure-storage-566231238 | evidence_only | [secure-storage-566231238.md](secure-storage-566231238.md) | [secure-storage-566231238.yaml](secure-storage-566231238.yaml) |
 | shopfloor-to-cloud-connectivity-408732160 | evidence_only | [shopfloor-to-cloud-connectivity-408732160.md](shopfloor-to-cloud-connectivity-408732160.md) | [shopfloor-to-cloud-connectivity-408732160.yaml](shopfloor-to-cloud-connectivity-408732160.yaml) |
+| simatic-automation-tool-getting-started-381593750 | evidence_only | [simatic-automation-tool-getting-started-381593750.md](simatic-automation-tool-getting-started-381593750.md) | [simatic-automation-tool-getting-started-381593750.yaml](simatic-automation-tool-getting-started-381593750.yaml) |
+| simotion-trace-connector-getting-started-401378660 | evidence_only | [simotion-trace-connector-getting-started-401378660.md](simotion-trace-connector-getting-started-401378660.md) | [simotion-trace-connector-getting-started-401378660.yaml](simotion-trace-connector-getting-started-401378660.yaml) |
+| unified-namespace-with-iih-951343941 | evidence_only | [unified-namespace-with-iih-951343941.md](unified-namespace-with-iih-951343941.md) | [unified-namespace-with-iih-951343941.yaml](unified-namespace-with-iih-951343941.yaml) |
+| upload-app-to-iem-with-iectl-364840989 | evidence_only | [upload-app-to-iem-with-iectl-364840989.md](upload-app-to-iem-with-iectl-364840989.md) | [upload-app-to-iem-with-iectl-364840989.yaml](upload-app-to-iem-with-iectl-364840989.yaml) |
+| upload-app-to-industrial-edge-management-310570907 | evidence_only | [upload-app-to-industrial-edge-management-310570907.md](upload-app-to-industrial-edge-management-310570907.md) | [upload-app-to-industrial-edge-management-310570907.yaml](upload-app-to-industrial-edge-management-310570907.yaml) |
+| vision-connector-sdk-and-plugin-examples-971403751 | evidence_only | [vision-connector-sdk-and-plugin-examples-971403751.md](vision-connector-sdk-and-plugin-examples-971403751.md) | [vision-connector-sdk-and-plugin-examples-971403751.yaml](vision-connector-sdk-and-plugin-examples-971403751.yaml) |
+| wincc-unified-on-ie-491009939 | evidence_only | [wincc-unified-on-ie-491009939.md](wincc-unified-on-ie-491009939.md) | [wincc-unified-on-ie-491009939.yaml](wincc-unified-on-ie-491009939.yaml) |

@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:14:06+00:00'
+evidence_fingerprint: efd4b8606f1a1eced6634c2a8deb4312fb638b4379da7f04438fd9bc0342d9ae
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/manylinux
+  repository_id: 522678846
+  url: https://github.com/rapidsai/manylinux
+  description: Python wheels that work on any linux (almost)
+  default_branch: rapidsai-manylinux
+  license_spdx: MIT
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2023-04-28T15:43:53Z'
+  stars: 1
+  readme_url: https://github.com/rapidsai/manylinux/blob/rapidsai-manylinux/README.md
+  readme_path: README.md
+  readme_sha: 89a354b35cd31f7d6a00a5f26523ed224c5501d7
+  manifest_paths:
+  - docker/Dockerfile
+  - tests/ctest/CMakeLists.txt
+  source_files_inspected:
+  - build.sh
+  - deploy.sh
+  - docker/build_scripts/build-cpython.sh
+  - docker/build_scripts/build-git.sh
+  repository_tree:
+    status: captured
+    sha: e8b374dd224ea94a426ce091581dc57250b233d8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: RAPIDS manylinux CUDA images for cibuildwheel in GitHub Actions.
+  why_used: Python wheels that work on any linux (almost)
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - Dockerfile
+    - CMake
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build.sh, deploy.sh,
+    docker/build_scripts/build-cpython.sh, docker/build_scripts/build-git.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/manylinux/blob/rapidsai-manylinux/README.md
+  path: README.md
+  blob_sha: 89a354b35cd31f7d6a00a5f26523ed224c5501d7
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 60d3eb75ba952e60df56d1de7ce48ee18e08ea3a
+  retrieved: true
+- type: manifest
+  path: tests/ctest/CMakeLists.txt
+  blob_sha: b81582ac47e9390029322cc726745db0e39edd7b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 50916
+    Python: 14910
+    Dockerfile: 7951
+    CMake: 472
+    C++: 366
+- type: Git tree
+  status: captured
+  sha: e8b374dd224ea94a426ce091581dc57250b233d8
+  truncated: false
+- type: source_file
+  path: build.sh
+  blob_sha: 4819432d78b94ca203d9d2a000afdbd073e455f3
+  retrieved: true
+- type: source_file
+  path: deploy.sh
+  blob_sha: 811fbd49d2c1f594066a840ceba85ed82c1de41a
+  retrieved: true
+- type: source_file
+  path: docker/build_scripts/build-cpython.sh
+  blob_sha: eea89e22afb748aea48e735e5155b64bfd1ea003
+  retrieved: true
+- type: source_file
+  path: docker/build_scripts/build-git.sh
+  blob_sha: 0a48ad48ecae9e99aa385dcb74aeec712fad3f4c
+  retrieved: true

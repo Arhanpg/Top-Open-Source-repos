@@ -1,0 +1,212 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:26:08+00:00'
+evidence_fingerprint: 5f1781c48f819a638babe47da89de90d848434e496480cf5527c048d06d452c0
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-resource-consumption-monitor
+  repository_id: 769058995
+  url: https://github.com/SAP-samples/btp-resource-consumption-monitor
+  description: Monitors the CPEA credit consumption of your global account and alerts on increased usage
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T07:22:17Z'
+  stars: 84
+  readme_url: https://github.com/SAP-samples/btp-resource-consumption-monitor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a72bc9c583041e582a55fd2c370486b47fb89918
+  manifest_paths:
+  - cf/package.json
+  - workzone/package.json
+  - cf/app/billingdifferences/package.json
+  - cf/app/btprcreport/package.json
+  - cf/app/managealerts/package.json
+  - cf/app/managetags/package.json
+  source_files_inspected:
+  - cf/srv/external/APIAlertNotificationService/index.ts
+  - cf/srv/external/APIAlertNotificationService/schema/index.ts
+  - cf/srv/external/APIJobSchedulerService/index.ts
+  - cf/srv/external/APIJobSchedulerService/schema/index.ts
+  repository_tree:
+    status: captured
+    sha: 3af65fac7709dbdf823f83fc8310dc929a4a9570
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Application to monitor and alert on commercial and technical consumption of BTP CPEA/BTPEA services.
+  why_used: Monitors the CPEA credit consumption of your global account and alerts on increased usage
+  core_features:
+  - name: '**Billing Verification**: Provides insights in the different services active in your account, their forecasts,
+      and distribution over the different directories, '
+    description: '**Billing Verification**: Provides insights in the different services active in your account,
+      their forecasts, and distribution over the different directories, sub accounts and spaces.'
+    evidence:
+    - README.md#Capabilities
+  - name: '**Cost Breakdown**: Analyzes costs based on the account structures across the different connected accounts.'
+    description: '**Cost Breakdown**: Analyzes costs based on the account structures across the different connected
+      accounts.'
+    evidence:
+    - README.md#Capabilities
+  - name: '**Credit Expenditure**: Displays your contract and the credit consumption, together with estimations
+      and billing difference verification.'
+    description: '**Credit Expenditure**: Displays your contract and the credit consumption, together with estimations
+      and billing difference verification.'
+    evidence:
+    - README.md#Capabilities
+  - name: '**Cross Charging**: Analyzes costs based on configured tags on multiple levels.'
+    description: '**Cross Charging**: Analyzes costs based on configured tags on multiple levels.'
+    evidence:
+    - README.md#Capabilities
+  - name: '**Monitoring & Alerting**: Configures different alerts to be triggered when costs, usage and forecasts
+      change on a daily basis.'
+    description: '**Monitoring & Alerting**: Configures different alerts to be triggered when costs, usage and forecasts
+      change on a daily basis.'
+    evidence:
+    - README.md#Capabilities
+  - name: '**Cost Optimization**: Provides food for thought on how to control your spend and get the most out of
+      your BTP investment.'
+    description: '**Cost Optimization**: Provides food for thought on how to control your spend and get the most
+      out of your BTP investment.'
+    evidence:
+    - README.md#Capabilities
+  technology_stack:
+    languages:
+    - CAP CDS
+    - JavaScript
+    - TypeScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js-community/odata-v2-adapter'
+    - '@cap-js/cds-typer'
+    - '@cap-js/cds-types'
+    - '@cap-js/hana'
+    - '@cap-js/sqlite'
+    - '@sap-cloud-sdk/connectivity'
+    - '@sap-cloud-sdk/openapi'
+    - '@sap-cloud-sdk/openapi-generator'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/eslint-plugin-cds'
+    - '@sap/hana-client'
+    - '@sap/xsenv'
+    - '@sap/xssec'
+    - '@types/node'
+    - '@types/sap__xsenv'
+    - '@ui5/cli'
+    - archiver
+    - eslint
+    - fs-extra
+    - glob
+    - handlebars
+    - jszip
+    - mbt
+    - properties-reader
+    - rimraf
+    - ts-node
+    - typescript
+    - ui5-task-zipper
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cf/srv/external/APIAlertNotificationService/index.ts,
+    cf/srv/external/APIAlertNotificationService/schema/index.ts, cf/srv/external/APIJobSchedulerService/index.ts,
+    cf/srv/external/APIJobSchedulerService/schema/index.ts'
+  setup_and_usage:
+  - 'Installation Video: Watch our installation video on YouTube:'
+  - 'Installation Video: [](https://www.youtube.com/watch?v=Q0X_XF1QuAg)'
+  - 'Download and Installation: This solution contains 3 installable components:'
+  - 'Download and Installation: 1. A backend application (CAP Typescript) to be deployed to Cloud Foundry (CF) or
+    Kyma'
+  - 'Download and Installation: 2. *(optional)* An analytical package to be deployed to SAP Analytics Cloud (SAC)'
+  - 'Download and Installation: 3. A frontend package (content package) to be deployed to SAP Work Zone (WZ)'
+  limitations:
+  - 'Known Issues: - **Dynamic Tile**: In case the dynamic tile of the Report application does not show your forecasted
+    CPEA credit for this month (but shows 3 dots instead), you will need to manually create a system mapping. In
+    the Work Zone Site Manager, navigate to the Settings menu and go to Alias Mapping. Add a new alias with the
+    following settings: Aliases = si'
+  - 'Known Issues: - **Cachebuster error 500**: In case your applications do not open from the launchpad because
+    of a failed call to /cachebusterTokens.json, you can correct this from the Work Zone Channel Manager. Use the
+    Update content button of the HTML5 Apps entry **2 times** (refresh the content twice consecutively), which will
+    create the cache records in the ba'
+  - 'Known Issues: - **SAC "You have no authorization to the model" or "Insufficient Privileges"**: In case the
+    ***SAC model or story*** can not load because of an error stating "You have no authorization to the model",
+    and opening the SAC model directly gives "Insufficient privileges", you have 2 options. Either:'
+  - 'Known Issues: - update your HANA Cloud to 2024.14 (QRC 2/2024) which changes the PUBLIC profile to include
+    the required analytical privileges (see SAP Note 2944642);'
+  - 'Known Issues: - or, without updating HANA Cloud: use the HANA Cloud Cockpit to assign the missing Object Privileges
+    to the user used to connect to the HDI. The missing privilege is the _SYS_BI::BIMC_PROPERTIES table which needs
+    SELECT privileges.'
+  - 'Known Issues: - **SAC "Can''t read the view: BTPRC_MONITORING:..."**: It is possible that even after you remapped
+    all 3 models to the correct connection, opening the ***story*** keeps on displaying this error while still showing
+    the data at the same time. To get rid of this (un-needed) error, open your SAC story, click on edit and save.
+    This should remove the err'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-resource-consumption-monitor/blob/main/README.md
+  path: README.md
+  blob_sha: a72bc9c583041e582a55fd2c370486b47fb89918
+  retrieved: true
+- type: manifest
+  path: cf/package.json
+  blob_sha: fa7e05c85f7b6c28028517fb561522048a59a6cb
+  retrieved: true
+- type: manifest
+  path: workzone/package.json
+  blob_sha: 24d9981f1e8320408fd83a6b1dcb794b6683002a
+  retrieved: true
+- type: manifest
+  path: cf/app/billingdifferences/package.json
+  blob_sha: ebe36d54b4d4c2a0ff5dd07865a2d5a3e28c93d9
+  retrieved: true
+- type: manifest
+  path: cf/app/btprcreport/package.json
+  blob_sha: c4b5bc8ead072bfa4441eef7e7bb7780c0a1a543
+  retrieved: true
+- type: manifest
+  path: cf/app/managealerts/package.json
+  blob_sha: f69a72dca5cfce904a5908b1ded45d70601d5cf9
+  retrieved: true
+- type: manifest
+  path: cf/app/managetags/package.json
+  blob_sha: 6d8faa2b8e1f7767ef5cbc2d8a4581468a1727f6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CAP CDS: 267203
+    JavaScript: 160413
+    TypeScript: 153457
+    HTML: 8500
+    CSS: 629
+- type: Git tree
+  status: captured
+  sha: 3af65fac7709dbdf823f83fc8310dc929a4a9570
+  truncated: false
+- type: source_file
+  path: cf/srv/external/APIAlertNotificationService/index.ts
+  blob_sha: fc4a80784a8f96280533725f84cfd89eea78269d
+  retrieved: true
+- type: source_file
+  path: cf/srv/external/APIAlertNotificationService/schema/index.ts
+  blob_sha: a94d59ddfac2fe1f9cd606af4cd4caeda7e0989e
+  retrieved: true
+- type: source_file
+  path: cf/srv/external/APIJobSchedulerService/index.ts
+  blob_sha: cc9e4a3a1ad8a988a15d37309aef326239bfbbc1
+  retrieved: true
+- type: source_file
+  path: cf/srv/external/APIJobSchedulerService/schema/index.ts
+  blob_sha: d54cde3be02b864a1c103e1b71566d035275e313
+  retrieved: true

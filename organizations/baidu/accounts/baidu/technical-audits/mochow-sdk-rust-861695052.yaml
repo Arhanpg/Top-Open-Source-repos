@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:13:10+00:00'
+evidence_fingerprint: a85a279d3817d79e0204fe7a2cfc1d4071291a72823e5f638722b7fb49ab3073
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/mochow-sdk-rust
+  repository_id: 861695052
+  url: https://github.com/baidu/mochow-sdk-rust
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-27T03:05:49Z'
+  stars: 5
+  readme_url: https://github.com/baidu/mochow-sdk-rust/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 07528beee92d9286eddcbe4f897ea6f3037381ce
+  manifest_paths:
+  - Cargo.toml
+  source_files_inspected:
+  - src/auth/mod.rs
+  - src/lib.rs
+  - src/mochow/api/mod.rs
+  - src/mochow/mod.rs
+  repository_tree:
+    status: captured
+    sha: b7a4e1692b75fdc4f784e71e01ecb4021785d0df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 针对百度智能云向量数据库，我们推出了一套 RUST SDK（下称Mochow SDK），方便用户通过代码调用百度向量数据库。访问openAPI 了解更多信息。
+  why_used: 针对百度智能云向量数据库，我们推出了一套 RUST SDK（下称Mochow SDK），方便用户通过代码调用百度向量数据库。访问openAPI 了解更多信息。
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - derive_builder
+    - lazy_static
+    - reqwest
+    - reqwest-middleware
+    - reqwest-retry
+    - reqwest-tracing
+    - serde
+    - serde_json
+    - tokio
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/auth/mod.rs, src/lib.rs,
+    src/mochow/api/mod.rs, src/mochow/mod.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/mochow-sdk-rust/blob/main/README.md
+  path: README.md
+  blob_sha: 07528beee92d9286eddcbe4f897ea6f3037381ce
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: f3ecc36398985d48732e866331c668598fe1fe6f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 114133
+- type: Git tree
+  status: captured
+  sha: b7a4e1692b75fdc4f784e71e01ecb4021785d0df
+  truncated: false
+- type: source_file
+  path: src/auth/mod.rs
+  blob_sha: 4ca7079668a2b93ffa4892c5467f52bb39ff151e
+  retrieved: true
+- type: source_file
+  path: src/lib.rs
+  blob_sha: 297afd6d32acbbec190f3d75d0396389b2995ddf
+  retrieved: true
+- type: source_file
+  path: src/mochow/api/mod.rs
+  blob_sha: f5e7039f68e4b6a1ca300bcae788c1a98613d7bc
+  retrieved: true
+- type: source_file
+  path: src/mochow/mod.rs
+  blob_sha: bc20f33719696282206f06f1f8eee307a489d58d
+  retrieved: true

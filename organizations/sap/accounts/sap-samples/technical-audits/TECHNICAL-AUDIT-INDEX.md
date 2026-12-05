@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-04T13:05:46+00:00
+Updated: 2026-12-05T02:30:08+00:00
 
 ## Status counts
 
-- evidence_only: 72
+- evidence_only: 79
 
 ## Repository dossiers
 
@@ -80,5 +80,12 @@ Updated: 2026-12-04T13:05:46+00:00
 | btp-global-center-of-excellence-samples-637767184 | evidence_only | [btp-global-center-of-excellence-samples-637767184.md](btp-global-center-of-excellence-samples-637767184.md) | [btp-global-center-of-excellence-samples-637767184.yaml](btp-global-center-of-excellence-samples-637767184.yaml) |
 | btp-industry-use-cases-618023112 | evidence_only | [btp-industry-use-cases-618023112.md](btp-industry-use-cases-618023112.md) | [btp-industry-use-cases-618023112.yaml](btp-industry-use-cases-618023112.yaml) |
 | btp-integration-toolkit-lite-623336098 | evidence_only | [btp-integration-toolkit-lite-623336098.md](btp-integration-toolkit-lite-623336098.md) | [btp-integration-toolkit-lite-623336098.yaml](btp-integration-toolkit-lite-623336098.yaml) |
+| btp-joule-a2a-pro-code-agent-1206707624 | evidence_only | [btp-joule-a2a-pro-code-agent-1206707624.md](btp-joule-a2a-pro-code-agent-1206707624.md) | [btp-joule-a2a-pro-code-agent-1206707624.yaml](btp-joule-a2a-pro-code-agent-1206707624.yaml) |
+| btp-launchpad-ui-samples-454493165 | evidence_only | [btp-launchpad-ui-samples-454493165.md](btp-launchpad-ui-samples-454493165.md) | [btp-launchpad-ui-samples-454493165.yaml](btp-launchpad-ui-samples-454493165.yaml) |
+| btp-neo-java-app-migration-787800862 | evidence_only | [btp-neo-java-app-migration-787800862.md](btp-neo-java-app-migration-787800862.md) | [btp-neo-java-app-migration-787800862.yaml](btp-neo-java-app-migration-787800862.yaml) |
+| btp-onboarding-567824849 | evidence_only | [btp-onboarding-567824849.md](btp-onboarding-567824849.md) | [btp-onboarding-567824849.yaml](btp-onboarding-567824849.yaml) |
+| btp-procurement-data-extractor-568914938 | evidence_only | [btp-procurement-data-extractor-568914938.md](btp-procurement-data-extractor-568914938.md) | [btp-procurement-data-extractor-568914938.yaml](btp-procurement-data-extractor-568914938.yaml) |
+| btp-resource-consumption-monitor-769058995 | evidence_only | [btp-resource-consumption-monitor-769058995.md](btp-resource-consumption-monitor-769058995.md) | [btp-resource-consumption-monitor-769058995.yaml](btp-resource-consumption-monitor-769058995.yaml) |
+| btp-secure-development-1144992055 | evidence_only | [btp-secure-development-1144992055.md](btp-secure-development-1144992055.md) | [btp-secure-development-1144992055.yaml](btp-secure-development-1144992055.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

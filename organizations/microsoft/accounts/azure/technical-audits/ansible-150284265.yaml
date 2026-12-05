@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:25:01+00:00'
+evidence_fingerprint: c8501c736683ffeade0b0572bc4d36ae70fc454ce0f809cbe6b13ced615c71be
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Ansible
+  repository_id: 150284265
+  url: https://github.com/Azure/Ansible
+  description: Ansible Solution Template on Azure
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-31T18:47:48Z'
+  stars: 7
+  readme_url: https://github.com/Azure/Ansible/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 79a9f1d6616d001038f872fe49794e5175114d66
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/install_ansible_CentOS.sh
+  - scripts/install_ansible_Ubuntu.sh
+  repository_tree:
+    status: captured
+    sha: d00cec7a6acf9359e87815e3f2bae37f27012d46
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains scripts to deploy Ansible on Linux (CentOS 7.5) Virtual Machine on Azure, with
+    Azure credential pre-configured.
+  why_used: Ansible Solution Template on Azure
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/install_ansible_CentOS.sh,
+    scripts/install_ansible_Ubuntu.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Ansible/blob/master/README.md
+  path: README.md
+  blob_sha: 79a9f1d6616d001038f872fe49794e5175114d66
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 6704
+- type: Git tree
+  status: captured
+  sha: d00cec7a6acf9359e87815e3f2bae37f27012d46
+  truncated: false
+- type: source_file
+  path: scripts/install_ansible_CentOS.sh
+  blob_sha: 98cec9a4b91a10a8b53207f842376bd2257c2893
+  retrieved: true
+- type: source_file
+  path: scripts/install_ansible_Ubuntu.sh
+  blob_sha: 24a1160760147228357d074f1a6a6d397238c01b
+  retrieved: true

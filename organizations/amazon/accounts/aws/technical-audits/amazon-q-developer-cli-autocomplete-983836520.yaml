@@ -1,0 +1,199 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:27:11+00:00'
+evidence_fingerprint: dc541a9c5ab61713ead05f900159dc6fc7a91962121f8cfa754a682a959e8609
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-q-developer-cli-autocomplete
+  repository_id: 983836520
+  url: https://github.com/aws/amazon-q-developer-cli-autocomplete
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-03T19:28:26Z'
+  stars: 59
+  readme_url: https://github.com/aws/amazon-q-developer-cli-autocomplete/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 58a0cf01a013bf4fe7efadb06fd458601601f7f2
+  manifest_paths:
+  - Cargo.toml
+  - package.json
+  - build-scripts/pyproject.toml
+  - build-scripts/requirements.txt
+  - proto/package.json
+  - crates/alacritty_terminal/Cargo.toml
+  source_files_inspected:
+  - crates/alacritty_terminal/src/grid/mod.rs
+  - crates/alacritty_terminal/src/lib.rs
+  - crates/alacritty_terminal/src/term/mod.rs
+  - crates/amzn-codewhisperer-client/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: d384bf9f5310bb9e3d19e33e7f02c9aa8b028ad0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: width="200px" >
+  why_used: width="200px" >
+  core_features:
+  - name: '🔮 **Auto Completion**: IDE-style completions to hundreds of popular CLIs like git, npm, docker, and aws.'
+    description: '🔮 **Auto Completion**: IDE-style completions to hundreds of popular CLIs like git, npm, docker,
+      and aws.'
+    evidence:
+    - README.md#😍 Features
+  - name: '💬 **Natural Language Chat**: Interact with your terminal using natural language to ask questions, debug
+      issues, or explore the codebase.'
+    description: '💬 **Natural Language Chat**: Interact with your terminal using natural language to ask questions,
+      debug issues, or explore the codebase.'
+    evidence:
+    - README.md#😍 Features
+  - name: '🧠 **Contextual Awareness**: Integrates context from your local development environment, so answers are
+      tailored to your specific code and setup.'
+    description: '🧠 **Contextual Awareness**: Integrates context from your local development environment, so answers
+      are tailored to your specific code and setup.'
+    evidence:
+    - README.md#😍 Features
+  - name: '🤖 **Agentic Execution**: Let Amazon Q take action: generate code, edit files, automate Git workflows,
+      resolve merge conflicts, and more — with your permission.'
+    description: '🤖 **Agentic Execution**: Let Amazon Q take action: generate code, edit files, automate Git workflows,
+      resolve merge conflicts, and more — with your permission.'
+    evidence:
+    - README.md#😍 Features
+  technology_stack:
+    languages:
+    - Rust
+    - TypeScript
+    - Shell
+    - JavaScript
+    - Python
+    - HTML
+    - CSS
+    - Java
+    - Makefile
+    - Nushell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@amzn/tsconfig'
+    - '@bufbuild/buf'
+    - '@bufbuild/protobuf'
+    - '@bufbuild/protoc-gen-es'
+    - '@vitest/coverage-v8'
+    - '@vitest/ui'
+    - bitflags
+    - boto3
+    - botocore
+    - camino
+    - dmgbuild
+    - fig_os_shim
+    - husky
+    - lint-staged
+    - micromatch
+    - prettier
+    - requests
+    - serde
+    - serde_json
+    - serde_yaml
+    - shell-color
+    - tracing
+    - tsx
+    - turbo
+    - typescript
+    - unicode-width
+    - vitest
+    - vte
+    build_and_package_tools:
+    - Cargo manifest
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: crates/alacritty_terminal/src/grid/mod.rs,
+    crates/alacritty_terminal/src/lib.rs, crates/alacritty_terminal/src/term/mod.rs, crates/amzn-codewhisperer-client/src/lib.rs'
+  setup_and_usage:
+  - '⚡️ Installation: - **DMG**: Download now'
+  - '⚡️ Installation: - **Homebrew**: brew install amazon-q'
+  - '⚡️ Installation: - Alternative Linux builds'
+  - '⚡️ Installation: - Follow the discussions for'
+  - '⚡️ Installation: - Or use it on Windows with WSL'
+  - '⚡️ Installation: - **Remote machines**'
+  - '⚡️ Installation: - Autocomplete in SSH'
+  limitations:
+  - '1. Install platform dependencies: sudo apt install build-essential pkg-config jq dpkg curl wget cmake clang
+    libssl-dev libgtk-3-dev libayatana-appindicator3-dev librsvg2-dev libdbus-1-dev libwebkit2gtk-4.1-dev libjavascriptcoregtk-4.1-dev
+    valac libibus-1.0-dev libglib2.0-dev sqlite3 libxdo-dev protobuf-compiler'
+  - '🛡️ Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-q-developer-cli-autocomplete/blob/main/README.md
+  path: README.md
+  blob_sha: 58a0cf01a013bf4fe7efadb06fd458601601f7f2
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 4309c0974df2e69316f95f61a48c1d702c9008a7
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b93b71bddc1b4905274232eacb9a7189aa1a3849
+  retrieved: true
+- type: manifest
+  path: build-scripts/pyproject.toml
+  blob_sha: 6dbd43fbd7f530f3f0c554c63605be7e3d220485
+  retrieved: true
+- type: manifest
+  path: build-scripts/requirements.txt
+  blob_sha: 452e2f312152fc47d8a1d104daa01cf4ed8fefdb
+  retrieved: true
+- type: manifest
+  path: proto/package.json
+  blob_sha: 478ed0f0b54d66f0c47a7c946d587220507ce63b
+  retrieved: true
+- type: manifest
+  path: crates/alacritty_terminal/Cargo.toml
+  blob_sha: 87ed4568d5931fe9668aa6749cdda3b610cf1b11
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 12124768
+    TypeScript: 901456
+    Shell: 106586
+    JavaScript: 79122
+    Python: 68400
+    HTML: 17325
+    CSS: 14472
+    Java: 10046
+    Makefile: 8813
+    Nushell: 7850
+    Dockerfile: 5089
+- type: Git tree
+  status: captured
+  sha: d384bf9f5310bb9e3d19e33e7f02c9aa8b028ad0
+  truncated: false
+- type: source_file
+  path: crates/alacritty_terminal/src/grid/mod.rs
+  blob_sha: ecd69d914042ce2a528585946665c684106e8292
+  retrieved: true
+- type: source_file
+  path: crates/alacritty_terminal/src/lib.rs
+  blob_sha: 801f3ae1d33e605efc445c59148dfc6b8deaf2e2
+  retrieved: true
+- type: source_file
+  path: crates/alacritty_terminal/src/term/mod.rs
+  blob_sha: 97060521f2a7a994d857851da71459fa44e13a49
+  retrieved: true
+- type: source_file
+  path: crates/amzn-codewhisperer-client/src/lib.rs
+  blob_sha: 3ccfceec554781603a56ecb3762abac2857fa3a4
+  retrieved: true

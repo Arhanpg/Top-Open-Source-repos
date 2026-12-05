@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:17:29+00:00
+- Generated: 2026-12-05T02:08:30+00:00
 
 ## Project purpose
 
@@ -37,7 +37,7 @@ This advanced automation tool offers a two-pronged approach to optimize AWS EC2 
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Batchfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-cdk-lib, aws_cdk_lib, awswrangler, boto3, constructs, matplotlib, pandas, plotly, psutil, pygad, requests, scikit-optimize, streamlit, tenacity, tqdm
 - Build/package tools: Docker build configuration, pip requirements file
@@ -72,7 +72,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, CDKBenchEnv/requirements.txt, examples/prime_numbers/Dockerfile
 - Sampled source files: CDKBenchEnv/app.py, src/monitor_system.py, src/utils.py, CDKBenchEnv/benchmark_utils.py
 - Git tree state: captured
-- Evidence fingerprint: 4b98fd2eb0bd80222b42478368b683fd0ce602bf3c00a4a4d870e1928cdd5d18
+- Evidence fingerprint: 38244250925d7465c2b5d02086ba34532f12235bd4a97706adcde3817844f3f7
 
 ## Unverified / unknown
 

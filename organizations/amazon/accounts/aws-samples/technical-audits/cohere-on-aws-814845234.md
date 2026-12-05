@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:22:33+00:00
+- Generated: 2026-12-05T02:12:22+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook, Python, JavaScript, HTML, CSS, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Pillow, PyMuPDF, PyPDF2, Werkzeug, bedrock-agentcore, bedrock-agentcore-starter-toolkit, boto3, cohere, cohere-aws, flask, numpy, python-dotenv, setuptools, strands-agents, strands-agents-tools, uv, wheel
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: demo-pdf-processing/requirements.txt, embed-model/multimodal_embed/embedv4_bedrock/requirements.txt
 - Sampled source files: rag-recipes/financial-research-assistant/src/ui/web/app.js, demo-pdf-processing/app.py, rag-recipes/financial-research-assistant/src/lambdas/data_setup/handler.py, rag-recipes/financial-research-assistant/src/lambdas/ingest_page/handler.py
 - Git tree state: captured
-- Evidence fingerprint: 3e499890125d370864e8c2622910af975a3dd927c37aa42188bcae20df429180
+- Evidence fingerprint: fa7b67b6ec5a82b74cca94ed958df9c7a31cb336c70769bdf290c3e9f198cadf
 
 ## Unverified / unknown
 

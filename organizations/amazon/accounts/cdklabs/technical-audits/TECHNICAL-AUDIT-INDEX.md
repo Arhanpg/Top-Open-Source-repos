@@ -1,10 +1,10 @@
 # Technical audits — cdklabs
 
-Updated: 2026-12-04T13:05:53+00:00
+Updated: 2026-12-05T02:30:07+00:00
 
 ## Status counts
 
-- evidence_only: 62
+- evidence_only: 69
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -73,4 +73,11 @@ Updated: 2026-12-04T13:05:53+00:00
 | cdk-hyperledger-fabric-network-482057773 | evidence_only | [cdk-hyperledger-fabric-network-482057773.md](cdk-hyperledger-fabric-network-482057773.md) | [cdk-hyperledger-fabric-network-482057773.yaml](cdk-hyperledger-fabric-network-482057773.yaml) |
 | cdk-import-385289969 | evidence_only | [cdk-import-385289969.md](cdk-import-385289969.md) | [cdk-import-385289969.yaml](cdk-import-385289969.yaml) |
 | cdk-monitoring-constructs-462043866 | evidence_only | [cdk-monitoring-constructs-462043866.md](cdk-monitoring-constructs-462043866.md) | [cdk-monitoring-constructs-462043866.yaml](cdk-monitoring-constructs-462043866.yaml) |
+| cdk-multi-az-observability-891764017 | evidence_only | [cdk-multi-az-observability-891764017.md](cdk-multi-az-observability-891764017.md) | [cdk-multi-az-observability-891764017.yaml](cdk-multi-az-observability-891764017.yaml) |
+| cdk-multi-az-observability-go-897611409 | evidence_only | [cdk-multi-az-observability-go-897611409.md](cdk-multi-az-observability-go-897611409.md) | [cdk-multi-az-observability-go-897611409.yaml](cdk-multi-az-observability-go-897611409.yaml) |
+| cdk-nag-387903003 | evidence_only | [cdk-nag-387903003.md](cdk-nag-387903003.md) | [cdk-nag-387903003.yaml](cdk-nag-387903003.yaml) |
+| cdk-nag-go-527676944 | evidence_only | [cdk-nag-go-527676944.md](cdk-nag-go-527676944.md) | [cdk-nag-go-527676944.yaml](cdk-nag-go-527676944.yaml) |
+| cdk-nextjs-867835014 | evidence_only | [cdk-nextjs-867835014.md](cdk-nextjs-867835014.md) | [cdk-nextjs-867835014.yaml](cdk-nextjs-867835014.yaml) |
+| cdk-patched-schema-generator-794236807 | evidence_only | [cdk-patched-schema-generator-794236807.md](cdk-patched-schema-generator-794236807.md) | [cdk-patched-schema-generator-794236807.yaml](cdk-patched-schema-generator-794236807.yaml) |
+| cdk-pipelines-github-379577268 | evidence_only | [cdk-pipelines-github-379577268.md](cdk-pipelines-github-379577268.md) | [cdk-pipelines-github-379577268.yaml](cdk-pipelines-github-379577268.yaml) |
 | github-744758625 | insufficient_evidence | [github-744758625.md](github-744758625.md) | [github-744758625.yaml](github-744758625.yaml) |

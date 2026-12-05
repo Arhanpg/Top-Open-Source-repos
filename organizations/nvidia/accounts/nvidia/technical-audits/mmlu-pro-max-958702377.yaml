@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:21:42+00:00'
+evidence_fingerprint: f5a65ce40e9c8ae4173397ac0ee9fde70b66a72766b1d3eef48c1628c472e52f
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/MMLU-Pro-Max
+  repository_id: 958702377
+  url: https://github.com/NVIDIA/MMLU-Pro-Max
+  description: A robust MMLU-Pro evaluation.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-10T03:27:08Z'
+  stars: 5
+  readme_url: https://github.com/NVIDIA/MMLU-Pro-Max/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4206d9fdf96d95ab52d19180e819bf4612b07e31
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - convert_and_save.py
+  - MMLUProMax.py
+  - postprocessors.py
+  repository_tree:
+    status: captured
+    sha: 4c3d3e47ddff0f6b7fc935499bd60c7cba9903c3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides code for MMLU-Pro-Max, a modified version of the MMLU-Pro (TIGER-Lab/MMLU-Pro)
+    benchmark designed for a deeper and more realistic evaluation of large language models (LLMs). Traditional MCQ
+    evaluations are widely used but often fail to capture a model’s true capabilities due to their sensitivity to
+    input variations. MMLU-Pro-Max introduces a multilayer analysis approach that tests robustness across formatting,
+    phrasing, and choice structure. Our codebase allows researchers to apply this evaluation framework on the MMLU-Pro
+    dataset and beyond, enabling a more comprehensive assessment of LLM performance.
+  why_used: A robust MMLU-Pro evaluation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - numpy
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: convert_and_save.py,
+    MMLUProMax.py, postprocessors.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/MMLU-Pro-Max/blob/master/README.md
+  path: README.md
+  blob_sha: 4206d9fdf96d95ab52d19180e819bf4612b07e31
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 93e9806999a1c27baff134651e3bf68a72936333
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 17941
+- type: Git tree
+  status: captured
+  sha: 4c3d3e47ddff0f6b7fc935499bd60c7cba9903c3
+  truncated: false
+- type: source_file
+  path: convert_and_save.py
+  blob_sha: 2994df3b80a6abc0a647ec316a80c74321d9a3e6
+  retrieved: true
+- type: source_file
+  path: MMLUProMax.py
+  blob_sha: 6bb780c2371cd58a74692e3f779cbf0519727e1b
+  retrieved: true
+- type: source_file
+  path: postprocessors.py
+  blob_sha: ed76bf157a4c25c8eb9d4adeca0cf483f14feb95
+  retrieved: true

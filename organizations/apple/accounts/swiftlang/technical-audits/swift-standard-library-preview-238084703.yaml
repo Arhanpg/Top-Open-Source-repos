@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:20:45+00:00'
+evidence_fingerprint: 21b5d3372b07d83673a64be5ce056fb6db852e390acc29b3b700a67122ece3c0
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-standard-library-preview
+  repository_id: 238084703
+  url: https://github.com/swiftlang/swift-standard-library-preview
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-12-05T00:35:37Z'
+  stars: 262
+  readme_url: https://github.com/swiftlang/swift-standard-library-preview/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1eca7f19a132a3fae265bb53444e74ce21e73190
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Sources/StandardLibraryPreview/StandardLibraryPreview.swift
+  repository_tree:
+    status: captured
+    sha: 00e317669b7c46cfeb9e5c57ab67dce291370309
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Swift Standard Library Preview package provides access to new functionality that has been accepted
+    into the standard library through the Swift Evolution process, but has not yet shipped as part of an official
+    Swift release.
+  why_used: The Swift Standard Library Preview package provides access to new functionality that has been accepted
+    into the standard library through the Swift Evolution process, but has not yet shipped as part of an official
+    Swift release.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/StandardLibraryPreview/StandardLibraryPreview.swift'
+  setup_and_usage:
+  - 'Usage: To use the umbrella library in a Swift Package Manager project,'
+  - 'Usage: add the following to your Package.swift file''s dependencies:'
+  - 'Usage: .package(url: "https://github.com/apple/swift-standard-library-preview.git", from: "0.0.1"),'
+  - 'Usage: Next, add the preview package as a dependency for your target:'
+  - 'Usage: .product(name: "StandardLibraryPreview", package: "swift-standard-library-preview"),'
+  - 'Usage: > **Important:** The Standard Library Preview package is under continuous development,'
+  - 'Usage: and maintains a major version of 0 to indicate that it is not intended to be source stable.'
+  - 'Usage: For example, after a submodule''s functionality has been included'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-standard-library-preview/blob/main/README.md
+  path: README.md
+  blob_sha: 1eca7f19a132a3fae265bb53444e74ce21e73190
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 5472
+- type: Git tree
+  status: captured
+  sha: 00e317669b7c46cfeb9e5c57ab67dce291370309
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 2245ee8d33e72bce3eb86dc24de2a38740d9ef02
+  retrieved: true
+- type: source_file
+  path: Sources/StandardLibraryPreview/StandardLibraryPreview.swift
+  blob_sha: 51c2944fa30d6b4d93d30ae61dada64278658d71
+  retrieved: true

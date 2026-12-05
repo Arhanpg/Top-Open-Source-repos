@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:09:26+00:00'
+evidence_fingerprint: c72dcffca83635cd4375f47715d9c8ae19517662f8a788aea02a8fd2c0566fd7
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/Perf
+  repository_id: 321995806
+  url: https://github.com/PaddlePaddle/Perf
+  description: SOTA benchmark
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-08T06:06:43Z'
+  stars: 18
+  readme_url: https://github.com/PaddlePaddle/Perf/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 34378f6aeaa15ca2cae41d2add55b8ad8546559b
+  manifest_paths: []
+  source_files_inspected:
+  - Bert/scripts/paddle_base_pre_training.sh
+  - Bert/scripts/run_multi_node_benchmark.sh
+  - CtrDnn/OtherReports/TensorFlow/scripts/ctr_dnn_distribute.py
+  - ResNet50V1.5/OtherReports/MxNet/scripts/mxnet_test_all.sh
+  repository_tree:
+    status: captured
+    sha: c344d0968180b42f7e0371d0c1dd4dbc5b962efd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 本 repo 用于公开 PaddlePaddle 开源实现的各个学术界、工业界前沿模型，在训练期间的性能数据，同时提供了各模型性能测试的详细复现流程，以供参考。
+  why_used: SOTA benchmark
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Bert/scripts/paddle_base_pre_training.sh,
+    Bert/scripts/run_multi_node_benchmark.sh, CtrDnn/OtherReports/TensorFlow/scripts/ctr_dnn_distribute.py, ResNet50V1.5/OtherReports/MxNet/scripts/mxnet_test_all.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/Perf/blob/master/README.md
+  path: README.md
+  blob_sha: 34378f6aeaa15ca2cae41d2add55b8ad8546559b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 54390
+    Shell: 9518
+- type: Git tree
+  status: captured
+  sha: c344d0968180b42f7e0371d0c1dd4dbc5b962efd
+  truncated: false
+- type: source_file
+  path: Bert/scripts/paddle_base_pre_training.sh
+  blob_sha: 91db89e6bb80e0645239a0a49d4f58a3b4840d87
+  retrieved: true
+- type: source_file
+  path: Bert/scripts/run_multi_node_benchmark.sh
+  blob_sha: 8775284253bbd9699dc4787a58235d8dcabd1459
+  retrieved: true
+- type: source_file
+  path: CtrDnn/OtherReports/TensorFlow/scripts/ctr_dnn_distribute.py
+  blob_sha: e49556dcae476c3dfdca9148936092e0c0d585c6
+  retrieved: true
+- type: source_file
+  path: ResNet50V1.5/OtherReports/MxNet/scripts/mxnet_test_all.sh
+  blob_sha: 4638075a4babe91b76e3a0c6a9fbf59e68d90d44
+  retrieved: true

@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:14:54+00:00'
+evidence_fingerprint: f567bfd22495e0d3520484cc06a87640ea5184290e09969144b7b50d298f5a07
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/LUCY
+  repository_id: 918091928
+  url: https://github.com/Tencent/LUCY
+  description: 'The official implement of "LUCY: Linguistic Understanding and Control Yielding Early Stage of Her"'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-10T02:40:45Z'
+  stars: 15
+  readme_url: null
+  readme_path: null
+  readme_sha: null
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - run_scripts/data_stats.sh
+  - run_scripts/demo.sh
+  - run_scripts/demo_emofc.sh
+  - run_scripts/demo_emofc_whale.sh
+  repository_tree:
+    status: captured
+    sha: 9332287d05150fce576d60621426fdf98bf0fe0e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The official implement of "LUCY: Linguistic Understanding and Control Yielding Early Stage of Her"'
+  why_used: 'The official implement of "LUCY: Linguistic Understanding and Control Yielding Early Stage of Her"'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - deepspeed
+    - numpy
+    - six
+    - snac
+    - soundfile
+    - tensorboardX
+    - timm
+    - torch
+    - torchaudio
+    - torchvision
+    - transformers
+    - xformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: run_scripts/data_stats.sh,
+    run_scripts/demo.sh, run_scripts/demo_emofc.sh, run_scripts/demo_emofc_whale.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: null
+  path: null
+  blob_sha: null
+  retrieved: false
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6738ec11e93a95b5818dcd9cf34422cadc19eae8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 972263
+    Shell: 428989
+- type: Git tree
+  status: captured
+  sha: 9332287d05150fce576d60621426fdf98bf0fe0e
+  truncated: false
+- type: source_file
+  path: run_scripts/data_stats.sh
+  blob_sha: 53c6ace8bba3cd63bdaf193ce2d38113af6df90b
+  retrieved: true
+- type: source_file
+  path: run_scripts/demo.sh
+  blob_sha: eb9c1f578b96bfb543187bac70d72bf1f438c96b
+  retrieved: true
+- type: source_file
+  path: run_scripts/demo_emofc.sh
+  blob_sha: 34209f59eca24ffba2227cd3a114975d96a95dc3
+  retrieved: true
+- type: source_file
+  path: run_scripts/demo_emofc_whale.sh
+  blob_sha: a8a55ee38c30101cc1d2f4c73a57ba6a06fdd77c
+  retrieved: true

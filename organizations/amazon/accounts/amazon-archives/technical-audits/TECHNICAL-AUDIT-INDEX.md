@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-04T13:05:51+00:00
+Updated: 2026-12-05T02:30:07+00:00
 
 ## Status counts
 
-- evidence_only: 90
+- evidence_only: 97
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -95,6 +95,13 @@ Updated: 2026-12-04T13:05:51+00:00
 | aws-mobile-angular-cognito-sample-98358665 | evidence_only | [aws-mobile-angular-cognito-sample-98358665.md](aws-mobile-angular-cognito-sample-98358665.md) | [aws-mobile-angular-cognito-sample-98358665.yaml](aws-mobile-angular-cognito-sample-98358665.yaml) |
 | aws-mobile-appsync-android-settings-131219516 | evidence_only | [aws-mobile-appsync-android-settings-131219516.md](aws-mobile-appsync-android-settings-131219516.md) | [aws-mobile-appsync-android-settings-131219516.yaml](aws-mobile-appsync-android-settings-131219516.yaml) |
 | aws-mobile-appsync-events-starter-android-110497631 | evidence_only | [aws-mobile-appsync-events-starter-android-110497631.md](aws-mobile-appsync-events-starter-android-110497631.md) | [aws-mobile-appsync-events-starter-android-110497631.yaml](aws-mobile-appsync-events-starter-android-110497631.yaml) |
+| aws-mobile-appsync-events-starter-react-111742961 | evidence_only | [aws-mobile-appsync-events-starter-react-111742961.md](aws-mobile-appsync-events-starter-react-111742961.md) | [aws-mobile-appsync-events-starter-react-111742961.yaml](aws-mobile-appsync-events-starter-react-111742961.yaml) |
+| aws-mobile-appsync-events-starter-react-native-108322306 | evidence_only | [aws-mobile-appsync-events-starter-react-native-108322306.md](aws-mobile-appsync-events-starter-react-native-108322306.md) | [aws-mobile-appsync-events-starter-react-native-108322306.yaml](aws-mobile-appsync-events-starter-react-native-108322306.yaml) |
+| aws-mobile-appsync-ios-settings-129981607 | evidence_only | [aws-mobile-appsync-ios-settings-129981607.md](aws-mobile-appsync-ios-settings-129981607.md) | [aws-mobile-appsync-ios-settings-129981607.yaml](aws-mobile-appsync-ios-settings-129981607.yaml) |
+| aws-mobile-community-discussion-65247691 | evidence_only | [aws-mobile-community-discussion-65247691.md](aws-mobile-community-discussion-65247691.md) | [aws-mobile-community-discussion-65247691.yaml](aws-mobile-community-discussion-65247691.yaml) |
+| aws-mobile-ionic-sample-99835176 | evidence_only | [aws-mobile-ionic-sample-99835176.md](aws-mobile-ionic-sample-99835176.md) | [aws-mobile-ionic-sample-99835176.yaml](aws-mobile-ionic-sample-99835176.yaml) |
+| aws-mobile-react-native-notes-tutorial-109062888 | evidence_only | [aws-mobile-react-native-notes-tutorial-109062888.md](aws-mobile-react-native-notes-tutorial-109062888.md) | [aws-mobile-react-native-notes-tutorial-109062888.yaml](aws-mobile-react-native-notes-tutorial-109062888.yaml) |
+| aws-mobile-react-native-starter-99263715 | evidence_only | [aws-mobile-react-native-starter-99263715.md](aws-mobile-react-native-starter-99263715.md) | [aws-mobile-react-native-starter-99263715.yaml](aws-mobile-react-native-starter-99263715.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |

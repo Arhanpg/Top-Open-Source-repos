@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:27:02+00:00'
+evidence_fingerprint: 34461ddd093d235d8419a5a4e3a8692506358c268292fcafef58edd94e027b4f
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/ProxSparse
+  repository_id: 1007335520
+  url: https://github.com/amazon-science/ProxSparse
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-24T21:19:52Z'
+  stars: 11
+  readme_url: https://github.com/amazon-science/ProxSparse/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5ab09f288b7eb9e30f1f097c484a990643c39745
+  manifest_paths: []
+  source_files_inspected:
+  - end-to-end/main.py
+  - end-to-end/config.py
+  - end-to-end/mask_op.py
+  - end-to-end/patch_transformers_trainer.py
+  repository_tree:
+    status: captured
+    sha: b0e5ccb607e2dcf14fd3f111d5fe8da6da26ef32
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ProxSparse is a learning-based framework for semi-structured (2:4) pruning of Large Language Models using
+    only a few hundred calibration samples. The optimal mask selection is enabled by regularized optimization, which
+    transforms the rigid, non-differentiable mask selection process into a smoother optimization procedure, allowing
+    gradual mask exploration with flexibility. ProxSparse does not involve additional weight updates once the mask
+    is determined.
+  why_used: ProxSparse is a learning-based framework for semi-structured (2:4) pruning of Large Language Models
+    using only a few hundred calibration samples. The optimal mask selection is enabled by regularized optimization,
+    which transforms the rigid, non-differentiable mask selection process into a smoother optimization procedure,
+    allowing gradual mask exploration with flexibility. ProxSparse does not involve additional weight updates once
+    the mask is determined.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: end-to-end/main.py,
+    end-to-end/config.py, end-to-end/mask_op.py, end-to-end/patch_transformers_trainer.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/ProxSparse/blob/main/README.md
+  path: README.md
+  blob_sha: 5ab09f288b7eb9e30f1f097c484a990643c39745
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 74018
+    Shell: 10148
+- type: Git tree
+  status: captured
+  sha: b0e5ccb607e2dcf14fd3f111d5fe8da6da26ef32
+  truncated: false
+- type: source_file
+  path: end-to-end/main.py
+  blob_sha: 994fc6fe87baced48845754211a5eda88e89469c
+  retrieved: true
+- type: source_file
+  path: end-to-end/config.py
+  blob_sha: 3e7a0b530c029adb7fd46504f557bfa8fd9bc8a8
+  retrieved: true
+- type: source_file
+  path: end-to-end/mask_op.py
+  blob_sha: 3f545f498b90fd67fc8b1febdd7b9c10fe1afbba
+  retrieved: true
+- type: source_file
+  path: end-to-end/patch_transformers_trainer.py
+  blob_sha: 5796e6d6e3a0b23668991e781a873ef08a980f13
+  retrieved: true

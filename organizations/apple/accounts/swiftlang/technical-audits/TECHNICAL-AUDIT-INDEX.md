@@ -1,10 +1,10 @@
 # Technical audits — swiftlang
 
-Updated: 2026-12-04T13:05:50+00:00
+Updated: 2026-12-05T02:30:11+00:00
 
 ## Status counts
 
-- evidence_only: 64
+- evidence_only: 71
 
 ## Repository dossiers
 
@@ -74,3 +74,10 @@ Updated: 2026-12-04T13:05:50+00:00
 | swift-platform-executors-1003239682 | evidence_only | [swift-platform-executors-1003239682.md](swift-platform-executors-1003239682.md) | [swift-platform-executors-1003239682.yaml](swift-platform-executors-1003239682.yaml) |
 | swift-playdate-examples-738224041 | evidence_only | [swift-playdate-examples-738224041.md](swift-playdate-examples-738224041.md) | [swift-playdate-examples-738224041.yaml](swift-playdate-examples-738224041.yaml) |
 | swift-sdk-generator-596282217 | evidence_only | [swift-sdk-generator-596282217.md](swift-sdk-generator-596282217.md) | [swift-sdk-generator-596282217.yaml](swift-sdk-generator-596282217.yaml) |
+| swift-se0270-range-set-238744366 | evidence_only | [swift-se0270-range-set-238744366.md](swift-se0270-range-set-238744366.md) | [swift-se0270-range-set-238744366.yaml](swift-se0270-range-set-238744366.yaml) |
+| swift-se0288-is-power-404417247 | evidence_only | [swift-se0288-is-power-404417247.md](swift-se0288-is-power-404417247.md) | [swift-se0288-is-power-404417247.yaml](swift-se0288-is-power-404417247.yaml) |
+| swift-server-todos-tutorial-995168504 | evidence_only | [swift-server-todos-tutorial-995168504.md](swift-server-todos-tutorial-995168504.md) | [swift-server-todos-tutorial-995168504.yaml](swift-server-todos-tutorial-995168504.yaml) |
+| swift-source-compat-suite-78574614 | evidence_only | [swift-source-compat-suite-78574614.md](swift-source-compat-suite-78574614.md) | [swift-source-compat-suite-78574614.yaml](swift-source-compat-suite-78574614.yaml) |
+| swift-standard-library-preview-238084703 | evidence_only | [swift-standard-library-preview-238084703.md](swift-standard-library-preview-238084703.md) | [swift-standard-library-preview-238084703.yaml](swift-standard-library-preview-238084703.yaml) |
+| swift-stress-tester-124606805 | evidence_only | [swift-stress-tester-124606805.md](swift-stress-tester-124606805.md) | [swift-stress-tester-124606805.yaml](swift-stress-tester-124606805.yaml) |
+| swift-structured-results-1388149256 | evidence_only | [swift-structured-results-1388149256.md](swift-structured-results-1388149256.md) | [swift-structured-results-1388149256.yaml](swift-structured-results-1388149256.yaml) |

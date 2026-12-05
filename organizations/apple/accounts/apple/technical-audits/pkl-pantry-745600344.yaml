@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:05:10+00:00'
+evidence_fingerprint: 370c44552027ba9ac6305fbddccbe02d05d1d4be5c9cf00e8fbb168979a250b7
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/pkl-pantry
+  repository_id: 745600344
+  url: https://github.com/apple/pkl-pantry
+  description: Shared Pkl packages
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T19:29:26Z'
+  stars: 274
+  readme_url: https://github.com/apple/pkl-pantry/blob/main/README.adoc
+  readme_path: README.adoc
+  readme_sha: ce85ddcd91d2c2d0b5284135637f38d46368de6a
+  manifest_paths:
+  - build.gradle.kts
+  source_files_inspected:
+  - scripts/generate-github.sh
+  repository_tree:
+    status: captured
+    sha: cf89a507fd1fc2532f7d7c56290bb7e071d55221
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: = Pkl Pantry
+  why_used: Shared Pkl packages
+  core_features: []
+  technology_stack:
+    languages:
+    - Pkl
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/generate-github.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/pkl-pantry/blob/main/README.adoc
+  path: README.adoc
+  blob_sha: ce85ddcd91d2c2d0b5284135637f38d46368de6a
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 479504a16815608512bdb94492c986a7f05740c8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Pkl: 1833097
+    Shell: 681
+- type: Git tree
+  status: captured
+  sha: cf89a507fd1fc2532f7d7c56290bb7e071d55221
+  truncated: false
+- type: source_file
+  path: scripts/generate-github.sh
+  blob_sha: 3b7681978bf52aa7a4b9ccc1787a2753d5c82d97
+  retrieved: true

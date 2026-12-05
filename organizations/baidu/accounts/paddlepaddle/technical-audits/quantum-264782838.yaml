@@ -1,0 +1,175 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:13:19+00:00'
+evidence_fingerprint: 07f1d3b2b68068a432fbdda2f390ee8232f7ebdc914667ff0a39efa317840fb5
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/Quantum
+  repository_id: 264782838
+  url: https://github.com/PaddlePaddle/Quantum
+  description: null
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-24T14:00:48Z'
+  stars: 653
+  readme_url: https://github.com/PaddlePaddle/Quantum/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0204242a8548f54eb60737aaba5667b8ea9d1b33
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  - docs_zh_CN/Makefile
+  source_files_inspected:
+  - paddle_quantum/GIBBS/example/main.py
+  - paddle_quantum/mbqc/GRCS/example/main.py
+  - paddle_quantum/mbqc/QKernel/example/main.py
+  - paddle_quantum/mbqc/VQSVD/example/main.py
+  repository_tree:
+    status: captured
+    sha: 42f3a5904b3ad952559a417985da5173c4aeecdd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文
+  why_used: English | 简体中文
+  core_features:
+  - name: Many online learning resources (Nearly 50 tutorials)
+    description: Many online learning resources (Nearly 50 tutorials)
+    evidence:
+    - README.md#Features
+  - name: High efficiency in building QNN with various QNN templates
+    description: High efficiency in building QNN with various QNN templates
+    evidence:
+    - README.md#Features
+  - name: Automatic differentiation
+    description: Automatic differentiation
+    evidence:
+    - README.md#Features
+  - name: Multiple optimization tools and GPU mode
+    description: Multiple optimization tools and GPU mode
+    evidence:
+    - README.md#Features
+  - name: Simulation with 25+ qubits
+    description: Simulation with 25+ qubits
+    evidence:
+    - README.md#Features
+  - name: Flexible noise models
+    description: Flexible noise models
+    evidence:
+    - README.md#Features
+  - name: Featured Toolkits
+    description: Featured Toolkits
+    evidence:
+    - README.md#Features
+  - name: Toolboxes for Chemistry & Optimization
+    description: Toolboxes for Chemistry & Optimization
+    evidence:
+    - README.md#Features
+  - name: LOCCNet for distributed quantum information processing
+    description: LOCCNet for distributed quantum information processing
+    evidence:
+    - README.md#Features
+  - name: Self-developed QML algorithms
+    description: Self-developed QML algorithms
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Batchfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - cvxpy
+    - imbalanced-learn
+    - matplotlib
+    - networkx
+    - opencv-python
+    - openfermion
+    - paddlenlp
+    - paddlepaddle
+    - protobuf
+    - pyscf
+    - qcompute
+    - rich
+    - scikit-learn
+    - scipy
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: paddle_quantum/GIBBS/example/main.py,
+    paddle_quantum/mbqc/GRCS/example/main.py, paddle_quantum/mbqc/QKernel/example/main.py, paddle_quantum/mbqc/VQSVD/example/main.py'
+  setup_and_usage:
+  - 'Quick start: Paddle Quantum Quick Start Manual is probably the best place to get started with Paddle Quantum.
+    Currently, we support online reading and running the Jupyter Notebook locally. The manual includes the following
+    contents:'
+  - 'Quick start: - Detailed installation tutorials for Paddle Quantum'
+  - 'Quick start: - Introduction to quantum computing and quantum neural networks (QNNs)'
+  - 'Quick start: - Introduction to Variational Quantum Algorithms (VQAs)'
+  - 'Quick start: - Introduction to Paddle Quantum'
+  - 'Quick start: - PaddlePaddle optimizer tutorial'
+  - 'Quick start: - Introduction to the quantum chemistry module in Paddle Quantum'
+  - 'Quick start: - How to train QNN with GPU'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/Quantum/blob/master/README.md
+  path: README.md
+  blob_sha: 0204242a8548f54eb60737aaba5667b8ea9d1b33
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e708b17b3320ca8280f38fe50227251d86f147b0
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 2d2fdecbbf7e56347024f257f32edf325a91bf34
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: manifest
+  path: docs_zh_CN/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 8203384
+    Python: 1469115
+    Batchfile: 804
+    Makefile: 638
+- type: Git tree
+  status: captured
+  sha: 42f3a5904b3ad952559a417985da5173c4aeecdd
+  truncated: false
+- type: source_file
+  path: paddle_quantum/GIBBS/example/main.py
+  blob_sha: 1b87eef426e849face7ff340dc558a92fc61f98f
+  retrieved: true
+- type: source_file
+  path: paddle_quantum/mbqc/GRCS/example/main.py
+  blob_sha: cdbad2ad08a1eec1a8bd6aa6a51c9dd7b2344e63
+  retrieved: true
+- type: source_file
+  path: paddle_quantum/mbqc/QKernel/example/main.py
+  blob_sha: f627df5a4591ca87a8ccaecf5047657857343d21
+  retrieved: true
+- type: source_file
+  path: paddle_quantum/mbqc/VQSVD/example/main.py
+  blob_sha: 5e0ee8455d331195e0967cdd5b7dbbe4b4c643d6
+  retrieved: true

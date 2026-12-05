@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:28:14+00:00'
+evidence_fingerprint: d9806efde5699e5541ba97c9f25e3433e742127953fa73f9dfdca9962fccfa7b
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-pipelines-github
+  repository_id: 379577268
+  url: https://github.com/cdklabs/cdk-pipelines-github
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T22:22:06Z'
+  stars: 384
+  readme_url: https://github.com/cdklabs/cdk-pipelines-github/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 69d965c178f96497d80d01b6f5a945dbc804c1d0
+  manifest_paths:
+  - package.json
+  - test/demo-image/Dockerfile
+  source_files_inspected:
+  - src/index.ts
+  - src/aws-credentials.ts
+  - src/docker-credentials.ts
+  - src/github-common.ts
+  repository_tree:
+    status: captured
+    sha: 4cf0f8ebe6cbe2f3ddadea40f6cd389d9cfd1787
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> The APIs in this module are experimental and under active development. > They are subject to non-backward
+    compatible changes or removal in any future version. These are > not subject to the Semantic Versioning model
+    and breaking changes will be > announced in the release notes. This means that while you may use them, you may
+    need to update > your source code when upgrading to a newer version of this package.'
+  why_used: '> The APIs in this module are experimental and under active development. > They are subject to non-backward
+    compatible changes or removal in any future version. These are > not subject to the Semantic Versioning model
+    and breaking changes will be > announced in the release notes. This means that while you may use them, you may
+    need to update > your source code when upgrading to a newer version of this package.'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - Dockerfile
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - decamelize
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - fast-json-patch
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    - yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/aws-credentials.ts,
+    src/docker-credentials.ts, src/github-common.ts'
+  setup_and_usage:
+  - 'Usage: called MyStage that includes CDK stacks for your app and you want to deploy it'
+  - 'Usage: to two AWS environments (BETA_ENV and PROD_ENV):'
+  - 'Usage: import { ShellStep } from ''aws-cdk-lib/pipelines'';'
+  - 'Usage: const app = new App();'
+  - 'Usage: const pipeline = new GitHubWorkflow(app, ''Pipeline'', {'
+  - 'Usage: synth: new ShellStep(''Build'', {'
+  - 'Usage: awsCreds: AwsCredentials.fromOpenIdConnect({'
+  - 'Usage: gitHubActionRoleArn: ''arn:aws:iam:: :role/GitHubActionRole'','
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-pipelines-github/blob/main/README.md
+  path: README.md
+  blob_sha: 69d965c178f96497d80d01b6f5a945dbc804c1d0
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: cd5930044c3f6caa2313e249b81cdddb7b87d39a
+  retrieved: true
+- type: manifest
+  path: test/demo-image/Dockerfile
+  blob_sha: 123b5670febc80b71f4ec8e263c874105e514dba
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 184673
+    Shell: 220
+    Dockerfile: 73
+    Python: 60
+- type: Git tree
+  status: captured
+  sha: 4cf0f8ebe6cbe2f3ddadea40f6cd389d9cfd1787
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: f632bb6c0b2cf854b5e677a5d24a18cb4075ca90
+  retrieved: true
+- type: source_file
+  path: src/aws-credentials.ts
+  blob_sha: 96ba7622de7c2e92561a02ef882b7dce18686f13
+  retrieved: true
+- type: source_file
+  path: src/docker-credentials.ts
+  blob_sha: e49eb7a45170c3a4062785a6844da2f3bfde9c66
+  retrieved: true
+- type: source_file
+  path: src/github-common.ts
+  blob_sha: db33491fe0c2d9064d471eaa870e55886aba8650
+  retrieved: true

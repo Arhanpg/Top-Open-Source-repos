@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:17:58+00:00'
+evidence_fingerprint: 3edd813fc468ee4dba6621deb4b4d605c20876a1ca841868befd1ba2b8b016c8
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/merlinci-mgmt
+  repository_id: 562994385
+  url: https://github.com/rapidsai/merlinci-mgmt
+  description: Management scripts for merlin-ci
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-08T00:58:04Z'
+  stars: 0
+  readme_url: https://github.com/rapidsai/merlinci-mgmt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 232cf1679c70b05acb0b44732814c16cbd37d18e
+  manifest_paths: []
+  source_files_inspected:
+  - ci/templates/run.sh
+  - init/aws-ebs-gpu.sh
+  - init/gcp-docker.sh
+  - templates/bootstrap.sh
+  repository_tree:
+    status: captured
+    sha: 4b49b950c8f2e3252c01fd0161ec408a18be5f30
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Management scripts for Merlin CI
+  why_used: Management scripts for merlin-ci
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/templates/run.sh,
+    init/aws-ebs-gpu.sh, init/gcp-docker.sh, templates/bootstrap.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/merlinci-mgmt/blob/main/README.md
+  path: README.md
+  blob_sha: 232cf1679c70b05acb0b44732814c16cbd37d18e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7276
+    Shell: 4240
+    Dockerfile: 653
+- type: Git tree
+  status: captured
+  sha: 4b49b950c8f2e3252c01fd0161ec408a18be5f30
+  truncated: false
+- type: source_file
+  path: ci/templates/run.sh
+  blob_sha: 9f7a6bcfdba0451bc62e65a62d61892fee612829
+  retrieved: true
+- type: source_file
+  path: init/aws-ebs-gpu.sh
+  blob_sha: 27a0b3199e23dfd377897a8e245488f52deb26d2
+  retrieved: true
+- type: source_file
+  path: init/gcp-docker.sh
+  blob_sha: f22cec23a2598c91779838fc695112a036502a2d
+  retrieved: true
+- type: source_file
+  path: templates/bootstrap.sh
+  blob_sha: af9808c66a020f3c84cbe9b02c91264c0ebaefe4
+  retrieved: true

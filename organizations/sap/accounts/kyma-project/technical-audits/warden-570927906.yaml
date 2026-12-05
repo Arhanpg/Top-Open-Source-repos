@@ -1,0 +1,206 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:21:59+00:00'
+evidence_fingerprint: c01e68256e1c867fe1fae51a2bc46e460bb9452ed250a5c09d9ccdaf537b47ca
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/warden
+  repository_id: 570927906
+  url: https://github.com/kyma-project/warden
+  description: Image authenticity validation made k8s-native
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-28T09:09:37Z'
+  stars: 3
+  readme_url: https://github.com/kyma-project/warden/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e15d4733c858b5adc383094c2037163d46b1bc2f
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - docker/admission/Dockerfile
+  - docker/operator/Dockerfile
+  - hack/webhook-local/Makefile
+  source_files_inspected:
+  - cmd/admission/main.go
+  - cmd/operator/main.go
+  - pkg/errors.go
+  - pkg/errors_test.go
+  repository_tree:
+    status: captured
+    sha: 0c314d6d6c8e79b178bad0ee3d2dd59d31bd151a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: K8s image authenticity validator
+  why_used: Image authenticity validation made k8s-native
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Dockerfile
+    - Shell
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/beorn7/perks
+    - github.com/bmizerany/assert
+    - github.com/cespare/xxhash/v2
+    - github.com/containerd/stargz-snapshotter/estargz
+    - github.com/davecgh/go-spew
+    - github.com/distribution/reference
+    - github.com/docker/cli
+    - github.com/docker/distribution
+    - github.com/docker/docker-credential-helpers
+    - github.com/docker/go
+    - github.com/docker/go-metrics
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch
+    - github.com/evanphx/json-patch/v5
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/gogo/protobuf
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/go-containerregistry
+    - github.com/google/gofuzz
+    - github.com/google/uuid
+    - github.com/gorilla/mux
+    - github.com/imdario/mergo
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/klauspost/compress
+    - github.com/kr/pretty
+    - github.com/kr/text
+    - github.com/mailru/easyjson
+    - github.com/miekg/pkcs11
+    - github.com/mitchellh/go-homedir
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/rogpeppe/go-internal
+    - github.com/sirupsen/logrus
+    - github.com/spf13/pflag
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - github.com/theupdateframework/notary
+    - github.com/vbatts/tar-split
+    - github.com/x448/float16
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/json
+    - sigs.k8s.io/structured-merge-diff/v4
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/admission/main.go,
+    cmd/operator/main.go, pkg/errors.go, pkg/errors_test.go'
+  setup_and_usage:
+  - 'Getting Started: You must have a Kubernetes cluster to run against. You can use kind to get a local cluster
+    for testing or run against a remote cluster.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/warden/blob/main/README.md
+  path: README.md
+  blob_sha: e15d4733c858b5adc383094c2037163d46b1bc2f
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 16fc65f338aa93d49d8adbec3ff022e0e6de56be
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 2b937f8d0063169cbec9982cc9ceb1a94c4f37ca
+  retrieved: true
+- type: manifest
+  path: docker/admission/Dockerfile
+  blob_sha: 7f7af7e798c9cf6e9570a09e0ed0910d8f84ca11
+  retrieved: true
+- type: manifest
+  path: docker/operator/Dockerfile
+  blob_sha: f641e8c5582c5604b67e755035cfe51d526d0d50
+  retrieved: true
+- type: manifest
+  path: hack/webhook-local/Makefile
+  blob_sha: 203e1b942ab41d4de9b8e78d9fafc24ac49170e6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 247502
+    Makefile: 12738
+    Dockerfile: 2760
+    Shell: 2374
+    Smarty: 880
+- type: Git tree
+  status: captured
+  sha: 0c314d6d6c8e79b178bad0ee3d2dd59d31bd151a
+  truncated: false
+- type: source_file
+  path: cmd/admission/main.go
+  blob_sha: 0f49cda349a1e1d128786f0ea1f4f250f50581c1
+  retrieved: true
+- type: source_file
+  path: cmd/operator/main.go
+  blob_sha: b8ec3179480b4750493b6502de17aa2d2cf2dd0b
+  retrieved: true
+- type: source_file
+  path: pkg/errors.go
+  blob_sha: 75fa104da9836867ad1fb0ec6e1725d6de52e24d
+  retrieved: true
+- type: source_file
+  path: pkg/errors_test.go
+  blob_sha: c30614dc677a8ae8f1ae506385fc6431360457a5
+  retrieved: true

@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:07:50+00:00'
+evidence_fingerprint: e9f01a34c0ab79a3821dc442a67f63e428606f177caaaa967e37395cd29a4cad
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-neptune-sigv4-signer
+  repository_id: 128131209
+  url: https://github.com/aws/amazon-neptune-sigv4-signer
+  description: A library for Amazon Neptune that enables AWS Signature Version 4 signing for HTTP using Netty.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-20T17:21:06Z'
+  stars: 18
+  readme_url: https://github.com/aws/amazon-neptune-sigv4-signer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4f3b1d796dadc25ee818724c15694c9c4f6f838e
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/neptune/auth/NeptuneApacheHttpSigV4Signer.java
+  - src/main/java/com/amazonaws/neptune/auth/NeptuneJavaHttpSigV4Signer.java
+  - src/main/java/com/amazonaws/neptune/auth/NeptuneNettyHttpSigV4Signer.java
+  - src/main/java/com/amazonaws/neptune/auth/NeptuneRequestMetadataSigV4Signer.java
+  repository_tree:
+    status: captured
+    sha: 22babbbee73dfd04cc5341371450e63e0865ccc0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'A library for sending AWS Signature Version 4 signed requests over HTTP to Amazon Neptune. This package
+    provides signers that can be used with various implementations of HttpRequests:'
+  why_used: A library for Amazon Neptune that enables AWS Signature Version 4 signing for HTTP using Netty.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-neptune-sigv4-signer
+    - auth
+    - central-publishing-maven-plugin
+    - commons-io
+    - http-auth-aws
+    - httpclient
+    - httpclient5
+    - junit
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - netty-all
+    - utils
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/neptune/auth/NeptuneApacheHttpSigV4Signer.java,
+    src/main/java/com/amazonaws/neptune/auth/NeptuneJavaHttpSigV4Signer.java, src/main/java/com/amazonaws/neptune/auth/NeptuneNettyHttpSigV4Signer.java,
+    src/main/java/com/amazonaws/neptune/auth/NeptuneRequestMetadataSigV4Signer.java'
+  setup_and_usage:
+  - 'Usage: This library requires **AWS SDK for Java v2** credentials. Use any AwsCredentialsProvider implementation
+    from the SDK v2 auth module.'
+  - 'Usage: import software.amazon.awssdk.auth.credentials.DefaultCredentialsProvider;'
+  - 'Usage: import com.amazonaws.neptune.auth.NeptuneJavaHttpSigV4Signer;'
+  - 'Usage: NeptuneJavaHttpSigV4Signer signer = new NeptuneJavaHttpSigV4Signer('
+  - 'Usage: DefaultCredentialsProvider.create());'
+  - 'Usage: // Sign a java.net.http request'
+  - 'Usage: HttpRequest.Builder requestBuilder = HttpRequest.newBuilder()'
+  - 'Usage: .uri(URI.create("https://your-neptune-endpoint:8182/sparql?query=..."))'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-neptune-sigv4-signer/blob/master/README.md
+  path: README.md
+  blob_sha: 4f3b1d796dadc25ee818724c15694c9c4f6f838e
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 50b9debacc291df83f71d641e088733eab03bc4e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 86514
+- type: Git tree
+  status: captured
+  sha: 22babbbee73dfd04cc5341371450e63e0865ccc0
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/neptune/auth/NeptuneApacheHttpSigV4Signer.java
+  blob_sha: 34ed5cec0c933eae2617b92742e825ef1a6d2748
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/neptune/auth/NeptuneJavaHttpSigV4Signer.java
+  blob_sha: 4154898ce0e4221c3f8a32581e14edce6aeb9edc
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/neptune/auth/NeptuneNettyHttpSigV4Signer.java
+  blob_sha: 4d46f9dc0261ca3deb91b86173acca280714a49a
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/neptune/auth/NeptuneRequestMetadataSigV4Signer.java
+  blob_sha: d36a6614a6ea9bd2c3760dc51bd6164a96b29ce0
+  retrieved: true

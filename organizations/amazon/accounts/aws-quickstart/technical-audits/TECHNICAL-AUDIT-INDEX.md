@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-04T13:05:52+00:00
+Updated: 2026-12-05T02:30:05+00:00
 
 ## Status counts
 
-- evidence_only: 86
+- evidence_only: 93
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -99,3 +99,10 @@ Updated: 2026-12-04T13:05:52+00:00
 | quickstart-general-dynamics-information-technology-luna-ai-484176074 | evidence_only | [quickstart-general-dynamics-information-technology-luna-ai-484176074.md](quickstart-general-dynamics-information-technology-luna-ai-484176074.md) | [quickstart-general-dynamics-information-technology-luna-ai-484176074.yaml](quickstart-general-dynamics-information-technology-luna-ai-484176074.yaml) |
 | quickstart-git2s3-82721804 | evidence_only | [quickstart-git2s3-82721804.md](quickstart-git2s3-82721804.md) | [quickstart-git2s3-82721804.yaml](quickstart-git2s3-82721804.yaml) |
 | quickstart-github-enterprise-69507910 | evidence_only | [quickstart-github-enterprise-69507910.md](quickstart-github-enterprise-69507910.md) | [quickstart-github-enterprise-69507910.yaml](quickstart-github-enterprise-69507910.yaml) |
+| quickstart-hashicorp-consul-64234127 | evidence_only | [quickstart-hashicorp-consul-64234127.md](quickstart-hashicorp-consul-64234127.md) | [quickstart-hashicorp-consul-64234127.yaml](quickstart-hashicorp-consul-64234127.yaml) |
+| quickstart-hashicorp-nomad-79395584 | evidence_only | [quickstart-hashicorp-nomad-79395584.md](quickstart-hashicorp-nomad-79395584.md) | [quickstart-hashicorp-nomad-79395584.yaml](quickstart-hashicorp-nomad-79395584.yaml) |
+| quickstart-hashicorp-vault-68962380 | evidence_only | [quickstart-hashicorp-vault-68962380.md](quickstart-hashicorp-vault-68962380.md) | [quickstart-hashicorp-vault-68962380.yaml](quickstart-hashicorp-vault-68962380.yaml) |
+| quickstart-hitrust-csf-198835594 | evidence_only | [quickstart-hitrust-csf-198835594.md](quickstart-hitrust-csf-198835594.md) | [quickstart-hitrust-csf-198835594.yaml](quickstart-hitrust-csf-198835594.yaml) |
+| quickstart-hvr-296168209 | evidence_only | [quickstart-hvr-296168209.md](quickstart-hvr-296168209.md) | [quickstart-hvr-296168209.yaml](quickstart-hvr-296168209.yaml) |
+| quickstart-ibm-cloud-pak-for-security-297724453 | evidence_only | [quickstart-ibm-cloud-pak-for-security-297724453.md](quickstart-ibm-cloud-pak-for-security-297724453.md) | [quickstart-ibm-cloud-pak-for-security-297724453.yaml](quickstart-ibm-cloud-pak-for-security-297724453.yaml) |
+| quickstart-ibm-icp-for-data-167232298 | evidence_only | [quickstart-ibm-icp-for-data-167232298.md](quickstart-ibm-icp-for-data-167232298.md) | [quickstart-ibm-icp-for-data-167232298.yaml](quickstart-ibm-icp-for-data-167232298.yaml) |

@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:11:34+00:00'
+evidence_fingerprint: fe66696b7dd34b578fa472140d2813dd0bacf295dbd8f2aa05365cb69c467e15
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/Personalized-chat-interaction-autocomplete
+  repository_id: 1127711101
+  url: https://github.com/amazon-science/Personalized-chat-interaction-autocomplete
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-10T00:11:08Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/Personalized-chat-interaction-autocomplete/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d7cffdd008649885aaa158724bbce3116edb8c46
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - src/__init__.py
+  - src/dspy_ranker.py
+  - src/inference.py
+  - src/llm_ranker.py
+  repository_tree:
+    status: captured
+    sha: cdd360e411e0ac2591e9e9317c0b1f19f384fcb8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Before running experiments, get the needed packages by running: pip install -r requirements.txt'
+  why_used: 'Before running experiments, get the needed packages by running: pip install -r requirements.txt'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - bert_score
+    - datasets
+    - docker
+    - dspy
+    - evaluate
+    - pyarrow
+    - python-Levenshtein
+    - rouge-score
+    - s3fs
+    - sentence_transformers
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/dspy_ranker.py,
+    src/inference.py, src/llm_ranker.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/Personalized-chat-interaction-autocomplete/blob/main/README.md
+  path: README.md
+  blob_sha: d7cffdd008649885aaa158724bbce3116edb8c46
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 6dbd43fbd7f530f3f0c554c63605be7e3d220485
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 27d0bd5042f8d43f0c984d34e8c4b4bb2bbd1756
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 153219
+- type: Git tree
+  status: captured
+  sha: cdd360e411e0ac2591e9e9317c0b1f19f384fcb8
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: cf3d28c29f720dc2a8d89c750e3fc5bb6b1be73f
+  retrieved: true
+- type: source_file
+  path: src/dspy_ranker.py
+  blob_sha: 4bf26e0132b59201ad3a40f4f6f020d7a38969e1
+  retrieved: true
+- type: source_file
+  path: src/inference.py
+  blob_sha: 74237acb111eaf590e0d78c7bb80bd68c74ba211
+  retrieved: true
+- type: source_file
+  path: src/llm_ranker.py
+  blob_sha: 042f70e5e660874e6f7335992205a264bea3d168
+  retrieved: true

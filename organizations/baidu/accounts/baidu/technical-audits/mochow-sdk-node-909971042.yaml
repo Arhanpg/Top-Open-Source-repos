@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:09:18+00:00'
+evidence_fingerprint: d85c09fa3de866de233a8c305250f4ee323bbaeb3acb682696d99471dd76a145
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/mochow-sdk-node
+  repository_id: 909971042
+  url: https://github.com/baidu/mochow-sdk-node
+  description: Node.js SDK for mochow
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-16T09:27:33Z'
+  stars: 4
+  readme_url: https://github.com/baidu/mochow-sdk-node/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 05fec63832baa9b97d34005ecad3612c30a47f7a
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - mochow/api/index.ts
+  - mochow/const/index.ts
+  - mochow/index.ts
+  - mochow/types/index.ts
+  repository_tree:
+    status: captured
+    sha: ff55558ee365b4f960d0a8a439fef626e26c4d8a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 针对百度智能云向量数据库，我们推出了一套 Node.js SDK（下称Mochow SDK），方便用户通过代码调用百度向量数据库。
+  why_used: Node.js SDK for mochow
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node-fetch'
+    - jest
+    - long
+    - node-fetch
+    - ts-jest
+    - ts-node
+    - tsx
+    - typedoc
+    - typescript
+    - winston
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mochow/api/index.ts,
+    mochow/const/index.ts, mochow/index.ts, mochow/types/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/mochow-sdk-node/blob/main/README.md
+  path: README.md
+  blob_sha: 05fec63832baa9b97d34005ecad3612c30a47f7a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f058d96e0b69dbe92304c27d1798adaaab16949f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 69146
+    Shell: 158
+- type: Git tree
+  status: captured
+  sha: ff55558ee365b4f960d0a8a439fef626e26c4d8a
+  truncated: false
+- type: source_file
+  path: mochow/api/index.ts
+  blob_sha: e251bd905e8c15f0b07fc764af4d70a1b9cf8adc
+  retrieved: true
+- type: source_file
+  path: mochow/const/index.ts
+  blob_sha: a5017494f79a81c628c636f40946eeffb8735439
+  retrieved: true
+- type: source_file
+  path: mochow/index.ts
+  blob_sha: 8e98d73f56c6ee76fc9f33e5b0fbc530f15d860a
+  retrieved: true
+- type: source_file
+  path: mochow/types/index.ts
+  blob_sha: de8d7dc8c827d60c9d3c76b555c2fbf65f4b16e8
+  retrieved: true

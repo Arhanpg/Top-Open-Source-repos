@@ -1,10 +1,10 @@
 # Technical audits — aws-controllers-k8s
 
-Updated: 2026-12-04T13:05:50+00:00
+Updated: 2026-12-05T02:30:05+00:00
 
 ## Status counts
 
-- evidence_only: 76
+- evidence_only: 83
 
 ## Repository dossiers
 
@@ -86,3 +86,10 @@ Updated: 2026-12-04T13:05:50+00:00
 | opensearchservice-controller-411372478 | evidence_only | [opensearchservice-controller-411372478.md](opensearchservice-controller-411372478.md) | [opensearchservice-controller-411372478.yaml](opensearchservice-controller-411372478.yaml) |
 | organizations-controller-581654962 | evidence_only | [organizations-controller-581654962.md](organizations-controller-581654962.md) | [organizations-controller-581654962.yaml](organizations-controller-581654962.yaml) |
 | pipes-controller-605293621 | evidence_only | [pipes-controller-605293621.md](pipes-controller-605293621.md) | [pipes-controller-605293621.yaml](pipes-controller-605293621.yaml) |
+| pkg-401079946 | evidence_only | [pkg-401079946.md](pkg-401079946.md) | [pkg-401079946.yaml](pkg-401079946.yaml) |
+| prometheusservice-controller-501300051 | evidence_only | [prometheusservice-controller-501300051.md](prometheusservice-controller-501300051.md) | [prometheusservice-controller-501300051.yaml](prometheusservice-controller-501300051.yaml) |
+| quicksight-controller-1138703577 | evidence_only | [quicksight-controller-1138703577.md](quicksight-controller-1138703577.md) | [quicksight-controller-1138703577.yaml](quicksight-controller-1138703577.yaml) |
+| ram-controller-852500517 | evidence_only | [ram-controller-852500517.md](ram-controller-852500517.md) | [ram-controller-852500517.yaml](ram-controller-852500517.yaml) |
+| rds-controller-337885449 | evidence_only | [rds-controller-337885449.md](rds-controller-337885449.md) | [rds-controller-337885449.yaml](rds-controller-337885449.yaml) |
+| recyclebin-controller-838552277 | evidence_only | [recyclebin-controller-838552277.md](recyclebin-controller-838552277.md) | [recyclebin-controller-838552277.yaml](recyclebin-controller-838552277.yaml) |
+| redshift-controller-384192752 | evidence_only | [redshift-controller-384192752.md](redshift-controller-384192752.md) | [redshift-controller-384192752.yaml](redshift-controller-384192752.yaml) |

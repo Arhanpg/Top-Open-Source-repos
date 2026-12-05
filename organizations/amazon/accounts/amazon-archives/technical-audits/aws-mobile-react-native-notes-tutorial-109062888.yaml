@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:23:02+00:00'
+evidence_fingerprint: d096949c02ff56504dba981eaa9b975baa8da11a2df3edc7c34859f3bf4be9c4
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-mobile-react-native-notes-tutorial
+  repository_id: 109062888
+  url: https://github.com/amazon-archives/aws-mobile-react-native-notes-tutorial
+  description: Starter for the AWS Mobile React Native Tutorial
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:20:57Z'
+  stars: 39
+  readme_url: https://github.com/amazon-archives/aws-mobile-react-native-notes-tutorial/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d6b23b4b7568e58b09c6f5d115d875cd16da51c9
+  manifest_paths:
+  - package.json
+  - android/build.gradle
+  - android/app/build.gradle
+  source_files_inspected:
+  - src/redux/actions/index.js
+  - src/screens/index.js
+  - App.js
+  - android/app/src/main/java/com/notes/MainActivity.java
+  repository_tree:
+    status: captured
+    sha: 26ae1d1e250a77e127211fb1940aca3583a767e6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: React Native Notes Tutorial ===========================
+  why_used: Starter for the AWS Mobile React Native Tutorial
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Objective-C
+    - Python
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - babel-preset-react-native-stage-0
+    - color
+    - flux-standard-action
+    - jest-expo
+    - react
+    - react-native
+    - react-native-action-button
+    - react-native-swipeout
+    - react-native-vector-icons
+    - react-navigation
+    - react-redux
+    - react-test-renderer
+    - redux
+    - redux-actions
+    - redux-logger
+    - redux-persist
+    - redux-promise
+    - uuid
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/redux/actions/index.js,
+    src/screens/index.js, App.js, android/app/src/main/java/com/notes/MainActivity.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-mobile-react-native-notes-tutorial/blob/master/README.md
+  path: README.md
+  blob_sha: d6b23b4b7568e58b09c6f5d115d875cd16da51c9
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b40e7ce302e313987c147f370c4f30d1b082123b
+  retrieved: true
+- type: manifest
+  path: android/build.gradle
+  blob_sha: eed9972b5c13ea781f87b5aa6c065900984713ad
+  retrieved: true
+- type: manifest
+  path: android/app/build.gradle
+  blob_sha: 2e0825516f226dfac83cbf748fb67c5719eeef7a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 17566
+    Objective-C: 4402
+    Python: 1720
+    Java: 1308
+- type: Git tree
+  status: captured
+  sha: 26ae1d1e250a77e127211fb1940aca3583a767e6
+  truncated: false
+- type: source_file
+  path: src/redux/actions/index.js
+  blob_sha: 51093513a88c218846d6169dc5b95614b80732e3
+  retrieved: true
+- type: source_file
+  path: src/screens/index.js
+  blob_sha: 3d865290d927f12fee6cc2a8d815d8e0995a0116
+  retrieved: true
+- type: source_file
+  path: App.js
+  blob_sha: 95b675243a494ddc29e1cacc54a70e64e88275dc
+  retrieved: true
+- type: source_file
+  path: android/app/src/main/java/com/notes/MainActivity.java
+  blob_sha: 714f3cb063a7ef7f9adfdc2a000121fb4792f7ab
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-04T13:05:51+00:00
+Updated: 2026-12-05T02:30:03+00:00
 
 ## Status counts
 
-- evidence_only: 61
+- evidence_only: 67
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -77,3 +77,9 @@ Updated: 2026-12-04T13:05:51+00:00
 | knowgpo-1444216101 | evidence_only | [knowgpo-1444216101.md](knowgpo-1444216101.md) | [knowgpo-1444216101.yaml](knowgpo-1444216101.yaml) |
 | knvprotoengine-49566906 | evidence_only | [knvprotoengine-49566906.md](knvprotoengine-49566906.md) | [knvprotoengine-49566906.yaml](knvprotoengine-49566906.yaml) |
 | ksanadit-1151060455 | evidence_only | [ksanadit-1151060455.md](ksanadit-1151060455.md) | [ksanadit-1151060455.yaml](ksanadit-1151060455.yaml) |
+| ksanallm-804132831 | evidence_only | [ksanallm-804132831.md](ksanallm-804132831.md) | [ksanallm-804132831.yaml](ksanallm-804132831.yaml) |
+| lichee-418327577 | evidence_only | [lichee-418327577.md](lichee-418327577.md) | [lichee-418327577.yaml](lichee-418327577.yaml) |
+| light-sq-1293256827 | evidence_only | [light-sq-1293256827.md](light-sq-1293256827.md) | [light-sq-1293256827.yaml](light-sq-1293256827.yaml) |
+| lightdiffusionflow-693072929 | evidence_only | [lightdiffusionflow-693072929.md](lightdiffusionflow-693072929.md) | [lightdiffusionflow-693072929.yaml](lightdiffusionflow-693072929.yaml) |
+| lkimagekit-116080655 | evidence_only | [lkimagekit-116080655.md](lkimagekit-116080655.md) | [lkimagekit-116080655.yaml](lkimagekit-116080655.yaml) |
+| lucy-918091928 | evidence_only | [lucy-918091928.md](lucy-918091928.md) | [lucy-918091928.yaml](lucy-918091928.yaml) |

@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:03:35+00:00'
+evidence_fingerprint: a50812583e5715f70b90c335a07407ee6206e01257bbb9676908e818f66edcd3
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/alloydb-python-connector
+  repository_id: 626629263
+  url: https://github.com/GoogleCloudPlatform/alloydb-python-connector
+  description: A Python library for connecting securely to your AlloyDB instances.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T00:03:37Z'
+  stars: 40
+  readme_url: https://github.com/GoogleCloudPlatform/alloydb-python-connector/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c3400a75f4f7158de83ddf46d2dfdfb4f81c3c84
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - google/api/field_behavior_pb2.py
+  - google/cloud/alloydb/connector/__init__.py
+  - google/cloud/alloydb_connectors_v1/proto/__init__.py
+  - google/cloud/alloydb_connectors_v1/proto/resources_pb2.py
+  repository_tree:
+    status: captured
+    sha: ad9f053df2d50ff247a01d060151d7f9741fbc70
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[ci-badge]: https://github.com/GoogleCloudPlatform/alloydb-python-connector/actions/workflows/tests.yaml/badge.svg?event=push
+    [ci-build]: https://github.com/GoogleCloudPlatform/alloydb-python-connector/actions/workflows/tests.yaml?query=event%3Apush+branch%3Amain
+    [pypi-badge]: https://img.shields.io/pypi/v/google-cloud-alloydb-connector [pypi-docs]: https://pypi.org/project/google-cloud-alloydb-connector
+    [pypi-downloads]: https://img.shields.io/pypi/dm/google-cloud-alloydb-connector [python-versions]: https://img.shields.io/pypi/pyversions/google-cloud-alloydb-connector'
+  why_used: A Python library for connecting securely to your AlloyDB instances.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aiofiles
+    - cryptography
+    - google-api-core
+    - google-auth
+    - google-cloud-alloydb
+    - google-cloud-monitoring
+    - opentelemetry-api
+    - opentelemetry-exporter-gcp-monitoring
+    - opentelemetry-sdk
+    - protobuf
+    - requests
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: google/api/field_behavior_pb2.py,
+    google/cloud/alloydb/connector/__init__.py, google/cloud/alloydb_connectors_v1/proto/__init__.py, google/cloud/alloydb_connectors_v1/proto/resources_pb2.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/alloydb-python-connector/blob/main/README.md
+  path: README.md
+  blob_sha: c3400a75f4f7158de83ddf46d2dfdfb4f81c3c84
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: d3fcd37f21ac0035faae25a0c52a925f1fb61300
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 417116
+    Shell: 5672
+- type: Git tree
+  status: captured
+  sha: ad9f053df2d50ff247a01d060151d7f9741fbc70
+  truncated: false
+- type: source_file
+  path: google/api/field_behavior_pb2.py
+  blob_sha: 93cdf459f051f2c282beb6f731320e1f388b8e20
+  retrieved: true
+- type: source_file
+  path: google/cloud/alloydb/connector/__init__.py
+  blob_sha: ea3d2e272bedfaf404f5113fd02f83e8d3f1a7fa
+  retrieved: true
+- type: source_file
+  path: google/cloud/alloydb_connectors_v1/proto/__init__.py
+  blob_sha: 6d5e14bcf4a07baa23f2633cccb835e632303670
+  retrieved: true
+- type: source_file
+  path: google/cloud/alloydb_connectors_v1/proto/resources_pb2.py
+  blob_sha: e1a111b545c6cac705f25725e19cb7ef957a41d1
+  retrieved: true

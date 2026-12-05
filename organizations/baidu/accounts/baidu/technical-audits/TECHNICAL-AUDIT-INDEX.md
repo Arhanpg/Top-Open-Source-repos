@@ -1,10 +1,10 @@
 # Technical audits — baidu
 
-Updated: 2026-12-04T13:05:54+00:00
+Updated: 2026-12-05T02:29:58+00:00
 
 ## Status counts
 
-- evidence_only: 73
+- evidence_only: 80
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -83,8 +83,15 @@ Updated: 2026-12-04T13:05:54+00:00
 | mix-img-371924062 | evidence_only | [mix-img-371924062.md](mix-img-371924062.md) | [mix-img-371924062.yaml](mix-img-371924062.yaml) |
 | mochow-mcp-server-python-979975930 | evidence_only | [mochow-mcp-server-python-979975930.md](mochow-mcp-server-python-979975930.md) | [mochow-mcp-server-python-979975930.yaml](mochow-mcp-server-python-979975930.yaml) |
 | mochow-sdk-go-861693575 | evidence_only | [mochow-sdk-go-861693575.md](mochow-sdk-go-861693575.md) | [mochow-sdk-go-861693575.yaml](mochow-sdk-go-861693575.yaml) |
+| mochow-sdk-java-861694430 | evidence_only | [mochow-sdk-java-861694430.md](mochow-sdk-java-861694430.md) | [mochow-sdk-java-861694430.yaml](mochow-sdk-java-861694430.yaml) |
+| mochow-sdk-node-909971042 | evidence_only | [mochow-sdk-node-909971042.md](mochow-sdk-node-909971042.md) | [mochow-sdk-node-909971042.yaml](mochow-sdk-node-909971042.yaml) |
+| mochow-sdk-rust-861695052 | evidence_only | [mochow-sdk-rust-861695052.md](mochow-sdk-rust-861695052.md) | [mochow-sdk-rust-861695052.yaml](mochow-sdk-rust-861695052.yaml) |
+| nettools-1256936189 | evidence_only | [nettools-1256936189.md](nettools-1256936189.md) | [nettools-1256936189.yaml](nettools-1256936189.yaml) |
 | noahv-174317828 | evidence_only | [noahv-174317828.md](noahv-174317828.md) | [noahv-174317828.yaml](noahv-174317828.yaml) |
+| ntripcaster-129669747 | evidence_only | [ntripcaster-129669747.md](ntripcaster-129669747.md) | [ntripcaster-129669747.yaml](ntripcaster-129669747.yaml) |
 | oasp-94851916 | evidence_only | [oasp-94851916.md](oasp-94851916.md) | [oasp-94851916.yaml](oasp-94851916.yaml) |
+| openrasp-99914450 | evidence_only | [openrasp-99914450.md](openrasp-99914450.md) | [openrasp-99914450.yaml](openrasp-99914450.yaml) |
+| ote-stack-194602581 | evidence_only | [ote-stack-194602581.md](ote-stack-194602581.md) | [ote-stack-194602581.yaml](ote-stack-194602581.yaml) |
 | qcompute-293708494 | evidence_only | [qcompute-293708494.md](qcompute-293708494.md) | [qcompute-293708494.yaml](qcompute-293708494.yaml) |
 | qcomputesdk-ts-589421371 | evidence_only | [qcomputesdk-ts-589421371.md](qcomputesdk-ts-589421371.md) | [qcomputesdk-ts-589421371.yaml](qcomputesdk-ts-589421371.yaml) |
 | quanlse-331922070 | evidence_only | [quanlse-331922070.md](quanlse-331922070.md) | [quanlse-331922070.yaml](quanlse-331922070.yaml) |

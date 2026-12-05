@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:19:10+00:00'
+evidence_fingerprint: 8a80c4a169b71ad2ebbd57432c8edc5a8e26c610bc5eca6478e21fd36e83bb56
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-mobile-ionic-sample
+  repository_id: 99835176
+  url: https://github.com/amazon-archives/aws-mobile-ionic-sample
+  description: 'It is a Ionic Sample App that displays how web developers can integrate their front end with AWS
+    on the backend. The App interacts with AWS Cognito, API Gateway, Lambda and DynamoDB on the backend. '
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-07-06T07:00:28Z'
+  stars: 80
+  readme_url: https://github.com/amazon-archives/aws-mobile-ionic-sample/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 36f0335c84230e5ba028c25a1836a93996fe1b8c
+  manifest_paths:
+  - bootstrap/package.json
+  - client/package.json
+  source_files_inspected:
+  - backend/lambda/index.js
+  - bootstrap/index.js
+  - client/src/app/app.component.ts
+  - client/src/app/app.config.ts
+  repository_tree:
+    status: captured
+    sha: f2e53946fcc87f1641798f28c71175244b75c87a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Bootstrap an application built with Ionic v2 on AWS. Ionic is a JavaScript framework that uses Angular
+    and Apache Cordova to run natively on mobile devices. The app will allow users to create, view, update, and
+    delete project tasks. Users will also be able to sign-up and login to gain access to authorized AWS resources.
+    The app will also provide guests access that will allow users which haven't logged-in to view a summary in a
+    task dashboard.
+  why_used: It is a Ionic Sample App that displays how web developers can integrate their front end with AWS on
+    the backend. The App interacts with AWS Cognito, API Gateway, Lambda and DynamoDB on the backend.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - JavaScript
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/http'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@ionic-native/core'
+    - '@ionic-native/splash-screen'
+    - '@ionic-native/status-bar'
+    - '@ionic/app-scripts'
+    - '@ionic/cli-plugin-ionic-angular'
+    - '@ionic/storage'
+    - '@types/aws4'
+    - '@types/crypto-js'
+    - '@types/node'
+    - amazon-cognito-identity-js
+    - async
+    - aws-sdk
+    - aws4
+    - chance
+    - crypto-js
+    - immutable
+    - ionic
+    - ionic-angular
+    - ionicons
+    - lodash
+    - lodash.groupby
+    - lodash.keyby
+    - lodash.map
+    - lodash.orderby
+    - lodash.values
+    - moment
+    - ng2-charts
+    - querystring-browser
+    - rxjs
+    - sw-toolbox
+    - typescript
+    - uuid
+    - zone.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backend/lambda/index.js,
+    bootstrap/index.js, client/src/app/app.component.ts, client/src/app/app.config.ts'
+  setup_and_usage:
+  - 'Getting started: First clone this repo: git clone https://github.com/awslabs/aws-mobile-ionic-sample'
+  - 'Advanced Usage: Using the Sign-up, Login and Sigv4Http services in your application: The services implemented
+    in this demo app can easily be added to any Ionic project to make signed requests towards API Gateway, and to
+    handle user sign-up and login. The sections below highlight how to do so.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-mobile-ionic-sample/blob/master/README.md
+  path: README.md
+  blob_sha: 36f0335c84230e5ba028c25a1836a93996fe1b8c
+  retrieved: true
+- type: manifest
+  path: bootstrap/package.json
+  blob_sha: 49ffad34b2687805136901e24d5fc951a225104e
+  retrieved: true
+- type: manifest
+  path: client/package.json
+  blob_sha: 9d29aa10a50092c2f4ad0148de4fba9291dd2282
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 30538
+    HTML: 12075
+    JavaScript: 7712
+    CSS: 3434
+    Shell: 221
+- type: Git tree
+  status: captured
+  sha: f2e53946fcc87f1641798f28c71175244b75c87a
+  truncated: false
+- type: source_file
+  path: backend/lambda/index.js
+  blob_sha: 1acd6db7da56d7713ab63f9841e83be837a44b48
+  retrieved: true
+- type: source_file
+  path: bootstrap/index.js
+  blob_sha: eb8ea2eb6eb5013cd09f15b635b462c0d0c602be
+  retrieved: true
+- type: source_file
+  path: client/src/app/app.component.ts
+  blob_sha: e9c0edec9615680adacb069e3dbf7c80ce33bb60
+  retrieved: true
+- type: source_file
+  path: client/src/app/app.config.ts
+  blob_sha: 8e3a67f562d8f90a68ff25909e996fb6b011b669
+  retrieved: true

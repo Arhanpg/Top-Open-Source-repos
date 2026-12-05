@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:07:12+00:00'
+evidence_fingerprint: 17f3443fb46f8a1ea2308f80476548a50978fe30af5e776bceca4bdf8084c1b8
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/KsanaLLM
+  repository_id: 804132831
+  url: https://github.com/Tencent/KsanaLLM
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-27T08:11:19Z'
+  stars: 553
+  readme_url: https://github.com/Tencent/KsanaLLM/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2565484aa4503b5a35fc78e6ac2bb5b09585069c
+  manifest_paths:
+  - CMakeLists.txt
+  - requirements.txt
+  - setup.py
+  - 3rdparty/CMakeLists.txt
+  - csrc/CMakeLists.txt
+  - examples/CMakeLists.txt
+  source_files_inspected:
+  - python/simple_router/main.py
+  - 3rdparty/mooncake-mock-store/src/store.cpp
+  - csrc/ipc/core/ipc_func_proxy.cpp
+  - csrc/ipc/core/ipc_func_proxy.h
+  repository_tree:
+    status: captured
+    sha: a91e8b0ae9458164b023fa2b9862fb0227b0f461
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 中文
+  why_used: English | 中文
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    - Cuda
+    - Jinja
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - aiohttp
+    - blake3
+    - cachetools
+    - codetiming
+    - fastapi
+    - grpcio
+    - msgpack
+    - openai
+    - orjson
+    - partial_json_parser
+    - rouge_score
+    - ruamel.yaml
+    - sentencepiece
+    - shortuuid
+    - transformers
+    - tritonclient
+    - uvicorn
+    - uvloop
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/simple_router/main.py,
+    3rdparty/mooncake-mock-store/src/store.cpp, csrc/ipc/core/ipc_func_proxy.cpp, csrc/ipc/core/ipc_func_proxy.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/KsanaLLM/blob/main/README.md
+  path: README.md
+  blob_sha: 2565484aa4503b5a35fc78e6ac2bb5b09585069c
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 7d12302b3a4aca348a7141203d53bc251dade3a4
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 16a00d3f39ddb51128613bbd7085e38ffa85aaf6
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: de8ef849001c92d498ac38693b213ddad0be6828
+  retrieved: true
+- type: manifest
+  path: 3rdparty/CMakeLists.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: csrc/CMakeLists.txt
+  blob_sha: 31771b88cb2d47e7ca505a7d7657b79a63d67d18
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    C++: 12134462
+    Python: 1762058
+    CMake: 218431
+    Cuda: 18056
+    Jinja: 17048
+    Shell: 3225
+    C: 1846
+- type: Git tree
+  status: captured
+  sha: a91e8b0ae9458164b023fa2b9862fb0227b0f461
+  truncated: false
+- type: source_file
+  path: python/simple_router/main.py
+  blob_sha: e879999c1398df7bcfb97eb2690d3b343edec44f
+  retrieved: true
+- type: source_file
+  path: 3rdparty/mooncake-mock-store/src/store.cpp
+  blob_sha: a5e390b674e6b237980798ef8a44ee78fb88665c
+  retrieved: true
+- type: source_file
+  path: csrc/ipc/core/ipc_func_proxy.cpp
+  blob_sha: bbbe94fbab97a17213a0a6d7fdb663790ace61f6
+  retrieved: true
+- type: source_file
+  path: csrc/ipc/core/ipc_func_proxy.h
+  blob_sha: f9c27d1b774cebc2960f53900d8f5c79f1970869
+  retrieved: true

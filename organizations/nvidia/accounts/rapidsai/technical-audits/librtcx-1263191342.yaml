@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:10:15+00:00'
+evidence_fingerprint: 3accd790938e029670d4889574c46618e8c7b466e7c9bcff41440e08883d4368
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/librtcx
+  repository_id: 1263191342
+  url: https://github.com/rapidsai/librtcx
+  description: Shared JIT infrastructure
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T23:35:41Z'
+  stars: 4
+  readme_url: https://github.com/rapidsai/librtcx/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3de5a3e20990eeabd9b310e35a1a90f6f27f7477
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - tests/CMakeLists.txt
+  - tests/cmake/CMakeLists.txt
+  - tests/cmake/consumer/CMakeLists.txt
+  source_files_inspected:
+  - src/algorithm_launcher.cpp
+  - src/algorithm_planner.cpp
+  - src/embed_codec.cpp
+  - src/fragment_entry.cpp
+  repository_tree:
+    status: captured
+    sha: c0e2fd96341bc858afda477e40b1e5c903b60fb5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'RTCX (runtime-compiler extended) is a C++20 wrapper around NVRTC and nvJitLink. It provides:'
+  why_used: Shared JIT infrastructure
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Python
+    - Shell
+    - Cuda
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/algorithm_launcher.cpp,
+    src/algorithm_planner.cpp, src/embed_codec.cpp, src/fragment_entry.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/librtcx/blob/main/README.md
+  path: README.md
+  blob_sha: 3de5a3e20990eeabd9b310e35a1a90f6f27f7477
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 361bf98a8c1e76d5dfdae2693ae0632cf0320218
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2f2186c65452508864ea743787956e89826883c1
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: ab64a903adda4b940918374d7738bb9227c96ed8
+  retrieved: true
+- type: manifest
+  path: tests/cmake/CMakeLists.txt
+  blob_sha: 2ee4e8f7c0b8467240c37f4d5e126c98b915144b
+  retrieved: true
+- type: manifest
+  path: tests/cmake/consumer/CMakeLists.txt
+  blob_sha: a014cc24e3d49a8c1bab5f2b30dc346a1465966b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 150205
+    CMake: 47298
+    Python: 8498
+    Shell: 8139
+    Cuda: 473
+- type: Git tree
+  status: captured
+  sha: c0e2fd96341bc858afda477e40b1e5c903b60fb5
+  truncated: false
+- type: source_file
+  path: src/algorithm_launcher.cpp
+  blob_sha: e161aa5c693467241a460ec49e92dc9423550620
+  retrieved: true
+- type: source_file
+  path: src/algorithm_planner.cpp
+  blob_sha: 5dd2f81258287182723ef9c09049aa30b5c24410
+  retrieved: true
+- type: source_file
+  path: src/embed_codec.cpp
+  blob_sha: 675b9fbb672abc73a7e9bd0c4d089b2d49a21949
+  retrieved: true
+- type: source_file
+  path: src/fragment_entry.cpp
+  blob_sha: 4c0fcddf62fd29060538cba6b23bf7d1f53579c8
+  retrieved: true

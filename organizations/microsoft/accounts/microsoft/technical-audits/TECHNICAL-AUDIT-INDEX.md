@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-04T13:05:53+00:00
+Updated: 2026-12-05T02:30:04+00:00
 
 ## Status counts
 
-- evidence_only: 77
+- evidence_only: 84
 - manual_reviewed: 3
 
 ## Repository dossiers
@@ -88,6 +88,13 @@ Updated: 2026-12-04T13:05:53+00:00
 | amrl-iclr2020-541764530 | evidence_only | [amrl-iclr2020-541764530.md](amrl-iclr2020-541764530.md) | [amrl-iclr2020-541764530.yaml](amrl-iclr2020-541764530.yaml) |
 | ance-269444008 | evidence_only | [ance-269444008.md](ance-269444008.md) | [ance-269444008.yaml](ance-269444008.yaml) |
 | anz2026ppbootcamp-1337882981 | evidence_only | [anz2026ppbootcamp-1337882981.md](anz2026ppbootcamp-1337882981.md) | [anz2026ppbootcamp-1337882981.yaml](anz2026ppbootcamp-1337882981.yaml) |
+| aocoptimizer-jl-943227341 | evidence_only | [aocoptimizer-jl-943227341.md](aocoptimizer-jl-943227341.md) | [aocoptimizer-jl-943227341.yaml](aocoptimizer-jl-943227341.yaml) |
+| apron-635973409 | evidence_only | [apron-635973409.md](apron-635973409.md) | [apron-635973409.yaml](apron-635973409.yaml) |
+| aps-query-toolbox-151137664 | evidence_only | [aps-query-toolbox-151137664.md](aps-query-toolbox-151137664.md) | [aps-query-toolbox-151137664.yaml](aps-query-toolbox-151137664.yaml) |
+| apsi-352732012 | evidence_only | [apsi-352732012.md](apsi-352732012.md) | [apsi-352732012.yaml](apsi-352732012.yaml) |
+| apsinet-462506218 | evidence_only | [apsinet-462506218.md](apsinet-462506218.md) | [apsinet-462506218.yaml](apsinet-462506218.yaml) |
+| ar2-434450317 | evidence_only | [ar2-434450317.md](ar2-434450317.md) | [ar2-434450317.yaml](ar2-434450317.yaml) |
+| argus-842837083 | evidence_only | [argus-842837083.md](argus-842837083.md) | [argus-842837083.yaml](argus-842837083.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-04T13:05:53+00:00
+Updated: 2026-12-05T02:30:06+00:00
 
 ## Status counts
 
-- evidence_only: 73
+- evidence_only: 80
 
 ## Repository dossiers
 
@@ -42,6 +42,7 @@ Updated: 2026-12-04T13:05:53+00:00
 | ai-on-infra-lab-921338085 | evidence_only | [ai-on-infra-lab-921338085.md](ai-on-infra-lab-921338085.md) | [ai-on-infra-lab-921338085.yaml](ai-on-infra-lab-921338085.yaml) |
 | ai-predictivemaintenance-117167227 | evidence_only | [ai-predictivemaintenance-117167227.md](ai-predictivemaintenance-117167227.md) | [ai-predictivemaintenance-117167227.yaml](ai-predictivemaintenance-117167227.yaml) |
 | ai-security-risk-assessment-434393980 | evidence_only | [ai-security-risk-assessment-434393980.md](ai-security-risk-assessment-434393980.md) | [ai-security-risk-assessment-434393980.yaml](ai-security-risk-assessment-434393980.yaml) |
+| airflowmeethyderabaddemo2023-730060680 | evidence_only | [airflowmeethyderabaddemo2023-730060680.md](airflowmeethyderabaddemo2023-730060680.md) | [airflowmeethyderabaddemo2023-730060680.yaml](airflowmeethyderabaddemo2023-730060680.yaml) |
 | aks-108296269 | evidence_only | [aks-108296269.md](aks-108296269.md) | [aks-108296269.yaml](aks-108296269.yaml) |
 | aks-caf-solutionfactory-280221526 | evidence_only | [aks-caf-solutionfactory-280221526.md](aks-caf-solutionfactory-280221526.md) | [aks-caf-solutionfactory-280221526.yaml](aks-caf-solutionfactory-280221526.yaml) |
 | aks-construction-379248577 | evidence_only | [aks-construction-379248577.md](aks-construction-379248577.md) | [aks-construction-379248577.yaml](aks-construction-379248577.yaml) |
@@ -53,13 +54,19 @@ Updated: 2026-12-04T13:05:53+00:00
 | aks-performance-and-scale-713579815 | evidence_only | [aks-performance-and-scale-713579815.md](aks-performance-and-scale-713579815.md) | [aks-performance-and-scale-713579815.yaml](aks-performance-and-scale-713579815.yaml) |
 | aks-skills-1174006622 | evidence_only | [aks-skills-1174006622.md](aks-skills-1174006622.md) | [aks-skills-1174006622.yaml](aks-skills-1174006622.yaml) |
 | aksflexnode-1082760360 | evidence_only | [aksflexnode-1082760360.md](aksflexnode-1082760360.md) | [aksflexnode-1082760360.yaml](aksflexnode-1082760360.yaml) |
+| akshcionazurevm-328019346 | evidence_only | [akshcionazurevm-328019346.md](akshcionazurevm-328019346.md) | [akshcionazurevm-328019346.yaml](akshcionazurevm-328019346.yaml) |
 | aksinvestigator-1322338696 | evidence_only | [aksinvestigator-1322338696.md](aksinvestigator-1322338696.md) | [aksinvestigator-1322338696.yaml](aksinvestigator-1322338696.yaml) |
 | alar-588689439 | evidence_only | [alar-588689439.md](alar-588689439.md) | [alar-588689439.yaml](alar-588689439.yaml) |
+| aliyunmigration-83952893 | evidence_only | [aliyunmigration-83952893.md](aliyunmigration-83952893.md) | [aliyunmigration-83952893.yaml](aliyunmigration-83952893.yaml) |
 | alz-bicep-396743838 | evidence_only | [alz-bicep-396743838.md](alz-bicep-396743838.md) | [alz-bicep-396743838.yaml](alz-bicep-396743838.yaml) |
 | alz-powershell-module-608612485 | evidence_only | [alz-powershell-module-608612485.md](alz-powershell-module-608612485.md) | [alz-powershell-module-608612485.yaml](alz-powershell-module-608612485.yaml) |
 | aml-airfield-134615809 | evidence_only | [aml-airfield-134615809.md](aml-airfield-134615809.md) | [aml-airfield-134615809.yaml](aml-airfield-134615809.yaml) |
 | aml-kubernetes-269026129 | evidence_only | [aml-kubernetes-269026129.md](aml-kubernetes-269026129.md) | [aml-kubernetes-269026129.yaml](aml-kubernetes-269026129.yaml) |
 | ams-migration-459453376 | evidence_only | [ams-migration-459453376.md](ams-migration-459453376.md) | [ams-migration-459453376.yaml](ams-migration-459453376.yaml) |
+| analyticsinabox-567873575 | evidence_only | [analyticsinabox-567873575.md](analyticsinabox-567873575.md) | [analyticsinabox-567873575.yaml](analyticsinabox-567873575.yaml) |
+| anomalydetection-api-76409901 | evidence_only | [anomalydetection-api-76409901.md](anomalydetection-api-76409901.md) | [anomalydetection-api-76409901.yaml](anomalydetection-api-76409901.yaml) |
+| ansible-150284265 | evidence_only | [ansible-150284265.md](ansible-150284265.md) | [ansible-150284265.yaml](ansible-150284265.yaml) |
+| ansiblecollection-196488172 | evidence_only | [ansiblecollection-196488172.md](ansiblecollection-196488172.md) | [ansiblecollection-196488172.yaml](ansiblecollection-196488172.yaml) |
 | aoai-workshop-695482240 | evidence_only | [aoai-workshop-695482240.md](aoai-workshop-695482240.md) | [aoai-workshop-695482240.yaml](aoai-workshop-695482240.yaml) |
 | aodv2-968988931 | evidence_only | [aodv2-968988931.md](aodv2-968988931.md) | [aodv2-968988931.yaml](aodv2-968988931.yaml) |
 | ap5gc-vendor-tools-603199656 | evidence_only | [ap5gc-vendor-tools-603199656.md](ap5gc-vendor-tools-603199656.md) | [ap5gc-vendor-tools-603199656.yaml](ap5gc-vendor-tools-603199656.yaml) |

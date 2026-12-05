@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:05:42+00:00'
+evidence_fingerprint: e3e4c2c9bf0a578a03f94b8602f938ed168b3005bcb5370083af364ba3b24fda
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AirflowMeetHyderabadDemo2023
+  repository_id: 730060680
+  url: https://github.com/Azure/AirflowMeetHyderabadDemo2023
+  description: 'This repository contains code and files used for Azure Native ISV Services: Astronomer demo for
+    Airflow Meet Hyderabad 2023: https://www.meetup.com/hyderabad-apache-airflow-meetup-group/events/297490529/'
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-12T09:00:16Z'
+  stars: 2
+  readme_url: https://github.com/Azure/AirflowMeetHyderabadDemo2023/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f985b0e9e830b27b6a1a7a22db8ae14a77261a85
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  source_files_inspected:
+  - .astro/test_dag_integrity_default.py
+  - dags/azure_helper.py
+  - dags/kusto_helper.py
+  - dags/process_logs_dag.py
+  repository_tree:
+    status: captured
+    sha: bfdd133059bb64f6ba88f593c9e5f7d87c5be86f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Contoso Corporation faces challenges in efficiently analyzing API failures recorded in Kusto logs, hindering
+    prompt issue identification. This GitHub repository offers a robust solution for analyzing API failures recorded
+    in Kusto using Astronomer on Azure. The workflow seamlessly configures an Astronomer resource from the Azure,
+    establishes Single Sign-On (SSO) integration with an Astronomer organization in a designated workspace, and
+    deploys a Directed Acyclic Graph (DAG) through the user-friendly Astronomer or Airflow UI. Solution implemented
+    is described in the image follows:'
+  why_used: 'This repository contains code and files used for Azure Native ISV Services: Astronomer demo for Airflow
+    Meet Hyderabad 2023: https://www.meetup.com/hyderabad-apache-airflow-meetup-group/events/297490529/'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-storage-queue
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .astro/test_dag_integrity_default.py,
+    dags/azure_helper.py, dags/kusto_helper.py, dags/process_logs_dag.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AirflowMeetHyderabadDemo2023/blob/main/README.md
+  path: README.md
+  blob_sha: f985b0e9e830b27b6a1a7a22db8ae14a77261a85
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: dda9c4a27982c1dd81fb83d35ab2c17d7a440bad
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2c30299cfe1db9d832924fbe32de40fdbfa42142
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10665
+    Dockerfile: 43
+- type: Git tree
+  status: captured
+  sha: bfdd133059bb64f6ba88f593c9e5f7d87c5be86f
+  truncated: false
+- type: source_file
+  path: .astro/test_dag_integrity_default.py
+  blob_sha: 89b0f4e52c7220255f5ce0fe2f2563ac71835ed3
+  retrieved: true
+- type: source_file
+  path: dags/azure_helper.py
+  blob_sha: 81d86648b2f6eceb78f7ad88bf329acb07ce6811
+  retrieved: true
+- type: source_file
+  path: dags/kusto_helper.py
+  blob_sha: 5a5baace53153f8cf088775755487896702459f7
+  retrieved: true
+- type: source_file
+  path: dags/process_logs_dag.py
+  blob_sha: ffa4aeaaab7e8732780c7c219b9870b13ae5d2ae
+  retrieved: true

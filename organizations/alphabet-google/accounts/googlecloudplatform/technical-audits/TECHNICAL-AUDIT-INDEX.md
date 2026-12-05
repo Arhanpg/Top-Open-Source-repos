@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-04T13:05:46+00:00
+Updated: 2026-12-05T02:29:59+00:00
 
 ## Status counts
 
-- evidence_only: 69
+- evidence_only: 76
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -54,7 +54,14 @@ Updated: 2026-12-04T13:05:46+00:00
 | alloydb-omni-plugin-1170799411 | evidence_only | [alloydb-omni-plugin-1170799411.md](alloydb-omni-plugin-1170799411.md) | [alloydb-omni-plugin-1170799411.yaml](alloydb-omni-plugin-1170799411.yaml) |
 | alloydb-omni-samples-706966661 | evidence_only | [alloydb-omni-samples-706966661.md](alloydb-omni-samples-706966661.md) | [alloydb-omni-samples-706966661.yaml](alloydb-omni-samples-706966661.yaml) |
 | alloydb-plugin-1055653136 | evidence_only | [alloydb-plugin-1055653136.md](alloydb-plugin-1055653136.md) | [alloydb-plugin-1055653136.yaml](alloydb-plugin-1055653136.yaml) |
+| alloydb-python-connector-626629263 | evidence_only | [alloydb-python-connector-626629263.md](alloydb-python-connector-626629263.md) | [alloydb-python-connector-626629263.yaml](alloydb-python-connector-626629263.yaml) |
 | allstar-557646473 | evidence_only | [allstar-557646473.md](allstar-557646473.md) | [allstar-557646473.yaml](allstar-557646473.yaml) |
+| analytics-componentized-patterns-282664606 | evidence_only | [analytics-componentized-patterns-282664606.md](analytics-componentized-patterns-282664606.md) | [analytics-componentized-patterns-282664606.yaml](analytics-componentized-patterns-282664606.yaml) |
+| android-docs-samples-58070452 | evidence_only | [android-docs-samples-58070452.md](android-docs-samples-58070452.md) | [android-docs-samples-58070452.yaml](android-docs-samples-58070452.yaml) |
+| anthos-ai-364391955 | evidence_only | [anthos-ai-364391955.md](anthos-ai-364391955.md) | [anthos-ai-364391955.yaml](anthos-ai-364391955.yaml) |
+| anthos-appconfig-192810846 | evidence_only | [anthos-appconfig-192810846.md](anthos-appconfig-192810846.md) | [anthos-appconfig-192810846.yaml](anthos-appconfig-192810846.yaml) |
+| anthos-config-management-samples-360204924 | evidence_only | [anthos-config-management-samples-360204924.md](anthos-config-management-samples-360204924.md) | [anthos-config-management-samples-360204924.yaml](anthos-config-management-samples-360204924.yaml) |
+| anthos-developer-sandbox-310659127 | evidence_only | [anthos-developer-sandbox-310659127.md](anthos-developer-sandbox-310659127.md) | [anthos-developer-sandbox-310659127.yaml](anthos-developer-sandbox-310659127.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |

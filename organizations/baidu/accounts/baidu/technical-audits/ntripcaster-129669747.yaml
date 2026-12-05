@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:20:54+00:00'
+evidence_fingerprint: 62a9445637b279f0287ad53d66d1d5905c8c2e9be5535a50cce586e9dd8ede93
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/ntripcaster
+  repository_id: 129669747
+  url: https://github.com/baidu/ntripcaster
+  description: null
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-04-16T02:32:00Z'
+  stars: 46
+  readme_url: https://github.com/baidu/ntripcaster/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1acb15862a7a89ee93674aaee586d8f3a5a87e67
+  manifest_paths:
+  - conf/Makefile
+  - src/Makefile
+  source_files_inspected:
+  - src/main.c
+  - src/avl.c
+  - src/avl.h
+  - src/client.c
+  repository_tree:
+    status: captured
+    sha: dbd694891523408cb9982dd1dd05dc7c7a1aff88
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '************************ ************************'
+  why_used: '************************ ************************'
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - OpenEdge ABL
+    - Makefile
+    - Shell
+    - C++
+    - Objective-C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.c, src/avl.c,
+    src/avl.h, src/client.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/ntripcaster/blob/master/README.md
+  path: README.md
+  blob_sha: 1acb15862a7a89ee93674aaee586d8f3a5a87e67
+  retrieved: true
+- type: manifest
+  path: conf/Makefile
+  blob_sha: 067785ed8219443479770a2f26ddd15e78e6fbf4
+  retrieved: true
+- type: manifest
+  path: src/Makefile
+  blob_sha: 3927ef8995fe42f01c0f294aa456303150c6a31b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 259994
+    OpenEdge ABL: 85335
+    Makefile: 43404
+    Shell: 40782
+    C++: 6099
+    Objective-C: 2411
+- type: Git tree
+  status: captured
+  sha: dbd694891523408cb9982dd1dd05dc7c7a1aff88
+  truncated: false
+- type: source_file
+  path: src/main.c
+  blob_sha: 87e14db13341300e2e6013f82efc04a8ba00120b
+  retrieved: true
+- type: source_file
+  path: src/avl.c
+  blob_sha: 070c9ea8d0435313ffe5b6f353e86340203add1e
+  retrieved: true
+- type: source_file
+  path: src/avl.h
+  blob_sha: 72c094ea2bbec640181dceea92b711fdfd5998ef
+  retrieved: true
+- type: source_file
+  path: src/client.c
+  blob_sha: 24a0e54a65c29049762e299f58ce352fd0656cfd
+  retrieved: true

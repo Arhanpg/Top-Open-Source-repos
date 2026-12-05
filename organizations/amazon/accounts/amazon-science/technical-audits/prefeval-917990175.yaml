@@ -1,0 +1,194 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:23:10+00:00'
+evidence_fingerprint: 178660b8610ff84277e33ca93db3aacbeefe0c4496c8c12eb06d1ee46dd111f9
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/PrefEval
+  repository_id: 917990175
+  url: https://github.com/amazon-science/PrefEval
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-30T20:19:27Z'
+  stars: 47
+  readme_url: https://github.com/amazon-science/PrefEval/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e5e6cd9e4d308dafb61ccae49cc51ac6a90b03e1
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - benchmark_dataset/claude_generate_preferences_questions.py
+  - benchmark_dataset/rag_retrieval/count.py
+  - classification_task/baselines_handling_classification.py
+  - classification_task/benchmark_classification.py
+  repository_tree:
+    status: captured
+    sha: 5dd10ee987b7adc68c2559b4290b3046ffd60de8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: '---'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - accelerate
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - annotated-types
+    - anyio
+    - attrs
+    - beautifulsoup4
+    - bitsandbytes
+    - boto3
+    - botocore
+    - bs4
+    - cachetools
+    - click
+    - cloudpickle
+    - datasets
+    - dill
+    - diskcache
+    - einops
+    - exceptiongroup
+    - fastapi
+    - filelock
+    - fonttools
+    - fsspec
+    - gguf
+    - google-ai-generativelanguage
+    - google-api-core
+    - google-api-python-client
+    - google-auth
+    - google-auth-httplib2
+    - google-generativeai
+    - googleapis-common-protos
+    - grpcio
+    - grpcio-status
+    - h11
+    - httpcore
+    - httplib2
+    - httpx
+    - huggingface-hub
+    - idna
+    - importlib_metadata
+    - joblib
+    - jsonschema
+    - kaleido
+    - kiwisolver
+    - lark
+    - matplotlib
+    - mpmath
+    - msgpack
+    - msgspec
+    - nest-asyncio
+    - networkx
+    - numba
+    - numpy
+    - openai
+    - opencv-python-headless
+    - outlines
+    - pandas
+    - peft
+    - pillow
+    - plotly
+    - prometheus-fastapi-instrumentator
+    - prometheus_client
+    - proto-plus
+    - protobuf
+    - psutil
+    - pycountry
+    - pydantic
+    - python-dateutil
+    - python-dotenv
+    - pytz
+    - ray
+    - regex
+    - requests
+    - safetensors
+    - scikit-learn
+    - scipy
+    - seaborn
+    - sentencepiece
+    - six
+    - sniffio
+    - soupsieve
+    - starlette
+    - tenacity
+    - threadpoolctl
+    - tiktoken
+    - tokenizers
+    - torch
+    - torchvision
+    - tqdm
+    - transformers
+    - triton
+    - typing_extensions
+    - tzdata
+    - uritemplate
+    - urllib3
+    - uvicorn
+    - uvloop
+    - vllm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmark_dataset/claude_generate_preferences_questions.py,
+    benchmark_dataset/rag_retrieval/count.py, classification_task/baselines_handling_classification.py, classification_task/benchmark_classification.py'
+  setup_and_usage:
+  - 'Example Usages:: The following scripts demonstrate how to benchmark various scenarios. You can flexibly modify
+    the arguments within these scripts to assess different topics, preference styles, and inter-turn conversation
+    numbers to create varying task difficulties.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/PrefEval/blob/main/README.md
+  path: README.md
+  blob_sha: e5e6cd9e4d308dafb61ccae49cc51ac6a90b03e1
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 620cfc0225c07ba32127ff4e58bf03d66b32e3b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 201258
+    Shell: 12506
+- type: Git tree
+  status: captured
+  sha: 5dd10ee987b7adc68c2559b4290b3046ffd60de8
+  truncated: false
+- type: source_file
+  path: benchmark_dataset/claude_generate_preferences_questions.py
+  blob_sha: 004805363378492d48625e8f081f307b2167b854
+  retrieved: true
+- type: source_file
+  path: benchmark_dataset/rag_retrieval/count.py
+  blob_sha: ef06f1953ae5a29c6f350586618bd549111ff1b7
+  retrieved: true
+- type: source_file
+  path: classification_task/baselines_handling_classification.py
+  blob_sha: 12a5ffb65fd116a2e48025ce66d6a4aab3d09133
+  retrieved: true
+- type: source_file
+  path: classification_task/benchmark_classification.py
+  blob_sha: def328f60729717c779d1e56cce9b12f3a2745b1
+  retrieved: true

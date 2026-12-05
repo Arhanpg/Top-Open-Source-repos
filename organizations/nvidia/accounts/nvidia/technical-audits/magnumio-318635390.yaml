@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:25:35+00:00'
+evidence_fingerprint: c2f83c0acfdf5e8bf75f92ffe362d26976b0ee0a2ef9a4b511138febbb017fb3
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/MagnumIO
+  repository_id: 318635390
+  url: https://github.com/NVIDIA/MagnumIO
+  description: Magnum IO community repo
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T00:49:06Z'
+  stars: 127
+  readme_url: https://github.com/NVIDIA/MagnumIO/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 319eea03db4e793cb32bdb9bd565de175379f7e5
+  manifest_paths:
+  - gds/samples/Makefile
+  - gds/samples/requirements.txt
+  - gds/readers/pytorch-numpy/CMakeLists.txt
+  - gds/readers/pytorch-numpy/setup.py
+  - gds/benchmarks/pytorch/docker/Dockerfile
+  source_files_inspected:
+  - gds/readers/pytorch-numpy/cpp/main.cpp
+  - .github/scripts/check-dco.sh
+  - dev-env/installer.sh
+  - dev-env/magnum-io-hpccm.py
+  repository_tree:
+    status: captured
+    sha: 0ad14fbc21128ea0bece0f4a8b246cf1157963a8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is a nexus for application/framework developers who make use of Magnum IO and developers
+    of the various components in the Magnum IO platform. Its purpose is to accelerate development by sharing open
+    source code, governed by the Apache 2.0 license. The existing structure provides for samples, tests, building
+    blocks, and more.
+  why_used: Magnum IO community repo
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    - Dockerfile
+    - Cuda
+    - Makefile
+    - CMake
+    frameworks_and_libraries: []
+    dependencies:
+    - nvidia-cublas
+    - nvidia-cuda-cccl
+    - nvidia-cuda-crt
+    - nvidia-cuda-cupti
+    - nvidia-cuda-nvcc
+    - nvidia-cuda-nvrtc
+    - nvidia-cuda-opencl
+    - nvidia-cuda-profiler-api
+    - nvidia-cuda-runtime
+    - nvidia-cuda-sanitizer-api
+    - nvidia-cufft
+    - nvidia-cufile
+    - nvidia-curand
+    - nvidia-cusolver
+    - nvidia-cusparse
+    - nvidia-npp
+    - nvidia-nvjitlink
+    - nvidia-nvjpeg
+    - nvidia-nvml-dev
+    - nvidia-nvptxcompiler
+    - nvidia-nvtx
+    - nvidia-nvvm
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gds/readers/pytorch-numpy/cpp/main.cpp,
+    .github/scripts/check-dco.sh, dev-env/installer.sh, dev-env/magnum-io-hpccm.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/MagnumIO/blob/main/README.md
+  path: README.md
+  blob_sha: 319eea03db4e793cb32bdb9bd565de175379f7e5
+  retrieved: true
+- type: manifest
+  path: gds/samples/Makefile
+  blob_sha: 40ca7f4071c3bcd3075c8e982c47576389f22496
+  retrieved: true
+- type: manifest
+  path: gds/samples/requirements.txt
+  blob_sha: b7aae960d10378ef631d2e1672f978015f32db24
+  retrieved: true
+- type: manifest
+  path: gds/readers/pytorch-numpy/CMakeLists.txt
+  blob_sha: 494c5b00309c140dd6b1d9147dc0f63fffd9b511
+  retrieved: true
+- type: manifest
+  path: gds/readers/pytorch-numpy/setup.py
+  blob_sha: 1decb0841c61da181e73add92459cbade3579908
+  retrieved: true
+- type: manifest
+  path: gds/benchmarks/pytorch/docker/Dockerfile
+  blob_sha: 9aa668fb49fa2a11bf505b04e6dba8e04c0e1935
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 951690
+    C++: 349910
+    Shell: 37003
+    Dockerfile: 10489
+    Cuda: 9513
+    Makefile: 5229
+    CMake: 2344
+- type: Git tree
+  status: captured
+  sha: 0ad14fbc21128ea0bece0f4a8b246cf1157963a8
+  truncated: false
+- type: source_file
+  path: gds/readers/pytorch-numpy/cpp/main.cpp
+  blob_sha: 5f05eac53944cc995183c0293a29c5ce7b7493bc
+  retrieved: true
+- type: source_file
+  path: .github/scripts/check-dco.sh
+  blob_sha: 78785779de9383e5fc87d1041a028e9e043df4fc
+  retrieved: true
+- type: source_file
+  path: dev-env/installer.sh
+  blob_sha: ad1a2dbecc22b2c360d44a6360f3966b8d945d65
+  retrieved: true
+- type: source_file
+  path: dev-env/magnum-io-hpccm.py
+  blob_sha: 4bb881e274ebc2705fd121f2318ac1af6f33e8b4
+  retrieved: true

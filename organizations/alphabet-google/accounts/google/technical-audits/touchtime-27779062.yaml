@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:03:26+00:00'
+evidence_fingerprint: 9aef66ad67f12694642ea13553b548d2b309aa33bb34b720f6aca0a259094d8d
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/TouchTime
+  repository_id: 27779062
+  url: https://github.com/google/TouchTime
+  description: Tells the time through vibration patterns on an Android smartwatch.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-05-16T13:45:17Z'
+  stars: 39
+  readme_url: https://github.com/google/TouchTime/blob/master/README
+  readme_path: README
+  readme_sha: 149cc5ef49c7b1940806715b79d3734c39d4e1c6
+  manifest_paths:
+  - build.gradle
+  - mobile/build.gradle
+  - wear/build.gradle
+  source_files_inspected:
+  - mobile/src/androidTest/java/com/google/corp/syd/mattkwan/touchtime/ApplicationTest.java
+  - mobile/src/main/java/com/google/corp/syd/mattkwan/touchtime/TouchTimeActivity.java
+  - mobile/src/main/java/com/google/corp/syd/mattkwan/touchtime/TouchTimeView.java
+  - wear/src/main/java/com/google/corp/syd/mattkwan/touchtime/TouchTimeActivity.java
+  repository_tree:
+    status: captured
+    sha: f896a3b41d9799cd672df3cf9f21f52684c2158f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is an Android Wear smart watch application that lets you tell the time by touch. It is designed
+    to be useful for the vision-impaired and people who want to tell the time surreptitiously.
+  why_used: Tells the time through vibration patterns on an Android smartwatch.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mobile/src/androidTest/java/com/google/corp/syd/mattkwan/touchtime/ApplicationTest.java,
+    mobile/src/main/java/com/google/corp/syd/mattkwan/touchtime/TouchTimeActivity.java, mobile/src/main/java/com/google/corp/syd/mattkwan/touchtime/TouchTimeView.java,
+    wear/src/main/java/com/google/corp/syd/mattkwan/touchtime/TouchTimeActivity.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/TouchTime/blob/master/README
+  path: README
+  blob_sha: 149cc5ef49c7b1940806715b79d3734c39d4e1c6
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 20361df44eb342c2da3a92d3b6d6d17524144e41
+  retrieved: true
+- type: manifest
+  path: mobile/build.gradle
+  blob_sha: d00c7ab94428c328d061a11b977481ce478fa7b2
+  retrieved: true
+- type: manifest
+  path: wear/build.gradle
+  blob_sha: c4f512a0148e162cefbbc50e4aecc56c22b4bb5a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 20599
+- type: Git tree
+  status: captured
+  sha: f896a3b41d9799cd672df3cf9f21f52684c2158f
+  truncated: false
+- type: source_file
+  path: mobile/src/androidTest/java/com/google/corp/syd/mattkwan/touchtime/ApplicationTest.java
+  blob_sha: cd7b113f4b1f5b08f47872219ee26dd70eb67eda
+  retrieved: true
+- type: source_file
+  path: mobile/src/main/java/com/google/corp/syd/mattkwan/touchtime/TouchTimeActivity.java
+  blob_sha: 06a7049cefd1dc7238906f92b1b219b0c626c172
+  retrieved: true
+- type: source_file
+  path: mobile/src/main/java/com/google/corp/syd/mattkwan/touchtime/TouchTimeView.java
+  blob_sha: 80951203349b7f815581ce4ec8b6dc55d683b7b8
+  retrieved: true
+- type: source_file
+  path: wear/src/main/java/com/google/corp/syd/mattkwan/touchtime/TouchTimeActivity.java
+  blob_sha: fcedb667626a142ff5cb7df2293107a80b4e596b
+  retrieved: true

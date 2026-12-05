@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:17:52+00:00'
+evidence_fingerprint: 0fd451ab204a72999de3fb0d4864c57a039eecf5c2e40b54fdb6f70504507fb0
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/MDL-SDK
+  repository_id: 144076899
+  url: https://github.com/NVIDIA/MDL-SDK
+  description: NVIDIA Material Definition Language SDK
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-31T09:22:09Z'
+  stars: 538
+  readme_url: https://github.com/NVIDIA/MDL-SDK/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c72f64b0420b811fd07215f182bc48d35434ea09
+  manifest_paths:
+  - CMakeLists.txt
+  - include/CMakeLists.txt
+  - doc/mdl_coreapi/CMakeLists.txt
+  - doc/mdl_sdkapi/CMakeLists.txt
+  - examples/mdl/CMakeLists.txt
+  - examples/mdl_python/CMakeLists.txt
+  source_files_inspected:
+  - src/mdl/jit/devlib/main.cpp
+  - src/prod/bin/i18n/main.cpp
+  - src/prod/bin/mdlc/main.cpp
+  - src/prod/bin/mdlm/main.cpp
+  repository_tree:
+    status: captured
+    sha: fc62967ea3f0c087849478abadde6a230cb24b11
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The NVIDIA&reg; Material Definition Language (MDL) SDK is an open-source set of tools that enable the
+    integration of physically-based materials into rendering applications.
+  why_used: NVIDIA Material Definition Language SDK
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - CMake
+    - Python
+    - SWIG
+    - Cuda
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/mdl/jit/devlib/main.cpp,
+    src/prod/bin/i18n/main.cpp, src/prod/bin/mdlc/main.cpp, src/prod/bin/mdlm/main.cpp'
+  setup_and_usage:
+  - 'Example usage: The following figure illustrates an example workflow for material creation:'
+  - 'Example usage: The callouts in the figure are described below. Each callout describes'
+  - 'Example usage: how a specific SDK component supports this material workflow:'
+  - 'Example usage: 1. **MDL modules:** You use the module mechanism to package materials and'
+  - 'Example usage: functions for reuse. An MDL module contains one or more material and'
+  - 'Example usage: function definitions. When you load a module, it is parsed and validated'
+  - 'Example usage: by the MDL compiler and its content is stored in an internal database.'
+  - 'Example usage: 2. **Internal database:** The internal database provides access to all material'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/MDL-SDK/blob/master/README.md
+  path: README.md
+  blob_sha: c72f64b0420b811fd07215f182bc48d35434ea09
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: baa460334ca9d891a9d4397b0d498203066745a5
+  retrieved: true
+- type: manifest
+  path: include/CMakeLists.txt
+  blob_sha: d48d8a427ce7489fd2d2dcb439ab6e215f5b1011
+  retrieved: true
+- type: manifest
+  path: doc/mdl_coreapi/CMakeLists.txt
+  blob_sha: 513205468847837002bdbd0436e9f09ffea24a42
+  retrieved: true
+- type: manifest
+  path: doc/mdl_sdkapi/CMakeLists.txt
+  blob_sha: c9eb58d940d680bfc505666c65fdce3ab1b746d8
+  retrieved: true
+- type: manifest
+  path: examples/mdl/CMakeLists.txt
+  blob_sha: a1407529b5c7d2857b6bcdb8c5993721522ea7ba
+  retrieved: true
+- type: manifest
+  path: examples/mdl_python/CMakeLists.txt
+  blob_sha: 23670f58e6c498bce27b3d79445402d88b7b2c44
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 25528233
+    C: 2134949
+    CMake: 610252
+    Python: 475478
+    SWIG: 223202
+    Cuda: 11299
+    Shell: 251
+    Batchfile: 208
+- type: Git tree
+  status: captured
+  sha: fc62967ea3f0c087849478abadde6a230cb24b11
+  truncated: false
+- type: source_file
+  path: src/mdl/jit/devlib/main.cpp
+  blob_sha: 59d192293feb9bac5942091a46550ef9c9f47b80
+  retrieved: true
+- type: source_file
+  path: src/prod/bin/i18n/main.cpp
+  blob_sha: 0e98219bfb245bb6c26f9bdf145688c94d22f9a3
+  retrieved: true
+- type: source_file
+  path: src/prod/bin/mdlc/main.cpp
+  blob_sha: 2c8ba186fbcf17d5439f7a3ac71a63a0e6f1b4f2
+  retrieved: true
+- type: source_file
+  path: src/prod/bin/mdlm/main.cpp
+  blob_sha: a7215c3f2b37c6eb088148e58d21452315ef03a3
+  retrieved: true

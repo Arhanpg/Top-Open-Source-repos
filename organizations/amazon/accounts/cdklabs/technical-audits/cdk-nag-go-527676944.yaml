@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:16:38+00:00'
+evidence_fingerprint: 46178bcc5ee0c26df7377e67b12a52264b090c8a2a9c11b0867efcdebb387f35
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-nag-go
+  repository_id: 527676944
+  url: https://github.com/cdklabs/cdk-nag-go
+  description: 'cdk-nag bindings for Go. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T17:36:29Z'
+  stars: 7
+  readme_url: https://github.com/cdklabs/cdk-nag-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2ac819a131456414d1d742bd0c68498d84dae2ce
+  manifest_paths:
+  - cdknag/go.mod
+  source_files_inspected:
+  - cdknag/main.go
+  - cdknag/AwsSolutionsChecks.go
+  - cdknag/AwsSolutionsChecks__checks.go
+  - cdknag/AwsSolutionsChecks__no_checks.go
+  repository_tree:
+    status: captured
+    sha: d38fdf488c972cab09317b6a8de6ed1dab421139
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains Go bindings for cdk-nag.
+  why_used: cdk-nag bindings for Go.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-cdk-go/awscdk/v2
+    - github.com/aws/constructs-go/constructs/v10
+    - github.com/aws/jsii-runtime-go
+    - github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2
+    - github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2
+    - github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v53
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdknag/main.go, cdknag/AwsSolutionsChecks.go,
+    cdknag/AwsSolutionsChecks__checks.go, cdknag/AwsSolutionsChecks__no_checks.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See Security Issue Notifications for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-nag-go/blob/main/README.md
+  path: README.md
+  blob_sha: 2ac819a131456414d1d742bd0c68498d84dae2ce
+  retrieved: true
+- type: manifest
+  path: cdknag/go.mod
+  blob_sha: 052eab7848dd78ca1adb8d4837d91cc7aae23d69
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 75078
+- type: Git tree
+  status: captured
+  sha: d38fdf488c972cab09317b6a8de6ed1dab421139
+  truncated: false
+- type: source_file
+  path: cdknag/main.go
+  blob_sha: 3332866af34fa17825ef095a164e93a3c23f1383
+  retrieved: true
+- type: source_file
+  path: cdknag/AwsSolutionsChecks.go
+  blob_sha: 9995db345d0c3b3b39e2f6e305476a631ff1d9ec
+  retrieved: true
+- type: source_file
+  path: cdknag/AwsSolutionsChecks__checks.go
+  blob_sha: ebeea0a340bca29931cd06b2c7ea848590be4c36
+  retrieved: true
+- type: source_file
+  path: cdknag/AwsSolutionsChecks__no_checks.go
+  blob_sha: eed01454b17f011cf0f0f6b1b36bc1ab42876aa7
+  retrieved: true

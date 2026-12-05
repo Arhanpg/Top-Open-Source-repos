@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:15:09+00:00'
+evidence_fingerprint: 6c0e5965f874ca0e6d25f51e32078f14ff750d2732d0bdb293f71c38f8e8421e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/anthos-ai
+  repository_id: 364391955
+  url: https://github.com/GoogleCloudPlatform/anthos-ai
+  description: 'AI and Machine Learning workflows on Anthos Bare Metal. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-09-15T02:53:57Z'
+  stars: 11
+  readme_url: https://github.com/GoogleCloudPlatform/anthos-ai/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 20aadd58c919c6ffa044852e31b5192ed125540e
+  manifest_paths: []
+  source_files_inspected:
+  - serving/resnet_client_grpc.py
+  repository_tree:
+    status: captured
+    sha: a905b5bcecd0e06d4d98a38223b3ca46d01ecb9e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AI and Machine Learning workflows using TensorFlow on Anthos Bare Metal. TensorFlow is one of the most
+    popular ML frameworks (10M+ downloads per month) in use today, but at the same time presents a lot of challenges
+    when it comes to setup (GPUs, CUDA Drivers, TF Serving etc), performance tuning, cluster provisioning, maintenance,
+    and model serving. This work will showcase the easy to use guides for ML model serving, training, infrastructure,
+    ML Notebooks, and more on Anthos Bare Metal.
+  why_used: AI and Machine Learning workflows on Anthos Bare Metal.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: serving/resnet_client_grpc.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/anthos-ai/blob/master/README.md
+  path: README.md
+  blob_sha: 20aadd58c919c6ffa044852e31b5192ed125540e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 33634
+- type: Git tree
+  status: captured
+  sha: a905b5bcecd0e06d4d98a38223b3ca46d01ecb9e
+  truncated: false
+- type: source_file
+  path: serving/resnet_client_grpc.py
+  blob_sha: 4c4d521021a3849ad063874759d6149ca772d890
+  retrieved: true

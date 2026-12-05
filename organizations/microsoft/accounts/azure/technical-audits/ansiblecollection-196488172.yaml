@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:28:54+00:00'
+evidence_fingerprint: fe23edfecc8e4d994a809283f493220482fe1af6f7ee6989843b0cdac0adbce5
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AnsibleCollection
+  repository_id: 196488172
+  url: https://github.com/Azure/AnsibleCollection
+  description: Collection of Ansible Modules
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-08-23T07:30:44Z'
+  stars: 4
+  readme_url: https://github.com/Azure/AnsibleCollection/blob/master/README.md
+  readme_path: README.md
+  readme_sha: df6ad67fd3f4bb26519556f07290d1dffe2f7275
+  manifest_paths: []
+  source_files_inspected:
+  - collections/rm/plugins/modules/apimanagementapi.py
+  - collections/rm/plugins/modules/apimanagementapi_info.py
+  - collections/rm/plugins/modules/apimanagementapidiagnostic.py
+  - collections/rm/plugins/modules/apimanagementapidiagnostic_info.py
+  repository_tree:
+    status: captured
+    sha: f12e52731c0f9645482808ab9435d16ccac41a21
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Use the command - "mazer install azure.rm"
+  why_used: Collection of Ansible Modules
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: collections/rm/plugins/modules/apimanagementapi.py,
+    collections/rm/plugins/modules/apimanagementapi_info.py, collections/rm/plugins/modules/apimanagementapidiagnostic.py,
+    collections/rm/plugins/modules/apimanagementapidiagnostic_info.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AnsibleCollection/blob/master/README.md
+  path: README.md
+  blob_sha: df6ad67fd3f4bb26519556f07290d1dffe2f7275
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1328403
+- type: Git tree
+  status: captured
+  sha: f12e52731c0f9645482808ab9435d16ccac41a21
+  truncated: false
+- type: source_file
+  path: collections/rm/plugins/modules/apimanagementapi.py
+  blob_sha: f9d7873d90591ee69dd5e7b63d6bfbbd2c02e693
+  retrieved: true
+- type: source_file
+  path: collections/rm/plugins/modules/apimanagementapi_info.py
+  blob_sha: f23673eca6f279df6e313be719b91b8e8ef3506d
+  retrieved: true
+- type: source_file
+  path: collections/rm/plugins/modules/apimanagementapidiagnostic.py
+  blob_sha: e762512914cb6e72b7abc83982bd93113a6981cf
+  retrieved: true
+- type: source_file
+  path: collections/rm/plugins/modules/apimanagementapidiagnostic_info.py
+  blob_sha: b51997f07198e90cd27ba3c25eeee355c4ee4118
+  retrieved: true

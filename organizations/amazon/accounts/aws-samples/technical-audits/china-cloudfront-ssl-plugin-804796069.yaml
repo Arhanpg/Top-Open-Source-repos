@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-28T07:09:28+00:00'
-evidence_fingerprint: df6af540d800db7ef14ac2736303959e519a90e699730c49b9d48e26ddc9adf7
+generated_at: '2026-12-05T02:04:39+00:00'
+evidence_fingerprint: f3456c948839d605a609fec4fb5c747eb7d76c37470401d305e3e329dbb07c0a
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -83,7 +83,12 @@ analysis:
     evidence:
     - README.md#Features
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - JavaScript
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - '@types/jest'
@@ -150,7 +155,12 @@ evidence_sources:
   blob_sha: 22a2a32da6fc8793be2985867902bf709f239641
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 22475
+    TypeScript: 13248
+    Shell: 3394
+    JavaScript: 1726
+    Dockerfile: 1651
 - type: Git tree
   status: captured
   sha: bb16aaf0b4f8fd9771612e4ddcfe8baff715636b

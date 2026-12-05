@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:22:14+00:00'
+evidence_fingerprint: 501fd74ef0e93e4a6ffea15217f845618ec0f375884928f364335a68394aad49
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-procurement-data-extractor
+  repository_id: 568914938
+  url: https://github.com/SAP-samples/btp-procurement-data-extractor
+  description: Extract your SAP Ariba data into SAP BTP for easy data access. Utilize your procurement data in extensibility
+    and integration scenarios.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-28T18:59:07Z'
+  stars: 11
+  readme_url: https://github.com/SAP-samples/btp-procurement-data-extractor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eefd0f6f130523776aca1f1e4519732d2a9ae4ec
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - srv/handlers/consumers/sacHandler.js
+  - srv/handlers/contracts/contractClausesFactHandler.js
+  - srv/handlers/contracts/contractItemFactHandler.js
+  - srv/handlers/contracts/contractLineItemsFactHandler.js
+  repository_tree:
+    status: captured
+    sha: a43b4481b9e1ef873903373339d02917790f2e10
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the sample use case of extracting SAP Procurement data into a BTP application. This application
+    retrieves SAP Ariba Cloud Services data through the standard APIs and captures the relevant data into a BTP
+    database. The scenario is meant to provide an easy to access approach for procurement data.
+  why_used: Extract your SAP Ariba data into SAP BTP for easy data access. Utilize your procurement data in extensibility
+    and integration scenarios.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CAP CDS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap-cloud-sdk/connectivity'
+    - '@sap-cloud-sdk/http-client'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/xsenv'
+    - '@sap/xssec'
+    - axios
+    - cds-dbm
+    - cds-pg
+    - express
+    - flat
+    - fs
+    - moment
+    - passport
+    - path
+    - sqlite3
+    - unzipper
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: srv/handlers/consumers/sacHandler.js,
+    srv/handlers/contracts/contractClausesFactHandler.js, srv/handlers/contracts/contractItemFactHandler.js, srv/handlers/contracts/contractLineItemsFactHandler.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-procurement-data-extractor/blob/main/README.md
+  path: README.md
+  blob_sha: eefd0f6f130523776aca1f1e4519732d2a9ae4ec
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 30699d976155d1e157d1ccdd32e5e5ffc0016375
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 470778
+    CAP CDS: 330488
+- type: Git tree
+  status: captured
+  sha: a43b4481b9e1ef873903373339d02917790f2e10
+  truncated: false
+- type: source_file
+  path: srv/handlers/consumers/sacHandler.js
+  blob_sha: ce8a1747d7091f376f4bfc652bdebba1d26f4c66
+  retrieved: true
+- type: source_file
+  path: srv/handlers/contracts/contractClausesFactHandler.js
+  blob_sha: cf74930c21be1269141f536379a78de1e0ad7734
+  retrieved: true
+- type: source_file
+  path: srv/handlers/contracts/contractItemFactHandler.js
+  blob_sha: 7e22d0d2d99101ac4bc70f44b3627552ab0c3813
+  retrieved: true
+- type: source_file
+  path: srv/handlers/contracts/contractLineItemsFactHandler.js
+  blob_sha: ca66e5330acb52f2636fbb7a6d1f4f661d7c3215
+  retrieved: true

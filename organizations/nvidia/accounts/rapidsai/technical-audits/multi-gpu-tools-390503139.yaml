@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:25:42+00:00'
+evidence_fingerprint: fae5cc82d592b962b40061f4a146f5ad7f5701c0f71e269a16396277b56f739c
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/multi-gpu-tools
+  repository_id: 390503139
+  url: https://github.com/rapidsai/multi-gpu-tools
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-27T22:24:01Z'
+  stars: 5
+  readme_url: https://github.com/rapidsai/multi-gpu-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ae7f4e91c477786f7aee74ea0be12246616c9ecc
+  manifest_paths: []
+  source_files_inspected:
+  - build-ucx.sh
+  - default-config.sh
+  - dump-meta-data.sh
+  - functions.sh
+  repository_tree:
+    status: captured
+    sha: c276f7ac6058199f6daf9b55802a1f81c51cd17d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains tools for configuring environments and automating single-node or multi-node, multi-gpu
+    application runs (SNMG or MNMG), currently consisting of a collection of shell scripts and python modules for
+    use by such applications.
+  why_used: This repo contains tools for configuring environments and automating single-node or multi-node, multi-gpu
+    application runs (SNMG or MNMG), currently consisting of a collection of shell scripts and python modules for
+    use by such applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build-ucx.sh, default-config.sh,
+    dump-meta-data.sh, functions.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/multi-gpu-tools/blob/main/README.md
+  path: README.md
+  blob_sha: ae7f4e91c477786f7aee74ea0be12246616c9ecc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 23053
+    Python: 20162
+- type: Git tree
+  status: captured
+  sha: c276f7ac6058199f6daf9b55802a1f81c51cd17d
+  truncated: false
+- type: source_file
+  path: build-ucx.sh
+  blob_sha: b1d029d71e735d0a6cf89b132944493790d1e7a2
+  retrieved: true
+- type: source_file
+  path: default-config.sh
+  blob_sha: 1ca082fa9275074268b278b7ba51e9e9461eed35
+  retrieved: true
+- type: source_file
+  path: dump-meta-data.sh
+  blob_sha: 3e309502b0256393398d864d18973e8b66bf101b
+  retrieved: true
+- type: source_file
+  path: functions.sh
+  blob_sha: 1548c55698aa6423f5db1f863978159fc4cb2420
+  retrieved: true

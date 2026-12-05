@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-12-04T13:05:50+00:00
+Updated: 2026-12-05T02:30:00+00:00
 
 ## Status counts
 
-- evidence_only: 75
+- evidence_only: 82
 - insufficient_evidence: 1
 - manual_reviewed: 7
 
@@ -91,6 +91,13 @@ Updated: 2026-12-04T13:05:50+00:00
 | pkl-lsp-831117024 | evidence_only | [pkl-lsp-831117024.md](pkl-lsp-831117024.md) | [pkl-lsp-831117024.yaml](pkl-lsp-831117024.yaml) |
 | pkl-neovim-745600878 | evidence_only | [pkl-neovim-745600878.md](pkl-neovim-745600878.md) | [pkl-neovim-745600878.yaml](pkl-neovim-745600878.yaml) |
 | pkl-package-docs-745598635 | evidence_only | [pkl-package-docs-745598635.md](pkl-package-docs-745598635.md) | [pkl-package-docs-745598635.yaml](pkl-package-docs-745598635.yaml) |
+| pkl-pantry-745600344 | evidence_only | [pkl-pantry-745600344.md](pkl-pantry-745600344.md) | [pkl-pantry-745600344.yaml](pkl-pantry-745600344.yaml) |
+| pkl-project-commons-747267063 | evidence_only | [pkl-project-commons-747267063.md](pkl-project-commons-747267063.md) | [pkl-project-commons-747267063.yaml](pkl-project-commons-747267063.yaml) |
+| pkl-readers-1091521159 | evidence_only | [pkl-readers-1091521159.md](pkl-readers-1091521159.md) | [pkl-readers-1091521159.yaml](pkl-readers-1091521159.yaml) |
+| pkl-spring-745600889 | evidence_only | [pkl-spring-745600889.md](pkl-spring-745600889.md) | [pkl-spring-745600889.yaml](pkl-spring-745600889.yaml) |
+| pkl-swift-745600901 | evidence_only | [pkl-swift-745600901.md](pkl-swift-745600901.md) | [pkl-swift-745600901.yaml](pkl-swift-745600901.yaml) |
+| pkl-swift-examples-748702827 | evidence_only | [pkl-swift-examples-748702827.md](pkl-swift-examples-748702827.md) | [pkl-swift-examples-748702827.yaml](pkl-swift-examples-748702827.yaml) |
+| pkl-vscode-745600908 | evidence_only | [pkl-vscode-745600908.md](pkl-vscode-745600908.md) | [pkl-vscode-745600908.yaml](pkl-vscode-745600908.yaml) |
 | streamingsession-1159427075 | evidence_only | [streamingsession-1159427075.md](streamingsession-1159427075.md) | [streamingsession-1159427075.yaml](streamingsession-1159427075.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |

@@ -1,0 +1,181 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:24:55+00:00'
+evidence_fingerprint: dea7eb6756158dc51f5b17d2df395ce88b92244fd550ad0b178c56e664610cb0
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/Serving
+  repository_id: 178685945
+  url: https://github.com/PaddlePaddle/Serving
+  description: A flexible, high-performance carrier for machine learning models（『飞桨』服务化部署框架）
+  default_branch: v0.9.0
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-09T06:55:25Z'
+  stars: 926
+  readme_url: https://github.com/PaddlePaddle/Serving/blob/v0.9.0/README.md
+  readme_path: README.md
+  readme_sha: adeb65a8b55287c485ff41c3d2717e955c9dd5d9
+  manifest_paths:
+  - CMakeLists.txt
+  - core/CMakeLists.txt
+  - java/pom.xml
+  - paddle_inference/CMakeLists.txt
+  - python/CMakeLists.txt
+  - python/requirements.txt
+  source_files_inspected:
+  - core/cube/cube-builder/src/main.cpp
+  - core/cube/cube-server/src/main.cpp
+  - python/paddle_serving_server/server.py
+  - core/configure/include/configure_parser.h
+  repository_tree:
+    status: captured
+    sha: b585cd8e447bece5353021acf5b4df2892e0e9a5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: (简体中文|English)
+  why_used: A flexible, high-performance carrier for machine learning models（『飞桨』服务化部署框架）
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Shell
+    - CMake
+    - Go
+    - Java
+    - Cuda
+    - PHP
+    frameworks_and_libraries: []
+    dependencies:
+    - ${nd4j.backend}
+    - Jinja2
+    - MarkupSafe
+    - SimpleITK
+    - Werkzeug
+    - av
+    - click
+    - commons-collections4
+    - commons-text
+    - decord
+    - error_prone_annotations
+    - flask
+    - func-timeout
+    - google
+    - grpc-bom
+    - grpc-netty-shaded
+    - grpc-protobuf
+    - grpc-stub
+    - grpc-testing
+    - grpcio
+    - grpcio-tools
+    - httpclient
+    - itsdangerous
+    - javax.annotation-api
+    - json
+    - junit-jupiter
+    - log4j-slf4j-impl
+    - maven-enforcer-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-release-plugin
+    - maven-source-plugin
+    - nexus-staging-maven-plugin
+    - numpy
+    - opencv-python
+    - os-maven-plugin
+    - paddle-serving-sdk-java
+    - pillow
+    - prometheus-client
+    - protobuf
+    - protobuf-java-util
+    - protobuf-maven-plugin
+    - pyclipper
+    - pytest
+    - pyyaml
+    - sentencepiece
+    - setuptools
+    - shapely
+    - slf4j-api
+    - ujson
+    - wheel
+    build_and_package_tools:
+    - CMake configuration
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core/cube/cube-builder/src/main.cpp,
+    core/cube/cube-server/src/main.cpp, python/paddle_serving_server/server.py, core/configure/include/configure_parser.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/Serving/blob/v0.9.0/README.md
+  path: README.md
+  blob_sha: adeb65a8b55287c485ff41c3d2717e955c9dd5d9
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 9761750b2715931e8be2dca5baf860034db0fb1d
+  retrieved: true
+- type: manifest
+  path: core/CMakeLists.txt
+  blob_sha: a174bbe1a35064f99ba73c10dea834ae7bc17e4e
+  retrieved: true
+- type: manifest
+  path: java/pom.xml
+  blob_sha: 3072da68908844f8bbcfde63b25f9a811dbf8e82
+  retrieved: true
+- type: manifest
+  path: paddle_inference/CMakeLists.txt
+  blob_sha: ad97644e96300381453a729b09ee72f9ec00e1d6
+  retrieved: true
+- type: manifest
+  path: python/CMakeLists.txt
+  blob_sha: 3fd4a6f296e41cc54aaff7fa690cae0a3e66812f
+  retrieved: true
+- type: manifest
+  path: python/requirements.txt
+  blob_sha: c47b6e5c158c6d2c665eaed0d4edfc6eb51f3a9c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1434322
+    Python: 747599
+    Shell: 221426
+    CMake: 166006
+    Go: 121182
+    Java: 66605
+    Cuda: 10528
+    PHP: 4487
+- type: Git tree
+  status: captured
+  sha: b585cd8e447bece5353021acf5b4df2892e0e9a5
+  truncated: false
+- type: source_file
+  path: core/cube/cube-builder/src/main.cpp
+  blob_sha: dbf4cfc00989f324f0574d0efce88b96642f9265
+  retrieved: true
+- type: source_file
+  path: core/cube/cube-server/src/main.cpp
+  blob_sha: 8c3f3f3fa09bc65e07670f2ef88049d89c5fa9a4
+  retrieved: true
+- type: source_file
+  path: python/paddle_serving_server/server.py
+  blob_sha: 4edc69352580b5da86076033ab6beed1856eb54d
+  retrieved: true
+- type: source_file
+  path: core/configure/include/configure_parser.h
+  blob_sha: 3f23776878d738e2d5076ce52424acc5bae575ea
+  retrieved: true

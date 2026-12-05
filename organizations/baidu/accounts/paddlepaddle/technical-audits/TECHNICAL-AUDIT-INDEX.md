@@ -1,10 +1,10 @@
 # Technical audits — paddlepaddle
 
-Updated: 2026-12-04T13:05:54+00:00
+Updated: 2026-12-05T02:30:12+00:00
 
 ## Status counts
 
-- evidence_only: 75
+- evidence_only: 82
 
 ## Repository dossiers
 
@@ -83,5 +83,12 @@ Updated: 2026-12-04T13:05:54+00:00
 | parakeet-243677660 | evidence_only | [parakeet-243677660.md](parakeet-243677660.md) | [parakeet-243677660.yaml](parakeet-243677660.yaml) |
 | parl-131044128 | evidence_only | [parl-131044128.md](parl-131044128.md) | [parl-131044128.yaml](parl-131044128.yaml) |
 | passl-333611338 | evidence_only | [passl-333611338.md](passl-333611338.md) | [passl-333611338.yaml](passl-333611338.yaml) |
+| passnet-1029682119 | evidence_only | [passnet-1029682119.md](passnet-1029682119.md) | [passnet-1029682119.yaml](passnet-1029682119.yaml) |
+| perf-321995806 | evidence_only | [perf-321995806.md](perf-321995806.md) | [perf-321995806.yaml](perf-321995806.yaml) |
 | pgl-191286408 | evidence_only | [pgl-191286408.md](pgl-191286408.md) | [pgl-191286408.yaml](pgl-191286408.yaml) |
 | plsc-227880026 | evidence_only | [plsc-227880026.md](plsc-227880026.md) | [plsc-227880026.yaml](plsc-227880026.yaml) |
+| quantum-264782838 | evidence_only | [quantum-264782838.md](quantum-264782838.md) | [quantum-264782838.yaml](quantum-264782838.yaml) |
+| research-240226378 | evidence_only | [research-240226378.md](research-240226378.md) | [research-240226378.yaml](research-240226378.yaml) |
+| rocketqa-403829741 | evidence_only | [rocketqa-403829741.md](rocketqa-403829741.md) | [rocketqa-403829741.yaml](rocketqa-403829741.yaml) |
+| serving-178685945 | evidence_only | [serving-178685945.md](serving-178685945.md) | [serving-178685945.yaml](serving-178685945.yaml) |
+| tst-1155514485 | evidence_only | [tst-1155514485.md](tst-1155514485.md) | [tst-1155514485.yaml](tst-1155514485.yaml) |

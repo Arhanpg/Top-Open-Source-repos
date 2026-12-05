@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-04T13:05:51+00:00
+Updated: 2026-12-05T02:30:05+00:00
 
 ## Status counts
 
-- evidence_only: 76
+- evidence_only: 83
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -91,3 +91,10 @@ Updated: 2026-12-04T13:05:51+00:00
 | officedocs-o365seccomp-pr-zh-cn-143750019 | evidence_only | [officedocs-o365seccomp-pr-zh-cn-143750019.md](officedocs-o365seccomp-pr-zh-cn-143750019.md) | [officedocs-o365seccomp-pr-zh-cn-143750019.yaml](officedocs-o365seccomp-pr-zh-cn-143750019.yaml) |
 | officedocs-o365seccomp-pr-zh-tw-143750096 | evidence_only | [officedocs-o365seccomp-pr-zh-tw-143750096.md](officedocs-o365seccomp-pr-zh-tw-143750096.md) | [officedocs-o365seccomp-pr-zh-tw-143750096.yaml](officedocs-o365seccomp-pr-zh-tw-143750096.yaml) |
 | officedocs-officeonlineserver-test-loc-pr-de-de-132716819 | evidence_only | [officedocs-officeonlineserver-test-loc-pr-de-de-132716819.md](officedocs-officeonlineserver-test-loc-pr-de-de-132716819.md) | [officedocs-officeonlineserver-test-loc-pr-de-de-132716819.yaml](officedocs-officeonlineserver-test-loc-pr-de-de-132716819.yaml) |
+| officedocs-officeonlineserver-test-loc-pr-es-es-132716872 | evidence_only | [officedocs-officeonlineserver-test-loc-pr-es-es-132716872.md](officedocs-officeonlineserver-test-loc-pr-es-es-132716872.md) | [officedocs-officeonlineserver-test-loc-pr-es-es-132716872.yaml](officedocs-officeonlineserver-test-loc-pr-es-es-132716872.yaml) |
+| officedocs-officeonlineserver-test-loc-pr-fr-fr-132716931 | evidence_only | [officedocs-officeonlineserver-test-loc-pr-fr-fr-132716931.md](officedocs-officeonlineserver-test-loc-pr-fr-fr-132716931.md) | [officedocs-officeonlineserver-test-loc-pr-fr-fr-132716931.yaml](officedocs-officeonlineserver-test-loc-pr-fr-fr-132716931.yaml) |
+| officedocs-officeonlineserver-test-loc-pr-it-it-132716998 | evidence_only | [officedocs-officeonlineserver-test-loc-pr-it-it-132716998.md](officedocs-officeonlineserver-test-loc-pr-it-it-132716998.md) | [officedocs-officeonlineserver-test-loc-pr-it-it-132716998.yaml](officedocs-officeonlineserver-test-loc-pr-it-it-132716998.yaml) |
+| officedocs-officeonlineserver-test-loc-pr-ja-jp-132717064 | evidence_only | [officedocs-officeonlineserver-test-loc-pr-ja-jp-132717064.md](officedocs-officeonlineserver-test-loc-pr-ja-jp-132717064.md) | [officedocs-officeonlineserver-test-loc-pr-ja-jp-132717064.yaml](officedocs-officeonlineserver-test-loc-pr-ja-jp-132717064.yaml) |
+| officedocs-officeonlineserver-test-loc-pr-ko-kr-132717145 | evidence_only | [officedocs-officeonlineserver-test-loc-pr-ko-kr-132717145.md](officedocs-officeonlineserver-test-loc-pr-ko-kr-132717145.md) | [officedocs-officeonlineserver-test-loc-pr-ko-kr-132717145.yaml](officedocs-officeonlineserver-test-loc-pr-ko-kr-132717145.yaml) |
+| officedocs-officeonlineserver-test-loc-pr-pt-br-132717206 | evidence_only | [officedocs-officeonlineserver-test-loc-pr-pt-br-132717206.md](officedocs-officeonlineserver-test-loc-pr-pt-br-132717206.md) | [officedocs-officeonlineserver-test-loc-pr-pt-br-132717206.yaml](officedocs-officeonlineserver-test-loc-pr-pt-br-132717206.yaml) |
+| officedocs-officeonlineserver-test-loc-pr-ru-ru-132717274 | evidence_only | [officedocs-officeonlineserver-test-loc-pr-ru-ru-132717274.md](officedocs-officeonlineserver-test-loc-pr-ru-ru-132717274.md) | [officedocs-officeonlineserver-test-loc-pr-ru-ru-132717274.yaml](officedocs-officeonlineserver-test-loc-pr-ru-ru-132717274.yaml) |

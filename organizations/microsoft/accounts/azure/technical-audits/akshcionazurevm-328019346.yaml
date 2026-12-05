@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:09:33+00:00'
+evidence_fingerprint: f1447e77a1703c4a4236a908eaa96adb089c70facdd9dfe57bbd22dc98d64385
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AksHcionAzureVM
+  repository_id: 328019346
+  url: https://github.com/Azure/AksHcionAzureVM
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-28T19:35:08Z'
+  stars: 10
+  readme_url: https://github.com/Azure/AksHcionAzureVM/blob/master/readme.md
+  readme_path: readme.md
+  readme_sha: deea1f3d6e0ab26d203c7bcd8b9036320d853f80
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 77059e90a9623abce0aebe690cc9e32b745e67ff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is designed to simplify Aks Hci demos in mind for people who are developers without domain
+    knowledge or IT-Pros without Virtualization knowledge. It consist of an ARM template to deploy VM with DSC extentions
+    to provide ready to utilize PoC environment.
+  why_used: This repository is designed to simplify Aks Hci demos in mind for people who are developers without
+    domain knowledge or IT-Pros without Virtualization knowledge. It consist of an ARM template to deploy VM with
+    DSC extentions to provide ready to utilize PoC environment.
+  core_features:
+  - name: Azure VM will be configured as Domain Controller, DHCP, DNS and Hyper-v host.
+    description: Azure VM will be configured as Domain Controller, DHCP, DNS and Hyper-v host.
+    evidence:
+    - README.md#High level deployment process and features
+  - name: All Local accounts are named as **Administrator**.
+    description: All Local accounts are named as **Administrator**.
+    evidence:
+    - README.md#High level deployment process and features
+  - name: The **Domain Administrator** username for the environment is the **Username specified in the ARM template**.
+    description: The **Domain Administrator** username for the environment is the **Username specified in the ARM
+      template**.
+    evidence:
+    - README.md#High level deployment process and features
+  technology_stack:
+    languages:
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AksHcionAzureVM/blob/master/readme.md
+  path: readme.md
+  blob_sha: deea1f3d6e0ab26d203c7bcd8b9036320d853f80
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 141459
+- type: Git tree
+  status: captured
+  sha: 77059e90a9623abce0aebe690cc9e32b745e67ff
+  truncated: false

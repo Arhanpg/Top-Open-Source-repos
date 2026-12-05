@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:04:54+00:00'
+evidence_fingerprint: 89805a8e0a2599f8787201d1f1d2dc1f0bdf136601d88521acbd21ca59214bcf
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-datazone-mcp-server
+  repository_id: 997532316
+  url: https://github.com/awslabs/amazon-datazone-mcp-server
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-05T20:20:20Z'
+  stars: 6
+  readme_url: https://github.com/awslabs/amazon-datazone-mcp-server/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9689ab82b510c268fbb598cd2aa9d59968084efc
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/amazon_datazone_mcp_server/server.py
+  - src/amazon_datazone_mcp_server/__init__.py
+  - src/amazon_datazone_mcp_server/tools/__init__.py
+  - src/amazon_datazone_mcp_server/tools/common.py
+  repository_tree:
+    status: captured
+    sha: cb0da2a1cb9d926c1149798d87445a7b65ada0fe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A high-performance Model Context Protocol (MCP) server that provides seamless integration with Amazon
+    DataZone services. This server enables AI assistants and applications to interact with Amazon DataZone APIs
+    through a standardized interface.
+  why_used: A high-performance Model Context Protocol (MCP) server that provides seamless integration with Amazon
+    DataZone services. This server enables AI assistants and applications to interact with Amazon DataZone APIs
+    through a standardized interface.
+  core_features:
+  - name: '**Complete Amazon DataZone API Coverage**: Access all major DataZone operations'
+    description: '**Complete Amazon DataZone API Coverage**: Access all major DataZone operations'
+    evidence:
+    - README.md#Features
+  - name: '**Type Safety**: Full type hints and validation'
+    description: '**Type Safety**: Full type hints and validation'
+    evidence:
+    - README.md#Features
+  - name: '**Production Ready**: Robust error handling and logging'
+    description: '**Production Ready**: Robust error handling and logging'
+    evidence:
+    - README.md#Features
+  - name: '**MCP Compatible**: Works with any MCP-compatible client'
+    description: '**MCP Compatible**: Works with any MCP-compatible client'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - httpx
+    - mcp
+    - pydantic
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/amazon_datazone_mcp_server/server.py,
+    src/amazon_datazone_mcp_server/__init__.py, src/amazon_datazone_mcp_server/tools/__init__.py, src/amazon_datazone_mcp_server/tools/common.py'
+  setup_and_usage:
+  - 'Installation: pip install amazon-datazone-mcp-server'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-datazone-mcp-server/blob/main/README.md
+  path: README.md
+  blob_sha: 9689ab82b510c268fbb598cd2aa9d59968084efc
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8ca102da138a58469a80a6a1c3881c5668e34ca2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 416411
+- type: Git tree
+  status: captured
+  sha: cb0da2a1cb9d926c1149798d87445a7b65ada0fe
+  truncated: false
+- type: source_file
+  path: src/amazon_datazone_mcp_server/server.py
+  blob_sha: 69a49bcd1d9c2989ae89fff7926df1bb40477704
+  retrieved: true
+- type: source_file
+  path: src/amazon_datazone_mcp_server/__init__.py
+  blob_sha: 7d0c567b5830e909ad4897e813837ef5e6fb6850
+  retrieved: true
+- type: source_file
+  path: src/amazon_datazone_mcp_server/tools/__init__.py
+  blob_sha: 8eaee5d557852b70e13d594a058672c57adbc506
+  retrieved: true
+- type: source_file
+  path: src/amazon_datazone_mcp_server/tools/common.py
+  blob_sha: 55b7020353bb97af71f7e0866bc7c30ba194c33a
+  retrieved: true

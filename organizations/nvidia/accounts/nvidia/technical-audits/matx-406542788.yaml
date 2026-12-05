@@ -1,0 +1,138 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:29:27+00:00'
+evidence_fingerprint: 176ce38171bb78f8fd26c39dedcf9032549df1f69241ab8990cc4cb0edc34100
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/MatX
+  repository_id: 406542788
+  url: https://github.com/NVIDIA/MatX
+  description: An efficient C++20 GPU numerical computing library with Python-like syntax
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T21:55:35Z'
+  stars: 1456
+  readme_url: https://github.com/NVIDIA/MatX/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 91792479af2b5d4007c979a3cae5ded3444429f0
+  manifest_paths:
+  - CMakeLists.txt
+  - bench/CMakeLists.txt
+  - docs_input/CMakeLists.txt
+  - examples/CMakeLists.txt
+  - test/CMakeLists.txt
+  - test/requirements.txt
+  source_files_inspected:
+  - cmake/rapids-cmake/testing/cmake/write_git_revision-custom-prefix/main.cpp
+  - cmake/rapids-cmake/testing/cmake/write_git_revision-dirty/main.cpp
+  - cmake/rapids-cmake/testing/cmake/write_git_revision-embed/main.cpp
+  - cmake/rapids-cmake/testing/cmake/write_git_revision-no-git/main.cpp
+  repository_tree:
+    status: captured
+    sha: 8b92dddc8a34a331cd2f28874c787c94d5fb4179
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**NumPy-like tensor expressions. C++ control. NVIDIA GPU speed.**'
+  why_used: An efficient C++20 GPU numerical computing library with Python-like syntax
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - CMake
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - C
+    - Dockerfile
+    - Cython
+    - Makefile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - scipy
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmake/rapids-cmake/testing/cmake/write_git_revision-custom-prefix/main.cpp,
+    cmake/rapids-cmake/testing/cmake/write_git_revision-dirty/main.cpp, cmake/rapids-cmake/testing/cmake/write_git_revision-embed/main.cpp,
+    cmake/rapids-cmake/testing/cmake/write_git_revision-no-git/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/MatX/blob/main/README.md
+  path: README.md
+  blob_sha: 91792479af2b5d4007c979a3cae5ded3444429f0
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 528dc6da45ccff8e2a06845c93a16ae0794e73cf
+  retrieved: true
+- type: manifest
+  path: bench/CMakeLists.txt
+  blob_sha: 84e3baa492fa492bb472fcffb3b98aeb3dacfd2c
+  retrieved: true
+- type: manifest
+  path: docs_input/CMakeLists.txt
+  blob_sha: 5d0bd07efc3eaa92481349173d1a4f808e28377d
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: 03226409c8bb0af99a0edd583ca8a66bb32afad0
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: 43695164249a8e64e4c349e90e29b04e2c1a24a8
+  retrieved: true
+- type: manifest
+  path: test/requirements.txt
+  blob_sha: fb3a5f1bbee171b53addf63d920019b40c18517b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 4056742
+    Cuda: 2274845
+    CMake: 975833
+    Jupyter Notebook: 187362
+    Python: 96179
+    Shell: 20731
+    C: 20247
+    Dockerfile: 6925
+    Cython: 770
+    Makefile: 744
+    HTML: 276
+- type: Git tree
+  status: captured
+  sha: 8b92dddc8a34a331cd2f28874c787c94d5fb4179
+  truncated: false
+- type: source_file
+  path: cmake/rapids-cmake/testing/cmake/write_git_revision-custom-prefix/main.cpp
+  blob_sha: 57eb18ead894fff59494f71d7eb6f37d5144b46c
+  retrieved: true
+- type: source_file
+  path: cmake/rapids-cmake/testing/cmake/write_git_revision-dirty/main.cpp
+  blob_sha: 3de2018d2f458375285669d10d5c2c86f85b90ff
+  retrieved: true
+- type: source_file
+  path: cmake/rapids-cmake/testing/cmake/write_git_revision-embed/main.cpp
+  blob_sha: 84b1c94ab9f2b5291ed34b1ef6ce28925f9846e3
+  retrieved: true
+- type: source_file
+  path: cmake/rapids-cmake/testing/cmake/write_git_revision-no-git/main.cpp
+  blob_sha: 8e1ebf025f8545cbb0305eb0d5a6fc83794c5f57
+  retrieved: true

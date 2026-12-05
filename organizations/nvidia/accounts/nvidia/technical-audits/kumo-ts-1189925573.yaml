@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:06:14+00:00'
+evidence_fingerprint: ccbb827c9543197d0cd3da87b048f3a20383175219114fe630e6e728b445c579
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Kumo-TS
+  repository_id: 1189925573
+  url: https://github.com/NVIDIA/Kumo-TS
+  description: Kumo-TS (formerly NV-Tesseract) is a comprehensive time series analysis package that provides foundation
+    models for various time series tasks including forecasting and anomaly detection.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T17:39:50Z'
+  stars: 71
+  readme_url: https://github.com/NVIDIA/Kumo-TS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dae19b6770657f5c7e1137ef4aaa3eee337b50d0
+  manifest_paths:
+  - Makefile
+  - Kumo-Anomaly/pyproject.toml
+  - Kumo-Forecast/pyproject.toml
+  source_files_inspected:
+  - Kumo-Anomaly/models/diff_models.py
+  - Kumo-Anomaly/models/main_model.py
+  - Kumo-Anomaly/models/utils.py
+  - Kumo-Anomaly/sdk/anomaly_analysis.py
+  repository_tree:
+    status: captured
+    sha: 22248eec6910627df9c894061847a7cdacce09f5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Kumo-TS (formerly NV-Tesseract) is an open-source time series analysis library covering forecasting and
+    anomaly detection. The forecasting module builds on a pretrained transformer backbone; anomaly detection uses
+    diffusion-based models powered by NVIDIA's proprietary algorithms.
+  why_used: Kumo-TS (formerly NV-Tesseract) is a comprehensive time series analysis package that provides foundation
+    models for various time series tasks including forecasting and anomaly detection.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - datasetsforecast
+    - huggingface_hub
+    - joblib
+    - matplotlib
+    - numpy
+    - pandas
+    - psutil
+    - pytest-xdist
+    - pyyaml
+    - scikit-learn
+    - scipy
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Kumo-Anomaly/models/diff_models.py,
+    Kumo-Anomaly/models/main_model.py, Kumo-Anomaly/models/utils.py, Kumo-Anomaly/sdk/anomaly_analysis.py'
+  setup_and_usage:
+  - 'Installation: Clone the repo and install the desired package. Each package has its own environment and lockfile:'
+  limitations:
+  - 'Security: - Vulnerability disclosure: SECURITY.md'
+  - 'Security: - Do not file public issues for security reports.'
+  - 'Security: - Model files: checkpoints and standardizers are loaded with pickle semantics. Only load files from
+    trusted sources. See Loading Model Files and Artifacts.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Kumo-TS/blob/main/README.md
+  path: README.md
+  blob_sha: dae19b6770657f5c7e1137ef4aaa3eee337b50d0
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 9481d43c768044a06c84bb09a7979813a86d7946
+  retrieved: true
+- type: manifest
+  path: Kumo-Anomaly/pyproject.toml
+  blob_sha: dc2344545055e1c19f361a6e9c8b5d81358f5256
+  retrieved: true
+- type: manifest
+  path: Kumo-Forecast/pyproject.toml
+  blob_sha: 529441f12da08259f774db697a4f5145cee164ca
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1459225
+    Makefile: 1266
+- type: Git tree
+  status: captured
+  sha: 22248eec6910627df9c894061847a7cdacce09f5
+  truncated: false
+- type: source_file
+  path: Kumo-Anomaly/models/diff_models.py
+  blob_sha: 2788bc58b342d941317f7b80a054e8d1f9068973
+  retrieved: true
+- type: source_file
+  path: Kumo-Anomaly/models/main_model.py
+  blob_sha: 2b5094b8ec8a9171aedc6c04844fca1e13dabc12
+  retrieved: true
+- type: source_file
+  path: Kumo-Anomaly/models/utils.py
+  blob_sha: 27975a6a75e90781e99a7a708ec96fded9baf722
+  retrieved: true
+- type: source_file
+  path: Kumo-Anomaly/sdk/anomaly_analysis.py
+  blob_sha: 551367b4ff2ab1cb49423cfccc2ddcedba650b0f
+  retrieved: true

@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:24:38+00:00'
+evidence_fingerprint: 486719978d8a9323447d8d26a1b90a8df0e252f57ada3e04c7debcf52cc10a58
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-stress-tester
+  repository_id: 124606805
+  url: https://github.com/swiftlang/swift-stress-tester
+  description: Stress testing utilities for Swift's tooling
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T14:01:38Z'
+  stars: 215
+  readme_url: https://github.com/swiftlang/swift-stress-tester/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 26ad6d6477fe10142ac64b1adf238ef7cfbc4a88
+  manifest_paths: []
+  source_files_inspected:
+  - SourceKitStressTester/Sources/InstructionCount/src/InstructionCount.c
+  - build-script-helper.py
+  - SourceKitStressTester/Package.swift
+  - SourceKitStressTester/Sources/Common/CollectionExtensions.swift
+  repository_tree:
+    status: captured
+    sha: c0870fac106dc5b38b946124ae12debf4eb2317f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project aims to provide stress testing utilities to help find reproducible crashes and other failures
+    in tools that process Swift source code, such as the Swift compiler and SourceKit. These utilities will ideally
+    be written in Swift and make use the SwiftSyntax and/or SwiftLang libraries to parse, generate and modify Swift
+    source inputs.
+  why_used: Stress testing utilities for Swift's tooling
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Python
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: SourceKitStressTester/Sources/InstructionCount/src/InstructionCount.c,
+    build-script-helper.py, SourceKitStressTester/Package.swift, SourceKitStressTester/Sources/Common/CollectionExtensions.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-stress-tester/blob/main/README.md
+  path: README.md
+  blob_sha: 26ad6d6477fe10142ac64b1adf238ef7cfbc4a88
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 301249
+    Python: 14924
+    C: 1563
+    Shell: 407
+- type: Git tree
+  status: captured
+  sha: c0870fac106dc5b38b946124ae12debf4eb2317f
+  truncated: false
+- type: source_file
+  path: SourceKitStressTester/Sources/InstructionCount/src/InstructionCount.c
+  blob_sha: 5c39672e5df582d3a781e0d53e454bca03f4d28e
+  retrieved: true
+- type: source_file
+  path: build-script-helper.py
+  blob_sha: 7b818102fd639cc856e284d4eeb72171b156c530
+  retrieved: true
+- type: source_file
+  path: SourceKitStressTester/Package.swift
+  blob_sha: e664a92883e536bd396c020bf033bd1769091db3
+  retrieved: true
+- type: source_file
+  path: SourceKitStressTester/Sources/Common/CollectionExtensions.swift
+  blob_sha: f694e69024da79e2438583ff0e43b8f9ad056044
+  retrieved: true

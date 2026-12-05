@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:29:11+00:00'
+evidence_fingerprint: 6d4baeaeb4caa9bf305b97b1c30271eb578c853499c6d80e639d95d0bae8ddd4
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ARGUS
+  repository_id: 842837083
+  url: https://github.com/microsoft/ARGUS
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2024-11-12T20:02:31Z'
+  stars: 5
+  readme_url: https://github.com/microsoft/ARGUS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 30598922a92f55164961e01e60401ae7691e0aac
+  manifest_paths:
+  - frontend/requirements.txt
+  - notebooks/requirements.txt
+  - src/functionapp/Dockerfile
+  - src/functionapp/requirements.txt
+  source_files_inspected:
+  - frontend/app.py
+  - src/evaluators/cosine_similarity_string_evaluator.py
+  repository_tree:
+    status: captured
+    sha: f79bbda932c659f1d0fc053c052196637a7d1337
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> Argus Panoptes, in ancient Greek mythology, was a giant with a hundred eyes and a servant of the goddess
+    Hera. His many eyes made him an excellent watchman, as some of his eyes would always remain open while the others
+    slept, allowing him to be ever-vigilant.'
+  why_used: '> Argus Panoptes, in ancient Greek mythology, was a giant with a hundred eyes and a servant of the
+    goddess Hera. His many eyes made him an excellent watchman, as some of his eyes would always remain open while
+    the others slept, allowing him to be ever-vigilant.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Bicep
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - PyMuPDF
+    - PyPDF2
+    - azure-ai-documentintelligence
+    - azure-ai-formrecognizer
+    - azure-cosmos
+    - azure-functions
+    - azure-identity
+    - azure-storage-blob
+    - jsonpath-ng
+    - langchain
+    - langchain_community
+    - langchain_core
+    - langchain_openai
+    - openai
+    - pandas
+    - pillow
+    - plotly
+    - promptflow-evals
+    - python-dotenv
+    - python-multipart
+    - requests_html
+    - streamlit
+    - streamlit_pdf_viewer
+    - thefuzz
+    - tiktoken
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: frontend/app.py, src/__init__.py,
+    src/evaluators/__init__.py, src/evaluators/cosine_similarity_string_evaluator.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ARGUS/blob/main/README.md
+  path: README.md
+  blob_sha: 30598922a92f55164961e01e60401ae7691e0aac
+  retrieved: true
+- type: manifest
+  path: frontend/requirements.txt
+  blob_sha: d833cd341718d02f3be9cb22d76eee4ac6bf1690
+  retrieved: true
+- type: manifest
+  path: notebooks/requirements.txt
+  blob_sha: a5c74715034a35329022386115e3ff79d8fad945
+  retrieved: true
+- type: manifest
+  path: src/functionapp/Dockerfile
+  blob_sha: a7ee02182b97905463dde5f5ead7d6ca5dd98a37
+  retrieved: true
+- type: manifest
+  path: src/functionapp/requirements.txt
+  blob_sha: bb7eb31fe7e9818ae78f886578d0549f30f17283
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 73246
+    Jupyter Notebook: 13850
+    Bicep: 11305
+    Dockerfile: 1369
+    Shell: 270
+- type: Git tree
+  status: captured
+  sha: f79bbda932c659f1d0fc053c052196637a7d1337
+  truncated: false
+- type: source_file
+  path: frontend/app.py
+  blob_sha: 61b483b36d03b4135860f391f3da32834f9e4792
+  retrieved: true
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/evaluators/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/evaluators/cosine_similarity_string_evaluator.py
+  blob_sha: c9703c998d8e6ed115e1ad65b6a547ee6605ed7d
+  retrieved: true

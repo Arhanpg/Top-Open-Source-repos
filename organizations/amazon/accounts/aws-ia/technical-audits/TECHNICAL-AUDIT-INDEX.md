@@ -1,11 +1,11 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-04T13:05:49+00:00
+Updated: 2026-12-05T02:30:10+00:00
 
 ## Status counts
 
-- evidence_only: 87
-- insufficient_evidence: 1
+- evidence_only: 93
+- insufficient_evidence: 2
 
 ## Repository dossiers
 
@@ -98,4 +98,11 @@ Updated: 2026-12-04T13:05:49+00:00
 | cfn-ps-illumina-dragen-670322504 | evidence_only | [cfn-ps-illumina-dragen-670322504.md](cfn-ps-illumina-dragen-670322504.md) | [cfn-ps-illumina-dragen-670322504.yaml](cfn-ps-illumina-dragen-670322504.yaml) |
 | cfn-ps-inductive-automation-ignition-659393589 | evidence_only | [cfn-ps-inductive-automation-ignition-659393589.md](cfn-ps-inductive-automation-ignition-659393589.md) | [cfn-ps-inductive-automation-ignition-659393589.yaml](cfn-ps-inductive-automation-ignition-659393589.yaml) |
 | cfn-ps-intersystems-iris-682224642 | evidence_only | [cfn-ps-intersystems-iris-682224642.md](cfn-ps-intersystems-iris-682224642.md) | [cfn-ps-intersystems-iris-682224642.yaml](cfn-ps-intersystems-iris-682224642.yaml) |
+| cfn-ps-iridium-cloudconnect-sbd-670322572 | evidence_only | [cfn-ps-iridium-cloudconnect-sbd-670322572.md](cfn-ps-iridium-cloudconnect-sbd-670322572.md) | [cfn-ps-iridium-cloudconnect-sbd-670322572.yaml](cfn-ps-iridium-cloudconnect-sbd-670322572.yaml) |
+| cfn-ps-jfrog-artifactory-703071093 | evidence_only | [cfn-ps-jfrog-artifactory-703071093.md](cfn-ps-jfrog-artifactory-703071093.md) | [cfn-ps-jfrog-artifactory-703071093.yaml](cfn-ps-jfrog-artifactory-703071093.yaml) |
+| cfn-ps-jfrog-saas-log-collector-682326001 | evidence_only | [cfn-ps-jfrog-saas-log-collector-682326001.md](cfn-ps-jfrog-saas-log-collector-682326001.md) | [cfn-ps-jfrog-saas-log-collector-682326001.yaml](cfn-ps-jfrog-saas-log-collector-682326001.yaml) |
+| cfn-ps-linux-bastion-629679929 | insufficient_evidence | [cfn-ps-linux-bastion-629679929.md](cfn-ps-linux-bastion-629679929.md) | [cfn-ps-linux-bastion-629679929.yaml](cfn-ps-linux-bastion-629679929.yaml) |
+| cfn-ps-liquibase-pro-682295486 | evidence_only | [cfn-ps-liquibase-pro-682295486.md](cfn-ps-liquibase-pro-682295486.md) | [cfn-ps-liquibase-pro-682295486.yaml](cfn-ps-liquibase-pro-682295486.yaml) |
+| cfn-ps-microfocus-amc-es-682318119 | evidence_only | [cfn-ps-microfocus-amc-es-682318119.md](cfn-ps-microfocus-amc-es-682318119.md) | [cfn-ps-microfocus-amc-es-682318119.yaml](cfn-ps-microfocus-amc-es-682318119.yaml) |
+| cfn-ps-microsoft-dedicated-host-682258870 | evidence_only | [cfn-ps-microsoft-dedicated-host-682258870.md](cfn-ps-microsoft-dedicated-host-682258870.md) | [cfn-ps-microsoft-dedicated-host-682258870.yaml](cfn-ps-microsoft-dedicated-host-682258870.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

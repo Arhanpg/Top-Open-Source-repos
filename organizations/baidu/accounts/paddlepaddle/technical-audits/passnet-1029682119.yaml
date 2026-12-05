@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:05:35+00:00'
+evidence_fingerprint: 70a942392b2b493d9abcd04270db72a0b47dcfad6e8ce88a81f19a4a50e07355
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/PassNet
+  repository_id: 1029682119
+  url: https://github.com/PaddlePaddle/PassNet
+  description: null
+  default_branch: develop
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-01T02:14:08Z'
+  stars: 16
+  readme_url: https://github.com/PaddlePaddle/PassNet/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: ab81cc87b79037bfc15347fa9df45fd2644b687e
+  manifest_paths: []
+  source_files_inspected:
+  - entry_scripts/entry.sh
+  - graphs/fusible_subgraphs/samples/timm/bat_resnext26ts.ch_in1k/_decomposed/bat_resnext26ts.ch_in1k_0/_decomposed/bat_resnext26ts.ch_in1k_0_start11_end15_2/model.py
+  repository_tree:
+    status: captured
+    sha: 4148600b753584e7f758a4d8e11994aef61958e3
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: PassNet is an AI system for compiler optimization that leverages LLM-driven agents to automatically generate
+    high-performance GPU kernels through compiler pass mechanisms for computation graph optimization. PassNet includes
+    a complete optimization toolchain, the PassBench evaluation benchmark, and the PassAgent agent evaluation framework.
+  why_used: PassNet is an AI system for compiler optimization that leverages LLM-driven agents to automatically
+    generate high-performance GPU kernels through compiler pass mechanisms for computation graph optimization. PassNet
+    includes a complete optimization toolchain, the PassBench evaluation benchmark, and the PassAgent agent evaluation
+    framework.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: entry_scripts/entry.sh,
+    graphs/fusible_subgraphs/samples/timm/bat_resnext26ts.ch_in1k/_decomposed/bat_resnext26ts.ch_in1k_0/_decomposed/bat_resnext26ts.ch_in1k_0_start11_end15_2/input_meta.py,
+    graphs/fusible_subgraphs/samples/timm/bat_resnext26ts.ch_in1k/_decomposed/bat_resnext26ts.ch_in1k_0/_decomposed/bat_resnext26ts.ch_in1k_0_start11_end15_2/input_tensor_constraints.py,
+    graphs/fusible_subgraphs/samples/timm/bat_resnext26ts.ch_in1k/_decomposed/bat_resnext26ts.ch_in1k_0/_decomposed/bat_resnext26ts.ch_in1k_0_start11_end15_2/model.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/PassNet/blob/develop/README.md
+  path: README.md
+  blob_sha: ab81cc87b79037bfc15347fa9df45fd2644b687e
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 4148600b753584e7f758a4d8e11994aef61958e3
+  truncated: true
+- type: source_file
+  path: entry_scripts/entry.sh
+  blob_sha: 61568392aecaabc7ce371dee85b6a5dfe42bb668
+  retrieved: true
+- type: source_file
+  path: graphs/fusible_subgraphs/samples/timm/bat_resnext26ts.ch_in1k/_decomposed/bat_resnext26ts.ch_in1k_0/_decomposed/bat_resnext26ts.ch_in1k_0_start11_end15_2/input_meta.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: graphs/fusible_subgraphs/samples/timm/bat_resnext26ts.ch_in1k/_decomposed/bat_resnext26ts.ch_in1k_0/_decomposed/bat_resnext26ts.ch_in1k_0_start11_end15_2/input_tensor_constraints.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: graphs/fusible_subgraphs/samples/timm/bat_resnext26ts.ch_in1k/_decomposed/bat_resnext26ts.ch_in1k_0/_decomposed/bat_resnext26ts.ch_in1k_0_start11_end15_2/model.py
+  blob_sha: de993b2bbe68442a270d5a798afed44a3a17fec6
+  retrieved: true

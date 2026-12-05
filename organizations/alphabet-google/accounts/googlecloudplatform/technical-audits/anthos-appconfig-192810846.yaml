@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:19:03+00:00'
+evidence_fingerprint: 286317864d84483485fab112f4e94319c2210b7004c11a6bc5953c886c26818e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/anthos-appconfig
+  repository_id: 192810846
+  url: https://github.com/GoogleCloudPlatform/anthos-appconfig
+  description: A Kubernetes controller to simplify the management of applications
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-16T19:26:41Z'
+  stars: 17
+  readme_url: https://github.com/GoogleCloudPlatform/anthos-appconfig/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 810c5df6d4724c287db36f1e439d8d0b32a82750
+  manifest_paths:
+  - appconfigmgrv2/Dockerfile
+  - appconfigmgrv2/go.mod
+  - appconfigmgrv2/Makefile
+  - vault-api-helper/Dockerfile
+  - builder/kubebuilder-build/Dockerfile
+  - tests/artifacts/pytest-sel/Dockerfile
+  source_files_inspected:
+  - appconfigmgrv2/main.go
+  - builder/kubebuilder-build/utils/acmsplit/main.go
+  - vault-api-helper/main.go
+  - appconfigmgrv2/api/v1alpha1/appenvconfigtemplatev2_types.go
+  repository_tree:
+    status: captured
+    sha: 270e99bc4f4774c9ed83f7aef924617049057d16
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This project is about application configuration for deployment. It focuses on two different user personas:'
+  why_used: A Kubernetes controller to simplify the management of applications
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Shell
+    - HCL
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/go-logr/logr
+    - github.com/gogo/protobuf
+    - github.com/onsi/ginkgo
+    - github.com/onsi/gomega
+    - github.com/stretchr/testify
+    - golang.org/x/net
+    - istio.io/api
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/controller-tools
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: appconfigmgrv2/main.go,
+    builder/kubebuilder-build/utils/acmsplit/main.go, vault-api-helper/main.go, appconfigmgrv2/api/v1alpha1/appenvconfigtemplatev2_types.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/anthos-appconfig/blob/master/README.md
+  path: README.md
+  blob_sha: 810c5df6d4724c287db36f1e439d8d0b32a82750
+  retrieved: true
+- type: manifest
+  path: appconfigmgrv2/Dockerfile
+  blob_sha: e6c589aebd91823fe3ea5362b1e3763619087eec
+  retrieved: true
+- type: manifest
+  path: appconfigmgrv2/go.mod
+  blob_sha: 1ae27957129f77810c8455ed879f63aeae98483e
+  retrieved: true
+- type: manifest
+  path: appconfigmgrv2/Makefile
+  blob_sha: ef179f67e60b15f5585a3bcaa063f9320edc84cf
+  retrieved: true
+- type: manifest
+  path: vault-api-helper/Dockerfile
+  blob_sha: c02343eba1519db179933b23d13c71108ae98c3f
+  retrieved: true
+- type: manifest
+  path: builder/kubebuilder-build/Dockerfile
+  blob_sha: c7d64f87030503399599beee99f4f1972c875693
+  retrieved: true
+- type: manifest
+  path: tests/artifacts/pytest-sel/Dockerfile
+  blob_sha: 8a490dcbb81eff60bff517b9de96fafbe3924d1d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 162184
+    Python: 54658
+    Shell: 31811
+    HCL: 4864
+    Dockerfile: 3024
+    Makefile: 1970
+- type: Git tree
+  status: captured
+  sha: 270e99bc4f4774c9ed83f7aef924617049057d16
+  truncated: false
+- type: source_file
+  path: appconfigmgrv2/main.go
+  blob_sha: e3d00c3e0c94345238faf7d6b311c6e1e8d62d75
+  retrieved: true
+- type: source_file
+  path: builder/kubebuilder-build/utils/acmsplit/main.go
+  blob_sha: bf33fd92dae9011310122bd79689bcbcca63a74d
+  retrieved: true
+- type: source_file
+  path: vault-api-helper/main.go
+  blob_sha: abec038d4e698dd9e09e8f47bd668b1dc5ec0e09
+  retrieved: true
+- type: source_file
+  path: appconfigmgrv2/api/v1alpha1/appenvconfigtemplatev2_types.go
+  blob_sha: dd5937aba21edffac0d6f21f991579ec122b893f
+  retrieved: true

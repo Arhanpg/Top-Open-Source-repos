@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:18:47+00:00'
+evidence_fingerprint: 51c26f6aeb8e55e3aa80efc837cfd54493f4e366a209ec3f304238f8b0a91076
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Lichee
+  repository_id: 418327577
+  url: https://github.com/Tencent/Lichee
+  description: 一个多模态内容理解算法框架，其中包含数据处理、预训练模型、常见模型以及模型加速等模块。
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-26T06:31:59Z'
+  stars: 326
+  readme_url: https://github.com/Tencent/Lichee/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c2e8793e43441e4ab43e853113572ffb0f17a219
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - lichee/core/__init__.py
+  - lichee/core/common.py
+  - lichee/core/evaluator/__init__.py
+  - lichee/core/evaluator/evaluator_base.py
+  repository_tree:
+    status: captured
+    sha: 01c8825247f950e58a5c1d4ed669889d3cf22120
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 方便使用，支持多模态，多任务的统一训练框架
+  why_used: 一个多模态内容理解算法框架，其中包含数据处理、预训练模型、常见模型以及模型加速等模块。
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - cgroup-parser
+    - joblib
+    - numpy
+    - onnx
+    - onnxruntime
+    - protobuf
+    - scikit-learn
+    - scipy
+    - torch
+    - torchvision
+    - yacs
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lichee/core/__init__.py,
+    lichee/core/common.py, lichee/core/evaluator/__init__.py, lichee/core/evaluator/evaluator_base.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Lichee/blob/main/README.md
+  path: README.md
+  blob_sha: c2e8793e43441e4ab43e853113572ffb0f17a219
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e3d7ae3107b8df2938e8b81dc0189df946305a13
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: bd04edf258e931cf38093fe59bc569374ce1b92b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 437733
+- type: Git tree
+  status: captured
+  sha: 01c8825247f950e58a5c1d4ed669889d3cf22120
+  truncated: false
+- type: source_file
+  path: lichee/core/__init__.py
+  blob_sha: 2c7fac42b5b4dd0b0f8432ee474deb05ce61a803
+  retrieved: true
+- type: source_file
+  path: lichee/core/common.py
+  blob_sha: 9e5a580175a13105e5cbb57ddf1e391fe3b92851
+  retrieved: true
+- type: source_file
+  path: lichee/core/evaluator/__init__.py
+  blob_sha: 746cfa6ca9ca1b301f34e243e3c5c160259cd801
+  retrieved: true
+- type: source_file
+  path: lichee/core/evaluator/evaluator_base.py
+  blob_sha: 2dd0f965db66324803467062e92b8ed6dcdec033
+  retrieved: true

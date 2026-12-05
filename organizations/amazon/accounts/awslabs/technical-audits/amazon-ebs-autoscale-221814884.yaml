@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:28:06+00:00'
+evidence_fingerprint: 3b8fdda7acff22ec7380749a9b94f1631ddc12e39d45f13783edc22e40660e1d
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-ebs-autoscale
+  repository_id: 221814884
+  url: https://github.com/awslabs/amazon-ebs-autoscale
+  description: Don't run out of disk space on your EC2 instance when generating or working with large files. Automatically
+    add EBS volumes to a filesystem mount point in response to disk utilization.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-03T11:49:15Z'
+  stars: 116
+  readme_url: https://github.com/awslabs/amazon-ebs-autoscale/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e2cf6974a0fa720e864f9b8754e04cacf848295d
+  manifest_paths: []
+  source_files_inspected:
+  - install.sh
+  - instance_storage_checker.sh
+  - service/systemd/install.sh
+  - service/systemd/uninstall.sh
+  repository_tree:
+    status: captured
+    sha: 710f2f6689b6d32b824268f8eca0cd4b36f5e90a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':warning: __DEPRECATION NOTICE__ :warning:'
+  why_used: Don't run out of disk space on your EC2 instance when generating or working with large files. Automatically
+    add EBS volumes to a filesystem mount point in response to disk utilization.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: install.sh, instance_storage_checker.sh,
+    service/systemd/install.sh, service/systemd/uninstall.sh'
+  setup_and_usage:
+  - 'Installation: The easiest way to set up an instance is to provide a launch call with the userdata cloud-init
+    script. Here is an example of launching the Amazon ECS-Optimized AMI in us-east-1 using this file:'
+  - 'Installation: aws ec2 run-instances --image-id ami-5253c32d \'
+  - 'Installation: --key-name MyKeyPair \'
+  - 'Installation: --user-data file://./templates/cloud-init-userdata.yaml \'
+  - 'Installation: --security-group-ids sg-123abc123 \'
+  - 'Installation: --instance-type t2.micro \'
+  - 'Installation: --iam-instance-profile Name=MyInstanceProfileWithProperPermissions'
+  - 'Installation: that installs required packages and runs the initialization script. By default this creates a
+    mount point of /scratch on a encrypted 200GB gp3 EBS volume. To change the mount point, edit the cloud-init
+    script file and supply additional options to the install script to suit your specific needs. Install options
+    are shown below.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-ebs-autoscale/blob/master/README.md
+  path: README.md
+  blob_sha: e2cf6974a0fa720e864f9b8754e04cacf848295d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 37065
+- type: Git tree
+  status: captured
+  sha: 710f2f6689b6d32b824268f8eca0cd4b36f5e90a
+  truncated: false
+- type: source_file
+  path: install.sh
+  blob_sha: 89c0ad04b1d6e4c24c38bf30514902029b3ebc6c
+  retrieved: true
+- type: source_file
+  path: instance_storage_checker.sh
+  blob_sha: 16cb900c433bc92af0d74519bf3f5e63a4711506
+  retrieved: true
+- type: source_file
+  path: service/systemd/install.sh
+  blob_sha: 718737c6556723c937f740c1e7e61d139ea04369
+  retrieved: true
+- type: source_file
+  path: service/systemd/uninstall.sh
+  blob_sha: 5596d1d057b577071b7f5d4a17300db8e7e0cade
+  retrieved: true

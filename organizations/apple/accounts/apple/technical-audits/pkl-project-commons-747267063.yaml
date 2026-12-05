@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:09:03+00:00'
+evidence_fingerprint: fcf7f3eca515bbcc3f5df6cbda6a693af220c3d4c95d6b8a1eb679aeb87b9e4c
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/pkl-project-commons
+  repository_id: 747267063
+  url: https://github.com/apple/pkl-project-commons
+  description: Internal utility libraries for Pkl
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-01T06:25:48Z'
+  stars: 18
+  readme_url: https://github.com/apple/pkl-project-commons/blob/main/README.adoc
+  readme_path: README.adoc
+  readme_sha: b6933218727b2d3308f318f1b6dfeffe7faae646
+  manifest_paths:
+  - build.gradle.kts
+  - packages/build.gradle.kts
+  - pkl-internal-intellij-plugin/build.gradle.kts
+  source_files_inspected:
+  - pkl-internal-intellij-plugin/src/main/kotlin/org/pkl/internal/intellij/SnippetTestEditorProvider.kt
+  - pkl-internal-intellij-plugin/src/main/kotlin/org/pkl/internal/intellij/SnippetTestSplitEditor.kt
+  - pkl-internal-intellij-plugin/src/main/kotlin/org/pkl/internal/intellij/util.kt
+  - scripts/approve_downstream_prs.sh
+  repository_tree:
+    status: captured
+    sha: 8e00a24a734f5425e50e3caa5ea309a2fdceeb5a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: = Pkl Project Commons
+  why_used: Internal utility libraries for Pkl
+  core_features: []
+  technology_stack:
+    languages:
+    - Pkl
+    - Kotlin
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pkl-internal-intellij-plugin/src/main/kotlin/org/pkl/internal/intellij/SnippetTestEditorProvider.kt,
+    pkl-internal-intellij-plugin/src/main/kotlin/org/pkl/internal/intellij/SnippetTestSplitEditor.kt, pkl-internal-intellij-plugin/src/main/kotlin/org/pkl/internal/intellij/util.kt,
+    scripts/approve_downstream_prs.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/pkl-project-commons/blob/main/README.adoc
+  path: README.adoc
+  blob_sha: b6933218727b2d3308f318f1b6dfeffe7faae646
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 8b01bbe4a0b5bb3a777104f29656cafb2bac538d
+  retrieved: true
+- type: manifest
+  path: packages/build.gradle.kts
+  blob_sha: 4b448c674d4f2162e9676bbdb25ecc0547201208
+  retrieved: true
+- type: manifest
+  path: pkl-internal-intellij-plugin/build.gradle.kts
+  blob_sha: e5e38588cf181fa52e1b3422c6ac7760ef8a00cf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Pkl: 95391
+    Kotlin: 19870
+    Shell: 17389
+- type: Git tree
+  status: captured
+  sha: 8e00a24a734f5425e50e3caa5ea309a2fdceeb5a
+  truncated: false
+- type: source_file
+  path: pkl-internal-intellij-plugin/src/main/kotlin/org/pkl/internal/intellij/SnippetTestEditorProvider.kt
+  blob_sha: 3652346e9bb369e05ab945a9b0a5a19f58e53156
+  retrieved: true
+- type: source_file
+  path: pkl-internal-intellij-plugin/src/main/kotlin/org/pkl/internal/intellij/SnippetTestSplitEditor.kt
+  blob_sha: dca7d5740d8f533ca6ca53ab924ee5a30887c517
+  retrieved: true
+- type: source_file
+  path: pkl-internal-intellij-plugin/src/main/kotlin/org/pkl/internal/intellij/util.kt
+  blob_sha: 0c823e54cf61535958ee30d8f8f6d4175e6b860e
+  retrieved: true
+- type: source_file
+  path: scripts/approve_downstream_prs.sh
+  blob_sha: 86fbf7a15c97b62d497f506321c15d1c9b3a1c45
+  retrieved: true

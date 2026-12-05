@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:17:02+00:00'
+evidence_fingerprint: 6a8e4e36ac1900de21d7ba92218192efbeff3bd2c5900cee49dfadfcaedc5506
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/nettools
+  repository_id: 1256936189
+  url: https://github.com/baidu/nettools
+  description: A physical network blackbox monitoring toolkit with diagnostic and probing capabilities for link
+    quality, path tracing, packet modification detection, loss localization, and bandwidth measurement, enabling
+    end-to-end reliability in large-scale data centers.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-02T10:41:04Z'
+  stars: 196
+  readme_url: https://github.com/baidu/nettools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6f6e44b02f038fd6a4455a1f7a13438a515d000d
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/baize/main.go
+  - cmd/bitflip/main.go
+  - cmd/bitflip6/main.go
+  - cmd/evr/main.go
+  repository_tree:
+    status: captured
+    sha: f276b574082d30cf234af23ef16574813206a272
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 中文
+  why_used: A physical network blackbox monitoring toolkit with diagnostic and probing capabilities for link quality,
+    path tracing, packet modification detection, loss localization, and bandwidth measurement, enabling end-to-end
+    reliability in large-scale data centers.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/benbjohnson/clock
+    - github.com/smallnest/goscapy
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - go.uber.org/ratelimit
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/time
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/baize/main.go,
+    cmd/bitflip/main.go, cmd/bitflip6/main.go, cmd/evr/main.go'
+  setup_and_usage:
+  - 'Installation: curl -fsSL https://nettools.rpcx.io/install.sh | sh'
+  - 'Installation: Or install to a specific directory:'
+  - 'Installation: BINDIR=~/.local/bin curl -fsSL https://nettools.rpcx.io/install.sh | sh'
+  - 'Installation: Or build from source:'
+  - 'Quick Start: **Run server (on the remote host):**'
+  - 'Quick Start: go build -o baize ./cmd/baize/'
+  - 'Quick Start: **Create a config file** (e.g., baize.json):'
+  - 'Quick Start: "pprof_addr": ":6060",'
+  limitations:
+  - 'Security: See SECURITY.md for vulnerability reporting.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/nettools/blob/main/README.md
+  path: README.md
+  blob_sha: 6f6e44b02f038fd6a4455a1f7a13438a515d000d
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 30832c8fa508a45fa3d552f4cd6ec67c61322b9c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: fcb8b20f7fba656781d8249ae520f9f7f43a26c3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 626483
+    Makefile: 6846
+    Shell: 5061
+- type: Git tree
+  status: captured
+  sha: f276b574082d30cf234af23ef16574813206a272
+  truncated: false
+- type: source_file
+  path: cmd/baize/main.go
+  blob_sha: 8f877c43a3221c6c2e4f3b76b87aa6498af54433
+  retrieved: true
+- type: source_file
+  path: cmd/bitflip/main.go
+  blob_sha: 1691d20985b7730deac6de773b587ad8ecd20442
+  retrieved: true
+- type: source_file
+  path: cmd/bitflip6/main.go
+  blob_sha: ce060bb212ffb1a275a64142b070843ac1720489
+  retrieved: true
+- type: source_file
+  path: cmd/evr/main.go
+  blob_sha: 9c34f6461b05491d44e6db5e89eca99295a3687b
+  retrieved: true

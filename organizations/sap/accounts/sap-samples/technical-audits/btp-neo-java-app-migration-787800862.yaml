@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:14:31+00:00'
+evidence_fingerprint: 41ec3fe1c19089914b65f70a0b967cf1ae8c120c9a22710b39affca464d0efc0
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-neo-java-app-migration
+  repository_id: 787800862
+  url: https://github.com/SAP-samples/btp-neo-java-app-migration
+  description: Code sample and documentation for migrating SAP BTP Java applications from NEO to Cloud Foundry,
+    showcasing step-by-step processes and best practices.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T13:46:21Z'
+  stars: 6
+  readme_url: https://github.com/SAP-samples/btp-neo-java-app-migration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b1a0841a62dcb62f679ab3ffbf16f99f48cd309a
+  manifest_paths:
+  - scenarios/authentication-and-authorization-scenario2/neo/pom.xml
+  - scenarios/authentication-and-authorization/cf/pom.xml
+  - scenarios/authentication-and-authorization/neo/pom.xml
+  - scenarios/connectivity/cf/pom.xml
+  - scenarios/connectivity/integration-test/pom.xml
+  - scenarios/connectivity/neo/pom.xml
+  source_files_inspected:
+  - ai-migration/neo-java-migration-skills/skills/approuter-setup/assets/server.js
+  - scenarios/authentication-and-authorization/cf/approuter-extended/server.js
+  - scenarios/authentication-and-authorization-scenario2/neo/src/main/java/com/sap/demo/api/AdminApiServlet.java
+  - scenarios/authentication-and-authorization-scenario2/neo/src/main/java/com/sap/demo/api/PublicApiServlet.java
+  repository_tree:
+    status: captured
+    sha: 25e45ac318baaf55a5a2bc112b21c4ff08e60056
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Please visit the following links to check the migration process for the classic BTP Java application
+    including the following parts
+  why_used: Code sample and documentation for migrating SAP BTP Java applications from NEO to Cloud Foundry, showcasing
+    step-by-step processes and best practices.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    - Shell
+    - JavaScript
+    - CSS
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - authentication
+    - cf-tomcat-bom
+    - connectivity
+    - connectivity-integration-test
+    - httpunit
+    - jakarta.servlet-api
+    - java-api
+    - javax.servlet-api
+    - javax.servlet.jsp-api
+    - json
+    - junit
+    - maven-compiler-plugin
+    - maven-enforcer-plugin
+    - maven-failsafe-plugin
+    - maven-surefire-plugin
+    - maven-war-plugin
+    - neo-authn-authz-demo
+    - neo-java-web-api
+    - scp-cf
+    - sdk-modules-bom
+    - slf4j-api
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ai-migration/neo-java-migration-skills/skills/approuter-setup/assets/server.js,
+    scenarios/authentication-and-authorization/cf/approuter-extended/server.js, scenarios/authentication-and-authorization-scenario2/neo/src/main/java/com/sap/demo/api/AdminApiServlet.java,
+    scenarios/authentication-and-authorization-scenario2/neo/src/main/java/com/sap/demo/api/PublicApiServlet.java'
+  setup_and_usage:
+  - 'Quick Start: To run a guided end-to-end migration, open your AI tool in your Neo project and enter the following
+    prompt:'
+  - 'Quick Start: Use the neo-to-cf-migration-orchestrator skill to analyze and migrate my Neo Java application'
+  - 'Quick Start: 👉 **For detailed instructions and tool-specific setup, see the AI-Assisted Migration Guide.**'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-neo-java-app-migration/blob/main/README.md
+  path: README.md
+  blob_sha: b1a0841a62dcb62f679ab3ffbf16f99f48cd309a
+  retrieved: true
+- type: manifest
+  path: scenarios/authentication-and-authorization-scenario2/neo/pom.xml
+  blob_sha: 54c2ccf59329bf0c965e8548e4336fbf2da3f557
+  retrieved: true
+- type: manifest
+  path: scenarios/authentication-and-authorization/cf/pom.xml
+  blob_sha: 94a27116f1ebc8ae7eaec6ab21602a831ea2123d
+  retrieved: true
+- type: manifest
+  path: scenarios/authentication-and-authorization/neo/pom.xml
+  blob_sha: 788d82d1573d4f1e849743cb0d456d3032c8f6e4
+  retrieved: true
+- type: manifest
+  path: scenarios/connectivity/cf/pom.xml
+  blob_sha: 07974b240ccebfe5922cde5ac6ffda20acbb3376
+  retrieved: true
+- type: manifest
+  path: scenarios/connectivity/integration-test/pom.xml
+  blob_sha: d605d7ec4e08b09ee835459326153aeec8a9a256
+  retrieved: true
+- type: manifest
+  path: scenarios/connectivity/neo/pom.xml
+  blob_sha: 6f5c499846f2cfe8ad8c92a3171c36e3ed74edbf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 258442
+    Python: 54907
+    Shell: 16816
+    JavaScript: 8581
+    CSS: 7301
+    HTML: 2856
+    Dockerfile: 106
+- type: Git tree
+  status: captured
+  sha: 25e45ac318baaf55a5a2bc112b21c4ff08e60056
+  truncated: false
+- type: source_file
+  path: ai-migration/neo-java-migration-skills/skills/approuter-setup/assets/server.js
+  blob_sha: ea0075bb31d2be91f82fe30d5b3530d5ea620979
+  retrieved: true
+- type: source_file
+  path: scenarios/authentication-and-authorization/cf/approuter-extended/server.js
+  blob_sha: 49dc4712aa82123f591c0f48f69bd007c8c316f1
+  retrieved: true
+- type: source_file
+  path: scenarios/authentication-and-authorization-scenario2/neo/src/main/java/com/sap/demo/api/AdminApiServlet.java
+  blob_sha: 711ac5d6cd3ec014348de1f8ef6c9de2160a27ed
+  retrieved: true
+- type: source_file
+  path: scenarios/authentication-and-authorization-scenario2/neo/src/main/java/com/sap/demo/api/PublicApiServlet.java
+  blob_sha: 61a199865a3b01134429073b417b5fc23fb83757
+  retrieved: true

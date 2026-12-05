@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:10:29+00:00'
+evidence_fingerprint: 901974901b7f0b7959a8e3c73127d291b537f18da8358ca81593f93b6bdd741a
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cloud-identity-developer-guide
+  repository_id: 984085261
+  url: https://github.com/SAP/cloud-identity-developer-guide
+  description: SAP Cloud Identity Services Developer Guide
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-02T06:54:46Z'
+  stars: 6
+  readme_url: https://github.com/SAP/cloud-identity-developer-guide/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1c0d7da028f7642b243d127487646326881e6e34
+  manifest_paths:
+  - package.json
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: f07445b2ac963c80a6de54d2be620f30e16c4816
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains documentation for developing applications based on SAP Cloud Identity Services
+    (**SCI**). In particular, the documentation includes the usage of the client libraries for the Authorization
+    Management Service (**AMS**). These libraries provide APIs for policy-based authorization checks in applications
+    of different programming languages and frameworks.
+  why_used: SAP Cloud Identity Services Developer Guide
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - mermaid
+    - vitepress
+    - vitepress-mermaid-renderer
+    - vue
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cloud-identity-developer-guide/blob/main/README.md
+  path: README.md
+  blob_sha: 1c0d7da028f7642b243d127487646326881e6e34
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 537b7c0b74080da86596694fd4a1093fbff6c7c9
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: f07445b2ac963c80a6de54d2be620f30e16c4816
+  truncated: false

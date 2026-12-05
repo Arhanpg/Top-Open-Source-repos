@@ -1,10 +1,10 @@
 # Technical audits — kyma-project
 
-Updated: 2026-12-04T13:05:48+00:00
+Updated: 2026-12-05T02:30:11+00:00
 
 ## Status counts
 
-- evidence_only: 65
+- evidence_only: 71
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -77,3 +77,9 @@ Updated: 2026-12-04T13:05:48+00:00
 | telemetry-manager-598522708 | evidence_only | [telemetry-manager-598522708.md](telemetry-manager-598522708.md) | [telemetry-manager-598522708.yaml](telemetry-manager-598522708.yaml) |
 | template-operator-563034732 | evidence_only | [template-operator-563034732.md](template-operator-563034732.md) | [template-operator-563034732.yaml](template-operator-563034732.yaml) |
 | template-repository-475006252 | evidence_only | [template-repository-475006252.md](template-repository-475006252.md) | [template-repository-475006252.yaml](template-repository-475006252.yaml) |
+| terraform-btp-kyma-environment-849363366 | evidence_only | [terraform-btp-kyma-environment-849363366.md](terraform-btp-kyma-environment-849363366.md) | [terraform-btp-kyma-environment-849363366.yaml](terraform-btp-kyma-environment-849363366.yaml) |
+| test-infra-147495537 | evidence_only | [test-infra-147495537.md](test-infra-147495537.md) | [test-infra-147495537.yaml](test-infra-147495537.yaml) |
+| third-party-images-225654316 | evidence_only | [third-party-images-225654316.md](third-party-images-225654316.md) | [third-party-images-225654316.yaml](third-party-images-225654316.yaml) |
+| wait-for-commit-status-action-682143385 | evidence_only | [wait-for-commit-status-action-682143385.md](wait-for-commit-status-action-682143385.md) | [wait-for-commit-status-action-682143385.yaml](wait-for-commit-status-action-682143385.yaml) |
+| warden-570927906 | evidence_only | [warden-570927906.md](warden-570927906.md) | [warden-570927906.yaml](warden-570927906.yaml) |
+| website-139847219 | evidence_only | [website-139847219.md](website-139847219.md) | [website-139847219.yaml](website-139847219.yaml) |

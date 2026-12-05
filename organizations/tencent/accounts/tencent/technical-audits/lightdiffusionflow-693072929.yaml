@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:26:30+00:00'
+evidence_fingerprint: 7fb55ce2ca5a6353cff1bb4f33ab63117c1ddcdb82aadd7e19055b6faae0e006
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/LightDiffusionFlow
+  repository_id: 693072929
+  url: https://github.com/Tencent/LightDiffusionFlow
+  description: This extension is developed for AUTOMATIC1111's Stable Diffusion web UI that provides import/export
+    options for parameters.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-15T02:38:56Z'
+  stars: 822
+  readme_url: https://github.com/Tencent/LightDiffusionFlow/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ccaf6fc0998b7a9313b4829030a27e46ca3affda
+  manifest_paths: []
+  source_files_inspected:
+  - install.py
+  - javascript/state.app.js
+  - javascript/state.constants.js
+  - javascript/state.core.js
+  repository_tree:
+    status: captured
+    sha: 313101402b5d0b8845c492577bf097a6fd7c5868
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**English** | **中文**'
+  why_used: This extension is developed for AUTOMATIC1111's Stable Diffusion web UI that provides import/export
+    options for parameters.
+  core_features:
+  - name: Export/Import web UI parameters with a single file (images, inputs, sliders, checkboxes etc.) .
+    description: Export/Import web UI parameters with a single file (images, inputs, sliders, checkboxes etc.) .
+    evidence:
+    - README.md#Capabilities
+  - name: Support parsing png info from image and restoring parameters back to the web UI.
+    description: Support parsing png info from image and restoring parameters back to the web UI.
+    evidence:
+    - README.md#Capabilities
+  - name: 'Supported extensions:'
+    description: 'Supported extensions:'
+    evidence:
+    - README.md#Capabilities
+  - name: In theory, it can support any plugin. (Except for certain plugin images, as they require the corresponding
+      elem_id to be provided.)
+    description: In theory, it can support any plugin. (Except for certain plugin images, as they require the corresponding
+      elem_id to be provided.)
+    evidence:
+    - README.md#Capabilities
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: install.py, javascript/state.app.js,
+    javascript/state.constants.js, javascript/state.core.js'
+  setup_and_usage:
+  - 'Usage: In the SD Web UI, configure the desired options, and click the "Export" button to export a flow file
+    that records the current parameters.'
+  - 'Usage: In the SD Web UI, click the "FileBox", select the corresponding flow file, and import the parameters
+    from the file.'
+  - 'Usage: You can also directly drag and drop the flow file into the "FileBox" for importing.'
+  - 'Usage: **Currently, the plugin supports SD WebUI versions v1.5 and above, and compatibility testing for earlier
+    versions has not been conducted.**'
+  - 'Usage: **If not due to compatibility issues with essential functionalities, it is strongly recommended to upgrade
+    to version v1.6 or above before using this plugin!**'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/LightDiffusionFlow/blob/master/README.md
+  path: README.md
+  blob_sha: ccaf6fc0998b7a9313b4829030a27e46ca3affda
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 74310
+    Python: 69124
+    CSS: 408
+- type: Git tree
+  status: captured
+  sha: 313101402b5d0b8845c492577bf097a6fd7c5868
+  truncated: false
+- type: source_file
+  path: install.py
+  blob_sha: 21785edea8ace4971f0d9e6ef2eee144eacf90ef
+  retrieved: true
+- type: source_file
+  path: javascript/state.app.js
+  blob_sha: 774d5dbbe8c343fd8ffe495be1da6c262e33a34c
+  retrieved: true
+- type: source_file
+  path: javascript/state.constants.js
+  blob_sha: 274b1199cf369a75d1bdad3d985454a86fd3c2f3
+  retrieved: true
+- type: source_file
+  path: javascript/state.core.js
+  blob_sha: 5d956d1cadf1a4016dd6f249176fee0a9d002e67
+  retrieved: true

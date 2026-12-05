@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:37:56+00:00
+- Generated: 2026-12-05T02:20:05+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: apache2json.py, json2ocsf.py
 - Git tree state: captured
-- Evidence fingerprint: a60ad3bae42c63816a0b4858418ac209421e45825d00dcb548e8b8a54c766faa
+- Evidence fingerprint: c22185e62b21afd0cd31f12ea427456849529cce7d7bde73f960f4658a2df112
 
 ## Unverified / unknown
 

@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:24:22+00:00'
+evidence_fingerprint: 0ca5fe9c4c02d5e0e579fb62d05b5e8486eaf225c437df933e8e7adb250f6dc6
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-patched-schema-generator
+  repository_id: 794236807
+  url: https://github.com/cdklabs/cdk-patched-schema-generator
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-29T00:34:28Z'
+  stars: 0
+  readme_url: https://github.com/cdklabs/cdk-patched-schema-generator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 910672ef0e21980a120051cbd0d7e434dfd49c5c
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/common.ts
+  - src/database.ts
+  - src/property-types.ts
+  repository_tree:
+    status: captured
+    sha: 927e388e6ea62bcfb915666f4857e66867628357
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This GitHub action pulls in the latest changes from @aws-cdk/aws-service-spec and generates that schema
+    that cdk-from-cfn needs to a CloudFormation template into CDK a App. The action will create two files: cdk-resources.json
+    and cdk-types.json at the output path provided in the configuration file.'
+  why_used: 'This GitHub action pulls in the latest changes from @aws-cdk/aws-service-spec and generates that schema
+    that cdk-from-cfn needs to a CloudFormation template into CDK a App. The action will create two files: cdk-resources.json
+    and cdk-types.json at the output path provided in the configuration file.'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@actions/github'
+    - '@aws-cdk/aws-service-spec'
+    - '@aws-cdk/service-spec-types'
+    - '@cdklabs/typewriter'
+    - '@octokit/graphql'
+    - '@octokit/rest'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vercel/ncc'
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - fs-extra
+    - jest
+    - jest-junit
+    - prettier
+    - projen
+    - projen-github-action-typescript
+    - ts-jest
+    - tsx
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/common.ts,
+    src/database.ts, src/property-types.ts'
+  setup_and_usage:
+  - 'Usage: Configure an action that runs one per day:'
+  - 'Usage: # Cron format: minute hour day month day-of-the-week'
+  - 'Usage: runs-on: ubuntu-latest'
+  - 'Usage: - uses: actions/checkout@v4'
+  - 'Usage: - uses: actions/setup-node@v4'
+  - 'Usage: - uses: cdklabs/cdk-patched-schema-generator@main'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-patched-schema-generator/blob/main/README.md
+  path: README.md
+  blob_sha: 910672ef0e21980a120051cbd0d7e434dfd49c5c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 38c4d6476161feac3c32fce770ca8db3ff2d70f9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 45293
+- type: Git tree
+  status: captured
+  sha: 927e388e6ea62bcfb915666f4857e66867628357
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: fa06528f111f0795e3292b2c2a23acb39324e700
+  retrieved: true
+- type: source_file
+  path: src/common.ts
+  blob_sha: 8378cfc2ccf6fbb3f0d4dfafde965921e4b6fbb8
+  retrieved: true
+- type: source_file
+  path: src/database.ts
+  blob_sha: eccd3172e086ef0bc697ad75c4438cbbfea58204
+  retrieved: true
+- type: source_file
+  path: src/property-types.ts
+  blob_sha: 9a7aec79ff223d5c05b7f17119a03f242cff59fb
+  retrieved: true

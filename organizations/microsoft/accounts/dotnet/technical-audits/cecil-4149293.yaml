@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:17:26+00:00'
+evidence_fingerprint: f4305fd1d2fb56869f2c5689622cbf066eb92feddad7d4c081c9017fc0f38bca
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/cecil
+  repository_id: 4149293
+  url: https://github.com/dotnet/cecil
+  description: Cecil is a library to inspect, modify and create .NET programs and libraries.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-11-23T09:17:20Z'
+  stars: 71
+  readme_url: https://github.com/dotnet/cecil/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e6cd5c30fd4190154fbdcc3de9a558cf8f3b22f3
+  manifest_paths: []
+  source_files_inspected:
+  - build.sh
+  - eng/common/build.sh
+  - eng/common/cibuild.sh
+  - eng/common/cross/build-android-rootfs.sh
+  repository_tree:
+    status: captured
+    sha: e783bc1f43f074241101cf5bea353ccb035dfb2c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cecil =====
+  why_used: Cecil is a library to inspect, modify and create .NET programs and libraries.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - PowerShell
+    - Python
+    - IL Assembly
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build.sh, eng/common/build.sh,
+    eng/common/cibuild.sh, eng/common/cross/build-android-rootfs.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/cecil/blob/main/README.md
+  path: README.md
+  blob_sha: e6cd5c30fd4190154fbdcc3de9a558cf8f3b22f3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1649955
+    Shell: 155754
+    PowerShell: 148862
+    Python: 17130
+    IL Assembly: 14655
+    CMake: 14295
+    Batchfile: 833
+- type: Git tree
+  status: captured
+  sha: e783bc1f43f074241101cf5bea353ccb035dfb2c
+  truncated: false
+- type: source_file
+  path: build.sh
+  blob_sha: 8477d5af8817d6515dec9f5ef12d755130dc0eac
+  retrieved: true
+- type: source_file
+  path: eng/common/build.sh
+  blob_sha: f65b048aa87ee23d47a77cc5988f9e05636f2d92
+  retrieved: true
+- type: source_file
+  path: eng/common/cibuild.sh
+  blob_sha: 66e3b0ac61c365f8670fbd6acafdd09f6783b051
+  retrieved: true
+- type: source_file
+  path: eng/common/cross/build-android-rootfs.sh
+  blob_sha: fbd8d80848a6ce28721615baa1321cccefd0d12e
+  retrieved: true

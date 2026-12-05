@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:24:15+00:00'
+evidence_fingerprint: 2a5948e7f4b59064ae72730b9e2af8830c636f755257a4ef2211f66fe86ec235
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-dynamodb-tools
+  repository_id: 438763012
+  url: https://github.com/awslabs/amazon-dynamodb-tools
+  description: Tools to make effective use of DynamoDB easier.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T21:19:01Z'
+  stars: 183
+  readme_url: https://github.com/awslabs/amazon-dynamodb-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 83ce6198ef3c28a53eeeac7ed6ef2e2c2d1ff4c4
+  manifest_paths:
+  - archived/capacity-mode-evaluator/requirements.txt
+  - archived/ddb_cost_tool/requirements.txt
+  - archived/metrics-collector/pyproject.toml
+  - archived/metrics-collector/requirements.txt
+  - archived/reco/requirements.txt
+  - archived/table_class_evaluator/requirements.txt
+  source_files_inspected:
+  - tools/dynamodb-optima/src/dynamodb_optima/cli.py
+  - tools/dynamodb-optima/src/dynamodb_optima/gui/app.py
+  - archived/capacity-mode-evaluator/src/cost_estimates.py
+  - archived/capacity-mode-evaluator/src/dynamodb.py
+  repository_tree:
+    status: captured
+    sha: 176174cdc1d19c79da43eb3e357d86a63e37d093
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An open-source collection of tools and utilities for Amazon DynamoDB. This repository contains tools
+    that help with cost-optimization, capacity planning, bulk data operations, and performance tuning.
+  why_used: Tools to make effective use of DynamoDB easier.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Java
+    - JavaScript
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - aioboto3
+    - aiobotocore
+    - aiofiles
+    - aiohappyeyeballs
+    - aiohttp
+    - aioitertools
+    - aiosignal
+    - async-timeout
+    - asyncio
+    - attrs
+    - aws-lambda-powertools
+    - boto3
+    - botocore
+    - colorama
+    - frozenlist
+    - futures
+    - idna
+    - jmespath
+    - multidict
+    - numpy
+    - pandas
+    - propcache
+    - pytest
+    - python-dateutil
+    - pytz
+    - s3transfer
+    - simpleeval
+    - six
+    - streamlit
+    - tqdm
+    - typing-extensions
+    - urllib3
+    - wrapt
+    - yarl
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/dynamodb-optima/src/dynamodb_optima/cli.py,
+    tools/dynamodb-optima/src/dynamodb_optima/gui/app.py, archived/capacity-mode-evaluator/src/cost_estimates.py,
+    archived/capacity-mode-evaluator/src/dynamodb.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security 🔒: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-dynamodb-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 83ce6198ef3c28a53eeeac7ed6ef2e2c2d1ff4c4
+  retrieved: true
+- type: manifest
+  path: archived/capacity-mode-evaluator/requirements.txt
+  blob_sha: df29968950c22f8e96c41d3afca609df43ad4a45
+  retrieved: true
+- type: manifest
+  path: archived/ddb_cost_tool/requirements.txt
+  blob_sha: 537a606804fc5e2aa84d6e9369446a178091ff78
+  retrieved: true
+- type: manifest
+  path: archived/metrics-collector/pyproject.toml
+  blob_sha: 2579d5ecd954ee77c9b4a710716060bc3f74d540
+  retrieved: true
+- type: manifest
+  path: archived/metrics-collector/requirements.txt
+  blob_sha: 92743268d65dcd7ef9e28e4fef2b3355da5cf9f7
+  retrieved: true
+- type: manifest
+  path: archived/reco/requirements.txt
+  blob_sha: d3685c3629c8de665d52f93d2bee5c2b1ca1278c
+  retrieved: true
+- type: manifest
+  path: archived/table_class_evaluator/requirements.txt
+  blob_sha: 03a527bfa9d1a0277508edcc459b59593865bf0d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3028697
+    Java: 17106
+    JavaScript: 11398
+    Shell: 9890
+    Makefile: 7060
+- type: Git tree
+  status: captured
+  sha: 176174cdc1d19c79da43eb3e357d86a63e37d093
+  truncated: false
+- type: source_file
+  path: tools/dynamodb-optima/src/dynamodb_optima/cli.py
+  blob_sha: a7aa346181a5ed6ddee0d3d00bd3ceee1ad62e70
+  retrieved: true
+- type: source_file
+  path: tools/dynamodb-optima/src/dynamodb_optima/gui/app.py
+  blob_sha: 93588f1b039ec76e68d86e4528e3c4fe5c823b6e
+  retrieved: true
+- type: source_file
+  path: archived/capacity-mode-evaluator/src/cost_estimates.py
+  blob_sha: 912ef0d74d53df84e5a5c6003c7047ef20079d6d
+  retrieved: true
+- type: source_file
+  path: archived/capacity-mode-evaluator/src/dynamodb.py
+  blob_sha: 5f541c63681d75d1869a82c4500895123381a6d2
+  retrieved: true

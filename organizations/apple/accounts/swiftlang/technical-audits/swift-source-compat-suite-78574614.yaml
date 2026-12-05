@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:16:54+00:00'
+evidence_fingerprint: 2601722c9044da415beb481ecd4f2250b676419fce5fe937cea98b25c4f8d637
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-source-compat-suite
+  repository_id: 78574614
+  url: https://github.com/swiftlang/swift-source-compat-suite
+  description: The infrastructure and project index comprising the Swift source compatibility suite.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-28T20:59:37Z'
+  stars: 291
+  readme_url: https://github.com/swiftlang/swift-source-compat-suite/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7dfc10d753991b5c2f44bd9cdfc8c34d1fb12f5a
+  manifest_paths: []
+  source_files_inspected:
+  - build_incremental.py
+  - builder.py
+  - common.py
+  - project.py
+  repository_tree:
+    status: captured
+    sha: 295a8e0412ba99cb5f6947e9483171730e28bc86
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Source compatibility is a strong goal for future Swift releases. To aid in this goal, a community owned
+    source compatibility test suite serves to regression test changes to the compiler against a (gradually increasing)
+    corpus of Swift source code. Projects added to this test suite are periodically built against the latest development
+    versions of Swift as part of Swift's continuous integration system, allowing Swift compiler developers to understand
+    the compatibility impact their changes have on real-world Swift projects.
+  why_used: The infrastructure and project index comprising the Swift source compatibility suite.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build_incremental.py,
+    builder.py, common.py, project.py'
+  setup_and_usage: []
+  limitations:
+  - 'Platform Support: The Swift Source Compatibility Suite supports building projects on:'
+  - 'Platform Support: - **macOS** (Darwin) - Full support including Xcode projects and Swift Package Manager'
+  - 'Platform Support: - **Linux** - Full support for Swift Package Manager projects'
+  - 'Platform Support: - **Windows** - Support for Swift Package Manager projects'
+  - 'Platform Support: Platform-specific features like xcodebuild are only available on macOS.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-source-compat-suite/blob/main/README.md
+  path: README.md
+  blob_sha: 7dfc10d753991b5c2f44bd9cdfc8c34d1fb12f5a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 169415
+- type: Git tree
+  status: captured
+  sha: 295a8e0412ba99cb5f6947e9483171730e28bc86
+  truncated: false
+- type: source_file
+  path: build_incremental.py
+  blob_sha: 6537be4ef59f0bd5a1f49dc794c8b51ce3bbc334
+  retrieved: true
+- type: source_file
+  path: builder.py
+  blob_sha: 5f26802355f211be70526846d371aa5182284f4f
+  retrieved: true
+- type: source_file
+  path: common.py
+  blob_sha: cadc30dd5e5fdf8ecef8717e80cb64644e10c184
+  retrieved: true
+- type: source_file
+  path: project.py
+  blob_sha: 8ad8ad5604e31e0e126ddf97bea58213fb40493c
+  retrieved: true

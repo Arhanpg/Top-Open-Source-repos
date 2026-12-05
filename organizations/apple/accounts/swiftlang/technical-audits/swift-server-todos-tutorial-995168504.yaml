@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:13:02+00:00'
+evidence_fingerprint: ce41cf92a16ed5ab12e35424b9aace0a50e78ff2634a3f03d979bf729b12abea
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-server-todos-tutorial
+  repository_id: 995168504
+  url: https://github.com/swiftlang/swift-server-todos-tutorial
+  description: A tutorial for building a server-side TODO management application using Swift.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-15T14:27:33Z'
+  stars: 25
+  readme_url: https://github.com/swiftlang/swift-server-todos-tutorial/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e424867e38582dda83167725d6e0fd0b0bd77360
+  manifest_paths:
+  - Dockerfile
+  - Completed/Dockerfile
+  source_files_inspected:
+  - Completed/Package.swift
+  - Completed/Sources/SwiftServerTodos/APIHandler.swift
+  - Completed/Sources/SwiftServerTodos/Database.swift
+  - Completed/Sources/SwiftServerTodos/Entrypoint.swift
+  repository_tree:
+    status: captured
+    sha: b15ea25fb7f6468b1e2f57c326ae42506107c858
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A tutorial for building a server-side TODO management application using Swift.
+  why_used: A tutorial for building a server-side TODO management application using Swift.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Completed/Package.swift,
+    Completed/Sources/SwiftServerTodos/APIHandler.swift, Completed/Sources/SwiftServerTodos/Database.swift, Completed/Sources/SwiftServerTodos/Entrypoint.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-server-todos-tutorial/blob/main/README.md
+  path: README.md
+  blob_sha: e424867e38582dda83167725d6e0fd0b0bd77360
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 2fa56de2dbfaad25d6367c7693b9711792216883
+  retrieved: true
+- type: manifest
+  path: Completed/Dockerfile
+  blob_sha: 2fa56de2dbfaad25d6367c7693b9711792216883
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 58132
+    Dockerfile: 3888
+- type: Git tree
+  status: captured
+  sha: b15ea25fb7f6468b1e2f57c326ae42506107c858
+  truncated: false
+- type: source_file
+  path: Completed/Package.swift
+  blob_sha: 727208ddfff63cc71dddef9eb3b9cfd87af6af97
+  retrieved: true
+- type: source_file
+  path: Completed/Sources/SwiftServerTodos/APIHandler.swift
+  blob_sha: d2bd0a8368760127cd3a66d0d3897de32771eb3f
+  retrieved: true
+- type: source_file
+  path: Completed/Sources/SwiftServerTodos/Database.swift
+  blob_sha: 1637ba29ac452b1f2b781816cd30cdba0e0f1ef0
+  retrieved: true
+- type: source_file
+  path: Completed/Sources/SwiftServerTodos/Entrypoint.swift
+  blob_sha: 213779fce01d4c2bddbf1a7e1e05f9fe3de3fe10
+  retrieved: true

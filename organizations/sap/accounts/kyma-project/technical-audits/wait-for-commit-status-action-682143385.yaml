@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:18:05+00:00'
+evidence_fingerprint: 8397ef4c24fb75f5b983e2eec10bc948620b03e1b0aaeda2ee82451c6b6d12d7
+repository_metadata:
+  company: SAP
+  account: kyma-project
+  full_name: kyma-project/wait-for-commit-status-action
+  repository_id: 682143385
+  url: https://github.com/kyma-project/wait-for-commit-status-action
+  description: Github Action for workflow triggers by prow
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-15T12:12:50Z'
+  stars: 0
+  readme_url: https://github.com/kyma-project/wait-for-commit-status-action/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 95a6986aafeec815ad99d0673f181e2b8c5b7f50
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/main.py
+  repository_tree:
+    status: captured
+    sha: 2225f0779b7562a8beb0a4541598f79e35e39ea2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This action waits for a commit status to succeed, and it also returns the JSON of the commit status.
+    It uses the Github API Get the combined status for a specific reference to fetch the commit statuses and then
+    checks the status of the specified status context.
+  why_used: Github Action for workflow triggers by prow
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Deprecated
+    - PyGithub
+    - PyJWT
+    - PyNaCl
+    - PyYAML
+    - certifi
+    - cffi
+    - charset-normalizer
+    - cryptography
+    - idna
+    - pycparser
+    - requests
+    - urllib3
+    - wrapt
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/kyma-project/wait-for-commit-status-action/blob/main/README.md
+  path: README.md
+  blob_sha: 95a6986aafeec815ad99d0673f181e2b8c5b7f50
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2e4550bff8522a60726e2d77d67b10a8b1951300
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4395
+- type: Git tree
+  status: captured
+  sha: 2225f0779b7562a8beb0a4541598f79e35e39ea2
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: 642f5c8ffbfc6b4ac07a2afa33b300f125a83495
+  retrieved: true

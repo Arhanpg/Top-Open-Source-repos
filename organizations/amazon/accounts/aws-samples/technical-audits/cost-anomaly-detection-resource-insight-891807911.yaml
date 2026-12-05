@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T09:45:09+00:00'
-evidence_fingerprint: 77453bcfb1083337e2cf0aaf705bd816bc3fca0a7acf602a2022ea40318becb1
+generated_at: '2026-12-05T02:23:57+00:00'
+evidence_fingerprint: 8b4b8c0506afb38d9faeeb95fe1b4bdd3ddf0d645353c3f846cd2ca154429bcc
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -37,7 +37,8 @@ analysis:
     you clearly pinpoint the root cause by identifying the specific resources responsible for the cost spike.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -70,7 +71,8 @@ evidence_sources:
   blob_sha: c0bc2e2559ba571bed3602da65f3c2631844979b
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 28951
 - type: Git tree
   status: captured
   sha: bb396f80853d1f11ea93deff0baff7dae609495f

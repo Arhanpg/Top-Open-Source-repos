@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:07:28+00:00'
+evidence_fingerprint: 847e6a03c812db23cfd78691bd75642c83de3524a59af4efc39ab44aee4bc4f3
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/analytics-componentized-patterns
+  repository_id: 282664606
+  url: https://github.com/GoogleCloudPlatform/analytics-componentized-patterns
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-11T13:30:11Z'
+  stars: 189
+  readme_url: https://github.com/GoogleCloudPlatform/analytics-componentized-patterns/blob/master/README.md
+  readme_path: README.md
+  readme_sha: da30fcc5f6fb3d112e0913f91eaccc472174ec73
+  manifest_paths:
+  - retail/recommendation-system/bqml-mlops/dockerfile
+  - retail/recommendation-system/bqml-scann/requirements.txt
+  - retail/recommendation-system/bqml-mlops/part_2/Dockerfile
+  - retail/recommendation-system/bqml-mlops/part_3/Dockerfile
+  - retail/recommendation-system/bqml-scann/embeddings_exporter/setup.py
+  - retail/recommendation-system/bqml-scann/index_builder/setup.py
+  source_files_inspected:
+  - retail/recommendation-system/bqml-scann/index_server/main.py
+  - retail/ltv/bqml/scripts/run.sh
+  - retail/recommendation-system/bqml-mlops/part_2/dockerbuild.sh
+  - retail/recommendation-system/bqml-mlops/part_2/pipeline.py
+  repository_tree:
+    status: captured
+    sha: bab54323426bf59742ff577044da8f30a5a4fcff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > This repository has been archived and is no longer actively maintained.'
+  why_used: '> [!NOTE] > This repository has been archived and is no longer actively maintained.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-beam
+    - google-api-core
+    - google-api-python-client
+    - google-auth
+    - google-cloud-bigquery
+    - kfp
+    - pyarrow
+    - scann
+    - tensorflow
+    - tfx
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: retail/recommendation-system/bqml-scann/index_server/main.py,
+    retail/ltv/bqml/scripts/run.sh, retail/recommendation-system/bqml-mlops/part_2/dockerbuild.sh, retail/recommendation-system/bqml-mlops/part_2/pipeline.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/analytics-componentized-patterns/blob/master/README.md
+  path: README.md
+  blob_sha: da30fcc5f6fb3d112e0913f91eaccc472174ec73
+  retrieved: true
+- type: manifest
+  path: retail/recommendation-system/bqml-mlops/dockerfile
+  blob_sha: 272c1daf7c280d68520beb732b72122cd8bc5231
+  retrieved: true
+- type: manifest
+  path: retail/recommendation-system/bqml-scann/requirements.txt
+  blob_sha: 01a80c2a12d6a80301e0cc8c32bb55a01cc75f9f
+  retrieved: true
+- type: manifest
+  path: retail/recommendation-system/bqml-mlops/part_2/Dockerfile
+  blob_sha: c730010810cf90b82c80336569907d7940181597
+  retrieved: true
+- type: manifest
+  path: retail/recommendation-system/bqml-mlops/part_3/Dockerfile
+  blob_sha: e5ec6b328165ba1e18b445b61da9894b2976d372
+  retrieved: true
+- type: manifest
+  path: retail/recommendation-system/bqml-scann/embeddings_exporter/setup.py
+  blob_sha: 5721ae7942144d629a42f45b3a0ed35074e6332d
+  retrieved: true
+- type: manifest
+  path: retail/recommendation-system/bqml-scann/index_builder/setup.py
+  blob_sha: 320f8cce63942f7d03321f6c50d65284ee3b1ec8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 4293326
+    Python: 69229
+    Shell: 8111
+    Dockerfile: 1269
+- type: Git tree
+  status: captured
+  sha: bab54323426bf59742ff577044da8f30a5a4fcff
+  truncated: false
+- type: source_file
+  path: retail/recommendation-system/bqml-scann/index_server/main.py
+  blob_sha: a4fd746b6f97dacf97c1b376f1c865727d1ebcf0
+  retrieved: true
+- type: source_file
+  path: retail/ltv/bqml/scripts/run.sh
+  blob_sha: 5e34494579439cabd70b0782b1a08f93aba97b1e
+  retrieved: true
+- type: source_file
+  path: retail/recommendation-system/bqml-mlops/part_2/dockerbuild.sh
+  blob_sha: 6d2618b0edc8f3677f01f02ca44882b1427cc404
+  retrieved: true
+- type: source_file
+  path: retail/recommendation-system/bqml-mlops/part_2/pipeline.py
+  blob_sha: 5d1a70dcf45a07ab8114aa6fd1d9e9e46c6df9ea
+  retrieved: true

@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:12:39+00:00'
+evidence_fingerprint: 9eb53b25c3312c16c1a0448ae1c24d76ef684f2179843f3e9b94efdc72984c64
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-documentdb-tools
+  repository_id: 178303050
+  url: https://github.com/awslabs/amazon-documentdb-tools
+  description: Tools for use with the Amazon DocumentDB managed document database service.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T14:53:11Z'
+  stars: 162
+  readme_url: https://github.com/awslabs/amazon-documentdb-tools/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5c1686a7e032edd56cf76474ba6d42c456111966
+  manifest_paths:
+  - global-clusters-automation/requirements.txt
+  - index-tool/Dockerfile
+  - index-tool/requirements.txt
+  - developer/amazon-documentdb-python-client/pyproject.toml
+  - migration/data-differ/requirements.txt
+  - migration/dms_buddy/requirements.txt
+  source_files_inspected:
+  - migration/cosmos-db-migration-utility/src/configure/main.py
+  - migration/cosmos-db-migration-utility/src/migrator-app/main.py
+  - performance/prism/app.py
+  - developer/amazon-documentdb-python-client/src/docdb/__init__.py
+  repository_tree:
+    status: captured
+    sha: ec4e0111b502b156dda131b8632f1eee7531273f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains several tools to help users with Amazon DocumentDB including migration, monitoring,
+    and performance. A few of the most popular tools are listed below but there are additional tools in the migration,
+    monitoring, operations, and performance folders.
+  why_used: Tools for use with the Amazon DocumentDB managed document database service.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - CSS
+    - Shell
+    - HTML
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    - deepdiff
+    - humanize
+    - pymongo
+    - rich
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: migration/cosmos-db-migration-utility/src/configure/main.py,
+    migration/cosmos-db-migration-utility/src/migrator-app/main.py, performance/prism/app.py, developer/amazon-documentdb-python-client/src/docdb/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Amazon DocumentDB Compatibility Tool: The DocumentDB Compatibility Tool examines log files from MongoDB or
+    source code from MongoDB applications to determine if there are any queries which use operators that are not
+    supported in Amazon DocumentDB.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-documentdb-tools/blob/master/README.md
+  path: README.md
+  blob_sha: 5c1686a7e032edd56cf76474ba6d42c456111966
+  retrieved: true
+- type: manifest
+  path: global-clusters-automation/requirements.txt
+  blob_sha: 84d80660fdc807579890404928417427f73bc62c
+  retrieved: true
+- type: manifest
+  path: index-tool/Dockerfile
+  blob_sha: 76605012dceebe9145066f4a900601ac9a18fe65
+  retrieved: true
+- type: manifest
+  path: index-tool/requirements.txt
+  blob_sha: dcae84616e47234017315a7b3864a38dd251a482
+  retrieved: true
+- type: manifest
+  path: developer/amazon-documentdb-python-client/pyproject.toml
+  blob_sha: 3c87ad8558d9848e0bd7b92f0ad1183d04823615
+  retrieved: true
+- type: manifest
+  path: migration/data-differ/requirements.txt
+  blob_sha: 0282ff15b94268b6adbe239c838aa1f9a4ff2889
+  retrieved: true
+- type: manifest
+  path: migration/dms_buddy/requirements.txt
+  blob_sha: efd45b01b4514508259ba0aab3db1946d6da23c7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2478813
+    CSS: 75882
+    Shell: 37676
+    HTML: 17286
+    JavaScript: 5366
+    Dockerfile: 157
+- type: Git tree
+  status: captured
+  sha: ec4e0111b502b156dda131b8632f1eee7531273f
+  truncated: false
+- type: source_file
+  path: migration/cosmos-db-migration-utility/src/configure/main.py
+  blob_sha: 6e246df59dc7e173fbbeb082faf0206c44c2afee
+  retrieved: true
+- type: source_file
+  path: migration/cosmos-db-migration-utility/src/migrator-app/main.py
+  blob_sha: 5e50588ae3f7d9babc76b84d0d73d7e88118b897
+  retrieved: true
+- type: source_file
+  path: performance/prism/app.py
+  blob_sha: 1bfe67d72caf3a25528dc9bbcadf64ca0176cf2d
+  retrieved: true
+- type: source_file
+  path: developer/amazon-documentdb-python-client/src/docdb/__init__.py
+  blob_sha: 360cbfd609fbdeb9bc08d8518b0fd6315ae73030
+  retrieved: true

@@ -1,0 +1,66 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:25:09+00:00'
+evidence_fingerprint: e2b5336f6493f162e99bca4b7929426dd70b2213abdfc2ab22bcb043bd91fb74
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/cli-deps-satellites
+  repository_id: 94385240
+  url: https://github.com/dotnet/cli-deps-satellites
+  description: null
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-04-03T17:51:07Z'
+  stars: 2
+  readme_url: https://github.com/dotnet/cli-deps-satellites/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a0576da6a397f73d0eba698d118612eacba2e258
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: dcab4e8075dff9e85821ae01fa764e613ef662e7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Interim place to build satellite assemblies for dependencies of the CLI that do not yet have an open-source
+    process for building them.
+  why_used: Interim place to build satellite assemblies for dependencies of the CLI that do not yet have an open-source
+    process for building them.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/cli-deps-satellites/blob/master/README.md
+  path: README.md
+  blob_sha: a0576da6a397f73d0eba698d118612eacba2e258
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 821
+    Batchfile: 141
+- type: Git tree
+  status: captured
+  sha: dcab4e8075dff9e85821ae01fa764e613ef662e7
+  truncated: false

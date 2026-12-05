@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:05:02+00:00'
+evidence_fingerprint: 7a8a1dc9e756c1aaa12bb8656680e0ba2e8285f2eb4b33b5dc1d64e4dbb97ff0
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-multi-az-observability
+  repository_id: 891764017
+  url: https://github.com/cdklabs/cdk-multi-az-observability
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T00:07:38Z'
+  stars: 4
+  readme_url: https://github.com/cdklabs/cdk-multi-az-observability/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ccdb30be5d39d8c60f32ea4a43a43e79b6ca09f7
+  manifest_paths:
+  - package.json
+  - src/canaries/src/requirements.txt
+  source_files_inspected:
+  - src/index.ts
+  - src/alarmsandrules/AvailabilityAndLatencyAlarmsAndRules.ts
+  - src/alarmsandrules/BaseOperationRegionalAlarmsAndRules.ts
+  - src/alarmsandrules/BaseOperationZonalAlarmsAndRules.ts
+  repository_tree:
+    status: captured
+    sha: b962df0cb60b18bd55fb8183119be52980ef2d5d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a CDK construct for multi-AZ observability to help detect single-AZ impairments. This is currently
+    an alpha version, but is being used in the AWS Advanced Multi-AZ Resilience Patterns workshop.
+  why_used: This is a CDK construct for multi-AZ observability to help detect single-AZ impairments. This is currently
+    an alpha version, but is being used in the AWS Advanced Multi-AZ Resilience Patterns workshop.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk-lib
+    - cdk-nag
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - prettier
+    - projen
+    - requests
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/alarmsandrules/AvailabilityAndLatencyAlarmsAndRules.ts,
+    src/alarmsandrules/BaseOperationRegionalAlarmsAndRules.ts, src/alarmsandrules/BaseOperationZonalAlarmsAndRules.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-multi-az-observability/blob/main/README.md
+  path: README.md
+  blob_sha: ccdb30be5d39d8c60f32ea4a43a43e79b6ca09f7
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e24f0c106d1e3c4839afb60e1b1815850db102b1
+  retrieved: true
+- type: manifest
+  path: src/canaries/src/requirements.txt
+  blob_sha: 663bd1f6a2ae02f29df59fb4963c17934034f731
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 532929
+    Python: 37200
+- type: Git tree
+  status: captured
+  sha: b962df0cb60b18bd55fb8183119be52980ef2d5d
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 6a6058f75ea45cec6d5cd06af7d0d08a2294f744
+  retrieved: true
+- type: source_file
+  path: src/alarmsandrules/AvailabilityAndLatencyAlarmsAndRules.ts
+  blob_sha: 8b9c972488e77e2bd34401bddd705d246306bec4
+  retrieved: true
+- type: source_file
+  path: src/alarmsandrules/BaseOperationRegionalAlarmsAndRules.ts
+  blob_sha: e51aea03d4b81ae69744baa1dc5cea7aaf41b36c
+  retrieved: true
+- type: source_file
+  path: src/alarmsandrules/BaseOperationZonalAlarmsAndRules.ts
+  blob_sha: 37bd8ac9360547eabb2bea29873ba3db4e78c8eb
+  retrieved: true

@@ -1,0 +1,166 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:03:50+00:00'
+evidence_fingerprint: 076798d561a92dffc17d26157e8fef2c37125bca7960961b712b1292561957ce
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/PatientAgentBench
+  repository_id: 1296717138
+  url: https://github.com/amazon-science/PatientAgentBench
+  description: 'PatientAgentBench: A Benchmark Framework for Evaluating Patient-Facing Health AI Agents'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-23T09:13:42Z'
+  stars: 35
+  readme_url: https://github.com/amazon-science/PatientAgentBench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e782ea723d20edad5eee0a535554da9d3b751ea1
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - src/patient_agent_bench/__init__.py
+  - src/patient_agent_bench/analyzer/__init__.py
+  - src/patient_agent_bench/analyzer/generator.py
+  - src/patient_agent_bench/analyzer/prompts.py
+  repository_tree:
+    status: captured
+    sha: 1cd7cbaca3f145c423931a53f10223e672c1999e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository hosts the reference implementation for the paper > **PatientAgentBench: A Benchmark
+    Framework for Evaluating Patient-Facing Health AI Agents**'
+  why_used: 'PatientAgentBench: A Benchmark Framework for Evaluating Patient-Facing Health AI Agents'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - annotated-types
+    - anthropic
+    - anyio
+    - boto3
+    - botocore
+    - certifi
+    - charset-normalizer
+    - contourpy
+    - cycler
+    - distro
+    - fonttools
+    - h11
+    - httpcore
+    - httpx
+    - idna
+    - jiter
+    - jmespath
+    - jsonpatch
+    - jsonpointer
+    - kiwisolver
+    - langchain
+    - langchain-anthropic
+    - langchain-aws
+    - langchain-core
+    - langchain-openai
+    - langchain-protocol
+    - langgraph
+    - langgraph-checkpoint
+    - langgraph-prebuilt
+    - langgraph-sdk
+    - langsmith
+    - matplotlib
+    - numpy
+    - openai
+    - orjson
+    - ormsgpack
+    - packaging
+    - pandas
+    - pillow
+    - pydantic
+    - pydantic_core
+    - pyparsing
+    - python-dateutil
+    - python-dotenv
+    - regex
+    - requests
+    - requests-toolbelt
+    - s3transfer
+    - seaborn
+    - six
+    - sniffio
+    - tenacity
+    - tiktoken
+    - tqdm
+    - typing-inspection
+    - typing_extensions
+    - urllib3
+    - uuid_utils
+    - websockets
+    - xxhash
+    - zstandard
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/patient_agent_bench/__init__.py,
+    src/patient_agent_bench/analyzer/__init__.py, src/patient_agent_bench/analyzer/generator.py, src/patient_agent_bench/analyzer/prompts.py'
+  setup_and_usage:
+  - 'Installation: PatientAgentBench targets Python 3.11+. Clone the repository, then use a virtual'
+  - 'Installation: git clone https://github.com/amazon-science/PatientAgentBench.git'
+  - 'Installation: source .venv/bin/activate # Windows: .venv\Scripts\activate'
+  - 'Installation: pip install -e . # runtime install'
+  - 'Installation: pip install -e ".[dev]" # with test/lint/type-check tooling'
+  - 'Installation: Dependencies are declared in pyproject.toml; the commands above install'
+  - 'Installation: everything needed. For exact reproducibility, requirements.txt pins the'
+  - 'Installation: specific versions used during development — install it with'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/PatientAgentBench/blob/main/README.md
+  path: README.md
+  blob_sha: e782ea723d20edad5eee0a535554da9d3b751ea1
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 9c70cd426df9031249934830006c0ebf40b952e1
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: faf2777be7d60b26831c2cfce6f897c7d54a2dce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1583600
+- type: Git tree
+  status: captured
+  sha: 1cd7cbaca3f145c423931a53f10223e672c1999e
+  truncated: false
+- type: source_file
+  path: src/patient_agent_bench/__init__.py
+  blob_sha: 1d1ae6e74384b15147b2c87599c9d823972b24ad
+  retrieved: true
+- type: source_file
+  path: src/patient_agent_bench/analyzer/__init__.py
+  blob_sha: 9991c1ce7444ce3b4fe887e40cba3d4bb1b703d4
+  retrieved: true
+- type: source_file
+  path: src/patient_agent_bench/analyzer/generator.py
+  blob_sha: 12421b78100d99e527c3e3b2714f83a097792fb8
+  retrieved: true
+- type: source_file
+  path: src/patient_agent_bench/analyzer/prompts.py
+  blob_sha: 2ef28e4ec38a977a5694954d064803584ed45d57
+  retrieved: true

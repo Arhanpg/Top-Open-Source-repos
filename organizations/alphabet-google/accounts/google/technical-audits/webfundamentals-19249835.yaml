@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T02:26:38+00:00'
+evidence_fingerprint: 44d93ad2f2bd63e66d057f7b7bacbebbb462f80f6743fec1cc05a6a100322f11
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/WebFundamentals
+  repository_id: 19249835
+  url: https://github.com/google/WebFundamentals
+  description: Former git repo for WebFundamentals on developers.google.com
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-10T14:38:07Z'
+  stars: 13860
+  readme_url: https://github.com/google/WebFundamentals/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5f145e7ee1e5bdf0305bdb48fd9f7f493bd06b1d
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - gae/lib/markdown/__main__.py
+  - gae/lib/markdown/__init__.py
+  - gae/lib/markdown/__version__.py
+  - gae/lib/markdown/blockparser.py
+  repository_tree:
+    status: captured
+    sha: e84ecef8ec3c02012bdba0f0d098ab016b671189
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This repo has been archived and is not accepting any new issues or pull requests.**'
+  why_used: Former git repo for WebFundamentals on developers.google.com
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - HTML
+    - Handlebars
+    - CSS
+    - Smarty
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/translate'
+    - chalk
+    - commander
+    - del
+    - eslint
+    - eslint-config-google
+    - fs-extra
+    - github
+    - glob
+    - globule
+    - googleapis
+    - gulp
+    - gulp-cli
+    - gulp-remark
+    - gulp-rename
+    - gulp-replace
+    - gulp-util
+    - handlebars
+    - handlebars-helpers
+    - husky
+    - inquirer
+    - js-yaml
+    - jsdoc
+    - jsdoc-baseline
+    - jsonschema
+    - marked
+    - mdast-util-to-string
+    - minimist
+    - mkdirp
+    - moment
+    - parse-diff
+    - remark
+    - remark-html
+    - remark-lint
+    - remote-git-tags
+    - request
+    - require-dir
+    - rsync
+    - run-sequence
+    - semver
+    - unist-util-generated
+    - unist-util-visit
+    - vfile
+    - workbox-build
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gae/lib/markdown/__main__.py,
+    gae/lib/markdown/__init__.py, gae/lib/markdown/__version__.py, gae/lib/markdown/blockparser.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/WebFundamentals/blob/main/README.md
+  path: README.md
+  blob_sha: 5f145e7ee1e5bdf0305bdb48fd9f7f493bd06b1d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7a6fe757484b3fb5e33c9806f72073f8710f7ec7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 310482
+    Python: 256247
+    HTML: 95373
+    Handlebars: 14710
+    CSS: 4249
+    Smarty: 3872
+    Shell: 1963
+- type: Git tree
+  status: captured
+  sha: e84ecef8ec3c02012bdba0f0d098ab016b671189
+  truncated: false
+- type: source_file
+  path: gae/lib/markdown/__main__.py
+  blob_sha: 17bfa9f3c494a3f297452a2443e57034dea3ffed
+  retrieved: true
+- type: source_file
+  path: gae/lib/markdown/__init__.py
+  blob_sha: 78ea4cbe690062b1a52ad0f8dd1aab5ac98d27bd
+  retrieved: true
+- type: source_file
+  path: gae/lib/markdown/__version__.py
+  blob_sha: 339f0390aba530808ef139d0889e376f5a544acf
+  retrieved: true
+- type: source_file
+  path: gae/lib/markdown/blockparser.py
+  blob_sha: 32d3254cdf832b869a83c0fd1cb6a0607090511e
+  retrieved: true
