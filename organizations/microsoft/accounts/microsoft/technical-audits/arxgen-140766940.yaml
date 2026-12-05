@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:03:38+00:00'
+evidence_fingerprint: 21bb45888a5d2efa338940a86d543047de000b5f5003a562e2dd09e825331150
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ARXGEN
+  repository_id: 140766940
+  url: https://github.com/microsoft/ARXGEN
+  description: Scripts to parse arxiv documents for NLP tasks
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-12T19:03:00Z'
+  stars: 21
+  readme_url: https://github.com/microsoft/ARXGEN/blob/master/arxiv/README.md
+  readme_path: arxiv/README.md
+  readme_sha: 72f1506a93b5de771514c8f36d70a9b7e4a95561
+  manifest_paths: []
+  source_files_inspected:
+  - arxiv/extract.py
+  - arxiv/parse.py
+  - arxiv/preprocess_latex.py
+  - arxiv/simpleDelatex.py
+  repository_tree:
+    status: captured
+    sha: d1fe0049291949815f7b1bae0d5255f49d2d6c3c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Scripts to parse arxiv documents for NLP tasks
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: arxiv/extract.py,
+    arxiv/parse.py, arxiv/preprocess_latex.py, arxiv/simpleDelatex.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ARXGEN/blob/master/arxiv/README.md
+  path: arxiv/README.md
+  blob_sha: 72f1506a93b5de771514c8f36d70a9b7e4a95561
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 27814
+- type: Git tree
+  status: captured
+  sha: d1fe0049291949815f7b1bae0d5255f49d2d6c3c
+  truncated: false
+- type: source_file
+  path: arxiv/extract.py
+  blob_sha: 87e5355694110a499ed794eaa3219d5afd4976fc
+  retrieved: true
+- type: source_file
+  path: arxiv/parse.py
+  blob_sha: 3c3a7924d401aadf9172e8f7162bdb6997800755
+  retrieved: true
+- type: source_file
+  path: arxiv/preprocess_latex.py
+  blob_sha: 91e031aec75b77687b55882d124a4a0de06afde3
+  retrieved: true
+- type: source_file
+  path: arxiv/simpleDelatex.py
+  blob_sha: eda977c84df54a105195aae0c84f70e3c04145da
+  retrieved: true

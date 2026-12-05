@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:22:46+00:00'
+evidence_fingerprint: 28a5e29a4df6e8f04f1397dd5669fd020a8877bc0830359dac4c5fffa898ddf5
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/anthos-service-mesh-workshop
+  repository_id: 229133141
+  url: https://github.com/GoogleCloudPlatform/anthos-service-mesh-workshop
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-01-10T17:24:12Z'
+  stars: 52
+  readme_url: https://github.com/GoogleCloudPlatform/anthos-service-mesh-workshop/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fcae098d0ca37a837b4e63deeb814a13f56f4138
+  manifest_paths:
+  - infrastructure/Dockerfile
+  source_files_inspected:
+  - fasttrack_scripts/authorization-policy.sh
+  - fasttrack_scripts/canary-deployments.sh
+  - fasttrack_scripts/circuit-breaking.sh
+  - fasttrack_scripts/deploy-sample-app.sh
+  repository_tree:
+    status: captured
+    sha: 294e20ef325e850f0264a253cbc79645ea58f7d4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This workshop is a hands-on immersive experience that goes through how to set up globally distributed
+    services on GCP in production. The main technologies used are Google Kubernetes Engine (GKE) for compute and
+    Istio service mesh to create secure connectivity, observability, and advanced traffic shaping. All the practices
+    and tools used in this workshop are what you would use in production.
+  why_used: This workshop is a hands-on immersive experience that goes through how to set up globally distributed
+    services on GCP in production. The main technologies used are Google Kubernetes Engine (GKE) for compute and
+    Istio service mesh to create secure connectivity, observability, and advanced traffic shaping. All the practices
+    and tools used in this workshop are what you would use in production.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - HCL
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: fasttrack_scripts/authorization-policy.sh,
+    fasttrack_scripts/canary-deployments.sh, fasttrack_scripts/circuit-breaking.sh, fasttrack_scripts/deploy-sample-app.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/anthos-service-mesh-workshop/blob/master/README.md
+  path: README.md
+  blob_sha: fcae098d0ca37a837b4e63deeb814a13f56f4138
+  retrieved: true
+- type: manifest
+  path: infrastructure/Dockerfile
+  blob_sha: 57b8570b46cf38bf95a7f00946409f419b468585
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 178804
+    HCL: 79171
+    Dockerfile: 1607
+- type: Git tree
+  status: captured
+  sha: 294e20ef325e850f0264a253cbc79645ea58f7d4
+  truncated: false
+- type: source_file
+  path: fasttrack_scripts/authorization-policy.sh
+  blob_sha: b2cbaef3c88c764f9d58a1f20abd09d45dcbc437
+  retrieved: true
+- type: source_file
+  path: fasttrack_scripts/canary-deployments.sh
+  blob_sha: 7f008782728e265d3b5037a41f87eaa764717f03
+  retrieved: true
+- type: source_file
+  path: fasttrack_scripts/circuit-breaking.sh
+  blob_sha: c4bbd2bf1ba9b595f0f2fb29dae7898806085ea6
+  retrieved: true
+- type: source_file
+  path: fasttrack_scripts/deploy-sample-app.sh
+  blob_sha: 22673fa308144e77fe07155fd2086be703d8d7da
+  retrieved: true

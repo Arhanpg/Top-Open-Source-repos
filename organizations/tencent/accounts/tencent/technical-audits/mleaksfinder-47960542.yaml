@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:15:18+00:00'
+evidence_fingerprint: 5e0177a3468f9148efb8a158fb7e6533f488da5b9daa37cd11b3507b22a5b3eb
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/MLeaksFinder
+  repository_id: 47960542
+  url: https://github.com/Tencent/MLeaksFinder
+  description: Find memory leaks in your iOS app at develop time.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-11T06:19:55Z'
+  stars: 5420
+  readme_url: https://github.com/Tencent/MLeaksFinder/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9ce3af01d9aacc18e34d818d8bc0361a17ed3a60
+  manifest_paths: []
+  source_files_inspected:
+  - MLeaksFinder/MLeakedObjectProxy.h
+  - MLeaksFinder/MLeakedObjectProxy.m
+  - MLeaksFinder/MLeaksFinder.h
+  - MLeaksFinder/MLeaksMessenger.h
+  repository_tree:
+    status: captured
+    sha: 25274f0db8caf860913bf70b8c7aa5d09e31f63a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 中文介绍 | FAQ中文
+  why_used: Find memory leaks in your iOS app at develop time.
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: MLeaksFinder/MLeakedObjectProxy.h,
+    MLeaksFinder/MLeakedObjectProxy.m, MLeaksFinder/MLeaksFinder.h, MLeaksFinder/MLeaksMessenger.h'
+  setup_and_usage:
+  - 'Installation: MLeaksFinder comes into effect after pod install, there is no need to add any code nor to import
+    any header file.'
+  - 'Installation: *WARNING: FBRetainCycleDetector is removed from the podspec due to Facebook''s BSD-plus-Patents
+    license. If you want to use FBRetainCycleDetector to find retain cycle, add pod ''FBRetainCycleDetector'' to
+    your project''s Podfile and turn the macro MEMORY_LEAKS_FINDER_RETAIN_CYCLE_ENABLED on in MLeaksFinder.h.*'
+  - 'Usage: MLeaksFinder can automatically find leaks in UIView and UIViewController objects. When leaks happening,
+    it will present an alert with the leaked object in its View-ViewController stack.'
+  - 'Usage: MyTableViewController,'
+  - 'Usage: UITableViewWrapperView,'
+  - 'Usage: For the above example, we are sure that objects of MyTableViewController, UITableView, UITableViewWrapperView
+    are deallocated successfully, but not the objects of MyTableViewCell.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/MLeaksFinder/blob/master/README.md
+  path: README.md
+  blob_sha: 9ce3af01d9aacc18e34d818d8bc0361a17ed3a60
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 37528
+    Ruby: 1893
+- type: Git tree
+  status: captured
+  sha: 25274f0db8caf860913bf70b8c7aa5d09e31f63a
+  truncated: false
+- type: source_file
+  path: MLeaksFinder/MLeakedObjectProxy.h
+  blob_sha: 6aa32d76c812d652de9aace2f68809975d3c0628
+  retrieved: true
+- type: source_file
+  path: MLeaksFinder/MLeakedObjectProxy.m
+  blob_sha: 9996577ac303a35b8fbe754a1bc9a26d7516bf13
+  retrieved: true
+- type: source_file
+  path: MLeaksFinder/MLeaksFinder.h
+  blob_sha: ec4024e978b331cbd5f0b7ee2eb6bb306e3ed32a
+  retrieved: true
+- type: source_file
+  path: MLeaksFinder/MLeaksMessenger.h
+  blob_sha: 925f1516554736c2e514e67a6fba793d8bf4827b
+  retrieved: true

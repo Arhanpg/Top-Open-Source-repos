@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:21:18+00:00'
+evidence_fingerprint: 136357bf150dfdcac3554997c6664337c494917ed60a3e473cbeaa10d6bc6e16
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AppConfiguration-GoProvider
+  repository_id: 940272644
+  url: https://github.com/Azure/AppConfiguration-GoProvider
+  description: The configuration provider for consuming data in Azure App Configuration from Go applications.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-12T10:54:28Z'
+  stars: 6
+  readme_url: https://github.com/Azure/AppConfiguration-GoProvider/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d898c08043da7c0696604a8a726fd99ab98ffd9c
+  manifest_paths:
+  - azureappconfiguration/go.mod
+  source_files_inspected:
+  - example/console_app/console_example/main.go
+  - example/console_app/console_example_refresh/main.go
+  - example/gin_web_app/gin-example-refresh/main.go
+  - example/gin_web_app/gin-example/main.go
+  repository_tree:
+    status: captured
+    sha: e72b94bbad1fb42055c2fdc8b768acd8d5804c10
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure App Configuration provides centralized configuration storage and management, allowing users to
+    update their configurations without the need to rebuild and redeploy their applications. The App Configuration
+    provider for Go is built on top of the Azure Go SDK and is designed to simplify data consumption in App Configuration
+    with rich features. Users can consume App Configuration key-values as strongly-typed structs with data binding
+    or load them into popular third-party configuration libraries, minimizing code changes. The Go provider offers
+    features such as configuration composition from multiple labels, key prefix trimming, automatic resolution of
+    Key Vault references, feature flags, failover with geo-replication for enhanced reliability, and many more.
+  why_used: The configuration provider for consuming data in Azure App Configuration from Go applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Azure/azure-sdk-for-go/sdk/azcore
+    - github.com/Azure/azure-sdk-for-go/sdk/internal
+    - github.com/Azure/azure-sdk-for-go/sdk/security/keyvault/azsecrets
+    - github.com/Azure/azure-sdk-for-go/sdk/security/keyvault/internal
+    - github.com/go-viper/mapstructure/v2
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - go.yaml.in/yaml/v3
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/text
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/console_app/console_example/main.go,
+    example/console_app/console_example_refresh/main.go, example/gin_web_app/gin-example-refresh/main.go, example/gin_web_app/gin-example/main.go'
+  setup_and_usage:
+  - 'Installation: go get github.com/Azure/AppConfiguration-GoProvider/azureappconfiguration'
+  - 'Getting Started: Official documentation on how to use the Azure App Configuration provider is available in
+    the following quickstarts:'
+  - 'Getting Started: - Create a Go console app with Azure App Configuration'
+  - 'Getting Started: - Enable dynamic configuration refresh in a Go console app'
+  - 'Getting Started: - Create a Go web app with Azure App Configuration'
+  - 'Getting Started: - Use dynamic configuration in a Gin web app'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AppConfiguration-GoProvider/blob/main/README.md
+  path: README.md
+  blob_sha: d898c08043da7c0696604a8a726fd99ab98ffd9c
+  retrieved: true
+- type: manifest
+  path: azureappconfiguration/go.mod
+  blob_sha: ddb90aaaa50e40cc8dfa04659f8416006a9bbc23
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 294978
+    HTML: 3546
+- type: Git tree
+  status: captured
+  sha: e72b94bbad1fb42055c2fdc8b768acd8d5804c10
+  truncated: false
+- type: source_file
+  path: example/console_app/console_example/main.go
+  blob_sha: 324fe92830648bc6a940304f4ffb971bb980935c
+  retrieved: true
+- type: source_file
+  path: example/console_app/console_example_refresh/main.go
+  blob_sha: 897fa745842f64d9809bbf4e1dd8360d17718e9e
+  retrieved: true
+- type: source_file
+  path: example/gin_web_app/gin-example-refresh/main.go
+  blob_sha: 919cdc74e626280a1f033dd5ff4eee49d4e9f1bc
+  retrieved: true
+- type: source_file
+  path: example/gin_web_app/gin-example/main.go
+  blob_sha: 845370f1c5711aef1acb2b221baba5732e435653
+  retrieved: true

@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:14:06+00:00'
+evidence_fingerprint: da88e130dd408f6966e7325b0e1d1a3c2eed77098a6bbf24a72b2a8433668183
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AppConfiguration-DotnetProvider
+  repository_id: 134746883
+  url: https://github.com/Azure/AppConfiguration-DotnetProvider
+  description: The .NET Standard configuration provider for Azure App Configuration
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T23:58:49Z'
+  stars: 93
+  readme_url: https://github.com/Azure/AppConfiguration-DotnetProvider/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a768290cb05a845504846effc4538de86a92acd2
+  manifest_paths: []
+  source_files_inspected:
+  - src/Microsoft.Azure.AppConfiguration.AspNetCore/AssemblyInfo.cs
+  - src/Microsoft.Azure.AppConfiguration.AspNetCore/AzureAppConfigurationRefreshExtensions.cs
+  - src/Microsoft.Azure.AppConfiguration.AspNetCore/AzureAppConfigurationRefreshMiddleware.cs
+  - src/Microsoft.Azure.AppConfiguration.Functions.Worker/AssemblyInfo.cs
+  repository_tree:
+    status: captured
+    sha: 308337a05b7e0e26d8105f3a8d2bbc52e5ac7bce
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Azure App Configuration provider for .NET enables developers to configure their applications using
+    centralized configuration located in Azure App Configuration. The API design follows the patterns outlined by
+    the .NET configuration system to make switching to Azure App Configuration a familiar and easy experience.
+  why_used: The .NET Standard configuration provider for Azure App Configuration
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.Azure.AppConfiguration.AspNetCore/AssemblyInfo.cs,
+    src/Microsoft.Azure.AppConfiguration.AspNetCore/AzureAppConfigurationRefreshExtensions.cs, src/Microsoft.Azure.AppConfiguration.AspNetCore/AzureAppConfigurationRefreshMiddleware.cs,
+    src/Microsoft.Azure.AppConfiguration.Functions.Worker/AssemblyInfo.cs'
+  setup_and_usage:
+  - 'Getting Started: Official documentation on how to use the Azure App Configuration provider is available in
+    the following quickstarts:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AppConfiguration-DotnetProvider/blob/main/README.md
+  path: README.md
+  blob_sha: a768290cb05a845504846effc4538de86a92acd2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1032452
+    PowerShell: 4643
+    Batchfile: 22
+- type: Git tree
+  status: captured
+  sha: 308337a05b7e0e26d8105f3a8d2bbc52e5ac7bce
+  truncated: false
+- type: source_file
+  path: src/Microsoft.Azure.AppConfiguration.AspNetCore/AssemblyInfo.cs
+  blob_sha: fda6b8a21dda42ece7758fa69a0400cf9fa492ea
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Azure.AppConfiguration.AspNetCore/AzureAppConfigurationRefreshExtensions.cs
+  blob_sha: 671c98400d03474be04284fd1727fec300376a79
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Azure.AppConfiguration.AspNetCore/AzureAppConfigurationRefreshMiddleware.cs
+  blob_sha: 70e433658295e6aa582212c4d51bad714a9dd16f
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Azure.AppConfiguration.Functions.Worker/AssemblyInfo.cs
+  blob_sha: 6428b26e3555337a8fc9f0a4caa0762db3993757
+  retrieved: true

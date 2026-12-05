@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:07:54+00:00'
+evidence_fingerprint: 27978ff2580c4679aa2b1e6d39eabac397bdb8bd42d6015f592c541a8ef7a4fb
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-terraform-samples
+  repository_id: 656281656
+  url: https://github.com/SAP-samples/btp-terraform-samples
+  description: Best practices and examples to use the Terraform provider for SAP BTP.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T15:26:19Z'
+  stars: 70
+  readme_url: https://github.com/SAP-samples/btp-terraform-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 978aabbe310a5b76895a7a85cf7755c5efa31d3d
+  manifest_paths:
+  - released/usecases/trial_cf_deployment/assets/helloterraformapp/package.json
+  source_files_inspected:
+  - .devcontainer/scripts/install-xdg.sh
+  repository_tree:
+    status: captured
+    sha: a44b1d81b5bbc21d73a5797dee0386217944af3e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides you with samples on how to use the **Terraform provider for SAP BTP** for various
+    use cases.
+  why_used: Best practices and examples to use the Terraform provider for SAP BTP.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap/approuter'
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .devcontainer/scripts/install-xdg.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-terraform-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 978aabbe310a5b76895a7a85cf7755c5efa31d3d
+  retrieved: true
+- type: manifest
+  path: released/usecases/trial_cf_deployment/assets/helloterraformapp/package.json
+  blob_sha: 89efa3fd6ce2a031ec3a8314adb2573ee004d5a9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 946442
+    Python: 15648
+    HTML: 840
+    Shell: 223
+- type: Git tree
+  status: captured
+  sha: a44b1d81b5bbc21d73a5797dee0386217944af3e
+  truncated: false
+- type: source_file
+  path: .devcontainer/scripts/install-xdg.sh
+  blob_sha: dd8cc36f7aecfe5da8a7a27544958ff3f24a53f2
+  retrieved: true

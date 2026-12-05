@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-05T02:30:02+00:00
+Updated: 2026-12-05T15:23:59+00:00
 
 ## Status counts
 
-- evidence_only: 70
+- evidence_only: 77
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -84,5 +84,12 @@ Updated: 2026-12-05T02:30:02+00:00
 | logsage-1095945157 | evidence_only | [logsage-1095945157.md](logsage-1095945157.md) | [logsage-1095945157.yaml](logsage-1095945157.yaml) |
 | magnumio-318635390 | evidence_only | [magnumio-318635390.md](magnumio-318635390.md) | [magnumio-318635390.yaml](magnumio-318635390.yaml) |
 | matx-406542788 | evidence_only | [matx-406542788.md](matx-406542788.md) | [matx-406542788.yaml](matx-406542788.yaml) |
+| maya-ace-847983795 | evidence_only | [maya-ace-847983795.md](maya-ace-847983795.md) | [maya-ace-847983795.yaml](maya-ace-847983795.yaml) |
 | mdl-sdk-144076899 | evidence_only | [mdl-sdk-144076899.md](mdl-sdk-144076899.md) | [mdl-sdk-144076899.yaml](mdl-sdk-144076899.yaml) |
+| megamolbart-526743140 | evidence_only | [megamolbart-526743140.md](megamolbart-526743140.md) | [megamolbart-526743140.yaml](megamolbart-526743140.yaml) |
+| megatron-energon-771082158 | evidence_only | [megatron-energon-771082158.md](megatron-energon-771082158.md) | [megatron-energon-771082158.yaml](megatron-energon-771082158.yaml) |
+| megatron-lm-176982014 | evidence_only | [megatron-lm-176982014.md](megatron-lm-176982014.md) | [megatron-lm-176982014.yaml](megatron-lm-176982014.yaml) |
+| milano-147424942 | evidence_only | [milano-147424942.md](milano-147424942.md) | [milano-147424942.yaml](milano-147424942.yaml) |
+| minkowskiengine-179401695 | evidence_only | [minkowskiengine-179401695.md](minkowskiengine-179401695.md) | [minkowskiengine-179401695.yaml](minkowskiengine-179401695.yaml) |
 | mmlu-pro-max-958702377 | evidence_only | [mmlu-pro-max-958702377.md](mmlu-pro-max-958702377.md) | [mmlu-pro-max-958702377.yaml](mmlu-pro-max-958702377.yaml) |
+| model-optimizer-790916393 | evidence_only | [model-optimizer-790916393.md](model-optimizer-790916393.md) | [model-optimizer-790916393.yaml](model-optimizer-790916393.yaml) |

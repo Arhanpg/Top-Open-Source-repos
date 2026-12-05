@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:04:50+00:00'
+evidence_fingerprint: debf3941c893786d98f7df298f549ce44eeaf14cdc0e783e5d043f75fc7ef7ad
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/anthos-sample-deployment
+  repository_id: 257731595
+  url: https://github.com/GoogleCloudPlatform/anthos-sample-deployment
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-10T04:36:48Z'
+  stars: 14
+  readme_url: https://github.com/GoogleCloudPlatform/anthos-sample-deployment/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4334f877ae3ab6b80e1f0dcada7b721f834cde42
+  manifest_paths: []
+  source_files_inspected:
+  - bin/asd-prereq-checker.sh
+  repository_tree:
+    status: captured
+    sha: 94685225c917c81d20e06099e75519d0f3d6025e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains scripts that can be used in conjunction with the Anthos Sample Deployment on
+    Google Cloud.
+  why_used: This repository contains scripts that can be used in conjunction with the Anthos Sample Deployment on
+    Google Cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bin/asd-prereq-checker.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/anthos-sample-deployment/blob/master/README.md
+  path: README.md
+  blob_sha: 4334f877ae3ab6b80e1f0dcada7b721f834cde42
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 13209
+    Smarty: 1746
+- type: Git tree
+  status: captured
+  sha: 94685225c917c81d20e06099e75519d0f3d6025e
+  truncated: false
+- type: source_file
+  path: bin/asd-prereq-checker.sh
+  blob_sha: b7753e1fc8e87f775729b036c7d793119e58123c
+  retrieved: true

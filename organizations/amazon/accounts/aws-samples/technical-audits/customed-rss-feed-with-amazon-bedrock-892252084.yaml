@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T15:00:12+00:00'
-evidence_fingerprint: 6512cfcc7be857d738cd7138bc7b96611cc5fb1e69304ea6779957b253abb731
+generated_at: '2026-12-05T14:58:34+00:00'
+evidence_fingerprint: 90278543ec4bebc85d4e1f61c0ef90e3cda8078acac24eebbd0b183a0996d75b
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -57,7 +57,9 @@ analysis:
     evidence:
     - README.md#Key Features
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - PyRSS2Gen
@@ -89,7 +91,9 @@ evidence_sources:
   blob_sha: bda183bc62ed92737a65d166457a905db0279eee
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 23139
+    Shell: 500
 - type: Git tree
   status: captured
   sha: d00b6de6a0f831eabc9311ec7a17cfe584038bcc

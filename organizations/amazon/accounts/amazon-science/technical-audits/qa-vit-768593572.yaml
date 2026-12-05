@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:01:30+00:00'
+evidence_fingerprint: 74bf5d7211939662a9f953a47b1120faf8f09c073187bde3d0013475b57fbb23
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/QA-ViT
+  repository_id: 768593572
+  url: https://github.com/amazon-science/QA-ViT
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-17T14:23:06Z'
+  stars: 72
+  readme_url: https://github.com/amazon-science/QA-ViT/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a458bd05b9a08e8755740e3af6b4be3dc44030f9
+  manifest_paths: []
+  source_files_inspected:
+  - code_utils.py
+  - data/__init__.py
+  - data/captioning.py
+  - data/documents.py
+  repository_tree:
+    status: captured
+    sha: ce42e1435bc19a755181f14da8859e77b51f83bc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Question Aware Vision Transformer for Multimodal Reasoning
+  why_used: Question Aware Vision Transformer for Multimodal Reasoning
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code_utils.py, data/__init__.py,
+    data/captioning.py, data/documents.py'
+  setup_and_usage:
+  - 'Installation: First, clone this repository:'
+  - 'Installation: git clone https://github.com/amazon-science/QA-ViT.git'
+  - 'Installation: Next, to install the requirements in a new conda environment, run:'
+  - 'Installation: conda env create -f qavit.yml'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/QA-ViT/blob/main/README.md
+  path: README.md
+  blob_sha: a458bd05b9a08e8755740e3af6b4be3dc44030f9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 94729
+- type: Git tree
+  status: captured
+  sha: ce42e1435bc19a755181f14da8859e77b51f83bc
+  truncated: false
+- type: source_file
+  path: code_utils.py
+  blob_sha: 7dafe493ff274f0a18fd375cbb2539e08887ea16
+  retrieved: true
+- type: source_file
+  path: data/__init__.py
+  blob_sha: 8d8236cf26e0a0a61ff17a0093b2c5819b9adae1
+  retrieved: true
+- type: source_file
+  path: data/captioning.py
+  blob_sha: fe05d6409ac006f2e6cb35cfd94b50fbf86db1ce
+  retrieved: true
+- type: source_file
+  path: data/documents.py
+  blob_sha: 2780703f5c655385bb82f23cd8767b12d3e73998
+  retrieved: true

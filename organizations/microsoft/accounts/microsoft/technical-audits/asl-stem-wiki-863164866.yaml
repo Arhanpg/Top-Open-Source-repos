@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:10:46+00:00'
+evidence_fingerprint: 0a8ec69de6817f85870574c1ad28ca545770fc26c265d514e054387b5b40b2c7
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ASL-STEM-Wiki
+  repository_id: 863164866
+  url: https://github.com/microsoft/ASL-STEM-Wiki
+  description: Code for the ASL STEM Wiki baselines
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-24T13:23:38Z'
+  stars: 2
+  readme_url: https://github.com/microsoft/ASL-STEM-Wiki/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a32f3dfe9fc1002b5ec633b95900c928afbc4698
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/main.py
+  - src/align.py
+  - src/datasets.py
+  - src/metrics.py
+  repository_tree:
+    status: captured
+    sha: 9557df6e4b4bcefae6eb267a6081ecfe602ed3bb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the code supporting our paper titled "ASL STEM Wiki: Dataset and Benchmark
+    for Interpreting STEM Articles". Specifically, it contains code for replicating our fingerspelling detection
+    and alignment benchmarks. Below, you will find instructions on how to use the code.'
+  why_used: Code for the ASL STEM Wiki baselines
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - fire
+    - hydra-core
+    - matplotlib
+    - mediapipe
+    - numpy
+    - opencv-python
+    - pandas
+    - scipy
+    - torch
+    - tqdm
+    - transformers
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/align.py,
+    src/datasets.py, src/metrics.py'
+  setup_and_usage:
+  - 'Getting started: Install dependencies:'
+  - 'Getting started: pip install -r requirements.txt'
+  - 'Getting started: wget https://download.microsoft.com/download/4/c/f/4cfec788-7478-4e47-9a15-ace9b6a96198/ASL_STEM_Wiki.zip'
+  - 'Getting started: unzip ASL_STEM_Wiki.zip ASL_STEM_Wiki_data'
+  - 'Getting started: Preprocess data (note - this may take a while):'
+  - 'Getting started: python src/run_mediapipe.py'
+  - 'Usage: **Train fingerspelling detection model**'
+  - 'Usage: Setup configs in src/train.py:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ASL-STEM-Wiki/blob/main/README.md
+  path: README.md
+  blob_sha: a32f3dfe9fc1002b5ec633b95900c928afbc4698
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: c210e8d651628cbb44f428854c4d67714626e435
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 87113
+- type: Git tree
+  status: captured
+  sha: 9557df6e4b4bcefae6eb267a6081ecfe602ed3bb
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: b57f72c744824a26d6ec7ea535c0eb73c058697f
+  retrieved: true
+- type: source_file
+  path: src/align.py
+  blob_sha: f594930567f6b0e7154684de3bc5caebaa69097b
+  retrieved: true
+- type: source_file
+  path: src/datasets.py
+  blob_sha: 294cde74d7da960882aa8c0ec087f681007371ee
+  retrieved: true
+- type: source_file
+  path: src/metrics.py
+  blob_sha: 32b3072685de105ae5551c417fb416a1ec7de600
+  retrieved: true

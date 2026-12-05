@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:13:34+00:00'
+evidence_fingerprint: 2e22f9248f4cd53de3f18d112bbaba214d8df28950882fa71524242509042a52
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/publicsuffix-list
+  repository_id: 1110822421
+  url: https://github.com/apple/publicsuffix-list
+  description: The Public Suffix List
+  default_branch: main
+  license_spdx: MPL-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-09-25T16:25:17Z'
+  stars: 7
+  readme_url: https://github.com/apple/publicsuffix-list/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ec8ffd45d3824e648d0fb454237854cbc791afc0
+  manifest_paths:
+  - Makefile
+  - tools/go.mod
+  - tools/private_domains_checker/requirements.txt
+  source_files_inspected:
+  - .github/scripts/check_pr_template.py
+  - linter/pslint.py
+  - linter/pslint_selftest.sh
+  - tools/internal/domain/domain.go
+  repository_tree:
+    status: captured
+    sha: 27e9e35b872e9057667b97d98786887e1f15482e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A "public suffix" is one under which Internet users can (or historically could) directly register names.
+    Some examples of public suffixes are com, co.uk and pvt.k12.ma.us. The Public Suffix List is a list of all known
+    public suffixes.
+  why_used: The Public Suffix List
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - JavaScript
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/creachadair/command
+    - github.com/creachadair/flax
+    - github.com/creachadair/mds
+    - github.com/creachadair/taskgroup
+    - github.com/google/go-cmp
+    - github.com/google/go-github/v63
+    - github.com/natefinch/atomic
+    - golang.org/x/net
+    - golang.org/x/text
+    - pandas
+    - requests
+    - whoisdomain
+    build_and_package_tools:
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/check_pr_template.py,
+    linter/pslint.py, linter/pslint_selftest.sh, tools/internal/domain/domain.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/publicsuffix-list/blob/main/README.md
+  path: README.md
+  blob_sha: ec8ffd45d3824e648d0fb454237854cbc791afc0
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d5e1ae82dcae8172c559b97c56d8b90ad8c08c5e
+  retrieved: true
+- type: manifest
+  path: tools/go.mod
+  blob_sha: 7187790e8fef4d7364d04325dc553a21bda607d4
+  retrieved: true
+- type: manifest
+  path: tools/private_domains_checker/requirements.txt
+  blob_sha: 3e8a5ef134b77977373ac689a13ea97c7afcafe2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 255517
+    Python: 26353
+    JavaScript: 3049
+    Makefile: 1414
+    Shell: 1169
+- type: Git tree
+  status: captured
+  sha: 27e9e35b872e9057667b97d98786887e1f15482e
+  truncated: false
+- type: source_file
+  path: .github/scripts/check_pr_template.py
+  blob_sha: 871cf3bf0b82eccf5bdbae9b8bc3d8076d3bf618
+  retrieved: true
+- type: source_file
+  path: linter/pslint.py
+  blob_sha: 7038bde62d8d89562c59ee9468cd879d3f017c76
+  retrieved: true
+- type: source_file
+  path: linter/pslint_selftest.sh
+  blob_sha: 8ce57a63c54ebc46946a575e7959b8e24b6bf6d5
+  retrieved: true
+- type: source_file
+  path: tools/internal/domain/domain.go
+  blob_sha: 802c165921670401647197dff5f0cdde8d1ff38c
+  retrieved: true

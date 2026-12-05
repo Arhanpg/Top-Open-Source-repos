@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T15:55:51+00:00
+- Generated: 2026-12-05T15:13:02+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, TypeScript, HTML, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-cdk/aws-lambda-python-alpha, @cdklabs/generative-ai-cdk-constructs, @types/jest, @types/node, aws-cdk, aws-cdk-lib, constructs, jest, ts-jest, ts-node, typescript
 - Build/package tools: npm-compatible manifest
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: lib/workflow-orchestration-bedrock-agent-chaining-stack.ts, actions/create_loan_enquiry/index.py, bin/workflow-orchestration-bedrock-agent-chaining.ts, jest.config.js
 - Git tree state: captured
-- Evidence fingerprint: b735278a42ad0ec654076ea28029bb608f023f5e8c5879b5de328810c6d1cd78
+- Evidence fingerprint: 7d10d1c00158ea8435d998bed4d6020812260c4c812c84eb84554eb5b5041489
 
 ## Unverified / unknown
 

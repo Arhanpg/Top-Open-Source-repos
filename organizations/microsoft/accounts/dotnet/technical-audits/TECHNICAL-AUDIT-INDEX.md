@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-05T02:30:08+00:00
+Updated: 2026-12-05T15:23:54+00:00
 
 ## Status counts
 
-- evidence_only: 76
+- evidence_only: 83
 
 ## Repository dossiers
 
@@ -50,9 +50,16 @@ Updated: 2026-12-05T02:30:08+00:00
 | cli-43568107 | evidence_only | [cli-43568107.md](cli-43568107.md) | [cli-43568107.yaml](cli-43568107.yaml) |
 | cli-deps-satellites-94385240 | evidence_only | [cli-deps-satellites-94385240.md](cli-deps-satellites-94385240.md) | [cli-deps-satellites-94385240.yaml](cli-deps-satellites-94385240.yaml) |
 | cli-lab-189080814 | evidence_only | [cli-lab-189080814.md](cli-lab-189080814.md) | [cli-lab-189080814.yaml](cli-lab-189080814.yaml) |
+| cli-migrate-87231981 | evidence_only | [cli-migrate-87231981.md](cli-migrate-87231981.md) | [cli-migrate-87231981.yaml](cli-migrate-87231981.yaml) |
 | clicommandlineparser-83599430 | evidence_only | [clicommandlineparser-83599430.md](clicommandlineparser-83599430.md) | [clicommandlineparser-83599430.yaml](clicommandlineparser-83599430.yaml) |
+| code-analysis-336402500 | evidence_only | [code-analysis-336402500.md](code-analysis-336402500.md) | [code-analysis-336402500.yaml](code-analysis-336402500.yaml) |
+| codeformatter-28896487 | evidence_only | [codeformatter-28896487.md](codeformatter-28896487.md) | [codeformatter-28896487.yaml](codeformatter-28896487.yaml) |
 | comet-192122815 | evidence_only | [comet-192122815.md](comet-192122815.md) | [comet-192122815.yaml](comet-192122815.yaml) |
+| command-line-api-129934884 | evidence_only | [command-line-api-129934884.md](command-line-api-129934884.md) | [command-line-api-129934884.yaml](command-line-api-129934884.yaml) |
+| comment-pipeline-1005017193 | evidence_only | [comment-pipeline-1005017193.md](comment-pipeline-1005017193.md) | [comment-pipeline-1005017193.yaml](comment-pipeline-1005017193.yaml) |
 | connect-event-in-a-box-106721683 | evidence_only | [connect-event-in-a-box-106721683.md](connect-event-in-a-box-106721683.md) | [connect-event-in-a-box-106721683.yaml](connect-event-in-a-box-106721683.yaml) |
+| core-26784827 | evidence_only | [core-26784827.md](core-26784827.md) | [core-26784827.yaml](core-26784827.yaml) |
+| core-setup-59249196 | evidence_only | [core-setup-59249196.md](core-setup-59249196.md) | [core-setup-59249196.yaml](core-setup-59249196.yaml) |
 | datagridextensions-61982799 | evidence_only | [datagridextensions-61982799.md](datagridextensions-61982799.md) | [datagridextensions-61982799.yaml](datagridextensions-61982799.yaml) |
 | docker-dotnet-23337905 | evidence_only | [docker-dotnet-23337905.md](docker-dotnet-23337905.md) | [docker-dotnet-23337905.yaml](docker-dotnet-23337905.yaml) |
 | entityframework-apidocs-69378996 | evidence_only | [entityframework-apidocs-69378996.md](entityframework-apidocs-69378996.md) | [entityframework-apidocs-69378996.yaml](entityframework-apidocs-69378996.yaml) |

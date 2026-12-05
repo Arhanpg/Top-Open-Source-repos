@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:13:18+00:00'
+evidence_fingerprint: 45200d85aa8e4e6f03107049abd063af9bbda36b747963de1fc81985c51cede6
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-ecr-data-replication-hub-plugin
+  repository_id: 315723333
+  url: https://github.com/awslabs/amazon-ecr-data-replication-hub-plugin
+  description: The Amazon ECR Transfer Plugin for Data Transfer Hub(https://github.com/awslabs/data-transfer-hub).
+    Transfer container images from Amazon ECR(in other partition) or public container registries into Amazon ECR.
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-29T19:35:16Z'
+  stars: 13
+  readme_url: https://github.com/awslabs/amazon-ecr-data-replication-hub-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eef69c0451f842bfd7455e28d4426738b92926ec
+  manifest_paths:
+  - source/package.json
+  - deployment/cdk-solution-helper/package.json
+  - source/ecr/Dockerfile
+  source_files_inspected:
+  - deployment/cdk-solution-helper/index.js
+  - source/lib/aws-data-replication-component-ecr-stack.ts
+  - deployment/build-s3-dist.sh
+  - source/bin/aws-data-replication-component-ecr.ts
+  repository_tree:
+    status: captured
+    sha: 56d12ce42cfe33963c5718066c5840b37c4ccfcf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 中文
+  why_used: The Amazon ECR Transfer Plugin for Data Transfer Hub(https://github.com/awslabs/data-transfer-hub).
+    Transfer container images from Amazon ECR(in other partition) or public container registries into Amazon ECR.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Shell
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-sdk
+    - cdk-nag
+    - constructs
+    - fs
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/cdk-solution-helper/index.js,
+    source/lib/aws-data-replication-component-ecr-stack.ts, deployment/build-s3-dist.sh, source/bin/aws-data-replication-component-ecr.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-ecr-data-replication-hub-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: eef69c0451f842bfd7455e28d4426738b92926ec
+  retrieved: true
+- type: manifest
+  path: source/package.json
+  blob_sha: 92b38b44d4ea1424e6311fb60bd30a0b91d9bf93
+  retrieved: true
+- type: manifest
+  path: deployment/cdk-solution-helper/package.json
+  blob_sha: 89fac67ae16c456717c0bd454c8e87f043f7248d
+  retrieved: true
+- type: manifest
+  path: source/ecr/Dockerfile
+  blob_sha: 6d49959f8dbc1d28d4f1ed2b655720a8134a6b51
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 30249
+    Python: 16918
+    Shell: 16773
+    JavaScript: 5288
+    Dockerfile: 511
+- type: Git tree
+  status: captured
+  sha: 56d12ce42cfe33963c5718066c5840b37c4ccfcf
+  truncated: false
+- type: source_file
+  path: deployment/cdk-solution-helper/index.js
+  blob_sha: a621e31003389ccaf236cdb1b3334e18e9fdd360
+  retrieved: true
+- type: source_file
+  path: source/lib/aws-data-replication-component-ecr-stack.ts
+  blob_sha: c7b073175801ae2d8658536065caece34c8dd2d8
+  retrieved: true
+- type: source_file
+  path: deployment/build-s3-dist.sh
+  blob_sha: 3fc8a6323252fdb06c41ebffc3ebbddaf576e156
+  retrieved: true
+- type: source_file
+  path: source/bin/aws-data-replication-component-ecr.ts
+  blob_sha: 976423f99aec022c5d0b9c4b06be25f4eb8dac96
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-05T02:30:08+00:00
+Updated: 2026-12-05T15:23:55+00:00
 
 ## Status counts
 
-- evidence_only: 79
+- evidence_only: 86
 
 ## Repository dossiers
 
@@ -87,5 +87,12 @@ Updated: 2026-12-05T02:30:08+00:00
 | btp-procurement-data-extractor-568914938 | evidence_only | [btp-procurement-data-extractor-568914938.md](btp-procurement-data-extractor-568914938.md) | [btp-procurement-data-extractor-568914938.yaml](btp-procurement-data-extractor-568914938.yaml) |
 | btp-resource-consumption-monitor-769058995 | evidence_only | [btp-resource-consumption-monitor-769058995.md](btp-resource-consumption-monitor-769058995.md) | [btp-resource-consumption-monitor-769058995.yaml](btp-resource-consumption-monitor-769058995.yaml) |
 | btp-secure-development-1144992055 | evidence_only | [btp-secure-development-1144992055.md](btp-secure-development-1144992055.md) | [btp-secure-development-1144992055.yaml](btp-secure-development-1144992055.yaml) |
+| btp-service-metadata-543491837 | evidence_only | [btp-service-metadata-543491837.md](btp-service-metadata-543491837.md) | [btp-service-metadata-543491837.yaml](btp-service-metadata-543491837.yaml) |
+| btp-terraform-mooc-terra1-892078617 | evidence_only | [btp-terraform-mooc-terra1-892078617.md](btp-terraform-mooc-terra1-892078617.md) | [btp-terraform-mooc-terra1-892078617.yaml](btp-terraform-mooc-terra1-892078617.yaml) |
+| btp-terraform-samples-656281656 | evidence_only | [btp-terraform-samples-656281656.md](btp-terraform-samples-656281656.md) | [btp-terraform-samples-656281656.yaml](btp-terraform-samples-656281656.yaml) |
+| btp-user-management-microservice-536710580 | evidence_only | [btp-user-management-microservice-536710580.md](btp-user-management-microservice-536710580.md) | [btp-user-management-microservice-536710580.yaml](btp-user-management-microservice-536710580.yaml) |
+| build-workzone-integration-730489188 | evidence_only | [build-workzone-integration-730489188.md](build-workzone-integration-730489188.md) | [build-workzone-integration-730489188.yaml](build-workzone-integration-730489188.yaml) |
+| businessobjects-suite-howto-and-samples-1206806119 | evidence_only | [businessobjects-suite-howto-and-samples-1206806119.md](businessobjects-suite-howto-and-samples-1206806119.md) | [businessobjects-suite-howto-and-samples-1206806119.yaml](businessobjects-suite-howto-and-samples-1206806119.yaml) |
+| byd-api-samples-171538075 | evidence_only | [byd-api-samples-171538075.md](byd-api-samples-171538075.md) | [byd-api-samples-171538075.yaml](byd-api-samples-171538075.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

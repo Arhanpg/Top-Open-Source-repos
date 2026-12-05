@@ -1,0 +1,227 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:22:38+00:00'
+evidence_fingerprint: f8684acc27879935bf4335651b7ddb89e23aa44fff4be55a9b710b79edd76e3a
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/aaos-sdv-telemetry-simulator
+  repository_id: 1243675816
+  url: https://github.com/google/aaos-sdv-telemetry-simulator
+  description: null
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T13:17:11Z'
+  stars: 7
+  readme_url: https://github.com/google/aaos-sdv-telemetry-simulator/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: c8a535706fe9b8a7b9e135a2be6a9234d39a1a40
+  manifest_paths:
+  - tools/go.mod
+  - cloud_simulation/orchestrator/go.mod
+  - cloud_simulation/simulation-agent/Dockerfile
+  - pipeline_scripts/deployment_validation/go.mod
+  - cloud_simulation/simulation-agent/agent/go.mod
+  - cloud_simulation/web_demo/backend/requirements.txt
+  source_files_inspected:
+  - cloud_simulation/orchestrator/schedule-simulation/compute/cmd/update_golden/main.go
+  - cloud_simulation/simulation-agent/agent/main.go
+  - cloud_simulation/web_demo/backend/main.py
+  - cloud_simulation/web_demo/frontend/main.py
+  repository_tree:
+    status: captured
+    sha: c3185761421ad7101f44e01f6aacfcd76c427b52
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2025 Google LLC
+  why_used: Copyright 2025 Google LLC
+  core_features:
+  - name: '**Initialization**: Reads simulation parameters (e.g., simulation_id, document_id, finish_function_url)
+      from the Compute Engine instance metadata.'
+    description: '**Initialization**: Reads simulation parameters (e.g., simulation_id, document_id, finish_function_url)
+      from the Compute Engine instance metadata.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Setup**: Downloads simulation input files from Cloud Storage.'
+    description: '**Setup**: Downloads simulation input files from Cloud Storage.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Execution**: Launches a Cuttlefish Virtual Device (CVD) and runs the telemetry simulation.'
+    description: '**Execution**: Launches a Cuttlefish Virtual Device (CVD) and runs the telemetry simulation.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Output Handling**: Uploads simulation results and logcat output back to Cloud Storage.'
+    description: '**Output Handling**: Uploads simulation results and logcat output back to Cloud Storage.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Finalization**: Calls the finish-simulation Cloud Function to report the final status and trigger VM
+      cleanup.'
+    description: '**Finalization**: Calls the finish-simulation Cloud Function to report the final status and trigger
+      VM cleanup.'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Go
+    - Dart
+    - Starlark
+    - HCL
+    - Shell
+    - Python
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Flask-Cors
+    - cel.dev/expr
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/firestore
+    - cloud.google.com/go/functions
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/longrunning
+    - cloud.google.com/go/monitoring
+    - cloud.google.com/go/pubsub
+    - cloud.google.com/go/pubsub/v2
+    - cloud.google.com/go/storage
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping
+    - github.com/bazelbuild/buildtools
+    - github.com/bazelbuild/rules_go
+    - github.com/cespare/xxhash/v2
+    - github.com/cncf/xds/go
+    - github.com/envoyproxy/go-control-plane/envoy
+    - github.com/envoyproxy/protoc-gen-validate
+    - github.com/felixge/httpsnoop
+    - github.com/go-jose/go-jose/v4
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/golang/groupcache
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/planetscale/vtprotobuf
+    - github.com/spiffe/go-spiffe/v2
+    - github.com/stretchr/testify
+    - go.opencensus.io
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/detectors/gcp
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/sdk/metric
+    - go.opentelemetry.io/otel/trace
+    - go.uber.org/mock
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - google-auth
+    - google-cloud-storage
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gunicorn
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloud_simulation/orchestrator/schedule-simulation/compute/cmd/update_golden/main.go,
+    cloud_simulation/simulation-agent/agent/main.go, cloud_simulation/web_demo/backend/main.py, cloud_simulation/web_demo/frontend/main.py'
+  setup_and_usage:
+  - 'Installation: 1. Place cvd-host_package.tar.gz and sdv_core_cf-img-*.zip in the simulation-agent/sdv-image-resources
+    directory'
+  - 'Installation: 2. In the simulation-agent directory:'
+  - 'Installation: docker build -t :latest .'
+  - 'Usage: The Simulation Agent is not run directly by a user. It is packaged into a Docker container and runs
+    automatically on a Compute Engine VM created by the schedule-simulation orchestrator function. The agent''s
+    behavior is configured entirely through metadata passed to the VM upon creation.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/aaos-sdv-telemetry-simulator/blob/develop/README.md
+  path: README.md
+  blob_sha: c8a535706fe9b8a7b9e135a2be6a9234d39a1a40
+  retrieved: true
+- type: manifest
+  path: tools/go.mod
+  blob_sha: a841355bc8e93d5d44fc6e7931a7a481e99dbd89
+  retrieved: true
+- type: manifest
+  path: cloud_simulation/orchestrator/go.mod
+  blob_sha: c65e6b15de05907f2d44e28564e3d38c4eca8c5a
+  retrieved: true
+- type: manifest
+  path: cloud_simulation/simulation-agent/Dockerfile
+  blob_sha: 747db01598f7996d5111e01a4cdb7aa948c68734
+  retrieved: true
+- type: manifest
+  path: pipeline_scripts/deployment_validation/go.mod
+  blob_sha: 8609303e31da82ebb04ab1642d8074fae9027a88
+  retrieved: true
+- type: manifest
+  path: cloud_simulation/simulation-agent/agent/go.mod
+  blob_sha: 38e8ee647a597eb711b291bab8bec566f17a0523
+  retrieved: true
+- type: manifest
+  path: cloud_simulation/web_demo/backend/requirements.txt
+  blob_sha: 20fc548581bd419623bb56a188f0b6e22c2039da
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 257048
+    Dart: 41265
+    Starlark: 36984
+    HCL: 34292
+    Shell: 15744
+    Python: 8644
+    Dockerfile: 1612
+    HTML: 1214
+- type: Git tree
+  status: captured
+  sha: c3185761421ad7101f44e01f6aacfcd76c427b52
+  truncated: false
+- type: source_file
+  path: cloud_simulation/orchestrator/schedule-simulation/compute/cmd/update_golden/main.go
+  blob_sha: 0453f1ff2f1a1f8debe7387b6bf8064e0a603549
+  retrieved: true
+- type: source_file
+  path: cloud_simulation/simulation-agent/agent/main.go
+  blob_sha: 2c8b56436e650cf913afcef5247ab1c1886df827
+  retrieved: true
+- type: source_file
+  path: cloud_simulation/web_demo/backend/main.py
+  blob_sha: c09f1e175839610a7cf552df95bc2bd290fe5ab7
+  retrieved: true
+- type: source_file
+  path: cloud_simulation/web_demo/frontend/main.py
+  blob_sha: 3a37420439a9e1636f468543d8eced8799881ad2
+  retrieved: true

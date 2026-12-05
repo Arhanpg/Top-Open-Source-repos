@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-05T02:29:59+00:00
+Updated: 2026-12-05T15:23:55+00:00
 
 ## Status counts
 
-- evidence_only: 66
+- evidence_only: 74
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -79,6 +79,14 @@ Updated: 2026-12-05T02:29:59+00:00
 | amazon-q-connectjs-487011313 | evidence_only | [amazon-q-connectjs-487011313.md](amazon-q-connectjs-487011313.md) | [amazon-q-connectjs-487011313.yaml](amazon-q-connectjs-487011313.yaml) |
 | amazon-q-developer-cli-861937484 | evidence_only | [amazon-q-developer-cli-861937484.md](amazon-q-developer-cli-861937484.md) | [amazon-q-developer-cli-861937484.yaml](amazon-q-developer-cli-861937484.yaml) |
 | amazon-q-developer-cli-autocomplete-983836520 | evidence_only | [amazon-q-developer-cli-autocomplete-983836520.md](amazon-q-developer-cli-autocomplete-983836520.md) | [amazon-q-developer-cli-autocomplete-983836520.yaml](amazon-q-developer-cli-autocomplete-983836520.yaml) |
+| amazon-redshift-jdbc-driver-282339941 | evidence_only | [amazon-redshift-jdbc-driver-282339941.md](amazon-redshift-jdbc-driver-282339941.md) | [amazon-redshift-jdbc-driver-282339941.yaml](amazon-redshift-jdbc-driver-282339941.yaml) |
+| amazon-redshift-odbc-driver-486758506 | evidence_only | [amazon-redshift-odbc-driver-486758506.md](amazon-redshift-odbc-driver-486758506.md) | [amazon-redshift-odbc-driver-486758506.yaml](amazon-redshift-odbc-driver-486758506.yaml) |
+| amazon-redshift-python-driver-283614972 | evidence_only | [amazon-redshift-python-driver-283614972.md](amazon-redshift-python-driver-283614972.md) | [amazon-redshift-python-driver-283614972.yaml](amazon-redshift-python-driver-283614972.yaml) |
+| amazon-s3-encryption-client-dotnet-283626741 | evidence_only | [amazon-s3-encryption-client-dotnet-283626741.md](amazon-s3-encryption-client-dotnet-283626741.md) | [amazon-s3-encryption-client-dotnet-283626741.yaml](amazon-s3-encryption-client-dotnet-283626741.yaml) |
+| amazon-s3-encryption-client-go-667525707 | evidence_only | [amazon-s3-encryption-client-go-667525707.md](amazon-s3-encryption-client-go-667525707.md) | [amazon-s3-encryption-client-go-667525707.yaml](amazon-s3-encryption-client-go-667525707.yaml) |
+| amazon-s3-encryption-client-java-495546562 | evidence_only | [amazon-s3-encryption-client-java-495546562.md](amazon-s3-encryption-client-java-495546562.md) | [amazon-s3-encryption-client-java-495546562.yaml](amazon-s3-encryption-client-java-495546562.yaml) |
+| amazon-s3-encryption-client-python-1028650315 | evidence_only | [amazon-s3-encryption-client-python-1028650315.md](amazon-s3-encryption-client-python-1028650315.md) | [amazon-s3-encryption-client-python-1028650315.yaml](amazon-s3-encryption-client-python-1028650315.yaml) |
+| amazon-sagemaker-clarify-257690872 | evidence_only | [amazon-sagemaker-clarify-257690872.md](amazon-sagemaker-clarify-257690872.md) | [amazon-sagemaker-clarify-257690872.yaml](amazon-sagemaker-clarify-257690872.yaml) |
 | audit-plugin-for-mysql-491703714 | manual_reviewed | [audit-plugin-for-mysql-491703714.md](audit-plugin-for-mysql-491703714.md) | [audit-plugin-for-mysql-491703714.yaml](audit-plugin-for-mysql-491703714.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |

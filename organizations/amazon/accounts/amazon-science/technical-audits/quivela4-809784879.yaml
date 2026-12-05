@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:19:26+00:00'
+evidence_fingerprint: fd7e4adb2903f4b31974be260d01ccd15323cb90c9c0f0d0b44d54b74812d2a4
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/Quivela4
+  repository_id: 809784879
+  url: https://github.com/amazon-science/Quivela4
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-03T14:09:34Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/Quivela4/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3b1647f16d0274428f1d611bf116f9827e1917a2
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazon/quivela/Main.java
+  - src/main/java/com/amazon/quivela/checker/Checker.java
+  - src/main/java/com/amazon/quivela/checker/CheckException.java
+  - src/main/java/com/amazon/quivela/checker/execution/ProofTask.java
+  repository_tree:
+    status: captured
+    sha: 0c2052dff3f251e99b4634c043f9c74b15d05bf2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Quivela4 is a proof checker for universally composable (UC) security proofs of cryptographic protocols.
+  why_used: Quivela4 is a proof checker for universally composable (UC) security proofs of cryptographic protocols.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - Quivela4
+    - build-helper-maven-plugin
+    - commons-cli
+    - exec-maven-plugin
+    - maven-assembly-plugin
+    - maven-clean-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazon/quivela/Main.java,
+    src/main/java/com/amazon/quivela/checker/Checker.java, src/main/java/com/amazon/quivela/checker/CheckException.java,
+    src/main/java/com/amazon/quivela/checker/execution/ProofTask.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/Quivela4/blob/main/README.md
+  path: README.md
+  blob_sha: 3b1647f16d0274428f1d611bf116f9827e1917a2
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: b8dbd2c732a7c28c79c4b0abc52cda96d096ad33
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 290121
+- type: Git tree
+  status: captured
+  sha: 0c2052dff3f251e99b4634c043f9c74b15d05bf2
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazon/quivela/Main.java
+  blob_sha: 754eb25727cbc5d879d3ebfa2ddf0a83fbb974c0
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/quivela/checker/Checker.java
+  blob_sha: 82d44c7a18ae0178fd9488c945a4129c8f0a5e5f
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/quivela/checker/CheckException.java
+  blob_sha: b11b5b86a4030fa13f6a1cddfc997c6bffb06fd5
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/quivela/checker/execution/ProofTask.java
+  blob_sha: 24bfd911941b86a15b923d859200d963cfc6ba12
+  retrieved: true

@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:21:58+00:00'
+evidence_fingerprint: 8006778b803d3e400ea8a387d0f38d8580c807f23563bde8c4dc657d50a40a75
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/plotly-dash-rapids-census-demo
+  repository_id: 248579335
+  url: https://github.com/rapidsai/plotly-dash-rapids-census-demo
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-28T21:15:26Z'
+  stars: 97
+  readme_url: https://github.com/rapidsai/plotly-dash-rapids-census-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b12e6fc2882f37d6caa259089442a068ddf9981d
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - plotly_demo/app.py
+  - data_prep_total_population/SeparateTotalDatasetsByState.py
+  - entrypoint.sh
+  - plotly_demo/dask_app.py
+  repository_tree:
+    status: captured
+    sha: a54f347e74b455bf95301f3016bdafd2c11e94f2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 1. Map chart shows the total population points for chosen view and selected area 2. Top counties bar
+    show the top 15 counties for chosen view and selected area 3. Bottom counties bar show the bottom 15 counties
+    for chosen view and selected area 4. Race Distribution shows distribution of individual races across blocks
+    for chosen view and selected area
+  why_used: 1. Map chart shows the total population points for chosen view and selected area 2. Top counties bar
+    show the top 15 counties for chosen view and selected area 3. Bottom counties bar show the bottom 15 counties
+    for chosen view and selected area 4. Race Distribution shows distribution of individual races across blocks
+    for chosen view and selected area
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - CSS
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: plotly_demo/app.py,
+    data_prep_total_population/SeparateTotalDatasetsByState.py, entrypoint.sh, plotly_demo/dask_app.py'
+  setup_and_usage: []
+  limitations:
+  - 'FAQ and Known Issues: **What hardware do I need to run this locally?** To run you need an NVIDIA GPU with at
+    least 32GB of memory(or 2 GPUs with equivalent GPU memory when running dask version), at least 32GB of system
+    memory.'
+  - 'FAQ and Known Issues: **How did you compute migration?** Migration was computed by comparing the block level
+    population for census 2010 and 2020'
+  - 'FAQ and Known Issues: **How did you compare population having block level boundary changes?** Relationship
+    Files provides the 2010 Census Tabulation Block to 2020 Census Tabulation Block Relationship Files. Block relationships
+    may be one-to-one, many-to-one, one-to-many, or many-to-many. Population count was computed in proportion to
+    take into account the division and c'
+  - 'FAQ and Known Issues: **How did you determine race?** Race for stationary and inward migration individuals
+    was randomly assigned within a block but they add up accurately at the block level. However, due to how data
+    is anonymized, race for outward migration population could not be calculated.'
+  - 'FAQ and Known Issues: **How did you get individual point locations?** The population density points are randomly
+    placed within a census block and associated to match distribution counts at a census block level.'
+  - 'FAQ and Known Issues: **How are the population and distributions filtered?** Use the box select tool icon for
+    the map or click and drag for the bar charts.'
+  - 'FAQ and Known Issues: **Why is the population data from 2010 and 2020?** Only census data is recorded on a
+    block level, which provides the highest resolution population distributions available. For more details on census
+    boundaries refer to the TIGERweb app.'
+  - 'FAQ and Known Issues: **The dashboard stop responding or the chart data disappeared!** This is likely caused
+    by an Out of Memory Error and the application must be restarted.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/plotly-dash-rapids-census-demo/blob/main/README.md
+  path: README.md
+  blob_sha: b12e6fc2882f37d6caa259089442a068ddf9981d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 12f60b53ba8f64a06b7d8fd6e8889aac3a6b6230
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 8056692
+    Python: 85588
+    CSS: 13848
+    Dockerfile: 671
+    Shell: 182
+- type: Git tree
+  status: captured
+  sha: a54f347e74b455bf95301f3016bdafd2c11e94f2
+  truncated: false
+- type: source_file
+  path: plotly_demo/app.py
+  blob_sha: 93e1a7531a2df0ab9f31a26ca7e075ff42d97b41
+  retrieved: true
+- type: source_file
+  path: data_prep_total_population/SeparateTotalDatasetsByState.py
+  blob_sha: da38608c801e2e08bab9fba262d81f61e2bfee85
+  retrieved: true
+- type: source_file
+  path: entrypoint.sh
+  blob_sha: f27d03e2beef8506c7e296d1cbe028ed50108536
+  retrieved: true
+- type: source_file
+  path: plotly_demo/dask_app.py
+  blob_sha: 2405acb59df3a48bccebf8a07019aaeadc228ece
+  retrieved: true

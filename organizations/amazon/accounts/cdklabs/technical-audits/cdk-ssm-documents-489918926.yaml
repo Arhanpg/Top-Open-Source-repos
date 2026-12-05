@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:13:26+00:00'
+evidence_fingerprint: bf59bfac174210a49904c46a4462c2a1aa1033dee7af8da27ecda953078de743
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-ssm-documents
+  repository_id: 489918926
+  url: https://github.com/cdklabs/cdk-ssm-documents
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T07:57:57Z'
+  stars: 30
+  readme_url: https://github.com/cdklabs/cdk-ssm-documents/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eeb8efa01e72e1e4639377d8a21caaba55667018
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/construct/document-component.ts
+  - src/construct/synth-utils.ts
+  - src/document/automation-document.ts
+  repository_tree:
+    status: captured
+    sha: 7868215f5f69c0472884bb6bf4ef91e9b9bf58e5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library provides a code-based utility for implementing SSM Documents. The SSM Document objects can
+    be used to print YAML/JSON documents and to mimic document processing locally.
+  why_used: This library provides a code-based utility for implementing SSM Documents. The SSM Document objects
+    can be used to print YAML/JSON documents and to mimic document processing locally.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@aws-sdk/client-cloudformation'
+    - '@aws-sdk/client-cloudwatch'
+    - '@aws-sdk/client-ec2'
+    - '@aws-sdk/client-iam'
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-sns'
+    - '@aws-sdk/client-sqs'
+    - '@aws-sdk/client-ssm'
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - immutable
+    - jest
+    - jest-junit
+    - js-yaml
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - jsonpath-plus
+    - mocha
+    - projen
+    - python-shell
+    - synchronized-promise
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/construct/document-component.ts,
+    src/construct/synth-utils.ts, src/document/automation-document.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-ssm-documents/blob/main/README.md
+  path: README.md
+  blob_sha: eeb8efa01e72e1e4639377d8a21caaba55667018
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 41559e6ecea90865c97190040cc0cb211fcc30a5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 662892
+    Python: 4181
+- type: Git tree
+  status: captured
+  sha: 7868215f5f69c0472884bb6bf4ef91e9b9bf58e5
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 8fc7c9b8774bdc85e91c750c31d60713c6e818e9
+  retrieved: true
+- type: source_file
+  path: src/construct/document-component.ts
+  blob_sha: 1794ece10ac5ab138f53ab00f904aa2cd23dfe03
+  retrieved: true
+- type: source_file
+  path: src/construct/synth-utils.ts
+  blob_sha: 63f599a2261aac49f7f8562be9aa20b6384c0648
+  retrieved: true
+- type: source_file
+  path: src/document/automation-document.ts
+  blob_sha: ac5be23b3a94ab4bf3588af5b8405a16aabd46b2
+  retrieved: true

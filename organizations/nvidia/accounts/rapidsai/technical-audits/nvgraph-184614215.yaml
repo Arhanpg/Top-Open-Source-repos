@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:14:46+00:00'
+evidence_fingerprint: 82259e9a84e159950f337e0254238aee16d196b5eedf0eb45e66b74c18447f9d
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/nvgraph
+  repository_id: 184614215
+  url: https://github.com/rapidsai/nvgraph
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-08-28T15:20:15Z'
+  stars: 31
+  readme_url: https://github.com/rapidsai/nvgraph/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 30c1398d466c1d50c20677db188fac39319e8d77
+  manifest_paths:
+  - cpp/CMakeLists.txt
+  - test/Makefile
+  - cpp/tests/CMakeLists.txt
+  - test/generators/Makefile
+  - test/generators/convertors/Makefile
+  - test/ref/nerstrand/Makefile
+  source_files_inspected:
+  - cpp/src/csr_graph.cpp
+  - cpp/src/nvgraph_cublas.cpp
+  - cpp/src/nvgraph_cusparse.cpp
+  - cpp/src/triangles_counting.cpp
+  repository_tree:
+    status: captured
+    sha: f75606573142811d6da5ba98dfe8356c723ac52c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Data analytics is a growing application of high-performance computing. Many advanced data analytics problems
+    can be couched as graph problems. In turn, many of the common graph problems today can be couched as sparse
+    linear algebra. This is the motivation for nvGraph, which harnesses the power of GPUs for linear algebra to
+    handle large graph analytics.
+  why_used: Data analytics is a growing application of high-performance computing. Many advanced data analytics
+    problems can be couched as graph problems. In turn, many of the common graph problems today can be couched as
+    sparse linear algebra. This is the motivation for nvGraph, which harnesses the power of GPUs for linear algebra
+    to handle large graph analytics.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - C
+    - CMake
+    - Shell
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp/src/csr_graph.cpp,
+    cpp/src/nvgraph_cublas.cpp, cpp/src/nvgraph_cusparse.cpp, cpp/src/triangles_counting.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/nvgraph/blob/main/README.md
+  path: README.md
+  blob_sha: 30c1398d466c1d50c20677db188fac39319e8d77
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: 972c233be6fd528d1431d259b6d122095e18a796
+  retrieved: true
+- type: manifest
+  path: test/Makefile
+  blob_sha: f2617d7fc8586fc5919d9b0a2f6c6bf23569f968
+  retrieved: true
+- type: manifest
+  path: cpp/tests/CMakeLists.txt
+  blob_sha: 59cf29342518085135d26151940183ad854ad369
+  retrieved: true
+- type: manifest
+  path: test/generators/Makefile
+  blob_sha: 3d9c9ddc808a5fd26e3cd8ecc258b409a9d2eb36
+  retrieved: true
+- type: manifest
+  path: test/generators/convertors/Makefile
+  blob_sha: e4f9921479d47c7c968694ac06c1901eb1df1496
+  retrieved: true
+- type: manifest
+  path: test/ref/nerstrand/Makefile
+  blob_sha: 84c4b26bce4db2feecd79a938e9d094fe9316b1b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1036196
+    Cuda: 928415
+    C: 60073
+    CMake: 20143
+    Shell: 16289
+    Python: 9848
+    Makefile: 2464
+- type: Git tree
+  status: captured
+  sha: f75606573142811d6da5ba98dfe8356c723ac52c
+  truncated: false
+- type: source_file
+  path: cpp/src/csr_graph.cpp
+  blob_sha: 83a8f6a00032c63534623facb95bf38ba2923c43
+  retrieved: true
+- type: source_file
+  path: cpp/src/nvgraph_cublas.cpp
+  blob_sha: f80f8cea09b9c8496d75865edb222f2b2cd18ab6
+  retrieved: true
+- type: source_file
+  path: cpp/src/nvgraph_cusparse.cpp
+  blob_sha: a0e637276c27214ed0162a3f6e44e5fa1f0d44ea
+  retrieved: true
+- type: source_file
+  path: cpp/src/triangles_counting.cpp
+  blob_sha: 4371a6c5924d9f9bfd8b97625fd04081a127f3c9
+  retrieved: true

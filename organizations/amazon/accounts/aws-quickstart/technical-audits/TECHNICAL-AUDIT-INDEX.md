@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-05T02:30:05+00:00
+Updated: 2026-12-05T15:23:51+00:00
 
 ## Status counts
 
-- evidence_only: 93
+- evidence_only: 101
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -106,3 +106,11 @@ Updated: 2026-12-05T02:30:05+00:00
 | quickstart-hvr-296168209 | evidence_only | [quickstart-hvr-296168209.md](quickstart-hvr-296168209.md) | [quickstart-hvr-296168209.yaml](quickstart-hvr-296168209.yaml) |
 | quickstart-ibm-cloud-pak-for-security-297724453 | evidence_only | [quickstart-ibm-cloud-pak-for-security-297724453.md](quickstart-ibm-cloud-pak-for-security-297724453.md) | [quickstart-ibm-cloud-pak-for-security-297724453.yaml](quickstart-ibm-cloud-pak-for-security-297724453.yaml) |
 | quickstart-ibm-icp-for-data-167232298 | evidence_only | [quickstart-ibm-icp-for-data-167232298.md](quickstart-ibm-icp-for-data-167232298.md) | [quickstart-ibm-icp-for-data-167232298.yaml](quickstart-ibm-icp-for-data-167232298.yaml) |
+| quickstart-ibm-liberty-eks-483804148 | evidence_only | [quickstart-ibm-liberty-eks-483804148.md](quickstart-ibm-liberty-eks-483804148.md) | [quickstart-ibm-liberty-eks-483804148.yaml](quickstart-ibm-liberty-eks-483804148.yaml) |
+| quickstart-ibm-mq-92296734 | evidence_only | [quickstart-ibm-mq-92296734.md](quickstart-ibm-mq-92296734.md) | [quickstart-ibm-mq-92296734.yaml](quickstart-ibm-mq-92296734.yaml) |
+| quickstart-ibm-security-guardium-insights-509095139 | evidence_only | [quickstart-ibm-security-guardium-insights-509095139.md](quickstart-ibm-security-guardium-insights-509095139.md) | [quickstart-ibm-security-guardium-insights-509095139.yaml](quickstart-ibm-security-guardium-insights-509095139.yaml) |
+| quickstart-illumina-dragen-105202575 | evidence_only | [quickstart-illumina-dragen-105202575.md](quickstart-illumina-dragen-105202575.md) | [quickstart-illumina-dragen-105202575.yaml](quickstart-illumina-dragen-105202575.yaml) |
+| quickstart-inductive-automation-ignition-511582432 | evidence_only | [quickstart-inductive-automation-ignition-511582432.md](quickstart-inductive-automation-ignition-511582432.md) | [quickstart-inductive-automation-ignition-511582432.yaml](quickstart-inductive-automation-ignition-511582432.yaml) |
+| quickstart-intersystems-iris-222570960 | evidence_only | [quickstart-intersystems-iris-222570960.md](quickstart-intersystems-iris-222570960.md) | [quickstart-intersystems-iris-222570960.yaml](quickstart-intersystems-iris-222570960.yaml) |
+| quickstart-iridium-cloudconnect-sbd-232173009 | evidence_only | [quickstart-iridium-cloudconnect-sbd-232173009.md](quickstart-iridium-cloudconnect-sbd-232173009.md) | [quickstart-iridium-cloudconnect-sbd-232173009.yaml](quickstart-iridium-cloudconnect-sbd-232173009.yaml) |
+| quickstart-jfrog-artifactory-147399676 | evidence_only | [quickstart-jfrog-artifactory-147399676.md](quickstart-jfrog-artifactory-147399676.md) | [quickstart-jfrog-artifactory-147399676.yaml](quickstart-jfrog-artifactory-147399676.yaml) |

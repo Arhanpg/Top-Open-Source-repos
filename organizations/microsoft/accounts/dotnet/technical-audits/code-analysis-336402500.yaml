@@ -1,0 +1,168 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:03:30+00:00'
+evidence_fingerprint: 66269f129f81a76f84c8ad517c2eca43d27f1b0d5eca9ab2cb5dc22ec0164c70
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/code-analysis
+  repository_id: 336402500
+  url: https://github.com/dotnet/code-analysis
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-31T00:04:51Z'
+  stars: 65
+  readme_url: https://github.com/dotnet/code-analysis/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d22ef53229a3b8c506eb3e56aefe9270f673bf6a
+  manifest_paths:
+  - package.json
+  - node_modules/argparse/package.json
+  - node_modules/esprima/package.json
+  - node_modules/js-yaml/package.json
+  - node_modules/sprintf-js/package.json
+  - node_modules/@actions/core/package.json
+  source_files_inspected:
+  - lib/action.js
+  - lib/msca-toolkit/msca-installer.js
+  - lib/msca-toolkit/msca-toolkit.js
+  - src/action.ts
+  repository_tree:
+    status: captured
+    sha: 82e7a7f8a933481b1b440204b7afdaa792a7b976
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This action runs the .NET code quality ("CAxxxx") and code style analyzers("IDExxxx") that ship with
+    the .NET SDK.
+  why_used: This action runs the .NET code quality ("CAxxxx") and code style analyzers("IDExxxx") that ship with
+    the .NET SDK.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@actions/exec'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/q'
+    - '@types/sinon'
+    - ansi
+    - argparse
+    - benchmark
+    - browserify
+    - codecov.io
+    - codemirror
+    - escomplex-js
+    - eslint
+    - esprima
+    - everything.js
+    - fast-check
+    - glob
+    - grunt
+    - grunt-contrib-uglify
+    - grunt-contrib-watch
+    - istanbul
+    - js-yaml
+    - json-diff
+    - karma
+    - karma-chrome-launcher
+    - karma-detect-browsers
+    - karma-edge-launcher
+    - karma-firefox-launcher
+    - karma-ie-launcher
+    - karma-mocha
+    - karma-safari-launcher
+    - karma-safaritechpreview-launcher
+    - karma-sauce-launcher
+    - lodash
+    - mocha
+    - ndoc
+    - node-tick-processor
+    - regenerate
+    - sinon
+    - sprintf-js
+    - temp
+    - tslint
+    - typescript
+    - typescript-formatter
+    - uglify-js
+    - unicode-8.0.0
+    - webpack
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/action.js, lib/msca-toolkit/msca-installer.js,
+    lib/msca-toolkit/msca-toolkit.js, src/action.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: The .NET code analysis action is currently in beta and runs on the windows-latest queue, as well
+    as Windows self hosted agents. ubuntu-latest support coming soon.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/code-analysis/blob/main/README.md
+  path: README.md
+  blob_sha: d22ef53229a3b8c506eb3e56aefe9270f673bf6a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7b7d38516b10de150187d87abaad21194815f86c
+  retrieved: true
+- type: manifest
+  path: node_modules/argparse/package.json
+  blob_sha: 1edd5ef5ab9dff88cc1ff3b15a885520620b15c7
+  retrieved: true
+- type: manifest
+  path: node_modules/esprima/package.json
+  blob_sha: 78b563b520c5b09a3576a710317847d3888b6570
+  retrieved: true
+- type: manifest
+  path: node_modules/js-yaml/package.json
+  blob_sha: 9c25f0fa195fb0e8adc27a8e48c0b75e65322ba1
+  retrieved: true
+- type: manifest
+  path: node_modules/sprintf-js/package.json
+  blob_sha: 7a7db38c2f69e426d9d7097afcd155d67845da46
+  retrieved: true
+- type: manifest
+  path: node_modules/@actions/core/package.json
+  blob_sha: f5c20921f5f42ce6203c21bc1e023327dcedb512
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 23672
+    TypeScript: 18960
+- type: Git tree
+  status: captured
+  sha: 82e7a7f8a933481b1b440204b7afdaa792a7b976
+  truncated: false
+- type: source_file
+  path: lib/action.js
+  blob_sha: 9e154027e0aebd95b6d6107da6798af7b86fd33e
+  retrieved: true
+- type: source_file
+  path: lib/msca-toolkit/msca-installer.js
+  blob_sha: c3a53fe6cbfd329208023ce4eb3cbb095193aa5a
+  retrieved: true
+- type: source_file
+  path: lib/msca-toolkit/msca-toolkit.js
+  blob_sha: f6fb51e876173acbfe7f5ee9fdc63dfa772909c5
+  retrieved: true
+- type: source_file
+  path: src/action.ts
+  blob_sha: 138089e8a0814e1a2860195e1f8484b9bdac8489
+  retrieved: true

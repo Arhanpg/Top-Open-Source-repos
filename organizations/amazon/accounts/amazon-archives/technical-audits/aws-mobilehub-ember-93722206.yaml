@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:04:58+00:00'
+evidence_fingerprint: d9e8849b85ad692177d038c2fc722ac4a98078c8873b40fd5848f22f69b34fee
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-mobilehub-ember
+  repository_id: 93722206
+  url: https://github.com/amazon-archives/aws-mobilehub-ember
+  description: 'Serverless example mobile web application for building a Serverless EmberJS based web application
+    using AWS JavaScript SDK, and MobileHub. '
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-04-09T22:27:45Z'
+  stars: 17
+  readme_url: https://github.com/amazon-archives/aws-mobilehub-ember/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 911a488bb91f766573c362f8d96872b9a129d280
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - app/app.js
+  - app/controllers/index.js
+  - app/routes/index.js
+  - app/adapters/note.js
+  repository_tree:
+    status: captured
+    sha: f87db196f76ebd772818ae2cd035f4c5f5b7ff6e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This repo uses AWS Mobile Hub and JavaScript SDKs directly. While this approach will still work, the
+    recommended approach when building front-end/JavaScript applications is now to use AWS Amplify.'
+  why_used: Serverless example mobile web application for building a Serverless EmberJS based web application using
+    AWS JavaScript SDK, and MobileHub.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - broccoli-asset-rev
+    - ember-ajax
+    - ember-cli
+    - ember-cli-app-version
+    - ember-cli-babel
+    - ember-cli-dependency-checker
+    - ember-cli-eslint
+    - ember-cli-htmlbars
+    - ember-cli-htmlbars-inline-precompile
+    - ember-cli-inject-live-reload
+    - ember-cli-qunit
+    - ember-cli-shims
+    - ember-cli-sri
+    - ember-cli-uglify
+    - ember-data
+    - ember-export-application-global
+    - ember-load-initializers
+    - ember-resolver
+    - ember-source
+    - loader.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/app.js, app/controllers/index.js,
+    app/routes/index.js, app/adapters/note.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-mobilehub-ember/blob/master/README.md
+  path: README.md
+  blob_sha: 911a488bb91f766573c362f8d96872b9a129d280
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 774725c79b2d67da49b987ccecc29e2d0f581901
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 50917
+    HTML: 13497
+    CSS: 4882
+- type: Git tree
+  status: captured
+  sha: f87db196f76ebd772818ae2cd035f4c5f5b7ff6e
+  truncated: false
+- type: source_file
+  path: app/app.js
+  blob_sha: b3b2bd677e090216314f522881d3dfd62f188553
+  retrieved: true
+- type: source_file
+  path: app/controllers/index.js
+  blob_sha: c1a113329a3b9a0e82c8f15bb49873c06bd7c3cd
+  retrieved: true
+- type: source_file
+  path: app/routes/index.js
+  blob_sha: 6f294aa85e00990e3ec05a2fa51aee725d14cd0f
+  retrieved: true
+- type: source_file
+  path: app/adapters/note.js
+  blob_sha: 3c53fb2b36c22f790a97ed8048212b49d1068659
+  retrieved: true

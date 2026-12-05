@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-05T02:30:05+00:00
+Updated: 2026-12-05T15:23:56+00:00
 
 ## Status counts
 
-- evidence_only: 83
+- evidence_only: 90
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -98,3 +98,10 @@ Updated: 2026-12-05T02:30:05+00:00
 | officedocs-officeonlineserver-test-loc-pr-ko-kr-132717145 | evidence_only | [officedocs-officeonlineserver-test-loc-pr-ko-kr-132717145.md](officedocs-officeonlineserver-test-loc-pr-ko-kr-132717145.md) | [officedocs-officeonlineserver-test-loc-pr-ko-kr-132717145.yaml](officedocs-officeonlineserver-test-loc-pr-ko-kr-132717145.yaml) |
 | officedocs-officeonlineserver-test-loc-pr-pt-br-132717206 | evidence_only | [officedocs-officeonlineserver-test-loc-pr-pt-br-132717206.md](officedocs-officeonlineserver-test-loc-pr-pt-br-132717206.md) | [officedocs-officeonlineserver-test-loc-pr-pt-br-132717206.yaml](officedocs-officeonlineserver-test-loc-pr-pt-br-132717206.yaml) |
 | officedocs-officeonlineserver-test-loc-pr-ru-ru-132717274 | evidence_only | [officedocs-officeonlineserver-test-loc-pr-ru-ru-132717274.md](officedocs-officeonlineserver-test-loc-pr-ru-ru-132717274.md) | [officedocs-officeonlineserver-test-loc-pr-ru-ru-132717274.yaml](officedocs-officeonlineserver-test-loc-pr-ru-ru-132717274.yaml) |
+| officedocs-officeonlineserver-test-loc-pr-zh-cn-139474972 | evidence_only | [officedocs-officeonlineserver-test-loc-pr-zh-cn-139474972.md](officedocs-officeonlineserver-test-loc-pr-zh-cn-139474972.md) | [officedocs-officeonlineserver-test-loc-pr-zh-cn-139474972.yaml](officedocs-officeonlineserver-test-loc-pr-zh-cn-139474972.yaml) |
+| officedocs-officeonlineserver-test-loc-pr-zh-tw-132717336 | evidence_only | [officedocs-officeonlineserver-test-loc-pr-zh-tw-132717336.md](officedocs-officeonlineserver-test-loc-pr-zh-tw-132717336.md) | [officedocs-officeonlineserver-test-loc-pr-zh-tw-132717336.yaml](officedocs-officeonlineserver-test-loc-pr-zh-tw-132717336.yaml) |
+| officedocs-sfbloctest-pr-es-es-112597195 | evidence_only | [officedocs-sfbloctest-pr-es-es-112597195.md](officedocs-sfbloctest-pr-es-es-112597195.md) | [officedocs-sfbloctest-pr-es-es-112597195.yaml](officedocs-sfbloctest-pr-es-es-112597195.yaml) |
+| officedocs-sfbloctest-pr-zh-cn-112594145 | evidence_only | [officedocs-sfbloctest-pr-zh-cn-112594145.md](officedocs-sfbloctest-pr-zh-cn-112594145.md) | [officedocs-sfbloctest-pr-zh-cn-112594145.yaml](officedocs-sfbloctest-pr-zh-cn-112594145.yaml) |
+| officedocs-sharepoint-powershell-358069988 | evidence_only | [officedocs-sharepoint-powershell-358069988.md](officedocs-sharepoint-powershell-358069988.md) | [officedocs-sharepoint-powershell-358069988.yaml](officedocs-sharepoint-powershell-358069988.yaml) |
+| officedocs-skypeforbusiness-pr-es-es-102036687 | evidence_only | [officedocs-skypeforbusiness-pr-es-es-102036687.md](officedocs-skypeforbusiness-pr-es-es-102036687.md) | [officedocs-skypeforbusiness-pr-es-es-102036687.yaml](officedocs-skypeforbusiness-pr-es-es-102036687.yaml) |
+| officedocs-skypeforbusiness-pr-fr-fr-102036592 | evidence_only | [officedocs-skypeforbusiness-pr-fr-fr-102036592.md](officedocs-skypeforbusiness-pr-fr-fr-102036592.md) | [officedocs-skypeforbusiness-pr-fr-fr-102036592.yaml](officedocs-skypeforbusiness-pr-fr-fr-102036592.yaml) |

@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:21:10+00:00'
+evidence_fingerprint: 05f8d438c4215eeb2ca18bd1fc2fb99c17c467f2108bbcfa1b5edb4a02a4a18b
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/XWorld
+  repository_id: 101101544
+  url: https://github.com/PaddlePaddle/XWorld
+  description: A C++/Python simulator package for reinforcement learning
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-01-10T23:13:15Z'
+  stars: 87
+  readme_url: https://github.com/PaddlePaddle/XWorld/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d0f61cd4e6da9c038bbc7dbf28b3bdddf865414d
+  manifest_paths:
+  - CMakeLists.txt
+  - examples/CMakeLists.txt
+  - python/CMakeLists.txt
+  - tests/CMakeLists.txt
+  - games/arcade/CMakeLists.txt
+  - games/simple_game/CMakeLists.txt
+  source_files_inspected:
+  - data_packet.cpp
+  - data_packet.h
+  - games/arcade/arcade.h
+  - games/arcade/arcade_simulator.cpp
+  repository_tree:
+    status: captured
+    sha: d3d82550ef68afa2b66375d126d94d1ace134ad9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a collection of simulators for Reinforcement Learning research.
+  why_used: A C++/Python simulator package for reinforcement learning
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - HTML
+    - CMake
+    - GLSL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data_packet.cpp, data_packet.h,
+    games/arcade/arcade.h, games/arcade/arcade_simulator.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/XWorld/blob/master/README.md
+  path: README.md
+  blob_sha: d0f61cd4e6da9c038bbc7dbf28b3bdddf865414d
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: de50c34998fe7275eeef104ada8c1deaf855dc31
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: 9da28f598a44450acf93bacbd664aa5002264b0f
+  retrieved: true
+- type: manifest
+  path: python/CMakeLists.txt
+  blob_sha: 85dc6a2b2c84ac88a68c6a3b84e10cc148d0fb08
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 966a3ae341e3a82ffe7acf7c321dd3cc0c4939d3
+  retrieved: true
+- type: manifest
+  path: games/arcade/CMakeLists.txt
+  blob_sha: ebc90603e3022b5c40965dcb013ffdb873b25add
+  retrieved: true
+- type: manifest
+  path: games/simple_game/CMakeLists.txt
+  blob_sha: 8f67dcacaab4353b034cb16d3fa3867af9c4d117
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 415007
+    Python: 181720
+    HTML: 80403
+    CMake: 23668
+    GLSL: 17513
+    Shell: 61
+- type: Git tree
+  status: captured
+  sha: d3d82550ef68afa2b66375d126d94d1ace134ad9
+  truncated: false
+- type: source_file
+  path: data_packet.cpp
+  blob_sha: c0cffe326fa945f515ea83a9980baba6bf6c005f
+  retrieved: true
+- type: source_file
+  path: data_packet.h
+  blob_sha: dbfb4e2565dbe643b311c46f24e50ebafbe8efc9
+  retrieved: true
+- type: source_file
+  path: games/arcade/arcade.h
+  blob_sha: f0e96b89e0bafb32f5db3666e8d4db0ec22d8a4c
+  retrieved: true
+- type: source_file
+  path: games/arcade/arcade_simulator.cpp
+  blob_sha: e0073ef87f87197d040444e71a5c85caa324552f
+  retrieved: true

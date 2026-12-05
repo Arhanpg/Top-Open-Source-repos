@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:01:22+00:00'
+evidence_fingerprint: e7d9ac9e3dc1e9c04a3bb815af7bf23eb5e258ff0bb5e3f3062b9f726f20e47c
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-mobile-simple-video-transcoding
+  repository_id: 111735440
+  url: https://github.com/amazon-archives/aws-mobile-simple-video-transcoding
+  description: Add video transcoding to your Mobile App or Website, backed by AWS Mobile Hub. This will automatically
+    transcode hi-res user-uploaded videos to an adaptive multi-bitrate format (HLS - Http Live Streaming) for easy
+    streaming to mobile devices. This reduces bandwidth requirements, reduces playback buffering, and improves user
+    experience in watching the videos.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-12-01T09:43:46Z'
+  stars: 41
+  readme_url: https://github.com/amazon-archives/aws-mobile-simple-video-transcoding/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f7782cee7a9e5b32afc63de623eb52cdb98effc4
+  manifest_paths:
+  - website/package.json
+  - android/VideoDemo/build.gradle
+  - android/VideoDemo/app/build.gradle
+  source_files_inspected:
+  - index.js
+  - android/VideoDemo/app/src/androidTest/java/com/amazonaws/videodemo/videodemo/ExampleInstrumentedTest.java
+  - android/VideoDemo/app/src/main/java/com/amazonaws/videodemo/videodemo/AuthenticatorActivity.java
+  - android/VideoDemo/app/src/main/java/com/amazonaws/videodemo/videodemo/MainActivity.java
+  repository_tree:
+    status: captured
+    sha: 54b5d4aa0a3142f8627eabd011e1bfafc040cfca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project includes extensions to an AWS Mobile Hub project. These add capabilities to your Mobile
+    App or Website.
+  why_used: Add video transcoding to your Mobile App or Website, backed by AWS Mobile Hub. This will automatically
+    transcode hi-res user-uploaded videos to an adaptive multi-bitrate format (HLS - Http Live Streaming) for easy
+    streaming to mobile devices. This reduces bandwidth requirements, reduces playback buffering, and improves user
+    experience in watching the videos.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - babel-core
+    - babel-preset-es2015
+    - babel-register
+    - bower
+    - browser-sync
+    - del
+    - gulp
+    - gulp-autoprefixer
+    - gulp-babel
+    - gulp-cache
+    - gulp-cli
+    - gulp-cssnano
+    - gulp-eslint
+    - gulp-htmlmin
+    - gulp-if
+    - gulp-imagemin
+    - gulp-load-plugins
+    - gulp-plumber
+    - gulp-size
+    - gulp-sourcemaps
+    - gulp-uglify
+    - gulp-useref
+    - gulp-util
+    - main-bower-files
+    - run-sequence
+    - wiredep
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, android/VideoDemo/app/src/androidTest/java/com/amazonaws/videodemo/videodemo/ExampleInstrumentedTest.java,
+    android/VideoDemo/app/src/main/java/com/amazonaws/videodemo/videodemo/AuthenticatorActivity.java, android/VideoDemo/app/src/main/java/com/amazonaws/videodemo/videodemo/MainActivity.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-mobile-simple-video-transcoding/blob/master/README.md
+  path: README.md
+  blob_sha: f7782cee7a9e5b32afc63de623eb52cdb98effc4
+  retrieved: true
+- type: manifest
+  path: website/package.json
+  blob_sha: cc7d3b38ec83ac56dd37e3a6b4f5899cc3bf0fb4
+  retrieved: true
+- type: manifest
+  path: android/VideoDemo/build.gradle
+  blob_sha: f93d60811df8fa5211cb1d9d6ca9a62714279172
+  retrieved: true
+- type: manifest
+  path: android/VideoDemo/app/build.gradle
+  blob_sha: d0c520b982e4981d79d60d2140db478e0ffc1d8d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 21045
+    Shell: 18391
+    JavaScript: 17637
+    HTML: 2516
+    CSS: 598
+- type: Git tree
+  status: captured
+  sha: 54b5d4aa0a3142f8627eabd011e1bfafc040cfca
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: 6a76a309942957382906211814c8b48bbf8cc542
+  retrieved: true
+- type: source_file
+  path: android/VideoDemo/app/src/androidTest/java/com/amazonaws/videodemo/videodemo/ExampleInstrumentedTest.java
+  blob_sha: e5b201aa3168a1542a705a90ab5c74689895e124
+  retrieved: true
+- type: source_file
+  path: android/VideoDemo/app/src/main/java/com/amazonaws/videodemo/videodemo/AuthenticatorActivity.java
+  blob_sha: 438cd60101198c282abac2624ab569e9fba3c45f
+  retrieved: true
+- type: source_file
+  path: android/VideoDemo/app/src/main/java/com/amazonaws/videodemo/videodemo/MainActivity.java
+  blob_sha: 1345c397b45d8ec34e518a9ea4f4cf5e0333a74a
+  retrieved: true

@@ -1,0 +1,168 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T14:59:22+00:00'
+evidence_fingerprint: 8edc84b4745642e877373ef12f11f3b95fb7bd9ffdb4324b21309720530a66e5
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/paddle-on-k8s-operator
+  repository_id: 150223267
+  url: https://github.com/baidu/paddle-on-k8s-operator
+  description: Kubernetes operator for managing the lifecycle of PaddlePaddle job.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-17T11:13:32Z'
+  stars: 25
+  readme_url: https://github.com/baidu/paddle-on-k8s-operator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 497cea21bb20a140ebf56a4c2153d70683549031
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - example/Dockerfile
+  - deployment/images/Dockerfile
+  source_files_inspected:
+  - cmd/operator/paddle_operator.go
+  - pkg/apis/paddlepaddle/register.go
+  - pkg/apis/paddlepaddle/v1alpha1/doc.go
+  - pkg/apis/paddlepaddle/v1alpha1/register.go
+  repository_tree:
+    status: captured
+    sha: b66e1378f04beb1fb83c4352faec01afade12269
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Paddle on Kubernetes Operator relies on CRD and garbage collection which are supported in Kubernetes
+    1.8+.
+  why_used: Kubernetes operator for managing the lifecycle of PaddlePaddle job.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Shell
+    - Makefile
+    - Smarty
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/PuerkitoBio/purell
+    - github.com/PuerkitoBio/urlesc
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful
+    - github.com/emicklei/go-restful-swagger12
+    - github.com/ghodss/yaml
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/spec
+    - github.com/go-openapi/swag
+    - github.com/go-stack/stack
+    - github.com/gogo/protobuf
+    - github.com/golang/glog
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/btree
+    - github.com/google/gofuzz
+    - github.com/googleapis/gnostic
+    - github.com/gorilla/mux
+    - github.com/gregjones/httpcache
+    - github.com/hashicorp/golang-lru
+    - github.com/howeyc/gopass
+    - github.com/imdario/mergo
+    - github.com/inconshreveable/log15
+    - github.com/json-iterator/go
+    - github.com/juju/ratelimit
+    - github.com/mailru/easyjson
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/petar/GoLLRB
+    - github.com/peterbourgon/diskv
+    - github.com/pmezard/go-difflib
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/wangkuiyi/candy
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/tools
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/code-generator
+    - k8s.io/gengo
+    - k8s.io/kube-openapi
+    - k8s.io/kubernetes
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/operator/paddle_operator.go,
+    pkg/apis/paddlepaddle/register.go, pkg/apis/paddlepaddle/v1alpha1/doc.go, pkg/apis/paddlepaddle/v1alpha1/register.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/paddle-on-k8s-operator/blob/master/README.md
+  path: README.md
+  blob_sha: 497cea21bb20a140ebf56a4c2153d70683549031
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: f0b6336370d652209db7f83e5dccbdcee5b229ed
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 55d1d34ffca67ce8330e1b9336a2086dc76d6d75
+  retrieved: true
+- type: manifest
+  path: example/Dockerfile
+  blob_sha: 4edf29d720ca1509e7a4b36ba3a23fce605bcb4b
+  retrieved: true
+- type: manifest
+  path: deployment/images/Dockerfile
+  blob_sha: 2e86e9d74cef09781f2dbb088cbcdda47df1ba0f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 175993
+    Python: 4844
+    Shell: 2899
+    Makefile: 2118
+    Smarty: 516
+    Dockerfile: 201
+- type: Git tree
+  status: captured
+  sha: b66e1378f04beb1fb83c4352faec01afade12269
+  truncated: false
+- type: source_file
+  path: cmd/operator/paddle_operator.go
+  blob_sha: abfdc8b75f2648fab3bfdf54eebc8e01a1f82840
+  retrieved: true
+- type: source_file
+  path: pkg/apis/paddlepaddle/register.go
+  blob_sha: 25d840fcf32d816324f28a4fa2f2685abe552530
+  retrieved: true
+- type: source_file
+  path: pkg/apis/paddlepaddle/v1alpha1/doc.go
+  blob_sha: 4c3a827973ebc117070873f204f36d89d85c3b91
+  retrieved: true
+- type: source_file
+  path: pkg/apis/paddlepaddle/v1alpha1/register.go
+  blob_sha: b85ba72bba9b5d60d29e4bb067101daa197bd025
+  retrieved: true

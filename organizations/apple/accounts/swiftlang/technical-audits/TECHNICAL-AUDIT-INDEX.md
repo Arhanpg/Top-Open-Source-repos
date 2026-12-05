@@ -1,10 +1,10 @@
 # Technical audits — swiftlang
 
-Updated: 2026-12-05T02:30:11+00:00
+Updated: 2026-12-05T15:23:51+00:00
 
 ## Status counts
 
-- evidence_only: 71
+- evidence_only: 78
 
 ## Repository dossiers
 
@@ -81,3 +81,10 @@ Updated: 2026-12-05T02:30:11+00:00
 | swift-standard-library-preview-238084703 | evidence_only | [swift-standard-library-preview-238084703.md](swift-standard-library-preview-238084703.md) | [swift-standard-library-preview-238084703.yaml](swift-standard-library-preview-238084703.yaml) |
 | swift-stress-tester-124606805 | evidence_only | [swift-stress-tester-124606805.md](swift-stress-tester-124606805.md) | [swift-stress-tester-124606805.yaml](swift-stress-tester-124606805.yaml) |
 | swift-structured-results-1388149256 | evidence_only | [swift-structured-results-1388149256.md](swift-structured-results-1388149256.md) | [swift-structured-results-1388149256.yaml](swift-structured-results-1388149256.yaml) |
+| swift-subprocess-958255050 | evidence_only | [swift-subprocess-958255050.md](swift-subprocess-958255050.md) | [swift-subprocess-958255050.yaml](swift-subprocess-958255050.yaml) |
+| swift-syntax-143079594 | evidence_only | [swift-syntax-143079594.md](swift-syntax-143079594.md) | [swift-syntax-143079594.yaml](swift-syntax-143079594.yaml) |
+| swift-testing-580189446 | evidence_only | [swift-testing-580189446.md](swift-testing-580189446.md) | [swift-testing-580189446.yaml](swift-testing-580189446.yaml) |
+| swift-toolchain-cas-plugin-1431664901 | evidence_only | [swift-toolchain-cas-plugin-1431664901.md](swift-toolchain-cas-plugin-1431664901.md) | [swift-toolchain-cas-plugin-1431664901.yaml](swift-toolchain-cas-plugin-1431664901.yaml) |
+| swift-toolchain-sarif-1327189410 | evidence_only | [swift-toolchain-sarif-1327189410.md](swift-toolchain-sarif-1327189410.md) | [swift-toolchain-sarif-1327189410.yaml](swift-toolchain-sarif-1327189410.yaml) |
+| swift-toolchain-sqlite-838552712 | evidence_only | [swift-toolchain-sqlite-838552712.md](swift-toolchain-sqlite-838552712.md) | [swift-toolchain-sqlite-838552712.yaml](swift-toolchain-sqlite-838552712.yaml) |
+| swift-tools-protocols-1073958854 | evidence_only | [swift-tools-protocols-1073958854.md](swift-tools-protocols-1073958854.md) | [swift-tools-protocols-1073958854.yaml](swift-tools-protocols-1073958854.yaml) |

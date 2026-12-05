@@ -1,10 +1,10 @@
 # Technical audits — aws-cloudformation
 
-Updated: 2026-12-05T02:30:01+00:00
+Updated: 2026-12-05T15:23:50+00:00
 
 ## Status counts
 
-- evidence_only: 95
+- evidence_only: 103
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -106,4 +106,12 @@ Updated: 2026-12-05T02:30:01+00:00
 | aws-cloudformation-resource-providers-resource-explorer-507096105 | evidence_only | [aws-cloudformation-resource-providers-resource-explorer-507096105.md](aws-cloudformation-resource-providers-resource-explorer-507096105.md) | [aws-cloudformation-resource-providers-resource-explorer-507096105.yaml](aws-cloudformation-resource-providers-resource-explorer-507096105.yaml) |
 | aws-cloudformation-resource-providers-rolesanywhere-456720268 | evidence_only | [aws-cloudformation-resource-providers-rolesanywhere-456720268.md](aws-cloudformation-resource-providers-rolesanywhere-456720268.md) | [aws-cloudformation-resource-providers-rolesanywhere-456720268.yaml](aws-cloudformation-resource-providers-rolesanywhere-456720268.yaml) |
 | aws-cloudformation-resource-providers-route53-recovery-control-289393964 | evidence_only | [aws-cloudformation-resource-providers-route53-recovery-control-289393964.md](aws-cloudformation-resource-providers-route53-recovery-control-289393964.md) | [aws-cloudformation-resource-providers-route53-recovery-control-289393964.yaml](aws-cloudformation-resource-providers-route53-recovery-control-289393964.yaml) |
+| aws-cloudformation-resource-providers-route53-recovery-readiness-301785728 | evidence_only | [aws-cloudformation-resource-providers-route53-recovery-readiness-301785728.md](aws-cloudformation-resource-providers-route53-recovery-readiness-301785728.md) | [aws-cloudformation-resource-providers-route53-recovery-readiness-301785728.yaml](aws-cloudformation-resource-providers-route53-recovery-readiness-301785728.yaml) |
+| aws-cloudformation-resource-providers-route53resolver-outpostresolver-483749958 | evidence_only | [aws-cloudformation-resource-providers-route53resolver-outpostresolver-483749958.md](aws-cloudformation-resource-providers-route53resolver-outpostresolver-483749958.md) | [aws-cloudformation-resource-providers-route53resolver-outpostresolver-483749958.yaml](aws-cloudformation-resource-providers-route53resolver-outpostresolver-483749958.yaml) |
+| aws-cloudformation-resource-providers-s3outposts-306152409 | evidence_only | [aws-cloudformation-resource-providers-s3outposts-306152409.md](aws-cloudformation-resource-providers-s3outposts-306152409.md) | [aws-cloudformation-resource-providers-s3outposts-306152409.yaml](aws-cloudformation-resource-providers-s3outposts-306152409.yaml) |
+| aws-cloudformation-resource-providers-sagemaker-322680984 | evidence_only | [aws-cloudformation-resource-providers-sagemaker-322680984.md](aws-cloudformation-resource-providers-sagemaker-322680984.md) | [aws-cloudformation-resource-providers-sagemaker-322680984.yaml](aws-cloudformation-resource-providers-sagemaker-322680984.yaml) |
+| aws-cloudformation-resource-providers-servicecatalog-193953242 | evidence_only | [aws-cloudformation-resource-providers-servicecatalog-193953242.md](aws-cloudformation-resource-providers-servicecatalog-193953242.md) | [aws-cloudformation-resource-providers-servicecatalog-193953242.yaml](aws-cloudformation-resource-providers-servicecatalog-193953242.yaml) |
+| aws-cloudformation-resource-providers-ses-184496771 | evidence_only | [aws-cloudformation-resource-providers-ses-184496771.md](aws-cloudformation-resource-providers-ses-184496771.md) | [aws-cloudformation-resource-providers-ses-184496771.yaml](aws-cloudformation-resource-providers-ses-184496771.yaml) |
+| aws-cloudformation-resource-providers-ses-mailmanager-758183626 | evidence_only | [aws-cloudformation-resource-providers-ses-mailmanager-758183626.md](aws-cloudformation-resource-providers-ses-mailmanager-758183626.md) | [aws-cloudformation-resource-providers-ses-mailmanager-758183626.yaml](aws-cloudformation-resource-providers-ses-mailmanager-758183626.yaml) |
+| aws-cloudformation-resource-providers-shield-602300412 | evidence_only | [aws-cloudformation-resource-providers-shield-602300412.md](aws-cloudformation-resource-providers-shield-602300412.md) | [aws-cloudformation-resource-providers-shield-602300412.yaml](aws-cloudformation-resource-providers-shield-602300412.yaml) |
 | github-171341618 | insufficient_evidence | [github-171341618.md](github-171341618.md) | [github-171341618.yaml](github-171341618.yaml) |

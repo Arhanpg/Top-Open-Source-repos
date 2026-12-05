@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:19:10+00:00'
+evidence_fingerprint: 003fb97f51d54bdb04fc6dc8e87770a8643b2a7cbda994a5349c9e475e879eab
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/anthos-service-mesh-samples
+  repository_id: 271337657
+  url: https://github.com/GoogleCloudPlatform/anthos-service-mesh-samples
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T17:21:04Z'
+  stars: 46
+  readme_url: https://github.com/GoogleCloudPlatform/anthos-service-mesh-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6b9ce5bc0029477af8db863c6309acffefedc30e
+  manifest_paths:
+  - docs/helloserver/loadgen/Dockerfile
+  - docs/helloserver/loadgen/requirements.txt
+  - docs/helloserver/server/Dockerfile
+  source_files_inspected:
+  - demos/asm-mcp-multi-clusters/terraform/lab_materials/vars.sh
+  - demos/asm-mcp-multi-clusters/terraform/sh/prepare-lab.sh
+  repository_tree:
+    status: captured
+    sha: d736e33228886b22b151b8ab15136be1b370292f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sample applications used in Anthos Service Mesh. The code samples for the Google
+    Cloud site can be found under the docs directory, and workshop material can be found in the demos directory.
+  why_used: This repository contains sample applications used in Anthos Service Mesh. The code samples for the Google
+    Cloud site can be found under the docs directory, and workshop material can be found in the demos directory.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - grequests
+    - requests
+    - schedule
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demos/asm-mcp-multi-clusters/terraform/lab_materials/vars.sh,
+    demos/asm-mcp-multi-clusters/terraform/sh/prepare-lab.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/anthos-service-mesh-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 6b9ce5bc0029477af8db863c6309acffefedc30e
+  retrieved: true
+- type: manifest
+  path: docs/helloserver/loadgen/Dockerfile
+  blob_sha: efe4d51f9087f2bf7d87a38edf29572b61711515
+  retrieved: true
+- type: manifest
+  path: docs/helloserver/loadgen/requirements.txt
+  blob_sha: 2c03de0d28abc42fa549692f052377fbd6869057
+  retrieved: true
+- type: manifest
+  path: docs/helloserver/server/Dockerfile
+  blob_sha: 80e1c8e386e5ea0caddf5431b49f2ee54a39cc7a
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: d736e33228886b22b151b8ab15136be1b370292f
+  truncated: false
+- type: source_file
+  path: demos/asm-mcp-multi-clusters/terraform/lab_materials/vars.sh
+  blob_sha: fe65df980b0745924d85513735dd88e94c67ed2a
+  retrieved: true
+- type: source_file
+  path: demos/asm-mcp-multi-clusters/terraform/sh/prepare-lab.sh
+  blob_sha: f330b22721aaa0b9703a00b05a053411b71d82c8
+  retrieved: true

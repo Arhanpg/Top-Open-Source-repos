@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-05T02:30:09+00:00
+Updated: 2026-12-05T15:23:53+00:00
 
 ## Status counts
 
-- evidence_only: 76
+- evidence_only: 83
 
 ## Repository dossiers
 
@@ -53,6 +53,13 @@ Updated: 2026-12-05T02:30:09+00:00
 | amazon-dynamodb-lock-client-88083704 | evidence_only | [amazon-dynamodb-lock-client-88083704.md](amazon-dynamodb-lock-client-88083704.md) | [amazon-dynamodb-lock-client-88083704.yaml](amazon-dynamodb-lock-client-88083704.yaml) |
 | amazon-dynamodb-tools-438763012 | evidence_only | [amazon-dynamodb-tools-438763012.md](amazon-dynamodb-tools-438763012.md) | [amazon-dynamodb-tools-438763012.yaml](amazon-dynamodb-tools-438763012.yaml) |
 | amazon-ebs-autoscale-221814884 | evidence_only | [amazon-ebs-autoscale-221814884.md](amazon-ebs-autoscale-221814884.md) | [amazon-ebs-autoscale-221814884.yaml](amazon-ebs-autoscale-221814884.yaml) |
+| amazon-ebs-permission-analyzer-933126531 | evidence_only | [amazon-ebs-permission-analyzer-933126531.md](amazon-ebs-permission-analyzer-933126531.md) | [amazon-ebs-permission-analyzer-933126531.yaml](amazon-ebs-permission-analyzer-933126531.yaml) |
+| amazon-ec2-instance-qualifier-281738336 | evidence_only | [amazon-ec2-instance-qualifier-281738336.md](amazon-ec2-instance-qualifier-281738336.md) | [amazon-ec2-instance-qualifier-281738336.yaml](amazon-ec2-instance-qualifier-281738336.yaml) |
+| amazon-ecr-containerd-resolver-139645294 | evidence_only | [amazon-ecr-containerd-resolver-139645294.md](amazon-ecr-containerd-resolver-139645294.md) | [amazon-ecr-containerd-resolver-139645294.yaml](amazon-ecr-containerd-resolver-139645294.yaml) |
+| amazon-ecr-credential-helper-59514412 | evidence_only | [amazon-ecr-credential-helper-59514412.md](amazon-ecr-credential-helper-59514412.md) | [amazon-ecr-credential-helper-59514412.yaml](amazon-ecr-credential-helper-59514412.yaml) |
+| amazon-ecr-data-replication-hub-plugin-315723333 | evidence_only | [amazon-ecr-data-replication-hub-plugin-315723333.md](amazon-ecr-data-replication-hub-plugin-315723333.md) | [amazon-ecr-data-replication-hub-plugin-315723333.yaml](amazon-ecr-data-replication-hub-plugin-315723333.yaml) |
+| amazon-ecs-amazon-efs-43520546 | evidence_only | [amazon-ecs-amazon-efs-43520546.md](amazon-ecs-amazon-efs-43520546.md) | [amazon-ecs-amazon-efs-43520546.yaml](amazon-ecs-amazon-efs-43520546.yaml) |
+| amazon-ecs-for-open-application-model-246648395 | evidence_only | [amazon-ecs-for-open-application-model-246648395.md](amazon-ecs-for-open-application-model-246648395.md) | [amazon-ecs-for-open-application-model-246648395.yaml](amazon-ecs-for-open-application-model-246648395.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |

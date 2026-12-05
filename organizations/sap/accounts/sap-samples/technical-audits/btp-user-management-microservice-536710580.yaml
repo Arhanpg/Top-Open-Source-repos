@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:11:26+00:00'
+evidence_fingerprint: 74e4ad880829099fefb03377bb09de75ee262a77e14d542f814a2516398442d1
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-user-management-microservice
+  repository_id: 536710580
+  url: https://github.com/SAP-samples/btp-user-management-microservice
+  description: 'Sample CAP microservice to manage business applications'' users and their respective authorizations. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-16T15:57:46Z'
+  stars: 18
+  readme_url: https://github.com/SAP-samples/btp-user-management-microservice/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e740c678dec277ee345b65d56d29b2513ecb9229
+  manifest_paths:
+  - package.json
+  - app/user-mngr/package.json
+  source_files_inspected:
+  - app/user-mngr/webapp/Component.js
+  - srv/lib/handlers.js
+  - srv/service.js
+  repository_tree:
+    status: captured
+    sha: 3f003b45339cd352c3c76ad311f46324d7ebb605
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This sample code aims to help SAP developers (customers or partners) to develop **secure applications**
+    on **SAP Business Technology Platform** using the **Authorization and Trust Management Service (XSUAA) APIs**
+    from **Cloud Foundry**. The code is developed using the **SAP Cloud Application Programming Model (CAP) NodeJS
+    framework** and implements a **microservice** to **manage business applications'' users and their respective
+    authorizations** with a simple **SAP Fiori Elements UI** for testing. > **IMPORTANT NOTE**: please be aware
+    that the code in this repository is targeted to experienced CAP developers and is provided as is, serving exclusively
+    as a reference for further developments'
+  why_used: Sample CAP microservice to manage business applications' users and their respective authorizations.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CAP CDS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap-cloud-sdk/http-client'
+    - '@sap/cds'
+    - '@sap/ui5-builder-webide-extension'
+    - '@sap/ux-specification'
+    - '@sap/xssec'
+    - '@ui5/cli'
+    - express
+    - mbt
+    - passport
+    - rimraf
+    - sqlite3
+    - ui5-task-zipper
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/user-mngr/webapp/Component.js,
+    srv/lib/handlers.js, srv/service.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-user-management-microservice/blob/main/README.md
+  path: README.md
+  blob_sha: e740c678dec277ee345b65d56d29b2513ecb9229
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 50ef465cf031ede2a80bcfd94f401415638bc95f
+  retrieved: true
+- type: manifest
+  path: app/user-mngr/package.json
+  blob_sha: ce6582b1e81e19fca11f742d54554fc05fd4e501
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 18369
+    CAP CDS: 9473
+    HTML: 3869
+- type: Git tree
+  status: captured
+  sha: 3f003b45339cd352c3c76ad311f46324d7ebb605
+  truncated: false
+- type: source_file
+  path: app/user-mngr/webapp/Component.js
+  blob_sha: 549d7932a62d92d89d5085294886f443da035359
+  retrieved: true
+- type: source_file
+  path: srv/lib/handlers.js
+  blob_sha: d2914417ad9590e9c8de2965c7b28c8561885db4
+  retrieved: true
+- type: source_file
+  path: srv/service.js
+  blob_sha: 69f9eea3b7cada384849e860004c9c5bfdecef68
+  retrieved: true

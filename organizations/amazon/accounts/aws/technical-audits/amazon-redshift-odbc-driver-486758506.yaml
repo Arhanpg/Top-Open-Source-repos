@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:01:38+00:00'
+evidence_fingerprint: 7711a32a052094f487e8036b9d502745f5095940a4db6cd6d271329f072054ae
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-redshift-odbc-driver
+  repository_id: 486758506
+  url: https://github.com/aws/amazon-redshift-odbc-driver
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T01:08:50Z'
+  stars: 26
+  readme_url: https://github.com/aws/amazon-redshift-odbc-driver/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 613b55d7f0240aef33044f96eae03bbcab0d64d2
+  manifest_paths:
+  - CMakeLists.txt
+  - unittest/CMakeLists.txt
+  - cmake/postinstall/CMakeLists.txt
+  - src/logging/CMakeLists.txt
+  - src/logging/makefile
+  - src/odbc/rsodbc/CMakeLists.txt
+  source_files_inspected:
+  - src/logging/rslog.cpp
+  - src/logging/rslog.h
+  - src/odbc/rsodbc/create64bit-deb.sh
+  - src/odbc/rsodbc/create64bit-rpm.sh
+  repository_tree:
+    status: captured
+    sha: cbb189e9b537ff29dcd44dd65e53a4ce000ef8d4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon ODBC Driver for Redshift database connectivity through the standard ODBC application program
+    interfaces (APIs). The Driver provides access to Redshift from any C/C++ application.
+  why_used: The Amazon ODBC Driver for Redshift database connectivity through the standard ODBC application program
+    interfaces (APIs). The Driver provides access to Redshift from any C/C++ application.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - HTML
+    - Makefile
+    - Shell
+    - CMake
+    - Rich Text Format
+    - Batchfile
+    - Python
+    - Perl
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/logging/rslog.cpp,
+    src/logging/rslog.h, src/odbc/rsodbc/create64bit-deb.sh, src/odbc/rsodbc/create64bit-rpm.sh'
+  setup_and_usage:
+  - 'Installation and Configuration of Driver: Driver Name: Amazon Redshift ODBC Driver (x64)'
+  - 'Installation and Configuration of Driver: Default Installation Directory:'
+  - 'Installation and Configuration of Driver: * Windows: C:\Program Files\Amazon Redshift ODBC Driver x64\'
+  - 'Installation and Configuration of Driver: * Linux: /opt/amazon/redshiftodbcx64/'
+  - 'Installation and Configuration of Driver: * macOSX: /opt/amazon/redshiftodbcx64/'
+  - 'Installation and Configuration of Driver: See Amazon Redshift ODBC Driver Installation and Configuration Guide
+    for more information.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-redshift-odbc-driver/blob/main/README.md
+  path: README.md
+  blob_sha: 613b55d7f0240aef33044f96eae03bbcab0d64d2
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: ed9c40c1465992173f78e03f2b4a2195cce342b9
+  retrieved: true
+- type: manifest
+  path: unittest/CMakeLists.txt
+  blob_sha: e694bc323c486b17503ff392210dc9414d425c35
+  retrieved: true
+- type: manifest
+  path: cmake/postinstall/CMakeLists.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: src/logging/CMakeLists.txt
+  blob_sha: 89dc4deef7b222c345c0106ac8c3b960b488138a
+  retrieved: true
+- type: manifest
+  path: src/logging/makefile
+  blob_sha: e96b86a44af07aae2b7525e1c530aa89bf7db8ed
+  retrieved: true
+- type: manifest
+  path: src/odbc/rsodbc/CMakeLists.txt
+  blob_sha: 7c33eb17a0bc5fd42b03e3a411e57888880ae4ec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 6786600
+    C++: 3943808
+    HTML: 322017
+    Makefile: 82990
+    Shell: 76968
+    CMake: 52175
+    Rich Text Format: 27696
+    Batchfile: 17390
+    Python: 10061
+    Perl: 989
+    PowerShell: 563
+- type: Git tree
+  status: captured
+  sha: cbb189e9b537ff29dcd44dd65e53a4ce000ef8d4
+  truncated: false
+- type: source_file
+  path: src/logging/rslog.cpp
+  blob_sha: 89ec422c503efd44bfbf2f1716cc5fda54b46157
+  retrieved: true
+- type: source_file
+  path: src/logging/rslog.h
+  blob_sha: ace70818b1288895444883c93052eaa963873082
+  retrieved: true
+- type: source_file
+  path: src/odbc/rsodbc/create64bit-deb.sh
+  blob_sha: 054a4dac39bf496b2bb40de5cb5a439db5813e27
+  retrieved: true
+- type: source_file
+  path: src/odbc/rsodbc/create64bit-rpm.sh
+  blob_sha: da5b2016895a1529b7c9b5ceb901408b95276a62
+  retrieved: true

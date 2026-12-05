@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:09:58+00:00'
+evidence_fingerprint: a1a80474a1c214cac525904503a4552e2a920230be85274518fe6a27a15caca0
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/pollianna
+  repository_id: 1098762102
+  url: https://github.com/apple/pollianna
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T02:34:45Z'
+  stars: 76
+  readme_url: https://github.com/apple/pollianna/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 056702a8216188ba332e71be16ea5b646a25e207
+  manifest_paths:
+  - build.gradle
+  - example/log4j2/build.gradle
+  source_files_inspected:
+  - example/log4j2/src/main/java/PolliannaLog4j2Example.java
+  - src/main/java/com/apple/pollianna/Aggregator.java
+  - src/main/java/com/apple/pollianna/compiler/CodeHeapRecorder.java
+  - src/main/java/com/apple/pollianna/compiler/CompilerAggregateMXBean.java
+  repository_tree:
+    status: captured
+    sha: e935ca50bec8b137289fd2fc16242a46a0ebd64c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Pollianna is a Java library and Java command line agent that accumulates JVM metrics over user-determined
+    polling intervals and exposes them via JMX, so that they can be consumed by both Java and non-Java telemetry
+    data sinks.
+  why_used: Pollianna is a Java library and Java command line agent that accumulates JVM metrics over user-determined
+    polling intervals and exposes them via JMX, so that they can be consumed by both Java and non-Java telemetry
+    data sinks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/log4j2/src/main/java/PolliannaLog4j2Example.java,
+    src/main/java/com/apple/pollianna/Aggregator.java, src/main/java/com/apple/pollianna/compiler/CodeHeapRecorder.java,
+    src/main/java/com/apple/pollianna/compiler/CompilerAggregateMXBean.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/pollianna/blob/main/README.md
+  path: README.md
+  blob_sha: 056702a8216188ba332e71be16ea5b646a25e207
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 1348e330cb276268719efd20805a8d64014c8a11
+  retrieved: true
+- type: manifest
+  path: example/log4j2/build.gradle
+  blob_sha: eb34d9d2ebad0ab67beb7e0d57fd17b4e7822c67
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 296959
+    Shell: 2475
+- type: Git tree
+  status: captured
+  sha: e935ca50bec8b137289fd2fc16242a46a0ebd64c
+  truncated: false
+- type: source_file
+  path: example/log4j2/src/main/java/PolliannaLog4j2Example.java
+  blob_sha: 8b462d4cb84962648feb304a5325e937990aca6e
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/apple/pollianna/Aggregator.java
+  blob_sha: ecea953dc452e033049ea615bfb523ed39dcf434
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/apple/pollianna/compiler/CodeHeapRecorder.java
+  blob_sha: f5bf9117458814dd912294f8893e607d861db21a
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/apple/pollianna/compiler/CompilerAggregateMXBean.java
+  blob_sha: 4e8b9fe371247bce65feb76f2f11cc74b9535700
+  retrieved: true

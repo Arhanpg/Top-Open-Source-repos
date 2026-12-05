@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-12-05T02:30:00+00:00
+Updated: 2026-12-05T15:23:59+00:00
 
 ## Status counts
 
-- evidence_only: 82
+- evidence_only: 89
 - insufficient_evidence: 1
 - manual_reviewed: 7
 
@@ -97,7 +97,14 @@ Updated: 2026-12-05T02:30:00+00:00
 | pkl-spring-745600889 | evidence_only | [pkl-spring-745600889.md](pkl-spring-745600889.md) | [pkl-spring-745600889.yaml](pkl-spring-745600889.yaml) |
 | pkl-swift-745600901 | evidence_only | [pkl-swift-745600901.md](pkl-swift-745600901.md) | [pkl-swift-745600901.yaml](pkl-swift-745600901.yaml) |
 | pkl-swift-examples-748702827 | evidence_only | [pkl-swift-examples-748702827.md](pkl-swift-examples-748702827.md) | [pkl-swift-examples-748702827.yaml](pkl-swift-examples-748702827.yaml) |
+| pkl-tmbundle-758612003 | evidence_only | [pkl-tmbundle-758612003.md](pkl-tmbundle-758612003.md) | [pkl-tmbundle-758612003.yaml](pkl-tmbundle-758612003.yaml) |
 | pkl-vscode-745600908 | evidence_only | [pkl-vscode-745600908.md](pkl-vscode-745600908.md) | [pkl-vscode-745600908.yaml](pkl-vscode-745600908.yaml) |
+| pkl-workshop-1446370881 | evidence_only | [pkl-workshop-1446370881.md](pkl-workshop-1446370881.md) | [pkl-workshop-1446370881.yaml](pkl-workshop-1446370881.yaml) |
+| plugins-for-godot-1260898315 | evidence_only | [plugins-for-godot-1260898315.md](plugins-for-godot-1260898315.md) | [plugins-for-godot-1260898315.yaml](plugins-for-godot-1260898315.yaml) |
+| pollianna-1098762102 | evidence_only | [pollianna-1098762102.md](pollianna-1098762102.md) | [pollianna-1098762102.yaml](pollianna-1098762102.yaml) |
+| publicsuffix-list-1110822421 | evidence_only | [publicsuffix-list-1110822421.md](publicsuffix-list-1110822421.md) | [publicsuffix-list-1110822421.yaml](publicsuffix-list-1110822421.yaml) |
+| python-apple-fm-sdk-1166946564 | evidence_only | [python-apple-fm-sdk-1166946564.md](python-apple-fm-sdk-1166946564.md) | [python-apple-fm-sdk-1166946564.yaml](python-apple-fm-sdk-1166946564.yaml) |
+| reality-composer-pro-plugin-1260837781 | evidence_only | [reality-composer-pro-plugin-1260837781.md](reality-composer-pro-plugin-1260837781.md) | [reality-composer-pro-plugin-1260837781.yaml](reality-composer-pro-plugin-1260837781.yaml) |
 | streamingsession-1159427075 | evidence_only | [streamingsession-1159427075.md](streamingsession-1159427075.md) | [streamingsession-1159427075.yaml](streamingsession-1159427075.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |

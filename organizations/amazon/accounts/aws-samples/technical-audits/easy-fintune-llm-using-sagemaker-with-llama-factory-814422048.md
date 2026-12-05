@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T16:06:34+00:00
+- Generated: 2026-12-05T15:20:14+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: easy-ssh.sh, hyperpod-scripts/llama_factory_setup.sh, hyperpod-scripts/train_batch.sh, hyperpod-scripts/train_multi_ds.sh
 - Git tree state: captured
-- Evidence fingerprint: fa6de217a0fc9317f2b140e9f750ad384d0f18ed2593721b1bc0202a6e28b0f9
+- Evidence fingerprint: 3508fb48ae3de4db89ce621ad86a1ee48708ec5e2dbd4fbdff8857e2ff424e1a
 
 ## Unverified / unknown
 

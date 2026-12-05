@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-05T02:30:03+00:00
+Updated: 2026-12-05T15:23:58+00:00
 
 ## Status counts
 
-- evidence_only: 70
+- evidence_only: 77
 - manual_reviewed: 2
 
 ## Repository dossiers
@@ -65,6 +65,13 @@ Updated: 2026-12-05T02:30:03+00:00
 | dtasm-362846589 | evidence_only | [dtasm-362846589.md](dtasm-362846589.md) | [dtasm-362846589.yaml](dtasm-362846589.yaml) |
 | edgeshark-656753586 | evidence_only | [edgeshark-656753586.md](edgeshark-656753586.md) | [edgeshark-656753586.yaml](edgeshark-656753586.yaml) |
 | efibootguard-95456977 | evidence_only | [efibootguard-95456977.md](efibootguard-95456977.md) | [efibootguard-95456977.yaml](efibootguard-95456977.yaml) |
+| element-982829384 | evidence_only | [element-982829384.md](element-982829384.md) | [element-982829384.yaml](element-982829384.yaml) |
+| element-icons-1124179752 | evidence_only | [element-icons-1124179752.md](element-icons-1124179752.md) | [element-icons-1124179752.yaml](element-icons-1124179752.yaml) |
+| embb-24610201 | evidence_only | [embb-24610201.md](embb-24610201.md) | [embb-24610201.yaml](embb-24610201.yaml) |
+| embeddedcmp-212096716 | evidence_only | [embeddedcmp-212096716.md](embeddedcmp-212096716.md) | [embeddedcmp-212096716.yaml](embeddedcmp-212096716.yaml) |
+| evaluation-framework-295666875 | evidence_only | [evaluation-framework-295666875.md](evaluation-framework-295666875.md) | [evaluation-framework-295666875.yaml](evaluation-framework-295666875.yaml) |
+| fact-286522758 | evidence_only | [fact-286522758.md](fact-286522758.md) | [fact-286522758.yaml](fact-286522758.yaml) |
+| fluffi-209495395 | evidence_only | [fluffi-209495395.md](fluffi-209495395.md) | [fluffi-209495395.yaml](fluffi-209495395.yaml) |
 | github-491935418 | evidence_only | [github-491935418.md](github-491935418.md) | [github-491935418.yaml](github-491935418.yaml) |
 | goscans-333107942 | evidence_only | [goscans-333107942.md](goscans-333107942.md) | [goscans-333107942.yaml](goscans-333107942.yaml) |
 | innersourcepatterns-951149338 | evidence_only | [innersourcepatterns-951149338.md](innersourcepatterns-951149338.md) | [innersourcepatterns-951149338.yaml](innersourcepatterns-951149338.yaml) |

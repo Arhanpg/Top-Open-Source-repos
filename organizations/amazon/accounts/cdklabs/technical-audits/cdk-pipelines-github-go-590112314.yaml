@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T14:58:58+00:00'
+evidence_fingerprint: 8cfd2f7b529d41a0d553cf022bfaa130f4706174e811639e95fd1609dd0f4423
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-pipelines-github-go
+  repository_id: 590112314
+  url: https://github.com/cdklabs/cdk-pipelines-github-go
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-21T18:14:54Z'
+  stars: 0
+  readme_url: https://github.com/cdklabs/cdk-pipelines-github-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 847260ca5152a8bc296dc62b079cd4828de63e8a
+  manifest_paths:
+  - cdkpipelinesgithub/go.mod
+  source_files_inspected:
+  - cdkpipelinesgithub/main.go
+  - cdkpipelinesgithub/AddGitHubStageOptions.go
+  - cdkpipelinesgithub/AwsCredentials.go
+  - cdkpipelinesgithub/AwsCredentials__checks.go
+  repository_tree:
+    status: captured
+    sha: 9cbc8440478c775fb82f0374234f5211424c3879
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'TODO: Fill this README out!'
+  why_used: 'TODO: Fill this README out!'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-cdk-go/awscdk/v2
+    - github.com/aws/constructs-go/constructs/v10
+    - github.com/aws/jsii-runtime-go
+    - github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2
+    - github.com/cdklabs/awscdk-asset-kubectl-go/kubectlv20/v2
+    - github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv5/v2
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdkpipelinesgithub/main.go,
+    cdkpipelinesgithub/AddGitHubStageOptions.go, cdkpipelinesgithub/AwsCredentials.go, cdkpipelinesgithub/AwsCredentials__checks.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-pipelines-github-go/blob/main/README.md
+  path: README.md
+  blob_sha: 847260ca5152a8bc296dc62b079cd4828de63e8a
+  retrieved: true
+- type: manifest
+  path: cdkpipelinesgithub/go.mod
+  blob_sha: a77af46efd8615e3701826585ef290fab57c5cb4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 135799
+- type: Git tree
+  status: captured
+  sha: 9cbc8440478c775fb82f0374234f5211424c3879
+  truncated: false
+- type: source_file
+  path: cdkpipelinesgithub/main.go
+  blob_sha: f4bd69f74cd6f86798cb7d5f102c4f134cac28ba
+  retrieved: true
+- type: source_file
+  path: cdkpipelinesgithub/AddGitHubStageOptions.go
+  blob_sha: 3a35cc7dc0c57630c0ef541e40490f09463ab748
+  retrieved: true
+- type: source_file
+  path: cdkpipelinesgithub/AwsCredentials.go
+  blob_sha: 1a16b98106e2c717ccba4c88d2475bcead52a356
+  retrieved: true
+- type: source_file
+  path: cdkpipelinesgithub/AwsCredentials__checks.go
+  blob_sha: 88923b4e8f8fdeae6a75cb5c067087d9ea0b09cb
+  retrieved: true

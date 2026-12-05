@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:05:38+00:00'
+evidence_fingerprint: 98e36ecc951a1c8b2568f079279d1b3ae9fd69811b6bb4769c280f6865be4f3b
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cfn-ps-microsoft-pki
+  repository_id: 682322088
+  url: https://github.com/aws-ia/cfn-ps-microsoft-pki
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:55:22Z'
+  stars: 2
+  readme_url: https://github.com/aws-ia/cfn-ps-microsoft-pki/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e4313c45d092e62e2ee5bd82a1bf23323d9d6ff0
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .project_automation/deprecation/entrypoint.sh
+  - .project_automation/deprovision/entrypoint.sh
+  - .project_automation/functional_tests/entrypoint.sh
+  - .project_automation/init/noop.sh
+  repository_tree:
+    status: captured
+    sha: 2dbb5ce187ed4efd532b0cf70b921af5d2fb60d1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - HTML
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .project_automation/deprecation/entrypoint.sh,
+    .project_automation/deprovision/entrypoint.sh, .project_automation/functional_tests/entrypoint.sh, .project_automation/init/noop.sh'
+  setup_and_usage:
+  - 'Microsoft Public Key Infrastructure on the AWS Cloud—Quick Start: For architectural details, step-by-step instructions,
+    and customization options, see the deployment guide.'
+  - 'Microsoft Public Key Infrastructure on the AWS Cloud—Quick Start: To post feedback, submit feature ideas, or
+    report bugs, use the **Issues** section of this GitHub repo.'
+  - 'Microsoft Public Key Infrastructure on the AWS Cloud—Quick Start: To submit code for this Quick Start, see
+    the AWS Quick Start Contributor''s Kit.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cfn-ps-microsoft-pki/blob/main/README.md
+  path: README.md
+  blob_sha: e4313c45d092e62e2ee5bd82a1bf23323d9d6ff0
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 6ed770737f66fce33a512b38308ad61bfd87e5dc
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 5294774881be1b9eb3680dd8d8e63b5575487172
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: bf8f5df07afba4a616b18e473866c947266c7c92
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 224655
+    HTML: 61250
+    Shell: 8183
+    Python: 1978
+    Dockerfile: 778
+- type: Git tree
+  status: captured
+  sha: 2dbb5ce187ed4efd532b0cf70b921af5d2fb60d1
+  truncated: false
+- type: source_file
+  path: .project_automation/deprecation/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/deprovision/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/functional_tests/entrypoint.sh
+  blob_sha: 11185c7e015112c3f64904ab23d0d1764a40b76b
+  retrieved: true
+- type: source_file
+  path: .project_automation/init/noop.sh
+  blob_sha: 052b47d94e59d8c2c622e6c1749b6235213f9b73
+  retrieved: true

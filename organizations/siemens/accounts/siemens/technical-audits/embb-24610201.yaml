@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:08:02+00:00'
+evidence_fingerprint: f19efe2887265561b5416196144bbf0b838e5e92386d02bd80f3a8a264a28bd9
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/embb
+  repository_id: 24610201
+  url: https://github.com/siemens/embb
+  description: 'Embedded Multicore Building Blocks (EMB²): Library for parallel programming of embedded systems.
+    Star us on GitHub? +1'
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-16T21:14:15Z'
+  stars: 190
+  readme_url: https://github.com/siemens/embb/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3a153b872609b7e630c6c27aadf5b4c108971286
+  manifest_paths:
+  - CMakeLists.txt
+  - algorithms_cpp/CMakeLists.txt
+  - base_c/CMakeLists.txt
+  - base_cpp/CMakeLists.txt
+  - containers_cpp/CMakeLists.txt
+  - dataflow_cpp/CMakeLists.txt
+  source_files_inspected:
+  - algorithms_cpp/src/dummy.cc
+  - base_c/src/atomic.c
+  - base_c/src/condition_variable.c
+  - base_c/src/core_set.c
+  repository_tree:
+    status: captured
+    sha: 283707667e01d6226323e2ae26e8f5cefe24beba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Embedded Multicore Building Blocks (EMB²) =========================================
+  why_used: 'Embedded Multicore Building Blocks (EMB²): Library for parallel programming of embedded systems. Star
+    us on GitHub? +1'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - CMake
+    - Shell
+    - Lua
+    - Python
+    - Assembly
+    - Cuda
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: algorithms_cpp/src/dummy.cc,
+    base_c/src/atomic.c, base_c/src/condition_variable.c, base_c/src/core_set.c'
+  setup_and_usage:
+  - 'Quick Installation on Linux: To generate and invoke the platform-specific build files, open a shell and change
+    to the project''s root directory. Create a subdirectory, where you want to build the library, e.g., "build",
+    and change to that subdirectory. In the following, it is assumed that the project''s root directory is the parent
+    directory. Now you can generate the build files'
+  - 'Quick Installation on Linux: As the next step, compile EMB²:'
+  - 'Quick Installation on Linux: After compilation has finished, execute the tests:'
+  - 'Quick Installation on Linux: binaries/run_tests.sh'
+  - 'Quick Installation on Linux: Finally, install EMB² (the default path is /usr/local):'
+  - 'Quick Installation on Linux: sudo cmake --build . --target install'
+  - 'Quick Installation on Windows: To generate and invoke the platform-specific build files, open a Developer Command
+    Prompt for Visual Studio and change to the project''s root directory. Create a subdirectory, where you want
+    to build the library, e.g., "build", and change to that subdirectory. In the following, it is assumed that the
+    project''s root directory is the parent directory.'
+  - 'Quick Installation on Windows: cmake -G "Visual Studio 14 2015" ..'
+  limitations:
+  - 'Platforms: EMB² is regularly built and tested on a variety of OS/compiler/architecture combinations including
+    Linux (x86 and ARM using GCC/Clang) and Windows (x86 using MSVC). Moreover, it has been successfully built and
+    tested on RTEMS and FreeBSD. Other platforms may be supported without any changes to the source code. The included
+    unit tests can be used to'
+  - 'Limitations and Important Notes: - For memory management reasons, the number of threads EMB² can deal with
+    is bounded by a predefined but modifiable constant (see functions embb_thread_get_max_count() / embb_thread_set_max_count()
+    and class embb::base::Thread).'
+  - 'Limitations and Important Notes: - The MTAPI C++ interface supports automatic initialization, which allows
+    for easy usage of the MTAPI C++, Algorithms, and Dataflow components. For performance measurements, explicit
+    initialization is strongly recommended since the measurements will otherwise include the initialization time
+    of MTAPI.'
+  - 'Limitations and Important Notes: - When using ThreadSanitizer, a bug causes the built-in CMake type size determination
+    to fail which in turn leads to a broken configuration. Therefore, you have to do a normal build first and then
+    run CMake again with flags and libs configured for ThreadSanitizer.'
+  - 'Limitations and Important Notes: - Compilation with option -DUSE_C11_AND_CXX11=ON to enable C11/C++11-based
+    atomics has no effect with MSVC.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/embb/blob/master/README.md
+  path: README.md
+  blob_sha: 3a153b872609b7e630c6c27aadf5b4c108971286
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 8d6670f031d8d2b73497d0508cd6b4db0fd06f00
+  retrieved: true
+- type: manifest
+  path: algorithms_cpp/CMakeLists.txt
+  blob_sha: c8b37a1aadd2e8d635d2ffc6b7bbd30fcd7c64ac
+  retrieved: true
+- type: manifest
+  path: base_c/CMakeLists.txt
+  blob_sha: 7ac51fabac14e6a92cb63816e6a338084ab3d842
+  retrieved: true
+- type: manifest
+  path: base_cpp/CMakeLists.txt
+  blob_sha: a421656a464465fcddd3f07606d5a1e19b7809ce
+  retrieved: true
+- type: manifest
+  path: containers_cpp/CMakeLists.txt
+  blob_sha: 9a30c0448084e8512e799bd512815b34a866c4db
+  retrieved: true
+- type: manifest
+  path: dataflow_cpp/CMakeLists.txt
+  blob_sha: 8ef45643bdbbb9994044d1087a98cd668f147481
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1430345
+    C: 862456
+    CMake: 65019
+    Shell: 31918
+    Lua: 20998
+    Python: 14076
+    Assembly: 8740
+    Cuda: 500
+- type: Git tree
+  status: captured
+  sha: 283707667e01d6226323e2ae26e8f5cefe24beba
+  truncated: false
+- type: source_file
+  path: algorithms_cpp/src/dummy.cc
+  blob_sha: c64dd474ae825d6fbcf08985555488c2faef54a8
+  retrieved: true
+- type: source_file
+  path: base_c/src/atomic.c
+  blob_sha: 19ab83cdaaef4c18b7573a4214279b52b82045c7
+  retrieved: true
+- type: source_file
+  path: base_c/src/condition_variable.c
+  blob_sha: 5c9e47327d7ba38f8fe19c36ddcb3c4d7ac879bb
+  retrieved: true
+- type: source_file
+  path: base_c/src/core_set.c
+  blob_sha: 68e3b28f6341ccc86affc9af56f0e07548e985b2
+  retrieved: true

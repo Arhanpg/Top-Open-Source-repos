@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-05T02:30:07+00:00
+Updated: 2026-12-05T15:23:57+00:00
 
 ## Status counts
 
-- evidence_only: 97
+- evidence_only: 105
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -102,6 +102,14 @@ Updated: 2026-12-05T02:30:07+00:00
 | aws-mobile-ionic-sample-99835176 | evidence_only | [aws-mobile-ionic-sample-99835176.md](aws-mobile-ionic-sample-99835176.md) | [aws-mobile-ionic-sample-99835176.yaml](aws-mobile-ionic-sample-99835176.yaml) |
 | aws-mobile-react-native-notes-tutorial-109062888 | evidence_only | [aws-mobile-react-native-notes-tutorial-109062888.md](aws-mobile-react-native-notes-tutorial-109062888.md) | [aws-mobile-react-native-notes-tutorial-109062888.yaml](aws-mobile-react-native-notes-tutorial-109062888.yaml) |
 | aws-mobile-react-native-starter-99263715 | evidence_only | [aws-mobile-react-native-starter-99263715.md](aws-mobile-react-native-starter-99263715.md) | [aws-mobile-react-native-starter-99263715.yaml](aws-mobile-react-native-starter-99263715.yaml) |
+| aws-mobile-react-sample-95498418 | evidence_only | [aws-mobile-react-sample-95498418.md](aws-mobile-react-sample-95498418.md) | [aws-mobile-react-sample-95498418.yaml](aws-mobile-react-sample-95498418.yaml) |
+| aws-mobile-simple-video-transcoding-111735440 | evidence_only | [aws-mobile-simple-video-transcoding-111735440.md](aws-mobile-simple-video-transcoding-111735440.md) | [aws-mobile-simple-video-transcoding-111735440.yaml](aws-mobile-simple-video-transcoding-111735440.yaml) |
+| aws-mobilehub-ember-93722206 | evidence_only | [aws-mobilehub-ember-93722206.md](aws-mobilehub-ember-93722206.md) | [aws-mobilehub-ember-93722206.yaml](aws-mobilehub-ember-93722206.yaml) |
+| aws-mobilehub-helper-ios-64997200 | evidence_only | [aws-mobilehub-helper-ios-64997200.md](aws-mobilehub-helper-ios-64997200.md) | [aws-mobilehub-helper-ios-64997200.yaml](aws-mobilehub-helper-ios-64997200.yaml) |
+| aws-model-validators-30315334 | evidence_only | [aws-model-validators-30315334.md](aws-model-validators-30315334.md) | [aws-model-validators-30315334.yaml](aws-model-validators-30315334.yaml) |
+| aws-modernization-with-snyk-202444854 | evidence_only | [aws-modernization-with-snyk-202444854.md](aws-modernization-with-snyk-202444854.md) | [aws-modernization-with-snyk-202444854.yaml](aws-modernization-with-snyk-202444854.yaml) |
+| aws-nlb-controller-179163480 | evidence_only | [aws-nlb-controller-179163480.md](aws-nlb-controller-179163480.md) | [aws-nlb-controller-179163480.yaml](aws-nlb-controller-179163480.yaml) |
+| aws-ohdsi-automated-deployment-124141866 | evidence_only | [aws-ohdsi-automated-deployment-124141866.md](aws-ohdsi-automated-deployment-124141866.md) | [aws-ohdsi-automated-deployment-124141866.yaml](aws-ohdsi-automated-deployment-124141866.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |

@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:08:30+00:00'
+evidence_fingerprint: 1e6077cec69e2d8dfd8baba215fe2090bf7657d0756ba15409ab74ec41fd50ee
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-mobilehub-helper-ios
+  repository_id: 64997200
+  url: https://github.com/amazon-archives/aws-mobilehub-helper-ios
+  description: 'ARCHIVED: Use https://github.com/aws/aws-sdk-ios/'
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-10-02T23:06:50Z'
+  stars: 40
+  readme_url: https://github.com/amazon-archives/aws-mobilehub-helper-ios/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4958482c7f1e0ee1007fce85737f4649ad49a482
+  manifest_paths: []
+  source_files_inspected:
+  - AWSCognitoUserPoolsSignIn/AWSCognitoUserPoolsSignIn.h
+  - AWSCognitoUserPoolsSignIn/AWSCognitoUserPoolsSignInProvider.h
+  - AWSCognitoUserPoolsSignIn/AWSCognitoUserPoolsSignInProvider.m
+  - AWSFacebookSignIn/AWSFacebookSignIn.h
+  repository_tree:
+    status: captured
+    sha: 501c6f9c96809db56fa0ae26e756c9fb0434623a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS Mobile Hub simplifies the process of building, testing, and monitoring mobile applications that
+    make use of one or more AWS services. It helps you skip the heavy lifting of integrating and configuring services
+    by letting you add and configure features to your apps, including user authentication, data storage, backend
+    logic, push notifications, content delivery, and analytics—all from a single, integrated console.
+  why_used: 'ARCHIVED: Use https://github.com/aws/aws-sdk-ios/'
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    - Shell
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AWSCognitoUserPoolsSignIn/AWSCognitoUserPoolsSignIn.h,
+    AWSCognitoUserPoolsSignIn/AWSCognitoUserPoolsSignInProvider.h, AWSCognitoUserPoolsSignIn/AWSCognitoUserPoolsSignInProvider.m,
+    AWSFacebookSignIn/AWSFacebookSignIn.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-mobilehub-helper-ios/blob/master/README.md
+  path: README.md
+  blob_sha: 4958482c7f1e0ee1007fce85737f4649ad49a482
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 308953
+    Shell: 6135
+    Ruby: 648
+- type: Git tree
+  status: captured
+  sha: 501c6f9c96809db56fa0ae26e756c9fb0434623a
+  truncated: false
+- type: source_file
+  path: AWSCognitoUserPoolsSignIn/AWSCognitoUserPoolsSignIn.h
+  blob_sha: 01724586b9d12498f955c61b68120666c5864eb7
+  retrieved: true
+- type: source_file
+  path: AWSCognitoUserPoolsSignIn/AWSCognitoUserPoolsSignInProvider.h
+  blob_sha: 172008dbda2a842c70625c4c8611b9ad566c7f10
+  retrieved: true
+- type: source_file
+  path: AWSCognitoUserPoolsSignIn/AWSCognitoUserPoolsSignInProvider.m
+  blob_sha: aa3d196d079d2b6dc22c9415e1336cb34af5ee23
+  retrieved: true
+- type: source_file
+  path: AWSFacebookSignIn/AWSFacebookSignIn.h
+  blob_sha: 6501cd026dcba4b30dc1332a96563171d4b15b28
+  retrieved: true

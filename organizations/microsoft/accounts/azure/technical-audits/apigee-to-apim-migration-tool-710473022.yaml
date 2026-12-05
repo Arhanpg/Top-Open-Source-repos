@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T14:59:38+00:00'
+evidence_fingerprint: f37711a6a272f9f04240e16cdb01933f0253f97c7d68584c54b05c1be38a143f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Apigee_to_APIM_migration_tool
+  repository_id: 710473022
+  url: https://github.com/Azure/Apigee_to_APIM_migration_tool
+  description: A cross platform application to automate the process of migrating Apigee proxies to Azure API Management
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-11T20:41:08Z'
+  stars: 22
+  readme_url: https://github.com/Azure/Apigee_to_APIM_migration_tool/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a73a6dc03eb0419d417f5debf3fac7c28e1b1426
+  manifest_paths: []
+  source_files_inspected:
+  - ApigeeToApimMigrationTool.DataAccess/ProxyMetaDataDataAccess.cs
+  - ApigeeToApimMigrationTool.Test/AzureApimServiceTest.cs
+  - ApigeeToApimMigrationTool.Test/AzureSdkMocks/MockApiManagementProductResource.cs
+  - ApigeeToApimMigrationTool.Test/AzureSdkMocks/MockApiResource.cs
+  repository_tree:
+    status: captured
+    sha: ad9e7c1e5a5862c8bc6955605739dddff8b24e23
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Apigee to Azure APIM Migration Tool is a cross platform application developed with C# and .Net 7. This
+    application can run on any operating system. The main purpose of this application is to migrate Apigee API Products,
+    API Proxies and their policies to Azure APIM. It does that by reading metadata from Apigee using its management
+    API, transforming entities and creating them in Azure APIM using .Net SDK and REST API. You can view our upcoming
+    plans and features in our public roadmap.
+  why_used: A cross platform application to automate the process of migrating Apigee proxies to Azure API Management
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - TSQL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ApigeeToApimMigrationTool.DataAccess/ProxyMetaDataDataAccess.cs,
+    ApigeeToApimMigrationTool.Test/AzureApimServiceTest.cs, ApigeeToApimMigrationTool.Test/AzureSdkMocks/MockApiManagementProductResource.cs,
+    ApigeeToApimMigrationTool.Test/AzureSdkMocks/MockApiResource.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Apigee_to_APIM_migration_tool/blob/main/README.md
+  path: README.md
+  blob_sha: a73a6dc03eb0419d417f5debf3fac7c28e1b1426
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 222453
+    TSQL: 1344
+- type: Git tree
+  status: captured
+  sha: ad9e7c1e5a5862c8bc6955605739dddff8b24e23
+  truncated: false
+- type: source_file
+  path: ApigeeToApimMigrationTool.DataAccess/ProxyMetaDataDataAccess.cs
+  blob_sha: 3e01c34faa29d93310b76c8f25762496e9b19796
+  retrieved: true
+- type: source_file
+  path: ApigeeToApimMigrationTool.Test/AzureApimServiceTest.cs
+  blob_sha: 5082e9d410f4fd7a828e2c50301aa059d19ccd18
+  retrieved: true
+- type: source_file
+  path: ApigeeToApimMigrationTool.Test/AzureSdkMocks/MockApiManagementProductResource.cs
+  blob_sha: 4955672cef1691c11f70fbdcadb304804577b0f7
+  retrieved: true
+- type: source_file
+  path: ApigeeToApimMigrationTool.Test/AzureSdkMocks/MockApiResource.cs
+  blob_sha: 536e9d51088e4c8ebd766b3f7c33660cd284f80b
+  retrieved: true

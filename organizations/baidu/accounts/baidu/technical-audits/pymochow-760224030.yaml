@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:13:50+00:00'
+evidence_fingerprint: 343091cfd1663ef56e69ba4a3c9a15e6d7926c57bb09b64431e7a0070ab84a3e
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/pymochow
+  repository_id: 760224030
+  url: https://github.com/baidu/pymochow
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-13T07:07:11Z'
+  stars: 8
+  readme_url: https://github.com/baidu/pymochow/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e516807403742722c357f197c92a94cade983764
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - example/ai_search_demo.py
+  - example/example.py
+  - pymochow/__init__.py
+  repository_tree:
+    status: captured
+    sha: 3b60fd152ee5f35b1f780fd783c78857abeae4ba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 针对百度智能云向量数据库，我们推出了一套 Python SDK（下称Mochow SDK），方便用户通过代码调用百度向量数据库。
+  why_used: 针对百度智能云向量数据库，我们推出了一套 Python SDK（下称Mochow SDK），方便用户通过代码调用百度向量数据库。
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/ai_search_demo.py,
+    example/example.py, pymochow/__init__.py, pymochow/ai/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/pymochow/blob/main/README.md
+  path: README.md
+  blob_sha: e516807403742722c357f197c92a94cade983764
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 09dff1423fe81b2ab13ab3cd74b8e79a4a847a6e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 261782
+- type: Git tree
+  status: captured
+  sha: 3b60fd152ee5f35b1f780fd783c78857abeae4ba
+  truncated: false
+- type: source_file
+  path: example/ai_search_demo.py
+  blob_sha: a9d819c5a56c58624d7b03cbe2d2edd17a09c713
+  retrieved: true
+- type: source_file
+  path: example/example.py
+  blob_sha: a202cc5ea3d750a7c329e6807800bf75c096733a
+  retrieved: true
+- type: source_file
+  path: pymochow/__init__.py
+  blob_sha: b9149c32908c1df5cb44bbc7018c76ec7f989933
+  retrieved: true
+- type: source_file
+  path: pymochow/ai/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

@@ -1,0 +1,168 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T14:57:54+00:00'
+evidence_fingerprint: e3b25d9bfb1be5990f1a90eaee11ac172087c14390350cd64bfc06b694cfe01a
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-redshift-jdbc-driver
+  repository_id: 282339941
+  url: https://github.com/aws/amazon-redshift-jdbc-driver
+  description: Redshift JDBC Driver. It supports JDBC 4.2 specification.
+  default_branch: master
+  license_spdx: BSD-2-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-15T00:27:25Z'
+  stars: 71
+  readme_url: https://github.com/aws/amazon-redshift-jdbc-driver/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7bd19e90a3b779d15f5fba1e51e08ab1e457e29f
+  manifest_paths:
+  - build.gradle
+  - pom.xml
+  source_files_inspected:
+  - src/main/java-templates/com/amazon/redshift/util/BuildInfo.java
+  - src/main/java/com/amazon/redshift/AuthMech.java
+  - src/main/java/com/amazon/redshift/core/BaseConnection.java
+  - src/main/java/com/amazon/redshift/core/BaseQueryKey.java
+  repository_tree:
+    status: captured
+    sha: 0a58e8e16b8c54e0a16ba4aaa7d7a36b25643806
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon JDBC Driver for Redshift is a Type 4 JDBC driver that provides database connectivity through
+    the standard JDBC application program interfaces (APIs) available in the Java Platform, Enterprise Editions.
+    The Driver provides access to Redshift from any Java application, application server, or Java-enabled applet.
+  why_used: Redshift JDBC Driver. It supports JDBC 4.2 specification.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-client
+    - auth
+    - bcprov-jdk18on
+    - bctls-jdk18on
+    - bcutil-jdk18on
+    - bndlib
+    - bom
+    - build-helper-maven-plugin
+    - checkstyle
+    - classloader-leak-test-framework
+    - client
+    - commons-codec
+    - gettext-maven-plugin
+    - hamcrest-core
+    - hamcrest-library
+    - httpclient
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - jackson-dataformat-cbor
+    - jacoco-maven-plugin
+    - jcp
+    - jsoup
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - junit-jupiter-params
+    - karaf-maven-plugin
+    - maven-antrun-plugin
+    - maven-assembly-plugin
+    - maven-bundle-plugin
+    - maven-checkstyle-plugin
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-enforcer-plugin
+    - maven-gpg-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-project-info-reports-plugin
+    - maven-release-plugin
+    - maven-resources-plugin
+    - maven-scm-provider-gitexe
+    - maven-shade-plugin
+    - maven-site-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - maven-toolchains-plugin
+    - mockito-core
+    - mockito-inline
+    - org.osgi.core
+    - org.osgi.enterprise
+    - properties-maven-plugin
+    - redshift
+    - redshift-jdbc42
+    - redshiftserverless
+    - sdk-core
+    - ssooidc
+    - sts
+    - templating-maven-plugin
+    build_and_package_tools:
+    - Gradle build file
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java-templates/com/amazon/redshift/util/BuildInfo.java,
+    src/main/java/com/amazon/redshift/AuthMech.java, src/main/java/com/amazon/redshift/core/BaseConnection.java,
+    src/main/java/com/amazon/redshift/core/BaseQueryKey.java'
+  setup_and_usage:
+  - 'Installation and Configuration of Driver: See Amazon Redshift JDBC Driver Installation and Configuration Guide
+    for more information.'
+  - 'Installation and Configuration of Driver: Here are download links for the latest release:'
+  - 'Installation and Configuration of Driver: * https://s3.amazonaws.com/redshift-downloads/drivers/jdbc/2.3.0/redshift-jdbc42-2.3.0.jar'
+  - 'Installation and Configuration of Driver: * https://s3.amazonaws.com/redshift-downloads/drivers/jdbc/2.3.0/redshift-jdbc42-2.3.0.zip'
+  - 'Installation and Configuration of Driver: It also available on Maven Central, groupId: com.amazon.redshift
+    and artifactId: redshift-jdbc42.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-redshift-jdbc-driver/blob/master/README.md
+  path: README.md
+  blob_sha: 7bd19e90a3b779d15f5fba1e51e08ab1e457e29f
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 532cf0e864a1e9b0aff6f1b0593f7195d0df234c
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: eb6e0e1de1df59a574afa9a88e1d62bf0d0253e3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 2914371
+    Shell: 2418
+- type: Git tree
+  status: captured
+  sha: 0a58e8e16b8c54e0a16ba4aaa7d7a36b25643806
+  truncated: false
+- type: source_file
+  path: src/main/java-templates/com/amazon/redshift/util/BuildInfo.java
+  blob_sha: 716684ae5409f1f8d98c12470820601ee7a3d282
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/redshift/AuthMech.java
+  blob_sha: ff4935e5d092d813065054f205cdc73a1c19a409
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/redshift/core/BaseConnection.java
+  blob_sha: 64c065a0ae3564311ab9f3f1b533a81b52f4cb1a
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/redshift/core/BaseQueryKey.java
+  blob_sha: 37e7f1dbf8c3d5d751da750a76205e1527d3d6eb
+  retrieved: true

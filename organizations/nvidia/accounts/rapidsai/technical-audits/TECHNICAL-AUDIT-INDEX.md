@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-12-05T02:30:12+00:00
+Updated: 2026-12-05T15:23:53+00:00
 
 ## Status counts
 
-- evidence_only: 78
+- evidence_only: 85
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -90,3 +90,10 @@ Updated: 2026-12-05T02:30:12+00:00
 | miniforge-cuda-488994993 | evidence_only | [miniforge-cuda-488994993.md](miniforge-cuda-488994993.md) | [miniforge-cuda-488994993.yaml](miniforge-cuda-488994993.yaml) |
 | multi-gpu-tools-390503139 | evidence_only | [multi-gpu-tools-390503139.md](multi-gpu-tools-390503139.md) | [multi-gpu-tools-390503139.yaml](multi-gpu-tools-390503139.yaml) |
 | nccl-feedstock-619937890 | evidence_only | [nccl-feedstock-619937890.md](nccl-feedstock-619937890.md) | [nccl-feedstock-619937890.yaml](nccl-feedstock-619937890.yaml) |
+| node-268624770 | evidence_only | [node-268624770.md](node-268624770.md) | [node-268624770.yaml](node-268624770.yaml) |
+| notebooks-159398705 | evidence_only | [notebooks-159398705.md](notebooks-159398705.md) | [notebooks-159398705.yaml](notebooks-159398705.yaml) |
+| nvbench-395071935 | evidence_only | [nvbench-395071935.md](nvbench-395071935.md) | [nvbench-395071935.yaml](nvbench-395071935.yaml) |
+| nvforest-1089803908 | evidence_only | [nvforest-1089803908.md](nvforest-1089803908.md) | [nvforest-1089803908.yaml](nvforest-1089803908.yaml) |
+| nvgraph-184614215 | evidence_only | [nvgraph-184614215.md](nvgraph-184614215.md) | [nvgraph-184614215.yaml](nvgraph-184614215.yaml) |
+| nx-cugraph-807226161 | evidence_only | [nx-cugraph-807226161.md](nx-cugraph-807226161.md) | [nx-cugraph-807226161.yaml](nx-cugraph-807226161.yaml) |
+| plotly-dash-rapids-census-demo-248579335 | evidence_only | [plotly-dash-rapids-census-demo-248579335.md](plotly-dash-rapids-census-demo-248579335.md) | [plotly-dash-rapids-census-demo-248579335.yaml](plotly-dash-rapids-census-demo-248579335.yaml) |

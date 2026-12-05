@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:07:30+00:00'
+evidence_fingerprint: 9eb7bee9b1b606f01a67727ca1ee65a1cd3af4f9b69d09e638a826f4de6d72d9
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Megatron-Energon
+  repository_id: 771082158
+  url: https://github.com/NVIDIA/Megatron-Energon
+  description: Megatron's multi-modal data loader
+  default_branch: develop
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T12:35:01Z'
+  stars: 392
+  readme_url: https://github.com/NVIDIA/Megatron-Energon/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 828fce7d4e35593c137d485c49d1a62fd527c011
+  manifest_paths:
+  - pyproject.toml
+  - docs/Makefile
+  source_files_inspected:
+  - src/megatron/energon/cli/main.py
+  - src/megatron/energon/__init__.py
+  - src/megatron/energon/av/__init__.py
+  - src/megatron/energon/av/av_data.py
+  repository_tree:
+    status: captured
+    sha: a410c2d256975830de4e98f066e22f5a8820acb3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-License-Identifier: BSD-3-Clause -->'
+  why_used: Megatron's multi-modal data loader
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Just
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - braceexpand
+    - click
+    - filetype
+    - mfusepy
+    - multi-storage-client
+    - numpy
+    - pillow
+    - pyyaml
+    - rapidyaml
+    - s3fs
+    - torch
+    - tqdm
+    - webdataset
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/megatron/energon/cli/main.py,
+    src/megatron/energon/__init__.py, src/megatron/energon/av/__init__.py, src/megatron/energon/av/av_data.py'
+  setup_and_usage:
+  - 'Quickstart: **Megatron Energon** is a pip-installable python package that offers'
+  - 'Quickstart: - dataset-related classes that you can import in your project'
+  - 'Quickstart: - a command line utility for data preprocessing and conversion'
+  - 'Quickstart: This document is just a quick start. Please also check out the documentation.'
+  - 'Installation: To install the latest stable version:'
+  - 'Installation: pip install megatron-energon'
+  - 'Installation: Or to install the current development version:'
+  - 'Installation: pip install git+https://github.com/NVIDIA/Megatron-Energon.git'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Megatron-Energon/blob/develop/README.md
+  path: README.md
+  blob_sha: 828fce7d4e35593c137d485c49d1a62fd527c011
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: aa150dda2b880ea095c6a2383c8b483de5d9a7f2
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 1814caf8fd5471b927fa311522e1210b6a2f4d2d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1984391
+    Just: 1174
+    Dockerfile: 351
+- type: Git tree
+  status: captured
+  sha: a410c2d256975830de4e98f066e22f5a8820acb3
+  truncated: false
+- type: source_file
+  path: src/megatron/energon/cli/main.py
+  blob_sha: efb0ffd4449af0ddfbbfd536c49f96cd0c48bf18
+  retrieved: true
+- type: source_file
+  path: src/megatron/energon/__init__.py
+  blob_sha: e3e2f87bc8f8d3421458036d780a9779f05f320e
+  retrieved: true
+- type: source_file
+  path: src/megatron/energon/av/__init__.py
+  blob_sha: 741970d8074d0fdc3a913d2000e92cc1212e42ff
+  retrieved: true
+- type: source_file
+  path: src/megatron/energon/av/av_data.py
+  blob_sha: 55b1067982832d426edfdf33425bf95a9449fb58
+  retrieved: true

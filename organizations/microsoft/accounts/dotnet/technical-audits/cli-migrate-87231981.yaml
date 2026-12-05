@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T14:59:46+00:00'
+evidence_fingerprint: 7f289704ef4400a3c72c333d3fb603c3a2eb0f8922b387b03eaf0b28e97b3ce8
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/cli-migrate
+  repository_id: 87231981
+  url: https://github.com/dotnet/cli-migrate
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-22T20:54:30Z'
+  stars: 9
+  readme_url: https://github.com/dotnet/cli-migrate/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bec11e548ce81e78f83d4588adb8ad46f1ca4933
+  manifest_paths:
+  - src/Assets/TestProjects/ProjectJsonWebTemplate/package.json
+  - src/Assets/TestProjects/WebAppWithMissingFileInPublishOptions/package.json
+  source_files_inspected:
+  - src/Assets/DesktopTestProjects/AutoAddDesktopReferencesDuringMigrate/Program.cs
+  - src/Assets/DesktopTestProjects/TestAppWithFrameworkAssemblies/ProjectA/Program.cs
+  - src/Assets/DesktopTestProjects/TestAppWithFrameworkAssemblies/ProjectB/Helper.cs
+  - src/Assets/NonRestoredTestProjects/AppWithProjectDependencyAsTarget/TestApp/Program.cs
+  repository_tree:
+    status: captured
+    sha: 82563e1eca359ed46798f8818f975e1254fc285e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code for the dotnet migrate command that was previously under dotnet/cli,
+    and that migrates "project.json" based projects to "csproj" based projects. Please see the public documentation
+    for more information.
+  why_used: This repository contains the code for the dotnet migrate command that was previously under dotnet/cli,
+    and that migrates "project.json" based projects to "csproj" based projects. Please see the public documentation
+    for more information.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - PowerShell
+    - Shell
+    - CMake
+    - JavaScript
+    - Groovy
+    - CSS
+    - F#
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - gulp
+    - gulp-concat
+    - gulp-cssmin
+    - gulp-uglify
+    - rimraf
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Assets/DesktopTestProjects/AutoAddDesktopReferencesDuringMigrate/Program.cs,
+    src/Assets/DesktopTestProjects/TestAppWithFrameworkAssemblies/ProjectA/Program.cs, src/Assets/DesktopTestProjects/TestAppWithFrameworkAssemblies/ProjectB/Helper.cs,
+    src/Assets/NonRestoredTestProjects/AppWithProjectDependencyAsTarget/TestApp/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/cli-migrate/blob/master/README.md
+  path: README.md
+  blob_sha: bec11e548ce81e78f83d4588adb8ad46f1ca4933
+  retrieved: true
+- type: manifest
+  path: src/Assets/TestProjects/ProjectJsonWebTemplate/package.json
+  blob_sha: 4bb6c884cb4e7a76b57874ccab991b9f36fc93b4
+  retrieved: true
+- type: manifest
+  path: src/Assets/TestProjects/WebAppWithMissingFileInPublishOptions/package.json
+  blob_sha: 4bb6c884cb4e7a76b57874ccab991b9f36fc93b4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1461418
+    HTML: 68696
+    PowerShell: 55834
+    Shell: 50576
+    CMake: 9153
+    JavaScript: 2358
+    Groovy: 2231
+    CSS: 1654
+    F#: 1034
+    Batchfile: 645
+- type: Git tree
+  status: captured
+  sha: 82563e1eca359ed46798f8818f975e1254fc285e
+  truncated: false
+- type: source_file
+  path: src/Assets/DesktopTestProjects/AutoAddDesktopReferencesDuringMigrate/Program.cs
+  blob_sha: 1bf34052374f0573d2665d2583f30fb6e1ca9b15
+  retrieved: true
+- type: source_file
+  path: src/Assets/DesktopTestProjects/TestAppWithFrameworkAssemblies/ProjectA/Program.cs
+  blob_sha: 1d1f78b84c011044c21e974497d40abf9c6e033b
+  retrieved: true
+- type: source_file
+  path: src/Assets/DesktopTestProjects/TestAppWithFrameworkAssemblies/ProjectB/Helper.cs
+  blob_sha: 5a986d8913264404efaf2a8da5c1f150db6dd806
+  retrieved: true
+- type: source_file
+  path: src/Assets/NonRestoredTestProjects/AppWithProjectDependencyAsTarget/TestApp/Program.cs
+  blob_sha: 85577669634fa41487253d7fc296af60d005f62d
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-05T02:30:13+00:00
+Updated: 2026-12-05T15:23:57+00:00
 
 ## Status counts
 
-- evidence_only: 96
+- evidence_only: 104
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -108,3 +108,11 @@ Updated: 2026-12-05T02:30:13+00:00
 | prefeval-917990175 | evidence_only | [prefeval-917990175.md](prefeval-917990175.md) | [prefeval-917990175.yaml](prefeval-917990175.yaml) |
 | prof-grpo-1237013498 | evidence_only | [prof-grpo-1237013498.md](prof-grpo-1237013498.md) | [prof-grpo-1237013498.yaml](prof-grpo-1237013498.yaml) |
 | proxsparse-1007335520 | evidence_only | [proxsparse-1007335520.md](proxsparse-1007335520.md) | [proxsparse-1007335520.yaml](proxsparse-1007335520.yaml) |
+| purpleaudit-1430085284 | evidence_only | [purpleaudit-1430085284.md](purpleaudit-1430085284.md) | [purpleaudit-1430085284.yaml](purpleaudit-1430085284.yaml) |
+| qa-vit-768593572 | evidence_only | [qa-vit-768593572.md](qa-vit-768593572.md) | [qa-vit-768593572.yaml](qa-vit-768593572.yaml) |
+| qasp-1021594993 | evidence_only | [qasp-1021594993.md](qasp-1021594993.md) | [qasp-1021594993.yaml](qasp-1021594993.yaml) |
+| qualityflow-1046451534 | evidence_only | [qualityflow-1046451534.md](qualityflow-1046451534.md) | [qualityflow-1046451534.yaml](qualityflow-1046451534.yaml) |
+| query-conditioned-nli-997640109 | evidence_only | [query-conditioned-nli-997640109.md](query-conditioned-nli-997640109.md) | [query-conditioned-nli-997640109.yaml](query-conditioned-nli-997640109.yaml) |
+| quivela4-809784879 | evidence_only | [quivela4-809784879.md](quivela4-809784879.md) | [quivela4-809784879.yaml](quivela4-809784879.yaml) |
+| quorum-1348145050 | evidence_only | [quorum-1348145050.md](quorum-1348145050.md) | [quorum-1348145050.yaml](quorum-1348145050.yaml) |
+| ragchecker-819435778 | evidence_only | [ragchecker-819435778.md](ragchecker-819435778.md) | [ragchecker-819435778.yaml](ragchecker-819435778.yaml) |

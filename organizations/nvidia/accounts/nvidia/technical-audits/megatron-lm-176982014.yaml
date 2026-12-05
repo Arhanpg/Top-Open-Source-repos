@@ -1,0 +1,159 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:11:02+00:00'
+evidence_fingerprint: dd775d68c571cb4f022f70fb5b8036463463e771ee14ec25ea10f3c7f60d7e80
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Megatron-LM
+  repository_id: 176982014
+  url: https://github.com/NVIDIA/Megatron-LM
+  description: Ongoing research training transformer models at scale
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-29T07:17:12Z'
+  stars: 18581
+  readme_url: https://github.com/NVIDIA/Megatron-LM/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d21d0971cb5163bf692a3f5e87f9b30d747c1ecc
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  - docker/lts/requirements.txt
+  - examples/mamba/Dockerfile
+  - examples/multimodal/Dockerfile
+  - megatron/core/requirements.txt
+  source_files_inspected:
+  - megatron/core/tuning/__main__.py
+  - megatron/inference/integrations/dynamo/__main__.py
+  - megatron/inference/integrations/dynamo/main.py
+  - megatron/core/__init__.py
+  repository_tree:
+    status: captured
+    sha: c96b5d06c25a6bd9e089579957af458c10e712ea
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Megatron-LM and Megatron Core =============================
+  why_used: Ongoing research training transformer models at scale
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Standard ML
+    - C++
+    - Cuda
+    - MDX
+    - Jinja
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - av
+    - datasets
+    - einops
+    - emerging_optimizers
+    - fastapi
+    - flashinfer-python
+    - megatron-energon
+    - multi-storage-client
+    - numpy
+    - nvidia-resiliency-ext
+    - onnxscript
+    - opentelemetry-api
+    - packaging
+    - tensorstore
+    - torch
+    - tqdm
+    - wget
+    - zstandard
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: megatron/core/tuning/__main__.py,
+    megatron/inference/integrations/dynamo/__main__.py, megatron/inference/integrations/dynamo/main.py, megatron/core/__init__.py'
+  setup_and_usage:
+  - 'Getting Started: **Compatibility:** Python **3.12+** and PyTorch **2.6.0+** recommended. For source development,
+    the tested NGC PyTorch base images are pinned in docker/.ngc_version.dev and docker/.ngc_version.lts.'
+  - 'Getting Started: **Install from PyPI:**'
+  - 'Getting Started: uv pip install megatron-core'
+  - 'Getting Started: **Or clone and install from source:**'
+  - 'Getting Started: git clone https://github.com/NVIDIA/Megatron-LM.git'
+  - 'Getting Started: > **Note:** Building from source can use a lot of memory. If the build runs out of memory,
+    limit parallel compilation jobs by setting MAX_JOBS (for example, MAX_JOBS=4 uv pip install -e .).'
+  - 'Getting Started: For NVIDIA GPU Cloud (NGC) container setup and all installation options, review the **Installation
+    Guide**.'
+  - 'Getting Started: - **Your First Training Run** - End-to-end training examples with data preparation'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Megatron-LM/blob/main/README.md
+  path: README.md
+  blob_sha: d21d0971cb5163bf692a3f5e87f9b30d747c1ecc
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 623810124aafeda711ca9943bbcb9b0b5c4903db
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 4ba661321c390fa763dc0ac6842338a264cf83d5
+  retrieved: true
+- type: manifest
+  path: docker/lts/requirements.txt
+  blob_sha: 17889e7d401481baa5ea99a8c85485bd8c25fe48
+  retrieved: true
+- type: manifest
+  path: examples/mamba/Dockerfile
+  blob_sha: 2e194095b759e1c5e7f34340b716757c5d1a207d
+  retrieved: true
+- type: manifest
+  path: examples/multimodal/Dockerfile
+  blob_sha: 46db1319566ef03bb43ed7d20ea2c0c3182dc5f1
+  retrieved: true
+- type: manifest
+  path: megatron/core/requirements.txt
+  blob_sha: a03ef133e77c1d43d8429746d67f94ab5119b1cd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 35366271
+    Shell: 113290
+    Standard ML: 41341
+    C++: 35692
+    Cuda: 4420
+    MDX: 1886
+    Jinja: 338
+    Makefile: 313
+- type: Git tree
+  status: captured
+  sha: c96b5d06c25a6bd9e089579957af458c10e712ea
+  truncated: false
+- type: source_file
+  path: megatron/core/tuning/__main__.py
+  blob_sha: 36b7d2696a2e14a5f893a372f488dc48e599fd19
+  retrieved: true
+- type: source_file
+  path: megatron/inference/integrations/dynamo/__main__.py
+  blob_sha: 73f54e70743510cec64ec3cff1ad87ddc3ddcaf5
+  retrieved: true
+- type: source_file
+  path: megatron/inference/integrations/dynamo/main.py
+  blob_sha: 2ff7a2cb6341d037baf81b1ec027184f8aba50b4
+  retrieved: true
+- type: source_file
+  path: megatron/core/__init__.py
+  blob_sha: e0bf4aa7397a5bea8754a26de37648f847482cc9
+  retrieved: true

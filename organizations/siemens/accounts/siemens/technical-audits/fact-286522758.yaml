@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:18:46+00:00'
+evidence_fingerprint: 01e56fd29d8aa5b4db39656357dc767c403be2773a2ec90d5a1e28adc8f6431d
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/fact
+  repository_id: 286522758
+  url: https://github.com/siemens/fact
+  description: fact
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-18T19:03:09Z'
+  stars: 2
+  readme_url: https://github.com/siemens/fact/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6dbf19483ab18af0864104f5a18bf7f36a218af5
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - base/__init__.py
+  - base/base_data_loader.py
+  - base/base_model.py
+  - base/base_trainer.py
+  repository_tree:
+    status: captured
+    sha: e11fea23015468b3d000d460cb33e24933506d6a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This work is sponsored by United States Department of Agriculture (USDA) with award number FAIN:20196702229922.
+    It is part of a collaboration project titled "FACT: Deep Learning for Image-based Agriculture Evaluation" where
+    Rutgers University is serving as the Prime. The goal of the project is to develop algorithms for assessing agriculture
+    using visual imagery.'
+  why_used: fact
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - matplotlib
+    - numpy
+    - opencv-python
+    - pandas
+    - scipy
+    - torch
+    - torchvision
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: base/__init__.py,
+    base/base_data_loader.py, base/base_model.py, base/base_trainer.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/fact/blob/master/README.md
+  path: README.md
+  blob_sha: 6dbf19483ab18af0864104f5a18bf7f36a218af5
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f9786f68995de423eadffd4ac26b3d161a6b84ca
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 130251
+- type: Git tree
+  status: captured
+  sha: e11fea23015468b3d000d460cb33e24933506d6a
+  truncated: false
+- type: source_file
+  path: base/__init__.py
+  blob_sha: 19c2224dd5186e179591f718836173ebd760e226
+  retrieved: true
+- type: source_file
+  path: base/base_data_loader.py
+  blob_sha: e2353e0e082aa4de20cb49554cc16bb622a904dd
+  retrieved: true
+- type: source_file
+  path: base/base_model.py
+  blob_sha: b820ab59addef54ff38752a779db1b70e1f4746a
+  retrieved: true
+- type: source_file
+  path: base/base_trainer.py
+  blob_sha: 3baff55ece8e2faa4d3deb64549525ee5dc0ff42
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — paddlepaddle
 
-Updated: 2026-12-05T02:30:12+00:00
+Updated: 2026-12-05T15:23:58+00:00
 
 ## Status counts
 
-- evidence_only: 82
+- evidence_only: 89
 
 ## Repository dossiers
 
@@ -91,4 +91,11 @@ Updated: 2026-12-05T02:30:12+00:00
 | research-240226378 | evidence_only | [research-240226378.md](research-240226378.md) | [research-240226378.yaml](research-240226378.yaml) |
 | rocketqa-403829741 | evidence_only | [rocketqa-403829741.md](rocketqa-403829741.md) | [rocketqa-403829741.yaml](rocketqa-403829741.yaml) |
 | serving-178685945 | evidence_only | [serving-178685945.md](serving-178685945.md) | [serving-178685945.yaml](serving-178685945.yaml) |
+| trustai-469388758 | evidence_only | [trustai-469388758.md](trustai-469388758.md) | [trustai-469388758.yaml](trustai-469388758.yaml) |
 | tst-1155514485 | evidence_only | [tst-1155514485.md](tst-1155514485.md) | [tst-1155514485.yaml](tst-1155514485.yaml) |
+| vha-1418433121 | evidence_only | [vha-1418433121.md](vha-1418433121.md) | [vha-1418433121.yaml](vha-1418433121.yaml) |
+| vimer-423716718 | evidence_only | [vimer-423716718.md](vimer-423716718.md) | [vimer-423716718.yaml](vimer-423716718.yaml) |
+| visiontools-75912778 | evidence_only | [visiontools-75912778.md](visiontools-75912778.md) | [visiontools-75912778.yaml](visiontools-75912778.yaml) |
+| visualdl-114885555 | evidence_only | [visualdl-114885555.md](visualdl-114885555.md) | [visualdl-114885555.yaml](visualdl-114885555.yaml) |
+| x2paddle-164796418 | evidence_only | [x2paddle-164796418.md](x2paddle-164796418.md) | [x2paddle-164796418.yaml](x2paddle-164796418.yaml) |
+| xworld-101101544 | evidence_only | [xworld-101101544.md](xworld-101101544.md) | [xworld-101101544.yaml](xworld-101101544.yaml) |

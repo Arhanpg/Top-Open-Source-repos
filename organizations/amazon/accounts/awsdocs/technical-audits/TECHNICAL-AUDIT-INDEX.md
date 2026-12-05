@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-05T02:30:00+00:00
+Updated: 2026-12-05T15:23:57+00:00
 
 ## Status counts
 
-- evidence_only: 90
+- evidence_only: 97
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -99,6 +99,13 @@ Updated: 2026-12-05T02:30:00+00:00
 | amazon-redshift-getting-started-guide-117173318 | evidence_only | [amazon-redshift-getting-started-guide-117173318.md](amazon-redshift-getting-started-guide-117173318.md) | [amazon-redshift-getting-started-guide-117173318.yaml](amazon-redshift-getting-started-guide-117173318.yaml) |
 | amazon-redshift-management-guide-117173209 | evidence_only | [amazon-redshift-management-guide-117173209.md](amazon-redshift-management-guide-117173209.md) | [amazon-redshift-management-guide-117173209.yaml](amazon-redshift-management-guide-117173209.yaml) |
 | amazon-rekognition-custom-labels-developer-guide-236628236 | evidence_only | [amazon-rekognition-custom-labels-developer-guide-236628236.md](amazon-rekognition-custom-labels-developer-guide-236628236.md) | [amazon-rekognition-custom-labels-developer-guide-236628236.yaml](amazon-rekognition-custom-labels-developer-guide-236628236.yaml) |
+| amazon-rekognition-developer-guide-114793752 | evidence_only | [amazon-rekognition-developer-guide-114793752.md](amazon-rekognition-developer-guide-114793752.md) | [amazon-rekognition-developer-guide-114793752.yaml](amazon-rekognition-developer-guide-114793752.yaml) |
+| amazon-route53-docs-110872515 | evidence_only | [amazon-route53-docs-110872515.md](amazon-route53-docs-110872515.md) | [amazon-route53-docs-110872515.yaml](amazon-route53-docs-110872515.yaml) |
+| amazon-s3-developer-guide-113216045 | evidence_only | [amazon-s3-developer-guide-113216045.md](amazon-s3-developer-guide-113216045.md) | [amazon-s3-developer-guide-113216045.yaml](amazon-s3-developer-guide-113216045.yaml) |
+| amazon-s3-file-gateway-user-guide-406401235 | evidence_only | [amazon-s3-file-gateway-user-guide-406401235.md](amazon-s3-file-gateway-user-guide-406401235.md) | [amazon-s3-file-gateway-user-guide-406401235.yaml](amazon-s3-file-gateway-user-guide-406401235.yaml) |
+| amazon-s3-getting-started-guide-116419699 | evidence_only | [amazon-s3-getting-started-guide-116419699.md](amazon-s3-getting-started-guide-116419699.md) | [amazon-s3-getting-started-guide-116419699.yaml](amazon-s3-getting-started-guide-116419699.yaml) |
+| amazon-s3-user-guide-116419913 | evidence_only | [amazon-s3-user-guide-116419913.md](amazon-s3-user-guide-116419913.md) | [amazon-s3-user-guide-116419913.yaml](amazon-s3-user-guide-116419913.yaml) |
+| amazon-s3-userguide-329081219 | evidence_only | [amazon-s3-userguide-329081219.md](amazon-s3-userguide-329081219.md) | [amazon-s3-userguide-329081219.yaml](amazon-s3-userguide-329081219.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:11:10+00:00'
+evidence_fingerprint: bc5e0fee05ab76f781069b42c15d65b8d43e166a94bae5ed80ac6c380e68c318
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/nvforest
+  repository_id: 1089803908
+  url: https://github.com/rapidsai/nvforest
+  description: Highly optimized and lightweight library for decision tree inference on NVIDIA GPUs and CPUs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T03:34:55Z'
+  stars: 19
+  readme_url: https://github.com/rapidsai/nvforest/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c2a12bc7bbbe97918e2375773e98bd567a88105a
+  manifest_paths:
+  - pyproject.toml
+  - .devcontainer/Dockerfile
+  - cpp/CMakeLists.txt
+  - docs/Makefile
+  - cpp/tests/CMakeLists.txt
+  - python/libnvforest/CMakeLists.txt
+  source_files_inspected:
+  - cpp/src/infer0.cpp
+  - cpp/src/infer1.cpp
+  - cpp/src/infer10.cpp
+  - cpp/src/infer11.cpp
+  repository_tree:
+    status: captured
+    sha: bce1252914a4fe5e5248d821828d47b5e12e0dac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: nvForest is a highly-optimized and lightweight library that enables fast inference for decision tree
+    models on NVIDIA GPUs and CPUs. It does not train models; it runs inference on models trained elsewhere (e.g.,
+    XGBoost, LightGBM, scikit-learn, or cuML).
+  why_used: Highly optimized and lightweight library for decision tree inference on NVIDIA GPUs and CPUs
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cuda
+    - Shell
+    - CMake
+    - Cython
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp/src/infer0.cpp,
+    cpp/src/infer1.cpp, cpp/src/infer10.cpp, cpp/src/infer11.cpp'
+  setup_and_usage:
+  - 'Installation: You can install nvForest using Pip or Conda.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/nvforest/blob/main/README.md
+  path: README.md
+  blob_sha: c2a12bc7bbbe97918e2375773e98bd567a88105a
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 19a6274861c9f18c04ef573164cafb99bd9364b5
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 21a54d49173db717ff7cd7c84092e47f7f261db4
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: c8ade062fb16272690547decbbeb98cf1ea0fe74
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: ecbceb826ba244ab3f3f968e4bcce67288490b24
+  retrieved: true
+- type: manifest
+  path: cpp/tests/CMakeLists.txt
+  blob_sha: 9492c9ffc2ccf21eeb4f252f19ef391e8f0eeaa5
+  retrieved: true
+- type: manifest
+  path: python/libnvforest/CMakeLists.txt
+  blob_sha: 7c66b92e2a2547a9386755de079309b5902231be
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 308914
+    Python: 191379
+    Cuda: 70348
+    Shell: 40521
+    CMake: 34354
+    Cython: 19043
+    HTML: 2066
+    Dockerfile: 1636
+- type: Git tree
+  status: captured
+  sha: bce1252914a4fe5e5248d821828d47b5e12e0dac
+  truncated: false
+- type: source_file
+  path: cpp/src/infer0.cpp
+  blob_sha: e7463aec65e4f4565293888bb84bbfc158ceae04
+  retrieved: true
+- type: source_file
+  path: cpp/src/infer1.cpp
+  blob_sha: 45b54f526fdfeb69cb99608e256875e08c0a7d62
+  retrieved: true
+- type: source_file
+  path: cpp/src/infer10.cpp
+  blob_sha: f3e9960dbfcaa0baccd558ecaf81d854d695543e
+  retrieved: true
+- type: source_file
+  path: cpp/src/infer11.cpp
+  blob_sha: 75c8524e65880d94fac1c9e7411ca43a3548bc41
+  retrieved: true

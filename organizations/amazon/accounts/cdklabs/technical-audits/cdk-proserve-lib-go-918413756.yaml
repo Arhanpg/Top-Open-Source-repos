@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:06:18+00:00'
+evidence_fingerprint: 9207736c37266eb2a2f104f2468700c906dedbf06aa5e1cd5748163570fa4169
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-proserve-lib-go
+  repository_id: 918413756
+  url: https://github.com/cdklabs/cdk-proserve-lib-go
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-20T15:46:19Z'
+  stars: 2
+  readme_url: https://github.com/cdklabs/cdk-proserve-lib-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ddedc0e52c7812063123c6581e509097df3db2ac
+  manifest_paths:
+  - cdklabscdkproservelib/go.mod
+  source_files_inspected:
+  - cdklabscdkproservelib/aspects/main.go
+  - cdklabscdkproservelib/components/main.go
+  - cdklabscdkproservelib/patterns/main.go
+  - cdklabscdkproservelib/types/main.go
+  repository_tree:
+    status: captured
+    sha: 37458224f6bca0cc57136f1d813aca1b8abe7ee0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains Go bindings for cdk-proserve-lib.
+  why_used: This repository contains Go bindings for cdk-proserve-lib.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-cdk-go/awscdk/v2
+    - github.com/aws/constructs-go/constructs/v10
+    - github.com/aws/jsii-runtime-go
+    - github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2
+    - github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2
+    - github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v54
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdklabscdkproservelib/aspects/main.go,
+    cdklabscdkproservelib/components/main.go, cdklabscdkproservelib/patterns/main.go, cdklabscdkproservelib/types/main.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-proserve-lib-go/blob/main/README.md
+  path: README.md
+  blob_sha: ddedc0e52c7812063123c6581e509097df3db2ac
+  retrieved: true
+- type: manifest
+  path: cdklabscdkproservelib/go.mod
+  blob_sha: 7bc2ea055071fede537143a0837d0fcc2c8bc147
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 814971
+- type: Git tree
+  status: captured
+  sha: 37458224f6bca0cc57136f1d813aca1b8abe7ee0
+  truncated: false
+- type: source_file
+  path: cdklabscdkproservelib/aspects/main.go
+  blob_sha: d14d78e259356fd9c5896e5a055454834e0a37ff
+  retrieved: true
+- type: source_file
+  path: cdklabscdkproservelib/components/main.go
+  blob_sha: d4197321168285fc4df4a7ee2f6facf18d7aa92d
+  retrieved: true
+- type: source_file
+  path: cdklabscdkproservelib/patterns/main.go
+  blob_sha: 187023d3e4ad428a13a388f653549ee0acb43b8d
+  retrieved: true
+- type: source_file
+  path: cdklabscdkproservelib/types/main.go
+  blob_sha: 16e868a1ab5ddec4dc8ee53e7e15cc77dbedfcbe
+  retrieved: true

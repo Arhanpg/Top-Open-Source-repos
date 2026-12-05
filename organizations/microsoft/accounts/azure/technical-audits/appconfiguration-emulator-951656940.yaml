@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:17:42+00:00'
+evidence_fingerprint: 6663bbedb6f8a90563b863aec3922edb902e4e001c5656d8baf0d6c0a3ac118e
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AppConfiguration-Emulator
+  repository_id: 951656940
+  url: https://github.com/Azure/AppConfiguration-Emulator
+  description: The Azure App Configuration emulator is a tool that allows you to run Azure App Configuration locally,
+    enabling development and testing without needing to connect to Azure. It's perfect for projects like .NET Aspire
+    and other local development scenarios.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T22:15:45Z'
+  stars: 40
+  readme_url: https://github.com/Azure/AppConfiguration-Emulator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 00a10af92361ad75a45962ee043b2f36f027bf2f
+  manifest_paths:
+  - Dockerfile
+  - examples/javascript-sdk/package.json
+  - src/Azure.AppConfiguration.Emulator.UI/ClientApp/package.json
+  source_files_inspected:
+  - src/Azure.AppConfiguration.Emulator.Authentication.Anonymous/AnonymousCredentialValidator.cs
+  - src/Azure.AppConfiguration.Emulator.Authentication.Anonymous/AnonymousOptions.cs
+  - src/Azure.AppConfiguration.Emulator.Authentication.Anonymous/ServiceCollectionExtensions.cs
+  - src/Azure.AppConfiguration.Emulator.Authentication.EntraId/AuthorizationProvider.cs
+  repository_tree:
+    status: captured
+    sha: bb43dc9766a231028eeec2b36e51f7294449fe2a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Azure App Configuration Emulator is a local development tool that provides a lightweight implementation
+    of the Azure App Configuration service. This emulator allows developers to test and develop applications locally
+    without requiring an active Azure subscription or connection to the cloud service.
+  why_used: The Azure App Configuration emulator is a tool that allows you to run Azure App Configuration locally,
+    enabling development and testing without needing to connect to Azure. It's perfect for projects like .NET Aspire
+    and other local development scenarios.
+  core_features:
+  - name: '**Local Azure App Configuration API**: Emulates the Azure App Configuration REST API'
+    description: '**Local Azure App Configuration API**: Emulates the Azure App Configuration REST API'
+    evidence:
+    - README.md#Features
+  - name: '**Web UI**: Provides a web-based interface for managing configuration settings'
+    description: '**Web UI**: Provides a web-based interface for managing configuration settings'
+    evidence:
+    - README.md#Features
+  - name: '**Multiple Authentication Methods**: Supports HMAC and anonymous authentication'
+    description: '**Multiple Authentication Methods**: Supports HMAC and anonymous authentication'
+    evidence:
+    - README.md#Features
+  - name: '**Configuration Snapshots**: Supports creating and managing configuration snapshots'
+    description: '**Configuration Snapshots**: Supports creating and managing configuration snapshots'
+    evidence:
+    - README.md#Features
+  - name: '**Cross-platform**: Runs on Windows, macOS, and Linux'
+    description: '**Cross-platform**: Runs on Windows, macOS, and Linux'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C#
+    - TypeScript
+    - CSS
+    - HTML
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/app-configuration'
+    - '@azure/app-configuration-provider'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - axios
+    - react
+    - react-dom
+    - react-router-dom
+    - typescript
+    - vite
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Azure.AppConfiguration.Emulator.Authentication.Anonymous/AnonymousCredentialValidator.cs,
+    src/Azure.AppConfiguration.Emulator.Authentication.Anonymous/AnonymousOptions.cs, src/Azure.AppConfiguration.Emulator.Authentication.Anonymous/ServiceCollectionExtensions.cs,
+    src/Azure.AppConfiguration.Emulator.Authentication.EntraId/AuthorizationProvider.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AppConfiguration-Emulator/blob/main/README.md
+  path: README.md
+  blob_sha: 00a10af92361ad75a45962ee043b2f36f027bf2f
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f49001ae0b55db0d17e4903ee6cff1cbab88be0c
+  retrieved: true
+- type: manifest
+  path: examples/javascript-sdk/package.json
+  blob_sha: 789989bd64551c3d9f854c7ab56b6216ef0d02ab
+  retrieved: true
+- type: manifest
+  path: src/Azure.AppConfiguration.Emulator.UI/ClientApp/package.json
+  blob_sha: 99a74fa3ccd4e85ca9d66c4d95e39a03ac9b5acd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 682530
+    TypeScript: 24570
+    CSS: 4891
+    HTML: 319
+    Dockerfile: 297
+    Shell: 242
+- type: Git tree
+  status: captured
+  sha: bb43dc9766a231028eeec2b36e51f7294449fe2a
+  truncated: false
+- type: source_file
+  path: src/Azure.AppConfiguration.Emulator.Authentication.Anonymous/AnonymousCredentialValidator.cs
+  blob_sha: 250dbb7bccbc91cd4172f59ab410a1bdf6ff6442
+  retrieved: true
+- type: source_file
+  path: src/Azure.AppConfiguration.Emulator.Authentication.Anonymous/AnonymousOptions.cs
+  blob_sha: 07258ae8770339b9b6c84be0b951900532d1b0ad
+  retrieved: true
+- type: source_file
+  path: src/Azure.AppConfiguration.Emulator.Authentication.Anonymous/ServiceCollectionExtensions.cs
+  blob_sha: e24da0531cd1cb53e48bb31e6dae393659100246
+  retrieved: true
+- type: source_file
+  path: src/Azure.AppConfiguration.Emulator.Authentication.EntraId/AuthorizationProvider.cs
+  blob_sha: 72173d7e4a536f5b742d5cede27fc59eb61aba48
+  retrieved: true

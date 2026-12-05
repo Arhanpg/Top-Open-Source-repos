@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:21:34+00:00'
+evidence_fingerprint: a9b0b59b71e3914734a146214074b5e872ecfa2e6b9d9eec759728f5c941ee68
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ASTRA
+  repository_id: 357023796
+  url: https://github.com/microsoft/ASTRA
+  description: Self-training with Weak Supervision (NAACL 2021)
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-24T22:35:54Z'
+  stars: 164
+  readme_url: https://github.com/microsoft/ASTRA/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8cf59c4d345e1036632480e9b187a31019b67b7e
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - astra/main.py
+  - astra/DataHandler.py
+  - astra/dataset/__init__.py
+  - astra/dataset/preprocessed_dataset.py
+  repository_tree:
+    status: captured
+    sha: 81f98cf6e9913e525bc9f48b4ecaec98c6af74b3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repo holds the code for our weak supervision framework, ASTRA, described in our NAACL 2021 paper:
+    "Self-Training with Weak Supervision"'
+  why_used: Self-training with Weak Supervision (NAACL 2021)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - bert-for-tf2
+    - joblib
+    - nltk
+    - numpy
+    - pandas
+    - scikit-learn
+    - sentencepiece
+    - tensorflow
+    - tensorflow-hub
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: astra/main.py, astra/DataHandler.py,
+    astra/dataset/__init__.py, astra/dataset/preprocessed_dataset.py'
+  setup_and_usage:
+  - 'Installation: First, create a conda environment running Python 3.6:'
+  - 'Installation: conda create --name astra python=3.6'
+  - 'Installation: Then, install the required dependencies:'
+  - 'Installation: pip install -r requirements.txt'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ASTRA/blob/main/README.md
+  path: README.md
+  blob_sha: 8cf59c4d345e1036632480e9b187a31019b67b7e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 064e5d00722927ff69ced5896e4f933aeb783023
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 138554
+    Shell: 1375
+- type: Git tree
+  status: captured
+  sha: 81f98cf6e9913e525bc9f48b4ecaec98c6af74b3
+  truncated: false
+- type: source_file
+  path: astra/main.py
+  blob_sha: 1a2a7656796ff9ff83a01c007aeb6e3b44a47d44
+  retrieved: true
+- type: source_file
+  path: astra/DataHandler.py
+  blob_sha: 78b16ce0d30b44ab6347c14b54fd240add109cb1
+  retrieved: true
+- type: source_file
+  path: astra/dataset/__init__.py
+  blob_sha: c3555e998381c170f440c776957a1300beed02e0
+  retrieved: true
+- type: source_file
+  path: astra/dataset/preprocessed_dataset.py
+  blob_sha: 5b9039971775aeea8654d20e0c6dffee96432150
+  retrieved: true

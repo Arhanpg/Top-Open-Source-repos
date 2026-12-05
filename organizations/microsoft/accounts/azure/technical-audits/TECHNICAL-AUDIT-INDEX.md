@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-05T02:30:06+00:00
+Updated: 2026-12-05T15:23:55+00:00
 
 ## Status counts
 
-- evidence_only: 80
+- evidence_only: 87
 
 ## Repository dossiers
 
@@ -73,7 +73,14 @@ Updated: 2026-12-05T02:30:06+00:00
 | api-management-295485450 | evidence_only | [api-management-295485450.md](api-management-295485450.md) | [api-management-295485450.yaml](api-management-295485450.yaml) |
 | apicenter-analyzer-750475703 | evidence_only | [apicenter-analyzer-750475703.md](apicenter-analyzer-750475703.md) | [apicenter-analyzer-750475703.yaml](apicenter-analyzer-750475703.yaml) |
 | apicenter-portal-starter-772751538 | evidence_only | [apicenter-portal-starter-772751538.md](apicenter-portal-starter-772751538.md) | [apicenter-portal-starter-772751538.yaml](apicenter-portal-starter-772751538.yaml) |
+| apigee-to-apim-migration-tool-710473022 | evidence_only | [apigee-to-apim-migration-tool-710473022.md](apigee-to-apim-migration-tool-710473022.md) | [apigee-to-apim-migration-tool-710473022.yaml](apigee-to-apim-migration-tool-710473022.yaml) |
 | apimanagement-authorizations-493445325 | evidence_only | [apimanagement-authorizations-493445325.md](apimanagement-authorizations-493445325.md) | [apimanagement-authorizations-493445325.yaml](apimanagement-authorizations-493445325.yaml) |
+| app-service-migration-assistant-153815469 | evidence_only | [app-service-migration-assistant-153815469.md](app-service-migration-assistant-153815469.md) | [app-service-migration-assistant-153815469.yaml](app-service-migration-assistant-153815469.yaml) |
+| appconfiguration-166464283 | evidence_only | [appconfiguration-166464283.md](appconfiguration-166464283.md) | [appconfiguration-166464283.yaml](appconfiguration-166464283.yaml) |
+| appconfiguration-announcements-207790033 | evidence_only | [appconfiguration-announcements-207790033.md](appconfiguration-announcements-207790033.md) | [appconfiguration-announcements-207790033.yaml](appconfiguration-announcements-207790033.yaml) |
+| appconfiguration-dotnetprovider-134746883 | evidence_only | [appconfiguration-dotnetprovider-134746883.md](appconfiguration-dotnetprovider-134746883.md) | [appconfiguration-dotnetprovider-134746883.yaml](appconfiguration-dotnetprovider-134746883.yaml) |
+| appconfiguration-emulator-951656940 | evidence_only | [appconfiguration-emulator-951656940.md](appconfiguration-emulator-951656940.md) | [appconfiguration-emulator-951656940.yaml](appconfiguration-emulator-951656940.yaml) |
+| appconfiguration-goprovider-940272644 | evidence_only | [appconfiguration-goprovider-940272644.md](appconfiguration-goprovider-940272644.md) | [appconfiguration-goprovider-940272644.yaml](appconfiguration-goprovider-940272644.yaml) |
 | arm-private-deployment-383427875 | evidence_only | [arm-private-deployment-383427875.md](arm-private-deployment-383427875.md) | [arm-private-deployment-383427875.yaml](arm-private-deployment-383427875.yaml) |
 | armtemplates-238561155 | evidence_only | [armtemplates-238561155.md](armtemplates-238561155.md) | [armtemplates-238561155.yaml](armtemplates-238561155.yaml) |
 | aro-hcp-753101648 | evidence_only | [aro-hcp-753101648.md](aro-hcp-753101648.md) | [aro-hcp-753101648.yaml](aro-hcp-753101648.yaml) |

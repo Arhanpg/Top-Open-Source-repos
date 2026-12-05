@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-05T02:29:59+00:00
+Updated: 2026-12-05T15:23:52+00:00
 
 ## Status counts
 
-- evidence_only: 76
+- evidence_only: 84
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -62,6 +62,14 @@ Updated: 2026-12-05T02:29:59+00:00
 | anthos-appconfig-192810846 | evidence_only | [anthos-appconfig-192810846.md](anthos-appconfig-192810846.md) | [anthos-appconfig-192810846.yaml](anthos-appconfig-192810846.yaml) |
 | anthos-config-management-samples-360204924 | evidence_only | [anthos-config-management-samples-360204924.md](anthos-config-management-samples-360204924.md) | [anthos-config-management-samples-360204924.yaml](anthos-config-management-samples-360204924.yaml) |
 | anthos-developer-sandbox-310659127 | evidence_only | [anthos-developer-sandbox-310659127.md](anthos-developer-sandbox-310659127.md) | [anthos-developer-sandbox-310659127.yaml](anthos-developer-sandbox-310659127.yaml) |
+| anthos-environ-samples-285677159 | evidence_only | [anthos-environ-samples-285677159.md](anthos-environ-samples-285677159.md) | [anthos-environ-samples-285677159.yaml](anthos-environ-samples-285677159.yaml) |
+| anthos-on-aws-lab-342564226 | evidence_only | [anthos-on-aws-lab-342564226.md](anthos-on-aws-lab-342564226.md) | [anthos-on-aws-lab-342564226.yaml](anthos-on-aws-lab-342564226.yaml) |
+| anthos-sample-deployment-257731595 | evidence_only | [anthos-sample-deployment-257731595.md](anthos-sample-deployment-257731595.md) | [anthos-sample-deployment-257731595.yaml](anthos-sample-deployment-257731595.yaml) |
+| anthos-samples-274702607 | evidence_only | [anthos-samples-274702607.md](anthos-samples-274702607.md) | [anthos-samples-274702607.yaml](anthos-samples-274702607.yaml) |
+| anthos-security-blueprints-279810291 | evidence_only | [anthos-security-blueprints-279810291.md](anthos-security-blueprints-279810291.md) | [anthos-security-blueprints-279810291.yaml](anthos-security-blueprints-279810291.yaml) |
+| anthos-service-mesh-packages-238752355 | evidence_only | [anthos-service-mesh-packages-238752355.md](anthos-service-mesh-packages-238752355.md) | [anthos-service-mesh-packages-238752355.yaml](anthos-service-mesh-packages-238752355.yaml) |
+| anthos-service-mesh-samples-271337657 | evidence_only | [anthos-service-mesh-samples-271337657.md](anthos-service-mesh-samples-271337657.md) | [anthos-service-mesh-samples-271337657.yaml](anthos-service-mesh-samples-271337657.yaml) |
+| anthos-service-mesh-workshop-229133141 | evidence_only | [anthos-service-mesh-workshop-229133141.md](anthos-service-mesh-workshop-229133141.md) | [anthos-service-mesh-workshop-229133141.yaml](anthos-service-mesh-workshop-229133141.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |

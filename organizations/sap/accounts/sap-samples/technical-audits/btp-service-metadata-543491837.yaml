@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:00:34+00:00'
+evidence_fingerprint: d5b3de0367c96a469c72b559403f19d28fe12ad350ed700569814e66977b7941
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/btp-service-metadata
+  repository_id: 543491837
+  url: https://github.com/SAP-samples/btp-service-metadata
+  description: Contains the metadata of SAP BTP services - in a machine-readable format - available in an SAP BTP
+    pay-as-you-go account.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T08:34:41Z'
+  stars: 43
+  readme_url: https://github.com/SAP-samples/btp-service-metadata/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2890152793616130051b4b81fedefe906c2d7647
+  manifest_paths:
+  - .github/scripts/package.json
+  source_files_inspected:
+  - .github/scripts/index.js
+  - metadata-exploration/lib.sh
+  - metadata-exploration/slurp.js
+  repository_tree:
+    status: captured
+    sha: e465147c878c1db754d5abf3844688dec74f8470
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!CAUTION] > 23.11.2026: The repository and its data is no longer actively maintained. The information
+    provided here may be outdated and should be used with caution.'
+  why_used: Contains the metadata of SAP BTP services - in a machine-readable format - available in an SAP BTP pay-as-you-go
+    account.
+  core_features: []
+  technology_stack:
+    languages:
+    - jq
+    - Shell
+    - JavaScript
+    - Tape
+    frameworks_and_libraries: []
+    dependencies:
+    - '@octokit/core'
+    - eslint
+    - eslint-config-standard
+    - eslint-plugin-import
+    - eslint-plugin-n
+    - eslint-plugin-promise
+    - fs-extra
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/index.js,
+    metadata-exploration/lib.sh, metadata-exploration/slurp.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/btp-service-metadata/blob/main/README.md
+  path: README.md
+  blob_sha: 2890152793616130051b4b81fedefe906c2d7647
+  retrieved: true
+- type: manifest
+  path: .github/scripts/package.json
+  blob_sha: 7c0d0972ddb3e59ead2278febc53ba8fd0ed1592
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    jq: 5117
+    Shell: 822
+    JavaScript: 716
+    Tape: 287
+- type: Git tree
+  status: captured
+  sha: e465147c878c1db754d5abf3844688dec74f8470
+  truncated: false
+- type: source_file
+  path: .github/scripts/index.js
+  blob_sha: 32a60ea09ba0a92e9a5e9f5807c623c20d70515a
+  retrieved: true
+- type: source_file
+  path: metadata-exploration/lib.sh
+  blob_sha: 5dda0d49dbfb23dacb034a9e558887bfc7bda6d6
+  retrieved: true
+- type: source_file
+  path: metadata-exploration/slurp.js
+  blob_sha: 344fe235420bc54d0619e5cceb7e2bc87aaec795
+  retrieved: true

@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:22:30+00:00'
+evidence_fingerprint: eddb8ade95e30e4d2a8c4377fd662e8ac18aef7b62933756e1e98b12921ef70b
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/MSEC
+  repository_id: 74927215
+  url: https://github.com/Tencent/MSEC
+  description: 'Mass Service Engine in Cluster(MSEC) is opened source by QQ team from Tencent. It is a backend DEV
+    &OPS engine, including RPC,name finding,load balance,monitoring,release and capacity management.  '
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-10-24T03:48:10Z'
+  stars: 2726
+  readme_url: https://github.com/Tencent/MSEC/blob/master/readme.md
+  readme_path: readme.md
+  readme_sha: 7f072f089ac0af185436e470d4974c68cedb37a2
+  manifest_paths:
+  - msec_srpc_java/pom.xml
+  - spp_rpc/Makefile
+  - elasticsearch/es_console/pom.xml
+  - monitor/agent/Makefile
+  - msec_srpc_java/srpc/pom.xml
+  - nlb/src/Makefile
+  source_files_inspected:
+  - nlb/src/agent/main.c
+  - remote_shell/InteractiveTool/src/ngse/remote_shell/interactive_tool/Main.java
+  - remote_shell/server/src/ngse/remote_shell/Main.java
+  - spp_rpc/src/comm/config/main.cpp
+  repository_tree:
+    status: captured
+    sha: eb04cbb811a0511fd87f2f795048eb9bf7e995c8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 项目目前是存档状态，感谢您对腾讯开源项目的关注！您可以继续fork后更新迭代，感谢理解和支持；如果您有其他疑问，建议请发送邮件：tencentopen@tencent.com 与我们联系
+  why_used: Mass Service Engine in Cluster(MSEC) is opened source by QQ team from Tencent. It is a backend DEV &OPS
+    engine, including RPC,name finding,load balance,monitoring,release and capacity management.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - C++
+    - C
+    - JavaScript
+    - CSS
+    - Python
+    - Makefile
+    - Shell
+    - PHP
+    - TSQL
+    - M4
+    - Assembly
+    - CMake
+    - Objective-C
+    - HTML
+    - Roff
+    frameworks_and_libraries: []
+    dependencies:
+    - ${project.artifactId}
+    - commons-beanutils
+    - commons-cli
+    - commons-collections
+    - commons-lang
+    - commons-logging
+    - ini4j
+    - log4j
+    - log4j-api
+    - log4j-core
+    - maven-dependency-plugin
+    - msec
+    - netty
+    - protobuf-java
+    - protobuf-java-format
+    - srpc
+    - srpc-server
+    - transport
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nlb/src/agent/main.c,
+    remote_shell/InteractiveTool/src/ngse/remote_shell/interactive_tool/Main.java, remote_shell/server/src/ngse/remote_shell/Main.java,
+    spp_rpc/src/comm/config/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/MSEC/blob/master/readme.md
+  path: readme.md
+  blob_sha: 7f072f089ac0af185436e470d4974c68cedb37a2
+  retrieved: true
+- type: manifest
+  path: msec_srpc_java/pom.xml
+  blob_sha: 434cb217296af9f6928a3ade3b733f249001368f
+  retrieved: true
+- type: manifest
+  path: spp_rpc/Makefile
+  blob_sha: 47e471cb943197ecd846a06106c458c7b88bf0b1
+  retrieved: true
+- type: manifest
+  path: elasticsearch/es_console/pom.xml
+  blob_sha: e69dcf95e90fbe2e359bc1c0a587465cdf28df03
+  retrieved: true
+- type: manifest
+  path: monitor/agent/Makefile
+  blob_sha: 6730d3017a0e59387312c0f29592a831bd94c702
+  retrieved: true
+- type: manifest
+  path: msec_srpc_java/srpc/pom.xml
+  blob_sha: b92c5336b4c7b4104c2aff9d83ad8aaff78597e4
+  retrieved: true
+- type: manifest
+  path: nlb/src/Makefile
+  blob_sha: 6853ce1c5804397d655775765ed6626d4c843482
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 6758772
+    C++: 2952389
+    C: 968070
+    JavaScript: 566556
+    CSS: 307285
+    Python: 120022
+    Makefile: 107298
+    Shell: 43626
+    PHP: 41713
+    TSQL: 19430
+    M4: 11022
+    Assembly: 2777
+    CMake: 1927
+    Objective-C: 1147
+    HTML: 285
+    Roff: 139
+- type: Git tree
+  status: captured
+  sha: eb04cbb811a0511fd87f2f795048eb9bf7e995c8
+  truncated: false
+- type: source_file
+  path: nlb/src/agent/main.c
+  blob_sha: 7fe7bb42052ee0a409f121b58d693069ab462f98
+  retrieved: true
+- type: source_file
+  path: remote_shell/InteractiveTool/src/ngse/remote_shell/interactive_tool/Main.java
+  blob_sha: 0a693ce708681c9fdfb7f81a20721bf58cf3e870
+  retrieved: true
+- type: source_file
+  path: remote_shell/server/src/ngse/remote_shell/Main.java
+  blob_sha: 22172db98f28c1b8b4ae587917768755533287e5
+  retrieved: true
+- type: source_file
+  path: spp_rpc/src/comm/config/main.cpp
+  blob_sha: 0b0a486aaf17c951404a0663909eac3338425a3f
+  retrieved: true

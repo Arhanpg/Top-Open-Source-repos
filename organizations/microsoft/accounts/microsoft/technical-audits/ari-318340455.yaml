@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T14:59:54+00:00'
+evidence_fingerprint: bcf95002102263601c4fe56399a792aeb6be072789734ffdb1db7d7b4c236d1b
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ARI
+  repository_id: 318340455
+  url: https://github.com/microsoft/ARI
+  description: Azure Resource Inventory - It's a Powerful tool to create EXCEL inventory from Azure Resources with
+    low effort
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T13:53:47Z'
+  stars: 1753
+  readme_url: https://github.com/microsoft/ARI/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 77b960efa277e7f4b1bfe6ac85f145a3bfc1e939
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - test-azure-inventory-workflow.sh
+  - test-azure-inventory.sh
+  - test-docs-workflow.sh
+  - test-docs.sh
+  repository_tree:
+    status: captured
+    sha: d396b53db708e21bfd0f7e6cc7bd4f601c05d15a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- ArtifactType: Excel spreadsheet with the full Azure environment Language: PowerShell Platform: Windows
+    / Linux / Mac Tags: PowerShell, Azure, Inventory, Excel Report, Customer Engineer ---'
+  why_used: Azure Resource Inventory - It's a Powerful tool to create EXCEL inventory from Azure Resources with
+    low effort
+  core_features:
+  - name: '**Complete Resource Documentation**: Detailed inventory of all Azure resources'
+    description: '**Complete Resource Documentation**: Detailed inventory of all Azure resources'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Interactive Excel Reports**: Well-formatted spreadsheets with resources organized by type'
+    description: '**Interactive Excel Reports**: Well-formatted spreadsheets with resources organized by type'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Visual Network Diagrams**: Generate interactive topology maps of your Azure environment'
+    description: '**Visual Network Diagrams**: Generate interactive topology maps of your Azure environment'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Security Analysis**: Integration with Azure Security Center (optional)'
+    description: '**Security Analysis**: Integration with Azure Security Center (optional)'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Cross-Platform Support**: Works on Windows, Linux, Mac, and Azure Cloud Shell'
+    description: '**Cross-Platform Support**: Works on Windows, Linux, Mac, and Azure Cloud Shell'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Automation-Ready**: Can be deployed via Azure Automation Accounts'
+    description: '**Automation-Ready**: Can be deployed via Azure Automation Accounts'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**Low-Impact**: Read-only operations with no changes to your environment'
+    description: '**Low-Impact**: Read-only operations with no changes to your environment'
+    evidence:
+    - README.md#✨ Key Features
+  technology_stack:
+    languages:
+    - PowerShell
+    - Smarty
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - mkdocs
+    - mkdocs-awesome-pages-plugin
+    - mkdocs-material
+    - pymdown-extensions
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: test-azure-inventory-workflow.sh,
+    test-azure-inventory.sh, test-docs-workflow.sh, test-docs.sh'
+  setup_and_usage:
+  - 'Installation: Install the module directly from PowerShell Gallery:'
+  - 'Installation: Install-Module -Name AzureResourceInventory'
+  - 'Quick Start: To generate a basic inventory report:'
+  - 'Quick Start: Import-Module AzureResourceInventory'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ARI/blob/main/README.md
+  path: README.md
+  blob_sha: 77b960efa277e7f4b1bfe6ac85f145a3bfc1e939
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 045eb4d3f7a7eb7ea2c6f96c212e885a3ba3a62f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 1321632
+    Smarty: 5828
+    Shell: 5467
+- type: Git tree
+  status: captured
+  sha: d396b53db708e21bfd0f7e6cc7bd4f601c05d15a
+  truncated: false
+- type: source_file
+  path: test-azure-inventory-workflow.sh
+  blob_sha: 9cd04651a04db61fd4c04c6ba725baba8d534ac6
+  retrieved: true
+- type: source_file
+  path: test-azure-inventory.sh
+  blob_sha: 269299a5e72a759c19688abcaa94f6f832ef8bbb
+  retrieved: true
+- type: source_file
+  path: test-docs-workflow.sh
+  blob_sha: 9d7afaa38bf064c59f6e4792661b00499fc8e45d
+  retrieved: true
+- type: source_file
+  path: test-docs.sh
+  blob_sha: 9e2a7135ef144f70e77093f75eda3ae1eb2e4d3d
+  retrieved: true

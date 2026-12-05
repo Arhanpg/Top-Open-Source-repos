@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:04:26+00:00'
+evidence_fingerprint: 67007786f1adc04c7e622512546929256319826345cd9d8166b2c568f3bf7e17
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/element-icons
+  repository_id: 1124179752
+  url: https://github.com/siemens/element-icons
+  description: Siemens Element Icons is an icon set for the Siemens Element design system.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T02:08:06Z'
+  stars: 9
+  readme_url: https://github.com/siemens/element-icons/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b88e03596a8af5cd78b4f064c4e889952e9fa001
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - scripts/lib/fs-utils.js
+  - .releaserc.js
+  - codepoints.js
+  - eslint.config.js
+  repository_tree:
+    status: captured
+    sha: 9ba7fc5cc41090c6b28e164d7929f46bdb5ee1e7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Siemens Element Icons is an icon set for the Siemens Element design system.
+  why_used: Siemens Element Icons is an icon set for the Siemens Element design system.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - SCSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@semantic-release/changelog'
+    - '@semantic-release/commit-analyzer'
+    - '@semantic-release/git'
+    - '@semantic-release/github'
+    - '@semantic-release/npm'
+    - '@semantic-release/release-notes-generator'
+    - '@siemens/prettier-config'
+    - archiver
+    - cheerio
+    - esbuild
+    - eslint
+    - eslint-plugin-headers
+    - globby
+    - lodash
+    - prettier
+    - sass
+    - semantic-release
+    - svgo
+    - svgtofont
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/lib/fs-utils.js,
+    .releaserc.js, codepoints.js, eslint.config.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/element-icons/blob/main/README.md
+  path: README.md
+  blob_sha: b88e03596a8af5cd78b4f064c4e889952e9fa001
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4c6427f3b851e88f166796a40fa46e88e3fd26b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 27558
+    HTML: 4191
+    SCSS: 1945
+- type: Git tree
+  status: captured
+  sha: 9ba7fc5cc41090c6b28e164d7929f46bdb5ee1e7
+  truncated: false
+- type: source_file
+  path: scripts/lib/fs-utils.js
+  blob_sha: b1e7d0176b842c7fa7f7adf635cb53710ae3949d
+  retrieved: true
+- type: source_file
+  path: .releaserc.js
+  blob_sha: 7a58365b6ea7b4786947dd73db9384b8bdb3c159
+  retrieved: true
+- type: source_file
+  path: codepoints.js
+  blob_sha: fadf53388a71cf03f91aa9ece84c47b8577e1003
+  retrieved: true
+- type: source_file
+  path: eslint.config.js
+  blob_sha: 2d6c7e42e0682f42ef57ea24110009dcf935ce4d
+  retrieved: true

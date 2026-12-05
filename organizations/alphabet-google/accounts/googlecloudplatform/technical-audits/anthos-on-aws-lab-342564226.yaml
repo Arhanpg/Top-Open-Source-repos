@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:01:14+00:00'
+evidence_fingerprint: 20042b87ed80a037439d4f8c44055648b8dd8d57f1653af66b5dc6b7d4f0e360
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/anthos-on-aws-lab
+  repository_id: 342564226
+  url: https://github.com/GoogleCloudPlatform/anthos-on-aws-lab
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-26T12:28:51Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/anthos-on-aws-lab/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 38d5850c3f04e7bdd7cc9baf16c3a942b405686e
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - scripts/gcp-aws-setup.sh
+  - scripts/install.sh
+  repository_tree:
+    status: captured
+    sha: 7a8b7d63de5b14790c0ec8e2af65211b7e81afd2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Anthos is a modern application management platform announced by Google at Next ''19. Anthos provides
+    the tools and technology you need for modern, hybrid, and multi-cloud solutions, all built on the foundations
+    of GKE. Anthos enables several features, including:'
+  why_used: 'Anthos is a modern application management platform announced by Google at Next ''19. Anthos provides
+    the tools and technology you need for modern, hybrid, and multi-cloud solutions, all built on the foundations
+    of GKE. Anthos enables several features, including:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - HCL
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/gcp-aws-setup.sh,
+    scripts/install.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/anthos-on-aws-lab/blob/main/README.md
+  path: README.md
+  blob_sha: 38d5850c3f04e7bdd7cc9baf16c3a942b405686e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 770df5e0e8e825ee2cb0a95aa0ea139ba47cd638
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 9855
+    HCL: 4663
+    Makefile: 960
+- type: Git tree
+  status: captured
+  sha: 7a8b7d63de5b14790c0ec8e2af65211b7e81afd2
+  truncated: false
+- type: source_file
+  path: scripts/gcp-aws-setup.sh
+  blob_sha: 18f8995efb61939fc069635cf57059a9131d92d3
+  retrieved: true
+- type: source_file
+  path: scripts/install.sh
+  blob_sha: d5e8e4a9d0ce77199e248e0bd14a09401640c022
+  retrieved: true

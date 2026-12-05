@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:22:06+00:00'
+evidence_fingerprint: 937286707c6fe28b1b7d0f8146d6d67e485f3c1a6f2c40e9bc61e27b9cf49d0a
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cloud-sdk-ios-fiori
+  repository_id: 244403367
+  url: https://github.com/SAP/cloud-sdk-ios-fiori
+  description: SwiftUI implementation of the SAP Fiori for iOS Design Language.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T03:17:00Z'
+  stars: 134
+  readme_url: https://github.com/SAP/cloud-sdk-ios-fiori/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50b003065c602024d14e1d53fc169dcf4995205e
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - .github/configActions/commitlint.config.js
+  - Package.swift
+  - scripts/addSwiftLintRunScriptToXcodeProj.py
+  - scripts/generateDocumentation.sh
+  repository_tree:
+    status: captured
+    sha: ac3d89c6f0d0e5698add71a22f685fa466ea0eb6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '***'
+  why_used: SwiftUI implementation of the SAP Fiori for iOS Design Language.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - HTML
+    - Rich Text Format
+    - Shell
+    - NWScript
+    - Makefile
+    - Python
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/configActions/commitlint.config.js,
+    Package.swift, scripts/addSwiftLintRunScriptToXcodeProj.py, scripts/generateDocumentation.sh'
+  setup_and_usage:
+  - 'Download and Installation: The package is intended for consumption via Swift Package Manager.'
+  - 'Download and Installation: - To add to your application target, navigate to the File > Swift Packages > Add
+    Package Dependency... tab, then add the repository URL.'
+  - 'Download and Installation: - To add to your framework target, add the repository URL to your **Package.swift**
+    manifest.'
+  - 'Download and Installation: In both cases, **xcodebuild** tooling will manage cloning and updating the repository
+    to your app or framework project.'
+  limitations:
+  - 'Limitations: Several functional limitations exist at present, which are planned for resolution in future releases.
+    Please check the Issues tab for an up-to-date view of the backlog and issue status.'
+  - 'Limitations: Key gaps which are present at time of open-source project launch:'
+  - 'Limitations: - **FioriCharts** requires design specifications to improve UI'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cloud-sdk-ios-fiori/blob/main/README.md
+  path: README.md
+  blob_sha: 50b003065c602024d14e1d53fc169dcf4995205e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 88fab283e3abbb151339ba2da30f454e34b68000
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 9442480
+    HTML: 169337
+    Rich Text Format: 25800
+    Shell: 7073
+    NWScript: 1343
+    Makefile: 833
+    Python: 370
+    Ruby: 12
+- type: Git tree
+  status: captured
+  sha: ac3d89c6f0d0e5698add71a22f685fa466ea0eb6
+  truncated: false
+- type: source_file
+  path: .github/configActions/commitlint.config.js
+  blob_sha: 3347cb961cbe2c0e3ce665ded5b5c491afcf9917
+  retrieved: true
+- type: source_file
+  path: Package.swift
+  blob_sha: 0d1d8b256b9e3f97a435e143da11fb3a1d09b896
+  retrieved: true
+- type: source_file
+  path: scripts/addSwiftLintRunScriptToXcodeProj.py
+  blob_sha: 89352a1e3a987fc5c5a9cf1421de37c0dc59e34a
+  retrieved: true
+- type: source_file
+  path: scripts/generateDocumentation.sh
+  blob_sha: 6c7976ce702a8619d96bbcb375622e3231f50fb5
+  retrieved: true

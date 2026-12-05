@@ -1,10 +1,11 @@
 # Technical audits — google
 
-Updated: 2026-12-05T02:30:01+00:00
+Updated: 2026-12-05T15:23:52+00:00
 
 ## Status counts
 
-- evidence_only: 83
+- evidence_only: 90
+- insufficient_evidence: 1
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -12,6 +13,9 @@ Updated: 2026-12-05T02:30:01+00:00
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
 | 0x0g-2018-badge-143044068 | evidence_only | [0x0g-2018-badge-143044068.md](0x0g-2018-badge-143044068.md) | [0x0g-2018-badge-143044068.yaml](0x0g-2018-badge-143044068.yaml) |
+| aaos-sdv-demos-1392426269 | evidence_only | [aaos-sdv-demos-1392426269.md](aaos-sdv-demos-1392426269.md) | [aaos-sdv-demos-1392426269.yaml](aaos-sdv-demos-1392426269.yaml) |
+| aaos-sdv-telemetry-mcg-1260616357 | evidence_only | [aaos-sdv-telemetry-mcg-1260616357.md](aaos-sdv-telemetry-mcg-1260616357.md) | [aaos-sdv-telemetry-mcg-1260616357.yaml](aaos-sdv-telemetry-mcg-1260616357.yaml) |
+| aaos-sdv-telemetry-simulator-1243675816 | evidence_only | [aaos-sdv-telemetry-simulator-1243675816.md](aaos-sdv-telemetry-simulator-1243675816.md) | [aaos-sdv-telemetry-simulator-1243675816.yaml](aaos-sdv-telemetry-simulator-1243675816.yaml) |
 | accessibility-test-framework-for-android-42338931 | manual_reviewed | [accessibility-test-framework-for-android-42338931.md](accessibility-test-framework-for-android-42338931.md) | [accessibility-test-framework-for-android-42338931.yaml](accessibility-test-framework-for-android-42338931.yaml) |
 | aeux-92198563 | evidence_only | [aeux-92198563.md](aeux-92198563.md) | [aeux-92198563.yaml](aeux-92198563.yaml) |
 | afl-198869255 | evidence_only | [afl-198869255.md](afl-198869255.md) | [afl-198869255.yaml](afl-198869255.yaml) |
@@ -102,3 +106,8 @@ Updated: 2026-12-05T02:30:01+00:00
 | vrd-105286778 | evidence_only | [vrd-105286778.md](vrd-105286778.md) | [vrd-105286778.yaml](vrd-105286778.yaml) |
 | vulkan-errata-672945977 | evidence_only | [vulkan-errata-672945977.md](vulkan-errata-672945977.md) | [vulkan-errata-672945977.yaml](vulkan-errata-672945977.yaml) |
 | webfundamentals-19249835 | evidence_only | [webfundamentals-19249835.md](webfundamentals-19249835.md) | [webfundamentals-19249835.yaml](webfundamentals-19249835.yaml) |
+| xee-682227896 | evidence_only | [xee-682227896.md](xee-682227896.md) | [xee-682227896.yaml](xee-682227896.yaml) |
+| xnnpack-208364128 | evidence_only | [xnnpack-208364128.md](xnnpack-208364128.md) | [xnnpack-208364128.yaml](xnnpack-208364128.yaml) |
+| yetanotherchatapp-107683901 | evidence_only | [yetanotherchatapp-107683901.md](yetanotherchatapp-107683901.md) | [yetanotherchatapp-107683901.yaml](yetanotherchatapp-107683901.yaml) |
+| youcompletesubl-18143180 | insufficient_evidence | [youcompletesubl-18143180.md](youcompletesubl-18143180.md) | [youcompletesubl-18143180.yaml](youcompletesubl-18143180.yaml) |
+| zhi-87105789 | evidence_only | [zhi-87105789.md](zhi-87105789.md) | [zhi-87105789.yaml](zhi-87105789.yaml) |

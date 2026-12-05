@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:15:58+00:00'
+evidence_fingerprint: 8ca02cb60349ef56594a81c25149fea3dfc187c94ac6f96509709e6df162a43b
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-s3-encryption-client-java
+  repository_id: 495546562
+  url: https://github.com/aws/amazon-s3-encryption-client-java
+  description: The Amazon S3 Encryption Client is a client-side encryption library that enables you to encrypt an
+    object locally to ensure its security before passing it to Amazon Simple Storage Service (Amazon S3).
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T19:30:49Z'
+  stars: 33
+  readme_url: https://github.com/aws/amazon-s3-encryption-client-java/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fe47e40198a6328adaed40375f9040d5e8a41021
+  manifest_paths:
+  - Makefile
+  - pom.xml
+  - migration_examples/v3-to-v4/v3/pom.xml
+  - migration_examples/v3-to-v4/v4/pom.xml
+  source_files_inspected:
+  - src/main/java/software/amazon/encryption/s3/algorithms/AlgorithmConstants.java
+  - src/main/java/software/amazon/encryption/s3/algorithms/AlgorithmSuite.java
+  - src/main/java/software/amazon/encryption/s3/CommitmentPolicy.java
+  - src/main/java/software/amazon/encryption/s3/internal/ApiNameVersion.java
+  repository_tree:
+    status: captured
+    sha: b4dec576ad367779e74dc1deee2056eaf93ed40e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library provides an S3 client that supports client-side encryption. For more information and detailed
+    instructions for how to use this library, refer to the Amazon S3 Encryption Client Developer Guide.
+  why_used: The Amazon S3 Encryption Client is a client-side encryption library that enables you to encrypt an object
+    locally to ensure its security before passing it to Amazon Simple Storage Service (Amazon S3).
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-s3-encryption-client-java
+    - aws-crt
+    - aws-java-sdk-bom
+    - aws-java-sdk-kms
+    - aws-java-sdk-s3
+    - bcprov-jdk18on
+    - bom
+    - build-helper-maven-plugin
+    - central-publishing-maven-plugin
+    - commons-io
+    - commons-logging
+    - exec-maven-plugin
+    - jacoco-maven-plugin
+    - jcip-annotations
+    - joda-time
+    - junit-jupiter
+    - junit-pioneer
+    - kms
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - migration-v3-baseline
+    - migration-v4-steps
+    - mockito-core
+    - s3
+    - saaj-impl
+    - spotbugs-annotations
+    - sts
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/software/amazon/encryption/s3/algorithms/AlgorithmConstants.java,
+    src/main/java/software/amazon/encryption/s3/algorithms/AlgorithmSuite.java, src/main/java/software/amazon/encryption/s3/CommitmentPolicy.java,
+    src/main/java/software/amazon/encryption/s3/internal/ApiNameVersion.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-s3-encryption-client-java/blob/main/README.md
+  path: README.md
+  blob_sha: fe47e40198a6328adaed40375f9040d5e8a41021
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 1c60b7a64cd68c258cd703f48ec388e5800cf047
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 578f31a63a7541630dffa36c3fd3c5311a9990bd
+  retrieved: true
+- type: manifest
+  path: migration_examples/v3-to-v4/v3/pom.xml
+  blob_sha: 6bbc31a8adf11bc54337f22e0be1d56293a87427
+  retrieved: true
+- type: manifest
+  path: migration_examples/v3-to-v4/v4/pom.xml
+  blob_sha: e6aa121915eb8c042ea11aed22b4d1b260028a88
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1682379
+    Shell: 2026
+    Makefile: 529
+- type: Git tree
+  status: captured
+  sha: b4dec576ad367779e74dc1deee2056eaf93ed40e
+  truncated: false
+- type: source_file
+  path: src/main/java/software/amazon/encryption/s3/algorithms/AlgorithmConstants.java
+  blob_sha: dcfeab4cf72b2629627fd332e688ef047253db3f
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/encryption/s3/algorithms/AlgorithmSuite.java
+  blob_sha: d35e8fbf418baf787d50022f4c3d9c02e89b0454
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/encryption/s3/CommitmentPolicy.java
+  blob_sha: 2382b8c62ba38927a29cbfa5a9db508df04adb06
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/encryption/s3/internal/ApiNameVersion.java
+  blob_sha: 2bbeab65b55a572d56e5488991f5295c551c2c2e
+  retrieved: true

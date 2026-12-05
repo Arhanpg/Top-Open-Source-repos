@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:00:26+00:00'
+evidence_fingerprint: 75aa857f6b7feef286be8dfc97e416a856fd870616bc0b6d8f3f310e9daa5862
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cloud-mta
+  repository_id: 159404316
+  url: https://github.com/SAP/cloud-mta
+  description: Built-in tools to work with Multi-Target-Application (MTA) projects
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-23T11:50:23Z'
+  stars: 23
+  readme_url: https://github.com/SAP/cloud-mta/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 360ec89e7a4c5f59661759fcd4199aeec6a81d42
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - package.json
+  source_files_inspected:
+  - index.js
+  - main.go
+  - cmd/cmd.go
+  - cmd/cmd_suite_test.go
+  repository_tree:
+    status: captured
+    sha: bfd857c50848df4e19ea8cfa9d1323a884f6a471
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: MTA tool for exploring and validating the multitarget application descriptor (mta.yaml).
+  why_used: Built-in tools to work with Multi-Target-Application (MTA) projects
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - JavaScript
+    - Makefile
+    - Shell
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - axios
+    - github.com/fsnotify/fsnotify
+    - github.com/ghodss/yaml
+    - github.com/hashicorp/hcl
+    - github.com/inconshreveable/mousetrap
+    - github.com/joho/godotenv
+    - github.com/json-iterator/go
+    - github.com/magiconair/properties
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mgutz/ansi
+    - github.com/mitchellh/mapstructure
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/nxadm/tail
+    - github.com/onsi/ginkgo
+    - github.com/onsi/gomega
+    - github.com/pelletier/go-toml
+    - github.com/pkg/errors
+    - github.com/sirupsen/logrus
+    - github.com/smallfish/simpleyaml
+    - github.com/spf13/afero
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/jwalterweatherman
+    - github.com/spf13/pflag
+    - github.com/spf13/viper
+    - github.com/subosito/gotenv
+    - github.com/x-cray/logrus-prefixed-formatter
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - gopkg.in/ini.v1
+    - gopkg.in/tomb.v1
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - tar
+    - unzip-stream
+    build_and_package_tools:
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, main.go,
+    cmd/cmd.go, cmd/cmd_suite_test.go'
+  setup_and_usage:
+  - 'Download and Installation: 1. Set your workspace.'
+  - 'Download and Installation: 2. Download and install it:'
+  - 'Download and Installation: $ go get github.com/SAP/cloud-mta/mta'
+  - 'Usage: - Import it into your source code:'
+  - 'Usage: import "github.com/SAP/cloud-mta/mta"'
+  - 'Usage: - Quick start example:'
+  - 'Usage: // sets the path to the MTA project.'
+  - 'Usage: mf, _ := ioutil.ReadFile("/path/mta.yaml")'
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cloud-mta/blob/master/README.md
+  path: README.md
+  blob_sha: 360ec89e7a4c5f59661759fcd4199aeec6a81d42
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 3d7d641125dbaa996d68f85a8427e2b22f69cfed
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 22bb83ce54843f6ba418616e5c1ab1d4ab97916e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2791a1cb3a910c805b3f3903cb373b65d2ea6958
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 562268
+    JavaScript: 6531
+    Makefile: 1719
+    Shell: 185
+    Go Template: 85
+- type: Git tree
+  status: captured
+  sha: bfd857c50848df4e19ea8cfa9d1323a884f6a471
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: f053ebf7976e3726d11f3c03fade2170903889a5
+  retrieved: true
+- type: source_file
+  path: main.go
+  blob_sha: 198d61e6def6720fd30a8a2e91b1451b91f78844
+  retrieved: true
+- type: source_file
+  path: cmd/cmd.go
+  blob_sha: c83297525431aa56bf7c58525d2256147408a787
+  retrieved: true
+- type: source_file
+  path: cmd/cmd_suite_test.go
+  blob_sha: 845413158b6c9ab050aa5fc0e552adf8e4df374b
+  retrieved: true

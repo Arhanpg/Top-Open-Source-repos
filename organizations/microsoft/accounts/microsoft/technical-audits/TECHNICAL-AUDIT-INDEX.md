@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-05T02:30:04+00:00
+Updated: 2026-12-05T15:23:50+00:00
 
 ## Status counts
 
-- evidence_only: 84
+- evidence_only: 91
 - manual_reviewed: 3
 
 ## Repository dossiers
@@ -95,6 +95,13 @@ Updated: 2026-12-05T02:30:04+00:00
 | apsinet-462506218 | evidence_only | [apsinet-462506218.md](apsinet-462506218.md) | [apsinet-462506218.yaml](apsinet-462506218.yaml) |
 | ar2-434450317 | evidence_only | [ar2-434450317.md](ar2-434450317.md) | [ar2-434450317.yaml](ar2-434450317.yaml) |
 | argus-842837083 | evidence_only | [argus-842837083.md](argus-842837083.md) | [argus-842837083.yaml](argus-842837083.yaml) |
+| ari-318340455 | evidence_only | [ari-318340455.md](ari-318340455.md) | [ari-318340455.yaml](ari-318340455.yaml) |
+| arxgen-140766940 | evidence_only | [arxgen-140766940.md](arxgen-140766940.md) | [arxgen-140766940.yaml](arxgen-140766940.yaml) |
+| asdet-376996861 | evidence_only | [asdet-376996861.md](asdet-376996861.md) | [asdet-376996861.yaml](asdet-376996861.yaml) |
+| asl-citizen-code-623129782 | evidence_only | [asl-citizen-code-623129782.md](asl-citizen-code-623129782.md) | [asl-citizen-code-623129782.yaml](asl-citizen-code-623129782.yaml) |
+| asl-stem-wiki-863164866 | evidence_only | [asl-stem-wiki-863164866.md](asl-stem-wiki-863164866.md) | [asl-stem-wiki-863164866.yaml](asl-stem-wiki-863164866.yaml) |
+| asrdfd-578903321 | evidence_only | [asrdfd-578903321.md](asrdfd-578903321.md) | [asrdfd-578903321.yaml](asrdfd-578903321.yaml) |
+| astra-357023796 | evidence_only | [astra-357023796.md](astra-357023796.md) | [astra-357023796.yaml](astra-357023796.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:00:58+00:00'
+evidence_fingerprint: 827662a197d51b689595b1564cdd76debb0855778c2042b7aa74f67fe71b20e0
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/LightningMoBA
+  repository_id: 1448262441
+  url: https://github.com/Tencent/LightningMoBA
+  description: Accelerating Mixture of Block Attention via Dynamic Routing, KV-Centric Execution and Runtime Pipelining
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T07:44:30Z'
+  stars: 6
+  readme_url: https://github.com/Tencent/LightningMoBA/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 56f1fb1fbad59f5425813f93e5fb3f898403c588
+  manifest_paths:
+  - Makefile
+  - setup.py
+  - lightning_moba/pyproject.toml
+  - tests/pyproject.toml
+  - csrc/cutlass/CMakeLists.txt
+  - csrc/cutlass/pyproject.toml
+  source_files_inspected:
+  - csrc/cutlass/tools/profiler/src/main.cpp
+  - csrc/cutlass/tools/library/src/block_scaled_gemm_operation_3x.hpp
+  - csrc/cutlass/tools/library/src/blockwise_gemm_operation_3x.hpp
+  - csrc/cutlass/tools/library/src/conv2d_operation.h
+  repository_tree:
+    status: captured
+    sha: 69c28526b763ddd82655c45ae3b93c2eed80bcc6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Paper | Main Results | Installation | Usage | Benchmarks | Citation
+  why_used: Accelerating Mixture of Block Attention via Dynamic Routing, KV-Centric Execution and Runtime Pipelining
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - Python
+    - CMake
+    - C
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - cuda-python
+    - networkx
+    - numpy
+    - pydot
+    - scipy
+    - treelib
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: csrc/cutlass/tools/profiler/src/main.cpp,
+    csrc/cutlass/tools/library/src/block_scaled_gemm_operation_3x.hpp, csrc/cutlass/tools/library/src/blockwise_gemm_operation_3x.hpp,
+    csrc/cutlass/tools/library/src/conv2d_operation.h'
+  setup_and_usage:
+  - '2. Installation: Clone the repository:'
+  - '2. Installation: git clone https://github.com/Tencent/LightningMoBA.git'
+  - '2. Installation: With CUDA-enabled PyTorch installed in your active environment, install the build dependencies
+    and compile the package from the repository root:'
+  - '2. Installation: python -m pip install setuptools wheel ninja packaging psutil'
+  - '2. Installation: MAX_JOBS=2 python -m pip install --no-build-isolation -e ''.[test]'''
+  - '2. Installation: The [test] extra includes the test dependencies. Use the same Python environment for installation,
+    examples, and tests.'
+  - '2. Installation: The package is imported as lightning_moba; its compiled extension is lightning_moba_cuda.
+    The shared extension includes block8 CUDA attention, so there is no separate block8 library to compile at runtime.'
+  - '2. Installation: MAX_JOBS limits build parallelism. The default CUDA targets are 80;90a; LIGHTNING_MOBA_CUDA_ARCHS
+    overrides this list and NVCC_THREADS controls compiler threads. For an SM90-only build, set LIGHTNING_MOBA_CUDA_ARCHS=''90a''
+    before installation. Rebuild the extension when changing PyTorch, CUDA, or the C++ ABI.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/LightningMoBA/blob/main/README.md
+  path: README.md
+  blob_sha: 56f1fb1fbad59f5425813f93e5fb3f898403c588
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d5b0e4cd766c5e104a55a40d4c2621abcd0e7a83
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 4132c56e7bacdc54ab53d4613183b58cf85fb9bb
+  retrieved: true
+- type: manifest
+  path: lightning_moba/pyproject.toml
+  blob_sha: ce5eac916cd015d86ec8837aa5189d1ae265bbe9
+  retrieved: true
+- type: manifest
+  path: tests/pyproject.toml
+  blob_sha: 3201555763efa5ab9159a3e58d0dd43ff79daffb
+  retrieved: true
+- type: manifest
+  path: csrc/cutlass/CMakeLists.txt
+  blob_sha: 23be6991b3c90074a84e936142dc241a3fea48e6
+  retrieved: true
+- type: manifest
+  path: csrc/cutlass/pyproject.toml
+  blob_sha: 575ee076ccdfe684fe2c290302b14ca485ebbb84
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 32634788
+    Cuda: 17708769
+    Python: 4724617
+    CMake: 494281
+    C: 27283
+    Shell: 8478
+    Makefile: 1286
+- type: Git tree
+  status: captured
+  sha: 69c28526b763ddd82655c45ae3b93c2eed80bcc6
+  truncated: false
+- type: source_file
+  path: csrc/cutlass/tools/profiler/src/main.cpp
+  blob_sha: 8e9415164eb0849f6897977feb6393b6c2482f6d
+  retrieved: true
+- type: source_file
+  path: csrc/cutlass/tools/library/src/block_scaled_gemm_operation_3x.hpp
+  blob_sha: c96b9a2212b42c191551ea70da3ac3baecbed487
+  retrieved: true
+- type: source_file
+  path: csrc/cutlass/tools/library/src/blockwise_gemm_operation_3x.hpp
+  blob_sha: 00347a993e29035e58401e69698267045b399f7d
+  retrieved: true
+- type: source_file
+  path: csrc/cutlass/tools/library/src/conv2d_operation.h
+  blob_sha: 3b1a1584db92c4379e04c84a2658f79313b3eaad
+  retrieved: true

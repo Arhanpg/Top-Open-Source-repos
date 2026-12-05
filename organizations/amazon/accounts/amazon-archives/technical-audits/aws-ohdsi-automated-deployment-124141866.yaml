@@ -1,0 +1,185 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:22:54+00:00'
+evidence_fingerprint: b36a2b4580866e0fc5ff4f14b17abf0cd2294a7277af7cb82afae84cfa857a9e
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-ohdsi-automated-deployment
+  repository_id: 124141866
+  url: https://github.com/amazon-archives/aws-ohdsi-automated-deployment
+  description: Automatically compile and deploy OHDSI open source tools (Atlas, WebAPI, Achilles, OMOP CDM) onto
+    compatible AWS Services.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-02-04T22:47:39Z'
+  stars: 1
+  readme_url: https://github.com/amazon-archives/aws-ohdsi-automated-deployment/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6812adfaf45755c1cab778604988566581ab9b6b
+  manifest_paths:
+  - Achilles/Dockerfile
+  - SqlRender/pom.xml
+  - WebAPI/Makefile
+  - WebAPI/pom.xml
+  source_files_inspected:
+  - Atlas/js/app.js
+  - WebAPI/src/main/java/org/ohdsi/webapi/activity/Activity.java
+  - WebAPI/src/main/java/org/ohdsi/webapi/activity/Tracker.java
+  - WebAPI/src/main/java/org/ohdsi/webapi/AuthDataSource.java
+  repository_tree:
+    status: captured
+    sha: 4052e087fec60c5073764fdb4ff873ec548a6e2b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The code in this repository has been succeeded by the OHDSIonAWS project. Please see the blog post below
+    for more information or visit the OHDSIonAWS GitHub Repository (https://www.github.com/OHDSI/OHDSIonAWS/)
+  why_used: Automatically compile and deploy OHDSI open source tools (Atlas, WebAPI, Achilles, OMOP CDM) onto compatible
+    AWS Services.
+  core_features: []
+  technology_stack:
+    languages:
+    - TSQL
+    - JavaScript
+    - HTML
+    - Java
+    - R
+    - CSS
+    - PLSQL
+    - Shell
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - HikariCP
+    - SqlRender
+    - WebAPI
+    - buji-pac4j
+    - circe
+    - commons-collections4
+    - commons-dbcp
+    - commons-dbutils
+    - commons-httpclient
+    - commons-io
+    - commons-lang3
+    - eclipse-collections
+    - eclipse-collections-api
+    - featureExtraction
+    - flyway-core
+    - freemarker
+    - gson
+    - httpclient
+    - javax.servlet-api
+    - jjwt
+    - json
+    - maven-compiler-plugin
+    - maven-failsafe-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-resources-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - maven-war-plugin
+    - miredot-plugin
+    - mssql-jdbc
+    - nzjdbc
+    - ojdbc
+    - opencsv
+    - pac4j-oauth
+    - pac4j-oidc
+    - postgresql
+    - redshift-jdbc4-no-awssdk
+    - shiro-core
+    - shiro-spring
+    - shiro-web
+    - spring-batch-admin-manager
+    - spring-batch-core
+    - spring-boot-dependencies
+    - spring-boot-maven-plugin
+    - spring-boot-starter
+    - spring-boot-starter-actuator
+    - spring-boot-starter-data-jpa
+    - spring-boot-starter-jdbc
+    - spring-boot-starter-jersey
+    - spring-boot-starter-logging
+    - spring-boot-starter-test
+    - spring-boot-starter-tomcat
+    - spring-boot-starter-web
+    - spring-security-crypto
+    - waffle-jna
+    - waffle-shiro
+    - xml-security-impl
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Atlas/js/app.js, WebAPI/src/main/java/org/ohdsi/webapi/activity/Activity.java,
+    WebAPI/src/main/java/org/ohdsi/webapi/activity/Tracker.java, WebAPI/src/main/java/org/ohdsi/webapi/AuthDataSource.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-ohdsi-automated-deployment/blob/master/README.md
+  path: README.md
+  blob_sha: 6812adfaf45755c1cab778604988566581ab9b6b
+  retrieved: true
+- type: manifest
+  path: Achilles/Dockerfile
+  blob_sha: 57dce33510da8c662eb213861116915662804af3
+  retrieved: true
+- type: manifest
+  path: SqlRender/pom.xml
+  blob_sha: e1e1fa029467b73295a14960fbf1172462bfcde5
+  retrieved: true
+- type: manifest
+  path: WebAPI/Makefile
+  blob_sha: 48acc38c7d995405614a2b030793fac8c57e71e7
+  retrieved: true
+- type: manifest
+  path: WebAPI/pom.xml
+  blob_sha: 7b6f0c2954636b0ca2ead97aac3c7526ab613379
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TSQL: 4381039
+    JavaScript: 2187707
+    HTML: 2052196
+    Java: 1397441
+    R: 433184
+    CSS: 84443
+    PLSQL: 70182
+    Shell: 10314
+    Makefile: 4877
+    Dockerfile: 2028
+- type: Git tree
+  status: captured
+  sha: 4052e087fec60c5073764fdb4ff873ec548a6e2b
+  truncated: false
+- type: source_file
+  path: Atlas/js/app.js
+  blob_sha: 53ac3f76cd8b1a988a6b405da03ccf3e4d73f89c
+  retrieved: true
+- type: source_file
+  path: WebAPI/src/main/java/org/ohdsi/webapi/activity/Activity.java
+  blob_sha: f8c74524d77cb29dd2714fafdfcbd5f3f94c6dde
+  retrieved: true
+- type: source_file
+  path: WebAPI/src/main/java/org/ohdsi/webapi/activity/Tracker.java
+  blob_sha: 01fce0ae684afd07d582d48efb05e9d73340a58c
+  retrieved: true
+- type: source_file
+  path: WebAPI/src/main/java/org/ohdsi/webapi/AuthDataSource.java
+  blob_sha: 7ea4e076aa777b519809d7ab81bce34df0ddfe69
+  retrieved: true

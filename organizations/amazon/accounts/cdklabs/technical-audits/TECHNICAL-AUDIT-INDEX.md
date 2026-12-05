@@ -1,10 +1,10 @@
 # Technical audits — cdklabs
 
-Updated: 2026-12-05T02:30:07+00:00
+Updated: 2026-12-05T15:23:51+00:00
 
 ## Status counts
 
-- evidence_only: 69
+- evidence_only: 76
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -80,4 +80,11 @@ Updated: 2026-12-05T02:30:07+00:00
 | cdk-nextjs-867835014 | evidence_only | [cdk-nextjs-867835014.md](cdk-nextjs-867835014.md) | [cdk-nextjs-867835014.yaml](cdk-nextjs-867835014.yaml) |
 | cdk-patched-schema-generator-794236807 | evidence_only | [cdk-patched-schema-generator-794236807.md](cdk-patched-schema-generator-794236807.md) | [cdk-patched-schema-generator-794236807.yaml](cdk-patched-schema-generator-794236807.yaml) |
 | cdk-pipelines-github-379577268 | evidence_only | [cdk-pipelines-github-379577268.md](cdk-pipelines-github-379577268.md) | [cdk-pipelines-github-379577268.yaml](cdk-pipelines-github-379577268.yaml) |
+| cdk-pipelines-github-go-590112314 | evidence_only | [cdk-pipelines-github-go-590112314.md](cdk-pipelines-github-go-590112314.md) | [cdk-pipelines-github-go-590112314.yaml](cdk-pipelines-github-go-590112314.yaml) |
+| cdk-proserve-lib-918413285 | evidence_only | [cdk-proserve-lib-918413285.md](cdk-proserve-lib-918413285.md) | [cdk-proserve-lib-918413285.yaml](cdk-proserve-lib-918413285.yaml) |
+| cdk-proserve-lib-go-918413756 | evidence_only | [cdk-proserve-lib-go-918413756.md](cdk-proserve-lib-go-918413756.md) | [cdk-proserve-lib-go-918413756.yaml](cdk-proserve-lib-go-918413756.yaml) |
+| cdk-skylight-401780139 | evidence_only | [cdk-skylight-401780139.md](cdk-skylight-401780139.md) | [cdk-skylight-401780139.yaml](cdk-skylight-401780139.yaml) |
+| cdk-ssm-documents-489918926 | evidence_only | [cdk-ssm-documents-489918926.md](cdk-ssm-documents-489918926.md) | [cdk-ssm-documents-489918926.yaml](cdk-ssm-documents-489918926.yaml) |
+| cdk-stacksets-585308402 | evidence_only | [cdk-stacksets-585308402.md](cdk-stacksets-585308402.md) | [cdk-stacksets-585308402.yaml](cdk-stacksets-585308402.yaml) |
+| cdk-triggers-341879329 | evidence_only | [cdk-triggers-341879329.md](cdk-triggers-341879329.md) | [cdk-triggers-341879329.yaml](cdk-triggers-341879329.yaml) |
 | github-744758625 | insufficient_evidence | [github-744758625.md](github-744758625.md) | [github-744758625.yaml](github-744758625.yaml) |

@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T14:57:38+00:00'
+evidence_fingerprint: 798a9d2d8b2a25621759e5570616ba860a9be8114d5c8bc111c875ff7277c830
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-mobile-react-sample
+  repository_id: 95498418
+  url: https://github.com/amazon-archives/aws-mobile-react-sample
+  description: A React Starter App that displays how web developers can integrate their front end with AWS on the
+    backend. The App interacts with AWS Cognito, API Gateway, Lambda and DynamoDB on the backend.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-08T15:46:56Z'
+  stars: 648
+  readme_url: https://github.com/amazon-archives/aws-mobile-react-sample/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 81ce25a061db8f53703b4504c1d837c78a03190d
+  manifest_paths:
+  - client/package.json
+  - backend/lambda/package.json
+  source_files_inspected:
+  - client/src/index.js
+  - backend/lambda/app.js
+  - client/src/API/Menu.jsx
+  - client/src/API/Order.jsx
+  repository_tree:
+    status: captured
+    sha: bc2e1270dab5e4ba66b01c6a99ee5dacaad3fda6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This sample application has been archived in favor of Amplify JS Samples. While the archived repository
+    will still work, please go +1 this feature request for AWS Mobile React Starter Kit sample if you are looking
+    to use this sample.**'
+  why_used: A React Starter App that displays how web developers can integrate their front end with AWS on the backend.
+    The App interacts with AWS Cognito, API Gateway, Lambda and DynamoDB on the backend.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-cognito-identity-js
+    - aws-amplify
+    - aws-amplify-react
+    - aws-api-gateway-client
+    - aws-sdk
+    - aws-serverless-express
+    - aws4
+    - axios
+    - babel-core
+    - babel-loader
+    - babel-polyfill
+    - babel-preset-es2015
+    - babel-preset-react
+    - babel-preset-stage-2
+    - body-parser
+    - css-loader
+    - express
+    - file-loader
+    - html-webpack-plugin
+    - image-webpack-loader
+    - jshint
+    - jshint-loader
+    - json-loader
+    - less
+    - less-loader
+    - material-ui
+    - node-libs-browser
+    - node-uuid
+    - path
+    - querystring-browser
+    - react
+    - react-addons-shallow-compare
+    - react-dom
+    - react-hot-loader
+    - react-materialize
+    - react-router
+    - react-router-dom
+    - react-tap-event-plugin
+    - react-transition-group
+    - semantic-ui-react
+    - style-loader
+    - webpack
+    - webpack-dev-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: client/src/index.js,
+    backend/lambda/app.js, client/src/API/Menu.jsx, client/src/API/Order.jsx'
+  setup_and_usage:
+  - 'Getting Started: 1. Create your backend resources and download the sample code inside of my-project folder.'
+  - 'Getting Started: $ awsmobile start my-project react'
+  - 'Getting Started: 2. Finally run the app:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-mobile-react-sample/blob/master/README.md
+  path: README.md
+  blob_sha: 81ce25a061db8f53703b4504c1d837c78a03190d
+  retrieved: true
+- type: manifest
+  path: client/package.json
+  blob_sha: b513459103ee251be250e4fa6f75b0034b4c50ca
+  retrieved: true
+- type: manifest
+  path: backend/lambda/package.json
+  blob_sha: 55ba7c830a3c4c0ebb9351cf21974b1421702c30
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 31777
+    HTML: 1437
+    CSS: 785
+- type: Git tree
+  status: captured
+  sha: bc2e1270dab5e4ba66b01c6a99ee5dacaad3fda6
+  truncated: false
+- type: source_file
+  path: client/src/index.js
+  blob_sha: f587d57089a53168b4860dd1276e19082e684601
+  retrieved: true
+- type: source_file
+  path: backend/lambda/app.js
+  blob_sha: d94991f1fa939f5802376d44ee4d9d218250d4e7
+  retrieved: true
+- type: source_file
+  path: client/src/API/Menu.jsx
+  blob_sha: 02ddd7c8569896a446c9d41569869604f634f32a
+  retrieved: true
+- type: source_file
+  path: client/src/API/Order.jsx
+  blob_sha: 205adb015bb0bc8dd13121d43c3ae611f269b4cb
+  retrieved: true

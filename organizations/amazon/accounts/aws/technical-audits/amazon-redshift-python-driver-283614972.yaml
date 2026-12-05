@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:05:14+00:00'
+evidence_fingerprint: 823eb0ed81dafe50325897b99c6585a15bb2cbbff490ef31d38db7b3ef857a1a
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-redshift-python-driver
+  repository_id: 283614972
+  url: https://github.com/aws/amazon-redshift-python-driver
+  description: Redshift Python Connector. It supports  Python Database API Specification v2.0.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-09T20:56:41Z'
+  stars: 219
+  readme_url: https://github.com/aws/amazon-redshift-python-driver/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: 423d9c8bbdcf5e9dbdde8f7b96ebc08f4c09766d
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - build.sh
+  - redshift_connector/__init__.py
+  - redshift_connector/auth/__init__.py
+  - redshift_connector/auth/aws_credentials_provider.py
+  repository_tree:
+    status: captured
+    sha: 17c970af8a29656ffd2060d3bc6f1d22531c313d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ======================================================= redshift_connector =======================================================
+  why_used: Redshift Python Connector. It supports  Python Database API Specification v2.0.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - beautifulsoup4
+    - boto3
+    - botocore
+    - lxml
+    - packaging
+    - pytz
+    - requests
+    - scramp
+    - setuptools
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build.sh, redshift_connector/__init__.py,
+    redshift_connector/auth/__init__.py, redshift_connector/auth/aws_credentials_provider.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-redshift-python-driver/blob/master/README.rst
+  path: README.rst
+  blob_sha: 423d9c8bbdcf5e9dbdde8f7b96ebc08f4c09766d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1b2dd6da03e298176677ef4617e8d34a5c3bca98
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: d6e2a9267390ad9d2051108c039aa09120a9eac8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1871775
+    Jupyter Notebook: 51544
+    HTML: 24177
+    Shell: 35
+- type: Git tree
+  status: captured
+  sha: 17c970af8a29656ffd2060d3bc6f1d22531c313d
+  truncated: false
+- type: source_file
+  path: build.sh
+  blob_sha: 776ad21a12c69a33b51cfc0e1e3822cd46788bab
+  retrieved: true
+- type: source_file
+  path: redshift_connector/__init__.py
+  blob_sha: 1e9eb9d2348fe390462840e2209998fd0fdc107f
+  retrieved: true
+- type: source_file
+  path: redshift_connector/auth/__init__.py
+  blob_sha: 4a34699347d7434800a37b7904be73348fdd1a10
+  retrieved: true
+- type: source_file
+  path: redshift_connector/auth/aws_credentials_provider.py
+  blob_sha: a70c80d41efdc6cba6b6d1debb684eeba61ba4d1
+  retrieved: true

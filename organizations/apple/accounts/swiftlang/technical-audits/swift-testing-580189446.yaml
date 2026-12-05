@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:06:34+00:00'
+evidence_fingerprint: cf4bf0d6c067ac2ae753d1b172811293051a5414661a9ee0d12f786339b24c9a
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-testing
+  repository_id: 580189446
+  url: https://github.com/swiftlang/swift-testing
+  description: A modern, expressive testing package for Swift
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-29T02:28:28Z'
+  stars: 2180
+  readme_url: https://github.com/swiftlang/swift-testing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d353156ddef9e2a159f89e69890a3e6a52639b7d
+  manifest_paths:
+  - CMakeLists.txt
+  - Dockerfile
+  - Sources/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - Sources/_TestDiscovery/CMakeLists.txt
+  - Sources/_TestingInternals/CMakeLists.txt
+  source_files_inspected:
+  - Sources/Embedded/Showcase/Main/Main.c
+  - Package.swift
+  - Sources/_TestDiscovery/Additions/WinSDKAdditions.swift
+  - Sources/_TestDiscovery/DiscoverableAsTestContent.swift
+  repository_tree:
+    status: captured
+    sha: 7ad99e13371a5d88bfd842e79eb74e282315661d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This source file is part of the Swift.org open source project
+  why_used: A modern, expressive testing package for Swift
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C
+    - CMake
+    - C++
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Sources/Embedded/Showcase/Main/Main.c,
+    Package.swift, Sources/_TestDiscovery/Additions/WinSDKAdditions.swift, Sources/_TestDiscovery/DiscoverableAsTestContent.swift'
+  setup_and_usage: []
+  limitations:
+  - 'Cross-platform support: Swift Testing is included in officially-supported Swift toolchains, including'
+  - 'Cross-platform support: those for Apple platforms, Linux, and Windows. To use the library, import the'
+  - 'Cross-platform support: You don''t need to declare a package dependency to use Swift Testing. It''s'
+  - 'Cross-platform support: developed as open source and discussed on the'
+  - 'Cross-platform support: so the very best ideas, from anywhere, can help shape the future of testing in'
+  - 'Cross-platform support: The table below describes the current level of support that Swift Testing has'
+  - 'Cross-platform support: for various platforms:'
+  - 'Cross-platform support: | **Platform** | **Support Status** | **Qualification[^1]** |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-testing/blob/main/README.md
+  path: README.md
+  blob_sha: d353156ddef9e2a159f89e69890a3e6a52639b7d
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: b7e8e3633c93d8301c6d11cb01f0e0a9323ab6d0
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 5776af6e7f8f9ee0764465261219ec747be0fe14
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 7dfec32760dd3dbd43dbe0226e09d62d8ae415d6
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: 10249e40e2e45a1bb5ccce95487f7390556c8f97
+  retrieved: true
+- type: manifest
+  path: Sources/_TestDiscovery/CMakeLists.txt
+  blob_sha: f6c375c475b48833eef0d741218db5a527c085bd
+  retrieved: true
+- type: manifest
+  path: Sources/_TestingInternals/CMakeLists.txt
+  blob_sha: b9483804af9917c5b87e1656f89164eaf8f8d0a1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 2467251
+    C: 65662
+    CMake: 48267
+    C++: 5324
+    Dockerfile: 683
+- type: Git tree
+  status: captured
+  sha: 7ad99e13371a5d88bfd842e79eb74e282315661d
+  truncated: false
+- type: source_file
+  path: Sources/Embedded/Showcase/Main/Main.c
+  blob_sha: 71eddd3c7f221f28880efa5bd58fa79cf5affe22
+  retrieved: true
+- type: source_file
+  path: Package.swift
+  blob_sha: 123d818bfcf9e51c3c267cc66e3e2cf96ca5f787
+  retrieved: true
+- type: source_file
+  path: Sources/_TestDiscovery/Additions/WinSDKAdditions.swift
+  blob_sha: b8b6c5111c11c41966c5722946a36619d3b4f8f5
+  retrieved: true
+- type: source_file
+  path: Sources/_TestDiscovery/DiscoverableAsTestContent.swift
+  blob_sha: 565baef0ddf55997886a7b9f210e17888183d838
+  retrieved: true

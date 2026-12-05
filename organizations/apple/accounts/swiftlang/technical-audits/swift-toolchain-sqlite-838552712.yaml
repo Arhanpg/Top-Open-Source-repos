@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:17:18+00:00'
+evidence_fingerprint: 6bfd8bdc2b73233988db4ac52b0852082ac1161b032f134d88d6ded793613663
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-toolchain-sqlite
+  repository_id: 838552712
+  url: https://github.com/swiftlang/swift-toolchain-sqlite
+  description: Copy of SQLite for use by clients within the Swift toolchain.  This is not a general-purpose wrapper
+    for SQLite.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T08:53:30Z'
+  stars: 36
+  readme_url: https://github.com/swiftlang/swift-toolchain-sqlite/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 82ac56fd698f22fac83b3e0c0838dda2243b9a93
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - Package.swift
+  - Sources/CSQLite/include/sqlite3ext.h
+  - update.sh
+  repository_tree:
+    status: captured
+    sha: 97a60907126192290e961c8699d40a6c3fa1e72b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: swift-toolchain-sqlite ======================
+  why_used: Copy of SQLite for use by clients within the Swift toolchain.  This is not a general-purpose wrapper
+    for SQLite.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Swift
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/CSQLite/include/sqlite3ext.h,
+    update.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-toolchain-sqlite/blob/main/README.md
+  path: README.md
+  blob_sha: 82ac56fd698f22fac83b3e0c0838dda2243b9a93
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 35bf76605fd7d886c158b2344ae633061a5d3551
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 11431269
+    Swift: 2366
+    CMake: 1016
+    Shell: 643
+- type: Git tree
+  status: captured
+  sha: 97a60907126192290e961c8699d40a6c3fa1e72b
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: d702e6599c97a881cab447f05a5e972c20cc63dc
+  retrieved: true
+- type: source_file
+  path: Sources/CSQLite/include/sqlite3ext.h
+  blob_sha: cad1a2a0016041b2c400bf0f350a88489c6dcd16
+  retrieved: true
+- type: source_file
+  path: update.sh
+  blob_sha: 76290f22b2233b6d225ac08754572284e2e94fa9
+  retrieved: true

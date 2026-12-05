@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:22:22+00:00'
+evidence_fingerprint: 5d3170d8cefd63c0e3d4ef631c4eeccb021b70b7a9dd2576310f1709cf1015d2
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/fluffi
+  repository_id: 209495395
+  url: https://github.com/siemens/fluffi
+  description: FLUFFI (Fully Localized Utility For Fuzzing Instantaneously) - A distributed evolutionary binary
+    fuzzer for pentesters
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-19T13:41:58Z'
+  stars: 102
+  readme_url: https://github.com/siemens/fluffi/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d81872a06b7728358b7c4f02f63d5e7854afb7e9
+  manifest_paths:
+  - core/makefile
+  - core/CaRRoT/go.mod
+  - core/CaRRoT/makefile
+  - core/Oedipus/go.mod
+  - core/Oedipus/makefile
+  - build/ubuntu_based/arm/Dockerfile
+  source_files_inspected:
+  - core/CaRRoT/main.go
+  - core/Oedipus/cmd/Oedipus/main.go
+  - srv/fluffi/data/dashsync/main.py
+  - srv/fluffi/data/fluffiweb/main.py
+  repository_tree:
+    status: captured
+    sha: 09c46a2414e674d8631731d58c2c17f8268b5a60
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2017-2020 Siemens AG
+  why_used: FLUFFI (Fully Localized Utility For Fuzzing Instantaneously) - A distributed evolutionary binary fuzzer
+    for pentesters
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - HTML
+    - JavaScript
+    - Go
+    - Shell
+    - C
+    - Batchfile
+    - Dockerfile
+    - Makefile
+    - Perl
+    - PowerShell
+    - CSS
+    - Assembly
+    - CMake
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/go-sql-driver/mysql
+    - github.com/sergi/go-diff
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core/CaRRoT/main.go,
+    core/Oedipus/cmd/Oedipus/main.go, srv/fluffi/data/dashsync/main.py, srv/fluffi/data/fluffiweb/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/fluffi/blob/master/README.md
+  path: README.md
+  blob_sha: d81872a06b7728358b7c4f02f63d5e7854afb7e9
+  retrieved: true
+- type: manifest
+  path: core/makefile
+  blob_sha: 1477911a1f428f796a337d5e3e271c4709d0cebe
+  retrieved: true
+- type: manifest
+  path: core/CaRRoT/go.mod
+  blob_sha: 1f311aa33380784809f5622b45ca292f86601f7f
+  retrieved: true
+- type: manifest
+  path: core/CaRRoT/makefile
+  blob_sha: e11f9f6a27f4ddc8d7600704048309bd8c18f9c7
+  retrieved: true
+- type: manifest
+  path: core/Oedipus/go.mod
+  blob_sha: c4ff5175206f13cad2c9a9ef82156eff3be982b3
+  retrieved: true
+- type: manifest
+  path: core/Oedipus/makefile
+  blob_sha: 98e544bc9e32ca0cb8bc9b169a86984af603820c
+  retrieved: true
+- type: manifest
+  path: build/ubuntu_based/arm/Dockerfile
+  blob_sha: 0a96aaee3b0ad080cc6cec2e7650c6031f6fa9d8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1784393
+    Python: 329258
+    HTML: 171071
+    JavaScript: 107056
+    Go: 92866
+    Shell: 91434
+    C: 83412
+    Batchfile: 67068
+    Dockerfile: 28324
+    Makefile: 22537
+    Perl: 18125
+    PowerShell: 14562
+    CSS: 10756
+    Assembly: 10464
+    CMake: 4013
+    Jinja: 1578
+- type: Git tree
+  status: captured
+  sha: 09c46a2414e674d8631731d58c2c17f8268b5a60
+  truncated: false
+- type: source_file
+  path: core/CaRRoT/main.go
+  blob_sha: 9baecb1fc4f46c05cda3240d4fcc35d92a662c29
+  retrieved: true
+- type: source_file
+  path: core/Oedipus/cmd/Oedipus/main.go
+  blob_sha: db376ce663e89b02fd861cf0b1b83ed8db847593
+  retrieved: true
+- type: source_file
+  path: srv/fluffi/data/dashsync/main.py
+  blob_sha: aacf81c44b4d7689627708617ce2b04a5b88492b
+  retrieved: true
+- type: source_file
+  path: srv/fluffi/data/fluffiweb/main.py
+  blob_sha: 8bbec45d603ddcf9b750a960c500f08821109556
+  retrieved: true

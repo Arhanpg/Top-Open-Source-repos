@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T14:59:30+00:00'
+evidence_fingerprint: 9be58dd207d8108605bea0a9a8302cdd2429e645a9c63bfd8a71952397afdae4
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/TrustAI
+  repository_id: 469388758
+  url: https://github.com/PaddlePaddle/TrustAI
+  description: 飞桨可信AI
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-01-18T10:55:50Z'
+  stars: 186
+  readme_url: https://github.com/PaddlePaddle/TrustAI/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 89e7af617b14d563ff33591957c10e9b09f3dc8e
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - tutorials/redundancy_removal/requirements.txt
+  source_files_inspected:
+  - competitions/mrc_utils.py
+  - competitions/utils.py
+  - setup.py
+  - trustai/__init__.py
+  repository_tree:
+    status: captured
+    sha: 56b1a419e65c53b0f54a7f2152bdf521425274e9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**TrustAI**是基于深度学习平台『飞桨』(PaddlePaddle)开发的集可信分析和增强于一体的可信AI工具集，助力NLP开发者提升深度学习模型效果和可信度，推动模型安全、可靠的落地于应用。'
+  why_used: 飞桨可信AI
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - IPython
+    - matplotlib
+    - numpy
+    - paddlenlp
+    - paddlepaddle-gpu
+    - pre-commit
+    - scikit-learn
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: competitions/mrc_utils.py,
+    competitions/utils.py, setup.py, trustai/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/TrustAI/blob/main/README.md
+  path: README.md
+  blob_sha: 89e7af617b14d563ff33591957c10e9b09f3dc8e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 79657cd6302526cbc02df9f27f56383202b72d2b
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: d0d17209e0c17f0364a8303f53a5a50b62048360
+  retrieved: true
+- type: manifest
+  path: tutorials/redundancy_removal/requirements.txt
+  blob_sha: 79657cd6302526cbc02df9f27f56383202b72d2b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 444114
+    Jupyter Notebook: 59165
+    Shell: 12891
+- type: Git tree
+  status: captured
+  sha: 56b1a419e65c53b0f54a7f2152bdf521425274e9
+  truncated: false
+- type: source_file
+  path: competitions/mrc_utils.py
+  blob_sha: 2840e5c9a9daf79fd29cd6cf7a0094799849ee13
+  retrieved: true
+- type: source_file
+  path: competitions/utils.py
+  blob_sha: d0da1e3caf97d6725361b7788a6aedef361ee3eb
+  retrieved: true
+- type: source_file
+  path: setup.py
+  blob_sha: d0d17209e0c17f0364a8303f53a5a50b62048360
+  retrieved: true
+- type: source_file
+  path: trustai/__init__.py
+  blob_sha: 1c54eb0d3b38db8dfefeb665c3a9c7194a4b2765
+  retrieved: true

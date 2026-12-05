@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T14:58:49+00:00'
+evidence_fingerprint: 3575064634144155e2989dde122003df33b32a93de24317e7c35e1b7fb1599a7
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-ebs-permission-analyzer
+  repository_id: 933126531
+  url: https://github.com/awslabs/amazon-ebs-permission-analyzer
+  description: The EBS Permission Analyzer is an automated tool designed to identify IAM policies within your AWS
+    account that contain the ‘ec2:CreateVolume’ or ‘ec2:CopySnapshot’ actions.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-15T10:05:40Z'
+  stars: 1
+  readme_url: https://github.com/awslabs/amazon-ebs-permission-analyzer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 766fb6aff2fd8e2764bf32c4b8589f99572b0971
+  manifest_paths: []
+  source_files_inspected:
+  - ebs_permission_analyzer.py
+  repository_tree:
+    status: captured
+    sha: d4f6753fdf09ac9637a1a868ad91671422bd899a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The EBS Permission Analyzer is an automated tool designed to identify IAM policies within your AWS account
+    that contain the ‘ec2:CreateVolume’ or ‘ec2:CopySnapshot’ actions. This tool is particularly useful for organizations
+    managing EBS volumes and snapshots, assisting in identifying policies that may necessitate review or modification
+    to ensure appropriate access control in accordance with the recent announcement of enhanced resource-level permissions
+    for following actions:'
+  why_used: The EBS Permission Analyzer is an automated tool designed to identify IAM policies within your AWS account
+    that contain the ‘ec2:CreateVolume’ or ‘ec2:CopySnapshot’ actions.
+  core_features:
+  - name: Automated scanning of IAM policies across your AWS account.
+    description: Automated scanning of IAM policies across your AWS account.
+    evidence:
+    - README.md#Key Features
+  - name: Option to scan for 'ec2:CreateVolume' or 'ec2:CopySnapshot' actions.
+    description: Option to scan for 'ec2:CreateVolume' or 'ec2:CopySnapshot' actions.
+    evidence:
+    - README.md#Key Features
+  - name: Detection of both inline and managed policies across IAM Users, Groups & Roles.
+    description: Detection of both inline and managed policies across IAM Users, Groups & Roles.
+    evidence:
+    - README.md#Key Features
+  - name: Comprehensive reporting of policies allowing the selected action explicitly and implicitly.
+    description: Comprehensive reporting of policies allowing the selected action explicitly and implicitly.
+    evidence:
+    - README.md#Key Features
+  - name: Compatible with any CLI environment including AWS CloudShell.
+    description: Compatible with any CLI environment including AWS CloudShell.
+    evidence:
+    - README.md#Key Features
+  - name: Simple execution with minimal setup.
+    description: Simple execution with minimal setup.
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ebs_permission_analyzer.py'
+  setup_and_usage:
+  - 'Quick Start: 1. Navigate to below URL and download the script:'
+  - 'Quick Start: https://github.com/awslabs/amazon-ebs-permission-analyzer/blob/main/ebs_permission_analyzer.py'
+  - 'Quick Start: 2. Make the script executable:'
+  - 'Quick Start: chmod +x ebs_permission_analyzer.py'
+  - 'Quick Start: 3. Execute the script:'
+  - 'Quick Start: python ebs_permission_analyzer.py'
+  - 'Quick Start: 4. Follow the on-screen prompts to select the action you want to scan for (CreateVolume or CopySnapshot).'
+  limitations:
+  - 'Security: This tool requires IAM credentials with specific permissions. Please ensure:'
+  - 'Security: - Use of least privilege principles when configuring IAM permissions.'
+  - 'Security: - No hardcoding of AWS credentials in the code.'
+  - 'Security: - Regular rotation of AWS access keys.'
+  - 'Security: - Execution in a secure environment.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-ebs-permission-analyzer/blob/main/README.md
+  path: README.md
+  blob_sha: 766fb6aff2fd8e2764bf32c4b8589f99572b0971
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 12888
+- type: Git tree
+  status: captured
+  sha: d4f6753fdf09ac9637a1a868ad91671422bd899a
+  truncated: false
+- type: source_file
+  path: ebs_permission_analyzer.py
+  blob_sha: ac06b53cf5fd7479fde2191737757865307d81fd
+  retrieved: true

@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:06:50+00:00'
+evidence_fingerprint: 575c7ba06a26c47a001654acdcc4ffef11c1e4360a8d4e980e917b3234b77cfd
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/VIMER
+  repository_id: 423716718
+  url: https://github.com/PaddlePaddle/VIMER
+  description: 视觉预训练基础模型仓库
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-12T08:33:05Z'
+  stars: 501
+  readme_url: https://github.com/PaddlePaddle/VIMER/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8ee5e478bff691937429c3235a564e68612fb857
+  manifest_paths:
+  - CAE/requirements.txt
+  - UMS/requirements.txt
+  - CAE/Segmentation/requirements.txt
+  - StrucTexT/v1/requirements.txt
+  - StrucTexT/v2/requirements.txt
+  - UFO/AllInOne/requirements.txt
+  source_files_inspected:
+  - CAE/Segmentation/paddleseg/core/__init__.py
+  - CAE/Segmentation/paddleseg/core/infer.py
+  - CAE/Segmentation/paddleseg/core/predict.py
+  - CAE/Segmentation/paddleseg/core/train.py
+  repository_tree:
+    status: captured
+    sha: 3d2d4db2ccd75baeba38df500263f2dddc7d41db
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 视觉预训练基础模型仓库
+  why_used: 视觉预训练基础模型仓库
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Cython
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - Polygon3
+    - PyYAML
+    - apted
+    - bcolz
+    - codecs
+    - distance
+    - editdistance
+    - einops
+    - faiss-cpu
+    - filelock
+    - glob
+    - gzip
+    - imgaug
+    - iopath
+    - json
+    - lap
+    - lxml
+    - matplotlib
+    - numpy
+    - opencv-python
+    - paddlepaddle-gpu
+    - prettytable
+    - pyclipper
+    - pycocotools
+    - pyyaml
+    - scipy
+    - setuptools
+    - shapely
+    - sklearn
+    - tabulate
+    - termcolor
+    - tqdm
+    - visualdl
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CAE/Segmentation/paddleseg/core/__init__.py,
+    CAE/Segmentation/paddleseg/core/infer.py, CAE/Segmentation/paddleseg/core/predict.py, CAE/Segmentation/paddleseg/core/train.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/VIMER/blob/main/README.md
+  path: README.md
+  blob_sha: 8ee5e478bff691937429c3235a564e68612fb857
+  retrieved: true
+- type: manifest
+  path: CAE/requirements.txt
+  blob_sha: d27fa26c681221a38b4a3e34e9734be8e6e93952
+  retrieved: true
+- type: manifest
+  path: UMS/requirements.txt
+  blob_sha: 07f517949bb53425b4173f42b7e5d494674c9eca
+  retrieved: true
+- type: manifest
+  path: CAE/Segmentation/requirements.txt
+  blob_sha: ab502573c9246d360637b870cff0be0f0766c300
+  retrieved: true
+- type: manifest
+  path: StrucTexT/v1/requirements.txt
+  blob_sha: f2790bd2e4421a3634e0a0bc961064d8642beee1
+  retrieved: true
+- type: manifest
+  path: StrucTexT/v2/requirements.txt
+  blob_sha: 886ec87bd5875b9bdf4dd8e33164005971f3e546
+  retrieved: true
+- type: manifest
+  path: UFO/AllInOne/requirements.txt
+  blob_sha: e8a369b4cf2d16e40ee9be05828a7c8ff5cffca6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4585607
+    Cython: 25478
+    Shell: 6618
+    Makefile: 333
+- type: Git tree
+  status: captured
+  sha: 3d2d4db2ccd75baeba38df500263f2dddc7d41db
+  truncated: false
+- type: source_file
+  path: CAE/Segmentation/paddleseg/core/__init__.py
+  blob_sha: 169c8fa3e31074f3c1dc534ab6a6d98a834840b4
+  retrieved: true
+- type: source_file
+  path: CAE/Segmentation/paddleseg/core/infer.py
+  blob_sha: a66288d76eafa2c096c216ebc0126186f2bf5ce8
+  retrieved: true
+- type: source_file
+  path: CAE/Segmentation/paddleseg/core/predict.py
+  blob_sha: c87601c0db83b64851acd32c2306b639564bb20d
+  retrieved: true
+- type: source_file
+  path: CAE/Segmentation/paddleseg/core/train.py
+  blob_sha: b8a6cf4cdaa50265a8e7746be75960a6a5db69fd
+  retrieved: true

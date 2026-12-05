@@ -1,0 +1,177 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:02:34+00:00'
+evidence_fingerprint: 3642cdbc9008d1122eeed27ea2c8ce5955f82fa51330b37bf2d21ca39911c28c
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-ec2-instance-qualifier
+  repository_id: 281738336
+  url: https://github.com/awslabs/amazon-ec2-instance-qualifier
+  description: A CLI tool that automates benchmarking on a range of EC2 instance types.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-09-16T21:21:59Z'
+  stars: 20
+  readme_url: https://github.com/awslabs/amazon-ec2-instance-qualifier/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4c776547d1388172105eefbeabebec2ac8577a83
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - test/app-for-e2e/go.mod
+  - test/go-report-card-test/Dockerfile
+  - test/license-test/Dockerfile
+  - test/readme-test/Dockerfile
+  source_files_inspected:
+  - cmd/agent/agent.go
+  - cmd/agent/agent_internal_test.go
+  - cmd/cli/ec2-instance-qualifier.go
+  - pkg/agent/agent.go
+  repository_tree:
+    status: captured
+    sha: caec23c54ba95d70cc24cff93d165f76d5add47c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: How do users know which EC2 instance types are compatible with their application? Currently, there exists
+    no tooling or baselining of any kind provided by AWS. If a user wants to see which of the 250+ different instance
+    types are acceptable, then the user must spin up each instance type individually and test their application’s
+    performance. Spot users often find themselves asking this question when they are told to utilize as many different
+    instance types as possible in order to reduce the chance of spot interruptions. Still, most users will only
+    ever choose a small subset of what could be acceptable due to the pain and cost of manual testing.
+  why_used: A CLI tool that automates benchmarking on a range of EC2 instance types.
+  core_features:
+  - name: Executes test suite on a range of EC2 instance types in parallel and persists test results and execution
+      times
+    description: Executes test suite on a range of EC2 instance types in parallel and persists test results and
+      execution times
+    evidence:
+    - README.md#Major Features
+  - name: Installs and configures CloudWatch Agent on each instance type for capturing benchmark data
+    description: Installs and configures CloudWatch Agent on each instance type for capturing benchmark data
+    evidence:
+    - README.md#Major Features
+  - name: 'Instance-Qualifier uses the following for benchmarking: cpu_usage_active and mem_used_percent'
+    description: 'Instance-Qualifier uses the following for benchmarking: cpu_usage_active and mem_used_percent'
+    evidence:
+    - README.md#Major Features
+  - name: More information on these metrics can be found here
+    description: More information on these metrics can be found here
+    evidence:
+    - README.md#Major Features
+  - name: Provides an ingress point for users to add their own logic to be executed in instance user data via --custom-script
+      flag
+    description: Provides an ingress point for users to add their own logic to be executed in instance user data
+      via --custom-script flag
+    evidence:
+    - README.md#Major Features
+  - name: Supports asynchronous functionality, which means users can exit the CLI after tests begin and resume the
+      session at a later time to fetch the results
+    description: Supports asynchronous functionality, which means users can exit the CLI after tests begin and resume
+      the session at a later time to fetch the results
+    evidence:
+    - README.md#Major Features
+  - name: Uses AWS CloudFormation to manage all resources
+    description: Uses AWS CloudFormation to manage all resources
+    evidence:
+    - README.md#Major Features
+  - name: Creates an S3 bucket to store test results, instance logs, user configuration and CloudFormation template
+    description: Creates an S3 bucket to store test results, instance logs, user configuration and CloudFormation
+      template
+    evidence:
+    - README.md#Major Features
+  - name: Implements mechanisms to ensure infrastructure deletion for various edge cases
+    description: Implements mechanisms to ensure infrastructure deletion for various edge cases
+    evidence:
+    - README.md#Major Features
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Dockerfile
+    - HCL
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go
+    - github.com/google/uuid
+    - github.com/mitchellh/go-homedir
+    - github.com/olekukonko/tablewriter
+    - github.com/smartystreets/goconvey
+    - gopkg.in/ini.v1
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/agent/agent.go,
+    cmd/agent/agent_internal_test.go, cmd/cli/ec2-instance-qualifier.go, pkg/agent/agent.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-ec2-instance-qualifier/blob/main/README.md
+  path: README.md
+  blob_sha: 4c776547d1388172105eefbeabebec2ac8577a83
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: cd76b18ec82f40adb6099f4305348527780dfdbd
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: b4fe8dda9c0631c857707fd6cbd9db1e427074de
+  retrieved: true
+- type: manifest
+  path: test/app-for-e2e/go.mod
+  blob_sha: 36f6807c189a84c8e5b488264dbd19424c2be42e
+  retrieved: true
+- type: manifest
+  path: test/go-report-card-test/Dockerfile
+  blob_sha: 0cff54b9b2bedeb34ad908bc3cb62542d35943cd
+  retrieved: true
+- type: manifest
+  path: test/license-test/Dockerfile
+  blob_sha: 82330e5b361824f1bea24f22ae1dc290fc685a95
+  retrieved: true
+- type: manifest
+  path: test/readme-test/Dockerfile
+  blob_sha: cbcb14c43ac8ce88ac97206a885fd08e065f9b1f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 193543
+    Shell: 29472
+    Makefile: 3837
+    Dockerfile: 614
+    HCL: 151
+- type: Git tree
+  status: captured
+  sha: caec23c54ba95d70cc24cff93d165f76d5add47c
+  truncated: false
+- type: source_file
+  path: cmd/agent/agent.go
+  blob_sha: e795d8c6218e13927a89d72cc9e2add707cf7208
+  retrieved: true
+- type: source_file
+  path: cmd/agent/agent_internal_test.go
+  blob_sha: 75dc56459253445b40a7df532d8150313f1ecd5d
+  retrieved: true
+- type: source_file
+  path: cmd/cli/ec2-instance-qualifier.go
+  blob_sha: b114563f9b647168cb10ed69ce0488ea14b4304f
+  retrieved: true
+- type: source_file
+  path: pkg/agent/agent.go
+  blob_sha: b45aa37f12b92d6c989dea23b8d230c5792263a4
+  retrieved: true

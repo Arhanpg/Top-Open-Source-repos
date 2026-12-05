@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:08:38+00:00'
+evidence_fingerprint: 75465a8e7e30fa64b1c4dcea40d85e69174caf2dd28afb2609d79616044f1153
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/QUORUM
+  repository_id: 1348145050
+  url: https://github.com/amazon-science/QUORUM
+  description: 'Repository containing the results of the paper: QUORUM: QUality-Optimized Routing Using Multiple
+    annotators, accepted at EMNLP 2026 Main Conference.'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-14T13:59:41Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/QUORUM/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 17d916450687b66b74838452c152bb151ef452aa
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - src/data.py
+  - src/diagnostics.py
+  - src/file_checker.py
+  repository_tree:
+    status: captured
+    sha: 16c46d4807817013bb3fc415e20f6c16d5919c71
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Data annotation remains a central bottleneck in natural language processing, requiring human effort
+    to obtain high-quality labels at scale. While Large Language Models (LLMs) offer a fast and cost-effective alternative,
+    their reliability is highly instance-dependent: they perform well on simple inputs but often fail on examples
+    requiring nuanced reasoning or contextual understanding. In this work, we address this challenge with QUORUM
+    (QUality-Optimized Routing Using Multiple annotators), a budget-aware routing framework that dynamically assigns
+    each instance to human or LLM annotators under a fixed annotation budget. Unlike prior approaches relying on
+    model confidence or uncertainty estimates, QUORUM leverages feature-based signals to estimate instance difficulty
+    and supports multiple annotations per instance, combining them through agreement-based rewards to improve reliability.
+    We eva'
+  why_used: 'Repository containing the results of the paper: QUORUM: QUality-Optimized Routing Using Multiple annotators,
+    accepted at EMNLP 2026 Main Conference.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - evaluate
+    - fasttext-wheel
+    - gdown
+    - matplotlib
+    - nltk
+    - numpy
+    - rouge_score
+    - scikit-learn
+    - sentence-transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, src/data.py,
+    src/diagnostics.py, src/file_checker.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  - 'Security: This code is being released solely for academic and scientific reproducibility purposes, in support
+    of the methods and findings described in the associated publication. Pull requests are not being accepted in
+    order to maintain the code exactly as it was used in the paper.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/QUORUM/blob/main/README.md
+  path: README.md
+  blob_sha: 17d916450687b66b74838452c152bb151ef452aa
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: b1fbf9dc48507516434e64edcdab45b726d1c1db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 161034
+- type: Git tree
+  status: captured
+  sha: 16c46d4807817013bb3fc415e20f6c16d5919c71
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: ea410007aa0b333b1f4858d271a5345696c83a47
+  retrieved: true
+- type: source_file
+  path: src/data.py
+  blob_sha: c47e83f7a7ee39504121cc61b933fe64ddd0f311
+  retrieved: true
+- type: source_file
+  path: src/diagnostics.py
+  blob_sha: 961b93e2b3f077964c308c4ffd98e6fb8b93b7f7
+  retrieved: true
+- type: source_file
+  path: src/file_checker.py
+  blob_sha: 05b312927d1083d745cb5a58674ac11bd2edaa22
+  retrieved: true

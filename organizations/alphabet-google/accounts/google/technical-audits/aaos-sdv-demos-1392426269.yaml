@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:15:26+00:00'
+evidence_fingerprint: 5096d838ff8d68e972be84a080b68725eac1cc948542b248811e770ea1d07fbb
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/aaos-sdv-demos
+  repository_id: 1392426269
+  url: https://github.com/google/aaos-sdv-demos
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-21T00:25:44Z'
+  stars: 2
+  readme_url: https://github.com/google/aaos-sdv-demos/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 317987f3826add3bed400e7c33e1a5e3265197eb
+  manifest_paths:
+  - docker/Dockerfile
+  - someip-bridge/requirements.txt
+  source_files_inspected:
+  - car-controller/services/CarController/src/main.rs
+  - build-utils/aaos-utils/build_soong_target.sh
+  - build-utils/aaos-utils/checkout_aaos.sh
+  - build-utils/aaos-utils/deploy_aaos_26q2_entry_point.sh
+  repository_tree:
+    status: captured
+    sha: 4651330f6bacc8647d2d0061c40459868a8c1c92
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2026 Google LLC
+  why_used: Copyright 2026 Google LLC
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Rust
+    - Dockerfile
+    - HCL
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - carla
+    - numpy
+    - pip
+    - pygame
+    - setuptools
+    - someipy
+    - typing-extensions
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: car-controller/services/CarController/src/main.rs,
+    build-utils/aaos-utils/build_soong_target.sh, build-utils/aaos-utils/checkout_aaos.sh, build-utils/aaos-utils/deploy_aaos_26q2_entry_point.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/aaos-sdv-demos/blob/main/README.md
+  path: README.md
+  blob_sha: 317987f3826add3bed400e7c33e1a5e3265197eb
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 2bdf656df9ee4fe4f15c80f4e9a4634c69d9870a
+  retrieved: true
+- type: manifest
+  path: someip-bridge/requirements.txt
+  blob_sha: 7933e85a663627181009e2d540ac80a67ae28833
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 218282
+    Shell: 72203
+    Rust: 24943
+    Dockerfile: 9605
+    HCL: 2793
+    HTML: 1436
+- type: Git tree
+  status: captured
+  sha: 4651330f6bacc8647d2d0061c40459868a8c1c92
+  truncated: false
+- type: source_file
+  path: car-controller/services/CarController/src/main.rs
+  blob_sha: 6f601780936ca830bb7dfde31299f7eecf834d77
+  retrieved: true
+- type: source_file
+  path: build-utils/aaos-utils/build_soong_target.sh
+  blob_sha: b4d34fd0e089f11f9593a36383a011a1e31887f8
+  retrieved: true
+- type: source_file
+  path: build-utils/aaos-utils/checkout_aaos.sh
+  blob_sha: 3faaeb67c3e64f348163869e5956b9c938c4f181
+  retrieved: true
+- type: source_file
+  path: build-utils/aaos-utils/deploy_aaos_26q2_entry_point.sh
+  blob_sha: f9f6d4f2aaa80570a489a9b5b44de9cd4b981c81
+  retrieved: true

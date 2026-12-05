@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:11:58+00:00'
+evidence_fingerprint: d5c94a26bf842f396e0e04de73a24e164af0cfd659af5eb52bf41604a3009156
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/anthos-security-blueprints
+  repository_id: 279810291
+  url: https://github.com/GoogleCloudPlatform/anthos-security-blueprints
+  description: Implementation steps and assets for  Google Cloud Anthos blueprints https://cloud.google.com/architecture/blueprints/anthos-security-blueprints-faq
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-03T14:50:26Z'
+  stars: 44
+  readme_url: https://github.com/GoogleCloudPlatform/anthos-security-blueprints/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f532d5012949943a8588b094e56c3fdb91347c9f
+  manifest_paths: []
+  source_files_inspected:
+  - enforcing-policies/get-podsecurity-policy.sh
+  - protecting-api-endpoints/run.sh
+  - restricting-traffic/gen-default-deny-nodelocaldns.sh
+  repository_tree:
+    status: captured
+    sha: 94a5b8ba23e47cfe152e85f61c795b5f4b686304
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the deployable assets that are part of the Google Cloud Security blueprints
+    for Anthos. The Google Cloud Security blueprints for Anthos are granular and address specific security postures.
+  why_used: Implementation steps and assets for  Google Cloud Anthos blueprints https://cloud.google.com/architecture/blueprints/anthos-security-blueprints-faq
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: enforcing-policies/get-podsecurity-policy.sh,
+    protecting-api-endpoints/run.sh, restricting-traffic/gen-default-deny-nodelocaldns.sh'
+  setup_and_usage:
+  - 'QuickStart: We recommend you read through the full README but if you just want to get started'
+  - 'QuickStart: 1. Ensure the assumptions are met'
+  - 'QuickStart: 1. Follow the steps in prerequisites'
+  - 'QuickStart: 1. Configure your workstation environment'
+  - 'QuickStart: 1. Configure Cloud Platform IAM'
+  - 'QuickStart: 1. Follow the deployment steps'
+  - 'QuickStart: If you have already implemented one of the Anthos specific blueprints for your Anthos clusters
+    in this series you do not need to repeat the prerequisites and deployment steps described in this README'
+  - 'QuickStart: The blueprints outlined in this repo are additive so you can apply multiple blueprints to your
+    clusters.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/anthos-security-blueprints/blob/master/README.md
+  path: README.md
+  blob_sha: f532d5012949943a8588b094e56c3fdb91347c9f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 13033
+    HCL: 11787
+- type: Git tree
+  status: captured
+  sha: 94a5b8ba23e47cfe152e85f61c795b5f4b686304
+  truncated: false
+- type: source_file
+  path: enforcing-policies/get-podsecurity-policy.sh
+  blob_sha: 515500a2e4eec2c089e96d10231dd3cbcb563927
+  retrieved: true
+- type: source_file
+  path: protecting-api-endpoints/run.sh
+  blob_sha: c885ca10d77209e1dbd920713c20390baefb623e
+  retrieved: true
+- type: source_file
+  path: restricting-traffic/gen-default-deny-nodelocaldns.sh
+  blob_sha: e4bd7c8b650af82cec78e7988b7c197e374c2eff
+  retrieved: true

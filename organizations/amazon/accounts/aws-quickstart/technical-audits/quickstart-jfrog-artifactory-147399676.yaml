@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:23:42+00:00'
+evidence_fingerprint: 2455f4829b4b4fc86264477246cbee5deff36acd1d06e7bfda0d51f0ada80505
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-jfrog-artifactory
+  repository_id: 147399676
+  url: https://github.com/aws-quickstart/quickstart-jfrog-artifactory
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:50:32Z'
+  stars: 24
+  readme_url: https://github.com/aws-quickstart/quickstart-jfrog-artifactory/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4ddf9667e923e36c88f0c86ff682a94e044accfa
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - xray-setup/crhelper/__init__.py
+  - xray-setup/crhelper/log_helper.py
+  - xray-setup/crhelper/resource_helper.py
+  - xray-setup/crhelper/utils.py
+  repository_tree:
+    status: captured
+    sha: fd4c6cb1c475a0f27c88aab98b144b647ec6082e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jinja
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: xray-setup/crhelper/__init__.py,
+    xray-setup/crhelper/log_helper.py, xray-setup/crhelper/resource_helper.py, xray-setup/crhelper/utils.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-jfrog-artifactory/blob/main/README.md
+  path: README.md
+  blob_sha: 4ddf9667e923e36c88f0c86ff682a94e044accfa
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 176b07be67f4cf75944b308679de8db2ac547a0a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 169699
+    Jinja: 12875
+    Makefile: 1796
+- type: Git tree
+  status: captured
+  sha: fd4c6cb1c475a0f27c88aab98b144b647ec6082e
+  truncated: false
+- type: source_file
+  path: xray-setup/crhelper/__init__.py
+  blob_sha: 7ac4e3f41ec0edb5daa70c771b0693ba5923689a
+  retrieved: true
+- type: source_file
+  path: xray-setup/crhelper/log_helper.py
+  blob_sha: 9339771cf32aedcc3fe9942ce1f20991cf929170
+  retrieved: true
+- type: source_file
+  path: xray-setup/crhelper/resource_helper.py
+  blob_sha: 83361b039b1c7d244018e820eea92b523cf1a183
+  retrieved: true
+- type: source_file
+  path: xray-setup/crhelper/utils.py
+  blob_sha: a0c96edf8f49c243db17d008a39f0f5c0513ce9b
+  retrieved: true

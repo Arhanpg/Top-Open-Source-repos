@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:20:54+00:00'
+evidence_fingerprint: 663ce7e06157bf9ba1ef52e9b591431fd2236e28e9c7e06b969ebd412e51de1b
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-tools-protocols
+  repository_id: 1073958854
+  url: https://github.com/swiftlang/swift-tools-protocols
+  description: LSP and BSP support types used by Swift toolchain
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T14:02:39Z'
+  stars: 30
+  readme_url: https://github.com/swiftlang/swift-tools-protocols/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cfdfd3ed03e8a12ca093e3b274b675bad37065f9
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - Sources/BuildServerProtocol/CMakeLists.txt
+  - Sources/LanguageServerProtocol/CMakeLists.txt
+  - Sources/LanguageServerProtocolTransport/CMakeLists.txt
+  source_files_inspected:
+  - .github/scripts/cmake-smoke-test.sh
+  - .github/scripts/prebuild.sh
+  - Package.swift
+  - Sources/BuildServerProtocol/Messages.swift
+  repository_tree:
+    status: captured
+    sha: 4f1f0912a77b29d5ca72795d136016553374e92a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: swift-tools-protocols provides basic model types and a transport implementation for the Language Server
+    Protocol (LSP) and Build Server Protocol (BSP).
+  why_used: LSP and BSP support types used by Swift toolchain
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/cmake-smoke-test.sh,
+    .github/scripts/prebuild.sh, Package.swift, Sources/BuildServerProtocol/Messages.swift'
+  setup_and_usage:
+  - 'Getting Started: Build the package using swift build and run the unit tests using swift test.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-tools-protocols/blob/main/README.md
+  path: README.md
+  blob_sha: cfdfd3ed03e8a12ca093e3b274b675bad37065f9
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: a108e12ec738039951c2717b2b61b39ec05faa0f
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 066d83a9969de7b38a1bafd7098171d4cf24e378
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: 8d06d95997aff31d25a237a424e6f614748e3f58
+  retrieved: true
+- type: manifest
+  path: Sources/BuildServerProtocol/CMakeLists.txt
+  blob_sha: 99d8112083f64d78efb415187bc804ac14f3dab5
+  retrieved: true
+- type: manifest
+  path: Sources/LanguageServerProtocol/CMakeLists.txt
+  blob_sha: 904a2071a1c38a9799ed28501112c2155c6e1ea0
+  retrieved: true
+- type: manifest
+  path: Sources/LanguageServerProtocolTransport/CMakeLists.txt
+  blob_sha: 52013aa0084fa3f0f87e6fd2c5aa9f2591a7cf4f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 911116
+    CMake: 18306
+- type: Git tree
+  status: captured
+  sha: 4f1f0912a77b29d5ca72795d136016553374e92a
+  truncated: false
+- type: source_file
+  path: .github/scripts/cmake-smoke-test.sh
+  blob_sha: 64ac8c12c11778100d04689baeaae2d3670cdc30
+  retrieved: true
+- type: source_file
+  path: .github/scripts/prebuild.sh
+  blob_sha: 2a97ef03c3484ca1fb987da027dfeee4229d387d
+  retrieved: true
+- type: source_file
+  path: Package.swift
+  blob_sha: c2c035c99ba2af55913d654aca92d8df5d8e0539
+  retrieved: true
+- type: source_file
+  path: Sources/BuildServerProtocol/Messages.swift
+  blob_sha: 5545dbf5100ae5e5e0b684ac76133f55407b255a
+  retrieved: true

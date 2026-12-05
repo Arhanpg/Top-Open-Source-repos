@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:11:42+00:00'
+evidence_fingerprint: 46c8f4b52a47f5b7f4a896945be8e64b19d1bdb764a2b0f9919b43a497d22709
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/LuaPanda
+  repository_id: 167513093
+  url: https://github.com/Tencent/LuaPanda
+  description: lua debug and code tools for VS Code
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-11T09:57:25Z'
+  stars: 1374
+  readme_url: https://github.com/Tencent/LuaPanda/blob/master/readme.md
+  readme_path: readme.md
+  readme_sha: ff23ac7725b6ea85f5ab9854bf6585c595021cd8
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/code/server/server.ts
+  - src/code/server/codeCompletion.ts
+  - src/code/server/codeDefinition.ts
+  - src/code/server/codeEditor.ts
+  repository_tree:
+    status: captured
+    sha: 2e50838e94fc0f6d0d12a02f044643641d7ecb7c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: LuaPanda 是一个基于 VS Code 的 lua 代码工具，设计目标是简单易用。它支持多种开发框架，主要提供以下功能：
+  why_used: lua debug and code tools for VS Code
+  core_features: []
+  technology_stack:
+    languages:
+    - Lua
+    - TypeScript
+    - C++
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/vscode'
+    - await-notify
+    - lua-fmt
+    - luaparse
+    - mocha
+    - path-reader
+    - tslint
+    - typescript
+    - univac
+    - urlencode
+    - vsce
+    - vscode-debugadapter
+    - vscode-debugadapter-testsupport
+    - vscode-debugprotocol
+    - vscode-languageclient
+    - vscode-languageserver
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/code/server/server.ts,
+    src/code/server/codeCompletion.ts, src/code/server/codeDefinition.ts, src/code/server/codeEditor.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/LuaPanda/blob/master/readme.md
+  path: readme.md
+  blob_sha: ff23ac7725b6ea85f5ab9854bf6585c595021cd8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ff611629644a9074254029c47db3ba324cf61b96
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Lua: 483702
+    TypeScript: 324954
+    C++: 47101
+    HTML: 18160
+- type: Git tree
+  status: captured
+  sha: 2e50838e94fc0f6d0d12a02f044643641d7ecb7c
+  truncated: false
+- type: source_file
+  path: src/code/server/server.ts
+  blob_sha: c09e70983ca63d19e3de96cf99788097556def9e
+  retrieved: true
+- type: source_file
+  path: src/code/server/codeCompletion.ts
+  blob_sha: ae9eae5bd93b32723c75fc67b3862525373e8358
+  retrieved: true
+- type: source_file
+  path: src/code/server/codeDefinition.ts
+  blob_sha: e0178a54d2b229e40819373fa8d3388b6e91195c
+  retrieved: true
+- type: source_file
+  path: src/code/server/codeEditor.ts
+  blob_sha: 5e29a752e5da719be6b66b44f5ba3b4df589005e
+  retrieved: true

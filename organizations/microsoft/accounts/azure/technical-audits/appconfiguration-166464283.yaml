@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:06:58+00:00'
+evidence_fingerprint: 2e3e4865dd9daba0c50e4bd37802159e83e8ec77455df84b9f3b463fe21a4692
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AppConfiguration
+  repository_id: 166464283
+  url: https://github.com/Azure/AppConfiguration
+  description: Questions, feedback and samples for Azure App Configuration service
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T22:35:14Z'
+  stars: 264
+  readme_url: https://github.com/Azure/AppConfiguration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: da95e56775ab3bb453f45db5525a90c4b9f6287a
+  manifest_paths:
+  - pyproject.toml
+  - examples/Python/ChatAgent/requirements.txt
+  - examples/Python/ChatApp/pyproject.toml
+  - examples/Python/ChatApp/requirements.txt
+  - examples/Python/python-django-webapp-sample/requirements.txt
+  - examples/Python/python-flask-webapp-sample/requirements.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 4a24464824c7186034eb66d0d7eeb07c965154d4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure App Configuration is an Azure service that allows users to manage configuration within the cloud.
+    Users can create App Configuration stores to store key-value settings and consume stored settings from applications,
+    build pipelines, release processes, microservices, and other Azure resources. See the documentation for more
+    information.
+  why_used: Questions, feedback and samples for Azure App Configuration service
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - Django
+    - Flask
+    - agent-framework-azure-ai
+    - agent-framework-core
+    - agent-framework-declarative
+    - azure-ai-projects
+    - azure-appconfiguration-provider
+    - azure-identity
+    - featuremanagement
+    - whitenoise
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Platform Integration: Leverage App Configuration from the platforms you are already using with minimum effort.'
+  - 'Platform Integration: Name | Platform | Document | Release Notes'
+  - 'Platform Integration: ---- | -------- | -------- | -------------'
+  - 'Platform Integration: Azure App Configuration Kubernetes Provider [](https://mcr.microsoft.com/en-us/product/azure-app-configuration/kubernetes-provider/about)
+    | Kubernetes | Document | Release Notes'
+  - 'Platform Integration: @azure/app-configuration-importer [](https://www.npmjs.com/package/@azure/app-configuration-importer)
+    | JavaScript Importer | Document |'
+  - 'Platform Integration: App Configuration reference | App Service & Azure Functions | Document |'
+  - 'Platform Integration: Azure App Configuration | Azure Pipeline | Document | Release Notes'
+  - 'Platform Integration: Azure App Configuration Push | Azure Pipeline | Document | Release Notes'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AppConfiguration/blob/main/README.md
+  path: README.md
+  blob_sha: da95e56775ab3bb453f45db5525a90c4b9f6287a
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3d74b6cd556cbb289664cbccbaec3f1ddaf6e1d6
+  retrieved: true
+- type: manifest
+  path: examples/Python/ChatAgent/requirements.txt
+  blob_sha: 85f9ad8b9ae7c56b664cae967021ef8c705894eb
+  retrieved: true
+- type: manifest
+  path: examples/Python/ChatApp/pyproject.toml
+  blob_sha: afe76d222fdc7d379014e013f90378f3abe3d4b5
+  retrieved: true
+- type: manifest
+  path: examples/Python/ChatApp/requirements.txt
+  blob_sha: c59da15791f9b5d0ba7500486989cdc29230b93b
+  retrieved: true
+- type: manifest
+  path: examples/Python/python-django-webapp-sample/requirements.txt
+  blob_sha: e7d99edc384cf41bae09152e553e3f69cdf29e68
+  retrieved: true
+- type: manifest
+  path: examples/Python/python-flask-webapp-sample/requirements.txt
+  blob_sha: a49fcb29ca9d240ed567fca971c442c601cdcb33
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 4a24464824c7186034eb66d0d7eeb07c965154d4
+  truncated: false

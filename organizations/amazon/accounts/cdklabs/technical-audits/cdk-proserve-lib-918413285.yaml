@@ -1,0 +1,191 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:02:42+00:00'
+evidence_fingerprint: 561511646d392f69b0ce85f1c172de0adb9b32bbb24f8a7669b73c813c16201b
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-proserve-lib
+  repository_id: 918413285
+  url: https://github.com/cdklabs/cdk-proserve-lib
+  description: AWS CDK library containing constructs, aspects, and patterns.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T22:24:16Z'
+  stars: 12
+  readme_url: https://github.com/cdklabs/cdk-proserve-lib/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cf4d4683f5f5a6a4cb73d62d4334342b7ba5c99c
+  manifest_paths:
+  - package.json
+  - examples/typescript/aos-provision-and-flow/package.json
+  - examples/typescript/ec2-linux-stig-image-pipeline/package.json
+  - examples/typescript/egress-network-firewall/package.json
+  source_files_inspected:
+  - src/aspects/apply-removal-policy/index.ts
+  - src/aspects/create-lambda-log-group/index.ts
+  - src/aspects/ec2-automated-shutdown/handler/index.ts
+  - src/aspects/ec2-automated-shutdown/index.ts
+  repository_tree:
+    status: captured
+    sha: 6e1d13492d6dc1036ea1d0f41743d03df539bdb7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. SPDX-License-Identifier: Apache-2.0
+    -->'
+  why_used: AWS CDK library containing constructs, aspects, and patterns.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@aws-crypto/sha256-js'
+    - '@aws-sdk/client-cloudformation'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-ec2'
+    - '@aws-sdk/client-iam'
+    - '@aws-sdk/client-imagebuilder'
+    - '@aws-sdk/client-opensearch'
+    - '@aws-sdk/client-pricing'
+    - '@aws-sdk/client-rds'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-secrets-manager'
+    - '@aws-sdk/client-ssm'
+    - '@aws-sdk/client-sts'
+    - '@aws-sdk/client-wafv2'
+    - '@aws-sdk/credential-provider-node'
+    - '@aws-sdk/lib-dynamodb'
+    - '@aws-sdk/s3-request-presigner'
+    - '@aws-sdk/util-stream'
+    - '@cdklabs/cdk-proserve-lib'
+    - '@codegenie/serverless-express'
+    - '@smithy/signature-v4'
+    - '@smithy/types'
+    - '@smithy/util-stream-node'
+    - '@types/adm-zip'
+    - '@types/aws-lambda'
+    - '@types/express'
+    - '@types/glob'
+    - '@types/js-yaml'
+    - '@types/mime'
+    - '@types/morgan'
+    - '@types/node'
+    - '@types/supertest'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vitest/coverage-v8'
+    - adm-zip
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-sdk-client-mock
+    - aws-sdk-client-mock-vitest
+    - cdk-nag
+    - cdklabs-projen-project-types
+    - cloudform-types
+    - commit-and-tag-version
+    - constructs
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - express
+    - express-async-handler
+    - glob
+    - husky
+    - js-yaml
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - lint-staged
+    - memfs
+    - mime
+    - morgan
+    - prettier
+    - projen
+    - supertest
+    - ts-node
+    - typescript
+    - vitest
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/aspects/apply-removal-policy/index.ts,
+    src/aspects/create-lambda-log-group/index.ts, src/aspects/ec2-automated-shutdown/handler/index.ts, src/aspects/ec2-automated-shutdown/index.ts'
+  setup_and_usage:
+  - '🛠️ Installation: This library is available in multiple programming languages through their respective package
+    managers.'
+  - '🛠️ Installation: TypeScript/JavaScript'
+  - '🛠️ Installation: npm install @cdklabs/cdk-proserve-lib'
+  - '🛠️ Installation: pip install cdklabs.cdk-proserve-lib'
+  - '🛠️ Installation: Add the following to your pom.xml:'
+  - '🛠️ Installation: Replace [VERSION] with the desired version from Maven Central.'
+  - '🛠️ Installation: dotnet add package Cdklabs.CdkProserveLib'
+  - '🛠️ Installation: go get github.com/cdklabs/cdk-proserve-lib-go/cdklabscdkproservelib'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-proserve-lib/blob/main/README.md
+  path: README.md
+  blob_sha: cf4d4683f5f5a6a4cb73d62d4334342b7ba5c99c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 1c127d2674568ab23f32b3fe446193e84752f36f
+  retrieved: true
+- type: manifest
+  path: examples/typescript/aos-provision-and-flow/package.json
+  blob_sha: e2efa212f31f4f912ff02131cead64bf0c8fdc7b
+  retrieved: true
+- type: manifest
+  path: examples/typescript/ec2-linux-stig-image-pipeline/package.json
+  blob_sha: 6908f4cb9a4548ef7673eb8f15143394b8137ff6
+  retrieved: true
+- type: manifest
+  path: examples/typescript/egress-network-firewall/package.json
+  blob_sha: 63097620ecd4770fe6ea05fe0db62b1146bc6e4b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1603010
+    JavaScript: 591
+    HTML: 235
+- type: Git tree
+  status: captured
+  sha: 6e1d13492d6dc1036ea1d0f41743d03df539bdb7
+  truncated: false
+- type: source_file
+  path: src/aspects/apply-removal-policy/index.ts
+  blob_sha: 951bd332e1a5f8bd47a61b5849de0a95abdabefd
+  retrieved: true
+- type: source_file
+  path: src/aspects/create-lambda-log-group/index.ts
+  blob_sha: 4c79095c6032b2bd8675db3d4fca9a188ca69b7d
+  retrieved: true
+- type: source_file
+  path: src/aspects/ec2-automated-shutdown/handler/index.ts
+  blob_sha: 0af66b002bcce01c02e7dc1667bee2448eb2ce9a
+  retrieved: true
+- type: source_file
+  path: src/aspects/ec2-automated-shutdown/index.ts
+  blob_sha: 61197fd2c8862747c410656f0a3f540c32b9a033
+  retrieved: true

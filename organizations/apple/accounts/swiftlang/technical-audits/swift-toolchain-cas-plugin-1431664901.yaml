@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:10:06+00:00'
+evidence_fingerprint: 7060f365e88a7081251fa42a7e5b436976f8db5ee7f67ed81fec827d6ae37647
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-toolchain-cas-plugin
+  repository_id: 1431664901
+  url: https://github.com/swiftlang/swift-toolchain-cas-plugin
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-27T17:11:36Z'
+  stars: 0
+  readme_url: https://github.com/swiftlang/swift-toolchain-cas-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2a8a471d8d867bc16482baec9fd4c742b0e916ee
+  manifest_paths: []
+  source_files_inspected:
+  - ThirdParty/libb2/src/blake2-config.h
+  - ThirdParty/libb2/src/blake2-impl.h
+  - ThirdParty/libb2/src/blake2.h
+  - ThirdParty/libb2/src/blake2b-load-sse2.h
+  repository_tree:
+    status: captured
+    sha: 8fa43b3ab05422f60c84dfc3eab589ec3d8a7aa1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An implementation of the LLVM CAS plugin API that combines an on-disk CAS with a distributed caching
+    service implementing a gRPC API (see Sources/CompilationCacheServiceModel).
+  why_used: An implementation of the LLVM CAS plugin API that combines an on-disk CAS with a distributed caching
+    service implementing a gRPC API (see Sources/CompilationCacheServiceModel).
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ThirdParty/libb2/src/blake2-config.h,
+    ThirdParty/libb2/src/blake2-impl.h, ThirdParty/libb2/src/blake2.h, ThirdParty/libb2/src/blake2b-load-sse2.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-toolchain-cas-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: 2a8a471d8d867bc16482baec9fd4c742b0e916ee
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 8fa43b3ab05422f60c84dfc3eab589ec3d8a7aa1
+  truncated: false
+- type: source_file
+  path: ThirdParty/libb2/src/blake2-config.h
+  blob_sha: f5dd6faa9e6867f743a29c99b4f94b86322a5d2d
+  retrieved: true
+- type: source_file
+  path: ThirdParty/libb2/src/blake2-impl.h
+  blob_sha: c99e3dea471e193ec30861f67c286d6ed45eb361
+  retrieved: true
+- type: source_file
+  path: ThirdParty/libb2/src/blake2.h
+  blob_sha: 5ca17f610742c9e226aa2e508b7bfbd11acbdaaa
+  retrieved: true
+- type: source_file
+  path: ThirdParty/libb2/src/blake2b-load-sse2.h
+  blob_sha: 1ba153c87d7352bd7b2d60c55f06dc6b72cf2ab7
+  retrieved: true

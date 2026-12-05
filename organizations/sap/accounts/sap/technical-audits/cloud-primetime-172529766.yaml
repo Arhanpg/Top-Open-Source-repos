@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:07:46+00:00'
+evidence_fingerprint: 2874bdb56d5248e244c286410fe14fc966531cd0e94a056b7f3016cbe6976a05
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cloud-primetime
+  repository_id: 172529766
+  url: https://github.com/SAP/cloud-primetime
+  description: PrimeTime is a free digital signage solution originating from SAP. It helps you to easily manage
+    contents for screens of all types - supporting many different formats, custom templates as well as public and
+    secured content.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-19T11:50:01Z'
+  stars: 24
+  readme_url: https://github.com/SAP/cloud-primetime/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 23d1c5718f57b718fbd9e52f06487843d4f3353d
+  manifest_paths:
+  - pom.xml
+  - cf/app-cf/pom.xml
+  - cf/approuter-html5repo/package.json
+  - cf/approuter-html5repo/pom.xml
+  - cf/approuter-proxy-only/package.json
+  - cf/approuter-proxy-only/pom.xml
+  source_files_inspected:
+  - cf/app-cf/src/main/java/com/sap/primetime/adapters/CFCMISProvider.java
+  - cf/app-cf/src/main/java/com/sap/primetime/adapters/CFDataSourceProvider.java
+  - cf/app-cf/src/main/java/com/sap/primetime/adapters/CFFeatureFlagsProvider.java
+  - cf/app-cf/src/main/java/com/sap/primetime/adapters/CFTenantProvider.java
+  repository_tree:
+    status: captured
+    sha: 150fd275ae2bda42a8b82317e2a98caf4cfb1383
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: PrimeTime is a digital signage solution. It helps you to easily manage contents for screens of all types
+    - supporting many different formats, custom templates as well as public and secured content where a prior login
+    is required. It also acts as a technical showcase of how SAP Cloud Platform can be utilized.
+  why_used: PrimeTime is a free digital signage solution originating from SAP. It helps you to easily manage contents
+    for screens of all types - supporting many different formats, custom templates as well as public and secured
+    content.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap/approuter'
+    - api
+    - app
+    - app-cf
+    - approuter-html5repo
+    - approuter-proxy-only
+    - chemistry-opencmis-client-impl
+    - exec-maven-plugin
+    - frontend-maven-plugin
+    - maven-antrun-plugin
+    - maven-assembly-plugin
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-enforcer-plugin
+    - maven-war-plugin
+    - npm
+    - parent
+    - slf4j-api
+    - tomcat-dbcp
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cf/app-cf/src/main/java/com/sap/primetime/adapters/CFCMISProvider.java,
+    cf/app-cf/src/main/java/com/sap/primetime/adapters/CFDataSourceProvider.java, cf/app-cf/src/main/java/com/sap/primetime/adapters/CFFeatureFlagsProvider.java,
+    cf/app-cf/src/main/java/com/sap/primetime/adapters/CFTenantProvider.java'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: - Deployment to cloud platforms other than SAP BTE is not supported.'
+  - 'Limitations: - The document service is not yet available in the Cloud Foundry environment and file support
+    is deactivated when deploying there.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cloud-primetime/blob/master/README.md
+  path: README.md
+  blob_sha: 23d1c5718f57b718fbd9e52f06487843d4f3353d
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 48b636ff8cc03834ed79beea65e456e13464ef73
+  retrieved: true
+- type: manifest
+  path: cf/app-cf/pom.xml
+  blob_sha: 61a9b2e59e83067522e8c9184e01a77ebf1cfdab
+  retrieved: true
+- type: manifest
+  path: cf/approuter-html5repo/package.json
+  blob_sha: 60ab51b1a4564d3dd8e984940978fe6ffbd572f3
+  retrieved: true
+- type: manifest
+  path: cf/approuter-html5repo/pom.xml
+  blob_sha: 3a12514c32987dbe55c67e2ef0d9c1670a13f41d
+  retrieved: true
+- type: manifest
+  path: cf/approuter-proxy-only/package.json
+  blob_sha: b98137793fea891035cbad837a191e0281c59323
+  retrieved: true
+- type: manifest
+  path: cf/approuter-proxy-only/pom.xml
+  blob_sha: 746c807404e14fe524bf210efdee2f3d3d4c232e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 378318
+    JavaScript: 96720
+    HTML: 13331
+    CSS: 3476
+- type: Git tree
+  status: captured
+  sha: 150fd275ae2bda42a8b82317e2a98caf4cfb1383
+  truncated: false
+- type: source_file
+  path: cf/app-cf/src/main/java/com/sap/primetime/adapters/CFCMISProvider.java
+  blob_sha: 1a39b6dd591b97ee51d793c5c1feb758da5e9324
+  retrieved: true
+- type: source_file
+  path: cf/app-cf/src/main/java/com/sap/primetime/adapters/CFDataSourceProvider.java
+  blob_sha: 39f29f3f7bf0b152bef08756e87bfb82f33301fe
+  retrieved: true
+- type: source_file
+  path: cf/app-cf/src/main/java/com/sap/primetime/adapters/CFFeatureFlagsProvider.java
+  blob_sha: edc4417da259e069c0a646fcc07cb8466983fa37
+  retrieved: true
+- type: source_file
+  path: cf/app-cf/src/main/java/com/sap/primetime/adapters/CFTenantProvider.java
+  blob_sha: fcdae844185d6e63cafb8297c4aeb7554d9160e1
+  retrieved: true

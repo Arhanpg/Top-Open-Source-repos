@@ -1,10 +1,10 @@
 # Technical audits — aws-controllers-k8s
 
-Updated: 2026-12-05T02:30:05+00:00
+Updated: 2026-12-05T15:23:53+00:00
 
 ## Status counts
 
-- evidence_only: 83
+- evidence_only: 91
 
 ## Repository dossiers
 
@@ -93,3 +93,11 @@ Updated: 2026-12-05T02:30:05+00:00
 | rds-controller-337885449 | evidence_only | [rds-controller-337885449.md](rds-controller-337885449.md) | [rds-controller-337885449.yaml](rds-controller-337885449.yaml) |
 | recyclebin-controller-838552277 | evidence_only | [recyclebin-controller-838552277.md](recyclebin-controller-838552277.md) | [recyclebin-controller-838552277.yaml](recyclebin-controller-838552277.yaml) |
 | redshift-controller-384192752 | evidence_only | [redshift-controller-384192752.md](redshift-controller-384192752.md) | [redshift-controller-384192752.yaml](redshift-controller-384192752.yaml) |
+| rolesanywhere-controller-1251723894 | evidence_only | [rolesanywhere-controller-1251723894.md](rolesanywhere-controller-1251723894.md) | [rolesanywhere-controller-1251723894.yaml](rolesanywhere-controller-1251723894.yaml) |
+| route53-controller-481700151 | evidence_only | [route53-controller-481700151.md](route53-controller-481700151.md) | [route53-controller-481700151.yaml](route53-controller-481700151.yaml) |
+| route53resolver-controller-665199318 | evidence_only | [route53resolver-controller-665199318.md](route53resolver-controller-665199318.md) | [route53resolver-controller-665199318.yaml](route53resolver-controller-665199318.yaml) |
+| runtime-336062492 | evidence_only | [runtime-336062492.md](runtime-336062492.md) | [runtime-336062492.yaml](runtime-336062492.yaml) |
+| s3-controller-333504828 | evidence_only | [s3-controller-333504828.md](s3-controller-333504828.md) | [s3-controller-333504828.yaml](s3-controller-333504828.yaml) |
+| s3control-controller-894111960 | evidence_only | [s3control-controller-894111960.md](s3control-controller-894111960.md) | [s3control-controller-894111960.yaml](s3control-controller-894111960.yaml) |
+| s3files-controller-1210180025 | evidence_only | [s3files-controller-1210180025.md](s3files-controller-1210180025.md) | [s3files-controller-1210180025.yaml](s3files-controller-1210180025.yaml) |
+| s3tables-controller-1256589006 | evidence_only | [s3tables-controller-1256589006.md](s3tables-controller-1256589006.md) | [s3tables-controller-1256589006.yaml](s3tables-controller-1256589006.yaml) |

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:17:12+00:00
+- Generated: 2026-12-05T15:09:25+00:00
 
 ## Project purpose
 
@@ -31,7 +31,7 @@ This repository demonstrates an automated approach to managing and deploying app
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -59,7 +59,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: delete_appconfig_resources.sh
 - Git tree state: captured
-- Evidence fingerprint: e21a0531c0a010683e256ea05026774845d0213d7cdf70d7cf2dd94352d30444
+- Evidence fingerprint: 051e40df141d8420576e177c8cfe7d30f5aa2d857e3c4a6d87d34e66b084ed6b
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T15:00:12+00:00
+- Generated: 2026-12-05T14:58:34+00:00
 
 ## Project purpose
 
@@ -29,7 +29,7 @@ Customed-RSS-feed-with-Amazon-Bedrock(AWSNews) leverages Amazon Bedrock flows to
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: PyRSS2Gen, feedparser, pytz, rfeed
 - Build/package tools: pip requirements file
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: feedparser_layer/requirements.txt
 - Sampled source files: copy_files.py, feedparser_layer/bash-script.sh, index.py
 - Git tree state: captured
-- Evidence fingerprint: 6512cfcc7be857d738cd7138bc7b96611cc5fb1e69304ea6779957b253abb731
+- Evidence fingerprint: 90278543ec4bebc85d4e1f61c0ef90e3cda8078acac24eebbd0b183a0996d75b
 
 ## Unverified / unknown
 

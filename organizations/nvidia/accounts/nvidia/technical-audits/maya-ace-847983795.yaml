@@ -1,0 +1,157 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:00:10+00:00'
+evidence_fingerprint: 74f559058e33e2346be3d383cef2ba4a2b2249952cc0a994ed66757357eeb1ae
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Maya-ACE
+  repository_id: 847983795
+  url: https://github.com/NVIDIA/Maya-ACE
+  description: 'Maya-ACE: A Reference Client Implementation for NVIDIA ACE Audio2Face Service'
+  default_branch: release/2.0
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-05T18:58:49Z'
+  stars: 103
+  readme_url: https://github.com/NVIDIA/Maya-ACE/blob/release/2.0/README.md
+  readme_path: README.md
+  readme_sha: 44304f102dbdc7d62a39430953434e1663e389f5
+  manifest_paths:
+  - CMakeLists.txt
+  - deps/requirements.txt
+  - source/CMakeLists.txt
+  - tests/CMakeLists.txt
+  - source/ace_client/CMakeLists.txt
+  - source/ace_grpc_cpp/CMakeLists.txt
+  source_files_inspected:
+  - source/maya_ace/scripts/trtgen/__main__.py
+  - python/grpc_py/health_pb2.py
+  - python/grpc_py/health_pb2_grpc.py
+  repository_tree:
+    status: captured
+    sha: cbcce565c1f308ad118a5cd6584b64a74bd814b9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**High-Quality Audio-Driven Facial Animation with NVIDIA Audio2Face-3D SDK and ACE Service**'
+  why_used: 'Maya-ACE: A Reference Client Implementation for NVIDIA ACE Audio2Face Service'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Batchfile
+    - CMake
+    - PowerShell
+    - Shell
+    - Mathematica
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - certifi
+    - charset-normalizer
+    - colorama
+    - filelock
+    - fsspec
+    - grpcio
+    - grpcio-tools
+    - huggingface-hub
+    - idna
+    - inquirerpy
+    - numpy
+    - packaging
+    - pfzy
+    - prompt_toolkit
+    - protobuf
+    - requests
+    - tqdm
+    - typing_extensions
+    - urllib3
+    - wcwidth
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/maya_ace/scripts/trtgen/__main__.py,
+    python/grpc_py/__init__.py, python/grpc_py/health_pb2.py, python/grpc_py/health_pb2_grpc.py'
+  setup_and_usage: []
+  limitations:
+  - 'Seamless Transition to Other Platforms and ACE Services: Maya-ACE is part of NVIDIA ACE, a comprehensive suite
+    of real-time AI solutions for interactive avatars and digital human applications.'
+  - 'Seamless Transition to Other Platforms and ACE Services: Extend your pipeline with Unreal Engine integration
+    for real-time game characters,'
+  - 'Seamless Transition to Other Platforms and ACE Services: or build interactive customer service avatars using
+    Tokkio.'
+  - 'Seamless Transition to Other Platforms and ACE Services: Animation parameters, pose mappings, and Audio2Face
+    settings transfer seamlessly between platforms for consistent results.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Maya-ACE/blob/release/2.0/README.md
+  path: README.md
+  blob_sha: 44304f102dbdc7d62a39430953434e1663e389f5
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 3b3ca5db722f676f557b880e0ac92363ed4604af
+  retrieved: true
+- type: manifest
+  path: deps/requirements.txt
+  blob_sha: 5399fffab351c68043368f391e4915abc1228306
+  retrieved: true
+- type: manifest
+  path: source/CMakeLists.txt
+  blob_sha: 08ce658be04dd93eb8706dd79177d8b2de9767b6
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 229bc8c291f7d05ba2e4e561471df4b5dcffc01e
+  retrieved: true
+- type: manifest
+  path: source/ace_client/CMakeLists.txt
+  blob_sha: c7f2b2ef4dfd8692ea691011c8419b22532b1d1e
+  retrieved: true
+- type: manifest
+  path: source/ace_grpc_cpp/CMakeLists.txt
+  blob_sha: 0e23a10d5b7070adf1c1799491a8409e316c46b5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 494676
+    Python: 467024
+    Batchfile: 28231
+    CMake: 26640
+    PowerShell: 21730
+    Shell: 8496
+    Mathematica: 2394
+    C: 2074
+- type: Git tree
+  status: captured
+  sha: cbcce565c1f308ad118a5cd6584b64a74bd814b9
+  truncated: false
+- type: source_file
+  path: source/maya_ace/scripts/trtgen/__main__.py
+  blob_sha: fbf7804cce4523d6b30b7a579b5fed417ec7f8c2
+  retrieved: true
+- type: source_file
+  path: python/grpc_py/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: python/grpc_py/health_pb2.py
+  blob_sha: e3a7bdd00decd0d3add802100a5136451c69596e
+  retrieved: true
+- type: source_file
+  path: python/grpc_py/health_pb2_grpc.py
+  blob_sha: 34d51f2321c308fc48c116d8a2ebeeb480742380
+  retrieved: true

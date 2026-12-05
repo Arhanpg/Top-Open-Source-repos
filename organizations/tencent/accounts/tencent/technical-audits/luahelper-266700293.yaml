@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:08:10+00:00'
+evidence_fingerprint: 93d287e731a3063b6aef87cb57dd5ecdac1d0e704bec4ec15d78df9ad747498a
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/LuaHelper
+  repository_id: 266700293
+  url: https://github.com/Tencent/LuaHelper
+  description: LuaHelper is a High-performance lua VSCode plugin, Language Server Protocol for lua.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-04T03:48:34Z'
+  stars: 749
+  readme_url: https://github.com/Tencent/LuaHelper/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b70a3acb669e3ddc05db0ce686efc6a643c41ff2
+  manifest_paths:
+  - luahelper-lsp/go.mod
+  - luahelper-vscode/package.json
+  source_files_inspected:
+  - luahelper-lsp/main.go
+  - luahelper-vscode/src/annotator.ts
+  - luahelper-vscode/src/common/logManager.ts
+  - luahelper-vscode/src/common/luaPath.ts
+  repository_tree:
+    status: captured
+    sha: 61b9d5cff4f6a257670232e28507aca58d434dcd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: LuaHelper is a High-performance lua plugin, Language Server Protocol for lua.
+  why_used: LuaHelper is a High-performance lua VSCode plugin, Language Server Protocol for lua.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - HTML
+    - Lua
+    - TypeScript
+    - C++
+    - JavaScript
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/vscode'
+    - await-notify
+    - client
+    - filecopy
+    - github.com/yinfei8/jrpc2
+    - golang.org/x/text
+    - iconv-lite
+    - path-reader
+    - smart-buffer
+    - tslint
+    - typescript
+    - vsce
+    - vscode-debugadapter
+    - vscode-debugprotocol
+    - vscode-languageclient
+    build_and_package_tools:
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: luahelper-lsp/main.go,
+    luahelper-vscode/src/annotator.ts, luahelper-vscode/src/common/logManager.ts, luahelper-vscode/src/common/luaPath.ts'
+  setup_and_usage:
+  - 'Installation: **App Market Installation**'
+  - 'Installation: * Click the Vs Code application market icon'
+  - 'Installation: * Search luahelper in the input box'
+  - 'Installation: * Click to install Lua Helper'
+  - 'Installation: * Marketplace url: https://marketplace.visualstudio.com/items?itemName=yinfei.luahelper'
+  - 'Installation: * 应用市场链接: https://marketplace.visualstudio.com/items?itemName=yinfei.luahelper'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/LuaHelper/blob/master/README.md
+  path: README.md
+  blob_sha: b70a3acb669e3ddc05db0ce686efc6a643c41ff2
+  retrieved: true
+- type: manifest
+  path: luahelper-lsp/go.mod
+  blob_sha: 7b31ac28efeaffb1b30f185e7a84dec49a063f1a
+  retrieved: true
+- type: manifest
+  path: luahelper-vscode/package.json
+  blob_sha: e07adcc44984e87cb07aecbd5dfeec44c639c2e2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1156319
+    HTML: 388459
+    Lua: 293179
+    TypeScript: 142533
+    C++: 41718
+    JavaScript: 10530
+    CSS: 2721
+    Shell: 207
+- type: Git tree
+  status: captured
+  sha: 61b9d5cff4f6a257670232e28507aca58d434dcd
+  truncated: false
+- type: source_file
+  path: luahelper-lsp/main.go
+  blob_sha: 829936dcfde7aeca826672bebff4b6626fd4bddd
+  retrieved: true
+- type: source_file
+  path: luahelper-vscode/src/annotator.ts
+  blob_sha: 047587fe588384317eaa7ba2874bddc458253097
+  retrieved: true
+- type: source_file
+  path: luahelper-vscode/src/common/logManager.ts
+  blob_sha: 6dafe03f9899f9e3505b1b0b2dc9d454ea6583fe
+  retrieved: true
+- type: source_file
+  path: luahelper-vscode/src/common/luaPath.ts
+  blob_sha: e504f978f5a001d4c4d10dcb70b647309a4ef70e
+  retrieved: true

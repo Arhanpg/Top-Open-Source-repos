@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:20:46+00:00'
+evidence_fingerprint: 33bc57364147eb078a3c203aa2c0fe7b71a93b1b0802f1b298010bc1e21c5fde
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/reality-composer-pro-plugin
+  repository_id: 1260837781
+  url: https://github.com/apple/reality-composer-pro-plugin
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-01T16:14:26Z'
+  stars: 5
+  readme_url: https://github.com/apple/reality-composer-pro-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7f269dd81931e98ed343b6993517d8e012437bb7
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - Sources/RealityComposerPro/RealityComposerProPlugin.swift
+  repository_tree:
+    status: captured
+    sha: 5234cf0f5eb10d3c528ac1b6d31d5c694c6ef47e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Swift package that provides the protocol-based API for building plugins for Reality Composer Pro, an
+    editor for RealityKit content built by Apple.
+  why_used: A Swift package that provides the protocol-based API for building plugins for Reality Composer Pro,
+    an editor for RealityKit content built by Apple.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/RealityComposerPro/RealityComposerProPlugin.swift'
+  setup_and_usage:
+  - 'Installation: Add the package to your Package.swift:'
+  - 'Installation: .package(url: " ", from: "1.0.0"),'
+  - 'Installation: Then add "RealityComposerPro" as a dependency of your plugin target.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/reality-composer-pro-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: 7f269dd81931e98ed343b6993517d8e012437bb7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 6779
+- type: Git tree
+  status: captured
+  sha: 5234cf0f5eb10d3c528ac1b6d31d5c694c6ef47e
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 71f59cf22749c5e5a2c7e3477777e3a840631e56
+  retrieved: true
+- type: source_file
+  path: Sources/RealityComposerPro/RealityComposerProPlugin.swift
+  blob_sha: f9b1665607fbb9fd182b1c4bee46a4b7f8891a51
+  retrieved: true

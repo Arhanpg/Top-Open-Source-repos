@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-05T02:30:03+00:00
+Updated: 2026-12-05T15:23:54+00:00
 
 ## Status counts
 
-- evidence_only: 67
+- evidence_only: 74
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -81,5 +81,12 @@ Updated: 2026-12-05T02:30:03+00:00
 | lichee-418327577 | evidence_only | [lichee-418327577.md](lichee-418327577.md) | [lichee-418327577.yaml](lichee-418327577.yaml) |
 | light-sq-1293256827 | evidence_only | [light-sq-1293256827.md](light-sq-1293256827.md) | [light-sq-1293256827.yaml](light-sq-1293256827.yaml) |
 | lightdiffusionflow-693072929 | evidence_only | [lightdiffusionflow-693072929.md](lightdiffusionflow-693072929.md) | [lightdiffusionflow-693072929.yaml](lightdiffusionflow-693072929.yaml) |
+| lightningmoba-1448262441 | evidence_only | [lightningmoba-1448262441.md](lightningmoba-1448262441.md) | [lightningmoba-1448262441.yaml](lightningmoba-1448262441.yaml) |
 | lkimagekit-116080655 | evidence_only | [lkimagekit-116080655.md](lkimagekit-116080655.md) | [lkimagekit-116080655.yaml](lkimagekit-116080655.yaml) |
+| loopforge-1314510108 | evidence_only | [loopforge-1314510108.md](loopforge-1314510108.md) | [loopforge-1314510108.yaml](loopforge-1314510108.yaml) |
+| luahelper-266700293 | evidence_only | [luahelper-266700293.md](luahelper-266700293.md) | [luahelper-266700293.yaml](luahelper-266700293.yaml) |
+| luapanda-167513093 | evidence_only | [luapanda-167513093.md](luapanda-167513093.md) | [luapanda-167513093.yaml](luapanda-167513093.yaml) |
 | lucy-918091928 | evidence_only | [lucy-918091928.md](lucy-918091928.md) | [lucy-918091928.yaml](lucy-918091928.yaml) |
+| mleaksfinder-47960542 | evidence_only | [mleaksfinder-47960542.md](mleaksfinder-47960542.md) | [mleaksfinder-47960542.yaml](mleaksfinder-47960542.yaml) |
+| mmkv-149111813 | evidence_only | [mmkv-149111813.md](mmkv-149111813.md) | [mmkv-149111813.yaml](mmkv-149111813.yaml) |
+| msec-74927215 | evidence_only | [msec-74927215.md](msec-74927215.md) | [msec-74927215.yaml](msec-74927215.yaml) |

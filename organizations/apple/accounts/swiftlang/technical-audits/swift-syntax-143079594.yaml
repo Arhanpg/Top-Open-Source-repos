@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:02:58+00:00'
+evidence_fingerprint: e0af4d5da07553cd4b54d7eb0f45696bcc0aa622f30b617766cc01b3a0a1bf66
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-syntax
+  repository_id: 143079594
+  url: https://github.com/swiftlang/swift-syntax
+  description: A set of Swift libraries for parsing, inspecting, generating, and transforming Swift source code.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T14:01:49Z'
+  stars: 3725
+  readme_url: https://github.com/swiftlang/swift-syntax/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 02aca2873841ee4523257554a2f8ea4813daf27b
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - Sources/_SwiftLibraryPluginProviderCShims/CMakeLists.txt
+  - Sources/_SwiftSyntaxCShims/CMakeLists.txt
+  - Sources/SwiftBasicFormat/CMakeLists.txt
+  source_files_inspected:
+  - Sources/_InstructionCounter/src/InstructionsExecuted.c
+  - SwiftParserCLI/Sources/InstructionCounter/src/InstructionsExecuted.c
+  - CodeGeneration/Package.swift
+  - CodeGeneration/Sources/generate-swift-syntax/ChildNodeChoices.swift
+  repository_tree:
+    status: captured
+    sha: 17030852a2d01318e18fe054549a79313c050f60
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The swift-syntax package is a set of libraries that work on a source-accurate tree representation of
+    Swift source code, called the SwiftSyntax tree. The SwiftSyntax tree forms the backbone of Swift’s macro system
+    – the macro expansion nodes are represented as SwiftSyntax nodes and a macro generates a SwiftSyntax tree to
+    be inserted into the source file.
+  why_used: A set of Swift libraries for parsing, inspecting, generating, and transforming Swift source code.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - CMake
+    - C
+    - Starlark
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Sources/_InstructionCounter/src/InstructionsExecuted.c,
+    SwiftParserCLI/Sources/InstructionCounter/src/InstructionsExecuted.c, CodeGeneration/Package.swift, CodeGeneration/Sources/generate-swift-syntax/ChildNodeChoices.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-syntax/blob/main/README.md
+  path: README.md
+  blob_sha: 02aca2873841ee4523257554a2f8ea4813daf27b
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 9f144e0fa5f8ad8b91f670f4dd088cbfae975b47
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 0b28ca199275b15ca058c93337f045640390859e
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: e29130c8b4ef04d3ea96cc35906dea704e401037
+  retrieved: true
+- type: manifest
+  path: Sources/_SwiftLibraryPluginProviderCShims/CMakeLists.txt
+  blob_sha: 243ea73d1a630a30c8b472f9ec5f57cf39cbc93e
+  retrieved: true
+- type: manifest
+  path: Sources/_SwiftSyntaxCShims/CMakeLists.txt
+  blob_sha: 9505468103b3576ff0ce41bbd0031757de565a28
+  retrieved: true
+- type: manifest
+  path: Sources/SwiftBasicFormat/CMakeLists.txt
+  blob_sha: 86564bcaa759dfe14633213cb9f9390d054f3aa7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 5573036
+    CMake: 32767
+    C: 16208
+    Starlark: 16100
+    Shell: 108
+- type: Git tree
+  status: captured
+  sha: 17030852a2d01318e18fe054549a79313c050f60
+  truncated: false
+- type: source_file
+  path: Sources/_InstructionCounter/src/InstructionsExecuted.c
+  blob_sha: 4df6fa632f23d93e8e926cf10239e5b0cef1a153
+  retrieved: true
+- type: source_file
+  path: SwiftParserCLI/Sources/InstructionCounter/src/InstructionsExecuted.c
+  blob_sha: 4df6fa632f23d93e8e926cf10239e5b0cef1a153
+  retrieved: true
+- type: source_file
+  path: CodeGeneration/Package.swift
+  blob_sha: 3e7058f4d583b75fc19b84b503bdbd1c2c725f85
+  retrieved: true
+- type: source_file
+  path: CodeGeneration/Sources/generate-swift-syntax/ChildNodeChoices.swift
+  blob_sha: a1ce8bbfed0cd59bcbb7426c3ccf426c6edb92dd
+  retrieved: true

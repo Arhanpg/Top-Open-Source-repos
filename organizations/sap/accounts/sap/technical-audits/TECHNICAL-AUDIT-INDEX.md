@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-05T02:30:02+00:00
+Updated: 2026-12-05T15:23:58+00:00
 
 ## Status counts
 
-- evidence_only: 58
+- evidence_only: 65
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -71,6 +71,13 @@ Updated: 2026-12-05T02:30:02+00:00
 | cloud-integration-delivery-orchestrator-ui-1346087206 | evidence_only | [cloud-integration-delivery-orchestrator-ui-1346087206.md](cloud-integration-delivery-orchestrator-ui-1346087206.md) | [cloud-integration-delivery-orchestrator-ui-1346087206.yaml](cloud-integration-delivery-orchestrator-ui-1346087206.yaml) |
 | cloud-metrics-dashboard-61868704 | evidence_only | [cloud-metrics-dashboard-61868704.md](cloud-metrics-dashboard-61868704.md) | [cloud-metrics-dashboard-61868704.yaml](cloud-metrics-dashboard-61868704.yaml) |
 | cloud-metricswatcher-53504171 | evidence_only | [cloud-metricswatcher-53504171.md](cloud-metricswatcher-53504171.md) | [cloud-metricswatcher-53504171.yaml](cloud-metricswatcher-53504171.yaml) |
+| cloud-mta-159404316 | evidence_only | [cloud-mta-159404316.md](cloud-mta-159404316.md) | [cloud-mta-159404316.yaml](cloud-mta-159404316.yaml) |
+| cloud-mta-build-tool-140429368 | evidence_only | [cloud-mta-build-tool-140429368.md](cloud-mta-build-tool-140429368.md) | [cloud-mta-build-tool-140429368.yaml](cloud-mta-build-tool-140429368.yaml) |
+| cloud-primetime-172529766 | evidence_only | [cloud-primetime-172529766.md](cloud-primetime-172529766.md) | [cloud-primetime-172529766.yaml](cloud-primetime-172529766.yaml) |
+| cloud-pysec-186977271 | evidence_only | [cloud-pysec-186977271.md](cloud-pysec-186977271.md) | [cloud-pysec-186977271.yaml](cloud-pysec-186977271.yaml) |
+| cloud-sdk-305331705 | evidence_only | [cloud-sdk-305331705.md](cloud-sdk-305331705.md) | [cloud-sdk-305331705.yaml](cloud-sdk-305331705.yaml) |
+| cloud-sdk-ios-351311734 | evidence_only | [cloud-sdk-ios-351311734.md](cloud-sdk-ios-351311734.md) | [cloud-sdk-ios-351311734.yaml](cloud-sdk-ios-351311734.yaml) |
+| cloud-sdk-ios-fiori-244403367 | evidence_only | [cloud-sdk-ios-fiori-244403367.md](cloud-sdk-ios-fiori-244403367.md) | [cloud-sdk-ios-fiori-244403367.yaml](cloud-sdk-ios-fiori-244403367.yaml) |
 | github-358244620 | evidence_only | [github-358244620.md](github-358244620.md) | [github-358244620.yaml](github-358244620.yaml) |
 | infrabox-126344645 | evidence_only | [infrabox-126344645.md](infrabox-126344645.md) | [infrabox-126344645.yaml](infrabox-126344645.yaml) |
 | infrabox-cli-129266255 | evidence_only | [infrabox-cli-129266255.md](infrabox-cli-129266255.md) | [infrabox-cli-129266255.yaml](infrabox-cli-129266255.yaml) |

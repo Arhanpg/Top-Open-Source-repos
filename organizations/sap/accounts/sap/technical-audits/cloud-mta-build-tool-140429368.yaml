@@ -1,0 +1,170 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:04:10+00:00'
+evidence_fingerprint: 3feb5aad6cd898d137d752a56f3761444ef64435ed22e0fc47bb3305364c0c8f
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cloud-mta-build-tool
+  repository_id: 140429368
+  url: https://github.com/SAP/cloud-mta-build-tool
+  description: Multi-Target Application (MTA) build tool for Cloud Applications https://sap.github.io/cloud-mta-build-tool
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-15T17:15:18Z'
+  stars: 157
+  readme_url: https://github.com/SAP/cloud-mta-build-tool/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bdb5d918eb9f7d786ea9662759a4dbb8e834d454
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - package.json
+  - cmd/testdata/mta/package.json
+  - integration/testdata/maven/pom.xml
+  - integration/testdata/node/package.json
+  source_files_inspected:
+  - cmd/testdata/mta-sbom/golang/main.go
+  - cmd/testdata/mta-sbom/nodejs/node-js/server.js
+  - cmd/testdata/mta/node-js/server.js
+  - index.js
+  repository_tree:
+    status: captured
+    sha: 14be2343a38818dc89771097878237111eb20c5b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Before using this package, make sure that you are familiar with the multi-target application concept
+    and terminology. For background and detailed information, see the Multi-Target Application Model v.2.
+  why_used: Multi-Target Application (MTA) build tool for Cloud Applications https://sap.github.io/cloud-mta-build-tool
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - JavaScript
+    - Makefile
+    - Shell
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap/grunt-sapui5-bestpractice-build'
+    - axios
+    - github.com/CycloneDX/cyclonedx-go
+    - github.com/SAP/cloud-mta
+    - github.com/deckarep/golang-set
+    - github.com/fsnotify/fsnotify
+    - github.com/ghodss/yaml
+    - github.com/hashicorp/hcl
+    - github.com/inconshreveable/mousetrap
+    - github.com/json-iterator/go
+    - github.com/kballard/go-shellquote
+    - github.com/magiconair/properties
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mgutz/ansi
+    - github.com/mitchellh/mapstructure
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/nxadm/tail
+    - github.com/onsi/ginkgo
+    - github.com/onsi/gomega
+    - github.com/pelletier/go-toml
+    - github.com/pkg/errors
+    - github.com/sirupsen/logrus
+    - github.com/smallfish/simpleyaml
+    - github.com/spf13/afero
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/jwalterweatherman
+    - github.com/spf13/pflag
+    - github.com/spf13/viper
+    - github.com/subosito/gotenv
+    - github.com/x-cray/logrus-prefixed-formatter
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - gopkg.in/ini.v1
+    - gopkg.in/tomb.v1
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - mongodb
+    - my-app
+    - tar
+    - unzip-stream
+    build_and_package_tools:
+    - Go module manifest
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/testdata/mta-sbom/golang/main.go,
+    cmd/testdata/mta-sbom/nodejs/node-js/server.js, cmd/testdata/mta/node-js/server.js, index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cloud-mta-build-tool/blob/master/README.md
+  path: README.md
+  blob_sha: bdb5d918eb9f7d786ea9662759a4dbb8e834d454
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 2b462fc21aad8843fd8feb5b68a7cdbea83eb82c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: ffc5330102df4795948e22f44a42c588d130e81b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4db97c5af8512b7d1900afc3b13e9818d2011d4a
+  retrieved: true
+- type: manifest
+  path: cmd/testdata/mta/package.json
+  blob_sha: 83ac52ad00a80cd257b7cf54acf2d90886dd8eac
+  retrieved: true
+- type: manifest
+  path: integration/testdata/maven/pom.xml
+  blob_sha: b0309e9488d3722b5de3de25554c18312ce2b5da
+  retrieved: true
+- type: manifest
+  path: integration/testdata/node/package.json
+  blob_sha: 5ab3754d73761a69d6f62dee9b8404ba080fd9c2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 602061
+    JavaScript: 5701
+    Makefile: 4039
+    Shell: 3424
+    Go Template: 85
+- type: Git tree
+  status: captured
+  sha: 14be2343a38818dc89771097878237111eb20c5b
+  truncated: false
+- type: source_file
+  path: cmd/testdata/mta-sbom/golang/main.go
+  blob_sha: 19f1e89d0098361b4c69c5c2f965a26d8a17dbf7
+  retrieved: true
+- type: source_file
+  path: cmd/testdata/mta-sbom/nodejs/node-js/server.js
+  blob_sha: 07fabe2ec49a6ff3de583272a06b27c63fe0dc84
+  retrieved: true
+- type: source_file
+  path: cmd/testdata/mta/node-js/server.js
+  blob_sha: 07fabe2ec49a6ff3de583272a06b27c63fe0dc84
+  retrieved: true
+- type: source_file
+  path: index.js
+  blob_sha: f053ebf7976e3726d11f3c03fade2170903889a5
+  retrieved: true

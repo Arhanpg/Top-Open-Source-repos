@@ -1,10 +1,10 @@
 # Technical audits — industrial-edge
 
-Updated: 2026-12-05T02:30:09+00:00
+Updated: 2026-12-05T15:23:55+00:00
 
 ## Status counts
 
-- evidence_only: 80
+- evidence_only: 81
 
 ## Repository dossiers
 
@@ -90,3 +90,4 @@ Updated: 2026-12-05T02:30:09+00:00
 | upload-app-to-industrial-edge-management-310570907 | evidence_only | [upload-app-to-industrial-edge-management-310570907.md](upload-app-to-industrial-edge-management-310570907.md) | [upload-app-to-industrial-edge-management-310570907.yaml](upload-app-to-industrial-edge-management-310570907.yaml) |
 | vision-connector-sdk-and-plugin-examples-971403751 | evidence_only | [vision-connector-sdk-and-plugin-examples-971403751.md](vision-connector-sdk-and-plugin-examples-971403751.md) | [vision-connector-sdk-and-plugin-examples-971403751.yaml](vision-connector-sdk-and-plugin-examples-971403751.yaml) |
 | wincc-unified-on-ie-491009939 | evidence_only | [wincc-unified-on-ie-491009939.md](wincc-unified-on-ie-491009939.md) | [wincc-unified-on-ie-491009939.yaml](wincc-unified-on-ie-491009939.yaml) |
+| wincc-unified-on-ie-pub-sub-databus-887998472 | evidence_only | [wincc-unified-on-ie-pub-sub-databus-887998472.md](wincc-unified-on-ie-pub-sub-databus-887998472.md) | [wincc-unified-on-ie-pub-sub-databus-887998472.yaml](wincc-unified-on-ie-pub-sub-databus-887998472.yaml) |

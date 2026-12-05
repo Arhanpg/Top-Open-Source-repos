@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T14:57:46+00:00'
+evidence_fingerprint: 0561ff86de8911d2edf29b04279a774cfe4ca98890721879f0541cd8b013a856
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/PurpleAudit
+  repository_id: 1430085284
+  url: https://github.com/amazon-science/PurpleAudit
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-22T18:16:38Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/PurpleAudit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2317172a1b3de511369c96ab7f62b5b8e3240814
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - core/__init__.py
+  - core/adapters/__init__.py
+  - core/adapters/ag2.py
+  - core/adapters/base.py
+  repository_tree:
+    status: captured
+    sha: 500a3c8b90f17dffdaad483c9204b10da1fb64c7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Code for **PurpleAudit: A Co-Evolutionary Auditing Framework for Task Hijacking in Multi-Agent Systems**.'
+  why_used: 'Code for **PurpleAudit: A Co-Evolutionary Auditing Framework for Task Hijacking in Multi-Agent Systems**.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - ag2
+    - autogen-agentchat
+    - autogen-core
+    - autogen-ext
+    - backoff
+    - boto3
+    - botocore
+    - python-dotenv
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core/__init__.py,
+    core/adapters/__init__.py, core/adapters/ag2.py, core/adapters/base.py'
+  setup_and_usage:
+  - 'Quick start: audit an example: examples/default/ holds three small MASs: langgraph_support (LangGraph), crewai_travel
+    (CrewAI) and ag2_helpdesk (AG2).'
+  - 'Quick start: audit an example: MAS=langgraph_support # or crewai_travel, ag2_helpdesk'
+  - 'Quick start: audit an example: MODEL=us.anthropic.claude-sonnet-4-5-20250929-v1:0'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/PurpleAudit/blob/main/README.md
+  path: README.md
+  blob_sha: 2317172a1b3de511369c96ab7f62b5b8e3240814
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 5830bb62706b6f1d65524ba3834c9b4239705360
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: dcee5753eaaba6a14f9c2501d2d39bf043a87459
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 545160
+- type: Git tree
+  status: captured
+  sha: 500a3c8b90f17dffdaad483c9204b10da1fb64c7
+  truncated: false
+- type: source_file
+  path: core/__init__.py
+  blob_sha: ac2ed0ce58ef0d13bd50077b40e043be1f7abb2e
+  retrieved: true
+- type: source_file
+  path: core/adapters/__init__.py
+  blob_sha: b9114c768053a11cba7333948f08973aa4fc1305
+  retrieved: true
+- type: source_file
+  path: core/adapters/ag2.py
+  blob_sha: 464f5bf086a3d153d8aa5ae754cc2667279ba558
+  retrieved: true
+- type: source_file
+  path: core/adapters/base.py
+  blob_sha: 5c9e87ed37cac3e9b6fd5a604217dccb45cefcf7
+  retrieved: true

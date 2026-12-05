@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:18:22+00:00'
+evidence_fingerprint: 3c67eeeb1e96f93a7845693e9889c86659937beffe59c83dadba2f133a4468f9
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/nx-cugraph
+  repository_id: 807226161
+  url: https://github.com/rapidsai/nx-cugraph
+  description: GPU Accelerated Backend for NetworkX
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T19:40:39Z'
+  stars: 117
+  readme_url: https://github.com/rapidsai/nx-cugraph/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b4b431e355a486c2dd3748f5c7a85ab397989f03
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - nx_cugraph/scripts/__main__.py
+  - _nx_cugraph/__init__.py
+  - _nx_cugraph/_version.py
+  - _nx_cugraph/core.py
+  repository_tree:
+    status: captured
+    sha: 3b5c97bc225dfc286e0653294773565b2191f5c3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Deprecation notice:** nx-cugraph is deprecated. RAPIDS 26.12 will be its last release. > For GPU-accelerated
+    graph algorithms in Python, migrate to cuGraph.'
+  why_used: GPU Accelerated Backend for NetworkX
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - cupy-cuda13x
+    - networkx
+    - numpy
+    - pylibcugraph
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nx_cugraph/scripts/__main__.py,
+    _nx_cugraph/__init__.py, _nx_cugraph/_version.py, _nx_cugraph/core.py'
+  setup_and_usage:
+  - 'Installation: nx-cugraph can be installed using either conda or pip with the following commands.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/nx-cugraph/blob/main/README.md
+  path: README.md
+  blob_sha: b4b431e355a486c2dd3748f5c7a85ab397989f03
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 289556035c0facc4759d00fa5b7f3de27ae6fe30
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 33c98cd0dab852c81f7765d03edd05e76cfdc620
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 98aee0ec0eedee1620d06429bcf7b052e5b2fde6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 3302194
+    Python: 549096
+    Shell: 26836
+    Dockerfile: 1588
+    Makefile: 394
+- type: Git tree
+  status: captured
+  sha: 3b5c97bc225dfc286e0653294773565b2191f5c3
+  truncated: false
+- type: source_file
+  path: nx_cugraph/scripts/__main__.py
+  blob_sha: 86e5d7c30b16e8af9ed2d34d6783e122dbeeb71d
+  retrieved: true
+- type: source_file
+  path: _nx_cugraph/__init__.py
+  blob_sha: e59739929b11ed1686b8c03f568f80b2370dd79b
+  retrieved: true
+- type: source_file
+  path: _nx_cugraph/_version.py
+  blob_sha: 6681ca9194c5bd2a984bf0a44f98e5f63d73c38e
+  retrieved: true
+- type: source_file
+  path: _nx_cugraph/core.py
+  blob_sha: 7c6eaae6f0776fe790cbc3f5614970a0def46522
+  retrieved: true

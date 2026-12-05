@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:20:38+00:00'
+evidence_fingerprint: 826ea3cce6b748c00f491158f26b2b7ee375b3e5e85a02e13a5e466df40b3239
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-triggers
+  repository_id: 341879329
+  url: https://github.com/cdklabs/cdk-triggers
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-23T06:38:25Z'
+  stars: 73
+  readme_url: https://github.com/cdklabs/cdk-triggers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a7bb9a02d7ff25832361d71a0b6f049a3cb3bad8
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - lambda/index.js
+  - src/triggers.ts
+  - .projenrc.js
+  repository_tree:
+    status: captured
+    sha: c2c7373d87cfeb7e578f517fa0d0b6c245cc56af
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Please refer to the official AWS CDK documentation:'
+  why_used: 'Please refer to the official AWS CDK documentation:'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - aws-sdk
+    - constructs
+    - eslint
+    - eslint-import-resolver-node
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - json-schema
+    - npm-check-updates
+    - projen
+    - standard-version
+    - ts-jest
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, lambda/index.js,
+    src/triggers.ts, .projenrc.js'
+  setup_and_usage:
+  - 'Usage: import * as lambda from ''aws-cdk-lib/aws-lambda'';'
+  - 'Usage: import * as triggers from ''aws-cdk-lib/triggers'';'
+  - 'Usage: import { Stack } from ''aws-cdk-lib'';'
+  - 'Usage: import { Construct } from ''constructs'';'
+  - 'Usage: declare const stack: Stack;'
+  - 'Usage: declare const resource1: Construct;'
+  - 'Usage: declare const resource2: Construct;'
+  - 'Usage: new triggers.TriggerFunction(stack, ''MyTrigger'', {'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-triggers/blob/main/README.md
+  path: README.md
+  blob_sha: a7bb9a02d7ff25832361d71a0b6f049a3cb3bad8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7d954ec49a745bc0e7d42043052728f6af187ab1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2988
+    JavaScript: 2541
+- type: Git tree
+  status: captured
+  sha: c2c7373d87cfeb7e578f517fa0d0b6c245cc56af
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 43352e6acd24fd8d2870b8c3a162f041abbcd535
+  retrieved: true
+- type: source_file
+  path: lambda/index.js
+  blob_sha: 1badbfceadc1a52c1b7fc2a7d80045b083fbf51d
+  retrieved: true
+- type: source_file
+  path: src/triggers.ts
+  blob_sha: 45cdd1b7a47bbefb1dac634a29f4d67352b7a676
+  retrieved: true
+- type: source_file
+  path: .projenrc.js
+  blob_sha: e08449960ae54853a95c671437e305b32e7a5ff8
+  retrieved: true

@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:08:46+00:00'
+evidence_fingerprint: f0597610d0a8a2333c773f566469c36c96968e7499e8e95ecc6e4de4651cf3ad
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-s3-encryption-client-dotnet
+  repository_id: 283626741
+  url: https://github.com/aws/amazon-s3-encryption-client-dotnet
+  description: An encryption client that allows you to secure your sensitive data before you send it to Amazon S3.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-21T17:06:33Z'
+  stars: 15
+  readme_url: https://github.com/aws/amazon-s3-encryption-client-dotnet/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1dc36ec2701bb353f022deb7e9a9cbb3c35f59e5
+  manifest_paths: []
+  source_files_inspected:
+  - src/AmazonCryptoException.cs
+  - src/AmazonS3CryptoConfigurationBase.cs
+  - src/AmazonS3CryptoConfigurationV2.cs
+  - src/AmazonS3CryptoConfigurationV4.cs
+  repository_tree:
+    status: captured
+    sha: f6b7ddd5eb0d6f140c5ea7bb3d3e21e124704a60
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon S3 Encryption Client for .NET provides an easy-to-use Amazon S3 encryption client that allows
+    you to secure your sensitive data before you send it to Amazon S3. The AmazonS3EncryptionClientV2 client automatically
+    encrypts data on the client when uploading to Amazon S3, and automatically decrypts it when data is retrieved.
+    You can use the client just like the regular S3 client, working with things like multipart uploads and the Transfer
+    Utility with no additional code changes required besides swapping out the client used.
+  why_used: An encryption client that allows you to secure your sensitive data before you send it to Amazon S3.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AmazonCryptoException.cs,
+    src/AmazonS3CryptoConfigurationBase.cs, src/AmazonS3CryptoConfigurationV2.cs, src/AmazonS3CryptoConfigurationV4.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-s3-encryption-client-dotnet/blob/main/README.md
+  path: README.md
+  blob_sha: 1dc36ec2701bb353f022deb7e9a9cbb3c35f59e5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1123922
+- type: Git tree
+  status: captured
+  sha: f6b7ddd5eb0d6f140c5ea7bb3d3e21e124704a60
+  truncated: false
+- type: source_file
+  path: src/AmazonCryptoException.cs
+  blob_sha: 92fd03cc64219910e3f05ec8a366e5e687d602ba
+  retrieved: true
+- type: source_file
+  path: src/AmazonS3CryptoConfigurationBase.cs
+  blob_sha: b11e9b3b7af12f8f7b2a78b77a2738aefa54045f
+  retrieved: true
+- type: source_file
+  path: src/AmazonS3CryptoConfigurationV2.cs
+  blob_sha: f459872073da1ea5e7779416474be45ac7577384
+  retrieved: true
+- type: source_file
+  path: src/AmazonS3CryptoConfigurationV4.cs
+  blob_sha: c309e6a77d00bb1c31065f91bf3148ecc629921d
+  retrieved: true

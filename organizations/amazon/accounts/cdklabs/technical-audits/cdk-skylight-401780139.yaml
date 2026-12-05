@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:09:50+00:00'
+evidence_fingerprint: 10ecb160e22c1d2ce69ecaf44cb993b139905800df5fa2a726a88d3a96179b4f
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-skylight
+  repository_id: 401780139
+  url: https://github.com/cdklabs/cdk-skylight
+  description: CDK Skylight is a set of Level 3 constructs for the Microsoft products on AWS
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-19T08:03:23Z'
+  stars: 22
+  readme_url: https://github.com/cdklabs/cdk-skylight/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6985c2146351a3725ccd03d6c5b5193588851909
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/skylight-authentication/index.ts
+  - src/skylight-compute/eks/index.ts
+  - src/skylight-compute/index.ts
+  repository_tree:
+    status: captured
+    sha: 752c978c67ec04dd457ea156ee1e2fc709e954c2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> ## This project is deprecated and no longer maintained > > CDK Skylight has become less relevant to
+    our customers and is no longer being > actively maintained. As of October 2026, this repository has been **archived**
+    > and is kept available in **read-only** mode for reference only. > > - No further updates, bug fixes, or security
+    patches will be provided. > > - Existing issues and pull requests will not be actioned. > > - The cdk-skylight
+    npm package remains published but is deprecated; pin to the > last released version if you still depend on it,
+    and plan a migration away from it. > > > Thank you to everyone who used and contributed to the project over
+    the years.'
+  why_used: CDK Skylight is a set of Level 3 constructs for the Microsoft products on AWS
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/skylight-authentication/index.ts,
+    src/skylight-compute/eks/index.ts, src/skylight-compute/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-skylight/blob/main/README.md
+  path: README.md
+  blob_sha: 6985c2146351a3725ccd03d6c5b5193588851909
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 23a4efb22c8a4cd83a6016a08baf6f7d7f056cc7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 58714
+- type: Git tree
+  status: captured
+  sha: 752c978c67ec04dd457ea156ee1e2fc709e954c2
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: ee78d08b6fe4354e9f84395398d9c68b4d275b5a
+  retrieved: true
+- type: source_file
+  path: src/skylight-authentication/index.ts
+  blob_sha: 1dc7221d52276a4002d4ac108d2ca2c51900d77e
+  retrieved: true
+- type: source_file
+  path: src/skylight-compute/eks/index.ts
+  blob_sha: 98e90bbfc615e5f70bb394dd3d5a0fe90c7f8299
+  retrieved: true
+- type: source_file
+  path: src/skylight-compute/index.ts
+  blob_sha: a6a2ea802c99763c61a129b952b540302d5fdb68
+  retrieved: true

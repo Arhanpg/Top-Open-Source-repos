@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:13:42+00:00'
+evidence_fingerprint: c37c6a108f35573da4d54687be267eba265d0f4ad770a6d9fe2d55a2c5b0f926
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-toolchain-sarif
+  repository_id: 1327189410
+  url: https://github.com/swiftlang/swift-toolchain-sarif
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T19:25:59Z'
+  stars: 1
+  readme_url: https://github.com/swiftlang/swift-toolchain-sarif/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 64e3aea839e32856a115483a2aef11798f62ea60
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - Sources/ImmutableJSON/CMakeLists.txt
+  - Sources/SARIF/CMakeLists.txt
+  - Sources/SARIFMerge/CMakeLists.txt
+  source_files_inspected:
+  - Package.swift
+  - Sources/ImmutableJSON/JSONHelpers.swift
+  - Sources/SARIF/Artifact.swift
+  - Sources/SARIF/ArtifactLocation.swift
+  repository_tree:
+    status: captured
+    sha: 379f858f8931209583bac135e359f57050093028
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The swift-toolchain-sarif package is a set of libraries for working with SARIF (Static Analysis Results
+    Interchange Format) files, based on the the open standard available here. This package is used by the Swift
+    front-end to generate SARIF files containing Swift diagnostics, and by the Swift driver to merge the SARIF files
+    produced by multiple front-end invocations into a single SARIF file for each Swift module. This package can
+    also be used by custom tools that need to manipulate SARIF files.
+  why_used: The swift-toolchain-sarif package is a set of libraries for working with SARIF (Static Analysis Results
+    Interchange Format) files, based on the the open standard available here. This package is used by the Swift
+    front-end to generate SARIF files containing Swift diagnostics, and by the Swift driver to merge the SARIF files
+    produced by multiple front-end invocations into a single SARIF file for each Swift module. This package can
+    also be used by custom tools that need to manipulate SARIF files.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/ImmutableJSON/JSONHelpers.swift,
+    Sources/SARIF/Artifact.swift, Sources/SARIF/ArtifactLocation.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-toolchain-sarif/blob/main/README.md
+  path: README.md
+  blob_sha: 64e3aea839e32856a115483a2aef11798f62ea60
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 1fe1951e368e49238b6520502d469ba21731890d
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: a50f828ca632f30364563b71a49c0f06744cc12e
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: 3e37efa2e547ca4ae608b1ef38ebb1ef1e8f4f1c
+  retrieved: true
+- type: manifest
+  path: Sources/ImmutableJSON/CMakeLists.txt
+  blob_sha: 8e03145dacbe8a08f144f0e5e458769a16ac65eb
+  retrieved: true
+- type: manifest
+  path: Sources/SARIF/CMakeLists.txt
+  blob_sha: 443f437848f145d897a379c7d6340c31fe0cb531
+  retrieved: true
+- type: manifest
+  path: Sources/SARIFMerge/CMakeLists.txt
+  blob_sha: 7edd5b4243dd0bec33c6e20b452e912c1bea6923
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 246558
+    CMake: 12771
+- type: Git tree
+  status: captured
+  sha: 379f858f8931209583bac135e359f57050093028
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 271e1efa1c42b0c12c63ece007d5261fbe051098
+  retrieved: true
+- type: source_file
+  path: Sources/ImmutableJSON/JSONHelpers.swift
+  blob_sha: cb517cbcc62ba9629c8ebbdece1a09e988e334ec
+  retrieved: true
+- type: source_file
+  path: Sources/SARIF/Artifact.swift
+  blob_sha: 5f0d25e36873555e9c62c3f15176f13eb4c3f342
+  retrieved: true
+- type: source_file
+  path: Sources/SARIF/ArtifactLocation.swift
+  blob_sha: 7317b6bba79f8e073b6b4052c72cde23b035ba31
+  retrieved: true

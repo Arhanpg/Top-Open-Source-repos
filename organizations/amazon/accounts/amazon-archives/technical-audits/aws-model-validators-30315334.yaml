@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:12:06+00:00'
+evidence_fingerprint: e53ba24e62d001e85bbb5e7eca0d645a21056e578056089783b643d9c110b012
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-model-validators
+  repository_id: 30315334
+  url: https://github.com/amazon-archives/aws-model-validators
+  description: Tools for validating the AWS service JSON model files.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2015-05-19T17:59:19Z'
+  stars: 10
+  readme_url: https://github.com/amazon-archives/aws-model-validators/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2963904bac4d160a6e3f497b0e44607b10094334
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - lib/aws-model-validators.rb
+  - lib/aws-model-validators/api_v2.rb
+  - lib/aws-model-validators/context.rb
+  - lib/aws-model-validators/error_message.rb
+  repository_tree:
+    status: captured
+    sha: 5d5915055436d1947ca3cdcf220beb506c680779
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Provides validators for the various AWS JSON model formats.
+  why_used: Tools for validating the AWS service JSON model files.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/aws-model-validators.rb,
+    lib/aws-model-validators/api_v2.rb, lib/aws-model-validators/context.rb, lib/aws-model-validators/error_message.rb'
+  setup_and_usage:
+  - 'Basic Usage: require ''aws-model-validators'''
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-model-validators/blob/master/README.md
+  path: README.md
+  blob_sha: 2963904bac4d160a6e3f497b0e44607b10094334
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 9f73209edab7f70fe4c699db2875a294e23220f6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 21744
+- type: Git tree
+  status: captured
+  sha: 5d5915055436d1947ca3cdcf220beb506c680779
+  truncated: false
+- type: source_file
+  path: lib/aws-model-validators.rb
+  blob_sha: 3a965bad3f23762f2b2af4a703fe08a82524244c
+  retrieved: true
+- type: source_file
+  path: lib/aws-model-validators/api_v2.rb
+  blob_sha: c77959929eeca5749b7a56e368a08c2fe8d82ad3
+  retrieved: true
+- type: source_file
+  path: lib/aws-model-validators/context.rb
+  blob_sha: 5400be40d2bfd5a978af0ef13f739c7b103ca22d
+  retrieved: true
+- type: source_file
+  path: lib/aws-model-validators/error_message.rb
+  blob_sha: 4ebfcd9507dd95816a1d3e4b9a270c11acf2712b
+  retrieved: true

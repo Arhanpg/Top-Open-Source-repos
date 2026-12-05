@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:17:34+00:00'
+evidence_fingerprint: 870121c90867e9d32ef7a8016d4e9d012b3d724bfd6ec97703fcd2e40ca20dc0
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/X2Paddle
+  repository_id: 164796418
+  url: https://github.com/PaddlePaddle/X2Paddle
+  description: Deep learning model converter for PaddlePaddle. (『飞桨』深度学习模型转换工具)
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-22T02:49:23Z'
+  stars: 773
+  readme_url: https://github.com/PaddlePaddle/X2Paddle/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: fb9f602dca0b5a670acfad0766acf9a03e04d68b
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - docker/Dockerfile
+  - test_benchmark/PyTorch/Saicinpainting_LaMa/saicinpainting/evaluation/masks/countless/requirements.txt
+  source_files_inspected:
+  - test_benchmark/PyTorch/DBFace/main.py
+  - test_benchmark/PyTorch/SwinTransformer/main.py
+  - x2paddle/core/graph.py
+  repository_tree:
+    status: captured
+    sha: 3210ebc7c714101ffc50793547ce297da68a2d58
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: X2Paddle是飞桨生态下的模型转换工具，致力于帮助其它深度学习框架用户快速迁移至飞桨框架。目前支持**推理模型的框架转换**与**PyTorch训练代码迁移**，我们还提供了详细的不同框架间API对比文档，降低开发者将模型迁移到飞桨的时间成本。
+  why_used: Deep learning model converter for PaddlePaddle. (『飞桨』深度学习模型转换工具)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - memory_profiler
+    - numpy
+    - packaging
+    - pytest
+    - scipy
+    - six
+    - sympy
+    - tqdm
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: test_benchmark/PyTorch/DBFace/main.py,
+    test_benchmark/PyTorch/SwinTransformer/main.py, x2paddle/core/__init__.py, x2paddle/core/graph.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/X2Paddle/blob/develop/README.md
+  path: README.md
+  blob_sha: fb9f602dca0b5a670acfad0766acf9a03e04d68b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7127bf47dc53b77c0af819d37876fa7b0e9fe59c
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 6cd74de6611d1386c8bac577ee5e59b1ec9a8cf9
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 0a1ce89f367404d007f546c78f547720e1c16238
+  retrieved: true
+- type: manifest
+  path: test_benchmark/PyTorch/Saicinpainting_LaMa/saicinpainting/evaluation/masks/countless/requirements.txt
+  blob_sha: 814954bad84d7307fa1b4611e2229cedfe6264ae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4115645
+    Shell: 94946
+    Dockerfile: 967
+- type: Git tree
+  status: captured
+  sha: 3210ebc7c714101ffc50793547ce297da68a2d58
+  truncated: false
+- type: source_file
+  path: test_benchmark/PyTorch/DBFace/main.py
+  blob_sha: c262ccabb97798e099178e79e10b1c608de811dd
+  retrieved: true
+- type: source_file
+  path: test_benchmark/PyTorch/SwinTransformer/main.py
+  blob_sha: 77aa78c032418ce9b957a4ad7224f2c01a08dec0
+  retrieved: true
+- type: source_file
+  path: x2paddle/core/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: x2paddle/core/graph.py
+  blob_sha: ee40370760ea370242620e0e0255327e2549684b
+  retrieved: true

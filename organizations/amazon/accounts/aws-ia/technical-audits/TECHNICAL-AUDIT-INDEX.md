@@ -1,11 +1,11 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-05T02:30:10+00:00
+Updated: 2026-12-05T15:23:56+00:00
 
 ## Status counts
 
-- evidence_only: 93
-- insufficient_evidence: 2
+- evidence_only: 100
+- insufficient_evidence: 3
 
 ## Repository dossiers
 
@@ -105,4 +105,12 @@ Updated: 2026-12-05T02:30:10+00:00
 | cfn-ps-liquibase-pro-682295486 | evidence_only | [cfn-ps-liquibase-pro-682295486.md](cfn-ps-liquibase-pro-682295486.md) | [cfn-ps-liquibase-pro-682295486.yaml](cfn-ps-liquibase-pro-682295486.yaml) |
 | cfn-ps-microfocus-amc-es-682318119 | evidence_only | [cfn-ps-microfocus-amc-es-682318119.md](cfn-ps-microfocus-amc-es-682318119.md) | [cfn-ps-microfocus-amc-es-682318119.yaml](cfn-ps-microfocus-amc-es-682318119.yaml) |
 | cfn-ps-microsoft-dedicated-host-682258870 | evidence_only | [cfn-ps-microsoft-dedicated-host-682258870.md](cfn-ps-microsoft-dedicated-host-682258870.md) | [cfn-ps-microsoft-dedicated-host-682258870.yaml](cfn-ps-microsoft-dedicated-host-682258870.yaml) |
+| cfn-ps-microsoft-exchange-670322629 | evidence_only | [cfn-ps-microsoft-exchange-670322629.md](cfn-ps-microsoft-exchange-670322629.md) | [cfn-ps-microsoft-exchange-670322629.yaml](cfn-ps-microsoft-exchange-670322629.yaml) |
+| cfn-ps-microsoft-iis-674493037 | evidence_only | [cfn-ps-microsoft-iis-674493037.md](cfn-ps-microsoft-iis-674493037.md) | [cfn-ps-microsoft-iis-674493037.yaml](cfn-ps-microsoft-iis-674493037.yaml) |
+| cfn-ps-microsoft-pki-682322088 | evidence_only | [cfn-ps-microsoft-pki-682322088.md](cfn-ps-microsoft-pki-682322088.md) | [cfn-ps-microsoft-pki-682322088.yaml](cfn-ps-microsoft-pki-682322088.yaml) |
+| cfn-ps-microsoft-rdgateway-659377248 | insufficient_evidence | [cfn-ps-microsoft-rdgateway-659377248.md](cfn-ps-microsoft-rdgateway-659377248.md) | [cfn-ps-microsoft-rdgateway-659377248.yaml](cfn-ps-microsoft-rdgateway-659377248.yaml) |
+| cfn-ps-microsoft-sql-fci-fsx-682218585 | evidence_only | [cfn-ps-microsoft-sql-fci-fsx-682218585.md](cfn-ps-microsoft-sql-fci-fsx-682218585.md) | [cfn-ps-microsoft-sql-fci-fsx-682218585.yaml](cfn-ps-microsoft-sql-fci-fsx-682218585.yaml) |
+| cfn-ps-microsoft-utilities-671795763 | evidence_only | [cfn-ps-microsoft-utilities-671795763.md](cfn-ps-microsoft-utilities-671795763.md) | [cfn-ps-microsoft-utilities-671795763.yaml](cfn-ps-microsoft-utilities-671795763.yaml) |
+| cfn-ps-microsoft-wapadfs-682312614 | evidence_only | [cfn-ps-microsoft-wapadfs-682312614.md](cfn-ps-microsoft-wapadfs-682312614.md) | [cfn-ps-microsoft-wapadfs-682312614.yaml](cfn-ps-microsoft-wapadfs-682312614.yaml) |
+| cfn-ps-microsoft-wsus-682314751 | evidence_only | [cfn-ps-microsoft-wsus-682314751.md](cfn-ps-microsoft-wsus-682314751.md) | [cfn-ps-microsoft-wsus-682314751.yaml](cfn-ps-microsoft-wsus-682314751.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

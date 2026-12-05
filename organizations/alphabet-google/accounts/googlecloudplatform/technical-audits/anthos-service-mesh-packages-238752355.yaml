@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:15:34+00:00'
+evidence_fingerprint: 90a85c229498fc8148bf60bbfb1183b0333e3144cc1216e44968323c28228c00
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/anthos-service-mesh-packages
+  repository_id: 238752355
+  url: https://github.com/GoogleCloudPlatform/anthos-service-mesh-packages
+  description: Packaged configuration for setting up a Kubernetes cluster with Anthos Service Mesh features enabled
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T11:01:50Z'
+  stars: 144
+  readme_url: https://github.com/GoogleCloudPlatform/anthos-service-mesh-packages/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c80e68a72341a23fe3277c98e807a09c88459c0a
+  manifest_paths:
+  - package.json
+  - asmcli/Dockerfile
+  source_files_inspected:
+  - asmcli/lib/checks.sh
+  - asmcli/lib/config.sh
+  - asmcli/lib/context.sh
+  - asmcli/lib/installation_dependencies.sh
+  repository_tree:
+    status: captured
+    sha: 5135442d18978048ba2057aaa7b523c59c2e9a52
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains packaged configuration for setting up a GKE cluster with [Anthos Service Mesh]
+    features enabled.
+  why_used: Packaged configuration for setting up a Kubernetes cluster with Anthos Service Mesh features enabled
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Starlark
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - bats
+    - bats-assert
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: asmcli/lib/checks.sh,
+    asmcli/lib/config.sh, asmcli/lib/context.sh, asmcli/lib/installation_dependencies.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/anthos-service-mesh-packages/blob/main/README.md
+  path: README.md
+  blob_sha: c80e68a72341a23fe3277c98e807a09c88459c0a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 70bdfb29a70cd97da62a6d365b7c53a657718987
+  retrieved: true
+- type: manifest
+  path: asmcli/Dockerfile
+  blob_sha: 63b6a5d1ec9b4d4d4c46ff2eb3f3db5b852ad327
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 422887
+    Starlark: 1549
+    Dockerfile: 1133
+- type: Git tree
+  status: captured
+  sha: 5135442d18978048ba2057aaa7b523c59c2e9a52
+  truncated: false
+- type: source_file
+  path: asmcli/lib/checks.sh
+  blob_sha: e600e429433feed62b0b2343fb61e5c104483f79
+  retrieved: true
+- type: source_file
+  path: asmcli/lib/config.sh
+  blob_sha: 2afde237f7b2451e1c154bad6ae1ef0a14668e5d
+  retrieved: true
+- type: source_file
+  path: asmcli/lib/context.sh
+  blob_sha: fd69b92334630620e759de4c2c3c718e21b10695
+  retrieved: true
+- type: source_file
+  path: asmcli/lib/installation_dependencies.sh
+  blob_sha: e6d0aa129577b26b02330f7f43b10c43459d23d6
+  retrieved: true

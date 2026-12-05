@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T14:59:14+00:00'
+evidence_fingerprint: 4a83b03a48c9539060559a89616837d6c2f349210b299dec4410c19beba791cd
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-subprocess
+  repository_id: 958255050
+  url: https://github.com/swiftlang/swift-subprocess
+  description: Subprocess is a cross-platform package for spawning processes in Swift.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T20:30:46Z'
+  stars: 744
+  readme_url: https://github.com/swiftlang/swift-subprocess/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 101bd55f9d4abc80b042d3895e34859d1cb2aab9
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - Sources/_SubprocessCShims/CMakeLists.txt
+  - Sources/Subprocess/CMakeLists.txt
+  source_files_inspected:
+  - Package.swift
+  - scripts/prep-linux-swift.sh
+  - scripts/test-using-qemu.sh
+  - Sources/_SubprocessCShims/include/process_shims.h
+  repository_tree:
+    status: captured
+    sha: 5994231692c67749a53db9e78dbb908162e2ae5b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Subprocess is a cross-platform Swift package for launching subprocesses, built from the ground up with
+    Swift concurrency.
+  why_used: Subprocess is a cross-platform package for spawning processes in Swift.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C
+    - Shell
+    - CMake
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, scripts/prep-linux-swift.sh,
+    scripts/test-using-qemu.sh, Sources/_SubprocessCShims/include/process_shims.h'
+  setup_and_usage:
+  - 'Getting Started: To use Subprocess in a SwiftPM project, add it as a package dependency in your Package.swift:'
+  - 'Getting Started: url: "https://github.com/swiftlang/swift-subprocess.git",'
+  - 'Getting Started: .upToNextMinor(from: "0.4.0")'
+  - 'Getting Started: Then add the Subprocess module to your target dependencies:'
+  - 'Getting Started: .product(name: "Subprocess", package: "swift-subprocess")'
+  - 'Getting Started: Subprocess offers one package trait, SubprocessFoundation, which adds a dependency on Foundation
+    and provides extensions on Foundation types like Data. This trait is enabled by default.'
+  limitations:
+  - 'Platform-Specific Options and Escape Hatches: PlatformOptions provides platform-specific settings for the subprocess:'
+  - 'Platform-Specific Options and Escape Hatches: - **Unix:** userID, groupID, supplementaryGroups, processGroupID,
+    createSession'
+  - 'Platform-Specific Options and Escape Hatches: - **macOS:** All Unix options, plus qualityOfService and preSpawnProcessConfigurator'
+  - 'Platform-Specific Options and Escape Hatches: - **Windows:** user credentials for starting the process as another
+    user, console behavior, and window style'
+  - 'Platform-Specific Options and Escape Hatches: On macOS, preSpawnProcessConfigurator provides direct access
+    to the underlying posix_spawn attributes and file actions:'
+  - 'Platform-Specific Options and Escape Hatches: var platformOptions = PlatformOptions()'
+  - 'Platform-Specific Options and Escape Hatches: platformOptions.preSpawnProcessConfigurator = { spawnAttr, fileAttr
+    in'
+  - 'Platform-Specific Options and Escape Hatches: posix_spawnattr_getflags(&spawnAttr, &flags)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-subprocess/blob/main/README.md
+  path: README.md
+  blob_sha: 101bd55f9d4abc80b042d3895e34859d1cb2aab9
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: a8d6e8c45cb7077ab875cde2b4d9777c9d4188a2
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 78226fe59fbcd9f63f234cccfc81758ae35ef8a3
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: c4ce382f1626adf38069c77041678869db4255e6
+  retrieved: true
+- type: manifest
+  path: Sources/_SubprocessCShims/CMakeLists.txt
+  blob_sha: 22f37da98e88e1b3fd406ad2bd9bd59dbac3e64b
+  retrieved: true
+- type: manifest
+  path: Sources/Subprocess/CMakeLists.txt
+  blob_sha: 21062fcad18a2ec96a8baa39a3a9cd661d1295b7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 869302
+    C: 65791
+    Shell: 50061
+    CMake: 19367
+    PowerShell: 1472
+- type: Git tree
+  status: captured
+  sha: 5994231692c67749a53db9e78dbb908162e2ae5b
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: ed58aa57f3b69408f3a83f0ba6eda307d02955bf
+  retrieved: true
+- type: source_file
+  path: scripts/prep-linux-swift.sh
+  blob_sha: 60a9447e0e91ef807b007ec567562ad79d37f07f
+  retrieved: true
+- type: source_file
+  path: scripts/test-using-qemu.sh
+  blob_sha: 31f1eee053161c458faae03a6571481c833e05ea
+  retrieved: true
+- type: source_file
+  path: Sources/_SubprocessCShims/include/process_shims.h
+  blob_sha: 8e44c7af1fc8350326fd980918ab2a8a0b9cda48
+  retrieved: true

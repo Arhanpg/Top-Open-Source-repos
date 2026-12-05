@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:01:06+00:00'
+evidence_fingerprint: 5ded7229a2a9b4024d917044e28f2ad89bf1af24556da6664d30d3694a7e6c57
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/Xee
+  repository_id: 682227896
+  url: https://github.com/google/Xee
+  description: An Xarray extension for Google Earth Engine
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T10:33:25Z'
+  stars: 384
+  readme_url: https://github.com/google/Xee/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cb31a1ca11140802e52c14963b33a4623ba57ac3
+  manifest_paths:
+  - pyproject.toml
+  - docs/Makefile
+  - docs/requirements.txt
+  - examples/dataflow/Dockerfile
+  - examples/dataflow/requirements.txt
+  source_files_inspected:
+  - conftest.py
+  - xee/__init__.py
+  - xee/ext.py
+  - xee/ext_integration_test.py
+  repository_tree:
+    status: captured
+    sha: 149a898a07e8cd0ac0a11a3edd6c103e5c7329f2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **⚠️ Breaking Change in v0.1.0** > > v0.1.0 includes a major refactor with breaking API changes. >
+    > - Migration steps: > docs/migration-guide-v0.1.0.md > - Canonical install options (prerelease vs stable):
+    > docs/installation.md'
+  why_used: An Xarray extension for Google Earth Engine
+  core_features:
+  - name: Lazy, parallel pixel retrieval through Earth Engine
+    description: Lazy, parallel pixel retrieval through Earth Engine
+    evidence:
+    - README.md#Features
+  - name: Flexible output grid definition (fixed resolution or fixed shape)
+    description: Flexible output grid definition (fixed resolution or fixed shape)
+    evidence:
+    - README.md#Features
+  - name: 'CF-friendly dimension order: [time, y, x]'
+    description: 'CF-friendly dimension order: [time, y, x]'
+    evidence:
+    - README.md#Features
+  - name: Plays nicely with Xarray, Dask, and friends
+    description: Plays nicely with Xarray, Dask, and friends
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - affine
+    - earthengine-api
+    - myst-nb
+    - myst-parser
+    - pyproj
+    - scipy
+    - shapely
+    - sphinx
+    - sphinx_rtd_theme
+    - xarray
+    - xee
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: conftest.py, xee/__init__.py,
+    xee/ext.py, xee/ext_integration_test.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/Xee/blob/main/README.md
+  path: README.md
+  blob_sha: cb31a1ca11140802e52c14963b33a4623ba57ac3
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: a4c4600a8f37e1b2af6d6ea4bea49e7c7812a30a
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 55429328625667289d7e4014bd8b36122ab089b0
+  retrieved: true
+- type: manifest
+  path: examples/dataflow/Dockerfile
+  blob_sha: 7213994ac48255e5e156d5d89a8a0f719e3bf906
+  retrieved: true
+- type: manifest
+  path: examples/dataflow/requirements.txt
+  blob_sha: b51aec8833c2b616034f19658a0064fd9d3bd08c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 91531
+- type: Git tree
+  status: captured
+  sha: 149a898a07e8cd0ac0a11a3edd6c103e5c7329f2
+  truncated: false
+- type: source_file
+  path: conftest.py
+  blob_sha: ade59cebbca0097d47c48840d042b1c1d4c144a9
+  retrieved: true
+- type: source_file
+  path: xee/__init__.py
+  blob_sha: cc7643bf7b8433f34e990e43ad69f7183dd20215
+  retrieved: true
+- type: source_file
+  path: xee/ext.py
+  blob_sha: 526513200881948c38a99329f7606c30ed71ca6c
+  retrieved: true
+- type: source_file
+  path: xee/ext_integration_test.py
+  blob_sha: 706a0dc0ba8b524d6b3f412035fad47b0af9c06f
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — baidu
 
-Updated: 2026-12-05T02:29:58+00:00
+Updated: 2026-12-05T15:23:50+00:00
 
 ## Status counts
 
-- evidence_only: 80
+- evidence_only: 87
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -92,10 +92,17 @@ Updated: 2026-12-05T02:29:58+00:00
 | oasp-94851916 | evidence_only | [oasp-94851916.md](oasp-94851916.md) | [oasp-94851916.yaml](oasp-94851916.yaml) |
 | openrasp-99914450 | evidence_only | [openrasp-99914450.md](openrasp-99914450.md) | [openrasp-99914450.yaml](openrasp-99914450.yaml) |
 | ote-stack-194602581 | evidence_only | [ote-stack-194602581.md](ote-stack-194602581.md) | [ote-stack-194602581.yaml](ote-stack-194602581.yaml) |
+| paddle-on-k8s-operator-150223267 | evidence_only | [paddle-on-k8s-operator-150223267.md](paddle-on-k8s-operator-150223267.md) | [paddle-on-k8s-operator-150223267.yaml](paddle-on-k8s-operator-150223267.yaml) |
+| palo-396590837 | evidence_only | [palo-396590837.md](palo-396590837.md) | [palo-396590837.yaml](palo-396590837.yaml) |
+| puck-679064911 | evidence_only | [puck-679064911.md](puck-679064911.md) | [puck-679064911.yaml](puck-679064911.yaml) |
+| pylint-226070674 | evidence_only | [pylint-226070674.md](pylint-226070674.md) | [pylint-226070674.yaml](pylint-226070674.yaml) |
+| pymochow-760224030 | evidence_only | [pymochow-760224030.md](pymochow-760224030.md) | [pymochow-760224030.yaml](pymochow-760224030.yaml) |
 | qcompute-293708494 | evidence_only | [qcompute-293708494.md](qcompute-293708494.md) | [qcompute-293708494.yaml](qcompute-293708494.yaml) |
 | qcomputesdk-ts-589421371 | evidence_only | [qcomputesdk-ts-589421371.md](qcomputesdk-ts-589421371.md) | [qcomputesdk-ts-589421371.yaml](qcomputesdk-ts-589421371.yaml) |
 | quanlse-331922070 | evidence_only | [quanlse-331922070.md](quanlse-331922070.md) | [quanlse-331922070.yaml](quanlse-331922070.yaml) |
+| redis-74560575 | evidence_only | [redis-74560575.md](redis-74560575.md) | [redis-74560575.yaml](redis-74560575.yaml) |
 | rubik-504447693 | evidence_only | [rubik-504447693.md](rubik-504447693.md) | [rubik-504447693.yaml](rubik-504447693.yaml) |
+| runc-170617174 | evidence_only | [runc-170617174.md](runc-170617174.md) | [runc-170617174.yaml](runc-170617174.yaml) |
 | senta-139385822 | evidence_only | [senta-139385822.md](senta-139385822.md) | [senta-139385822.yaml](senta-139385822.yaml) |
 | unlimited-ocr-1273138090 | evidence_only | [unlimited-ocr-1273138090.md](unlimited-ocr-1273138090.md) | [unlimited-ocr-1273138090.yaml](unlimited-ocr-1273138090.yaml) |
 | youtube-8m-95624764 | evidence_only | [youtube-8m-95624764.md](youtube-8m-95624764.md) | [youtube-8m-95624764.yaml](youtube-8m-95624764.yaml) |

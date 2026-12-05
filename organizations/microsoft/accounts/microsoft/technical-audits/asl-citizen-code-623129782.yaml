@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:14:22+00:00'
+evidence_fingerprint: 26e9e904b7fa34b0b1cc5869bffcbb649bca714d875d181f1379146920cbd3e1
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ASL-citizen-code
+  repository_id: 623129782
+  url: https://github.com/microsoft/ASL-citizen-code
+  description: Code and baselines for ASL Citizen dataset
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-25T10:49:24Z'
+  stars: 30
+  readme_url: https://github.com/microsoft/ASL-citizen-code/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c0a9cd08a5bd0afa2bb3d055fae2da6757fba248
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - I3D Features/aslcitizen_dataset.py
+  - I3D Features/extract_features_from_i3d.py
+  - I3D Features/pytorch_i3d.py
+  - I3D Features/test_features.py
+  repository_tree:
+    status: captured
+    sha: a8791d6abcf8bf0482a36d79b3326f6f1a8b7d01
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code for baselines established for the ASL Citizen Dataset. Each folder
+    corresponds to different set of baseline experiments discussed in the paper. Please see READMEs in each directory
+    for specific instructions on how to reproduce that model.
+  why_used: Code and baselines for ASL Citizen dataset
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - matplotlib
+    - mediapipe
+    - numpy
+    - opencv_contrib_python
+    - opencv_python
+    - scipy
+    - torch
+    - torchvision
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: I3D Features/aslcitizen_dataset.py,
+    I3D Features/extract_features_from_i3d.py, I3D Features/pytorch_i3d.py, I3D Features/test_features.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ASL-citizen-code/blob/main/README.md
+  path: README.md
+  blob_sha: c0a9cd08a5bd0afa2bb3d055fae2da6757fba248
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: fed25d125aec5695606cd4c9b692052ce2f39bb2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 121642
+- type: Git tree
+  status: captured
+  sha: a8791d6abcf8bf0482a36d79b3326f6f1a8b7d01
+  truncated: false
+- type: source_file
+  path: I3D Features/aslcitizen_dataset.py
+  blob_sha: 5f7407a6b8128a35b66c72fa978ec3601324824d
+  retrieved: true
+- type: source_file
+  path: I3D Features/extract_features_from_i3d.py
+  blob_sha: 20ee78b5da965c444ae3ffd3247bc11fe2788991
+  retrieved: true
+- type: source_file
+  path: I3D Features/pytorch_i3d.py
+  blob_sha: 60ad9b3893f2e97e24accab808b31cb1df7f039d
+  retrieved: true
+- type: source_file
+  path: I3D Features/test_features.py
+  blob_sha: c5ec3457a0f9ebdea2bbf4f8b07faa594be277af
+  retrieved: true

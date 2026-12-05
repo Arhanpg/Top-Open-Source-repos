@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-05T15:11:18+00:00'
+evidence_fingerprint: 7cba427496e1fcb2c1f85d275ab45b5e9237a770d717819cf3c101efbc8c2474
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cloud-pysec
+  repository_id: 186977271
+  url: https://github.com/SAP/cloud-pysec
+  description: Cloud Container Security API for python
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T05:39:39Z'
+  stars: 17
+  readme_url: https://github.com/SAP/cloud-pysec/blob/main/README.md
+  readme_path: README.md
+  readme_sha: adcb905a771d7538135b81a7f0671721be1e2807
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - sap/__init__.py
+  - sap/xssec/__init__.py
+  - sap/xssec/constants.py
+  - sap/xssec/jwt_audience_validator.py
+  repository_tree:
+    status: captured
+    sha: 9a4e6e32f6f082a1c8347f2ff999ccfa4078440f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is a python client library called *sap-xssec* for validation of *OAuth access tokens* issued
+    by the *XSUAA*.
+  why_used: Cloud Container Security API for python
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sap/__init__.py, sap/xssec/__init__.py,
+    sap/xssec/constants.py, sap/xssec/jwt_audience_validator.py'
+  setup_and_usage:
+  - 'Usage: For the usage of this library it is necessary to pass a JWT access token that should be validated to
+    the library.'
+  - 'Usage: The examples below rely on users and credentials that you should substitute with the ones in your context.'
+  - 'Usage: The typical use case for calling this API lies from within a container when an HTTP request is received
+    and it must'
+  - 'Usage: be checked if the requester is authorized to execute this method.'
+  - 'Usage: In this case, the access token is contained in the authorization header (with keyword bearer).'
+  - 'Usage: You can remove the prefix bearer and pass the remaining string (just as in the following example as
+    access_token) to the API.'
+  - 'Usage: from sap import xssec'
+  - 'Usage: from cfenv import AppEnv'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cloud-pysec/blob/main/README.md
+  path: README.md
+  blob_sha: adcb905a771d7538135b81a7f0671721be1e2807
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 442e289762ed05f73cfb27712393563cd854b9a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 144512
+- type: Git tree
+  status: captured
+  sha: 9a4e6e32f6f082a1c8347f2ff999ccfa4078440f
+  truncated: false
+- type: source_file
+  path: sap/__init__.py
+  blob_sha: 4edfa0b72705a43a57bbafa59e8c752015978852
+  retrieved: true
+- type: source_file
+  path: sap/xssec/__init__.py
+  blob_sha: e6236412217edf3b92e6fb79c0062068c1f0d3e5
+  retrieved: true
+- type: source_file
+  path: sap/xssec/constants.py
+  blob_sha: e13ba4c93a570d96a5d035eecadadac0627bfbcd
+  retrieved: true
+- type: source_file
+  path: sap/xssec/jwt_audience_validator.py
+  blob_sha: a23321deacc867a4d62e5740cddb03f1ef90e0f3
+  retrieved: true
