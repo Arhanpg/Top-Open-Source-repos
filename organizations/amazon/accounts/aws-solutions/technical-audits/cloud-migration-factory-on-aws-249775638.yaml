@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:29:13+00:00'
-evidence_fingerprint: f22d3ff4b761a3a00097f93a4eefef5ea074f726a3276d842351a811b576129a
+generated_at: '2026-12-06T14:39:37+00:00'
+evidence_fingerprint: 680b743f5525bf9dc31b7a8f9d1bf9c7dd463cd6eebbcbd45a852b70f55505b3
 repository_metadata:
   company: Amazon
   account: aws-solutions
@@ -50,7 +50,14 @@ analysis:
     by providing an orchestration platform for migrating workloads to AWS at scale.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - PowerShell
+    - HTML
+    - CSS
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - '@aws-amplify/api'
@@ -196,7 +203,14 @@ evidence_sources:
   blob_sha: 98fa99a807e70cd4f29b9b330d5358bcdfc40f2a
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 3075890
+    TypeScript: 2241294
+    Shell: 23116
+    PowerShell: 12969
+    HTML: 8950
+    CSS: 3954
+    JavaScript: 3725
 - type: Git tree
   status: captured
   sha: d9ee4afcf293459d677c614f0ebb74fce6733504

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:12:54+00:00
+- Captured: 2026-12-06T12:51:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2621
+- Stars at capture: 2622
 - Forks at capture: 1542
-- Last updated: 2026-11-28T18:10:39Z
-- Last pushed: 2026-11-28T14:53:43Z
+- Last updated: 2026-12-03T13:31:06Z
+- Last pushed: 2026-12-04T20:19:45Z
 - Topics: adk, adk-pyth, agents, generative-ai, google-cloud-platform, machine-learning, tensorflow
 
 ## Required manual review

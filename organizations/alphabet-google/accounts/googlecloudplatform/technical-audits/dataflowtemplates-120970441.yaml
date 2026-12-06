@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-30T01:52:24+00:00'
-evidence_fingerprint: b66fe8507da6aaf52a336e65b493fc24206f67ee6dedf89477c939dd7a4d9bc7
+generated_at: '2026-12-06T14:59:26+00:00'
+evidence_fingerprint: 733b7fa1b2968cc2c931984d8a52352a4886d8246a2f765a3f6d3988dd5f802e
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-27T21:28:42Z'
+  pushed_at: '2026-12-06T04:06:38Z'
   stars: 1318
   readme_url: https://github.com/GoogleCloudPlatform/DataflowTemplates/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - cicd/cmd/run-it-smoke-tests/main.go
   repository_tree:
     status: captured
-    sha: 7b84a04ccf1070fc30eecd3aa963207af059142a
+    sha: 7e9cc6957cf3706e2f1924779334bdebf23fc4e0
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,20 +44,7 @@ analysis:
   why_used: Cloud Dataflow Google-provided templates for solving in-Cloud data tasks
   core_features: []
   technology_stack:
-    languages:
-    - Java
-    - HCL
-    - Python
-    - PLSQL
-    - Go
-    - JavaScript
-    - Shell
-    - Smarty
-    - CQL
-    - Go Template
-    - PLpgSQL
-    - FreeMarker
-    - PureBasic
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '*'
@@ -186,11 +173,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pom.xml
-  blob_sha: d53b790bca445d9151d8da927933d848d728e0c4
+  blob_sha: 1a2546aa1fc907868511831db859fa95f296554f
   retrieved: true
 - type: manifest
   path: cicd/go.mod
-  blob_sha: d092e820971f58900dd82bf03791836f1013a9bc
+  blob_sha: 8be34cbce406288e65bd633d362f303d77e95798
   retrieved: true
 - type: manifest
   path: it/pom.xml
@@ -209,23 +196,10 @@ evidence_sources:
   blob_sha: 554630161c26570e566e45321f6a0992ebec2007
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Java: 23587542
-    HCL: 1494352
-    Python: 520227
-    PLSQL: 240388
-    Go: 100706
-    JavaScript: 34339
-    Shell: 20841
-    Smarty: 18486
-    CQL: 17355
-    Go Template: 6266
-    PLpgSQL: 3838
-    FreeMarker: 1008
-    PureBasic: 35
+  values: {}
 - type: Git tree
   status: captured
-  sha: 7b84a04ccf1070fc30eecd3aa963207af059142a
+  sha: 7e9cc6957cf3706e2f1924779334bdebf23fc4e0
   truncated: false
 - type: source_file
   path: cicd/cmd/run-build/main.go

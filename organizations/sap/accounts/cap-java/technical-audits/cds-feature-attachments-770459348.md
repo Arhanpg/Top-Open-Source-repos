@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:32:41+00:00
+- Generated: 2026-12-06T14:43:05+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Java, CAP CDS
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @sap/cds-dk, assertj-core, awaitility, cds-adapter-api, cds-feature-attachments, cds-feature-attachments-coverage-report, cds-feature-attachments-fs, cds-feature-attachments-integration-tests-generic, cds-feature-attachments-integration-tests-mtx-local, cds-feature-attachments-integration-tests-parent, cds-feature-attachments-oss, cds-feature-attachments-root, cds-maven-plugin, cds-services-api, cds-services-bom, cds-services-impl, cds-services-utils, cds4j-core, central-publishing-maven-plugin, cloudplatform-core, commons-io, commons-lang3, connectivity-apache-httpclient4, flatten-maven-plugin, guava, jacoco-maven-plugin, junit-bom, junit-jupiter, logback-classic, maven-clean-plugin, maven-compiler-plugin, maven-deploy-plugin, maven-enforcer-plugin, maven-failsafe-plugin, maven-gpg-plugin, maven-javadoc-plugin, maven-pmd-plugin, maven-resources-plugin, maven-source-plugin, maven-surefire-plugin, mockito-bom, mockito-core, netty-bom, pmd-rules, sdk-bom, spotbugs-annotations, spotbugs-maven-plugin, spotless-maven-plugin, spring-boot-dependencies, tools, vavr, wiremock-spring-boot
 - Build/package tools: npm-compatible manifest, Maven project manifest
@@ -62,7 +62,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: int
 - Manifests: pom.xml, cds-feature-attachments/package.json, cds-feature-attachments/pom.xml, coverage-report/pom.xml, integration-tests/package.json, integration-tests/pom.xml
 - Sampled source files: integration-tests/generic/src/main/java/com/sap/cds/feature/attachments/integrationtests/Application.java, integration-tests/mtx-local/srv/src/main/java/com/sap/cds/feature/attachments/integrationtests/mt/Application.java, samples/bookshop/srv/src/main/java/customer/bookshop/Application.java, cds-feature-attachments/src/main/java/com/sap/cds/feature/attachments/configuration/Registration.java
 - Git tree state: captured
-- Evidence fingerprint: efdc742d82f72041762e7d08a8764e9442b369058526ea84272b269c034617cb
+- Evidence fingerprint: 5011a5d4d898102634453a1ab58a8c58d3fdab83708358d409917f270187201d
 
 ## Unverified / unknown
 

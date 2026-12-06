@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/agentic-data-automation-manager/blob/main/README.md)
 - README blob SHA: cd83a407c0a5dcfcc00947038b437a31dfc19efd
+- README bytes captured: 21362
+- README truncated at capture limit: False
 - Repository ID: 1435045448
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:02:41+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:33:58+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> One MCP service, behind Amazon Bedrock AgentCore Gateway, that lets an agent search the schemas of every data source a user has connected and run statements against them as that user. The sample includes providers for Oracle (including Oracle Database@AWS), PostgreSQL and MySQL (Aurora or RDS), MariaDB, and Amazon Redshift. The sample documents Amazon Quick as the MCP client. API tools are also supported: ingest the schemas of your desired APIs and your users' agents can work with them, securely using the users' credentials (agents never see credentials or manage connections). - **Tools.** The agent gets two data tools for
+> uv pip install --python **Tools.** The agent gets An AWS account and .pre-commit-config.yaml runs ruff and
 
 ### README headings
 
@@ -49,6 +52,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - Sample dataset
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: install_cdk.sh creates .venv with uv; add the test requirements to it, from the repository root.
+
+> uv pip install --python
+
+### Architecture and design: How it works
+
+> **Tools.** The agent gets
+
+### Technology and requirements: Prerequisites
+
+> An AWS account and
+
+### Limitations and security: Lint and security scan
+
+> .pre-commit-config.yaml runs ruff and
 
 ## GitHub language statistics
 
@@ -86,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 1
 - Last updated: 2026-10-30T21:20:01Z
-- Last pushed: 2026-11-22T22:29:54Z
+- Last pushed: 2026-12-04T19:11:32Z
 - Topics: Not supplied
 
 ## Required manual review

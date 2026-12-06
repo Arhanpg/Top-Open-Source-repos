@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-solutions/cloud-migration-factory-on-aws/blob/main/README.md)
 - README blob SHA: f123632b7527c9f3da85f4559f3a7ece81917de7
+- README bytes captured: 13831
+- README truncated at capture limit: False
 - Repository ID: 249775638
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:12:29+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T10:38:55+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Cloud Migration Factory on AWS is an AWS Solutions Implementation that helps migrate a large number of servers with CloudEndure Migration in a simplified and expedited way at scale. The solution automates many of the manual, time-consuming tasks that enterprises commonly face in migrating servers from on-premise to the cloud; for example, checking prerequisites on the source machine, installing/uninstalling software on the source and target machine. Thousands of servers have been migrated to AWS using this solution. When customers deploy the solution, its AWS CloudFormation template automatically provisions and configures the necessary AWS services. The solution also deploys Amazon CloudFront,
+> Cloud Migration Factory on AWS is an AWS Solutions Implementation that helps migrate a large number of servers with CloudEndure Migration in a simplified and
 
 ### README headings
 
@@ -51,13 +54,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - License
 - Collection of Anonymous Operational Metrics
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Cloud Migration Factory on AWS
+
+> Cloud Migration Factory on AWS is an AWS Solutions Implementation that helps migrate a large number of servers with CloudEndure Migration in a simplified and
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,065,074 |
+| Python | 3,075,890 |
 | TypeScript | 2,241,294 |
 | Shell | 23,116 |
 | PowerShell | 12,969 |
@@ -85,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 89
+- Stars at capture: 90
 - Forks at capture: 91
-- Last updated: 2026-10-26T15:01:26Z
-- Last pushed: 2026-10-26T15:01:13Z
+- Last updated: 2026-11-25T10:22:01Z
+- Last pushed: 2026-12-02T17:13:45Z
 - Topics: automation, aws, mgn, migration
 
 ## Required manual review

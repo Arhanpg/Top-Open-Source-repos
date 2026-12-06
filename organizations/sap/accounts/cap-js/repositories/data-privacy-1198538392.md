@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-js/data-privacy/blob/main/README.md)
 - README blob SHA: f643e9268f1e8918d3e24fd18ceeb48b915a1252
+- README bytes captured: 3283
+- README truncated at capture limit: False
 - Repository ID: 1198538392
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:48:22+00:00
+- Captured: 2026-12-06T12:15:11+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The `@cap-js/data-privacy` plugin provides an out of box integration for CAP based applications with the SAP Data Privacy Integration (DPI) service. In particular based on `@PersonalData` and `@ILM` annotations in the data model, the plugin automatically provides a `/dpp/information` endpoint and a `/dpp/retention` endpoint via which the SAP DPI service can request personal data to show it in its `Manage Personal Data` app and block and delete data based on retention rules defined in SAP DPI. More information about how to use the plugin, can be found in the Data Privacy guide - Retention and Data Privacy guide - Information.
+> The @cap-js/data-privacy plugin provides Using this plugin requires If you find any
 
 ### README headings
 
@@ -38,6 +40,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security / Disclosure
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About this project
+
+> The @cap-js/data-privacy plugin provides
+
+### Technology and requirements: Requirements and Setup
+
+> Using this plugin requires
+
+### Limitations and security: Security / Disclosure
+
+> If you find any
 
 ## GitHub language statistics
 
@@ -75,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 6
 - Last updated: 2026-10-28T05:29:02Z
-- Last pushed: 2026-11-05T05:22:11Z
+- Last pushed: 2026-12-01T11:27:50Z
 - Topics: btp, cap, cds, data-privacy, nodejs, personal-data-handling, plugin, sap-btp, sap-cap
 
 ## Required manual review

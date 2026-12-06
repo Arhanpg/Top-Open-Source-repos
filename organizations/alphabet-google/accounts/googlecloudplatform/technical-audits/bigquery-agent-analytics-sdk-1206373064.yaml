@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:42:14+00:00'
-evidence_fingerprint: ebf829a81021a71aeffe6de6455f7fed0762ebff3ab507131bf669d1b76fcc46
+generated_at: '2026-12-06T14:52:37+00:00'
+evidence_fingerprint: e5b9dede32fdda1383520aaa6be343875c68ca448953a2111e348b72d377bdc8
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -114,7 +114,17 @@ analysis:
     evidence:
     - README.md#Key Features
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - JavaScript
+    - TypeScript
+    - Shell
+    - HTML
+    - CSS
+    - Go Template
+    - Dockerfile
+    - Jupyter Notebook
+    - Standard ML
     frameworks_and_libraries: []
     dependencies:
     - '@google-cloud/bigquery'
@@ -212,7 +222,17 @@ evidence_sources:
   blob_sha: cccc02c6aa9dd03290aa7388ad7fb3bedeb03d0c
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 11094055
+    JavaScript: 554728
+    TypeScript: 373607
+    Shell: 115588
+    HTML: 82182
+    CSS: 79390
+    Go Template: 21243
+    Dockerfile: 5267
+    Jupyter Notebook: 4083
+    Standard ML: 322
 - type: Git tree
   status: captured
   sha: 1d107729def033ff996727d131910c313774ac7f

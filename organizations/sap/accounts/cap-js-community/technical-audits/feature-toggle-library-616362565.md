@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:47:17+00:00
+- Generated: 2026-12-06T14:57:42+00:00
 
 ## Project purpose
 
@@ -45,7 +45,7 @@ SAP BTP feature toggle library enables Node.js applications using the SAP Cloud 
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript, CAP CDS
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @cap-js-community/feature-toggle-library, @cap-js/cds-test, @eslint/js, @redis/client, @sap/cds, @sap/cds-mtxs, eslint, eslint-config-prettier, eslint-plugin-jest, express, globals, jest, jsdoc, prettier, verror, yaml
 - Build/package tools: Bundler manifest, npm-compatible manifest
@@ -79,7 +79,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, docs/Gemfile, example-cap-server/package.json, test-cap-server/package.json
 - Sampled source files: src/index.js, example-cap-server/srv/feature/index.js, example-cap-server/srv/server.js, src/feature-toggles.js
 - Git tree state: captured
-- Evidence fingerprint: 40d069101d8d46613474b0543bc2be4cf13d4c91896bca74d837bcc534f087fd
+- Evidence fingerprint: 02d98213f488fa200e782ae7301c307c1cfbe7fe1ea74873c7171fb3515e2df0
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:02:05+00:00
+- Captured: 2026-12-06T12:08:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,13 +59,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C# | 5,004,029 |
-| Shell | 68,420 |
+| Shell | 68,112 |
 | JavaScript | 18,669 |
 | R | 7,849 |
 | PowerShell | 3,266 |
 | F# | 3,233 |
-| Batchfile | 3,166 |
 | Visual Basic .NET | 2,241 |
+| Batchfile | 1,092 |
 
 ## Build and dependency manifest paths
 
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 11539
-- Forks at capture: 1080
-- Last updated: 2026-11-28T04:35:39Z
-- Last pushed: 2026-11-27T21:53:39Z
+- Stars at capture: 11538
+- Forks at capture: 1083
+- Last updated: 2026-12-05T18:25:30Z
+- Last pushed: 2026-12-01T00:37:22Z
 - Topics: benchmark, benchmarking, c-sharp, csharp, dotnet, hacktoberfest, performance
 
 ## Required manual review

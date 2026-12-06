@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:50:18+00:00
+- Captured: 2026-12-06T13:08:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Dart | 7,176,649 |
+| Dart | 7,176,866 |
 | JavaScript | 108,960 |
 | CSS | 62,103 |
 | TypeScript | 17,641 |
@@ -103,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1239
-- Forks at capture: 190
-- Last updated: 2026-11-27T15:10:13Z
-- Last pushed: 2026-11-27T08:38:40Z
+- Stars at capture: 1242
+- Forks at capture: 191
+- Last updated: 2026-12-04T12:15:13Z
+- Last pushed: 2026-12-04T19:09:15Z
 - Topics: Not supplied
 
 ## Required manual review

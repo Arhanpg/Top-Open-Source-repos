@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:28:41+00:00
+- Captured: 2026-12-06T11:22:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 29,693 |
+| HCL | 31,317 |
 
 ## Build and dependency manifest paths
 
@@ -73,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 6
 - Last updated: 2026-11-11T16:32:40Z
-- Last pushed: 2026-11-25T11:16:31Z
+- Last pushed: 2026-12-04T09:19:14Z
 - Topics: administration, iac, sap-btp, terraform
 
 ## Required manual review

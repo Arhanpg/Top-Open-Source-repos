@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:52:29+00:00
+- Generated: 2026-12-06T15:02:56+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Java, HTML, Bicep
 - Frameworks/libraries: Unknown / not established
 - Dependency names: bookstore-security, checkstyle, echo-maven-plugin, h2, jacoco-maven-plugin, jetty-bom, jetty-server, jetty-servlet, jjwt, json, junit, log4j, log4j-slf4j18-impl, maven-checkstyle-plugin, maven-compiler-plugin, maven-resources-plugin, maven-shade-plugin, maven-surefire-plugin, sonar-jacoco-listeners, spring-boot-maven-plugin, spring-boot-starter-data-jpa, spring-boot-starter-parent, spring-boot-starter-test, spring-boot-starter-web, sqlite-jdbc, thymeleaf, vulnerableapp, xstream
 - Build/package tools: Bundler manifest, Maven project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: docs/Gemfile, tools/deploy/module2/pom.xml, tools/deploy/module3/pom.xml
 - Sampled source files: tools/deploy/module2/src/main/java/com/vulnerable/vulnerableapp/Employee.java, tools/deploy/module2/src/main/java/com/vulnerable/vulnerableapp/EmployeeRepository.java, tools/deploy/module2/src/main/java/com/vulnerable/vulnerableapp/HttpController.java, tools/deploy/module2/src/main/java/com/vulnerable/vulnerableapp/JDBCManager.java
 - Git tree state: captured
-- Evidence fingerprint: 482bcaf81ae12b82061186b8faae61bbc8016cd4395bdb68ce5aa83da934845d
+- Evidence fingerprint: d05592302912604a758106f0096f1bbccee41ca9f915b21e20cb6c77437f265b
 
 ## Unverified / unknown
 

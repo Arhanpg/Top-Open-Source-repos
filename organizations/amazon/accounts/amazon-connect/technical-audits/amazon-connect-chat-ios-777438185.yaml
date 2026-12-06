@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:35:17+00:00'
-evidence_fingerprint: e36e4bc63d8732a6fac46b788de82f34877db6db135be0891222b9634f14b390
+generated_at: '2026-12-06T14:45:40+00:00'
+evidence_fingerprint: daef51b5e8654b38dbc02552622b2f5e356806c81e18070249f300c70716b35e
 repository_metadata:
   company: Amazon
   account: amazon-connect
@@ -42,7 +42,9 @@ analysis:
   why_used: Amazon Connect Chat SDK for iOS
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Swift
+    - Objective-C
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -84,7 +86,9 @@ evidence_sources:
   blob_sha: eb6c257806f45fc86e5911bd7898f296393192ec
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Swift: 405028
+    Objective-C: 483
 - type: Git tree
   status: captured
   sha: 206c7752339100db77d23f2a89c26fc92cc19737

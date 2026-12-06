@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:15:29+00:00
+- Captured: 2026-12-06T13:42:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 323,982 |
+| Swift | 330,773 |
 | CMake | 10,429 |
 | C | 1,405 |
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 330
-- Forks at capture: 61
-- Last updated: 2026-11-29T06:24:37Z
-- Last pushed: 2026-11-25T12:00:46Z
+- Stars at capture: 331
+- Forks at capture: 60
+- Last updated: 2026-12-05T09:50:36Z
+- Last pushed: 2026-12-03T13:30:28Z
 - Topics: distributed-systems, distributed-tracing, swift, tracing
 
 ## Required manual review

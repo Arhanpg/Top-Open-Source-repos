@@ -6,8 +6,8 @@
 - Repository: [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google-gemini/gemini-api-cli/blob/main/README.md)
-- README blob SHA: 3ccb7023f85ab776e97962ceab685dd2dada8fe1
-- README bytes captured: 20442
+- README blob SHA: ac1a81ed7c82b70006185db2704d278f71163dcd
+- README bytes captured: 20426
 - README truncated at capture limit: False
 - Repository ID: 1224715013
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:14:05+00:00
+- Captured: 2026-12-06T10:57:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,588,553 |
+| Go | 1,590,961 |
 | TypeScript | 34,112 |
 | Shell | 9,870 |
 | PowerShell | 5,048 |
@@ -110,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4400
-- Forks at capture: 315
-- Last updated: 2026-11-29T09:11:19Z
-- Last pushed: 2026-11-27T18:11:32Z
+- Stars at capture: 4936
+- Forks at capture: 346
+- Last updated: 2026-12-06T09:02:51Z
+- Last pushed: 2026-12-05T00:53:36Z
 - Topics: gemini, gemini-api
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:01:41+00:00
+- Captured: 2026-12-06T13:21:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 113
+- Stars at capture: 114
 - Forks at capture: 99
-- Last updated: 2026-11-27T02:51:05Z
-- Last pushed: 2026-11-27T03:41:27Z
+- Last updated: 2026-11-30T11:39:31Z
+- Last pushed: 2026-12-01T08:05:11Z
 - Topics: react, tdesign, typescript
 
 ## Required manual review

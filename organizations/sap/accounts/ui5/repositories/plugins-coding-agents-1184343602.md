@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:47:41+00:00
+- Captured: 2026-12-06T11:38:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 48
 - Forks at capture: 12
 - Last updated: 2026-11-27T07:01:24Z
-- Last pushed: 2026-11-27T15:44:13Z
+- Last pushed: 2026-12-03T09:44:36Z
 - Topics: claude, development, openui5, plugin, sapui5, ui5
 
 ## Required manual review

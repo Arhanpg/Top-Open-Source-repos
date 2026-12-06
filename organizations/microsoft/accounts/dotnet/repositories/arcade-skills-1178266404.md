@@ -6,7 +6,9 @@
 - Repository: [dotnet/arcade-skills](https://github.com/dotnet/arcade-skills)
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/arcade-skills/blob/main/README.md)
-- README blob SHA: ef4cf2b4a16d3644ecad10018d3c492068592617
+- README blob SHA: b5050b0f899603f3756f6a653a66082b81c2dcec
+- README bytes captured: 2834
+- README truncated at capture limit: False
 - Repository ID: 1178266404
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,21 +23,30 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:34:14+00:00
+- Captured: 2026-12-06T11:49:33+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Reusable AI skills, plugins, and agents for use in .NET product repos such as dotnet/runtime. This repository contains shared building blocks for coding agents: - **Skills**: reusable, task-focused instruction packs - **Agents**: role-based configurations that bundle tool expectations and skill selection For information about the Agent Skills standard, see agentskills.io. 1. Launch Copilot CLI or Claude Code 2. Add the marketplace: /plugin marketplace add dotnet/arcade-skills 3. Install a plugin: /plugin install <plugin>@dotnet-arcade-skills 4. Restart to load the new plugins 5. View available skills: /skills // settings.json { "chat.plugins.enabled": true, "chat.plugins.marketplaces": ["dotnet/arcade-skills"] } Once configured, type `/plugins` in Copilot Chat to
+> Reusable AI skills, plugins, and agents for use in .NET product repos such as dotnet/runtime. This repository contains shared building blocks for coding agents: **Skills**:
 
 ### README headings
 
 - .NET Arcade Skills
 - What's Included
+- Shared agentic workflows
 - Installation
 - Copilot CLI / Claude Code
 - VS Code / VS Code Insiders (Preview)
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: .NET Arcade Skills
+
+> Reusable AI skills, plugins, and agents for use in .NET product repos such as dotnet/runtime. This repository contains shared building blocks for coding agents: **Skills**:
 
 ## GitHub language statistics
 
@@ -44,7 +55,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | PowerShell | 287,868 |
+| Python | 144,971 |
 | C# | 23,209 |
+| JavaScript | 12,352 |
 
 ## Build and dependency manifest paths
 
@@ -62,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 16
-- Forks at capture: 23
+- Forks at capture: 25
 - Last updated: 2026-11-04T21:50:56Z
-- Last pushed: 2026-11-18T00:01:42Z
+- Last pushed: 2026-12-02T13:23:26Z
 - Topics: Not supplied
 
 ## Required manual review

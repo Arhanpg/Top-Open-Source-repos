@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T01:22:53+00:00
+- Captured: 2026-12-06T13:45:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 2,149,765 |
+| C# | 2,180,770 |
 | PowerShell | 182 |
 | Shell | 54 |
 
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 194
+- Stars at capture: 195
 - Forks at capture: 33
-- Last updated: 2026-11-19T02:15:19Z
-- Last pushed: 2026-11-23T16:13:14Z
+- Last updated: 2026-12-04T10:20:12Z
+- Last pushed: 2026-12-04T14:19:48Z
 - Topics: api, client-library, controller, dotnet, embedded, embedded-systems, factory-automation, json-api, jsonrpc2, plc, plcsim, s7-plc, siemens, siemens-s7, siemens-s7-1200, siemens-s7-plcs, simatic, sps
 
 ## Required manual review

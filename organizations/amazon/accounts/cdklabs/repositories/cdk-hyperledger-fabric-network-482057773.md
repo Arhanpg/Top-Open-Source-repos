@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:38:17+00:00
+- Captured: 2026-12-06T14:11:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 7
 - Last updated: 2026-04-03T00:35:23Z
-- Last pushed: 2026-11-25T07:56:35Z
+- Last pushed: 2026-12-02T07:32:48Z
 - Topics: amazon-managed-blockchain, aws, aws-cdk-construct, blockchain, hyperledger-fabric
 
 ## Required manual review

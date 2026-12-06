@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: unavailable
 - Unavailable reason: GitHub returned 404 for a README
-- Captured: 2026-11-26T19:48:14+00:00
+- Captured: 2026-12-06T14:31:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -45,8 +45,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 197,107 |
-| Meson | 9,117 |
+| C++ | 201,974 |
+| Meson | 9,391 |
 | Shell | 7,402 |
 
 ## Build and dependency manifest paths
@@ -67,7 +67,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 2
 - Last updated: 2026-11-07T02:34:20Z
-- Last pushed: 2026-11-10T09:11:33Z
+- Last pushed: 2026-12-04T11:07:31Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [amazon-connect/amazon-connect-chat-ios](https://github.com/amazon-connect/amazon-connect-chat-ios)
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-connect/amazon-connect-chat-ios/blob/main/README.md)
-- README blob SHA: 29f61ff77c52cbb0b87e6a5ac5e6f08fb8753cf8
-- README bytes captured: 47843
+- README blob SHA: eb6c257806f45fc86e5911bd7898f296393192ec
+- README bytes captured: 49393
 - README truncated at capture limit: False
 - Repository ID: 777438185
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T10:41:15+00:00
+- Captured: 2026-12-06T10:47:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,7 +88,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 391,478 |
+| Swift | 405,028 |
 | Objective-C | 483 |
 
 ## Build and dependency manifest paths
@@ -109,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 6
 - Last updated: 2026-11-03T00:04:45Z
-- Last pushed: 2026-11-25T00:22:37Z
+- Last pushed: 2026-12-01T22:51:09Z
 - Topics: amazon-connect, amazon-connect-chat, ios-sdk, swift
 
 ## Required manual review

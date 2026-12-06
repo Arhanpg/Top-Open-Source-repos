@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-04T12:46:02+00:00'
-evidence_fingerprint: 9cf4a43482ba6917c4ca262bf57ecb39dc41f78b96f159e4353974c34d9333cd
+generated_at: '2026-12-06T14:57:02+00:00'
+evidence_fingerprint: 48fa2784012c3a807f4d42fc2d2ab0a1c19c0dfd910ebb70b39e335941e7e985
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-28T00:16:08Z'
-  stars: 453
+  pushed_at: '2026-12-05T08:32:42Z'
+  stars: 457
   readme_url: https://github.com/NVIDIA/IsaacCapture/blob/main/README.md
   readme_path: README.md
   readme_sha: af7f3dd8f46c1e7f02ed63e3e3e382ab41e4c5ae
@@ -27,13 +27,13 @@ repository_metadata:
   - docs/requirements.txt
   - examples/CMakeLists.txt
   source_files_inspected:
+  - src/plugins/camera_argus/app/main.cpp
   - src/plugins/camera_oak/app/main.cpp
+  - src/plugins/camera_sipl/app/main.cpp
   - src/plugins/camera_synthetic/app/main.cpp
-  - src/plugins/camera_synthetic/tools/main.cpp
-  - src/plugins/camera_zed/app/main.cpp
   repository_tree:
     status: captured
-    sha: b019a590b1789625bf44099ad1f9467037f47b7b
+    sha: 8434c9d655198eb26aa5046f893512dc82acace6
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -54,14 +54,7 @@ analysis:
     evidence:
     - README.md#Key Features
   technology_stack:
-    languages:
-    - Python
-    - C++
-    - CMake
-    - Shell
-    - JavaScript
-    - GLSL
-    - Jinja
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - isaacteleop
@@ -80,8 +73,8 @@ analysis:
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/plugins/camera_oak/app/main.cpp,
-    src/plugins/camera_synthetic/app/main.cpp, src/plugins/camera_synthetic/tools/main.cpp, src/plugins/camera_zed/app/main.cpp'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/plugins/camera_argus/app/main.cpp,
+    src/plugins/camera_oak/app/main.cpp, src/plugins/camera_sipl/app/main.cpp, src/plugins/camera_synthetic/app/main.cpp'
   setup_and_usage: []
   limitations: []
   unknowns:
@@ -96,7 +89,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: CMakeLists.txt
-  blob_sha: bda2f04382392146b4f76ec69ea06feaa467fd7f
+  blob_sha: 029e35ce0eb4b74e28638e05467855ac617b042c
   retrieved: true
 - type: manifest
   path: pyproject.toml
@@ -119,31 +112,24 @@ evidence_sources:
   blob_sha: 504cc87228697e683b5cd0ececa555f9eb798201
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 6289773
-    C++: 3165056
-    CMake: 261422
-    Shell: 151404
-    JavaScript: 17972
-    GLSL: 2869
-    Jinja: 198
+  values: {}
 - type: Git tree
   status: captured
-  sha: b019a590b1789625bf44099ad1f9467037f47b7b
+  sha: 8434c9d655198eb26aa5046f893512dc82acace6
   truncated: false
+- type: source_file
+  path: src/plugins/camera_argus/app/main.cpp
+  blob_sha: 7f0fb2f042e2882de10a80db1ee43a6b9f0cfc74
+  retrieved: true
 - type: source_file
   path: src/plugins/camera_oak/app/main.cpp
   blob_sha: 49a2b677ce81c9b3e67b560f5a69e53a99426313
   retrieved: true
 - type: source_file
+  path: src/plugins/camera_sipl/app/main.cpp
+  blob_sha: b28642300d69c54f961b78dd0553189cb1c3c550
+  retrieved: true
+- type: source_file
   path: src/plugins/camera_synthetic/app/main.cpp
   blob_sha: 9e601c9c368e5909f68fa717bd5833fed5d4cefc
-  retrieved: true
-- type: source_file
-  path: src/plugins/camera_synthetic/tools/main.cpp
-  blob_sha: 5b03d8d34967f367cd09807b7a400651abe9592a
-  retrieved: true
-- type: source_file
-  path: src/plugins/camera_zed/app/main.cpp
-  blob_sha: af1d4efeb6b4f051a878db4f4fdad9e9f4c872e5
   retrieved: true

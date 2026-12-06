@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-inspector-container-image-scanner-jenkins-plugin/blob/main/README.md)
 - README blob SHA: 64ad2dcad2ebc6a243a2e0e9a81ce83bd2f78f9e
+- README bytes captured: 1089
+- README truncated at capture limit: False
 - Repository ID: 713093125
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,15 +23,23 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:41:24+00:00
+- Captured: 2026-12-06T12:22:47+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Amazon Inspector is a vulnerability management service offered by AWS that scans container images for both operating system and programming language package vulnerabilities based on CVEs. For more information on Amazon Inspector’s CI/CD integration see Integrating Amazon Inspector scans into your CI/CD pipeline. This plugin gives you the ability to add Amazon Inspector vulnerability scans to your pipeline. These scans produce detailed reports at the end of your build so you can investigate and remediate risk before deployment. These scans can also be configured to pass or fail pipeline executions based on the number and severity of vulnerabilities detected. For
+> Amazon Inspector is a
 
 ### README headings
 
 - No headings captured
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Amazon Inspector is a
 
 ## GitHub language statistics
 
@@ -56,9 +66,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 6
-- Forks at capture: 6
+- Forks at capture: 7
 - Last updated: 2026-10-08T13:10:19Z
-- Last pushed: 2026-11-12T19:31:01Z
+- Last pushed: 2026-12-01T11:26:29Z
 - Topics: Not supplied
 
 ## Required manual review

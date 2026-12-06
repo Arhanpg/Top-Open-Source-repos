@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:24:41+00:00
+- Captured: 2026-12-06T11:18:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,306,837 |
+| Python | 1,335,216 |
 | Go | 38,738 |
 | Shell | 36,102 |
 | Dockerfile | 256 |
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 125
-- Forks at capture: 24
-- Last updated: 2026-11-24T19:08:18Z
-- Last pushed: 2026-11-26T21:21:24Z
+- Stars at capture: 128
+- Forks at capture: 28
+- Last updated: 2026-12-04T21:41:25Z
+- Last pushed: 2026-12-05T15:24:01Z
 - Topics: agentcore, agentic-ai, agentic-rl, microvm, rl, sandbox
 
 ## Required manual review

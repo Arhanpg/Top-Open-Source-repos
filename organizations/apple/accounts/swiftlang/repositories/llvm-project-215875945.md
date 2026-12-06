@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:18:07+00:00
+- Captured: 2026-12-06T11:27:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,28 +50,29 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| LLVM | 835,357,728 |
-| C++ | 587,384,468 |
-| C | 244,418,000 |
-| Assembly | 219,407,453 |
-| MLIR | 34,743,255 |
-| Python | 18,852,808 |
-| Fortran | 15,765,854 |
-| FIRRTL | 6,569,877 |
-| CMake | 5,581,806 |
-| Objective-C | 4,805,375 |
-| HLSL | 4,416,521 |
-| HTML | 2,341,637 |
-| Starlark | 2,209,576 |
-| HIP | 1,777,316 |
-| Cuda | 1,756,545 |
-| Objective-C++ | 1,398,437 |
+| LLVM | 840,015,055 |
+| C++ | 589,925,913 |
+| C | 244,637,446 |
+| Assembly | 222,154,470 |
+| LLVM TableGen | 46,592,214 |
+| MLIR | 35,162,514 |
+| Python | 18,904,638 |
+| Fortran | 15,858,754 |
+| FIRRTL | 6,587,474 |
+| CMake | 5,610,043 |
+| Objective-C | 4,839,528 |
+| HLSL | 4,432,115 |
+| HTML | 2,342,600 |
+| Starlark | 2,234,041 |
+| HIP | 1,786,146 |
+| Cuda | 1,774,373 |
+| Objective-C++ | 1,399,739 |
 | SWIG | 418,288 |
 | Swift | 394,071 |
 | OCaml | 340,429 |
 | JavaScript | 294,866 |
-| Makefile | 272,601 |
-| Shell | 265,103 |
+| Makefile | 273,136 |
+| Shell | 265,148 |
 | Perl | 183,797 |
 | Awk | 127,345 |
 | TypeScript | 124,052 |
@@ -82,23 +83,22 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Roff | 61,032 |
 | Batchfile | 55,924 |
 | Mustache | 38,258 |
-| Groovy | 36,617 |
+| Groovy | 36,771 |
 | NASL | 35,217 |
 | Vim Script | 29,360 |
 | Dockerfile | 21,896 |
-| Tree-sitter Query | 14,568 |
 | Lua | 13,065 |
-| M | 10,852 |
+| M | 9,523 |
 | GDB | 8,450 |
 | Nix | 7,135 |
+| MATLAB | 6,378 |
 | Rust | 5,792 |
 | Cool | 5,401 |
-| MATLAB | 5,049 |
 | Linker Script | 4,387 |
 | TeX | 2,141 |
 | AMPL | 2,065 |
+| Wolfram Language | 1,985 |
 | Go Template | 1,848 |
-| Wolfram Language | 1,685 |
 | AppleScript | 1,429 |
 | POV-Ray SDL | 861 |
 | DTrace | 334 |
@@ -127,10 +127,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: True
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1250
-- Forks at capture: 389
-- Last updated: 2026-11-22T15:49:07Z
-- Last pushed: 2026-11-29T08:35:33Z
+- Stars at capture: 1251
+- Forks at capture: 391
+- Last updated: 2026-12-05T23:12:29Z
+- Last pushed: 2026-12-06T09:18:49Z
 - Topics: Not supplied
 
 ## Required manual review

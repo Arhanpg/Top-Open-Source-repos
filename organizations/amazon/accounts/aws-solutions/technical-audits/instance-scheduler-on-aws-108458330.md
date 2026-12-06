@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:43:58+00:00
+- Generated: 2026-12-06T14:54:21+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, TypeScript, Shell, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-cdk/aws-lambda-python-alpha, @aws-cdk/aws-neptune-alpha, @types/adm-zip, @types/jest, @types/node, @typescript-eslint/eslint-plugin, adm-zip, aws-cdk, aws-cdk-lib, aws-lambda-powertools, boto3, cdk-nag, constructs, esbuild, eslint, eslint-config-prettier, eslint-plugin-header, eslint-plugin-import, eslint-plugin-prettier, jest, jest-extended, jest-junit, jmespath, packaging, projen, pydantic, source-map-support, ts-jest, ts-node, typescript, urllib3
 - Build/package tools: npm-compatible manifest, Python project manifest
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, deployment/cdk-solution-helper/package.json, source/app/pyproject.toml, source/cli/pyproject.toml
 - Sampled source files: source/app/instance_scheduler/main.py, deployment/cdk-solution-helper/asset-packager/index.ts, source/cli/instance_scheduler_cli/__main__.py, source/app/instance_scheduler/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 4ab47320b848ecd2e4f4598eba94dd013a9d4541f860b64ab98d62d74443b0fb
+- Evidence fingerprint: 3c167c5483acfbb6e7ec2c133a3e840a6081ec71846a42433861790ebd329582
 
 ## Unverified / unknown
 

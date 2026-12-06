@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/aws-lambda-rust/blob/main/README.md)
 - README blob SHA: 6c760ffb2c93376e38e016be9536a6f212c9180c
+- README bytes captured: 6611
+- README truncated at capture limit: False
 - Repository ID: 730215757
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:39:03+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:09:44+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This library provides constructs for Rust Lambda functions. The `rust.RustFunction` construct creates a Lambda function with automatic building and bundling of Rust code. To use this module you will either need to have `cargo-lambda` installed or Docker installed. See Local Bundling/Docker Bundling for more information. . ├── my-construct.ts ├── myconstruct.my_function │ ├── Cargo.toml │ └── src │ └── main.rs By default, the construct will use the name of the defining file and the construct's id to look up the entry file by following this pattern `defining-file.id/Cargo.toml`. In `my-construct.ts` above we have: const myFunction = new rust.RustFunction(this, "my_function"); Alternatively, `entry` and
+> When bundling the code,
 
 ### README headings
 
@@ -36,6 +39,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Local Bundling
 - Customizing Docker bundling
 - Command hooks
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Architecture and design: How It Works
+
+> When bundling the code,
 
 ## GitHub language statistics
 
@@ -70,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 20
 - Forks at capture: 2
 - Last updated: 2026-11-09T00:27:53Z
-- Last pushed: 2026-11-23T00:25:16Z
+- Last pushed: 2026-11-30T00:23:46Z
 - Topics: Not supplied
 
 ## Required manual review

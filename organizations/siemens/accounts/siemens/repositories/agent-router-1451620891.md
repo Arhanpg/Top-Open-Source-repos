@@ -6,8 +6,8 @@
 - Repository: [siemens/agent-router](https://github.com/siemens/agent-router)
 - Default branch: main
 - README: [Open upstream README](https://github.com/siemens/agent-router/blob/main/README.md)
-- README blob SHA: b045824b39b25f59436dd3a5cd6d5193a6065c0c
-- README bytes captured: 9603
+- README blob SHA: 69e0019bdc4815d5480b77891c4ac376dd4ffb02
+- README bytes captured: 9793
 - README truncated at capture limit: False
 - Repository ID: 1451620891
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T10:51:04+00:00
+- Captured: 2026-12-06T11:06:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,16 +59,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 8,692,034 |
-| MDX | 1,731,917 |
-| TypeScript | 81,567 |
-| CSS | 80,324 |
-| Go Template | 23,719 |
-| Makefile | 22,522 |
+| Go | 10,044,882 |
+| MDX | 2,011,637 |
+| TypeScript | 86,126 |
+| CSS | 82,479 |
+| Makefile | 24,207 |
+| Go Template | 23,393 |
+| Shell | 15,016 |
 | JavaScript | 10,662 |
 | Python | 8,021 |
-| Shell | 3,240 |
-| Dockerfile | 2,315 |
+| Dockerfile | 2,521 |
 
 ## Build and dependency manifest paths
 
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Makefile (capture: captured)
 - site/package.json (capture: captured) — dependency clues: @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/preset-classic, @docusaurus/theme-classic, @docusaurus/theme-mermaid, @docusaurus/tsconfig, @docusaurus/types, @mdx-js/react, @types/glob, clsx, glob, gray-matter, lucide-react, prism-react-renderer, react, react-dom, typescript
 - tools/go.mod (capture: captured) — dependency clues: 4d63.com/gocheckcompilerdirectives, 4d63.com/gochecknoglobals, al.essio.dev/pkg/shellescape, charm.land/lipgloss/v2, codeberg.org/chavacava/garif, codeberg.org/polyfloyd/go-errorlint, dario.cat/mergo, dev.gaijin.team/go/exhaustruct/v4, dev.gaijin.team/go/exhaustruct/v5, dev.gaijin.team/go/golib, github.com/4meepo/tagalign, github.com/Abirdcfly/dupword, github.com/AdaLogics/go-fuzz-headers, github.com/AdminBenni/iota-mixing, github.com/AlwxSin/noinlineerr, github.com/Antonboom/errname, github.com/Antonboom/nilnil, github.com/Antonboom/testifylint, github.com/Azure/go-ansiterm, github.com/BurntSushi/toml
-- manifests/charts/ai-gateway-crds-helm/Chart.yaml (capture: captured)
+- examples/agent-substrate/go.mod (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -92,8 +92,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1
 - Forks at capture: 0
-- Last updated: 2026-11-09T17:29:36Z
-- Last pushed: 2026-11-27T14:29:39Z
+- Last updated: 2026-12-04T20:13:33Z
+- Last pushed: 2026-12-04T21:30:06Z
 - Topics: Not supplied
 
 ## Required manual review

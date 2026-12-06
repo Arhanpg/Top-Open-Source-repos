@@ -6,8 +6,8 @@
 - Repository: [aws-amplify/amplify-swift](https://github.com/aws-amplify/amplify-swift)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-amplify/amplify-swift/blob/main/README.md)
-- README blob SHA: da067b41cf8d1ce67a88f299e0ccc005c2de7ff1
-- README bytes captured: 12979
+- README blob SHA: 0f5baf2e5efc5f40288b9a1b86880631e56ac68a
+- README bytes captured: 13477
 - README truncated at capture limit: False
 - Repository ID: 177009496
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:37:17+00:00
+- Captured: 2026-12-06T11:40:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,12 +68,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 23,646,932 |
-| Python | 579,164 |
-| Shell | 470,011 |
+| Swift | 23,714,291 |
+| Python | 579,174 |
+| Shell | 470,277 |
 | C | 383,321 |
 | JavaScript | 64,652 |
-| Ruby | 3,379 |
+| Ruby | 4,435 |
 | Mermaid | 3,047 |
 | Objective-C | 2,015 |
 | Velocity Template Language | 1,233 |
@@ -98,9 +98,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 516
-- Forks at capture: 238
+- Forks at capture: 237
 - Last updated: 2026-11-23T09:13:34Z
-- Last pushed: 2026-11-27T22:23:21Z
+- Last pushed: 2026-12-05T01:58:43Z
 - Topics: aws, aws-amplify, ios, swift
 
 ## Required manual review

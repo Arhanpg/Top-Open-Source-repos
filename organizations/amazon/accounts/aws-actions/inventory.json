@@ -136,23 +136,105 @@
       "open_issues": 36,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T09:15:45+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/aws-actions/amazon-ecr-login/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "8b5737e3bc742da6c0dae046941b8c748ab1d96a",
+      "readme_excerpt": "This code is made name: Checkout repo uses: If you would like",
+      "readme_headings": [
+        "Amazon ECR \"Login\" Action for GitHub Actions",
+        "New v2 Release",
+        "Examples of Usage",
+        "Building and pushing an image",
+        "Before each of the following examples, make sure to include the following:",
+        "Login to Amazon ECR Private, then build and push a Docker image:",
+        "Login to Amazon ECR Public, then build and push a Docker image:",
+        "Login to Amazon ECR Private, then package and push a Helm chart:",
+        "Login to Amazon ECR Public, then package and push a Helm chart:",
+        "Other use-cases",
+        "Login to ECR on multiple AWS accounts",
+        "Run an image as a service",
+        "Credentials",
+        "AWS Credentials",
+        "ECR Private token type",
+        "Docker Credentials",
+        "Self-Hosted Runners",
+        "Proxy Configuration",
+        "Your environment configuration",
+        "Permissions",
+        "ECR Private",
+        "ECR Public",
+        "Troubleshooting",
+        "Inputs",
+        "License Summary",
+        "Security Disclosures"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "License Summary",
+          "excerpt": "This code is made"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Before each of the following examples, make sure to include the following:",
+          "excerpt": "name: Checkout repo uses:"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security Disclosures",
+          "excerpt": "If you would like"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 16859,
+      "languages_bytes": {
+        "JavaScript": 72113
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "aafd4a5ca02815d9c4388cda3b38608985acb139",
+          "size": 1372,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@actions/core",
+            "@actions/exec",
+            "@aws-sdk/client-ecr",
+            "@aws-sdk/client-ecr-public",
+            "@aws-sdk/client-signin",
+            "@aws-sdk/credential-providers",
+            "@aws-sdk/node-http-handler",
+            "@eslint/js",
+            "@vercel/ncc",
+            "aws-sdk-client-mock",
+            "eslint",
+            "globals",
+            "https-proxy-agent",
+            "jest"
+          ]
+        },
+        {
+          "path": "dist/package.json",
+          "sha": "3dbc1ca591c0557e35b6004aeba250e6a70b56e3",
+          "size": 23,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "dist/cleanup/package.json",
+          "sha": "3dbc1ca591c0557e35b6004aeba250e6a70b56e3",
+          "size": 23,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-29T10:42:04+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T10:48:31+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -183,26 +265,91 @@
         "express-mode"
       ],
       "last_seen_scan_id": "2026-12-06T09:15:45+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/aws-actions/amazon-ecs-deploy-express-service/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "01f2609df77f3446b7d07eeee794bf5aa9c6ea3b",
+      "readme_excerpt": "This action creates or When used, tags are See CONTRIBUTING for more",
+      "readme_headings": [
+        "Amazon ECS \"Deploy Express Service\" Action for GitHub Actions",
+        "Table of Contents",
+        "Overview",
+        "Prerequisites",
+        "AWS Credentials",
+        "IAM Roles",
+        "Usage",
+        "Basic Example",
+        "Complete Example with All Options",
+        "Inputs",
+        "Required Inputs",
+        "Task Definition",
+        "Service Identification",
+        "Container Configuration",
+        "Resource Configuration",
+        "Network Configuration",
+        "Health Check Configuration",
+        "Auto-Scaling Configuration",
+        "Outputs",
+        "IAM Permissions",
+        "Execution Role",
+        "Infrastructure Role",
+        "GitHub Actions Role",
+        "Examples",
+        "Deploy with ECR Image",
+        "Deploy with Environment Variables and Secrets",
+        "Deploy with Auto-Scaling",
+        "Deploy with Your Own Task Definition",
+        "Best Practices",
+        "Deploy with Resource Tags"
+      ],
+      "languages_bytes": {
+        "JavaScript": 90013
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "01e6f453bd623cf971e71cb9d5465e8d492adc7e",
+          "size": 823,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@actions/core",
+            "@aws-sdk/client-ecs",
+            "@eslint/js",
+            "@vercel/ncc",
+            "eslint",
+            "jest"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T19:33:16+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T10:58:43+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "This action creates or"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Basic Tag Usage",
+          "excerpt": "When used, tags are"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 18765,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "aws-actions/amazon-ecs-deploy-task-definition": {
       "id": 220386210,
@@ -225,26 +372,81 @@
       "open_issues": 69,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T09:15:45+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/aws-actions/amazon-ecs-deploy-task-definition/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "5b45ca995f891b03bd72944ff4d607e13d9247a5",
+      "readme_excerpt": "This code is made name: Deploy to Amazon If you would like",
+      "readme_headings": [
+        "Amazon ECS \"Deploy Task Definition\" Action for GitHub Actions",
+        "Usage",
+        "Task definition file",
+        "Task definition container image values",
+        "Tags",
+        "EBS Volume Configuration",
+        "Credentials and Region",
+        "Permissions",
+        "AWS CodeDeploy Support",
+        "Running Tasks",
+        "Tags",
+        "Preserving Empty Values with keep-null-value-keys",
+        "Polling Configuration",
+        "Retries",
+        "Troubleshooting",
+        "License Summary",
+        "Security Disclosures"
+      ],
+      "languages_bytes": {
+        "JavaScript": 121081
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "726212df4651010f9e94182e07e7e60184301bda",
+          "size": 1160,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@actions/core",
+            "@aws-sdk/client-codedeploy",
+            "@aws-sdk/client-ecs",
+            "@eslint/js",
+            "@vercel/ncc",
+            "eslint",
+            "globals",
+            "jest",
+            "yaml"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T19:33:18+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T11:08:07+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "License Summary",
+          "excerpt": "This code is made"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "name: Deploy to Amazon"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security Disclosures",
+          "excerpt": "If you would like"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 17917,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "aws-actions/amazon-ecs-render-task-definition": {
       "id": 220388673,
@@ -267,26 +469,65 @@
       "open_issues": 42,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T09:15:45+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "f3642287c39fdfd1db16e5ffa4f9ff902364a11c",
+      "readme_excerpt": "This code is made If task definition file If you would like",
+      "readme_headings": [
+        "Amazon ECS \"Render Task Definition\" Action for GitHub Actions",
+        "Usage",
+        "License Summary",
+        "Security Disclosures"
+      ],
+      "languages_bytes": {
+        "JavaScript": 83860
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "b0d6ceaf51b40ae338311aeb78ff9cefbdc2713f",
+          "size": 1020,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@actions/core",
+            "@aws-sdk/client-ecs",
+            "@vercel/ncc",
+            "eslint",
+            "jest",
+            "tmp"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T19:33:19+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T11:17:07+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "License Summary",
+          "excerpt": "This code is made"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "If task definition file"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security Disclosures",
+          "excerpt": "If you would like"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 4364,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "aws-actions/amazon-eks-fargate": {
       "id": 265685761,
@@ -450,26 +691,92 @@
         "nodejs"
       ],
       "last_seen_scan_id": "2026-12-06T09:15:45+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/aws-actions/aws-cloudformation-github-deploy/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "87ea800e0ff29eec5f65ec95b80e899eb2e13d04",
+      "readme_excerpt": "name: Deploy to AWS",
+      "readme_headings": [
+        "AWS CloudFormation \"Deploy CloudFormation Stack\" Action for GitHub Actions",
+        "Usage",
+        "Enhanced Change Set Support",
+        "1. Create & Execute (Default)",
+        "2. Create Change Set Only (Review Mode)",
+        "Review the outputs",
+        "3. Execute Existing Change Set",
+        "Drift-Aware Change Sets",
+        "PR Review Workflow",
+        "Inputs",
+        "parameter-overrides (OPTIONAL)",
+        "Credentials and Region",
+        "Permissions",
+        "API Calls Made by This Action",
+        "Example",
+        "Proxy Configuration",
+        "Your environment configuration",
+        "License"
+      ],
+      "languages_bytes": {
+        "TypeScript": 271424,
+        "JavaScript": 1678
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "2b369d20b68fcdf3df335149a8c35adaa4b595e3",
+          "size": 1896,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@actions/core",
+            "@aws-sdk/client-cloudformation",
+            "@aws-sdk/client-s3",
+            "@smithy/node-http-handler",
+            "@types/jest",
+            "@types/js-yaml",
+            "@types/node",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@vercel/ncc",
+            "aws-sdk-client-mock",
+            "aws-sdk-client-mock-jest",
+            "eslint",
+            "eslint-config-prettier",
+            "eslint-plugin-github",
+            "eslint-plugin-jest",
+            "eslint-plugin-prettier",
+            "fast-check",
+            "https-proxy-agent",
+            "husky",
+            "jest",
+            "jest-circus",
+            "js-yaml",
+            "lint-staged",
+            "prettier",
+            "ts-jest",
+            "typescript",
+            "zod"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T19:33:24+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T11:25:09+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "name: Deploy to AWS"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 14586,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "aws-actions/aws-codebuild-run-build": {
       "id": 232921110,
@@ -665,26 +972,90 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T09:15:45+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/aws-actions/aws-devicefarm-browser-testing/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "d6e1f7da4be027c86013624236b88d1d24cc8e85",
+      "readme_excerpt": "This code is made This action is designed If you would like",
+      "readme_headings": [
+        "AWS Device Farm Browser Testing for GitHub Actions",
+        "Table of Contents",
+        "Input options",
+        "Output options",
+        "Examples of Usage",
+        "Before each of the following examples, make sure to include the following",
+        "Creating a new AWS Device Farm Project",
+        "Lookup an existing AWS Device Farm Project",
+        "Generate a Test Grid URL for an existing AWS Device Farm Project",
+        "Retrieve All artifacts",
+        "Retrieve VIDEO and LOG artifacts",
+        "Putting it all together with webdriver.io to execute the tests",
+        "Putting it all together more generically using the Test Grid Url mode",
+        "Credentials",
+        "AWS Credentials",
+        "Permissions",
+        "Running the action in `project` mode only",
+        "Running the action in `gridurl` mode only",
+        "Running the action in `artifact` mode only",
+        "License Summary",
+        "Security Disclosures"
+      ],
+      "languages_bytes": {
+        "JavaScript": 25487
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "99111c2dce1bc67ad877a04541aba617f0135fc5",
+          "size": 973,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@actions/core",
+            "@aws-sdk/client-device-farm",
+            "@eslint/js",
+            "@rollup/plugin-commonjs",
+            "@rollup/plugin-json",
+            "@rollup/plugin-node-resolve",
+            "@vitest/coverage-v8",
+            "aws-sdk-client-mock",
+            "aws-sdk-client-mock-vitest",
+            "axios",
+            "eslint",
+            "globals",
+            "rollup",
+            "vitest"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:04:10+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T11:32:45+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "License Summary",
+          "excerpt": "This code is made"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Examples of Usage",
+          "excerpt": "This action is designed"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security Disclosures",
+          "excerpt": "If you would like"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 13921,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "aws-actions/aws-devicefarm-mobile-device-testing": {
       "id": 682682425,
@@ -707,23 +1078,84 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T09:15:45+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/aws-actions/aws-devicefarm-mobile-device-testing/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "4f7c4ff2176fd819e027913e0d757ace887d2076",
+      "readme_excerpt": "This code is made name: Checkout repo uses: If you would like",
+      "readme_headings": [
+        "AWS Device Farm Mobile Device Testing for GitHub Actions",
+        "Table of Contents",
+        "Input options",
+        "Output options",
+        "Examples of Usage",
+        "Running an Automated Test",
+        "Before each of the following examples, make sure to include the following",
+        "Run Device Farm Test and download all artifacts",
+        "Run Device Farm Test and download only video and screenshot artifacts",
+        "Run Device Farm Test without downloading any artifacts",
+        "Credentials",
+        "AWS Credentials",
+        "Permissions",
+        "Additional Capabilities",
+        "Inputs",
+        "License Summary",
+        "Security Disclosures"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "License Summary",
+          "excerpt": "This code is made"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Before each of the following examples, make sure to include the following",
+          "excerpt": "name: Checkout repo uses:"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security Disclosures",
+          "excerpt": "If you would like"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 13493,
+      "languages_bytes": {
+        "JavaScript": 86072
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "a0921cb0b4c780a85f9dbbf767b21e07cfdbe415",
+          "size": 1024,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@actions/core",
+            "@actions/github",
+            "@aws-sdk/client-device-farm",
+            "@eslint/js",
+            "@rollup/plugin-commonjs",
+            "@rollup/plugin-json",
+            "@rollup/plugin-node-resolve",
+            "@vitest/coverage-v8",
+            "aws-sdk-client-mock",
+            "aws-sdk-client-mock-vitest",
+            "axios",
+            "eslint",
+            "globals",
+            "mock-fs",
+            "rollup",
+            "vitest"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-29T10:52:52+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T11:39:57+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -750,26 +1182,101 @@
       "open_issues": 8,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T09:15:45+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/aws-actions/aws-elasticbeanstalk-deploy/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "1b83e1887198748b5e04746977b22d3e2172a2b0",
+      "readme_excerpt": "**Automatic Environment Creation**: Creates Create a workflow file Before using this action,",
+      "readme_headings": [
+        "AWS Elastic Beanstalk Deploy Action",
+        "Table of Contents",
+        "Features",
+        "Choose Your Deployment Mode",
+        "Prerequisites",
+        "Step 1: Configure AWS Authentication",
+        "Option A: OpenID Connect (OIDC) — Recommended",
+        "Option B: Static Credentials",
+        "Step 2: Attach Required Permissions",
+        "Step 3: Create IAM Roles for Elastic Beanstalk",
+        "Roles for Beanstalk Standard Environments",
+        "Step 4: Add GitHub Secrets",
+        "Beanstalk Standard Environments",
+        "Quick Start",
+        "Platform Configuration",
+        "Option Settings",
+        "Beanstalk Cluster Environments",
+        "Required Option Settings",
+        "Option A: Deploy a Pre-Built Image",
+        "Option B: Build the Image From Source",
+        "What Changes Compared to Beanstalk Standard",
+        "Versioning",
+        "Get the latest v1.x.y release (recommended)",
+        "Pin to a specific release",
+        "Pin to a commit SHA (strictest)",
+        "Reusing an Existing Version",
+        "Inputs",
+        "Required Inputs",
+        "Mode-Selecting Inputs",
+        "Optional Inputs"
+      ],
+      "languages_bytes": {
+        "TypeScript": 287531,
+        "JavaScript": 2314,
+        "Python": 247
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "97538251323a099d390ab959ef549d9aed38ad7c",
+          "size": 1861,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@actions/core",
+            "@actions/exec",
+            "@aws-sdk/client-elastic-beanstalk",
+            "@aws-sdk/client-s3",
+            "@aws-sdk/client-sts",
+            "@types/archiver",
+            "@types/jest",
+            "@types/node",
+            "@vercel/ncc",
+            "archiver",
+            "ignore",
+            "jest",
+            "ts-jest",
+            "typescript"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:04:13+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T11:46:57+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Features and capabilities",
+          "heading": "Features",
+          "excerpt": "**Automatic Environment Creation**: Creates"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Quick Start",
+          "excerpt": "Create a workflow file"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "Before using this action,"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 51135,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "aws-actions/aws-lambda-deploy": {
       "id": 1025109135,
@@ -877,26 +1384,81 @@
         "secret-management"
       ],
       "last_seen_scan_id": "2026-12-06T09:15:45+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/aws-actions/aws-secretsmanager-get-secrets/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "fc3144ec3872345e4d87fc3f0b35d2b76cc6973e",
+      "readme_excerpt": "To use the action, To use this action, See CONTRIBUTING for more",
+      "readme_headings": [
+        "Use AWS Secrets Manager secrets in GitHub jobs",
+        "Prerequisites",
+        "Usage",
+        "Use an HTTP proxy",
+        "Environment variable naming",
+        "Examples",
+        "Security",
+        "License"
+      ],
+      "languages_bytes": {
+        "TypeScript": 90714,
+        "JavaScript": 1188
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "edd4afaec0b65d5678fbf0c75b4f194e1c45563f",
+          "size": 1712,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@actions/core",
+            "@aws-sdk/client-secrets-manager",
+            "@eslint/eslintrc",
+            "@eslint/js",
+            "@smithy/node-http-handler",
+            "@types/jest",
+            "@types/node",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "@vercel/ncc",
+            "aws-sdk-client-mock",
+            "aws-sdk-client-mock-jest",
+            "eslint",
+            "generate-license-file",
+            "jest",
+            "proxy-agent",
+            "ts-jest"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:04:16+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T11:53:45+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "To use the action,"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "To use this action,"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 12349,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "aws-actions/closed-issue-message": {
       "id": 300014779,
@@ -1230,23 +1792,101 @@
       "open_issues": 4,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T09:15:45+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/aws-actions/configure-aws-credentials/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "bd0d7eced9b6d2ad7296cb06bcf6e62462862075",
+      "readme_excerpt": "For further information on 1. Create an IAM Use temporary credentials when",
+      "readme_headings": [
+        "Configure AWS Credentials",
+        "Quick Start (OIDC, recommended)",
+        "Security Recommendations",
+        "Non-OIDC Authentication Options",
+        "Additional Options",
+        "Options",
+        "Adjust the retry mechanism",
+        "Mask account ID",
+        "Unset current credentials",
+        "Inputs as environment variables",
+        "Configure named AWS profiles",
+        "Skip the cleanup",
+        "Use an HTTP proxy",
+        "Your environment configuration",
+        "Special characters in AWS_SECRET_ACCESS_KEY",
+        "Session Naming and Policies",
+        "Custom session tags",
+        "Session policies",
+        "Inline session policies",
+        "Managed session policies",
+        "Custom STS endpoint",
+        "OIDC Configuration Details",
+        "OIDC Audience",
+        "Configuring IAM to trust GitHub",
+        "Claims and scoping permissions",
+        "Immutable subject claims",
+        "Legacy (mutable) sub claim",
+        "Immutable sub claim",
+        "Inspecting the token",
+        "Further information about OIDC"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Further information about OIDC",
+          "excerpt": "For further information on"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Quick Start (OIDC, recommended)",
+          "excerpt": "1. Create an IAM"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security Recommendations",
+          "excerpt": "Use temporary credentials when"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 50192,
+      "languages_bytes": {
+        "TypeScript": 207608,
+        "JavaScript": 54
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "593c607d5ad49dd15e3592c7a14f4792f3bddbf0",
+          "size": 2047,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@actions/core",
+            "@aws-sdk/client-sts",
+            "@aws-sdk/credential-provider-env",
+            "@aws-sdk/credential-provider-node",
+            "@biomejs/biome",
+            "@smithy/node-http-handler",
+            "@smithy/property-provider",
+            "@types/node",
+            "@vitest/coverage-v8",
+            "aws-sdk-client-mock",
+            "esbuild",
+            "generate-license-file",
+            "json-schema",
+            "markdownlint-cli",
+            "memfs",
+            "proxy-agent",
+            "standard-version",
+            "typescript",
+            "vitest"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-29T11:04:59+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T12:00:11+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -1273,26 +1913,55 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T09:15:45+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/aws-actions/devops-agent-qa/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "0c7bfe0ebccba5df40cd657222f2d8b05065321d",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "AWS DevOps Agent Release Testing Action (deprecated)",
+        "What to do",
+        "Security",
+        "License"
+      ],
+      "languages_bytes": {
+        "Shell": 867,
+        "TypeScript": 698
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "b2a000b876715a7221e720573bb578e7cbbe80c7",
+          "size": 533,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@actions/core",
+            "@actions/github",
+            "@types/node",
+            "@vercel/ncc",
+            "typescript"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:12:47+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T12:06:11+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 1214,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "aws-actions/handle-non-labeled-issues": {
       "id": 1292769791,
@@ -1315,23 +1984,56 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T09:15:45+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/aws-actions/handle-non-labeled-issues/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "ed6bac5b550784215000a06953a01066f8d595f9",
+      "readme_excerpt": "Use this example workflow",
+      "readme_headings": [
+        "Handle Non-labeled Issues",
+        "Usage",
+        "License",
+        "Contributing",
+        "Reporting Issues"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "Use this example workflow"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 1751,
+      "languages_bytes": {
+        "TypeScript": 8182
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "d5d3ac256a7ec31e06e20b0a27632acdc354dca1",
+          "size": 2070,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@actions/core",
+            "@actions/github",
+            "@biomejs/biome",
+            "@types/node",
+            "@vitest/coverage-v8",
+            "esbuild",
+            "generate-license-file",
+            "markdownlint-cli",
+            "typescript",
+            "vitest"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-29T11:15:05+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T12:11:59+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -1363,26 +2065,65 @@
         "serverless"
       ],
       "last_seen_scan_id": "2026-12-06T09:15:45+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/aws-actions/setup-sam/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "75f7d304d75a9212a06997f4e85862568d86c951",
+      "readme_excerpt": "See CONTRIBUTING.md for more",
+      "readme_headings": [
+        "setup-sam",
+        "Example",
+        "Inputs",
+        "`version`",
+        "`use-installer`",
+        "`python`",
+        "`token`",
+        "Security",
+        "License"
+      ],
+      "languages_bytes": {
+        "JavaScript": 39231
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "ed04c9017e7f1c2ad7ea73722c50308c00af4337",
+          "size": 800,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@actions/cache",
+            "@actions/core",
+            "@actions/exec",
+            "@actions/http-client",
+            "@actions/io",
+            "@actions/tool-cache",
+            "@vercel/ncc",
+            "eslint",
+            "jest",
+            "prettier",
+            "semver"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:12:50+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T10:37:31+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING.md for more"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 3579,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "aws-actions/stale-issue-cleanup": {
       "id": 250377255,
@@ -1723,5 +2464,5 @@
   "repository_count": 28,
   "retrieved_at": "2026-12-06T09:15:50+00:00",
   "enrichment_cursor": "aws-actions/handle-non-labeled-issues",
-  "last_enrichment_run_at": "2026-11-29T11:15:05+00:00"
+  "last_enrichment_run_at": "2026-12-06T12:11:59+00:00"
 }

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/containerization/blob/main/README.md)
 - README blob SHA: f658b08ddadf787997ad24b6b6cd4b05ca476f8a
+- README bytes captured: 9289
+- README truncated at capture limit: False
 - Repository ID: 992765044
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:10:13+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:41:46+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> &nbsp;Containerization The Containerization package allows applications to use Linux containers. Containerization is written in Swift and uses Virtualization.framework on Apple silicon. Containerization provides APIs to: - Manage OCI images. - Interact with remote registries. - Create and populate ext4 file systems. - Interact with the Netlink socket family. - Create an optimized Linux kernel for fast boot times. - Spawn lightweight virtual machines and manage the runtime environment. - Spawn and interact with containerized processes. - Use Rosetta 2 for running linux/amd64 containers on Apple silicon. Please view the API documentation for information on the Swift packages that Containerization provides.
+> &nbsp;Containerization The Containerization package For examples of how Containerization executes each Linux To build the Containerization
 
 ### README headings
 
@@ -46,17 +49,37 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Project Status
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> &nbsp;Containerization The Containerization package
+
+### Getting started and usage: Example Usage
+
+> For examples of how
+
+### Architecture and design: Design
+
+> Containerization executes each Linux
+
+### Technology and requirements: Requirements
+
+> To build the Containerization
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Swift | 4,273,945 |
+| Swift | 4,298,725 |
 | C | 123,215 |
-| Shell | 39,102 |
-| Makefile | 33,307 |
-| Dockerfile | 7,471 |
+| Shell | 39,032 |
+| Makefile | 34,538 |
+| Dockerfile | 7,473 |
 
 ## Build and dependency manifest paths
 
@@ -78,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 9029
-- Forks at capture: 419
-- Last updated: 2026-11-23T02:24:48Z
-- Last pushed: 2026-11-18T17:02:26Z
+- Stars at capture: 9049
+- Forks at capture: 426
+- Last updated: 2026-12-04T20:53:10Z
+- Last pushed: 2026-12-04T17:26:33Z
 - Topics: Not supplied
 
 ## Required manual review

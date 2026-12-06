@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:46:25+00:00
+- Captured: 2026-12-06T11:03:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,16 +58,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 8,399,755 |
-| C++ | 1,186,228 |
+| Python | 8,425,178 |
+| C++ | 1,186,585 |
 | C | 830,756 |
-| MLIR | 140,674 |
-| Shell | 80,132 |
-| CMake | 22,985 |
+| MLIR | 141,087 |
+| Shell | 80,769 |
+| CMake | 24,182 |
 | Cuda | 13,872 |
 | Makefile | 4,222 |
 | PowerShell | 3,518 |
 | HTML | 3,462 |
+| LLVM TableGen | 3,254 |
 
 ## Build and dependency manifest paths
 
@@ -89,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 78
+- Stars at capture: 79
 - Forks at capture: 42
-- Last updated: 2026-11-28T15:53:38Z
-- Last pushed: 2026-11-25T04:01:49Z
+- Last updated: 2026-12-01T16:13:12Z
+- Last pushed: 2026-12-05T04:01:36Z
 - Topics: Not supplied
 
 ## Required manual review

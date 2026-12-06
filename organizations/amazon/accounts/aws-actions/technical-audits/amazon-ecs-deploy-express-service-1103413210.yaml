@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:35:49+00:00'
-evidence_fingerprint: 39a22aef2ffb60fc86c73bccbee03c083da20a3d652ede09e5f23718b4fa06a4
+generated_at: '2026-12-06T14:46:12+00:00'
+evidence_fingerprint: a6cf876abacbf7be0e20125f5e169e05432c2225916ed4a9ab1e8fdaf188876f
 repository_metadata:
   company: Amazon
   account: aws-actions
@@ -36,7 +36,8 @@ analysis:
   why_used: Deploys an ECS Express Mode Service
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - '@actions/core'
@@ -79,7 +80,8 @@ evidence_sources:
   blob_sha: 01e6f453bd623cf971e71cb9d5465e8d492adc7e
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 90013
 - type: Git tree
   status: captured
   sha: 07143fea6c2faffedd0f0502dee012077d5e42c2

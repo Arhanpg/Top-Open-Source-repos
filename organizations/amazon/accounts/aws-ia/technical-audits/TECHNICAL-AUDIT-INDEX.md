@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-06T09:53:46+00:00
+Updated: 2026-12-06T15:04:17+00:00
 
 ## Status counts
 
-- evidence_only: 111
+- evidence_only: 115
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -125,4 +125,8 @@ Updated: 2026-12-06T09:53:46+00:00
 | cfn-ps-quantiphi-lex-kendra-backend-682310481 | evidence_only | [cfn-ps-quantiphi-lex-kendra-backend-682310481.md](cfn-ps-quantiphi-lex-kendra-backend-682310481.md) | [cfn-ps-quantiphi-lex-kendra-backend-682310481.yaml](cfn-ps-quantiphi-lex-kendra-backend-682310481.yaml) |
 | cfn-ps-qumulo-cloud-q-682299974 | evidence_only | [cfn-ps-qumulo-cloud-q-682299974.md](cfn-ps-qumulo-cloud-q-682299974.md) | [cfn-ps-qumulo-cloud-q-682299974.yaml](cfn-ps-qumulo-cloud-q-682299974.yaml) |
 | cfn-ps-red-hat-rhel-with-ha-688665880 | insufficient_evidence | [cfn-ps-red-hat-rhel-with-ha-688665880.md](cfn-ps-red-hat-rhel-with-ha-688665880.md) | [cfn-ps-red-hat-rhel-with-ha-688665880.yaml](cfn-ps-red-hat-rhel-with-ha-688665880.yaml) |
+| cfn-ps-salesforce-connect-appsync-rds-postgresql-670322961 | evidence_only | [cfn-ps-salesforce-connect-appsync-rds-postgresql-670322961.md](cfn-ps-salesforce-connect-appsync-rds-postgresql-670322961.md) | [cfn-ps-salesforce-connect-appsync-rds-postgresql-670322961.yaml](cfn-ps-salesforce-connect-appsync-rds-postgresql-670322961.yaml) |
+| cfn-ps-sios-datakeeper-682298028 | evidence_only | [cfn-ps-sios-datakeeper-682298028.md](cfn-ps-sios-datakeeper-682298028.md) | [cfn-ps-sios-datakeeper-682298028.yaml](cfn-ps-sios-datakeeper-682298028.yaml) |
+| cfn-ps-sios-protection-suite-682237942 | evidence_only | [cfn-ps-sios-protection-suite-682237942.md](cfn-ps-sios-protection-suite-682237942.md) | [cfn-ps-sios-protection-suite-682237942.yaml](cfn-ps-sios-protection-suite-682237942.yaml) |
+| cfn-ps-snyk-security-670322756 | evidence_only | [cfn-ps-snyk-security-670322756.md](cfn-ps-snyk-security-670322756.md) | [cfn-ps-snyk-security-670322756.yaml](cfn-ps-snyk-security-670322756.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

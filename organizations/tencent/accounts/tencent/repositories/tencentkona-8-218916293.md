@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:35:42+00:00
+- Captured: 2026-12-06T14:04:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,9 +56,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 270,929,961 |
-| C++ | 43,914,655 |
-| C | 28,626,540 |
+| Java | 270,976,675 |
+| C++ | 43,914,518 |
+| C | 28,700,758 |
 | JavaScript | 4,353,043 |
 | Roff | 4,024,416 |
 | Shell | 3,580,570 |
@@ -112,7 +112,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1004
 - Forks at capture: 152
 - Last updated: 2026-11-22T08:48:28Z
-- Last pushed: 2026-11-22T08:11:22Z
+- Last pushed: 2026-11-30T06:34:44Z
 - Topics: Not supplied
 
 ## Required manual review

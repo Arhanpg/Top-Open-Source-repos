@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-actions/amazon-ecs-deploy-express-service/blob/main/README.md)
 - README blob SHA: 01f2609df77f3446b7d07eeee794bf5aa9c6ea3b
+- README bytes captured: 18765
+- README truncated at capture limit: False
 - Repository ID: 1103413210
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:33:16+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T10:58:43+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Deploys an Amazon ECS Express Mode service. ECS Express Mode is a simplified deployment model that automatically provisions and manages the underlying infrastructure (Application Load Balancer, target groups, security groups, etc.) for your containerized applications. - Overview - Prerequisites - Usage - Inputs - Outputs - IAM Permissions - Examples - Best Practices This action creates or updates an Amazon ECS Express Mode service. Express Mode simplifies ECS deployments by: - Automatically creating and managing Application Load Balancers - Handling target group configuration - Managing security groups and networking - Providing auto-scaling capabilities - Offering a streamlined API for common
+> This action creates or When used, tags are See CONTRIBUTING for more
 
 ### README headings
 
@@ -59,6 +62,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Best Practices
 - Deploy with Resource Tags
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> This action creates or
+
+### Getting started and usage: Basic Tag Usage
+
+> When used, tags are
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -82,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 8
+- Stars at capture: 9
 - Forks at capture: 6
-- Last updated: 2026-10-13T14:56:55Z
-- Last pushed: 2026-11-17T07:33:52Z
+- Last updated: 2026-12-03T00:50:58Z
+- Last pushed: 2026-12-01T07:49:56Z
 - Topics: amazon, ecs, express-mode
 
 ## Required manual review

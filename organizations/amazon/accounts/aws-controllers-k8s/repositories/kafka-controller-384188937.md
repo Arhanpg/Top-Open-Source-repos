@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-controllers-k8s/kafka-controller/blob/main/README.md)
 - README blob SHA: 4c978a208442ccc764a7a649556f9592875079b1
+- README bytes captured: 819
+- README truncated at capture limit: False
 - Repository ID: 384188937
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:38:39+00:00
+- Captured: 2026-12-06T12:23:11+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Kafka. Please [log issues][ack-issues] and feedback on the main AWS Controllers for Kubernetes Github project. We welcome community contributions and pull requests. See our contribution guide for more information on how to report issues, set up a development environment, and submit code. We adhere to the [Amazon Open Source Code of Conduct][coc]. You can also learn more about our Governance structure. This project is licensed under the Apache-2.0 License.
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Kafka. Please [log issues][ack-issues] and feedback on the main AWS
 
 ### README headings
 
 - ACK service controller for Managed Streaming for Kafka
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: ACK service controller for Managed Streaming for Kafka
+
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Kafka. Please [log issues][ack-issues] and feedback on the main AWS
 
 ## GitHub language statistics
 
@@ -40,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 122,966 |
-| Go | 117,084 |
+| Go | 120,671 |
 | Go Template | 7,623 |
 | Smarty | 7,374 |
 | Makefile | 565 |
@@ -66,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 19
 - Last updated: 2026-11-10T23:08:24Z
-- Last pushed: 2026-11-10T22:08:29Z
+- Last pushed: 2026-12-05T02:14:37Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:42:29+00:00
+- Generated: 2026-12-06T14:52:52+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @babel/core, @babel/eslint-parser, @babel/preset-env, babel-jest, babel-loader, eslint, eslint-plugin-jest, isomorphic-fetch, jest, regenerator-runtime, terser-webpack-plugin, webpack, webpack-cli
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/client.js, src/client.spec.js, src/common/constant.js, src/core/comms.js
 - Git tree state: captured
-- Evidence fingerprint: 4a6d2e64218844104ff64ca88a7dbbaa8a773297f7222c451bf0d05feb585acf
+- Evidence fingerprint: 95eeedd39cdeb54ec8cecf0ddff06acd8a56fb0eba39bd4fe62ec9fde2d8b8d7
 
 ## Unverified / unknown
 

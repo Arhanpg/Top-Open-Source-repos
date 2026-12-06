@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:40:21+00:00'
-evidence_fingerprint: 19146d43b66ffea6125cda899c2e4cf1f59d5f4af877121611d5825b5fadfe97
+generated_at: '2026-12-06T14:50:44+00:00'
+evidence_fingerprint: db04e27e1153080f864fcd2bd4d8bf3b2b2170ff46fbf42a93646de03cb16e72
 repository_metadata:
   company: SAP
   account: capire
@@ -37,7 +37,9 @@ analysis:
   why_used: Skills for Development of SAP Cloud Application Programming Model
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - CAP CDS
     frameworks_and_libraries: []
     dependencies:
     - '@cap-js/sqlite'
@@ -77,7 +79,9 @@ evidence_sources:
   blob_sha: 7b6487275eb304fcd53fb144d00bb1053d4d561a
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 44072
+    CAP CDS: 2350
 - type: Git tree
   status: captured
   sha: 1c58edbf6548b8ce1644656ec4cfc551207b817a

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-actions/aws-devicefarm-browser-testing/blob/main/README.md)
 - README blob SHA: d6e1f7da4be027c86013624236b88d1d24cc8e85
+- README bytes captured: 13921
+- README truncated at capture limit: False
 - Repository ID: 703756244
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:04:10+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:32:45+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Automates Browser Testing on AWS Device Farm. This GitHub Action allows you to interact with desktop browser testing on AWS Device Farm. For example, testing new versions of code being committed to a branch to ensure the App works as desired before proceeding with the next step in the release cycle. - AWS Device Farm Browser Testing for GitHub Actions - Table of Contents - Input options - Output options - Examples of Usage - Before each of the following examples, make sure to include the following - Creating a new AWS Device Farm Project - Lookup an existing AWS
+> This code is made This action is designed If you would like
 
 ### README headings
 
@@ -49,6 +52,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Running the action in `artifact` mode only
 - License Summary
 - Security Disclosures
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: License Summary
+
+> This code is made
+
+### Getting started and usage: Examples of Usage
+
+> This action is designed
+
+### Limitations and security: Security Disclosures
+
+> If you would like
 
 ## GitHub language statistics
 
@@ -76,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 0
 - Last updated: 2026-11-02T09:33:28Z
-- Last pushed: 2026-11-12T00:17:45Z
+- Last pushed: 2026-12-06T07:56:26Z
 - Topics: Not supplied
 
 ## Required manual review

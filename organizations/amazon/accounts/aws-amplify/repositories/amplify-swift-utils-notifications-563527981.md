@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-amplify/amplify-swift-utils-notifications/blob/main/README.md)
 - README blob SHA: e3752bbf8b272ae1ede7a00c474659bfd59cce9c
+- README bytes captured: 7862
+- README truncated at capture limit: False
 - Repository ID: 563527981
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:15:37+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:47:09+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Amplify Swift Utilities for Notifications provides helpful functionality for working with push notifications on iOS and macOS. Although it was developed for use with AWS Amplify, it can also be used independently. - Convenience methods to support requesting notification permissions and registering with APNs - Push Notification Service extension to support fetching and attaching remote media to notifications Amplify Swift Utilities for Notifications package supports iOS 13+ and macOS 10.15+. This package is licensed under the Apache-2.0 License. This package requires Xcode 13.4 or higher to build. 1. Swift Package Manager is distributed with Xcode. To start adding this package
+> Convenience methods to support This package requires Xcode
 
 ### README headings
 
@@ -39,6 +42,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Push notification in AWS Pinpoint format
 - Push notification not in AWS Pinpoint format
 - Reporting Bugs/Feature Requests
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Features
+
+> Convenience methods to support
+
+### Getting started and usage: Installation
+
+> This package requires Xcode
 
 ## GitHub language statistics
 
@@ -67,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 4
 - Last updated: 2026-10-31T01:27:48Z
-- Last pushed: 2026-11-18T16:43:27Z
+- Last pushed: 2026-12-02T17:42:46Z
 - Topics: aws, aws-amplify, ios, push-notification, swift
 
 ## Required manual review

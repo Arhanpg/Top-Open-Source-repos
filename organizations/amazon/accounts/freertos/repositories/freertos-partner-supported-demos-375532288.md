@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/FreeRTOS/FreeRTOS-Partner-Supported-Demos/blob/main/README.md)
 - README blob SHA: 6b0645915f95f56a446cb8ba510da94d834e8e6c
+- README bytes captured: 408
+- README truncated at capture limit: False
 - Repository ID: 375532288
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,16 +22,25 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:14:04+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T10:51:20+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains demos for FreeRTOS ports supported by FreeRTOS partners. Follow these steps to contribute a demo to this repository. This repository contains multiple directories, each individually licensed. Please see the LICENSE file in each directory.
+> This repository contains demos for FreeRTOS ports supported by FreeRTOS partners. Follow these steps to contribute a demo to this repository.
 
 ### README headings
 
 - FreeRTOS Partner Supported Demos
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: FreeRTOS Partner Supported Demos
+
+> This repository contains demos for FreeRTOS ports supported by FreeRTOS partners. Follow these steps to contribute a demo to this repository.
 
 ## GitHub language statistics
 
@@ -37,13 +48,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 191,377,220 |
-| Assembly | 276,598 |
-| Makefile | 177,000 |
+| C | 620,148,243 |
+| Assembly | 923,993 |
+| C++ | 684,432 |
+| Makefile | 221,400 |
+| Linker Script | 124,305 |
 | CMake | 86,143 |
-| Linker Script | 42,275 |
+| Batchfile | 54,831 |
 | Python | 25,704 |
-| Batchfile | 18,721 |
 | Shell | 17,015 |
 | PowerShell | 5,997 |
 | Perl | 5,121 |
@@ -71,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 34
 - Forks at capture: 30
 - Last updated: 2026-10-06T12:38:03Z
-- Last pushed: 2026-09-09T05:15:44Z
+- Last pushed: 2026-11-30T06:47:19Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:47:02+00:00
+- Generated: 2026-12-06T14:57:26+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Java
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @sap/cds-dk, @sap/eslint-plugin-cds, bookshop, bookshop-parent, cds-adapter-odata-v4, cds-maven-plugin, cds-services-bom, cds-services-utils, cds-starter-spring-boot, eslint, flatten-maven-plugin, h2, maven-checkstyle-plugin, maven-compiler-plugin, maven-enforcer-plugin, maven-surefire-plugin, plugin-template-emoji, plugin-template-emoji-parent, slf4j-api, spring-boot-dependencies, spring-boot-devtools, spring-boot-maven-plugin, spring-boot-starter-security, spring-boot-starter-test, spring-boot-starter-webmvc-test, spring-security-test
 - Build/package tools: npm-compatible manifest, Maven project manifest
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json, pom.xml, srv/pom.xml, samples/bookshop/package.json, samples/bookshop/pom.xml, samples/bookshop/srv/pom.xml
 - Sampled source files: samples/bookshop/srv/src/main/java/customer/bookshop/Application.java, samples/bookshop/app/admin-books/webapp/Component.js, samples/bookshop/app/browse/webapp/Component.js, samples/bookshop/srv/src/main/java/customer/bookshop/handlers/CatalogServiceHandler.java
 - Git tree state: captured
-- Evidence fingerprint: 9c6ee4d14ce3eee275321d0d8ffa29c2e41710f91bb8ff789fdeeb694ef82849
+- Evidence fingerprint: defa41e96c58ba9ab3df694d3def2ec636c4616fea203ba3b87032f3fa30b78e
 
 ## Unverified / unknown
 

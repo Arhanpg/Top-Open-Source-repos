@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:30:01+00:00'
-evidence_fingerprint: 989b3e50bf6bea8f424c471b48fdcbe7350745d08a9a2d8e605a382797cc206c
+generated_at: '2026-12-06T14:40:24+00:00'
+evidence_fingerprint: ac80d4d58fb4c754ecacc01e93b36d37360ba1beb8702a78c08dc2895d2f94f1
 repository_metadata:
   company: Amazon
   account: corretto
@@ -45,7 +45,13 @@ analysis:
     exposed via standard JCA/JCE interfaces.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Java
+    - C++
+    - CMake
+    - Shell
+    - Python
+    - C
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -111,7 +117,13 @@ evidence_sources:
   blob_sha: d339d8eaa7b5db52388087d63b7afa55c2dafc98
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Java: 1832853
+    C++: 319083
+    CMake: 49660
+    Shell: 36522
+    Python: 3608
+    C: 740
 - type: Git tree
   status: captured
   sha: 79f4e15ee97fa3e5d5e8a7b6dd8eb9577c6f1ed9

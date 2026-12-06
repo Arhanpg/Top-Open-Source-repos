@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:36:53+00:00
+- Generated: 2026-12-06T14:47:16+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, TypeScript, Shell, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-cdk/assert, @eslint/js, @types/jest, @types/node, @types/sinon, aws-cdk, aws-cdk-lib, aws-lambda-powertools, boto3, botocore, cdk-nag, certifi, charset-normalizer, constructs, eslint, eslint-config-prettier, eslint-plugin-headers, eslint-plugin-prettier, globals, idna, jest, jmespath, prettier, python-dateutil, requests, s3transfer, sinon, six, ts-jest, ts-node, typescript, typescript-eslint, urllib3
 - Build/package tools: Docker build configuration, npm-compatible manifest, Python project manifest
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: source/Dockerfile, source/package.json, source/pyproject.toml
 - Sampled source files: source/workspaces_app/main.py, source/lib/cdk-helper/add-cfn-nag-suppression.ts, source/lib/cdk-helper/condition-aspect.ts, source/lib/cdk-helper/override-logical-id.ts
 - Git tree state: captured
-- Evidence fingerprint: 7ef0318266d68e1cc60d320e137a632de14bf7c3ea1c10c9dd03baccd7751232
+- Evidence fingerprint: ee6eeafa6919e3f39b454d794d5c0814c59daadc5a900a965ef4d1522364788e
 
 ## Unverified / unknown
 

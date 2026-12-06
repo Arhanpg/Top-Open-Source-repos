@@ -6,8 +6,8 @@
 - Repository: [Azure/VMApplication-Extension](https://github.com/Azure/VMApplication-Extension)
 - Default branch: master
 - README: [Open upstream README](https://github.com/Azure/VMApplication-Extension/blob/master/README.md)
-- README blob SHA: c41e02720aaecdb6d0d4e4ccb287ac452b48eb90
-- README bytes captured: 3441
+- README blob SHA: e334b5f890d29c0254adae43a73dd2711fae84ba
+- README bytes captured: 8187
 - README truncated at capture limit: False
 - Repository ID: 237484357
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T19:28:54+00:00
+- Captured: 2026-12-06T11:27:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - Trademarks
 - Prerequisites
 - Developing and Testing
+- Azure functional validation (Linux and Windows)
+- Keep the VMs, gallery, and storage while investigating failures.
+- Use the results directory printed by the first invocation.
+- Temporarily skip passes only when their source fingerprint still matches.
+- Focus on one failing scenario on both operating systems.
+- Re-enable every test for final validation, then delete the resources.
 
 ## README section evidence excerpts
 
@@ -52,8 +58,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 423,212 |
+| Go | 437,619 |
+| PowerShell | 79,588 |
 | Makefile | 4,640 |
+| Python | 3,748 |
 | Shell | 1,193 |
 | Batchfile | 653 |
 
@@ -76,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 6
 - Last updated: 2026-11-11T21:51:33Z
-- Last pushed: 2026-11-25T06:34:32Z
+- Last pushed: 2026-12-02T23:36:25Z
 - Topics: Not supplied
 
 ## Required manual review

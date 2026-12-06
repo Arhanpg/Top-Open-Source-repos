@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T08:20:16+00:00
+- Captured: 2026-12-06T13:34:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 314
 - Forks at capture: 152
 - Last updated: 2026-11-06T11:08:06Z
-- Last pushed: 2026-11-13T21:03:30Z
+- Last pushed: 2026-12-05T16:09:55Z
 - Topics: amazon-neptune, aws-neptune, graphml
 
 ## Required manual review

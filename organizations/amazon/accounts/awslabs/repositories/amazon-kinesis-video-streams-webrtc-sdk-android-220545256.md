@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:35:29+00:00
+- Captured: 2026-12-06T13:14:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 71
 - Forks at capture: 43
 - Last updated: 2026-09-21T00:58:16Z
-- Last pushed: 2026-11-25T18:33:59Z
+- Last pushed: 2026-12-01T01:13:57Z
 - Topics: andriod, android-device, android-sdk, aws, peer-streaming, streaming-video, video-streaming, webrtc, webrtc-sdk
 
 ## Required manual review

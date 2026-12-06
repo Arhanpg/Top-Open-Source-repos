@@ -6,7 +6,9 @@
 - Repository: [bottlerocket-os/bottlerocket](https://github.com/bottlerocket-os/bottlerocket)
 - Default branch: develop
 - README: [Open upstream README](https://github.com/bottlerocket-os/bottlerocket/blob/develop/README.md)
-- README blob SHA: de13b0d2effa4ae09693d9872bea2339916f62f3
+- README blob SHA: b0c9500779c2d3cfe5afd662e126385ce28fcbf4
+- README bytes captured: 32449
+- README truncated at capture limit: False
 - Repository ID: 179385712
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:35:52+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T10:39:43+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Welcome to Bottlerocket! Bottlerocket is a free and open-source Linux-based operating system meant for hosting containers. To learn more about Bottlerocket, visit the official Bottlerocket website and documentation. Otherwise, if you’re ready to jump right in, read one of our setup guides for running Bottlerocket in Amazon EKS, Amazon ECS, or VMware. If you're interested in running Bottlerocket on bare metal servers, please refer to the provisioning guide to get started. Bottlerocket focuses on security and maintainability, providing a reliable, consistent, and safe platform for container-based workloads. This is a reflection of what we've learned building operating systems and services
+> Here we'll describe each Our supported architectures include :shield: :crab: To learn
 
 ### README headings
 
@@ -59,6 +62,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Container image registry settings
 - Container runtime settings
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Description of settings
+
+> Here we'll describe each
+
+### Architecture and design: Architectures
+
+> Our supported architectures include
+
+### Limitations and security: Security
+
+> :shield: :crab: To learn
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -89,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 9703
-- Forks at capture: 590
-- Last updated: 2026-11-22T13:06:50Z
-- Last pushed: 2026-11-18T20:36:56Z
+- Stars at capture: 9711
+- Forks at capture: 591
+- Last updated: 2026-12-05T02:38:25Z
+- Last pushed: 2026-12-04T04:26:06Z
 - Topics: containers, linux, operating-system, rust
 
 ## Required manual review

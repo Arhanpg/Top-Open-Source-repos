@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:32:41+00:00'
-evidence_fingerprint: efdc742d82f72041762e7d08a8764e9442b369058526ea84272b269c034617cb
+generated_at: '2026-12-06T14:43:05+00:00'
+evidence_fingerprint: 5011a5d4d898102634453a1ab58a8c58d3fdab83708358d409917f270187201d
 repository_metadata:
   company: SAP
   account: cap-java
@@ -42,7 +42,9 @@ analysis:
   why_used: Support for attachments
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Java
+    - CAP CDS
     frameworks_and_libraries: []
     dependencies:
     - '@sap/cds-dk'
@@ -160,7 +162,9 @@ evidence_sources:
   blob_sha: 09bab7abc29df027d598aa9a84772e78ef2b74d5
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Java: 966272
+    CAP CDS: 9464
 - type: Git tree
   status: captured
   sha: 4caed21f807715da45ca5d19945c7135fbb442f9

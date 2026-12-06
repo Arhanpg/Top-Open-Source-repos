@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:59:27+00:00
+- Captured: 2026-12-06T11:31:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2126
-- Forks at capture: 234
-- Last updated: 2026-11-23T14:22:26Z
-- Last pushed: 2026-11-10T21:57:31Z
+- Stars at capture: 2136
+- Forks at capture: 233
+- Last updated: 2026-12-05T13:27:52Z
+- Last pushed: 2026-12-04T23:11:13Z
 - Topics: agent, ai, asyncio, gemini, genai, generative-ai, language-model, multimodal, python, realtime
 
 ## Required manual review

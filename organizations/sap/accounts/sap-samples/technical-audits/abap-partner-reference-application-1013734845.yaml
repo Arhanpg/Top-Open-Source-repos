@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:33:44+00:00'
-evidence_fingerprint: 4f817efe829b20b01c01198cc2b702a7f9217e29d3ce308e84196d847e6d077d
+generated_at: '2026-12-06T14:44:08+00:00'
+evidence_fingerprint: 201469b0c9bcd9e4ba518e44bf41e3d63ac9e096e70796ea375c8bc52c01b48f
 repository_metadata:
   company: SAP
   account: SAP-samples
@@ -94,7 +94,11 @@ analysis:
     evidence:
     - README.md#Features and Values
   technology_stack:
-    languages: []
+    languages:
+    - ABAP
+    - ABAP CDS
+    - JavaScript
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - '@sap-ux/ui5-middleware-fe-mockserver'
@@ -138,7 +142,11 @@ evidence_sources:
   blob_sha: 9dd612c1744f474ec32629cce6ca2c61f47b4f60
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    ABAP: 582886
+    ABAP CDS: 24899
+    JavaScript: 7449
+    HTML: 4073
 - type: Git tree
   status: captured
   sha: 5adf3f1b15e3bc6f246d5863697d623b9c6e2d42

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:38:05+00:00'
-evidence_fingerprint: f2f7305663b23e586077278b0833e3156a9c4628a269445b6cca4c2e1aef767f
+generated_at: '2026-12-06T14:48:28+00:00'
+evidence_fingerprint: d1b6afbbf8138d08599e4e8f3db99a7283738760a8fcc877dd90ccd069a6c1bb
 repository_metadata:
   company: Amazon
   account: projen
@@ -85,7 +85,13 @@ analysis:
     evidence:
     - README.md#Features
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    - CSS
+    - HTML
+    - Batchfile
     frameworks_and_libraries: []
     dependencies:
     - '@biomejs/biome'
@@ -195,7 +201,13 @@ evidence_sources:
   blob_sha: 5c0f3d05f70dda3fb9afca3d90074891c1472e27
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 2935943
+    JavaScript: 35730
+    Shell: 14302
+    CSS: 1727
+    HTML: 1721
+    Batchfile: 1672
 - type: Git tree
   status: captured
   sha: 394cbdb86f1de48bfaa944efe7d2a5c2595178b6

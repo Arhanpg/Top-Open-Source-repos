@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:19:53+00:00
+- Captured: 2026-12-06T13:46:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 667
+- Stars at capture: 668
 - Forks at capture: 55
-- Last updated: 2026-11-29T06:23:58Z
-- Last pushed: 2026-11-25T20:53:35Z
+- Last updated: 2026-12-05T23:12:32Z
+- Last pushed: 2026-12-04T23:42:21Z
 - Topics: cryptography, homomorphic-encryption, swift
 
 ## Required manual review

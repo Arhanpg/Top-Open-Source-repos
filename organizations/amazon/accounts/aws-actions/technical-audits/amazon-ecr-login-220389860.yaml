@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:28:08+00:00'
-evidence_fingerprint: 233846af7e779cee7b973af797861d0a1c752bbf82bf972b482d9aa76595236f
+generated_at: '2026-12-06T14:38:32+00:00'
+evidence_fingerprint: 01ab7d1c839f28a98117ac4aff3e6faf09ef39c9ce0bfca5250daee7d023c7e6
 repository_metadata:
   company: Amazon
   account: aws-actions
@@ -39,7 +39,8 @@ analysis:
   why_used: Logs into Amazon ECR with the local Docker client.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - '@actions/core'
@@ -91,7 +92,8 @@ evidence_sources:
   blob_sha: 3dbc1ca591c0557e35b6004aeba250e6a70b56e3
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 72113
 - type: Git tree
   status: captured
   sha: 8aedcfe205fec6b5395f45c3a18d10f9a4b80389

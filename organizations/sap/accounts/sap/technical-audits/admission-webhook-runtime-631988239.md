@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:14:25+00:00
+- Generated: 2026-12-06T14:58:05+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile
 - Sampled source files: pkg/admission/admission_suite_test.go, pkg/admission/context.go, pkg/admission/flags.go, pkg/admission/router.go
 - Git tree state: captured
-- Evidence fingerprint: 274ba61009cc1e4d0d52e1f754c7fbe62deab108f8448a909b5ebc35bc2bfddc
+- Evidence fingerprint: f4dd0b59d9f22813f228fdba4d77292f63ddddd1798e50ffd3ea7aabbca88812
 
 ## Unverified / unknown
 

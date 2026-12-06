@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:27:44+00:00
+- Generated: 2026-12-06T14:38:08+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: accelerate, evalplus, lm-eval, math_verify, pyyaml
 - Build/package tools: Docker build configuration, Python project manifest, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, pyproject.toml, requirements.txt
 - Sampled source files: b3/__init__.py, b3/baselines/__init__.py, b3/baselines/flowblock.py, b3/baselines/mbdlms.py
 - Git tree state: captured
-- Evidence fingerprint: 1b39dafdbff7a65918def59be92109db4576e10d19365f96b9df526da41abd47
+- Evidence fingerprint: fc712c79fcfb62811fe429330a7dd6923f794ed3e7c941c932d9557c9c94990d
 
 ## Unverified / unknown
 

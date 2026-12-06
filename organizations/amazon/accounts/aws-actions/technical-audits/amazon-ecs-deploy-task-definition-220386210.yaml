@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:42:53+00:00'
-evidence_fingerprint: 840b846beb9cd5398577ef5df36d174dfc6c137773eaab9611b85124edde72ce
+generated_at: '2026-12-06T14:53:16+00:00'
+evidence_fingerprint: 6462ad27332cab6f6d0509966ca47be014ce95e3c77a71e4de3640b87aaee57b
 repository_metadata:
   company: Amazon
   account: aws-actions
@@ -34,7 +34,8 @@ analysis:
   why_used: Registers an Amazon ECS task definition and deploys it to an ECS service.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - '@actions/core'
@@ -80,7 +81,8 @@ evidence_sources:
   blob_sha: 726212df4651010f9e94182e07e7e60184301bda
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 121081
 - type: Git tree
   status: captured
   sha: 53927ff824b9a521e27de85d4f8e2dd74bb00c75

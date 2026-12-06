@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:05:41+00:00
+- Captured: 2026-12-06T11:47:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 1,709,971 |
+| Rust | 1,710,888 |
 | TypeScript | 53,861 |
 | JavaScript | 22,938 |
 | Shell | 11,782 |
@@ -124,9 +124,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1396
-- Forks at capture: 201
-- Last updated: 2026-11-24T19:03:49Z
-- Last pushed: 2026-11-29T00:06:30Z
+- Forks at capture: 200
+- Last updated: 2026-12-05T01:36:12Z
+- Last pushed: 2026-12-03T21:30:14Z
 - Topics: cfn-guard, cloudformation, compliance, governance, k8s, policy-as-code, policy-rule-evaluation, security, terraform
 
 ## Required manual review

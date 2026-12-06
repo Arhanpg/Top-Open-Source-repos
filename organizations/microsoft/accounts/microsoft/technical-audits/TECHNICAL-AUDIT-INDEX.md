@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-06T09:53:45+00:00
+Updated: 2026-12-06T15:04:20+00:00
 
 ## Status counts
 
-- evidence_only: 98
+- evidence_only: 99
 - manual_reviewed: 3
 
 ## Repository dossiers
@@ -88,6 +88,7 @@ Updated: 2026-12-06T09:53:45+00:00
 | amos-468583421 | evidence_only | [amos-468583421.md](amos-468583421.md) | [amos-468583421.yaml](amos-468583421.yaml) |
 | amrl-iclr2020-541764530 | evidence_only | [amrl-iclr2020-541764530.md](amrl-iclr2020-541764530.md) | [amrl-iclr2020-541764530.yaml](amrl-iclr2020-541764530.yaml) |
 | ance-269444008 | evidence_only | [ance-269444008.md](ance-269444008.md) | [ance-269444008.yaml](ance-269444008.yaml) |
+| andor-1383063073 | evidence_only | [andor-1383063073.md](andor-1383063073.md) | [andor-1383063073.yaml](andor-1383063073.yaml) |
 | anz2026ppbootcamp-1337882981 | evidence_only | [anz2026ppbootcamp-1337882981.md](anz2026ppbootcamp-1337882981.md) | [anz2026ppbootcamp-1337882981.yaml](anz2026ppbootcamp-1337882981.yaml) |
 | aocoptimizer-jl-943227341 | evidence_only | [aocoptimizer-jl-943227341.md](aocoptimizer-jl-943227341.md) | [aocoptimizer-jl-943227341.yaml](aocoptimizer-jl-943227341.yaml) |
 | apron-635973409 | evidence_only | [apron-635973409.md](apron-635973409.md) | [apron-635973409.yaml](apron-635973409.yaml) |

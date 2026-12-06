@@ -6,8 +6,8 @@
 - Repository: [Tencent/TokenHub-Vendor-Verifier](https://github.com/Tencent/TokenHub-Vendor-Verifier)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/TokenHub-Vendor-Verifier/blob/main/README.md)
-- README blob SHA: 98d1bca78249dc6c49d36a8c5b30b951e26a1455
-- README bytes captured: 9627
+- README blob SHA: 855debe07dbecf83b669ac2837303a29f4c87766
+- README bytes captured: 9879
 - README truncated at capture limit: False
 - Repository ID: 1352129248
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:34:17+00:00
+- Captured: 2026-12-06T14:16:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,8 +60,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 430,855 |
-| Shell | 50,228 |
+| Python | 435,249 |
+| Shell | 53,481 |
 
 ## Build and dependency manifest paths
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Unknown
-- Stars at capture: 32
+- Stars at capture: 33
 - Forks at capture: 8
-- Last updated: 2026-11-25T11:43:40Z
-- Last pushed: 2026-11-29T07:33:51Z
+- Last updated: 2026-11-30T02:44:19Z
+- Last pushed: 2026-12-01T06:45:16Z
 - Topics: Not supplied
 
 ## Required manual review

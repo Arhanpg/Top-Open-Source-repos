@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws-actions/amazon-ecs-render-task-definition/blob/master/README.md)
 - README blob SHA: f3642287c39fdfd1db16e5ffa4f9ff902364a11c
+- README bytes captured: 4364
+- README truncated at capture limit: False
 - Repository ID: 220388673
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:33:19+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:17:07+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Inserts a container image URI into an Amazon ECS task definition JSON file, creating a new task definition file. **Table of Contents** - Usage - License Summary - Security Disclosures If task definition file is provided that has precedence over any other option to fetch task definition. If both task definition file and task definition arn are provided, a warning that both have been provided will be returned and the task definition file will be used. If neither of task definition file, task definition arn, and task definition family are provided, an error will be thrown. (At least one option
+> This code is made If task definition file If you would like
 
 ### README headings
 
@@ -32,6 +35,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Usage
 - License Summary
 - Security Disclosures
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: License Summary
+
+> This code is made
+
+### Getting started and usage: Usage
+
+> If task definition file
+
+### Limitations and security: Security Disclosures
+
+> If you would like
 
 ## GitHub language statistics
 
@@ -56,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 347
-- Forks at capture: 157
-- Last updated: 2026-11-01T20:57:20Z
-- Last pushed: 2026-11-17T21:43:16Z
+- Stars at capture: 349
+- Forks at capture: 156
+- Last updated: 2026-12-03T22:26:00Z
+- Last pushed: 2026-12-05T17:47:57Z
 - Topics: Not supplied
 
 ## Required manual review

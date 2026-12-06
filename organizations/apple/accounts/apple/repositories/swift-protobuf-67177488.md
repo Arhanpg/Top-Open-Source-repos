@@ -6,8 +6,8 @@
 - Repository: [apple/swift-protobuf](https://github.com/apple/swift-protobuf)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/swift-protobuf/blob/main/README.md)
-- README blob SHA: 14e27c1ff370edda3484e3a6ddec982da8f2b23a
-- README bytes captured: 11499
+- README blob SHA: 296c1905c3c0fcfabf47d0d01a99decb5af797b6
+- README bytes captured: 11227
 - README truncated at capture limit: False
 - Repository ID: 67177488
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:10:42+00:00
+- Captured: 2026-12-06T14:27:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -42,7 +42,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Adding the SwiftProtobuf library to your project...
 - ...using `swift build`
 - ...using Xcode
-- ...using CocoaPods
 - Quick Start
 - Report any issues
 
@@ -68,18 +67,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 26,054,391 |
+| Swift | 26,084,546 |
 | C++ | 18,073,493 |
 | C | 2,567,818 |
 | Starlark | 541,696 |
 | NASL | 232,779 |
 | CMake | 170,279 |
-| Python | 55,684 |
+| Python | 55,168 |
 | Shell | 48,621 |
-| Makefile | 31,121 |
+| Makefile | 30,934 |
 | Pawn | 9,559 |
 | JavaScript | 8,529 |
-| Ruby | 1,064 |
 | HTML | 954 |
 | CSS | 357 |
 | Linker Script | 352 |
@@ -104,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4975
+- Stars at capture: 4977
 - Forks at capture: 548
-- Last updated: 2026-11-29T06:26:42Z
-- Last pushed: 2026-11-24T18:42:03Z
+- Last updated: 2026-12-05T23:12:31Z
+- Last pushed: 2026-12-04T21:40:19Z
 - Topics: Not supplied
 
 ## Required manual review

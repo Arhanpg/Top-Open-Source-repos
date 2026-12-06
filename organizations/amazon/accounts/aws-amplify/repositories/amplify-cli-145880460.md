@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:15:17+00:00
+- Captured: 2026-12-06T11:08:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,11 +59,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 9,950,306 |
+| TypeScript | 9,965,247 |
 | Velocity Template Language | 2,620,670 |
 | JavaScript | 1,543,956 |
 | EJS | 247,513 |
-| Shell | 94,819 |
+| Shell | 95,119 |
 | Swift | 67,537 |
 | CSS | 35,935 |
 | HTML | 26,298 |
@@ -98,9 +98,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 2872
-- Forks at capture: 827
+- Forks at capture: 826
 - Last updated: 2026-11-27T01:49:53Z
-- Last pushed: 2026-11-25T20:01:01Z
+- Last pushed: 2026-12-04T13:48:36Z
 - Topics: analytics, api, authentication, aws, aws-amplify, aws-appsync, aws-fargate, aws-lambda, cli, fullstack, graphql, lambda-functions, mobile-development, notifications, predictions, serverless, serverless-containers, storage, web-development
 
 ## Required manual review

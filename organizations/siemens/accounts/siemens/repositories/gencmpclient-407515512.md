@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:18:17+00:00
+- Captured: 2026-12-06T12:32:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,7 +88,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 293,529 |
+| C | 295,261 |
 | Makefile | 64,757 |
 | Perl | 57,236 |
 | CMake | 32,593 |
@@ -112,7 +112,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 14
 - Last updated: 2026-11-19T12:52:44Z
-- Last pushed: 2026-11-27T15:20:59Z
+- Last pushed: 2026-12-03T20:08:27Z
 - Topics: client, cmp, openssl
 
 ## Required manual review

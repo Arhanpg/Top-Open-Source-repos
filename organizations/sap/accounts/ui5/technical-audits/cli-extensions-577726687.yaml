@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:41:18+00:00'
-evidence_fingerprint: 7e20d0944647e8a27b2c462ad3d2383420ea1d6a98c542a4e87ea16f9a7d38fd
+generated_at: '2026-12-06T14:51:41+00:00'
+evidence_fingerprint: 86b3157e92d0ab30a31feab61e9e9ab5285f8835bc4048f561ae6ef45deae112
 repository_metadata:
   company: SAP
   account: UI5
@@ -41,7 +41,10 @@ analysis:
   why_used: A repository offering extensions of UI5 CLI
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - HTML
+    - TypeScript
     frameworks_and_libraries: []
     dependencies:
     - '@commitlint/cli'
@@ -124,7 +127,10 @@ evidence_sources:
   blob_sha: e98bf2aa87af98449bc47fd7bbaee14c04c03e56
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 120795
+    HTML: 1648
+    TypeScript: 375
 - type: Git tree
   status: captured
   sha: 68e35afe99f9458b5cbd03bc170c33d6ecd6fe42

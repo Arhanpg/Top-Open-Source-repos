@@ -6,7 +6,7 @@
 - Repository: [NVIDIA/open-gpu-kernel-modules](https://github.com/NVIDIA/open-gpu-kernel-modules)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/open-gpu-kernel-modules/blob/main/README.md)
-- README blob SHA: 2858956ff00ff43ea8373708ea11b578e516ef1e
+- README blob SHA: c0ba47dd69197e564d5beda572b68eba4afe835a
 - README bytes captured: 71978
 - README truncated at capture limit: False
 - Repository ID: 488002779
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:11:37+00:00
+- Captured: 2026-12-06T13:51:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,11 +58,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 109,277,393 |
-| C++ | 1,918,556 |
+| C | 109,325,630 |
+| C++ | 1,925,561 |
 | Shell | 236,240 |
+| Python | 155,678 |
 | Makefile | 145,485 |
-| Python | 105,251 |
 | Linker Script | 3,365 |
 
 ## Build and dependency manifest paths
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 17659
-- Forks at capture: 2015
-- Last updated: 2026-11-29T06:08:50Z
-- Last pushed: 2026-11-23T21:59:56Z
+- Stars at capture: 17703
+- Forks at capture: 2039
+- Last updated: 2026-12-06T07:27:32Z
+- Last pushed: 2026-12-04T21:19:21Z
 - Topics: Not supplied
 
 ## Required manual review

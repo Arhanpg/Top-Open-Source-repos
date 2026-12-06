@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-java/cds-feature-attachments/blob/main/README.md)
 - README blob SHA: 210e8f25f3c46d2d5ffdf263bafeb4abbb33ecde
+- README bytes captured: 19812
+- README truncated at capture limit: False
 - Repository ID: 770459348
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:35:52+00:00
+- Captured: 2026-12-06T10:44:08+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The `com.sap.cds:cds-feature-attachments` dependency is a CAP Java plugin that provides out-of-the box attachments storage and handling by using an aspect Attachments. It supports the AWS, Azure, and Google object stores and can connect to a malware scanner. * Quick Start * Usage * MVN Setup * Changes in the CDS Models and for the UI * Single (Inline) Attachments * Try the Bookshop Sample * Storage Targets * Malware Scanner * Specify the maximum file size * Restrict allowed MIME types * Content Disposition * Outbox * Restore Endpoint * Motivation * HTTP Endpoint * Security * Releases: Maven Central
+> Documents which are marked For a quick setup Design Details Process of To secure the endpoint,
 
 ### README headings
 
@@ -59,6 +61,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - Support, Feedback, Contributing
 - References & Links
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Motivation
+
+> Documents which are marked
+
+### Getting started and usage: Quick Start
+
+> For a quick setup
+
+### Architecture and design: Design
+
+> Design Details Process of
+
+### Limitations and security: Security
+
+> To secure the endpoint,
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -89,9 +111,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 6
-- Forks at capture: 9
+- Forks at capture: 8
 - Last updated: 2026-11-10T11:50:00Z
-- Last pushed: 2026-11-17T15:55:02Z
+- Last pushed: 2026-12-03T13:07:11Z
 - Topics: attachments, cap, cds, documents, java, plugin
 
 ## Required manual review

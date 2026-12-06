@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/ai-skills-library/blob/main/README.md)
 - README blob SHA: 84093ec203ef2e4f57b4f3f408e33ce45e68d62e
+- README bytes captured: 2786
+- README truncated at capture limit: False
 - Repository ID: 1231995778
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:42:05+00:00
+- Captured: 2026-12-06T12:15:35+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Discover AI skills for SAP — search, filter, and install skills for your digital assistant. Install skills using the skills CLI, which supports Claude Code, Codex, Cursor, OpenCode, and many more agents. npx skills add SAP/ai-skills-library npx skills add SAP/ai-skills-library --skill <skill-name> npx skills add SAP/ai-skills-library --list npx skills add SAP/ai-skills-library --plugin aicore-skills **Have a skill to share? Get it listed on skills.cloud.sap.** The AI Skills Library uses a **bring-your-own-repo** model — your skill code stays in your own public GitHub repository. You don't submit skill code here. Instead, open a registration issue and a maintainer onboards your repo. your-repo/
+> Discover AI skills for npx skills add SAP/ai-skills-library Install skills using the If you find any
 
 ### README headings
 
@@ -44,13 +46,33 @@ This is repository-owner metadata, not an independently verified technical summa
 - Code of Conduct
 - Licensing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About this project
+
+> Discover AI skills for
+
+### Getting started and usage: Install all skills
+
+> npx skills add SAP/ai-skills-library
+
+### Technology and requirements: Requirements and Setup
+
+> Install skills using the
+
+### Limitations and security: Security / Disclosure
+
+> If you find any
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 402,707 |
+| Python | 432,670 |
 | Java | 35,022 |
 | TypeScript | 27,578 |
 | Shell | 1,475 |
@@ -70,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 156
-- Forks at capture: 32
-- Last updated: 2026-11-23T13:36:10Z
-- Last pushed: 2026-11-20T08:05:11Z
+- Stars at capture: 162
+- Forks at capture: 34
+- Last updated: 2026-11-29T07:14:55Z
+- Last pushed: 2026-12-05T10:11:11Z
 - Topics: ai, joule, skills
 
 ## Required manual review

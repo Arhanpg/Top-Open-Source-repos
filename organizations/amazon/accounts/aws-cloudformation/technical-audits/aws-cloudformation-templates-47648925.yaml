@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T14:53:33+00:00'
+evidence_fingerprint: 0a367a0712dbb3673a7c1426ed00672f017489a62749517ddb8b5267213df30d
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/aws-cloudformation-templates
+  repository_id: 47648925
+  url: https://github.com/aws-cloudformation/aws-cloudformation-templates
+  description: 'A collection of useful CloudFormation templates '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T19:41:51Z'
+  stars: 5222
+  readme_url: https://github.com/aws-cloudformation/aws-cloudformation-templates/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f4ef8cbff4dfa3c31437f5daaea55e82149fe25c
+  manifest_paths:
+  - CloudFormation/StackSets-CDK/requirements.txt
+  - CloudFormation/MacrosExamples/Count/requirements.txt
+  - Solutions/ADConnector/src/requirements.txt
+  - Solutions/DirectoryServiceSettings/src/requirements.txt
+  source_files_inspected:
+  - CloudFormation/StackSets-CDK/app.py
+  - CloudFormation/CustomResources/getfromjson/src/getfromjson.py
+  repository_tree:
+    status: captured
+    sha: f9f0d4acace133e0db435cabf67b8c6824e4e234
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sample CloudFormation templates that you can use to help you get started on
+    new infrastructure projects. Keep in mind that these templates are not meant to be production-ready "QuickStarts".
+    You should take the time to learn how they work, adapt them to your needs, and make sure that they meet your
+    company's compliance standards.
+  why_used: A collection of useful CloudFormation templates
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - JavaScript
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk-lib
+    - cdk-nag
+    - constructs
+    - crhelper
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CloudFormation/StackSets-CDK/app.py,
+    CloudFormation/CustomResources/getfromjson/src/__init__.py, CloudFormation/CustomResources/getfromjson/src/getfromjson.py,
+    CloudFormation/MacrosExamples/Count/src/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/aws-cloudformation-templates/blob/main/README.md
+  path: README.md
+  blob_sha: f4ef8cbff4dfa3c31437f5daaea55e82149fe25c
+  retrieved: true
+- type: manifest
+  path: CloudFormation/StackSets-CDK/requirements.txt
+  blob_sha: 3c1d810363d5f04d009e7a683bff218b812cdb97
+  retrieved: true
+- type: manifest
+  path: CloudFormation/MacrosExamples/Count/requirements.txt
+  blob_sha: 62121bf2e03528bf72b0e1a875cfb22aaec9159d
+  retrieved: true
+- type: manifest
+  path: Solutions/ADConnector/src/requirements.txt
+  blob_sha: f824a487e7eada5d84cc8192c9495987afe906ae
+  retrieved: true
+- type: manifest
+  path: Solutions/DirectoryServiceSettings/src/requirements.txt
+  blob_sha: 7d2f6bbe093ec8f06df1c7a545cbf7bbddda2b47
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 320527
+    Shell: 18011
+    JavaScript: 1630
+    Batchfile: 437
+- type: Git tree
+  status: captured
+  sha: f9f0d4acace133e0db435cabf67b8c6824e4e234
+  truncated: false
+- type: source_file
+  path: CloudFormation/StackSets-CDK/app.py
+  blob_sha: 202bcef45a0be0d7c329ac25fc2649bb48a28532
+  retrieved: true
+- type: source_file
+  path: CloudFormation/CustomResources/getfromjson/src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: CloudFormation/CustomResources/getfromjson/src/getfromjson.py
+  blob_sha: 814e140672d20a6572ea85de3a15957b920d2721
+  retrieved: true
+- type: source_file
+  path: CloudFormation/MacrosExamples/Count/src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

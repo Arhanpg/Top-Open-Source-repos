@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:45:29+00:00
+- Captured: 2026-12-06T13:24:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,9 +69,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 168,784 |
-| Makefile | 13,021 |
+| Makefile | 12,867 |
 | Shell | 1,992 |
-| Dockerfile | 1,349 |
+| Dockerfile | 1,493 |
 
 ## Build and dependency manifest paths
 
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 10
 - Last updated: 2026-11-09T13:23:59Z
-- Last pushed: 2026-11-27T12:54:55Z
+- Last pushed: 2026-12-04T16:20:47Z
 - Topics: Not supplied
 
 ## Required manual review

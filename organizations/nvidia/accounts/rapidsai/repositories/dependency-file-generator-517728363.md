@@ -6,8 +6,8 @@
 - Repository: [rapidsai/dependency-file-generator](https://github.com/rapidsai/dependency-file-generator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/rapidsai/dependency-file-generator/blob/main/README.md)
-- README blob SHA: b4f5b9804fbb6af8e46544fc35e424cf0718e6c5
-- README bytes captured: 14576
+- README blob SHA: 8132faf7e33c6c435b46968b587aebac44dcd185
+- README bytes captured: 17775
 - README truncated at capture limit: False
 - Repository ID: 517728363
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:34:05+00:00
+- Captured: 2026-12-06T11:50:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - `dependencies.yaml` Format
 - `files` Key
 - `extras`
+- Rattler recipes (`conda-recipe-v1`)
 - `channels` Key
 - `dependencies` Key
 - `common` Key
@@ -66,8 +67,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 71,331 |
-| Shell | 3,212 |
+| Python | 98,107 |
+| Shell | 3,116 |
 
 ## Build and dependency manifest paths
 
@@ -91,8 +92,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 16
 - Forks at capture: 23
-- Last updated: 2026-11-21T21:07:49Z
-- Last pushed: 2026-11-28T01:07:50Z
+- Last updated: 2026-12-02T21:25:23Z
+- Last pushed: 2026-12-04T16:58:34Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws-actions/amazon-ecs-deploy-task-definition/blob/master/README.md)
 - README blob SHA: 5b45ca995f891b03bd72944ff4d607e13d9247a5
+- README bytes captured: 17917
+- README truncated at capture limit: False
 - Repository ID: 220386210
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:33:18+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:08:07+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Registers an Amazon ECS task definition and deploys it to an ECS service. **Table of Contents** - Usage + Task definition file + Task definition container image values - Credentials and Region - Permissions - AWS CodeDeploy Support - Polling Configuration - Troubleshooting - License Summary - Security Disclosures - name: Deploy to Amazon ECS uses: aws-actions/amazon-ecs-deploy-task-definition@v2 with: task-definition: task-definition.json service: my-service cluster: my-cluster wait-for-service-stability: true See action.yml for the full documentation for this action's inputs and outputs. In most cases when running a one-off task, subnet ID's, subnet groups, and assign public IP will be required. Assign public IP
+> This code is made name: Deploy to Amazon If you would like
 
 ### README headings
 
@@ -45,6 +48,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Troubleshooting
 - License Summary
 - Security Disclosures
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: License Summary
+
+> This code is made
+
+### Getting started and usage: Usage
+
+> name: Deploy to Amazon
+
+### Limitations and security: Security Disclosures
+
+> If you would like
 
 ## GitHub language statistics
 
@@ -69,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 766
-- Forks at capture: 271
-- Last updated: 2026-11-10T23:13:33Z
-- Last pushed: 2026-10-31T23:55:36Z
+- Stars at capture: 767
+- Forks at capture: 269
+- Last updated: 2026-12-03T22:26:01Z
+- Last pushed: 2026-12-05T19:42:51Z
 - Topics: Not supplied
 
 ## Required manual review

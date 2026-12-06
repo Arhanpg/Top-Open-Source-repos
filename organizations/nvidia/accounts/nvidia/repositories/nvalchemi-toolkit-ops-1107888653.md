@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/nvalchemi-toolkit-ops](https://github.com/NVIDIA/nvalchemi-toolkit-ops)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/nvalchemi-toolkit-ops/blob/main/README.md)
-- README blob SHA: 640c566476c46e802518fd15135f14a633fb8426
-- README bytes captured: 8699
+- README blob SHA: 1f289e8e13a63220823faba8376e8069d865d0ff
+- README bytes captured: 9090
 - README truncated at capture limit: False
 - Repository ID: 1107888653
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:53:49+00:00
+- Captured: 2026-12-06T12:03:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,6 +53,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - CUDA 13 Support
 - Standalone install
 - Explicit CUDA 13 PyTorch wheel index
+- CUDA 12 PyTorch wheels
 - Contributions & Disclaimers
 
 ## README section evidence excerpts
@@ -73,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 18,801,736 |
+| Python | 18,842,531 |
 | Shell | 47,798 |
 | Makefile | 22,038 |
 
@@ -97,7 +98,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 257
 - Forks at capture: 42
 - Last updated: 2026-11-27T13:32:30Z
-- Last pushed: 2026-11-25T17:57:06Z
+- Last pushed: 2026-12-05T00:00:41Z
 - Topics: Not supplied
 
 ## Required manual review

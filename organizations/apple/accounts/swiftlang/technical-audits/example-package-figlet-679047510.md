@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:45:33+00:00
+- Generated: 2026-12-06T14:55:57+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Swift
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Package.swift, Sources/Figlet/Figlet.swift, Sources/Figlet/Font.swift
 - Git tree state: captured
-- Evidence fingerprint: 969e4d9b1b2c9a8818fc32ee1903f2f31629546a86862f9663066cc6d91cea4d
+- Evidence fingerprint: 893072031677db0a61a85483852e1c2dc2f9cd28f36f0a969bb9925e40402681
 
 ## Unverified / unknown
 

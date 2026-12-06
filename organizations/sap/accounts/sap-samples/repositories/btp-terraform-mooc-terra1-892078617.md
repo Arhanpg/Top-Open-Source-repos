@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/btp-terraform-mooc-terra1](https://github.com/SAP-samples/btp-terraform-mooc-terra1)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/btp-terraform-mooc-terra1/blob/main/README.md)
-- README blob SHA: 3e602f33afc1c3ed3b36691611cd0e8d228ca0c8
-- README bytes captured: 4251
+- README blob SHA: b9c063318ad1404ea87149571c71ad8c902552a1
+- README bytes captured: 7227
 - README truncated at capture limit: False
 - Repository ID: 892078617
 - Evidence state: evidence captured; manual review pending
@@ -23,17 +23,18 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:41:29+00:00
+- Captured: 2026-12-06T12:04:35+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This repository contains the Lesson 3 - Preparing There are some requirements
+> This repository contains the Lesson 3 - Preparing There are some requirements The course uses username/password
 
 ### README headings
 
 - Getting Started with Terraform on SAP BTP
 - Description
 - Prerequisites
+- Authentication limitations
 - Content Structure
 - Unit 1 - Getting Started with Infrastructure as Code
 - Unit 2 - Setting Up a First Terraform Configuration
@@ -58,6 +59,10 @@ Short excerpts are selected from matching upstream README sections. They are sou
 ### Technology and requirements: Prerequisites
 
 > There are some requirements
+
+### Limitations and security: Authentication limitations
+
+> The course uses username/password
 
 ## GitHub language statistics
 
@@ -86,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 32
 - Forks at capture: 27
 - Last updated: 2026-11-11T16:32:30Z
-- Last pushed: 2026-11-24T15:26:09Z
+- Last pushed: 2026-12-04T09:39:29Z
 - Topics: iac, sap-btp, terraform
 
 ## Required manual review

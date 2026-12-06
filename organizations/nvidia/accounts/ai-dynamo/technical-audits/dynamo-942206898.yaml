@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T15:09:32+00:00'
-evidence_fingerprint: ecffc8f06184a04f9c08623fc5c25f2e87909a83332b7c90349c49cff7567736
+generated_at: '2026-12-06T15:03:29+00:00'
+evidence_fingerprint: de9bd0eac749ce12a8b5ca5b430edf92c2e4461b0867d104c644ec74c5c84e48
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -14,18 +14,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-29T05:35:35Z'
-  stars: 8587
+  pushed_at: '2026-12-06T09:18:16Z'
+  stars: 8632
   readme_url: https://github.com/ai-dynamo/dynamo/blob/main/README.md
   readme_path: README.md
-  readme_sha: 218570a33b8d901b6049f0c05a056cf7cdf495fe
+  readme_sha: b66d63bea8a6eadd1094727731106f40e026e502
   manifest_paths:
   - Cargo.toml
   - pyproject.toml
   - benchmarks/pyproject.toml
   - .github/scripts/package.json
   - benchmarks/cuda_custom_storage/Makefile
-  - deploy/operator/Dockerfile
+  - deploy/global-discovery-mcs/Dockerfile
   source_files_inspected:
   - components/src/dynamo/frontend/__main__.py
   - components/src/dynamo/frontend/main.py
@@ -33,37 +33,14 @@ repository_metadata:
   - components/src/dynamo/global_router/__main__.py
   repository_tree:
     status: captured
-    sha: 325e12ae4020550cf94345f212467b5b543f0a01
+    sha: e25122886c58a072267adc3cce61607e825ab089
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: "Dynamo is an open-source datacenter-scale inference orchestration stack coordinating inference engines as a multi-node serving system."
-  why_used: "Orchestrates serving workers, request routing, KV-cache reuse and capacity scaling for high-throughput, low-latency inference."
-  core_features:
-  - name: "Disaggregated serving"
-    description: "Separates prefill and decode into independently scalable GPU worker pools."
-    evidence:
-    - "Upstream README: https://github.com/ai-dynamo/dynamo/blob/main/README.md"
-  - name: "KV-aware routing"
-    description: "Routes requests using worker load and KV-cache overlap."
-    evidence:
-    - "Upstream README: https://github.com/ai-dynamo/dynamo/blob/main/README.md"
-  - name: "Workload planning and autoscaling"
-    description: "An SLA-driven planner profiles workloads and sizes worker pools."
-    evidence:
-    - "Upstream README: https://github.com/ai-dynamo/dynamo/blob/main/README.md"
-  - name: "Inference-engine orchestration"
-    description: "Coordinates backends including vLLM and SGLang."
-    evidence:
-    - "Upstream README: https://github.com/ai-dynamo/dynamo/blob/main/README.md"
-  - name: "Fault tolerance"
-    description: "Documents health checks and in-flight request migration."
-    evidence:
-    - "Upstream README: https://github.com/ai-dynamo/dynamo/blob/main/README.md"
-  - name: "Offline serving simulation"
-    description: "AISimulate helps predict serving behaviour and evaluate deployment configurations."
-    evidence:
-    - "Upstream README: https://github.com/ai-dynamo/dynamo/blob/main/README.md"
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2024-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+    SPDX-License-Identifier: Apache-2.0'
+  why_used: A Datacenter Scale Distributed Inference Serving Framework
+  core_features: []
   technology_stack:
     languages:
     - Rust
@@ -74,10 +51,10 @@ analysis:
     - C++
     - HTML
     - Makefile
-    - Go Template
     - Jinja
-    - Starlark
     - Standard ML
+    - Go Template
+    - Starlark
     - C
     - CMake
     frameworks_and_libraries: []
@@ -105,10 +82,10 @@ analysis:
     - yaml
     - zstandard
     build_and_package_tools:
-    - "Cargo"
-    - "Python project manifests"
-    - "Docker"
-    - "Make"
+    - Cargo manifest
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -121,26 +98,26 @@ analysis:
   - 'Quick Start: > deployment. The skills activate automatically; no setup required.'
   limitations: []
   unknowns:
-  - Feature summaries were added from the upstream README; selected source files were not exhaustively reviewed and execution was not tested.
+  - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
 evidence_sources:
 - type: README
   url: https://github.com/ai-dynamo/dynamo/blob/main/README.md
   path: README.md
-  blob_sha: 218570a33b8d901b6049f0c05a056cf7cdf495fe
+  blob_sha: b66d63bea8a6eadd1094727731106f40e026e502
   retrieved: true
 - type: manifest
   path: Cargo.toml
-  blob_sha: 7003e91810d20a8b9b4a733cc039a15f23d1b444
+  blob_sha: da5a8fe624aba42b15e4ab3903509a8efa76cef0
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: c893359bacb7c20174e83a4ab633536825e3cf64
+  blob_sha: f79bb44501693f576a5dbcf99a20fecfeb504a34
   retrieved: true
 - type: manifest
   path: benchmarks/pyproject.toml
-  blob_sha: 2cd845851e44424ad6672ed05e1a24ab36b351ff
+  blob_sha: 3d76787585f90e83b20245128604348075b58c2e
   retrieved: true
 - type: manifest
   path: .github/scripts/package.json
@@ -151,28 +128,28 @@ evidence_sources:
   blob_sha: bdecb7d1cccae7c91026b46f73a30548837dff3d
   retrieved: true
 - type: manifest
-  path: deploy/operator/Dockerfile
-  blob_sha: ede1af4700e4eb946377d2ebeb4f06e0e3b7d2e2
+  path: deploy/global-discovery-mcs/Dockerfile
+  blob_sha: 210e9e54b7c2bf8676a61b86218a463407decd08
   retrieved: true
 - type: GitHub Languages API
   values:
-    Rust: 32327005
-    Python: 26232233
-    Go: 8571951
-    Shell: 460456
-    Dockerfile: 280024
+    Rust: 33412724
+    Python: 27293341
+    Go: 9014590
+    Shell: 468369
+    Dockerfile: 280770
     C++: 74568
     HTML: 73532
-    Makefile: 55535
+    Makefile: 69578
+    Jinja: 47708
+    Standard ML: 45460
     Go Template: 35162
-    Jinja: 31357
     Starlark: 14317
-    Standard ML: 10170
     C: 8703
     CMake: 7759
 - type: Git tree
   status: captured
-  sha: 325e12ae4020550cf94345f212467b5b543f0a01
+  sha: e25122886c58a072267adc3cce61607e825ab089
   truncated: false
 - type: source_file
   path: components/src/dynamo/frontend/__main__.py
@@ -180,7 +157,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: components/src/dynamo/frontend/main.py
-  blob_sha: f0ff0682db624b86917261bea3555d3631ce04c3
+  blob_sha: 40637dfb2ec4a331e4ad503dbf259cdb8eefb275
   retrieved: true
 - type: source_file
   path: components/src/dynamo/global_planner/__main__.py

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-amplify/amplify-ui-swift-authenticator/blob/main/README.md)
 - README blob SHA: 16cd15b93aaf94f1664f2b8bc968fe81224a3576
+- README bytes captured: 1473
+- README truncated at capture limit: False
 - Repository ID: 626620651
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,17 +22,26 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:15:42+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T12:06:22+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The **Amplify UI Authenticator** is a component that supports several authentication flows using Amplify Authentication. More information on setting up and using the Authenticator is in the Amplify UI Authenticator documentation. See CONTRIBUTING for more information. This project is licensed under the Apache-2.0 License.
+> See CONTRIBUTING for more
 
 ### README headings
 
 - Amplify UI Authenticator for SwiftUI
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -58,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 22
 - Forks at capture: 17
 - Last updated: 2026-08-03T23:56:11Z
-- Last pushed: 2026-06-15T14:38:20Z
+- Last pushed: 2026-12-05T03:06:56Z
 - Topics: aws-amplify, swift, swiftui
 
 ## Required manual review

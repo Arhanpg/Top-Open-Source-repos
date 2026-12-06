@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:10:36+00:00
+- Captured: 2026-12-06T12:22:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | C++ | 177,589 |
 | Python | 112,408 |
 | Jupyter Notebook | 2,224 |
-| CMake | 2,035 |
+| CMake | 2,192 |
 | Shell | 1,382 |
 
 ## Build and dependency manifest paths
@@ -87,9 +87,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 198
-- Forks at capture: 19
-- Last updated: 2026-11-25T20:55:49Z
-- Last pushed: 2026-11-25T01:46:02Z
+- Forks at capture: 20
+- Last updated: 2026-12-02T07:21:25Z
+- Last pushed: 2026-12-02T10:31:28Z
 - Topics: asplos, asplos23, combinatorial-optimization, compiler, hardware-acceleration, machine-learning, memory-allocation, rectangle-packing, static-analysis
 
 ## Required manual review

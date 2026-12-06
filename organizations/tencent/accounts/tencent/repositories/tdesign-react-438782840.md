@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:09:18+00:00
+- Captured: 2026-12-06T13:29:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,11 +68,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 4,739,725 |
-| JavaScript | 330,337 |
+| TypeScript | 7,581,450 |
+| JavaScript | 443,289 |
+| Less | 46,522 |
 | CSS | 17,146 |
-| HTML | 2,937 |
-| Less | 914 |
+| HTML | 4,560 |
 | Smarty | 611 |
 | Shell | 516 |
 | Go Template | 507 |
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - package.json (capture: captured) — dependency clues: @babel/cli, @babel/core, @babel/plugin-transform-runtime, @babel/plugin-transform-typescript, @babel/preset-env, @babel/preset-react, @babel/preset-typescript, @babel/runtime, @commitlint/cli, @commitlint/config-conventional, @istanbuljs/nyc-config-typescript, @popperjs/core, @rollup/plugin-babel, @rollup/plugin-commonjs, @rollup/plugin-json, @rollup/plugin-node-resolve, @rollup/plugin-replace, @rollup/plugin-url, @tdesign-react/chat, @tdesign/common-docs
 - packages/components/package.json (capture: captured)
+- packages/mobile-components/package.json (capture: captured)
+- packages/tdesign-mobile-react/package.json (capture: captured) — dependency clues: @babel/runtime, @popperjs/core, @types/sortablejs, @use-gesture/react, ahooks, classnames, csstype, dayjs, hoist-non-react-statics, lodash-es, react, react-dom, react-transition-group, smoothscroll-polyfill, sortablejs, tdesign-icons-react, tinycolor2, validator
 - packages/tdesign-react-aigc/package.json (capture: captured) — dependency clues: @babel/runtime, @json-render/core, @tdesign/web-components-chat, classnames, cors, express, highlight.js, lodash-es, react, react-dom, react-fast-compare, tdesign-icons-react, tdesign-react, tvision-charts-react, zod
 - packages/tdesign-react/package.json (capture: captured) — dependency clues: @babel/runtime, @popperjs/core, @types/sortablejs, @types/validator, classnames, dayjs, hoist-non-react-statics, lodash-es, mitt, raf, react, react-dom, react-fast-compare, react-is, react-transition-group, sortablejs, tdesign-icons-react, tslib, validator
-- packages/pro-components/chat/package.json (capture: captured)
-- packages/tdesign-react-aigc/site/package.json (capture: captured) — dependency clues: @babel/core, @tdesign/common-docs, @tdesign/site-components, @tdesign/theme-generator, @types/lodash-es, @types/node, @types/react, @types/react-dom, @types/rimraf, @vitejs/plugin-react, camelcase, gray-matter, lodash-es, markdown-it-fence, react, react-dom, react-router-dom, semver, tdesign-icons-react, tdesign-react
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 981
-- Forks at capture: 385
-- Last updated: 2026-11-26T09:23:17Z
-- Last pushed: 2026-11-27T08:51:16Z
+- Stars at capture: 982
+- Forks at capture: 387
+- Last updated: 2026-12-03T06:37:15Z
+- Last pushed: 2026-12-03T12:55:50Z
 - Topics: less, pc, react, tdesign, typescript
 
 ## Required manual review

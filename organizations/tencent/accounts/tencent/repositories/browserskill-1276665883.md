@@ -6,8 +6,8 @@
 - Repository: [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/BrowserSkill/blob/main/README.md)
-- README blob SHA: 569200c9d68c4150263cdf6cf90c79a7025025d7
-- README bytes captured: 38753
+- README blob SHA: 0f1f30c9c185b99b1a2f1aa753ad3f1d1424acf9
+- README bytes captured: 38134
 - README truncated at capture limit: False
 - Repository ID: 1276665883
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:29:29+00:00
+- Captured: 2026-12-06T11:15:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - For Developers
 - Contributors
 - License
-- Reading dynamic pages (unreleased, protocol 1.9)
 
 ## README section evidence excerpts
 
@@ -71,11 +70,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 8,451,714 |
-| Rust | 4,680,651 |
-| JavaScript | 507,366 |
-| HTML | 245,338 |
-| Python | 221,986 |
+| TypeScript | 8,538,570 |
+| Rust | 4,777,650 |
+| JavaScript | 512,820 |
+| HTML | 291,555 |
+| Python | 223,551 |
 | PowerShell | 42,990 |
 | CSS | 12,207 |
 | Shell | 6,059 |
@@ -100,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 10789
-- Forks at capture: 793
-- Last updated: 2026-11-29T07:48:32Z
-- Last pushed: 2026-11-28T05:54:19Z
+- Stars at capture: 10943
+- Forks at capture: 816
+- Last updated: 2026-12-06T07:01:12Z
+- Last pushed: 2026-12-05T08:50:11Z
 - Topics: agent, browser-use, dsh-plugin
 
 ## Required manual review

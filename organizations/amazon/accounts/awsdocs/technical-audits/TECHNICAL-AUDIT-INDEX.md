@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-06T09:53:51+00:00
+Updated: 2026-12-06T15:04:20+00:00
 
 ## Status counts
 
-- evidence_only: 109
+- evidence_only: 113
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -118,6 +118,10 @@ Updated: 2026-12-06T09:53:51+00:00
 | amazon-transcribe-developer-guide-113904589 | evidence_only | [amazon-transcribe-developer-guide-113904589.md](amazon-transcribe-developer-guide-113904589.md) | [amazon-transcribe-developer-guide-113904589.yaml](amazon-transcribe-developer-guide-113904589.yaml) |
 | amazon-translate-developer-guide-113607290 | evidence_only | [amazon-translate-developer-guide-113607290.md](amazon-translate-developer-guide-113607290.md) | [amazon-translate-developer-guide-113607290.yaml](amazon-translate-developer-guide-113607290.yaml) |
 | amazon-vpc-network-administrator-guide-120013842 | evidence_only | [amazon-vpc-network-administrator-guide-120013842.md](amazon-vpc-network-administrator-guide-120013842.md) | [amazon-vpc-network-administrator-guide-120013842.yaml](amazon-vpc-network-administrator-guide-120013842.yaml) |
+| amazon-vpc-peering-guide-120380054 | evidence_only | [amazon-vpc-peering-guide-120380054.md](amazon-vpc-peering-guide-120380054.md) | [amazon-vpc-peering-guide-120380054.yaml](amazon-vpc-peering-guide-120380054.yaml) |
+| amazon-vpc-user-guide-119724247 | evidence_only | [amazon-vpc-user-guide-119724247.md](amazon-vpc-user-guide-119724247.md) | [amazon-vpc-user-guide-119724247.yaml](amazon-vpc-user-guide-119724247.yaml) |
+| amazon-workdocs-administration-guide-124437212 | evidence_only | [amazon-workdocs-administration-guide-124437212.md](amazon-workdocs-administration-guide-124437212.md) | [amazon-workdocs-administration-guide-124437212.yaml](amazon-workdocs-administration-guide-124437212.yaml) |
+| amazon-workdocs-dev-guide-120380589 | evidence_only | [amazon-workdocs-dev-guide-120380589.md](amazon-workdocs-dev-guide-120380589.md) | [amazon-workdocs-dev-guide-120380589.yaml](amazon-workdocs-dev-guide-120380589.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

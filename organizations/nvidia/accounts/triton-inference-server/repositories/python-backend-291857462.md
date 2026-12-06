@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/triton-inference-server/python_backend/blob/main/README.md)
 - README blob SHA: c7c20e9b2c64b6177b6f9d73b94aae25e1ae3846
+- README bytes captured: 82977
+- README truncated at capture limit: False
 - Repository ID: 291857462
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:46:29+00:00
+- Captured: 2026-12-06T12:35:35+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> --> The Triton backend for Python. The goal of Python backend is to let you serve models written in Python by Triton Inference Server without having to write any C++ code. - Python Backend - User Documentation - Quick Start - Building from Source - Usage - `auto_complete_config` - `initialize` - `execute` - Default Mode - Error Handling - Request Cancellation Handling - Decoupled mode - Use Cases - Async Execute - Request Rescheduling - `finalize` - `is_ready` - Model Config File - Inference Request Parameters - Inference Response Parameters - Managing Python Runtime and Libraries - Building Custom Python
+> 1. Run the Triton
 
 ### README headings
 
@@ -60,6 +62,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - `auto_complete_config`
 - `initialize`
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Quick Start
+
+> 1. Run the Triton
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -91,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
 - Stars at capture: 684
-- Forks at capture: 210
+- Forks at capture: 208
 - Last updated: 2026-11-19T21:57:54Z
-- Last pushed: 2026-11-18T20:59:57Z
+- Last pushed: 2026-12-04T00:08:27Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/industrial-edge/device-kit-network-service/blob/main/README.md)
 - README blob SHA: 78da366e875e4ceebb0234e7ad0141a7ddc1888b
+- README bytes captured: 4887
+- README truncated at capture limit: False
 - Repository ID: 429713963
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:50:35+00:00
+- Captured: 2026-12-06T10:56:43+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The IE Device Kit API provides the abstraction layer that decouples the Industrial Edge Runtime from the underlying Linux systems. This allows to adapt the runtime and its behavior to serve for the specific needs of different Industrial Edge products. The IE Device Kit API is based on gRPC which provides a modern intermediate process communication style for building distributed applications and microservices. The Industrial Edge platform provides and maintains the protobuf specification files for the APIs contained in the IE Device Kit. These protobuf specifications can be used to create stub implementations for both client and server in various
+> The IE Device Kit
 
 ### README headings
 
@@ -39,6 +41,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing IE Device Kit Repository
 - Contribution License Agreement
 - How to be part of Siemens Industrial Edge Ecosystem
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> The IE Device Kit
 
 ## GitHub language statistics
 
@@ -69,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 1
 - Last updated: 2026-11-05T07:02:57Z
-- Last pushed: 2026-11-05T07:03:45Z
+- Last pushed: 2026-11-30T09:09:34Z
 - Topics: device-kit
 
 ## Required manual review

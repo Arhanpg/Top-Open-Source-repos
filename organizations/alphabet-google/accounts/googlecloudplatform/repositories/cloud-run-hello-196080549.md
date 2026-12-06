@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T19:40:33+00:00
+- Captured: 2026-12-06T14:32:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,9 +52,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 12,434 |
+| Go | 12,542 |
 | HTML | 9,373 |
-| Dockerfile | 4,591 |
+| Dockerfile | 4,595 |
 
 ## Build and dependency manifest paths
 
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 106
 - Forks at capture: 160
 - Last updated: 2026-10-06T18:43:03Z
-- Last pushed: 2026-09-01T00:37:37Z
+- Last pushed: 2026-12-03T11:35:02Z
 - Topics: google-cloud-run, hello-world
 
 ## Required manual review

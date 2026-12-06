@@ -6,8 +6,8 @@
 - Repository: [google/osv-scalibr](https://github.com/google/osv-scalibr)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/osv-scalibr/blob/main/README.md)
-- README blob SHA: a3c5d3f2d208dd6b19fbbc9c9368e3fbd2046459
-- README bytes captured: 8729
+- README blob SHA: 9ce441531054f29f7d072fd483c6f844c517672c
+- README bytes captured: 9076
 - README truncated at capture limit: False
 - Repository ID: 784646367
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T13:22:53+00:00
+- Captured: 2026-12-06T14:29:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 7,881,874 |
+| Go | 7,960,276 |
 | Dockerfile | 7,154 |
 | Starlark | 2,819 |
 | Shell | 2,786 |
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 665
-- Forks at capture: 235
-- Last updated: 2026-11-26T15:46:23Z
-- Last pushed: 2026-11-26T10:43:45Z
+- Stars at capture: 664
+- Forks at capture: 243
+- Last updated: 2026-12-05T01:58:13Z
+- Last pushed: 2026-12-04T03:53:14Z
 - Topics: Not supplied
 
 ## Required manual review

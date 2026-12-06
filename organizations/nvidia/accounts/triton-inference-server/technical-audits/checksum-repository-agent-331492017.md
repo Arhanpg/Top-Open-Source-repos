@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:46:53+00:00
+- Generated: 2026-12-06T14:57:17+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: C++, CMake
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration, Python project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml
 - Sampled source files: src/checksum.cc
 - Git tree state: captured
-- Evidence fingerprint: 48fb17184e53bdd577b08b7f7eeab5876efed2309535147da431d249e3b383d4
+- Evidence fingerprint: 4ff15970fed43aab8217464fdb3f9188c0b4ce7e3a32b0851f13eb5e494f7797
 
 ## Unverified / unknown
 

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/abap-open-source-namespaces/blob/main/README.md)
 - README blob SHA: 05eb1222acfd42335ce793f363f1b08a148de15b
+- README bytes captured: 7211
+- README truncated at capture limit: False
 - Repository ID: 834063632
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:26:08+00:00
+- Captured: 2026-12-06T11:22:20+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> SAP provides dedicated ABAP Open Source Namespaces exclusively for open source projects. This repository lists all existing namespaces, including development and repair keys for DEMOSYSTEM installations such as the ABAP Cloud Developer Trial (formerly known as miniSAP). The right path for getting an ABAP namespace depends on what you are building. Consider which of the following cases applies to you: **Commercial development** The ABAP Developer Trial is licensed for non-productive use only and cannot serve as the basis for software you sell or deliver to customers. If you are building commercial software, you need a standard SAP commercial license. Request
+> SAP provides dedicated ABAP If you find any
 
 ### README headings
 
@@ -37,6 +39,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security / Disclosure
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About this project
+
+> SAP provides dedicated ABAP
+
+### Limitations and security: Security / Disclosure
+
+> If you find any
 
 ## GitHub language statistics
 
@@ -64,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 31
 - Forks at capture: 6
 - Last updated: 2026-11-04T10:42:20Z
-- Last pushed: 2026-11-04T10:40:29Z
+- Last pushed: 2026-12-04T16:54:09Z
 - Topics: abap, namespace
 
 ## Required manual review

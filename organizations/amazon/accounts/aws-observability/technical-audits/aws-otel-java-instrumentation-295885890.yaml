@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:50:22+00:00'
-evidence_fingerprint: 6e8f5b26c3b3696bde2370d75d01514a3c907f58bdbd977e21514a2f5ab154a8
+generated_at: '2026-12-06T15:00:46+00:00'
+evidence_fingerprint: 2d490626ddf74a791a56d9b3209701730500f27ef79db745ec64730e6775c84d
 repository_metadata:
   company: Amazon
   account: aws-observability
@@ -44,7 +44,14 @@ analysis:
   why_used: AWS Distro for OpenTelemetry Java Instrumentation Library
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Java
+    - Rust
+    - Python
+    - Shell
+    - HCL
+    - Dockerfile
+    - Kotlin
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -97,7 +104,14 @@ evidence_sources:
   blob_sha: e8a8b44d41e16321b21bd86090db737be7fc50d2
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Java: 3646660
+    Rust: 14750
+    Python: 13247
+    Shell: 10105
+    HCL: 5108
+    Dockerfile: 3414
+    Kotlin: 1858
 - type: Git tree
   status: captured
   sha: 42cda72829a853d8bbec819f500d1be0280cfd2c

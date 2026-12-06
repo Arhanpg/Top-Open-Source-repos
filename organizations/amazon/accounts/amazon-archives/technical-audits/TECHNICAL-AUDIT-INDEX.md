@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-06T09:53:46+00:00
+Updated: 2026-12-06T15:04:09+00:00
 
 ## Status counts
 
-- evidence_only: 117
+- evidence_only: 121
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -122,6 +122,10 @@ Updated: 2026-12-06T09:53:46+00:00
 | aws-robomaker-sample-application-persondetection-157936818 | evidence_only | [aws-robomaker-sample-application-persondetection-157936818.md](aws-robomaker-sample-application-persondetection-157936818.md) | [aws-robomaker-sample-application-persondetection-157936818.yaml](aws-robomaker-sample-application-persondetection-157936818.yaml) |
 | aws-robomaker-sample-application-voiceinteraction-157936916 | evidence_only | [aws-robomaker-sample-application-voiceinteraction-157936916.md](aws-robomaker-sample-application-voiceinteraction-157936916.md) | [aws-robomaker-sample-application-voiceinteraction-157936916.yaml](aws-robomaker-sample-application-voiceinteraction-157936916.yaml) |
 | aws-sagemaker-guard-157759466 | evidence_only | [aws-sagemaker-guard-157759466.md](aws-sagemaker-guard-157759466.md) | [aws-sagemaker-guard-157759466.yaml](aws-sagemaker-guard-157759466.yaml) |
+| aws-scala-sdk-32958500 | evidence_only | [aws-scala-sdk-32958500.md](aws-scala-sdk-32958500.md) | [aws-scala-sdk-32958500.yaml](aws-scala-sdk-32958500.yaml) |
+| aws-sdk-arduino-23895974 | evidence_only | [aws-sdk-arduino-23895974.md](aws-sdk-arduino-23895974.md) | [aws-sdk-arduino-23895974.yaml](aws-sdk-arduino-23895974.yaml) |
+| aws-sdk-core-ruby-13282666 | evidence_only | [aws-sdk-core-ruby-13282666.md](aws-sdk-core-ruby-13282666.md) | [aws-sdk-core-ruby-13282666.yaml](aws-sdk-core-ruby-13282666.yaml) |
+| aws-sdk-ios-v1-1151730 | evidence_only | [aws-sdk-ios-v1-1151730.md](aws-sdk-ios-v1-1151730.md) | [aws-sdk-ios-v1-1151730.yaml](aws-sdk-ios-v1-1151730.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |

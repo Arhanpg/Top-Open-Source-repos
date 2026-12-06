@@ -6,8 +6,8 @@
 - Repository: [kyma-project/terraform-btp-kyma-environment](https://github.com/kyma-project/terraform-btp-kyma-environment)
 - Default branch: main
 - README: [Open upstream README](https://github.com/kyma-project/terraform-btp-kyma-environment/blob/main/README.md)
-- README blob SHA: 088b9effedcb2a3f0b0bfe42bdd06de017ecf225
-- README bytes captured: 13889
+- README blob SHA: f1233a8bf20579a843165782dd5815ea0be9220d
+- README bytes captured: 13630
 - README truncated at capture limit: False
 - Repository ID: 849363366
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T07:52:39+00:00
+- Captured: 2026-12-06T13:52:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 23,864 |
+| HCL | 23,458 |
 | Shell | 12,238 |
 | PowerShell | 2,110 |
 
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
-- Forks at capture: 11
+- Forks at capture: 10
 - Last updated: 2026-08-11T07:11:30Z
-- Last pushed: 2026-11-18T13:55:48Z
+- Last pushed: 2026-12-03T12:34:12Z
 - Topics: Not supplied
 
 ## Required manual review

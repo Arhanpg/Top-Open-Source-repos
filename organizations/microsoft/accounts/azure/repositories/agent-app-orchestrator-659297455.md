@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T20:10:30+00:00
+- Captured: 2026-12-06T12:52:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 108
+- Stars at capture: 109
 - Forks at capture: 119
-- Last updated: 2026-11-19T16:26:13Z
-- Last pushed: 2026-11-28T18:35:55Z
+- Last updated: 2026-12-03T10:30:10Z
+- Last pushed: 2026-12-06T04:08:08Z
 - Topics: agent-framework, agent-landing-zone, agentic-rag, ai-agents, azure, generative-ai, microsoft-foundry, multi-agent, python, rag
 
 ## Required manual review

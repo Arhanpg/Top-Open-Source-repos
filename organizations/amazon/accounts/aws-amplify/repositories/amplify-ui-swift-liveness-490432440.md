@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-amplify/amplify-ui-swift-liveness/blob/main/README.md)
 - README blob SHA: 624c6a61597ac424e56a4289fc419477e1ea5f4d
+- README bytes captured: 1681
+- README truncated at capture limit: False
 - Repository ID: 490432440
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:15:43+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T12:12:11+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Amplify UI FaceLivenessDetector provides a UI component for Amazon Rekognition Face Liveness that helps developers verify that only real users, not bad actors using spoofs, can access your services. More information on setting up and using the FaceLivenessDetector is in the Amplify UI Face Liveness documentation. The detector logs each session's events through Amplify Logging, which helps find out why a check failed on a particular device. See DIAGNOSTICS.md for how to turn the lines on and what they contain. - CONTRIBUTING.md See CONTRIBUTING for more information. This project is licensed under the Apache-2.0 License.
+> See CONTRIBUTING for more
 
 ### README headings
 
@@ -33,6 +36,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -59,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 20
-- Forks at capture: 53
+- Forks at capture: 56
 - Last updated: 2026-11-07T17:31:51Z
-- Last pushed: 2026-11-18T16:24:18Z
+- Last pushed: 2026-12-04T22:37:24Z
 - Topics: amazon-rekognition, aws-amplify, swift, swiftui
 
 ## Required manual review

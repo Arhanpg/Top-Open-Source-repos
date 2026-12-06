@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:41:25+00:00
+- Generated: 2026-12-06T14:51:48+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Go, Makefile, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: github.com/Wifx/gonetworkmanager/v2, github.com/agiledragon/gomonkey/v2, github.com/davecgh/go-spew, github.com/godbus/dbus/v5, github.com/google/go-cmp, github.com/google/uuid, github.com/maltegrosse/go-modemmanager, github.com/pmezard/go-difflib, github.com/stretchr/objx, github.com/stretchr/testify, golang.org/x/net, golang.org/x/sys, golang.org/x/text, google.golang.org/genproto/googleapis/rpc, google.golang.org/grpc, google.golang.org/protobuf, gopkg.in/yaml.v3
 - Build/package tools: Go module manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, build/package/Makefile
 - Sampled source files: cmd/networkservice/main.go, app/networkservice.go, app/util.go, api/siemens_iedge_dmapi_v1/Network.pb.go
 - Git tree state: captured
-- Evidence fingerprint: 9e60491b062240da47e14359a12cd405c29b46f6b7533d7b7cbaa41aaa272fdf
+- Evidence fingerprint: 9173532d256f764507b35ca81b04dbd23198ca66245b7fef9e468a20d6876ef8
 
 ## Unverified / unknown
 

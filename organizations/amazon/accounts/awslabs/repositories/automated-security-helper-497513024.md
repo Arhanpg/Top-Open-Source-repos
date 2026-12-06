@@ -6,8 +6,8 @@
 - Repository: [awslabs/automated-security-helper](https://github.com/awslabs/automated-security-helper)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/automated-security-helper/blob/main/README.md)
-- README blob SHA: 9e71ef276f4d73845784b6fd9f16f32470ab6b9a
-- README bytes captured: 16468
+- README blob SHA: 934ed24a8f21a6971594568b1cdce570aea76394
+- README bytes captured: 16502
 - README truncated at capture limit: False
 - Repository ID: 497513024
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:10:18+00:00
+- Captured: 2026-12-06T14:02:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,9 +62,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 70,833,196 |
+| Python | 75,685,025 |
 | TypeScript | 882,157 |
-| HTML | 606,272 |
+| HTML | 727,576 |
 | Shell | 269,963 |
 | HCL | 222,204 |
 | PowerShell | 151,875 |
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - automated_security_helper/assets/Gemfile (capture: captured)
 - deploy/cdk-constructs/package.json (capture: captured) — dependency clues: @types/jest, @types/node, aws-cdk-lib, constructs, jest, jsii, jsii-pacmak, jsii-rosetta, ts-jest, typescript
 - deploy/cdk/package.json (capture: captured) — dependency clues: @types/jest, @types/node, aws-cdk, aws-cdk-lib, cdk-nag, constructs, jest, ts-jest, ts-node, typescript
-- docs/ui-tests/package.json (capture: captured) — dependency clues: @axe-core/playwright, @playwright/test, animejs, esbuild
+- docs/editor-tests/package.json (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 719
+- Stars at capture: 722
 - Forks at capture: 101
-- Last updated: 2026-11-28T06:20:32Z
-- Last pushed: 2026-11-28T14:39:38Z
+- Last updated: 2026-12-05T01:57:58Z
+- Last pushed: 2026-12-05T15:47:01Z
 - Topics: aws, awslabs, iac, sast, sca, scanner, security
 
 ## Required manual review

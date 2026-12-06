@@ -6,8 +6,8 @@
 - Repository: [rapidsai/cugraph-gnn](https://github.com/rapidsai/cugraph-gnn)
 - Default branch: main
 - README: [Open upstream README](https://github.com/rapidsai/cugraph-gnn/blob/main/README.md)
-- README blob SHA: d0856ce96c89bcb850bfa3d60dbad194192ce180
-- README bytes captured: 5526
+- README blob SHA: 083f0396a7383e2ce05641e72551416858047486
+- README bytes captured: 4580
 - README truncated at capture limit: False
 - Repository ID: 528468843
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:19:53+00:00
+- Captured: 2026-12-06T11:28:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,7 +33,6 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - News
 - Table of contents
-- Projects that use cuGraph
 - <div align="center"><img src="img/rapids_logo.png" width="265px"/></div> Open GPU Data Science <a name="rapids"></a>
 - Apache Arrow on GPU  <a name="arrow"></a>
 
@@ -83,8 +82,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 82
 - Forks at capture: 44
-- Last updated: 2026-11-13T22:08:14Z
-- Last pushed: 2026-11-25T17:44:43Z
+- Last updated: 2026-12-02T21:23:38Z
+- Last pushed: 2026-12-02T19:51:21Z
 - Topics: Not supplied
 
 ## Required manual review

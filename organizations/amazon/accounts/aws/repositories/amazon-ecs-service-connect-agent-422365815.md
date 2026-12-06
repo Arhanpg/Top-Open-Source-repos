@@ -6,7 +6,9 @@
 - Repository: [aws/amazon-ecs-service-connect-agent](https://github.com/aws/amazon-ecs-service-connect-agent)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-ecs-service-connect-agent/blob/main/README.md)
-- README blob SHA: 412844436f9ae2775dffa585eacf546bf3829a95
+- README blob SHA: cd0a8c904e3ca73b4d55df07d67d0c251010ab23
+- README bytes captured: 20048
+- README truncated at capture limit: False
 - Repository ID: 422365815
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:25:37+00:00
+- Captured: 2026-12-06T12:17:24+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Amazon ECS Service Connect Agent is a primary component of Amazon ECS Service Connect and AWS App Mesh. It monitors the Envoy proxy and provides a management interface. This management interface serves as a safe endpoint to interact with the Envoy proxy and provides several APIs for health checks, telemetry data and summarizes the operating condition of the proxy. It is used in both ECS Service Connect proxy and App Mesh Envoy Docker Image. On an Amazon Linux AMI. Download Go at https://go.dev/doc/install. In the project's `agent` directory, issue the `make` command to compile the agent binary: $ yum
+> The Amazon ECS Service See CONTRIBUTING for more
 
 ### README headings
 
@@ -40,13 +42,25 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Advanced Usage
+
+> The Amazon ECS Service
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Go | 445,467 |
+| Go | 492,442 |
 | Makefile | 2,194 |
 | Shell | 525 |
 
@@ -71,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 43
-- Forks at capture: 23
+- Forks at capture: 24
 - Last updated: 2026-11-01T17:11:37Z
-- Last pushed: 2026-11-17T19:01:26Z
+- Last pushed: 2026-12-02T18:52:17Z
 - Topics: Not supplied
 
 ## Required manual review

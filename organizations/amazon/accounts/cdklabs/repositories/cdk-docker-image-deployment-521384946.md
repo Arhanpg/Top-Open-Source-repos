@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-docker-image-deployment/blob/main/README.md)
 - README blob SHA: 5bbba336311c537f8d5dd54410549260d0416af8
+- README bytes captured: 2601
+- README truncated at capture limit: False
 - Repository ID: 521384946
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:45:38+00:00
+- Captured: 2026-12-06T13:30:31+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This module allows you to copy docker image assets to a repository you control. This can be necessary if you want to build a Docker image in one CDK app and consume it in a different app or outside the CDK, or if you want to apply a lifecycle policy to all images of a part of your application. Below is a basic example for how to use the `DockerImageDeployment` API: import * as ecr from 'aws-cdk-lib/aws-ecr'; import * as imagedeploy from 'cdk-docker-image-deployment'; const repo = ecr.Repository.fromRepositoryName(this, 'MyRepository', 'myrepository'); new imagedeploy.DockerImageDeployment(this, 'ExampleImageDeploymentWithTag', { source: imagedeploy.Source.directory('path/to/directory'), destination: imagedeploy.Destination.ecr(repo, { tag: 'myspecialtag',
+> Below is a basic See CONTRIBUTING for more
 
 ### README headings
 
@@ -36,6 +38,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Under the Hood
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Getting Started
+
+> Below is a basic
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -66,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 87
 - Forks at capture: 16
 - Last updated: 2026-11-09T00:17:30Z
-- Last pushed: 2026-11-23T00:22:57Z
+- Last pushed: 2026-11-30T00:23:23Z
 - Topics: Not supplied
 
 ## Required manual review

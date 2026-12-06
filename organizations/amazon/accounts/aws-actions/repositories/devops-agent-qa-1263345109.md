@@ -6,7 +6,9 @@
 - Repository: [aws-actions/devops-agent-qa](https://github.com/aws-actions/devops-agent-qa)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-actions/devops-agent-qa/blob/main/README.md)
-- README blob SHA: f954b06f60c3b2f1a9f4424d3c8ecbfbea7fab15
+- README blob SHA: 0c7bfe0ebccba5df40cd657222f2d8b05065321d
+- README bytes captured: 1214
+- README truncated at capture limit: False
 - Repository ID: 1263345109
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,33 +22,27 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:12:47+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T12:06:11+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A GitHub Action that triggers the AWS DevOps Release Testing Agent after deployment. It automatically runs UI or API tests against your application and reports results as a GitHub Check Run on your commit. 1. Navigate to the AWS DevOps Agent Console 2. Select your Agent Space 3. Go to **Capability Providers** and add GitHub (install the GitHub App to your organization) 1. In your Agent Space, go to **Pipeline Sources** 2. Click **Add source** → select **GitHub** 3. Select your repository and confirm the association 1. In the Agent Space, go to **Settings → Webhooks** 2. Create a new
+> See CONTRIBUTING for more
 
 ### README headings
 
-- AWS DevOps Agent Release Testing Action
-- Choose Your Path
-- Common Setup (Required for Both Paths)
-- Step 1: Enable Release Testing in Your Agent Space
-- Step 2: Add Your GitHub Repository as a Pipeline Source
-- Step 3: Create a Webhook Endpoint
-- Step 4: Configure GitHub Repository Secrets
-- Quick Test (Profileless)
-- UI Testing
-- API Testing
-- Limitations
-- Full Setup (with Test Profile)
-- Step 5: Create a Test Profile
-- Step 6: Add the Action to Your Workflow
-- Inputs
-- Permissions
-- How It Works
+- AWS DevOps Agent Release Testing Action (deprecated)
+- What to do
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -54,8 +50,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 6,360 |
 | Shell | 867 |
+| TypeScript | 698 |
 
 ## Build and dependency manifest paths
 
@@ -68,14 +64,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
 - Forks at capture: 0
-- Last updated: 2026-08-20T20:32:18Z
-- Last pushed: 2026-08-20T21:12:51Z
+- Last updated: 2026-12-02T21:54:33Z
+- Last pushed: 2026-12-02T21:50:55Z
 - Topics: Not supplied
 
 ## Required manual review

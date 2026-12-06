@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:34:38+00:00'
-evidence_fingerprint: fa4f0502db56a0bab3b311b86b84c0d4c111a0752948a6cebc75fbbff262034b
+generated_at: '2026-12-06T14:45:01+00:00'
+evidence_fingerprint: 914c4e3101eb20357a1952f2a64fd0a5d3f020fade2e1678d34e7ed95877e7e8
 repository_metadata:
   company: Tencent
   account: Tencent
@@ -43,7 +43,16 @@ analysis:
     Infra scan and LLM jailbreak evaluation.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - TypeScript
+    - Go
+    - Jupyter Notebook
+    - HTML
+    - Shell
+    - JavaScript
+    - Dockerfile
+    - CSS
     frameworks_and_libraries: []
     dependencies:
     - PyYAML
@@ -224,7 +233,16 @@ evidence_sources:
   blob_sha: c99f4a7106399e34775dc476ec8a909cb1d4df20
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 5339412
+    TypeScript: 1140300
+    Go: 912889
+    Jupyter Notebook: 95729
+    HTML: 77100
+    Shell: 15736
+    JavaScript: 11432
+    Dockerfile: 6520
+    CSS: 6394
 - type: Git tree
   status: captured
   sha: 8d6e8fd7e809d01545a4e3ca1b1e632d122f7f7d

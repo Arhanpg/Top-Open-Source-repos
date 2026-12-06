@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T14:59:49+00:00'
+evidence_fingerprint: 976a39ed6a1862d7ec4eec18689c4965d110e18ea533cf087037a72df6003991
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/Self-Evolving-Agents-Ratchet
+  repository_id: 1315637424
+  url: https://github.com/amazon-science/Self-Evolving-Agents-Ratchet
+  description: 'Reference implementation of Ratchet: a minimal hygiene recipe for self-evolving LLM agents (arXiv:2605.22148)'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-29T05:20:27Z'
+  stars: 6
+  readme_url: https://github.com/amazon-science/Self-Evolving-Agents-Ratchet/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bf708370feaf93052f45c30a4fdab05d9abc8b1c
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - skillevo/cli/main.py
+  - skillevo/core/__init__.py
+  - skillevo/core/config.py
+  - skillevo/core/constants.py
+  repository_tree:
+    status: captured
+    sha: e7bb6301bcd12603596536b84d2fc3c0c8c64578
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Ratchet is a self-evolving single-agent system that turns its own failures into a governed library of
+    natural-language skills, so a frozen LLM keeps improving on code and patch benchmarks without weight updates.
+    It is the reference implementation of Ratchet: A Minimal Hygiene Recipe for Self-Evolving LLM Agents, whose
+    contribution is the library''s lifecycle discipline: skills are synthesised from clustered failures, injected
+    as prompt guidance, and retired once they stop helping, under a bound that keeps the library from drifting.'
+  why_used: 'Reference implementation of Ratchet: a minimal hygiene recipe for self-evolving LLM agents (arXiv:2605.22148)'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - pydantic
+    - pyyaml
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: skillevo/cli/main.py,
+    skillevo/core/__init__.py, skillevo/core/config.py, skillevo/core/constants.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/Self-Evolving-Agents-Ratchet/blob/main/README.md
+  path: README.md
+  blob_sha: bf708370feaf93052f45c30a4fdab05d9abc8b1c
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 1aa3be2973d50e6dba5aaaf6fdd4507f99038032
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 788080
+- type: Git tree
+  status: captured
+  sha: e7bb6301bcd12603596536b84d2fc3c0c8c64578
+  truncated: false
+- type: source_file
+  path: skillevo/cli/main.py
+  blob_sha: c2a262349accac791de935d06270b5b617ed3da6
+  retrieved: true
+- type: source_file
+  path: skillevo/core/__init__.py
+  blob_sha: 6abfe25cc1a383813dcbbcdb113e06fb55bf37b2
+  retrieved: true
+- type: source_file
+  path: skillevo/core/config.py
+  blob_sha: 2140938dfefb99935937fb47ecab4bcb7f2eb0bd
+  retrieved: true
+- type: source_file
+  path: skillevo/core/constants.py
+  blob_sha: d833f4166fe775b2872ec847b0dbd6bb6e44e12a
+  retrieved: true

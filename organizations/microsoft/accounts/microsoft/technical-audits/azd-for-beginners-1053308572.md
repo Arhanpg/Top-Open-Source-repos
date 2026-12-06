@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T02:16:50+00:00
+- Generated: 2026-12-06T15:03:14+00:00
 
 ## Project purpose
 
@@ -72,7 +72,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: examples/azure-openai-chat/src/requirements.txt, examples/container-app/simple-flask-api/src/Dockerfile, examples/container-app/simple-flask-api/src/requirements.txt, examples/database-app/src/web/Dockerfile, examples/database-app/src/web/requirements.txt, examples/container-app/microservices/src/api-gateway/Dockerfile
 - Sampled source files: .github/scripts/check_links.py, .github/scripts/test_check_links.py, validate-setup.sh
 - Git tree state: captured
-- Evidence fingerprint: dc56a419ef7430dcf4d3ab2803d5b605eef8d59096a24cf04cba37724ba0d3ce
+- Evidence fingerprint: fe3ecc3f74365176341e584d10ac7c10ce30a738d73cc4d4303ab64ba9dcc273
 
 ## Unverified / unknown
 

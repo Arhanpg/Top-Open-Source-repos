@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/FreeRTOS/FreeRTOS-Website-Content/blob/main/README.md)
 - README blob SHA: 5aed0a6b829bbfa191db614f67fa46e23d1538b1
+- README bytes captured: 1125
+- README truncated at capture limit: False
 - Repository ID: 1346401741
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:29:58+00:00
+- Captured: 2026-12-06T11:01:08+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> For contributing content and creating a Pull Request please refer to the instructions here. This content is licensed under the Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) License. See the LICENSE file.
+> This content is licensed
 
 ### README headings
 
@@ -34,6 +36,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Git Branches
 - Content Update Workflow
 - License Summary
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: License Summary
+
+> This content is licensed
 
 ## GitHub language statistics
 
@@ -59,9 +69,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 1
-- Forks at capture: 1
+- Forks at capture: 3
 - Last updated: 2026-08-26T21:04:22Z
-- Last pushed: 2026-08-25T18:19:51Z
+- Last pushed: 2026-12-03T21:30:19Z
 - Topics: freertos, freertos-docs, freertos-kernel
 
 ## Required manual review

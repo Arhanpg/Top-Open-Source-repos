@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws/amazon-chime-sdk-android/blob/master/README.md)
 - README blob SHA: 3f2c9ff1037b0be6581c2924b2f150a1b6df0856
+- README bytes captured: 35120
+- README truncated at capture limit: False
 - Repository ID: 249543698
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:26:52+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:07:55+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Amazon Chime SDK for Android makes it easy to add collaborative audio calling, video calling, and screen share viewing features to Android applications by using the same infrastructure services that power meetings on the Amazon Chime service. This Amazon Chime SDK for Android works by connecting to meeting session resources that you have created in your AWS account. The SDK has everything you need to build custom calling and collaboration experiences in your Android application, including methods to: configure meeting sessions, list and select audio devices, switch video devices, start and stop screen share viewing, receive callbacks when media
+> implementation('software.aws.chimesdk:amazon-chime-sdk:<version>') { exclude group: The main SDK includes For Java 17 compatibility,
 
 ### README headings
 
@@ -59,6 +62,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Use case 7. Get currently selected audio device.
 - Audio
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Full-featured (ARM) + x86 stub
+
+> implementation('software.aws.chimesdk:amazon-chime-sdk:<version>') { exclude group:
+
+### Getting started and usage: Option 1: Install via Maven Central (Recommended)
+
+> The main SDK includes
+
+### Limitations and security: Java Compatibility
+
+> For Java 17 compatibility,
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -87,9 +106,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 113
-- Forks at capture: 61
+- Forks at capture: 62
 - Last updated: 2026-10-27T10:49:15Z
-- Last pushed: 2026-11-21T19:21:10Z
+- Last pushed: 2026-12-04T18:56:27Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:28:48+00:00'
-evidence_fingerprint: bd4936b09025ae6a643420d4b0f843276ecac944cdf8e36ff10c8ad89ad1eacc
+generated_at: '2026-12-06T14:39:13+00:00'
+evidence_fingerprint: b9132017609a1cea0e1884fd26c5c7d8d5e51aa607c55b0bfec6802b0369b37f
 repository_metadata:
   company: Amazon
   account: aws-observability
@@ -41,7 +41,19 @@ analysis:
   why_used: This repository uses pre-commit to automatically format Terraform files.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Mustache
+    - HCL
+    - Python
+    - Java
+    - TypeScript
+    - Shell
+    - C#
+    - JavaScript
+    - Smarty
+    - PowerShell
+    - Dockerfile
+    - ASP.NET
     frameworks_and_libraries: []
     dependencies:
     - axios
@@ -98,7 +110,19 @@ evidence_sources:
   blob_sha: 200b799b4afe74515c5380a4c14ceecf02886d28
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Mustache: 970338
+    HCL: 606918
+    Python: 293100
+    Java: 222865
+    TypeScript: 50438
+    Shell: 38657
+    C#: 30430
+    JavaScript: 18013
+    Smarty: 15524
+    PowerShell: 12713
+    Dockerfile: 9489
+    ASP.NET: 1248
 - type: Git tree
   status: captured
   sha: 5620dd825356d1be6333bb3b795a25fc134e7806

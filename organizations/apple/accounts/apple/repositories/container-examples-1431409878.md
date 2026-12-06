@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/container-examples/blob/main/README.md)
 - README blob SHA: 2384355ef8d75a85a4eebfddbf6809401397765a
+- README bytes captured: 3038
+- README truncated at capture limit: False
 - Repository ID: 1431409878
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:10:11+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:34:34+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains examples that show you how to use `container` and Containerization to build, run, and develop with Linux containers on your Mac. - `container` is a tool that you can use to create and run Linux containers as lightweight virtual machines on your Mac. It's written in Swift, and optimized for Apple silicon. - Containerization is the Swift package that `container` uses for low-level container, image, and process management. You can use it to add Linux container support to your own applications. Each example has its own README with prerequisites and step-by-step instructions. If an example doesn't work
+> This repository contains examples
 
 ### README headings
 
@@ -35,6 +38,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Code of conduct
 - Maintainers
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: container examples
+
+> This repository contains examples
 
 ## GitHub language statistics
 
@@ -72,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 16
+- Stars at capture: 20
 - Forks at capture: 5
-- Last updated: 2026-11-17T01:17:07Z
-- Last pushed: 2026-11-16T02:06:41Z
+- Last updated: 2026-12-04T05:16:17Z
+- Last pushed: 2026-11-30T19:08:54Z
 - Topics: Not supplied
 
 ## Required manual review

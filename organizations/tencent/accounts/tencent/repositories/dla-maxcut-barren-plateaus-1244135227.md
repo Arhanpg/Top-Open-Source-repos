@@ -6,8 +6,8 @@
 - Repository: [Tencent/dla-maxcut-barren-plateaus](https://github.com/Tencent/dla-maxcut-barren-plateaus)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/dla-maxcut-barren-plateaus/blob/main/README.md)
-- README blob SHA: 2a348b2f703ed5708594b48f4ad95ecb0d85c2a5
-- README bytes captured: 2877
+- README blob SHA: d10145a05b9c5d275c8bb7fdd8bd9a401e1d3503
+- README bytes captured: 9690
 - README truncated at capture limit: False
 - Repository ID: 1244135227
 - Evidence state: evidence captured; manual review pending
@@ -23,26 +23,43 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:21:51+00:00
+- Captured: 2026-12-06T11:52:46+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This repository contains a database of dynamical Lie algebras (DLAs) computed for all connected graphs with 4 to 7 vertices drawn from the Graph Atlas.
+> Use Python 3.12 and
 
 ### README headings
 
+- QAOA-MaxCut Code and Data
 - Dynamical Lie Algebra Database for Graph Atlas Graphs (4–7 Vertices)
 - Entry Fields
+- QAOA-MaxCut Experiments
+- Install
+- With uv (recommended)
+- Without uv
+- Experiment Map
+- Paper Commands
+- Figure 2
+- Figure 4
+- Figure 5
+- Figures 16/17
+- Table 1
+- PennyLane Baseline
+- Saved Experiment Results
+- Inspect The Code
 - Citation
 - License
+- Data · CC BY 4.0
+- Code · MIT
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Introduction: Dynamical Lie Algebra Database for Graph Atlas Graphs (4–7 Vertices)
+### Getting started and usage: Install
 
-> This repository contains a database of dynamical Lie algebras (DLAs) computed for all connected graphs with 4 to 7 vertices drawn from the Graph Atlas.
+> Use Python 3.12 and
 
 ## GitHub language statistics
 
@@ -50,16 +67,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Unknown | Not captured |
+| Python | 91,593 |
+| Rust | 21,063 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- No recognised manifests found or captured
+- pyproject.toml (capture: captured) — dependency clues: dlax, jax, matplotlib, networkx, numpy, optax, pennylane, pynauty, tensorcircuit
+- libs/dlax/Cargo.toml (capture: captured) — dependency clues: num-bigint, num-traits, pyo3
+- libs/dlax/pyproject.toml (capture: captured)
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: none_found
+- Manifest capture state: captured
 
 ## Lifecycle metadata
 
@@ -69,8 +89,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: NOASSERTION
 - Stars at capture: 2
 - Forks at capture: 1
-- Last updated: 2026-06-30T16:59:20Z
-- Last pushed: 2026-05-20T02:08:01Z
+- Last updated: 2026-12-01T03:27:40Z
+- Last pushed: 2026-12-01T03:35:13Z
 - Topics: Not supplied
 
 ## Required manual review

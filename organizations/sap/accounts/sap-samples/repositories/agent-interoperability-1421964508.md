@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:12:41+00:00
+- Captured: 2026-12-06T10:56:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 86,374 |
+| Python | 86,360 |
 | C# | 13,834 |
 | Shell | 10,348 |
 | Dockerfile | 937 |
@@ -81,9 +81,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
-- Forks at capture: 1
+- Forks at capture: 2
 - Last updated: 2026-11-12T07:47:25Z
-- Last pushed: 2026-11-25T14:05:58Z
+- Last pushed: 2026-11-30T20:40:12Z
 - Topics: a2a, agent-gateway, agent-interoperability, agent2agent, agentcore, ai, amazon, aws, azure, business-ai-platform, copilot, copilot-studio, gcp, gemini, gemini-enterprise, joule, quick
 
 ## Required manual review

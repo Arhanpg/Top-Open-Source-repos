@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:27:44+00:00'
-evidence_fingerprint: 1b39dafdbff7a65918def59be92109db4576e10d19365f96b9df526da41abd47
+generated_at: '2026-12-06T14:38:08+00:00'
+evidence_fingerprint: fc712c79fcfb62811fe429330a7dd6923f794ed3e7c941c932d9557c9c94990d
 repository_metadata:
   company: Amazon
   account: amazon-science
@@ -44,7 +44,9 @@ analysis:
     FlowBlock / MBD-LMs baselines.'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - accelerate
@@ -87,7 +89,9 @@ evidence_sources:
   blob_sha: ba3b823b005da0cb58d56c73b7be0ad4cdadacfd
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 100576
+    Dockerfile: 1633
 - type: Git tree
   status: captured
   sha: 38cbc994702c1ddaf80b3fdc561b527985747431

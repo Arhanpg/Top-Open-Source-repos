@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T10:54:29+00:00
+- Captured: 2026-12-06T10:50:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,20 +57,20 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 7,142,915 |
-| Python | 4,814,093 |
-| C# | 3,203,664 |
+| Java | 7,034,617 |
+| Python | 4,753,904 |
+| C# | 3,189,851 |
 | JavaScript | 2,401,459 |
 | C++ | 2,283,514 |
 | ABAP | 2,120,705 |
-| Go | 1,635,265 |
-| Kotlin | 1,439,327 |
-| Rust | 1,077,118 |
+| Go | 1,621,059 |
+| Kotlin | 1,431,075 |
+| Rust | 1,067,338 |
 | Swift | 1,028,857 |
-| PHP | 968,831 |
+| PHP | 951,717 |
 | Ruby | 583,206 |
 | TypeScript | 357,772 |
-| Shell | 327,053 |
+| Shell | 325,926 |
 | CMake | 225,257 |
 | HTML | 182,057 |
 | CSS | 71,280 |
@@ -79,7 +79,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Dart | 10,409 |
 | Jupyter Notebook | 9,871 |
 | C | 4,977 |
-| Makefile | 4,841 |
+| Makefile | 4,543 |
 | Batchfile | 2,533 |
 | Objective-C | 2,452 |
 | Objective-C++ | 1,139 |
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 10463
-- Forks at capture: 5823
-- Last updated: 2026-11-27T07:03:34Z
-- Last pushed: 2026-11-27T16:15:53Z
+- Stars at capture: 10470
+- Forks at capture: 5826
+- Last updated: 2026-12-05T11:00:00Z
+- Last pushed: 2026-12-05T21:57:58Z
 - Topics: aws, cpp, documentation, dotnet, examples, go, java, javascript, php, programming, python, ruby
 
 ## Required manual review

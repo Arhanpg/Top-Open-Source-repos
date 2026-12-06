@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:51:50+00:00'
-evidence_fingerprint: 88185a0186d940b7e91776ae06f22f01bd76d27a488c8f9319a702a8bf49ed91
+generated_at: '2026-12-06T15:02:17+00:00'
+evidence_fingerprint: 2a8b2d1e20975acc1e1cd223070ce19478e97dc453a689550774769ddc31364d
 repository_metadata:
   company: Apple
   account: apple
@@ -43,7 +43,16 @@ analysis:
     run, and develop with Linux containers on your Mac.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Swift
+    - Go
+    - JavaScript
+    - Shell
+    - Dockerfile
+    - CSS
+    - Makefile
+    - HTML
+    - Python
     frameworks_and_libraries: []
     dependencies:
     - github.com/Masterminds/semver/v3
@@ -160,7 +169,16 @@ evidence_sources:
   blob_sha: 44708ae8d78046d1f9fe4c665b6391514d9a11a2
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Swift: 193302
+    Go: 46319
+    JavaScript: 11629
+    Shell: 10354
+    Dockerfile: 7378
+    CSS: 7375
+    Makefile: 4778
+    HTML: 2644
+    Python: 847
 - type: Git tree
   status: captured
   sha: b4e927be0920d4eb38c721a933321d36edf64608

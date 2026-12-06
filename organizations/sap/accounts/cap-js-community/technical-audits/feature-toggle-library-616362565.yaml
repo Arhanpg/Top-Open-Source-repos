@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:47:17+00:00'
-evidence_fingerprint: 40d069101d8d46613474b0543bc2be4cf13d4c91896bca74d837bcc534f087fd
+generated_at: '2026-12-06T14:57:42+00:00'
+evidence_fingerprint: 02d98213f488fa200e782ae7301c307c1cfbe7fe1ea74873c7171fb3515e2df0
 repository_metadata:
   company: SAP
   account: cap-js-community
@@ -98,7 +98,9 @@ analysis:
     evidence:
     - README.md#Features
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - CAP CDS
     frameworks_and_libraries: []
     dependencies:
     - '@cap-js-community/feature-toggle-library'
@@ -163,7 +165,9 @@ evidence_sources:
   blob_sha: 77943b12a0fb035441a1db1901b618350606de12
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 306077
+    CAP CDS: 927
 - type: Git tree
   status: captured
   sha: ea20d058e0dfd735cb3b212a0158013d894086ca

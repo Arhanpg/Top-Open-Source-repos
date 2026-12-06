@@ -6,8 +6,8 @@
 - Repository: [SAP-cloud-infrastructure/metal-telemetry-operator](https://github.com/SAP-cloud-infrastructure/metal-telemetry-operator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-cloud-infrastructure/metal-telemetry-operator/blob/main/README.md)
-- README blob SHA: 5517420d59a7dc26abd76599ecd37fb4d3dc73f6
-- README bytes captured: 15154
+- README blob SHA: e282a38b353d30adc63ea45f528a12ec85552ba7
+- README bytes captured: 18219
 - README truncated at capture limit: False
 - Repository ID: 1444393847
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:35:05+00:00
+- Captured: 2026-12-06T11:30:10+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The Metal Telemetry Operator go version v1.24.6+ docker
+> The Metal Telemetry Operator **1. Insecure / test
 
 ### README headings
 
@@ -70,9 +70,9 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > The Metal Telemetry Operator
 
-### Getting started and usage: Getting Started
+### Getting started and usage: Use-case examples
 
-> go version v1.24.6+ docker
+> **1. Insecure / test
 
 ## GitHub language statistics
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 406,733 |
+| Go | 455,703 |
 | Makefile | 19,743 |
 | Shell | 4,370 |
 | Starlark | 1,203 |
@@ -108,7 +108,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-12T14:38:51Z
-- Last pushed: 2026-11-27T14:23:38Z
+- Last pushed: 2026-12-04T11:44:38Z
 - Topics: Not supplied
 
 ## Required manual review

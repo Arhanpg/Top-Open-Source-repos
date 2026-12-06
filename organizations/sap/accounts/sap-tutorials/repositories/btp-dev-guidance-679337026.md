@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:21:41+00:00
+- Captured: 2026-12-06T11:15:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 10
 - Last updated: 2026-11-04T13:23:47Z
-- Last pushed: 2026-11-25T05:00:29Z
+- Last pushed: 2026-12-01T20:27:55Z
 - Topics: sap-business-technology-platform
 
 ## Required manual review

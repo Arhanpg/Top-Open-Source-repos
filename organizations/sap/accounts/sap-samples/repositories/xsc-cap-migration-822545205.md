@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/xsc-cap-migration](https://github.com/SAP-samples/xsc-cap-migration)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/xsc-cap-migration/blob/main/README.md)
-- README blob SHA: d50594526507c00f4053729b4ee7289d8aa88ff4
-- README bytes captured: 35862
+- README blob SHA: 663c54a8f78b7013ab51641afcbc2ea01e70565b
+- README bytes captured: 36528
 - README truncated at capture limit: False
 - Repository ID: 822545205
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:05:05+00:00
+- Captured: 2026-12-06T14:00:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -112,7 +112,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 6
 - Last updated: 2026-11-26T06:53:52Z
-- Last pushed: 2026-11-26T05:53:45Z
+- Last pushed: 2026-12-03T07:04:25Z
 - Topics: bas, migration, sample, sap-hana-cloud, xsc, xsc-cap
 
 ## Required manual review

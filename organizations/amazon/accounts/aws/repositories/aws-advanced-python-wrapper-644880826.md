@@ -6,8 +6,8 @@
 - Repository: [aws/aws-advanced-python-wrapper](https://github.com/aws/aws-advanced-python-wrapper)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-advanced-python-wrapper/blob/main/README.md)
-- README blob SHA: 2587072eb2f462a3c24653bf636fb01feabe16df
-- README bytes captured: 28844
+- README blob SHA: 0307a904350f12fcc08594bfe7b2708aed6b9adf
+- README bytes captured: 29186
 - README truncated at capture limit: False
 - Repository ID: 644880826
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:09:53+00:00
+- Captured: 2026-12-06T13:41:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,15 +71,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,502,249 |
-| Java | 178,136 |
+| Python | 6,008,212 |
+| Java | 211,772 |
 | HTML | 29,550 |
+| Shell | 7,363 |
+| PLpgSQL | 3,126 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: SQLAlchemy, aiohttp, aiomysql, aws-xray-sdk, boto3, boto3-stubs, coverage, debugpy, django, django-stubs, flake8, flake8-type-checking, greenlet, isort, mypy, mysql-connector-python, opentelemetry-api, opentelemetry-exporter-otlp, opentelemetry-exporter-otlp-proto-grpc, opentelemetry-sdk
+- pyproject.toml (capture: captured) — dependency clues: SQLAlchemy, aiohttp, aiomysql, aws-xray-sdk, boto3, boto3-stubs, coverage, cryptography, debugpy, django, django-stubs, flake8, flake8-type-checking, greenlet, import-linter, isort, mypy, mysql-connector-python, opentelemetry-api, opentelemetry-exporter-otlp
 - tests/integration/host/build.gradle.kts (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -94,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 101
 - Forks at capture: 26
 - Last updated: 2026-11-27T08:24:16Z
-- Last pushed: 2026-11-27T08:46:51Z
+- Last pushed: 2026-12-05T23:03:23Z
 - Topics: Not supplied
 
 ## Required manual review

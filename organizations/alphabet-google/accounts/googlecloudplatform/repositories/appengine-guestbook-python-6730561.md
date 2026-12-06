@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/appengine-guestbook-python](https://github.com/GoogleCloudPlatform/appengine-guestbook-python)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/appengine-guestbook-python/blob/master/README.md)
-- README blob SHA: faec21ddb602040580773ec4eec34998aac8b3ef
-- README bytes captured: 1517
+- README blob SHA: 4b743306e694db31bf396d1130860fadef344c40
+- README bytes captured: 1759
 - README truncated at capture limit: False
 - Repository ID: 6730561
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:51:57+00:00
+- Captured: 2026-12-06T12:27:47+00:00
 
 ### Short excerpt (up to 300 words)
 
-> [webapp2][5] [jinja2][6] [Twitter Bootstrap][7]
+> This project is no [webapp2][5] [jinja2][6] [Twitter Bootstrap][7]
 
 ### README headings
 
@@ -42,6 +42,10 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> This project is no
 
 ### Technology and requirements: Dependencies
 
@@ -68,14 +72,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 241
-- Forks at capture: 320
-- Last updated: 2026-09-20T20:01:24Z
-- Last pushed: 2026-03-25T18:02:19Z
+- Forks at capture: 318
+- Last updated: 2026-12-04T01:06:13Z
+- Last pushed: 2026-12-01T20:44:40Z
 - Topics: Not supplied
 
 ## Required manual review

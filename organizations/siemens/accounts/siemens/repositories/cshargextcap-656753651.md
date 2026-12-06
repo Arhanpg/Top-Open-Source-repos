@@ -6,8 +6,8 @@
 - Repository: [siemens/cshargextcap](https://github.com/siemens/cshargextcap)
 - Default branch: main
 - README: [Open upstream README](https://github.com/siemens/cshargextcap/blob/main/README.md)
-- README blob SHA: 2856edf522bdda6f73f99386f0b82a17e6baa0a8
-- README bytes captured: 13300
+- README blob SHA: c81441f51c9da057a414575ad5eefde1fd557443
+- README bytes captured: 2898
 - README truncated at capture limit: False
 - Repository ID: 656753651
 - Evidence state: evidence captured; manual review pending
@@ -23,21 +23,17 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:47:53+00:00
+- Captured: 2026-12-06T11:45:34+00:00
 
 ### Short excerpt (up to 300 words)
 
-> **Linux**: **Alpine**, **Debian**/**Ubuntu**, **Fedora**/**AlmaLinux** flowchart LR subgraph desktop["Desktop"]
+> Windows – amd64 and
 
 ### README headings
 
 - Containershark Extcap Plugin for Wireshark
-- What You See Is What You Get
 - Installation
 - Edgeshark Project
-- Quick Start
-- Architecture
-- Inside cshargextcap
 - Contributing
 - License and Copyright
 
@@ -47,11 +43,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Installation
 
-> **Linux**: **Alpine**, **Debian**/**Ubuntu**, **Fedora**/**AlmaLinux**
-
-### Architecture and design: Architecture
-
-> flowchart LR subgraph desktop["Desktop"]
+> Windows – amd64 and
 
 ## GitHub language statistics
 
@@ -59,8 +51,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 164,906 |
-| Shell | 22,864 |
+| Go | 378,982 |
+| Shell | 23,904 |
+| HTML | 10,359 |
 | NSIS | 7,177 |
 | Makefile | 2,803 |
 | Dockerfile | 538 |
@@ -69,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: github.com/Azure/go-ansiterm, github.com/Masterminds/semver/v3, github.com/Microsoft/go-winio, github.com/cespare/xxhash/v2, github.com/containerd/console, github.com/containerd/containerd/api, github.com/containerd/containerd/v2, github.com/containerd/continuity, github.com/containerd/errdefs, github.com/containerd/errdefs/pkg, github.com/containerd/log, github.com/containerd/log/otel, github.com/containerd/platforms, github.com/containerd/ttrpc, github.com/containerd/typeurl/v2, github.com/cpuguy83/go-md2man/v2, github.com/distribution/reference, github.com/docker/cli, github.com/docker/go-connections, github.com/docker/go-units
+- go.mod (capture: captured) — dependency clues: github.com/Azure/go-ansiterm, github.com/Masterminds/semver/v3, github.com/Microsoft/go-winio, github.com/akavel/rsrc, github.com/cespare/xxhash/v2, github.com/containerd/console, github.com/containerd/containerd/api, github.com/containerd/containerd/v2, github.com/containerd/continuity, github.com/containerd/errdefs, github.com/containerd/errdefs/pkg, github.com/containerd/log, github.com/containerd/log/otel, github.com/containerd/platforms, github.com/containerd/ttrpc, github.com/containerd/typeurl/v2, github.com/cpuguy83/go-md2man/v2, github.com/danieljoos/wincred, github.com/dchest/jsmin, github.com/distribution/reference
 - Makefile (capture: captured)
 - packaging/aur/Dockerfile (capture: captured)
 - packaging/windows/Dockerfile (capture: captured)
@@ -84,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 75
-- Forks at capture: 5
-- Last updated: 2026-11-17T20:20:07Z
-- Last pushed: 2026-11-27T20:19:14Z
+- Forks at capture: 4
+- Last updated: 2026-11-30T13:21:48Z
+- Last pushed: 2026-11-30T12:52:51Z
 - Topics: container, docker, edgeshark, packet-capture, wireshark, wireshark-plugin
 
 ## Required manual review

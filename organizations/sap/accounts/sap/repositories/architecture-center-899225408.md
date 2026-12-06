@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:13:05+00:00
+- Captured: 2026-12-06T12:36:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | TypeScript | 857,513 |
-| JavaScript | 308,694 |
+| JavaScript | 328,984 |
 | CSS | 260,317 |
 | MDX | 155,608 |
 | Shell | 41,647 |
@@ -84,6 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - package.json (capture: captured) — dependency clues: @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/plugin-client-redirects, @docusaurus/plugin-content-docs, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @docusaurus/tsconfig, @docusaurus/types, @easyops-cn/docusaurus-search-local, @emotion/react, @emotion/styled, @lexical/code, @lexical/link, @lexical/list, @lexical/react, @lexical/rich-text, @lexical/table, @mdx-js/react, @mui/icons-material, @mui/material
 - .github/workflows/cspell/package.json (capture: captured) — dependency clues: cspell
+- .github/workflows/workflow-security/package.json (capture: captured) — dependency clues: yaml
 - .github/workflows/wrangler/package.json (capture: captured) — dependency clues: wrangler
 
 - Manifest scan truncated by GitHub: False
@@ -95,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 198
+- Stars at capture: 202
 - Forks at capture: 324
-- Last updated: 2026-11-28T01:13:13Z
-- Last pushed: 2026-11-27T10:15:41Z
+- Last updated: 2026-12-05T12:27:05Z
+- Last pushed: 2026-12-04T11:19:43Z
 - Topics: architecture, reference, sap
 
 ## Required manual review

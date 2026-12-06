@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/amazon-connect/amazon-connect-streams/blob/master/README.md)
 - README blob SHA: 2d2e62c3887e6037bdb04c9df116ee845a48984f
+- README bytes captured: 19975
+- README truncated at capture limit: False
 - Repository ID: 83341987
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:14:35+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:24:33+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Amazon Connect Streams API (Streams) gives you the power to integrate your existing web applications with Amazon Connect. Streams lets you embed the Contact Control Panel (CCP) and Customer Profiles app UI into your page. It also enables you to handle agent and contact state events directly through an object oriented event driven interface. You can use the built in interface or build your own from scratch: Streams gives you the choice. This library must be used in conjunction with amazon-connect-chatjs or amazon-connect-taskjs in order to utilize Amazon Connect's Chat or Task functionality. To learn more about Amazon Connect
+> The Amazon Connect Streams amazon-connect-streams is available from
 
 ### README headings
 
@@ -48,6 +51,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - `connect.core.initCCP()`
 - A few things to note:
 - Where to go from here
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About
+
+> The Amazon Connect Streams
+
+### Getting started and usage: Usage
+
+> amazon-connect-streams is available from
 
 ## GitHub language statistics
 
@@ -74,8 +89,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 466
 - Forks at capture: 349
-- Last updated: 2026-11-08T12:08:18Z
-- Last pushed: 2026-11-20T18:26:05Z
+- Last updated: 2026-12-02T21:30:18Z
+- Last pushed: 2026-12-05T17:40:11Z
 - Topics: Not supplied
 
 ## Required manual review

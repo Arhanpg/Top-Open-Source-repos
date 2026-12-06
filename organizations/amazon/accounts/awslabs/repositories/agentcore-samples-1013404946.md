@@ -6,8 +6,8 @@
 - Repository: [awslabs/agentcore-samples](https://github.com/awslabs/agentcore-samples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/agentcore-samples/blob/main/README.md)
-- README blob SHA: 03397f94605df6f75f90b14e7761614b363fda49
-- README bytes captured: 10785
+- README blob SHA: 083cd5ac82e19b7c7b8423bb2bb25971e31fd7b5
+- README bytes captured: 9632
 - README truncated at capture limit: False
 - Repository ID: 1013404946
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:31:41+00:00
+- Captured: 2026-12-06T11:26:22+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Amazon Bedrock AgentCore Samples **AgentCore Capabilities Deep Dives** The AgentCore CLI is An AWS account with
+> Amazon Bedrock AgentCore Samples **AgentCore Capabilities Deep Dives** Follow Build a customer-support python -m pip install
 
 ### README headings
 
@@ -39,18 +39,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - 🔌 [`integrations/`](./integrations/)
 - 🏗️ [`infrastructure-as-code/`](./infrastructure-as-code/)
 - 🚀 [`blueprints/`](./blueprints/)
-- Quick Start with the AgentCore CLI
-- Step 1: Prerequisites
-- Step 2: Install the CLI and Create a Project
-- Install the AgentCore CLI
-- Create a new project (interactive wizard)
-- Step 3: Develop Locally
-- Start the local development server
-- Step 4: Deploy to AWS
-- Deploy to Amazon Bedrock AgentCore
-- Test your deployed agent
-- Add More Capabilities
-- Running a Notebook
+- Quick start with the AgentCore CLI
+- Running a notebook
+- Install the requirements specified by THIS sample, e.g. when it has a requirements.txt:
 - 🔗 Related Links
 - 🤝 Contributing
 - 📄 License
@@ -68,13 +59,13 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > **AgentCore Capabilities Deep Dives**
 
-### Getting started and usage: Quick Start with the AgentCore CLI
+### Getting started and usage: Quick start with the AgentCore CLI
 
-> The AgentCore CLI is
+> Follow Build a customer-support
 
-### Technology and requirements: Step 1: Prerequisites
+### Technology and requirements: Install the requirements specified by THIS sample, e.g. when it has a requirements.txt:
 
-> An AWS account with
+> python -m pip install
 
 ## GitHub language statistics
 
@@ -82,17 +73,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 17,523,544 |
-| TypeScript | 3,450,118 |
-| Shell | 1,290,353 |
-| Jupyter Notebook | 722,856 |
-| HTML | 517,124 |
-| JavaScript | 516,413 |
-| HCL | 296,984 |
-| CSS | 202,775 |
-| Dockerfile | 88,481 |
+| Python | 16,938,240 |
+| TypeScript | 2,553,770 |
+| Shell | 1,005,953 |
+| JavaScript | 535,617 |
+| HTML | 455,006 |
+| HCL | 298,374 |
+| Jupyter Notebook | 276,131 |
+| CSS | 183,156 |
+| Dockerfile | 79,768 |
 | Java | 25,659 |
-| Makefile | 19,680 |
+| Makefile | 20,651 |
+| C | 6,353 |
 | Swift | 2,254 |
 | Go Template | 1,922 |
 | Batchfile | 437 |
@@ -102,10 +94,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - pyproject.toml (capture: captured)
-- requirements.txt (capture: captured) — dependency clues: bedrock-agentcore, bedrock-agentcore-starter-toolkit, boto3, duckduckgo-search, ipykernel, ipython, jupyterlab, langchain, langchain-community, langgraph, langsmith, mcp, openpyxl, opentelemetry-instrumentation-langchain, pandas, strands-agents, strands-agents-tools, uv
+- requirements.txt (capture: captured) — dependency clues: ipykernel, jupyterlab
 - 01-features/01-harness/requirements.txt (capture: captured) — dependency clues: boto3, requests
 - 03-integrations/AgentOps-Langfuse/Dockerfile (capture: captured)
-- 03-integrations/AgentOps-Langfuse/requirements.txt (capture: captured) — dependency clues: autoevals, bedrock_agentcore_starter_toolkit, langfuse, openai
+- 03-integrations/AgentOps-Langfuse/requirements.txt (capture: captured) — dependency clues: boto3, langfuse
 - 03-integrations/bedrock-agent/requirements.txt (capture: captured) — dependency clues: boto3, botocore, jupyter, notebook, requests, urllib3
 
 - Manifest scan truncated by GitHub: False
@@ -117,10 +109,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3560
-- Forks at capture: 1401
-- Last updated: 2026-11-28T17:57:54Z
-- Last pushed: 2026-11-25T23:58:37Z
+- Stars at capture: 3581
+- Forks at capture: 1405
+- Last updated: 2026-12-06T04:21:34Z
+- Last pushed: 2026-12-04T20:15:27Z
 - Topics: agent, agentic-ai, agents, authentication, bedrock, core, gateway, identity-management, memory-management, production-code, runtime
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-30T02:00:31+00:00'
-evidence_fingerprint: 06dd04b0b16651898ad16f9c33ed28a7c7be5ba51779e991ec1cdf1567fdd38b
+generated_at: '2026-12-06T14:54:37+00:00'
+evidence_fingerprint: 217be7f119c19dfacfe132874e9e37ce3cc81b7c85b31c271854076523cb8770
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-28T12:08:16Z'
-  stars: 14
+  pushed_at: '2026-12-03T12:28:40Z'
+  stars: 16
   readme_url: https://github.com/awslabs/InfraForge/blob/main/README.md
   readme_path: README.md
-  readme_sha: 0661b0539bad5199deee79fd9285f64b9df099fb
+  readme_sha: 1d82e7af1f7e5f7fd4bba1995b7bb0b1a0d6ab20
   manifest_paths:
   - go.mod
   - tools/eks-gpu-benchmark/Dockerfile
@@ -31,7 +31,7 @@ repository_metadata:
   - cmd/infraforge/deploy.sh
   repository_tree:
     status: captured
-    sha: 79b0b48e706f0acd45615a5938dee4de893b420c
+    sha: 6250c5fbc77da899697cdc8b5f1ba1fde27e6de7
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -66,11 +66,7 @@ analysis:
     evidence:
     - README.md#Key Features
   technology_stack:
-    languages:
-    - Go
-    - Shell
-    - Dockerfile
-    - PowerShell
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - github.com/Masterminds/semver/v3
@@ -152,7 +148,7 @@ evidence_sources:
 - type: README
   url: https://github.com/awslabs/InfraForge/blob/main/README.md
   path: README.md
-  blob_sha: 0661b0539bad5199deee79fd9285f64b9df099fb
+  blob_sha: 1d82e7af1f7e5f7fd4bba1995b7bb0b1a0d6ab20
   retrieved: true
 - type: manifest
   path: go.mod
@@ -171,14 +167,10 @@ evidence_sources:
   blob_sha: 3d600e37a7ac3bb3992f1446811f861588850f14
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Go: 614633
-    Shell: 21585
-    Dockerfile: 14239
-    PowerShell: 9210
+  values: {}
 - type: Git tree
   status: captured
-  sha: 79b0b48e706f0acd45615a5938dee4de893b420c
+  sha: 6250c5fbc77da899697cdc8b5f1ba1fde27e6de7
   truncated: false
 - type: source_file
   path: cmd/ami-lookup/main.go

@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T15:00:21+00:00'
+evidence_fingerprint: 5f8001cb881a64fe7586b8c5bf5781ede4b31374d246c76ef1534a6f292d089a
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/aws-guard-rules-registry
+  repository_id: 429545878
+  url: https://github.com/aws-cloudformation/aws-guard-rules-registry
+  description: Rules Registry for Compliance Frameworks
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-25T20:06:52Z'
+  stars: 147
+  readme_url: https://github.com/aws-cloudformation/aws-guard-rules-registry/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a0d45b1be3782cdefa84bb4b21b32db7c9428d77
+  manifest_paths:
+  - docker/Dockerfile
+  source_files_inspected:
+  - mappings/build.py
+  repository_tree:
+    status: captured
+    sha: 2c704b3bd15d3c4fcc6b0d0052f6ade0d60cba2e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Guard Rules Registry is an open-source repository of AWS CloudFormation Guard rule files and managed
+    rule sets that help organizations *shift left* in their Software Development Life Cycle (SDLC) processes.
+  why_used: Rules Registry for Compliance Frameworks
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mappings/build.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/aws-guard-rules-registry/blob/main/README.md
+  path: README.md
+  blob_sha: a0d45b1be3782cdefa84bb4b21b32db7c9428d77
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: aefc14e43df6c65117a8dd707d54cd9fcdc4d779
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3783
+    Dockerfile: 510
+- type: Git tree
+  status: captured
+  sha: 2c704b3bd15d3c4fcc6b0d0052f6ade0d60cba2e
+  truncated: false
+- type: source_file
+  path: mappings/build.py
+  blob_sha: 6f1d67cda91fcd03a664b9370af780b18705cc88
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:20:05+00:00
+- Captured: 2026-12-06T11:31:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 10,871,868 |
+| Python | 11,036,183 |
 
 ## Build and dependency manifest paths
 
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - docs/requirements.txt (capture: captured) — dependency clues: autoapi, cogapp, furo, markdown-it-py, myst-parser, sphinx, sphinx-autobuild, sphinx-autodoc-typehints, sphinx-click, sphinx-copybutton, sphinx-design, sphinx-rtd-theme, sphinx-tabs
 - server/gti/pyproject.toml (capture: captured) — dependency clues: mcp, pytest, pytest-mock, pytest_asyncio, pytest_httpserver, vt-py
 - server/gti/setup.py (capture: captured)
-- server/scc/pyproject.toml (capture: captured) — dependency clues: aiohttp, asyncio, google-cloud-asset, google-cloud-securitycenter, httpx, mcp, python-dotenv, typing-extensions, uvicorn
+- server/scc/pyproject.toml (capture: captured) — dependency clues: aiohttp, asyncio, google-cloud-asset, google-cloud-securitycenter, httpx, mcp, pytest, pytest-asyncio, python-dotenv, typing-extensions, uvicorn
 - server/scc/setup.py (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 549
-- Forks at capture: 154
-- Last updated: 2026-11-28T21:11:50Z
-- Last pushed: 2026-11-20T18:34:55Z
+- Stars at capture: 553
+- Forks at capture: 156
+- Last updated: 2026-12-06T08:05:44Z
+- Last pushed: 2026-12-04T05:16:23Z
 - Topics: agentic-soc, ai-agents, blueteam, chronicle-siem, chronicle-soar, cybersecurity, google-cloud, google-secops, google-threat-intelligence, incident-response, mcp, mcp-server, model-context-protocol, secops, security-command-center, security-operations, siem, soar, threat-hunting, threat-intelligence
 
 ## Required manual review

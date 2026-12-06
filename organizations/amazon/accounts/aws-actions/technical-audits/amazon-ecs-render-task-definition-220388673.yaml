@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:49:41+00:00'
-evidence_fingerprint: c50e586283bc08515b8d4891a57f56fef5b8e782b2e4eb3c47572e98759ee6c0
+generated_at: '2026-12-06T15:00:05+00:00'
+evidence_fingerprint: baf065e45d9932d84b4b0ae3a2d43a555cd72167454e0dc16169bf6fcd057bfd
 repository_metadata:
   company: Amazon
   account: aws-actions
@@ -35,7 +35,8 @@ analysis:
   why_used: Inserts a container image URI into an Amazon ECS task definition JSON file.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - '@actions/core'
@@ -81,7 +82,8 @@ evidence_sources:
   blob_sha: b0d6ceaf51b40ae338311aeb78ff9cefbdc2713f
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 83860
 - type: Git tree
   status: captured
   sha: f5fdb75c57fcc94d604ae56fdae320d3d15a8f83

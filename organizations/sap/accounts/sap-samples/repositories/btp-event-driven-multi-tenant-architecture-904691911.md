@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/btp-event-driven-multi-tenant-architecture](https://github.com/SAP-samples/btp-event-driven-multi-tenant-architecture)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/btp-event-driven-multi-tenant-architecture/blob/main/README.md)
-- README blob SHA: 2a5337e9f07dd8445b0febf31213289f2a0f71e6
-- README bytes captured: 11819
+- README blob SHA: 09f8ec7ea04602c0ff1c6eee94d237d2bc206693
+- README bytes captured: 12091
 - README truncated at capture limit: False
 - Repository ID: 904691911
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T07:53:03+00:00
+- Captured: 2026-12-06T11:44:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - SAP BTP Event-Driven Multi-Tenant Architecture with CAP and SAP Event Mesh
+- ATTETION
 - Description
 - Solution Architecture
 - Requirements
@@ -80,12 +81,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- event-consumer-mtx/package.json (capture: captured) — dependency clues: @cap-js/sqlite, @sap-cloud-sdk/connectivity, @sap-cloud-sdk/http-client, @sap-cloud-sdk/resilience, @sap/cds, @sap/cds-dk, @sap/cds-hana, @sap/cds-mtxs, @sap/eslint-plugin-cds, @sap/xsenv, @sap/xssec, cfenv, debug, eslint, express, passport
-- event-dispatcher/package.json (capture: captured) — dependency clues: @cap-js/sqlite, @sap-cloud-sdk/connectivity, @sap-cloud-sdk/http-client, @sap-cloud-sdk/resilience, @sap/cds, @sap/cds-dk, @sap/cds-hana, @sap/eslint-plugin-cds, @sap/xb-msg-amqp-v100, @sap/xssec, eslint, express, passport
-- event-consumer-mtx/app/event-consumer-mtx/package.json (capture: captured) — dependency clues: @sap/approuter, @sap/ux-ui5-tooling, @ui5/cli
+- No recognised manifests found or captured
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: captured
+- Manifest capture state: none_found
 
 ## Lifecycle metadata
 
@@ -96,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 0
 - Last updated: 2026-06-16T15:53:54Z
-- Last pushed: 2026-06-16T15:49:21Z
+- Last pushed: 2026-12-02T20:07:20Z
 - Topics: btp, cap, event, event-driven, mesh, multitenancy, sap
 
 ## Required manual review

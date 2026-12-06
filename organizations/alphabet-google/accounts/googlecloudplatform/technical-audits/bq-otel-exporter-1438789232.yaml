@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:27:20+00:00'
-evidence_fingerprint: 6a57ed891f598ad322d7a6227a0c5f0f41d61761e3a1f6c8d261f3f6be2d28ba
+generated_at: '2026-12-06T14:37:44+00:00'
+evidence_fingerprint: a6946b123af43ebf4297e6a8c4c39992983de7f796dd781b22026de0c1de2b98
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -31,7 +31,7 @@ repository_metadata:
   - cmd/bq-quarantine-replay/main.go
   repository_tree:
     status: captured
-    sha: 8b9e2dabbfd98746eabc3a44a09cc030f8c223d8
+    sha: 9f4682983be3310771c3170f3c9c2002a74c6a1c
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -40,7 +40,13 @@ analysis:
     and metrics at scale via the Storage Write API.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - HCL
+    - Shell
+    - Python
+    - Makefile
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - cloud.google.com/go
@@ -202,10 +208,16 @@ evidence_sources:
   blob_sha: ecd35d2a1d2c1bce392244f8569a26ba82c6a2c8
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 13366627
+    HCL: 209561
+    Shell: 131961
+    Python: 14917
+    Makefile: 8188
+    Dockerfile: 1884
 - type: Git tree
   status: captured
-  sha: 8b9e2dabbfd98746eabc3a44a09cc030f8c223d8
+  sha: 9f4682983be3310771c3170f3c9c2002a74c6a1c
   truncated: false
 - type: source_file
   path: cmd/bq-otel-backfill/main.go

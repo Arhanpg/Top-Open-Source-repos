@@ -4,10 +4,10 @@
 - GitHub account: [https://github.com/google](https://github.com/google)
 - Mapping status: verified
 - Repository: [google/okhttp-httpengine](https://github.com/google/okhttp-httpengine)
-- Default branch: master
-- README: [Open upstream README](https://github.com/google/okhttp-httpengine/blob/master/README.md)
-- README blob SHA: 7dcbb981f7ff2e4dab9439d069b55e4e1e0bb3e7
-- README bytes captured: 8157
+- Default branch: main
+- README: [Open upstream README](https://github.com/google/okhttp-httpengine/blob/main/README.md)
+- README blob SHA: 3da9cc78a808a6763ef1b25d13aafc1beea1ba0f
+- README bytes captured: 10834
 - README truncated at capture limit: False
 - Repository ID: 1417250952
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T12:40:29+00:00
+- Captured: 2026-12-06T13:53:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,17 +31,13 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- Cronet Transport for OkHttp and Retrofit
+- HttpEngine (Cronet) Transport for OkHttp and Retrofit
 - First steps
 - Installation
-- Adding a Cronet dependency
-- From the Play Services
 - Setting up the library
+- Verifying that requests use HttpEngine
 - Configuration
 - Incompatibilities
-- Common incompatibilities
-- Interceptor incompatibilities
-- Call factory incompatibilities
 - For contributors
 - License
 - Security
@@ -72,8 +68,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - build.gradle (capture: captured)
-- gradle/sample/build.gradle (capture: captured)
-- gradle/test/build.gradle (capture: captured)
+- library/build.gradle (capture: captured)
+- proguard_test/build.gradle (capture: captured)
+- sample/build.gradle (capture: captured)
+- test/build.gradle (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -87,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 0
 - Last updated: 2026-11-22T10:38:28Z
-- Last pushed: 2026-10-12T14:18:10Z
+- Last pushed: 2026-12-04T15:21:42Z
 - Topics: Not supplied
 
 ## Required manual review
@@ -97,7 +95,7 @@ Interpret the README's purpose and capabilities; confirm framework/library claim
 ## Upstream links
 
 - [Repository](https://github.com/google/okhttp-httpengine)
-- [README](https://github.com/google/okhttp-httpengine/blob/master/README.md)
+- [README](https://github.com/google/okhttp-httpengine/blob/main/README.md)
 - [Issues](https://github.com/google/okhttp-httpengine/issues)
 - [Releases](https://github.com/google/okhttp-httpengine/releases)
 

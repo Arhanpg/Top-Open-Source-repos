@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:33:42+00:00
+- Captured: 2026-12-06T11:43:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,11 +50,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | HTML | 14,442,465 |
-| Rust | 9,635,837 |
-| Python | 3,183,247 |
-| JavaScript | 761,090 |
-| CSS | 98,635 |
-| Shell | 15,181 |
+| Rust | 10,154,893 |
+| Python | 3,132,805 |
+| JavaScript | 767,847 |
+| CSS | 100,916 |
+| Shell | 15,667 |
+| RenderScript | 1 |
 
 ## Build and dependency manifest paths
 
@@ -63,9 +64,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Cargo.toml (capture: captured)
 - conformance/Cargo.toml (capture: captured) — dependency clues: anyhow, dynamo-parsers, dynamo-parsers-v2, dynamo-protocols, dynamo-renderer, futures, serde, serde_json, serde_yaml, tokio
 - decisions/Cargo.toml (capture: captured) — dependency clues: dynamo-protocols, serde, serde_json, thiserror
-- multimodal/Cargo.toml (capture: captured) — dependency clues: base64, blake3, gif, image, ipnet, matroska-demuxer, png, rayon, reqwest, rubato, rustfft, serde, serde_json, sha2, symphonia, tokio, turbojpeg, url, xxhash-rust
+- multimodal/Cargo.toml (capture: captured) — dependency clues: base64, blake3, gif, image, ipnet, libwebp-sys, matroska-demuxer, png, rayon, realfft, reqwest, rubato, serde, serde_json, sha2, symphonia, tokio, turbojpeg, url, xxhash-rust
 - protocols/Cargo.toml (capture: captured) — dependency clues: async-openai, derive_builder, futures, indexmap, jsonschema, serde, serde_json, thiserror, tokio, tokio-test, tracing, url, utoipa, uuid
-- renderer/Cargo.toml (capture: captured) — dependency clues: aho-corasick, anyhow, chrono, dynamo-parsers-v2, dynamo-protocols, dynamo-tokenizers, either, memchr, minijinja, minijinja-contrib, serde, serde_json, tempfile, tracing
+- renderer/Cargo.toml (capture: captured) — dependency clues: aho-corasick, anyhow, chrono, dynamo-parsers-v2, dynamo-protocols, dynamo-tokenizers, either, memchr, minijinja, minijinja-contrib, serde, serde_json, tempfile, tracing, unicode-properties
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -77,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 35
-- Forks at capture: 97
+- Forks at capture: 101
 - Last updated: 2026-11-28T23:01:45Z
-- Last pushed: 2026-11-29T07:56:01Z
+- Last pushed: 2026-12-06T04:20:57Z
 - Topics: Not supplied
 
 ## Required manual review

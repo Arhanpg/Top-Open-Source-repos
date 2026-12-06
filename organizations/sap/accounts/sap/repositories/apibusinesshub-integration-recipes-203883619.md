@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/SAP/apibusinesshub-integration-recipes/blob/master/readme.md)
 - README blob SHA: 1ea54a051c170d828021cd4e6ab5c5d67508ad35
+- README bytes captured: 3506
+- README truncated at capture limit: False
 - Repository ID: 203883619
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:35:29+00:00
+- Captured: 2026-12-06T12:26:24+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> \| Recipes by Topic \| Recipes by Author \| Recipes by Artefact Type \| Request a Recipe \| Report a broken link \| Contribute \| Accelerate your SAP Cloud Integration projects with recipes available in this repository. This repository contains recipes (best practices), samples and reusable code to serve as starting points for your integration projects. Learn more from our wiki page.\ This is a community driven repository; you can simply discover and consume the best practices here or contribute and govern them. Find out how you can be a part of this repo.\ If you would like to make
+> Accelerate your SAP Cloud This repository contains 1. You will need a
 
 ### README headings
 
@@ -36,6 +38,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - How to Obtain support
 - Contributing
 - LICENSE
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Description
+
+> Accelerate your SAP Cloud
+
+### Getting started and usage: Download and Installation
+
+> This repository contains 1.
+
+### Technology and requirements: Requirements
+
+> You will need a
 
 ## GitHub language statistics
 
@@ -68,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 171
-- Forks at capture: 117
-- Last updated: 2026-11-20T11:24:00Z
-- Last pushed: 2026-11-17T05:30:52Z
+- Stars at capture: 172
+- Forks at capture: 116
+- Last updated: 2026-11-29T03:12:18Z
+- Last pushed: 2026-12-02T10:58:04Z
 - Topics: integration, integration-suite, open-source, recipes
 
 ## Required manual review

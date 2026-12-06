@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T06:43:21+00:00
+- Captured: 2026-12-06T13:53:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,15 +58,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 134,171 |
-| Dockerfile | 11,982 |
-| Shell | 7,830 |
+| Go | 142,305 |
+| Shell | 10,217 |
+| Dockerfile | 6,203 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/bigquery, cloud.google.com/go/cloudbuild, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/longrunning, cloud.google.com/go/secretmanager, cloud.google.com/go/storage, github.com/antlr4-go/antlr/v4, github.com/apache/arrow/go/v14, github.com/containerd/stargz-snapshotter/estargz, github.com/docker/cli, github.com/docker/distribution, github.com/docker/docker, github.com/docker/docker-credential-helpers, github.com/felixge/httpsnoop, github.com/go-logr/logr, github.com/go-logr/stdr
+- go.mod (capture: captured) — dependency clues: cel.dev/expr, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/bigquery, cloud.google.com/go/cloudbuild, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/longrunning, cloud.google.com/go/monitoring, cloud.google.com/go/secretmanager, cloud.google.com/go/storage, github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric, github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping, github.com/antlr4-go/antlr/v4, github.com/apache/arrow/go/v15, github.com/cespare/xxhash/v2, github.com/cncf/xds/go, github.com/containerd/stargz-snapshotter/estargz
 - bigquery/Dockerfile (capture: captured)
 - githubissues/Dockerfile (capture: captured)
 - googlechat/Dockerfile (capture: captured)
@@ -83,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 160
-- Forks at capture: 143
+- Forks at capture: 142
 - Last updated: 2026-11-08T13:49:25Z
-- Last pushed: 2026-09-01T23:08:36Z
+- Last pushed: 2026-12-01T21:46:28Z
 - Topics: gcp, gcp-cloud-build, notifications
 
 ## Required manual review

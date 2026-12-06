@@ -6,7 +6,9 @@
 - Repository: [corretto/amazon-corretto-crypto-provider](https://github.com/corretto/amazon-corretto-crypto-provider)
 - Default branch: main
 - README: [Open upstream README](https://github.com/corretto/amazon-corretto-crypto-provider/blob/main/README.md)
-- README blob SHA: 6e434e0c34130098c04a76cebb13fa94bf18f13a
+- README blob SHA: f90e59c79aefc3b153e7e03b9ab09c2195de0cf0
+- README bytes captured: 37192
+- README truncated at capture limit: False
 - Repository ID: 178964735
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:34:56+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T10:40:07+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Amazon Corretto Crypto Provider (ACCP) is a collection of high-performance cryptographic implementations exposed via the standard JCA/JCE interfaces. This means that it can be used as a drop in replacement for many different Java applications. (Differences from the default OpenJDK implementations are documented here.) As of 2.0.0, algorithms exposed by ACCP are primarily backed by AWS-LC's implementations. We provide complete benchmarking data from our benchmarking suite for the current tip of `main`. MessageDigest algorithms: * SHA-512 * SHA-384 * SHA-256 * SHA-1 * MD5 Mac algorithms: * HmacSHA512 * HmacSHA384 * HmacSHA224 * HmacSHA256 * HmacSHA1 * HmacMD5 Cipher
+> Installing via Maven or ACCP has the following ACCP has the following
 
 ### README headings
 
@@ -59,15 +62,31 @@ This is repository-owner metadata, not an independently verified technical summa
 - Build Parameters
 - Target JDK Version
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation
+
+> Installing via Maven or
+
+### Technology and requirements: Compatibility & Requirements
+
+> ACCP has the following
+
+### Limitations and security: Compatibility & Requirements
+
+> ACCP has the following
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,824,779 |
-| C++ | 327,928 |
-| CMake | 49,692 |
+| Java | 1,832,853 |
+| C++ | 319,083 |
+| CMake | 49,660 |
 | Shell | 36,522 |
 | Python | 3,608 |
 | C | 740 |
@@ -92,9 +111,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 275
-- Forks at capture: 82
+- Forks at capture: 83
 - Last updated: 2026-11-19T07:29:46Z
-- Last pushed: 2026-11-23T19:34:50Z
+- Last pushed: 2026-12-03T21:57:35Z
 - Topics: Not supplied
 
 ## Required manual review

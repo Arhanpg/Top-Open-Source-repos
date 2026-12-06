@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/btp-abap-cna](https://github.com/SAP-samples/btp-abap-cna)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/btp-abap-cna/blob/main/README.md)
-- README blob SHA: 069531fc71bb30b2d7822cc258a48fb66873c68f
-- README bytes captured: 2460
+- README blob SHA: 2275d85fa757e2985b40febf3c781e7508bc0e23
+- README bytes captured: 2732
 - README truncated at capture limit: False
 - Repository ID: 457051340
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:21:15+00:00
+- Captured: 2026-12-06T11:14:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - S/4HANA Cloud Side-by-Side Bonus Calculation Extension (RAP Application)
+- ATTETION
 - Description
 - Solution Architecture
 - Requirements
@@ -75,10 +76,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- whproxy/package.json (capture: captured) — dependency clues: axios, body-parser, cors, express, moment
+- No recognised manifests found or captured
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: captured
+- Manifest capture state: none_found
 
 ## Lifecycle metadata
 
@@ -89,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 4
 - Last updated: 2026-06-16T16:05:37Z
-- Last pushed: 2026-06-16T16:01:16Z
+- Last pushed: 2026-12-03T14:58:00Z
 - Topics: abap-environment, abap-restful, cf-runtime, cloud-foundry, cloud-native-applications, kyma, kyma-runtime, rap, sample, sample-code, sap-btp, steampunk
 
 ## Required manual review

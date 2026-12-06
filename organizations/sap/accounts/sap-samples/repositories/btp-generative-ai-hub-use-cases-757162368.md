@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/btp-generative-ai-hub-use-cases](https://github.com/SAP-samples/btp-generative-ai-hub-use-cases)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/btp-generative-ai-hub-use-cases/blob/main/README.md)
-- README blob SHA: e3d01c55c2b17b3021f03088517ac3e89288561b
-- README bytes captured: 6816
+- README blob SHA: 6b42bb025deaeafa1cb36b0ae73a3126be8cb3de
+- README bytes captured: 7260
 - README truncated at capture limit: False
 - Repository ID: 757162368
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T07:59:04+00:00
+- Captured: 2026-12-06T11:51:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Augment Your SAP BTP Use Cases With AI Foundation on SAP BTP
+- ATTETION
 - Description
 - Known Issues
 - How to obtain support
@@ -74,12 +75,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- 03-develop-with-joule-in-sap-build-code/package.json (capture: captured) — dependency clues: @cap-js/sqlite, @sap-cloud-sdk/http-client, @sap-cloud-sdk/util, @sap/cds, @sap/cds-hana, @sap/dev-cap-tools, @sap/low-code-event-handler, @sap/mdk-tools, @sap/ux-specification, @sap/xsenv, @sap/xssec, axios, chai, chai-as-promised, chai-subset, express, hdb, jest, jtest, passport
-- 01-social-media-citizen-reporting-genai-hub/orchestrator/package.json (capture: captured) — dependency clues: @sap-cloud-sdk/http-client, @sap-cloud-sdk/odata-v4, @sap/cds, @sap/cloud-sdk-vdm-maintenance-notification-service, @sap/cloud-sdk-vdm-maintenance-order-service, @sap/xsenv, axios, cors, express, hdb, moment, passport, qs, sqlite3
-- 01-social-media-citizen-reporting-genai-hub/python_app/requirements.txt (capture: captured) — dependency clues: Flask_Cors, cfenv, flask, generative-ai-hub-sdk, hana-ml, hdbcli, langchain, openai, pandas, requests, shapely
-- 02-embedding-business-context-vector-engine/cap-app/package.json (capture: captured)
-- 02-embedding-business-context-vector-engine/python-app/requirements.txt (capture: captured) — dependency clues: Flask, Flask_Cors, PyPDF2, generative-ai-hub-sdk, hdbcli, langchain, langchain_community, praw, uwsgi
-- 10-byom-oss-llm-ai-core/byom-oss-llm-code/requirements.txt (capture: captured) — dependency clues: boto3, generative-ai-hub-sdk, jupyterlab
+- 10-byom-oss-llm-ai-core/byom-oss-llm-code/infinity-emb/Dockerfile (capture: captured)
+- 10-byom-oss-llm-ai-core/byom-oss-llm-code/llama.cpp/Dockerfile (capture: captured)
+- 10-byom-oss-llm-ai-core/byom-oss-llm-code/local-ai/Dockerfile (capture: captured)
+- 10-byom-oss-llm-ai-core/byom-oss-llm-code/ollama/Dockerfile (capture: captured)
+- 10-byom-oss-llm-ai-core/byom-oss-llm-code/transformer/Dockerfile (capture: captured)
+- 10-byom-oss-llm-ai-core/byom-oss-llm-code/vllm/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -93,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 79
 - Forks at capture: 76
 - Last updated: 2026-09-21T11:09:44Z
-- Last pushed: 2026-11-23T14:23:53Z
+- Last pushed: 2026-12-03T15:11:44Z
 - Topics: aihub, embeddings, genai, generative-ai, llm, open-source-llm, sample, sample-code, sap-ai-core, sap-btp, sap-build-code, sap-generative-ai-hub, sap-generative-ai-hub-sdk, sap-hana-cloud-vector-engine, vector
 
 ## Required manual review

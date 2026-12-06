@@ -1,0 +1,197 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T14:45:48+00:00'
+evidence_fingerprint: d57b5764a1d48810418b0f7ee8a2c0db7932413d5ba4507e36faf263bd0eccac
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/Self-Aligned-Reward-Towards_Effective_and_Efficient_Reasoners
+  repository_id: 1130723546
+  url: https://github.com/amazon-science/Self-Aligned-Reward-Towards_Effective_and_Efficient_Reasoners
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-21T21:41:18Z'
+  stars: 21
+  readme_url: https://github.com/amazon-science/Self-Aligned-Reward-Towards_Effective_and_Efficient_Reasoners/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e686a90ef54b4dc0b58e4727095af87b7c6b4439
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - preconfig.sh
+  - scripts/auto_validate.sh
+  - scripts/batched_validate.sh
+  - scripts/grpo-1.7B.sh
+  repository_tree:
+    status: captured
+    sha: 0961ff5c7edeea4c93c897622940006f6edb940f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Self-aligned Reward: towards Effective and Efficient Reasoners'
+  why_used: 'Self-aligned Reward: towards Effective and Efficient Reasoners'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Deprecated
+    - Flask
+    - Flask-RESTful
+    - GitPython
+    - Jinja2
+    - MarkupSafe
+    - PuLP
+    - PyYAML
+    - Werkzeug
+    - accelerate
+    - aiohappyeyeballs
+    - aiohttp
+    - aiohttp-cors
+    - aiosignal
+    - airportsdata
+    - aniso8601
+    - annotated-types
+    - anthropic
+    - antlr4-python3-runtime
+    - anyio
+    - asciitree
+    - astor
+    - asttokens
+    - async-timeout
+    - attrs
+    - av
+    - blake3
+    - blinker
+    - blis
+    - cachetools
+    - catalogue
+    - certifi
+    - cffi
+    - cfgv
+    - charset-normalizer
+    - click
+    - cloudpathlib
+    - cloudpickle
+    - codetiming
+    - colorful
+    - comm
+    - compressed-tensors
+    - confection
+    - contourpy
+    - coverage
+    - cuda-bindings
+    - cuda-python
+    - cupy-cuda12x
+    - cycler
+    - cymem
+    - datasets
+    - debugpy
+    - decorator
+    - decord
+    - depyf
+    - dill
+    - diskcache
+    - distlib
+    - distro
+    - dnspython
+    - docker-pycreds
+    - einops
+    - email_validator
+    - entrypoints
+    - exceptiongroup
+    - executing
+    - fastapi
+    - fastapi-cli
+    - fasteners
+    - fastrlock
+    - filelock
+    - flash_attn
+    - flashinfer-python
+    - fonttools
+    - frozenlist
+    - fsspec
+    - ftfy
+    - gguf
+    - gitdb
+    - google-api-core
+    - google-auth
+    - googleapis-common-protos
+    - grpcio
+    - h11
+    - hf-xet
+    - hf_transfer
+    - httpcore
+    - httptools
+    - httpx
+    - huggingface-hub
+    - hydra-core
+    - identify
+    - idna
+    - importlib_metadata
+    - iniconfig
+    - interegular
+    - ipykernel
+    - ipython
+    - itsdangerous
+    - jedi
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: preconfig.sh, scripts/auto_validate.sh,
+    scripts/batched_validate.sh, scripts/grpo-1.7B.sh'
+  setup_and_usage:
+  - 'Repo Usage: Our repository is based on verl 0.3.1.dev0.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/Self-Aligned-Reward-Towards_Effective_and_Efficient_Reasoners/blob/main/README.md
+  path: README.md
+  blob_sha: e686a90ef54b4dc0b58e4727095af87b7c6b4439
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 80d918680752f69a8a2484baa6f5d82e5249ba75
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: d6b65b7529ac7229a9d5c5c6a39dae3c9e34ab83
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1647096
+    Shell: 23111
+- type: Git tree
+  status: captured
+  sha: 0961ff5c7edeea4c93c897622940006f6edb940f
+  truncated: false
+- type: source_file
+  path: preconfig.sh
+  blob_sha: d4bbfeacba0664a050489fbdc2f86f1fb031ae91
+  retrieved: true
+- type: source_file
+  path: scripts/auto_validate.sh
+  blob_sha: df09e6052a7f5d6b740974f7790f29e99e04e8ca
+  retrieved: true
+- type: source_file
+  path: scripts/batched_validate.sh
+  blob_sha: e7474196a1164f82d1d629e83717f8176fd94905
+  retrieved: true
+- type: source_file
+  path: scripts/grpo-1.7B.sh
+  blob_sha: 90701feb3912eb5687e5467e4bddbad571e74013
+  retrieved: true

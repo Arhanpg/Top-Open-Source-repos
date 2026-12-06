@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:52:05+00:00'
-evidence_fingerprint: 4e9f1736354ca8e48d3393c3c82eec7d8a0c9201415ce2919e20dee9776fdb3a
+generated_at: '2026-12-06T15:02:32+00:00'
+evidence_fingerprint: d4cca68cbef9cc87c349c1e533a5036fb99b02e27020716dda1b32733039dbe3
 repository_metadata:
   company: Apple
   account: swiftlang
@@ -42,7 +42,14 @@ analysis:
     of repositories, such as Swift Package and Swift Compiler.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Shell
+    - PowerShell
+    - Swift
+    - C
+    - Python
+    - CMake
+    - Java
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -70,7 +77,14 @@ evidence_sources:
   blob_sha: 42f9ddafb20677e478d377ef4efcb34ece2bd423
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Shell: 66246
+    PowerShell: 11167
+    Swift: 6588
+    C: 542
+    Python: 535
+    CMake: 84
+    Java: 20
 - type: Git tree
   status: captured
   sha: 90a03e29f48110fc5c299572eb8f5c6547b76f1b

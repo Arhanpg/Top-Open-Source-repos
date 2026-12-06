@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-appmod-catalog-blueprints/blob/main/README.md)
 - README blob SHA: 175c635d7502eb3cbc0007fdaab053ac3b2604ca
+- README bytes captured: 15247
+- README truncated at capture limit: False
 - Repository ID: 1063203562
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:15:04+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T12:38:36+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Application Modernization (AppMod) Catalog Blueprints is a comprehensive library of **use case-driven infrastructure blueprints** and **industry-aligned solutions** built on AWS Well-Architected best practices. Designed as composable, multi-layered AWS CDK L3 constructs, these blueprints accelerate serverless development and modernization with multiple implementation pathways — from ready-to-deploy solutions to fully customizable building blocks. **Why This Library?** - **Use case-driven**: Purpose-built for real business problems — AI workflows, document processing, event-driven architectures, web applications - **Multi-layered approach**: Infrastructure Foundation → General Use Cases → Industry Solutions — start with proven patterns, customize as needed - **Composable architecture**: Mix and match independent components with
+> ┌─────────────────────────────────────────────────────────────────────┐ │ Your Application All constructs include enterprise-grade
 
 ### README headings
 
@@ -54,6 +57,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Disclaimer
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Architecture and design: How It Works
+
+> ┌─────────────────────────────────────────────────────────────────────┐ │ Your Application
+
+### Limitations and security: Security & Compliance
+
+> All constructs include enterprise-grade
 
 ## GitHub language statistics
 
@@ -92,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 1
 - Last updated: 2026-11-11T15:23:47Z
-- Last pushed: 2026-11-18T05:54:09Z
+- Last pushed: 2026-12-06T01:03:29Z
 - Topics: agentcore, ai-agents, amazon-bedrock, aws, aws-cdk, chatbot, document-processing, fraud-detection, generative-ai, infrastructure-as-code, knowledge-base, rag, serverless, web-app
 
 ## Required manual review

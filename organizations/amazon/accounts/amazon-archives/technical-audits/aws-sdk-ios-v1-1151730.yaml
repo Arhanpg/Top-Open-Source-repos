@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T14:59:33+00:00'
+evidence_fingerprint: 713c8c111360068977618f88270f66599c2bcae27d709520e8ab06e16c344ebc
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-sdk-ios-v1
+  repository_id: 1151730
+  url: https://github.com/amazon-archives/aws-sdk-ios-v1
+  description: 'ARCHIVED: Version 1 of the AWS SDK for iOS'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-11-09T19:38:43Z'
+  stars: 441
+  readme_url: https://github.com/amazon-archives/aws-sdk-ios-v1/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a3d7acd27b8e6f903d59ab5707e77c63253e6194
+  manifest_paths: []
+  source_files_inspected:
+  - src/Amazon.AutoScaling/AmazonAutoScalingClient.m
+  - src/Amazon.AutoScaling/AutoScalingRequest.m
+  - src/Amazon.AutoScaling/AutoScalingResponse.m
+  - src/Amazon.AutoScaling/AutoScalingResponseUnmarshaller.m
+  repository_tree:
+    status: captured
+    sha: 65c4509084e2563552719d834aa1c227d9fb605e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Version 2 of the AWS Mobile SDK for iOS has reached General Availability (GA) and is no longer in Developer
+    Preview. It is available on our aws-sdk-ios repository. Version 1 is deprecated as of September 29, 2014. If
+    you are building new apps, we recommend you use Version 2.
+  why_used: 'ARCHIVED: Version 1 of the AWS SDK for iOS'
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Amazon.AutoScaling/AmazonAutoScalingClient.m,
+    src/Amazon.AutoScaling/AutoScalingRequest.m, src/Amazon.AutoScaling/AutoScalingResponse.m, src/Amazon.AutoScaling/AutoScalingResponseUnmarshaller.m'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-sdk-ios-v1/blob/master/README.md
+  path: README.md
+  blob_sha: a3d7acd27b8e6f903d59ab5707e77c63253e6194
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 7701248
+    HTML: 15339
+    Shell: 3903
+- type: Git tree
+  status: captured
+  sha: 65c4509084e2563552719d834aa1c227d9fb605e
+  truncated: false
+- type: source_file
+  path: src/Amazon.AutoScaling/AmazonAutoScalingClient.m
+  blob_sha: b354316378a71bdc07c37525bf36cc8ec40d0a1c
+  retrieved: true
+- type: source_file
+  path: src/Amazon.AutoScaling/AutoScalingRequest.m
+  blob_sha: 348438bcd44ad66fffabcfc9c5d8ed793753f465
+  retrieved: true
+- type: source_file
+  path: src/Amazon.AutoScaling/AutoScalingResponse.m
+  blob_sha: 51040ae8f3ac36abcb7fb0729440e8c4f1246a76
+  retrieved: true
+- type: source_file
+  path: src/Amazon.AutoScaling/AutoScalingResponseUnmarshaller.m
+  blob_sha: c1105a41c11e0b599a529fb45fbbee6f2253c891
+  retrieved: true

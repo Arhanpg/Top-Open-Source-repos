@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/aca-landing-zone-accelerator/blob/main/README.md)
 - README blob SHA: 611ce8ae15d95131cbf43616a89f3775df410f34
+- README bytes captured: 4107
+- README truncated at capture limit: False
 - Repository ID: 528897768
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:34:38+00:00
+- Captured: 2026-12-06T12:07:59+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Azure landing zone accelerators provide architectural guidance, reference architectures, reference implementations, and automation to deploy workload platforms on Azure at scale. They are aligned with industry proven practices, such as those presented in Azure landing zones guidance in the Cloud Adoption Framework. This Azure Container Apps landing zone accelerator represents the strategic design path and target technical state for an Azure Container Apps deployment, owned and operated by an workload team. This repository provides packaged guidance for customer scenarios, reference architecture, reference implementation, tooling, design area guidance, sample application deployed after provisioning the infrastructure using the accelerator. The architectural approach
+> The architecture is considered
 
 ### README headings
 
@@ -37,6 +39,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Telemetry Configuration
 - Contributing
 - Trademarks
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Architecture and design: :mag: Design areas
+
+> The architecture is considered
 
 ## GitHub language statistics
 
@@ -75,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 216
-- Forks at capture: 123
-- Last updated: 2026-11-18T22:23:50Z
-- Last pushed: 2026-01-26T21:39:48Z
+- Stars at capture: 217
+- Forks at capture: 124
+- Last updated: 2026-11-24T23:05:53Z
+- Last pushed: 2026-12-03T01:32:11Z
 - Topics: aca, architecture, azd-templates, azure, bicep, container, container-apps, iac, landing-zone, landing-zone-accelarator, lza, terraform
 
 ## Required manual review

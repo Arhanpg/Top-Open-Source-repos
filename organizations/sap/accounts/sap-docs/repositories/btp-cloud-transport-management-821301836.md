@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-docs/btp-cloud-transport-management/blob/main/README.md)
 - README blob SHA: 5d9ed8a263326f217ea3829d06d0997cdac408e1
+- README bytes captured: 2548
+- README truncated at capture limit: False
 - Repository ID: 821301836
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:50:07+00:00
+- Captured: 2026-12-06T12:04:23+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Found a mistake in our documentation? Always wanted to add a step in one of our procedures that could save many others much time? Then you're at the right place! All contributions made to the Markdown files in the docs directory are reviewed, and if deemed valuable be added to our official documentation on SAP Help Portal. The easiest way is to start there, and choose _Edit_ to find the right Markdown file to contribute to. For contributions, it's required that you have a GitHub account. For more information, see Signing up for a new GitHub account in the GitHub
+> For contributions, it's required
 
 ### README headings
 
@@ -34,6 +36,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Technology and requirements: Requirements
+
+> For contributions, it's required
 
 ## GitHub language statistics
 
@@ -61,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 3
 - Last updated: 2026-08-27T22:47:42Z
-- Last pushed: 2026-11-17T09:16:56Z
+- Last pushed: 2026-12-02T11:59:49Z
 - Topics: documentation, open-documentation-initiative, sap, sap-btp, source-in-ditacms
 
 ## Required manual review

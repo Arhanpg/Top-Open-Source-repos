@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T04:36:39+00:00
+- Captured: 2026-12-06T11:52:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,11 +47,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 2,009,572 |
+| C++ | 2,009,681 |
 | Visual Basic 6.0 | 382,582 |
 | Python | 292,717 |
-| JavaScript | 20,909 |
 | CMake | 17,196 |
+| TypeScript | 10,788 |
+| JavaScript | 10,121 |
 | Batchfile | 6,659 |
 | HTML | 3,068 |
 | C | 2,969 |
@@ -79,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: GPL-3.0
 - Stars at capture: 16
-- Forks at capture: 15
-- Last updated: 2026-10-08T13:42:04Z
-- Last pushed: 2026-07-27T06:07:21Z
+- Forks at capture: 16
+- Last updated: 2026-12-02T07:00:43Z
+- Last pushed: 2026-12-02T06:50:40Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-controllers-k8s/eks-controller/blob/main/README.md)
 - README blob SHA: 916472e0bef5319f7fb9ef59c5cec82251317548
+- README bytes captured: 2489
+- README truncated at capture limit: False
 - Repository ID: 384186632
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:44:56+00:00
+- Captured: 2026-12-06T11:54:22+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon EKS. Please [log issues][ack-issues] and feedback on the main AWS Controllers for Kubernetes Github project. To install the `eks-controller` on your cluster, follow the the Currently, the `eks-controller` is GA and supports the following resources: - `Cluster` - `Nodegroup` - `FargateProfile` - `Addon` - `PodIdentityAssociation` - `AccessEntry` A detailed list of the resources supported specifications can be found in the For some resources, the `eks-controller` supports annotations to customize the behavior of the controller. The following annotations are supported: - **Nodegroup** - `eks.services.k8s.aws/desired-size-managed-by`: used
+> To install the eks-controller
 
 ### README headings
 
@@ -35,15 +37,23 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Getting started
+
+> To install the eks-controller
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Go | 185,692 |
-| Python | 132,587 |
-| Go Template | 9,285 |
+| Go | 194,364 |
+| Python | 147,650 |
+| Go Template | 9,419 |
 | Smarty | 7,968 |
 | Makefile | 857 |
 
@@ -51,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: github.com/aws-controllers-k8s/ec2-controller, github.com/aws-controllers-k8s/iam-controller, github.com/aws-controllers-k8s/kms-controller, github.com/aws-controllers-k8s/runtime, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/ini, github.com/aws/aws-sdk-go-v2/service/eks, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url, github.com/aws/aws-sdk-go-v2/service/sso, github.com/aws/aws-sdk-go-v2/service/ssooidc, github.com/aws/aws-sdk-go-v2/service/sts, github.com/aws/smithy-go, github.com/beorn7/perks, github.com/cenkalti/backoff/v4
+- go.mod (capture: captured) — dependency clues: github.com/aws-controllers-k8s/ec2-controller, github.com/aws-controllers-k8s/iam-controller, github.com/aws-controllers-k8s/kms-controller, github.com/aws-controllers-k8s/runtime, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/v4a, github.com/aws/aws-sdk-go-v2/service/eks, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url, github.com/aws/aws-sdk-go-v2/service/signin, github.com/aws/aws-sdk-go-v2/service/sso, github.com/aws/aws-sdk-go-v2/service/ssooidc, github.com/aws/aws-sdk-go-v2/service/sts, github.com/aws/smithy-go, github.com/beorn7/perks
 - Makefile (capture: captured)
 - helm/Chart.yaml (capture: captured)
 - test/e2e/requirements.txt (capture: captured) — dependency clues: acktest
@@ -66,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 48
-- Forks at capture: 61
+- Forks at capture: 62
 - Last updated: 2026-11-10T22:44:27Z
-- Last pushed: 2026-11-10T21:44:38Z
+- Last pushed: 2026-12-02T23:49:24Z
 - Topics: Not supplied
 
 ## Required manual review

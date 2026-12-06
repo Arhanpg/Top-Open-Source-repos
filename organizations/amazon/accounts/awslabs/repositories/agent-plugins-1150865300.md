@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:06:53+00:00
+- Captured: 2026-12-06T11:00:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,8 +80,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 837,077 |
+| Python | 869,519 |
 | Shell | 432,876 |
+| HTML | 26,339 |
 | JavaScript | 15,757 |
 
 ## Build and dependency manifest paths
@@ -99,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 953
-- Forks at capture: 176
-- Last updated: 2026-11-29T00:35:32Z
-- Last pushed: 2026-11-26T00:22:30Z
+- Stars at capture: 959
+- Forks at capture: 182
+- Last updated: 2026-12-06T08:44:51Z
+- Last pushed: 2026-12-03T14:34:05Z
 - Topics: agent-plugins, agent-skills, agents, aws, coding-agent-skills, coding-agents
 
 ## Required manual review

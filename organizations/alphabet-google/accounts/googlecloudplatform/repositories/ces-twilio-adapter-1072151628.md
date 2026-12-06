@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/ces-twilio-adapter](https://github.com/GoogleCloudPlatform/ces-twilio-adapter)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/ces-twilio-adapter/blob/main/README.md)
-- README blob SHA: c38a680a0274746a31ce800363995da7169b9109
-- README bytes captured: 21438
+- README blob SHA: e5070565669a09426c67a2ada41bdc3584a3eff5
+- README bytes captured: 26183
 - README truncated at capture limit: False
 - Repository ID: 1072151628
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:27:34+00:00
+- Captured: 2026-12-06T13:45:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,19 +48,19 @@ This is repository-owner metadata, not an independently verified technical summa
 - 1. Firestore (recommended for production)
 - 2. Local JSON file (for development/testing)
 - NUMBERS_CONFIG_FILE="number_mappings.json"
+- MESSAGING SESSION STORE (see "Messaging Sessions" section)
+- SESSION_IDLE_TIMEOUT_SECONDS=3300
+- LOGGING (see "Logging & Customer Data" section)
+- LOG_LEVEL=INFO
+- LOG_CONVERSATION_CONTENT=false  # development only, never in production
+- VOICE (see "Voice Audio" section)
+- NOISE_SUPPRESSION_LEVEL=moderate
 - GENERALLY UNCHANGED
 - 3. Phone Number to Agent Mapping
 - Method 1: Firestore (Recommended for Production)
 - Method 2: Local JSON File (for Development/Testing)
 - 4. Secrets and Authentication Setup
 - Twilio Auth Token Secret
-- Authentication to the Conversational AI Agent
-- Method 1: Application Default Credentials (Default)
-- Method 2: Token from Secret Manager (Override)
-- 5. Grant IAM Permissions
-- 6. Deploy the Service
-- 7. Final Configuration
-- Local Development & Testing
 
 ## README section evidence excerpts
 
@@ -80,8 +80,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 44,197 |
-| Shell | 3,540 |
+| Python | 92,834 |
+| Shell | 6,183 |
 | Dockerfile | 1,416 |
 
 ## Build and dependency manifest paths
@@ -89,8 +89,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- pyproject.toml (capture: captured) — dependency clues: black, flake8, isort
-- requirements.txt (capture: captured) — dependency clues: audioop-lts, fastapi, google-auth, google-cloud-firestore, google-cloud-secret-manager, gunicorn, python-dotenv, python-multipart, twilio, uvicorn, websockets
+- pyproject.toml (capture: captured) — dependency clues: black, flake8, isort, pytest, pytest-asyncio
+- requirements.txt (capture: captured) — dependency clues: aiohttp, fastapi, google-auth, google-cloud-firestore, google-cloud-secret-manager, gunicorn, python-dotenv, python-multipart, twilio, uvicorn, websockets
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -102,9 +102,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 12
-- Forks at capture: 13
+- Forks at capture: 12
 - Last updated: 2026-08-25T19:23:22Z
-- Last pushed: 2026-05-22T13:48:16Z
+- Last pushed: 2026-12-02T15:06:29Z
 - Topics: Not supplied
 
 ## Required manual review

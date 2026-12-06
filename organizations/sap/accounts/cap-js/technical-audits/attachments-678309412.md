@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:47:09+00:00
+- Generated: 2026-12-06T14:57:33+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript, CAP CDS, HTML
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-sdk/client-s3, @aws-sdk/lib-storage, @azure/storage-blob, @cap-js/attachments, @cap-js/audit-logging, @cap-js/cds-test, @cap-js/hana, @cap-js/postgres, @cap-js/sqlite, @google-cloud/storage, @sap/cds
 - Build/package tools: npm-compatible manifest
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, tests/incidents-app/package.json, tests/incidents-app/app/incidents/package.json
 - Sampled source files: lib/mtx/server.js, lib/csn-runtime-extension.js, lib/generic-handlers.js, lib/helper.js
 - Git tree state: captured
-- Evidence fingerprint: 73d81fd2fbf2c458768be6f48e1a0d5dee025946176ec9fb712b9489806d3298
+- Evidence fingerprint: 100bb5736c13f9c40e197f110d72adc53625cb6552cdc0713c902da80bc37e7d
 
 ## Unverified / unknown
 

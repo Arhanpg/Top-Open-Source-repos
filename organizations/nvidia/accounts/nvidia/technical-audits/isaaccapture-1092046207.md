@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T12:46:02+00:00
+- Generated: 2026-12-06T14:57:02+00:00
 
 ## Project purpose
 
@@ -27,7 +27,7 @@ Shared capture infrastructure for teleoperation and egocentric data.
 
 ## Technology stack
 
-- Languages: Python, C++, CMake, Shell, JavaScript, GLSL, Jinja
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: isaacteleop, numpy, nvidia-sphinx-theme, pyyaml, sphinx, sphinx-copybutton, sphinx-design, sphinx-multiversion
 - Build/package tools: CMake configuration, Python project manifest, pip requirements file
@@ -38,7 +38,7 @@ Shared capture infrastructure for teleoperation and egocentric data.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: src/plugins/camera_oak/app/main.cpp, src/plugins/camera_synthetic/app/main.cpp, src/plugins/camera_synthetic/tools/main.cpp, src/plugins/camera_zed/app/main.cpp
+Architecture is not interpreted in evidence-only mode. Sampled source files: src/plugins/camera_argus/app/main.cpp, src/plugins/camera_oak/app/main.cpp, src/plugins/camera_sipl/app/main.cpp, src/plugins/camera_synthetic/app/main.cpp
 
 ## Setup and usage
 
@@ -53,9 +53,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/NVIDIA/IsaacCapture/blob/main/README.md
 - README SHA: af7f3dd8f46c1e7f02ed63e3e3e382ab41e4c5ae
 - Manifests: CMakeLists.txt, pyproject.toml, deps/CMakeLists.txt, docs/Makefile, docs/requirements.txt, examples/CMakeLists.txt
-- Sampled source files: src/plugins/camera_oak/app/main.cpp, src/plugins/camera_synthetic/app/main.cpp, src/plugins/camera_synthetic/tools/main.cpp, src/plugins/camera_zed/app/main.cpp
+- Sampled source files: src/plugins/camera_argus/app/main.cpp, src/plugins/camera_oak/app/main.cpp, src/plugins/camera_sipl/app/main.cpp, src/plugins/camera_synthetic/app/main.cpp
 - Git tree state: captured
-- Evidence fingerprint: 9cf4a43482ba6917c4ca262bf57ecb39dc41f78b96f159e4353974c34d9333cd
+- Evidence fingerprint: 48fa2784012c3a807f4d42fc2d2ab0a1c19c0dfd910ebb70b39e335941e7e985
 
 ## Unverified / unknown
 

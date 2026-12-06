@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:15:42+00:00
+- Captured: 2026-12-06T13:37:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,9 +68,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 5,292,116 |
-| Vue | 1,500,871 |
-| JavaScript | 95,895 |
+| TypeScript | 5,374,470 |
+| Vue | 1,519,061 |
+| JavaScript | 96,073 |
 | CSS | 38,944 |
 | HTML | 2,016 |
 | Go Template | 557 |
@@ -98,9 +98,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 2210
-- Forks at capture: 658
+- Forks at capture: 657
 - Last updated: 2026-11-27T04:26:39Z
-- Last pushed: 2026-11-29T03:10:19Z
+- Last pushed: 2026-12-03T14:45:55Z
 - Topics: less, pc, tdesign, typescript, vue, vue3
 
 ## Required manual review

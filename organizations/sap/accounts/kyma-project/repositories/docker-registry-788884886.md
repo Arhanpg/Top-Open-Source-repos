@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/kyma-project/docker-registry/blob/main/README.md)
 - README blob SHA: 66e907c01ecdea2cc652df1fa6e23a286d3a3295
+- README bytes captured: 3366
+- README truncated at capture limit: False
 - Repository ID: 788884886
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:41:43+00:00
+- Captured: 2026-12-06T11:57:47+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Docker Registry module provides a lightweight, open-source Docker registry for storing and distributing container images in the Kubernetes environment. You can use it in self-contained development clusters or testing environments, so you can test deployments in an isolated system. The Docker Registry module comes with a dedicated Kubernetes operator for effortless installation and upgrades. It manages the lifecycle of the Docker Registry resources according to the desired specification expressed through a dedicated `Dockerregistry` custom resource (CR). Read more about configuration options in the user documentation. 1. Create the `docker-registry` namespace: kubectl create namespace docker-registry 2. Apply the following script
+> The Docker Registry module 1. Create the docker-registry Access to a Kubernetes
 
 ### README headings
 
@@ -41,6 +43,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> The Docker Registry module
+
+### Getting started and usage: Install
+
+> 1. Create the docker-registry
+
+### Technology and requirements: Prerequisites
+
+> Access to a Kubernetes
 
 ## GitHub language statistics
 
@@ -79,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 15
 - Last updated: 2026-10-12T12:04:06Z
-- Last pushed: 2026-11-17T08:12:57Z
+- Last pushed: 2026-12-04T15:26:54Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [awslabs/aws-az-failure-chaostoolkit](https://github.com/awslabs/aws-az-failure-chaostoolkit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/aws-az-failure-chaostoolkit/blob/main/README.md)
-- README blob SHA: 060531fab6e6676647c11f6dccc2fa77acefc930
-- README bytes captured: 10647
+- README blob SHA: 3540e78c5daf3ef9bfaf8d807507413461ef396a
+- README bytes captured: 11573
 - README truncated at capture limit: False
 - Repository ID: 408896786
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:56:05+00:00
+- Captured: 2026-12-06T14:08:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,6 +52,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Test
 - Security
 - License
+- Integration test (maintainers)
 
 ## README section evidence excerpts
 
@@ -71,30 +72,32 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 184,730 |
-| Makefile | 371 |
+| Python | 256,598 |
+| TypeScript | 1,797 |
+| Makefile | 750 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
-- requirements.txt (capture: captured) — dependency clues: boto3, chaostoolkit-lib, logzero
+- requirements.txt (capture: captured) — dependency clues: boto3, chaostoolkit-lib
 - setup.py (capture: captured)
+- integration/ec2/cdk/package.json (capture: captured) — dependency clues: @types/node, aws-cdk, aws-cdk-lib, constructs, ts-node, typescript
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
 
 ## Lifecycle metadata
 
-- Archived: True
+- Archived: False
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 26
 - Forks at capture: 7
-- Last updated: 2026-01-29T02:39:16Z
-- Last pushed: 2024-01-26T08:54:35Z
+- Last updated: 2026-12-01T03:09:06Z
+- Last pushed: 2026-12-04T07:12:34Z
 - Topics: availability-zone, aws, chaos-engineering, chaostoolkit, chaostoolkit-extension
 
 ## Required manual review

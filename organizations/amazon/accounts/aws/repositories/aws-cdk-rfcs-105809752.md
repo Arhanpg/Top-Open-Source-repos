@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T10:02:04+00:00
+- Captured: 2026-12-06T14:05:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 570
-- Forks at capture: 110
-- Last updated: 2026-11-19T20:39:36Z
-- Last pushed: 2026-11-17T07:50:02Z
+- Stars at capture: 571
+- Forks at capture: 113
+- Last updated: 2026-12-05T11:06:03Z
+- Last pushed: 2026-12-06T07:31:18Z
 - Topics: aws, cdk, cloud-infrastructure, infrastructure-as-code, rfc-process, rfcs
 
 ## Required manual review

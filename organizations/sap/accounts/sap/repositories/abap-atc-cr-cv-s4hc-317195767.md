@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/abap-atc-cr-cv-s4hc/blob/main/README.md)
 - README blob SHA: 0d8d1265f4faec7c4b9b85f6d10803ff85b76f3d
+- README bytes captured: 8672
+- README truncated at capture limit: False
 - Repository ID: 317195767
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:25:58+00:00
+- Captured: 2026-12-06T10:55:31+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The repository contains the list of released APIs of SAP Cloud ERP. In addition also the objects that are not released are contained with the specification of successor objects. All objects are contained in one JSON file. This file is used as content for the ABAP Test Cockpit Check "Usage of Released APIs (Cloudification Repository)". This check can be used by customers and partners to analyse existing custom code concerning the usage of released and not released APIs on all ECC and S/4HANA releases. The check is available in SAP BTP, ABAP environment in an latest version. Following the Cloud
+> Following the Cloud Readiness
 
 ### README headings
 
@@ -41,6 +43,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - How to obtain support
 - Contributing
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Technology and requirements: Requirements
+
+> Following the Cloud Readiness
 
 ## GitHub language statistics
 
@@ -68,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 170
+- Stars at capture: 171
 - Forks at capture: 36
-- Last updated: 2026-11-12T09:58:30Z
-- Last pushed: 2026-11-23T13:39:11Z
+- Last updated: 2026-11-24T21:38:37Z
+- Last pushed: 2026-12-05T19:38:14Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T10:49:28+00:00
+- Captured: 2026-12-06T10:44:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,11 +54,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 2,284,286 |
-| Shell | 48,233 |
+| Go | 2,288,235 |
+| Shell | 66,287 |
 | Gherkin | 46,482 |
-| Makefile | 22,266 |
-| Go Template | 8,354 |
+| Makefile | 24,121 |
+| Go Template | 8,409 |
 | JavaScript | 3,768 |
 | Dockerfile | 1,535 |
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 12
+- Stars at capture: 13
 - Forks at capture: 41
-- Last updated: 2026-11-10T10:29:46Z
-- Last pushed: 2026-11-28T11:34:18Z
+- Last updated: 2026-12-02T08:52:16Z
+- Last pushed: 2026-12-04T09:11:05Z
 - Topics: cloud-native, gateway, hacktoberfest, istio, kubernetes, network
 
 ## Required manual review

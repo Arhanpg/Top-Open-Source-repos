@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:49:55+00:00
+- Captured: 2026-12-06T13:28:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 21
 - Last updated: 2026-06-05T10:27:29Z
-- Last pushed: 2026-06-05T10:27:27Z
+- Last pushed: 2026-12-02T12:02:16Z
 - Topics: documentation, open-documentation-initiative, sap, source-in-github
 
 ## Required manual review

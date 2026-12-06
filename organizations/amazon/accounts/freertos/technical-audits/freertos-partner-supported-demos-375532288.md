@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:51:26+00:00
+- Generated: 2026-12-06T15:01:53+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: C, Assembly, C++, Makefile, Linker Script, CMake, Batchfile, Python, Shell, PowerShell, Perl
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: AVR_ATMega4809_MPLAB.X/Makefile, AVR_Dx_MPLAB.X/Makefile, Cadence_Xtensa_ISS_xt-clang/Makefile, CORTEX_A53_64-BIT_TI_AM64_SMP/makefile, CORTEX_M35P_FAST_MODEL_BLINKY_GCC/CMakeLists.txt, CORTEX_M85_MPU_PXN_PACBTI_FVP_ARMCLANG_IAR/CMakeLists.txt
 - Sampled source files: AVR_ATMega4809_Atmel_Studio/RTOSDemo/main.c, AVR_ATMega4809_MPLAB.X/main.c, AVR_Dx_Atmel_Studio/RTOSDemo/main.c, AVR_Dx_MPLAB.X/main.c
 - Git tree state: captured
-- Evidence fingerprint: 5cf894b0d1469dc89698c11df92c2c32468800cec7615a7a5f20d13129925590
+- Evidence fingerprint: 1f23fbb27b8804a5fe85705e0068718c465465e7dc6b9548675f4d47e1a41bdc
 
 ## Unverified / unknown
 

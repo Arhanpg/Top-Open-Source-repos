@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:16:06+00:00
+- Captured: 2026-12-06T12:29:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,9 +66,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 3,492,008 |
-| C++ | 302,398 |
-| C | 58,292 |
+| C# | 3,499,319 |
+| C++ | 301,953 |
+| C | 58,341 |
 | PowerShell | 22,571 |
 | Shell | 20,995 |
 | CMake | 5,863 |
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1268
+- Stars at capture: 1270
 - Forks at capture: 193
-- Last updated: 2026-11-24T15:50:04Z
-- Last pushed: 2026-11-28T22:54:54Z
+- Last updated: 2026-12-05T12:17:28Z
+- Last pushed: 2026-11-29T15:18:17Z
 - Topics: hacktoberfest
 
 ## Required manual review

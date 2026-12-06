@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:28:17+00:00'
-evidence_fingerprint: 028e63fd591d77216674c5ca3232be5f7ad7c89e775b7aa9931583f0c68cb439
+generated_at: '2026-12-06T14:38:41+00:00'
+evidence_fingerprint: 1bfc3b9056c766982ff6e0500caae6d1d8b401f0dd71652f6f8d5784844934b1
 repository_metadata:
   company: Amazon
   account: aws-amplify
@@ -41,7 +41,12 @@ analysis:
   why_used: The fastest and easiest way to use AWS from your Android app.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Java
+    - Kotlin
+    - Shell
+    - Python
+    - Ruby
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -90,7 +95,12 @@ evidence_sources:
   blob_sha: f4b5226c3cd16639f5302b419a5f9e6b3278b4cc
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Java: 5362992
+    Kotlin: 4869007
+    Shell: 35739
+    Python: 32729
+    Ruby: 2341
 - type: Git tree
   status: captured
   sha: e1799eb6749139eff46d6a3a4ef11350ee62d36b

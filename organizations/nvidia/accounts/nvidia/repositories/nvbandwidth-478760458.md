@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/nvbandwidth](https://github.com/NVIDIA/nvbandwidth)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/nvbandwidth/blob/main/README.md)
-- README blob SHA: b075bba28e5a08252767684b643855c0472b8f19
-- README bytes captured: 17247
+- README blob SHA: 8b3b5442d58dbb071f39fe3730cf543d6895aad7
+- README bytes captured: 18951
 - README truncated at capture limit: False
 - Repository ID: 478760458
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T04:11:11+00:00
+- Captured: 2026-12-06T12:08:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Requirements
 - Build
 - Usage:
+- TMA Transfer Variants
 - Pairwise GPU Testing
 - Finding GPU UUIDs
 - One process per GPU — shows all GPUs on every node (e.g. 4 GPUs/node, 2 nodes = -n 8)
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Unidirectional Bandwidth Tests
 - Bidirectional Host <-> Device Bandwidth Tests
 - Bidirectional Device <-> Device Bandwidth Tests
-- Known Issues
 
 ## README section evidence excerpts
 
@@ -80,9 +80,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 756,253 |
-| Cuda | 121,063 |
-| CMake | 13,650 |
+| C++ | 783,862 |
+| Cuda | 138,850 |
+| CMake | 14,247 |
 | C | 1,080 |
 | Shell | 354 |
 
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 807
-- Forks at capture: 104
-- Last updated: 2026-11-23T06:20:59Z
-- Last pushed: 2026-11-12T04:33:14Z
+- Stars at capture: 815
+- Forks at capture: 106
+- Last updated: 2026-12-05T02:20:40Z
+- Last pushed: 2026-12-03T04:35:30Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/Personal-AI-Router](https://github.com/NVIDIA/Personal-AI-Router)
 - Default branch: develop
 - README: [Open upstream README](https://github.com/NVIDIA/Personal-AI-Router/blob/develop/README.md)
-- README blob SHA: d1bc38df786a9009fa94aa2ec4db419af639df69
-- README bytes captured: 16413
+- README blob SHA: 88ba7be1ab6617ea87cd364698cfd39c419abc30
+- README bytes captured: 16452
 - README truncated at capture limit: False
 - Repository ID: 1287563862
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:16:25+00:00
+- Captured: 2026-12-06T14:10:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,8 +72,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 6,343,115 |
-| TypeScript | 1,868,961 |
+| Go | 6,659,080 |
+| TypeScript | 1,941,550 |
 | CSS | 382,523 |
 | JavaScript | 69,682 |
 | Python | 63,234 |
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1800
-- Forks at capture: 315
-- Last updated: 2026-11-26T19:40:50Z
-- Last pushed: 2026-11-25T22:36:54Z
+- Stars at capture: 1824
+- Forks at capture: 318
+- Last updated: 2026-12-06T01:05:23Z
+- Last pushed: 2026-12-02T19:14:41Z
 - Topics: Not supplied
 
 ## Required manual review

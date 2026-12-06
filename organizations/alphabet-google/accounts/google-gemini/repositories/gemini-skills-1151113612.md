@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:47:03+00:00
+- Captured: 2026-12-06T11:24:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4631
-- Forks at capture: 515
-- Last updated: 2026-11-24T03:40:23Z
-- Last pushed: 2026-11-19T17:07:10Z
+- Stars at capture: 5106
+- Forks at capture: 560
+- Last updated: 2026-12-06T08:23:25Z
+- Last pushed: 2026-12-03T06:42:04Z
 - Topics: gemini, gemini-api, skills
 
 ## Required manual review

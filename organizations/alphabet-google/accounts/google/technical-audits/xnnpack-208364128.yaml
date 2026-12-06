@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-05T14:57:22+00:00'
-evidence_fingerprint: 11879346ace17c1c422032a05a5d21ff40c0a31343cca5ea4f0386fc22744bb4
+generated_at: '2026-12-06T14:59:10+00:00'
+evidence_fingerprint: 1b97c41d8c9084de3eff903265a5e2a9554ebb6389a59c5871bb981080b4094d
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-29T01:32:13Z'
-  stars: 2511
+  pushed_at: '2026-12-06T03:39:45Z'
+  stars: 2520
   readme_url: https://github.com/google/XNNPACK/blob/master/README.md
   readme_path: README.md
   readme_sha: fa85687cd249c4f315eeb7be306fcb8efedcf067
@@ -33,7 +33,7 @@ repository_metadata:
   - src/bf16-f32-dwconv/gen/bf16-f32-dwconv-25p16c-minmax-neonbf16-acc2.c
   repository_tree:
     status: captured
-    sha: 42f1e5f183c60f0abba3526e16ef2a329d4c5957
+    sha: 373e07aab736d94e4fcc3bf80dbea6359a73ea07
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,19 +44,7 @@ analysis:
   why_used: High-efficiency floating-point neural network inference operators for mobile, server, and Web
   core_features: []
   technology_stack:
-    languages:
-    - C
-    - C++
-    - Assembly
-    - Shell
-    - Starlark
-    - CMake
-    - Python
-    - SourcePawn
-    - Pawn
-    - NASL
-    - Batchfile
-    - Linker Script
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -104,22 +92,10 @@ evidence_sources:
   blob_sha: 78a32fda01da2a8c77762e989679e79bbd03f4c7
   retrieved: true
 - type: GitHub Languages API
-  values:
-    C: 119583563
-    C++: 22008085
-    Assembly: 6237318
-    Shell: 1771851
-    Starlark: 1107086
-    CMake: 856860
-    Python: 777348
-    SourcePawn: 307363
-    Pawn: 244715
-    NASL: 61444
-    Batchfile: 3031
-    Linker Script: 630
+  values: {}
 - type: Git tree
   status: captured
-  sha: 42f1e5f183c60f0abba3526e16ef2a329d4c5957
+  sha: 373e07aab736d94e4fcc3bf80dbea6359a73ea07
   truncated: false
 - type: source_file
   path: src/allocator.c

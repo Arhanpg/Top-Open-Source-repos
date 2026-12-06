@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:54:06+00:00
+- Captured: 2026-12-06T13:13:08+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | JavaScript | 283,481 |
 | TypeScript | 151,393 |
-| Dart | 39,047 |
+| Dart | 39,251 |
 | Vue | 29,921 |
 | CSS | 17,322 |
 | Shell | 2,913 |
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 99
+- Stars at capture: 100
 - Forks at capture: 37
-- Last updated: 2026-11-06T01:37:35Z
-- Last pushed: 2026-11-28T03:58:33Z
+- Last updated: 2026-11-29T12:35:58Z
+- Last pushed: 2026-12-04T15:35:23Z
 - Topics: icons, tdesign
 
 ## Required manual review

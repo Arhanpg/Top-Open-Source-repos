@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:47:25+00:00
+- Generated: 2026-12-06T14:57:49+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: CAP CDS, JavaScript, Java
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @cap-js/sqlite, @sap/cds-dk, @sap/hdi-deploy, cds-adapter-hcql, cds-adapter-odata-v4, cds-feature-remote-hcql, cds-maven-plugin, cds-services-bom, cds-starter-cloudfoundry, cds-starter-spring-boot, flatten-maven-plugin, h2, hdb, java-bom, maven-clean-plugin, maven-compiler-plugin, maven-enforcer-plugin, maven-surefire-plugin, spotless-maven-plugin, spring-boot-dependencies, spring-boot-devtools, spring-boot-maven-plugin, spring-boot-starter-actuator, spring-boot-starter-test, xflights, xflights-data, xflights-parent
 - Build/package tools: npm-compatible manifest, Maven project manifest
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, pom.xml, db/package.json, srv/pom.xml, apis/data-service/pom.xml
 - Sampled source files: srv/src/main/java/sap/capire/xflights/Application.java
 - Git tree state: captured
-- Evidence fingerprint: fc90944656422c6e101e326835e5d28b83624cfd296d5055d248598d19598b05
+- Evidence fingerprint: d39dc7bd44119af2684ed27cdae9a892585bfcbe9bff2ffd102914b65f577165
 
 ## Unverified / unknown
 

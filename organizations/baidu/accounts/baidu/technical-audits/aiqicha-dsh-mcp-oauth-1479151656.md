@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:52:13+00:00
+- Generated: 2026-12-06T15:02:40+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @deepseek-ai/cordis, @deepseek-ai/dsh-credentials, @deepseek-ai/dsh-tools, @deepseek-ai/schemastery, eslint
 - Build/package tools: npm-compatible manifest
@@ -53,7 +53,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: lib
 - Manifests: package.json
 - Sampled source files: lib/index.js, lib/authorize.js, lib/callback.js, lib/config.js
 - Git tree state: captured
-- Evidence fingerprint: c56ea83b2cc7720f17166b89955d849fab5472e2871986256c5bcb21c5e6f588
+- Evidence fingerprint: 48933a0ab376943e73885ba2a89f591d65d2f1f7dddd47b705094b36e06e5335
 
 ## Unverified / unknown
 

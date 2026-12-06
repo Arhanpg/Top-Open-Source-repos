@@ -6,8 +6,8 @@
 - Repository: [Azure/Application-Gateway-for-Containers-Migration-Utility](https://github.com/Azure/Application-Gateway-for-Containers-Migration-Utility)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/Application-Gateway-for-Containers-Migration-Utility/blob/main/README.md)
-- README blob SHA: 3e7b1a2b9f2cd689a10ecfc126f9772207f4a42a
-- README bytes captured: 12307
+- README blob SHA: ee2fc1bf48ede73419249bcfee52664de28a3161
+- README bytes captured: 23442
 - README truncated at capture limit: False
 - Repository ID: 1117786435
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:07:55+00:00
+- Captured: 2026-12-06T14:36:55+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The Application Gateway for Go 1.25 or later
+> The Application Gateway for Go 1.26 or later
 
 ### README headings
 
@@ -51,6 +51,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - NGINX ingresses
 - Specify a kubeconfig context
 - CLI Options
+- Migration Notes
+- Named backend ports
+- Private frontends
 - Running Tests
 - Run all tests
 - Run provider unit tests only
@@ -58,9 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - NGINX provider tests
 - Run E2E tests
 - Run tests with coverage
-- Supported Annotations
-- AGIC Annotations
-- NGINX Annotations
 
 ## README section evidence excerpts
 
@@ -72,7 +72,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Prerequisites
 
-> Go 1.25 or later
+> Go 1.26 or later
 
 ## GitHub language statistics
 
@@ -80,14 +80,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 594,370 |
+| Go | 930,140 |
 | Shell | 2,666 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: github.com/Azure/application-gateway-kubernetes-ingress, github.com/clipperhouse/uax29/v2, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/fileutils, github.com/go-openapi/swag/jsonname, github.com/go-openapi/swag/jsonutils, github.com/go-openapi/swag/loading, github.com/go-openapi/swag/mangling, github.com/go-openapi/swag/netutils, github.com/go-openapi/swag/stringutils, github.com/go-openapi/swag/typeutils
+- go.mod (capture: captured) — dependency clues: github.com/Azure/application-gateway-kubernetes-ingress, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/fileutils, github.com/go-openapi/swag/jsonname, github.com/go-openapi/swag/jsonutils, github.com/go-openapi/swag/loading, github.com/go-openapi/swag/mangling, github.com/go-openapi/swag/netutils, github.com/go-openapi/swag/stringutils, github.com/go-openapi/swag/typeutils, github.com/go-openapi/swag/yamlutils
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 5
 - Last updated: 2026-03-31T23:59:12Z
-- Last pushed: 2026-07-03T11:51:40Z
+- Last pushed: 2026-12-04T23:06:53Z
 - Topics: Not supplied
 
 ## Required manual review

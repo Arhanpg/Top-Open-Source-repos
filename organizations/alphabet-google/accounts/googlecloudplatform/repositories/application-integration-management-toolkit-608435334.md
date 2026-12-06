@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T23:39:30+00:00
+- Captured: 2026-12-06T12:47:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 34
-- Forks at capture: 22
-- Last updated: 2026-10-29T19:30:16Z
-- Last pushed: 2026-11-17T17:58:27Z
+- Forks at capture: 23
+- Last updated: 2026-11-28T00:53:42Z
+- Last pushed: 2026-12-01T21:08:59Z
 - Topics: application-integration, gcp, google-cloud-platform
 
 ## Required manual review

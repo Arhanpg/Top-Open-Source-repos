@@ -72,23 +72,152 @@
         "virtualization"
       ],
       "last_seen_scan_id": "2026-12-06T09:17:29+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/firecracker-microvm/firecracker/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "8e6f481eb653f3490d86a7a60c72c588c3f14f19",
+      "readme_excerpt": "Our mission is to Firecracker consists of a To get started with Firecracker's overall architecture is The pl031 RTC device",
+      "readme_headings": [
+        "What is Firecracker?",
+        "Overview",
+        "Getting Started",
+        "Contributing",
+        "Releases",
+        "Design",
+        "Features & Capabilities",
+        "Tested platforms",
+        "Known issues and Limitations",
+        "Performance",
+        "Policy for Security Disclosures",
+        "FAQ & Contact"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Our mission is to"
+        },
+        {
+          "category": "Features and capabilities",
+          "heading": "Features & Capabilities",
+          "excerpt": "Firecracker consists of a"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting Started",
+          "excerpt": "To get started with"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "Design",
+          "excerpt": "Firecracker's overall architecture is"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Known issues and Limitations",
+          "excerpt": "The pl031 RTC device"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 9684,
+      "languages_bytes": {
+        "Rust": 5389589,
+        "Python": 1356247,
+        "Shell": 108528,
+        "C": 43039,
+        "Dockerfile": 14679,
+        "Go": 3759
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "Cargo.toml",
+          "sha": "954fc22736f1b8c72f827c70de6d209fe137295c",
+          "size": 1489,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "tests/pyproject.toml",
+          "sha": "d2473782e175320eac9038c1c0be0b30b7e9bc52",
+          "size": 2583,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "src/acpi-tables/Cargo.toml",
+          "sha": "3c49d181ae1e128b8b295a365e84e5c770b0d3e6",
+          "size": 542,
+          "content_status": "captured",
+          "dependency_hints": [
+            "displaydoc",
+            "thiserror",
+            "vm-memory",
+            "zerocopy"
+          ]
+        },
+        {
+          "path": "src/clippy-tracing/Cargo.toml",
+          "sha": "544f449452b05e931bbecf4123dc88f96af22f02",
+          "size": 596,
+          "content_status": "captured",
+          "dependency_hints": [
+            "clap",
+            "itertools",
+            "proc-macro2",
+            "quote",
+            "syn",
+            "uuid",
+            "walkdir"
+          ]
+        },
+        {
+          "path": "src/cpu-template-helper/Cargo.toml",
+          "sha": "517d7e0e638e41872b21306b75905fcb93a79954",
+          "size": 636,
+          "content_status": "captured",
+          "dependency_hints": [
+            "clap",
+            "displaydoc",
+            "libc",
+            "log-instrument",
+            "serde",
+            "serde_json",
+            "thiserror",
+            "vmm",
+            "vmm-sys-util"
+          ]
+        },
+        {
+          "path": "src/firecracker/Cargo.toml",
+          "sha": "07d7418240e9456ef9b99d2b901c842707df09ea",
+          "size": 2033,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cargo_toml",
+            "displaydoc",
+            "event-manager",
+            "libc",
+            "log-instrument",
+            "micro_http",
+            "seccompiler",
+            "semver",
+            "serde",
+            "serde_derive",
+            "serde_json",
+            "thiserror",
+            "userfaultfd",
+            "utils",
+            "vmm",
+            "vmm-sys-util"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-29T10:44:52+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T10:40:19+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -1037,5 +1166,5 @@
   "repository_count": 13,
   "retrieved_at": "2026-12-06T09:17:34+00:00",
   "enrichment_cursor": "firecracker-microvm/firecracker",
-  "last_enrichment_run_at": "2026-11-29T10:44:52+00:00"
+  "last_enrichment_run_at": "2026-12-06T10:40:19+00:00"
 }

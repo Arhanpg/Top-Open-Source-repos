@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:05:05+00:00
+- Captured: 2026-12-06T10:57:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 360
-- Forks at capture: 81
-- Last updated: 2026-11-29T03:14:22Z
-- Last pushed: 2026-11-20T23:42:24Z
+- Stars at capture: 363
+- Forks at capture: 84
+- Last updated: 2026-12-06T03:59:32Z
+- Last pushed: 2026-12-05T00:24:03Z
 - Topics: hdr, hdr-images, ultrahdr
 
 ## Required manual review

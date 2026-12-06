@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:01:18+00:00
+- Captured: 2026-12-06T13:56:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,21 +88,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 990,639 |
-| CAP CDS | 117,466 |
-| HTML | 61,828 |
-| CSS | 14,762 |
+| Unknown | Not captured |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- hana-shine-cap/package.json (capture: captured) — dependency clues: @cap-js-community/odata-v2-adapter, @cap-js/cds-types, @cap-js/hana, @cap-js/sqlite, @sap/cds, @sap/cds-dk, @sap/cds-lsp, @sap/xssec, express
 - examples/virtualsample/package.json (capture: captured) — dependency clues: @cap-js/cds-types, @cap-js/hana, @cap-js/sqlite, @sap/cds, @sap/cds-dk, express
-- hana-shine-cap/app/package.json (capture: captured) — dependency clues: @sap/approuter
-- hana-shine-xsa/core-db/package.json (capture: captured) — dependency clues: @sap/hana-client, @sap/hdi-deploy
-- hana-shine-xsa/core-node/package.json (capture: captured) — dependency clues: @eslint/js, @sap/audit-logging, @sap/hdbext, @sap/jobs-client, @sap/logging, @sap/textbundle, @sap/xsenv, @sap/xssec, accept-language-parser, async, elementtree, eslint, express, globals, node-xlsx, node-zip, passport, promise, ws, xmldoc
-- hana-shine-xsa/core-xsjs/package.json (capture: captured) — dependency clues: @sap/async-xsjs, @sap/xsenv, node-xlsx, node-zip, xmldoc
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -114,9 +106,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 6
-- Forks at capture: 1
-- Last updated: 2026-11-20T09:54:19Z
-- Last pushed: 2026-11-25T10:01:34Z
+- Forks at capture: 2
+- Last updated: 2026-11-30T08:04:15Z
+- Last pushed: 2026-12-03T07:06:36Z
 - Topics: bas, migration, sample, sap-hana-cloud, xsa, xsa-cap
 
 ## Required manual review

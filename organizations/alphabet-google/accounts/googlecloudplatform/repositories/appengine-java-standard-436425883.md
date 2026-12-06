@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/appengine-java-standard](https://github.com/GoogleCloudPlatform/appengine-java-standard)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/appengine-java-standard/blob/main/README.md)
-- README blob SHA: 5d425fdff9661fa08e06b4a9985ff7fa7398339d
+- README blob SHA: 92902fe759286ae57ef8799272241e803ced2197
 - README bytes captured: 20688
 - README truncated at capture limit: False
 - Repository ID: 436425883
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:02:06+00:00
+- Captured: 2026-12-06T12:32:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 11,383,781 |
+| Java | 11,385,941 |
 | Shell | 28,307 |
 | GAP | 21,948 |
 | CSS | 16,405 |
@@ -98,11 +98,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 223
-- Forks at capture: 66
-- Last updated: 2026-11-12T07:08:11Z
-- Last pushed: 2026-11-27T13:14:04Z
-- Topics: appengine, appengine-java, google, google-cloud, google-cloud-platform, java, java-8, java11, java17, java8, paas, serverless, servlets
+- Stars at capture: 224
+- Forks at capture: 67
+- Last updated: 2026-12-05T08:17:27Z
+- Last pushed: 2026-12-04T21:31:25Z
+- Topics: appengine, appengine-java, google, google-cloud, google-cloud-platform, java, java17, java21, java25, paas, serverless, servlets
 
 ## Required manual review
 

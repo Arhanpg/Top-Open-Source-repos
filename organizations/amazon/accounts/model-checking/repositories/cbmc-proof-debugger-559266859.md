@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/model-checking/cbmc-proof-debugger/blob/main/README.md)
 - README blob SHA: bd3ed207a8e168d0491c3a8ef65ce9268f36d550
+- README bytes captured: 1928
+- README truncated at capture limit: False
 - Repository ID: 559266859
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,17 +22,26 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:37:27+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T10:40:43+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The is a debugger for error traces. is a model checker for C. CBMC will explore all possible paths through your code on all possible inputs, and will check that all assertions in your code are true. CBMC can also check for the possibility of security issues (like buffer overflow) and for instances of undefined behavior (like signed integer overflow). If CBMC finds a code issue, it generates an error trace demonstrating how that issue could occur. If CBMC terminates without finding any issues, the result is assurance that your code behaves as expected. CBMC is a *bounded* model checker,
+> See CONTRIBUTING for more
 
 ### README headings
 
 - CBMC Proof Debugger
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -62,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 11
 - Forks at capture: 4
 - Last updated: 2026-11-12T16:01:05Z
-- Last pushed: 2026-11-23T09:54:54Z
+- Last pushed: 2026-12-02T15:13:53Z
 - Topics: Not supplied
 
 ## Required manual review

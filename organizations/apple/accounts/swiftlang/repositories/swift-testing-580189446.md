@@ -6,7 +6,7 @@
 - Repository: [swiftlang/swift-testing](https://github.com/swiftlang/swift-testing)
 - Default branch: main
 - README: [Open upstream README](https://github.com/swiftlang/swift-testing/blob/main/README.md)
-- README blob SHA: b817e027452b16004068d14490ee4ac9bada0869
+- README blob SHA: d353156ddef9e2a159f89e69890a3e6a52639b7d
 - README bytes captured: 6227
 - README truncated at capture limit: False
 - Repository ID: 580189446
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:35:42+00:00
+- Captured: 2026-12-06T14:18:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,10 +55,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 2,467,251 |
-| C | 65,662 |
-| CMake | 48,267 |
-| C++ | 5,324 |
+| Swift | 2,474,153 |
+| C | 72,928 |
+| CMake | 48,632 |
+| C++ | 4,149 |
 | Dockerfile | 683 |
 
 ## Build and dependency manifest paths
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2180
-- Forks at capture: 172
-- Last updated: 2026-11-28T23:39:04Z
-- Last pushed: 2026-11-29T02:28:28Z
+- Stars at capture: 2181
+- Forks at capture: 178
+- Last updated: 2026-12-03T14:14:54Z
+- Last pushed: 2026-12-05T09:53:53Z
 - Topics: software-quality, swift, swift-macros, testing, unit-testing
 
 ## Required manual review

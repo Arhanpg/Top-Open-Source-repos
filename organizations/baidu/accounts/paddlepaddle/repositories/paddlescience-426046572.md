@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:32:41+00:00
+- Captured: 2026-12-06T11:42:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,717,900 |
+| Python | 4,736,349 |
 | Jupyter Notebook | 456,501 |
 | Cuda | 64,420 |
 | Shell | 30,672 |
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 456
-- Forks at capture: 246
-- Last updated: 2026-11-11T15:01:25Z
-- Last pushed: 2026-11-25T01:46:37Z
+- Stars at capture: 454
+- Forks at capture: 247
+- Last updated: 2026-12-06T04:46:30Z
+- Last pushed: 2026-12-03T09:35:36Z
 - Topics: ai4science, deep-learning, machine-learning, operator-learning, paddlepaddle, self-supervised-learning, supervised-learning
 
 ## Required manual review

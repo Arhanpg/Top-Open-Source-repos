@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:51:09+00:00
+- Generated: 2026-12-06T15:01:33+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @stylistic/eslint-plugin, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-sdk, cdklabs-projen-project-types, commit-and-tag-version, constructs, eslint, eslint-import-resolver-typescript, eslint-plugin-import, jest, jest-junit, projen, ts-jest, ts-node, typescript, yargs
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/cli.ts, src/clients.ts, src/update-secrets.ts
 - Git tree state: captured
-- Evidence fingerprint: 25d333a51f9d67df26c8518c6ef34ab4e3b9ee699e8f9d4893212474410ee22e
+- Evidence fingerprint: ea5f629f3ae23a1c9a2fcd71d42548d18cb821b71806f12d40b45790c9225156
 
 ## Unverified / unknown
 

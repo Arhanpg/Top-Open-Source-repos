@@ -4,8 +4,8 @@
 - GitHub account: [https://github.com/swiftlang](https://github.com/swiftlang)
 - Mapping status: official-project-linked
 - Repository: [swiftlang/swift-corelibs-foundation](https://github.com/swiftlang/swift-corelibs-foundation)
-- Default branch: main
-- README: [Open upstream README](https://github.com/swiftlang/swift-corelibs-foundation/blob/main/README.md)
+- Default branch: release/6.5.x
+- README: [Open upstream README](https://github.com/swiftlang/swift-corelibs-foundation/blob/release/6.5.x/README.md)
 - README blob SHA: 5770ced9f8be454914213c85ea2492b123bdef00
 - README bytes captured: 6206
 - README truncated at capture limit: False
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:50:29+00:00
+- Captured: 2026-12-06T12:13:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,10 +56,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 9,002,501 |
-| Swift | 5,319,239 |
+| C | 9,243,025 |
+| Swift | 5,342,342 |
 | C++ | 116,354 |
-| CMake | 41,519 |
+| CMake | 41,544 |
 | Pawn | 6,769 |
 | XSLT | 3,281 |
 
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 5449
-- Forks at capture: 1211
-- Last updated: 2026-11-26T01:46:45Z
-- Last pushed: 2026-11-27T14:00:07Z
+- Stars at capture: 5450
+- Forks at capture: 1212
+- Last updated: 2026-12-06T03:41:24Z
+- Last pushed: 2026-12-06T00:32:47Z
 - Topics: Not supplied
 
 ## Required manual review
@@ -96,7 +96,7 @@ Interpret the README's purpose and capabilities; confirm framework/library claim
 ## Upstream links
 
 - [Repository](https://github.com/swiftlang/swift-corelibs-foundation)
-- [README](https://github.com/swiftlang/swift-corelibs-foundation/blob/main/README.md)
+- [README](https://github.com/swiftlang/swift-corelibs-foundation/blob/release/6.5.x/README.md)
 - [Issues](https://github.com/swiftlang/swift-corelibs-foundation/issues)
 - [Releases](https://github.com/swiftlang/swift-corelibs-foundation/releases)
 

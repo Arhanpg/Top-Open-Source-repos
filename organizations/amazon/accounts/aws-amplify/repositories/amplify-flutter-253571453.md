@@ -6,8 +6,8 @@
 - Repository: [aws-amplify/amplify-flutter](https://github.com/aws-amplify/amplify-flutter)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-amplify/amplify-flutter/blob/main/README.md)
-- README blob SHA: d5230187e0cd58c00816e5ae6f28fc26d9fee03f
-- README bytes captured: 12297
+- README blob SHA: 3333a2599435aaae3555eef8c2adc09ec7549996
+- README bytes captured: 12331
 - README truncated at capture limit: False
 - Repository ID: 253571453
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:23:41+00:00
+- Captured: 2026-12-06T11:25:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,11 +60,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Dart | 7,945,771 |
+| Dart | 7,943,073 |
 | Swift | 2,137,677 |
 | Kotlin | 421,183 |
 | TypeScript | 173,191 |
-| Shell | 80,516 |
+| Shell | 79,742 |
 | JavaScript | 38,137 |
 | Python | 36,239 |
 | C++ | 25,950 |
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - actions/package.json (capture: captured) — dependency clues: @actions/core, @actions/exec, @actions/github, @actions/http-client, @actions/tool-cache, @vercel/ncc
 - infra-gen2/package.json (capture: captured) — dependency clues: @aws-amplify/backend, @aws-amplify/backend-cli, @aws-crypto/client-node, @aws-sdk/client-cognito-identity-provider, @aws-sdk/client-dynamodb, @aws-sdk/client-rekognition, aws-amplify, aws-cdk, aws-cdk-lib, constructs, esbuild, infra-common, tsx, typescript
 - infra/package.json (capture: captured) — dependency clues: @aws-crypto/client-node, @aws-sdk/client-amplify, @aws-sdk/client-cognito-identity-provider, @aws-sdk/client-s3, @types/aws-lambda, @types/babel__traverse, @types/jest, @types/node, aws-cdk, aws-cdk-lib, constructs, esbuild, jest, node-fetch, source-map-support, ts-jest, ts-node, typescript
-- canaries/android/build.gradle (capture: captured)
+- canaries/android/build.gradle.kts (capture: captured)
 - infra-gen2/infra-common/package.json (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -101,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1357
-- Forks at capture: 285
+- Forks at capture: 287
 - Last updated: 2026-11-12T14:33:57Z
-- Last pushed: 2026-11-27T12:46:51Z
+- Last pushed: 2026-12-04T18:23:20Z
 - Topics: amplify, aws, dart, flutter, mobile-development
 
 ## Required manual review

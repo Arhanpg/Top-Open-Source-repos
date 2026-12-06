@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T14:53:00+00:00'
+evidence_fingerprint: 3a6edce32b612a7f3ed1a6e98bf8f3d04bed40622f3a39fa29842f0586dafb07
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/Self-Evolving-Agents-Double-Ratchet
+  repository_id: 1315639054
+  url: https://github.com/amazon-science/Self-Evolving-Agents-Double-Ratchet
+  description: 'Reference implementation of Double Ratchet: co-evolving an inspectable evaluation metric with a
+    lifecycle-managed skill library for self-improving LLM agents (arXiv:2607.12790)'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-29T05:20:33Z'
+  stars: 5
+  readme_url: https://github.com/amazon-science/Self-Evolving-Agents-Double-Ratchet/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4f6a9bf3f2eec48799cc8887969b3d8d05d00c89
+  manifest_paths: []
+  source_files_inspected:
+  - evalratchet/core/__init__.py
+  - evalratchet/core/types.py
+  - config/__init__.py
+  - config/config.py
+  repository_tree:
+    status: captured
+    sha: 3ca13a51b4fb6ff77013d8886023ee852cbf373e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Double Ratchet co-evolves an inspectable evaluation metric with a lifecycle-managed skill library, so
+    a self-improving LLM agent can be trained on tasks where no reliable metric exists to grade it. It is the reference
+    implementation of Who Grades the Grader? Co-Evolving Evaluation Metrics and Skills for Self-Improving LLM Agents:
+    the metric loop (evalratchet/) evolves a pool of drawback detectors and the expression that combines them, while
+    the skill loop (vendor/skillevo/) evolves the agent''s natural-language skills, both driven by a frozen LLM
+    with no weight updates.'
+  why_used: 'Reference implementation of Double Ratchet: co-evolving an inspectable evaluation metric with a lifecycle-managed
+    skill library for self-improving LLM agents (arXiv:2607.12790)'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evalratchet/core/__init__.py,
+    evalratchet/core/types.py, config/__init__.py, config/config.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/Self-Evolving-Agents-Double-Ratchet/blob/main/README.md
+  path: README.md
+  blob_sha: 4f6a9bf3f2eec48799cc8887969b3d8d05d00c89
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 522771
+- type: Git tree
+  status: captured
+  sha: 3ca13a51b4fb6ff77013d8886023ee852cbf373e
+  truncated: false
+- type: source_file
+  path: evalratchet/core/__init__.py
+  blob_sha: 04f8b7b7668285eb867a67ab787dd82a55cf1625
+  retrieved: true
+- type: source_file
+  path: evalratchet/core/types.py
+  blob_sha: 063f8ce6815143da2053cfaa872d4c8cfeac425b
+  retrieved: true
+- type: source_file
+  path: config/__init__.py
+  blob_sha: 04f8b7b7668285eb867a67ab787dd82a55cf1625
+  retrieved: true
+- type: source_file
+  path: config/config.py
+  blob_sha: 63ad43c419e1181e9baef522d25586912f5612d5
+  retrieved: true

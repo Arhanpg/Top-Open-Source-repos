@@ -504325,12 +504325,65 @@
       "open_issues": 4,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 1384034
+      },
+      "readme_url": "https://github.com/microsoft/project-azua/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "30592a191534c384946914ad51533b132c10283f",
+      "readme_excerpt": "Humans make tens of",
+      "readme_headings": [
+        "Project Azua",
+        "0. Overview",
+        "References",
+        "Resources",
+        "1. Core functionalities",
+        "1.1. Missing Value Prediction (MVP)",
+        "1.2. Personalized active information acquisition/Best next question (BNQ)",
+        "1.3 Causal discovery under missing data (CD)",
+        "2. Getting started",
+        "Set-up Python environement",
+        "Download dataset",
+        "Run experiment",
+        "3. Model overview",
+        "Objectives",
+        "4. Reference results",
+        "Supported datasets",
+        "Missing Value Prediction (MVP)",
+        "Test Data Normaliized RMSE",
+        "Accuracy",
+        "Next Best Question (NBQ): area under information curve (AUIC)",
+        "5. Model details",
+        "5.1 Partial VAE",
+        "5.2 VAEM",
+        "5.3 Predictive VAEM",
+        "5.4 MNAR Partial VAE",
+        "5.5 Bayesian partial VAE (B-PVAE)",
+        "5.6 CoRGi, Graph Convolutional Network (GCN), GRAPE, Graph Convolutional Matrix Completion (GC-MC), and GraphSAGE",
+        "5.6.1 CoRGi and baselines",
+        "5.6.2 Different node initializations",
+        "5.6.3 Datasets"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "0. Overview",
+          "excerpt": "Humans make tens of"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 41884,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T10:42:31+00:00"
     },
     "microsoft/Project-BayesDAG": {
       "id": 721626379,
@@ -504353,12 +504406,113 @@
       "open_issues": 13,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 661361,
+        "Dockerfile": 313
+      },
+      "readme_url": "https://github.com/microsoft/Project-BayesDAG/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "a86b0e0e364fa288aefe7e3af4bd928d53b94e7d",
+      "readme_excerpt": "Installation requires Poetry) with",
+      "readme_headings": [
+        "BayesDAG: Gradient-Based Posterior Inference for Causal Discovery",
+        "Installation",
+        "Using Conda",
+        "Poetry",
+        "Generating Synthetic Data",
+        "Running the Experiments",
+        "Running on Custom Data"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "Installation requires Poetry) with"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4323,
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "0f646017bd0ee8f85bb9643725ffa8581ea2a604",
+          "size": 313,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "pyproject.toml",
+          "sha": "981ce42972942d59d25613b4ebb0e76a62098a32",
+          "size": 17723,
+          "content_status": "captured",
+          "dependency_hints": [
+            "azure-identity",
+            "azure-keyvault-secrets",
+            "azure-storage-blob",
+            "azureml-mlflow",
+            "azureml-sdk",
+            "black",
+            "causica",
+            "functorch",
+            "graphical-models",
+            "isort",
+            "mypy",
+            "pre-commit",
+            "psutil",
+            "pylint",
+            "pyodbc",
+            "pytest",
+            "pytest-cov",
+            "types-python-dateutil"
+          ]
+        },
+        {
+          "path": "src/pyproject.toml",
+          "sha": "37d6876e016ba1aa820429a9295469e2391bbf74",
+          "size": 1065,
+          "content_status": "captured",
+          "dependency_hints": [
+            "causal-learn",
+            "causalnex",
+            "dowhy",
+            "econml",
+            "functorch",
+            "gcastle",
+            "gitpython",
+            "graphviz",
+            "igraph",
+            "jaxlib",
+            "jupyter",
+            "jupytext",
+            "lingam",
+            "matplotlib",
+            "mlflow",
+            "networkx",
+            "numpy",
+            "numpyro",
+            "pandas",
+            "pyro-ppl",
+            "pytest",
+            "pytest-cov",
+            "scikit-learn",
+            "scipy",
+            "seaborn",
+            "tensorboard",
+            "torch",
+            "tqdm"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T10:53:19+00:00"
     },
     "microsoft/Project-Butterfly-LATAM": {
       "id": 627545496,
@@ -504381,12 +504535,40 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/microsoft/Project-Butterfly-LATAM/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "730385541de0e9e4b1c48781001f5792f2668e6e",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "Project Butterfly",
+        "High level view of the Steps to follow",
+        "",
+        "Detailed Stages to follow",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "End of content",
+        "",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 8078,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T11:03:07+00:00"
     },
     "microsoft/Project-Gutenverse": {
       "id": 715256208,
@@ -504409,12 +504591,153 @@
       "open_issues": 10,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 63789,
+        "TypeScript": 43191,
+        "JavaScript": 12500,
+        "GLSL": 1038,
+        "HTML": 725,
+        "Shell": 45
+      },
+      "readme_url": "https://github.com/microsoft/Project-Gutenverse/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "85a39e2e49e5a3c55acb03c9e9521b044a0f2aaa",
+      "readme_excerpt": "Project Gutenverse is a Install VSCode or your",
+      "readme_headings": [
+        "Introduction",
+        "Getting Started",
+        "Build and Test"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Project Gutenverse is a"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting Started",
+          "excerpt": "Install VSCode or your"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 867,
+      "manifest_paths": [
+        {
+          "path": "requirements.txt",
+          "sha": "805043e5daf30b346a5001fe56fe60f62893e19f",
+          "size": 1468,
+          "content_status": "captured",
+          "dependency_hints": [
+            "Flask",
+            "Jinja2",
+            "MarkupSafe",
+            "Pillow",
+            "PyMatting",
+            "PySimpleGUI",
+            "PyWavelets",
+            "PyYAML",
+            "Werkzeug",
+            "accelerate",
+            "aiofiles",
+            "aiohttp",
+            "aiosignal",
+            "async-timeout",
+            "attrs",
+            "audiocraft",
+            "blinker",
+            "certifi",
+            "charset-normalizer",
+            "click",
+            "colorama",
+            "coloredlogs",
+            "dacite",
+            "diffusers",
+            "dnspython",
+            "filelock",
+            "flask_cors",
+            "flatbuffers",
+            "frozenlist",
+            "fsspec",
+            "gTTS",
+            "h11",
+            "h2",
+            "hpack",
+            "huggingface-hub",
+            "humanfriendly",
+            "hypercorn",
+            "hyperframe",
+            "idna",
+            "imageio",
+            "importlib-metadata",
+            "itsdangerous",
+            "lazy_loader",
+            "llvmlite",
+            "loguru",
+            "mpmath",
+            "multidict",
+            "networkx",
+            "numba",
+            "numpy",
+            "onnxruntime",
+            "openai",
+            "opencv-python-headless",
+            "packaging",
+            "pandas",
+            "platformdirs",
+            "pooch",
+            "priority",
+            "protobuf",
+            "psutil"
+          ]
+        },
+        {
+          "path": "client/package.json",
+          "sha": "56193215a7a4d24fcd5bd188335b82ec12f8d4c1",
+          "size": 1803,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@babylonjs/core",
+            "@babylonjs/gui-editor",
+            "@babylonjs/havok",
+            "@babylonjs/inspector",
+            "@babylonjs/loaders",
+            "@babylonjs/materials",
+            "@playwright/test",
+            "@types/jest",
+            "@typescript-eslint/eslint-plugin",
+            "@typescript-eslint/parser",
+            "ammo.js",
+            "clean-webpack-plugin",
+            "cross-env",
+            "eslint",
+            "file-loader",
+            "html-webpack-plugin",
+            "jest",
+            "recast-detour",
+            "source-map-loader",
+            "ts-jest",
+            "ts-loader",
+            "ts-shader-loader",
+            "typescript",
+            "url-loader",
+            "webpack",
+            "webpack-cli",
+            "webpack-dev-server",
+            "webpack-merge"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T11:12:07+00:00"
     },
     "microsoft/project-html-website": {
       "id": 107878921,
@@ -504437,12 +504760,34 @@
       "open_issues": 65,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "CSS": 3036,
+        "HTML": 2866
+      },
+      "readme_url": "https://github.com/microsoft/project-html-website/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "e9add52616741d960a342f91bc731f610cc2509a",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "This repo is no longer used. Please see  https://github.com/microsoft/devops-project-samples for samples of Azure DevOps Project",
+        "Sample HTML website",
+        "License",
+        "Contributing"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 710,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T11:20:32+00:00"
     },
     "microsoft/project-html-website-container": {
       "id": 107879096,
@@ -504465,12 +504810,43 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "CSS": 3035,
+        "HTML": 2865,
+        "Dockerfile": 116
+      },
+      "readme_url": "https://github.com/microsoft/project-html-website-container/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "d8b27edc633831cec730ed0d93f4ebc16b8ea93c",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "This repo is no longer used. Please see  https://github.com/microsoft/devops-project-samples for samples of Azure DevOps Project",
+        "Sample HTML website",
+        "License",
+        "Contributing"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 713,
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "3ba48fd957257f6ff934a2eb44482568e02c36da",
+          "size": 116,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T11:28:09+00:00"
     },
     "microsoft/project-ire": {
       "id": 1266409527,
@@ -504493,12 +504869,35 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/microsoft/project-ire/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "9b245cdf15d3877b3c3601a0388b4d326f54a20d",
+      "readme_excerpt": "Project Ire is an LLM-powered autonomous malware classification system. Designed to classify software without context, Project Ire replicates the gold standard in malware analysis through",
+      "readme_headings": [
+        "Project Ire",
+        "Reports"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Project Ire",
+          "excerpt": "Project Ire is an LLM-powered autonomous malware classification system. Designed to classify software without context, Project Ire replicates the gold standard in malware analysis through"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 440,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T11:35:33+00:00"
     },
     "microsoft/project-java-jsf-webapp": {
       "id": 107953040,
@@ -504521,12 +504920,49 @@
       "open_issues": 3,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "HTML": 3142,
+        "CSS": 3036,
+        "Java": 468
+      },
+      "readme_url": "https://github.com/microsoft/project-java-jsf-webapp/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "5f8746377333954e1838c597815cfca6d008c4f9",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "This repo is no longer used. Please see  https://github.com/microsoft/devops-project-samples for samples of Azure DevOps Project",
+        "JAVA JSF web application",
+        "License:",
+        "Contributing"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 751,
+      "manifest_paths": [
+        {
+          "path": "pom.xml",
+          "sha": "13de4726b79146c0150e6495222982fc1b0473cf",
+          "size": 1345,
+          "content_status": "captured",
+          "dependency_hints": [
+            "ROOT",
+            "javax.servlet-api",
+            "jsf-api",
+            "jsf-impl",
+            "maven-compiler-plugin"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T11:42:45+00:00"
     },
     "microsoft/project-java-spring-container": {
       "id": 107953310,
@@ -504549,12 +504985,58 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "CSS": 3036,
+        "HTML": 2899,
+        "Java": 1613,
+        "Dockerfile": 210
+      },
+      "readme_url": "https://github.com/microsoft/project-java-spring-container/blob/master/Readme.md",
+      "readme_path": "Readme.md",
+      "readme_sha": "194bc3687171ec52b319fe09b7274f02d910053c",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "This repo is no longer used. Please see  https://github.com/microsoft/devops-project-samples for samples of Azure DevOps Project",
+        "Java Spring boot web application",
+        "License:",
+        "Contributing"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 777,
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "f29d4c04c3a162558ef0d9e9a1372546e702dfa0",
+          "size": 210,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "pom.xml",
+          "sha": "37a26e0e747c6d77bebaaf7419f183fff465163f",
+          "size": 1969,
+          "content_status": "captured",
+          "dependency_hints": [
+            "ROOT",
+            "applicationinsights-web",
+            "maven-failsafe-plugin",
+            "spring-boot-maven-plugin",
+            "spring-boot-starter-parent",
+            "spring-boot-starter-web"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T11:49:45+00:00"
     },
     "microsoft/project-java-spring-webapp": {
       "id": 107953224,
@@ -504577,12 +505059,49 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "CSS": 3036,
+        "HTML": 2899,
+        "Java": 1613
+      },
+      "readme_url": "https://github.com/microsoft/project-java-spring-webapp/blob/master/Readme.md",
+      "readme_path": "Readme.md",
+      "readme_sha": "194bc3687171ec52b319fe09b7274f02d910053c",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "This repo is no longer used. Please see  https://github.com/microsoft/devops-project-samples for samples of Azure DevOps Project",
+        "Java Spring boot web application",
+        "License:",
+        "Contributing"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 777,
+      "manifest_paths": [
+        {
+          "path": "pom.xml",
+          "sha": "4e9e824c243739bc0450f3fac87b04709c51a4f1",
+          "size": 1583,
+          "content_status": "captured",
+          "dependency_hints": [
+            "ROOT",
+            "maven-failsafe-plugin",
+            "spring-boot-maven-plugin",
+            "spring-boot-starter-parent",
+            "spring-boot-starter-web"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T11:56:22+00:00"
     },
     "microsoft/project-nodejs-express-webapp": {
       "id": 107882881,
@@ -504605,12 +505124,51 @@
       "open_issues": 6,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Pug": 2459,
+        "JavaScript": 2115,
+        "CSS": 1266,
+        "Stylus": 617
+      },
+      "readme_url": "https://github.com/microsoft/project-nodejs-express-webapp/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "8ac158db2df429729d45f3faf186213ceeb9f921",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "Nodejs Express web application",
+        "License:",
+        "Contributing"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 638,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "a78eee65d150b9fb8e5e3e15e152e6f24f0f3aae",
+          "size": 465,
+          "content_status": "captured",
+          "dependency_hints": [
+            "body-parser",
+            "cookie-parser",
+            "debug",
+            "express",
+            "morgan",
+            "pug",
+            "serve-favicon"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T12:02:34+00:00"
     },
     "microsoft/project-oagents": {
       "id": 676195998,
@@ -504633,24 +505191,85 @@
       "open_issues": 34,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "evidence stale; recapture required",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_url": "https://github.com/microsoft/project-oagents/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "c9a4e1515f03d9ddffd94f42f5b0bd6b77924b84",
+      "readme_excerpt": "We have created a",
+      "readme_headings": [
+        "AI Agents Framework",
+        "Examples",
+        "Contributing",
+        "Legal Notices"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Examples",
+          "excerpt": "We have created a"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "manifest_paths": [],
+      "readme_bytes": 3135,
+      "languages_bytes": {
+        "C#": 10812,
+        "Dockerfile": 270,
+        "Shell": 250
+      },
+      "manifest_paths": [
+        {
+          "path": "OAgents.sln",
+          "sha": "1dbbf08c8e0521bc5eb9fdcfb54533cddb2940ca",
+          "size": 6425,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": ".devcontainer/Dockerfile",
+          "sha": "a4ce214dc6a56556ba0c894d2dbcad85df959dbd",
+          "size": 270,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "samples/WorkflowsApp/WorkflowsApp.csproj",
+          "sha": "8b213c2b7b40dad9969e715307e4c6b8813f1438",
+          "size": 2060,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "src/Oagents.Core/Oagents.Core.csproj",
+          "sha": "1ce891cfe1b6ac911a35a3f62d683694da2c1fb2",
+          "size": 636,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "src/Oagents.Dapr/Oagents.Dapr.csproj",
+          "sha": "9a7d0965e0ce031cbe2736c0ad01cb8438d1ceba",
+          "size": 769,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "src/Oagents.Orleans/Oagents.Orleans.csproj",
+          "sha": "a7fde5e043d78c1e9f495370a4e7663dfcf9659c",
+          "size": 802,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T12:08:23+00:00"
     },
     "microsoft/project-osmos": {
       "id": 1271646824,
@@ -504673,12 +505292,46 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 76269
+      },
+      "readme_url": "https://github.com/microsoft/project-osmos/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "de92c2f9a4f696988fce7a4c2336a0e484b41104",
+      "readme_excerpt": "Check active recovery first. See PRIVACY.md for telemetry",
+      "readme_headings": [
+        "Project Osmos for Microsoft Fabric",
+        "Move to SFF",
+        "Updating an older installation",
+        "Existing tasks and legacy recovery",
+        "Public package cleanup",
+        "Privacy, support and security"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Updating an older installation",
+          "excerpt": "Check active recovery first."
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Privacy, support and security",
+          "excerpt": "See PRIVACY.md for telemetry"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 6556,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T12:13:58+00:00"
     },
     "microsoft/project-php-laravel-container": {
       "id": 107952593,
@@ -504701,12 +505354,76 @@
       "open_issues": 7,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "PHP": 74258,
+        "Blade": 6366,
+        "Vue": 1149,
+        "Shell": 521,
+        "Dockerfile": 330
+      },
+      "readme_url": "https://github.com/microsoft/project-php-laravel-container/blob/master/readme.md",
+      "readme_path": "readme.md",
+      "readme_sha": "0e29f30d6512b8fff24b60a7a8b57f2c12a35544",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "This repo is no longer used. Please see  https://github.com/microsoft/devops-project-samples for samples of Azure DevOps Project",
+        "PHP Laravel application",
+        "License:",
+        "Contributing"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 751,
+      "manifest_paths": [
+        {
+          "path": "composer.json",
+          "sha": "31a3e18a70719e1b64159745ee461d3daf2d7c3f",
+          "size": 1427,
+          "content_status": "captured",
+          "dependency_hints": [
+            "fideloper/proxy",
+            "filp/whoops",
+            "fzaninotto/faker",
+            "laravel/framework",
+            "laravel/tinker",
+            "microsoft/application-insights",
+            "mockery/mockery",
+            "phpunit/phpunit"
+          ]
+        },
+        {
+          "path": "Dockerfile",
+          "sha": "c9434219b8a1c85f5a1115d4857052e1057e21d0",
+          "size": 330,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "package.json",
+          "sha": "dedcbef7129649db00350ba6dd2bb4d89baebb56",
+          "size": 1129,
+          "content_status": "captured",
+          "dependency_hints": [
+            "axios",
+            "bootstrap-sass",
+            "cross-env",
+            "jquery",
+            "laravel-mix",
+            "lodash",
+            "vue"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T12:19:23+00:00"
     },
     "microsoft/project-php-laravel-webapp": {
       "id": 107952493,
@@ -504729,12 +505446,67 @@
       "open_issues": 6,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "PHP": 73060,
+        "Blade": 6293,
+        "Vue": 563,
+        "Shell": 521
+      },
+      "readme_url": "https://github.com/microsoft/project-php-laravel-webapp/blob/master/readme.md",
+      "readme_path": "readme.md",
+      "readme_sha": "11eea0371c320ab060a27f5c53424f7d24bb0cf3",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "This repo is no longer used. Please see  https://github.com/microsoft/devops-project-samples for samples of Azure DevOps Project",
+        "PHP Laravel application",
+        "License:",
+        "Contributing"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 758,
+      "manifest_paths": [
+        {
+          "path": "composer.json",
+          "sha": "6ba7fc2617f6aea625eb0655ab4301a544194de5",
+          "size": 1380,
+          "content_status": "captured",
+          "dependency_hints": [
+            "fideloper/proxy",
+            "filp/whoops",
+            "fzaninotto/faker",
+            "laravel/framework",
+            "laravel/tinker",
+            "mockery/mockery",
+            "phpunit/phpunit"
+          ]
+        },
+        {
+          "path": "package.json",
+          "sha": "dedcbef7129649db00350ba6dd2bb4d89baebb56",
+          "size": 1129,
+          "content_status": "captured",
+          "dependency_hints": [
+            "axios",
+            "bootstrap-sass",
+            "cross-env",
+            "jquery",
+            "laravel-mix",
+            "lodash",
+            "vue"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T12:24:47+00:00"
     },
     "microsoft/Project-Plaid-Secure-extensible-framework-for-AI-first-delivery": {
       "id": 1235611257,
@@ -504757,12 +505529,73 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/microsoft/Project-Plaid-Secure-extensible-framework-for-AI-first-delivery/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "2b5240e0d2de1340fd54b92bc0cdc7784d41de8b",
+      "readme_excerpt": "lab: title: TechLab: Building More information about Project Press **Ctrl+Shift+** to open",
+      "readme_headings": [
+        "Survey",
+        "Welcome to Your Lab Environment",
+        "Welcome to Project Plaid!",
+        "Getting Started with Resources",
+        "Instructions for signing into GitHub account for this lab",
+        "Step 1: GitHub Browser Authentication",
+        "Step 2: Connect VS Code to GitHub",
+        "🧪 Prompt Picker Extension - Hands-On Lab",
+        "🚀 Getting Started",
+        "Step 1: Open the Extension Folder",
+        "Step 2: Install Dependencies",
+        "Step 3: Verify Initial Build",
+        "🔄 Two Ways to Test Your Changes",
+        "Method 1: Extension Development Host (Fn + F5) - Quick Testing",
+        "Method 2: VSIX Packaging - Full Installation",
+        "⚠️ Important: Always Compile First!",
+        "🎯 Lab Exercises",
+        "Exercise 1: Add a Startup Notification Message",
+        "File to Edit",
+        "Copilot Prompt",
+        "Expected Effect",
+        "Compile &amp; Test",
+        "Exercise 2: Add a New Built-in Prompt",
+        "File to Edit",
+        "Copilot Prompt",
+        "Expected Effect",
+        "Compile &amp; Test",
+        "Exercise 3: Change the Chat Participant Icon",
+        "File to Edit",
+        "Copilot Prompt"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "lab: title: TechLab: Building"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting Started with Resources",
+          "excerpt": "More information about Project"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Step 2: Install Dependencies",
+          "excerpt": "Press **Ctrl+Shift+** to open"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 22520,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T12:29:46+00:00"
     },
     "microsoft/project-python-django-container": {
       "id": 107883186,
@@ -504785,12 +505618,55 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 10714,
+        "Python": 10421,
+        "HTML": 6538,
+        "CSS": 1247,
+        "Dockerfile": 549
+      },
+      "readme_url": "https://github.com/microsoft/project-python-django-container/blob/master/Readme.md",
+      "readme_path": "Readme.md",
+      "readme_sha": "7b913a23d4a95359ff12070ebbc27bca54fb1181",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "This repo is no longer used. Please see  https://github.com/microsoft/devops-project-samples for samples of Azure DevOps Project",
+        "Python Django web application",
+        "License:",
+        "Contributing"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 767,
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "dab292f9d0b9db5bb66690de5de964db66211c79",
+          "size": 549,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "requirements.txt",
+          "sha": "3e9540cff0c5f62c76922049e1d557241510cc31",
+          "size": 37,
+          "content_status": "captured",
+          "dependency_hints": [
+            "applicationinsights",
+            "django"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T12:34:47+00:00"
     },
     "microsoft/project-python-django-webapp": {
       "id": 107883077,
@@ -504813,12 +505689,46 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 118826,
+        "CSS": 49012,
+        "Python": 9123,
+        "HTML": 6538
+      },
+      "readme_url": "https://github.com/microsoft/project-python-django-webapp/blob/master/Readme.md",
+      "readme_path": "Readme.md",
+      "readme_sha": "1ec202d49536cc3ae4a7fdc70301120c48f4f780",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "This repo is now deprecated. Use https://github.com/microsoft/devops-project-samples",
+        "Python Django web application",
+        "License:",
+        "Contributing"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 724,
+      "manifest_paths": [
+        {
+          "path": "requirements.txt",
+          "sha": "0786b918281b6fefa5fdf3e9665703acd0ed6af9",
+          "size": 17,
+          "content_status": "captured",
+          "dependency_hints": [
+            "django"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T12:39:35+00:00"
     },
     "microsoft/project-python-flask-container": {
       "id": 107883464,
@@ -504841,12 +505751,55 @@
       "open_issues": 3,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 10714,
+        "HTML": 4230,
+        "Python": 1352,
+        "CSS": 1247,
+        "Dockerfile": 293
+      },
+      "readme_url": "https://github.com/microsoft/project-python-flask-container/blob/master/Readme.md",
+      "readme_path": "Readme.md",
+      "readme_sha": "0004404acf17a5fdead54d85d905708d22961b8e",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "This repo is no longer used. Please see  https://github.com/microsoft/devops-project-samples for samples of Azure DevOps Project",
+        "Python Flask web application",
+        "License:",
+        "Contributing"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 764,
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "c5b550cb37f32cf73709ce2adcb67c97f0fe655a",
+          "size": 293,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "requirements.txt",
+          "sha": "6ac019ae6dec7b0a628ef92e922c2f4db9f51377",
+          "size": 28,
+          "content_status": "captured",
+          "dependency_hints": [
+            "Flask",
+            "applicationinsights"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T12:44:23+00:00"
     },
     "microsoft/project-rome": {
       "id": 72044791,
@@ -504869,12 +505822,89 @@
       "open_issues": 29,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Java": 285818,
+        "Objective-C": 208389,
+        "C#": 102580,
+        "JavaScript": 14104,
+        "HTML": 5849,
+        "Ruby": 2527,
+        "CSS": 1770,
+        "ASP.NET": 286
+      },
+      "readme_url": "https://github.com/microsoft/project-rome/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "6ea3f3edcf9b5658c47aea9385c83990a3288d41",
+      "readme_excerpt": "On this site you will find samples of Project Rome. Visit the Project Rome landing page for more general information about Project Rome. See the",
+      "readme_headings": [
+        "Project Rome",
+        "Privacy",
+        "Microsoft Open Source Code of Conduct",
+        "Give feedback"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Project Rome",
+          "excerpt": "On this site you will find samples of Project Rome. Visit the Project Rome landing page for more general information about Project Rome. See the"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1789,
+      "manifest_paths": [
+        {
+          "path": "Android/samples/build.gradle",
+          "sha": "ac1c4769fc5321b29334f429ef206a095234a199",
+          "size": 700,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Android/samples/graphnotificationssample/build.gradle",
+          "sha": "784c4e28d89ca42aa06c5fd89f602fba0e122c2f",
+          "size": 643,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Android/samples/nearsharestandalone/build.gradle",
+          "sha": "77b7d02548b5659f32c9231bda9815f39f6a1cd4",
+          "size": 591,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Android/samples/sdksample/build.gradle",
+          "sha": "c43dcb3891abb3714230d26d6a0121c003e5f578",
+          "size": 647,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Android/samples/signinhelpers/build.gradle",
+          "sha": "e4b718e2cbde5cd920761f3a34cffeed3bf35b70",
+          "size": 797,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "AppService/samples/GraphNotificationsUsingUnsId/GraphNotificationsUsingUnsId.csproj",
+          "sha": "a12e245c1a5ecfe6b331485006550c749cdc4808",
+          "size": 7589,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T12:48:52+00:00"
     },
     "microsoft/project-ruby-rails-container": {
       "id": 123871094,
@@ -504897,12 +505927,58 @@
       "open_issues": 11,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Ruby": 21051,
+        "HTML": 8453,
+        "CSS": 3743,
+        "JavaScript": 1156,
+        "Dockerfile": 296
+      },
+      "readme_url": "https://github.com/microsoft/project-ruby-rails-container/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "04b24b27d9d384e26b65b5a42f69d9450846a92a",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "Sample Ruby on Rails web application",
+        "License:",
+        "Contributing"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 618,
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "f61cdc1dee4bffc306c901b0fcbd11a742f0c5e6",
+          "size": 296,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Gemfile",
+          "sha": "13ab5125294a39bbb0df81f140710ee72aa043da",
+          "size": 1974,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "package.json",
+          "sha": "e125c4c677a3e64e42e434fd97a9768974d5a537",
+          "size": 75,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T12:53:15+00:00"
     },
     "microsoft/project-telescope": {
       "id": 1190038049,
@@ -504931,12 +506007,151 @@
         "windows"
       ],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Rust": 208572,
+        "PowerShell": 8754,
+        "Shell": 4115,
+        "C": 4063
+      },
+      "readme_url": "https://github.com/microsoft/project-telescope/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "061ff254a6734f34f7c428cba81723f26b999e7b",
+      "readme_excerpt": "./install.sh",
+      "readme_headings": [
+        "Project Telescope",
+        "Install",
+        "Windows",
+        "macOS and Linux",
+        "Download the archive for your platform",
+        "Run the install script",
+        "macOS only: Remove quarantine attribute from installed binaries",
+        "Stability and expectations",
+        "What you get",
+        "Using the CLI",
+        "MCP proxy",
+        "Instrument all known MCP configs (Copilot, Claude Desktop, Cursor, VS Code)",
+        "Undo and restore original configs",
+        "Wrap any stdio-based MCP server",
+        "Privacy and data",
+        "Building collectors",
+        "Collector SDK",
+        "Minimal example",
+        "Building the SDK from source",
+        "Built-in collectors",
+        "Canonical event types",
+        "IPC protocol",
+        "Platform support",
+        "Contributing",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Run the install script",
+          "excerpt": "./install.sh"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 11465,
+      "manifest_paths": [
+        {
+          "path": "Cargo.toml",
+          "sha": "063ca70a1e23302d13d8ba634818009477cd1e72",
+          "size": 1371,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "examples/hello_world/Cargo.toml",
+          "sha": "4271902eeaa85c66e9b0cc319d7f96d7f5d97eb0",
+          "size": 594,
+          "content_status": "captured",
+          "dependency_hints": [
+            "anyhow",
+            "async-trait",
+            "chrono",
+            "serde_json",
+            "telescope-collector-sdk",
+            "tokio",
+            "uuid"
+          ]
+        },
+        {
+          "path": "src/collectors/claude-code-jsonl/Cargo.toml",
+          "sha": "303fa6a9933d9140057dbbe49f07404933ff2ec6",
+          "size": 686,
+          "content_status": "captured",
+          "dependency_hints": [
+            "anyhow",
+            "async-trait",
+            "chrono",
+            "dirs",
+            "serde",
+            "serde_json",
+            "telescope-collector-sdk",
+            "tokio",
+            "uuid"
+          ]
+        },
+        {
+          "path": "src/collectors/copilot-jsonl/Cargo.toml",
+          "sha": "8a4c1e288bb3fead84fee95c05a4c7e5d9ddf4e4",
+          "size": 674,
+          "content_status": "captured",
+          "dependency_hints": [
+            "anyhow",
+            "async-trait",
+            "chrono",
+            "dirs",
+            "serde",
+            "serde_json",
+            "telescope-collector-sdk",
+            "tokio",
+            "uuid"
+          ]
+        },
+        {
+          "path": "src/collectors/heartbeat/Cargo.toml",
+          "sha": "fe644047e26739e5eee85cf4d6380266ae7ffa0b",
+          "size": 567,
+          "content_status": "captured",
+          "dependency_hints": [
+            "anyhow",
+            "async-trait",
+            "serde_json",
+            "telescope-collector-sdk",
+            "tokio",
+            "uuid"
+          ]
+        },
+        {
+          "path": "src/crates/collector-sdk/Cargo.toml",
+          "sha": "e2743c68367ce321c854e0308e9e4236f57bb8bc",
+          "size": 607,
+          "content_status": "captured",
+          "dependency_hints": [
+            "anyhow",
+            "async-trait",
+            "chrono",
+            "serde",
+            "serde_json",
+            "telescope-collector-types",
+            "tokio",
+            "tracing",
+            "tracing-subscriber"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T12:57:40+00:00"
     },
     "microsoft/Project-Yellowstone-Documentation": {
       "id": 806876250,
@@ -504959,12 +506174,36 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/microsoft/Project-Yellowstone-Documentation/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "78206b5f60a0d124764ea91346431ddb5b7bbb80",
+      "readme_excerpt": "Project Yellowstone is the code name for built-in Power BI reports for Dynamics 365 Business Central. This repository holds the documentation for administrators and users",
+      "readme_headings": [
+        "Project Yellowstone (private preview)",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Project Yellowstone (private preview)",
+          "excerpt": "Project Yellowstone is the code name for built-in Power BI reports for Dynamics 365 Business Central. This repository holds the documentation for administrators and users"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1692,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T13:02:03+00:00"
     },
     "microsoft/Project-Zap": {
       "id": 254294393,
@@ -504987,12 +506226,70 @@
       "open_issues": 3,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C#": 151833,
+        "HTML": 37418,
+        "CSS": 2332,
+        "JavaScript": 226
+      },
+      "readme_url": "https://github.com/microsoft/Project-Zap/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "60f50162b54ac175adc42613c227366a7b1f33a7",
+      "readme_excerpt": "Project Zap is a “shift sharing” application which enables furloughed workers to book shifts at a company which has demand for labor. Project Zap can",
+      "readme_headings": [
+        "Project Zap",
+        "Deploy Project Zap",
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Project Zap",
+          "excerpt": "Project Zap is a “shift sharing” application which enables furloughed workers to book shifts at a company which has demand for labor. Project Zap can"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2565,
+      "manifest_paths": [
+        {
+          "path": "Project.Zap.sln",
+          "sha": "d1536c8958e4855fb5d8b06e1fc4a5532aa0d63a",
+          "size": 2118,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Project.Zap.Library/Project.Zap.Library.csproj",
+          "sha": "749bc8785eb6abc9c6883181faec6d5c797575e2",
+          "size": 398,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Project.Zap.Tests/Project.Zap.Tests.csproj",
+          "sha": "95e64aef18090f9e30ca22ff6362b4042717fac1",
+          "size": 644,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Project.Zap/Project.Zap.csproj",
+          "sha": "84cd0028ddc36523637a7c172b66be10d4b52980",
+          "size": 2209,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T13:06:31+00:00"
     },
     "microsoft/project15": {
       "id": 296278771,
@@ -505015,12 +506312,41 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/microsoft/project15/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "22d258d14b27635ff09bf97dff1321ad31476ee3",
+      "readme_excerpt": "Our goal with a",
+      "readme_headings": [
+        "Project 15 Open Platform for Conservation and Ecological Sustainability Solutions",
+        "About Project 15 Open Platform",
+        "Solution Overview",
+        "Solving for Roadblocks",
+        "Open Platform Architectural Diagram",
+        "Other Resources",
+        "The Project 15 Challenge Capstone Library",
+        "What was Project 15 from Microsoft"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "About Project 15 Open Platform",
+          "excerpt": "Our goal with a"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 13034,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T13:10:55+00:00"
     },
     "microsoft/project15-openplatform-functions": {
       "id": 296280205,
@@ -505043,12 +506369,45 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C#": 39260
+      },
+      "readme_url": "https://github.com/microsoft/project15-openplatform-functions/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "8eeee9c7c4b89cd258674febf5b8ec5adcce9dc6",
+      "readme_excerpt": "",
+      "readme_headings": [
+        "Contributing"
+      ],
+      "readme_sections": [],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 934,
+      "manifest_paths": [
+        {
+          "path": "project15-openplatform-functions.sln",
+          "sha": "2ec59db412c20a174f698b1badbf824c372efbd2",
+          "size": 1177,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "project15-openplatform-functions/project15-openplatform-functions.csproj",
+          "sha": "f63db81fc5e5bfb48c2a551d8a4c12cb542b9b65",
+          "size": 1328,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T13:15:19+00:00"
     },
     "microsoft/project15-openplatform-webapp": {
       "id": 296280765,
@@ -505071,12 +506430,54 @@
       "open_issues": 3,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C#": 80831,
+        "HTML": 76257,
+        "JavaScript": 58803,
+        "CSS": 4715
+      },
+      "readme_url": "https://github.com/microsoft/project15-openplatform-webapp/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "333f1fac90078ae738b55cd410e64b6ec346f411",
+      "readme_excerpt": "Sample WebApp for Project 15 Open Platform",
+      "readme_headings": [
+        "project15-openplatform-webapp"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "project15-openplatform-webapp",
+          "excerpt": "Sample WebApp for Project 15 Open Platform"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 75,
+      "manifest_paths": [
+        {
+          "path": "Project15-OpenPlatform-WebApp.sln",
+          "sha": "910e1406201398c763d055f1aeedadc873fa33ac",
+          "size": 1123,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "OpenPlatformV2/OpenPlatformV2.csproj",
+          "sha": "ce8532d5885d89f637371d2c3a6fb87d46d75fe9",
+          "size": 567,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T13:19:31+00:00"
     },
     "microsoft/ProjectAcoustics": {
       "id": 194346040,
@@ -505105,12 +506506,40 @@
         "wwise"
       ],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/microsoft/ProjectAcoustics/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "a0363d99a22a14a0c1013d619b8c608fa5b154fc",
+      "readme_excerpt": "This repository provides a communication channel for customers using Project Acoustics. Issue Tracking Notices Known issues Questions",
+      "readme_headings": [
+        "Microsoft Project Acoustics",
+        "RELEASE UPDATE (November 17, 2022):",
+        "Version 2022.1 - November 2022",
+        "Downloads",
+        "Resources",
+        "Contributing",
+        "Legal Notices"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Microsoft Project Acoustics",
+          "excerpt": "This repository provides a communication channel for customers using Project Acoustics. Issue Tracking Notices Known issues Questions"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 5080,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T13:27:31+00:00"
     },
     "microsoft/projection-grid": {
       "id": 63764738,
@@ -505133,12 +506562,137 @@
       "open_issues": 14,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "JavaScript": 326565,
+        "Pug": 12852,
+        "Less": 862,
+        "CSS": 252
+      },
+      "readme_url": "https://github.com/microsoft/projection-grid/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "ef27bb07a71a97b3cbddabc95318d549b9e295b0",
+      "readme_excerpt": "npm install --save projection-grid",
+      "readme_headings": [
+        "projection-grid",
+        "Install",
+        "Usage",
+        "As AMD",
+        "As CommonJS",
+        "Play with the demos",
+        "Configurations",
+        "`el`",
+        "`dataSource`",
+        "`dataSource.type`",
+        "`dataSource.data`",
+        "`dataSource.resource`",
+        "`dataSource.schema`",
+        "`layout`",
+        "`columns`",
+        "`columns[].name`",
+        "`columns[].title`",
+        "`columns[].field`",
+        "`columns[].value`",
+        "`columns[].template`",
+        "`columns[].headerTemplate`",
+        "`columns[].View`",
+        "`columns[].HeaderView`",
+        "`columns[].attributes`",
+        "`columns[].headerAttributes`",
+        "`columns[].locked`",
+        "`columns[].hidden`",
+        "`columns[].sortable`",
+        "`columns[].editable`",
+        "`columns[].group`"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Install",
+          "excerpt": "npm install --save projection-grid"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 10217,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "f78f2c8fc8c9ccb0c4d70e4ab81f8375afd31b51",
+          "size": 2953,
+          "content_status": "captured",
+          "dependency_hints": [
+            "babel-core",
+            "babel-loader",
+            "babel-polyfill",
+            "babel-preset-es2015",
+            "backbone",
+            "backbone-virtualized-listview",
+            "bluebird",
+            "bootstrap",
+            "bootstrap-webpack",
+            "chai",
+            "coveralls",
+            "css-loader",
+            "del",
+            "eslint",
+            "eslint-config-xo",
+            "eslint-config-xo-space",
+            "exports-loader",
+            "extract-text-webpack-plugin",
+            "fast-binary-indexed-tree",
+            "file-loader",
+            "gulp",
+            "gulp-democase",
+            "gulp-eslint",
+            "gulp-exclude-gitignore",
+            "gulp-jsdoc3",
+            "gulp-util",
+            "gulp-webdriver",
+            "imports-loader",
+            "isparta-loader",
+            "istanbul-instrumenter-loader",
+            "jade",
+            "jade-loader",
+            "jquery",
+            "js-data",
+            "js-data-http",
+            "json-loader",
+            "karma",
+            "karma-chrome-launcher",
+            "karma-coverage",
+            "karma-coverage-es6",
+            "karma-junit-reporter",
+            "karma-mocha",
+            "karma-mocha-reporter",
+            "karma-phantomjs-launcher",
+            "karma-sinon",
+            "karma-sourcemap-loader",
+            "karma-webpack",
+            "knockout",
+            "less",
+            "less-loader",
+            "lodash",
+            "mocha",
+            "node-static",
+            "pagination-control",
+            "phantomjs-prebuilt",
+            "requirejs",
+            "resolve",
+            "sinon",
+            "sinon-chai",
+            "source-map-loader"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T13:31:31+00:00"
     },
     "microsoft/ProjectOxford-Apps-MimickerAlarm": {
       "id": 48865693,
@@ -505161,12 +506715,49 @@
       "open_issues": 7,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Java": 422642
+      },
+      "readme_url": "https://github.com/microsoft/ProjectOxford-Apps-MimickerAlarm/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "fddf92c6e6936c603084d3c5ca38d108c254c725",
+      "readme_excerpt": "Mimicker Alarm, a Microsoft",
+      "readme_headings": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Mimicker Alarm, a Microsoft"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3775,
+      "manifest_paths": [
+        {
+          "path": "Mimicker/build.gradle",
+          "sha": "aff4f415e95080b78852dc945e3e1ac5e5687cb0",
+          "size": 498,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Mimicker/app/build.gradle",
+          "sha": "e927a75c921c32d5fb26feb4cfdb8a9d3a859eb1",
+          "size": 3813,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T13:35:31+00:00"
     },
     "microsoft/ProjectOxford-ClientSDK": {
       "id": 44644000,
@@ -505189,12 +506780,91 @@
       "open_issues": 29,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Jupyter Notebook": 6465498,
+        "HTML": 2516239,
+        "C#": 985637,
+        "Java": 578915,
+        "Objective-C": 457911,
+        "JavaScript": 104641,
+        "Python": 50376,
+        "CSS": 32488,
+        "Objective-C++": 19211,
+        "SCSS": 17121,
+        "PHP": 10094,
+        "ASP.NET": 8303,
+        "Ruby": 5195,
+        "C": 3768,
+        "Batchfile": 1148
+      },
+      "readme_url": "https://github.com/microsoft/ProjectOxford-ClientSDK/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "6779be796ac161712e44506543acbf29e12b016c",
+      "readme_excerpt": "This project has moved",
+      "readme_headings": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "This project has moved"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 464,
+      "manifest_paths": [
+        {
+          "path": "Speech/Speech.JS/Oxford.Speech.JS.csproj",
+          "sha": "fb2b6edae343960a1d613c0fbc30b2fab2d0549f",
+          "size": 4766,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Speech/Speech.JS/Oxford.Speech.JS.sln",
+          "sha": "e1f27a32cf8431e35540416814ed51f586601311",
+          "size": 976,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "WebLM/Windows/WebLMSample.sln",
+          "sha": "22272264076b9aeb03b64a908165dda956b0aa8a",
+          "size": 1466,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Common/Windows/ClientLibrary/Microsoft.ProjectOxford.Common.csproj",
+          "sha": "6192fa31c0c1f2a3037454d143456832414b75f9",
+          "size": 5157,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Common/Windows/ClientLibrary/Microsoft.ProjectOxford.Common.sln",
+          "sha": "4d8fd7d140689b410737a132cc21bf0bb8fb583a",
+          "size": 1004,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Emotion/Android/ClientLibrary/build.gradle",
+          "sha": "1b7886d148cb5729f5b4829af050c3d49efce033",
+          "size": 436,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T13:39:32+00:00"
     },
     "microsoft/ProjectRetireabot": {
       "id": 1235687173,
@@ -505217,23 +506887,79 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/microsoft/ProjectRetireabot/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "eb2cdd512cfc5d69ee527cabf8f788b55a4e0284",
+      "readme_excerpt": "By default this function 1. Retrieves all Azure Azure Subscription(s) GitHub CoPilot",
+      "readme_headings": [
+        "RetireaBot",
+        "How it works (with GitHub)",
+        "Requirements",
+        "Usage",
+        "Deployment",
+        "Monitoring permissions",
+        "Parameters",
+        "Advisory",
+        "Lifecycle Signals",
+        "HTTP Endpoint",
+        "GitHub",
+        "Azure DevOps",
+        "Shared Options",
+        "Work Item",
+        "Repository",
+        "Mapping containers to repositories",
+        "Power BI"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "By default this function"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "How it works (with GitHub)",
+          "excerpt": "1. Retrieves all Azure"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "Azure Subscription(s) GitHub CoPilot"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 29242,
+      "languages_bytes": {
+        "C#": 338125,
+        "Bicep": 66841,
+        "PowerShell": 12473
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "src/RetireaBot/RetireaBot.csproj",
+          "sha": "174771aab593d0547674825dda4d04aeadf34be9",
+          "size": 3154,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "tests/RetireaBot.Tests/RetireaBot.Tests.csproj",
+          "sha": "bd4c213ca150e2b289a319839ebf5505e94c5387",
+          "size": 1107,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "audit_status": "evidence stale; recapture required",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T13:43:31+00:00"
     },
     "microsoft/ProjectWisdom": {
       "id": 303580467,
@@ -505256,12 +506982,36 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/microsoft/ProjectWisdom/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0",
+      "readme_excerpt": "As the maintainer of this project, please make a few updates: Improving this README.MD file to provide a great experience Updating SUPPORT.MD with content about",
+      "readme_headings": [
+        "Project",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Project",
+          "excerpt": "As the maintainer of this project, please make a few updates: Improving this README.MD file to provide a great experience Updating SUPPORT.MD with content about"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1945,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T13:47:31+00:00"
     },
     "microsoft/Project_Natick_Analysis": {
       "id": 144194956,
@@ -505288,12 +507038,58 @@
         "underwater-images"
       ],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 159617
+      },
+      "readme_url": "https://github.com/microsoft/Project_Natick_Analysis/blob/master/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "3db3c96d80b52424b256541e42ff5fcccc6d5cbd",
+      "readme_excerpt": "At Microsoft, we put pip install cython pip",
+      "readme_headings": [
+        "**Monitoring environmental conditions near underwater datacenters using Deep Learning**",
+        "**Introduction**",
+        "**Monitoring marine life using object detection**",
+        "**How to Run**",
+        "Dependencies",
+        "Creating a Power BI Streaming Dataset",
+        "Running the Code",
+        "Note",
+        "Getting data",
+        "Additional Information",
+        "**Deploying the model to the Project Natick datacenter**",
+        "**Real-time environmental monitoring with Power BI**",
+        "REST API endpoint, given to you when you create an API streaming dataset",
+        "Will be of the format: https://api.powerbi.com/beta/<tenant id>/datasets/< dataset id>/rows?key=<key id>",
+        "ensure that timestamp string is formatted properly",
+        "data that we're sending to Power BI REST API",
+        "**Summary**",
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "**Introduction**",
+          "excerpt": "At Microsoft, we put"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Dependencies",
+          "excerpt": "pip install cython pip"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 8532,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T13:23:31+00:00"
     },
     "microsoft/ProjFS-Managed-API": {
       "id": 170375256,
@@ -505316,12 +507112,91 @@
       "open_issues": 9,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C#": 197265,
+        "Batchfile": 2138,
+        "PowerShell": 1672
+      },
+      "readme_url": "https://github.com/microsoft/ProjFS-Managed-API/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "22c46c66f1a93b7ac142dd7b468d418bded3b5cc",
+      "readme_excerpt": "ProjFS is short for dotnet add package Microsoft.Windows.ProjFS .NET 10 SDK (required **Symlink placeholders require NTFS.**",
+      "readme_headings": [
+        "ProjFS Managed API",
+        "About ProjFS",
+        "Enabling ProjFS",
+        "About the ProjFS Managed API",
+        "Prerequisites",
+        "Solution Layout",
+        "ProjectedFSLib.Managed project",
+        "P/Invoke Strategy",
+        "SimpleProviderManaged project",
+        "ProjectedFSLib.Managed.Test project",
+        "Building",
+        "Running Tests",
+        "NuGet Package",
+        "Installing",
+        "Creating a Package Locally",
+        "Known Filesystem Limitations",
+        "Contributing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "About ProjFS",
+          "excerpt": "ProjFS is short for"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Installing",
+          "excerpt": "dotnet add package Microsoft.Windows.ProjFS"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": ".NET 10 SDK (required"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Known Filesystem Limitations",
+          "excerpt": "**Symlink placeholders require NTFS.**"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 6346,
+      "manifest_paths": [
+        {
+          "path": "ProjectedFSLib.Managed.Test/ProjectedFSLib.Managed.Test.csproj",
+          "sha": "ec857f56d9c95ebe1ea61ca8a7cf1365a46b2e66",
+          "size": 796,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "ProjectedFSLib.Managed/ProjectedFSLib.Managed.csproj",
+          "sha": "fc05bfe5b29c6c193ceec7aef67836678860a189",
+          "size": 2229,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "simpleProviderManaged/SimpleProviderManaged.csproj",
+          "sha": "125324ab8f4480521708feeceab728772a04b8ef",
+          "size": 855,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T13:51:32+00:00"
     },
     "microsoft/ProMediate-Eval": {
       "id": 1184775467,
@@ -505344,12 +507219,62 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 306935,
+        "Shell": 839
+      },
+      "readme_url": "https://github.com/microsoft/ProMediate-Eval/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "36eb728274f013aad07d223f52c80f3d71a25f52",
+      "readme_excerpt": "We provide a structured 1. Clone the repository:",
+      "readme_headings": [
+        "**ProMediate: Multi-agent negotiation with Proactive Mediator**",
+        "Table of Contents",
+        "Overview",
+        "Installation",
+        "Set up OpenAI API Key",
+        "Set up Claude API key",
+        "Project Structure",
+        "Example of usage",
+        "Prepare Input",
+        "**Customize Mediator**",
+        "Citation",
+        "Trademark Notice",
+        "Contact"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Overview",
+          "excerpt": "We provide a structured"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "1. Clone the repository:"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 5452,
+      "manifest_paths": [
+        {
+          "path": "setup.py",
+          "sha": "44dbab08085c6c060eee139acf8daa691000a631",
+          "size": 3208,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T13:55:34+00:00"
     },
     "microsoft/prompt-engine": {
       "id": 504625145,
@@ -505372,12 +507297,68 @@
       "open_issues": 9,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "TypeScript": 33659,
+        "JavaScript": 134
+      },
+      "readme_url": "https://github.com/microsoft/prompt-engine/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "2b83453c68101ab367befb7288ce82312d8d1a6f",
+      "readme_excerpt": "This library aims to npm install prompt-engine",
+      "readme_headings": [
+        "Prompt Engine",
+        "Background",
+        "Installation",
+        "Usage",
+        "Code Engine",
+        "Chat Engine",
+        "Managing Prompt Overflow",
+        "Available Functions",
+        "YAML Representation",
+        "Contributing",
+        "Statement of Purpose",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Statement of Purpose",
+          "excerpt": "This library aims to"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "npm install prompt-engine"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 11555,
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "af524489b78fbe94195add01f512baa054272f38",
+          "size": 523,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@types/jest",
+            "gpt3-tokenizer",
+            "jest",
+            "ts-jest",
+            "typescript",
+            "yaml"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T13:59:37+00:00"
     },
     "microsoft/prompt-engine-dotnet": {
       "id": 507982040,
@@ -505400,12 +507381,90 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "C#": 24483
+      },
+      "readme_url": "https://github.com/microsoft/prompt-engine-dotnet/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "96eee50fbc47b4fcc406dcd4255aa8ea37272c51",
+      "readme_excerpt": "This library aims to The library currently supports",
+      "readme_headings": [
+        "Prompt-Engine",
+        "Background",
+        "Usage",
+        "Examples",
+        "Contributing",
+        "Statement of Purpose",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Statement of Purpose",
+          "excerpt": "This library aims to"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "The library currently supports"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 3903,
+      "manifest_paths": [
+        {
+          "path": "src/Microsoft.AI.PromptEngine.sln",
+          "sha": "3d48592a7d89a14c9df114577fd9ae3b08177daa",
+          "size": 5398,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Examples/E01.SummaryPrompt/E01.SummaryPrompt.csproj",
+          "sha": "66b16212ea53999941dbe1fb56b39c1a0ca8cd74",
+          "size": 317,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Examples/E02.ContentAnalysis/E02.ContentAnalysis.csproj",
+          "sha": "97d5f8f6b60f5e41a41af74ecf25219e601b5465",
+          "size": 320,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Examples/E03.ChatPrompt/E03.ChatPrompt.csproj",
+          "sha": "97d5f8f6b60f5e41a41af74ecf25219e601b5465",
+          "size": 320,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Examples/E04.ARMTemplateGenerator/E04.ARMTemplateGenerator.csproj",
+          "sha": "6a1395cbf54667589a324be90bdd0ef87d8da0b4",
+          "size": 1097,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Examples/E05.MermaidGraphGenerator/E05.MermaidGraphGenerator.csproj",
+          "sha": "c59e138ee17733dcb9a3c12de9327f692da06ddb",
+          "size": 350,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T14:03:16+00:00"
     },
     "microsoft/prompt-engine-py": {
       "id": 507152636,
@@ -505428,12 +507487,70 @@
       "open_issues": 4,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 48972
+      },
+      "readme_url": "https://github.com/microsoft/prompt-engine-py/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "31da746d9845691c99ad767745b2e1abbde1492e",
+      "readme_excerpt": "This library aims to pip install prompt-engine-py",
+      "readme_headings": [
+        "Prompt Engine",
+        "Background",
+        "Installation",
+        "Usage",
+        "Code Engine",
+        "Assumes existence of code generation model",
+        "Adds interaction",
+        "Chat Engine",
+        "Dynamic Prompt Engine",
+        "Managing Prompt Overflow",
+        "Available Functions",
+        "YAML Representation",
+        "Contributing",
+        "Statement of Purpose",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Statement of Purpose",
+          "excerpt": "This library aims to"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "pip install prompt-engine-py"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 12903,
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "fa7093a33c048d9db6e0eb3b4d8daa57426754e3",
+          "size": 84,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "setup.py",
+          "sha": "b723f6be2c0049841de5034af436c6c66a41f637",
+          "size": 980,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T14:06:40+00:00"
     },
     "microsoft/prompt-engineering": {
       "id": 496006516,
@@ -505456,12 +507573,36 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/microsoft/prompt-engineering/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "981b3d9d17508cff36609d125d4e6b6c82f9065e",
+      "readme_excerpt": "This project hosts articles to help you use OpenAI's Codex models for generating and manipulating code. You can look at the examples in these repositories",
+      "readme_headings": [
+        "Prompt Engineering",
+        "Contributing",
+        "Legal Notices"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Prompt Engineering",
+          "excerpt": "This project hosts articles to help you use OpenAI's Codex models for generating and manipulating code. You can look at the examples in these repositories"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2737,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T14:09:40+00:00"
     },
     "microsoft/prompt-optimization-lab": {
       "id": 1125233544,
@@ -505484,12 +507625,88 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Jupyter Notebook": 209370,
+        "Python": 101427
+      },
+      "readme_url": "https://github.com/microsoft/prompt-optimization-lab/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "a8e620405d17cf9336a23dbe035ad6233641007a",
+      "readme_excerpt": "This project demonstrates **automated Python 3.10+ uv -",
+      "readme_headings": [
+        "View Selector Optimization with DSPy",
+        "📚 Project Overview",
+        "Business Context",
+        "🎯 Project Objectives",
+        "Primary Goal",
+        "Specific Objectives",
+        "🚀 Installation & Setup",
+        "Prerequisites",
+        "Environment Initialization",
+        "Project Structure",
+        "Usage",
+        "Run single optimizer",
+        "Run GEPA with custom sizes",
+        "Run Bootstrap",
+        "Run all optimizers",
+        "Custom output directory"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "📚 Project Overview",
+          "excerpt": "This project demonstrates **automated"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "Python 3.10+ uv -"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2901,
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "3ce84918244426323f29de09b730dfda5f456760",
+          "size": 870,
+          "content_status": "captured",
+          "dependency_hints": [
+            "agent-framework",
+            "aiohttp",
+            "autogen-agentchat",
+            "autogen-ext",
+            "azure-core",
+            "azure-identity",
+            "azure-search-documents",
+            "bm25s",
+            "dspy",
+            "faiss-cpu",
+            "fredapi",
+            "langchain",
+            "langchain-community",
+            "pandas",
+            "pandas-datareader",
+            "pydantic",
+            "pystemmer",
+            "requests",
+            "streamlit",
+            "typing-extensions",
+            "ujson",
+            "yfinance"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T14:12:40+00:00"
     },
     "microsoft/promptbase": {
       "id": 730569410,
@@ -505512,12 +507729,72 @@
       "open_issues": 18,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 508358
+      },
+      "readme_url": "https://github.com/microsoft/promptbase/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "47a259c853d752823b7c76e74d6ab96ea9f9a672",
+      "readme_excerpt": "promptbase is an evolving collection of resources, best practices, and example scripts for eliciting the best performance from foundation models like GPT-4. We currently host",
+      "readme_headings": [
+        "promptbase",
+        "`Medprompt` and The Power of Prompting",
+        "`Medprompt+` | Extending the power of prompting",
+        "Question",
+        "Task",
+        "Running Scripts",
+        "Dataset Links",
+        "Other Resources:"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "promptbase",
+          "excerpt": "promptbase is an evolving collection of resources, best practices, and example scripts for eliciting the best performance from foundation models like GPT-4. We currently host"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 12051,
+      "manifest_paths": [
+        {
+          "path": "aml-tutorial/requirements.txt",
+          "sha": "3ded9c7544e7ee304c56e45fa3a4b9ea5ea7f57e",
+          "size": 45,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aether-utils",
+            "azure-ai-ml",
+            "datasets"
+          ]
+        },
+        {
+          "path": "azureml/requirements.txt",
+          "sha": "cb5ab9a6730ada0693c58e2c131d6134b38c15f4",
+          "size": 22,
+          "content_status": "captured",
+          "dependency_hints": [
+            "azure-ai-ml",
+            "hydra-core"
+          ]
+        },
+        {
+          "path": "src/setup.py",
+          "sha": "b016699b62860d8b20a6849f16503b4f83e78c3a",
+          "size": 540,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T14:15:40+00:00"
     },
     "microsoft/PromptCraft-Robotics": {
       "id": 598872262,
@@ -505547,12 +507824,42 @@
         "simulation"
       ],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 5180
+      },
+      "readme_url": "https://github.com/microsoft/PromptCraft-Robotics/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "25ff4a1954919a9f44af74186f1ce2976b9462b3",
+      "readme_excerpt": "The list below contains",
+      "readme_headings": [
+        "PromptCraft-Robotics",
+        "Paper, videos and citations",
+        "ChatGPT Prompting Guides & Examples",
+        "ChatGPT + Robotics Simulator",
+        "Related resources",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "ChatGPT Prompting Guides & Examples",
+          "excerpt": "The list below contains"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 6943,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T14:18:42+00:00"
     },
     "microsoft/promptflow": {
       "id": 660489378,
@@ -505584,12 +507891,121 @@
         "prompt-engineering"
       ],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 12482661,
+        "HTML": 4960368,
+        "Jinja": 64408,
+        "Jupyter Notebook": 47218,
+        "Shell": 20271,
+        "PowerShell": 12425,
+        "Rich Text Format": 12034,
+        "Dockerfile": 2791,
+        "Batchfile": 930,
+        "VBScript": 396,
+        "Makefile": 386
+      },
+      "readme_url": "https://github.com/microsoft/promptflow/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "8d4eff3f2e07635f0a0030123ee08555c7181888",
+      "readme_excerpt": "To get started quickly,",
+      "readme_headings": [
+        "Prompt flow",
+        "Installation",
+        "Quick Start ⚡",
+        "Tutorial 🏃‍♂️",
+        "Develop your own LLM apps",
+        "VS Code Extension",
+        "Deep delve into flow development",
+        "Learn from use cases",
+        "Setup for contributors",
+        "Contributing",
+        "Trademarks",
+        "Code of Conduct",
+        "Data Collection",
+        "Telemetry Configuration",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Installation",
+          "excerpt": "To get started quickly,"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 11169,
+      "manifest_paths": [
+        {
+          "path": ".devcontainer/Dockerfile",
+          "sha": "42b2f449e7ac169f8318b304bc3e248c3bedaff4",
+          "size": 483,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": ".devcontainer/requirements.txt",
+          "sha": "7aa4db48f47a48cd9c01ff2f3360c3fefc7799be",
+          "size": 41,
+          "content_status": "captured",
+          "dependency_hints": [
+            "promptflow",
+            "promptflow-tools"
+          ]
+        },
+        {
+          "path": "examples/requirements.txt",
+          "sha": "21832de3282559b92a7180245acfde81fa17d61d",
+          "size": 53,
+          "content_status": "captured",
+          "dependency_hints": [
+            "bs4",
+            "promptflow",
+            "promptflow-tools",
+            "python-dotenv"
+          ]
+        },
+        {
+          "path": "benchmark/promptflow-serve/makefile",
+          "sha": "50034aef9a8cf8ca2ea0084943076faca1d0cdc1",
+          "size": 386,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "benchmark/promptflow-serve/requirements.txt",
+          "sha": "31116cb31194338a65c8ab272c32dc6426f5055f",
+          "size": 117,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aiohttp",
+            "fastapi",
+            "promptflow",
+            "promptflow-tools",
+            "uvicorn"
+          ]
+        },
+        {
+          "path": "examples/connections/requirements.txt",
+          "sha": "5f42f5b484ff47c69167782efd727ae938816fd7",
+          "size": 42,
+          "content_status": "captured",
+          "dependency_hints": [
+            "promptflow",
+            "promptflow-tools",
+            "python-dotenv"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T14:21:49+00:00"
     },
     "microsoft/promptflow-local-cicd-sample": {
       "id": 739469562,
@@ -505612,12 +508028,67 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 3948,
+        "Jinja": 3245
+      },
+      "readme_url": "https://github.com/microsoft/promptflow-local-cicd-sample/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "811e624b32c174d61123654acd5937450d58cb20",
+      "readme_excerpt": "Every AI app should include evals! With PromptFlow, we ensure not only the functional correctness of our code but also the precision and reliability of",
+      "readme_headings": [
+        "Integrate PromptFlow into a CI/CD pipeline (On-Agent)",
+        "Getting Started with this Sample 🛠️",
+        "Setting Up Azure Pipelines",
+        "Using VS Code Extension for PromptFlow",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Integrate PromptFlow into a CI/CD pipeline (On-Agent)",
+          "excerpt": "Every AI app should include evals! With PromptFlow, we ensure not only the functional correctness of our code but also the precision and reliability of"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 4087,
+      "manifest_paths": [
+        {
+          "path": "requirements.txt",
+          "sha": "99ffca6695844874f0dc33501a9c1053fed83236",
+          "size": 25,
+          "content_status": "captured",
+          "dependency_hints": [
+            "langchain",
+            "openai",
+            "tiktoken"
+          ]
+        },
+        {
+          "path": "evals/requirements.txt",
+          "sha": "50cf77fdc6b5a848946fd930c06039826a301705",
+          "size": 53,
+          "content_status": "captured",
+          "dependency_hints": [
+            "langchain",
+            "openai",
+            "promptflow",
+            "promptflow-tools",
+            "tiktoken"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T14:25:18+00:00"
     },
     "microsoft/promptflow-rag-project-template": {
       "id": 731395658,
@@ -505640,12 +508111,203 @@
       "open_issues": 10,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Jupyter Notebook": 495193,
+        "Jinja": 152395,
+        "Python": 84903
+      },
+      "readme_url": "https://github.com/microsoft/promptflow-rag-project-template/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "5c49dcdcaaa5d8f44f567a0a2d4bfc56f2c96692",
+      "readme_excerpt": "Before you begin, ensure",
+      "readme_headings": [
+        "Promptflow rag project template",
+        "Prerequisites",
+        "Walkthrough: RAG on financial transcripts sample",
+        "Steps",
+        "Use .env or keyvault. ENV or empty = .env, KEYVAULT = keyvault",
+        "Alternative Azure Vector databases",
+        "Developer guide",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "Before you begin, ensure"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 12136,
+      "manifest_paths": [
+        {
+          "path": "financial_transcripts/rag-azure-search/requirements.txt",
+          "sha": "46500527119170841ea804ed6f3e66974f86f367",
+          "size": 412,
+          "content_status": "captured",
+          "dependency_hints": [
+            "azure-ai-formrecognizer",
+            "azure-identity",
+            "azure-keyvault",
+            "azure-search-documents",
+            "azure-storage-blob",
+            "docx2pdf",
+            "docx2txt",
+            "numpy",
+            "openai",
+            "pandas",
+            "pf-azuredb",
+            "pgvector",
+            "promptflow",
+            "promptflow-tools",
+            "psycopg2-binary",
+            "pydantic",
+            "python-dotenv",
+            "pyyaml",
+            "requests",
+            "scikit-learn",
+            "tiktoken"
+          ]
+        },
+        {
+          "path": "financial_transcripts/rag-cosmos-mongo/requirements.txt",
+          "sha": "46500527119170841ea804ed6f3e66974f86f367",
+          "size": 412,
+          "content_status": "captured",
+          "dependency_hints": [
+            "azure-ai-formrecognizer",
+            "azure-identity",
+            "azure-keyvault",
+            "azure-search-documents",
+            "azure-storage-blob",
+            "docx2pdf",
+            "docx2txt",
+            "numpy",
+            "openai",
+            "pandas",
+            "pf-azuredb",
+            "pgvector",
+            "promptflow",
+            "promptflow-tools",
+            "psycopg2-binary",
+            "pydantic",
+            "python-dotenv",
+            "pyyaml",
+            "requests",
+            "scikit-learn",
+            "tiktoken"
+          ]
+        },
+        {
+          "path": "financial_transcripts/rag-cosmos-nosql/requirements.txt",
+          "sha": "218d17d3b3e410b0ab770c50177ced33487b884e",
+          "size": 432,
+          "content_status": "captured",
+          "dependency_hints": [
+            "azure-ai-formrecognizer",
+            "azure-cosmos",
+            "azure-identity",
+            "azure-keyvault",
+            "azure-search-documents",
+            "azure-storage-blob",
+            "docx2pdf",
+            "docx2txt",
+            "numpy",
+            "openai",
+            "pandas",
+            "pf-azuredb",
+            "pgvector",
+            "promptflow",
+            "promptflow-tools",
+            "psycopg2-binary",
+            "pydantic",
+            "python-dotenv",
+            "pyyaml",
+            "requests",
+            "scikit-learn",
+            "tiktoken"
+          ]
+        },
+        {
+          "path": "financial_transcripts/rag-cosmos-postgresql-pgvector/requirements.txt",
+          "sha": "46500527119170841ea804ed6f3e66974f86f367",
+          "size": 412,
+          "content_status": "captured",
+          "dependency_hints": [
+            "azure-ai-formrecognizer",
+            "azure-identity",
+            "azure-keyvault",
+            "azure-search-documents",
+            "azure-storage-blob",
+            "docx2pdf",
+            "docx2txt",
+            "numpy",
+            "openai",
+            "pandas",
+            "pf-azuredb",
+            "pgvector",
+            "promptflow",
+            "promptflow-tools",
+            "psycopg2-binary",
+            "pydantic",
+            "python-dotenv",
+            "pyyaml",
+            "requests",
+            "scikit-learn",
+            "tiktoken"
+          ]
+        },
+        {
+          "path": "financial_transcripts/rag-postgresql-flex-pgvector/requirements.txt",
+          "sha": "46500527119170841ea804ed6f3e66974f86f367",
+          "size": 412,
+          "content_status": "captured",
+          "dependency_hints": [
+            "azure-ai-formrecognizer",
+            "azure-identity",
+            "azure-keyvault",
+            "azure-search-documents",
+            "azure-storage-blob",
+            "docx2pdf",
+            "docx2txt",
+            "numpy",
+            "openai",
+            "pandas",
+            "pf-azuredb",
+            "pgvector",
+            "promptflow",
+            "promptflow-tools",
+            "psycopg2-binary",
+            "pydantic",
+            "python-dotenv",
+            "pyyaml",
+            "requests",
+            "scikit-learn",
+            "tiktoken"
+          ]
+        },
+        {
+          "path": "financial_transcripts/evaluator/eval-groundedness/requirements.txt",
+          "sha": "34d068f5f1cb2a03727a58bf70200df2fb0332cc",
+          "size": 27,
+          "content_status": "captured",
+          "dependency_hints": [
+            "promptflow",
+            "promptflow-tools"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T14:28:18+00:00"
     },
     "microsoft/promptflow-resource-hub": {
       "id": 709718729,
@@ -505668,12 +508330,113 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 42664,
+        "Jinja": 10554,
+        "Jupyter Notebook": 8828,
+        "Dockerfile": 919
+      },
+      "readme_url": "https://github.com/microsoft/promptflow-resource-hub/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "431e55ab6355ada55ca80b05e54538eea8ba1cf9",
+      "readme_excerpt": "1. Install the prompt",
+      "readme_headings": [
+        "Prompt flow ecosystem",
+        "Getting started",
+        "Practicing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting started",
+          "excerpt": "1. Install the prompt"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 2137,
+      "manifest_paths": [
+        {
+          "path": "sample_gallery/local_to_cloud/requirements.txt",
+          "sha": "eea9747a5d94d817cba00069e099f5f1d2a76bb6",
+          "size": 137,
+          "content_status": "captured",
+          "dependency_hints": [
+            "bs4",
+            "chromadb",
+            "langchain",
+            "langchain-community",
+            "langchain-openai",
+            "langchainhub",
+            "markdown",
+            "numpy",
+            "promptflow",
+            "python-dotenv",
+            "ragas",
+            "unstructured"
+          ]
+        },
+        {
+          "path": "sample_gallery/evaluate_semantic_kernel_planner/eval_fulfillment_ratio/requirements.txt",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "sample_gallery/evaluate_semantic_kernel_planner/sk_planner_flow/requirements.txt",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "sample_gallery/evaluate_semantic_kernel_planner/source_file/requirements.txt",
+          "sha": "bcdc76486d45a79969a07605546af5c0315b798d",
+          "size": 91,
+          "content_status": "captured",
+          "dependency_hints": [
+            "jinja2",
+            "openai",
+            "promptflow",
+            "promptflow-tools",
+            "python-dotenv",
+            "semantic-kernel"
+          ]
+        },
+        {
+          "path": "sample_gallery/nl2sql/development/requirements.txt",
+          "sha": "9400b78b891cfa63bfd6009b616140093f18c3b0",
+          "size": 53,
+          "content_status": "captured",
+          "dependency_hints": [
+            "langchain",
+            "promptflow",
+            "promptflow-tools",
+            "pyodbc"
+          ]
+        },
+        {
+          "path": "sample_gallery/nl2sql/evaluation/requirements.txt",
+          "sha": "bb4c2b7c307679b871792ebfc8b11f9ac91012a3",
+          "size": 43,
+          "content_status": "captured",
+          "dependency_hints": [
+            "promptflow",
+            "promptflow-tools",
+            "pyodbc"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T14:31:20+00:00"
     },
     "microsoft/PromptIntern": {
       "id": 866314466,
@@ -505696,12 +508459,64 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T08:57:29+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 38667,
+        "Dockerfile": 174
+      },
+      "readme_url": "https://github.com/microsoft/PromptIntern/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "b37eb0465fe081691c222eb096a1e867975d5f7b",
+      "readme_excerpt": "Fine-tuning large language models **Efficiency**: ↓ **90%+ fewer",
+      "readme_headings": [
+        "PromptIntern: Saving Inference Costs by Internalizing Recurrent Prompts",
+        "🔔 News",
+        "📖 Overview",
+        "🚀 Highlights",
+        "📊 Results",
+        "Comparison with Prompt Compression Baselines",
+        "Efficiency Gains",
+        "🔧 Usage",
+        "1. Training Data Preparation",
+        "2. Training",
+        "3. Inference",
+        "🙌 Acknowledgements",
+        "✨ Citation",
+        "Contributing",
+        "Trademarks"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "📖 Overview",
+          "excerpt": "Fine-tuning large language models"
+        },
+        {
+          "category": "Features and capabilities",
+          "heading": "🚀 Highlights",
+          "excerpt": "**Efficiency**: ↓ **90%+ fewer"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 6014,
+      "manifest_paths": [
+        {
+          "path": "code/utils/sandbox/Dockerfile",
+          "sha": "630f60898af9a45e84c1f39b540687d49af68566",
+          "size": 174,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T14:34:18+00:00"
     },
     "microsoft/Promptions": {
       "id": 1016323219,
@@ -585281,6 +588096,6 @@
   "refresh_in_progress": false,
   "repository_count": 8525,
   "retrieved_at": "2026-12-06T09:03:14+00:00",
-  "enrichment_cursor": "microsoft/profileprop",
-  "last_enrichment_run_at": "2026-12-06T01:56:05+00:00"
+  "enrichment_cursor": "microsoft/promptintern",
+  "last_enrichment_run_at": "2026-12-06T14:34:18+00:00"
 }

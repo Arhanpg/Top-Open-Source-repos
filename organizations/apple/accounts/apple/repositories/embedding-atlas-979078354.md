@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/embedding-atlas/blob/main/README.md)
 - README blob SHA: dff74cad5e7f66e6238f8e852ed3d32551ff18de
+- README bytes captured: 4369
+- README truncated at capture limit: False
 - Repository ID: 979078354
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:40:06+00:00
+- Captured: 2026-12-06T12:01:47+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Embedding Atlas is a tool that provides interactive visualizations for large embeddings and their metadata. You can visualize, cross-filter, and search across your data. **For embeddings** - 🏷️ **Automatic data clustering & labeling:** Interactively visualize and navigate overall data structure. - 🫧 **Kernel density estimation & density contours:** Easily explore and distinguish between dense regions of data and outliers. - 🧊 **Order-independent transparency:** Ensure clear, accurate rendering of overlapping points. - 🔍 **Real-time search & nearest neighbors:** Find similar data to a given query or existing data point. - 🚀 **Smooth performance at scale:** Up to a few million points,
+> Embedding Atlas is a tool that provides interactive visualizations for large embeddings and their metadata. You can visualize, cross-filter, and search across your data. **For
 
 ### README headings
 
@@ -36,22 +38,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - Development
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Embedding Atlas
+
+> Embedding Atlas is a tool that provides interactive visualizations for large embeddings and their metadata. You can visualize, cross-filter, and search across your data. **For
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 990,959 |
-| Rust | 778,523 |
-| Svelte | 593,596 |
-| Python | 365,745 |
-| JavaScript | 163,757 |
+| TypeScript | 994,891 |
+| Rust | 819,253 |
+| Svelte | 598,130 |
+| Python | 365,973 |
+| JavaScript | 164,026 |
 | WGSL | 73,038 |
 | HTML | 35,411 |
 | Jupyter Notebook | 5,698 |
 | CSS | 4,339 |
-| Shell | 1,961 |
+| Shell | 2,923 |
 | Vue | 1,560 |
 
 ## Build and dependency manifest paths
@@ -63,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - pyproject.toml (capture: captured)
 - packages/backend/package.json (capture: captured) — dependency clues: @embedding-atlas/viewer, anywidget, streamlit-component-lib, svelte-check, vite
 - packages/backend/pyproject.toml (capture: captured) — dependency clues: accelerate, click, cryptography, duckdb, fastapi, inquirer, litellm, llvmlite, narwhals, pandas, platformdirs, pyarrow, sentence-transformers, tqdm, umap-learn, uvicorn, uvloop, websockets
-- packages/component/package.json (capture: captured) — dependency clues: @embedding-atlas/utils, @sveltejs/vite-plugin-svelte, @tsconfig/svelte, @types/d3-color, @uwdata/mosaic-core, @uwdata/mosaic-sql, @uwdata/vgplot, @webgpu/types, d3-color, fast-kde, publint, quickselect, simplify-js, stemmer, svelte, svelte-check, typescript, vite, vite-plugin-dts, vite-plugin-wasm
+- packages/component/package.json (capture: captured) — dependency clues: @embedding-atlas/utils, @microsoft/api-extractor, @sveltejs/vite-plugin-svelte, @tsconfig/svelte, @types/d3-color, @uwdata/mosaic-core, @uwdata/mosaic-sql, @uwdata/vgplot, @webgpu/types, d3-color, fast-kde, publint, quickselect, simplify-js, stemmer, svelte, svelte-check, typescript, vite, vite-plugin-dts
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -74,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 5046
-- Forks at capture: 346
-- Last updated: 2026-11-23T00:33:36Z
-- Last pushed: 2026-11-21T18:50:36Z
+- Stars at capture: 5066
+- Forks at capture: 370
+- Last updated: 2026-12-05T23:35:12Z
+- Last pushed: 2026-12-05T18:28:42Z
 - Topics: embedding, visualization
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [sap-tutorials/btp-onboarding](https://github.com/sap-tutorials/btp-onboarding)
 - Default branch: main
 - README: [Open upstream README](https://github.com/sap-tutorials/btp-onboarding/blob/main/README.md)
-- README blob SHA: 7575db049b52e0f5fd6fa3559e0e3654e45f9ad5
-- README bytes captured: 1043
+- README blob SHA: 8343cc048af523ae072f2c34e9c65b822ed3ca08
+- README bytes captured: 241
 - README truncated at capture limit: False
 - Repository ID: 659308589
 - Evidence state: evidence captured; manual review pending
@@ -23,25 +23,23 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:35:29+00:00
+- Captured: 2026-12-06T11:30:45+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This repository is one
+> This repository has been
 
 ### README headings
 
-- Tutorials for https://developers.sap.com
-- How to contribute
-- License
+- Retired SAP BTP onboarding tutorials
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Getting started and usage: Tutorials for https://developers.sap.com
+### Getting started and usage: Retired SAP BTP onboarding tutorials
 
-> This repository is one
+> This repository has been
 
 ## GitHub language statistics
 
@@ -62,14 +60,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
 - Stars at capture: 1
 - Forks at capture: 3
-- Last updated: 2026-10-29T15:45:58Z
-- Last pushed: 2026-11-25T05:00:44Z
+- Last updated: 2026-12-03T17:31:28Z
+- Last pushed: 2026-12-03T17:03:42Z
 - Topics: business, platform, sap, technology
 
 ## Required manual review

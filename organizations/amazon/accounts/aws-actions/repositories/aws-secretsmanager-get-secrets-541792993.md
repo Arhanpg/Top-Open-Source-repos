@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-actions/aws-secretsmanager-get-secrets/blob/main/README.md)
 - README blob SHA: fc3144ec3872345e4d87fc3f0b35d2b76cc6973e
+- README bytes captured: 12349
+- README truncated at capture limit: False
 - Repository ID: 541792993
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:04:16+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:53:45+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> To use a secret in a GitHub job, you can use a GitHub action to retrieve secrets from AWS Secrets Manager and add them as masked Environment variables in your GitHub workflow. For more information about GitHub Actions, see Understanding GitHub Actions in the *GitHub Docs*. When you add a secret to your GitHub environment, it is available to all other steps in your GitHub job. Follow the guidance in Security hardening for GitHub Actions to help prevent secrets in your environment from being misused. You can set the entire string in the secret value as the environment variable value,
+> To use the action, To use this action, See CONTRIBUTING for more
 
 ### README headings
 
@@ -36,6 +39,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Examples
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> To use the action,
+
+### Technology and requirements: Prerequisites
+
+> To use this action,
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -61,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 197
+- Stars at capture: 196
 - Forks at capture: 65
-- Last updated: 2026-11-11T18:36:55Z
-- Last pushed: 2026-11-23T04:29:20Z
+- Last updated: 2026-11-24T02:49:54Z
+- Last pushed: 2026-11-30T04:29:37Z
 - Topics: aws, aws-secrets-manager, github-actions, secret, secret-management
 
 ## Required manual review

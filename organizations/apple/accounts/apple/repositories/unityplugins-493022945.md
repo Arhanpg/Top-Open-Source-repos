@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:34:18+00:00
+- Captured: 2026-12-06T10:41:08+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Swift | 565,693 |
 | Objective-C | 193,456 |
 | Objective-C++ | 189,044 |
-| Python | 78,908 |
+| Python | 79,235 |
 | ShaderLab | 64,636 |
 | C++ | 24,423 |
 | C | 15,102 |
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1000
-- Forks at capture: 257
-- Last updated: 2026-11-18T20:13:18Z
-- Last pushed: 2026-11-17T00:09:58Z
+- Stars at capture: 1001
+- Forks at capture: 259
+- Last updated: 2026-12-01T08:56:20Z
+- Last pushed: 2026-12-02T20:41:07Z
 - Topics: Not supplied
 
 ## Required manual review

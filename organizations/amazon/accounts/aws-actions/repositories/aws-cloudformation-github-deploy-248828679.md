@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws-actions/aws-cloudformation-github-deploy/blob/master/README.md)
 - README blob SHA: 87ea800e0ff29eec5f65ec95b80e899eb2e13d04
+- README bytes captured: 14586
+- README truncated at capture limit: False
 - Repository ID: 248828679
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:33:24+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:25:09+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Deploys AWS CloudFormation Stacks. - name: Deploy to AWS CloudFormation uses: aws-actions/aws-cloudformation-github-deploy@v2.0.0 with: name: MyStack template: myStack.yaml parameter-overrides: 'MyParam1=myValue,MyParam2=${{ secrets.MY_SECRET_VALUE }}' The action can be passed a CloudFormation Stack `name` and a `template` file. The `template` file can be a local file existing in the working directory, or a URL to template that exists in an Amazon S3 bucket. It will create the Stack if it does not exist, or create a Change Set to update the Stack. An update fails by default when the Change Set is empty. Setting `fail-on-empty-changeset: false` will override this behavior and not throw an
+> name: Deploy to AWS
 
 ### README headings
 
@@ -47,13 +50,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Your environment configuration
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> name: Deploy to AWS
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 269,588 |
+| TypeScript | 271,424 |
 | JavaScript | 1,678 |
 
 ## Build and dependency manifest paths
@@ -72,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 283
-- Forks at capture: 130
+- Forks at capture: 131
 - Last updated: 2026-11-10T21:54:39Z
-- Last pushed: 2026-11-12T00:24:59Z
+- Last pushed: 2026-12-04T21:34:53Z
 - Topics: aws, cloudformation, nodejs
 
 ## Required manual review

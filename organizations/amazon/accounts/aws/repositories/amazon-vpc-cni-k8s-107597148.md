@@ -6,8 +6,8 @@
 - Repository: [aws/amazon-vpc-cni-k8s](https://github.com/aws/amazon-vpc-cni-k8s)
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws/amazon-vpc-cni-k8s/blob/master/README.md)
-- README blob SHA: 019de09d58b8f0f083776f769273f56389544eb6
-- README bytes captured: 50801
+- README blob SHA: 64fdfca47216d1e5d02d2632c0b82c3fe9097b11
+- README bytes captured: 52695
 - README truncated at capture limit: False
 - Repository ID: 107597148
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:23:06+00:00
+- Captured: 2026-12-06T12:56:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,9 +80,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 2,302,230 |
-| Shell | 97,834 |
-| Makefile | 19,829 |
+| Go | 2,456,269 |
+| Shell | 97,996 |
+| Makefile | 19,892 |
 | Mustache | 5,646 |
 | Go Template | 1,882 |
 | Dockerfile | 1,298 |
@@ -108,9 +108,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 2462
-- Forks at capture: 853
+- Forks at capture: 854
 - Last updated: 2026-11-29T05:49:24Z
-- Last pushed: 2026-11-26T10:23:51Z
+- Last pushed: 2026-12-04T23:33:12Z
 - Topics: cni-plugin, kubernetes, pod-networking
 
 ## Required manual review

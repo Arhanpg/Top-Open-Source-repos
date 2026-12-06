@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:49:48+00:00
+- Captured: 2026-12-06T11:52:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,16 +63,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 542,887 |
+| Python | 725,674 |
 | Jupyter Notebook | 77,097 |
-| CSS | 5,389 |
-| Jinja | 3,391 |
+| Jinja | 27,722 |
+| CSS | 13,410 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: absl-py, jax, jaxkd, matplotlib, numpy, pandas, pandera, pydantic, pyink, pylint, pytest, pytest-xdist, scipy, seaborn, statsmodels, tslearn
+- pyproject.toml (capture: captured) — dependency clues: absl-py, altair, jax, jaxkd, jinja2, markupsafe, matplotlib, numpy, pandas, pandera, pydantic, pyink, pylint, pytest, pytest-xdist, scipy, seaborn, statsmodels, tslearn
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 47
-- Forks at capture: 7
-- Last updated: 2026-11-12T02:10:35Z
-- Last pushed: 2026-11-27T11:36:10Z
+- Stars at capture: 48
+- Forks at capture: 8
+- Last updated: 2026-12-06T07:59:58Z
+- Last pushed: 2026-12-06T06:56:35Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:37:10+00:00'
-evidence_fingerprint: 4efd51a2721104966f80ff995398edceb5ced2aa8440fe1809e067ed43b2dcb1
+generated_at: '2026-12-06T14:47:33+00:00'
+evidence_fingerprint: 25c2b970ec0b1e7e680bd69c6823140cd416f65057181da81a7f4c28af55a765
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -42,7 +42,13 @@ analysis:
   why_used: Run agents with protocols, not conversations.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - JavaScript
+    - CSS
+    - Shell
+    - HTML
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - click
@@ -112,7 +118,13 @@ evidence_sources:
   blob_sha: 024cf82e76cb954ce79353f7e075ab2b8080ae2c
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 2014673
+    JavaScript: 69952
+    CSS: 14093
+    Shell: 5735
+    HTML: 4476
+    Dockerfile: 1155
 - type: Git tree
   status: captured
   sha: d8060cf6a9f1d1af06f3ee5f96f5dfcc9a23e015

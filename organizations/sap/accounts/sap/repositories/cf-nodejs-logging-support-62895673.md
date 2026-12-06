@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T04:34:51+00:00
+- Captured: 2026-12-06T13:12:08+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 45
 - Forks at capture: 25
 - Last updated: 2026-11-04T13:22:15Z
-- Last pushed: 2026-11-13T17:13:22Z
+- Last pushed: 2026-12-05T16:56:48Z
 - Topics: cloud-foundry, nodejs, open-source
 
 ## Required manual review

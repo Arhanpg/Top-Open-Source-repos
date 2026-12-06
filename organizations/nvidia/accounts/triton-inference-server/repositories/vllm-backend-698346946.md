@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/triton-inference-server/vllm_backend/blob/main/README.md)
 - README blob SHA: 43fedce64726fed14e9c4d36abdb63ca557f861a
+- README bytes captured: 16187
+- README truncated at capture limit: False
 - Repository ID: 698346946
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:39:58+00:00
+- Captured: 2026-12-06T11:04:07+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> --> The Triton backend for vLLM is designed to run on a You can learn more about Triton backends in the [backend repo](https://github.com/triton-inference-server/backend). This is a Python-based backend. When using this backend, all requests are placed on the vLLM AsyncEngine as soon as they are received. Inflight batching and paged attention is handled by the vLLM engine. Where can I ask general questions about Triton and Triton backends? Be sure to read all the information below as well as the [general Triton documentation](https://github.com/triton-inference-server/server#triton-inference-server) available in the main server repo. If you don't find your answer there you can ask questions
+> There are several ways
 
 ### README headings
 
@@ -60,6 +62,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Option 3. Add the vLLM Backend to the Default Triton Container
 - Using the vLLM Backend
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installing the vLLM Backend
+
+> There are several ways
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -84,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 364
+- Stars at capture: 365
 - Forks at capture: 57
-- Last updated: 2026-11-12T03:53:41Z
-- Last pushed: 2026-11-02T23:28:04Z
+- Last updated: 2026-12-04T21:52:00Z
+- Last pushed: 2026-12-04T23:07:03Z
 - Topics: Not supplied
 
 ## Required manual review

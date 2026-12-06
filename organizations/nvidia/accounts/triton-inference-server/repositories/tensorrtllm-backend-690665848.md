@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/triton-inference-server/tensorrtllm_backend/blob/main/README.md)
 - README blob SHA: 5cbcbec2cd86020afa0c6d90cdb7dac38d052546
+- README bytes captured: 27066
+- README truncated at capture limit: False
 - Repository ID: 690665848
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:39:51+00:00
+- Captured: 2026-12-06T13:11:43+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> --> The Triton backend for TensorRT-LLM. You can learn more about Triton backends in the backend repo. The goal of TensorRT-LLM Backend is to let you serve TensorRT-LLM models with Triton Inference Server. The inflight_batcher_llm directory contains the C++ implementation of the backend supporting inflight batching, paged attention and more. Where can I ask general questions about Triton and Triton backends? Be sure to read all the information below as well as the [general Triton documentation](https://github.com/triton-inference-server/server#triton-inference-server) available in the main server repo. If you don't find your answer there you can ask questions on the - TensorRT-LLM Backend - Table
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
@@ -60,6 +62,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - Clone TRT-LLM and set your model
 - Launch and test
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+No selected README section excerpts were captured.
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -84,9 +92,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 944
-- Forks at capture: 147
+- Forks at capture: 146
 - Last updated: 2026-11-07T05:24:43Z
-- Last pushed: 2026-11-02T23:24:34Z
+- Last pushed: 2026-12-04T16:14:26Z
 - Topics: Not supplied
 
 ## Required manual review

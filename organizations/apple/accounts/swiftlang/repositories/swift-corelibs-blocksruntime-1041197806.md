@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/swiftlang/swift-corelibs-blocksruntime/blob/main/README.md)
 - README blob SHA: aabed7b47c6d6b2b19aeacd866a7b788a50fdefa
+- README bytes captured: 156
+- README truncated at capture limit: False
 - Repository ID: 1041197806
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,15 +23,23 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:41:01+00:00
+- Captured: 2026-12-06T12:07:47+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
 > The BlocksRuntime library (also known as "libclosure") contains the runtime support for the C/Objective-C "blocks" feature.
 
 ### README headings
 
 - swift-corelibs-blocksruntime
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: swift-corelibs-blocksruntime
+
+> The BlocksRuntime library (also known as "libclosure") contains the runtime support for the C/Objective-C "blocks" feature.
 
 ## GitHub language statistics
 
@@ -58,9 +68,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 4
-- Forks at capture: 5
+- Forks at capture: 6
 - Last updated: 2026-06-30T16:52:14Z
-- Last pushed: 2026-11-20T18:42:17Z
+- Last pushed: 2026-12-02T07:59:52Z
 - Topics: Not supplied
 
 ## Required manual review

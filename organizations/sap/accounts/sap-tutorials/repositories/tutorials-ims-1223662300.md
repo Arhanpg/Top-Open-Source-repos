@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/sap-tutorials/tutorials-ims/blob/main/README.md)
 - README blob SHA: c2e1b21992b2da5fc00dab073dd7bec843c136f8
+- README bytes captured: 20842
+- README truncated at capture limit: False
 - Repository ID: 1223662300
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:42:45+00:00
+- Captured: 2026-12-06T13:08:21+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A tutorial hosting platform for developers.sap.com that replaces both Adobe Experience Manager (AEM) and the legacy Java IMS backend. Fetches tutorial markdown from the `sap-tutorials` GitHub organization at build time, renders static pages with SAP Fundamental Styles (Horizon theme) via Hugo, and deploys on SAP BTP Cloud Foundry behind an AppRouter with XSUAA authentication. The CAP Node.js backend provides progress tracking, event management, and all services previously handled by the Spring Boot IMS application. **Stack:** Hugo &middot; CAP Node.js (CDS 9.x) &middot; SAP HANA Cloud &middot; SAP Fundamental Styles &middot; Vue 3 (apps) &middot; TypeScript &middot; SAP BTP Cloud Foundry
+> A tutorial hosting platform See docs/developers/architecture/runtime.md for full
 
 ### README headings
 
@@ -55,17 +57,29 @@ This is repository-owner metadata, not an independently verified technical summa
 - Documentation
 - Licensing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: SAP Tutorial Platform
+
+> A tutorial hosting platform
+
+### Architecture and design: Runtime Architecture
+
+> See docs/developers/architecture/runtime.md for full
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 13,110,525 |
-| TypeScript | 5,124,634 |
+| JavaScript | 14,514,527 |
+| TypeScript | 5,144,401 |
 | Vue | 1,290,288 |
-| CAP CDS | 661,336 |
-| HTML | 613,383 |
+| CAP CDS | 668,523 |
+| HTML | 616,125 |
 | CSS | 446,694 |
 | Shell | 29,855 |
 | PowerShell | 15,137 |
@@ -77,11 +91,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - package.json (capture: captured) — dependency clues: @aws-sdk/client-s3, @aws-sdk/lib-storage, @axe-core/playwright, @cap-js-community/websocket, @cap-js/ai, @cap-js/attachments, @cap-js/audit-logging, @cap-js/cds-test, @cap-js/change-tracking, @cap-js/data-inspector, @cap-js/graphql, @cap-js/hana, @cap-js/mcp, @cap-js/ord, @cap-js/sqlite, @cap-js/telemetry, @grpc/grpc-js, @lhci/cli, @opentelemetry/exporter-metrics-otlp-grpc, @opentelemetry/exporter-trace-otlp-grpc
-- approuter/package.json (capture: captured) — dependency clues: @sap/approuter, jose, sharp, tar, undici
+- approuter-activity-badges/package.json (capture: captured) — dependency clues: @sap/approuter
+- approuter/package.json (capture: captured) — dependency clues: @sap/approuter, @sap/xssec, ioredis, jose, sharp, tar, undici
 - db-qa/package.json (capture: captured) — dependency clues: @sap/hdi-deploy, hdb
 - hugo-apps/package.json (capture: captured) — dependency clues: @imgly/background-removal, @mediapipe/tasks-vision, @vitejs/plugin-vue, canvas-confetti, cropperjs, graphology, graphology-layout-forceatlas2, jsqr, konva, onnxruntime-web, sigma, socket.io-client, three, typescript, vite, vite-plugin-css-injected-by-js, vue, vue-virtual-scroller
 - srv-mcp/package.json (capture: captured) — dependency clues: @cap-js/hana, @cap-js/mcp, @sap-ai-sdk/foundation-models, @sap-cloud-sdk/connectivity, @sap/cds, @sap/xsenv, @sap/xssec, @tutorials/core, @tutorials/mcp, cheerio, express
-- srv-qa/package.json (capture: captured) — dependency clues: @cap-js/hana, @sap-ai-sdk/foundation-models, @sap-ai-sdk/orchestration, @sap/cds, @sap/xsenv, @sap/xssec, @tutorials/content, @tutorials/core, cheerio, express, hugo-extended, jose, markdown-it, undici
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -95,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 5
 - Last updated: 2026-11-11T23:09:11Z
-- Last pushed: 2026-11-22T16:05:33Z
+- Last pushed: 2026-12-06T09:09:13Z
 - Topics: abap, ai, cap, fiori, integration, sap, sap-developers, sapui5, tutorials
 
 ## Required manual review

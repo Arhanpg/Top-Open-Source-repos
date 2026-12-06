@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:10:06+00:00
+- Generated: 2026-12-06T14:54:13+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook, Python, TypeScript, JavaScript, Shell, HTML, Dockerfile, CSS, Makefile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: accelerate, bedrock-agentcore, bedrock-agentcore-starter-toolkit, bitsandbytes, boto3, botocore, datasets, evaluate, faiss-cpu, fastmcp, finnhub-python, gradio, huggingface_hub, langchain, langchain-aws, mcp, numpy, pandas, peft, pillow, pydantic, pypdf, python-dotenv, scikit-learn, sqlalchemy, strands-agents, strands-agents-tools, torch, transformers, trl, yahoo-finance-server
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: llama3.3-finetuning-on-ec2/requirements.txt, long-text-summarization/requirements.txt, RAG-recipes/requirements.txt, Llama-3.2-Custom-Model-Import/scripts/requirements.txt, MCP/financial-mcp-llama4-strands/requirements.txt, workshops/doc_processing/requirements.txt
 - Sampled source files: agents/sre-multi-agent/fast_agentcore/frontend/src/lib/agentcore-client/index.ts, agents/strands/text-to-python-ide/frontend/src/App.js, agents/strands/text-to-python-ide/frontend/src/index.js, agents/sre-multi-agent/bedrock_kb/bin/app.ts
 - Git tree state: captured
-- Evidence fingerprint: d951a0bd2c54fda1b3c13c6f7ebb79fb1fbc95904ea86cf24d62d62ac166bac8
+- Evidence fingerprint: 9f665db7fc38c6a33800fd4f8e90a261659d9a3a9adbfd9e80703a2463419271
 
 ## Unverified / unknown
 

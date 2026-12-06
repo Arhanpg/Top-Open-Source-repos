@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:14:12+00:00
+- Generated: 2026-12-06T15:01:01+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook, Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: bitsandbytes, datasets, diffusers, peft, transformers, trl
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: training/requirements.txt
 - Sampled source files: training/train.py, tutorial/utils/LineIterator.py
 - Git tree state: captured
-- Evidence fingerprint: abd750a0adeccac238b84123744547f406338332570963abe2391463ba508c72
+- Evidence fingerprint: 31a4fd2616025dc505d08a72a98052fcfbbe3dedd1b693ec96bfa68e8c2dd3e9
 
 ## Unverified / unknown
 

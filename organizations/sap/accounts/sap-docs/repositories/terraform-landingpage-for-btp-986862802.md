@@ -6,8 +6,8 @@
 - Repository: [SAP-docs/terraform-landingpage-for-btp](https://github.com/SAP-docs/terraform-landingpage-for-btp)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-docs/terraform-landingpage-for-btp/blob/main/README.md)
-- README blob SHA: 960c4d377899e7425f76e97202b2941d644fce93
-- README bytes captured: 2414
+- README blob SHA: 684e69ad77a2357616df423322387a29a5599628
+- README bytes captured: 3134
 - README truncated at capture limit: False
 - Repository ID: 986862802
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:12:29+00:00
+- Captured: 2026-12-06T13:56:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Terraform on SAP BTP Landing Page
 - About this page
+- Statistics updates
 - Support, Feedback, Contributing
 - Code of Conduct
 - Licensing
@@ -52,9 +53,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | TypeScript | 36,341 |
-| JavaScript | 19,039 |
+| JavaScript | 19,103 |
 | CSS | 18,025 |
-| MDX | 3,839 |
+| MDX | 3,874 |
 
 ## Build and dependency manifest paths
 
@@ -75,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 0
 - Last updated: 2026-11-26T15:58:14Z
-- Last pushed: 2026-11-26T15:38:24Z
+- Last pushed: 2026-12-06T02:51:54Z
 - Topics: documentation, opentofu, sap, sap-btp, terraform
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/model-checking/kani-verifier-blog/blob/main/README.md)
 - README blob SHA: fc078a63116b765ad54268f8b505ef4e7c9927bb
+- README bytes captured: 248
+- README truncated at capture limit: False
 - Repository ID: 478697122
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,17 +22,26 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:37:40+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:01:19+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Blog posts for the Kani Rust Verifier See CONTRIBUTING for more information. This library is licensed under the MIT-0 License. See the LICENSE file.
+> See CONTRIBUTING for more
 
 ### README headings
 
 - Kani Verifier Blog
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -61,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 19
 - Last updated: 2026-11-02T22:52:22Z
-- Last pushed: 2026-11-13T17:28:32Z
+- Last pushed: 2026-12-02T06:11:49Z
 - Topics: Not supplied
 
 ## Required manual review

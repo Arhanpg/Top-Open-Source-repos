@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-solutions/instance-scheduler-on-aws/blob/main/README.md)
 - README blob SHA: 740eaa6271671d8f6906acd487d4d3469b585c2f
+- README bytes captured: 8642
+- README truncated at capture limit: False
 - Repository ID: 108458330
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:43:57+00:00
+- Captured: 2026-12-06T10:59:55+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Instance Scheduler on AWS solution automates the starting and stopping of Amazon Elastic Compute Cloud (Amazon EC2) and Amazon Relational Database Service (Amazon RDS) instances. This solution helps reduce operational costs by stopping resources that are not in use and starting them when they are needed. The cost savings can be significant if you leave all of your instances running at full utilization continuously. To understand how to use Instance Scheduler on AWS, please review the [implementation guide](https://docs.aws.amazon.com/solutions/latest/instance-scheduler-on-aws/solution-overview.html) on the [solution landing page](https://aws.amazon.com/solutions/implementations/instance-scheduler-on-aws/). To deploy the solution, see **Launch in AWS Console** Refer to the deployment instructions in our
+> AWS Solutions use two To understand how to cloned repository AWS CLI
 
 ### README headings
 
@@ -56,6 +58,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - CDK Documentation
 - Collection of Operational Metrics
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> AWS Solutions use two
+
+### Getting started and usage: Getting Started
+
+> To understand how to
+
+### Technology and requirements: Prerequisites
+
+> cloned repository AWS CLI
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -85,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 625
+- Stars at capture: 624
 - Forks at capture: 298
-- Last updated: 2026-11-17T04:06:41Z
-- Last pushed: 2026-11-12T23:14:06Z
+- Last updated: 2026-12-05T02:13:18Z
+- Last pushed: 2026-12-04T17:46:02Z
 - Topics: Not supplied
 
 ## Required manual review

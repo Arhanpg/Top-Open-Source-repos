@@ -7,6 +7,8 @@
 - Default branch: develop
 - README: [Open upstream README](https://github.com/aws/amazon-documentdb-jdbc-driver/blob/develop/README.md)
 - README blob SHA: 467c8c14f65a4a708a3af8a5ced0dbe73e928f28
+- README bytes captured: 2485
+- README truncated at capture limit: False
 - Repository ID: 364741693
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:11:06+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:59:59+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> ﻿# Amazon DocumentDB JDBC Driver The JDBC driver for the Amazon DocumentDB managed document database provides an SQL-relational interface for developers and BI tool users. See CONTRIBUTING for more information. This project is licensed under the Apache-2.0 License. See the product documentation for more detailed information about this driver. To setup and use the DocumentDB JDBC driver, follow these directions. jdbc:documentdb://[<user>[:<password>]@]<hostname>[:<port>]/<database-name>[?<option>=<value>[&<option>=<value>[...]]] For more information about connecting to an Amazon DocumentDB database using this JDBC driver, see the connection string documentation for more details. The Amazon DocumentDB JDBC driver can perform automatic schema discovery and generate an SQL to DocumentDB schema
+> ﻿# Amazon DocumentDB JDBC To setup and use See CONTRIBUTING for more
 
 ### README headings
 
@@ -40,6 +43,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Troubleshooting Guide
 - Security Notice
 - Contributor's Getting Started Guide
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> ﻿# Amazon DocumentDB JDBC
+
+### Getting started and usage: Setup and Usage
+
+> To setup and use
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -68,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 17
+- Stars at capture: 16
 - Forks at capture: 16
-- Last updated: 2025-07-22T15:30:59Z
-- Last pushed: 2024-04-25T23:45:06Z
+- Last updated: 2026-12-03T14:24:43Z
+- Last pushed: 2026-12-02T01:44:26Z
 - Topics: aws, database, documentdb, documentdb-jdbc, jdbc, sql
 
 ## Required manual review

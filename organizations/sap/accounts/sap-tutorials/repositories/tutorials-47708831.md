@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/sap-tutorials/Tutorials/blob/master/README.MD)
 - README blob SHA: 0e0883c6a3f19074540f652b579fdcc1dbc8f6b1
+- README bytes captured: 1551
+- README truncated at capture limit: False
 - Repository ID: 47708831
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:42:42+00:00
+- Captured: 2026-12-06T13:03:58+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Welcome to the Markdown tutorial catalog for tutorials you can find on the SAP developer pages here: <https://developers.sap.com/tutorial-navigator.html>. Contributions from external authors may be accepted in the future. However, for now you can provide us with feedback (e.g., outdated screens) and suggestions for improvements on existing tutorials by creating a GitHub issue. We have a large tutorial pipeline in the works, but in case you have something in mind right away, please create a new issue with the Label `enhancement` and let us know what you'd like to see covered in a tutorial. Every contributor needs to sign a Developer
+> Welcome to the Markdown
 
 ### README headings
 
 - Tutorials for https://developers.sap.com
 - How to contribute
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Tutorials for https://developers.sap.com
+
+> Welcome to the Markdown
 
 ## GitHub language statistics
 
@@ -64,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 938
-- Forks at capture: 841
-- Last updated: 2026-11-22T11:23:33Z
-- Last pushed: 2026-11-20T21:18:42Z
+- Stars at capture: 945
+- Forks at capture: 826
+- Last updated: 2026-12-03T21:09:04Z
+- Last pushed: 2026-12-03T09:29:22Z
 - Topics: Not supplied
 
 ## Required manual review

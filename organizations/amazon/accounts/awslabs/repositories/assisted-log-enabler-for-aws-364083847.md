@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:58:53+00:00
+- Captured: 2026-12-06T13:42:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 280
+- Stars at capture: 279
 - Forks at capture: 33
-- Last updated: 2026-11-09T20:51:57Z
-- Last pushed: 2026-11-28T23:09:36Z
+- Last updated: 2026-12-05T02:26:49Z
+- Last pushed: 2026-12-05T23:09:10Z
 - Topics: aws, blue-team, flow-logs, incident-response, logging, security-tools
 
 ## Required manual review

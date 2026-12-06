@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:33:28+00:00'
-evidence_fingerprint: b966db1f19d4573d73c634cdd3ccef150a3f31e32f0493fce7272bd1ee1b2630
+generated_at: '2026-12-06T14:43:52+00:00'
+evidence_fingerprint: d9ac6413b9e3cca43e13a3e1590ab3829df3897ef037c0671b3578e0a9b23e7a
 repository_metadata:
   company: SAP
   account: SAP-cloud-infrastructure
@@ -44,7 +44,13 @@ analysis:
     apply.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - Makefile
+    - Dockerfile
+    - Shell
+    - Go Template
+    - Nix
     frameworks_and_libraries: []
     dependencies:
     - cel.dev/expr
@@ -185,7 +191,13 @@ evidence_sources:
   blob_sha: 1f75f6b1a9ae707be1dc264fe867e915460f91ab
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 662987
+    Makefile: 18346
+    Dockerfile: 8058
+    Shell: 4806
+    Go Template: 2292
+    Nix: 442
 - type: Git tree
   status: captured
   sha: d203b2492c997066d40bbcae9fd1f1072327e489

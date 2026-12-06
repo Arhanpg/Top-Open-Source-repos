@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:47:11+00:00
+- Captured: 2026-12-06T11:36:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,8 +77,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 332,056 |
-| Meson | 9,777 |
+| C++ | 338,203 |
+| Meson | 10,123 |
 
 ## Build and dependency manifest paths
 
@@ -98,7 +98,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 10
 - Last updated: 2026-11-01T21:44:40Z
-- Last pushed: 2026-10-08T10:50:36Z
+- Last pushed: 2026-11-30T22:09:37Z
 - Topics: Not supplied
 
 ## Required manual review

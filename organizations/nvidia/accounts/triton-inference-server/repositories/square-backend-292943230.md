@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/triton-inference-server/square_backend/blob/main/README.md)
 - README blob SHA: ee0d5b732d4c2b9168dcbb42b0c41ad02251171b
+- README bytes captured: 2526
+- README truncated at capture limit: False
 - Repository ID: 292943230
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:46:39+00:00
+- Captured: 2026-12-06T12:58:28+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> --> An simple Triton backend used for testing. You can learn more about backends in the [backend repo](https://github.com/triton-inference-server/backend). Ask questions or report problems in the main Triton [issues page](https://github.com/triton-inference-server/server/issues). Use cmake to build and install in a local directory. $ mkdir build $ cd build $ cmake -DCMAKE_INSTALL_PREFIX:PATH=`pwd`/install .. $ make install The following required Triton repositories will be pulled and used in the build. By default the "main" branch/tag will be used for each repo but the listed CMake argument can be used to override. * triton-inference-server/backend: -DTRITON_BACKEND_REPO_TAG=[tag] * triton-inference-server/core: -DTRITON_CORE_REPO_TAG=[tag] * triton-inference-server/common: -DTRITON_COMMON_REPO_TAG=[tag]
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
@@ -53,6 +55,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 - OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - Triton Inference Server Square Backend
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -82,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 9
 - Last updated: 2026-10-06T21:48:17Z
-- Last pushed: 2026-11-02T23:27:32Z
+- Last pushed: 2026-12-04T00:09:00Z
 - Topics: Not supplied
 
 ## Required manual review

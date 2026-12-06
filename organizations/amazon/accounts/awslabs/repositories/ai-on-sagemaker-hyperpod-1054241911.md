@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/ai-on-sagemaker-hyperpod/blob/main/README.md)
 - README blob SHA: dca03717baa5d5d93b63a23758732ba5edc7b1ae
+- README bytes captured: 5687
+- README truncated at capture limit: False
 - Repository ID: 1054241911
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:11:37+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T12:07:12+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Your home for deploying high performance clusters to Train, Fine Tune, and Host models on **Amazon SageMaker HyperPod**. This is the home for all things related to Amazon Sagemaker Hyperpod, built by the ML Frameworks team. We strive to release content and assets that are based on our customer's feedback and help them to improve their operational efficiency. Explore practical examples, architectural patterns, troubleshooting, and many other contents. Work through running large distributed training jobs, fine tuning, distillation, and preference alignment, using frameworks such as PyTorch, JAX, NeMo, Ray, etc. We provide examples for Meta's Llama, Amazon Nova, Mistral, DeepSeek,
+> Those are some examples See CONTRIBUTING for more
 
 ### README headings
 
@@ -37,6 +40,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - License
 - Community
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Examples provided
+
+> Those are some examples
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -74,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 10
 - Last updated: 2026-10-14T15:40:21Z
-- Last pushed: 2026-11-23T09:31:03Z
+- Last pushed: 2026-12-02T09:10:15Z
 - Topics: Not supplied
 
 ## Required manual review

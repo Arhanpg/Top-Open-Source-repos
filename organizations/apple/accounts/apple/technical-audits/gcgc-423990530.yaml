@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:30:40+00:00'
-evidence_fingerprint: f11b8201399e8dcf2510b58e26500866584fbf40f3280da445d32dda6760196d
+generated_at: '2026-12-06T14:41:04+00:00'
+evidence_fingerprint: ed06d2bf29cc75aeed9d795ac0e18eaeebdb6228a3efd0bf177f09e978a091d3
 repository_metadata:
   company: Apple
   account: apple
@@ -34,7 +34,10 @@ analysis:
   why_used: GCGC uses a Jupyter notebook interface to analyze GC log files.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Java
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -57,7 +60,10 @@ evidence_sources:
   blob_sha: 7c03424b07030ea4c8850ae794d7bc3e020eee03
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Jupyter Notebook: 5790867
+    Python: 125099
+    Java: 3252
 - type: Git tree
   status: captured
   sha: 444315efa11947c48eec6dee8cca526af53c3e6f

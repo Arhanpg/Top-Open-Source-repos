@@ -6,8 +6,8 @@
 - Repository: [aws/agentcore-cli](https://github.com/aws/agentcore-cli)
 - Default branch: v1.x
 - README: [Open upstream README](https://github.com/aws/agentcore-cli/blob/v1.x/README.md)
-- README blob SHA: 59aaa8eb450144fadec78c4092f464c976ee2304
-- README bytes captured: 11417
+- README blob SHA: 01186383579732fab6896aa39f12db7974a7ba4f
+- README bytes captured: 19039
 - README truncated at capture limit: False
 - Repository ID: 1142733186
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T10:52:40+00:00
+- Captured: 2026-12-06T10:48:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,10 @@ This is repository-owner metadata, not an independently verified technical summa
 - Projects
 - Commands
 - Extending the CDK app
+- Running agents in Box (preview)
+- Create, run and deploy
+- Containment
+- Troubleshooting
 - Documentation
 
 ## README section evidence excerpts
@@ -53,8 +57,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 6,985,555 |
-| Python | 138,620 |
+| TypeScript | 8,881,327 |
+| Python | 146,588 |
 | JavaScript | 10,192 |
 | Dockerfile | 1,616 |
 | Makefile | 617 |
@@ -64,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
-- package.json (capture: captured) — dependency clues: @aws-cdk/cloudformation-diff, @aws-cdk/toolkit-lib, @aws-sdk/client-application-signals, @aws-sdk/client-bedrock-agent, @aws-sdk/client-bedrock-agentcore, @aws-sdk/client-bedrock-agentcore-control, @aws-sdk/client-cloudformation, @aws-sdk/client-cloudwatch-logs, @aws-sdk/client-iam, @aws-sdk/client-s3, @aws-sdk/client-sts, @aws-sdk/client-xray, @aws-sdk/util-endpoints, @aws/agent-inspector, @napi-rs/keyring, @opentelemetry/api, @opentelemetry/exporter-metrics-otlp-http, @opentelemetry/otlp-transformer, @opentelemetry/resources, @opentelemetry/sdk-metrics
+- package.json (capture: captured) — dependency clues: @aws-cdk/cloudformation-diff, @aws-cdk/toolkit-lib, @aws-sdk/client-application-signals, @aws-sdk/client-bedrock-agent, @aws-sdk/client-bedrock-agentcore, @aws-sdk/client-bedrock-agentcore-control, @aws-sdk/client-cloudformation, @aws-sdk/client-cloudwatch-logs, @aws-sdk/client-iam, @aws-sdk/client-s3, @aws-sdk/client-secrets-manager, @aws-sdk/client-sts, @aws-sdk/client-xray, @aws-sdk/util-endpoints, @aws/agent-inspector, @napi-rs/keyring, @opentelemetry/api, @opentelemetry/exporter-metrics-otlp-http, @opentelemetry/otlp-transformer, @opentelemetry/resources
 - .github/harness/Dockerfile (capture: captured)
 - src/assets/cdk/package.json (capture: captured) — dependency clues: @aws/agentcore-cdk, @types/node, aws-cdk, aws-cdk-lib, constructs, typescript
 - src/assets/evaluators/python-lambda/pyproject.toml (capture: captured) — dependency clues: bedrock-agentcore
@@ -79,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 339
-- Forks at capture: 130
-- Last updated: 2026-11-27T14:18:13Z
-- Last pushed: 2026-11-28T22:24:50Z
+- Stars at capture: 344
+- Forks at capture: 133
+- Last updated: 2026-12-05T04:06:12Z
+- Last pushed: 2026-12-03T18:15:32Z
 - Topics: Not supplied
 
 ## Required manual review

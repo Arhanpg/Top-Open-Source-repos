@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/mindsphere/mindconnect-nodejs/blob/master/README.md)
 - README blob SHA: 53cd9842af0ac90c3e416c930a9ba8be8e3e00dd
+- README bytes captured: 35721
+- README truncated at capture limit: False
 - Repository ID: 167309487
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:50:20+00:00
+- Captured: 2026-12-06T10:46:31+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Version 4.0.0 talks to the new Xcelerator gateway (`siemens.app`) instead of the classic Insights Hub gateway (`mindsphere.io`). A few things changed as a consequence, and a couple of rough edges (outside this library's control) are worth knowing about: - **Tenant name vs. tenant/identity-zone id (CLI/SDK credentials only)**: Xcelerator distinguishes between the tenant **name** (used in asset-model qualified names, e.g. `mytenant.MyAspectType`) and a numeric **identity-zone/customer tenant id** (required by the OAuth token endpoint). This only concerns `mc service-credentials` (APP/SERVICE credentials used by CLI/SDK commands like `mc aspects`/`mc assets`) - it has no effect on agent onboarding/`mc agent-token`, which derives its tenant
+> There are several ways
 
 ### README headings
 
@@ -60,6 +62,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Advanced Services
 - Analytics Services
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installing the library
+
+> There are several ways
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -88,9 +98,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 71
-- Forks at capture: 24
+- Forks at capture: 23
 - Last updated: 2026-09-18T22:27:46Z
-- Last pushed: 2026-10-31T04:20:08Z
+- Last pushed: 2026-12-05T19:36:46Z
 - Topics: industrial-iot, industrial-operations-x, insights-hub, insightshub, javascript, mindconnect, mindconnect-api, mindconnect-nodejs, mindsphere-cli, mindsphere-sdk, nodejs, nodejs-library, sdk, siemens, siemens-xcelerator, typescript, typescript-sdk
 
 ## Required manual review

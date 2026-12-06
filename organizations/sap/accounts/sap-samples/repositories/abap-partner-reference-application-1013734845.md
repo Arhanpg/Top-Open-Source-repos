@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/abap-partner-reference-application/blob/main/README.md)
 - README blob SHA: 5c91b7fd24c06135db9c7cb208e57e45b5ab6379
+- README bytes captured: 11050
+- README truncated at capture limit: False
 - Repository ID: 1013734845
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:38:27+00:00
+- Captured: 2026-12-06T10:45:43+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Partner Reference Application is a reference application which provides the guidelines to a “golden path” for becoming a SaaS provider of multi-tenant applications. It is based on the SAP Business Technology Platform (SAP BTP) ABAP environment and extends SAP S/4HANA Cloud. The guidance covers building, running, and integrating scalable applications using ABAP RESTful Application Programming Model (RAP). It features a design that let's you to deliver your application as a side-by-side extension for consumers using SAP S/4HANA Cloud. This ensures seamless integration and scalability. Such side-by-side extensions can also be integrated with other SAP solutions or non-SAP solutions. By leveraging
+> Partner Reference Application is Features of the Music 1. Develop the core The application is based There aren't any known
 
 ### README headings
 
@@ -42,6 +44,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - Join our community!
 - License
 - Disclaimer
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Description
+
+> Partner Reference Application is
+
+### Features and capabilities: Features and Values
+
+> Features of the Music
+
+### Getting started and usage: Tutorials
+
+> 1. Develop the core
+
+### Technology and requirements: Requirements
+
+> The application is based
+
+### Limitations and security: Known Issues
+
+> There aren't any known
 
 ## GitHub language statistics
 
@@ -74,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 29
 - Forks at capture: 13
 - Last updated: 2026-10-26T16:40:55Z
-- Last pushed: 2026-09-11T06:44:36Z
+- Last pushed: 2026-12-03T09:21:08Z
 - Topics: abap, abap-cloud, abap-environment, abap-restful, extensibility, integration, open-source, rap, s4hana-cloud, sample, sap-btp, sap-fiori, sap-rap
 
 ## Required manual review

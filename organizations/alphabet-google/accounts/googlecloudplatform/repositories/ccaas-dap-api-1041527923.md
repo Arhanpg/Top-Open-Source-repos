@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/ccaas-dap-api](https://github.com/GoogleCloudPlatform/ccaas-dap-api)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/ccaas-dap-api/blob/main/README.md)
-- README blob SHA: 1ac71ac04bc2460e3ab5b4f32625c6fd772df2e9
-- README bytes captured: 10102
+- README blob SHA: 82792e078f70d4847b358eada84e3549a809eadf
+- README bytes captured: 12789
 - README truncated at capture limit: False
 - Repository ID: 1041527923
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:00:42+00:00
+- Captured: 2026-12-06T13:37:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,12 +47,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Grant Cloud Build permission to act as this service account during deployment
 - Step 2: Create the API Key in Secret Manager
 - Create the secret container
-- Add the first version of your secret value.
-- Replace "your-very-secret-api-key" with a securely generated key.
+- Generate a strong random key (32 bytes) and store it as the first version.
+- Generating it this way keeps the key out of your shell history.
+- Read the key back when you need to enter it in the Google CCaaS.
 - Step 3: Configure and Enable the Cloud Build Trigger
 - Step 4: Deploy
 - Configuration
 - Runtime Configuration
+- Rotating the API Key Without Downtime
 - Build Configuration
 - Google CCaaS Setup
 - Direct Access Points (DAPs)
@@ -85,13 +87,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 3,070 |
+| JavaScript | 12,120 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @google-cloud/functions-framework, eslint, eslint-config-google, supertest
+- package.json (capture: captured) — dependency clues: @eslint/js, @google-cloud/functions-framework, eslint, globals, supertest
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -105,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 1
 - Last updated: 2026-11-16T18:51:19Z
-- Last pushed: 2026-06-24T22:29:37Z
+- Last pushed: 2026-12-04T20:07:54Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-06T09:53:47+00:00
+Updated: 2026-12-06T15:04:13+00:00
 
 ## Status counts
 
-- evidence_only: 116
+- evidence_only: 119
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -125,6 +125,9 @@ Updated: 2026-12-06T09:53:47+00:00
 | repoformer-804013901 | evidence_only | [repoformer-804013901.md](repoformer-804013901.md) | [repoformer-804013901.yaml](repoformer-804013901.yaml) |
 | safesearch-1089841221 | evidence_only | [safesearch-1089841221.md](safesearch-1089841221.md) | [safesearch-1089841221.yaml](safesearch-1089841221.yaml) |
 | sage-1121966728 | evidence_only | [sage-1121966728.md](sage-1121966728.md) | [sage-1121966728.yaml](sage-1121966728.yaml) |
+| self-aligned-reward-towards-effective-and-efficient-reasoners-1130723546 | evidence_only | [self-aligned-reward-towards-effective-and-efficient-reasoners-1130723546.md](self-aligned-reward-towards-effective-and-efficient-reasoners-1130723546.md) | [self-aligned-reward-towards-effective-and-efficient-reasoners-1130723546.yaml](self-aligned-reward-towards-effective-and-efficient-reasoners-1130723546.yaml) |
+| self-evolving-agents-double-ratchet-1315639054 | evidence_only | [self-evolving-agents-double-ratchet-1315639054.md](self-evolving-agents-double-ratchet-1315639054.md) | [self-evolving-agents-double-ratchet-1315639054.yaml](self-evolving-agents-double-ratchet-1315639054.yaml) |
+| self-evolving-agents-ratchet-1315637424 | evidence_only | [self-evolving-agents-ratchet-1315637424.md](self-evolving-agents-ratchet-1315637424.md) | [self-evolving-agents-ratchet-1315637424.yaml](self-evolving-agents-ratchet-1315637424.yaml) |
 | sop-bench-1147520119 | evidence_only | [sop-bench-1147520119.md](sop-bench-1147520119.md) | [sop-bench-1147520119.yaml](sop-bench-1147520119.yaml) |
 | swan-1230099901 | evidence_only | [swan-1230099901.md](swan-1230099901.md) | [swan-1230099901.yaml](swan-1230099901.yaml) |
 | swe-polybench-958230624 | evidence_only | [swe-polybench-958230624.md](swe-polybench-958230624.md) | [swe-polybench-958230624.yaml](swe-polybench-958230624.yaml) |

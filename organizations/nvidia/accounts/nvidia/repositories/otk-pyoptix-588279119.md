@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/otk-pyoptix](https://github.com/NVIDIA/otk-pyoptix)
 - Default branch: master
 - README: [Open upstream README](https://github.com/NVIDIA/otk-pyoptix/blob/master/README.md)
-- README blob SHA: 829ce46fecdce25837d6c5bcae33778f36061c8c
-- README bytes captured: 2928
+- README blob SHA: 982b8016381980907b6fbe49d6a82f18e974c5fc
+- README bytes captured: 3035
 - README truncated at capture limit: False
 - Repository ID: 588279119
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T19:24:15+00:00
+- Captured: 2026-12-06T14:07:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,9 +65,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 155,527 |
-| Python | 50,398 |
-| CMake | 2,112 |
+| C++ | 163,913 |
+| Python | 50,401 |
+| CMake | 2,605 |
 
 ## Build and dependency manifest paths
 
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 63
+- Stars at capture: 65
 - Forks at capture: 17
-- Last updated: 2026-11-05T22:49:26Z
-- Last pushed: 2026-11-05T22:51:03Z
+- Last updated: 2026-12-01T21:10:37Z
+- Last pushed: 2026-12-03T21:17:29Z
 - Topics: Not supplied
 
 ## Required manual review

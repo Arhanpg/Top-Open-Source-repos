@@ -6,8 +6,8 @@
 - Repository: [aws/amazon-mwaa-docker-images](https://github.com/aws/amazon-mwaa-docker-images)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-mwaa-docker-images/blob/main/README.md)
-- README blob SHA: 8748339545d023d949239a5372db5ba754c91c6e
-- README bytes captured: 22594
+- README blob SHA: 9fc5e24f569630ad809f0d7051e8057496813424
+- README bytes captured: 25537
 - README truncated at capture limit: False
 - Repository ID: 731811186
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:10:18+00:00
+- Captured: 2026-12-06T12:33:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,9 +58,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Validate DAGs before an Amazon MWAA upgrade
 - Build the image once
 - Commands
+- Airflow configuration options
 - Exit codes
 - Report
-- What the check can't catch
 
 ## README section evidence excerpts
 
@@ -84,8 +84,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,304,141 |
-| Shell | 306,569 |
+| Python | 5,458,433 |
+| Shell | 320,169 |
 | PowerShell | 134,893 |
 | Jinja | 56,828 |
 | Dockerfile | 2,402 |
@@ -113,7 +113,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 111
 - Forks at capture: 74
 - Last updated: 2026-11-06T18:54:47Z
-- Last pushed: 2026-11-27T21:58:39Z
+- Last pushed: 2026-12-03T17:52:52Z
 - Topics: Not supplied
 
 ## Required manual review

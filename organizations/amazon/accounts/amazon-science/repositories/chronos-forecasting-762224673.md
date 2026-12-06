@@ -6,8 +6,8 @@
 - Repository: [amazon-science/chronos-forecasting](https://github.com/amazon-science/chronos-forecasting)
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-science/chronos-forecasting/blob/main/README.md)
-- README blob SHA: 1ec146a2e037a7725f53ae6bdfba22970804efb2
-- README bytes captured: 11168
+- README blob SHA: a09f3b4f093015736de2a1f53224a785634bc53f
+- README bytes captured: 11509
 - README truncated at capture limit: False
 - Repository ID: 762224673
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T10:52:15+00:00
+- Captured: 2026-12-06T10:47:55+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This package provides an To perform inference with See CONTRIBUTING for more
+> This package provides an To perform inference with
 
 ### README headings
 
@@ -40,10 +40,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Load historical target values and past values of covariates
 - (Optional) Load future values of covariates
 - Generate predictions with covariates
-- Example Notebooks
+- Forecasting with text
 - 📝 Citation
-- 🛡️ Security
-- 📃 License
 
 ## README section evidence excerpts
 
@@ -57,23 +55,20 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > To perform inference with
 
-### Limitations and security: 🛡️ Security
-
-> See CONTRIBUTING for more
-
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,097,195 |
+| Python | 2,011,580 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: accelerate, boto3, datasets, einops, fev, gluonts, joblib, mypy, numpy, pandas, peft, pytest, rich, tensorboard, torch, transformers, typer, typer-config
+- pyproject.toml (capture: captured) — dependency clues: accelerate, boto3, chronos-forecasting, datasets, einops, fev, gluonts, joblib, mypy, numpy, packaging, pandas, peft, pytest, rich, tensorboard, torch, transformers, typer, typer-config
+- docs/requirements.txt (capture: captured) — dependency clues: mike, mkdocs-jupyter, mkdocs-material, mkdocstrings, ruff
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -84,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 6375
-- Forks at capture: 776
-- Last updated: 2026-11-29T04:32:24Z
-- Last pushed: 2026-11-27T08:21:26Z
+- Stars at capture: 6420
+- Forks at capture: 783
+- Last updated: 2026-12-06T05:04:48Z
+- Last pushed: 2026-12-05T07:19:14Z
 - Topics: artificial-intelligence, forecasting, foundation-models, huggingface, huggingface-transformers, large-language-models, llm, machine-learning, pretrained-models, time-series, time-series-forecasting, timeseries, transformers
 
 ## Required manual review

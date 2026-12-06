@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/alloydb-plugin](https://github.com/GoogleCloudPlatform/alloydb-plugin)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/alloydb-plugin/blob/main/README.md)
-- README blob SHA: 165ccae4e1dc6d4fcdcabad06d13c6aec38eb7db
-- README bytes captured: 13166
+- README blob SHA: cfde9cf1a53b174934cc75a6f8084214b0646f15
+- README bytes captured: 13648
 - README truncated at capture limit: False
 - Repository ID: 1055653136
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:34:51+00:00
+- Captured: 2026-12-06T11:53:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,9 +91,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 25
-- Forks at capture: 7
+- Forks at capture: 8
 - Last updated: 2026-11-12T09:51:24Z
-- Last pushed: 2026-11-20T20:32:55Z
+- Last pushed: 2026-12-03T22:37:57Z
 - Topics: antigravity, claude-code, cli, codex, gemini, gemini-cli, gemini-cli-extension, skills
 
 ## Required manual review

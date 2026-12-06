@@ -12,10 +12,10 @@
 | Metric | Count |
 |---|---:|
 | Total | 131 |
-| Readme Captured | 124 |
+| Readme Captured | 130 |
 | Readme Unavailable | 1 |
-| Pending Or Error | 6 |
-| Evidence Captured | 125 |
+| Pending Or Error | 0 |
+| Evidence Captured | 131 |
 | Manual Readme Reviewed | 0 |
 
 README captured means downloaded, not manually interpreted. Evidence captured means README, language and manifest collection reached terminal states. Manual review is separate.

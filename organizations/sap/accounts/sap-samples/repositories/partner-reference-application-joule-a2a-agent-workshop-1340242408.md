@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/partner-reference-application-joule-a2a-agent-workshop](https://github.com/SAP-samples/partner-reference-application-joule-a2a-agent-workshop)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/partner-reference-application-joule-a2a-agent-workshop/blob/main/README.md)
-- README blob SHA: 1d406424e37ed0dc03fc094771e98cc8a77e38b5
-- README bytes captured: 13155
+- README blob SHA: 8907d4bdb26304479698fbc6bfbfe293f2992aae
+- README bytes captured: 13752
 - README truncated at capture limit: False
 - Repository ID: 1340242408
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:33:53+00:00
+- Captured: 2026-12-06T12:59:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,10 +85,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- docs/ex0/requirements.txt (capture: captured) — dependency clues: aiohappyeyeballs, aiohttp, aiosignal, annotated-doc, annotated-types, anyio, apscheduler, attrs, azure-core, azure-identity, azure-storage-blob, backoff, boto3, botocore, certifi, cffi, charset-normalizer, click, croniter, cryptography
+- No recognised manifests found or captured
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: captured
+- Manifest capture state: none_found
 
 ## Lifecycle metadata
 
@@ -99,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-10-28T06:23:24Z
-- Last pushed: 2026-11-24T07:48:50Z
+- Last pushed: 2026-12-04T09:58:19Z
 - Topics: ai
 
 ## Required manual review

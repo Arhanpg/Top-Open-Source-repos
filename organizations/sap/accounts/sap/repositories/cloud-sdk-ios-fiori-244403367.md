@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:04:53+00:00
+- Captured: 2026-12-06T13:40:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 9,442,480 |
+| Swift | 9,446,641 |
 | HTML | 169,337 |
 | Rich Text Format | 25,800 |
 | Shell | 7,073 |
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 134
 - Forks at capture: 64
 - Last updated: 2026-11-12T07:28:51Z
-- Last pushed: 2026-11-26T03:17:00Z
+- Last pushed: 2026-12-02T08:06:13Z
 - Topics: fiori, open-source, sap, swift, swiftui
 
 ## Required manual review

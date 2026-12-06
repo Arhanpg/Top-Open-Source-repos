@@ -6,7 +6,9 @@
 - Repository: [Azure/aca-dotnet-workshop](https://github.com/Azure/aca-dotnet-workshop)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/aca-dotnet-workshop/blob/main/README.md)
-- README blob SHA: 7b0faca359e42fe54e3eadc23a6843bf40381c1c
+- README blob SHA: 2efb40995330960f2cb62395d1223dd6bfe5333e
+- README bytes captured: 3523
+- README truncated at capture limit: False
 - Repository ID: 592399301
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:34:30+00:00
+- Captured: 2026-12-06T12:02:11+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> There is no doubt that building containerized applications and following a microservices architecture is one of the most common software architecture patterns observed in the past couple of years. Microsoft Azure offers different services to package, deploy, and manage cloud-native applications, each of which serves a certain purpose and has its own pros and cons. This page provides a good comparison between the available services to host and manage cloud-native containerized applications in Azure. Whereas building cloud-native apps on Azure Kubernetes Service (AKS) is powerful, there is a bit of a learning curve needed when it comes to creating and
+> There is no doubt
 
 ### README headings
 
@@ -33,16 +35,24 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributions
 - Acknowledgment
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> There is no doubt
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Bicep | 51,972 |
+| Bicep | 51,978 |
 | C# | 43,795 |
 | HTML | 9,690 |
-| Dockerfile | 2,703 |
+| Dockerfile | 2,853 |
 | CSS | 1,107 |
 | Makefile | 419 |
 | JavaScript | 223 |
@@ -70,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 119
 - Forks at capture: 109
 - Last updated: 2026-10-02T21:36:12Z
-- Last pushed: 2026-11-23T02:19:03Z
+- Last pushed: 2026-12-02T20:42:50Z
 - Topics: azure, azure-container-apps, cloud-native, containerapps, microservices
 
 ## Required manual review

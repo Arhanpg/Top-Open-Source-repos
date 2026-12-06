@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T10:53:53+00:00
+- Captured: 2026-12-06T10:49:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,12 +73,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 171,190 |
+| Go | 169,315 |
 | Shell | 48,794 |
 | Python | 16,297 |
 | Makefile | 11,353 |
 | PowerShell | 11,222 |
-| Dockerfile | 2,698 |
+| Dockerfile | 2,701 |
 | Go Template | 1,120 |
 
 ## Build and dependency manifest paths
@@ -90,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - testbed/go.mod (capture: captured) — dependency clues: cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute, cloud.google.com/go/compute/metadata, github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/compute/armcompute/v5, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v4, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/Code-Hex/go-generics-cache, github.com/DataDog/agent-payload/v5, github.com/DataDog/datadog-agent/comp/api/api/def, github.com/DataDog/datadog-agent/comp/core/config, github.com/DataDog/datadog-agent/comp/core/delegatedauth, github.com/DataDog/datadog-agent/comp/core/flare/builder, github.com/DataDog/datadog-agent/comp/core/flare/types, github.com/DataDog/datadog-agent/comp/core/hostname/hostnameinterface, github.com/DataDog/datadog-agent/comp/core/log/def, github.com/DataDog/datadog-agent/comp/core/secrets/def
 - testbed/Makefile (capture: captured)
 - cmd/awscollector/Dockerfile (capture: captured)
-- tools/release/image-mirror/go.mod (capture: captured) — dependency clues: github.com/Azure/go-ansiterm, github.com/Microsoft/go-winio, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/ini, github.com/aws/aws-sdk-go-v2/service/ecrpublic, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url, github.com/aws/aws-sdk-go-v2/service/signin, github.com/aws/aws-sdk-go-v2/service/sso, github.com/aws/aws-sdk-go-v2/service/ssooidc, github.com/aws/aws-sdk-go-v2/service/sts, github.com/aws/smithy-go, github.com/cenkalti/backoff, github.com/cenkalti/backoff/v4, github.com/cespare/xxhash/v2
+- tools/release/image-mirror/go.mod (capture: captured) — dependency clues: github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/ini, github.com/aws/aws-sdk-go-v2/service/ecrpublic, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url, github.com/aws/aws-sdk-go-v2/service/signin, github.com/aws/aws-sdk-go-v2/service/sso, github.com/aws/aws-sdk-go-v2/service/ssooidc, github.com/aws/aws-sdk-go-v2/service/sts, github.com/aws/smithy-go, github.com/cenkalti/backoff, github.com/containerd/stargz-snapshotter/estargz, github.com/docker/cli, github.com/docker/distribution, github.com/docker/docker-credential-helpers
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 757
+- Stars at capture: 758
 - Forks at capture: 275
-- Last updated: 2026-11-27T11:55:53Z
-- Last pushed: 2026-11-25T18:03:20Z
+- Last updated: 2026-12-04T18:39:32Z
+- Last pushed: 2026-12-04T18:32:35Z
 - Topics: observability, opensource, opentelemetry, opentelemetry-collector
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:20:30+00:00
+- Captured: 2026-12-06T12:39:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | C# | 1,063,102 |
 | Shell | 180,048 |
-| PowerShell | 157,181 |
+| PowerShell | 157,688 |
 | Python | 17,130 |
 | CMake | 14,295 |
 | Batchfile | 843 |
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3681
+- Stars at capture: 3682
 - Forks at capture: 440
-- Last updated: 2026-11-29T00:09:13Z
-- Last pushed: 2026-11-28T16:24:53Z
+- Last updated: 2026-12-05T18:19:02Z
+- Last pushed: 2026-12-04T21:52:41Z
 - Topics: command-line, commandlineparser, completions, dotnet-suggest, parser, parsing, posix, system-commandline, terminal
 
 ## Required manual review

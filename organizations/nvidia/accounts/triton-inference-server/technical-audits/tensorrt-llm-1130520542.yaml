@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:32:34+00:00'
-evidence_fingerprint: 93e505b14aa2f5f9a613615ec6b32eba9a3c3f7527ea03aee7e31d4e26343cba
+generated_at: '2026-12-06T14:42:58+00:00'
+evidence_fingerprint: 01881f26173f5fcd7d359eb23a8b7ea1b9351c80b289f27bb34bae3d35998738
 repository_metadata:
   company: NVIDIA
   account: triton-inference-server
@@ -46,7 +46,18 @@ analysis:
     components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - C
+    - Groovy
+    - CMake
+    - Shell
+    - Jinja
+    - Makefile
+    - JavaScript
+    - Standard ML
     frameworks_and_libraries: []
     dependencies:
     - PyNvVideoCodec
@@ -201,7 +212,18 @@ evidence_sources:
   blob_sha: 8f8997da97eff9f50c0444a1b7cb20a8fc285a84
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 186245610
+    C++: 28095027
+    Cuda: 14283586
+    C: 6017188
+    Groovy: 871531
+    CMake: 430334
+    Shell: 391218
+    Jinja: 73453
+    Makefile: 36030
+    JavaScript: 12173
+    Standard ML: 11101
 - type: Git tree
   status: captured
   sha: a8afa5400874dc2da77738dac78d6edee034bcfa

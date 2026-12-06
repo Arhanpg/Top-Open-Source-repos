@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/amazon-connect/amazon-connect-salesforce-lambda/blob/master/README.md)
 - README blob SHA: faf0aec3fc2191c9d1e21eebc8cda450299aa486
+- README bytes captured: 3425
+- README truncated at capture limit: False
 - Repository ID: 274946774
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:14:31+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:16:31+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The core functionality of the Amazon Connect CTI Adapter provides a WebRTC browser-based Contact Control Panel (CCP) within Salesforce. The Amazon Connect CTI integration consists of two components, a managed Salesforce package and an AWS Serverless application, which can be deployed to your AWS environment. With those components, customers can build a deep integration between the Amazon Connect contact center platform and Salesforce, the leading customer relationship management (CRM) platform. The collection of pre-build utilities enables a rapid integration between these two platforms. The AWS Serverless application package contains a set of common Lambda functions to be used by Amazon
+> See CONTRIBUTING for more
 
 ### README headings
 
@@ -35,13 +38,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 202,758 |
+| Python | 276,891 |
 
 ## Build and dependency manifest paths
 
@@ -61,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 55
 - Forks at capture: 45
 - Last updated: 2026-09-17T12:51:22Z
-- Last pushed: 2026-09-02T23:40:17Z
+- Last pushed: 2026-12-05T00:57:22Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:52:29+00:00'
-evidence_fingerprint: 482bcaf81ae12b82061186b8faae61bbc8016cd4395bdb68ce5aa83da934845d
+generated_at: '2026-12-06T15:02:56+00:00'
+evidence_fingerprint: d05592302912604a758106f0096f1bbccee41ca9f915b21e20cb6c77437f265b
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -41,7 +41,10 @@ analysis:
     AKS
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Java
+    - HTML
+    - Bicep
     frameworks_and_libraries: []
     dependencies:
     - bookstore-security
@@ -107,7 +110,10 @@ evidence_sources:
   blob_sha: fbca9acecb3a58586f0fd1e9803e9a6fd89d9fbd
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Java: 29194
+    HTML: 3751
+    Bicep: 2558
 - type: Git tree
   status: captured
   sha: 36469e8ac69d51dbb7b7da4cbf4752eb82f1092c

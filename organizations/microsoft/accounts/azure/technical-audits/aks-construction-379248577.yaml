@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:45:57+00:00'
-evidence_fingerprint: 6ac73c9bf5014ba3dd123c1f394dc7005923513a7de21aa8f6db8702b2981222
+generated_at: '2026-12-06T14:56:21+00:00'
+evidence_fingerprint: 01d46566c83b892211d56a512a095ba3e690f3a2dca6edc5c971175059b43fb5
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -42,7 +42,15 @@ analysis:
     & secure AKS baseline implementations in a Microsoft + community maintained reference implementation.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - Bicep
+    - Shell
+    - PowerShell
+    - CSS
+    - HTML
+    - Smarty
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - '@fluentui/azure-themes'
@@ -94,7 +102,15 @@ evidence_sources:
   blob_sha: 7064bb6ccbe6f619e47020c6498d01eea4e4ce55
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 217612
+    Bicep: 150402
+    Shell: 24088
+    PowerShell: 11838
+    CSS: 1757
+    HTML: 1715
+    Smarty: 1470
+    Dockerfile: 729
 - type: Git tree
   status: captured
   sha: 814833bcd28a17b1053a91ed3d85565914646f81

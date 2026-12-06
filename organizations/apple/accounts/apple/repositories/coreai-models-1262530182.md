@@ -6,7 +6,9 @@
 - Repository: [apple/coreai-models](https://github.com/apple/coreai-models)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/coreai-models/blob/main/README.md)
-- README blob SHA: 75ef3e230ced489bc886480f5fc85ca2f2bd97ce
+- README blob SHA: d6404225ffb23ba13bc7e6188da5f51e6fde4af6
+- README bytes captured: 6285
+- README truncated at capture limit: False
 - Repository ID: 1262530182
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:10:14+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:48:46+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Model export recipes, Python primitives, and Swift runtime utilities for building on-device AI with Core AI. The main components include: - **Model export** — Recipes to export popular open source models from Hugging Face and other sources to Core AI format. - **Reusable primitives** — Python building blocks for authoring custom Core AI models in PyTorch. - **Runtime utilities** — Swift package built on top of Core AI framework to run models on macOS and iOS. - **Skills** — Plugins to help coding agents leverage Core AI effectively. If you haven't installed `uv`, install it by brew install uv or
+> Installation differs depending on If you haven't installed
 
 ### README headings
 
@@ -38,9 +41,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Claude Code
 - Codex CLI
 - Gemini CLI
+- OpenCode
 - Contributing
 - Support
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Install
+
+> Installation differs depending on
+
+### Technology and requirements: Requirements
+
+> If you haven't installed
 
 ## GitHub language statistics
 
@@ -48,8 +64,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 4,350,767 |
-| Python | 3,111,972 |
+| Swift | 4,839,514 |
+| Python | 3,190,553 |
 | C++ | 13,966 |
 | C | 3,645 |
 
@@ -69,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 2374
-- Forks at capture: 270
-- Last updated: 2026-11-23T16:46:28Z
-- Last pushed: 2026-11-22T20:53:05Z
+- Stars at capture: 2414
+- Forks at capture: 277
+- Last updated: 2026-12-06T01:47:27Z
+- Last pushed: 2026-12-05T13:17:02Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:45:06+00:00
+- Captured: 2026-12-06T11:56:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,13 +56,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 71,965,831 |
-| HTML | 2,174,916 |
-| TypeScript | 1,547,111 |
+| C# | 62,543,888 |
+| HTML | 2,176,685 |
+| TypeScript | 1,549,983 |
 | C++ | 1,256,586 |
 | Java | 577,324 |
-| PowerShell | 468,462 |
-| JavaScript | 278,162 |
+| PowerShell | 402,635 |
+| JavaScript | 333,527 |
 | Shell | 205,470 |
 | CSS | 165,402 |
 | C | 124,711 |
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 38550
+- Stars at capture: 38567
 - Forks at capture: 11434
-- Last updated: 2026-11-29T08:11:44Z
-- Last pushed: 2026-11-28T18:12:19Z
+- Last updated: 2026-12-06T07:54:38Z
+- Last pushed: 2026-12-06T00:00:45Z
 - Topics: aspnetcore, dotnet, hacktoberfest, help-wanted
 
 ## Required manual review

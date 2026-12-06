@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/triton-inference-server/model_analyzer/blob/main/README.md)
 - README blob SHA: 8a0ee4ed41090a5564b089457186e8ae90584f4e
+- README bytes captured: 6050
+- README truncated at capture limit: False
 - Repository ID: 292107115
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:33:22+00:00
+- Captured: 2026-12-06T12:14:59+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> SPDX-FileCopyrightText: Copyright (c) 2020-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier: Apache-2.0 --> Triton Model Analyzer is a CLI tool which can help you find a more optimal configuration, on a given piece of hardware, for single, multiple, ensemble, or BLS models running on a Triton Inference Server. Model Analyzer will also generate reports to help you better understand the trade-offs of the different configurations along with their compute and memory requirements. - Optuna Search **_-ALPHA RELEASE-_** allows you to search for every parameter that can be specified in the model configuration, using a hyperparameter optimization framework. Please see
+> SPDX-FileCopyrightText: Copyright (c) 2020-2026 Detailed and summary reports:
 
 ### README headings
 
@@ -42,6 +44,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Documentation
 - Terminology
 - Reporting problems, asking questions
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> SPDX-FileCopyrightText: Copyright (c) 2020-2026
+
+### Features and capabilities: Other Features
+
+> Detailed and summary reports:
 
 ## GitHub language statistics
 
@@ -72,9 +86,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 531
-- Forks at capture: 93
+- Forks at capture: 92
 - Last updated: 2026-11-19T21:57:59Z
-- Last pushed: 2026-11-17T23:05:00Z
+- Last pushed: 2026-12-04T23:30:22Z
 - Topics: deep-learning, gpu, inference, performance-analysis
 
 ## Required manual review

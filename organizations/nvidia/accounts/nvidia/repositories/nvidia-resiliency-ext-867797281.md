@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/nvidia-resiliency-ext](https://github.com/NVIDIA/nvidia-resiliency-ext)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/nvidia-resiliency-ext/blob/main/README.md)
-- README blob SHA: dcf74f5638da0d0790552310e50ce53becaa6086
-- README bytes captured: 3125
+- README blob SHA: 3f91a2573d5acaf79281c39f05e61dd2f0af2fbc
+- README bytes captured: 3176
 - README truncated at capture limit: False
 - Repository ID: 867797281
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:06:25+00:00
+- Captured: 2026-12-06T13:11:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,10 +52,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,924,537 |
-| Shell | 154,118 |
-| C++ | 74,602 |
-| Dockerfile | 4,171 |
+| Python | 5,814,720 |
+| Shell | 154,044 |
+| C++ | 58,169 |
+| Dockerfile | 4,130 |
 
 ## Build and dependency manifest paths
 
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 359
-- Forks at capture: 71
-- Last updated: 2026-11-23T09:06:51Z
-- Last pushed: 2026-11-27T22:15:16Z
+- Stars at capture: 362
+- Forks at capture: 73
+- Last updated: 2026-12-04T20:24:15Z
+- Last pushed: 2026-12-05T01:06:50Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:21:03+00:00
+- Captured: 2026-12-06T13:28:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -126,7 +126,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 112
 - Forks at capture: 14
 - Last updated: 2026-11-18T02:40:34Z
-- Last pushed: 2026-11-13T13:12:35Z
+- Last pushed: 2026-12-06T08:08:49Z
 - Topics: cybersecurity, deception, decoy, honeytoken, infosec, security
 
 ## Required manual review

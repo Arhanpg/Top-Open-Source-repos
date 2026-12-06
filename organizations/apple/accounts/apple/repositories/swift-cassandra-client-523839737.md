@@ -6,8 +6,8 @@
 - Repository: [apple/swift-cassandra-client](https://github.com/apple/swift-cassandra-client)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/swift-cassandra-client/blob/main/README.md)
-- README blob SHA: 2a4352397a7a617f6b94ed9be335f4e89d0e8d89
-- README bytes captured: 8916
+- README blob SHA: 01e34ef07ae09737b3566313845db9d17c023930
+- README bytes captured: 9009
 - README truncated at capture limit: False
 - Repository ID: 523839737
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T09:49:03+00:00
+- Captured: 2026-12-06T13:22:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 794,013 |
+| Swift | 874,756 |
 | C++ | 22,334 |
 | C | 6,395 |
 
@@ -87,9 +87,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 130
-- Forks at capture: 40
-- Last updated: 2026-11-11T02:38:39Z
-- Last pushed: 2026-11-11T01:38:34Z
+- Forks at capture: 41
+- Last updated: 2026-12-05T23:12:34Z
+- Last pushed: 2026-12-04T23:59:01Z
 - Topics: Not supplied
 
 ## Required manual review

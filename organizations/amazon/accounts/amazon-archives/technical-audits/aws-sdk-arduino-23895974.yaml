@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T14:45:32+00:00'
+evidence_fingerprint: a6c0f60e3518cf9d57841c76c5e0982b6dd7d8940f88259df17e854f79811fa2
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-sdk-arduino
+  repository_id: 23895974
+  url: https://github.com/amazon-archives/aws-sdk-arduino
+  description: An experimental SDK for working with AWS Services on Arduino-compatible devices. Currently has support
+    for DynamoDB and Kinesis.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-07-31T16:19:56Z'
+  stars: 93
+  readme_url: https://github.com/amazon-archives/aws-sdk-arduino/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fc55cb5327ab6b4b772533eb0dbf2b24eb6c912b
+  manifest_paths: []
+  source_files_inspected:
+  - src/common/AmazonDynamoDBClient.h
+  - src/common/AmazonKinesisClient.cpp
+  - src/common/AmazonKinesisClient.h
+  - src/common/AmazonSNSClient.cpp
+  repository_tree:
+    status: captured
+    sha: 2e056ec03c728d1f63cba0523bbb05c50e03b233
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An experimental SDK for contacting AWS Services on Arduino-compatible devices. Currently it supports
+    Amazon DynamoDB, Amazon Kinesis and Amazon SNS. More services coming soon.
+  why_used: An experimental SDK for working with AWS Services on Arduino-compatible devices. Currently has support
+    for DynamoDB and Kinesis.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/common/AmazonDynamoDBClient.h,
+    src/common/AmazonKinesisClient.cpp, src/common/AmazonKinesisClient.h, src/common/AmazonSNSClient.cpp'
+  setup_and_usage:
+  - 'Getting Started with the Samples: Trying the samples is a good way to get started with using the SDK.'
+  - 'Getting Started with the Samples: Getting the samples working has the following steps: setting up the DynamoDB
+    table, importing the SDK and copying over the sample, creating the keys.h and keys.cpp files, and setting up
+    the hardware. These steps are outlined for the samples for both the Spark core and Intel Galileo, so be sure
+    you are following only the directions corresponding to '
+  - 'Getting Started with the Samples: If you are using a device other than Spark or Galileo, you may want to read
+    through these steps anyway before implementing the interfaces in DeviceIndependentInterfaces.cpp/.h for your
+    device.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-sdk-arduino/blob/master/README.md
+  path: README.md
+  blob_sha: fc55cb5327ab6b4b772533eb0dbf2b24eb6c912b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 519634
+    C: 15650
+- type: Git tree
+  status: captured
+  sha: 2e056ec03c728d1f63cba0523bbb05c50e03b233
+  truncated: false
+- type: source_file
+  path: src/common/AmazonDynamoDBClient.h
+  blob_sha: d5bcefa91892ff6074e03ba054979308a6af2a79
+  retrieved: true
+- type: source_file
+  path: src/common/AmazonKinesisClient.cpp
+  blob_sha: 7cd876c3661841f08696510337c3a152740ff501
+  retrieved: true
+- type: source_file
+  path: src/common/AmazonKinesisClient.h
+  blob_sha: e38189ee502ce9f6ad7d771b3af3a66bf5b7cd28
+  retrieved: true
+- type: source_file
+  path: src/common/AmazonSNSClient.cpp
+  blob_sha: c99c2811de1d3fca411e3ac4a0cca1e476d3bbe0
+  retrieved: true

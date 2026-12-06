@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/MicrosoftDocs/azure-digitaltwins-rest-api/blob/main/README.md)
 - README blob SHA: 824a7c6d569a5b6bdddf8e1ee9d0f166fa81cf89
+- README bytes captured: 373
+- README truncated at capture limit: False
 - Repository ID: 255699041
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,15 +23,23 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:33:49+00:00
+- Captured: 2026-12-06T12:49:03+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This project has adopted the Microsoft Open Source Code of Conduct. For more information see the Code of Conduct FAQ or contact opencode@microsoft.com with any additional questions or comments.
+> This project has adopted the Microsoft Open Source Code of Conduct. For more information see the Code of Conduct FAQ or contact opencode@microsoft.com with any
 
 ### README headings
 
 - Microsoft Open Source Code of Conduct
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Microsoft Open Source Code of Conduct
+
+> This project has adopted the Microsoft Open Source Code of Conduct. For more information see the Code of Conduct FAQ or contact opencode@microsoft.com with any
 
 ## GitHub language statistics
 
@@ -57,7 +67,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 14
 - Last updated: 2026-10-20T02:59:35Z
-- Last pushed: 2025-10-30T15:11:13Z
+- Last pushed: 2026-12-01T20:30:14Z
 - Topics: ms-x-reference
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Repository: [SAP-samples/hana-opensap-cloud-2020](https://github.com/SAP-samples/hana-opensap-cloud-2020)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/hana-opensap-cloud-2020/blob/main/README.md)
-- README blob SHA: b8b55a0ea84c28fdf296565856cc26c701a90005
+- README blob SHA: 96e954f7a24ab65543dbcb049c26bb06edbf8f50
 - README bytes captured: 3652
 - README truncated at capture limit: False
 - Repository ID: 274211749
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:50:18+00:00
+- Captured: 2026-12-06T12:50:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 81
 - Forks at capture: 48
 - Last updated: 2026-05-28T01:23:30Z
-- Last pushed: 2026-05-28T01:23:24Z
+- Last pushed: 2026-11-30T17:24:49Z
 - Topics: business-technology-platform, cap, hana-cloud, nodejs, opensap, owner-jung-thomas, sample, sap-btp, sap-cap, sap-hana
 
 ## Required manual review

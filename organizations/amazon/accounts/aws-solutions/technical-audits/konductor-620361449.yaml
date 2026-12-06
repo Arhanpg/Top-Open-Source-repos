@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:50:46+00:00'
-evidence_fingerprint: a03462fde57e839565e57616851c44dcefc815c8debb551b2072984aca1f6a3a
+generated_at: '2026-12-06T15:01:10+00:00'
+evidence_fingerprint: 42308817c0a304e844852252df7781d5fd81b54ecd1759fcd27cee25a74f3bce
 repository_metadata:
   company: Amazon
   account: aws-solutions
@@ -43,7 +43,12 @@ analysis:
     orchestration for requirements, design, implementation, and QA.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Rust
+    - Python
+    - Shell
+    - JavaScript
+    - Makefile
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -103,7 +108,12 @@ evidence_sources:
   blob_sha: be6d3548b54949260e39383ba92570911b06cbbd
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Rust: 5492759
+    Python: 1084428
+    Shell: 557642
+    JavaScript: 254962
+    Makefile: 56377
 - type: Git tree
   status: captured
   sha: d04f2bf0d5a1166a12e2f1e413866808f0ded4b4

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/triton-inference-server/local_cache/blob/main/README.md)
 - README blob SHA: 313dff815384274dd95e41282d6f67f913465a38
+- README bytes captured: 5287
+- README truncated at capture limit: False
 - Repository ID: 560618366
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:33:20+00:00
+- Captured: 2026-12-06T12:09:23+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> --> This repo contains an example implementation for caching data locally in-memory. Ask questions or report problems in the main Triton [issues page](https://github.com/triton-inference-server/server/issues). Use a recent cmake to build. First install the required dependencies. $ apt-get install libboost-dev rapidjson-dev To build the cache: $ mkdir build $ cd build $ cmake -DCMAKE_INSTALL_PREFIX:PATH=`pwd`/install .. $ make install The following required Triton repositories will be pulled and used in the build. By default the "main" branch/tag will be used for each repo but the following CMake arguments can be used to override. * triton-inference-server/core: `-D TRITON_CORE_REPO_TAG=[tag]` * triton-inference-server/common: `-D TRITON_COMMON_REPO_TAG=[tag]` Like other
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
@@ -58,6 +60,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - Metrics
 - Cache Metrics
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+No selected README section excerpts were captured.
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -86,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 7
 - Last updated: 2026-10-06T21:48:04Z
-- Last pushed: 2026-11-02T23:26:32Z
+- Last pushed: 2026-12-04T00:07:56Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T14:39:04+00:00'
+evidence_fingerprint: 236aa948282bff1d163e7a9be5ed47361ffd2f6ee3dea380feef90f4ee5fc058
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cfn-ps-salesforce-connect-appsync-rds-postgresql
+  repository_id: 670322961
+  url: https://github.com/aws-ia/cfn-ps-salesforce-connect-appsync-rds-postgresql
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:55:51Z'
+  stars: 2
+  readme_url: https://github.com/aws-ia/cfn-ps-salesforce-connect-appsync-rds-postgresql/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2f3d34ac2c092cfdaf4c6cd13d9aa0e7dbd052c3
+  manifest_paths:
+  - resolver/pom.xml
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - resolver/src/main/java/graphql/appsync/AppSyncSqlResolverInput.java
+  - resolver/src/main/java/graphql/appsync/AppSyncSqlResolverLambdaRequestHandler.java
+  - resolver/src/main/java/graphql/appsync/AwsSecretsManagerRetriever.java
+  - resolver/src/main/java/graphql/appsync/AwsSystemsManagerRetriever.java
+  repository_tree:
+    status: captured
+    sha: 1d1f0d90d1d621b256961a73a867ca0db864f943
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - HTML
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - appsync
+    - aws-lambda-java-core
+    - graphql.resolvers.sql
+    - gson
+    - guava
+    - junit-jupiter
+    - maven-compiler-plugin
+    - maven-shade-plugin
+    - mssql-jdbc
+    - ojdbc11
+    - postgresql
+    - secretsmanager
+    - ssm
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: resolver/src/main/java/graphql/appsync/AppSyncSqlResolverInput.java,
+    resolver/src/main/java/graphql/appsync/AppSyncSqlResolverLambdaRequestHandler.java, resolver/src/main/java/graphql/appsync/AwsSecretsManagerRetriever.java,
+    resolver/src/main/java/graphql/appsync/AwsSystemsManagerRetriever.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cfn-ps-salesforce-connect-appsync-rds-postgresql/blob/main/README.md
+  path: README.md
+  blob_sha: 2f3d34ac2c092cfdaf4c6cd13d9aa0e7dbd052c3
+  retrieved: true
+- type: manifest
+  path: resolver/pom.xml
+  blob_sha: c290794f298bc80cb35c8d7898cffd495528dec3
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 6ed770737f66fce33a512b38308ad61bfd87e5dc
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 5294774881be1b9eb3680dd8d8e63b5575487172
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: e683b0760de6842b071aed4f7910f8b92e6fbd8c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 138653
+    HTML: 72859
+    Shell: 7594
+    Python: 1978
+    Dockerfile: 899
+- type: Git tree
+  status: captured
+  sha: 1d1f0d90d1d621b256961a73a867ca0db864f943
+  truncated: false
+- type: source_file
+  path: resolver/src/main/java/graphql/appsync/AppSyncSqlResolverInput.java
+  blob_sha: 6345fcb942d7fedd753fae58d51c371b9479ade3
+  retrieved: true
+- type: source_file
+  path: resolver/src/main/java/graphql/appsync/AppSyncSqlResolverLambdaRequestHandler.java
+  blob_sha: 619d9f78d5bf1c4b79d9e27a5d84f7b3165b4cdb
+  retrieved: true
+- type: source_file
+  path: resolver/src/main/java/graphql/appsync/AwsSecretsManagerRetriever.java
+  blob_sha: 24dc61b017f2f51ac41312b92c83c1bf250a5a42
+  retrieved: true
+- type: source_file
+  path: resolver/src/main/java/graphql/appsync/AwsSystemsManagerRetriever.java
+  blob_sha: 84e8635ea8c0cdeea8d7e517b287fdb89fe478d7
+  retrieved: true

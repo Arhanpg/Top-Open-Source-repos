@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T22:42:50+00:00
+- Captured: 2026-12-06T12:36:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,9 +86,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 61
-- Forks at capture: 55
+- Forks at capture: 52
 - Last updated: 2026-11-11T14:48:27Z
-- Last pushed: 2026-11-19T20:11:28Z
+- Last pushed: 2026-12-04T19:28:22Z
 - Topics: extensions, sample, sample-code, sap-digital-manufacturing
 
 ## Required manual review

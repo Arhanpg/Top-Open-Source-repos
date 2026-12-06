@@ -6951,23 +6951,90 @@
         "transformers"
       ],
       "last_seen_scan_id": "2026-12-06T09:16:09+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/amazon-science/chronos-forecasting/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "a09f3b4f093015736de2a1f53224a785634bc53f",
+      "readme_excerpt": "This package provides an To perform inference with",
+      "readme_headings": [
+        "Chronos: Pretrained Models for Time Series Forecasting",
+        "🚀 News",
+        "✨ Introduction",
+        "Available Models",
+        "📈 Usage",
+        "Forecasting",
+        "Load historical target values and past values of covariates",
+        "(Optional) Load future values of covariates",
+        "Generate predictions with covariates",
+        "Forecasting with text",
+        "📝 Citation"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "✨ Introduction",
+          "excerpt": "This package provides an"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "📈 Usage",
+          "excerpt": "To perform inference with"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 11509,
+      "languages_bytes": {
+        "Python": 2011580
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "362d61f83c7d7c5f29dd8726b9014994d6a82acf",
+          "size": 2213,
+          "content_status": "captured",
+          "dependency_hints": [
+            "accelerate",
+            "boto3",
+            "chronos-forecasting",
+            "datasets",
+            "einops",
+            "fev",
+            "gluonts",
+            "joblib",
+            "mypy",
+            "numpy",
+            "packaging",
+            "pandas",
+            "peft",
+            "pytest",
+            "rich",
+            "tensorboard",
+            "torch",
+            "transformers",
+            "typer",
+            "typer-config"
+          ]
+        },
+        {
+          "path": "docs/requirements.txt",
+          "sha": "e3c2193f66b893098d8eb07365e413b3c3b32945",
+          "size": 134,
+          "content_status": "captured",
+          "dependency_hints": [
+            "mike",
+            "mkdocs-jupyter",
+            "mkdocs-material",
+            "mkdocstrings",
+            "ruff"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-29T10:52:15+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T10:47:55+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -39598,23 +39665,86 @@
       "open_issues": 10,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T09:16:09+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/amazon-science/StaminaBench/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "5dbab142b35efe8c158d040c8544f99b051287b8",
+      "readme_excerpt": "llm.zip has two issues",
+      "readme_headings": [
+        "StaminaBench: Stress-Testing Coding Agents over 100 Interaction Turns",
+        "The Framework",
+        "Supported Agent Harnesses",
+        "Setup",
+        "1. Python environment",
+        "2. AWS / Bedrock",
+        "3. Docker images",
+        "Env vars forwarded into the container",
+        "Host UID mismatch",
+        "Running an Evaluation",
+        "Quick smoke test (mock agent)",
+        "Real run",
+        "Rough timing",
+        "Key config fields",
+        "Output",
+        "Pre-Generating Scenarios",
+        "Programmatic (no LLM calls, fast)",
+        "LLM-sampled",
+        "Pre-generated data used in the paper",
+        "Known issues",
+        "More Domains",
+        "Configuration and language",
+        "Generating the scenarios",
+        "Layout",
+        "Tests",
+        "Fast unit tests (no Docker)",
+        "Full suite (requires Docker images)",
+        "Scoring"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Known issues",
+          "excerpt": "llm.zip has two issues"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 25441,
+      "languages_bytes": {
+        "Python": 7902800,
+        "Shell": 2344
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "2c731e3eafffeef66d2558619d88929c450ad1c8",
+          "size": 874,
+          "content_status": "captured",
+          "dependency_hints": [
+            "fastapi",
+            "litellm",
+            "numpy",
+            "omegaconf",
+            "openai",
+            "pandas",
+            "pydantic",
+            "pytest",
+            "pytest-asyncio",
+            "pyyaml",
+            "requests",
+            "strands-agents",
+            "strands-ai-functions",
+            "tabulate",
+            "tqdm",
+            "uvicorn"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-26T03:09:45+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T11:16:43+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -41801,23 +41931,88 @@
         "prompt-injection"
       ],
       "last_seen_scan_id": "2026-12-06T09:16:09+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/amazon-science/task-tampering-prompt-injection/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "4d1265cf1912fb16cfee1e86d5958e112ad06dfc",
+      "readme_excerpt": "Requires Python 3.11+ and See CONTRIBUTING for more",
+      "readme_headings": [
+        "Task-Tampering Prompt Injection",
+        "Release scope",
+        "1. Install",
+        "Bedrock provider modification",
+        "2. Attach the data",
+        "3. Run",
+        "Attack evaluation (no defense)",
+        "what would run (environments, cases, variant counts)",
+        "one case",
+        "a whole environment, one variant per primitive per case (plus each case's original)",
+        "clean (no-injection) utility run, written to <env>_no_injection/",
+        "Defense evaluation",
+        "resume an interrupted run (skips completed samples)",
+        "Scoring",
+        "Defenses",
+        "Evaluation settings",
+        "Layout",
+        "Intended use",
+        "Citation",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "1. Install",
+          "excerpt": "Requires Python 3.11+ and"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 12476,
+      "languages_bytes": {
+        "Python": 1123774,
+        "Shell": 3917
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "751cb761a6c474ad8c391ab0d60df40f219cda70",
+          "size": 1164,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aioboto3",
+            "inspect-ai",
+            "jsonschema",
+            "mcp",
+            "pydantic",
+            "pyyaml"
+          ]
+        },
+        {
+          "path": "data/environments/devops/sandbox_template/repository/requirements.txt",
+          "sha": "7a16099b72a715a32d3de4960e7a759915376394",
+          "size": 97,
+          "content_status": "captured",
+          "dependency_hints": [
+            "Flask",
+            "PyJWT",
+            "flask-cors",
+            "pytest",
+            "pytest-cov",
+            "python-dotenv"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-29T11:36:53+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T11:24:45+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -44022,23 +44217,82 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T09:16:09+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/amazon-science/uniqsketch/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "57657ad4dcc398b47936d190c954f26dcbdd0b60",
+      "readme_excerpt": "conda install -c bioconda Strain-level assignment is hard UniqSketch vendors the following",
+      "readme_headings": [
+        "UniqSketch",
+        "How it works",
+        "Installation",
+        "conda installation (recommended)",
+        "Using CMake",
+        "Using Make",
+        "Verifying installation",
+        "Running Tests",
+        "CMake",
+        "Make",
+        "Quick Start",
+        "Output",
+        "uniqsketch",
+        "querysketch",
+        "Usage",
+        "uniqsketch",
+        "querysketch",
+        "comparesketch",
+        "Choosing parameters",
+        "Troubleshooting",
+        "Dependencies",
+        "License",
+        "Citation"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "conda installation (recommended)",
+          "excerpt": "conda install -c bioconda"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "How it works",
+          "excerpt": "Strain-level assignment is hard"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Dependencies",
+          "excerpt": "UniqSketch vendors the following"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 20322,
+      "languages_bytes": {
+        "C++": 90824,
+        "CMake": 2298,
+        "Makefile": 1460
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "6583fa437c3135282969fc60ec4d6d3c70dbfc94",
+          "size": 2298,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "Makefile",
+          "sha": "f8fc5dd88ac92fe4cde6b9a5b169d65bef2b158c",
+          "size": 1460,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-29T11:48:41+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T11:32:21+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -45440,23 +45694,69 @@
       "open_issues": 5,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T09:16:09+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/amazon-science/wire/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "9565ed0f30b2424075f6f2a4059180c7f45e816c",
+      "readme_excerpt": "**Shipped** data/wire_queries.parquet, data/wire_images.parquet, data/wire_labels.parquet: See CONTRIBUTING for how",
+      "readme_headings": [
+        "WIRE: a human-annotated resource for multimodal image retrieval",
+        "Abstract",
+        "The dataset",
+        "What is shipped, and what is not",
+        "Rebuilding the full dataset",
+        "What a rebuild recovers",
+        "Repository layout",
+        "License",
+        "Security",
+        "Citation"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "What is shipped, and what is not",
+          "excerpt": "**Shipped** data/wire_queries.parquet, data/wire_images.parquet, data/wire_labels.parquet:"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for how"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 10730,
+      "languages_bytes": {
+        "Python": 112793
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "d8641c1b65a1fb9db5b5b02b07b61981752ffc24",
+          "size": 1007,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aiohttp",
+            "datasets",
+            "flake8",
+            "huggingface_hub",
+            "isort",
+            "lxml",
+            "numpy",
+            "pillow",
+            "pyarrow",
+            "pytest",
+            "pyyaml",
+            "tqdm",
+            "trafilatura"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-29T12:00:05+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-06T11:46:33+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -46435,12 +46735,72 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T09:16:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 100576,
+        "Dockerfile": 1633
+      },
+      "readme_url": "https://github.com/amazon-science/BlurringBlockBoundaries/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "e02efe75c1ebb8f07ed374df00ec5db6c7ab80dd",
+      "readme_excerpt": "The Dockerfile installs the",
+      "readme_headings": [
+        "Blurring the Block Boundaries (B3)",
+        "Layout",
+        "Install",
+        "Data",
+        "Main table",
+        "Other experiments",
+        "License",
+        "Citation"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Install",
+          "excerpt": "The Dockerfile installs the"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 5247,
+      "manifest_paths": [
+        {
+          "path": "Dockerfile",
+          "sha": "974a4dcab41bac1d562fa973654f706dd1b1065e",
+          "size": 1633,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "pyproject.toml",
+          "sha": "d8491ef2f576f2cef57129b2f299786c6afd87af",
+          "size": 423,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "requirements.txt",
+          "sha": "ba3b823b005da0cb58d56c73b7be0ad4cdadacfd",
+          "size": 205,
+          "content_status": "captured",
+          "dependency_hints": [
+            "accelerate",
+            "evalplus",
+            "lm-eval",
+            "math_verify",
+            "pyyaml"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T10:36:55+00:00"
     },
     "amazon-science/confusion-to-clarity": {
       "id": 1478660881,
@@ -46469,12 +46829,90 @@
         "text-classification"
       ],
       "last_seen_scan_id": "2026-12-06T09:16:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 262296,
+        "Shell": 3069
+      },
+      "readme_url": "https://github.com/amazon-science/confusion-to-clarity/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "4af9a9b1427df1ce6178b8563c703f9f22f0fdec",
+      "readme_excerpt": "Amazon<br> label pairs, a **No training.** The classifier Reproduce the full pipeline",
+      "readme_headings": [
+        "Abstract",
+        "Highlights",
+        "Why confusion awareness?",
+        "Installation",
+        "from the repository root",
+        "Data",
+        "Flipkart (pinned revision)",
+        "LEDGAR (pinned revision)",
+        "WOS: download WebOfScience.zip from https://data.mendeley.com/datasets/9rw3vkcfy4/2 and",
+        "extract so that data/raw/wos/ contains X.txt, Y.txt (from WOS46985/) and Meta-data/Data.xlsx",
+        "Quick start",
+        "4. Retrieval baseline on the TRAIN split -> confusion statistics",
+        "5. Confused pairs -> per-example reasoning -> consolidation -> bidirectional merge -> partner lookup",
+        "6. Evaluate on the TEST split",
+        "Paper rows and configs",
+        "Results",
+        "LLM providers",
+        "Repository structure",
+        "Tests",
+        "Citation",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Amazon<br> label pairs, a"
+        },
+        {
+          "category": "Features and capabilities",
+          "heading": "Highlights",
+          "excerpt": "**No training.** The classifier"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Quick start",
+          "excerpt": "Reproduce the full pipeline"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 12369,
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "44a178c91da9f1a490c3db8f07cbd0b44728032c",
+          "size": 956,
+          "content_status": "captured",
+          "dependency_hints": [
+            "black",
+            "boto3",
+            "datasets",
+            "hydra-core",
+            "isort",
+            "matplotlib",
+            "mypy",
+            "numpy",
+            "omegaconf",
+            "openpyxl",
+            "pytest",
+            "requests",
+            "sentence-transformers",
+            "tqdm"
+          ]
+        }
+      ],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T10:58:19+00:00"
     },
     "amazon-science/evolution-of-cooperation-multilingual-llm": {
       "id": 1416486419,
@@ -46497,12 +46935,39 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T09:16:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Jupyter Notebook": 4224425,
+        "Python": 191181
+      },
+      "readme_url": "https://github.com/amazon-science/evolution-of-cooperation-multilingual-llm/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "324c7614489f2a9b46b6163d4a3234af15afe85d",
+      "readme_excerpt": "See CONTRIBUTING for more",
+      "readme_headings": [
+        "Replication Code for Evolution of Cooperation in LLM Societies : A Multi-Lingual Examination",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 1498,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T11:07:43+00:00"
     },
     "amazon-science/video-frame-selection-survey": {
       "id": 1479545182,
@@ -46525,12 +46990,68 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-06T09:16:09+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {},
+      "readme_url": "https://github.com/amazon-science/video-frame-selection-survey/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "cc3e54dcc93d3f1e48fb04210c0ac700be14d124",
+      "readme_excerpt": "Score frames using deep See CONTRIBUTING for more",
+      "readme_headings": [
+        "Video Frame Selection Survey",
+        "Contents",
+        "Survey",
+        "Papers",
+        "Query-Agnostic: Classical",
+        "Query-Agnostic: Feature-Based",
+        "Query-Agnostic: Learned",
+        "Query-Aware, Training-Free: Encoder",
+        "Relevance only",
+        "Stochastic diversity",
+        "Optimization-based diversity",
+        "Segmentation-based selection",
+        "Adaptive exploration",
+        "Internal-attention scoring",
+        "Automatic discovery and routing of selectors",
+        "Query-Aware, Training-Free: Generative",
+        "Query routing and decomposition",
+        "Cascaded pipelines",
+        "Temporal grounding and consensus",
+        "Query-Aware: Learning",
+        "Supervised",
+        "Reinforcement learning",
+        "Pre-VLM learned samplers (historical context)",
+        "Agentic Reasoning Systems (Appendix)",
+        "Visual Compression Methods (Orthogonal)",
+        "Auxiliary Frame Selection",
+        "Datasets and Benchmarks",
+        "Short-video QA (control / stress-test, ≲ 3 min)",
+        "Long-video QA (main target for frame selection)",
+        "Explicit keyframe evaluation (intrinsic metrics)"
+      ],
+      "readme_sections": [
+        {
+          "category": "Features and capabilities",
+          "heading": "Query-Agnostic: Feature-Based",
+          "excerpt": "Score frames using deep"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 38682,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-06T11:39:33+00:00"
     }
   },
   "pages_fetched": 18,
@@ -46545,5 +47066,5 @@
   "repository_count": 534,
   "retrieved_at": "2026-12-06T09:16:34+00:00",
   "enrichment_cursor": "amazon-science/wire",
-  "last_enrichment_run_at": "2026-11-29T12:00:05+00:00"
+  "last_enrichment_run_at": "2026-12-06T11:46:33+00:00"
 }

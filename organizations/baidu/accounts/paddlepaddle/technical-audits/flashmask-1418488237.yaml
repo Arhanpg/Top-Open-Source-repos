@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:31:12+00:00'
-evidence_fingerprint: c897b677146a69650d9540e3d7d2cf1a44b435c74f3d143122fdf5d022284ec7
+generated_at: '2026-12-06T14:41:36+00:00'
+evidence_fingerprint: 90b1409ae81c23e23cae57e859e6887eab5f1bc1b9aebff4c3ccc12e91266a70
 repository_metadata:
   company: Baidu
   account: PaddlePaddle
@@ -52,7 +52,12 @@ analysis:
     evidence:
     - README.md#✨ Key Features
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Cuda
+    - C++
+    - Shell
+    - CMake
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -97,7 +102,12 @@ evidence_sources:
   blob_sha: 417f957822f10acf3123d7e709146f253a21b27c
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 2105908
+    Cuda: 242989
+    C++: 22406
+    Shell: 18982
+    CMake: 8591
 - type: Git tree
   status: captured
   sha: f08e09f184da834912ff0fceb0b5f88ec257070a

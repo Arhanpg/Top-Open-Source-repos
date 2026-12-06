@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:30:24+00:00'
-evidence_fingerprint: 8a52e5dd6c80666724c89fd5361eae4096d8a700c234d852819c16c4ae5f5fb2
+generated_at: '2026-12-06T14:40:48+00:00'
+evidence_fingerprint: fd8767c1b20c9d51c4690506241e3578dfab9b37190ef9aa6730774566a5979e
 repository_metadata:
   company: Amazon
   account: model-checking
@@ -41,7 +41,9 @@ analysis:
     by CBMC.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - Makefile
     frameworks_and_libraries: []
     dependencies:
     - '@types/glob'
@@ -99,7 +101,9 @@ evidence_sources:
   blob_sha: 251aafc51b593e08d428d3ea88e5358f3424399e
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 105945
+    Makefile: 506
 - type: Git tree
   status: captured
   sha: 9f8795727811313a689ade4f0d5ee50e1a810fa0

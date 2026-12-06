@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-controllers-k8s/acmpca-controller/blob/main/README.md)
 - README blob SHA: 899a90833103f8897fdadc37f30b2b7e39d34a11
+- README bytes captured: 3864
+- README truncated at capture limit: False
 - Repository ID: 481696817
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:34:24+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T10:49:07+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for AWS Private Certificate Authority. Please [log issues][ack-issues] and feedback on the main AWS Controllers for Kubernetes Github project. The ACK service controller for AWS Private Certificate Authority supports the following resources: - CertificateAuthority - Certificate - CertificateAuthorityActivation The ACK service controller for AWS Private Certificate Authority is free of charge. With AWS Private Certificate Authority (AWS Private CA), you pay a monthly fee for the operation of each private certificate authority (CA), the private certificates you issue each month, and the use of the Online
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for AWS Private Certificate Authority. Please [log issues][ack-issues] and feedback on
 
 ### README headings
 
@@ -40,16 +43,24 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: ACK service controller for AWS Private Certificate Authority
+
+> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for AWS Private Certificate Authority. Please [log issues][ack-issues] and feedback on
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 65,815 |
-| Go | 13,616 |
-| Smarty | 4,452 |
-| Go Template | 3,812 |
+| Python | 93,157 |
+| Go | 35,766 |
+| Smarty | 5,783 |
+| Go Template | 4,058 |
 | Makefile | 565 |
 
 ## Build and dependency manifest paths
@@ -73,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 14
 - Last updated: 2026-11-10T22:39:24Z
-- Last pushed: 2026-11-10T21:39:38Z
+- Last pushed: 2026-12-01T23:50:23Z
 - Topics: Not supplied
 
 ## Required manual review

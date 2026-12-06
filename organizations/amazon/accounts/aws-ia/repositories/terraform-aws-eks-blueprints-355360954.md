@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T10:53:40+00:00
+- Captured: 2026-12-06T10:49:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3047
-- Forks at capture: 1507
-- Last updated: 2026-11-26T12:43:22Z
-- Last pushed: 2026-11-24T11:53:06Z
+- Stars at capture: 3048
+- Forks at capture: 1508
+- Last updated: 2026-12-05T02:24:30Z
+- Last pushed: 2026-11-30T11:53:17Z
 - Topics: aws-eks-cluster, bottlerocket, eks, eks-addons, eks-clusters, eks-fargate, fargate, kubernetes, terraform
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:46:05+00:00'
-evidence_fingerprint: 3432dbf1eed650504c2d41138105256e729a43bc7349d420b33b3974ea46cfe4
+generated_at: '2026-12-06T14:56:30+00:00'
+evidence_fingerprint: b8e4d7603d0f97f475afe7f6400cfe16bde377ddb75c7415721d290619570940
 repository_metadata:
   company: Microsoft
   account: dotnet
@@ -66,7 +66,14 @@ analysis:
     evidence:
     - README.md#Features
   technology_stack:
-    languages: []
+    languages:
+    - C#
+    - C++
+    - C
+    - PowerShell
+    - Shell
+    - CMake
+    - Batchfile
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -102,7 +109,14 @@ evidence_sources:
   blob_sha: f8158741da6540e21997966515bee4c5f236d9a4
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C#: 3499319
+    C++: 301953
+    C: 58341
+    PowerShell: 22571
+    Shell: 20995
+    CMake: 5863
+    Batchfile: 664
 - type: Git tree
   status: captured
   sha: 036bd3a90568576fff630632c7ca0e84ba9b2c51

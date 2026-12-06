@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/mindsphere/node-red-contrib-mindconnect/blob/master/README.md)
 - README blob SHA: 9ea4c19b98daf1224e4c6048d486d9f177c6fdf3
+- README bytes captured: 16639
+- README truncated at capture limit: False
 - Repository ID: 155538725
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:43:01+00:00
+- Captured: 2026-12-06T10:56:55+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This node enables the Node-RED users to upload timeseries, files and events to Insights Hub. This project has started as a community effort at Siemens AG and is now available for general use. The node is written in typescript/javascript without any native dependencies so it should work beside x86 also on other platforms (e.g. on raspberry pi, IoT2000 etc, you just have to have Node-RED installed). For legacy tenants using `*.mindsphere.io` application URLs, explicitly select v3: cd ~/.node-red/ npm install @mindconnect/node-red-contrib-mindconnect@3 The v4 release is for migrated tenants using application URLs such as `<customerTenantId>-<appName>-<coreTenantId>.<region>.siemens.app`. Confirm your tenant's migration status before
+> For legacy tenants using
 
 ### README headings
 
@@ -60,6 +62,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - set http proxy environment variable if you are using e.g. fiddler on the localhost.
 - How to setup development environment
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installing the node
+
+> For legacy tenants using
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -90,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 51
 - Forks at capture: 1
 - Last updated: 2026-10-30T07:26:05Z
-- Last pushed: 2026-10-30T07:22:36Z
+- Last pushed: 2026-12-01T20:21:56Z
 - Topics: industrial-iot, insights-hub, mindconnect, node-red, node-red-contrib, nodejs, siemens, siemens-xcelerator
 
 ## Required manual review

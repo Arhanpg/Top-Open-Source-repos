@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T19:04:29+00:00'
-evidence_fingerprint: f8f156270eec0c112f933abbbdbe2fca28a5bb6ee95e164e9e52dd50b5f5de96
+generated_at: '2026-12-06T14:39:27+00:00'
+evidence_fingerprint: f32cbedc65b9ae5a335871c5819ca52c8aaa02411a2e6b4ad7f89aab98d93c90
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -32,7 +32,8 @@ analysis:
   why_used: 'When running Amazon MSK, there are questions which should be addressed:'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -64,7 +65,8 @@ evidence_sources:
   blob_sha: 83191ddc1a279365598f97e8c5a0f08ccb1b2299
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 43488
 - type: Git tree
   status: captured
   sha: b663049633714b43c4c84e82f097dbd4270a5926

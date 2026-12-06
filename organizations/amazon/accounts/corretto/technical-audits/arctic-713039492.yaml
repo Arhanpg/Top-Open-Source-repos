@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:37:42+00:00'
-evidence_fingerprint: c7f35c32bf7a8b25b2b7c2fca8bfac2ec91db01eff4c6d792a875db7d5d92352
+generated_at: '2026-12-06T14:48:05+00:00'
+evidence_fingerprint: dc52a387ccc80a9511006fc16ce00e9b6d0debebc80508a3f3e3e6093103b146
 repository_metadata:
   company: Amazon
   account: corretto
@@ -43,7 +43,8 @@ analysis:
     UI tests. **Arctic** supports existing tests and is agnostic to how those tests are written.'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Java
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -92,7 +93,8 @@ evidence_sources:
   blob_sha: a1ce6b3531e031bc2aa96322c8c0415326ec0bb7
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Java: 896555
 - type: Git tree
   status: captured
   sha: 53905e91a15d25ca40e59c2f93ba724ecc241fe7

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/alm-plug-in-for-grafana/blob/main/README.md)
 - README blob SHA: 2a2766fb760e0045e24fc9238a4738df078e9757
+- README bytes captured: 3641
+- README truncated at capture limit: False
 - Repository ID: 341493599
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:35:26+00:00
+- Captured: 2026-12-06T12:20:59+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Latest release !Latest release The ALM plug-in for Grafana (alm-plug-in-for-grafana) lets you extend your analytics solutions for application life-cycle management. This plugin is based on the SAP Cloud ALM analytics API, which is documented here. This API enables you to build dashboards and reports aggregating all types of data managed by SAP Cloud ALM. It comes with OData and REST endpoints exposing analytics data. With the SAP ALM plug-in for REST interface you are able to connect your **SAP Cloud ALM** or **SAP Focused RUN** tenants and get data in table format or time-series format to get new insights into
+> 1. Install the data **Grafana** >= 12.0 (built
 
 ### README headings
 
@@ -37,6 +39,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - How to Obtain Support
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Getting Started
+
+> 1. Install the data
+
+### Limitations and security: Compatibility
+
+> **Grafana** >= 12.0 (built
 
 ## GitHub language statistics
 
@@ -69,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 8
 - Last updated: 2026-10-01T13:11:42Z
-- Last pushed: 2026-05-26T15:57:29Z
+- Last pushed: 2026-11-30T16:11:59Z
 - Topics: calm, frun, grafana-plugin
 
 ## Required manual review

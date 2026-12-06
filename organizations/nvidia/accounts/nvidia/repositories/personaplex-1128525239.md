@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/personaplex/blob/main/README.md)
-- README blob SHA: faa612f03ec0839fb39ab749b61652ecbb164aeb
-- README bytes captured: 10131
+- README blob SHA: e3019ab59836f3b79e2c6e29cf4a2fe2f075c628
+- README bytes captured: 10535
 - README truncated at capture limit: False
 - Repository ID: 1128525239
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T19:37:03+00:00
+- Captured: 2026-12-06T14:13:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -41,6 +41,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Launch Server
 - Endless Conversations
 - Offline Evaluation
+- Usage Examples
 - Voices
 - Prompting Guide
 - Assistant Role
@@ -84,6 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - client/package.json (capture: captured) — dependency clues: @eslint/js, @types/react, @types/react-dom, @types/ws, autoprefixer, daisyui, eruda, eslint, eslint-config-prettier, eslint-plugin-prettier, eslint-plugin-react, globals, nodemon, opus-recorder, postcss, prettier, prettier-eslint, prettier-plugin-tailwindcss, react, react-dom
 - moshi/pyproject.toml (capture: captured) — dependency clues: aiohttp, einops, huggingface-hub, numpy, safetensors, sentencepiece, sounddevice, sphn, torch
 - moshi/requirements.txt (capture: captured) — dependency clues: aiohttp, einops, huggingface-hub, numpy, safetensors, sentencepiece, sounddevice, sphn, torch
+- examples/vllm-omni_high-concurrency/docker/Makefile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -94,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 12215
-- Forks at capture: 1648
-- Last updated: 2026-11-23T19:20:26Z
-- Last pushed: 2026-11-06T07:44:40Z
+- Stars at capture: 12421
+- Forks at capture: 1676
+- Last updated: 2026-12-06T08:55:32Z
+- Last pushed: 2026-11-30T02:03:01Z
 - Topics: Not supplied
 
 ## Required manual review

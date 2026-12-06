@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-04T13:02:34+00:00
+- Generated: 2026-12-06T14:52:20+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Java, Kotlin
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: auto-value, auto-value-annotations, central-publishing-maven-plugin, guava, jsr305, junit, junit-jupiter, junit-jupiter-engine, junit-jupiter-params, junit-platform-launcher, kotlin-maven-plugin, kotlin-reflect, kotlin-stdlib, maven-compiler-plugin, maven-gpg-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-source-plugin, maven-surefire-plugin, protobuf-javalite, snakeyaml, test-parameter-injector, test-parameter-injector-junit5, test-parameter-injector-parent, truth
 - Build/package tools: Maven project manifest
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml, junit4/pom.xml, junit5/pom.xml
 - Sampled source files: junit4/src/main/java/com/google/testing/junit/testparameterinjector/ByteStringReflection.java, junit4/src/main/java/com/google/testing/junit/testparameterinjector/DurationParsing.java, junit4/src/main/java/com/google/testing/junit/testparameterinjector/ExecutableValidationResult.java, junit4/src/main/java/com/google/testing/junit/testparameterinjector/GenericParameterContext.java
 - Git tree state: captured
-- Evidence fingerprint: 89d9ea5563bf1e2ab0a001764fbe597c9f79aeaa40bd60223b42ac072938f714
+- Evidence fingerprint: 4c68be7c1006de84461ef7e526f033849ec0cda68e21efd3063dd475929c09fc
 
 ## Unverified / unknown
 

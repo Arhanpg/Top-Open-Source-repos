@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-js-community/feature-toggle-library/blob/main/README.md)
 - README blob SHA: e310afdbba6986e5453f8c5a9ade206910ac5836
+- README bytes captured: 4663
+- README truncated at capture limit: False
 - Repository ID: 616362565
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:36:23+00:00
+- Captured: 2026-12-06T11:04:43+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> SAP BTP feature toggle library enables Node.js applications using the SAP Cloud Application Programming Model to maintain live-updatable feature toggles via Redis. - Set up project with `@sap/cds`. - Install library: npm install --save @cap-js-community/feature-toggle-library - For CAP Feature Toggles everything is configured automatically. - The library acts as a CDS-Plugin and registers a `FeatureService`, which can be used to check and update toggles. - For details see Example CAP Server. - Same as previous section. - Write `toggles.yaml` configuration file: /check/priority: type: number fallbackValue: 0 validations: - scopes: [user, tenant] - regex: '^\d+$' - Add configuration path to `package.json`:
+> SAP BTP feature toggle Set up project with
 
 ### README headings
 
@@ -38,6 +40,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Support, Feedback, Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: SAP BTP Feature Toggle Library
+
+> SAP BTP feature toggle
+
+### Getting started and usage: Getting Started (CAP Feature Toggles)
+
+> Set up project with
 
 ## GitHub language statistics
 
@@ -67,9 +81,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 9
-- Forks at capture: 4
+- Forks at capture: 3
 - Last updated: 2026-11-11T15:23:39Z
-- Last pushed: 2026-11-11T14:23:33Z
+- Last pushed: 2026-12-01T13:08:40Z
 - Topics: cloud-foundry, feature-flags, feature-toggles, plugin, redis, sap-btp, sap-cap
 
 ## Required manual review

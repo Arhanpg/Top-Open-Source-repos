@@ -6,8 +6,8 @@
 - Repository: [apple/swift-nio-ssl](https://github.com/apple/swift-nio-ssl)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/swift-nio-ssl/blob/main/README.md)
-- README blob SHA: 931a2ba692e08fe6ad4ebc2d568b3a3e0c6d72c3
-- README bytes captured: 3066
+- README blob SHA: c225abde255536f83f3fcce0255369c177b49cef
+- README bytes captured: 3092
 - README truncated at capture limit: False
 - Repository ID: 122145065
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:59:17+00:00
+- Captured: 2026-12-06T14:21:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,12 +50,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | C++ | 5,173,936 |
 | Assembly | 5,081,430 |
-| C | 3,953,470 |
-| Swift | 1,017,929 |
+| C | 3,953,612 |
+| Swift | 1,092,095 |
 | NASL | 239,502 |
 | Python | 28,783 |
 | Shell | 27,656 |
-| CMake | 10,747 |
+| CMake | 10,840 |
 | Ruby | 4,965 |
 | Dockerfile | 1,005 |
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 448
+- Stars at capture: 449
 - Forks at capture: 200
-- Last updated: 2026-11-29T06:23:04Z
-- Last pushed: 2026-11-26T16:00:29Z
+- Last updated: 2026-12-06T06:49:01Z
+- Last pushed: 2026-12-04T16:06:35Z
 - Topics: swift5, swiftnio, tls, tls-support
 
 ## Required manual review

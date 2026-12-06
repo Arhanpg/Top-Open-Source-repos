@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:50:49+00:00
+- Captured: 2026-12-06T13:48:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-06-05T10:28:54Z
-- Last pushed: 2026-06-05T10:28:52Z
+- Last pushed: 2026-12-02T12:01:04Z
 - Topics: documentation, open-documentation-initiative, sap, source-in-ditacms
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T19:04:29+00:00
+- Generated: 2026-12-06T14:39:27+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: aws_msk_metrics_yaml_generator.py
 - Git tree state: captured
-- Evidence fingerprint: f8f156270eec0c112f933abbbdbe2fca28a5bb6ee95e164e9e52dd50b5f5de96
+- Evidence fingerprint: f32cbedc65b9ae5a335871c5819ca52c8aaa02411a2e6b4ad7f89aab98d93c90
 
 ## Unverified / unknown
 

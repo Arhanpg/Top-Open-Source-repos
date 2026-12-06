@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:09:29+00:00
+- Captured: 2026-12-06T11:40:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 46
 - Forks at capture: 18
 - Last updated: 2026-06-12T15:58:46Z
-- Last pushed: 2026-04-28T18:31:20Z
+- Last pushed: 2026-11-30T18:40:58Z
 - Topics: aws-cloudformation, aws-resources, cloudformation-cli, javascript, nodejs, resource-provider, typescript
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cdklabs/cdk-construct-connect-datalake-go/blob/main/README.md)
 - README blob SHA: 847260ca5152a8bc296dc62b079cd4828de63e8a
+- README bytes captured: 306
+- README truncated at capture limit: False
 - Repository ID: 1167106686
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,17 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:45:32+00:00
+- Captured: 2026-12-06T13:22:31+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> TODO: Fill this README out! Be sure to: * Change the title in this README * Edit your repository description on GitHub See CONTRIBUTING for more information. This project is licensed under the Apache-2.0 License.
+> See CONTRIBUTING for more
 
 ### README headings
 
 - My Project
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -45,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- cdklabscdkconstructconnectdatalake/go.mod (capture: captured) — dependency clues: github.com/aws/aws-cdk-go/awscdk/v2, github.com/aws/constructs-go/constructs/v10, github.com/aws/jsii-runtime-go, github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2, github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2, github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v50
+- cdklabscdkconstructconnectdatalake/go.mod (capture: captured) — dependency clues: github.com/aws/aws-cdk-go/awscdk/v2, github.com/aws/constructs-go/constructs/v10, github.com/aws/jsii-runtime-go, github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2, github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2, github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v54
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -59,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-09T18:54:24Z
-- Last pushed: 2026-11-23T18:31:25Z
+- Last pushed: 2026-11-30T18:22:29Z
 - Topics: Not supplied
 
 ## Required manual review

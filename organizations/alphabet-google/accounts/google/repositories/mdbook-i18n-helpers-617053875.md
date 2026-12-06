@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:23:41+00:00
+- Captured: 2026-12-06T11:38:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 227
-- Forks at capture: 57
-- Last updated: 2026-11-06T05:52:28Z
-- Last pushed: 2026-11-24T17:25:54Z
+- Stars at capture: 228
+- Forks at capture: 55
+- Last updated: 2026-12-03T18:23:00Z
+- Last pushed: 2026-12-01T10:47:24Z
 - Topics: gettext, i18n, l10n, mdbook, mdbook-preprocessor, mdbook-renderer, rust
 
 ## Required manual review

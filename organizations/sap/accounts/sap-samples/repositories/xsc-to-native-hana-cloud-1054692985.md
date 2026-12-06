@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/xsc-to-native-hana-cloud](https://github.com/SAP-samples/xsc-to-native-hana-cloud)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/xsc-to-native-hana-cloud/blob/main/README.md)
-- README blob SHA: 251ea428c60cc1d29d6e7de94c35e16fa9f5af64
-- README bytes captured: 25483
+- README blob SHA: 1c86859af7188367a28282c3e39eaec69f5861dc
+- README bytes captured: 25516
 - README truncated at capture limit: False
 - Repository ID: 1054692985
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:08:53+00:00
+- Captured: 2026-12-06T14:04:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,7 +83,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 12,466 |
+| JavaScript | 13,117 |
 
 ## Build and dependency manifest paths
 
@@ -101,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-08-31T08:56:55Z
-- Last pushed: 2026-11-26T05:54:55Z
+- Last pushed: 2026-12-03T09:13:11Z
 - Topics: bas, migration, sample, sap-hana-cloud, xsc, xsc-hana-cloud
 
 ## Required manual review

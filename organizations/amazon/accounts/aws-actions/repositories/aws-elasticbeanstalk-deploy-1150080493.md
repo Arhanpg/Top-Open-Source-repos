@@ -6,7 +6,9 @@
 - Repository: [aws-actions/aws-elasticbeanstalk-deploy](https://github.com/aws-actions/aws-elasticbeanstalk-deploy)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-actions/aws-elasticbeanstalk-deploy/blob/main/README.md)
-- README blob SHA: 1082da52a7190e0ca306442c293065f09723422a
+- README blob SHA: 1b83e1887198748b5e04746977b22d3e2172a2b0
+- README bytes captured: 51135
+- README truncated at capture limit: False
 - Repository ID: 1150080493
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:04:13+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:46:57+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A GitHub Action for deploying applications to AWS Elastic Beanstalk with automatic version management, environment creation, health monitoring, and intelligent retry logic. It supports both Beanstalk Standard (EC2-backed) environments and Beanstalk Cluster (EKS-backed) container environments. - Features - Choose Your Deployment Mode - Prerequisites - Step 1: Configure AWS Authentication - Step 2: Attach Required Permissions - Step 3: Create IAM Roles for Elastic Beanstalk - Step 4: Add GitHub Secrets - Beanstalk Standard Environments - Quick Start - Platform Configuration - Option Settings - Beanstalk Cluster Environments - Required Option Settings - Option A: Deploy a Pre-Built Image -
+> **Automatic Environment Creation**: Creates Create a workflow file Before using this action,
 
 ### README headings
 
@@ -59,13 +62,29 @@ This is repository-owner metadata, not an independently verified technical summa
 - Mode-Selecting Inputs
 - Optional Inputs
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Features
+
+> **Automatic Environment Creation**: Creates
+
+### Getting started and usage: Quick Start
+
+> Create a workflow file
+
+### Technology and requirements: Prerequisites
+
+> Before using this action,
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 283,544 |
+| TypeScript | 287,531 |
 | JavaScript | 2,314 |
 | Python | 247 |
 
@@ -87,7 +106,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 7
 - Last updated: 2026-11-07T09:56:54Z
-- Last pushed: 2026-10-30T21:38:14Z
+- Last pushed: 2026-12-05T02:33:31Z
 - Topics: Not supplied
 
 ## Required manual review

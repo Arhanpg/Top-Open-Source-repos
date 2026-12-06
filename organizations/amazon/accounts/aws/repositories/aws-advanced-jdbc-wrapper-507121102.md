@@ -6,8 +6,8 @@
 - Repository: [aws/aws-advanced-jdbc-wrapper](https://github.com/aws/aws-advanced-jdbc-wrapper)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-advanced-jdbc-wrapper/blob/main/README.md)
-- README blob SHA: 3190bb5f1faa0770cf28f62fc7de43f59b341772
-- README bytes captured: 102524
+- README blob SHA: ad94e650e42b0d97e559f5e9b6ee67eeba746769
+- README bytes captured: 103220
 - README truncated at capture limit: False
 - Repository ID: 507121102
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:58:30+00:00
+- Captured: 2026-12-06T13:29:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,9 +80,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 6,634,423 |
+| Java | 7,280,849 |
 | HTML | 37,371 |
-| PLpgSQL | 4,286 |
+| PLpgSQL | 5,608 |
 | Kotlin | 3,446 |
 | Shell | 1,366 |
 | Dockerfile | 287 |
@@ -108,9 +108,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 365
-- Forks at capture: 100
+- Forks at capture: 101
 - Last updated: 2026-11-26T16:48:28Z
-- Last pushed: 2026-11-28T02:30:51Z
+- Last pushed: 2026-12-05T03:52:07Z
 - Topics: Not supplied
 
 ## Required manual review

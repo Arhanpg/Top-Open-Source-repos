@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-ivs-client-go/blob/main/README.md)
 - README blob SHA: 741d2e0c25508723b3372a4b0cef2069ef2e1f31
+- README bytes captured: 1410
+- README truncated at capture limit: False
 - Repository ID: 1460628166
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:41:27+00:00
+- Captured: 2026-12-06T12:27:59+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Go bindings for the Amazon Interactive Video Service (IVS) client SDKs. Each product is a separate Go module in its own directory, with its own version. Add only the modules you use. Each module is a cgo binding over a native IVS SDK. The module holds Go source only. You download the native SDK for your platform from the IVS CDN, and the build finds it through `pkg-config`. Each module's README lists the requirements and the download, build and deploy steps. Each module is tagged `<directory>/vX.Y.Z`. Add a module with `go get`: go get github.com/aws/amazon-ivs-client-go/realtime A module version builds only
+> See CONTRIBUTING for more
 
 ### README headings
 
@@ -36,6 +38,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Documentation
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -63,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-19T15:54:17Z
-- Last pushed: 2026-11-19T15:54:37Z
+- Last pushed: 2026-11-30T12:11:52Z
 - Topics: Not supplied
 
 ## Required manual review

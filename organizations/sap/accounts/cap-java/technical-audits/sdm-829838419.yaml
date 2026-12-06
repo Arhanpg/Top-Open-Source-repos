@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:53:34+00:00'
-evidence_fingerprint: 6b3239db38921077aca93f2207e2d28d80cfecea1b2045ebc9d482870960a292
+generated_at: '2026-12-06T15:04:01+00:00'
+evidence_fingerprint: 300540afdb6546b077aacab57bb0f182db8d6a0859a99e3504b2c4ef186b0f2e
 repository_metadata:
   company: SAP
   account: cap-java
@@ -115,7 +115,13 @@ analysis:
     evidence:
     - README.md#Key features
   technology_stack:
-    languages: []
+    languages:
+    - Java
+    - CAP CDS
+    - Shell
+    - JavaScript
+    - HTML
+    - Rich Text Format
     frameworks_and_libraries: []
     dependencies:
     - '@cap-js/hana'
@@ -280,7 +286,13 @@ evidence_sources:
   blob_sha: 1a49eaa19192e68e2f1275d6ad38be10027f9e50
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Java: 3244678
+    CAP CDS: 318888
+    Shell: 68966
+    JavaScript: 51004
+    HTML: 31588
+    Rich Text Format: 401
 - type: Git tree
   status: captured
   sha: c631757d65b82c81aa6f274b4b16178aff4693dd

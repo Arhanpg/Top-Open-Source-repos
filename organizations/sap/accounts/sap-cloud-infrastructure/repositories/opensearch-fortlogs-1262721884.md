@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-cloud-infrastructure/opensearch-fortlogs/blob/main/README.md)
 - README blob SHA: dc6fc645df064cf2b7cf51292a9fb414320619ef
+- README bytes captured: 9542
+- README truncated at capture limit: False
 - Repository ID: 1262721884
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:49:22+00:00
+- Captured: 2026-12-06T11:44:33+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Custom OpenSearch Docker image that replaces the bundled `opensearch-security-analytics` and `opensearch-alerting` plugins with patched builds containing upstream fixes not yet merged. Upstream PRs with critical fixes are open but unmerged. This image ships those fixes by installing plugin ZIPs built from source branches before the patches land in an official release. `opensearchproject/opensearch:3.8.0` (linux/amd64) 1. Removes the stock `opensearch-security-analytics` and `opensearch-alerting` plugins. 2. Installs custom-built plugin ZIPs that include the patches listed below. - PRs by thecodingshrimp - PRs by carmeroa - PRs by thecodingshrimp - PRs by carmeroa - PRs by NelTdS Images are built and pushed to ghcr.io by
+> PRs by thecodingshrimp PRs
 
 ### README headings
 
@@ -45,13 +47,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Code of Conduct
 - Licensing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: opensearch-project/security-analytics
+
+> PRs by thecodingshrimp PRs
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Dockerfile | 1,530 |
+| Dockerfile | 1,531 |
 
 ## Build and dependency manifest paths
 
@@ -71,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-12T14:59:51Z
-- Last pushed: 2026-11-19T09:59:18Z
+- Last pushed: 2026-12-01T15:31:32Z
 - Topics: Not supplied
 
 ## Required manual review

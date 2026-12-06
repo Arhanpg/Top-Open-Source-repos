@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T10:59:56+00:00
+- Captured: 2026-12-06T11:05:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 699
-- Forks at capture: 81
-- Last updated: 2026-11-25T12:29:05Z
-- Last pushed: 2026-11-24T11:58:17Z
+- Stars at capture: 705
+- Forks at capture: 80
+- Last updated: 2026-12-03T02:16:55Z
+- Last pushed: 2026-12-02T11:38:42Z
 - Topics: abap, adt, clean-code, formatter, pretty-printer
 
 ## Required manual review

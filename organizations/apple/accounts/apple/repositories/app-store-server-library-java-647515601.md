@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/app-store-server-library-java/blob/main/README.md)
 - README blob SHA: 640dc46e75d60c02dba76320e21f837800d686d9
+- README bytes captured: 7866
+- README truncated at capture limit: False
 - Repository ID: 647515601
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:21:26+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T10:51:55+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Java server library for the App Store Server API, App Store Server Notifications, Retention Messaging API, and Advanced Commerce API. Also available in Swift, Python, and Node.js. 1. Installation 2. Documentation 3. Usage 4. Support - Java 11+ implementation 'com.apple.itunes.storekit:app-store-server-library:5.2.0' To use the App Store Server API or create promotional offer signatures, a signing key downloaded from App Store Connect is required. To obtain this key, you must have the Admin role. Go to Users and Access > Integrations > In-App Purchase. Here you can create and manage keys, as well as find your issuer ID. When using a
+> import com.apple.itunes.storekit.client.APIException; import com.apple.itunes.storekit.client.AppStoreServerAPIClient; Java 11+
 
 ### README headings
 
@@ -44,13 +47,25 @@ This is repository-owner metadata, not an independently verified technical summa
 - Promotional Offer Signature Creation
 - Support
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: API Usage
+
+> import com.apple.itunes.storekit.client.APIException; import com.apple.itunes.storekit.client.AppStoreServerAPIClient;
+
+### Technology and requirements: Requirements
+
+> Java 11+
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,356,916 |
+| Java | 1,703,241 |
 | Lua | 241 |
 
 ## Build and dependency manifest paths
@@ -68,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 281
-- Forks at capture: 67
-- Last updated: 2026-11-19T16:57:08Z
-- Last pushed: 2026-11-18T02:03:17Z
+- Stars at capture: 282
+- Forks at capture: 68
+- Last updated: 2026-12-04T13:57:40Z
+- Last pushed: 2026-12-03T21:18:35Z
 - Topics: Not supplied
 
 ## Required manual review

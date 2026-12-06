@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:53:05+00:00
+- Captured: 2026-12-06T12:21:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 11
 - Forks at capture: 7
 - Last updated: 2026-11-10T07:36:20Z
-- Last pushed: 2026-11-27T13:03:07Z
+- Last pushed: 2026-12-04T11:02:54Z
 - Topics: golang, http2, node, python, ruby, sample, sample-code, sap-btp
 
 ## Required manual review

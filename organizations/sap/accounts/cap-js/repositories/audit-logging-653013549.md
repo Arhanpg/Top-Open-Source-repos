@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-js/audit-logging/blob/main/README.md)
 - README blob SHA: fe340f111941ff3a8f7b0341e039e78f478a88e1
+- README bytes captured: 5596
+- README truncated at capture limit: False
 - Repository ID: 653013549
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:35:36+00:00
+- Captured: 2026-12-06T11:13:31+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> `@cap-js/audit-logging` is a CDS plugin providing integration to the SAP Audit Log service as well as out-of-the-box personal data-related audit logging based on annotations. Documentation can be found at cap.cloud.sap. In this guide, we use the Incidents Management reference sample app as the base to add change tracking to. Clone the repository and apply the step-by-step instructions: git clone https://github.com/cap-js/incidents-app cd incidents-app npm i To enable audit logging, simply add this self-configuring plugin package to your project: npm add @cap-js/audit-logging Identify entities and elements (potentially) holding personal data using `@PersonalData` annotations. Create a `db/data-privacy.cds` file and add the following: using
+> @cap-js/audit-logging is a CDS plugin providing integration to the SAP Audit Log service as well as out-of-the-box personal data-related audit logging based on annotations. Documentation
 
 ### README headings
 
@@ -38,6 +40,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Support, Feedback, Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Welcome to @cap-js/audit-logging
+
+> @cap-js/audit-logging is a CDS plugin providing integration to the SAP Audit Log service as well as out-of-the-box personal data-related audit logging based on annotations. Documentation
 
 ## GitHub language statistics
 
@@ -67,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 15
-- Forks at capture: 9
+- Forks at capture: 8
 - Last updated: 2026-11-02T08:51:55Z
-- Last pushed: 2026-11-20T16:13:59Z
+- Last pushed: 2026-12-06T07:30:34Z
 - Topics: audit-logging, cap, cds, nodejs, plugin, sap-btp, sap-cap
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:52:54+00:00
+- Captured: 2026-12-06T11:58:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,7 +47,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 247,953 |
+| Go | 248,347 |
 | Shell | 2,239 |
 | Makefile | 1,801 |
 
@@ -69,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 6
 - Last updated: 2026-11-27T22:04:21Z
-- Last pushed: 2026-11-25T23:46:22Z
+- Last pushed: 2026-12-05T04:52:51Z
 - Topics: andromeda, archer, bgpvpn, kubernikus, openstack, terraform, terraform-provider
 
 ## Required manual review

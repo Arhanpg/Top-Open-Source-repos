@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:28:06+00:00
+- Captured: 2026-12-06T12:48:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1049
+- Stars at capture: 1050
 - Forks at capture: 92
-- Last updated: 2026-11-27T22:14:45Z
-- Last pushed: 2026-11-29T00:18:59Z
+- Last updated: 2026-12-06T07:29:13Z
+- Last pushed: 2026-12-01T00:24:31Z
 - Topics: embedded, esp32, example, nrf, raspberrypi, stm32, swift
 
 ## Required manual review

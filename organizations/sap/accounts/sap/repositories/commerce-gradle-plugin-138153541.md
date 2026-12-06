@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:31:06+00:00
+- Captured: 2026-12-06T14:07:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 38
 - Forks at capture: 17
 - Last updated: 2026-10-27T03:37:13Z
-- Last pushed: 2026-11-28T02:49:08Z
+- Last pushed: 2026-12-05T01:36:10Z
 - Topics: automation, commerce, commerce-cloud, gradle-plugin, hcs, hybris, hybris-commerce-suite, sap, sap-commerce, sap-hybris
 
 ## Required manual review

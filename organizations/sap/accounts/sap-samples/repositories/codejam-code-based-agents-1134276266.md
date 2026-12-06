@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T21:24:35+00:00
+- Captured: 2026-12-06T12:31:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 51,725 |
+| Python | 53,667 |
 | TypeScript | 27,734 |
 
 ## Build and dependency manifest paths
@@ -78,8 +78,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - project/JavaScript/solution/package.json (capture: captured) — dependency clues: @a2a-js/sdk, @langchain/core, @langchain/langgraph, @sap-ai-sdk/ai-api, @sap-ai-sdk/foundation-models, @sap-ai-sdk/orchestration, @sap-ai-sdk/rpt, @types/cors, @types/express, @types/node, axios, cors, dotenv, express, tsx, typescript, zod
 - project/JavaScript/starter-project/package.json (capture: captured) — dependency clues: @langchain/core, @langchain/langgraph, @sap-ai-sdk/ai-api, @sap-ai-sdk/foundation-models, @sap-ai-sdk/orchestration, @sap-ai-sdk/rpt, @types/node, axios, dotenv, tsx, typescript, zod
-- project/Python-LangGraph/solution/requirements.txt (capture: captured) — dependency clues: a2a-sdk, httpx, langchain-core, langchain-litellm, langgraph, langgraph-supervisor, litellm, pydantic, python-dotenv, requests, sap-ai-sdk-base, sap-ai-sdk-core, sap-ai-sdk-gen, uvicorn
-- project/Python/solution/requirements.txt (capture: captured) — dependency clues: PyYAML, a2a-sdk, crewai, httpx, litellm, pydantic, python-dotenv, requests, sap-ai-sdk-base, sap-ai-sdk-core, sap-ai-sdk-gen
+- project/Python-LangGraph/solution/requirements.txt (capture: captured) — dependency clues: a2a-sdk, cfenv, httpx, langchain-core, langchain-litellm, langgraph, langgraph-supervisor, litellm, pydantic, python-dotenv, requests, sap-ai-sdk-base, sap-ai-sdk-core, sap-ai-sdk-gen, sap-xssec, uvicorn
+- project/Python/solution/requirements.txt (capture: captured) — dependency clues: PyYAML, a2a-sdk, cfenv, crewai, httpx, litellm, pydantic, python-dotenv, requests, sap-ai-sdk-base, sap-ai-sdk-core, sap-ai-sdk-gen, sap-xssec
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 70
+- Stars at capture: 71
 - Forks at capture: 42
-- Last updated: 2026-11-18T09:18:34Z
-- Last pushed: 2026-11-18T21:21:23Z
+- Last updated: 2026-11-30T21:01:01Z
+- Last pushed: 2026-12-04T14:59:22Z
 - Topics: agents, ai, crewai, javascript, joule, langraph, python
 
 ## Required manual review

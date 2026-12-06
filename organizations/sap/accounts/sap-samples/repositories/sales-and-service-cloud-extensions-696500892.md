@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:25:31+00:00
+- Captured: 2026-12-06T13:03:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,8 +62,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,824,067 |
-| TypeScript | 832,712 |
+| Java | 1,823,229 |
+| TypeScript | 828,956 |
 | JavaScript | 69,535 |
 | CAP CDS | 25,339 |
 | HTML | 14,979 |
@@ -92,9 +92,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 8
-- Forks at capture: 6
+- Forks at capture: 7
 - Last updated: 2026-10-27T08:34:01Z
-- Last pushed: 2026-10-27T08:33:54Z
+- Last pushed: 2026-12-03T06:55:58Z
 - Topics: extensions, sales-and-service-cloud, sample, sample-code, vehicle-service
 
 ## Required manual review

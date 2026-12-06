@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/swiftlang/event-fosdem/blob/main/README.md)
 - README blob SHA: 7c0202513da6dc5080f071a6a60fe8140be650a2
+- README bytes captured: 168
+- README truncated at capture limit: False
 - Repository ID: 881004841
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,15 +23,23 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:35:06+00:00
+- Captured: 2026-12-06T10:52:19+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
 > Repo for coordinating Swift activities at FOSDEM Please use GitHub Pages to render this content.
 
 ### README headings
 
 - Swift @ FOSDEM Website
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Swift @ FOSDEM Website
+
+> Repo for coordinating Swift activities at FOSDEM Please use GitHub Pages to render this content.
 
 ## GitHub language statistics
 
@@ -56,9 +66,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 14
-- Forks at capture: 10
+- Forks at capture: 11
 - Last updated: 2026-06-30T16:47:57Z
-- Last pushed: 2026-03-03T18:08:55Z
+- Last pushed: 2026-12-01T01:34:03Z
 - Topics: Not supplied
 
 ## Required manual review

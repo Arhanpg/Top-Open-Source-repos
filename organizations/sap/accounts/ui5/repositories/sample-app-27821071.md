@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:59:05+00:00
+- Captured: 2026-12-06T11:52:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 305
-- Forks at capture: 225
+- Forks at capture: 222
 - Last updated: 2026-11-21T06:27:09Z
-- Last pushed: 2026-11-27T15:41:16Z
+- Last pushed: 2026-12-04T08:25:21Z
 - Topics: demo-app, openui5, sample, sample-code, ui5, ui5-demo
 
 ## Required manual review

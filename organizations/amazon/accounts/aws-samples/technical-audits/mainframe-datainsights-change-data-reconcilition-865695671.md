@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:05:56+00:00
+- Generated: 2026-12-06T14:47:07+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: PLpgSQL
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 6cec7e024f5c8024b60be33e8214bb66f1f5bf3ed5eb2ac1f846622f825394fd
+- Evidence fingerprint: d81aff69e31064412984a42b69f150dad473e945f6b65974bfcde352b8e10764
 
 ## Unverified / unknown
 

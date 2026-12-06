@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:23:41+00:00
+- Captured: 2026-12-06T13:59:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 459,356 |
+| Swift | 465,238 |
 | C | 18,580 |
 | Dockerfile | 656 |
 | Ruby | 48 |
@@ -91,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 242
 - Forks at capture: 38
 - Last updated: 2026-11-23T15:33:07Z
-- Last pushed: 2026-11-27T12:35:57Z
+- Last pushed: 2026-12-03T10:50:07Z
 - Topics: cross-compilation, swift
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:09:41+00:00
+- Captured: 2026-12-06T11:20:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,10 +54,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 844,387 |
+| C# | 848,625 |
 | PowerShell | 180,754 |
 | Shell | 145,594 |
-| HTML | 27,976 |
+| HTML | 27,998 |
 | Python | 16,705 |
 | CMake | 15,494 |
 | Java | 8,605 |
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 319
 - Forks at capture: 74
 - Last updated: 2026-11-22T20:39:07Z
-- Last pushed: 2026-11-24T21:30:43Z
+- Last pushed: 2026-12-05T01:13:27Z
 - Topics: android, androidx, dotnet, firebase, google-play-services, maui, mlkit
 
 ## Required manual review

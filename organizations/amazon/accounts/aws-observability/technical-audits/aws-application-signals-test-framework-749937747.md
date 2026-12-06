@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:28:48+00:00
+- Generated: 2026-12-06T14:39:13+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Mustache, HCL, Python, Java, TypeScript, Shell, C#, JavaScript, Smarty, PowerShell, Dockerfile, ASP.NET
 - Frameworks/libraries: Unknown / not established
 - Dependency names: axios, boto3, loguru, mcp
 - Build/package tools: Gradle Kotlin build file, Docker build configuration, npm-compatible manifest, pip requirements file
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: buildSrc/build.gradle.kts, validator/build.gradle.kts, mcp-testing/evals/requirements.txt, sample-apps/traffic-generator/Dockerfile, sample-apps/traffic-generator/package.json, sample-apps/dotnet/asp_frontend_service/Dockerfile
 - Sampled source files: mcp-testing/evals/tasks/applicationsignals/samples/get-enablement-guide-samples/docker-apps/java/spring-boot/src/main/java/com/application/springboot/Application.java, mcp-testing/evals/tasks/applicationsignals/samples/investigations-sample/src/main.py, mcp-testing/evals/__main__.py, mcp-testing/evals/tasks/applicationsignals/samples/get-enablement-guide-samples/docker-apps/nodejs/express/app.js
 - Git tree state: captured
-- Evidence fingerprint: bd4936b09025ae6a643420d4b0f843276ecac944cdf8e36ff10c8ad89ad1eacc
+- Evidence fingerprint: b9132017609a1cea0e1884fd26c5c7d8d5e51aa607c55b0bfec6802b0369b37f
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T07:42:16+00:00
+- Captured: 2026-12-06T12:05:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 106
 - Forks at capture: 136
 - Last updated: 2026-11-20T01:25:31Z
-- Last pushed: 2026-11-23T19:23:08Z
+- Last pushed: 2026-12-05T05:33:40Z
 - Topics: anthos, samples
 
 ## Required manual review

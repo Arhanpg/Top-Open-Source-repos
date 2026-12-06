@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-connect/agentic-cx-designer-sdk/blob/main/README.md)
 - README blob SHA: f378f7cbaa5ab0ec54f4f44c69da485919672703
+- README bytes captured: 10928
+- README truncated at capture limit: False
 - Repository ID: 1325707121
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:38:25+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T10:36:43+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> TypeScript SDK client for Amazon Connect Agentic CX Designer — provides programmatic access to workspace resources including applications, flows, knowledge bases, guardrails, and more. npm install amazon-connect-acxd-sdk import { AgenticCXDesignerClient, ListApplicationsCommand } from "amazon-connect-acxd-sdk"; const client = new AgenticCXDesignerClient({ region: "us-west-2", apiKey: "REPLACE_WITH_API_KEY", workspaceId: "REPLACE_WITH_WORKSPACE_ID", // required for workspace-scoped operations }); const response = await client.send(new ListApplicationsCommand({})); console.log(response.items); The SDK authenticates with an API key that belongs to a **programmatic user** (a machine identity). The first programmatic user must be created from the UI — you can't call the SDK until you have a key. Once you have one, you
+> npm install amazon-connect-acxd-sdk TypeScript SDK client for Smithy CLI (1.72.0+) Node.js See CONTRIBUTING for how
 
 ### README headings
 
@@ -52,13 +55,33 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation
+
+> npm install amazon-connect-acxd-sdk
+
+### Architecture and design: Agentic CX Designer SDK
+
+> TypeScript SDK client for
+
+### Technology and requirements: Prerequisites
+
+> Smithy CLI (1.72.0+) Node.js
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for how
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Smithy | 177,399 |
+| Smithy | 178,020 |
 | JavaScript | 67,346 |
 | TypeScript | 4,147 |
 
@@ -80,7 +103,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 0
 - Last updated: 2026-11-18T10:42:35Z
-- Last pushed: 2026-11-20T16:54:08Z
+- Last pushed: 2026-12-04T16:26:57Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:37:29+00:00
+- Captured: 2026-12-06T13:11:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @eslint/js, @types/node, @types/react, @types/react-dom, @ui5/webcomponents, @ui5/webcomponents-base, @ui5/webcomponents-fiori, @ui5/webcomponents-icons, @ui5/webcomponents-react, @ui5/webcomponents-react-charts, @vitejs/plugin-react, eslint, eslint-plugin-react, eslint-plugin-react-hooks, gh-pages, globals, husky, jotai, lint-staged, prettier
+- package.json (capture: captured) — dependency clues: @eslint/js, @types/node, @types/react, @types/react-dom, @ui5/webcomponents, @ui5/webcomponents-base, @ui5/webcomponents-fiori, @ui5/webcomponents-icons, @ui5/webcomponents-react, @ui5/webcomponents-react-charts, @vitejs/plugin-react, eslint, eslint-plugin-react, eslint-plugin-react-hooks, globals, husky, jotai, lint-staged, prettier, react
 - tests/package.json (capture: captured) — dependency clues: cypress
 
 - Manifest scan truncated by GitHub: False
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 14
 - Last updated: 2026-11-03T09:48:25Z
-- Last pushed: 2026-11-27T08:20:58Z
+- Last pushed: 2026-12-06T07:34:41Z
 - Topics: Not supplied
 
 ## Required manual review

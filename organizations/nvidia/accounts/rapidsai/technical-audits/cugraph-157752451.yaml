@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:46:46+00:00'
-evidence_fingerprint: ff5cc931bc5ea89678b79be5d7aa8eff5defe05a2a20e280202219299175a82d
+generated_at: '2026-12-06T14:57:10+00:00'
+evidence_fingerprint: 5ae42db15787f32444845bfb4ca2f5345fdc7af42719997f4a14645f03b82485
 repository_metadata:
   company: NVIDIA
   account: rapidsai
@@ -42,7 +42,18 @@ analysis:
   why_used: cuGraph - RAPIDS Graph Analytics Library
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Cuda
+    - C++
+    - Python
+    - C
+    - Jupyter Notebook
+    - Cython
+    - CMake
+    - Shell
+    - Standard ML
+    - Dockerfile
+    - HTML
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -92,7 +103,18 @@ evidence_sources:
   blob_sha: 3aa9280dd8a95913dff28103cafd67c7d52ed545
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Cuda: 6620618
+    C++: 3391865
+    Python: 1768082
+    C: 1345232
+    Jupyter Notebook: 1127998
+    Cython: 726768
+    CMake: 125887
+    Shell: 87556
+    Standard ML: 6517
+    Dockerfile: 3585
+    HTML: 2352
 - type: Git tree
   status: captured
   sha: c5f68aa40aa62429a86eaae5345981bd31593d74

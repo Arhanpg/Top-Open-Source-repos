@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/alloydb-auth-proxy](https://github.com/GoogleCloudPlatform/alloydb-auth-proxy)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/alloydb-auth-proxy/blob/main/README.md)
-- README blob SHA: 5e579be095c35c7eccfde788cc4eaa6dfbcdb052
-- README bytes captured: 22071
+- README blob SHA: f61b3fbbd3023b2b68287f1fe8623f2230788409
+- README bytes captured: 22391
 - README truncated at capture limit: False
 - Repository ID: 465813029
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:38:54+00:00
+- Captured: 2026-12-06T11:24:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 233,802 |
+| Go | 234,984 |
 | Makefile | 2,852 |
 | Dockerfile | 1,075 |
 | Batchfile | 641 |
@@ -108,7 +108,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 84
 - Forks at capture: 21
 - Last updated: 2026-11-24T07:45:49Z
-- Last pushed: 2026-11-25T21:48:14Z
+- Last pushed: 2026-12-01T21:07:06Z
 - Topics: alloydb, libraries
 
 ## Required manual review

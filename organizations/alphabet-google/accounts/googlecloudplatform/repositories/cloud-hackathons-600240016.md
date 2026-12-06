@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/cloud-hackathons](https://github.com/GoogleCloudPlatform/cloud-hackathons)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cloud-hackathons/blob/main/README.md)
-- README blob SHA: ee462f269baaf5dcd3592da39b335a1e1596094e
-- README bytes captured: 10019
+- README blob SHA: e018ace54d12a3460d0584144660fd4472b5b438
+- README bytes captured: 10430
 - README truncated at capture limit: False
 - Repository ID: 600240016
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T18:42:56+00:00
+- Captured: 2026-12-06T14:13:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,9 +55,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 253,371 |
+| HCL | 256,920 |
 | CSS | 206,728 |
-| Makefile | 28,753 |
+| Makefile | 30,128 |
 | Shell | 26,510 |
 | Python | 21,779 |
 | HTML | 13,345 |
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 64
 - Forks at capture: 66
 - Last updated: 2026-11-09T12:02:40Z
-- Last pushed: 2026-11-18T08:01:30Z
+- Last pushed: 2026-12-05T20:32:24Z
 - Topics: Not supplied
 
 ## Required manual review

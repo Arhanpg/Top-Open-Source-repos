@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:32:54+00:00
+- Captured: 2026-12-06T13:23:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,8 +67,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: CC-BY-4.0
 - Stars at capture: 174
 - Forks at capture: 259
-- Last updated: 2026-11-20T16:57:23Z
-- Last pushed: 2026-11-28T14:14:45Z
+- Last updated: 2026-12-04T16:34:41Z
+- Last pushed: 2026-12-06T06:12:02Z
 - Topics: ms-x-reference
 
 ## Required manual review

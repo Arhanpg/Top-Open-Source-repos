@@ -6,7 +6,9 @@
 - Repository: [swiftlang/example-package-figlet](https://github.com/swiftlang/example-package-figlet)
 - Default branch: main
 - README: [Open upstream README](https://github.com/swiftlang/example-package-figlet/blob/main/README.md)
-- README blob SHA: fceac4b9bb2848ff4030b0e55dc13e4690e41602
+- README blob SHA: 0654a952feeb6b3981d85e4b0cd377f8b99f1318
+- README bytes captured: 1069
+- README truncated at capture limit: False
 - Repository ID: 679047510
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,15 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:35:09+00:00
+- Captured: 2026-12-06T11:02:07+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> An example package to be used as part of Swift's getting started guides. The package is not intended to be used outside the context of these guides and does not provide complete or production ready functionality. This example packages is based on https://github.com/dfreniche/SwiftFiglet/ and uses fonts from http://www.figlet.org
+> An example package to
 
 ### README headings
 
 - Swift Example: Getting Started Guide package
+- Usage
+- Credits
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Swift Example: Getting Started Guide package
+
+> An example package to
 
 ## GitHub language statistics
 
@@ -37,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 15,353 |
+| Swift | 8,086 |
 
 ## Build and dependency manifest paths
 
@@ -55,9 +67,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 32
-- Forks at capture: 14
-- Last updated: 2026-11-08T11:29:40Z
-- Last pushed: 2026-06-26T14:54:05Z
+- Forks at capture: 15
+- Last updated: 2026-11-24T06:52:09Z
+- Last pushed: 2026-12-03T00:05:01Z
 - Topics: Not supplied
 
 ## Required manual review

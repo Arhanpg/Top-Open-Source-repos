@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-06T09:53:43+00:00
+Updated: 2026-12-06T15:04:09+00:00
 
 ## Status counts
 
-- evidence_only: 84
+- evidence_only: 85
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -61,6 +61,7 @@ Updated: 2026-12-06T09:53:43+00:00
 | fuser-612216943 | evidence_only | [fuser-612216943.md](fuser-612216943.md) | [fuser-612216943.yaml](fuser-612216943.yaml) |
 | g-assist-917854168 | evidence_only | [g-assist-917854168.md](g-assist-917854168.md) | [g-assist-917854168.yaml](g-assist-917854168.yaml) |
 | generativeaiexamples-707237272 | evidence_only | [generativeaiexamples-707237272.md](generativeaiexamples-707237272.md) | [generativeaiexamples-707237272.yaml](generativeaiexamples-707237272.yaml) |
+| geonemo-1465810002 | evidence_only | [geonemo-1465810002.md](geonemo-1465810002.md) | [geonemo-1465810002.yaml](geonemo-1465810002.yaml) |
 | gfmbench-api-1164561650 | evidence_only | [gfmbench-api-1164561650.md](gfmbench-api-1164561650.md) | [gfmbench-api-1164561650.yaml](gfmbench-api-1164561650.yaml) |
 | gmat-465077362 | evidence_only | [gmat-465077362.md](gmat-465077362.md) | [gmat-465077362.yaml](gmat-465077362.yaml) |
 | gpupowertest-500521872 | evidence_only | [gpupowertest-500521872.md](gpupowertest-500521872.md) | [gpupowertest-500521872.yaml](gpupowertest-500521872.yaml) |

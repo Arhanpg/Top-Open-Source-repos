@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:50:54+00:00
+- Captured: 2026-12-06T12:02:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,17 +48,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 4,813,331 |
-| HTML | 1,846,369 |
-| JavaScript | 511,560 |
-| Less | 203,022 |
-| CSS | 138,856 |
-| TypeScript | 29,067 |
-| PowerShell | 24,641 |
+| C# | 2,844,019 |
+| HTML | 1,077,145 |
+| JavaScript | 357,919 |
+| CSS | 101,330 |
+| TypeScript | 11,242 |
+| PowerShell | 8,250 |
 | TSQL | 1,188 |
 | Java | 1,080 |
-| ASP.NET | 420 |
-| Ruby | 127 |
+| ASP.NET | 210 |
 
 ## Build and dependency manifest paths
 
@@ -69,7 +67,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - aspnetcore/grpc/interprocess/Server-web.csproj (capture: captured)
 - aspnetcore/grpc/interprocess/Server.csproj (capture: captured)
 - aspnetcore/grpc/native-aot/Server.csproj (capture: captured)
-- aspnetcore/common/samples/WebApplication1DotNetCore2.0App/WebApplication1.csproj (capture: captured)
+- aspnetcore/data/entity-framework-6/samples/EF6MVCCore.sln (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -80,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 13158
-- Forks at capture: 24465
-- Last updated: 2026-11-29T08:07:01Z
-- Last pushed: 2026-11-26T05:26:03Z
+- Stars at capture: 13155
+- Forks at capture: 24451
+- Last updated: 2026-12-05T23:02:00Z
+- Last pushed: 2026-12-04T14:55:26Z
 - Topics: asp, aspnet, aspnet-core, aspnetcore, docs
 
 ## Required manual review

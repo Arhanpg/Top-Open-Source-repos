@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:44:53+00:00'
-evidence_fingerprint: d8a53b37fa1245ae26e224868683b244fe51ed16ba24d475b7807ac96aa0d73c
+generated_at: '2026-12-06T14:55:17+00:00'
+evidence_fingerprint: f79381b95f33bc4cfdacbe70a5625a269257dd24337dffee7b78c0049b639141
 repository_metadata:
   company: Amazon
   account: freertos
@@ -38,7 +38,10 @@ analysis:
     port:'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C
+    - Assembly
+    - Makefile
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -65,7 +68,10 @@ evidence_sources:
   blob_sha: 460bde70e0833dccbccd74aa84a48018347de52c
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C: 965153
+    Assembly: 351239
+    Makefile: 4069
 - type: Git tree
   status: captured
   sha: 37c2513a34886120405c4e13cef33f545304d44b

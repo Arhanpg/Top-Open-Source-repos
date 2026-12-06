@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T08:43:52+00:00
+- Captured: 2026-12-06T11:27:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 130
-- Forks at capture: 48
-- Last updated: 2026-11-09T14:00:02Z
-- Last pushed: 2026-11-20T04:12:14Z
+- Stars at capture: 131
+- Forks at capture: 49
+- Last updated: 2026-11-24T04:05:18Z
+- Last pushed: 2026-12-04T11:17:41Z
 - Topics: ai-for-materials, ai-for-science, ai4science, aiforscience, deep-learning, machine-learning-interatomic-potential, material-discovery, nmr-spectroscopy, property-prediction, structure-generator
 
 ## Required manual review

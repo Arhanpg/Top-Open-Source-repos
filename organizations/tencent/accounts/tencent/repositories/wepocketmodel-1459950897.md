@@ -6,8 +6,8 @@
 - Repository: [Tencent/WePocketModel](https://github.com/Tencent/WePocketModel)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/WePocketModel/blob/main/README.md)
-- README blob SHA: ac2ccf464bcdbd4ddf2b7865d8d9e6c7b45bf956
-- README bytes captured: 15431
+- README blob SHA: cd2844dacbba2eb3d974d72da62eaf605958eb1c
+- README bytes captured: 16585
 - README truncated at capture limit: False
 - Repository ID: 1459950897
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:45:36+00:00
+- Captured: 2026-12-06T14:35:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -44,6 +44,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Quick start
 - MLX on Apple silicon
 - Hardware and precision (4B)
+- Fine-tuning
+- Share Your WePM Demo
 - Project resources
 - Citation
 - License
@@ -70,14 +72,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 124,450 |
+| Python | 161,322 |
 | C++ | 4,960 |
 | CMake | 1,046 |
+| Shell | 867 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- finetune/requirements.txt (capture: captured) — dependency clues: Jinja2, Pillow, accelerate, huggingface-hub, numpy, peft, pillow-heif, safetensors, tensordict, torch, torchvision, transformers, verl
 - inference/requirements.txt (capture: captured) — dependency clues: Jinja2, Pillow, accelerate, huggingface-hub, numpy, pillow-heif, safetensors, torch, torchvision, transformers
 - inference/native/CMakeLists.txt (capture: captured)
 
@@ -90,11 +94,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 395
-- Forks at capture: 12
-- Last updated: 2026-11-29T08:30:08Z
-- Last pushed: 2026-11-26T12:50:26Z
-- Topics: embedding, generation, jev, multimodal-models, unified-model, vision-language-model
+- Stars at capture: 953
+- Forks at capture: 20
+- Last updated: 2026-12-06T08:46:48Z
+- Last pushed: 2026-12-04T02:32:23Z
+- Topics: embedding, generation, jev, multimodal, unified-model, vision-language-model
 
 ## Required manual review
 

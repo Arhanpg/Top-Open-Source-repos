@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:38:30+00:00
+- Captured: 2026-12-06T12:51:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 3,436,766 |
+| Java | 3,449,979 |
 | Dockerfile | 2,256 |
 | HTML | 77 |
 
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 3295
+- Stars at capture: 3297
 - Forks at capture: 510
-- Last updated: 2026-11-26T02:58:56Z
-- Last pushed: 2026-11-26T03:10:50Z
+- Last updated: 2026-12-03T17:12:27Z
+- Last pushed: 2026-12-05T06:42:48Z
 - Topics: java, microservice, microservices, polarismesh, service-governance, spring, spring-cloud, springcloud
 
 ## Required manual review

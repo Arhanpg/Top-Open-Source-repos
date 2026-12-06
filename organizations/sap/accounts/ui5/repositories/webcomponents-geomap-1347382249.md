@@ -6,7 +6,9 @@
 - Repository: [UI5/webcomponents-geomap](https://github.com/UI5/webcomponents-geomap)
 - Default branch: main
 - README: [Open upstream README](https://github.com/UI5/webcomponents-geomap/blob/main/README.md)
-- README blob SHA: 08a74425b60a74bafe671338ba6b7af51192cd1b
+- README blob SHA: fe0b69416404f3d8c0facbf2e5716971450d109b
+- README bytes captured: 10662
+- README truncated at capture limit: False
 - Repository ID: 1347382249
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:42:09+00:00
+- Captured: 2026-12-06T12:16:23+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Geomap Web Component for visualizing geospatial data based on UI5 Web Components. The Geomap component can visualize GeoJSON data from various map/tile providers like ESRI, MapBox, Azure Maps, SAP HSS, etc. It can mix the tiles provided by the map provider and GeoJSON describing features and layers coming from another source(s) and visualize the different layers to represent these features. Some of the main map features are: - Visualize, pan, zoom, rotate, tilt the map - Supports different features like point, line string, polygon, etc. - Highly customizable markers on the fly - Clustering of objects on the map when
+> npm install @ui5/webcomponents-geomap Once Geomap Web Component for This Web Component integrates This Web Component integrates
 
 ### README headings
 
@@ -47,14 +49,34 @@ This is repository-owner metadata, not an independently verified technical summa
 - Code of Conduct
 - Licensing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Install and Use
+
+> npm install @ui5/webcomponents-geomap Once
+
+### Architecture and design: UI5 Web Components - Geomap
+
+> Geomap Web Component for
+
+### Technology and requirements: Content Security Policy (CSP) Requirements
+
+> This Web Component integrates
+
+### Limitations and security: Content Security Policy (CSP) Requirements
+
+> This Web Component integrates
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 725,261 |
-| JavaScript | 670,487 |
+| TypeScript | 727,564 |
+| JavaScript | 672,986 |
 | HTML | 187,960 |
 | CSS | 15,267 |
 | MDX | 3,341 |
@@ -78,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-12T14:39:26Z
-- Last pushed: 2026-11-18T12:23:24Z
+- Last pushed: 2026-12-03T14:02:46Z
 - Topics: geomap, geospatial, map, open-source, ui5, ui5-webcomponents, web-component, webcomponent
 
 ## Required manual review

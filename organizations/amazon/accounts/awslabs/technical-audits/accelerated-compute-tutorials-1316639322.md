@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T16:17:06+00:00
+- Generated: 2026-12-06T15:01:25+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, docs/en/open-agents/crypto-trading-agent/code-executor-mcp/Dockerfile, docs/en/open-agents/crypto-trading-agent/code-executor-mcp/requirements.txt, docs/en/open-agents/crypto-trading-agent/trading-agent/Dockerfile, docs/en/open-agents/crypto-trading-agent/trading-agent/requirements.txt, docs/en/open-agents/crypto-trading-agent/trading-mcp-server/Dockerfile
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: db07b86dc9490a25262b0092dfc78900b97648092c61d055700a08a2d34acc8b
+- Evidence fingerprint: e43dd253875b00fd2be420a35dcbec0b0a8ed0a76f6df4f9490beeca21b7ad55
 
 ## Unverified / unknown
 

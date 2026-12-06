@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-controllers-k8s/ec2-controller/blob/main/README.md)
 - README blob SHA: 09a2d6a5cfa33c5256181d518ff740e4c8f7e5d4
+- README bytes captured: 2454
+- README truncated at capture limit: False
 - Repository ID: 384189428
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:29:53+00:00
+- Captured: 2026-12-06T11:47:34+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller for Amazon EC2. Please [log issues][ack-issues] and feedback on the main AWS Controllers for Kubernetes Github project. Start with the Install an ACK Controller section to install the controller into a cluster and setup necessary IAM Permissions. *Note: it is recommended and assumed your local terminal has kubectl and AWS credentials configured to use the hosting cluster and AWS account, respectively.* The latest images and Helm Charts can be found in their respective ECR Public repository: * Images * Helm charts * Navigate to test resources
+> Start with the Install
 
 ### README headings
 
@@ -36,6 +38,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Uninstall the Controller
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Install the Controller
+
+> Start with the Install
 
 ## GitHub language statistics
 
@@ -68,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 44
-- Forks at capture: 78
+- Forks at capture: 79
 - Last updated: 2026-11-11T18:24:45Z
-- Last pushed: 2026-11-20T20:30:32Z
+- Last pushed: 2026-12-04T00:22:11Z
 - Topics: Not supplied
 
 ## Required manual review

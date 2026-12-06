@@ -6,8 +6,8 @@
 - Repository: [google-gemini/gemini-live-api-examples](https://github.com/google-gemini/gemini-live-api-examples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google-gemini/gemini-live-api-examples/blob/main/README.md)
-- README blob SHA: a75e762c14782ce0a8c3d26383186c4bcb3ef45a
-- README bytes captured: 5838
+- README blob SHA: 0c28f374535efee6db66c188563dd24d49fa7b86
+- README bytes captured: 7653
 - README truncated at capture limit: False
 - Repository ID: 1157699202
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:22:15+00:00
+- Captured: 2026-12-06T11:16:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Gemini Live API Examples
 - Example use cases
+- Models
 - Key features
 - Technical specifications
 - Examples
@@ -56,11 +57,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 76,776 |
-| HTML | 46,825 |
-| Python | 42,789 |
-| CSS | 6,058 |
-| TypeScript | 4,225 |
+| JavaScript | 77,351 |
+| HTML | 46,956 |
+| Python | 45,575 |
+| CSS | 6,047 |
+| TypeScript | 4,262 |
 | Dockerfile | 833 |
 
 ## Build and dependency manifest paths
@@ -82,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Unknown
-- Stars at capture: 583
-- Forks at capture: 203
-- Last updated: 2026-11-22T17:19:32Z
-- Last pushed: 2026-11-23T21:37:04Z
+- Stars at capture: 599
+- Forks at capture: 213
+- Last updated: 2026-12-06T00:49:30Z
+- Last pushed: 2026-12-02T17:37:26Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/ai-on-eks-charts/blob/main/README.md)
 - README blob SHA: 7264c47e7a9e29f2c9b0a014662269efbedadb7d
+- README bytes captured: 3949
+- README truncated at capture limit: False
 - Repository ID: 1089726826
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:11:35+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T12:01:23+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A comprehensive collection of Helm charts for deploying AI workloads on Amazon Elastic Kubernetes Service (EKS). This repository provides configurations for various AI models including large language models (LLMs), diffusion models, and other machine learning inference services. - **Multiple Inference Engines**: Support for vLLM, Ray, Triton, and Diffusers - **Model Variety**: Pre-configured charts for popular models including: - Llama 2/3/3.1/3.2 series - DeepSeek R1 Distill - Mistral models - Qwen models - Stable Diffusion variants - Flux and other diffusion models - **Scalability**: Auto-scaling configurations and distributed inference support - **Hardware Optimization**: GPU and AWS Neuron support - **Batteries Included**:
+> **Multiple Inference Engines**: Support 0. For gated models See CONTRIBUTING for more
 
 ### README headings
 
@@ -42,6 +45,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security
 - Support
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Features and capabilities: Features
+
+> **Multiple Inference Engines**: Support
+
+### Getting started and usage: Quick Start
+
+> 0. For gated models
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -72,9 +91,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 16
-- Forks at capture: 10
+- Forks at capture: 11
 - Last updated: 2026-11-10T22:58:27Z
-- Last pushed: 2026-11-10T21:59:44Z
+- Last pushed: 2026-12-03T01:15:40Z
 - Topics: Not supplied
 
 ## Required manual review

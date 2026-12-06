@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:47:41+00:00'
-evidence_fingerprint: 71034160842ba95046d214e94cec6385d9a67c94f038ef538ee69445b0be0488
+generated_at: '2026-12-06T14:43:44+00:00'
+evidence_fingerprint: a0e0c44166fdcca1fc2c7b0ce5eccd90666bdb5b3aa0fe2dd398558ec15d8ee8
 repository_metadata:
   company: SAP
   account: SAP
@@ -41,7 +41,11 @@ analysis:
   why_used: ABAP test cockpit cloud readiness check variants for SAP S/4HANA Cloud
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    - CSS
     frameworks_and_libraries: []
     dependencies:
     - '@testing-library/jest-dom'
@@ -90,7 +94,11 @@ evidence_sources:
   blob_sha: c56ab81e034a91fb3e316f33634ad644b7f3416b
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 56019
+    JavaScript: 3211
+    HTML: 1075
+    CSS: 302
 - type: Git tree
   status: captured
   sha: f13987f40596fbe3e400f4afa391ebbab52b3ff1

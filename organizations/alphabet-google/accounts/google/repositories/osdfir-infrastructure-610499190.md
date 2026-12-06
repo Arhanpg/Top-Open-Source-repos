@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T13:15:41+00:00
+- Captured: 2026-12-06T14:16:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 218
 - Forks at capture: 34
 - Last updated: 2026-11-22T09:51:49Z
-- Last pushed: 2026-11-29T00:08:29Z
+- Last pushed: 2026-11-30T12:18:48Z
 - Topics: cloud, deployment, dfir, forensics, kubernetes, security
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [amazon-science/StaminaBench](https://github.com/amazon-science/StaminaBench)
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-science/StaminaBench/blob/main/README.md)
-- README blob SHA: 4c3cb0651f1310761b570ebeec5466ee31675582
-- README bytes captured: 16203
+- README blob SHA: 5dbab142b35efe8c158d040c8544f99b051287b8
+- README bytes captured: 25441
 - README truncated at capture limit: False
 - Repository ID: 1270532980
 - Evidence state: evidence captured; manual review pending
@@ -23,17 +23,17 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:09:45+00:00
+- Captured: 2026-12-06T11:16:43+00:00
 
 ### Short excerpt (up to 300 words)
 
-> StaminaBench is a framework for evaluating LLM-powered coding agents on iterative software engineering tasks. The primary benchmark, **Iterative REST Server Generation**, asks an agent to
+> llm.zip has two issues
 
 ### README headings
 
 - StaminaBench: Stress-Testing Coding Agents over 100 Interaction Turns
-- How it fits together
-- Supported Agents
+- The Framework
+- Supported Agent Harnesses
 - Setup
 - 1. Python environment
 - 2. AWS / Bedrock
@@ -41,15 +41,19 @@ This is repository-owner metadata, not an independently verified technical summa
 - Env vars forwarded into the container
 - Host UID mismatch
 - Running an Evaluation
-- Quick smoke test (mock agent, no Docker)
+- Quick smoke test (mock agent)
 - Real run
 - Rough timing
 - Key config fields
-- What success looks like
+- Output
 - Pre-Generating Scenarios
-- Programmatic (no AWS, fast)
-- LLM-sampled (Bedrock, richer domains)
+- Programmatic (no LLM calls, fast)
+- LLM-sampled
 - Pre-generated data used in the paper
+- Known issues
+- More Domains
+- Configuration and language
+- Generating the scenarios
 - Layout
 - Tests
 - Fast unit tests (no Docker)
@@ -60,9 +64,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Introduction: StaminaBench: Stress-Testing Coding Agents over 100 Interaction Turns
+### Limitations and security: Known issues
 
-> StaminaBench is a framework for evaluating LLM-powered coding agents on iterative software engineering tasks. The primary benchmark, **Iterative REST Server Generation**, asks an agent to
+> llm.zip has two issues
 
 ## GitHub language statistics
 
@@ -70,14 +74,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,137,769 |
-| Shell | 2,402 |
+| Python | 7,902,800 |
+| Shell | 2,344 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: fastapi, litellm, numpy, omegaconf, openai, pandas, pydantic, pytest, pytest-asyncio, pyyaml, requests, strands-agents, strands-ai-functions, tqdm, uvicorn
+- pyproject.toml (capture: captured) — dependency clues: fastapi, litellm, numpy, omegaconf, openai, pandas, pydantic, pytest, pytest-asyncio, pyyaml, requests, strands-agents, strands-ai-functions, tabulate, tqdm, uvicorn
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -91,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-10-30T19:09:06Z
-- Last pushed: 2026-08-05T03:49:22Z
+- Last pushed: 2026-12-03T21:47:34Z
 - Topics: Not supplied
 
 ## Required manual review

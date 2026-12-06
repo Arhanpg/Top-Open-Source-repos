@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:43:58+00:00'
-evidence_fingerprint: 4ab47320b848ecd2e4f4598eba94dd013a9d4541f860b64ab98d62d74443b0fb
+generated_at: '2026-12-06T14:54:21+00:00'
+evidence_fingerprint: 3c167c5483acfbb6e7ec2c133a3e840a6081ec71846a42433861790ebd329582
 repository_metadata:
   company: Amazon
   account: aws-solutions
@@ -42,7 +42,11 @@ analysis:
     and RDS Instances
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - '@aws-cdk/aws-lambda-python-alpha'
@@ -120,7 +124,11 @@ evidence_sources:
   blob_sha: b723d78fa44bb5073a34323c4bdad5c835dcb169
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 1141422
+    TypeScript: 244706
+    Shell: 3987
+    JavaScript: 759
 - type: Git tree
   status: captured
   sha: e087c213340a6d394f6c1ee2f5b99eb2ae35ad22

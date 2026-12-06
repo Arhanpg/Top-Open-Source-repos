@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:30:17+00:00
+- Captured: 2026-12-06T11:53:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 0
 - Last updated: 2026-11-12T01:26:14Z
-- Last pushed: 2026-11-24T16:43:23Z
+- Last pushed: 2026-12-01T07:36:19Z
 - Topics: amazon-connect, aws, callkit, chat, contact-center, customer-service, ios, sdk, swift, swift-package-manager, swiftui, webrtc
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-js/cds-intellij/blob/main/README.md)
 - README blob SHA: 8b48cb2b5bddc4cd7406d9e0f27c2151ef19b06f
+- README bytes captured: 10745
+- README truncated at capture limit: False
 - Repository ID: 768115323
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:48:07+00:00
+- Captured: 2026-12-06T11:36:45+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Welcome to **SAP CDS Language Support for IntelliJ**. It is a plugin for IntelliJ IDEs that provides editing and development support for the CDS language as used in the SAP Cloud Application Programming Model (CAP). Look at our comprehensive list of features. This plugin is compatible with a variety of IntelliJ IDEs, **paid** and **community** editions, including IDEA and WebStorm. Check https://www.jetbrains.com/ to find out which option is best for you. Tested on Windows, macOS, and Linux. Prepare your environment: 1. Install ![required Node.js version](https://nodejs.org/en/) on your computer if not already present. 2. Register the new Node.js installation in your
+> Welcome to **SAP CDS Look at our comprehensive Prepare your environment: 1.
 
 ### README headings
 
@@ -50,6 +52,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Telemetry and Data Collection
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Description
+
+> Welcome to **SAP CDS
+
+### Features and capabilities: Features
+
+> Look at our comprehensive
+
+### Getting started and usage: Download and Installation
+
+> Prepare your environment: 1.
 
 ## GitHub language statistics
 
@@ -82,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 1
 - Last updated: 2026-10-30T16:11:35Z
-- Last pushed: 2026-11-23T01:33:52Z
+- Last pushed: 2026-12-03T15:18:30Z
 - Topics: cap, cds, intellij-plugin
 
 ## Required manual review

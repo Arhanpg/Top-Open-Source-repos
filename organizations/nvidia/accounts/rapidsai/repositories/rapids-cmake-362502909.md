@@ -6,8 +6,8 @@
 - Repository: [rapidsai/rapids-cmake](https://github.com/rapidsai/rapids-cmake)
 - Default branch: main
 - README: [Open upstream README](https://github.com/rapidsai/rapids-cmake/blob/main/README.md)
-- README blob SHA: 477eb94574f0c51a3f67a8bca1ecf644df9523c9
-- README bytes captured: 6845
+- README blob SHA: a0fea17c8cb3704b02c70bf53ae86d2d349d32ea
+- README bytes captured: 6956
 - README truncated at capture limit: False
 - Repository ID: 362502909
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:29:17+00:00
+- Captured: 2026-12-06T13:11:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,8 +68,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| CMake | 934,838 |
-| C++ | 16,105 |
+| CMake | 968,503 |
+| C++ | 16,630 |
 | Shell | 9,434 |
 | Cuda | 5,802 |
 | C | 2,108 |
@@ -97,8 +97,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 49
 - Forks at capture: 80
-- Last updated: 2026-11-11T01:29:27Z
-- Last pushed: 2026-11-26T23:44:07Z
+- Last updated: 2026-12-02T21:37:36Z
+- Last pushed: 2026-12-03T18:37:48Z
 - Topics: Not supplied
 
 ## Required manual review

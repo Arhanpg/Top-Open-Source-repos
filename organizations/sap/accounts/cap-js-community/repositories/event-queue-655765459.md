@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T10:59:20+00:00
+- Captured: 2026-12-06T10:54:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 835,389 |
+| JavaScript | 835,409 |
 | CAP CDS | 3,576 |
 
 ## Build and dependency manifest paths
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 19
 - Forks at capture: 8
 - Last updated: 2026-10-27T16:42:47Z
-- Last pushed: 2026-11-27T15:20:26Z
+- Last pushed: 2026-12-02T06:18:34Z
 - Topics: cap, cds, eventing, multi-tenancy, plugin, redis
 
 ## Required manual review

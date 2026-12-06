@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-06T09:53:48+00:00
+Updated: 2026-12-06T15:04:11+00:00
 
 ## Status counts
 
-- evidence_only: 113
+- evidence_only: 117
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -126,3 +126,7 @@ Updated: 2026-12-06T09:53:48+00:00
 | quickstart-microsoft-hpc-283296822 | evidence_only | [quickstart-microsoft-hpc-283296822.md](quickstart-microsoft-hpc-283296822.md) | [quickstart-microsoft-hpc-283296822.yaml](quickstart-microsoft-hpc-283296822.yaml) |
 | quickstart-microsoft-iis-303463730 | evidence_only | [quickstart-microsoft-iis-303463730.md](quickstart-microsoft-iis-303463730.md) | [quickstart-microsoft-iis-303463730.yaml](quickstart-microsoft-iis-303463730.yaml) |
 | quickstart-microsoft-pki-257721576 | evidence_only | [quickstart-microsoft-pki-257721576.md](quickstart-microsoft-pki-257721576.md) | [quickstart-microsoft-pki-257721576.yaml](quickstart-microsoft-pki-257721576.yaml) |
+| quickstart-microsoft-rdgateway-61229409 | evidence_only | [quickstart-microsoft-rdgateway-61229409.md](quickstart-microsoft-rdgateway-61229409.md) | [quickstart-microsoft-rdgateway-61229409.yaml](quickstart-microsoft-rdgateway-61229409.yaml) |
+| quickstart-microsoft-sql-fci-fsx-327957242 | evidence_only | [quickstart-microsoft-sql-fci-fsx-327957242.md](quickstart-microsoft-sql-fci-fsx-327957242.md) | [quickstart-microsoft-sql-fci-fsx-327957242.yaml](quickstart-microsoft-sql-fci-fsx-327957242.yaml) |
+| quickstart-microsoft-utilities-57338594 | evidence_only | [quickstart-microsoft-utilities-57338594.md](quickstart-microsoft-utilities-57338594.md) | [quickstart-microsoft-utilities-57338594.yaml](quickstart-microsoft-utilities-57338594.yaml) |
+| quickstart-microsoft-wapadfs-61231696 | evidence_only | [quickstart-microsoft-wapadfs-61231696.md](quickstart-microsoft-wapadfs-61231696.md) | [quickstart-microsoft-wapadfs-61231696.yaml](quickstart-microsoft-wapadfs-61231696.yaml) |

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-js/attachments/blob/main/README.md)
 - README blob SHA: e1a9521ba3c14fe2344a24e0530c2753aa8fd568
+- README bytes captured: 30660
+- README truncated at capture limit: False
 - Repository ID: 678309412
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:35:34+00:00
+- Captured: 2026-12-06T11:04:31+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The `@cap-js/attachments` package is a CDS plugin that provides out-of-the box asset storage and handling by using an _aspect_ called `Attachments`. It also provides a CAP-level, easy-to-use integration of the SAP Object Store. - Attachments Plugin - Table of Contents - Usage - Quick Start - Local Walk-Through - Changes in the CDS Models - Single Attachments - Storage Targets - Malware Scanner - Rate Limit Handling (Auto-Retry) - Scan Concurrency Limiting - Automatic file rescanning - Audit logging - Visibility Control for Attachments UI Facet Generation - Example Usage - Copying Attachments - Examples - Querying Attachments Programmatically -
+> For a quick local
 
 ### README headings
 
@@ -60,6 +62,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Minimum UI5 and CAP NodeJS Version
 - Architecture Overview
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Quick Start
+
+> For a quick local
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -87,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 36
-- Forks at capture: 22
-- Last updated: 2026-11-12T09:30:24Z
-- Last pushed: 2026-11-16T12:49:32Z
+- Stars at capture: 37
+- Forks at capture: 23
+- Last updated: 2026-12-04T11:22:08Z
+- Last pushed: 2026-12-04T13:39:27Z
 - Topics: btp, object-store, plugin
 
 ## Required manual review

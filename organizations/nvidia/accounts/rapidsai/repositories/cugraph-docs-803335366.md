@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/rapidsai/cugraph-docs/blob/main/README.md)
 - README blob SHA: da26defb44e7817650cb3cad789d16f72d6fc7cc
+- README bytes captured: 1138
+- README truncated at capture limit: False
 - Repository ID: 803335366
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,15 +23,21 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:46:09+00:00
+- Captured: 2026-12-06T11:21:21+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
 > No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
 - No headings captured
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -57,8 +65,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 5
 - Forks at capture: 24
-- Last updated: 2026-11-11T01:29:27Z
-- Last pushed: 2026-11-20T15:10:05Z
+- Last updated: 2026-12-02T21:22:50Z
+- Last pushed: 2026-12-01T02:49:29Z
 - Topics: cuda, cugraph, documentation, graph, rapids
 
 ## Required manual review

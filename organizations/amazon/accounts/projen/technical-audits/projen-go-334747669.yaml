@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:51:41+00:00'
-evidence_fingerprint: 340822499146ab84ad735def5839657d94435a107234a5b7d497b71282ca1783
+generated_at: '2026-12-06T15:02:09+00:00'
+evidence_fingerprint: 532268f308ff7e230b307a13fc74c2862ae5e84a9137e7d8126fad5a11d9e83d
 repository_metadata:
   company: Amazon
   account: projen
@@ -36,7 +36,8 @@ analysis:
   why_used: Go bindings for projen
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
     frameworks_and_libraries: []
     dependencies:
     - github.com/aws/constructs-go/constructs/v10
@@ -66,7 +67,8 @@ evidence_sources:
   blob_sha: c6333d871c43da6ba6fb2f16b778ee8cd54ad263
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 4995889
 - type: Git tree
   status: captured
   sha: 457903bb0d387b80c776968dbb5030d8c067d075

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-connect/amazon-connect-salesforce-cti/blob/main/README.md)
 - README blob SHA: 5494817b19e1f16652f7bc73ce2f7656c110c0f1
+- README bytes captured: 1675
+- README truncated at capture limit: False
 - Repository ID: 302168441
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:08:06+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:07:31+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repo supports the Amazon Connect Salesforce CTI Adapter Setup and Installation Guide, which is hosted here (via Github Pages). The guide details the integration between Amazon Connect and Salesforce Lightning. It covers the installation, configuration, and operation of the two primary components of the integration: the Amazon Connect CTI Adapter for Salesforce and the AWS Serverless Application Repository for Amazon Connect Salesforce integration. This website is built using Docusaurus 2, a modern static website generator. npm install npm start This command starts a local development server and open up a browser window. Most changes are reflected live without having
+> This repo supports the
 
 ### README headings
 
@@ -36,6 +39,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Deployment
 - Build pdf
 - Initialize githooks
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Amazon Connect Salesforce CTI Adapter Setup and Installation Guide
+
+> This repo supports the
 
 ## GitHub language statistics
 
@@ -64,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 54
 - Forks at capture: 44
 - Last updated: 2026-10-13T22:46:33Z
-- Last pushed: 2026-11-20T22:57:11Z
+- Last pushed: 2026-12-04T22:45:29Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:29:45+00:00'
-evidence_fingerprint: be7d7f211de85102cefba6a8f051cff3f42564f19ae4e7edafcebe12b6514e49
+generated_at: '2026-12-06T14:40:09+00:00'
+evidence_fingerprint: 664ef842cb1595fa65dd1349763d87090354eb1c376b42cc0fd8096c07f45478
 repository_metadata:
   company: Amazon
   account: bottlerocket-os
@@ -41,7 +41,10 @@ analysis:
   why_used: An operating system designed for hosting containers
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Rust
+    - Shell
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - envy
@@ -105,7 +108,10 @@ evidence_sources:
   blob_sha: 26bd3d38f2049a581ca09429b778b79bc484ba58
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Rust: 555771
+    Shell: 46945
+    JavaScript: 1902
 - type: Git tree
   status: captured
   sha: 655b77686a778a3b0df98f182f35916a3a13e1cf

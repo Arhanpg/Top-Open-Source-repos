@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: unavailable
 - Unavailable reason: GitHub returned 404 for a README
-- Captured: 2026-11-26T05:39:12+00:00
+- Captured: 2026-12-06T13:15:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -45,7 +45,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 5,114,436 |
+| C | 5,119,577 |
 | Makefile | 76,965 |
 
 ## Build and dependency manifest paths
@@ -67,10 +67,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: GPL-2.0
-- Stars at capture: 350
-- Forks at capture: 95
-- Last updated: 2026-11-15T09:24:27Z
-- Last pushed: 2026-11-18T17:56:27Z
+- Stars at capture: 351
+- Forks at capture: 94
+- Last updated: 2026-11-28T12:29:17Z
+- Last pushed: 2026-12-01T17:13:09Z
 - Topics: Not supplied
 
 ## Required manual review

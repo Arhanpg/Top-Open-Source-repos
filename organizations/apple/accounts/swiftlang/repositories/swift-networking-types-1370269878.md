@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:10:53+00:00
+- Captured: 2026-12-06T13:42:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -45,7 +45,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 9,354 |
+| Swift | 55,674 |
 
 ## Build and dependency manifest paths
 
@@ -65,7 +65,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 19
 - Forks at capture: 7
 - Last updated: 2026-11-09T16:40:19Z
-- Last pushed: 2026-11-23T21:56:35Z
+- Last pushed: 2026-12-05T01:13:52Z
 - Topics: Not supplied
 
 ## Required manual review

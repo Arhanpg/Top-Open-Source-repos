@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/triton-inference-server/dali_backend/blob/main/README.md)
 - README blob SHA: d5d0248243b9a71dc419d208bdd4bd2b0e73c254
+- README bytes captured: 10802
+- README truncated at capture limit: False
 - Repository ID: 294219252
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:21:25+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:50:46+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains code for DALI Backend for Triton Inference Server. **NVIDIA DALI (R)**, the Data Loading Library, is a collection of highly optimized building blocks, and an execution engine, to accelerate the pre-processing of the input data for deep learning applications. DALI provides both the performance and the flexibility to accelerate different data pipelines as one library. This library can then be easily integrated into different deep learning training and inference applications, regardless of used deep learning framework. To find out more about DALI please refer to our main page. and Tutorials will guide you through your first steps
+> To build dali_backend you'll 1. DALI's ImageDecoder accepts
 
 ### README headings
 
@@ -43,6 +46,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Using fresh DALI release
 - Building
 - Development
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Technology and requirements: Prerequisites
+
+> To build dali_backend you'll
+
+### Limitations and security: Known limitations:
+
+> 1. DALI's ImageDecoder accepts
 
 ## GitHub language statistics
 
@@ -77,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 148
 - Forks at capture: 40
 - Last updated: 2026-11-10T16:54:59Z
-- Last pushed: 2026-11-19T10:38:34Z
+- Last pushed: 2026-12-04T00:21:48Z
 - Topics: dali, data-preprocessing, deep-learning, fast-data-pipeline, gpu, image-processing, nvidia-dali, python
 
 ## Required manual review

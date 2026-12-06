@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T22:22:38+00:00
+- Captured: 2026-12-06T12:42:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 47
+- Stars at capture: 48
 - Forks at capture: 28
-- Last updated: 2026-11-03T23:15:33Z
-- Last pushed: 2026-11-03T23:15:23Z
+- Last updated: 2026-11-24T06:19:50Z
+- Last pushed: 2026-12-02T00:15:36Z
 - Topics: appengine, appengine-java, appengine-sdk, cloud-sdk, gcloud, gcloud-sdk, java
 
 ## Required manual review

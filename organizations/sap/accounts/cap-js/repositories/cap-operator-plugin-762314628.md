@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-js/cap-operator-plugin/blob/main/README.md)
 - README blob SHA: 19ae47ddb0ab03815d27dbdfe64b5de203e2c6f2
+- README bytes captured: 19369
+- README truncated at capture limit: False
 - Repository ID: 762314628
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:35:39+00:00
+- Captured: 2026-12-06T11:21:45+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The CAP Operator Plugin offers a simple method for generating CAP Operator resources, which are essential for deploying multi-tenant CAP Applications. The CAP Operator plugin requires `@sap/cds-dk: ">=9"`. If you've installed @sap/cds-dk globally, ensure that the installed version is `9` or higher. To integrate the CAP Operator Plugin into your project, follow these steps: 1. Add the plugin package to your project as a dev dependency: npm add @cap-js/cap-operator-plugin -D 2. After installation, execute the following command to add the CAP Operator Helm chart to your project: cds add cap-operator This creates a `chart` folder in your directory with three
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
@@ -41,6 +43,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -74,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 3
 - Last updated: 2026-09-22T20:36:30Z
-- Last pushed: 2026-11-17T21:50:05Z
+- Last pushed: 2026-12-03T15:20:19Z
 - Topics: cap-operator, k8s-operator, plugin, sap-cns
 
 ## Required manual review

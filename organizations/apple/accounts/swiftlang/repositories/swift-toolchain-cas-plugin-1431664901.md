@@ -6,8 +6,8 @@
 - Repository: [swiftlang/swift-toolchain-cas-plugin](https://github.com/swiftlang/swift-toolchain-cas-plugin)
 - Default branch: main
 - README: [Open upstream README](https://github.com/swiftlang/swift-toolchain-cas-plugin/blob/main/README.md)
-- README blob SHA: 55f584257f48cbea48cf0f2f5e116b31714bcb09
-- README bytes captured: 29
+- README blob SHA: 2a8a471d8d867bc16482baec9fd4c742b0e916ee
+- README bytes captured: 3163
 - README truncated at capture limit: False
 - Repository ID: 1431664901
 - Evidence state: evidence captured; manual review pending
@@ -23,21 +23,28 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T08:37:51+00:00
+- Captured: 2026-12-06T14:21:12+00:00
 
 ### Short excerpt (up to 300 words)
 
-> No README excerpt captured. Use the upstream README link.
+> An implementation of the LLVM CAS plugin API that combines an on-disk CAS with a distributed caching service implementing a gRPC API (see Sources/CompilationCacheServiceModel). Building
 
 ### README headings
 
-- swift-toolchain-cas-plugin
+- toolchain-cas-plugin
+- Regenerating the service model
+- Updating the vendored LLVM sources
+- Testing
+- Contributing
+- License
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-No selected README section excerpts were captured.
+### Introduction: toolchain-cas-plugin
+
+> An implementation of the LLVM CAS plugin API that combines an on-disk CAS with a distributed caching service implementing a gRPC API (see Sources/CompilationCacheServiceModel). Building
 
 ## GitHub language statistics
 
@@ -45,7 +52,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Unknown | Not captured |
+| Swift | 359,606 |
+| C++ | 27,132 |
+| C | 22,376 |
+| Shell | 1,802 |
 
 ## Build and dependency manifest paths
 
@@ -63,9 +73,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
-- Forks at capture: 0
-- Last updated: 2026-10-27T21:02:12Z
-- Last pushed: 2026-10-27T17:11:36Z
+- Forks at capture: 3
+- Last updated: 2026-11-30T19:24:49Z
+- Last pushed: 2026-12-02T01:36:07Z
 - Topics: Not supplied
 
 ## Required manual review

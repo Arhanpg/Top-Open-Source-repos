@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T14:49:57+00:00'
+evidence_fingerprint: 2d5f3ee3269c6b15535eb7024c3f21dd3dbf9241dac165a208b51546abdc3718
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/GeoNeMo
+  repository_id: 1465810002
+  url: https://github.com/NVIDIA/GeoNeMo
+  description: The GeoNeMo Toolkit turns general-purpose AI agents into Geospatial Agents. It gives them the skills,
+    knowledge, tools and agent designs to understand and act on geospatial data.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T14:14:27Z'
+  stars: 238
+  readme_url: https://github.com/NVIDIA/GeoNeMo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ab5cc0a4753814251189a776b5ae0996bd722205
+  manifest_paths:
+  - pyproject.toml
+  - docs/pyproject.toml
+  - contracts/client/pyproject.toml
+  - core/mcp/pyproject.toml
+  - models/LE/pyproject.toml
+  - packs/clay/pyproject.toml
+  source_files_inspected:
+  - contracts/client/src/geonemo/client/cli.py
+  - core/api/app.py
+  - core/cli.py
+  - core/mcp/src/geonemo/mcp/cli.py
+  repository_tree:
+    status: captured
+    sha: 45057fb414f5dfabf267fe48a3dda4c9f9d34581
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
+    Apache-2.0 -->'
+  why_used: The GeoNeMo Toolkit turns general-purpose AI agents into Geospatial Agents. It gives them the skills,
+    knowledge, tools and agent designs to understand and act on geospatial data.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - affine
+    - authlib
+    - boto3
+    - einops
+    - fastapi
+    - geonemo-client
+    - geonemo-mcp
+    - geonemo-server
+    - h3
+    - httpx
+    - jsonschema
+    - lightning
+    - mcp
+    - myst-parser
+    - nemo-platform
+    - numpy
+    - nvidia-sphinx-theme
+    - opentelemetry-api
+    - opentelemetry-exporter-otlp-proto-grpc
+    - opentelemetry-sdk
+    - pandas
+    - pillow
+    - psycopg
+    - pydantic
+    - pydantic-settings
+    - pyproj
+    - python-multipart
+    - pyyaml
+    - rasterio
+    - shapely
+    - sphinx
+    - sphinx-copybutton
+    - sphinx-design
+    - tabulate
+    - torch
+    - torchvision
+    - typer
+    - uvicorn
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: contracts/client/src/geonemo/client/cli.py,
+    core/api/app.py, core/cli.py, core/mcp/src/geonemo/mcp/cli.py'
+  setup_and_usage: []
+  limitations:
+  - 'Contributing and security: See CONTRIBUTING.md. Report security vulnerabilities as described in SECURITY.md.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/GeoNeMo/blob/main/README.md
+  path: README.md
+  blob_sha: ab5cc0a4753814251189a776b5ae0996bd722205
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 92b08633009776562245c75e37b236aae4507bea
+  retrieved: true
+- type: manifest
+  path: docs/pyproject.toml
+  blob_sha: 7b1026b98bf66c9febb2944daa8bfe0ee35e2e13
+  retrieved: true
+- type: manifest
+  path: contracts/client/pyproject.toml
+  blob_sha: 0c3b2724abe5829b26f7a6dac2d1777036e72f34
+  retrieved: true
+- type: manifest
+  path: core/mcp/pyproject.toml
+  blob_sha: 5655071b2a3c3ca24f36ddcf0252b94ede644526
+  retrieved: true
+- type: manifest
+  path: models/LE/pyproject.toml
+  blob_sha: 0b6695730d15453e7eadc99a5b535a959434a767
+  retrieved: true
+- type: manifest
+  path: packs/clay/pyproject.toml
+  blob_sha: 5f1a4e0c35c315e4e0e66fcf04a2f74122491c40
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 45057fb414f5dfabf267fe48a3dda4c9f9d34581
+  truncated: false
+- type: source_file
+  path: contracts/client/src/geonemo/client/cli.py
+  blob_sha: b223cfe7088afe75dc9a5adfc7383111da9bc9a4
+  retrieved: true
+- type: source_file
+  path: core/api/app.py
+  blob_sha: ed9f9acbd305316e31dcdef451a21b2ae6992c87
+  retrieved: true
+- type: source_file
+  path: core/cli.py
+  blob_sha: 12404160c873f5cfdbe5339460a8a760ffe3789e
+  retrieved: true
+- type: source_file
+  path: core/mcp/src/geonemo/mcp/cli.py
+  blob_sha: 954d6863e818b772c66b2524a24ab3b6bff54db7
+  retrieved: true

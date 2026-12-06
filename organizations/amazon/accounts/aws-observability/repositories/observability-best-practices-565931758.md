@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:00:42+00:00
+- Captured: 2026-12-06T12:01:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,13 +60,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | HTML | 7,477,867 |
-| MDX | 3,395,852 |
+| MDX | 3,455,548 |
 | Python | 474,234 |
 | Shell | 322,458 |
 | TypeScript | 227,037 |
 | Svelte | 212,285 |
-| CSS | 149,805 |
-| JavaScript | 91,507 |
+| CSS | 152,319 |
+| JavaScript | 92,848 |
 | HCL | 27,853 |
 | Go | 25,403 |
 | Dockerfile | 6,766 |
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 331
+- Stars at capture: 330
 - Forks at capture: 124
-- Last updated: 2026-11-28T06:14:40Z
-- Last pushed: 2026-11-24T11:10:28Z
+- Last updated: 2026-12-05T01:15:40Z
+- Last pushed: 2026-12-06T03:36:16Z
 - Topics: Not supplied
 
 ## Required manual review

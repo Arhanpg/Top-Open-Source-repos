@@ -6,7 +6,7 @@
 - Repository: [aws-actions/configure-aws-credentials](https://github.com/aws-actions/configure-aws-credentials)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-actions/configure-aws-credentials/blob/main/README.md)
-- README blob SHA: cf509270d5114a0fa95b60a5d037dbe7e4b128ef
+- README blob SHA: bd0d7eced9b6d2ad7296cb06bcf6e62462862075
 - README bytes captured: 50192
 - README truncated at capture limit: False
 - Repository ID: 220391287
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:04:59+00:00
+- Captured: 2026-12-06T12:00:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 206,334 |
+| TypeScript | 207,608 |
 | JavaScript | 54 |
 
 ## Build and dependency manifest paths
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3033
+- Stars at capture: 3032
 - Forks at capture: 583
-- Last updated: 2026-11-28T15:34:39Z
-- Last pushed: 2026-11-25T18:22:34Z
+- Last updated: 2026-12-05T02:39:59Z
+- Last pushed: 2026-12-01T03:58:05Z
 - Topics: Not supplied
 
 ## Required manual review

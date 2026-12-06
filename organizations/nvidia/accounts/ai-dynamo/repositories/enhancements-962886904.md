@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/ai-dynamo/enhancements/blob/main/README.md)
 - README blob SHA: ff3e42fb6e8eea3201d428c0ac3cb6d42a344f89
+- README bytes captured: 687
+- README truncated at capture limit: False
 - Repository ID: 962886904
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,16 +22,25 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:16:54+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T11:28:33+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Enhancement Proposals and Architecture Decisions Please see 0000-dep-process for full explanation and details. 1. Start with either the unneeded sections or the selectively from the complete template based on need. 2. Identify a `code-owner` or `maintainer` of the DEP repository to shepard the process. 3. Create a draft PR and iterate with co-authors, Sponser 4. When ready for review, mark as ready and work with Sponser to set a review date.
+> Enhancement Proposals and Architecture Decisions Please see 0000-dep-process for full explanation and details.
 
 ### README headings
 
 - Dynamo Enhancement Proposals
 - Authoring Guidelines
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Dynamo Enhancement Proposals
+
+> Enhancement Proposals and Architecture Decisions Please see 0000-dep-process for full explanation and details.
 
 ## GitHub language statistics
 
@@ -54,10 +65,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 13
+- Stars at capture: 14
 - Forks at capture: 20
-- Last updated: 2026-11-18T13:23:09Z
-- Last pushed: 2026-10-29T21:38:17Z
+- Last updated: 2026-11-23T23:11:20Z
+- Last pushed: 2026-12-03T06:24:05Z
 - Topics: Not supplied
 
 ## Required manual review

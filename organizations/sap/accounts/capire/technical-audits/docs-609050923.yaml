@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:33:04+00:00'
-evidence_fingerprint: 4ee37bc19ec8843d59797cb96de586456743bf3ba4425cb2cb86cb6e47513859
+generated_at: '2026-12-06T14:43:29+00:00'
+evidence_fingerprint: c2fbb42ce76e1068f55ae4a2f69606219081b50e9921a119786b6d91c6971414
 repository_metadata:
   company: SAP
   account: capire
@@ -40,7 +40,12 @@ analysis:
   why_used: The sources of the official capire docs
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Vue
+    - JavaScript
+    - TypeScript
+    - CAP CDS
+    - SCSS
     frameworks_and_libraries: []
     dependencies:
     - '@cap-js/cds-typer'
@@ -105,7 +110,12 @@ evidence_sources:
   blob_sha: 7ebb3171def1548d09c77f4864fc2cbdd9aeec7b
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Vue: 64039
+    JavaScript: 47140
+    TypeScript: 40889
+    CAP CDS: 22908
+    SCSS: 18081
 - type: Git tree
   status: captured
   sha: c8ef67cffa3cc3b6f436b2eea683455ed4a9562e

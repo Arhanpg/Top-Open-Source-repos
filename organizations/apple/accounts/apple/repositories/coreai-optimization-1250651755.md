@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/coreai-optimization/blob/main/README.md)
 - README blob SHA: a53e266cb6ca4fd3ab4799d05655e61f3c72730c
+- README bytes captured: 3425
+- README truncated at capture limit: False
 - Repository ID: 1250651755
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:23:49+00:00
+- Captured: 2026-12-06T11:55:35+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> `coreai-opt` provides implementations of popular model optimizations such as quantization, palettization (codebook-based compression), and pruning, for PyTorch models, customized for deployment on Apple Silicon via Core AI. Jump to: Getting Started · Documentation · Contributing · Support · License · Related projects Install the latest release from PyPI: pip install coreai-opt Or with uv: uv pip install coreai-opt A wheel built from the latest `main` is published to PyPI every night as `coreai-opt-nightly`. It provides the same `coreai_opt` package, so install it in place of `coreai-opt`: pip install --upgrade coreai-opt-nightly uv pip install --upgrade coreai-opt-nightly This project uses uv for
+> Install the latest release
 
 ### README headings
 
@@ -46,13 +48,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - License
 - Related projects
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation
+
+> Install the latest release
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,507,268 |
+| Python | 3,526,008 |
 | Shell | 53,368 |
 | Makefile | 20,418 |
 | C++ | 11,343 |
@@ -73,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 160
-- Forks at capture: 52
-- Last updated: 2026-11-18T12:52:40Z
-- Last pushed: 2026-11-20T21:56:42Z
+- Stars at capture: 164
+- Forks at capture: 54
+- Last updated: 2026-12-03T18:44:52Z
+- Last pushed: 2026-12-04T03:08:49Z
 - Topics: Not supplied
 
 ## Required manual review

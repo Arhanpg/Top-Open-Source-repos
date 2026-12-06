@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/BQ-OTEL-Exporter](https://github.com/GoogleCloudPlatform/BQ-OTEL-Exporter)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/BQ-OTEL-Exporter/blob/main/README.md)
-- README blob SHA: 78a3f09344d2cc22b6597e9b26c4b8f823320e3b
-- README bytes captured: 106819
+- README blob SHA: 7c545d44491b4568c11ce7dc4ad800bb0d73c554
+- README bytes captured: 107101
 - README truncated at capture limit: False
 - Repository ID: 1438789232
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:37:30+00:00
+- Captured: 2026-12-06T13:21:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,11 +76,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 10,827,586 |
+| Go | 13,366,627 |
 | HCL | 209,561 |
 | Shell | 131,961 |
 | Python | 14,917 |
-| Makefile | 8,162 |
+| Makefile | 8,188 |
 | Dockerfile | 1,884 |
 
 ## Build and dependency manifest paths
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 3
 - Last updated: 2026-11-21T08:42:21Z
-- Last pushed: 2026-11-29T08:38:31Z
+- Last pushed: 2026-12-06T09:19:17Z
 - Topics: bigquery, genai, golang, google-cloud, logs, mcp, metrics, observability, opentelemetry, opentelemetry-collector, otlp, traces
 
 ## Required manual review

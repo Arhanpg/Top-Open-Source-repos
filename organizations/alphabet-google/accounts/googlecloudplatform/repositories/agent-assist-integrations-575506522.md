@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-No GitHub description supplied.
+Reference agent desktop integrations, backend connector services, Terraform deployment configs, and documentation for Google Cloud Agent Assist UI Modules.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:26:54+00:00
+- Captured: 2026-12-06T10:57:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,16 +84,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 364,154 |
-| TypeScript | 360,436 |
-| JavaScript | 350,312 |
-| Shell | 53,338 |
+| Python | 424,510 |
+| TypeScript | 360,788 |
+| JavaScript | 350,299 |
+| Shell | 78,224 |
+| HCL | 31,576 |
 | HTML | 29,319 |
-| HCL | 25,922 |
 | EJS | 19,141 |
 | CSS | 13,239 |
-| Dockerfile | 11,883 |
-| Makefile | 9,529 |
+| Dockerfile | 11,943 |
+| Makefile | 9,742 |
 
 ## Build and dependency manifest paths
 
@@ -116,9 +116,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 23
-- Forks at capture: 30
-- Last updated: 2026-11-25T00:44:09Z
-- Last pushed: 2026-11-26T00:59:45Z
+- Forks at capture: 31
+- Last updated: 2026-11-30T16:47:21Z
+- Last pushed: 2026-12-04T22:50:20Z
 - Topics: Not supplied
 
 ## Required manual review

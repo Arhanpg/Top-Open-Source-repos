@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-solutions/cost-optimizer-for-amazon-workspaces/blob/main/README.md)
 - README blob SHA: 2026688cb369939bf1f237484668824fbb640bac
+- README bytes captured: 11789
+- README truncated at capture limit: False
 - Repository ID: 90175308
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:12:37+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T10:49:55+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> *🚀 Solution Landing Page** | **🚧 Feature request** | **🐛 Bug Report** Note: If you want to use the solution without building from source, navigate to Solution Landing Page. - Solution Overview - Architecture Diagram - Getting Started - Customizing the Solution - Build - Unit Test - Deploy - File Structure - Collection of operational metrics - License Amazon WorkSpaces, a fully managed, secure virtual desktop computing service on the AWS Cloud, eliminates the need for customers to procure, deploy, and manage complex virtual desktop environments. Amazon WorkSpaces offers the flexibility to pay hourly or monthly without any up-front
+> *🚀 Solution Landing Page** For deployment flexability and
 
 ### README headings
 
@@ -44,13 +47,25 @@ This is repository-owner metadata, not an independently verified technical summa
 - Collection of operational metrics
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> *🚀 Solution Landing Page**
+
+### Getting started and usage: Getting Started
+
+> For deployment flexability and
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 372,496 |
+| Python | 379,915 |
 | TypeScript | 107,953 |
 | Shell | 10,206 |
 | Dockerfile | 626 |
@@ -75,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 110
 - Forks at capture: 52
 - Last updated: 2026-10-26T14:14:58Z
-- Last pushed: 2026-10-26T14:21:10Z
+- Last pushed: 2026-12-02T17:03:50Z
 - Topics: aws, aws-solutions, cost-optimization, device-managment, virtual-desktop-optimization-tool
 
 ## Required manual review

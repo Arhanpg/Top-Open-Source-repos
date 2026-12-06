@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:02:24+00:00
+- Captured: 2026-12-06T10:56:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 2
 - Last updated: 2026-11-11T14:37:30Z
-- Last pushed: 2026-11-27T15:45:57Z
+- Last pushed: 2026-12-04T08:23:41Z
 - Topics: ui5, ui5-cli, ui5-middleware, ui5-task, ui5-tooling, ui5-tooling-extensions, ui5cli
 
 ## Required manual review
