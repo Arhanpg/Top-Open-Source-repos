@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T07:02:04+00:00
+- Generated: 2026-12-06T09:47:41+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, JavaScript, HTML, CSS
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/jest, @types/node, @types/react, @types/react-dom, @ui5/webcomponents, @ui5/webcomponents-base, @ui5/webcomponents-fiori, @ui5/webcomponents-react, @vitejs/plugin-react, cypress, fuse.js, gh-pages, react, react-dom, react-router-dom, typescript, vite, web-vitals
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: viewer/package.json
 - Sampled source files: viewer/src/App.tsx, viewer/src/components/ElementTab.tsx, viewer/src/components/PageBar.tsx, viewer/src/components/PageFilter.tsx
 - Git tree state: captured
-- Evidence fingerprint: e982a134abd2c039ca8a3826b759c7e13d8df6ff2f439a7409702bb036257f13
+- Evidence fingerprint: 71034160842ba95046d214e94cec6385d9a67c94f038ef538ee69445b0be0488
 
 ## Unverified / unknown
 

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T14:58:28+00:00'
-evidence_fingerprint: e8113ddfa547490f364368e5d62bf15aa72ca44e4bcf1bfc309921f700e0d8fc
+generated_at: '2026-12-06T09:42:14+00:00'
+evidence_fingerprint: ebf829a81021a71aeffe6de6455f7fed0762ebff3ab507131bf669d1b76fcc46
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -16,18 +16,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-29T08:06:12Z'
-  stars: 64
+  pushed_at: '2026-12-06T05:05:26Z'
+  stars: 72
   readme_url: https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/blob/main/README.md
   readme_path: README.md
-  readme_sha: c1924357352047fa6df9e49d54a0fccdabfcccb7
+  readme_sha: 66aa5d9bc846865a12211bd5b44d84220eb962c9
   manifest_paths:
   - pyproject.toml
   - producers/pyproject.toml
   - dashboards/legacy_demo/requirements.txt
+  - dashboards/mcp_app/Dockerfile
+  - dashboards/mcp_app/package.json
   - dashboards/web/package.json
-  - deploy/otlp_receiver/Dockerfile
-  - deploy/skill_evolution_job/Dockerfile
   source_files_inspected:
   - producers/src/bigquery_agent_analytics_tracing/otlp/app.py
   - producers/src/bigquery_agent_analytics_tracing/otlp/cli.py
@@ -35,7 +35,7 @@ repository_metadata:
   - src/bigquery_ontology/cli.py
   repository_tree:
     status: captured
-    sha: 13db5cd1f6687ed8e3ac4de87a231f7cd886a3ad
+    sha: 1d107729def033ff996727d131910c313774ac7f
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -114,30 +114,28 @@ analysis:
     evidence:
     - README.md#Key Features
   technology_stack:
-    languages:
-    - Python
-    - JavaScript
-    - Shell
-    - TypeScript
-    - HTML
-    - Go Template
-    - CSS
-    - Jupyter Notebook
-    - Dockerfile
-    - Standard ML
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@google-cloud/bigquery'
+    - '@modelcontextprotocol/ext-apps'
+    - '@modelcontextprotocol/sdk'
     - '@tailwindcss/vite'
     - '@tanstack/react-query'
+    - '@types/cors'
+    - '@types/express'
     - '@types/node'
     - '@vitejs/plugin-react'
     - '@xyflow/react'
     - autoprefixer
     - clsx
+    - cors
     - date-fns
     - db-dtypes
+    - esbuild
+    - express
     - google-adk
+    - google-auth-library
     - google-cloud-bigquery
     - lucide-react
     - motion
@@ -156,6 +154,8 @@ analysis:
     - typer
     - typescript
     - vite
+    - vite-plugin-singlefile
+    - zod
     build_and_package_tools:
     - Docker build configuration
     - npm-compatible manifest
@@ -185,11 +185,11 @@ evidence_sources:
 - type: README
   url: https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/blob/main/README.md
   path: README.md
-  blob_sha: c1924357352047fa6df9e49d54a0fccdabfcccb7
+  blob_sha: 66aa5d9bc846865a12211bd5b44d84220eb962c9
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: fc6b9a958eff4c3f0fcf6a34e99d394e3d39e3ab
+  blob_sha: c2b152939a3fe8ef6ab3f8313dca9ff74b537b21
   retrieved: true
 - type: manifest
   path: producers/pyproject.toml
@@ -200,32 +200,22 @@ evidence_sources:
   blob_sha: 9f918720f733b1359713b751e32885281ecbecdb
   retrieved: true
 - type: manifest
+  path: dashboards/mcp_app/Dockerfile
+  blob_sha: a181a293c92a763b5858c9d987fce36f9cd11611
+  retrieved: true
+- type: manifest
+  path: dashboards/mcp_app/package.json
+  blob_sha: 3a2c5511b43a944239cddcb55f2e638bbe29237b
+  retrieved: true
+- type: manifest
   path: dashboards/web/package.json
-  blob_sha: c13f4a1286ebd95fbfad1b90d108efd91e331a98
-  retrieved: true
-- type: manifest
-  path: deploy/otlp_receiver/Dockerfile
-  blob_sha: 51325b78094087c2ff1097b451c6cfe64a5250fd
-  retrieved: true
-- type: manifest
-  path: deploy/skill_evolution_job/Dockerfile
-  blob_sha: eb5057f04bdd410761bb5874ce85bdee38046774
+  blob_sha: cccc02c6aa9dd03290aa7388ad7fb3bedeb03d0c
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 10719785
-    JavaScript: 126517
-    Shell: 115588
-    TypeScript: 104104
-    HTML: 48392
-    Go Template: 21243
-    CSS: 18765
-    Jupyter Notebook: 4083
-    Dockerfile: 4009
-    Standard ML: 322
+  values: {}
 - type: Git tree
   status: captured
-  sha: 13db5cd1f6687ed8e3ac4de87a231f7cd886a3ad
+  sha: 1d107729def033ff996727d131910c313774ac7f
   truncated: false
 - type: source_file
   path: producers/src/bigquery_agent_analytics_tracing/otlp/app.py

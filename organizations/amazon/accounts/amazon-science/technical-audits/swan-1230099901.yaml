@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T09:35:25+00:00'
+evidence_fingerprint: 1569ac98b4dcd2bea7d228bd6393e9c167abccd4e7688f5d6b72c24a9a986227
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/SWAN
+  repository_id: 1230099901
+  url: https://github.com/amazon-science/SWAN
+  description: 'Code for ACL 2026 Paper "SWAN: Semantic Watermarking with Abstract Meaning Representation"'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-17T23:41:18Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/SWAN/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 84aa6cfdeacb99c070b61245c399f0c16419a418
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - amr_bank/__init__.py
+  - amr_bank/analyze_amr_distribution.py
+  - amr_bank/build_curated_amr_bank.py
+  - amr_bank/create_examples.py
+  repository_tree:
+    status: captured
+    sha: 2195cce5bb83eb2c965c8753f00e899324c8d0eb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This code is being released solely for academic and scientific reproducibility purposes, in support of
+    the methods and findings described in the associated publication. Pull requests are not being accepted in order
+    to maintain the code exactly as it was used in the paper.
+  why_used: 'Code for ACL 2026 Paper "SWAN: Semantic Watermarking with Abstract Meaning Representation"'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - amrlib
+    - boto3
+    - datasets
+    - matplotlib
+    - nltk
+    - numpy
+    - pandas
+    - penman
+    - scikit-learn
+    - scipy
+    - spacy
+    - torch
+    - tqdm
+    - transformers
+    - unidecode
+    - word2number
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amr_bank/__init__.py,
+    amr_bank/analyze_amr_distribution.py, amr_bank/build_curated_amr_bank.py, amr_bank/create_examples.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/SWAN/blob/main/README.md
+  path: README.md
+  blob_sha: 84aa6cfdeacb99c070b61245c399f0c16419a418
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 82eac6449973fde3c447f0a4bd95774f08a72dc5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 111505
+- type: Git tree
+  status: captured
+  sha: 2195cce5bb83eb2c965c8753f00e899324c8d0eb
+  truncated: false
+- type: source_file
+  path: amr_bank/__init__.py
+  blob_sha: 8b137891791fe96927ad78e64b0aad7bded08bdc
+  retrieved: true
+- type: source_file
+  path: amr_bank/analyze_amr_distribution.py
+  blob_sha: 6d3159e504ccf3d93dcec8c646dea0b9b287a736
+  retrieved: true
+- type: source_file
+  path: amr_bank/build_curated_amr_bank.py
+  blob_sha: d175c1f286ebe5a826f6c12000c5d88c15d0eeda
+  retrieved: true
+- type: source_file
+  path: amr_bank/create_examples.py
+  blob_sha: 37537dd259512eef53940ccf73f364ffd5a6fa50
+  retrieved: true

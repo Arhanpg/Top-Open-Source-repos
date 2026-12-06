@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:07:21+00:00
+- Generated: 2026-12-06T09:51:26+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C, Assembly, Makefile, CMake, Linker Script, Python, Batchfile, Shell, PowerShell, Perl
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: RH850_U2Ax_GHS/U2Ax_FreeRTOS_Demo_MultiCore/src/main.c, RH850_U2Ax_GHS/U2Ax_FreeRTOS_Demo_SingleCore/src/main.c, RH850_U2Bx_GHS/U2Bx_FreeRTOS_Demo_MultiCore/src/main.c, RH850_U2Bx_GHS/U2Bx_FreeRTOS_Demo_SingleCore/src/main.c
+Architecture is not interpreted in evidence-only mode. Sampled source files: AVR_ATMega4809_Atmel_Studio/RTOSDemo/main.c, AVR_ATMega4809_MPLAB.X/main.c, AVR_Dx_Atmel_Studio/RTOSDemo/main.c, AVR_Dx_MPLAB.X/main.c
 
 ## Setup and usage
 
@@ -48,9 +48,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/FreeRTOS/FreeRTOS-Partner-Supported-Demos/blob/main/README.md
 - README SHA: 6b0645915f95f56a446cb8ba510da94d834e8e6c
 - Manifests: AVR_ATMega4809_MPLAB.X/Makefile, AVR_Dx_MPLAB.X/Makefile, Cadence_Xtensa_ISS_xt-clang/Makefile, CORTEX_A53_64-BIT_TI_AM64_SMP/makefile, CORTEX_M35P_FAST_MODEL_BLINKY_GCC/CMakeLists.txt, CORTEX_M85_MPU_PXN_PACBTI_FVP_ARMCLANG_IAR/CMakeLists.txt
-- Sampled source files: RH850_U2Ax_GHS/U2Ax_FreeRTOS_Demo_MultiCore/src/main.c, RH850_U2Ax_GHS/U2Ax_FreeRTOS_Demo_SingleCore/src/main.c, RH850_U2Bx_GHS/U2Bx_FreeRTOS_Demo_MultiCore/src/main.c, RH850_U2Bx_GHS/U2Bx_FreeRTOS_Demo_SingleCore/src/main.c
+- Sampled source files: AVR_ATMega4809_Atmel_Studio/RTOSDemo/main.c, AVR_ATMega4809_MPLAB.X/main.c, AVR_Dx_Atmel_Studio/RTOSDemo/main.c, AVR_Dx_MPLAB.X/main.c
 - Git tree state: captured
-- Evidence fingerprint: 2e92a4600d1c00cc4471dd969df26850d1a275bf5529e31383ccbbcefb6e99a3
+- Evidence fingerprint: 5cf894b0d1469dc89698c11df92c2c32468800cec7615a7a5f20d13129925590
 
 ## Unverified / unknown
 

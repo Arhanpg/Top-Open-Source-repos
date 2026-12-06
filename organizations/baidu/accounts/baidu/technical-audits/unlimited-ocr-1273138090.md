@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:10:31+00:00
+- Generated: 2026-12-06T09:31:04+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/baidu/Unlimited-OCR/blob/main/README.md
-- README SHA: 67f520aed38d8382cf678c4e25da85e9ab393ab5
+- README SHA: c02b5c1661100586c2395508b10b03d99ea51940
 - Manifests: none
 - Sampled source files: infer.py, utils/process_unlimitedOCR2.py
 - Git tree state: captured
-- Evidence fingerprint: 88baa257a07ece696529317edf70471a8de8700f2303f7f629080762dbd6aaf8
+- Evidence fingerprint: 69c11e9cc33f331c8bb9145e6ce479adcb0022aca66a0d9dd371dbb4a8fa14c4
 
 ## Unverified / unknown
 

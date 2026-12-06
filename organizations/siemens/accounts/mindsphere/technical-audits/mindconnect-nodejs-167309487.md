@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:44:29+00:00
+- Generated: 2026-12-06T09:34:21+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, HTML, JavaScript, Dockerfile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @compodoc/compodoc, @rollup/plugin-commonjs, @rollup/plugin-json, @rollup/plugin-node-resolve, @types/async-lock, @types/chai, @types/csvtojson, @types/debug, @types/jsonwebtoken, @types/lodash, @types/mocha, @types/node, @types/uuid, ajv, ajv-formats, ajv-keywords, async-lock, chai, chalk, commander, concurrently, copyfiles, cross-env, cross-fetch, csvtojson, date-fns, debug, https-proxy-agent, json-groupby, jsonwebtoken, license-checker, lodash, mime-types, mocha, mocha-jenkins-reporter, nock, ora-classic, performant-array-to-tree, pkg, rimraf, rollup, rollup-plugin-node-polyfills, rollup-plugin-terser, rsa-pem-to-jwk, ts-node, tslib, tslint, typescript, typescript-tslint-plugin, update-notifier-cjs, url-search-params-polyfill, uuid
 - Build/package tools: Docker build configuration, npm-compatible manifest
@@ -58,7 +58,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: Dockerfile, package.json
 - Sampled source files: src/api/sdk/index.ts, src/index.ts, src/api/agent-auth.ts, src/api/auth-base.ts
 - Git tree state: captured
-- Evidence fingerprint: ac9132793262d3437a168757da89d35db96123511a59b5e236e94b4153da2fed
+- Evidence fingerprint: 1a897cdd2b54ad73edd40c8b2fd9f9ae5c737fe0ab216203aaa3b256aea4f3a5
 
 ## Unverified / unknown
 

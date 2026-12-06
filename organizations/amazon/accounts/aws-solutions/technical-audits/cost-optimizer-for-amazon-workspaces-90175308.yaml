@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-28T06:51:04+00:00'
-evidence_fingerprint: 36b15c2e3d2352ff05ab6c20a47d10d19c262ffdc27b70548f0c7816a9116363
+generated_at: '2026-12-06T09:36:53+00:00'
+evidence_fingerprint: 7ef0318266d68e1cc60d320e137a632de14bf7c3ea1c10c9dd03baccd7751232
 repository_metadata:
   company: Amazon
   account: aws-solutions
@@ -17,7 +17,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-10-26T14:21:10Z'
+  pushed_at: '2026-12-02T17:03:50Z'
   stars: 110
   readme_url: https://github.com/aws-solutions/cost-optimizer-for-amazon-workspaces/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - source/lib/cdk-helper/override-logical-id.ts
   repository_tree:
     status: captured
-    sha: cc422ed695d9982e687a6b115bf7adf5e69dfca1
+    sha: 2889395e980f999be48e37878a2abce64ffc3ecf
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,11 +44,7 @@ analysis:
     usage and optimize costs.
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - TypeScript
-    - Shell
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@aws-cdk/assert'
@@ -120,25 +116,21 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: source/package.json
-  blob_sha: 2a2b60414be43cdc380c60e801b6c65eb293692a
+  blob_sha: 19f21973d90c9aba56ca736d4e16049df3df4469
   retrieved: true
 - type: manifest
   path: source/pyproject.toml
-  blob_sha: 361824a3376f148af69be25752fd1f44fda23d84
+  blob_sha: 396fba23f232d36b1d9ed08dd8d4bd81964e6041
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 372496
-    TypeScript: 107953
-    Shell: 10206
-    Dockerfile: 626
+  values: {}
 - type: Git tree
   status: captured
-  sha: cc422ed695d9982e687a6b115bf7adf5e69dfca1
+  sha: 2889395e980f999be48e37878a2abce64ffc3ecf
   truncated: false
 - type: source_file
   path: source/workspaces_app/main.py
-  blob_sha: 265cd2657048bf4db35c4475cf4a310136d27294
+  blob_sha: ea6af5a2cab9483dc836fa112c52d6cbf6757a82
   retrieved: true
 - type: source_file
   path: source/lib/cdk-helper/add-cfn-nag-suppression.ts

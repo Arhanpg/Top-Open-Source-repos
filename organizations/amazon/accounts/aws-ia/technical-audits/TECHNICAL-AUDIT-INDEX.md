@@ -1,11 +1,11 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-06T02:23:07+00:00
+Updated: 2026-12-06T09:53:46+00:00
 
 ## Status counts
 
-- evidence_only: 108
-- insufficient_evidence: 3
+- evidence_only: 111
+- insufficient_evidence: 4
 
 ## Repository dossiers
 
@@ -121,4 +121,8 @@ Updated: 2026-12-06T02:23:07+00:00
 | cfn-ps-okta-asa-682314619 | evidence_only | [cfn-ps-okta-asa-682314619.md](cfn-ps-okta-asa-682314619.md) | [cfn-ps-okta-asa-682314619.yaml](cfn-ps-okta-asa-682314619.yaml) |
 | cfn-ps-poly-ccp-682214404 | evidence_only | [cfn-ps-poly-ccp-682214404.md](cfn-ps-poly-ccp-682214404.md) | [cfn-ps-poly-ccp-682214404.yaml](cfn-ps-poly-ccp-682214404.yaml) |
 | cfn-ps-progress-openedge-682288642 | evidence_only | [cfn-ps-progress-openedge-682288642.md](cfn-ps-progress-openedge-682288642.md) | [cfn-ps-progress-openedge-682288642.yaml](cfn-ps-progress-openedge-682288642.yaml) |
+| cfn-ps-qingcloud-kubesphere-682662176 | evidence_only | [cfn-ps-qingcloud-kubesphere-682662176.md](cfn-ps-qingcloud-kubesphere-682662176.md) | [cfn-ps-qingcloud-kubesphere-682662176.yaml](cfn-ps-qingcloud-kubesphere-682662176.yaml) |
+| cfn-ps-quantiphi-lex-kendra-backend-682310481 | evidence_only | [cfn-ps-quantiphi-lex-kendra-backend-682310481.md](cfn-ps-quantiphi-lex-kendra-backend-682310481.md) | [cfn-ps-quantiphi-lex-kendra-backend-682310481.yaml](cfn-ps-quantiphi-lex-kendra-backend-682310481.yaml) |
+| cfn-ps-qumulo-cloud-q-682299974 | evidence_only | [cfn-ps-qumulo-cloud-q-682299974.md](cfn-ps-qumulo-cloud-q-682299974.md) | [cfn-ps-qumulo-cloud-q-682299974.yaml](cfn-ps-qumulo-cloud-q-682299974.yaml) |
+| cfn-ps-red-hat-rhel-with-ha-688665880 | insufficient_evidence | [cfn-ps-red-hat-rhel-with-ha-688665880.md](cfn-ps-red-hat-rhel-with-ha-688665880.md) | [cfn-ps-red-hat-rhel-with-ha-688665880.yaml](cfn-ps-red-hat-rhel-with-ha-688665880.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

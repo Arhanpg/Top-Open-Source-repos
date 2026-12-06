@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T03:47:08+00:00
+- Generated: 2026-12-06T09:29:45+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Rust, Shell, JavaScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: envy, generate-readme, log, semver, serde, snafu
 - Build/package tools: Cargo manifest
@@ -53,11 +53,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/bottlerocket-os/bottlerocket/blob/develop/README.md
-- README SHA: de13b0d2effa4ae09693d9872bea2339916f62f3
+- README SHA: b0c9500779c2d3cfe5afd662e126385ce28fcbf4
 - Manifests: Cargo.toml, sources/Cargo.toml, packages/settings-defaults/Cargo.toml, packages/settings-migrations/Cargo.toml, packages/settings-plugins/Cargo.toml, sources/bottlerocket-release/Cargo.toml
 - Sampled source files: sources/api/datastore/src/deserialization/mod.rs, sources/api/datastore/src/lib.rs, sources/api/datastore/src/serialization/mod.rs, sources/api/migration/migration-helpers/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: 18aee65bfd79f6bee1cfe0f84a9584bf22580da2ebe79083f2e83a31a44f2b43
+- Evidence fingerprint: be7d7f211de85102cefba6a8f051cff3f42564f19ae4e7edafcebe12b6514e49
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T14:43:32+00:00
+- Generated: 2026-12-06T09:35:17+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Swift, Objective-C
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -53,11 +53,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Ama
 ## Evidence and provenance
 
 - README: https://github.com/amazon-connect/amazon-connect-chat-ios/blob/main/README.md
-- README SHA: 29f61ff77c52cbb0b87e6a5ac5e6f08fb8753cf8
+- README SHA: eb6c257806f45fc86e5911bd7898f296393192ec
 - Manifests: none
 - Sampled source files: AmazonConnectChatIOSTests/Core/Network/APIClientTests.swift, AmazonConnectChatIOSTests/Core/Network/AWSClientTests.swift, AmazonConnectChatIOSTests/Core/Network/MessageReceiptsManagerTests.swift, AmazonConnectChatIOSTests/Core/Network/Mocks/MockAPIClient.swift
 - Git tree state: captured
-- Evidence fingerprint: 283da762969338ec7cfde761d6ab1009a7ce5e7194970e9456ecc8406a494e2b
+- Evidence fingerprint: e36e4bc63d8732a6fac46b788de82f34877db6db135be0891222b9634f14b390
 
 ## Unverified / unknown
 

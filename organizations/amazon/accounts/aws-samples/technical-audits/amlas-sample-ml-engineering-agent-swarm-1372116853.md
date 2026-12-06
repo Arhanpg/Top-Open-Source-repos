@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:22:47+00:00
+- Generated: 2026-12-06T09:29:04+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: processing_bootstrap/src/lib.rs, processing_bootstrap/src/main.rs, src/amlas/app.py, src/amlas/cli/__main__.py
+Architecture is not interpreted in evidence-only mode. Sampled source files: processing_bootstrap/src/lib.rs, processing_bootstrap/src/main.rs, src/amlas/cli/__main__.py, src/amlas/cli/main.py
 
 ## Setup and usage
 
@@ -48,18 +48,16 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: pro
 
 ## Limitations and caveats
 
-- 🔐 Security: Please **do not** open public issues for security vulnerabilities. See
-- 🔐 Security: SECURITY.md for reporting guidance and the project security posture.
-- 🔐 Security: See the sample-code notice at the top of this README for deployment responsibilities.
+No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
 - README: https://github.com/aws-samples/AMLAS--sample-ml-engineering-agent-swarm/blob/main/README.md
-- README SHA: f0acc8587098ed32fc7dd2d74c5680cf78f491fc
+- README SHA: 68897351c682f459fb5cfbdaab303a6bcd003126
 - Manifests: Dockerfile, pyproject.toml, processing_bootstrap/Cargo.toml
-- Sampled source files: processing_bootstrap/src/lib.rs, processing_bootstrap/src/main.rs, src/amlas/app.py, src/amlas/cli/__main__.py
+- Sampled source files: processing_bootstrap/src/lib.rs, processing_bootstrap/src/main.rs, src/amlas/cli/__main__.py, src/amlas/cli/main.py
 - Git tree state: captured
-- Evidence fingerprint: 90a08ad39623b44a6d87196a6c7f6735d46efb21d0a61fff031af3d1cd19eb34
+- Evidence fingerprint: e7ec213cafd45af54831eeb92c6be299acf8789e2c1b31d2f51c4c842fa1ff29
 
 ## Unverified / unknown
 

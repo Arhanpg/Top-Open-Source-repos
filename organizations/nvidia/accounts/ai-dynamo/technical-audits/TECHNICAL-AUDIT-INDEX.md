@@ -1,6 +1,6 @@
 # Technical audits — ai-dynamo
 
-Updated: 2026-12-01T09:14:48+00:00
+Updated: 2026-12-06T09:53:44+00:00
 
 ## Status counts
 

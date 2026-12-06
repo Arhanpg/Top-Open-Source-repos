@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T14:46:12+00:00'
-evidence_fingerprint: c70b3f0ad562ed690ec1136412b042cabdaf1b6e2bd7bdc72a620c28e3a490bf
+generated_at: '2026-12-06T09:30:09+00:00'
+evidence_fingerprint: 7062506f076664ae2f558ee0b87b317f1372ca3a064f62d67719d914f00d148a
 repository_metadata:
   company: Amazon
   account: firecracker-microvm
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-27T11:35:00Z'
-  stars: 38270
+  pushed_at: '2026-12-04T18:37:26Z'
+  stars: 38369
   readme_url: https://github.com/firecracker-microvm/firecracker/blob/main/README.md
   readme_path: README.md
-  readme_sha: fc4aa8ee2250e9e953b4cff8bf603bc4e5de80c3
+  readme_sha: 8e6f481eb653f3490d86a7a60c72c588c3f14f19
   manifest_paths:
   - Cargo.toml
   - tests/pyproject.toml
@@ -33,7 +33,7 @@ repository_metadata:
   - src/cpu-template-helper/src/main.rs
   repository_tree:
     status: captured
-    sha: b8a07637675969c16d1d9fb594a26ec7e0011c9d
+    sha: 9a6bad420847ad94ebe0252dc2e4e9e6794420dd
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -76,8 +76,8 @@ analysis:
     description: Configure rate limiters for virtio devices which can limit the bandwidth,
     evidence:
     - README.md#Features & Capabilities
-  - name: Configure the logging and metric system.
-    description: Configure the logging and metric system.
+  - name: Configure the logging and metrics system.
+    description: Configure the logging and metrics system.
     evidence:
     - README.md#Features & Capabilities
   - name: '[BETA] Configure the data tree of the guest-facing metadata service. The'
@@ -101,13 +101,7 @@ analysis:
     evidence:
     - README.md#Features & Capabilities
   technology_stack:
-    languages:
-    - Rust
-    - Python
-    - Shell
-    - C
-    - Dockerfile
-    - Go
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - cargo_toml
@@ -171,7 +165,7 @@ evidence_sources:
 - type: README
   url: https://github.com/firecracker-microvm/firecracker/blob/main/README.md
   path: README.md
-  blob_sha: fc4aa8ee2250e9e953b4cff8bf603bc4e5de80c3
+  blob_sha: 8e6f481eb653f3490d86a7a60c72c588c3f14f19
   retrieved: true
 - type: manifest
   path: Cargo.toml
@@ -198,16 +192,10 @@ evidence_sources:
   blob_sha: 07d7418240e9456ef9b99d2b901c842707df09ea
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Rust: 5343191
-    Python: 1331983
-    Shell: 108528
-    C: 43039
-    Dockerfile: 14678
-    Go: 3759
+  values: {}
 - type: Git tree
   status: captured
-  sha: b8a07637675969c16d1d9fb594a26ec7e0011c9d
+  sha: 9a6bad420847ad94ebe0252dc2e4e9e6794420dd
   truncated: false
 - type: source_file
   path: src/acpi-tables/src/lib.rs

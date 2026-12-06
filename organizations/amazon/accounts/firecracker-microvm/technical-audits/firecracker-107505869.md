@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T14:46:12+00:00
+- Generated: 2026-12-06T09:30:09+00:00
 
 ## Project purpose
 
@@ -36,7 +36,7 @@ Secure and fast microVMs for serverless computing.
   - Evidence: README.md#Features & Capabilities
 - Configure rate limiters for virtio devices which can limit the bandwidth,: Configure rate limiters for virtio devices which can limit the bandwidth,
   - Evidence: README.md#Features & Capabilities
-- Configure the logging and metric system.: Configure the logging and metric system.
+- Configure the logging and metrics system.: Configure the logging and metrics system.
   - Evidence: README.md#Features & Capabilities
 - [BETA] Configure the data tree of the guest-facing metadata service. The: [BETA] Configure the data tree of the guest-facing metadata service. The
   - Evidence: README.md#Features & Capabilities
@@ -51,7 +51,7 @@ Secure and fast microVMs for serverless computing.
 
 ## Technology stack
 
-- Languages: Rust, Python, Shell, C, Dockerfile, Go
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: cargo_toml, clap, displaydoc, event-manager, itertools, libc, log-instrument, micro_http, proc-macro2, quote, seccompiler, semver, serde, serde_derive, serde_json, syn, thiserror, userfaultfd, utils, uuid, vm-memory, vmm, vmm-sys-util, walkdir, zerocopy
 - Build/package tools: Cargo manifest, Python project manifest
@@ -89,11 +89,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 ## Evidence and provenance
 
 - README: https://github.com/firecracker-microvm/firecracker/blob/main/README.md
-- README SHA: fc4aa8ee2250e9e953b4cff8bf603bc4e5de80c3
+- README SHA: 8e6f481eb653f3490d86a7a60c72c588c3f14f19
 - Manifests: Cargo.toml, tests/pyproject.toml, src/acpi-tables/Cargo.toml, src/clippy-tracing/Cargo.toml, src/cpu-template-helper/Cargo.toml, src/firecracker/Cargo.toml
 - Sampled source files: src/acpi-tables/src/lib.rs, src/clippy-tracing/src/main.rs, src/cpu-template-helper/src/fingerprint/mod.rs, src/cpu-template-helper/src/main.rs
 - Git tree state: captured
-- Evidence fingerprint: c70b3f0ad562ed690ec1136412b042cabdaf1b6e2bd7bdc72a620c28e3a490bf
+- Evidence fingerprint: 7062506f076664ae2f558ee0b87b317f1372ca3a064f62d67719d914f00d148a
 
 ## Unverified / unknown
 

@@ -1,16 +1,18 @@
 # Technical audits — baidu
 
-Updated: 2026-12-06T02:23:07+00:00
+Updated: 2026-12-06T09:53:50+00:00
 
 ## Status counts
 
-- evidence_only: 94
+- evidence_only: 97
 - manual_reviewed: 8
 
 ## Repository dossiers
 
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
+| aiqicha-dsh-mcp-legal-oauth-1479152204 | evidence_only | [aiqicha-dsh-mcp-legal-oauth-1479152204.md](aiqicha-dsh-mcp-legal-oauth-1479152204.md) | [aiqicha-dsh-mcp-legal-oauth-1479152204.yaml](aiqicha-dsh-mcp-legal-oauth-1479152204.yaml) |
+| aiqicha-dsh-mcp-oauth-1479151656 | evidence_only | [aiqicha-dsh-mcp-oauth-1479151656.md](aiqicha-dsh-mcp-oauth-1479151656.md) | [aiqicha-dsh-mcp-oauth-1479151656.yaml](aiqicha-dsh-mcp-oauth-1479151656.yaml) |
 | amis-183874244 | manual_reviewed | [amis-183874244.md](amis-183874244.md) | [amis-183874244.yaml](amis-183874244.yaml) |
 | anyq-139385775 | evidence_only | [anyq-139385775.md](anyq-139385775.md) | [anyq-139385775.yaml](anyq-139385775.yaml) |
 | ar-sdk-99781329 | evidence_only | [ar-sdk-99781329.md](ar-sdk-99781329.md) | [ar-sdk-99781329.yaml](ar-sdk-99781329.yaml) |
@@ -112,4 +114,5 @@ Updated: 2026-12-06T02:23:07+00:00
 | san-store-81430106 | evidence_only | [san-store-81430106.md](san-store-81430106.md) | [san-store-81430106.yaml](san-store-81430106.yaml) |
 | senta-139385822 | evidence_only | [senta-139385822.md](senta-139385822.md) | [senta-139385822.yaml](senta-139385822.yaml) |
 | unlimited-ocr-1273138090 | evidence_only | [unlimited-ocr-1273138090.md](unlimited-ocr-1273138090.md) | [unlimited-ocr-1273138090.yaml](unlimited-ocr-1273138090.yaml) |
+| unlimited-svg-1471167766 | evidence_only | [unlimited-svg-1471167766.md](unlimited-svg-1471167766.md) | [unlimited-svg-1471167766.yaml](unlimited-svg-1471167766.yaml) |
 | youtube-8m-95624764 | evidence_only | [youtube-8m-95624764.md](youtube-8m-95624764.md) | [youtube-8m-95624764.yaml](youtube-8m-95624764.yaml) |

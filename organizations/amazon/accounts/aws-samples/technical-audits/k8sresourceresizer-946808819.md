@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:56:08+00:00
+- Generated: 2026-12-06T09:43:49+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ K8s Limits Auto Resizer A tool for automatically optimizing Kubernetes resource 
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, HCL, Shell, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Cython, boto3, click, cmdstanpy, gitpython, loguru, matplotlib, numpy, pandas, pmdarima, prometheus_api_client, prophet, pyinstaller, python-dotenv, pyyaml, requests, requests-aws4auth, ruamel-yaml, scikit-learn, scipy, setuptools, statsmodels
 - Build/package tools: Docker build configuration, Python project manifest
@@ -61,7 +61,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: K8sResourceResizer/pyproject.toml, K8sResourceResizer/Docker/Dockerfile
 - Sampled source files: K8sResourceResizer/Src/main.py, K8sResourceResizer/Src/__init__.py, K8sResourceResizer/Src/amp_client.py, K8sResourceResizer/Src/argocd_client.py
 - Git tree state: captured
-- Evidence fingerprint: 8a7ba97fe419cd6a8fb71a2acf19d602840926d78aea9ef45fcbbdbf4e48adc7
+- Evidence fingerprint: 0e3ddf632c7a2ec6c72d46949c6085768c8ea0da0e19a4b81b1c64ce48e8c7ec
 
 ## Unverified / unknown
 

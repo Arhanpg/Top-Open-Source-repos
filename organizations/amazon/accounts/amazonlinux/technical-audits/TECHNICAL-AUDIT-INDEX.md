@@ -1,6 +1,6 @@
 # Technical audits — amazonlinux
 
-Updated: 2026-11-29T15:09:35+00:00
+Updated: 2026-12-06T09:53:45+00:00
 
 ## Status counts
 

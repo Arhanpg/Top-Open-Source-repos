@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-30T01:52:16+00:00'
-evidence_fingerprint: 40739334c25919243419492df13f96477936b65ed40a757be5f1e7545aef29ff
+generated_at: '2026-12-06T09:48:54+00:00'
+evidence_fingerprint: 196829ffa204cdfc57a5652b3fbaef7938f0c0828f6a18b20fc89302fa3c6804
 repository_metadata:
   company: Alphabet (Google)
   account: google-gemini
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-29T01:16:33Z'
-  stars: 109342
+  pushed_at: '2026-12-06T01:17:42Z'
+  stars: 109682
   readme_url: https://github.com/google-gemini/gemini-cli/blob/main/README.md
   readme_path: README.md
   readme_sha: 22cd5a1311378355b533140665d25fed89496d00
@@ -33,7 +33,7 @@ repository_metadata:
   - packages/cli/src/config/mcp/index.ts
   repository_tree:
     status: captured
-    sha: 74e6f9be11435c6f097d6b064fbea3a3b76ac354
+    sha: 8eb83c2cc2a0620967840006bb80dfea37f015c4
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -69,15 +69,7 @@ analysis:
     evidence:
     - README.md#Core Features
   technology_stack:
-    languages:
-    - TypeScript
-    - JavaScript
-    - Python
-    - Shell
-    - C#
-    - Dockerfile
-    - HTML
-    - Makefile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@a2a-js/sdk'
@@ -231,7 +223,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: 504a72e70825f2e3d95a3dfb4123498151d8a002
+  blob_sha: c7b1b9710a0aa21fc7fe5a708118ce41e6ba8850
   retrieved: true
 - type: manifest
   path: Makefile
@@ -239,37 +231,29 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 503458732da90217605b44dd590d798f61ffd904
+  blob_sha: 70d746c46a7ac8ef1ae7e2b1138a0bb82d29b93c
   retrieved: true
 - type: manifest
   path: packages/a2a-server/package.json
-  blob_sha: d357dddd4ea6db248fd52d5da9332440a253447d
+  blob_sha: 43a03c439431118b44ee9d6543c8b39786884e69
   retrieved: true
 - type: manifest
   path: packages/cli/package.json
-  blob_sha: 6bfd4350f16d3dfd1f7efad2f3d52bc38622589f
+  blob_sha: ce48cb7bcb7a671c53ab2e3c5eb6e664656d2cd1
   retrieved: true
 - type: manifest
   path: packages/core/package.json
-  blob_sha: 3d6297139335503be11e25b0f781b56c58398ef9
+  blob_sha: 58744aa33f65e33ddcdaff5a509f4e0f2a50f492
   retrieved: true
 - type: GitHub Languages API
-  values:
-    TypeScript: 23639914
-    JavaScript: 352824
-    Python: 221907
-    Shell: 31159
-    C#: 24798
-    Dockerfile: 8571
-    HTML: 5474
-    Makefile: 1336
+  values: {}
 - type: Git tree
   status: captured
-  sha: 74e6f9be11435c6f097d6b064fbea3a3b76ac354
+  sha: 8eb83c2cc2a0620967840006bb80dfea37f015c4
   truncated: false
 - type: source_file
   path: packages/a2a-server/src/http/app.ts
-  blob_sha: cc4a36df87bfbc32f84299f6716e1275bc1883d6
+  blob_sha: d33acd826591796045bf176116d34abe91e8fb12
   retrieved: true
 - type: source_file
   path: packages/a2a-server/src/http/server.ts

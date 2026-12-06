@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T15:02:52+00:00'
-evidence_fingerprint: b7bf2ceb2b9fa25d80fd617a74199c6d1174353731c0d058e0be60e067e43c1d
+generated_at: '2026-12-06T09:53:02+00:00'
+evidence_fingerprint: a51698886ca9ec48ca71e53ba00710c8a908dadc80935a9a155a5adeb7697a32
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-29T08:17:08Z'
-  stars: 290
+  pushed_at: '2026-12-05T09:28:52Z'
+  stars: 291
   readme_url: https://github.com/ai-dynamo/aitune/blob/main/README.md
   readme_path: README.md
-  readme_sha: 4fb4715938a7ddcfb723627f4d7daa07d8c622dd
+  readme_sha: b3a24244989cdde1bed5340ee9acf226e1e12c25
   manifest_paths:
   - Makefile
   - pyproject.toml
@@ -29,12 +29,12 @@ repository_metadata:
   - examples/common/pyproject.toml
   source_files_inspected:
   - .github/scripts/fern/sync_dev_docs.sh
+  - .github/scripts/fern/sync_redirects.py
   - .github/scripts/fern/sync_tag_docs.sh
   - .github/scripts/sanity/check_gpu_stack.py
-  - .github/scripts/sanity/check_nccl_4_rank.py
   repository_tree:
     status: captured
-    sha: 2aa364532d5c05255319a469255abdfb48af3bbc
+    sha: 444bf2bcf1fb4ea276c3930e4d074f1eb40da9a3
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -43,12 +43,7 @@ analysis:
     focus on NVIDIA GPUs.
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Jupyter Notebook
-    - Makefile
-    - CSS
-    - TypeScript
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - aitune
@@ -77,7 +72,7 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/fern/sync_dev_docs.sh,
-    .github/scripts/fern/sync_tag_docs.sh, .github/scripts/sanity/check_gpu_stack.py, .github/scripts/sanity/check_nccl_4_rank.py'
+    .github/scripts/fern/sync_redirects.py, .github/scripts/fern/sync_tag_docs.sh, .github/scripts/sanity/check_gpu_stack.py'
   setup_and_usage:
   - 'Quick start: Both examples use Stable Diffusion. Install the model dependencies:'
   - 'Quick start: pip install diffusers transformers'
@@ -90,7 +85,7 @@ evidence_sources:
 - type: README
   url: https://github.com/ai-dynamo/aitune/blob/main/README.md
   path: README.md
-  blob_sha: 4fb4715938a7ddcfb723627f4d7daa07d8c622dd
+  blob_sha: b3a24244989cdde1bed5340ee9acf226e1e12c25
   retrieved: true
 - type: manifest
   path: Makefile
@@ -98,7 +93,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: abf8dcde0978a6d8f75a11bd103ef386f5ef6e41
+  blob_sha: 76fd36539e331233965900b5cd7ed5ad635528c9
   retrieved: true
 - type: manifest
   path: .github/docker/Dockerfile
@@ -117,29 +112,24 @@ evidence_sources:
   blob_sha: 6c2662199b00d4c36f73e7e1beeadb4229938a39
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 3761882
-    Jupyter Notebook: 1102989
-    Makefile: 4348
-    CSS: 3468
-    TypeScript: 1915
+  values: {}
 - type: Git tree
   status: captured
-  sha: 2aa364532d5c05255319a469255abdfb48af3bbc
+  sha: 444bf2bcf1fb4ea276c3930e4d074f1eb40da9a3
   truncated: false
 - type: source_file
   path: .github/scripts/fern/sync_dev_docs.sh
-  blob_sha: 0a77667ee3a823e2acbdb263783cf55359f963db
+  blob_sha: 95bb4790971916821908ed1b7c41a61c158a361d
+  retrieved: true
+- type: source_file
+  path: .github/scripts/fern/sync_redirects.py
+  blob_sha: 055403c724bb3d8adc0006003d9dfd204c20728b
   retrieved: true
 - type: source_file
   path: .github/scripts/fern/sync_tag_docs.sh
-  blob_sha: 2cd250721e193d9c8c9956eec5d488f330f09765
+  blob_sha: c9f679a6bcc4466fd0daf77776a37b06d6fd0df0
   retrieved: true
 - type: source_file
   path: .github/scripts/sanity/check_gpu_stack.py
   blob_sha: b8582b1358e47832d3fedac15b4d0183c5458206
-  retrieved: true
-- type: source_file
-  path: .github/scripts/sanity/check_nccl_4_rank.py
-  blob_sha: 69926ae82414aa981d8ba2674917b1b669eab4d7
   retrieved: true

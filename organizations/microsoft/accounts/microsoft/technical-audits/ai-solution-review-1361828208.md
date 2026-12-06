@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T14:55:23+00:00
+- Generated: 2026-12-06T09:46:13+00:00
 
 ## Project purpose
 
@@ -53,11 +53,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/microsoft/AI-Solution-Review/blob/main/README.md
-- README SHA: 301f799a4214218ece8bdd77aab6a2809c1624fa
+- README SHA: 3af9020ca84802fef87f79a396b96c93b1fa880f
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 70326e7159a86264598d6606a4869e5081b983e29c1fd91266da3af50782badb
+- Evidence fingerprint: 477cad3aaa91c61229a9916ae3d03d65cc9231b2410c2d8d2d53340557871737
 
 ## Unverified / unknown
 

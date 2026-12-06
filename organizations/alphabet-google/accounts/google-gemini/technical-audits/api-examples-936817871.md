@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T14:43:08+00:00
+- Generated: 2026-12-06T09:27:12+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Go, Java, Python, JavaScript, Shell, TypeScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @google/genai, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/compute/metadata, github.com/golang/groupcache, github.com/google/go-cmp, github.com/google/s2a-go, github.com/googleapis/enterprise-certificate-proxy, github.com/gorilla/websocket, go.opencensus.io, golang.org/x/crypto, golang.org/x/net, golang.org/x/sys, golang.org/x/text, google-genai, google.golang.org/genproto/googleapis/rpc, google.golang.org/grpc, google.golang.org/protobuf, interactions, jasmine, java, junit, junit-jupiter-engine, maven-compiler-plugin, maven-surefire-plugin, prettier
 - Build/package tools: Go module manifest, npm-compatible manifest, Maven project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go/go.mod, interactions/package.json, interactions/pom.xml, java/pom.xml, javascript/package.json
 - Sampled source files: java/src/main/java/com/example/gemini/BuildConfig.java, java/src/main/java/com/example/gemini/ChatSession.java, java/src/main/java/com/example/gemini/CodeExecution.java, java/src/main/java/com/example/gemini/ConfigureModelParameters.java
 - Git tree state: captured
-- Evidence fingerprint: 9796363a9731de6f032629f419f6022af50213b0d6c221f0d4a19e3ac110dfde
+- Evidence fingerprint: 8603151122199b4b8fb6675d1772eaaf79d91c1118f207fc7fb934114166d351
 
 ## Unverified / unknown
 

@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T09:27:29+00:00'
+evidence_fingerprint: c8655af8925b3b095111b4617a25a362e528c0d89eb778e24fd91523116b458f
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-robomaker-sample-application-objecttracker
+  repository_id: 157936980
+  url: https://github.com/amazon-archives/aws-robomaker-sample-application-objecttracker
+  description: 'Use AWS RoboMaker and demonstrate a simulation that can train a reinforcement learning model to
+    make a TurtleBot WafflePi to follow a TurtleBot burger, and then Deploy via RoboMaker to the robot. '
+  default_branch: ros1
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-05-14T23:47:04Z'
+  stars: 29
+  readme_url: https://github.com/amazon-archives/aws-robomaker-sample-application-objecttracker/blob/ros1/README.md
+  readme_path: README.md
+  readme_sha: 215ceda808fe7067a8d3f06a7eea43165b7d2e72
+  manifest_paths:
+  - Makefile
+  - robot_ws/src/object_tracker_robot/CMakeLists.txt
+  - robot_ws/src/turtlebot_controller/setup.py
+  - simulation_ws/src/object_tracker_simulation/CMakeLists.txt
+  - simulation_ws/src/sagemaker_rl_agent/setup.py
+  - simulation_ws/src/turtlebot3_description_reduced_mesh/CMakeLists.txt
+  source_files_inspected:
+  - robot_ws/src/object_tracker_robot/scripts/download_model.py
+  - robot_ws/src/object_tracker_robot/scripts/run_turtlebot_controller.sh
+  repository_tree:
+    status: captured
+    sha: d234608dc12147f2ceaa5d7d81b749b947eab4ca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This Sample Application can train a reinforcement learning model to make a TurtleBot WafflePi to follow
+    a TurtleBot burger. It can then deploy and run the learned model to a real-life TurtleBot WafflePi via AWS RoboMaker.
+  why_used: Use AWS RoboMaker and demonstrate a simulation that can train a reinforcement learning model to make
+    a TurtleBot WafflePi to follow a TurtleBot burger, and then Deploy via RoboMaker to the robot.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - CMake
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: robot_ws/src/object_tracker_robot/scripts/download_model.py,
+    robot_ws/src/object_tracker_robot/scripts/run_turtlebot_controller.sh, robot_ws/src/turtlebot_controller/__init__.py,
+    robot_ws/src/turtlebot_controller/robomaker/__init__.py'
+  setup_and_usage:
+  - 'Usage (without RoboMaker): If you plan on using this application with AWS RoboMaker, you can find more detailed
+    instructions in the "Usage with RoboMaker" section.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-robomaker-sample-application-objecttracker/blob/ros1/README.md
+  path: README.md
+  blob_sha: 215ceda808fe7067a8d3f06a7eea43165b7d2e72
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 059959959e4ceee468e84355217191b1f34c6e8b
+  retrieved: true
+- type: manifest
+  path: robot_ws/src/object_tracker_robot/CMakeLists.txt
+  blob_sha: d97b07bfb9cd5e25d5e6433777d3f2012b87f38b
+  retrieved: true
+- type: manifest
+  path: robot_ws/src/turtlebot_controller/setup.py
+  blob_sha: 72e41b6de33f5a691467f382df7a41f066eb33e6
+  retrieved: true
+- type: manifest
+  path: simulation_ws/src/object_tracker_simulation/CMakeLists.txt
+  blob_sha: d4890675e014e85b894b361ce1800f2e8f76bd18
+  retrieved: true
+- type: manifest
+  path: simulation_ws/src/sagemaker_rl_agent/setup.py
+  blob_sha: 31ab7bd877b0eca6dfb1a56252f03fba17a181f9
+  retrieved: true
+- type: manifest
+  path: simulation_ws/src/turtlebot3_description_reduced_mesh/CMakeLists.txt
+  blob_sha: 3a995903118c92d7783c34b31f5c8f024865e329
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 67300
+    CMake: 3655
+    Shell: 1165
+    Makefile: 888
+- type: Git tree
+  status: captured
+  sha: d234608dc12147f2ceaa5d7d81b749b947eab4ca
+  truncated: false
+- type: source_file
+  path: robot_ws/src/object_tracker_robot/scripts/download_model.py
+  blob_sha: b99f516af3ceb1cb472855ad0e97db6c758f8d6b
+  retrieved: true
+- type: source_file
+  path: robot_ws/src/object_tracker_robot/scripts/run_turtlebot_controller.sh
+  blob_sha: f84e0d964d9034e15cebf59be134da501eea7229
+  retrieved: true
+- type: source_file
+  path: robot_ws/src/turtlebot_controller/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: robot_ws/src/turtlebot_controller/robomaker/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

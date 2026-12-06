@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-30T02:04:18+00:00'
-evidence_fingerprint: fd8d0b530533714a8d4313657a316fc4afb87816a968186beba9b7868556c3c8
+generated_at: '2026-12-06T09:48:38+00:00'
+evidence_fingerprint: a87b8423b1c8f681f95476b5de2cd0bd370281363888e0b4bb0cea20b6f664d4
 repository_metadata:
   company: Tencent
   account: Tencent
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-28T05:54:19Z'
-  stars: 10789
+  pushed_at: '2026-12-05T08:50:11Z'
+  stars: 10943
   readme_url: https://github.com/Tencent/BrowserSkill/blob/main/README.md
   readme_path: README.md
-  readme_sha: 569200c9d68c4150263cdf6cf90c79a7025025d7
+  readme_sha: 0f1f30c9c185b99b1a2f1aa753ad3f1d1424acf9
   manifest_paths:
   - Cargo.toml
   - package.json
@@ -34,7 +34,7 @@ repository_metadata:
   - crates/bsk-cli/src/daemon/local_auth/mod.rs
   repository_tree:
     status: captured
-    sha: d506944149d48d9c2572f6c70996af4e2db0908b
+    sha: 1b954e810084c5ddf1da2e826d621a209df2e0da
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -43,15 +43,7 @@ analysis:
     automation across any shell-capable AI agent.
   core_features: []
   technology_stack:
-    languages:
-    - TypeScript
-    - Rust
-    - JavaScript
-    - HTML
-    - Python
-    - PowerShell
-    - CSS
-    - Shell
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@biomejs/biome'
@@ -159,19 +151,19 @@ evidence_sources:
 - type: README
   url: https://github.com/Tencent/BrowserSkill/blob/main/README.md
   path: README.md
-  blob_sha: 569200c9d68c4150263cdf6cf90c79a7025025d7
+  blob_sha: 0f1f30c9c185b99b1a2f1aa753ad3f1d1424acf9
   retrieved: true
 - type: manifest
   path: Cargo.toml
-  blob_sha: 32e452f566ad5a07e3bab2b6a9df5e287c008aa6
+  blob_sha: 0bc062af90cdb216a4ec7c946f8b3b571c8654aa
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: a27dbe53c0b409cf4403cfcda6b7187a055d398a
+  blob_sha: e4a41eeab7d04dc3f0a5e81225cb9d169ec25115
   retrieved: true
 - type: manifest
   path: apps/extension/package.json
-  blob_sha: 3f373090f4f7092829c7b5558ca0e9f3a0bcc8a3
+  blob_sha: 4717fbffc8ba0fdfa237d81bb7e95bc89b431f8b
   retrieved: true
 - type: manifest
   path: crates/bsk-cli/Cargo.toml
@@ -183,21 +175,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: packages/dsh-plugin-browserskill/package.json
-  blob_sha: 66eff1573310c41f6c66cb574e8262c9f70bad64
+  blob_sha: 57946ef524f6bc6b01641908db573a32bdcc94a8
   retrieved: true
 - type: GitHub Languages API
-  values:
-    TypeScript: 8451714
-    Rust: 4680651
-    JavaScript: 507366
-    HTML: 245338
-    Python: 221986
-    PowerShell: 42990
-    CSS: 12207
-    Shell: 6059
+  values: {}
 - type: Git tree
   status: captured
-  sha: d506944149d48d9c2572f6c70996af4e2db0908b
+  sha: 1b954e810084c5ddf1da2e826d621a209df2e0da
   truncated: false
 - type: source_file
   path: apps/extension/src/tools/vom/semantic-graph/index.ts

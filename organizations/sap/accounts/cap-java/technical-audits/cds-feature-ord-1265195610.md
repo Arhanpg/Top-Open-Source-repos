@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T14:48:52+00:00
+- Generated: 2026-12-06T09:39:57+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Java
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: cds-adapter-api, cds-feature-ord, cds-feature-ord-root, cds-services-api, cds-services-bom, cds-services-impl, cds-services-utils, cds4j-core, central-publishing-maven-plugin, flatten-maven-plugin, hamcrest, jackson-databind, jacoco-maven-plugin, jakarta.servlet-api, junit-jupiter, lombok, maven-clean-plugin, maven-compiler-plugin, maven-deploy-plugin, maven-enforcer-plugin, maven-gpg-plugin, maven-javadoc-plugin, maven-pmd-plugin, maven-source-plugin, maven-surefire-plugin, mockito-core, pitest-maven, sdk-bom, slf4j-api, slf4j-reload4j, spotbugs-maven-plugin, spotless-maven-plugin
 - Build/package tools: Maven project manifest
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: pom.xml, cds-feature-ord/pom.xml
 - Sampled source files: cds-feature-ord/src/main/java/com/sap/cds/feature/ord/adapter/DocumentsAdapterFactory.java, cds-feature-ord/src/main/java/com/sap/cds/feature/ord/adapter/WellKnownAdapterFactory.java, cds-feature-ord/src/main/java/com/sap/cds/feature/ord/clients/impl/MtxSidecarClientImpl.java, cds-feature-ord/src/main/java/com/sap/cds/feature/ord/clients/MtxSidecarClient.java
 - Git tree state: captured
-- Evidence fingerprint: 416d5b63674dfe1217b008beee3ccd90357b4de617a3d032716d908172603d44
+- Evidence fingerprint: 4f8bf9bc6ea46a02f7368af4793bd01c2deaa7f5fa688c246f86219b4dc06dd4
 
 ## Unverified / unknown
 

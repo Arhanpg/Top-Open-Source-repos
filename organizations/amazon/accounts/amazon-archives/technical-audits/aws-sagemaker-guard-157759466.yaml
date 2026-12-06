@@ -1,0 +1,240 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T09:49:10+00:00'
+evidence_fingerprint: 2029c48c2585cc2e6e11f8ade71c406799bb28d1eeb486ffb6228bee30e76bd6
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-sagemaker-guard
+  repository_id: 157759466
+  url: https://github.com/amazon-archives/aws-sagemaker-guard
+  description: This repository hosts a project that allows oragnizations to manage a fleet of sagemaker notebook
+    instances using Cognito and CloudDirectory.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:33:04Z'
+  stars: 4
+  readme_url: https://github.com/amazon-archives/aws-sagemaker-guard/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 257b5a3631454cd7f679306053145b63739738fd
+  manifest_paths:
+  - Makefile
+  - package.json
+  - lambda/Makefile
+  - website/Makefile
+  - lambda/util/Makefile
+  - lambda/util/nodejs/package.json
+  source_files_inspected:
+  - lambda/util/nodejs/lib/list_apis/index.js
+  - website/app/index.js
+  - website/app/store/api/actions/index.js
+  - website/app/store/api/index.js
+  repository_tree:
+    status: captured
+    sha: ba8ae0b9656f573fa7dd17964e3799d1e76bf783
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> AWS-SageMaker-Guard: Amazon SageMaker notebook instance management at scale using Amazon Cognito,
+    Amazon Cloud Directory, and AWS Systems Manager'
+  why_used: This repository hosts a project that allows oragnizations to manage a fleet of sagemaker notebook instances
+    using Cognito and CloudDirectory.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Vue
+    - Shell
+    - HTML
+    - CSS
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - ajv
+    - amazon-cognito-identity-js
+    - amazon-cognito-js
+    - async-mutex
+    - aws-lex-web-ui
+    - aws-sdk
+    - aws4
+    - axios
+    - babel-core
+    - babel-loader
+    - babel-plugin-lodash
+    - babel-plugin-transform-runtime
+    - babel-preset-env
+    - babel-preset-es2015
+    - babel-preset-stage-2
+    - bluebird
+    - body-parser
+    - bundle-loader
+    - cfn-lambda
+    - cfn-response
+    - chalk
+    - chromedriver
+    - clean-deep
+    - compression-webpack-plugin
+    - cross-env
+    - crypto-js
+    - css-loader
+    - csvtojson
+    - deepcopy
+    - exports-loader
+    - express
+    - extract-text-webpack-plugin
+    - faker
+    - favicons-webpack-plugin
+    - file-loader
+    - generate-password
+    - handlebars
+    - html-webpack-plugin
+    - http-link-header
+    - idle-js
+    - idle-vue
+    - install
+    - jq-cli-wrapper
+    - json-pointer-rfc6901
+    - json-schema-ref-parser
+    - json-stringify-pretty-compact
+    - jsonlint
+    - jsonschema
+    - jsonwebtoken
+    - jszip
+    - jwk-to-pem
+    - lodash
+    - lodash-webpack-plugin
+    - memoizee
+    - merge-json-schemas
+    - mime-types
+    - morgan
+    - multer
+    - nightwatch
+    - node-jose
+    - node-sass
+    - nodeunit
+    - normalize.css
+    - npm
+    - ora
+    - path
+    - pretty-bytes
+    - progress-bar-webpack-plugin
+    - pug
+    - query-string
+    - querystring-browser
+    - quick-lru
+    - recursive-readdir-synchronous
+    - sass-loader
+    - selenium-server
+    - style-loader
+    - transform-runtime
+    - uglify-es
+    - uglify-es-webpack-plugin
+    - uglifyjs-webpack-plugin
+    - url
+    - url-template
+    - v-tooltip
+    - velocity
+    - velocityjs
+    - vmd
+    - vue
+    - vue-async-computed
+    - vue-json-schema
+    - vue-loader
+    - vue-material
+    - vue-particles
+    - vue-router
+    - vue-template-compiler
+    - vuex
+    - vuex-cognito-sync
+    - vuex-router-sync
+    - webpack
+    - webpack-archive-plugin
+    - webpack-bundle-analyzer
+    - webpack-dev-server
+    - webpack-merge
+    - webpack-s3-plugin
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/util/nodejs/lib/list_apis/index.js,
+    website/app/index.js, website/app/store/api/actions/index.js, website/app/store/api/index.js'
+  setup_and_usage:
+  - 'Getting Started: First, install all prerequisites:'
+  - 'Getting Started: cp config.json.example config.json'
+  - 'Getting Started: Next, use the following command to launch a CloudFormation template to create the S3 bucket
+    to be used for lambda code and CloudFormation templates. Wait for this template to complete (you can watch progress
+    from the AWS CloudFormation console)'
+  - 'Getting Started: npm run stack dev/bootstrap up'
+  - 'Getting Started: Now edit config.json with you information.'
+  - 'Getting Started: | param | description |'
+  - 'Getting Started: |-------|-------------|'
+  - 'Getting Started: |region | the AWS region to launch stacks in |'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-sagemaker-guard/blob/master/README.md
+  path: README.md
+  blob_sha: 257b5a3631454cd7f679306053145b63739738fd
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e38110efa77bd6c8bfd7c059a9b120b112d4e80e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f5e13cdd89f87d5f2d9d36dcd1fba932cee38cbc
+  retrieved: true
+- type: manifest
+  path: lambda/Makefile
+  blob_sha: b0c8643df7cb89c1addbcf30aef79b86a9e4a4d3
+  retrieved: true
+- type: manifest
+  path: website/Makefile
+  blob_sha: 821975fb92dcb003ff8d1da8735ba09cfc56c239
+  retrieved: true
+- type: manifest
+  path: lambda/util/Makefile
+  blob_sha: b22e79996f33aef2eacd93ea0d21b40c8a8a50e9
+  retrieved: true
+- type: manifest
+  path: lambda/util/nodejs/package.json
+  blob_sha: bf58af3f8f4b4d46e34e443eeab44f99aeec2d7c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 553442
+    Vue: 49973
+    Shell: 14287
+    HTML: 7946
+    CSS: 1924
+    Makefile: 1374
+- type: Git tree
+  status: captured
+  sha: ba8ae0b9656f573fa7dd17964e3799d1e76bf783
+  truncated: false
+- type: source_file
+  path: lambda/util/nodejs/lib/list_apis/index.js
+  blob_sha: 80750ac7dfe6171519da8ef38c62d4b5d4577336
+  retrieved: true
+- type: source_file
+  path: website/app/index.js
+  blob_sha: cbfa93dfda1973eef9b9f9c3de74bef47cc62cfe
+  retrieved: true
+- type: source_file
+  path: website/app/store/api/actions/index.js
+  blob_sha: 821f516c80ec1330a7d357e3dcf83781d461dc47
+  retrieved: true
+- type: source_file
+  path: website/app/store/api/index.js
+  blob_sha: f20ef63b95bc133464fcf86c8856123aeafc0c94
+  retrieved: true

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T15:03:16+00:00'
-evidence_fingerprint: 56139b485e93d11f37eeaa5d054fb5ae5bccd760110947497fc63e1083d855c1
+generated_at: '2026-12-06T09:46:46+00:00'
+evidence_fingerprint: ff5cc931bc5ea89678b79be5d7aa8eff5defe05a2a20e280202219299175a82d
 repository_metadata:
   company: NVIDIA
   account: rapidsai
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-27T17:20:33Z'
-  stars: 2264
+  pushed_at: '2026-12-05T00:05:16Z'
+  stars: 2267
   readme_url: https://github.com/rapidsai/cugraph/blob/main/README.md
   readme_path: README.md
-  readme_sha: de6dc1db13871fb6fdb1d7070ba07b1600cf4a55
+  readme_sha: c4980a642136eda2e7b39a58ef9abf20a3421a51
   manifest_paths:
   - pyproject.toml
   - .devcontainer/Dockerfile
@@ -33,7 +33,7 @@ repository_metadata:
   - cpp/src/c_api/array.cpp
   repository_tree:
     status: captured
-    sha: 6db1b906ec2371e50d04b45c4c108832227bf5ee
+    sha: c5f68aa40aa62429a86eaae5345981bd31593d74
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -42,18 +42,7 @@ analysis:
   why_used: cuGraph - RAPIDS Graph Analytics Library
   core_features: []
   technology_stack:
-    languages:
-    - Cuda
-    - C++
-    - Python
-    - C
-    - Jupyter Notebook
-    - Cython
-    - CMake
-    - Shell
-    - Standard ML
-    - Dockerfile
-    - HTML
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -76,11 +65,11 @@ evidence_sources:
 - type: README
   url: https://github.com/rapidsai/cugraph/blob/main/README.md
   path: README.md
-  blob_sha: de6dc1db13871fb6fdb1d7070ba07b1600cf4a55
+  blob_sha: c4980a642136eda2e7b39a58ef9abf20a3421a51
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: c9e59fb190b1caf2cb8d9845c2dfeafcc36aa422
+  blob_sha: 89a09d3da60008bf1bbdde81d76648baed6bad75
   retrieved: true
 - type: manifest
   path: .devcontainer/Dockerfile
@@ -88,7 +77,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: cpp/CMakeLists.txt
-  blob_sha: 78070401e649d9627b05730e8b13d202d7f0d90d
+  blob_sha: c0722ba62af61225cbf465f7d67058b7583a4523
   retrieved: true
 - type: manifest
   path: cpp/libcugraph_etl/CMakeLists.txt
@@ -96,28 +85,17 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: cpp/tests/CMakeLists.txt
-  blob_sha: 86a9d18373fe6aad1ce0354847ea66d0b7925135
+  blob_sha: bd4e3f6dce2848daedd038dda940bdcfb30f2043
   retrieved: true
 - type: manifest
   path: python/cugraph/CMakeLists.txt
   blob_sha: 3aa9280dd8a95913dff28103cafd67c7d52ed545
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Cuda: 6707237
-    C++: 3369447
-    Python: 1768435
-    C: 1327778
-    Jupyter Notebook: 1127993
-    Cython: 726234
-    CMake: 125875
-    Shell: 87584
-    Standard ML: 6517
-    Dockerfile: 3585
-    HTML: 2352
+  values: {}
 - type: Git tree
   status: captured
-  sha: 6db1b906ec2371e50d04b45c4c108832227bf5ee
+  sha: c5f68aa40aa62429a86eaae5345981bd31593d74
   truncated: false
 - type: source_file
   path: benchmarks/cugraph/standalone/main.py

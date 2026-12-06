@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T14:48:05+00:00'
-evidence_fingerprint: 376426f1a911e8f1a73cb49123e8b5f3b116b7a12aa09994182eb505f50fa729
+generated_at: '2026-12-06T09:39:26+00:00'
+evidence_fingerprint: a3c1cdb9ef8e532d7240013a75e38003af04aa15343fdee5445b169b89e2cc3c
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-29T02:50:43Z'
-  stars: 919
+  pushed_at: '2026-12-05T01:24:02Z'
+  stars: 936
   readme_url: https://github.com/ai-dynamo/aiperf/blob/main/README.md
   readme_path: README.md
   readme_sha: 11491e478dc0d269a66cd8c8ad5540d677ce1e18
@@ -34,7 +34,7 @@ repository_metadata:
   - src/aiperf/dataset/agentic_code_gen/cli.py
   repository_tree:
     status: captured
-    sha: b65c639ef92f1fe8c0dbd8d02c27bc78705fb893
+    sha: 97147813115ea43284b861cab030d2f96cfe966e
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -65,17 +65,7 @@ analysis:
     evidence:
     - README.md#Features
   technology_stack:
-    languages:
-    - Python
-    - JavaScript
-    - HTML
-    - CSS
-    - Makefile
-    - Jupyter Notebook
-    - Dockerfile
-    - TypeScript
-    - Shell
-    - Go Template
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@preact/signals'
@@ -174,7 +164,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: e09b4a0a52790ea4a5c59c2d461998cff477e2de
+  blob_sha: 662decf1ed94a7eaa2ae3f3881d534a7f26f0ebd
   retrieved: true
 - type: manifest
   path: Makefile
@@ -186,7 +176,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 97d619cf0146415256a63e14a0ba1f134f66939d
+  blob_sha: 318c433aca1a17cd9e20e9a1206afef63d239194
   retrieved: true
 - type: manifest
   path: tests/aiperf_mock_amdsmi/pyproject.toml
@@ -194,23 +184,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: tests/aiperf_mock_server/pyproject.toml
-  blob_sha: aaf26a270b05905b73ead170fccae6bc134e88db
+  blob_sha: 4d3f2001776867fda4dbece5386bf7b822b27773
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 38605539
-    JavaScript: 882351
-    HTML: 219223
-    CSS: 186592
-    Makefile: 26278
-    Jupyter Notebook: 23307
-    Dockerfile: 16783
-    TypeScript: 14992
-    Shell: 14570
-    Go Template: 5174
+  values: {}
 - type: Git tree
   status: captured
-  sha: b65c639ef92f1fe8c0dbd8d02c27bc78705fb893
+  sha: 97147813115ea43284b861cab030d2f96cfe966e
   truncated: false
 - type: source_file
   path: src/aiperf/__main__.py

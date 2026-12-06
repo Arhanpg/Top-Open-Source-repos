@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-25T03:47:08+00:00'
-evidence_fingerprint: 18aee65bfd79f6bee1cfe0f84a9584bf22580da2ebe79083f2e83a31a44f2b43
+generated_at: '2026-12-06T09:29:45+00:00'
+evidence_fingerprint: be7d7f211de85102cefba6a8f051cff3f42564f19ae4e7edafcebe12b6514e49
 repository_metadata:
   company: Amazon
   account: bottlerocket-os
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-18T20:36:56Z'
-  stars: 9703
+  pushed_at: '2026-12-04T04:26:06Z'
+  stars: 9711
   readme_url: https://github.com/bottlerocket-os/bottlerocket/blob/develop/README.md
   readme_path: README.md
-  readme_sha: de13b0d2effa4ae09693d9872bea2339916f62f3
+  readme_sha: b0c9500779c2d3cfe5afd662e126385ce28fcbf4
   manifest_paths:
   - Cargo.toml
   - sources/Cargo.toml
@@ -33,7 +33,7 @@ repository_metadata:
   - sources/api/migration/migration-helpers/src/lib.rs
   repository_tree:
     status: captured
-    sha: c250d1cfdbdbe291f53380e655a70ff6baf0ca81
+    sha: 655b77686a778a3b0df98f182f35916a3a13e1cf
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,10 +41,7 @@ analysis:
   why_used: An operating system designed for hosting containers
   core_features: []
   technology_stack:
-    languages:
-    - Rust
-    - Shell
-    - JavaScript
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - envy
@@ -81,15 +78,15 @@ evidence_sources:
 - type: README
   url: https://github.com/bottlerocket-os/bottlerocket/blob/develop/README.md
   path: README.md
-  blob_sha: de13b0d2effa4ae09693d9872bea2339916f62f3
+  blob_sha: b0c9500779c2d3cfe5afd662e126385ce28fcbf4
   retrieved: true
 - type: manifest
   path: Cargo.toml
-  blob_sha: 28d388a077d46549f5f978b1b4943e424a2d7ee8
+  blob_sha: 68da646a270767d322649351aacddbec3b76c95b
   retrieved: true
 - type: manifest
   path: sources/Cargo.toml
-  blob_sha: 78f5d8d0e3006840393eb8f921553487ebd50708
+  blob_sha: 8275ff7f85bb69a7f39d322cb36797a174d64751
   retrieved: true
 - type: manifest
   path: packages/settings-defaults/Cargo.toml
@@ -108,13 +105,10 @@ evidence_sources:
   blob_sha: 26bd3d38f2049a581ca09429b778b79bc484ba58
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Rust: 555771
-    Shell: 46945
-    JavaScript: 1902
+  values: {}
 - type: Git tree
   status: captured
-  sha: c250d1cfdbdbe291f53380e655a70ff6baf0ca81
+  sha: 655b77686a778a3b0df98f182f35916a3a13e1cf
   truncated: false
 - type: source_file
   path: sources/api/datastore/src/deserialization/mod.rs

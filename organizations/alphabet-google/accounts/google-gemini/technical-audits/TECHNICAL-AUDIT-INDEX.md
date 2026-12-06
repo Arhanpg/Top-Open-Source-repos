@@ -1,6 +1,6 @@
 # Technical audits — google-gemini
 
-Updated: 2026-12-01T09:14:51+00:00
+Updated: 2026-12-06T09:53:44+00:00
 
 ## Status counts
 

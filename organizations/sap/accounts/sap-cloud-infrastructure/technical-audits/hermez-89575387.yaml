@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T15:04:20+00:00'
-evidence_fingerprint: 26a238545fd50d319439104ecd62e2d99d8f70ae28e50227047e23e5dacb1336
+generated_at: '2026-12-06T09:47:49+00:00'
+evidence_fingerprint: 7da8d61c7e7e6a9fc04a2301895eeea97b457b2053d6886e6aebf98470cabb21
 repository_metadata:
   company: SAP
   account: SAP-cloud-infrastructure
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-27T18:17:45Z'
+  pushed_at: '2026-12-06T03:50:12Z'
   stars: 23
   readme_url: https://github.com/SAP-cloud-infrastructure/hermez/blob/master/README.md
   readme_path: README.md
@@ -30,7 +30,7 @@ repository_metadata:
   - pkg/api/core.go
   repository_tree:
     status: captured
-    sha: 24cdf15f686d6df94c2b22de8923d08d910ebc38
+    sha: f42c79ca37085392918855d138a472e32aa8a209
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -58,12 +58,7 @@ analysis:
     evidence:
     - README.md#Features
   technology_stack:
-    languages:
-    - Go
-    - Makefile
-    - Dockerfile
-    - Nix
-    - Shell
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - github.com/beorn7/perks
@@ -98,6 +93,7 @@ analysis:
     - github.com/subosito/gotenv
     - go.xyrillian.de/gg
     - go.yaml.in/yaml/v3
+    - golang.org/x/mod
     - golang.org/x/sync
     - golang.org/x/sys
     - golang.org/x/text
@@ -129,26 +125,21 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: 385556a48be0a87995dbdfd8d7d5aa4884f33e30
+  blob_sha: 900e694e063f003fdb9424964cc011132d11bcd2
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 60ffa856f19db94d7814679a4787326629973441
+  blob_sha: 4157b9e8f7cc47c229ee904a6068308b3770bab9
   retrieved: true
 - type: manifest
   path: Makefile
   blob_sha: 6df629bc8a3d139d32d0d48d2ab068dbe3d72697
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Go: 284154
-    Makefile: 15538
-    Dockerfile: 3046
-    Nix: 393
-    Shell: 328
+  values: {}
 - type: Git tree
   status: captured
-  sha: 24cdf15f686d6df94c2b22de8923d08d910ebc38
+  sha: f42c79ca37085392918855d138a472e32aa8a209
   truncated: false
 - type: source_file
   path: main.go

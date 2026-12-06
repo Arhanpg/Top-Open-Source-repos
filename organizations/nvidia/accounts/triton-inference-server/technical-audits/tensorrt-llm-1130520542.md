@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T14:48:45+00:00
+- Generated: 2026-12-06T09:32:34+00:00
 
 ## Project purpose
 
@@ -22,9 +22,9 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, C++, Cuda, Groovy, CMake, Shell, Jinja, C, Makefile, JavaScript, Standard ML
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
-- Dependency names: PyNvVideoCodec, StrEnum, accelerate, aenum, anyio, apache-tvm-ffi, backoff, blake3, blobfile, build, cache-dit, claude-agent-sdk, click, click_option_group, colored, cuda-core, cuda-python, cuda-tile, datasets, diffusers, einops, etcd-sdk-python, evaluate, fastapi, filelock, fla-core, flash-attn-4, flashinfer-python, ftfy, graphviz, grpcio, grpcio-health-checking, h5py, jinja2, jsonschema, lark, lazy_loader, librosa, llguidance, llist, matplotlib, mcp, meson, mistral-common, mooncake-transfer-engine-cuda13, mpi4py, mpmath, msgpack, msgspec, nccl4py, ninja, numexpr, numpy, nvidia-cuda-nvrtc, nvidia-cuda-tileiras, nvidia-cudnn-frontend, nvidia-cutlass-dsl, nvidia-matmul-heuristics, nvidia-ml-py, nvidia-nccl-cu13, nvtx, omegaconf, openai, openai-codex, openai-harmony, optimum, ordered-set, packaging, pandas, partial_json_parser, patchelf, peft, pillow, plotly, polygraphy, prometheus_client, prometheus_fastapi_instrumentator, protobuf, psutil, pulp, pydantic, pydantic-settings, python-multipart, pyyaml, pyzmq, quack-kernels, rich, safetensors, sentencepiece, setuptools, soundfile, starlette, tiktoken, torch, torch-c-dlpack-ext, torchao, torchvision, transformers, triton, uvicorn, uvloop, xgrammar
+- Dependency names: PyNvVideoCodec, StrEnum, accelerate, aenum, anyio, apache-tvm-ffi, backoff, blake3, blobfile, build, cache-dit, claude-agent-sdk, click, click_option_group, colored, cuda-core, cuda-python, cuda-tile, datasets, diffusers, einops, etcd-sdk-python, evaluate, fastapi, filelock, fla-core, flash-attn-4, flashinfer-python, ftfy, graphviz, grpcio, grpcio-health-checking, h5py, jinja2, jsonschema, lark, lazy_loader, librosa, llguidance, llist, matplotlib, mcp, meson, mistral-common, mooncake-transfer-engine-cuda13, mpi4py, mpmath, msgpack, msgspec, nccl4py, ninja, numexpr, numpy, nvidia-cuda-nvrtc, nvidia-cuda-tileiras, nvidia-cudnn-frontend, nvidia-cutlass-dsl, nvidia-matmul-heuristics, nvidia-ml-py, nvidia-nccl-cu13, nvtx, omegaconf, openai, openai-codex, openai-harmony, optimum, ordered-set, packaging, pandas, partial_json_parser, patchelf, peft, pillow, plotly, polygraphy, prometheus_client, prometheus_fastapi_instrumentator, protobuf, psutil, pydantic, pydantic-settings, python-multipart, pyyaml, pyzmq, quack-kernels, rich, safetensors, sentencepiece, setuptools, soundfile, starlette, tiktoken, torch, torch-c-dlpack-ext, torchao, torchvision, transformers, triton, uvicorn, uvloop, xgrammar
 - Build/package tools: CMake configuration, Python project manifest, pip requirements file
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -48,11 +48,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/triton-inference-server/TensorRT-LLM/blob/main/README.md
-- README SHA: 547e4fedbcbd2f5fd891446014af7db0f261a9ea
+- README SHA: b0329c683705f670beb03a005e51c4e3b0674f9a
 - Manifests: pyproject.toml, requirements.txt, setup.py, 3rdparty/CMakeLists.txt, agent-flow/pyproject.toml, cpp/CMakeLists.txt
 - Sampled source files: scripts/attribution/sbom/src/trtllm_sbom/cli.py, agent-flow/agent_flow/workflows/agent_team/cli.py, agent-flow/agent_flow/workflows/modeling_bringup/cli.py, agent-flow/agent_flow/workflows/perf_analyze/cli.py
 - Git tree state: captured
-- Evidence fingerprint: 9b88eb728adec15ee39897a47d61fa480259e5e7c8455d415bdfdfdf196d2ea2
+- Evidence fingerprint: 93e505b14aa2f5f9a613615ec6b32eba9a3c3f7527ea03aee7e31d4e26343cba
 
 ## Unverified / unknown
 

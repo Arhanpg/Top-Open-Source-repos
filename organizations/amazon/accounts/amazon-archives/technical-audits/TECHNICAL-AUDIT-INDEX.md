@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-06T02:23:09+00:00
+Updated: 2026-12-06T09:53:46+00:00
 
 ## Status counts
 
-- evidence_only: 113
+- evidence_only: 117
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -118,6 +118,10 @@ Updated: 2026-12-06T02:23:09+00:00
 | aws-rekognition-lex-demo-112677679 | evidence_only | [aws-rekognition-lex-demo-112677679.md](aws-rekognition-lex-demo-112677679.md) | [aws-rekognition-lex-demo-112677679.yaml](aws-rekognition-lex-demo-112677679.yaml) |
 | aws-request-signing-apache-interceptor-108456442 | evidence_only | [aws-request-signing-apache-interceptor-108456442.md](aws-request-signing-apache-interceptor-108456442.md) | [aws-request-signing-apache-interceptor-108456442.yaml](aws-request-signing-apache-interceptor-108456442.yaml) |
 | aws-robomaker-sample-application-deepracer-157936946 | evidence_only | [aws-robomaker-sample-application-deepracer-157936946.md](aws-robomaker-sample-application-deepracer-157936946.md) | [aws-robomaker-sample-application-deepracer-157936946.yaml](aws-robomaker-sample-application-deepracer-157936946.yaml) |
+| aws-robomaker-sample-application-objecttracker-157936980 | evidence_only | [aws-robomaker-sample-application-objecttracker-157936980.md](aws-robomaker-sample-application-objecttracker-157936980.md) | [aws-robomaker-sample-application-objecttracker-157936980.yaml](aws-robomaker-sample-application-objecttracker-157936980.yaml) |
+| aws-robomaker-sample-application-persondetection-157936818 | evidence_only | [aws-robomaker-sample-application-persondetection-157936818.md](aws-robomaker-sample-application-persondetection-157936818.md) | [aws-robomaker-sample-application-persondetection-157936818.yaml](aws-robomaker-sample-application-persondetection-157936818.yaml) |
+| aws-robomaker-sample-application-voiceinteraction-157936916 | evidence_only | [aws-robomaker-sample-application-voiceinteraction-157936916.md](aws-robomaker-sample-application-voiceinteraction-157936916.md) | [aws-robomaker-sample-application-voiceinteraction-157936916.yaml](aws-robomaker-sample-application-voiceinteraction-157936916.yaml) |
+| aws-sagemaker-guard-157759466 | evidence_only | [aws-sagemaker-guard-157759466.md](aws-sagemaker-guard-157759466.md) | [aws-sagemaker-guard-157759466.yaml](aws-sagemaker-guard-157759466.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |

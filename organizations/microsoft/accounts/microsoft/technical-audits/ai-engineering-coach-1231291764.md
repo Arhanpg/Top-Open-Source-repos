@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:25:27+00:00
+- Generated: 2026-12-06T09:39:09+00:00
 
 ## Project purpose
 
@@ -61,7 +61,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, .devcontainer/Dockerfile
 - Sampled source files: src/core/dsl/index.ts, src/webview/app.ts, src/canvas/bridge-shim.test.ts, src/canvas/canvas-entry.test.ts
 - Git tree state: captured
-- Evidence fingerprint: f47985e18adb9451f45628644c5926f863609e2228e0da48f548c22ae3666513
+- Evidence fingerprint: 46aa69cde200f7e08959458feeeefc1816a5063ceaa2322d0538660044fe3588
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T14:54:04+00:00
+- Generated: 2026-12-06T09:51:33+00:00
 
 ## Project purpose
 
@@ -31,7 +31,7 @@ Kani VSCode Extension
 
 ## Technology stack
 
-- Languages: TypeScript, JavaScript, Python, Rust, Shell, Makefile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @types/emscripten, @types/mocha, @types/node, @types/vscode, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vscode/test-electron, esbuild, eslint, eslint-config-love, eslint-config-prettier, eslint-import-resolver-typescript, eslint-plugin-header, eslint-plugin-import, eslint-plugin-n, eslint-plugin-no-null, eslint-plugin-prettier, eslint-plugin-promise, glob, mocha, prettier, readline, toml, typescript, web-tree-sitter
 - Build/package tools: Cargo manifest, npm-compatible manifest
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: res
 - Manifests: makefile, package.json, resources/test-crates/simple-test/Cargo.toml
 - Sampled source files: resources/test-crates/simple-test/src/lib.rs, resources/test-crates/simple-test/src/funs.rs, src/constants.ts, src/debugger/debugger.ts
 - Git tree state: captured
-- Evidence fingerprint: ce825609d7d7608c04696cdab9f518287eebfdf432dc5d10118dbb4f9703306a
+- Evidence fingerprint: ec707d5cdd9dd11d81eb3dd9a9fdc532fac334460d15f2dbfceb1cfb0dcc6015
 
 ## Unverified / unknown
 

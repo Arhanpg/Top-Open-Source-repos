@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-06T02:23:09+00:00
+Updated: 2026-12-06T09:53:48+00:00
 
 ## Status counts
 
-- evidence_only: 109
+- evidence_only: 113
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -122,3 +122,7 @@ Updated: 2026-12-06T02:23:09+00:00
 | quickstart-microfocus-amc-es-152748774 | evidence_only | [quickstart-microfocus-amc-es-152748774.md](quickstart-microfocus-amc-es-152748774.md) | [quickstart-microfocus-amc-es-152748774.yaml](quickstart-microfocus-amc-es-152748774.yaml) |
 | quickstart-microsoft-activedirectory-53638551 | evidence_only | [quickstart-microsoft-activedirectory-53638551.md](quickstart-microsoft-activedirectory-53638551.md) | [quickstart-microsoft-activedirectory-53638551.yaml](quickstart-microsoft-activedirectory-53638551.yaml) |
 | quickstart-microsoft-dedicated-host-365339043 | evidence_only | [quickstart-microsoft-dedicated-host-365339043.md](quickstart-microsoft-dedicated-host-365339043.md) | [quickstart-microsoft-dedicated-host-365339043.yaml](quickstart-microsoft-dedicated-host-365339043.yaml) |
+| quickstart-microsoft-exchange-61226787 | evidence_only | [quickstart-microsoft-exchange-61226787.md](quickstart-microsoft-exchange-61226787.md) | [quickstart-microsoft-exchange-61226787.yaml](quickstart-microsoft-exchange-61226787.yaml) |
+| quickstart-microsoft-hpc-283296822 | evidence_only | [quickstart-microsoft-hpc-283296822.md](quickstart-microsoft-hpc-283296822.md) | [quickstart-microsoft-hpc-283296822.yaml](quickstart-microsoft-hpc-283296822.yaml) |
+| quickstart-microsoft-iis-303463730 | evidence_only | [quickstart-microsoft-iis-303463730.md](quickstart-microsoft-iis-303463730.md) | [quickstart-microsoft-iis-303463730.yaml](quickstart-microsoft-iis-303463730.yaml) |
+| quickstart-microsoft-pki-257721576 | evidence_only | [quickstart-microsoft-pki-257721576.md](quickstart-microsoft-pki-257721576.md) | [quickstart-microsoft-pki-257721576.yaml](quickstart-microsoft-pki-257721576.yaml) |

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T15:05:32+00:00'
-evidence_fingerprint: f7e81c48df32b06b2dc2b089b7b4ace305a46639d99b6fb13594ba2ef101463f
+generated_at: '2026-12-06T09:42:05+00:00'
+evidence_fingerprint: 26951c7f1203588689981dbb2cbe8163136549c3f669c942d8fd2c6718a96028
 repository_metadata:
   company: Alphabet (Google)
   account: google-gemini
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-27T18:11:32Z'
-  stars: 4400
+  pushed_at: '2026-12-05T00:53:36Z'
+  stars: 4936
   readme_url: https://github.com/google-gemini/gemini-api-cli/blob/main/README.md
   readme_path: README.md
-  readme_sha: 3ccb7023f85ab776e97962ceab685dd2dada8fe1
+  readme_sha: ac1a81ed7c82b70006185db2704d278f71163dcd
   manifest_paths:
   - go.mod
   - evals/harness-comparison/package.json
@@ -33,7 +33,7 @@ repository_metadata:
   - evals/harness-comparison/src/harnesses.ts
   repository_tree:
     status: captured
-    sha: 6cc3012ebf10d3cd73fce8f3be93e93aed9a30c1
+    sha: 3014984104aee851a1632a82d882a79479aa9d52
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,12 +41,7 @@ analysis:
   why_used: An (experimental) CLI for the Gemini API
   core_features: []
   technology_stack:
-    languages:
-    - Go
-    - TypeScript
-    - Shell
-    - PowerShell
-    - Python
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@types/node'
@@ -116,7 +111,7 @@ evidence_sources:
 - type: README
   url: https://github.com/google-gemini/gemini-api-cli/blob/main/README.md
   path: README.md
-  blob_sha: 3ccb7023f85ab776e97962ceab685dd2dada8fe1
+  blob_sha: ac1a81ed7c82b70006185db2704d278f71163dcd
   retrieved: true
 - type: manifest
   path: go.mod
@@ -143,15 +138,10 @@ evidence_sources:
   blob_sha: 6f451f94b14dbac9845a88a0050c9f16a9557ab6
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Go: 1588553
-    TypeScript: 34112
-    Shell: 9870
-    PowerShell: 5048
-    Python: 4100
+  values: {}
 - type: Git tree
   status: captured
-  sha: 6cc3012ebf10d3cd73fce8f3be93e93aed9a30c1
+  sha: 3014984104aee851a1632a82d882a79479aa9d52
   truncated: false
 - type: source_file
   path: cmd/gemini-api/main.go

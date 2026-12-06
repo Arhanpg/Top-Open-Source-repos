@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T09:42:21+00:00'
+evidence_fingerprint: 3a057d96aaa23be7a98274e5d3bf7441ec88c8cdbc02898e4ae208909d7b4486
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-robomaker-sample-application-voiceinteraction
+  repository_id: 157936916
+  url: https://github.com/amazon-archives/aws-robomaker-sample-application-voiceinteraction
+  description: Use AWS RoboMaker and demonstrate a robot that has voice controls via Amazon Lex.
+  default_branch: ros1
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-05-15T00:09:57Z'
+  stars: 11
+  readme_url: https://github.com/amazon-archives/aws-robomaker-sample-application-voiceinteraction/blob/ros1/README.md
+  readme_path: README.md
+  readme_sha: c5f5222f6880f6e33f774846da82e91aae6716ba
+  manifest_paths:
+  - Makefile
+  - log_based_simulation_ws/src/person_detection_log_based_simulation/CMakeLists.txt
+  - robot_ws/src/voice_interaction_robot/CMakeLists.txt
+  - robot_ws/src/voice_interaction_robot/setup.py
+  - robot_ws/src/voice_interaction_robot_msgs/CMakeLists.txt
+  - simulation_ws/src/aws_robomaker_simulation_common/CMakeLists.txt
+  source_files_inspected:
+  - log_based_simulation_ws/src/person_detection_log_based_simulation/script/regression_test.py
+  - robot_ws/src/voice_interaction_robot/scripts/audio_input.py
+  - robot_ws/src/voice_interaction_robot/scripts/text_input.py
+  - robot_ws/src/voice_interaction_robot/setup.py
+  repository_tree:
+    status: captured
+    sha: 8c3c62da6577888693dc7138cb41c2a6be23eeb1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This sample application demonstrates a robot that has voice controls via Amazon Lex, and can speak up
+    if it encounters trouble using Amazon Polly.
+  why_used: Use AWS RoboMaker and demonstrate a robot that has voice controls via Amazon Lex.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - CMake
+    - Makefile
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: log_based_simulation_ws/src/person_detection_log_based_simulation/script/regression_test.py,
+    robot_ws/src/voice_interaction_robot/scripts/audio_input.py, robot_ws/src/voice_interaction_robot/scripts/text_input.py,
+    robot_ws/src/voice_interaction_robot/setup.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-robomaker-sample-application-voiceinteraction/blob/ros1/README.md
+  path: README.md
+  blob_sha: c5f5222f6880f6e33f774846da82e91aae6716ba
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: aba4fe7dba77c113d59cc64ec9ca2ed7efddbfc3
+  retrieved: true
+- type: manifest
+  path: log_based_simulation_ws/src/person_detection_log_based_simulation/CMakeLists.txt
+  blob_sha: 969e2584a62435a552ec7ec5f1515a577f000b34
+  retrieved: true
+- type: manifest
+  path: robot_ws/src/voice_interaction_robot/CMakeLists.txt
+  blob_sha: 11e648d5672fb3d80d09148bf9acccc9252040b2
+  retrieved: true
+- type: manifest
+  path: robot_ws/src/voice_interaction_robot/setup.py
+  blob_sha: 5e942355cedd6f936051c3409118877f7121920a
+  retrieved: true
+- type: manifest
+  path: robot_ws/src/voice_interaction_robot_msgs/CMakeLists.txt
+  blob_sha: 874d665df169694fd1718859e0f1727ece010691
+  retrieved: true
+- type: manifest
+  path: simulation_ws/src/aws_robomaker_simulation_common/CMakeLists.txt
+  blob_sha: 628efbfca00dfad773f251d198d80abec4811aea
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 46384
+    CMake: 5009
+    Makefile: 1038
+    Shell: 643
+    HTML: 234
+- type: Git tree
+  status: captured
+  sha: 8c3c62da6577888693dc7138cb41c2a6be23eeb1
+  truncated: false
+- type: source_file
+  path: log_based_simulation_ws/src/person_detection_log_based_simulation/script/regression_test.py
+  blob_sha: d5da75c3f389b461cbed47a1e0ad82c156b21aae
+  retrieved: true
+- type: source_file
+  path: robot_ws/src/voice_interaction_robot/scripts/audio_input.py
+  blob_sha: c72523bf48098aa19a9c64803009cf49a8097aa9
+  retrieved: true
+- type: source_file
+  path: robot_ws/src/voice_interaction_robot/scripts/text_input.py
+  blob_sha: a0ad66aa57aa32b4fcbcaf83fcc243faf51d360a
+  retrieved: true
+- type: source_file
+  path: robot_ws/src/voice_interaction_robot/setup.py
+  blob_sha: 5e942355cedd6f936051c3409118877f7121920a
+  retrieved: true

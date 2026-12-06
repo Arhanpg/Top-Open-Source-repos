@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T19:00:15+00:00
+- Generated: 2026-12-06T09:50:37+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Smarty, Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: walkthrough/locustfile.py
 - Git tree state: captured
-- Evidence fingerprint: fb12e0c74fb0a6307426c4384186d84469480b5895508ded7350ead7fe667af1
+- Evidence fingerprint: e3842fb4b2a708cdf5ec0affb51bc0541d005ade01175f0d19ce577b01f87de4
 
 ## Unverified / unknown
 

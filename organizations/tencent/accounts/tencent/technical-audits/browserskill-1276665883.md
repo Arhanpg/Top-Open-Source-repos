@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:04:18+00:00
+- Generated: 2026-12-06T09:48:38+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, Rust, JavaScript, HTML, Python, PowerShell, CSS, Shell
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @biomejs/biome, @browser-skill/i18n, @browser-skill/ui, @browser-skill/vom, @deepseek-ai/cordis, @deepseek-ai/dsh-llm, @deepseek-ai/dsh-scope, @deepseek-ai/dsh-skill, @deepseek-ai/schemastery, @dnd-kit/core, @dnd-kit/sortable, @remixicon/react, @tailwindcss/vite, @testing-library/dom, @testing-library/react, @testing-library/user-event, @types/chrome, @types/node, @types/react, @types/react-dom, @types/ws, @vitejs/plugin-react, @wxt-dev/module-react, ajv, anyhow, base64, bsk-protocol, bytes, clap, console, csv, dialoguer, dirs, esbuild, fake-indexeddb, flate2, fs2, futures-util, happy-dom, hmac, http-body-util, hyper, hyper-util, indexmap, json-schema-to-typescript, mediabunny, rand, re2js, react, react-dom, regex, reqwest, schemars, semver, serde, serde_json, sha2, sortablejs, stylelint, stylelint-config-standard, tailwindcss, tar, tempfile, thiserror, time, tokio, tokio-rustls, tokio-tungstenite, toml_edit, tracing, tracing-appender, tracing-subscriber, typescript, uuid, vitest, ws, wxt, zip
 - Build/package tools: Cargo manifest, npm-compatible manifest
@@ -50,11 +50,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/Tencent/BrowserSkill/blob/main/README.md
-- README SHA: 569200c9d68c4150263cdf6cf90c79a7025025d7
+- README SHA: 0f1f30c9c185b99b1a2f1aa753ad3f1d1424acf9
 - Manifests: Cargo.toml, package.json, apps/extension/package.json, crates/bsk-cli/Cargo.toml, crates/bsk-protocol/Cargo.toml, packages/dsh-plugin-browserskill/package.json
 - Sampled source files: apps/extension/src/tools/vom/semantic-graph/index.ts, crates/bsk-cli/src/cli/mcp/mod.rs, crates/bsk-cli/src/cli/mod.rs, crates/bsk-cli/src/daemon/local_auth/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: fd8d0b530533714a8d4313657a316fc4afb87816a968186beba9b7868556c3c8
+- Evidence fingerprint: a87b8423b1c8f681f95476b5de2cd0bd370281363888e0b4bb0cea20b6f664d4
 
 ## Unverified / unknown
 

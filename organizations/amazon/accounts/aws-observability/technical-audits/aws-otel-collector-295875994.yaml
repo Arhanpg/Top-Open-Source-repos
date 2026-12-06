@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T14:52:29+00:00'
-evidence_fingerprint: 321378e60936ce9fb1a4b51fff8532065273eabd73337a11acdb97e47b389f30
+generated_at: '2026-12-06T09:36:31+00:00'
+evidence_fingerprint: 368f3a9a12c806f7365d16590079a3af4a7e4bf9e766d01fe1aae8c5b520ea6a
 repository_metadata:
   company: Amazon
   account: aws-observability
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-25T18:03:20Z'
-  stars: 757
+  pushed_at: '2026-12-04T18:32:35Z'
+  stars: 758
   readme_url: https://github.com/aws-observability/aws-otel-collector/blob/main/README.md
   readme_path: README.md
   readme_sha: 69bd44ce18c851c28e7a0bfed5b161af35dc36c4
@@ -33,7 +33,7 @@ repository_metadata:
   - tools/workflow/cleaner/main.go
   repository_tree:
     status: captured
-    sha: 84bbb07943a7f7e6f16692aa9c8feb15f54ebced
+    sha: e2ef4fb9ae854d2542ca1f50cf31e92b4a8fbbd2
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,14 +44,7 @@ analysis:
   why_used: AWS Distro for OpenTelemetry Collector (see ADOT Roadmap at https://github.com/orgs/aws-observability/projects/4)
   core_features: []
   technology_stack:
-    languages:
-    - Go
-    - Shell
-    - Python
-    - Makefile
-    - PowerShell
-    - Dockerfile
-    - Go Template
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - cloud.google.com/go/auth
@@ -63,7 +56,6 @@ analysis:
     - github.com/Azure/azure-sdk-for-go/sdk/internal
     - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/compute/armcompute/v5
     - github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v4
-    - github.com/Azure/go-ansiterm
     - github.com/AzureAD/microsoft-authentication-library-for-go
     - github.com/Code-Hex/go-generics-cache
     - github.com/DataDog/agent-payload/v5
@@ -155,7 +147,6 @@ analysis:
     - github.com/DataDog/datadog-agent/pkg/util/option
     - github.com/DataDog/datadog-agent/pkg/util/otel
     - github.com/DataDog/datadog-agent/pkg/util/pointer
-    - github.com/Microsoft/go-winio
     - github.com/aws/aws-sdk-go-v2
     - github.com/aws/aws-sdk-go-v2/config
     - github.com/aws/aws-sdk-go-v2/credentials
@@ -172,8 +163,10 @@ analysis:
     - github.com/aws/aws-sdk-go-v2/service/sts
     - github.com/aws/smithy-go
     - github.com/cenkalti/backoff
-    - github.com/cenkalti/backoff/v4
-    - github.com/cespare/xxhash/v2
+    - github.com/containerd/stargz-snapshotter/estargz
+    - github.com/docker/cli
+    - github.com/docker/distribution
+    - github.com/docker/docker-credential-helpers
     build_and_package_tools:
     - Docker build configuration
     - Go module manifest
@@ -199,7 +192,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 983ea2fe0ba2d9254d8cc992d4c2be2a40901447
+  blob_sha: 40d00ecff86cbca8470ba25bb221ffd6e3ba6640
   retrieved: true
 - type: manifest
   path: Makefile
@@ -207,7 +200,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: testbed/go.mod
-  blob_sha: e8e1c5332db38c871b2e732cbbe72abf5442dbce
+  blob_sha: 29c42556b3cd5684f68c6aca2370e0316ee24ead
   retrieved: true
 - type: manifest
   path: testbed/Makefile
@@ -215,24 +208,17 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: cmd/awscollector/Dockerfile
-  blob_sha: 05704ae00be409c9ef69475c51cabe1718ef577d
+  blob_sha: d821e4aa8e5efcffb092e24fca7d975a27846226
   retrieved: true
 - type: manifest
   path: tools/release/image-mirror/go.mod
-  blob_sha: bd96fbeafda90fef5c85e13095f34a95d0923664
+  blob_sha: c7fe99f2dfc6e2edb215155c1eff92a3a376bb1b
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Go: 171190
-    Shell: 48794
-    Python: 16297
-    Makefile: 11353
-    PowerShell: 11222
-    Dockerfile: 2698
-    Go Template: 1120
+  values: {}
 - type: Git tree
   status: captured
-  sha: 84bbb07943a7f7e6f16692aa9c8feb15f54ebced
+  sha: e2ef4fb9ae854d2542ca1f50cf31e92b4a8fbbd2
   truncated: false
 - type: source_file
   path: cmd/awscollector/main.go
@@ -244,7 +230,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: tools/release/image-mirror/main.go
-  blob_sha: 4f25d9243a7932c7114d8508a43c5299c2fcc01c
+  blob_sha: f690aba4399fc9f3eb2be644e707b1c318a4600d
   retrieved: true
 - type: source_file
   path: tools/workflow/cleaner/main.go

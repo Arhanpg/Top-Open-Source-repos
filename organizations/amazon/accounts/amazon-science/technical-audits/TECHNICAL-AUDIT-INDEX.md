@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-06T02:23:12+00:00
+Updated: 2026-12-06T09:53:47+00:00
 
 ## Status counts
 
-- evidence_only: 112
+- evidence_only: 116
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -26,6 +26,7 @@ Updated: 2026-12-06T02:23:12+00:00
 | bartgraphsumm-399244873 | evidence_only | [bartgraphsumm-399244873.md](bartgraphsumm-399244873.md) | [bartgraphsumm-399244873.yaml](bartgraphsumm-399244873.yaml) |
 | benchproofer-1415967247 | evidence_only | [benchproofer-1415967247.md](benchproofer-1415967247.md) | [benchproofer-1415967247.yaml](benchproofer-1415967247.yaml) |
 | beyondcorrelation-904499362 | evidence_only | [beyondcorrelation-904499362.md](beyondcorrelation-904499362.md) | [beyondcorrelation-904499362.yaml](beyondcorrelation-904499362.yaml) |
+| blurringblockboundaries-1477592368 | evidence_only | [blurringblockboundaries-1477592368.md](blurringblockboundaries-1477592368.md) | [blurringblockboundaries-1477592368.yaml](blurringblockboundaries-1477592368.yaml) |
 | bopro-iclr-2025-940306804 | evidence_only | [bopro-iclr-2025-940306804.md](bopro-iclr-2025-940306804.md) | [bopro-iclr-2025-940306804.yaml](bopro-iclr-2025-940306804.yaml) |
 | buggy-aware-codelm-853481244 | evidence_only | [buggy-aware-codelm-853481244.md](buggy-aware-codelm-853481244.md) | [buggy-aware-codelm-853481244.yaml](buggy-aware-codelm-853481244.yaml) |
 | byokg-naacl24-780143645 | evidence_only | [byokg-naacl24-780143645.md](byokg-naacl24-780143645.md) | [byokg-naacl24-780143645.yaml](byokg-naacl24-780143645.yaml) |
@@ -122,5 +123,8 @@ Updated: 2026-12-06T02:23:12+00:00
 | refchecker-727181772 | evidence_only | [refchecker-727181772.md](refchecker-727181772.md) | [refchecker-727181772.yaml](refchecker-727181772.yaml) |
 | refined-488248659 | evidence_only | [refined-488248659.md](refined-488248659.md) | [refined-488248659.yaml](refined-488248659.yaml) |
 | repoformer-804013901 | evidence_only | [repoformer-804013901.md](repoformer-804013901.md) | [repoformer-804013901.yaml](repoformer-804013901.yaml) |
+| safesearch-1089841221 | evidence_only | [safesearch-1089841221.md](safesearch-1089841221.md) | [safesearch-1089841221.yaml](safesearch-1089841221.yaml) |
 | sage-1121966728 | evidence_only | [sage-1121966728.md](sage-1121966728.md) | [sage-1121966728.yaml](sage-1121966728.yaml) |
 | sop-bench-1147520119 | evidence_only | [sop-bench-1147520119.md](sop-bench-1147520119.md) | [sop-bench-1147520119.yaml](sop-bench-1147520119.yaml) |
+| swan-1230099901 | evidence_only | [swan-1230099901.md](swan-1230099901.md) | [swan-1230099901.yaml](swan-1230099901.yaml) |
+| swe-polybench-958230624 | evidence_only | [swe-polybench-958230624.md](swe-polybench-958230624.md) | [swe-polybench-958230624.yaml](swe-polybench-958230624.yaml) |

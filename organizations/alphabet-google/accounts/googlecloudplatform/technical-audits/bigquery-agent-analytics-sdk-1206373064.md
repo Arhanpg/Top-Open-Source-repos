@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T14:58:28+00:00
+- Generated: 2026-12-06T09:42:14+00:00
 
 ## Project purpose
 
@@ -51,9 +51,9 @@ An open-source Python SDK for analyzing, evaluating, and curating agent traces s
 
 ## Technology stack
 
-- Languages: Python, JavaScript, Shell, TypeScript, HTML, Go Template, CSS, Jupyter Notebook, Dockerfile, Standard ML
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @google-cloud/bigquery, @tailwindcss/vite, @tanstack/react-query, @types/node, @vitejs/plugin-react, @xyflow/react, autoprefixer, clsx, date-fns, db-dtypes, google-adk, google-cloud-bigquery, lucide-react, motion, pandas, plotly, pydantic, pyyaml, react, react-dom, react-router, recharts, streamlit, tailwind-merge, tailwindcss, tsx, typer, typescript, vite
+- Dependency names: @google-cloud/bigquery, @modelcontextprotocol/ext-apps, @modelcontextprotocol/sdk, @tailwindcss/vite, @tanstack/react-query, @types/cors, @types/express, @types/node, @vitejs/plugin-react, @xyflow/react, autoprefixer, clsx, cors, date-fns, db-dtypes, esbuild, express, google-adk, google-auth-library, google-cloud-bigquery, lucide-react, motion, pandas, plotly, pydantic, pyyaml, react, react-dom, react-router, recharts, streamlit, tailwind-merge, tailwindcss, tsx, typer, typescript, vite, vite-plugin-singlefile, zod
 - Build/package tools: Docker build configuration, npm-compatible manifest, Python project manifest, pip requirements file
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -82,11 +82,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/blob/main/README.md
-- README SHA: c1924357352047fa6df9e49d54a0fccdabfcccb7
-- Manifests: pyproject.toml, producers/pyproject.toml, dashboards/legacy_demo/requirements.txt, dashboards/web/package.json, deploy/otlp_receiver/Dockerfile, deploy/skill_evolution_job/Dockerfile
+- README SHA: 66aa5d9bc846865a12211bd5b44d84220eb962c9
+- Manifests: pyproject.toml, producers/pyproject.toml, dashboards/legacy_demo/requirements.txt, dashboards/mcp_app/Dockerfile, dashboards/mcp_app/package.json, dashboards/web/package.json
 - Sampled source files: producers/src/bigquery_agent_analytics_tracing/otlp/app.py, producers/src/bigquery_agent_analytics_tracing/otlp/cli.py, src/bigquery_agent_analytics/export/cli.py, src/bigquery_ontology/cli.py
 - Git tree state: captured
-- Evidence fingerprint: e8113ddfa547490f364368e5d62bf15aa72ca44e4bcf1bfc309921f700e0d8fc
+- Evidence fingerprint: ebf829a81021a71aeffe6de6455f7fed0762ebff3ab507131bf669d1b76fcc46
 
 ## Unverified / unknown
 

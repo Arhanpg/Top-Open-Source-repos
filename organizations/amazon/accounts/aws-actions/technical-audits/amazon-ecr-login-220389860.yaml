@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T14:44:04+00:00'
-evidence_fingerprint: b26d899db298e1651e069eb00b4175e687d8490e42f99b8f0764bf8bf7d8f5a4
+generated_at: '2026-12-06T09:28:08+00:00'
+evidence_fingerprint: 233846af7e779cee7b973af797861d0a1c752bbf82bf972b482d9aa76595236f
 repository_metadata:
   company: Amazon
   account: aws-actions
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-25T00:34:34Z'
-  stars: 1063
+  pushed_at: '2026-12-03T20:12:38Z'
+  stars: 1064
   readme_url: https://github.com/aws-actions/amazon-ecr-login/blob/main/README.md
   readme_path: README.md
   readme_sha: 8b5737e3bc742da6c0dae046941b8c748ab1d96a
@@ -30,7 +30,7 @@ repository_metadata:
   - eslint.config.js
   repository_tree:
     status: captured
-    sha: 87f9ab6b90b40811c0cca91f83faddec1e070cfa
+    sha: 8aedcfe205fec6b5395f45c3a18d10f9a4b80389
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -39,8 +39,7 @@ analysis:
   why_used: Logs into Amazon ECR with the local Docker client.
   core_features: []
   technology_stack:
-    languages:
-    - JavaScript
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@actions/core'
@@ -81,7 +80,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 677bc5d4782da5765793c7d66dc43d286fcb76d5
+  blob_sha: aafd4a5ca02815d9c4388cda3b38608985acb139
   retrieved: true
 - type: manifest
   path: dist/package.json
@@ -92,11 +91,10 @@ evidence_sources:
   blob_sha: 3dbc1ca591c0557e35b6004aeba250e6a70b56e3
   retrieved: true
 - type: GitHub Languages API
-  values:
-    JavaScript: 72113
+  values: {}
 - type: Git tree
   status: captured
-  sha: 87f9ab6b90b40811c0cca91f83faddec1e070cfa
+  sha: 8aedcfe205fec6b5395f45c3a18d10f9a4b80389
   truncated: false
 - type: source_file
   path: index.js

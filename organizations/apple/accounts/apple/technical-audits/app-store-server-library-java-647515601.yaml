@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-26T07:07:09+00:00'
-evidence_fingerprint: d878a0e433a2479966e61786e993db6a15e9367c9116c688c6aa440bfd4686b6
+generated_at: '2026-12-06T09:38:13+00:00'
+evidence_fingerprint: cf54771af363457e4b5579b35e58218443cf77f3173d9f77c5481a78ad51ac67
 repository_metadata:
   company: Apple
   account: apple
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-18T02:03:17Z'
-  stars: 281
+  pushed_at: '2026-12-03T21:18:35Z'
+  stars: 282
   readme_url: https://github.com/apple/app-store-server-library-java/blob/main/README.md
   readme_path: README.md
   readme_sha: 640dc46e75d60c02dba76320e21f837800d686d9
@@ -28,38 +28,20 @@ repository_metadata:
   - src/main/java/com/apple/itunes/storekit/client/AppStoreServerAPIClient.java
   repository_tree:
     status: captured
-    sha: 0224415256e5b6e8a80b9d3a362af3341ec7cdd3
+    sha: ddd828568df673487164ba7426d23d03e5e3e6c6
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: "A Java server-side library for Apple's App Store Server API, App Store Server Notifications, Retention Messaging API and Advanced Commerce API."
-  why_used: "Use it in Java server applications to call App Store server APIs and verify/decode signed notification payloads."
-  core_features:
-  - name: "App Store Server API client"
-    description: "AppStoreServerAPIClient supports requests such as requesting a test notification."
-    evidence:
-    - "Upstream README: https://github.com/apple/app-store-server-library-java/blob/main/README.md"
-  - name: "Notification verification"
-    description: "SignedDataVerifier verifies and decodes signed notification payloads using Apple's root certificates."
-    evidence:
-    - "Upstream README: https://github.com/apple/app-store-server-library-java/blob/main/README.md"
-  - name: "Receipt and signed-data support"
-    description: "The README documents receipt usage and signed payload verification."
-    evidence:
-    - "Upstream README: https://github.com/apple/app-store-server-library-java/blob/main/README.md"
-  - name: "Promotional-offer signing"
-    description: "The library documents promotional-offer signature creation."
-    evidence:
-    - "Upstream README: https://github.com/apple/app-store-server-library-java/blob/main/README.md"
+  purpose: The Java server library for the App Store Server API, App Store Server Notifications, Retention Messaging
+    API, and Advanced Commerce API. Also available in Swift, Python, and Node.js.
+  why_used: The Java server library for the App Store Server API and App Store Server Notifications.
+  core_features: []
   technology_stack:
-    languages:
-    - Java
-    - Lua
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
-    - "Gradle"
-    - "Maven"
+    - Gradle build file
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -78,7 +60,7 @@ analysis:
   - 'API Usage: public class APIExample {'
   limitations: []
   unknowns:
-  - Feature summaries were added from the upstream README; selected source files were not exhaustively reviewed and execution was not tested.
+  - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
 evidence_sources:
@@ -89,15 +71,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: build.gradle
-  blob_sha: 72de335330d891c29a7b411f4136dd7497bb061b
+  blob_sha: 381c2353352740a25b2a3d93036a2f3cc14dce15
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Java: 1356916
-    Lua: 241
+  values: {}
 - type: Git tree
   status: captured
-  sha: 0224415256e5b6e8a80b9d3a362af3341ec7cdd3
+  sha: ddd828568df673487164ba7426d23d03e5e3e6c6
   truncated: false
 - type: source_file
   path: src/main/java/com/apple/itunes/storekit/advancedcommerce/AdvancedCommerceInAppSignatureCreator.java
@@ -105,7 +85,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/main/java/com/apple/itunes/storekit/client/APIError.java
-  blob_sha: 515cd425d892a5c4cbd5d2aa336924b805e8a651
+  blob_sha: dad1007af514ee28c025ccc65bdc3b4d22608fc4
   retrieved: true
 - type: source_file
   path: src/main/java/com/apple/itunes/storekit/client/APIException.java

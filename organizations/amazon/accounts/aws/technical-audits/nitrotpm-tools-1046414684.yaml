@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-26T07:12:13+00:00'
-evidence_fingerprint: 7779f7c962abb55aeae051c1e3fbca7a9ce3b867cf7fc950deb669f55bc0a802
+generated_at: '2026-12-06T09:35:41+00:00'
+evidence_fingerprint: c57079565b0b84fa715a0ac73cdbd60165f81fbed63d42cdd4eaed80b6a45b56
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-17T13:40:12Z'
+  pushed_at: '2026-11-30T14:50:14Z'
   stars: 7
   readme_url: https://github.com/aws/NitroTPM-Tools/blob/main/README.md
   readme_path: README.md
@@ -30,7 +30,7 @@ repository_metadata:
   - nitro-tpm-attest/src/tss/message_buffer/mod.rs
   repository_tree:
     status: captured
-    sha: 5f217a65c1826c15a5459bf2c9f259583c996a91
+    sha: ee107a4c9dc50f9dd269dbcf41dd22f09f8f92f5
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -38,9 +38,7 @@ analysis:
   why_used: A collection of utilities for working with NitroTPM attestation.
   core_features: []
   technology_stack:
-    languages:
-    - Rust
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - anyhow
@@ -90,7 +88,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Cargo.toml
-  blob_sha: a5bd3a4d763b87b15591599de2074bd1908fac5c
+  blob_sha: 99465e457881086e4a4d9341f341c101f446c279
   retrieved: true
 - type: manifest
   path: nitro-tpm-attest/Cargo.toml
@@ -101,12 +99,10 @@ evidence_sources:
   blob_sha: 969db0c177f2f0939e9b07af550d39e84fa7b9d0
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Rust: 78413
-    Dockerfile: 1636
+  values: {}
 - type: Git tree
   status: captured
-  sha: 5f217a65c1826c15a5459bf2c9f259583c996a91
+  sha: ee107a4c9dc50f9dd269dbcf41dd22f09f8f92f5
   truncated: false
 - type: source_file
   path: nitro-tpm-attest/src/lib.rs

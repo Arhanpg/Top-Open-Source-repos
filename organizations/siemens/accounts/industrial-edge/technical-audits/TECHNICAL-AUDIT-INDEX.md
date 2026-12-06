@@ -1,10 +1,10 @@
 # Technical audits — industrial-edge
 
-Updated: 2026-12-05T15:23:55+00:00
+Updated: 2026-12-06T09:53:44+00:00
 
 ## Status counts
 
-- evidence_only: 81
+- evidence_only: 82
 
 ## Repository dossiers
 
@@ -19,6 +19,7 @@ Updated: 2026-12-05T15:23:55+00:00
 | bring-own-apps-to-shopfloor-490289419 | evidence_only | [bring-own-apps-to-shopfloor-490289419.md](bring-own-apps-to-shopfloor-490289419.md) | [bring-own-apps-to-shopfloor-490289419.yaml](bring-own-apps-to-shopfloor-490289419.yaml) |
 | common-databus-payload-format-503659199 | evidence_only | [common-databus-payload-format-503659199.md](common-databus-payload-format-503659199.md) | [common-databus-payload-format-503659199.yaml](common-databus-payload-format-503659199.yaml) |
 | connectivity-tester-590386451 | evidence_only | [connectivity-tester-590386451.md](connectivity-tester-590386451.md) | [connectivity-tester-590386451.yaml](connectivity-tester-590386451.yaml) |
+| connector-for-fins-tcp-getting-started-858633282 | evidence_only | [connector-for-fins-tcp-getting-started-858633282.md](connector-for-fins-tcp-getting-started-858633282.md) | [connector-for-fins-tcp-getting-started-858633282.yaml](connector-for-fins-tcp-getting-started-858633282.yaml) |
 | connector-for-iec61850-getting-started-1030306676 | evidence_only | [connector-for-iec61850-getting-started-1030306676.md](connector-for-iec61850-getting-started-1030306676.md) | [connector-for-iec61850-getting-started-1030306676.yaml](connector-for-iec61850-getting-started-1030306676.yaml) |
 | connector-for-lorawan-getting-started-865211233 | evidence_only | [connector-for-lorawan-getting-started-865211233.md](connector-for-lorawan-getting-started-865211233.md) | [connector-for-lorawan-getting-started-865211233.yaml](connector-for-lorawan-getting-started-865211233.yaml) |
 | connector-for-melsec-getting-started-897831007 | evidence_only | [connector-for-melsec-getting-started-897831007.md](connector-for-melsec-getting-started-897831007.md) | [connector-for-melsec-getting-started-897831007.yaml](connector-for-melsec-getting-started-897831007.yaml) |

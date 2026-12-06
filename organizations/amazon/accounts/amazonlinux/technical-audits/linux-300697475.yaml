@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T14:51:34+00:00'
-evidence_fingerprint: 46f1aa039d4f9a324ca177a0f5c7b1805d0f6f0d17940b407d9fe2811e433d9e
+generated_at: '2026-12-06T09:35:36+00:00'
+evidence_fingerprint: 92a88b7cbd71a4f7c8d03b5e9ee71d53feff6188395851fb377711302208f9a5
 repository_metadata:
   company: Amazon
   account: amazonlinux
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: true
   disabled: false
-  pushed_at: '2026-11-29T08:00:19Z'
+  pushed_at: '2026-12-06T08:00:20Z'
   stars: 79
   readme_url: https://github.com/amazonlinux/linux/blob/master/README
   readme_path: README
@@ -33,7 +33,7 @@ repository_metadata:
   - arch/powerpc/boot/main.c
   repository_tree:
     status: captured
-    sha: 194227446ae61b4971eea1b7bed06856fe3cc477
+    sha: c6a1569fbd3bc521324577082e1a9d78fb97d813
     truncated: true
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,32 +41,7 @@ analysis:
   why_used: Linux kernel stable tree mirror
   core_features: []
   technology_stack:
-    languages:
-    - C
-    - Assembly
-    - Rust
-    - Shell
-    - Python
-    - Makefile
-    - Perl
-    - C++
-    - SmPL
-    - Yacc
-    - Roff
-    - Awk
-    - Lex
-    - Jinja
-    - UnrealScript
-    - Gherkin
-    - Linker Script
-    - SWIG
-    - RPC
-    - M4
-    - Clojure
-    - MATLAB
-    - CSS
-    - CMake
-    - sed
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -90,7 +65,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: 9d5bfe5e0b43cc0a8915c8bbfec5c7b187d9b461
+  blob_sha: 3bd24ea8ff8937b8ddcdf73c4f432a4a953f3289
   retrieved: true
 - type: manifest
   path: block/Makefile
@@ -113,35 +88,10 @@ evidence_sources:
   blob_sha: 0841ea851847e8d3466b5459ee29d2a0efbe11c8
   retrieved: true
 - type: GitHub Languages API
-  values:
-    C: 1483867278
-    Assembly: 9588064
-    Rust: 7259896
-    Shell: 6644922
-    Python: 5219517
-    Makefile: 3049556
-    Perl: 1119781
-    C++: 191265
-    SmPL: 186413
-    Yacc: 111756
-    Roff: 103428
-    Awk: 84927
-    Lex: 64812
-    Jinja: 36976
-    UnrealScript: 16071
-    Gherkin: 10903
-    Linker Script: 10068
-    SWIG: 6319
-    RPC: 4632
-    M4: 3329
-    Clojure: 2727
-    MATLAB: 2482
-    CSS: 1491
-    CMake: 495
-    sed: 379
+  values: {}
 - type: Git tree
   status: captured
-  sha: 194227446ae61b4971eea1b7bed06856fe3cc477
+  sha: c6a1569fbd3bc521324577082e1a9d78fb97d813
   truncated: true
 - type: source_file
   path: drivers/net/ethernet/mellanox/mlx5/core/main.c

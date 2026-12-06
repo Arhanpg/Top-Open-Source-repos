@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T14:48:36+00:00'
-evidence_fingerprint: ba516fe90ebbc3b714581d2aac18a6a9dd159c707e3f30e11138229829f9faea
+generated_at: '2026-12-06T09:32:24+00:00'
+evidence_fingerprint: 6cbf2b925379148a0800f12ccfc1a8dfe2645bd76904e8da94395abc5becff49
 repository_metadata:
   company: NVIDIA
   account: rapidsai
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-26T15:00:04Z'
+  pushed_at: '2026-12-04T19:29:45Z'
   stars: 16
   readme_url: https://github.com/rapidsai/ci-imgs/blob/main/README.md
   readme_path: README.md
@@ -27,7 +27,7 @@ repository_metadata:
   - ci/create-multiarch-manifest.sh
   repository_tree:
     status: captured
-    sha: 481fd0d7e494cf020f77de47d87a6f0bcc5dbc73
+    sha: e9952f89b69017c8d0c3da304541e664c2045bd5
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -35,12 +35,7 @@ analysis:
   why_used: 'This repository includes the following CI images for RAPIDS:'
   core_features: []
   technology_stack:
-    languages:
-    - Dockerfile
-    - Shell
-    - jq
-    - Python
-    - Go Template
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -63,15 +58,10 @@ evidence_sources:
   blob_sha: cf09cd4e26c94406052406c40144043c98ea8731
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Dockerfile: 28500
-    Shell: 18253
-    jq: 3305
-    Python: 1569
-    Go Template: 635
+  values: {}
 - type: Git tree
   status: captured
-  sha: 481fd0d7e494cf020f77de47d87a6f0bcc5dbc73
+  sha: e9952f89b69017c8d0c3da304541e664c2045bd5
   truncated: false
 - type: source_file
   path: ci/check-dockerfiles.py

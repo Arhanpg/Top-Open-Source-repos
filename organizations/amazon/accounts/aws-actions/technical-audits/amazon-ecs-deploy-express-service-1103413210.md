@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T08:03:56+00:00
+- Generated: 2026-12-06T09:35:49+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: JavaScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @actions/core, @aws-sdk/client-ecs, @eslint/js, @vercel/ncc, eslint, jest
 - Build/package tools: npm-compatible manifest
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: ind
 - Manifests: package.json
 - Sampled source files: index.js, index.test.js
 - Git tree state: captured
-- Evidence fingerprint: 7051bf3e13f921fb960f63bf39fd92731a55235c539c506c1394143ee7c44ce0
+- Evidence fingerprint: 39a22aef2ffb60fc86c73bccbee03c083da20a3d652ede09e5f23718b4fa06a4
 
 ## Unverified / unknown
 

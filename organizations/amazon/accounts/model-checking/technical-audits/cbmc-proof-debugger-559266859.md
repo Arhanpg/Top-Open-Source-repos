@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T03:47:56+00:00
+- Generated: 2026-12-06T09:30:24+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, Makefile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @types/glob, @types/mocha, @types/node, @types/vscode, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vscode/debugadapter, @vscode/debugprotocol, @vscode/test-electron, @vscode/vsce, await-notify, console, eslint, glob, mocha, typescript, typescript-formatter
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: Makefile, package.json, demo/Makefile, docs/Makefile
 - Sampled source files: demo/main.c, src/adapter.ts, src/constants.ts, src/exceptions.ts
 - Git tree state: captured
-- Evidence fingerprint: 550e8c5c78489405dc8a0dce152ac590d854e91154cd249de7180631ca549145
+- Evidence fingerprint: 8a52e5dd6c80666724c89fd5361eae4096d8a700c234d852819c16c4ae5f5fb2
 
 ## Unverified / unknown
 

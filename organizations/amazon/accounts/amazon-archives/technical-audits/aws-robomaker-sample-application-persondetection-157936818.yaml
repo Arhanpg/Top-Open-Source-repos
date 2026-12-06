@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T09:35:09+00:00'
+evidence_fingerprint: 8f180f7dc91ab92c09fc18db24e58426430327d994bdf41c1f156a381d3b1aa7
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-robomaker-sample-application-persondetection
+  repository_id: 157936818
+  url: https://github.com/amazon-archives/aws-robomaker-sample-application-persondetection
+  description: Use AWS RoboMaker and demonstrate the use of Amazon Rekognition to recognize people's faces and Amazon
+    Polly to synthesize speech.
+  default_branch: ros1
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-05-15T00:10:40Z'
+  stars: 25
+  readme_url: https://github.com/amazon-archives/aws-robomaker-sample-application-persondetection/blob/ros1/README.md
+  readme_path: README.md
+  readme_sha: ede4ff000afbb7568763bc818b5f57d4bf810f69
+  manifest_paths:
+  - Makefile
+  - robot_ws/src/person_detection_robot/CMakeLists.txt
+  - robot_ws/src/person_detection_robot/setup.py
+  - simulation_ws/src/aws_robomaker_simulation_common/CMakeLists.txt
+  - simulation_ws/src/aws_robomaker_simulation_common/setup.py
+  - simulation_ws/src/person_detection_simulation/CMakeLists.txt
+  source_files_inspected:
+  - robot_ws/src/person_detection_robot/setup.py
+  - simulation_ws/src/aws_robomaker_simulation_common/setup.py
+  repository_tree:
+    status: captured
+    sha: 0a26392db02b73ee4cc46e7ecf5dc9a4c3a8023e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This application demonstrates the use of Amazon Rekognition to recognize people's faces and Amazon Polly
+    to synthesize speech.
+  why_used: Use AWS RoboMaker and demonstrate the use of Amazon Rekognition to recognize people's faces and Amazon
+    Polly to synthesize speech.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - CMake
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: robot_ws/src/person_detection_robot/setup.py,
+    robot_ws/src/person_detection_robot/src/person_detection_robot/__init__.py, simulation_ws/src/aws_robomaker_simulation_common/setup.py,
+    simulation_ws/src/aws_robomaker_simulation_common/src/aws_robomaker_simulation_common/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-robomaker-sample-application-persondetection/blob/ros1/README.md
+  path: README.md
+  blob_sha: ede4ff000afbb7568763bc818b5f57d4bf810f69
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: aba4fe7dba77c113d59cc64ec9ca2ed7efddbfc3
+  retrieved: true
+- type: manifest
+  path: robot_ws/src/person_detection_robot/CMakeLists.txt
+  blob_sha: 13d4c6cadb763b3e9d698e1ceb1241366dc49e67
+  retrieved: true
+- type: manifest
+  path: robot_ws/src/person_detection_robot/setup.py
+  blob_sha: bd45ad025c1f23d1190255299601471e6b7b2432
+  retrieved: true
+- type: manifest
+  path: simulation_ws/src/aws_robomaker_simulation_common/CMakeLists.txt
+  blob_sha: 628efbfca00dfad773f251d198d80abec4811aea
+  retrieved: true
+- type: manifest
+  path: simulation_ws/src/aws_robomaker_simulation_common/setup.py
+  blob_sha: da38e7de2360f09fd77021cff7551b6787b61922
+  retrieved: true
+- type: manifest
+  path: simulation_ws/src/person_detection_simulation/CMakeLists.txt
+  blob_sha: c13290d0ad02483279f9083477ff47d98c8bcd63
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11901
+    CMake: 4237
+    Makefile: 1038
+    Shell: 643
+- type: Git tree
+  status: captured
+  sha: 0a26392db02b73ee4cc46e7ecf5dc9a4c3a8023e
+  truncated: false
+- type: source_file
+  path: robot_ws/src/person_detection_robot/setup.py
+  blob_sha: bd45ad025c1f23d1190255299601471e6b7b2432
+  retrieved: true
+- type: source_file
+  path: robot_ws/src/person_detection_robot/src/person_detection_robot/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: simulation_ws/src/aws_robomaker_simulation_common/setup.py
+  blob_sha: da38e7de2360f09fd77021cff7551b6787b61922
+  retrieved: true
+- type: source_file
+  path: simulation_ws/src/aws_robomaker_simulation_common/src/aws_robomaker_simulation_common/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

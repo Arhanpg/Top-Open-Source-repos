@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T14:43:16+00:00'
-evidence_fingerprint: b5b58d92d6ccdba4667051e5779ccbd4551e65529684092a3deb6b8e926ab4f4
+generated_at: '2026-12-06T09:27:20+00:00'
+evidence_fingerprint: 6a57ed891f598ad322d7a6227a0c5f0f41d61761e3a1f6c8d261f3f6be2d28ba
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-29T08:38:31Z'
+  pushed_at: '2026-12-06T09:19:17Z'
   stars: 2
   readme_url: https://github.com/GoogleCloudPlatform/BQ-OTEL-Exporter/blob/main/README.md
   readme_path: README.md
-  readme_sha: 78a3f09344d2cc22b6597e9b26c4b8f823320e3b
+  readme_sha: 7c545d44491b4568c11ce7dc4ad800bb0d73c554
   manifest_paths:
   - go.mod
   - Makefile
@@ -31,7 +31,7 @@ repository_metadata:
   - cmd/bq-quarantine-replay/main.go
   repository_tree:
     status: captured
-    sha: 5a276db37ef828c655ede6d021d0f77532f0a1ba
+    sha: 8b9e2dabbfd98746eabc3a44a09cc030f8c223d8
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -40,13 +40,7 @@ analysis:
     and metrics at scale via the Storage Write API.
   core_features: []
   technology_stack:
-    languages:
-    - Go
-    - HCL
-    - Shell
-    - Python
-    - Makefile
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - cloud.google.com/go
@@ -89,6 +83,7 @@ analysis:
     - github.com/modern-go/concurrent
     - github.com/modern-go/reflect2
     - github.com/munnerz/goautoneg
+    - github.com/pandatix/go-abnf
     - github.com/pierrec/lz4/v4
     - github.com/power-devops/perfstat
     - github.com/prometheus/client_golang
@@ -112,6 +107,7 @@ analysis:
     - go.opentelemetry.io/collector/config/configopaque
     - go.opentelemetry.io/collector/config/configoptional
     - go.opentelemetry.io/collector/config/configretry
+    - go.opentelemetry.io/collector/config/configstorage
     - go.opentelemetry.io/collector/config/configtelemetry
     - go.opentelemetry.io/collector/confmap
     - go.opentelemetry.io/collector/connector
@@ -147,8 +143,6 @@ analysis:
     - go.opentelemetry.io/collector/receiver/xreceiver
     - go.opentelemetry.io/collector/service
     - go.opentelemetry.io/collector/service/hostcapabilities
-    - go.opentelemetry.io/collector/service/telemetry/telemetrytest
-    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
     build_and_package_tools:
     - Docker build configuration
     - Go module manifest
@@ -193,31 +187,25 @@ evidence_sources:
 - type: README
   url: https://github.com/GoogleCloudPlatform/BQ-OTEL-Exporter/blob/main/README.md
   path: README.md
-  blob_sha: 78a3f09344d2cc22b6597e9b26c4b8f823320e3b
+  blob_sha: 7c545d44491b4568c11ce7dc4ad800bb0d73c554
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: b24c8e7dd40e2818beaca7d754ee35520aeeab03
+  blob_sha: 8761ad0f12d1afa854ed9581b4ff8a4dee92d80b
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: 71ed7051f55619a98c985518e6c82ea7f9caf2bf
+  blob_sha: f175306ff19fc790d04c818f4549b7467560623d
   retrieved: true
 - type: manifest
   path: example/Dockerfile
-  blob_sha: 55914bdad42d9321c0f0a448e0a395592d520745
+  blob_sha: ecd35d2a1d2c1bce392244f8569a26ba82c6a2c8
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Go: 10827586
-    HCL: 209561
-    Shell: 131961
-    Python: 14917
-    Makefile: 8162
-    Dockerfile: 1884
+  values: {}
 - type: Git tree
   status: captured
-  sha: 5a276db37ef828c655ede6d021d0f77532f0a1ba
+  sha: 8b9e2dabbfd98746eabc3a44a09cc030f8c223d8
   truncated: false
 - type: source_file
   path: cmd/bq-otel-backfill/main.go

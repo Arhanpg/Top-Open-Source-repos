@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T23:06:10+00:00
+- Generated: 2026-12-06T09:33:44+00:00
 
 ## Project purpose
 
@@ -43,7 +43,7 @@ The ABAP Partner Reference Application provides samples and guidance to build, d
 
 ## Technology stack
 
-- Languages: ABAP, ABAP CDS, JavaScript, HTML
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @sap-ux/ui5-middleware-fe-mockserver, @sap/approuter, @sap/asp-middleware, @sap/ux-ui5-tooling, @sap/xsenv, @ui5/cli, rimraf
 - Build/package tools: npm-compatible manifest
@@ -71,7 +71,7 @@ No setup information established.
 - Manifests: deploy/router/package.json, fiori-apps/musicfestivals/package.json, fiori-apps/visitors/package.json
 - Sampled source files: deploy/router/start.js, fiori-apps/musicfestivals/webapp/Component.js, fiori-apps/visitors/webapp/Component.js
 - Git tree state: captured
-- Evidence fingerprint: b33dbe07a90b32a7e9cf014def6c3a20f24bee0149708fb800988d86d590c95a
+- Evidence fingerprint: 4f817efe829b20b01c01198cc2b702a7f9217e29d3ce308e84196d847e6d077d
 
 ## Unverified / unknown
 

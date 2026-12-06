@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T07:12:13+00:00
+- Generated: 2026-12-06T09:35:41+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Rust, Dockerfile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: anyhow, authenticode, aws-config, aws-lc-rs, aws-nitro-enclaves-nsm-api, aws-sdk-kms, base64ct, ciborium, clap, digest, env_logger, hex, log, object, openssl, semver, serde, serde_json, thiserror, tokio, tss-esapi, tss-esapi-sys, uuid, x509-cert
 - Build/package tools: Cargo manifest
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: Cargo.toml, nitro-tpm-attest/Cargo.toml, nitro-tpm-pcr-compute/Cargo.toml
 - Sampled source files: nitro-tpm-attest/src/lib.rs, nitro-tpm-attest/src/main.rs, nitro-tpm-attest/src/raw/mod.rs, nitro-tpm-attest/src/tss/message_buffer/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: 7779f7c962abb55aeae051c1e3fbca7a9ce3b867cf7fc950deb669f55bc0a802
+- Evidence fingerprint: c57079565b0b84fa715a0ac73cdbd60165f81fbed63d42cdd4eaed80b6a45b56
 
 ## Unverified / unknown
 

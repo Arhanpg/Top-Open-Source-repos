@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:41:01+00:00
+- Generated: 2026-12-06T09:44:53+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C, Assembly, Makefile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cadence/Xtensa/Makefile
 - Sampled source files: Cadence/Xtensa/asm-offsets.c, Cadence/Xtensa/port.c, Cadence/Xtensa/portbenchmark.h, Cadence/Xtensa/portclib.c
 - Git tree state: captured
-- Evidence fingerprint: b58e33561593971b3cb60ec8f02f76527dd74768617be51c2b0a04faec99dcdb
+- Evidence fingerprint: d8a53b37fa1245ae26e224868683b244fe51ed16ba24d475b7807ac96aa0d73c
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T06:58:09+00:00
+- Generated: 2026-12-06T09:49:17+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: JavaScript, CSS
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @bojl/docusaurus-pdf, @docusaurus/core, @docusaurus/preset-classic, @mdx-js/react, ansi-regex, axios, browserslist, clsx, css-what, dns-packet, glob-parent, highlight.js, immer, is-svg, lodash, normalize-url, nth-check, postcss, prismjs, react, react-dev-utils, react-dom, set-getter, set-value, trim, trim-newlines, url-parse
 - Build/package tools: npm-compatible manifest
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/pages/index.js, babel.config.js, docusaurus.config.js, sidebars.js
 - Git tree state: captured
-- Evidence fingerprint: fbce9b296926d00bc0e18d49d71a77c6ac6c3db14323c9c2bec91cb222f99aab
+- Evidence fingerprint: bb8591c5c6ec3a804c181017fae9e4a7e5caf52d09e16a9757ecbba72133a171
 
 ## Unverified / unknown
 

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T15:04:04+00:00'
-evidence_fingerprint: 383e9b4b0d88a5a023a36e2da02a7074c7674bf2528f7082b6b3c8bd81d8d862
+generated_at: '2026-12-06T09:47:34+00:00'
+evidence_fingerprint: 768592e2709c31331688d572ff2f677a4ce360ec7df0fecfff7fc8076b847c58
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-24T03:44:00Z'
+  pushed_at: '2026-12-04T11:39:22Z'
   stars: 10
   readme_url: https://github.com/kyma-project/btp-manager/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - api/v1alpha1/groupversion_info.go
   repository_tree:
     status: captured
-    sha: d82ac8f287e28abc6e55f7d69ef15cf05a921d59
+    sha: feee7cf49a891d0506f847227d3baaebfde3f94b
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,13 +44,7 @@ analysis:
   why_used: BTP Manager installs SAP BTP Service Operator as a Kyma module
   core_features: []
   technology_stack:
-    languages:
-    - Go
-    - Shell
-    - JavaScript
-    - Makefile
-    - Python
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - github.com/Masterminds/semver/v3
@@ -164,7 +158,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: fb009e41673a1f8c850c733281cdd2215832601f
+  blob_sha: a18a06d5739ac0753267dd28d4492c66c0faaf22
   retrieved: true
 - type: manifest
   path: Makefile
@@ -183,16 +177,10 @@ evidence_sources:
   blob_sha: 13f99a2ff7e18b8a27ecb183f09774a7b7c00586
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Go: 485179
-    Shell: 168065
-    JavaScript: 11796
-    Makefile: 7808
-    Python: 4419
-    Dockerfile: 2871
+  values: {}
 - type: Git tree
   status: captured
-  sha: d82ac8f287e28abc6e55f7d69ef15cf05a921d59
+  sha: feee7cf49a891d0506f847227d3baaebfde3f94b
   truncated: false
 - type: source_file
   path: cmd/autodoc/main.go

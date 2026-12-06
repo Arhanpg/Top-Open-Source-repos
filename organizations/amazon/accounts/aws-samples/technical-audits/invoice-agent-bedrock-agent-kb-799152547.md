@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:51:58+00:00
+- Generated: 2026-12-06T09:36:45+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook, Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: fpdf, xmltodict
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: requirements.txt
 - Sampled source files: invoice_lambda.py, notebooks/utils.py
 - Git tree state: captured
-- Evidence fingerprint: c06fb44c359848cc49ea1157a99295a4874d349acb6d94e515954531d3e12ff6
+- Evidence fingerprint: 44195d90847d371bf4803ba9916569795e4ad64ed9745f49df1419b32de343f7
 
 ## Unverified / unknown
 

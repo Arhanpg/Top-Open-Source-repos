@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-06T02:23:13+00:00
+Updated: 2026-12-06T09:53:42+00:00
 
 ## Status counts
 
-- evidence_only: 97
+- evidence_only: 98
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -103,6 +103,7 @@ Updated: 2026-12-06T02:23:13+00:00
 | officedocs-sfbloctest-pr-es-es-112597195 | evidence_only | [officedocs-sfbloctest-pr-es-es-112597195.md](officedocs-sfbloctest-pr-es-es-112597195.md) | [officedocs-sfbloctest-pr-es-es-112597195.yaml](officedocs-sfbloctest-pr-es-es-112597195.yaml) |
 | officedocs-sfbloctest-pr-zh-cn-112594145 | evidence_only | [officedocs-sfbloctest-pr-zh-cn-112594145.md](officedocs-sfbloctest-pr-zh-cn-112594145.md) | [officedocs-sfbloctest-pr-zh-cn-112594145.yaml](officedocs-sfbloctest-pr-zh-cn-112594145.yaml) |
 | officedocs-sharepoint-powershell-358069988 | evidence_only | [officedocs-sharepoint-powershell-358069988.md](officedocs-sharepoint-powershell-358069988.md) | [officedocs-sharepoint-powershell-358069988.yaml](officedocs-sharepoint-powershell-358069988.yaml) |
+| officedocs-skypeforbusiness-de-de-317983784 | evidence_only | [officedocs-skypeforbusiness-de-de-317983784.md](officedocs-skypeforbusiness-de-de-317983784.md) | [officedocs-skypeforbusiness-de-de-317983784.yaml](officedocs-skypeforbusiness-de-de-317983784.yaml) |
 | officedocs-skypeforbusiness-pr-es-es-102036687 | evidence_only | [officedocs-skypeforbusiness-pr-es-es-102036687.md](officedocs-skypeforbusiness-pr-es-es-102036687.md) | [officedocs-skypeforbusiness-pr-es-es-102036687.yaml](officedocs-skypeforbusiness-pr-es-es-102036687.yaml) |
 | officedocs-skypeforbusiness-pr-fr-fr-102036592 | evidence_only | [officedocs-skypeforbusiness-pr-fr-fr-102036592.md](officedocs-skypeforbusiness-pr-fr-fr-102036592.md) | [officedocs-skypeforbusiness-pr-fr-fr-102036592.yaml](officedocs-skypeforbusiness-pr-fr-fr-102036592.yaml) |
 | officedocs-skypeforbusiness-pr-it-it-102036606 | evidence_only | [officedocs-skypeforbusiness-pr-it-it-102036606.md](officedocs-skypeforbusiness-pr-it-it-102036606.md) | [officedocs-skypeforbusiness-pr-it-it-102036606.yaml](officedocs-skypeforbusiness-pr-it-it-102036606.yaml) |

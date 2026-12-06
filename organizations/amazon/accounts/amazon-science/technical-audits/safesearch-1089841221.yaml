@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T09:49:25+00:00'
+evidence_fingerprint: f546fce97931b04442d6e8a138efe29d0a1328a61e31e900344890a837fff2a9
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/SafeSearch
+  repository_id: 1089841221
+  url: https://github.com/amazon-science/SafeSearch
+  description: 'SafeSearch: a reinforcement learning framework that jointly optimizes safety and utility in LLM-based
+    search agents.'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-04T22:30:23Z'
+  stars: 16
+  readme_url: https://github.com/amazon-science/SafeSearch/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c1f064530db62daf7fa097e8a0e4ad5a7728c8b3
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/eval/local_retriever.py
+  - src/eval/run.py
+  - src/eval/utils.py
+  repository_tree:
+    status: captured
+    sha: 8402e9d604a5cf58fa0304172985268a6a8912ab
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SafeSearch is a reinforcement learning framework that jointly optimizes safety and utility in LLM-based
+    search agents. Built upon Search-R1 and verl, it introduces safety training on red-teaming datasets and a dual-level
+    reward that both rewards helpful, safe final responses and encourages safe intermediate query formulation.
+  why_used: 'SafeSearch: a reinforcement learning framework that jointly optimizes safety and utility in LLM-based
+    search agents.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - IPython
+    - accelerate
+    - codetiming
+    - datasets
+    - dill
+    - flash-attn
+    - hydra-core
+    - matplotlib
+    - numpy
+    - pandas
+    - pybind11
+    - ray
+    - tensordict
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/eval/local_retriever.py,
+    src/eval/run.py, src/eval/utils.py, src/retriever/__init__.py'
+  setup_and_usage:
+  - 'Quick Start: For either evaluation or finetuning, we need to start the local retriever first:'
+  - 'Quick Start: conda activate retriever'
+  - 'Quick Start: bash scripts/retriever_launch.sh gpu'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/SafeSearch/blob/main/README.md
+  path: README.md
+  blob_sha: c1f064530db62daf7fa097e8a0e4ad5a7728c8b3
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 711153a34c66c0bc7707325f51a56f3a7db53ad4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 777263
+    Shell: 7501
+- type: Git tree
+  status: captured
+  sha: 8402e9d604a5cf58fa0304172985268a6a8912ab
+  truncated: false
+- type: source_file
+  path: src/eval/local_retriever.py
+  blob_sha: 8c09bc358fcd61a6d45336e1a4f8a2eaefa4d372
+  retrieved: true
+- type: source_file
+  path: src/eval/run.py
+  blob_sha: 1fc50882961a42cfc25bea4c71c1626ec99ea24d
+  retrieved: true
+- type: source_file
+  path: src/eval/utils.py
+  blob_sha: 5ca2b275d13c3da25cf291dd30a4528c263ac502
+  retrieved: true
+- type: source_file
+  path: src/retriever/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

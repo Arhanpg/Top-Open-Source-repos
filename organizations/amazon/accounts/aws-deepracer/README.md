@@ -2,7 +2,7 @@
 
 - Account type: org
 - Mapping status: official-directory-listed
-- Retrieved: 2026-11-29T09:12:53+00:00
+- Retrieved: 2026-12-06T09:19:18+00:00
 - Pages in latest scan: 1
 - Pagination complete: True
 - Next page: None

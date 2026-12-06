@@ -2,7 +2,7 @@
 
 - Account type: user
 - Mapping status: official-directory-listed
-- Retrieved: 2026-11-29T09:10:29+00:00
+- Retrieved: 2026-12-06T09:16:53+00:00
 - Pages in latest scan: 1
 - Pagination complete: True
 - Next page: None

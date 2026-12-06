@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T09:52:13+00:00'
+evidence_fingerprint: c56ea83b2cc7720f17166b89955d849fab5472e2871986256c5bcb21c5e6f588
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/aiqicha-dsh-mcp-oauth
+  repository_id: 1479151656
+  url: https://github.com/baidu/aiqicha-dsh-mcp-oauth
+  description: A DeepSeek Harness (DSH) plugin that connects the "Aiqicha Business Information" MCP service to DSH
+    through OAuth sign-in.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T14:41:54Z'
+  stars: 0
+  readme_url: https://github.com/baidu/aiqicha-dsh-mcp-oauth/blob/main/README.md
+  readme_path: README.md
+  readme_sha: aedef7820488e30f823bef02fdb93133b007f90f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/index.js
+  - lib/authorize.js
+  - lib/callback.js
+  - lib/config.js
+  repository_tree:
+    status: captured
+    sha: 8f004c241071d11a6f5ad7eaf70dcaa63b6e1fc2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A DeepSeek Harness (DSH) plugin that connects the "Aiqicha Business Information" MCP service to DSH through
+    OAuth sign-in.
+  why_used: A DeepSeek Harness (DSH) plugin that connects the "Aiqicha Business Information" MCP service to DSH
+    through OAuth sign-in.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - '@deepseek-ai/cordis'
+    - '@deepseek-ai/dsh-credentials'
+    - '@deepseek-ai/dsh-tools'
+    - '@deepseek-ai/schemastery'
+    - eslint
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/index.js, lib/authorize.js,
+    lib/callback.js, lib/config.js'
+  setup_and_usage:
+  - 'Usage: The package is published to npm as aiqicha-dsh-mcp-oauth. Install it into a DSH profile; a global npm
+    install -g is not picked up by DSH.'
+  limitations:
+  - 'Security: - Only https URLs are accepted, except loopback addresses. The authorization server metadata and
+    every endpoint are validated.'
+  - 'Security: - The callback server listens on 127.0.0.1 only and accepts GET /callback only. A request with a
+    mismatched state is rejected and does not consume the authorization.'
+  - 'Security: - Authorization codes, tokens and PKCE verifiers never appear in logs or error messages.'
+  - 'Security: - A failed revocation does not block local cleanup.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/aiqicha-dsh-mcp-oauth/blob/main/README.md
+  path: README.md
+  blob_sha: aedef7820488e30f823bef02fdb93133b007f90f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: dcac770e4acf9be5127b8f88282fea91dddc0be4
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 8f004c241071d11a6f5ad7eaf70dcaa63b6e1fc2
+  truncated: false
+- type: source_file
+  path: lib/index.js
+  blob_sha: 7f1c4f3a88a778f55ff494a44f83d27189bd67fe
+  retrieved: true
+- type: source_file
+  path: lib/authorize.js
+  blob_sha: c8f94fd103bafdf19a255abe8a42764914673ef3
+  retrieved: true
+- type: source_file
+  path: lib/callback.js
+  blob_sha: 370ab3beaedf61ad79461e7d1febd65f2c42a8b7
+  retrieved: true
+- type: source_file
+  path: lib/config.js
+  blob_sha: 76802d15ef2c5b2d87f32cfb8d63d5b7a6102fa7
+  retrieved: true

@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T09:42:37+00:00'
+evidence_fingerprint: fc905cb13b713541f356c2eea8d3f0f4ce5834bbfda8e899fdee15932a4bad7e
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/SWE-PolyBench
+  repository_id: 958230624
+  url: https://github.com/amazon-science/SWE-PolyBench
+  description: 'SWE-PolyBench: A multi-language benchmark for repository level evaluation of coding agents'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T17:27:47Z'
+  stars: 91
+  readme_url: https://github.com/amazon-science/SWE-PolyBench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 07f8f40a2a3c4a70296e2a871e5d4fd491caa922
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/poly_bench_evaluation/__init__.py
+  - src/poly_bench_evaluation/constants.py
+  - src/poly_bench_evaluation/docker_utils.py
+  repository_tree:
+    status: captured
+    sha: 0b74117b93286bc16c388f1957bb4ec0c5474ef1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Hello! We are delighted to announce SWE-PolyBench! A multi language repo level software engineering benchmark.
+    It contains 2110 curated issues in four languages (Java, JavaScript, TypeScript, and Python). In addition, it
+    contains a stratified subset of 500 issues (SWE-PolyBench500) and a Verified subset of 382 issues (SWE-PolyBench_Verified)
+    for the purpose of rapid experimentation. Please find more details below.
+  why_used: 'SWE-PolyBench: A multi-language benchmark for repository level evaluation of coding agents'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - GitPython
+    - boto3
+    - datasets
+    - docker
+    - loguru
+    - pandas
+    - pydantic
+    - scikit-learn
+    - tree-sitter
+    - tree-sitter-languages
+    - unidiff
+    - whatthepatch
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/poly_bench_evaluation/__init__.py,
+    src/poly_bench_evaluation/constants.py, src/poly_bench_evaluation/docker_utils.py, src/poly_bench_evaluation/metrics/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/SWE-PolyBench/blob/main/README.md
+  path: README.md
+  blob_sha: 07f8f40a2a3c4a70296e2a871e5d4fd491caa922
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 90e60ae38183c6e21c248158419decf9bb6445d3
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 26ace5655f440871b2f9d3d859403f1e97cc21d0
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: a29a95a41081ecd307a675610bf4bae70c1dbbaa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 198175
+    Shell: 22720
+- type: Git tree
+  status: captured
+  sha: 0b74117b93286bc16c388f1957bb4ec0c5474ef1
+  truncated: false
+- type: source_file
+  path: src/poly_bench_evaluation/__init__.py
+  blob_sha: 3beed8675e87ce72cfc39d8a095edbc2bc0568e2
+  retrieved: true
+- type: source_file
+  path: src/poly_bench_evaluation/constants.py
+  blob_sha: f2c2f310dbb051b11867583509515e09e1c9eb81
+  retrieved: true
+- type: source_file
+  path: src/poly_bench_evaluation/docker_utils.py
+  blob_sha: 20dc2e27ffcc296110fa7ae6858ee30bfc2e70b2
+  retrieved: true
+- type: source_file
+  path: src/poly_bench_evaluation/metrics/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-06T02:23:16+00:00
+Updated: 2026-12-06T09:53:51+00:00
 
 ## Status counts
 
-- evidence_only: 105
+- evidence_only: 109
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -114,6 +114,10 @@ Updated: 2026-12-06T02:23:16+00:00
 | amazon-tape-gateway-user-guide-597143384 | evidence_only | [amazon-tape-gateway-user-guide-597143384.md](amazon-tape-gateway-user-guide-597143384.md) | [amazon-tape-gateway-user-guide-597143384.yaml](amazon-tape-gateway-user-guide-597143384.yaml) |
 | amazon-textract-developer-guide-203843347 | evidence_only | [amazon-textract-developer-guide-203843347.md](amazon-textract-developer-guide-203843347.md) | [amazon-textract-developer-guide-203843347.yaml](amazon-textract-developer-guide-203843347.yaml) |
 | amazon-traffic-mirroring-guide-194745875 | evidence_only | [amazon-traffic-mirroring-guide-194745875.md](amazon-traffic-mirroring-guide-194745875.md) | [amazon-traffic-mirroring-guide-194745875.yaml](amazon-traffic-mirroring-guide-194745875.yaml) |
+| amazon-transcoder-developer-guide-113923339 | evidence_only | [amazon-transcoder-developer-guide-113923339.md](amazon-transcoder-developer-guide-113923339.md) | [amazon-transcoder-developer-guide-113923339.yaml](amazon-transcoder-developer-guide-113923339.yaml) |
+| amazon-transcribe-developer-guide-113904589 | evidence_only | [amazon-transcribe-developer-guide-113904589.md](amazon-transcribe-developer-guide-113904589.md) | [amazon-transcribe-developer-guide-113904589.yaml](amazon-transcribe-developer-guide-113904589.yaml) |
+| amazon-translate-developer-guide-113607290 | evidence_only | [amazon-translate-developer-guide-113607290.md](amazon-translate-developer-guide-113607290.md) | [amazon-translate-developer-guide-113607290.yaml](amazon-translate-developer-guide-113607290.yaml) |
+| amazon-vpc-network-administrator-guide-120013842 | evidence_only | [amazon-vpc-network-administrator-guide-120013842.md](amazon-vpc-network-administrator-guide-120013842.md) | [amazon-vpc-network-administrator-guide-120013842.yaml](amazon-vpc-network-administrator-guide-120013842.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

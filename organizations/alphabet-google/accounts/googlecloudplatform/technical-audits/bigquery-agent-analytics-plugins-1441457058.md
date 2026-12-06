@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T14:51:00+00:00
+- Generated: 2026-12-06T09:35:01+00:00
 
 ## Project purpose
 
-Claude Code plugins that stream coding-agent sessions to BigQuery in the BigQuery Agent Analytics agent_events schema, so you can analyze coding-agent activity alongside your ADK agents.
+Plugins for Claude Code and Antigravity that stream coding-agent sessions to BigQuery in the BigQuery Agent Analytics agent_events schema, so you can analyze coding-agent activity alongside your ADK agents.
 
 ## Why this project is used
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, Python, Shell, JavaScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: typescript
 - Build/package tools: npm-compatible manifest
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-Plugins/blob/main/README.md
-- README SHA: 1447463eac6eaaad4d82a5904eaa631c60406e7f
+- README SHA: 3749a527ed9d8056029efb2b5db0e9a7c7888915
 - Manifests: plugins/claude_code_mod/tests/package.json
 - Sampled source files: plugins/claude_code_dist/bigquery-agent-analytics-mod/hooks/lib/allowlist.ts, plugins/claude_code_dist/bigquery-agent-analytics-mod/hooks/lib/bigquery.ts, plugins/claude_code_dist/bigquery-agent-analytics-mod/hooks/lib/config.ts, plugins/claude_code_dist/bigquery-agent-analytics-mod/hooks/lib/deadletter.ts
 - Git tree state: captured
-- Evidence fingerprint: 5cbe8d5c6c26fc308893fb7a64642b1e5839f8e56a23b1bb82faf6e12ed3bf4c
+- Evidence fingerprint: 558131bef11e7e6b4dd49fb61d24072409a54181efd35d726ded6b65919b3384
 
 ## Unverified / unknown
 

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-25T08:21:05+00:00'
-evidence_fingerprint: 996f773746027da1e7237c8c5becc245136d1001768d9c596449ff1a2270b2dd
+generated_at: '2026-12-06T09:36:13+00:00'
+evidence_fingerprint: 384d2abe22379e60e1853a41a4654048e91e057a65bcf2e2a3247e60a6d1e128
 repository_metadata:
   company: Amazon
   account: aws-controllers-k8s
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-10T21:39:38Z'
+  pushed_at: '2026-12-01T23:50:23Z'
   stars: 6
   readme_url: https://github.com/aws-controllers-k8s/acmpca-controller/blob/main/README.md
   readme_path: README.md
@@ -30,7 +30,7 @@ repository_metadata:
   - pkg/resource/certificate/hooks.go
   repository_tree:
     status: captured
-    sha: 3b312f13f0db74a5fb96b4b19f2d66f1667ab68e
+    sha: 3506afd59f2dedff51b773edbe361bb9e99ffb16
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -39,12 +39,7 @@ analysis:
   why_used: ACK service controller for AWS Private CA (PCA)
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Go
-    - Smarty
-    - Go Template
-    - Makefile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - acktest
@@ -83,7 +78,6 @@ analysis:
     - github.com/itchyny/gojq
     - github.com/itchyny/timefmt-go
     - github.com/jaypipes/envutil
-    - github.com/jmespath/go-jmespath
     - github.com/josharian/intern
     - github.com/json-iterator/go
     - github.com/mailru/easyjson
@@ -150,7 +144,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 31e462bcf11661f314568b20f354d65d5b22abcc
+  blob_sha: 207b37c399d7fbc3f9262ed9d1e958195496a1d2
   retrieved: true
 - type: manifest
   path: Makefile
@@ -158,18 +152,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: test/e2e/requirements.txt
-  blob_sha: 277440210b5e146d4329f8e2f885b49dd8a17684
+  blob_sha: 0b007e923eb951365d79d86ac759d804cf46d651
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 65815
-    Go: 13616
-    Smarty: 4452
-    Go Template: 3812
-    Makefile: 565
+  values: {}
 - type: Git tree
   status: captured
-  sha: 3b312f13f0db74a5fb96b4b19f2d66f1667ab68e
+  sha: 3506afd59f2dedff51b773edbe361bb9e99ffb16
   truncated: false
 - type: source_file
   path: cmd/controller/main.go

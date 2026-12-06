@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-26T07:12:45+00:00'
-evidence_fingerprint: e7a9ae6f2e45fdc69690d9da8fb86ac84db41411638dfb12f2068d4d8847a8e8
+generated_at: '2026-12-06T09:43:17+00:00'
+evidence_fingerprint: d3563cc63811a901c342310f5a638ae7ca4f3c80438fdb2ce7bccb9f4d78f252
 repository_metadata:
   company: Amazon
   account: aws-controllers-k8s
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-10T21:40:41Z'
+  pushed_at: '2026-11-30T22:34:25Z'
   stars: 1
   readme_url: https://github.com/aws-controllers-k8s/autoscaling-controller/blob/main/README.md
   readme_path: README.md
@@ -30,7 +30,7 @@ repository_metadata:
   - pkg/resource/auto_scaling_group/hooks.go
   repository_tree:
     status: captured
-    sha: aa0a86c440e51a45748316e61c585e77e6971af5
+    sha: 0660d4e762bf036d409af8bbaf462c8b9d69a9a4
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -40,12 +40,7 @@ analysis:
     for Amazon EC2 Auto Scaling.
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Go Template
-    - Go
-    - Makefile
-    - Smarty
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - acktest
@@ -164,15 +159,10 @@ evidence_sources:
   blob_sha: 277440210b5e146d4329f8e2f885b49dd8a17684
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 32884
-    Go Template: 4749
-    Go: 4413
-    Makefile: 565
-    Smarty: 552
+  values: {}
 - type: Git tree
   status: captured
-  sha: aa0a86c440e51a45748316e61c585e77e6971af5
+  sha: 0660d4e762bf036d409af8bbaf462c8b9d69a9a4
   truncated: false
 - type: source_file
   path: cmd/controller/main.go
@@ -180,7 +170,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: pkg/resource/auto_scaling_group/delta.go
-  blob_sha: 5313be70c472c84f440fe0245e260cfaca94ef4c
+  blob_sha: a0b081b18fc3606224f29c5923bc24d282820fa5
   retrieved: true
 - type: source_file
   path: pkg/resource/auto_scaling_group/descriptor.go
@@ -188,5 +178,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: pkg/resource/auto_scaling_group/hooks.go
-  blob_sha: b5a9007bc8ea6de0104653d36028c7b38018030d
+  blob_sha: c211bbe634a13c3d932887d0fbdfb6b4f63e8d42
   retrieved: true

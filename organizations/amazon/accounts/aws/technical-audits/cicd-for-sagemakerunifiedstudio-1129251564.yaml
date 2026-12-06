@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-25T22:43:52+00:00'
-evidence_fingerprint: f63f4393e87a3fe39b5d3d82681e105d39bb1ec266dfd8d4482e58eabaaba187
+generated_at: '2026-12-06T09:28:01+00:00'
+evidence_fingerprint: a2a034443735f4c0934e2c00c6e9cb80ab60d115951922af1b372c619f4e16fd
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-18T08:08:29Z'
+  pushed_at: '2026-12-03T15:55:03Z'
   stars: 18
   readme_url: https://github.com/aws/CICD-for-SageMakerUnifiedStudio/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - src/smus_cicd/__init__.py
   repository_tree:
     status: captured
-    sha: 21b1d7bd0bffc8874f6965b6d4ec1f7c81f16425
+    sha: 12ab01dad2986eaf70503ddc4304445ca6bdb1bd
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -45,10 +45,7 @@ analysis:
     may be required — see the setup scripts in each example directory.'
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Jupyter Notebook
-    - Shell
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - PyYAML
@@ -210,20 +207,17 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: examples/analytic-workflow/data-notebooks/notebooks/requirements.txt
-  blob_sha: 988cf8279ede0c713ca495fffbca7906383b8454
+  blob_sha: 486f91847aeff0d4dcb90030f9771cf877e3382f
   retrieved: true
 - type: manifest
   path: examples/analytic-workflow/genai/job-code/requirements.txt
   blob_sha: c391e30650d31deb9fa5dd32ea532dc6126ff6c4
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 3129904
-    Jupyter Notebook: 162414
-    Shell: 91624
+  values: {}
 - type: Git tree
   status: captured
-  sha: 21b1d7bd0bffc8874f6965b6d4ec1f7c81f16425
+  sha: 12ab01dad2986eaf70503ddc4304445ca6bdb1bd
   truncated: false
 - type: source_file
   path: src/smus_cicd/cli.py

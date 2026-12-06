@@ -4,6 +4,6 @@ Each account is tracked separately. Completion of one account does not prove com
 
 | Account | Type | Mapping | Repositories | Inventory complete | Record |
 |---|---|---|---:|---:|---|
-| [industrial-edge](https://github.com/industrial-edge) | org | official-project-linked | 81 | True | [Open](accounts/industrial-edge/README.md) |
+| [industrial-edge](https://github.com/industrial-edge) | org | official-project-linked | 82 | True | [Open](accounts/industrial-edge/README.md) |
 | [mindsphere](https://github.com/mindsphere) | org | official-project-linked | 29 | True | [Open](accounts/mindsphere/README.md) |
 | [Siemens](https://github.com/Siemens) | org | verified | 218 | True | [Open](accounts/siemens/README.md) |

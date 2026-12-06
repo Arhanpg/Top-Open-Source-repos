@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T09:38:37+00:00'
+evidence_fingerprint: f247f51db513a97dc33ce765b40491faa1e9c63410111ae2f806ce7888e64962
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/Unlimited-SVG
+  repository_id: 1471167766
+  url: https://github.com/baidu/Unlimited-SVG
+  description: 'Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T10:10:38Z'
+  stars: 3109
+  readme_url: https://github.com/baidu/Unlimited-SVG/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 774b31de7a602da8b8e908ce0509302de4828daa
+  manifest_paths: []
+  source_files_inspected:
+  - infer_hf.py
+  - infer_vllm.py
+  repository_tree:
+    status: captured
+    sha: 3951e22559d552c1a6b8aa2b6ff9d69579b4289e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where
+    large models quickly become slow and prohibitive. Built on DeepSeek-OCR, Unlimited SVG breaks this bottleneck
+    from both ends.
+  why_used: 'Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: infer_hf.py, infer_vllm.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/Unlimited-SVG/blob/main/README.md
+  path: README.md
+  blob_sha: 774b31de7a602da8b8e908ce0509302de4828daa
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 3951e22559d552c1a6b8aa2b6ff9d69579b4289e
+  truncated: false
+- type: source_file
+  path: infer_hf.py
+  blob_sha: bc19afb0f04a2ba52f0f6ace26cef51245912c02
+  retrieved: true
+- type: source_file
+  path: infer_vllm.py
+  blob_sha: 104c1fa1d634149aaa15c107e0ce21797b10bc4d
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — aws-cloudformation
 
-Updated: 2026-12-06T02:23:08+00:00
+Updated: 2026-12-06T09:53:45+00:00
 
 ## Status counts
 
-- evidence_only: 111
+- evidence_only: 115
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -122,4 +122,8 @@ Updated: 2026-12-06T02:23:08+00:00
 | aws-cloudformation-resource-providers-synthetics-244494029 | evidence_only | [aws-cloudformation-resource-providers-synthetics-244494029.md](aws-cloudformation-resource-providers-synthetics-244494029.md) | [aws-cloudformation-resource-providers-synthetics-244494029.yaml](aws-cloudformation-resource-providers-synthetics-244494029.yaml) |
 | aws-cloudformation-resource-providers-timestream-234182153 | evidence_only | [aws-cloudformation-resource-providers-timestream-234182153.md](aws-cloudformation-resource-providers-timestream-234182153.md) | [aws-cloudformation-resource-providers-timestream-234182153.yaml](aws-cloudformation-resource-providers-timestream-234182153.yaml) |
 | aws-cloudformation-resource-providers-transfer-366134877 | evidence_only | [aws-cloudformation-resource-providers-transfer-366134877.md](aws-cloudformation-resource-providers-transfer-366134877.md) | [aws-cloudformation-resource-providers-transfer-366134877.yaml](aws-cloudformation-resource-providers-transfer-366134877.yaml) |
+| aws-cloudformation-resource-providers-transitgateway-270894162 | evidence_only | [aws-cloudformation-resource-providers-transitgateway-270894162.md](aws-cloudformation-resource-providers-transitgateway-270894162.md) | [aws-cloudformation-resource-providers-transitgateway-270894162.yaml](aws-cloudformation-resource-providers-transitgateway-270894162.yaml) |
+| aws-cloudformation-resource-providers-voiceid-393444476 | evidence_only | [aws-cloudformation-resource-providers-voiceid-393444476.md](aws-cloudformation-resource-providers-voiceid-393444476.md) | [aws-cloudformation-resource-providers-voiceid-393444476.yaml](aws-cloudformation-resource-providers-voiceid-393444476.yaml) |
+| aws-cloudformation-resource-providers-vpc-lattice-608295661 | evidence_only | [aws-cloudformation-resource-providers-vpc-lattice-608295661.md](aws-cloudformation-resource-providers-vpc-lattice-608295661.md) | [aws-cloudformation-resource-providers-vpc-lattice-608295661.yaml](aws-cloudformation-resource-providers-vpc-lattice-608295661.yaml) |
+| aws-cloudformation-resource-providers-wafv2-209430625 | evidence_only | [aws-cloudformation-resource-providers-wafv2-209430625.md](aws-cloudformation-resource-providers-wafv2-209430625.md) | [aws-cloudformation-resource-providers-wafv2-209430625.yaml](aws-cloudformation-resource-providers-wafv2-209430625.yaml) |
 | github-171341618 | insufficient_evidence | [github-171341618.md](github-171341618.md) | [github-171341618.yaml](github-171341618.yaml) |

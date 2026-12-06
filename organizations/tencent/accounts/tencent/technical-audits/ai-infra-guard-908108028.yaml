@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T14:50:36+00:00'
-evidence_fingerprint: c8dba0482a6f6f2350c41ca31efc095ebb801cf7522f3b01de39d6fffe1bb883
+generated_at: '2026-12-06T09:34:38+00:00'
+evidence_fingerprint: fa4f0502db56a0bab3b311b86b84c0d4c111a0752948a6cebc75fbbff262034b
 repository_metadata:
   company: Tencent
   account: Tencent
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-27T02:10:12Z'
-  stars: 7795
+  pushed_at: '2026-12-03T04:04:39Z'
+  stars: 7893
   readme_url: https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md
   readme_path: README.md
   readme_sha: b1bc9a0132318a78b6cfe61cf2bbe94999d477a2
@@ -34,52 +34,16 @@ repository_metadata:
   - frontend/src/i18n/index.ts
   repository_tree:
     status: captured
-    sha: cffa5692d33254b1f2afde9b2b83a017ddcfbfac
+    sha: 8d6e8fd7e809d01545a4e3ca1b1e632d122f7f7d
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: "A.I.G (AI-Infra-Guard) is a Tencent Zhuque Lab AI red-teaming platform for checking security risks in agents, tools, skills, MCP servers, AI infrastructure and LLMs."
-  why_used: "Assesses security risks in AI agents, tools, infrastructure, MCP servers, skills and LLM applications through standalone scanners and a web platform."
-  core_features:
-  - name: "AI infrastructure scan"
-    description: "Standalone tooling assesses AI infrastructure security risks."
-    evidence:
-    - "Upstream README: https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md"
-  - name: "LLM jailbreak evaluation"
-    description: "Model scanner accepts an OpenAI-compatible API and configurable scenarios/techniques."
-    evidence:
-    - "Upstream README: https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md"
-  - name: "MCP server scan"
-    description: "Scans MCP server source directories or a running service."
-    evidence:
-    - "Upstream README: https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md"
-  - name: "Skill scan"
-    description: "Audits a local Agent Skill directory."
-    evidence:
-    - "Upstream README: https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md"
-  - name: "Agent scan"
-    description: "Sends test prompts to a running agent using target-provider configuration."
-    evidence:
-    - "Upstream README: https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md"
-  - name: "Plugin and rules system"
-    description: "Supports fingerprint, vulnerability and MCP scan rules."
-    evidence:
-    - "Upstream README: https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md"
-  - name: "Container deployment and web UI"
-    description: "Documents Docker Compose deployment and a local interface on port 8088."
-    evidence:
-    - "Upstream README: https://github.com/Tencent/AI-Infra-Guard/blob/main/README.md"
+  purpose: 🌐 🇬🇧 English · 🇨🇳 中文
+  why_used: A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI
+    Infra scan and LLM jailbreak evaluation.
+  core_features: []
   technology_stack:
-    languages:
-    - Python
-    - TypeScript
-    - Go
-    - Jupyter Notebook
-    - HTML
-    - Shell
-    - JavaScript
-    - Dockerfile
-    - CSS
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - PyYAML
@@ -203,10 +167,10 @@ analysis:
     - websockets
     - xlrd
     build_and_package_tools:
-    - "Go modules"
-    - "Python packaging/pip"
-    - "npm"
-    - "Docker Compose"
+    - Docker build configuration
+    - Go module manifest
+    - Python project manifest
+    - pip requirements file
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -226,7 +190,7 @@ analysis:
     first project-level AI-generated code security evaluation framework open-sourced by the Tencent Wukong Code
     Security Team.'
   unknowns:
-  - Feature summaries were added from the upstream README; selected source files were not exhaustively reviewed and execution was not tested.
+  - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
 evidence_sources:
@@ -260,19 +224,10 @@ evidence_sources:
   blob_sha: c99f4a7106399e34775dc476ec8a909cb1d4df20
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 5330770
-    TypeScript: 1140300
-    Go: 912889
-    Jupyter Notebook: 95729
-    HTML: 77100
-    Shell: 15736
-    JavaScript: 11432
-    Dockerfile: 6520
-    CSS: 6394
+  values: {}
 - type: Git tree
   status: captured
-  sha: cffa5692d33254b1f2afde9b2b83a017ddcfbfac
+  sha: 8d6e8fd7e809d01545a4e3ca1b1e632d122f7f7d
   truncated: false
 - type: source_file
   path: cmd/agent/main.go
