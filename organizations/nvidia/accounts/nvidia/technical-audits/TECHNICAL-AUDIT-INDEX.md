@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-05T15:23:59+00:00
+Updated: 2026-12-06T02:23:10+00:00
 
 ## Status counts
 
-- evidence_only: 77
+- evidence_only: 84
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -93,3 +93,10 @@ Updated: 2026-12-05T15:23:59+00:00
 | minkowskiengine-179401695 | evidence_only | [minkowskiengine-179401695.md](minkowskiengine-179401695.md) | [minkowskiengine-179401695.yaml](minkowskiengine-179401695.yaml) |
 | mmlu-pro-max-958702377 | evidence_only | [mmlu-pro-max-958702377.md](mmlu-pro-max-958702377.md) | [mmlu-pro-max-958702377.yaml](mmlu-pro-max-958702377.yaml) |
 | model-optimizer-790916393 | evidence_only | [model-optimizer-790916393.md](model-optimizer-790916393.md) | [model-optimizer-790916393.yaml](model-optimizer-790916393.yaml) |
+| multi-model-workflows-887594680 | evidence_only | [multi-model-workflows-887594680.md](multi-model-workflows-887594680.md) | [multi-model-workflows-887594680.yaml](multi-model-workflows-887594680.yaml) |
+| nppdx-1279262943 | evidence_only | [nppdx-1279262943.md](nppdx-1279262943.md) | [nppdx-1279262943.yaml](nppdx-1279262943.yaml) |
+| nv-kernels-772692705 | evidence_only | [nv-kernels-772692705.md](nv-kernels-772692705.md) | [nv-kernels-772692705.yaml](nv-kernels-772692705.yaml) |
+| nvflare-388876833 | evidence_only | [nvflare-388876833.md](nvflare-388876833.md) | [nvflare-388876833.yaml](nvflare-388876833.yaml) |
+| nvidia-ai-enterprise-azureml-639108663 | evidence_only | [nvidia-ai-enterprise-azureml-639108663.md](nvidia-ai-enterprise-azureml-639108663.md) | [nvidia-ai-enterprise-azureml-639108663.yaml](nvidia-ai-enterprise-azureml-639108663.yaml) |
+| nvidia-genai-creator-toolkit-1203177756 | evidence_only | [nvidia-genai-creator-toolkit-1203177756.md](nvidia-genai-creator-toolkit-1203177756.md) | [nvidia-genai-creator-toolkit-1203177756.yaml](nvidia-genai-creator-toolkit-1203177756.yaml) |
+| nvidiaopticalflowsdk-186455511 | evidence_only | [nvidiaopticalflowsdk-186455511.md](nvidiaopticalflowsdk-186455511.md) | [nvidiaopticalflowsdk-186455511.yaml](nvidiaopticalflowsdk-186455511.yaml) |

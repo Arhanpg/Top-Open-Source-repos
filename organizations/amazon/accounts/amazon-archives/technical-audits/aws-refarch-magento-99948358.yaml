@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:07:36+00:00'
+evidence_fingerprint: 2df4bd9c6be699de10676bc44630363d6b65b8777583a87651473baa8695fc57
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-refarch-magento
+  repository_id: 99948358
+  url: https://github.com/amazon-archives/aws-refarch-magento
+  description: ARCHIVED
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2018-04-23T17:52:26Z'
+  stars: 33
+  readme_url: https://github.com/amazon-archives/aws-refarch-magento/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 85115d154cfa8848ee1a924b7dbe50d648674940
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/configure_magento.sh
+  - scripts/install_magento.sh
+  repository_tree:
+    status: captured
+    sha: f3a85b537c643eca228b7dd92529d3c2095806f4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Archived in favour of https://github.com/aws-quickstart/quickstart-magento
+  why_used: ARCHIVED
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/configure_magento.sh,
+    scripts/install_magento.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-refarch-magento/blob/master/README.md
+  path: README.md
+  blob_sha: 85115d154cfa8848ee1a924b7dbe50d648674940
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 23473
+- type: Git tree
+  status: captured
+  sha: f3a85b537c643eca228b7dd92529d3c2095806f4
+  truncated: false
+- type: source_file
+  path: scripts/configure_magento.sh
+  blob_sha: dbbacc73a660ba20e54b737f5d3e9a31a0135089
+  retrieved: true
+- type: source_file
+  path: scripts/install_magento.sh
+  blob_sha: f912980b4c96c637a58ac331bde6ea5ed49b176b
+  retrieved: true

@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:11:05+00:00'
+evidence_fingerprint: 91d8a821309fb5b24cfe9a642e4d8968d062a89355f3f7a4df5958b97694083c
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/app-gradle-plugin
+  repository_id: 54140467
+  url: https://github.com/GoogleCloudPlatform/app-gradle-plugin
+  description: The library has moved to https://github.com/GoogleCloudPlatform/appengine-plugins/tree/main/app-gradle-plugin
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-06T23:29:16Z'
+  stars: 154
+  readme_url: https://github.com/GoogleCloudPlatform/app-gradle-plugin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a2ab3f855d67d22144c90bfc18a56ec1a1c5e209
+  manifest_paths:
+  - build.gradle.kts
+  - src/integTest/resources/projects/appyaml-project/build.gradle
+  - src/integTest/resources/projects/sourcecontext-project/build.gradle
+  - src/integTest/resources/projects/standard-project-java8/build.gradle
+  - src/test/resources/projects/SourceContextPluginTest/build.gradle
+  source_files_inspected:
+  - src/integTest/java/com/google/cloud/tools/gradle/appengine/AppEngineAppYamlPluginIntegrationTest.java
+  - src/integTest/java/com/google/cloud/tools/gradle/appengine/AppEngineStandardPluginIntegrationTest.java
+  - src/integTest/java/com/google/cloud/tools/gradle/appengine/AssertConnection.java
+  - src/integTest/java/com/google/cloud/tools/gradle/appengine/sourcecontext/SourceContextPluginIntegrationTest.java
+  repository_tree:
+    status: captured
+    sha: a444e61be03f94b0004fa725b5310bd3e471e4d8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 🚌 In February 2024, this library has moved to appengine-plugins/app-gradle-plugin. This repository will
+    be archived in the future. Future releases will appear in the new repository (https://github.com/GoogleCloudPlatform/appengine-plugins/releases).
+    The Maven artifact coordinates (com.google.cloud.tools:appengine-gradle-plugin) remain the same.
+  why_used: The library has moved to https://github.com/GoogleCloudPlatform/appengine-plugins/tree/main/app-gradle-plugin
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/integTest/java/com/google/cloud/tools/gradle/appengine/AppEngineAppYamlPluginIntegrationTest.java,
+    src/integTest/java/com/google/cloud/tools/gradle/appengine/AppEngineStandardPluginIntegrationTest.java, src/integTest/java/com/google/cloud/tools/gradle/appengine/AssertConnection.java,
+    src/integTest/java/com/google/cloud/tools/gradle/appengine/sourcecontext/SourceContextPluginIntegrationTest.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/app-gradle-plugin/blob/master/README.md
+  path: README.md
+  blob_sha: a2ab3f855d67d22144c90bfc18a56ec1a1c5e209
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 28df8586fdbab479f1e0e0cf988351263a2e0d39
+  retrieved: true
+- type: manifest
+  path: src/integTest/resources/projects/appyaml-project/build.gradle
+  blob_sha: af06eb0c0d6317eb7c8f73ed37f45c46eeb61f08
+  retrieved: true
+- type: manifest
+  path: src/integTest/resources/projects/sourcecontext-project/build.gradle
+  blob_sha: 2914799aa5b63168aa0b0ba60afb50dc725b34c5
+  retrieved: true
+- type: manifest
+  path: src/integTest/resources/projects/standard-project-java8/build.gradle
+  blob_sha: aff6f3fb6578a923226ecdd713bab58ea114a7b4
+  retrieved: true
+- type: manifest
+  path: src/test/resources/projects/SourceContextPluginTest/build.gradle
+  blob_sha: 240937edffc8e6951afab6a42600dd3ea685de1f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 252771
+    Shell: 1000
+    Batchfile: 407
+- type: Git tree
+  status: captured
+  sha: a444e61be03f94b0004fa725b5310bd3e471e4d8
+  truncated: false
+- type: source_file
+  path: src/integTest/java/com/google/cloud/tools/gradle/appengine/AppEngineAppYamlPluginIntegrationTest.java
+  blob_sha: c0b719f34d2c397b73645a8f954e9c3a0612527f
+  retrieved: true
+- type: source_file
+  path: src/integTest/java/com/google/cloud/tools/gradle/appengine/AppEngineStandardPluginIntegrationTest.java
+  blob_sha: 532e330056839165ad627f6a7d794d6a603b04ed
+  retrieved: true
+- type: source_file
+  path: src/integTest/java/com/google/cloud/tools/gradle/appengine/AssertConnection.java
+  blob_sha: 4d39e93cd96fdd8bb5eb81dee0fa40a29d27f4f2
+  retrieved: true
+- type: source_file
+  path: src/integTest/java/com/google/cloud/tools/gradle/appengine/sourcecontext/SourceContextPluginIntegrationTest.java
+  blob_sha: 942166db14b26d06ec4166f421b1dd97198afe4a
+  retrieved: true

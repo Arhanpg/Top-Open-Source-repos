@@ -1,0 +1,66 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:20:16+00:00'
+evidence_fingerprint: ae26eb5bf893ed40ac4e93c16488a58b64926165337746e39be32381c6e60a38
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AaronLocker
+  repository_id: 162219743
+  url: https://github.com/microsoft/AaronLocker
+  description: Robust and practical application control for Windows
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-12T20:23:06Z'
+  stars: 713
+  readme_url: https://github.com/microsoft/AaronLocker/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0dd6a3c96a6dcc189194677b734baafbbd1ba644
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 4024110feecceece55d2c33da539defbd69d2108
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AaronLocker is designed to make the creation and maintenance of robust, strict, application control for
+    AppLocker and Windows Defender Application Control (WDAC) as easy and practical as possible. The entire solution
+    involves a small number of PowerShell scripts. You can easily customize rules for your specific requirements
+    with simple text-file edits. AaronLocker includes scripts that document AppLocker and WDAC policies and capture
+    event data into Excel workbooks that facilitate analysis and policy maintenance.
+  why_used: Robust and practical application control for Windows
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AaronLocker/blob/main/README.md
+  path: README.md
+  blob_sha: 0dd6a3c96a6dcc189194677b734baafbbd1ba644
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 295995
+- type: Git tree
+  status: captured
+  sha: 4024110feecceece55d2c33da539defbd69d2108
+  truncated: false

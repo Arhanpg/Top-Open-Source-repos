@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:20:10+00:00'
+evidence_fingerprint: 49c791a657b96c11821669d0a94b878b3fba303c51a7b38bf4a44135ae2a9c28
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/corert
+  repository_id: 42552143
+  url: https://github.com/dotnet/corert
+  description: This repo contains CoreRT, an experimental .NET Core runtime optimized for AOT (ahead of time compilation)
+    scenarios, with the accompanying compiler toolchain.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-11-01T06:38:13Z'
+  stars: 2878
+  readme_url: https://github.com/dotnet/corert/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3fcfaf17ab326f1679cb2abc1b837e4df3c9af89
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  - src/Native/CMakeLists.txt
+  - src/Native/Bootstrap/CMakeLists.txt
+  - src/Native/gc/CMakeLists.txt
+  - src/Native/jitinterface/CMakeLists.txt
+  - src/Native/libunwind/CMakeLists.txt
+  source_files_inspected:
+  - src/Native/Bootstrap/main.cpp
+  - src/BuildIntegration/WebAssembly/dotnet_support.js
+  - src/Common/src/CommandLine/CommandLineException.cs
+  - src/Common/src/CommandLine/CommandLineHelpers.cs
+  repository_tree:
+    status: captured
+    sha: 5b467fa31f272f10197c54eb0a1b7c90ebcef7ef
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the .NET Core runtime optimized for ahead of time compilation. The CoreRT compiler
+    can compile a managed .NET Core application into a native (architecture specific) single-file executable that
+    is easy to deploy. It can also produce standalone dynamic or static libraries that can be consumed by applications
+    written in other programming languages. To learn more about CoreRT, see the intro document.
+  why_used: This repo contains CoreRT, an experimental .NET Core runtime optimized for AOT (ahead of time compilation)
+    scenarios, with the accompanying compiler toolchain.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - C++
+    - Assembly
+    - C
+    - Python
+    - Shell
+    - CMake
+    - Batchfile
+    - PowerShell
+    - JavaScript
+    - Visual Basic .NET
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Native/Bootstrap/main.cpp,
+    src/BuildIntegration/WebAssembly/dotnet_support.js, src/Common/src/CommandLine/CommandLineException.cs, src/Common/src/CommandLine/CommandLineHelpers.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Platforms: - Windows, MacOS and Linux x64 w/ RyuJIT codegen is able to compile many complex apps.'
+  - 'Platforms: - ASP.NET Core sample'
+  - 'Platforms: - Avalonia sample and demo video'
+  - 'Platforms: - EntityFrameworkCore.Sqlite sample'
+  - 'Platforms: - Unsupported features: Dynamic loading (e.g. Assembly.LoadFile), dynamic code generation (e.g.
+    System.Reflection.Emit), Windows-specific interop (e.g. COM, WinRT)'
+  - 'Platforms: - Linux ARM w/ RyuJIT codegen: ElmSharp Hello Tizen application (detailed status)'
+  - 'Platforms: - CppCodeGen (targets all platforms that support C++): Simple C# programs. The big missing features
+    are garbage collection and exception handling.'
+  - 'Platforms: - WebAssembly: Early prototype that compiles and runs very trivial programs only. Many features
+    are not yet implemented.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/corert/blob/master/README.md
+  path: README.md
+  blob_sha: 3fcfaf17ab326f1679cb2abc1b837e4df3c9af89
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 5ab2d2d2fce85dcc7ef942071403cae8cc97a5f9
+  retrieved: true
+- type: manifest
+  path: src/Native/CMakeLists.txt
+  blob_sha: f2257fe1c6aefb0e3a533b06bcd9390440f2bddd
+  retrieved: true
+- type: manifest
+  path: src/Native/Bootstrap/CMakeLists.txt
+  blob_sha: bb7b2280d87349f390f570e643d4b9b9da7b65a7
+  retrieved: true
+- type: manifest
+  path: src/Native/gc/CMakeLists.txt
+  blob_sha: 71dd46fee8d07062f3885dbd33316c8e739fd1ba
+  retrieved: true
+- type: manifest
+  path: src/Native/jitinterface/CMakeLists.txt
+  blob_sha: f7330ca237497635e69bad9708736762930fec3f
+  retrieved: true
+- type: manifest
+  path: src/Native/libunwind/CMakeLists.txt
+  blob_sha: b51922a48fe2883b09d824eb81cd78d95353ecf9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 26948518
+    C++: 4753404
+    Assembly: 1108185
+    C: 778730
+    Python: 115963
+    Shell: 92773
+    CMake: 80567
+    Batchfile: 72315
+    PowerShell: 22194
+    JavaScript: 14331
+    Visual Basic .NET: 3818
+    Dockerfile: 919
+- type: Git tree
+  status: captured
+  sha: 5b467fa31f272f10197c54eb0a1b7c90ebcef7ef
+  truncated: false
+- type: source_file
+  path: src/Native/Bootstrap/main.cpp
+  blob_sha: 00dac83b5775a55456f2dec65bbe4504937d0ad8
+  retrieved: true
+- type: source_file
+  path: src/BuildIntegration/WebAssembly/dotnet_support.js
+  blob_sha: 8c01b1259d7fa4e9f774b6ea4dce64acd13b80d5
+  retrieved: true
+- type: source_file
+  path: src/Common/src/CommandLine/CommandLineException.cs
+  blob_sha: 1c42daf007f2ac82deffd2a9cf0b3fd0496581d3
+  retrieved: true
+- type: source_file
+  path: src/Common/src/CommandLine/CommandLineHelpers.cs
+  blob_sha: fabb66351ed4b565601678e0836d339bfe4df89d
+  retrieved: true

@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T01:58:09+00:00'
+evidence_fingerprint: b9cd7a27ce56a4ea0d30432af9f40fa3ea69979ca2e62b4cc7823a96b4dab991
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-tweet-queue
+  repository_id: 155535030
+  url: https://github.com/cdklabs/cdk-tweet-queue
+  description: SQS queue fed with a stream of tweets from a Twitter search
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T22:21:52Z'
+  stars: 30
+  readme_url: https://github.com/cdklabs/cdk-tweet-queue/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b3bf67451917b97777d29621d9a8166b4f005fbe
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/index.ts
+  - lib/poller/index.ts
+  - lib/__tests__/integ-test.ts
+  - lib/__tests__/tweet-queue.test.ts
+  repository_tree:
+    status: captured
+    sha: 592e4d5c1bd63773d01b55329c7e5022ad47035c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is an AWS CDK construct library which allows you to get a feed of Twitter search results into an
+    SQS queue. It works by periodically polling the freely available [Twitter Standard Search API](https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-tweets.html)
+    and sending all new tweets to an SQS queue.
+  why_used: SQS queue fed with a stream of tweets from a Twitter search
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/twitter'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-sdk
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - esbuild
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - projen
+    - ts-node
+    - twitter
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/index.ts, lib/poller/index.ts,
+    lib/__tests__/integ-test.ts, lib/__tests__/tweet-queue.test.ts'
+  setup_and_usage:
+  - 'Usage: Use npm to install the module in your CDK project. This will also add it to'
+  - 'Usage: your package.json file.'
+  - 'Usage: $ npm install cdk-tweet-queue'
+  - 'Usage: Add a TweetQueue to your CDK stack:'
+  - 'Usage: import { TweetQueue } from ''cdk-tweet-queue'';'
+  - 'Usage: const queue = new TweetQueue(this, ''TweetStream'', {'
+  - 'Usage: // this is the ARN of the secret you stored'
+  - 'Usage: secretArn: ''arn:aws:secretsmanager:us-east-1:1234567891234:secret:xxxxxxxxx'','
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-tweet-queue/blob/main/README.md
+  path: README.md
+  blob_sha: b3bf67451917b97777d29621d9a8166b4f005fbe
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 260799fdcba542d18e27518e24301f286203f98b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 10755
+- type: Git tree
+  status: captured
+  sha: 592e4d5c1bd63773d01b55329c7e5022ad47035c
+  truncated: false
+- type: source_file
+  path: lib/index.ts
+  blob_sha: 2ba6029a5c8a2a68dd044f84e370f8a1bcea62bc
+  retrieved: true
+- type: source_file
+  path: lib/poller/index.ts
+  blob_sha: 5c2e196212cc24cb4c0fbfa58f82bfe40b8c1e96
+  retrieved: true
+- type: source_file
+  path: lib/__tests__/integ-test.ts
+  blob_sha: 55702ec9b83685a1bf31d59085c5e262dc6b224d
+  retrieved: true
+- type: source_file
+  path: lib/__tests__/tweet-queue.test.ts
+  blob_sha: 97b0fcae3226cadbd7f1a75f98f453739d52434a
+  retrieved: true

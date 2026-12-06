@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:15:29+00:00'
+evidence_fingerprint: 1f70410346279cf06918f96bec5a3597707c8be9ccf69d58020ee75a3a84d7b5
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-microfocus-amc-es
+  repository_id: 152748774
+  url: https://github.com/aws-quickstart/quickstart-microfocus-amc-es
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:50:42Z'
+  stars: 8
+  readme_url: https://github.com/aws-quickstart/quickstart-microfocus-amc-es/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e7da547158c2c0d1db6d7ed69afcad742af315be
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/Add-region-to-PAC.sh
+  - scripts/Configure-ODBC.sh
+  - scripts/Create-ps-DSN.sh
+  - scripts/deploy.sh
+  repository_tree:
+    status: captured
+    sha: d1203a3d3095fc99354293281e2d0679195e6444
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - TSQL
+    - PowerShell
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/Add-region-to-PAC.sh,
+    scripts/Configure-ODBC.sh, scripts/Create-ps-DSN.sh, scripts/deploy.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-microfocus-amc-es/blob/main/README.md
+  path: README.md
+  blob_sha: e7da547158c2c0d1db6d7ed69afcad742af315be
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TSQL: 163962
+    PowerShell: 27860
+    Shell: 11149
+    Batchfile: 2539
+- type: Git tree
+  status: captured
+  sha: d1203a3d3095fc99354293281e2d0679195e6444
+  truncated: false
+- type: source_file
+  path: scripts/Add-region-to-PAC.sh
+  blob_sha: b95159f5a3bc421d742ae2623b728ceb933b5b14
+  retrieved: true
+- type: source_file
+  path: scripts/Configure-ODBC.sh
+  blob_sha: 8e3382d2d5d73bd29f6cae3a12d92c608ed7a7d2
+  retrieved: true
+- type: source_file
+  path: scripts/Create-ps-DSN.sh
+  blob_sha: d9740da68a3a66abae88b4384f434028b46cb15c
+  retrieved: true
+- type: source_file
+  path: scripts/deploy.sh
+  blob_sha: 192e7eeb1a171283652506897ae4e4693eae15b1
+  retrieved: true

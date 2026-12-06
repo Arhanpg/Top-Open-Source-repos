@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T01:58:17+00:00'
+evidence_fingerprint: 3047072680bc9a77f688cd4296fd5cbb742897d502bd8e9deff7e5f1f7aacc9a
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/realitykitscripting
+  repository_id: 1260835350
+  url: https://github.com/apple/realitykitscripting
+  description: JavaScript bindings for RealityKit with type-safe Swift interoperability
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-24T17:40:45Z'
+  stars: 38
+  readme_url: https://github.com/apple/realitykitscripting/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b1a7fb8f064ee231e4d60b724d38efe3707f4ac9
+  manifest_paths: []
+  source_files_inspected:
+  - Sources/RealityKitScriptingCompilerPlugin/Core/ScriptablePropertyInfo.swift
+  - Sources/RealityKitScriptingCompilerPlugin/Core/ScriptableTypeRef.swift
+  - Package.swift
+  - RealityKitScripting.xcframework/ios-arm64-simulator/RealityKitScripting.framework/collection.js
+  repository_tree:
+    status: captured
+    sha: e01cc56abb8ebc6ead2ea519afc7d4841af2bf25
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: JavaScript bindings for RealityKit with type-safe Swift interop.
+  why_used: JavaScript bindings for RealityKit with type-safe Swift interoperability
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Sources/RealityKitScriptingCompilerPlugin/Core/ScriptablePropertyInfo.swift,
+    Sources/RealityKitScriptingCompilerPlugin/Core/ScriptableTypeRef.swift, Package.swift, RealityKitScripting.xcframework/ios-arm64-simulator/RealityKitScripting.framework/collection.js'
+  setup_and_usage:
+  - 'Quick Start: Explains how to get started with integrating RealityKitScripting into your project.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/realitykitscripting/blob/main/README.md
+  path: README.md
+  blob_sha: b1a7fb8f064ee231e4d60b724d38efe3707f4ac9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 142355
+    JavaScript: 26929
+- type: Git tree
+  status: captured
+  sha: e01cc56abb8ebc6ead2ea519afc7d4841af2bf25
+  truncated: false
+- type: source_file
+  path: Sources/RealityKitScriptingCompilerPlugin/Core/ScriptablePropertyInfo.swift
+  blob_sha: f2aca8ced6a0dcd0129c6d7aef1a222df667f1d3
+  retrieved: true
+- type: source_file
+  path: Sources/RealityKitScriptingCompilerPlugin/Core/ScriptableTypeRef.swift
+  blob_sha: 194e7df306935cf5449935c6b360b01d342dbbe7
+  retrieved: true
+- type: source_file
+  path: Package.swift
+  blob_sha: 83375be942b7f69f35a2433bbf4a7ddda8aa9f38
+  retrieved: true
+- type: source_file
+  path: RealityKitScripting.xcframework/ios-arm64-simulator/RealityKitScripting.framework/collection.js
+  blob_sha: 3557846040c81db85246005d0bddc99dbadc6661
+  retrieved: true

@@ -1,0 +1,187 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:15:13+00:00'
+evidence_fingerprint: 64b351da384324d9f5029f260dd42c6cbf5340633041c30198d7a44807c5c8f8
+repository_metadata:
+  company: Amazon
+  account: aws-controllers-k8s
+  full_name: aws-controllers-k8s/sfn-controller
+  repository_id: 333629276
+  url: https://github.com/aws-controllers-k8s/sfn-controller
+  description: ACK service controller for AWS Step Functions
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T21:53:39Z'
+  stars: 2
+  readme_url: https://github.com/aws-controllers-k8s/sfn-controller/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0716c69f3dd1217118094a6c822bc2286d732dc6
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - test/e2e/requirements.txt
+  source_files_inspected:
+  - cmd/controller/main.go
+  - pkg/resource/activity/delta.go
+  - pkg/resource/activity/descriptor.go
+  - pkg/resource/activity/hooks.go
+  repository_tree:
+    status: captured
+    sha: 707ebea435c6e8e915d8dc03ece168d0758376dd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains source code for the AWS Controllers for Kubernetes (ACK) service controller
+    for AWS Step Functions.
+  why_used: ACK service controller for AWS Step Functions
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Go
+    - Go Template
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - acktest
+    - github.com/aws-controllers-k8s/iam-controller
+    - github.com/aws-controllers-k8s/runtime
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/sfn
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/beorn7/perks
+    - github.com/cenkalti/backoff/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/google/btree
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/itchyny/gojq
+    - github.com/itchyny/timefmt-go
+    - github.com/jaypipes/envutil
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/mailru/easyjson
+    - github.com/micahhausler/aws-iam-policy
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/spf13/pflag
+    - github.com/x448/float16
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/json
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v6
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/controller/main.go,
+    pkg/resource/activity/delta.go, pkg/resource/activity/descriptor.go, pkg/resource/activity/hooks.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-controllers-k8s/sfn-controller/blob/main/README.md
+  path: README.md
+  blob_sha: 0716c69f3dd1217118094a6c822bc2286d732dc6
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: bbdb4842563daad1ebab9f70aca256cc5ad16b51
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 0953c01ad02c122fc28ef5ec126b33903b82b652
+  retrieved: true
+- type: manifest
+  path: test/e2e/requirements.txt
+  blob_sha: 277440210b5e146d4329f8e2f885b49dd8a17684
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 37731
+    Go: 22963
+    Go Template: 3425
+    Makefile: 565
+- type: Git tree
+  status: captured
+  sha: 707ebea435c6e8e915d8dc03ece168d0758376dd
+  truncated: false
+- type: source_file
+  path: cmd/controller/main.go
+  blob_sha: 1d55b024805aaa90731be8a5ce02035545e29d77
+  retrieved: true
+- type: source_file
+  path: pkg/resource/activity/delta.go
+  blob_sha: ae5b6311b7678429df3086797c61ebdcd68b79cd
+  retrieved: true
+- type: source_file
+  path: pkg/resource/activity/descriptor.go
+  blob_sha: 351358953c8da8c80813a75c3d6b14a2349b6d83
+  retrieved: true
+- type: source_file
+  path: pkg/resource/activity/hooks.go
+  blob_sha: cab8499f297282b2805c5b975e7157c6624aa7a5
+  retrieved: true

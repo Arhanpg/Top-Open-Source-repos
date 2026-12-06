@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:03:20+00:00'
+evidence_fingerprint: dd67c266df483aa1c8604c7c390431856a8e99a7b76a8910c1af8db6ab636781
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/cap-cds-hands-on
+  repository_id: 1105410428
+  url: https://github.com/SAP-samples/cap-cds-hands-on
+  description: A hands-on introduction to the key features of the Conceptual Definition Language (CDL) used in CAP
+    CDS modelling.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-18T12:13:17Z'
+  stars: 24
+  readme_url: https://github.com/SAP-samples/cap-cds-hands-on/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9a119e0398bd2be6c2a007b00d1310224fe1e554
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: c73819fd82dbbee95480257e21e238e60d3b7ce1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Gain a thorough grounding in CAP CDS modelling.
+  why_used: A hands-on introduction to the key features of the Conceptual Definition Language (CDL) used in CAP
+    CDS modelling.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    - JSONiq
+    - CAP CDS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/cap-cds-hands-on/blob/main/README.md
+  path: README.md
+  blob_sha: 9a119e0398bd2be6c2a007b00d1310224fe1e554
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: cc96f5e8035cbdb220ec119bee3d8e7a3b6d5caf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 11185
+    Dockerfile: 514
+    JSONiq: 126
+    CAP CDS: 117
+- type: Git tree
+  status: captured
+  sha: c73819fd82dbbee95480257e21e238e60d3b7ce1
+  truncated: false

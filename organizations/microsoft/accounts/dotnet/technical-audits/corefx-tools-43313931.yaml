@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:13:13+00:00'
+evidence_fingerprint: 646bfa5bb3e17dceaf18d13568e09b1673a97fb047ab904363ce9e7b340ce517
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/corefx-tools
+  repository_id: 43313931
+  url: https://github.com/dotnet/corefx-tools
+  description: 'Place to include various misc tools for .NET and .NET Core. '
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-04-02T22:26:28Z'
+  stars: 60
+  readme_url: https://github.com/dotnet/corefx-tools/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6f0e0c9766c33bc6d463ecd28fe0b4abd2894ac8
+  manifest_paths: []
+  source_files_inspected:
+  - src/StackParser/CabUnpacker.cs
+  - src/StackParser/DiaHelper.cs
+  - src/StackParser/PEReader.cs
+  - src/StackParser/Program.cs
+  repository_tree:
+    status: captured
+    sha: 3a6e4cb3f7daa363fee2e3eb380f18f35b57c26e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Place to include various misc tools for .NET and .NET Core.
+  why_used: Place to include various misc tools for .NET and .NET Core.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/StackParser/CabUnpacker.cs,
+    src/StackParser/DiaHelper.cs, src/StackParser/PEReader.cs, src/StackParser/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/corefx-tools/blob/master/README.md
+  path: README.md
+  blob_sha: 6f0e0c9766c33bc6d463ecd28fe0b4abd2894ac8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 102065
+    Batchfile: 1412
+- type: Git tree
+  status: captured
+  sha: 3a6e4cb3f7daa363fee2e3eb380f18f35b57c26e
+  truncated: false
+- type: source_file
+  path: src/StackParser/CabUnpacker.cs
+  blob_sha: e4da88138b3ab28ca80d44e281821903e7051e64
+  retrieved: true
+- type: source_file
+  path: src/StackParser/DiaHelper.cs
+  blob_sha: f871376dd1edf6fc5dfe226e84c838837235f91d
+  retrieved: true
+- type: source_file
+  path: src/StackParser/PEReader.cs
+  blob_sha: 304d2d76ea3f4aae97e3c183f23bfaf3a7295fa5
+  retrieved: true
+- type: source_file
+  path: src/StackParser/Program.cs
+  blob_sha: 6e33fd232b433d7fef7d1c9fcc5a71790953da08
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-05T15:23:55+00:00
+Updated: 2026-12-06T02:23:06+00:00
 
 ## Status counts
 
-- evidence_only: 87
+- evidence_only: 94
 
 ## Repository dossiers
 
@@ -81,6 +81,13 @@ Updated: 2026-12-05T15:23:55+00:00
 | appconfiguration-dotnetprovider-134746883 | evidence_only | [appconfiguration-dotnetprovider-134746883.md](appconfiguration-dotnetprovider-134746883.md) | [appconfiguration-dotnetprovider-134746883.yaml](appconfiguration-dotnetprovider-134746883.yaml) |
 | appconfiguration-emulator-951656940 | evidence_only | [appconfiguration-emulator-951656940.md](appconfiguration-emulator-951656940.md) | [appconfiguration-emulator-951656940.yaml](appconfiguration-emulator-951656940.yaml) |
 | appconfiguration-goprovider-940272644 | evidence_only | [appconfiguration-goprovider-940272644.md](appconfiguration-goprovider-940272644.md) | [appconfiguration-goprovider-940272644.yaml](appconfiguration-goprovider-940272644.yaml) |
+| appconfiguration-javascriptimporter-810500228 | evidence_only | [appconfiguration-javascriptimporter-810500228.md](appconfiguration-javascriptimporter-810500228.md) | [appconfiguration-javascriptimporter-810500228.yaml](appconfiguration-javascriptimporter-810500228.yaml) |
+| appconfiguration-javascriptprovider-688057518 | evidence_only | [appconfiguration-javascriptprovider-688057518.md](appconfiguration-javascriptprovider-688057518.md) | [appconfiguration-javascriptprovider-688057518.yaml](appconfiguration-javascriptprovider-688057518.yaml) |
+| appconfiguration-kubernetesprovider-706981767 | evidence_only | [appconfiguration-kubernetesprovider-706981767.md](appconfiguration-kubernetesprovider-706981767.md) | [appconfiguration-kubernetesprovider-706981767.yaml](appconfiguration-kubernetesprovider-706981767.yaml) |
+| appconfiguration-sync-221839987 | evidence_only | [appconfiguration-sync-221839987.md](appconfiguration-sync-221839987.md) | [appconfiguration-sync-221839987.yaml](appconfiguration-sync-221839987.yaml) |
+| application-gateway-for-containers-migration-utility-1117786435 | evidence_only | [application-gateway-for-containers-migration-utility-1117786435.md](application-gateway-for-containers-migration-utility-1117786435.md) | [application-gateway-for-containers-migration-utility-1117786435.yaml](application-gateway-for-containers-migration-utility-1117786435.yaml) |
+| appservice-95590642 | evidence_only | [appservice-95590642.md](appservice-95590642.md) | [appservice-95590642.yaml](appservice-95590642.yaml) |
+| arcenabledserversgrouppolicy-427117222 | evidence_only | [arcenabledserversgrouppolicy-427117222.md](arcenabledserversgrouppolicy-427117222.md) | [arcenabledserversgrouppolicy-427117222.yaml](arcenabledserversgrouppolicy-427117222.yaml) |
 | arm-private-deployment-383427875 | evidence_only | [arm-private-deployment-383427875.md](arm-private-deployment-383427875.md) | [arm-private-deployment-383427875.yaml](arm-private-deployment-383427875.yaml) |
 | armtemplates-238561155 | evidence_only | [armtemplates-238561155.md](armtemplates-238561155.md) | [armtemplates-238561155.yaml](armtemplates-238561155.yaml) |
 | aro-hcp-753101648 | evidence_only | [aro-hcp-753101648.md](aro-hcp-753101648.md) | [aro-hcp-753101648.yaml](aro-hcp-753101648.yaml) |

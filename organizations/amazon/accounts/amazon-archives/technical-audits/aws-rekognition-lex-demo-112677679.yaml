@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:14:41+00:00'
+evidence_fingerprint: 781fb7edfc40ebcfa6dfa2e03d12214b1f2677eebc1f90ad900a884c730053fd
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-rekognition-lex-demo
+  repository_id: 112677679
+  url: https://github.com/amazon-archives/aws-rekognition-lex-demo
+  description: Demonstrates how to use AWS Lex to control/use AWS Rekognition.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T20:22:18Z'
+  stars: 4
+  readme_url: https://github.com/amazon-archives/aws-rekognition-lex-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 07e9ace4512a154efd64e56fd425747f58c50e12
+  manifest_paths:
+  - Makefile
+  - package.json
+  - lambda/cfn/Makefile
+  - lambda/cfn/package.json
+  - templates/dev/Makefile
+  - templates/lex/Makefile
+  source_files_inspected:
+  - lambda/cfn/lib/es/index.js
+  - bin/mock/index.js
+  - lambda/cfn/bin/mock/index.js
+  - lambda/cfn/index.js
+  repository_tree:
+    status: captured
+    sha: 19064f3a72509b7fb36b98f6e3f08a1a1d5d2342
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Demonstrates how to use AWS Lex to control/use AWS Rekognition.
+  why_used: Demonstrates how to use AWS Lex to control/use AWS Rekognition.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    - aws4
+    - axios
+    - bluebird
+    - cfn-lambda
+    - cfn-response
+    - deep-equal
+    - elasticsearch
+    - hash-files
+    - hasha
+    - http-aws-es
+    - jsonwebtoken
+    - jszip
+    - lodash
+    - nodeunit
+    - player
+    - promised-exec
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/cfn/lib/es/index.js,
+    bin/mock/index.js, lambda/cfn/bin/mock/index.js, lambda/cfn/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-rekognition-lex-demo/blob/master/README.md
+  path: README.md
+  blob_sha: 07e9ace4512a154efd64e56fd425747f58c50e12
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 30ba156ac410ca648eab5f89b05fa5f4d28cab83
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4c08763a2359bcce197a66762be7ed9cdf9fd643
+  retrieved: true
+- type: manifest
+  path: lambda/cfn/Makefile
+  blob_sha: fefbba15ceb70056b2c18e9b118fbacf910703c4
+  retrieved: true
+- type: manifest
+  path: lambda/cfn/package.json
+  blob_sha: 5551dc3a030d2f879ff74f866a6aaa6c50540252
+  retrieved: true
+- type: manifest
+  path: templates/dev/Makefile
+  blob_sha: 18c1329ebeb3cd8106b6a7019b3d950ea6861b4e
+  retrieved: true
+- type: manifest
+  path: templates/lex/Makefile
+  blob_sha: c9df76f26ee3f64dbb6b382b124659b477a84ba4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 71612
+    Shell: 9371
+    Makefile: 1077
+- type: Git tree
+  status: captured
+  sha: 19064f3a72509b7fb36b98f6e3f08a1a1d5d2342
+  truncated: false
+- type: source_file
+  path: lambda/cfn/lib/es/index.js
+  blob_sha: c224fd7e5e7d8da83f21f49115cc9b583c1041d3
+  retrieved: true
+- type: source_file
+  path: bin/mock/index.js
+  blob_sha: ee44df995ece36de5e560f856e7d9b726fd37edb
+  retrieved: true
+- type: source_file
+  path: lambda/cfn/bin/mock/index.js
+  blob_sha: 848402b3aad12d6cc920a19797baf4526b3a069d
+  retrieved: true
+- type: source_file
+  path: lambda/cfn/index.js
+  blob_sha: c8d8de4964ac10ab20cd4f9f570e931b2cf3d7c2
+  retrieved: true

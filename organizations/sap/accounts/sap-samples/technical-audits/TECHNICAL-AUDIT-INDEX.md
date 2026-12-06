@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-05T15:23:55+00:00
+Updated: 2026-12-06T02:23:10+00:00
 
 ## Status counts
 
-- evidence_only: 86
+- evidence_only: 93
 
 ## Repository dossiers
 
@@ -94,5 +94,12 @@ Updated: 2026-12-05T15:23:55+00:00
 | build-workzone-integration-730489188 | evidence_only | [build-workzone-integration-730489188.md](build-workzone-integration-730489188.md) | [build-workzone-integration-730489188.yaml](build-workzone-integration-730489188.yaml) |
 | businessobjects-suite-howto-and-samples-1206806119 | evidence_only | [businessobjects-suite-howto-and-samples-1206806119.md](businessobjects-suite-howto-and-samples-1206806119.md) | [businessobjects-suite-howto-and-samples-1206806119.yaml](businessobjects-suite-howto-and-samples-1206806119.yaml) |
 | byd-api-samples-171538075 | evidence_only | [byd-api-samples-171538075.md](byd-api-samples-171538075.md) | [byd-api-samples-171538075.yaml](byd-api-samples-171538075.yaml) |
+| cap-bookshop-wdi5-550206609 | evidence_only | [cap-bookshop-wdi5-550206609.md](cap-bookshop-wdi5-550206609.md) | [cap-bookshop-wdi5-550206609.yaml](cap-bookshop-wdi5-550206609.yaml) |
+| cap-cds-hands-on-1105410428 | evidence_only | [cap-cds-hands-on-1105410428.md](cap-cds-hands-on-1105410428.md) | [cap-cds-hands-on-1105410428.yaml](cap-cds-hands-on-1105410428.yaml) |
+| cap-hana-exercises-codejam-475107882 | evidence_only | [cap-hana-exercises-codejam-475107882.md](cap-hana-exercises-codejam-475107882.md) | [cap-hana-exercises-codejam-475107882.yaml](cap-hana-exercises-codejam-475107882.yaml) |
+| cap-local-development-workshop-982718053 | evidence_only | [cap-local-development-workshop-982718053.md](cap-local-development-workshop-982718053.md) | [cap-local-development-workshop-982718053.yaml](cap-local-development-workshop-982718053.yaml) |
+| cap-microservices-workshop-1016074164 | evidence_only | [cap-microservices-workshop-1016074164.md](cap-microservices-workshop-1016074164.md) | [cap-microservices-workshop-1016074164.yaml](cap-microservices-workshop-1016074164.yaml) |
+| cap-nodejs-dev-env-1314055871 | evidence_only | [cap-nodejs-dev-env-1314055871.md](cap-nodejs-dev-env-1314055871.md) | [cap-nodejs-dev-env-1314055871.yaml](cap-nodejs-dev-env-1314055871.yaml) |
+| cap-service-integration-codejam-595268902 | evidence_only | [cap-service-integration-codejam-595268902.md](cap-service-integration-codejam-595268902.md) | [cap-service-integration-codejam-595268902.yaml](cap-service-integration-codejam-595268902.yaml) |
 | github-464904570 | evidence_only | [github-464904570.md](github-464904570.md) | [github-464904570.yaml](github-464904570.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T08:49:33+00:00
+- Generated: 2026-12-06T02:01:20+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Batchfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-cdk-lib, constructs
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt
 - Sampled source files: app.py
 - Git tree state: captured
-- Evidence fingerprint: 3c8ef923760b24acf4289abbd2e93a13d2d95d396d53688af7fa249eee7fdb94
+- Evidence fingerprint: ce1f9255ac81d0f348fd497c88be94b056ea27f93767ba9d56e5a5a3020baf50
 
 ## Unverified / unknown
 

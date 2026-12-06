@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T09:12:06+00:00
+- Generated: 2026-12-06T02:19:04+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: AuroraAI.py
 - Git tree state: captured
-- Evidence fingerprint: 7ce6cee75b68fbc365534b028d2da90287f12a19754f1e770cbe206b8771d668
+- Evidence fingerprint: 2f547748e09de810d04dfd715560b3902146c6e6295b72dd095319f6d3a7ba29
 
 ## Unverified / unknown
 

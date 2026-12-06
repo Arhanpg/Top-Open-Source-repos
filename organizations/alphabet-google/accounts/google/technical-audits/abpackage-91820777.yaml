@@ -1,0 +1,67 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:14:24+00:00'
+evidence_fingerprint: 18ccf52fb2458a262c7f7dfb10433dc973edbabcea228bf39424b9fe7bb2d8b9
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/abpackage
+  repository_id: 91820777
+  url: https://github.com/google/abpackage
+  description: An R package for AB testing leveraging pre-period information
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-11-21T15:21:27Z'
+  stars: 68
+  readme_url: https://github.com/google/abpackage/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 56aafe36e00d520b3cab4f1b45b8da7b93af1304
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 70a2dceaccf53a7647be158aad755d17ec4e6a81
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The abpackage implements PrePost, a Bayesian approach for the estimation of the treatment effect in A/B
+    testing. When pre-period data are available, the method leverages the pre-period to get a more accurate estimate
+    of the treatment effect.
+  why_used: An R package for AB testing leveraging pre-period information
+  core_features: []
+  technology_stack:
+    languages:
+    - R
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Installation: install.packages("devtools")'
+  - 'Installation: devtools::install_github("google/abpackage")'
+  - 'Getting Started: Documentation and examples'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/abpackage/blob/master/README.md
+  path: README.md
+  blob_sha: 56aafe36e00d520b3cab4f1b45b8da7b93af1304
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 82662
+- type: Git tree
+  status: captured
+  sha: 70a2dceaccf53a7647be158aad755d17ec4e6a81
+  truncated: false

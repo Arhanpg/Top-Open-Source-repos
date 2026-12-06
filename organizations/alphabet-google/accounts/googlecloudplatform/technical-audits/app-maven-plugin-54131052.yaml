@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:21:29+00:00'
+evidence_fingerprint: 6d011dfd5caf93894ed39f719752ff8aefb775d3c7de9ff43f505c76cc959013
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/app-maven-plugin
+  repository_id: 54131052
+  url: https://github.com/GoogleCloudPlatform/app-maven-plugin
+  description: The library has moved to https://github.com/GoogleCloudPlatform/appengine-plugins/tree/main/app-maven-plugin
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-07T02:26:43Z'
+  stars: 104
+  readme_url: https://github.com/GoogleCloudPlatform/app-maven-plugin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8aff2a310b34b51125816964c38906ca50995680
+  manifest_paths:
+  - pom.xml
+  - src/test/resources/projects/flexible-project/pom.xml
+  - src/test/resources/projects/parent/pom.xml
+  - src/test/resources/projects/standard-project/pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/cloud/tools/maven/cloudsdk/CloudSdkAppEngineFactory.java
+  - src/main/java/com/google/cloud/tools/maven/cloudsdk/CloudSdkChecker.java
+  - src/main/java/com/google/cloud/tools/maven/cloudsdk/CloudSdkDownloader.java
+  - src/main/java/com/google/cloud/tools/maven/cloudsdk/CloudSdkDownloaderConsoleListener.java
+  repository_tree:
+    status: captured
+    sha: 929bee6b45dee77e628796ce17d9d63dfbe6502c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 🚌 In February 2024, this library has moved to appengine-plugins/app-maven-plugin. This repository will
+    be archived in the future. Future releases will appear in the new repository (https://github.com/GoogleCloudPlatform/appengine-plugins/releases).
+    The Maven artifact coordinates (com.google.cloud.tools:appengine-maven-plugin) remain the same.
+  why_used: The library has moved to https://github.com/GoogleCloudPlatform/appengine-plugins/tree/main/app-maven-plugin
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - JUnitParams
+    - appengine-maven-plugin
+    - appengine-plugins-core
+    - checkstyle
+    - commons-io
+    - flexible-project
+    - fmt-maven-plugin
+    - google-java-format
+    - jacoco-maven-plugin
+    - javax.servlet-api
+    - junit
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-core
+    - maven-failsafe-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-plugin-annotations
+    - maven-plugin-api
+    - maven-plugin-plugin
+    - maven-pmd-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - maven-verifier
+    - maven-war-plugin
+    - mockito-core
+    - parent
+    - spotbugs-maven-plugin
+    - standard-project
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/cloud/tools/maven/cloudsdk/CloudSdkAppEngineFactory.java,
+    src/main/java/com/google/cloud/tools/maven/cloudsdk/CloudSdkChecker.java, src/main/java/com/google/cloud/tools/maven/cloudsdk/CloudSdkDownloader.java,
+    src/main/java/com/google/cloud/tools/maven/cloudsdk/CloudSdkDownloaderConsoleListener.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/app-maven-plugin/blob/master/README.md
+  path: README.md
+  blob_sha: 8aff2a310b34b51125816964c38906ca50995680
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 39e7af7381af3bb29605e842761ce426d1c12bda
+  retrieved: true
+- type: manifest
+  path: src/test/resources/projects/flexible-project/pom.xml
+  blob_sha: 8f9cfee0422de0db11beeca2b7a7d4e64c8cb984
+  retrieved: true
+- type: manifest
+  path: src/test/resources/projects/parent/pom.xml
+  blob_sha: ae4e4169a1448b4aaba901f2a97169770f4e8479
+  retrieved: true
+- type: manifest
+  path: src/test/resources/projects/standard-project/pom.xml
+  blob_sha: 071b969751a9d7ba076f6659de14b8a5cbae3636
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 217281
+    Shell: 1868
+    Batchfile: 272
+- type: Git tree
+  status: captured
+  sha: 929bee6b45dee77e628796ce17d9d63dfbe6502c
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/cloud/tools/maven/cloudsdk/CloudSdkAppEngineFactory.java
+  blob_sha: 54ec01165c085331fdb3651f9b51accb09d53335
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/tools/maven/cloudsdk/CloudSdkChecker.java
+  blob_sha: 593ada43958fea59e0e3eb4e7e5f5a674893309a
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/tools/maven/cloudsdk/CloudSdkDownloader.java
+  blob_sha: 25e08a53a90450b6752353a4a65353dc5790ac36
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/tools/maven/cloudsdk/CloudSdkDownloaderConsoleListener.java
+  blob_sha: 3053de23cae61f6f3a47d9c88e3883a8ee2b8028
+  retrieved: true

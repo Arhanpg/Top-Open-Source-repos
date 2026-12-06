@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:10:32+00:00'
+evidence_fingerprint: 5b26192429f1fe688ae5f13e80d63b61a5ee25c0deaf63795e4a43c3b4b68937
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/cap-local-development-workshop
+  repository_id: 982718053
+  url: https://github.com/SAP-samples/cap-local-development-workshop
+  description: Hands-on workshop content for the reCAP 2025 session on local development in CAP
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-05T07:48:32Z'
+  stars: 15
+  readme_url: https://github.com/SAP-samples/cap-local-development-workshop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e7113da9877c63dd73fa28d01809c5231429fb28
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: b27ca87a40f774644f2179b93c80d89412a9576e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: status](https://api.reuse.software/badge/github.com/SAP-samples/cap-local-development-workshop)](https://api.reuse.software/info/github.com/SAP-samples/cap-local-development-workshop)
+  why_used: Hands-on workshop content for the reCAP 2025 session on local development in CAP
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/cap-local-development-workshop/blob/main/README.md
+  path: README.md
+  blob_sha: e7113da9877c63dd73fa28d01809c5231429fb28
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 7614a1a18fb0510df3ec54f4b7564c14b051630b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 6468
+    Dockerfile: 720
+- type: Git tree
+  status: captured
+  sha: b27ca87a40f774644f2179b93c80d89412a9576e
+  truncated: false

@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:10:17+00:00'
+evidence_fingerprint: b515be3191d2ceb56db345939522e4a12662c32dfb3c9d1ff97b1c9d79e16bf0
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/pynvjitlink
+  repository_id: 663118722
+  url: https://github.com/rapidsai/pynvjitlink
+  description: Python bindings for the nvjitlink library
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-20T14:28:57Z'
+  stars: 5
+  readme_url: https://github.com/rapidsai/pynvjitlink/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 86c0b38c656ae325b4fa44e77ccad986af2383ec
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - test_binary_generation/Makefile
+  source_files_inspected:
+  - .ycm_extra_conf.py
+  - ci/build_conda.sh
+  - ci/build_wheel.sh
+  - ci/check_style.sh
+  repository_tree:
+    status: captured
+    sha: 414139e16539dcbcbed145dc266687f28539fb84
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > The final release of this project was v0.7.0. > Similar functionality is available
+    in cuda.core, and for numba-cuda>=0.16, > numba-cuda automatically detects and enables nvjitlink when needed
+    and available with no explicit configuration. > See https://docs.rapids.ai/notices/rsn0052/ for details.'
+  why_used: Python bindings for the nvjitlink library
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    - Makefile
+    - CMake
+    - Cuda
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .ycm_extra_conf.py,
+    ci/build_conda.sh, ci/build_wheel.sh, ci/check_style.sh'
+  setup_and_usage:
+  - 'Installation with pip: pip install pynvjitlink-cu12'
+  - 'Installation from source: python -m pip install .'
+  - 'Installation from source: python -m pip install -e .'
+  - 'Installation from source: for an editable install.'
+  - 'Installation with Conda: conda install -c rapidsai pynvjitlink'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/pynvjitlink/blob/main/README.md
+  path: README.md
+  blob_sha: 86c0b38c656ae325b4fa44e77ccad986af2383ec
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 87aaed42a23174112dcf1f998f43c50c5e308aba
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f8ee95df4f6e12b1b42763e2738a9b9a41683e33
+  retrieved: true
+- type: manifest
+  path: test_binary_generation/Makefile
+  blob_sha: feaace805ef6912bd2efaa4650da057bd1fdd450
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 40593
+    C++: 11392
+    Shell: 6372
+    Makefile: 2402
+    CMake: 715
+    Cuda: 581
+- type: Git tree
+  status: captured
+  sha: 414139e16539dcbcbed145dc266687f28539fb84
+  truncated: false
+- type: source_file
+  path: .ycm_extra_conf.py
+  blob_sha: 231533813fb69ea271ccd200862cfb814799280f
+  retrieved: true
+- type: source_file
+  path: ci/build_conda.sh
+  blob_sha: e353b0daec86c97bdf19709f96b70d43e415867b
+  retrieved: true
+- type: source_file
+  path: ci/build_wheel.sh
+  blob_sha: 3f86679cff8aeac02e943edc7015a4fb392f054f
+  retrieved: true
+- type: source_file
+  path: ci/check_style.sh
+  blob_sha: 407cc6139d4695e191ca1139ebec45e383cfe3bc
+  retrieved: true

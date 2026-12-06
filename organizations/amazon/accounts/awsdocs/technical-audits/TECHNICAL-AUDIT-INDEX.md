@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-05T15:23:57+00:00
+Updated: 2026-12-06T02:23:16+00:00
 
 ## Status counts
 
-- evidence_only: 97
+- evidence_only: 105
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -106,6 +106,14 @@ Updated: 2026-12-05T15:23:57+00:00
 | amazon-s3-getting-started-guide-116419699 | evidence_only | [amazon-s3-getting-started-guide-116419699.md](amazon-s3-getting-started-guide-116419699.md) | [amazon-s3-getting-started-guide-116419699.yaml](amazon-s3-getting-started-guide-116419699.yaml) |
 | amazon-s3-user-guide-116419913 | evidence_only | [amazon-s3-user-guide-116419913.md](amazon-s3-user-guide-116419913.md) | [amazon-s3-user-guide-116419913.yaml](amazon-s3-user-guide-116419913.yaml) |
 | amazon-s3-userguide-329081219 | evidence_only | [amazon-s3-userguide-329081219.md](amazon-s3-userguide-329081219.md) | [amazon-s3-userguide-329081219.yaml](amazon-s3-userguide-329081219.yaml) |
+| amazon-sagemaker-developer-guide-113383830 | evidence_only | [amazon-sagemaker-developer-guide-113383830.md](amazon-sagemaker-developer-guide-113383830.md) | [amazon-sagemaker-developer-guide-113383830.yaml](amazon-sagemaker-developer-guide-113383830.yaml) |
+| amazon-ses-developer-guide-122376602 | evidence_only | [amazon-ses-developer-guide-122376602.md](amazon-ses-developer-guide-122376602.md) | [amazon-ses-developer-guide-122376602.yaml](amazon-ses-developer-guide-122376602.yaml) |
+| amazon-sns-developer-guide-197039889 | evidence_only | [amazon-sns-developer-guide-197039889.md](amazon-sns-developer-guide-197039889.md) | [amazon-sns-developer-guide-197039889.yaml](amazon-sns-developer-guide-197039889.yaml) |
+| amazon-sqs-developer-guide-123036126 | evidence_only | [amazon-sqs-developer-guide-123036126.md](amazon-sqs-developer-guide-123036126.md) | [amazon-sqs-developer-guide-123036126.yaml](amazon-sqs-developer-guide-123036126.yaml) |
+| amazon-sumerian-user-guide-114419348 | evidence_only | [amazon-sumerian-user-guide-114419348.md](amazon-sumerian-user-guide-114419348.md) | [amazon-sumerian-user-guide-114419348.yaml](amazon-sumerian-user-guide-114419348.yaml) |
+| amazon-tape-gateway-user-guide-597143384 | evidence_only | [amazon-tape-gateway-user-guide-597143384.md](amazon-tape-gateway-user-guide-597143384.md) | [amazon-tape-gateway-user-guide-597143384.yaml](amazon-tape-gateway-user-guide-597143384.yaml) |
+| amazon-textract-developer-guide-203843347 | evidence_only | [amazon-textract-developer-guide-203843347.md](amazon-textract-developer-guide-203843347.md) | [amazon-textract-developer-guide-203843347.yaml](amazon-textract-developer-guide-203843347.yaml) |
+| amazon-traffic-mirroring-guide-194745875 | evidence_only | [amazon-traffic-mirroring-guide-194745875.md](amazon-traffic-mirroring-guide-194745875.md) | [amazon-traffic-mirroring-guide-194745875.yaml](amazon-traffic-mirroring-guide-194745875.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:21:21+00:00'
+evidence_fingerprint: e34bed2ac0c0952acb7347e151357e6066ef466eb3ca04bd847c42b29fb85d24
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/abstracttext
+  repository_id: 259457077
+  url: https://github.com/google/abstracttext
+  description: MediaWiki extension to handle multilingual abstract content
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-12T17:02:14Z'
+  stars: 78
+  readme_url: https://github.com/google/abstracttext/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 43f1115cbb1dbd8b26a7f08479368808d967bec8
+  manifest_paths:
+  - docker_support/Dockerfile
+  - eneyj/package.json
+  source_files_inspected:
+  - eneyj/src/index.js
+  - resources/ext.abstractText/index.js
+  - eneyj/src/builtin/Z100.js
+  - eneyj/src/builtin/Z24.js
+  repository_tree:
+    status: captured
+    sha: 89dcc3c9f5cd15df1b6f0a2adcd062325b2a9a6e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Extension to handle multilingual content in MediaWiki. The content is represented in an abstract notation.
+    Language-specific renderers translate the abstract content to natural language.
+  why_used: MediaWiki extension to handle multilingual abstract content
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - PHP
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - ajv
+    - debug
+    - historic-readline
+    - json-stringify-safe
+    - standard
+    - sync-request
+    - uuid
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: eneyj/src/index.js,
+    resources/ext.abstractText/index.js, eneyj/src/builtin/Z100.js, eneyj/src/builtin/Z24.js'
+  setup_and_usage:
+  - 'Installation: The canonical and easiest way to run abstracttext is to use docker as'
+  - 'Installation: described here: docker support'
+  - 'Installation: AbstractText is a light-weight wrapper to allow access to eneyj (see there).'
+  - 'Installation: AbstractText and eneyj are both not very polished.'
+  - 'Installation: eneyj is the JavaScript code that actually evaluates the the functions.'
+  - 'Installation: If you want to get a feel for the code, try eneyj from the command line first.'
+  - 'Installation: config.vm.boot_timeout = 600'
+  - 'Installation: in line 54 or so in Vagrantfile'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/abstracttext/blob/master/README.md
+  path: README.md
+  blob_sha: 43f1115cbb1dbd8b26a7f08479368808d967bec8
+  retrieved: true
+- type: manifest
+  path: docker_support/Dockerfile
+  blob_sha: fc111b4e1b38520a184d4138ffb09027302a66f7
+  retrieved: true
+- type: manifest
+  path: eneyj/package.json
+  blob_sha: f76cae6a21787850c7030876b6adeef1f53fee32
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 279399
+    PHP: 32644
+    Dockerfile: 1411
+    CSS: 122
+- type: Git tree
+  status: captured
+  sha: 89dcc3c9f5cd15df1b6f0a2adcd062325b2a9a6e
+  truncated: false
+- type: source_file
+  path: eneyj/src/index.js
+  blob_sha: c0119cc734ddc107d6d4d4610b0e22eb49560675
+  retrieved: true
+- type: source_file
+  path: resources/ext.abstractText/index.js
+  blob_sha: 876dfbfc1ce6dfd233e717e9e3e3981666a4f76f
+  retrieved: true
+- type: source_file
+  path: eneyj/src/builtin/Z100.js
+  blob_sha: fa499abc61b29113543f4321fe278192a0e09e51
+  retrieved: true
+- type: source_file
+  path: eneyj/src/builtin/Z24.js
+  blob_sha: 1d1d3f2ba455e0d83ea247d97694ba422a9e2037
+  retrieved: true

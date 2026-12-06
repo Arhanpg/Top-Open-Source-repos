@@ -1,0 +1,203 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:14:33+00:00'
+evidence_fingerprint: 4d99f7bd7c3c51652f080aed7c5e5a094d51cbc3e4c96618cda43cba2473e9c7
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/app-large-data-sharing-golang
+  repository_id: 621900987
+  url: https://github.com/GoogleCloudPlatform/app-large-data-sharing-golang
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-26T23:02:33Z'
+  stars: 9
+  readme_url: https://github.com/GoogleCloudPlatform/app-large-data-sharing-golang/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9863d482a5f85975b2d5860bd93428cf9a0a22b8
+  manifest_paths:
+  - api/Dockerfile
+  - api/go.mod
+  - frontend/Dockerfile
+  - frontend/package.json
+  source_files_inspected:
+  - api/main.go
+  - frontend/src/app/app-routing.module.ts
+  - frontend/src/app/app.component.spec.ts
+  - frontend/src/app/app.component.ts
+  repository_tree:
+    status: captured
+    sha: 89e2336e0dada885c11448428ddb94323e0fa142
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: bash docker-compose up -d api-mock web
+  why_used: bash docker-compose up -d api-mock web
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - Go
+    - SCSS
+    - Shell
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular-devkit/build-angular'
+    - '@angular/animations'
+    - '@angular/cdk'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/material'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@types/jasmine'
+    - cloud.google.com/go
+    - cloud.google.com/go/compute
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/firestore
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/longrunning
+    - cloud.google.com/go/storage
+    - exifreader
+    - github.com/bytedance/sonic
+    - github.com/chenzhuoyu/base64x
+    - github.com/chenzhuoyu/iasm
+    - github.com/davecgh/go-spew
+    - github.com/disintegration/imaging
+    - github.com/gabriel-vasile/mimetype
+    - github.com/gin-contrib/sse
+    - github.com/gin-gonic/gin
+    - github.com/go-playground/locales
+    - github.com/go-playground/universal-translator
+    - github.com/go-playground/validator/v10
+    - github.com/goccy/go-json
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/go-cmp
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/json-iterator/go
+    - github.com/klauspost/cpuid/v2
+    - github.com/leodido/go-urn
+    - github.com/mattn/go-isatty
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/pelletier/go-toml/v2
+    - github.com/pmezard/go-difflib
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - github.com/twitchyliquid64/golang-asm
+    - github.com/ugorji/go/codec
+    - go.opencensus.io
+    - golang.org/x/arch
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/image
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/xerrors
+    - google.golang.org/api
+    - google.golang.org/appengine
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v3
+    - jasmine-core
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - ng-heroicon
+    - rxjs
+    - tailwindcss
+    - tslib
+    - typescript
+    - zone.js
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api/main.go, frontend/src/app/app-routing.module.ts,
+    frontend/src/app/app.component.spec.ts, frontend/src/app/app.component.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/app-large-data-sharing-golang/blob/main/README.md
+  path: README.md
+  blob_sha: 9863d482a5f85975b2d5860bd93428cf9a0a22b8
+  retrieved: true
+- type: manifest
+  path: api/Dockerfile
+  blob_sha: 9e7c83347024bf8825cffad449a926795362128a
+  retrieved: true
+- type: manifest
+  path: api/go.mod
+  blob_sha: 7691b02fca393a45aa9bdea1f6a7f5187d4e978e
+  retrieved: true
+- type: manifest
+  path: frontend/Dockerfile
+  blob_sha: bb09f18e15d4d5d3163879c94060f1a8acb721f8
+  retrieved: true
+- type: manifest
+  path: frontend/package.json
+  blob_sha: 789eadb2a77575c99d3b69785ffa9445d657b560
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 77054
+    HTML: 46033
+    Go: 44845
+    SCSS: 6888
+    Shell: 3991
+    Dockerfile: 626
+    JavaScript: 158
+- type: Git tree
+  status: captured
+  sha: 89e2336e0dada885c11448428ddb94323e0fa142
+  truncated: false
+- type: source_file
+  path: api/main.go
+  blob_sha: ea58867a2f28292f9f015a5a747b140fd73b79e5
+  retrieved: true
+- type: source_file
+  path: frontend/src/app/app-routing.module.ts
+  blob_sha: e68c12d78ac306713befbaf3837737234bd19f48
+  retrieved: true
+- type: source_file
+  path: frontend/src/app/app.component.spec.ts
+  blob_sha: e2ebf7598460ef02471524a3aeee12c3f63b3a23
+  retrieved: true
+- type: source_file
+  path: frontend/src/app/app.component.ts
+  blob_sha: 2618be4264de9074fa17b7172b447d40d69ed2f2
+  retrieved: true

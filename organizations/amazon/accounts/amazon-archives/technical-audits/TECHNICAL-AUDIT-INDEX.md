@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-05T15:23:57+00:00
+Updated: 2026-12-06T02:23:09+00:00
 
 ## Status counts
 
-- evidence_only: 105
+- evidence_only: 113
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -110,6 +110,14 @@ Updated: 2026-12-05T15:23:57+00:00
 | aws-modernization-with-snyk-202444854 | evidence_only | [aws-modernization-with-snyk-202444854.md](aws-modernization-with-snyk-202444854.md) | [aws-modernization-with-snyk-202444854.yaml](aws-modernization-with-snyk-202444854.yaml) |
 | aws-nlb-controller-179163480 | evidence_only | [aws-nlb-controller-179163480.md](aws-nlb-controller-179163480.md) | [aws-nlb-controller-179163480.yaml](aws-nlb-controller-179163480.yaml) |
 | aws-ohdsi-automated-deployment-124141866 | evidence_only | [aws-ohdsi-automated-deployment-124141866.md](aws-ohdsi-automated-deployment-124141866.md) | [aws-ohdsi-automated-deployment-124141866.yaml](aws-ohdsi-automated-deployment-124141866.yaml) |
+| aws-pinpoint-sample-83718904 | evidence_only | [aws-pinpoint-sample-83718904.md](aws-pinpoint-sample-83718904.md) | [aws-pinpoint-sample-83718904.yaml](aws-pinpoint-sample-83718904.yaml) |
+| aws-progress-monitor-92344909 | evidence_only | [aws-progress-monitor-92344909.md](aws-progress-monitor-92344909.md) | [aws-progress-monitor-92344909.yaml](aws-progress-monitor-92344909.yaml) |
+| aws-rapid-prototyping-with-java-260355509 | evidence_only | [aws-rapid-prototyping-with-java-260355509.md](aws-rapid-prototyping-with-java-260355509.md) | [aws-rapid-prototyping-with-java-260355509.yaml](aws-rapid-prototyping-with-java-260355509.yaml) |
+| aws-refarch-magento-99948358 | evidence_only | [aws-refarch-magento-99948358.md](aws-refarch-magento-99948358.md) | [aws-refarch-magento-99948358.yaml](aws-refarch-magento-99948358.yaml) |
+| aws-reinvent-2019-mobile-workshops-218860568 | evidence_only | [aws-reinvent-2019-mobile-workshops-218860568.md](aws-reinvent-2019-mobile-workshops-218860568.md) | [aws-reinvent-2019-mobile-workshops-218860568.yaml](aws-reinvent-2019-mobile-workshops-218860568.yaml) |
+| aws-rekognition-lex-demo-112677679 | evidence_only | [aws-rekognition-lex-demo-112677679.md](aws-rekognition-lex-demo-112677679.md) | [aws-rekognition-lex-demo-112677679.yaml](aws-rekognition-lex-demo-112677679.yaml) |
+| aws-request-signing-apache-interceptor-108456442 | evidence_only | [aws-request-signing-apache-interceptor-108456442.md](aws-request-signing-apache-interceptor-108456442.md) | [aws-request-signing-apache-interceptor-108456442.yaml](aws-request-signing-apache-interceptor-108456442.yaml) |
+| aws-robomaker-sample-application-deepracer-157936946 | evidence_only | [aws-robomaker-sample-application-deepracer-157936946.md](aws-robomaker-sample-application-deepracer-157936946.md) | [aws-robomaker-sample-application-deepracer-157936946.yaml](aws-robomaker-sample-application-deepracer-157936946.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |

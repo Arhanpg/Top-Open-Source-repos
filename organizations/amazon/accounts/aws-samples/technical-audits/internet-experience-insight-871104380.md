@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:47:40+00:00
+- Generated: 2026-12-06T02:22:33+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Jupyter Notebook
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Jinja2, MarkupSafe, PyYAML, Pygments, SQLAlchemy, Send2Trash, anyio, appnope, argon2-cffi, argon2-cffi-bindings, arrow, asttokens, async-lru, attrs, babel, backcall, beautifulsoup4, bleach, certifi, cffi, charset-normalizer, colorlog, comm, contourpy, cycler, debugpy, decorator, defusedxml, docopt, executing, fastjsonschema, fonttools, fqdn, h11, httpcore, httpx, idna, ipykernel, ipython, ipywidgets, isoduration, jedi, json5, jsonpointer, jsonschema, jsonschema-specifications, jupyter, jupyter-console, jupyter-events, jupyter-lsp, jupyter_client, jupyter_core, jupyter_server, jupyter_server_terminals, jupyterlab, jupyterlab_pygments, jupyterlab_server, jupyterlab_widgets, kiwisolver, matplotlib, matplotlib-inline, mistune, nbclient, nbconvert, nbformat, nest-asyncio, notebook, notebook_shim, numpy, overrides, packaging, pandas, pandasql, pandocfilters, parso, pexpect, pickleshare, pillow, pipreqs, platformdirs, prometheus_client, prompt_toolkit, psutil, ptyprocess, pure_eval, pycparser, pyparsing, python-dateutil, python-json-logger, pytz, pyzmq, referencing, requests, rfc3339-validator, rfc3986-validator, rpds-py, scipy, setuptools, six, sniffio
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: 2D-Histogram/requirements.txt
 - Sampled source files: 2D-Histogram/timeframe_histogram.py, 2D-Histogram/utils/logger.py, 2D-Histogram/utils/util.py
 - Git tree state: captured
-- Evidence fingerprint: 7ef0f1c64643ede006cce1989eb468f261a943a4badbc0aafd56a9375106b82f
+- Evidence fingerprint: 6ecf31e74649456ae92146a48f301107a7c5ed56af18baf8e092b27e5ea6c128
 
 ## Unverified / unknown
 

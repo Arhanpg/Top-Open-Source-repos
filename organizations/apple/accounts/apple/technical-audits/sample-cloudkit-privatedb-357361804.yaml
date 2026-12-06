@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:19:37+00:00'
+evidence_fingerprint: bdf73f2ebc93ad435d7742a8a166e0575af538e66101a204310f6cf96e276cae
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/sample-cloudkit-privatedb
+  repository_id: 357361804
+  url: https://github.com/apple/sample-cloudkit-privatedb
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-31T22:11:07Z'
+  stars: 155
+  readme_url: https://github.com/apple/sample-cloudkit-privatedb/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e51662af7c96924a8235f1ec2385c141de18e58f
+  manifest_paths: []
+  source_files_inspected:
+  - PrivateDatabase/App.swift
+  - PrivateDatabase/Config.swift
+  - PrivateDatabase/ContentView.swift
+  - PrivateDatabase/ViewModel.swift
+  repository_tree:
+    status: captured
+    sha: b18e3275f30528c8a60f46fa824b8f22fb8b0cd5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This buildable (and testable) Xcode project demonstrates a simple use of the CloudKit Private Database.
+    It allows you easily try out reading from and writing to a Private Database for a user in your own container
+    on CloudKit servers.
+  why_used: This buildable (and testable) Xcode project demonstrates a simple use of the CloudKit Private Database.
+    It allows you easily try out reading from and writing to a Private Database for a user in your own container
+    on CloudKit servers.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: PrivateDatabase/App.swift,
+    PrivateDatabase/Config.swift, PrivateDatabase/ContentView.swift, PrivateDatabase/ViewModel.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/sample-cloudkit-privatedb/blob/main/README.md
+  path: README.md
+  blob_sha: e51662af7c96924a8235f1ec2385c141de18e58f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 9104
+- type: Git tree
+  status: captured
+  sha: b18e3275f30528c8a60f46fa824b8f22fb8b0cd5
+  truncated: false
+- type: source_file
+  path: PrivateDatabase/App.swift
+  blob_sha: 5e5553c1ecaabb19b8d827b5e5f7e20f92ec848d
+  retrieved: true
+- type: source_file
+  path: PrivateDatabase/Config.swift
+  blob_sha: f65288bf8171d0a73b9ef598811297ab104a959e
+  retrieved: true
+- type: source_file
+  path: PrivateDatabase/ContentView.swift
+  blob_sha: 6b1ad4568e705d647935ed40c49732da2186c2b0
+  retrieved: true
+- type: source_file
+  path: PrivateDatabase/ViewModel.swift
+  blob_sha: b22fac4aa70e442af3aa6b772dca5b0b72197657
+  retrieved: true

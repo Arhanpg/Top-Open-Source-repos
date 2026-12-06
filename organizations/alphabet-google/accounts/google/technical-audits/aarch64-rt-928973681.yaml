@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:03:45+00:00'
+evidence_fingerprint: bf6dab960b700d5c6c9bfefbbc217ed9bc2e59dc8f6d5dd1b9686311a0ef4b48
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/aarch64-rt
+  repository_id: 928973681
+  url: https://github.com/google/aarch64-rt
+  description: Startup code and exception vector for bare-metal Rust on aarch64 Cortex-A processors.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T11:56:36Z'
+  stars: 32
+  readme_url: https://github.com/google/aarch64-rt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 81f1d7b07ee37c7fc3734dbe0b2cff2fa48de278
+  manifest_paths:
+  - Cargo.toml
+  source_files_inspected:
+  - src/lib.rs
+  - src/entry.rs
+  - src/exceptions.rs
+  - src/pagetable.rs
+  repository_tree:
+    status: captured
+    sha: 5a4817b73a4aea79045328f9d51dd94c8429dee2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This crate provides entry point and exception handling for bare-metal Rust binaries on aarch64 Cortex-A
+    processors.
+  why_used: Startup code and exception vector for bare-metal Rust on aarch64 Cortex-A processors.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Linker Script
+    frameworks_and_libraries: []
+    dependencies:
+    - aarch64-paging
+    - arm-pl011-uart
+    - smccc
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lib.rs, src/entry.rs,
+    src/exceptions.rs, src/pagetable.rs'
+  setup_and_usage:
+  - 'Usage: Use the entry! macro to mark your main function:'
+  - 'Usage: use aarch64_rt::entry;'
+  - 'Usage: fn main(arg0: u64, arg1: u64, arg2: u64, arg3: u64) -> ! {'
+  - 'Usage: arg0 through arg3 will contain the initial values of registers x0–x3. These are often used'
+  - 'Usage: to pass arguments from the previous-stage bootloader, such as the address of the device tree.'
+  - 'Usage: You''ll need to provide the image origin (which will be the entry point address) and maximum size in
+    a linker script, e.g.:'
+  - 'Usage: image : ORIGIN = 0x40080000, LENGTH = 2M'
+  - 'Usage: You''ll need to tell Rust to use both this and the aarch64-rt linker script in your build.rs.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/aarch64-rt/blob/main/README.md
+  path: README.md
+  blob_sha: 81f1d7b07ee37c7fc3734dbe0b2cff2fa48de278
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: fb08e56e6b9d9330e6e93a93cffbb2ce81fb2c0d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 44088
+    Linker Script: 1636
+- type: Git tree
+  status: captured
+  sha: 5a4817b73a4aea79045328f9d51dd94c8429dee2
+  truncated: false
+- type: source_file
+  path: src/lib.rs
+  blob_sha: b01094835b677a8356b5f7f744aadd54cb1c8cb1
+  retrieved: true
+- type: source_file
+  path: src/entry.rs
+  blob_sha: 2b38dde4400317cd1c2f379f08b4588ee10ff1e7
+  retrieved: true
+- type: source_file
+  path: src/exceptions.rs
+  blob_sha: d6a3b387ba5ad3c7227d5fd81b3ef7322f1e4160
+  retrieved: true
+- type: source_file
+  path: src/pagetable.rs
+  blob_sha: b717d57093cdf86739c974ade8c9b27773656abd
+  retrieved: true

@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:11:13+00:00'
+evidence_fingerprint: 463f8292522ca7586ef512d26ec810e1943da60ce89e34d36d92850a03e1fa4b
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-reinvent-2019-mobile-workshops
+  repository_id: 218860568
+  url: https://github.com/amazon-archives/aws-reinvent-2019-mobile-workshops
+  description: AWS re:Invent 2019 Mobile Workshops
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-12-06T21:24:07Z'
+  stars: 74
+  readme_url: https://github.com/amazon-archives/aws-reinvent-2019-mobile-workshops/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ddb9bab56ae6941712624cbd6f31c183ef358062
+  manifest_paths:
+  - MOB304/instructions/go.mod
+  - MOB405/00 - Start/reinvent-string-validator/package.json
+  - MOB405/00 - Start/validatortest/package.json
+  - MOB405/01 - Finished/reinvent-string-validator/package.json
+  - MOB405/01 - Finished/validatortest/package.json
+  source_files_inspected:
+  - MOB405/00 - Start/reinvent-string-validator/src/index.ts
+  - MOB405/01 - Finished/reinvent-string-validator/src/index.ts
+  - MOB303/4_Trigger/index.js
+  - MOB405/00 - Start/reinvent-string-validator/src/StringLengthTransformer.ts
+  repository_tree:
+    status: captured
+    sha: d17319c4ab83a8bc7c179c7409f35680de0b70ec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the official repository for AWS re:Invent 2019 Mobile Workshops and Builder Sessions.
+  why_used: AWS re:Invent 2019 Mobile Workshops
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - JavaScript
+    - HTML
+    - Swift
+    - Shell
+    - TypeScript
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/graphql'
+    - '@types/node'
+    - graphql
+    - graphql-mapping-template
+    - graphql-transformer-common
+    - graphql-transformer-core
+    - reinvent-string-validator
+    - typescript
+    build_and_package_tools:
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: MOB405/00 - Start/reinvent-string-validator/src/index.ts,
+    MOB405/01 - Finished/reinvent-string-validator/src/index.ts, MOB303/4_Trigger/index.js, MOB405/00 - Start/reinvent-string-validator/src/StringLengthTransformer.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-reinvent-2019-mobile-workshops/blob/master/README.md
+  path: README.md
+  blob_sha: ddb9bab56ae6941712624cbd6f31c183ef358062
+  retrieved: true
+- type: manifest
+  path: MOB304/instructions/go.mod
+  blob_sha: 3d94249491dd8f96a6d9a08f26b9c703b872d5b1
+  retrieved: true
+- type: manifest
+  path: MOB405/00 - Start/reinvent-string-validator/package.json
+  blob_sha: 953a94087a1083fb768d7d7ee59b0d04c9e3589c
+  retrieved: true
+- type: manifest
+  path: MOB405/00 - Start/validatortest/package.json
+  blob_sha: 633761f55be147cf4aab5bffc20a5f2cc0837568
+  retrieved: true
+- type: manifest
+  path: MOB405/01 - Finished/reinvent-string-validator/package.json
+  blob_sha: 953a94087a1083fb768d7d7ee59b0d04c9e3589c
+  retrieved: true
+- type: manifest
+  path: MOB405/01 - Finished/validatortest/package.json
+  blob_sha: 633761f55be147cf4aab5bffc20a5f2cc0837568
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 75234
+    JavaScript: 70692
+    HTML: 45963
+    Swift: 32080
+    Shell: 8356
+    TypeScript: 6785
+    Ruby: 610
+- type: Git tree
+  status: captured
+  sha: d17319c4ab83a8bc7c179c7409f35680de0b70ec
+  truncated: false
+- type: source_file
+  path: MOB405/00 - Start/reinvent-string-validator/src/index.ts
+  blob_sha: 3713b91ed51fbedd70c1208708ac8c379dc2c858
+  retrieved: true
+- type: source_file
+  path: MOB405/01 - Finished/reinvent-string-validator/src/index.ts
+  blob_sha: 3713b91ed51fbedd70c1208708ac8c379dc2c858
+  retrieved: true
+- type: source_file
+  path: MOB303/4_Trigger/index.js
+  blob_sha: 2c532f5e16f39da28b55a00fe8b317b65f9a9e73
+  retrieved: true
+- type: source_file
+  path: MOB405/00 - Start/reinvent-string-validator/src/StringLengthTransformer.ts
+  blob_sha: 8c5af83ead3ea014cbee8120f3022d2e0afdfc4c
+  retrieved: true

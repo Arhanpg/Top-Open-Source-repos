@@ -1,0 +1,178 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:10:49+00:00'
+evidence_fingerprint: 46fa7f2e62821191a8ecbb9d130fd494f1f7825b3de13e84e3396df93367a7fa
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Metis
+  repository_id: 152712376
+  url: https://github.com/Tencent/Metis
+  description: 'Metis is a learnware platform in the field of AIOps. '
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-07T11:26:43Z'
+  stars: 1753
+  readme_url: https://github.com/Tencent/Metis/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2aaec47704b445e8daa8f2d6ac31d3af678219e3
+  manifest_paths:
+  - makefile
+  - package.json
+  - docs/requirements.txt
+  - uweb/package.json
+  source_files_inspected:
+  - uweb/lib/uw-api/index.js
+  - uweb/lib/uw-chart/index.js
+  - uweb/lib/uw-frame/lib/cli/app.js
+  - uweb/src/plugins/index.ts
+  repository_tree:
+    status: captured
+    sha: 25d755f2f5aa84204d65335a5a073a6b2c87928e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Click me switch to English version
+  why_used: Metis is a learnware platform in the field of AIOps.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - TypeScript
+    - CSS
+    - HTML
+    - C
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@commitlint/travis-cli'
+    - '@types/lodash'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-router-dom'
+    - '@types/webpack-env'
+    - Django
+    - MySQL-python
+    - awesome-typescript-loader
+    - babel-core
+    - babel-loader
+    - babel-plugin-add-module-exports
+    - babel-plugin-dynamic-import-webpack
+    - babel-plugin-syntax-dynamic-import
+    - babel-plugin-transform-runtime
+    - babel-polyfill
+    - babel-preset-env
+    - babel-preset-react
+    - babel-preset-stage-0
+    - babel-runtime
+    - classnames
+    - clean-webpack-plugin
+    - colors
+    - copy-to-clipboard
+    - css-loader
+    - file-loader
+    - fs-extra
+    - html-webpack-plugin
+    - husky
+    - immutable
+    - isomorphic-fetch
+    - js-cookie
+    - less
+    - less-loader
+    - lodash
+    - moment
+    - nprogress
+    - numeral
+    - numpy
+    - nunjucks
+    - open-browser-webpack-plugin
+    - qs
+    - react
+    - react-dom
+    - react-router
+    - react-router-dom
+    - react-transition-group
+    - scikit-learn
+    - sortablejs
+    - style-loader
+    - tsfresh
+    - tslint
+    - tslint-react
+    - typescript
+    - webpack
+    - webpack-dev-server
+    - xgboost
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: uweb/lib/uw-api/index.js,
+    uweb/lib/uw-chart/index.js, uweb/lib/uw-frame/lib/cli/app.js, uweb/src/plugins/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Metis/blob/master/README.md
+  path: README.md
+  blob_sha: 2aaec47704b445e8daa8f2d6ac31d3af678219e3
+  retrieved: true
+- type: manifest
+  path: makefile
+  blob_sha: 873ef8837e9658565ab42fd9cffd57d899ffa32e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c3decd0e53762bc75a4185a22ba859fef64b13ff
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 686586788dd40cd25f353195e9ca51aed61745ba
+  retrieved: true
+- type: manifest
+  path: uweb/package.json
+  blob_sha: 53860789b8ad48a9d8b68a6185747bb9e0426313
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 122796
+    JavaScript: 34629
+    TypeScript: 28808
+    CSS: 12481
+    HTML: 8762
+    C: 2125
+    Shell: 692
+    Makefile: 175
+- type: Git tree
+  status: captured
+  sha: 25d755f2f5aa84204d65335a5a073a6b2c87928e
+  truncated: false
+- type: source_file
+  path: uweb/lib/uw-api/index.js
+  blob_sha: 37b36a4ac950d401d1f1740eab3c2749d476d554
+  retrieved: true
+- type: source_file
+  path: uweb/lib/uw-chart/index.js
+  blob_sha: b3418b5962f02c1d6612f4f190de71481a120bc2
+  retrieved: true
+- type: source_file
+  path: uweb/lib/uw-frame/lib/cli/app.js
+  blob_sha: 13c87450f062730a27851ad77b18d0c0838278eb
+  retrieved: true
+- type: source_file
+  path: uweb/src/plugins/index.ts
+  blob_sha: e8b36909274216fee6a4791a68ee009a7f1be0db
+  retrieved: true

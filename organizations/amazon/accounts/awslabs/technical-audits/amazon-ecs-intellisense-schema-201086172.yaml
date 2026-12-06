@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T01:58:01+00:00'
+evidence_fingerprint: 378ac601c08f1f682ae0d8a7cbbf7d9d113b075a192dc82071bdd1837ba64c2b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-ecs-intellisense-schema
+  repository_id: 201086172
+  url: https://github.com/awslabs/amazon-ecs-intellisense-schema
+  description: Generates a JSON schema file that provides intellisense (documentation lookup, code completion,  and
+    syntax validation) for ECS task definition parameters.
+  default_branch: mainline
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-12T16:15:11Z'
+  stars: 19
+  readme_url: https://github.com/awslabs/amazon-ecs-intellisense-schema/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: fa765cccc10ab0e248b6db61eb82347bee5ad9a2
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  source_files_inspected:
+  - src/main.py
+  - src/__init__.py
+  - src/api_reader.py
+  - src/intellisense.py
+  repository_tree:
+    status: captured
+    sha: d0e25230675080d16d20fc2e1602ecbdde4a56dc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package is to provide an intelligent code completion (IntelliSense) experience for users when writing
+    an Amazon ECS task definition in their Visual Studio Code or JetBrains IDEs. It does so by parsing the Amazon
+    ECS model files from the AWS SDK for Go. With these files, the package generates a JSON schema file that provides
+    code completion, documentation lookup, and error checking. Instructions to build and enable IntelliSense are
+    down below.
+  why_used: Generates a JSON schema file that provides intellisense (documentation lookup, code completion,  and
+    syntax validation) for ECS task definition parameters.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - beautifulsoup4
+    - lxml
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/__init__.py,
+    src/api_reader.py, src/intellisense.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-ecs-intellisense-schema/blob/mainline/README.md
+  path: README.md
+  blob_sha: fa765cccc10ab0e248b6db61eb82347bee5ad9a2
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 1d291d6ea3e310bec3a18b3e14b6187e0df856be
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6f83e94d216a38ac6b64794c7098813796622d2a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 27959
+    Shell: 778
+    Dockerfile: 351
+- type: Git tree
+  status: captured
+  sha: d0e25230675080d16d20fc2e1602ecbdde4a56dc
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: c56c69ea56840621439117476625fd50f4c6b81f
+  retrieved: true
+- type: source_file
+  path: src/__init__.py
+  blob_sha: 7d0ee622d31c5e6dfdc7936ab8fe9271a9875604
+  retrieved: true
+- type: source_file
+  path: src/api_reader.py
+  blob_sha: 7c6e659ae6ac81f6aaa7381422a68740d9bb7eef
+  retrieved: true
+- type: source_file
+  path: src/intellisense.py
+  blob_sha: 07abb7eaf4071beae8ccab529d146b01c8a86645
+  retrieved: true

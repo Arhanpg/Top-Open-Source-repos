@@ -1,0 +1,238 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:00:18+00:00'
+evidence_fingerprint: dd9c0e993d35aba71269930c33a3a8c1fd377ecde935180a879398cef8d97a41
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/apf
+  repository_id: 1380356270
+  url: https://github.com/GoogleCloudPlatform/apf
+  description: 'Democratize the AIDLC / PDLC process across all enterprise personas in a streamlined and guardrailed
+    environment that enforces SDD best practices. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T21:06:09Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/apf/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ef1a2c1aeab92570fb2632f6c61e01b21e0c90f7
+  manifest_paths:
+  - ai/Dockerfile
+  - ai/go.mod
+  - api/Dockerfile
+  - api/go.mod
+  - perf/package.json
+  - ui/Dockerfile
+  source_files_inspected:
+  - api/cmd/jobs/main.go
+  - api/cmd/migrate_gemini_integration/main.go
+  - api/cmd/seed_project/main.go
+  - ui/src/stores/app.ts
+  repository_tree:
+    status: captured
+    sha: 71d2cbd8ec294071eb21e17d2bf6a824711e1af3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> The Enterprise Agentic Operating System that bridges the gap from product ideation to production software.'
+  why_used: Democratize the AIDLC / PDLC process across all enterprise personas in a streamlined and guardrailed
+    environment that enforces SDD best practices.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Go
+    - HCL
+    - Shell
+    - JavaScript
+    - Dockerfile
+    - CSS
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@playwright/test'
+    - cel.dev/expr
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/cloudsqlconn
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/firestore
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/longrunning
+    - cloud.google.com/go/monitoring
+    - cloud.google.com/go/sql
+    - cloud.google.com/go/storage
+    - cloud.google.com/go/trace
+    - firebase.google.com/go/v4
+    - github.com/GoogleCloudPlatform/firestore-gorilla-sessions
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/trace
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping
+    - github.com/MicahParks/keyfunc
+    - github.com/a2aproject/a2a-go
+    - github.com/awalterschulze/gographviz
+    - github.com/cenkalti/backoff/v5
+    - github.com/cespare/xxhash/v2
+    - github.com/cncf/xds/go
+    - github.com/envoyproxy/go-control-plane/envoy
+    - github.com/envoyproxy/protoc-gen-validate
+    - github.com/felixge/httpsnoop
+    - github.com/go-jose/go-jose/v4
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/gofrs/flock
+    - github.com/golang-jwt/jwt/v4
+    - github.com/golang-jwt/jwt/v5
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/go-cmp
+    - github.com/google/jsonschema-go
+    - github.com/google/s2a-go
+    - github.com/google/safehtml
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/gorilla/mux
+    - github.com/gorilla/securecookie
+    - github.com/gorilla/sessions
+    - github.com/gorilla/websocket
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/jackc/pgpassfile
+    - github.com/jackc/pgservicefile
+    - github.com/jackc/pgx/v5
+    - github.com/jackc/puddle/v2
+    - github.com/jinzhu/inflection
+    - github.com/jinzhu/now
+    - github.com/joho/godotenv
+    - github.com/lmittmann/tint
+    - github.com/mattn/go-sqlite3
+    - github.com/mitchellh/mapstructure
+    - github.com/modelcontextprotocol/go-sdk
+    - github.com/planetscale/vtprotobuf
+    - github.com/segmentio/asm
+    - github.com/segmentio/encoding
+    - github.com/spiffe/go-spiffe/v2
+    - github.com/yosida95/uritemplate/v3
+    - go.opencensus.io
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/detectors/gcp
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/sdk/log
+    - go.opentelemetry.io/otel/sdk/metric
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/adk
+    - google.golang.org/api
+    - google.golang.org/appengine/v2
+    - google.golang.org/genai
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v3
+    - gorm.io/driver/postgres
+    - gorm.io/driver/sqlite
+    - gorm.io/gorm
+    - k6-reporter
+    - rsc.io/omap
+    - rsc.io/ordered
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api/cmd/jobs/main.go,
+    api/cmd/migrate_gemini_integration/main.go, api/cmd/seed_project/main.go, ui/src/stores/app.ts'
+  setup_and_usage:
+  - 'Quickstart: Run in 5 Minutes: Follow these steps to clone the repository and launch the full application stack
+    locally:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/apf/blob/main/README.md
+  path: README.md
+  blob_sha: ef1a2c1aeab92570fb2632f6c61e01b21e0c90f7
+  retrieved: true
+- type: manifest
+  path: ai/Dockerfile
+  blob_sha: 71b17ef1c7a5371a103fb42fa4e9c69f4a50139e
+  retrieved: true
+- type: manifest
+  path: ai/go.mod
+  blob_sha: ea545066a475928cca8e6bf4e6292b0938d212b6
+  retrieved: true
+- type: manifest
+  path: api/Dockerfile
+  blob_sha: e02d6c659f65d9a80237106d91ff7eee2dfdecab
+  retrieved: true
+- type: manifest
+  path: api/go.mod
+  blob_sha: ac31266281db403c1e214fc5fc83aec053548aff
+  retrieved: true
+- type: manifest
+  path: perf/package.json
+  blob_sha: c9afd74ef98c21c0c948ab39ba23d4fb80dfa3fd
+  retrieved: true
+- type: manifest
+  path: ui/Dockerfile
+  blob_sha: 06a1834ee7aca9f73c4fcbd0394e401414511d73
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2203945
+    Go: 2007856
+    HCL: 63833
+    Shell: 53254
+    JavaScript: 18420
+    Dockerfile: 8301
+    CSS: 5971
+    Python: 1428
+- type: Git tree
+  status: captured
+  sha: 71d2cbd8ec294071eb21e17d2bf6a824711e1af3
+  truncated: false
+- type: source_file
+  path: api/cmd/jobs/main.go
+  blob_sha: 980d2bbae171768639a817c8100d2feabd5bf37b
+  retrieved: true
+- type: source_file
+  path: api/cmd/migrate_gemini_integration/main.go
+  blob_sha: dbf65eb25b943a220a2d8f25dfa0c168ee898831
+  retrieved: true
+- type: source_file
+  path: api/cmd/seed_project/main.go
+  blob_sha: 3bf86dbbbd5d81d621b12a2c50254a9f6eb723af
+  retrieved: true
+- type: source_file
+  path: ui/src/stores/app.ts
+  blob_sha: 5559b1b5b03a6645bf525a259f1e4f65c7c266f7
+  retrieved: true

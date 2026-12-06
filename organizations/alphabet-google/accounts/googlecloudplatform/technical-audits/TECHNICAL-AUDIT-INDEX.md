@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-05T15:23:52+00:00
+Updated: 2026-12-06T02:23:13+00:00
 
 ## Status counts
 
-- evidence_only: 84
+- evidence_only: 92
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -70,6 +70,14 @@ Updated: 2026-12-05T15:23:52+00:00
 | anthos-service-mesh-packages-238752355 | evidence_only | [anthos-service-mesh-packages-238752355.md](anthos-service-mesh-packages-238752355.md) | [anthos-service-mesh-packages-238752355.yaml](anthos-service-mesh-packages-238752355.yaml) |
 | anthos-service-mesh-samples-271337657 | evidence_only | [anthos-service-mesh-samples-271337657.md](anthos-service-mesh-samples-271337657.md) | [anthos-service-mesh-samples-271337657.yaml](anthos-service-mesh-samples-271337657.yaml) |
 | anthos-service-mesh-workshop-229133141 | evidence_only | [anthos-service-mesh-workshop-229133141.md](anthos-service-mesh-workshop-229133141.md) | [anthos-service-mesh-workshop-229133141.yaml](anthos-service-mesh-workshop-229133141.yaml) |
+| anthos-workshop-186030539 | evidence_only | [anthos-workshop-186030539.md](anthos-workshop-186030539.md) | [anthos-workshop-186030539.yaml](anthos-workshop-186030539.yaml) |
+| apf-1380356270 | evidence_only | [apf-1380356270.md](apf-1380356270.md) | [apf-1380356270.yaml](apf-1380356270.yaml) |
+| apigee-anthos-service-mesh-demo-483449069 | evidence_only | [apigee-anthos-service-mesh-demo-483449069.md](apigee-anthos-service-mesh-demo-483449069.md) | [apigee-anthos-service-mesh-demo-483449069.yaml](apigee-anthos-service-mesh-demo-483449069.yaml) |
+| apigee-samples-586049968 | evidence_only | [apigee-samples-586049968.md](apigee-samples-586049968.md) | [apigee-samples-586049968.yaml](apigee-samples-586049968.yaml) |
+| app-gradle-plugin-54140467 | evidence_only | [app-gradle-plugin-54140467.md](app-gradle-plugin-54140467.md) | [app-gradle-plugin-54140467.yaml](app-gradle-plugin-54140467.yaml) |
+| app-large-data-sharing-golang-621900987 | evidence_only | [app-large-data-sharing-golang-621900987.md](app-large-data-sharing-golang-621900987.md) | [app-large-data-sharing-golang-621900987.yaml](app-large-data-sharing-golang-621900987.yaml) |
+| app-large-data-sharing-java-621900681 | evidence_only | [app-large-data-sharing-java-621900681.md](app-large-data-sharing-java-621900681.md) | [app-large-data-sharing-java-621900681.yaml](app-large-data-sharing-java-621900681.yaml) |
+| app-maven-plugin-54131052 | evidence_only | [app-maven-plugin-54131052.md](app-maven-plugin-54131052.md) | [app-maven-plugin-54131052.yaml](app-maven-plugin-54131052.yaml) |
 | bigquery-agent-analytics-plugins-1441457058 | evidence_only | [bigquery-agent-analytics-plugins-1441457058.md](bigquery-agent-analytics-plugins-1441457058.md) | [bigquery-agent-analytics-plugins-1441457058.yaml](bigquery-agent-analytics-plugins-1441457058.yaml) |
 | bigquery-agent-analytics-sdk-1206373064 | evidence_only | [bigquery-agent-analytics-sdk-1206373064.md](bigquery-agent-analytics-sdk-1206373064.md) | [bigquery-agent-analytics-sdk-1206373064.yaml](bigquery-agent-analytics-sdk-1206373064.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |

@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:15:53+00:00'
+evidence_fingerprint: 667028f64b7ec25819c59286b8ee1b4f7d757a2609214b731a91cc8e4b01d529
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-eks-serverless-drainer
+  repository_id: 198470006
+  url: https://github.com/awslabs/amazon-eks-serverless-drainer
+  description: Amazon EKS node drainer with AWS Lambda.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-07-24T14:17:50Z'
+  stars: 61
+  readme_url: https://github.com/awslabs/amazon-eks-serverless-drainer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d344c33a788ec61d7f98e12e1cafcc4486b4e737
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - libs.sh
+  - main.sh
+  repository_tree:
+    status: captured
+    sha: b535606bd642ca0262c248b31df4afcd22204783
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon EKS node drainer with AWS Lambda.
+  why_used: Amazon EKS node drainer with AWS Lambda.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: libs.sh, main.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-eks-serverless-drainer/blob/master/README.md
+  path: README.md
+  blob_sha: d344c33a788ec61d7f98e12e1cafcc4486b4e737
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: aa1761ed434ae1cdb75350a65f94f3ee181d79a5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 3424
+    Makefile: 2971
+- type: Git tree
+  status: captured
+  sha: b535606bd642ca0262c248b31df4afcd22204783
+  truncated: false
+- type: source_file
+  path: libs.sh
+  blob_sha: eb18b0de74ff8bddbe300c5441f253eaada3db25
+  retrieved: true
+- type: source_file
+  path: main.sh
+  blob_sha: 99f35e0749381844030efc6913b001d4da6ece58
+  retrieved: true

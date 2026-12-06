@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T09:07:50+00:00'
-evidence_fingerprint: 44fb3faef411368adae2d65e89e36a9b2441ecc1b17e2710656d253686a08824
+generated_at: '2026-12-06T02:15:37+00:00'
+evidence_fingerprint: 0b032a494efbb79f8563b722b37bb93d7d2286b86abecf9f5efc5b1a071e901e
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -44,7 +44,12 @@ analysis:
     internal APIs, such as those used by microservices and data APIs.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - HCL
+    - Shell
+    - JavaScript
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - '@aws-sdk/client-ec2'
@@ -123,7 +128,12 @@ evidence_sources:
   blob_sha: 91f88516ce5558bbc6f72a02d2d06779569d8768
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 65190
+    HCL: 24506
+    Shell: 14782
+    JavaScript: 4621
+    Dockerfile: 662
 - type: Git tree
   status: captured
   sha: 296ff9085bea01ea3182c0773dfa566aae2f623b

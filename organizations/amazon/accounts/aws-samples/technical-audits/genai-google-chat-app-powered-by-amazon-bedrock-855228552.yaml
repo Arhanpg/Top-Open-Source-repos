@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T08:59:02+00:00'
-evidence_fingerprint: c587592a709c3027c72f182a9b8286a603d53f014b5183a88b605e1b714edfc9
+generated_at: '2026-12-06T02:08:33+00:00'
+evidence_fingerprint: e7994b7a9bd11f957ef49ec0848c2c9a6e14918caae1987396791f4e7bef13ad
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -38,7 +38,11 @@ analysis:
     integration of Knoweldge bases for Amazon Bedrock with chat Apps available in Google Workspaces.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - HCL
+    - Shell
+    - Batchfile
     frameworks_and_libraries: []
     dependencies:
     - aws-cdk-lib
@@ -86,7 +90,11 @@ evidence_sources:
   blob_sha: 349c0f52f1a37b6df535de2b74284f56c0b4c9c7
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 13890
+    HCL: 9237
+    Shell: 2442
+    Batchfile: 437
 - type: Git tree
   status: captured
   sha: b7c4994d5143426f83d66cf17b23fbe6acdba079

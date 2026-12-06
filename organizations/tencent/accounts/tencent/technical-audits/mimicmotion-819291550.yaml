@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:14:17+00:00'
+evidence_fingerprint: 50867fc177cbc8fd8ff6d7bdb8d43ab55bd65c4f54ae3f7b2ef0db9eec849b24
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/MimicMotion
+  repository_id: 819291550
+  url: https://github.com/Tencent/MimicMotion
+  description: High-Quality Human Motion Video Generation with Confidence-aware Pose Guidance
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-18T06:29:12Z'
+  stars: 2697
+  readme_url: https://github.com/Tencent/MimicMotion/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3b8f8ea23d81aacc59676a4ed0fcba9ba7f58d3d
+  manifest_paths: []
+  source_files_inspected:
+  - constants.py
+  - inference.py
+  repository_tree:
+    status: captured
+    sha: 26674a5ca56db74fc687adf600b85925b93c8e3e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[ 1 Tencent 2 Shanghai Jiao Tong University]'
+  why_used: High-Quality Human Motion Video Generation with Confidence-aware Pose Guidance
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: constants.py, inference.py,
+    mimicmotion/__init__.py, mimicmotion/dwpose/__init__.py'
+  setup_and_usage:
+  - 'Quickstart: For the initial released version of the model checkpoint, it supports generating videos with a
+    maximum of 72 frames at a 576x1024 resolution. If you encounter insufficient memory issues, you can appropriately
+    reduce the number of frames.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/MimicMotion/blob/main/README.md
+  path: README.md
+  blob_sha: 3b8f8ea23d81aacc59676a4ed0fcba9ba7f58d3d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 124360
+- type: Git tree
+  status: captured
+  sha: 26674a5ca56db74fc687adf600b85925b93c8e3e
+  truncated: false
+- type: source_file
+  path: constants.py
+  blob_sha: c3ce1d4e15d83e3d0e16d07b0cd91d6debc1be19
+  retrieved: true
+- type: source_file
+  path: inference.py
+  blob_sha: 8074b7966f7e2ff4c072fd12059bd99d5f02f9a5
+  retrieved: true
+- type: source_file
+  path: mimicmotion/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: mimicmotion/dwpose/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

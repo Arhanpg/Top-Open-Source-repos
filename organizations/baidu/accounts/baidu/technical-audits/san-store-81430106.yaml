@@ -1,0 +1,178 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:19:45+00:00'
+evidence_fingerprint: e470bd5f808565a928e9af2b4ad2ee5ac41211f7e5c96e3f33863c4fe04e87ea
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/san-store
+  repository_id: 81430106
+  url: https://github.com/baidu/san-store
+  description: Application States Management for San
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-19T10:33:08Z'
+  stars: 62
+  readme_url: https://github.com/baidu/san-store/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 30994a65a9372ea27abb7a987863375edab55b6c
+  manifest_paths:
+  - package.json
+  - example/todos-multiple-store/package.json
+  - example/todos/package.json
+  source_files_inspected:
+  - example/todos-multiple-store/src/index.js
+  - example/todos-multiple-store/src/service/index.js
+  - example/todos/config/index.js
+  - example/todos-multiple-store/src/containers/category/add.js
+  repository_tree:
+    status: captured
+    sha: 66aa42d12b6f0f797ab3eb60b9667416f649c2cc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: San 框架的官方应用状态管理套件，其理念是类似 flux 的单向流。
+  why_used: Application States Management for San
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - EJS
+    - HTML
+    - Less
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/eslint-parser'
+    - '@babel/eslint-plugin'
+    - '@babel/preset-env'
+    - '@ecomfe/eslint-config'
+    - '@ecomfe/stylelint-config'
+    - '@rollup/plugin-replace'
+    - '@typescript-eslint/parser'
+    - axios
+    - babel-core
+    - babel-loader
+    - babel-plugin-import
+    - babel-plugin-transform-runtime
+    - babel-preset-es2015
+    - babel-preset-stage-2
+    - babel-register
+    - babel-runtime
+    - connect-history-api-fallback
+    - cross-env
+    - css-loader
+    - eslint
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - eslint-plugin-san
+    - eventsource-polyfill
+    - express
+    - extract-text-webpack-plugin
+    - file-loader
+    - font-awesome
+    - html-loader
+    - html-webpack-plugin
+    - http-proxy-middleware
+    - husky
+    - jasmine
+    - jasmine-core
+    - jquery
+    - json-loader
+    - karma
+    - karma-chrome-launcher
+    - karma-jasmine
+    - karma-sourcemap-loader
+    - karma-webpack
+    - less
+    - less-loader
+    - lint-staged
+    - moment
+    - ora
+    - postcss-import
+    - postcss-url
+    - prettier
+    - rollup
+    - rollup-plugin-babel
+    - san
+    - san-cli
+    - san-composition
+    - san-eslint-parser
+    - san-loader
+    - san-router
+    - san-store
+    - san-update
+    - shelljs
+    - style-loader
+    - stylelint
+    - uglify-js
+    - url-loader
+    - webpack
+    - webpack-cli
+    - webpack-dev-middleware
+    - webpack-dev-server
+    - webpack-hot-middleware
+    - webpack-merge
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/todos-multiple-store/src/index.js,
+    example/todos-multiple-store/src/service/index.js, example/todos/config/index.js, example/todos-multiple-store/src/containers/category/add.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/san-store/blob/master/README.md
+  path: README.md
+  blob_sha: 30994a65a9372ea27abb7a987863375edab55b6c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 33ba0e553067efb2a4401495f861ea4ae97ca705
+  retrieved: true
+- type: manifest
+  path: example/todos-multiple-store/package.json
+  blob_sha: a49992fdc036790c55f58e6add22fb75ef34f0cb
+  retrieved: true
+- type: manifest
+  path: example/todos/package.json
+  blob_sha: 8f0458d207dc33189e53cf38e96f416c9d67c809
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 457612
+    EJS: 1088
+    HTML: 915
+    Less: 608
+    CSS: 424
+- type: Git tree
+  status: captured
+  sha: 66aa42d12b6f0f797ab3eb60b9667416f649c2cc
+  truncated: false
+- type: source_file
+  path: example/todos-multiple-store/src/index.js
+  blob_sha: 151c3e59dbb952aa99c2359f3b1579a345ee9c12
+  retrieved: true
+- type: source_file
+  path: example/todos-multiple-store/src/service/index.js
+  blob_sha: 4745f83ad3c53e48fc3a44ca654942f727589863
+  retrieved: true
+- type: source_file
+  path: example/todos/config/index.js
+  blob_sha: 316afb97c0f3f38d431e14ddca84bc74c347ef97
+  retrieved: true
+- type: source_file
+  path: example/todos-multiple-store/src/containers/category/add.js
+  blob_sha: 0097fc944177274bd71b035415046a212f12d854
+  retrieved: true

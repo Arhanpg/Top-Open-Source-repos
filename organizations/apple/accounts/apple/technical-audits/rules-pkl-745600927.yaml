@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:01:53+00:00'
+evidence_fingerprint: ca34ebabf05b288ccf2c75c062fc967b1190398c944745bfdf5c13ff2e75580c
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/rules_pkl
+  repository_id: 745600927
+  url: https://github.com/apple/rules_pkl
+  description: Bazel build rules for Pkl
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T13:02:06Z'
+  stars: 38
+  readme_url: https://github.com/apple/rules_pkl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2daa74afe51f56cdaba152a3d951b47c06bd89ce
+  manifest_paths: []
+  source_files_inspected:
+  - pkl/private/org/pkl_lang/bazel/symlinks/Symlinks.java
+  - pkl/private/run_pkl_script.sh
+  - scripts/prep-bcr-pr.sh
+  - scripts/push-release-artifacts.sh
+  repository_tree:
+    status: captured
+    sha: ff7ff41b6ac36122e9a4bbb95c4ec33aeb5861c0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[Pkl] is an embeddable configuration language with rich support for data templating and validation.
+    It can be used from the command line, integrated in a build pipeline, or embedded in a program. Pkl scales from
+    small to large, simple to complex, ad-hoc to repetitive configuration tasks.'
+  why_used: Bazel build rules for Pkl
+  core_features: []
+  technology_stack:
+    languages:
+    - Starlark
+    - Pkl
+    - Python
+    - Shell
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pkl/private/org/pkl_lang/bazel/symlinks/Symlinks.java,
+    pkl/private/run_pkl_script.sh, scripts/prep-bcr-pr.sh, scripts/push-release-artifacts.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/rules_pkl/blob/main/README.md
+  path: README.md
+  blob_sha: 2daa74afe51f56cdaba152a3d951b47c06bd89ce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Starlark: 196713
+    Pkl: 34314
+    Python: 15543
+    Shell: 12566
+    Java: 10564
+- type: Git tree
+  status: captured
+  sha: ff7ff41b6ac36122e9a4bbb95c4ec33aeb5861c0
+  truncated: false
+- type: source_file
+  path: pkl/private/org/pkl_lang/bazel/symlinks/Symlinks.java
+  blob_sha: 5039028b64e90b5a9cbea01745eba6cc4f46a410
+  retrieved: true
+- type: source_file
+  path: pkl/private/run_pkl_script.sh
+  blob_sha: 05a7ef234f05ef0330cccbbad2fcfabd26504248
+  retrieved: true
+- type: source_file
+  path: scripts/prep-bcr-pr.sh
+  blob_sha: 7fc3d08acdbfa1afd2e6c54e89d3d05cbadbfaa3
+  retrieved: true
+- type: source_file
+  path: scripts/push-release-artifacts.sh
+  blob_sha: daca50bb42f8cffa6284fcf2c79e8747b4de3878
+  retrieved: true

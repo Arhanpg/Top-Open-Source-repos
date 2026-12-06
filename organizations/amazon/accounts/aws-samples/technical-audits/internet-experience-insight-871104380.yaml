@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T18:47:40+00:00'
-evidence_fingerprint: 7ef0f1c64643ede006cce1989eb468f261a943a4badbc0aafd56a9375106b82f
+generated_at: '2026-12-06T02:22:33+00:00'
+evidence_fingerprint: 6ecf31e74649456ae92146a48f301107a7c5ed56af18baf8e092b27e5ea6c128
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -35,7 +35,9 @@ analysis:
   why_used: 在您通过亚马逊云科技提供互联网服务的旅程中，用户的访问体验对您的应用至关重要，但来自互联网的不可预知性会对用户访问的体验产生不确定性。互联网性能观测是我们运营互联网服务的一个重要的组成部分，通过收集来自客户端和服务端以及第三方的数据，描绘出用户通过互联网访问云上应用的网络层感受群体画像，最终寻找到优化的方案。
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Jupyter Notebook
     frameworks_and_libraries: []
     dependencies:
     - Jinja2
@@ -164,7 +166,9 @@ evidence_sources:
   blob_sha: d07f32cff4274b0d44c8348e5dc58884f1abc319
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 13487
+    Jupyter Notebook: 12743
 - type: Git tree
   status: captured
   sha: 8d2db344b80421970030ada35c8f3dfea263c43e

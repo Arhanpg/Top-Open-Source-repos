@@ -1,0 +1,227 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:07:21+00:00'
+evidence_fingerprint: 7887f3cc2bf1af9cef561a980ec6a4f5e481c8ed1b35813775f89dcb0c9a993b
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/abfs
+  repository_id: 1398674293
+  url: https://github.com/google/abfs
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T03:08:51Z'
+  stars: 127
+  readme_url: https://github.com/google/abfs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 40664b06db86722e8a9247ed0c2b46d21dd39bee
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - cas/Makefile
+  - casfuse/Makefile
+  - third_party/cwalk/go.mod
+  source_files_inspected:
+  - cmd/rbetap/main.go
+  - ares/grpc/server/server.go
+  - cas/cmd/args/args.go
+  - cas/cmd/args/fstypes.go
+  repository_tree:
+    status: captured
+    sha: c1189b9a1ceaf13acac318b161017087314ed97c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Another Build File Service (ABFS) speeds up the checkouts and builds of large code repositories. The
+    initial focus is on accelerating Android development but there is also some ongoing work to add Bazel support.
+    Internally at Google, we see Android checkouts in seconds and builds in minutes.
+  why_used: Another Build File Service (ABFS) speeds up the checkouts and builds of large code repositories. The
+    initial focus is on accelerating Android development but there is also some ongoing work to add Bazel support.
+    Internally at Google, we see Android checkouts in seconds and builds in minutes.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Starlark
+    - Makefile
+    - Shell
+    - C++
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - al.essio.dev/pkg/shellescape
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/longrunning
+    - cloud.google.com/go/pubsub/v2
+    - dario.cat/mergo
+    - github.com/DataDog/zstd
+    - github.com/Microsoft/go-winio
+    - github.com/ProtonMail/go-crypto
+    - github.com/aviddiviner/go-murmur
+    - github.com/bazelbuild/remote-apis
+    - github.com/bazelbuild/remote-apis-sdks
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/cloudflare/circl
+    - github.com/cyphar/filepath-securejoin
+    - github.com/dgraph-io/badger/v4
+    - github.com/dgraph-io/ristretto/v2
+    - github.com/dustin/go-humanize
+    - github.com/edsrzf/mmap-go
+    - github.com/emirpasic/gods
+    - github.com/envoyproxy/go-control-plane/envoy
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/gammazero/deque
+    - github.com/go-git/gcfg
+    - github.com/go-git/go-billy/v5
+    - github.com/go-git/go-git
+    - github.com/go-git/go-git/v5
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/gofrs/flock
+    - github.com/golang/glog
+    - github.com/golang/groupcache
+    - github.com/google/flatbuffers
+    - github.com/google/ninja-go
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/gorilla/mux
+    - github.com/hashicorp/go-version
+    - github.com/hashicorp/golang-lru/v2
+    - github.com/iafan/cwalk
+    - github.com/jbenet/go-context
+    - github.com/jellydator/ttlcache/v3
+    - github.com/kevinburke/ssh_config
+    - github.com/klauspost/compress
+    - github.com/klauspost/cpuid/v2
+    - github.com/mergestat/timediff
+    - github.com/mitchellh/colorstring
+    - github.com/munnerz/goautoneg
+    - github.com/mwitkow/grpc-proxy
+    - github.com/otiai10/copy
+    - github.com/otiai10/mint
+    - github.com/pjbgf/sha1cd
+    - github.com/pkg/xattr
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/rivo/uniseg
+    - github.com/samber/go-psi
+    - github.com/schollz/progressbar/v3
+    - github.com/sergi/go-diff
+    - github.com/skeema/knownhosts
+    - github.com/spf13/pflag
+    - github.com/ssgelm/cookiejarparser
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - github.com/xanzy/ssh-agent
+    - go.coder.com/cli
+    - go.opencensus.io
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - go.uber.org/atomic
+    - go.uber.org/multierr
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/bytestream
+    - google.golang.org/genproto/googleapis/rpc
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/rbetap/main.go,
+    ares/grpc/server/server.go, cas/cmd/args/args.go, cas/cmd/args/fstypes.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: Eligibility for the [Google Open Source Software Vulnerability Rewards'
+  - 'Security: Program](https://bughunters.google.com/open-source-security) is determined by'
+  - 'Security: the [Google Open Source Software Vulnerability Reward Program'
+  - 'Security: Rules](https://bughunters.google.com/about/rules/open-source/google-open-source-software-vulnerability-reward-program-rules).'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/abfs/blob/main/README.md
+  path: README.md
+  blob_sha: 40664b06db86722e8a9247ed0c2b46d21dd39bee
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 70ad4d9b6f2c6e0b9d7c5128b6015891b86d6613
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 2b2e3bc64a6eb3cebaa6b1a6887fa00d01f87f7d
+  retrieved: true
+- type: manifest
+  path: cas/Makefile
+  blob_sha: 0d860c80fc59ee72edbebff1bc06e3c6b2fad8e0
+  retrieved: true
+- type: manifest
+  path: casfuse/Makefile
+  blob_sha: ff8a12927dab5d0edd0c2adf4b83edb30ed5a2e6
+  retrieved: true
+- type: manifest
+  path: third_party/cwalk/go.mod
+  blob_sha: ca2f2c208f6d0f7ab0d9d0fca5a6bedc52126f71
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 3725661
+    Starlark: 13904
+    Makefile: 12812
+    Shell: 8034
+    C++: 1046
+    C: 657
+- type: Git tree
+  status: captured
+  sha: c1189b9a1ceaf13acac318b161017087314ed97c
+  truncated: false
+- type: source_file
+  path: cmd/rbetap/main.go
+  blob_sha: f9984ab71d1c54f3a1633d8d3dc0ad497fdd3938
+  retrieved: true
+- type: source_file
+  path: ares/grpc/server/server.go
+  blob_sha: acf402d3d2f1097f96f7eb22d81e7e0c5aaaed71
+  retrieved: true
+- type: source_file
+  path: cas/cmd/args/args.go
+  blob_sha: 2bdef2457fe57858b83641b64ebce52fbda7a5e8
+  retrieved: true
+- type: source_file
+  path: cas/cmd/args/fstypes.go
+  blob_sha: be165adb5e1960d78e0de71b95d8130e8aaa854a
+  retrieved: true

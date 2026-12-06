@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-05T15:23:50+00:00
+Updated: 2026-12-06T02:23:11+00:00
 
 ## Status counts
 
-- evidence_only: 91
+- evidence_only: 98
 - manual_reviewed: 3
 
 ## Repository dossiers
@@ -23,6 +23,7 @@ Updated: 2026-12-05T15:23:50+00:00
 | a-tale-of-three-cities-265093175 | evidence_only | [a-tale-of-three-cities-265093175.md](a-tale-of-three-cities-265093175.md) | [a-tale-of-three-cities-265093175.yaml](a-tale-of-three-cities-265093175.yaml) |
 | aadb2c-migration-1093581650 | evidence_only | [aadb2c-migration-1093581650.md](aadb2c-migration-1093581650.md) | [aadb2c-migration-1093581650.yaml](aadb2c-migration-1093581650.yaml) |
 | aadconnectconfigdocumenter-57305206 | evidence_only | [aadconnectconfigdocumenter-57305206.md](aadconnectconfigdocumenter-57305206.md) | [aadconnectconfigdocumenter-57305206.yaml](aadconnectconfigdocumenter-57305206.yaml) |
+| aaronlocker-162219743 | evidence_only | [aaronlocker-162219743.md](aaronlocker-162219743.md) | [aaronlocker-162219743.yaml](aaronlocker-162219743.yaml) |
 | abap-sdk-for-azure-124694095 | evidence_only | [abap-sdk-for-azure-124694095.md](abap-sdk-for-azure-124694095.md) | [abap-sdk-for-azure-124694095.yaml](abap-sdk-for-azure-124694095.yaml) |
 | abs-csa-assets-744583961 | evidence_only | [abs-csa-assets-744583961.md](abs-csa-assets-744583961.md) | [abs-csa-assets-744583961.yaml](abs-csa-assets-744583961.yaml) |
 | aces-1177324361 | evidence_only | [aces-1177324361.md](aces-1177324361.md) | [aces-1177324361.yaml](aces-1177324361.yaml) |
@@ -102,6 +103,12 @@ Updated: 2026-12-05T15:23:50+00:00
 | asl-stem-wiki-863164866 | evidence_only | [asl-stem-wiki-863164866.md](asl-stem-wiki-863164866.md) | [asl-stem-wiki-863164866.yaml](asl-stem-wiki-863164866.yaml) |
 | asrdfd-578903321 | evidence_only | [asrdfd-578903321.md](asrdfd-578903321.md) | [asrdfd-578903321.yaml](asrdfd-578903321.yaml) |
 | astra-357023796 | evidence_only | [astra-357023796.md](astra-357023796.md) | [astra-357023796.yaml](astra-357023796.yaml) |
+| ata-auditing-100734057 | evidence_only | [ata-auditing-100734057.md](ata-auditing-100734057.md) | [ata-auditing-100734057.yaml](ata-auditing-100734057.yaml) |
+| atac-454947762 | evidence_only | [atac-454947762.md](atac-454947762.md) | [atac-454947762.yaml](atac-454947762.yaml) |
+| avgen-bench-1182515666 | evidence_only | [avgen-bench-1182515666.md](avgen-bench-1182515666.md) | [avgen-bench-1182515666.yaml](avgen-bench-1182515666.yaml) |
+| ax2012armtemplates-129165785 | evidence_only | [ax2012armtemplates-129165785.md](ax2012armtemplates-129165785.md) | [ax2012armtemplates-129165785.yaml](ax2012armtemplates-129165785.yaml) |
+| az302-eisenzimmer-2-14-smcsts-755233501 | evidence_only | [az302-eisenzimmer-2-14-smcsts-755233501.md](az302-eisenzimmer-2-14-smcsts-755233501.md) | [az302-eisenzimmer-2-14-smcsts-755233501.yaml](az302-eisenzimmer-2-14-smcsts-755233501.yaml) |
+| azd-for-beginners-1053308572 | evidence_only | [azd-for-beginners-1053308572.md](azd-for-beginners-1053308572.md) | [azd-for-beginners-1053308572.yaml](azd-for-beginners-1053308572.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

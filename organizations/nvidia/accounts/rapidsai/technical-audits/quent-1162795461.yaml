@@ -1,0 +1,207 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:13:45+00:00'
+evidence_fingerprint: 235fa7bfaee7e0e549fd751426608ee9b2c9e79dfa3a89df53aed666a07c75b3
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/quent
+  repository_id: 1162795461
+  url: https://github.com/rapidsai/quent
+  description: An experimental framework to help build application-specific perfomance analysis tools
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T15:27:36Z'
+  stars: 15
+  readme_url: https://github.com/rapidsai/quent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1b2189f12e25acfc2f8ac9878e3a6eab6dbaff1f
+  manifest_paths:
+  - Cargo.toml
+  - Dockerfile
+  - proto/Cargo.toml
+  - ui/package.json
+  - benchmarks/bench/Cargo.toml
+  - benchmarks/types/Cargo.toml
+  source_files_inspected:
+  - benchmarks/bench/src/frameworks/mod.rs
+  - benchmarks/bench/src/langs/mod.rs
+  - benchmarks/bench/src/main.rs
+  - benchmarks/implementations/rust/common/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: e04e788517b24dbd8477888168034e3bc9b12a47
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Quent
+  why_used: An experimental framework to help build application-specific perfomance analysis tools
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - TypeScript
+    - Svelte
+    - JavaScript
+    - Python
+    - C++
+    - CSS
+    - Shell
+    - HTML
+    - Dockerfile
+    - C
+    - Nix
+    frameworks_and_libraries: []
+    dependencies:
+    - '@playwright/test'
+    - '@quent/client'
+    - '@quent/components'
+    - '@quent/hooks'
+    - '@quent/utils'
+    - '@radix-ui/react-accordion'
+    - '@radix-ui/react-collapsible'
+    - '@radix-ui/react-dropdown-menu'
+    - '@radix-ui/react-hover-card'
+    - '@radix-ui/react-navigation-menu'
+    - '@radix-ui/react-popover'
+    - '@radix-ui/react-scroll-area'
+    - '@radix-ui/react-select'
+    - '@radix-ui/react-slot'
+    - '@radix-ui/react-tabs'
+    - '@tailwindcss/vite'
+    - '@tanstack/react-query'
+    - '@tanstack/react-query-devtools'
+    - '@tanstack/react-router'
+    - '@tanstack/react-router-devtools'
+    - '@tanstack/react-table'
+    - '@tanstack/react-virtual'
+    - '@tanstack/router-cli'
+    - '@tanstack/router-vite-plugin'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - '@vitest/coverage-v8'
+    - '@xyflow/react'
+    - chrono
+    - clap
+    - class-variance-authority
+    - clsx
+    - comfy-table
+    - echarts
+    - echarts-for-react
+    - elkjs
+    - fflate
+    - jotai
+    - jotai-family
+    - jsdom
+    - lucide-react
+    - msw
+    - prost
+    - quent-bench-types
+    - react
+    - react-dom
+    - react-resizable-panels
+    - rollup-plugin-visualizer
+    - serde
+    - serde_json
+    - statrs
+    - strum
+    - sysinfo
+    - tailwind-merge
+    - tailwindcss
+    - tailwindcss-animate
+    - tempfile
+    - tonic
+    - tonic-prost
+    - tonic-prost-build
+    - vite
+    - vite-plus
+    - vitest
+    - zod
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmarks/bench/src/frameworks/mod.rs,
+    benchmarks/bench/src/langs/mod.rs, benchmarks/bench/src/main.rs, benchmarks/implementations/rust/common/src/lib.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/quent/blob/main/README.md
+  path: README.md
+  blob_sha: 1b2189f12e25acfc2f8ac9878e3a6eab6dbaff1f
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 40e3e98a418af9b91482491a83540db847f0d9d8
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 18c93faa3e180acb2dfd160f9a30ef1aa205d483
+  retrieved: true
+- type: manifest
+  path: proto/Cargo.toml
+  blob_sha: c9547505332c759ebe745049812eb180ccb0b417
+  retrieved: true
+- type: manifest
+  path: ui/package.json
+  blob_sha: c6ceb72df290b345efa255668384556dcc81f1dc
+  retrieved: true
+- type: manifest
+  path: benchmarks/bench/Cargo.toml
+  blob_sha: d5810703c5ff272a6906dc80960b5dca958e0f88
+  retrieved: true
+- type: manifest
+  path: benchmarks/types/Cargo.toml
+  blob_sha: f75b58d25490985e2b700ab194955b921b9e13cf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 2515917
+    TypeScript: 2490476
+    Svelte: 131167
+    JavaScript: 40103
+    Python: 32334
+    C++: 31022
+    CSS: 27907
+    Shell: 3711
+    HTML: 1719
+    Dockerfile: 1599
+    C: 1250
+    Nix: 1114
+- type: Git tree
+  status: captured
+  sha: e04e788517b24dbd8477888168034e3bc9b12a47
+  truncated: false
+- type: source_file
+  path: benchmarks/bench/src/frameworks/mod.rs
+  blob_sha: 3173f141f242585cb22823b1f6a3e019dd313443
+  retrieved: true
+- type: source_file
+  path: benchmarks/bench/src/langs/mod.rs
+  blob_sha: 11e44d3473278aa2d0f3c46731bb206a6223ad52
+  retrieved: true
+- type: source_file
+  path: benchmarks/bench/src/main.rs
+  blob_sha: c327fecde4c3700d9cd8d94730f949f74744fc63
+  retrieved: true
+- type: source_file
+  path: benchmarks/implementations/rust/common/src/lib.rs
+  blob_sha: 4ef19868832ccd4c15f128a7216dd470811e5a25
+  retrieved: true

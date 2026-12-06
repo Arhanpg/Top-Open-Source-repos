@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:06:57+00:00'
+evidence_fingerprint: a249dc2d958326fbe09b3d460f95bf7bab41c89106f49443d67eace6ddb410fa
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/cap-hana-exercises-codejam
+  repository_id: 475107882
+  url: https://github.com/SAP-samples/cap-hana-exercises-codejam
+  description: This repo contains the exercise instructions, starting template code, and sample solution for the
+    CodeJam based on SAP Cloud Application Programming Model.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T22:06:54Z'
+  stars: 66
+  readme_url: https://github.com/SAP-samples/cap-hana-exercises-codejam/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9590bc39bbeda26c1e5ffa2c65f6a4c433afa7a7
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  - docs/package.json
+  - solution/MyHANAApp/package.json
+  - solution/MyHANAApp/app/interaction_items/package.json
+  - solution/MyHANAApp/app/router/package.json
+  source_files_inspected:
+  - solution/MyHANAApp/app/interaction_items/webapp/Component.js
+  - solution/MyHANAApp/srv/interaction_srv.js
+  repository_tree:
+    status: captured
+    sha: 8b081fa79038a4f051d65d05a829381aea3a0f32
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this CodeJam you will build a full-stack application using SAP Cloud Application Programming Model
+    (CAP) and SAP HANA Cloud, progressing through 8 exercises from project setup to deployment.
+  why_used: This repo contains the exercise instructions, starting template code, and sample solution for the CodeJam
+    based on SAP Cloud Application Programming Model.
+  core_features: []
+  technology_stack:
+    languages:
+    - CAP CDS
+    - HTML
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@agentmarkup/vite'
+    - '@cap-js/cds-types'
+    - '@cap-js/hana'
+    - '@cap-js/sqlite'
+    - '@sap/approuter'
+    - '@sap/cds'
+    - '@sap/cds-common-content'
+    - '@sap/cds-dk'
+    - '@sap/ux-ui5-tooling'
+    - '@sap/xssec'
+    - '@ui5/cli'
+    - express
+    - mermaid
+    - vitepress
+    - vitepress-plugin-mermaid
+    - vitest
+    - vue
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: solution/MyHANAApp/app/interaction_items/webapp/Component.js,
+    solution/MyHANAApp/srv/interaction_srv.js'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues (affects Exercise 3): When creating the HDI Container instance in Exercise 3, the Business Application
+    Studio tooling sometimes does not properly wait for the container creation. In these situations, simply wait
+    a moment for creation to complete and then repeat the step.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/cap-hana-exercises-codejam/blob/main/README.md
+  path: README.md
+  blob_sha: 9590bc39bbeda26c1e5ffa2c65f6a4c433afa7a7
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 16d3df3e22d0dc3d80492cdd1bf5d3c6c7328c61
+  retrieved: true
+- type: manifest
+  path: docs/package.json
+  blob_sha: 8eeb507a5ac8171a3f393ddf6578548891682396
+  retrieved: true
+- type: manifest
+  path: solution/MyHANAApp/package.json
+  blob_sha: 67750dd9dd5c2aa529d79a384b396e1d8644e64d
+  retrieved: true
+- type: manifest
+  path: solution/MyHANAApp/app/interaction_items/package.json
+  blob_sha: 8cc021d3b27d8436ade8f2d73896870286a5ff16
+  retrieved: true
+- type: manifest
+  path: solution/MyHANAApp/app/router/package.json
+  blob_sha: f469c271b885607ebc7dba2a4fce08bba483c76b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CAP CDS: 8285
+    HTML: 5363
+    JavaScript: 4696
+    Dockerfile: 1250
+- type: Git tree
+  status: captured
+  sha: 8b081fa79038a4f051d65d05a829381aea3a0f32
+  truncated: false
+- type: source_file
+  path: solution/MyHANAApp/app/interaction_items/webapp/Component.js
+  blob_sha: 42f5c5891be788cd046a4de27b9ee0015ecf4e92
+  retrieved: true
+- type: source_file
+  path: solution/MyHANAApp/srv/interaction_srv.js
+  blob_sha: 3c8f2a09d8689717a65ea45e978ce21dceca5ee3
+  retrieved: true

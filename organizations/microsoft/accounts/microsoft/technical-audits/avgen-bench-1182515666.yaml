@@ -1,0 +1,187 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:06:17+00:00'
+evidence_fingerprint: c4cdaddf4344fc388ae24491bd0461320e7cddafc8164c13d67e20e9a292ab1e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AVGen-Bench
+  repository_id: 1182515666
+  url: https://github.com/microsoft/AVGen-Bench
+  description: '[ICML26] AVGen-Bench is a task-driven benchmark for multi-granular evaluation of Text-to-Audio-Video
+    (T2AV) generation.'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-02T05:13:00Z'
+  stars: 37
+  readme_url: https://github.com/microsoft/AVGen-Bench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 806115bad18729fadaf2e84b34adb1c056527283
+  manifest_paths:
+  - eval/audiobox-aesthetics/pyproject.toml
+  - eval/Q-Align/pyproject.toml
+  - eval/syncnet_python/requirements.txt
+  - eval/videophy/requirements.txt
+  - third_party/Ovi/requirements.txt
+  - third_party/LTX-2/packages/ltx-core/pyproject.toml
+  source_files_inspected:
+  - eval/audiobox-aesthetics/src/audiobox_aesthetics/cli.py
+  - eval/Syncformer/main.py
+  - eval/audiobox-aesthetics/src/audiobox_aesthetics/infer.py
+  repository_tree:
+    status: captured
+    sha: dccea0be797ce3c9874d358928c8ca3bfa0ff10c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AVGen-Bench is a **task-driven benchmark** for multi-granular evaluation of Text-to-Audio-Video (T2AV)
+    generation.
+  why_used: '[ICML26] AVGen-Bench is a task-driven benchmark for multi-granular evaluation of Text-to-Audio-Video
+    (T2AV) generation.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Jupyter Notebook
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - bitsandbytes
+    - cchardet
+    - chardet
+    - dashscope
+    - decord
+    - diffusers
+    - easydict
+    - einops
+    - einops-exts
+    - fastapi
+    - flask
+    - ftfy
+    - gradio
+    - gradio_client
+    - h5py
+    - httpx
+    - huggingface_hub
+    - icecream
+    - imageio
+    - imageio-ffmpeg
+    - librosa
+    - markdown2
+    - moviepy
+    - numpy
+    - omegaconf
+    - open-clip-torch
+    - opencv-contrib-python
+    - opencv-python
+    - optimum-quanto
+    - pandas
+    - peft
+    - protobuf
+    - pydantic
+    - python_speech_features
+    - requests
+    - rich
+    - ruamel.yaml
+    - safetensors
+    - scenedetect
+    - scikit-learn
+    - scipy
+    - sconf
+    - sentencepiece
+    - shortuuid
+    - submitit
+    - tensorboard
+    - tensorboardX
+    - timm
+    - tokenizers
+    - torch
+    - torchaudio
+    - torchvision
+    - tqdm
+    - transformers
+    - uvicorn
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: eval/audiobox-aesthetics/src/audiobox_aesthetics/cli.py,
+    eval/Syncformer/main.py, eval/audiobox-aesthetics/src/audiobox_aesthetics/__init__.py, eval/audiobox-aesthetics/src/audiobox_aesthetics/infer.py'
+  setup_and_usage:
+  - 'Installation: To ensure reproducibility and minimize dependency conflicts, each evaluation module uses a dedicated
+    Conda environment defined in environments/*.yml.'
+  - 'Installation: For the environment maintenance policy, exact local environment exports, and import-level validation
+    workflow, see docs/environment_reproducibility.md. In short: keep environments/*.yml as portable user-facing
+    specs, use bash scripts/export_repro_envs.sh to refresh exact Linux snapshots under environments/locks/linux-64/,
+    and use bash scripts/check'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AVGen-Bench/blob/main/README.md
+  path: README.md
+  blob_sha: 806115bad18729fadaf2e84b34adb1c056527283
+  retrieved: true
+- type: manifest
+  path: eval/audiobox-aesthetics/pyproject.toml
+  blob_sha: 74a25b9da9e561cdcf7d593ed1de20de3b3b54b8
+  retrieved: true
+- type: manifest
+  path: eval/Q-Align/pyproject.toml
+  blob_sha: a4a7b0338829d05d347185271b1b04007a5687c6
+  retrieved: true
+- type: manifest
+  path: eval/syncnet_python/requirements.txt
+  blob_sha: 8919740950e5dfc8cc3c872da5381cd73b6ce196
+  retrieved: true
+- type: manifest
+  path: eval/videophy/requirements.txt
+  blob_sha: e79d71e9bcb891796d30adb1da549eb6f7a7d30a
+  retrieved: true
+- type: manifest
+  path: third_party/Ovi/requirements.txt
+  blob_sha: 938ce7b363feaaa7e071d67331eda1fbba355890
+  retrieved: true
+- type: manifest
+  path: third_party/LTX-2/packages/ltx-core/pyproject.toml
+  blob_sha: f8d82df544a1872ac7b0f4d3768e3863701d1252
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1972684
+    Shell: 75888
+    Jupyter Notebook: 49028
+    HTML: 28749
+    CSS: 3822
+- type: Git tree
+  status: captured
+  sha: dccea0be797ce3c9874d358928c8ca3bfa0ff10c
+  truncated: false
+- type: source_file
+  path: eval/audiobox-aesthetics/src/audiobox_aesthetics/cli.py
+  blob_sha: 8e5d056bb76933df983a6ef25c3ba4a4fc50b7cc
+  retrieved: true
+- type: source_file
+  path: eval/Syncformer/main.py
+  blob_sha: ea8c1a9c2b36ae2ecf09212fed84a573c35f2068
+  retrieved: true
+- type: source_file
+  path: eval/audiobox-aesthetics/src/audiobox_aesthetics/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: eval/audiobox-aesthetics/src/audiobox_aesthetics/infer.py
+  blob_sha: 708616d6d10d675fe03cb5c9a8cab077839b8225
+  retrieved: true

@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:19:53+00:00'
+evidence_fingerprint: 7865110699a849cb3e1996cbdf5cf0aa813df3bd39538d978c6d45d5e728bf92
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/continuous_integration
+  repository_id: 244790548
+  url: https://github.com/PaddlePaddle/continuous_integration
+  description: null
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-30T23:49:07Z'
+  stars: 16
+  readme_url: https://github.com/PaddlePaddle/continuous_integration/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 4287e266909586a19fed7af6cc851ce50e977455
+  manifest_paths:
+  - models/args/requirements.txt
+  - inference/inference_api_test/python_api_test/requirements.txt
+  - inference/inference_api_test/cpp_api_test/src/CMakeLists.txt
+  - inference/inference_benchmark/cc/Paddle/requirements.txt
+  - inference/inference_benchmark/python/TensorFlow/requirements.txt
+  - inference/inference_benchmark/cc/Paddle/src/CMakeLists.txt
+  source_files_inspected:
+  - inference/inference_api_test/cpp_api_test/src/bert_test_helper.h
+  - inference/inference_api_test/cpp_api_test/src/new_api_config.h
+  - inference/inference_api_test/cpp_api_test/src/test_bert.cc
+  - inference/inference_api_test/cpp_api_test/src/test_clas_model.cc
+  repository_tree:
+    status: captured
+    sha: 82ab2cc6f40e19a890870d3a60ffd18502ef378b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: shell . -- README.md
+  why_used: shell . -- README.md
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - C++
+    - CMake
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - cup
+    - numpy
+    - opencv-python
+    - openpyxl
+    - pandas
+    - py3nvml
+    - pytest
+    - pytz
+    - tensorflow_gpu
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: inference/inference_api_test/cpp_api_test/src/bert_test_helper.h,
+    inference/inference_api_test/cpp_api_test/src/new_api_config.h, inference/inference_api_test/cpp_api_test/src/test_bert.cc,
+    inference/inference_api_test/cpp_api_test/src/test_clas_model.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/continuous_integration/blob/develop/README.md
+  path: README.md
+  blob_sha: 4287e266909586a19fed7af6cc851ce50e977455
+  retrieved: true
+- type: manifest
+  path: models/args/requirements.txt
+  blob_sha: 5da331cf67f4169952e7be5c5fbcb8bf77b7bd0b
+  retrieved: true
+- type: manifest
+  path: inference/inference_api_test/python_api_test/requirements.txt
+  blob_sha: b4fa642998e937ee3e8da97af12df8b85eea757e
+  retrieved: true
+- type: manifest
+  path: inference/inference_api_test/cpp_api_test/src/CMakeLists.txt
+  blob_sha: e1a1a905406e320d60e1aa083083be09e70fdddb
+  retrieved: true
+- type: manifest
+  path: inference/inference_benchmark/cc/Paddle/requirements.txt
+  blob_sha: 56fa0be8dcf38f36a8a6277f5ffa0515cec5bb23
+  retrieved: true
+- type: manifest
+  path: inference/inference_benchmark/python/TensorFlow/requirements.txt
+  blob_sha: 3465559282f3897bd8eac1ee417a9729c4bfb6e9
+  retrieved: true
+- type: manifest
+  path: inference/inference_benchmark/cc/Paddle/src/CMakeLists.txt
+  blob_sha: 8f371a245591cab71c88ec096b735a1c9ade4dd9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2204485
+    Shell: 239099
+    C++: 119398
+    CMake: 18774
+    HTML: 3811
+- type: Git tree
+  status: captured
+  sha: 82ab2cc6f40e19a890870d3a60ffd18502ef378b
+  truncated: false
+- type: source_file
+  path: inference/inference_api_test/cpp_api_test/src/bert_test_helper.h
+  blob_sha: 9633350e73055908c1c311fd9dbd548564b71903
+  retrieved: true
+- type: source_file
+  path: inference/inference_api_test/cpp_api_test/src/new_api_config.h
+  blob_sha: e1ce75cb592bef48d3bbcf5f166caf32269254a7
+  retrieved: true
+- type: source_file
+  path: inference/inference_api_test/cpp_api_test/src/test_bert.cc
+  blob_sha: 8e75f2c87ed0b1e9c3f3e14ba73823262f8c21b2
+  retrieved: true
+- type: source_file
+  path: inference/inference_api_test/cpp_api_test/src/test_clas_model.cc
+  blob_sha: 8d1c797c0847d60ae4a50353a584acecdac0627f
+  retrieved: true

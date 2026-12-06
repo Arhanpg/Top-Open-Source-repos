@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:04:48+00:00'
+evidence_fingerprint: b7beda92ed19182a792bba53a2756ed3c1c2768c6bb802149a5fb0c78bec3913
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-linux-utilities
+  repository_id: 86003306
+  url: https://github.com/aws-quickstart/quickstart-linux-utilities
+  description: Linux Common Utilitys
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T13:05:59Z'
+  stars: 1
+  readme_url: https://github.com/aws-quickstart/quickstart-linux-utilities/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2f754aeb3fce4da10861e11c8c2ed176b96a6a60
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/opt-aws.sh
+  - scripts/print_stdout.sh
+  repository_tree:
+    status: captured
+    sha: bd5fa049aeb2cc95ad063270fcaa602c5e5460a3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Linux Common Utilitys
+  why_used: Linux Common Utilitys
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/opt-aws.sh,
+    scripts/print_stdout.sh'
+  setup_and_usage:
+  - 'quickstart-linux-utilities (publicly archived): Linux Common Utilitys'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-linux-utilities/blob/main/README.md
+  path: README.md
+  blob_sha: 2f754aeb3fce4da10861e11c8c2ed176b96a6a60
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 11593
+- type: Git tree
+  status: captured
+  sha: bd5fa049aeb2cc95ad063270fcaa602c5e5460a3
+  truncated: false
+- type: source_file
+  path: scripts/opt-aws.sh
+  blob_sha: 7e971c0d1d3280356fefc042c679ee2c00641fc0
+  retrieved: true
+- type: source_file
+  path: scripts/print_stdout.sh
+  blob_sha: 498c9e1754c9047fb4a73d6a198040fe9fec3a91
+  retrieved: true

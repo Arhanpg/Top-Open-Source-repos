@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T16:16:42+00:00
+- Generated: 2026-12-06T01:57:45+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript, TypeScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-cdk/aws-glue-alpha, @aws-sdk/client-dynamodb, @aws-sdk/client-ssm, @types/aws-lambda, @types/node, aws-cdk, aws-cdk-lib, cdk-nag, cfn-custom-resource, constructs, esbuild, jest, json5, source-map-support, ts-node, typescript, velocityjs
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: cdk-stacks/package.json, cdk-stacks/lib/lambdas/package.json
 - Sampled source files: cdk-stacks/lib/cdk-backend-stack.ts, cdk-stacks/lib/CommonUtility.js, cdk-stacks/lib/infrastructure/ssm-params-util.ts, cdk-stacks/lib/lambdas/constants/Tags.js
 - Git tree state: captured
-- Evidence fingerprint: 4ebcc2e3398d106e17b57d781c4da06a48a18e79208a6e696e87134eafd1931f
+- Evidence fingerprint: 4a0a97c041d214590ee1be95a4d8f951e5238af302c9d0c27d288c6d5290f43e
 
 ## Unverified / unknown
 

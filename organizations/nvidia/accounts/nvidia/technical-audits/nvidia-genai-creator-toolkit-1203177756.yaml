@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:13:37+00:00'
+evidence_fingerprint: 0007f0d9f90a45234b6e4c1ebe90c505c9cbfc8ed4c75cce2cc613acc2754e9d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NVIDIA-GenAI-Creator-Toolkit
+  repository_id: 1203177756
+  url: https://github.com/NVIDIA/NVIDIA-GenAI-Creator-Toolkit
+  description: A collection of generative ai workflows for creators.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-19T22:12:02Z'
+  stars: 86
+  readme_url: https://github.com/NVIDIA/NVIDIA-GenAI-Creator-Toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bea4ae225e2d49997a0a281d498b1600c9d85e5b
+  manifest_paths: []
+  source_files_inspected:
+  - custom_node/__init__.py
+  - download_models.py
+  - install.sh
+  - normalize_paths_win.py
+  repository_tree:
+    status: captured
+    sha: fe2d3ab0aec81d695b507ba52f0e387be9077f83
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Achieve professional creative control over 3D assets and motion for visualization, powered by modular
+    generative AI pipelines on NVIDIA RTX.**'
+  why_used: A collection of generative ai workflows for creators.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Batchfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: custom_node/__init__.py,
+    download_models.py, install.sh, normalize_paths_win.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NVIDIA-GenAI-Creator-Toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: bea4ae225e2d49997a0a281d498b1600c9d85e5b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 56095
+    Batchfile: 45831
+    Shell: 27040
+- type: Git tree
+  status: captured
+  sha: fe2d3ab0aec81d695b507ba52f0e387be9077f83
+  truncated: false
+- type: source_file
+  path: custom_node/__init__.py
+  blob_sha: 75f73df0332c9e0960319292189067d23677739c
+  retrieved: true
+- type: source_file
+  path: download_models.py
+  blob_sha: f7de848a57ec33dae4dc1ed34f467d30ae4f4e7a
+  retrieved: true
+- type: source_file
+  path: install.sh
+  blob_sha: 8c34b32d18bfe5ff5181b368b46616c826b130ab
+  retrieved: true
+- type: source_file
+  path: normalize_paths_win.py
+  blob_sha: 7d90042f68b452076332e1a09b867d6511c07e7f
+  retrieved: true

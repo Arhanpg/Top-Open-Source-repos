@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:09:13+00:00'
+evidence_fingerprint: 76a9bba410448cc156bb8a4a174c21194246e97853c85f541324f9fec48718bf
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/vscode-swift
+  repository_id: 431062272
+  url: https://github.com/swiftlang/vscode-swift
+  description: Visual Studio Code Extension for Swift
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T19:14:49Z'
+  stars: 1073
+  readme_url: https://github.com/swiftlang/vscode-swift/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 21c8e6a3632cd54c1138e918046b170bab3134e5
+  manifest_paths:
+  - package.json
+  - .devcontainer/Dockerfile
+  - assets/test/cmake-compile-flags/CMakeLists.txt
+  - assets/test/cmake/CMakeLists.txt
+  source_files_inspected:
+  - src/process-list/index.ts
+  - src/sourcekit-lsp/extensions/index.ts
+  - scripts/lib/utilities.ts
+  - src/askpass/askpass-main.ts
+  repository_tree:
+    status: captured
+    sha: 01653d73db0d0a8f564f2711a82a2b455cbb9705
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This extension adds language support for Swift to Visual Studio Code, providing a seamless experience
+    for developing Swift applications on all supported platforms. It supports features such as:'
+  why_used: Visual Studio Code Extension for Swift
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Swift
+    - JavaScript
+    - Shell
+    - PowerShell
+    - Dockerfile
+    - C++
+    - CMake
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/process-list/index.ts,
+    src/sourcekit-lsp/extensions/index.ts, scripts/lib/utilities.ts, src/askpass/askpass-main.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/vscode-swift/blob/main/README.md
+  path: README.md
+  blob_sha: 21c8e6a3632cd54c1138e918046b170bab3134e5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8dc660e727e494083a95a13fc170f2a4a9b15f0b
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: ff2b9d30a9fca71a1b12207fb4a82406a71f261f
+  retrieved: true
+- type: manifest
+  path: assets/test/cmake-compile-flags/CMakeLists.txt
+  blob_sha: a8b35d019794d2ca02d297f986f5b2294d04ddd9
+  retrieved: true
+- type: manifest
+  path: assets/test/cmake/CMakeLists.txt
+  blob_sha: a8b35d019794d2ca02d297f986f5b2294d04ddd9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2480559
+    Swift: 22993
+    JavaScript: 20221
+    Shell: 7592
+    PowerShell: 5503
+    Dockerfile: 1700
+    C++: 379
+    CMake: 174
+    C: 153
+- type: Git tree
+  status: captured
+  sha: 01653d73db0d0a8f564f2711a82a2b455cbb9705
+  truncated: false
+- type: source_file
+  path: src/process-list/index.ts
+  blob_sha: 04af33aa287a34fbcdf4d7a32faf21afa82a3116
+  retrieved: true
+- type: source_file
+  path: src/sourcekit-lsp/extensions/index.ts
+  blob_sha: 96b8f88208d564f9238c2a89ffe47ab85b0f5ece
+  retrieved: true
+- type: source_file
+  path: scripts/lib/utilities.ts
+  blob_sha: 3c4d13576f3947d4fd380569140ff24eec8e3cfd
+  retrieved: true
+- type: source_file
+  path: src/askpass/askpass-main.ts
+  blob_sha: cd86c9fcba2a93cbb9aa277e260a22fe8ce6a813
+  retrieved: true

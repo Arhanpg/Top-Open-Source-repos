@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T08:49:33+00:00'
-evidence_fingerprint: 3c8ef923760b24acf4289abbd2e93a13d2d95d396d53688af7fa249eee7fdb94
+generated_at: '2026-12-06T02:01:20+00:00'
+evidence_fingerprint: ce1f9255ac81d0f348fd497c88be94b056ea27f93767ba9d56e5a5a3020baf50
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -37,7 +37,9 @@ analysis:
     and proper connectivity between these environments, their VPC IP ranges (CIDR) must not overlap.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Batchfile
     frameworks_and_libraries: []
     dependencies:
     - aws-cdk-lib
@@ -66,7 +68,9 @@ evidence_sources:
   blob_sha: d5307a6e68183defc5eb160f6bc70b13ff3452e7
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 3303
+    Batchfile: 437
 - type: Git tree
   status: captured
   sha: 78ac2eefb81faa360321aa24efe691bcc153206e

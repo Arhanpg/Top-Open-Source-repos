@@ -1,0 +1,194 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T01:59:54+00:00'
+evidence_fingerprint: 65c97005b5415e0f6289c6770d05c1e4206823dd5a81870b5170841fb0cde09d
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/fossology
+  repository_id: 25910533
+  url: https://github.com/siemens/fossology
+  description: (Fork for Preparing and Testing Contributions) The FOSSology software is a system for analyzing and
+    studying FOSS – Free and Open Source Software. Today people use FOSSology as part of their open source governance
+    activities. Specifically to scan files for licenses and copyrights.
+  default_branch: master
+  license_spdx: GPL-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-11-23T08:06:38Z'
+  stars: 13
+  readme_url: https://github.com/siemens/fossology/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4a20978e7a9e323a8ba03235f4211a68c1650d77
+  manifest_paths:
+  - CMakeLists.txt
+  - Dockerfile
+  - install/CMakeLists.txt
+  - src/CMakeLists.txt
+  - src/composer.json
+  - src/adj2nest/CMakeLists.txt
+  source_files_inspected:
+  - src/nomos/agent_tests/testdata/NomosTestfiles/LGPL/main.cpp
+  - src/nomos/agent_tests/testdata/NomosTestfiles/See-file/main.c
+  - src/pkgagent/agent/main.c
+  - src/scanoss/agent/main.c
+  repository_tree:
+    status: captured
+    sha: ee9f8cd3c2e0844d9c8b13b008d03b01c8576ec0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-License-Identifier: GPL-2.0-only -->'
+  why_used: (Fork for Preparing and Testing Contributions) The FOSSology software is a system for analyzing and
+    studying FOSS – Free and Open Source Software. Today people use FOSSology as part of their open source governance
+    activities. Specifically to scan files for licenses and copyrights.
+  core_features: []
+  technology_stack:
+    languages:
+    - PHP
+    - HTML
+    - C
+    - Twig
+    - JavaScript
+    - Shell
+    - C++
+    - CMake
+    - Python
+    - Roff
+    - CSS
+    - Makefile
+    - Perl
+    - Dockerfile
+    - PLpgSQL
+    - Java
+    - PureBasic
+    frameworks_and_libraries: []
+    dependencies:
+    - composer/spdx-licenses
+    - doctrine/instantiator
+    - easyrdf/easyrdf
+    - ext-curl
+    - ext-gettext
+    - ext-json
+    - ext-mbstring
+    - ext-openssl
+    - ext-pgsql
+    - ext-posix
+    - ext-sqlite3
+    - ext-uuid
+    - ext-xml
+    - ext-zip
+    - firebase/php-jwt
+    - guzzlehttp/guzzle
+    - hamcrest/hamcrest-php
+    - league/oauth2-client
+    - mockery/mockery
+    - monolog/monolog
+    - myclabs/deep-copy
+    - php-coveralls/php-coveralls
+    - phpoffice/phpspreadsheet
+    - phpoffice/phpword
+    - phpstan/phpstan
+    - phpunit/phpunit
+    - slim/psr7
+    - slim/slim
+    - squizlabs/php_codesniffer
+    - symfony/cache
+    - symfony/config
+    - symfony/dependency-injection
+    - symfony/http-foundation
+    - symfony/mime
+    - symfony/process
+    - symfony/translation
+    - symfony/yaml
+    - twbs/bootstrap
+    - twig/twig
+    build_and_package_tools:
+    - CMake configuration
+    - Composer manifest
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/nomos/agent_tests/testdata/NomosTestfiles/LGPL/main.cpp,
+    src/nomos/agent_tests/testdata/NomosTestfiles/See-file/main.c, src/pkgagent/agent/main.c, src/scanoss/agent/main.c'
+  setup_and_usage:
+  - 'Installation: FOSSology should work with many Linux distributions.'
+  - 'Installation: See https://github.com/fossology/fossology/releases for source code download of the releases.'
+  - 'Installation: For installation instructions see Install from Source'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/fossology/blob/master/README.md
+  path: README.md
+  blob_sha: 4a20978e7a9e323a8ba03235f4211a68c1650d77
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: dccf10172447d742560ebac754fcd09991da2429
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: eaf9557d6a2a3d04ba3e20856238d55aa6c0ea0c
+  retrieved: true
+- type: manifest
+  path: install/CMakeLists.txt
+  blob_sha: 80f43de16bc409850122c383be54b230451c0064
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 3578fcdf8adb6a419388cac89a72a427b0e1f1d6
+  retrieved: true
+- type: manifest
+  path: src/composer.json
+  blob_sha: 9ff31d2d1e365c390ecac5d53133912e2c1e7113
+  retrieved: true
+- type: manifest
+  path: src/adj2nest/CMakeLists.txt
+  blob_sha: fbdf8cc714f3487aa445078bb6f913c9d3607fb7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PHP: 5220358
+    HTML: 4849334
+    C: 2306417
+    Twig: 466968
+    JavaScript: 376242
+    Shell: 357946
+    C++: 340045
+    CMake: 172361
+    Python: 131426
+    Roff: 115240
+    CSS: 20577
+    Makefile: 9729
+    Perl: 5058
+    Dockerfile: 4679
+    PLpgSQL: 3785
+    Java: 3759
+    PureBasic: 3579
+- type: Git tree
+  status: captured
+  sha: ee9f8cd3c2e0844d9c8b13b008d03b01c8576ec0
+  truncated: false
+- type: source_file
+  path: src/nomos/agent_tests/testdata/NomosTestfiles/LGPL/main.cpp
+  blob_sha: c4a988a7c44eb97ffbae2cb3d1fb4fe86676324c
+  retrieved: true
+- type: source_file
+  path: src/nomos/agent_tests/testdata/NomosTestfiles/See-file/main.c
+  blob_sha: da044414512856202eb644d13ecdd3b76a5000fa
+  retrieved: true
+- type: source_file
+  path: src/pkgagent/agent/main.c
+  blob_sha: 5cb931586fcf4af5cdc0e43e3c5888ede7453f6c
+  retrieved: true
+- type: source_file
+  path: src/scanoss/agent/main.c
+  blob_sha: 8c69986809c677ef5395219ebfc5816d3df9a291
+  retrieved: true

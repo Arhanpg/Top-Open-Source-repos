@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-05T15:23:51+00:00
+Updated: 2026-12-06T02:23:09+00:00
 
 ## Status counts
 
-- evidence_only: 101
+- evidence_only: 109
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -114,3 +114,11 @@ Updated: 2026-12-05T15:23:51+00:00
 | quickstart-intersystems-iris-222570960 | evidence_only | [quickstart-intersystems-iris-222570960.md](quickstart-intersystems-iris-222570960.md) | [quickstart-intersystems-iris-222570960.yaml](quickstart-intersystems-iris-222570960.yaml) |
 | quickstart-iridium-cloudconnect-sbd-232173009 | evidence_only | [quickstart-iridium-cloudconnect-sbd-232173009.md](quickstart-iridium-cloudconnect-sbd-232173009.md) | [quickstart-iridium-cloudconnect-sbd-232173009.yaml](quickstart-iridium-cloudconnect-sbd-232173009.yaml) |
 | quickstart-jfrog-artifactory-147399676 | evidence_only | [quickstart-jfrog-artifactory-147399676.md](quickstart-jfrog-artifactory-147399676.md) | [quickstart-jfrog-artifactory-147399676.yaml](quickstart-jfrog-artifactory-147399676.yaml) |
+| quickstart-jfrog-saas-log-collector-503058249 | evidence_only | [quickstart-jfrog-saas-log-collector-503058249.md](quickstart-jfrog-saas-log-collector-503058249.md) | [quickstart-jfrog-saas-log-collector-503058249.yaml](quickstart-jfrog-saas-log-collector-503058249.yaml) |
+| quickstart-linux-bastion-67077352 | evidence_only | [quickstart-linux-bastion-67077352.md](quickstart-linux-bastion-67077352.md) | [quickstart-linux-bastion-67077352.yaml](quickstart-linux-bastion-67077352.yaml) |
+| quickstart-linux-utilities-86003306 | evidence_only | [quickstart-linux-utilities-86003306.md](quickstart-linux-utilities-86003306.md) | [quickstart-linux-utilities-86003306.yaml](quickstart-linux-utilities-86003306.yaml) |
+| quickstart-liquibase-pro-446533673 | evidence_only | [quickstart-liquibase-pro-446533673.md](quickstart-liquibase-pro-446533673.md) | [quickstart-liquibase-pro-446533673.yaml](quickstart-liquibase-pro-446533673.yaml) |
+| quickstart-liquidware-stratusphereux-109008485 | evidence_only | [quickstart-liquidware-stratusphereux-109008485.md](quickstart-liquidware-stratusphereux-109008485.md) | [quickstart-liquidware-stratusphereux-109008485.yaml](quickstart-liquidware-stratusphereux-109008485.yaml) |
+| quickstart-microfocus-amc-es-152748774 | evidence_only | [quickstart-microfocus-amc-es-152748774.md](quickstart-microfocus-amc-es-152748774.md) | [quickstart-microfocus-amc-es-152748774.yaml](quickstart-microfocus-amc-es-152748774.yaml) |
+| quickstart-microsoft-activedirectory-53638551 | evidence_only | [quickstart-microsoft-activedirectory-53638551.md](quickstart-microsoft-activedirectory-53638551.md) | [quickstart-microsoft-activedirectory-53638551.yaml](quickstart-microsoft-activedirectory-53638551.yaml) |
+| quickstart-microsoft-dedicated-host-365339043 | evidence_only | [quickstart-microsoft-dedicated-host-365339043.md](quickstart-microsoft-dedicated-host-365339043.md) | [quickstart-microsoft-dedicated-host-365339043.yaml](quickstart-microsoft-dedicated-host-365339043.yaml) |

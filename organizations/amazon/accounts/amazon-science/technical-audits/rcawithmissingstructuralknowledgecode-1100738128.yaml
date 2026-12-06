@@ -1,0 +1,183 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:00:33+00:00'
+evidence_fingerprint: c4d13ea23effc7e158f60e17ec24f6a32c070f0fd9e13b3b96dccb0f361865fa
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/RCAWithMissingStructuralKnowledgeCode
+  repository_id: 1100738128
+  url: https://github.com/amazon-science/RCAWithMissingStructuralKnowledgeCode
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-26T14:03:45Z'
+  stars: 11
+  readme_url: https://github.com/amazon-science/RCAWithMissingStructuralKnowledgeCode/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 03387f8af083768f6eff18b6209e97a1eb38b62e
+  manifest_paths:
+  - requirements.txt
+  - algorithms/petshop_root_cause_analysis_main/code/requirements.txt
+  source_files_inspected:
+  - main.py
+  - algorithms/__init__.py
+  - algorithms/cholesky.py
+  repository_tree:
+    status: captured
+    sha: ae46fc2d8165882ea4bfb0018cdc6deb4947d99c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project includes the implementations of the experiments in the paper
+  why_used: This project includes the implementations of the experiments in the paper
+  core_features:
+  - name: '**Synthetic data generation** via random SCM generation followed by anomaly injection.'
+    description: '**Synthetic data generation** via random SCM generation followed by anomaly injection.'
+    evidence:
+    - README.md#📌 Features
+  - name: '**Multiple experiment modes**:'
+    description: '**Multiple experiment modes**:'
+    evidence:
+    - README.md#📌 Features
+  - name: 'vary_graph_size: Fix anomaly strength, vary graph size.'
+    description: 'vary_graph_size: Fix anomaly strength, vary graph size.'
+    evidence:
+    - README.md#📌 Features
+  - name: 'vary_anomaly_strength: Fix graph size, vary anomaly strength.'
+    description: 'vary_anomaly_strength: Fix graph size, vary anomaly strength.'
+    evidence:
+    - README.md#📌 Features
+  - name: 'pro_rca: Run domain-specific RCA experiments'
+    description: 'pro_rca: Run domain-specific RCA experiments'
+    evidence:
+    - README.md#📌 Features
+  - name: 'sock_shop: Run methods on semi-synthetic Sock-shop 2 dataset (Pham et al. 2024, Root Cause Analysis for
+      Microservice System based on Causal Inference: How Far A'
+    description: 'sock_shop: Run methods on semi-synthetic Sock-shop 2 dataset (Pham et al. 2024, Root Cause Analysis
+      for Microservice System based on Causal Inference: How Far Are We?, https://dl.acm.org/doi/10.1145/3691620.3695065)'
+    evidence:
+    - README.md#📌 Features
+  - name: '**Evaluation** of multiple algorithms:'
+    description: '**Evaluation** of multiple algorithms:'
+    evidence:
+    - README.md#📌 Features
+  - name: IT anomaly score ordering (this paper)
+    description: IT anomaly score ordering (this paper)
+    evidence:
+    - README.md#📌 Features
+  - name: Smooth traversal (this paper)
+    description: Smooth traversal (this paper)
+    evidence:
+    - README.md#📌 Features
+  - name: 'Traversal (e.g. Liu et al. 2021, Microhecl: high-efficient root cause localization in large-scale microservice
+      systems.)'
+    description: 'Traversal (e.g. Liu et al. 2021, Microhecl: high-efficient root cause localization in large-scale
+      microservice systems.)'
+    evidence:
+    - README.md#📌 Features
+  - name: Cholesky-based methods (Li et al. 2024, Root cause discovery via permutations and cholesky decomposition)
+    description: Cholesky-based methods (Li et al. 2024, Root cause discovery via permutations and cholesky decomposition)
+    evidence:
+    - README.md#📌 Features
+  - name: Counterfactual attribution (Budhathoki et al. 2022, Causal structure-based root cause analysis of outliers)
+    description: Counterfactual attribution (Budhathoki et al. 2022, Causal structure-based root cause analysis
+      of outliers)
+    evidence:
+    - README.md#📌 Features
+  - name: CIRCA (Li et al. 2022, Causal inference-based root cause analysis for online service systems with intervention
+      recognition)
+    description: CIRCA (Li et al. 2022, Causal inference-based root cause analysis for online service systems with
+      intervention recognition)
+    evidence:
+    - README.md#📌 Features
+  - name: RCD (Ikram et al. 2022, Root Cause Analysis of Failures in Microservices
+    description: RCD (Ikram et al. 2022, Root Cause Analysis of Failures in Microservices
+    evidence:
+    - README.md#📌 Features
+  - name: 'ε-Diagnosis (Shan et al. 2019, ε-Diagnosis: Unsupervised and Real-time Diagnosis of Small- window Long-tail
+      Latency in Large-scale Microservice Platforms)'
+    description: 'ε-Diagnosis (Shan et al. 2019, ε-Diagnosis: Unsupervised and Real-time Diagnosis of Small- window
+      Long-tail Latency in Large-scale Microservice Platforms)'
+    evidence:
+    - README.md#📌 Features
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - dowhy
+    - lingam
+    - networkx
+    - numpy
+    - pandas
+    - pingouin
+    - profitops-rca
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, __init__.py,
+    algorithms/__init__.py, algorithms/cholesky.py'
+  setup_and_usage:
+  - '⚙️ Installation: Create a conda environment:'
+  - '⚙️ Installation: conda create -n rca-missing-knowledge python=3.10'
+  - '⚙️ Installation: conda activate rca-missing-knowledge'
+  - '⚙️ Installation: clone the repository and install dependencies:'
+  - '⚙️ Installation: git clone git@github.com:amazon-science/RCAWithMissingStructuralKnowledgeCode.git'
+  - '⚙️ Installation: cd RCAWithMissingStructuralKnowledgeCode'
+  - '⚙️ Installation: pip install -r requirements.txt'
+  - '⚙️ Installation: Install PyRCA dependency by cloning the repository and installing:'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/RCAWithMissingStructuralKnowledgeCode/blob/main/README.md
+  path: README.md
+  blob_sha: 03387f8af083768f6eff18b6209e97a1eb38b62e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 85f79393f46b34641593cc12de41ab78e36c49ab
+  retrieved: true
+- type: manifest
+  path: algorithms/petshop_root_cause_analysis_main/code/requirements.txt
+  blob_sha: 39a0d9498d430990164d9f8dc0896aebecc8300d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 240210
+    Python: 161185
+    Shell: 115
+- type: Git tree
+  status: captured
+  sha: ae46fc2d8165882ea4bfb0018cdc6deb4947d99c
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 20c5bad234e1a5548b2b9c09df3772fc0010a3c7
+  retrieved: true
+- type: source_file
+  path: __init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: algorithms/__init__.py
+  blob_sha: f7b47237937c63f2823c6801aa65022232e0c788
+  retrieved: true
+- type: source_file
+  path: algorithms/cholesky.py
+  blob_sha: 0f3b61ed0f0ae7aaad34d7c2e1820a241db3efdb
+  retrieved: true

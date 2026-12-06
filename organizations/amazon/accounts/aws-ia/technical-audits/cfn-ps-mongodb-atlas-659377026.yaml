@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T01:57:29+00:00'
+evidence_fingerprint: b7a210548e7ae02363e47eba9d070962856a6a85406d2b9d8fb985af44b0b690
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cfn-ps-mongodb-atlas
+  repository_id: 659377026
+  url: https://github.com/aws-ia/cfn-ps-mongodb-atlas
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-17T17:22:25Z'
+  stars: 4
+  readme_url: https://github.com/aws-ia/cfn-ps-mongodb-atlas/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 65476ec478da05d52b7b4e607fa9570478651a21
+  manifest_paths:
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  source_files_inspected:
+  - .project_automation/deprecation/entrypoint.sh
+  - .project_automation/deprovision/entrypoint.sh
+  - .project_automation/functional_tests/entrypoint.sh
+  - .project_automation/init/noop.sh
+  repository_tree:
+    status: captured
+    sha: 705aac9a29d7375d3a926597c4f9f2cd9a3ebdb3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .project_automation/deprecation/entrypoint.sh,
+    .project_automation/deprovision/entrypoint.sh, .project_automation/functional_tests/entrypoint.sh, .project_automation/init/noop.sh'
+  setup_and_usage:
+  - 'quickstart-mongodb-atlas - Quick Start: :x: This repository is subject to deprecation in Q4 2024. For more
+    details, please review this announcement.'
+  - 'quickstart-mongodb-atlas - Quick Start: For architectural details, step-by-step instructions, and customization
+    options, see the deployment guide.'
+  - 'quickstart-mongodb-atlas - Quick Start: To post feedback, submit feature ideas, or report bugs, use the **Issues**
+    section of this GitHub repo.'
+  - 'quickstart-mongodb-atlas - Quick Start: To submit code for this Quick Start, see the AWS Quick Start Contributor''s
+    Kit.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cfn-ps-mongodb-atlas/blob/main/README.md
+  path: README.md
+  blob_sha: 65476ec478da05d52b7b4e607fa9570478651a21
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 6ed770737f66fce33a512b38308ad61bfd87e5dc
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 82702af68a69fbda7e27edb0ecb846cfe7e80f96
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: bf8f5df07afba4a616b18e473866c947266c7c92
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 69299
+    Shell: 9684
+    Python: 2582
+    Dockerfile: 779
+- type: Git tree
+  status: captured
+  sha: 705aac9a29d7375d3a926597c4f9f2cd9a3ebdb3
+  truncated: false
+- type: source_file
+  path: .project_automation/deprecation/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/deprovision/entrypoint.sh
+  blob_sha: 395a46fec7795662ca181c1102e1b6d54863ea6c
+  retrieved: true
+- type: source_file
+  path: .project_automation/functional_tests/entrypoint.sh
+  blob_sha: 11185c7e015112c3f64904ab23d0d1764a40b76b
+  retrieved: true
+- type: source_file
+  path: .project_automation/init/noop.sh
+  blob_sha: 052b47d94e59d8c2c622e6c1749b6235213f9b73
+  retrieved: true

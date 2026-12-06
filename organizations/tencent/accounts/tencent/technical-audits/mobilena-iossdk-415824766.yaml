@@ -1,0 +1,67 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:17:44+00:00'
+evidence_fingerprint: 2fe2b1be8fe0f050ab8a053fafc17ea699021244c2426eecb02a9a7c22465564
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/MobileNA_IOSSDK
+  repository_id: 415824766
+  url: https://github.com/Tencent/MobileNA_IOSSDK
+  description: the ios sdk of Mobile Network Acceleration
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-12-23T08:07:28Z'
+  stars: 3
+  readme_url: https://github.com/Tencent/MobileNA_IOSSDK/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 433d38d766c5fb501368ef0f2d3a454d75697d92
+  manifest_paths: []
+  source_files_inspected:
+  - MobileNA_IOSSDK/mna_ios_sdk.framework/Headers/IOS_MnaClient.h
+  repository_tree:
+    status: captured
+    sha: c2f2f2b891d128ca415fe44845c180eb437f9ed5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**MobileNA IOS\_SDK接口文档v1.1.2**'
+  why_used: the ios sdk of Mobile Network Acceleration
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: MobileNA_IOSSDK/mna_ios_sdk.framework/Headers/IOS_MnaClient.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/MobileNA_IOSSDK/blob/main/README.md
+  path: README.md
+  blob_sha: 433d38d766c5fb501368ef0f2d3a454d75697d92
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 2173
+- type: Git tree
+  status: captured
+  sha: c2f2f2b891d128ca415fe44845c180eb437f9ed5
+  truncated: false
+- type: source_file
+  path: MobileNA_IOSSDK/mna_ios_sdk.framework/Headers/IOS_MnaClient.h
+  blob_sha: 5aa4eee5b153ebe6bf1c208d7b20833e98385d19
+  retrieved: true

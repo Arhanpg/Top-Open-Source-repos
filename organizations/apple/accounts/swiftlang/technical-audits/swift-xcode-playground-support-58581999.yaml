@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:02:01+00:00'
+evidence_fingerprint: 6d10a8eea799d8361daab8201f1a234ba29e8c4a9fb42db4b286944d813f53fa
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-xcode-playground-support
+  repository_id: 58581999
+  url: https://github.com/swiftlang/swift-xcode-playground-support
+  description: Logging and communication to allow Swift toolchains to communicate with Xcode.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T14:01:35Z'
+  stars: 318
+  readme_url: https://github.com/swiftlang/swift-xcode-playground-support/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 85e2b015396ba71c409c9fdc68d753c8c4dfea5f
+  manifest_paths: []
+  source_files_inspected:
+  - Experimental/PlaygroundRuntime/PlaygroundRuntime/PCMacroRuntime.swift
+  - Experimental/PlaygroundRuntime/PlaygroundRuntime/PlaygroundTransformRuntime.swift
+  - Legacy/PlaygroundLogger/build.py
+  - Legacy/PlaygroundLogger/PlaygroundLogger/BytesStorage.swift
+  repository_tree:
+    status: captured
+    sha: 3dcdf109ebe6944860fbecc17192242d43a6ce18
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Welcome to Swift Xcode Playground Support!**'
+  why_used: Logging and communication to allow Swift toolchains to communicate with Xcode.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Objective-C
+    - Python
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Experimental/PlaygroundRuntime/PlaygroundRuntime/PCMacroRuntime.swift,
+    Experimental/PlaygroundRuntime/PlaygroundRuntime/PlaygroundTransformRuntime.swift, Legacy/PlaygroundLogger/build.py,
+    Legacy/PlaygroundLogger/PlaygroundLogger/BytesStorage.swift'
+  setup_and_usage:
+  - 'Getting Started: The standard Swift build script included in the Swift repository'
+  - 'Getting Started: automatically pulls and builds the Xcode Playground Support source.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-xcode-playground-support/blob/main/README.md
+  path: README.md
+  blob_sha: 85e2b015396ba71c409c9fdc68d753c8c4dfea5f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 411091
+    Objective-C: 19245
+    Python: 15856
+    C: 745
+- type: Git tree
+  status: captured
+  sha: 3dcdf109ebe6944860fbecc17192242d43a6ce18
+  truncated: false
+- type: source_file
+  path: Experimental/PlaygroundRuntime/PlaygroundRuntime/PCMacroRuntime.swift
+  blob_sha: 88c2d471c868688c2aa403601100086e01551a91
+  retrieved: true
+- type: source_file
+  path: Experimental/PlaygroundRuntime/PlaygroundRuntime/PlaygroundTransformRuntime.swift
+  blob_sha: 4220ec7f10cc5ea337e17f725911c2d79b2eba7b
+  retrieved: true
+- type: source_file
+  path: Legacy/PlaygroundLogger/build.py
+  blob_sha: 077d9acf8f0e9dd867e2e7c5a4e9606752c93b52
+  retrieved: true
+- type: source_file
+  path: Legacy/PlaygroundLogger/PlaygroundLogger/BytesStorage.swift
+  blob_sha: 827aff7263cf850b15229ec2a6d200b53b55df29
+  retrieved: true

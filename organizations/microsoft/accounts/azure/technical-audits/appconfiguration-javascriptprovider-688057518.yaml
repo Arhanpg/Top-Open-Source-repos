@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:02:25+00:00'
+evidence_fingerprint: 6b7f60118b7c5187ff5eee7fae37e334df573b4813119df10034320d906525ed
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AppConfiguration-JavaScriptProvider
+  repository_id: 688057518
+  url: https://github.com/Azure/AppConfiguration-JavaScriptProvider
+  description: The configuration provider for consuming data in Azure App Configuration from JavaScript applications
+    like Node or browser apps.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-05T03:25:33Z'
+  stars: 18
+  readme_url: https://github.com/Azure/AppConfiguration-JavaScriptProvider/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 26fec80b7b21d5c69b87b5d4b885ab519e3b915d
+  manifest_paths:
+  - package.json
+  - examples/console-app/package.json
+  - examples/web-app/package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/appConfiguration.ts
+  - src/appConfigurationImpl.ts
+  - src/appConfigurationOptions.ts
+  repository_tree:
+    status: captured
+    sha: 626c4f7ddfe60ca055f8e26bd49d355652b82c49
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure App Configuration is a managed service that helps developers centralize their application configurations
+    simply and securely. The JavaScript configuration provider library enables loading configuration from an Azure
+    App Configuration store in a managed way.
+  why_used: The configuration provider for consuming data in Azure App Configuration from JavaScript applications
+    like Node or browser apps.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure-rest/core-client'
+    - '@azure/app-configuration'
+    - '@azure/app-configuration-provider'
+    - '@azure/core-rest-pipeline'
+    - '@azure/identity'
+    - '@azure/keyvault-secrets'
+    - '@rollup/plugin-typescript'
+    - '@types/chai'
+    - '@types/chai-as-promised'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/sinon'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vitest/browser'
+    - '@vitest/browser-playwright'
+    - chai
+    - chai-as-promised
+    - cpy-cli
+    - dotenv
+    - eslint
+    - express
+    - jsonc-parser
+    - mocha
+    - playwright
+    - rimraf
+    - rollup
+    - rollup-plugin-dts
+    - sinon
+    - tslib
+    - typescript
+    - uuid
+    - vitest
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/appConfiguration.ts,
+    src/appConfigurationImpl.ts, src/appConfigurationOptions.ts'
+  setup_and_usage:
+  - 'Getting started: Quickstart: A quickstart guide about how to use the JavaScript configuration provider library.'
+  - 'Getting started: Feature Flag Quickstart: A quickstart guide about how to integrate feature flags from Azure
+    App Configuration into your JavaScript applications.'
+  - 'Getting started: Dynamic Configuration Tutorial: A tutorial about how to enable dynamic configuration in your
+    JavaScript applications.'
+  - 'Getting started: Feature Overview: This document provides a feature status overview.'
+  - 'Getting started: Feature Reference: This document provides a full feature rundown.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AppConfiguration-JavaScriptProvider/blob/main/README.md
+  path: README.md
+  blob_sha: 26fec80b7b21d5c69b87b5d4b885ab519e3b915d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: cf3eb826c3c98f9bfd0dfc65a13291481c8b8793
+  retrieved: true
+- type: manifest
+  path: examples/console-app/package.json
+  blob_sha: 9358ff071a0141005478e3eee38897401334ab34
+  retrieved: true
+- type: manifest
+  path: examples/web-app/package.json
+  blob_sha: 275cafce10af1f876d0c28236cceb75068e50e88
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 315938
+    Shell: 12322
+    JavaScript: 3026
+- type: Git tree
+  status: captured
+  sha: 626c4f7ddfe60ca055f8e26bd49d355652b82c49
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: b3342d2f8466d7dac16c0d48de5b2fa5debe41a3
+  retrieved: true
+- type: source_file
+  path: src/appConfiguration.ts
+  blob_sha: df7190b95db98ab11589740d28a2ab303c0b1e92
+  retrieved: true
+- type: source_file
+  path: src/appConfigurationImpl.ts
+  blob_sha: 027b9cfa61b7cb23af4a264f7c6f7d695002eb01
+  retrieved: true
+- type: source_file
+  path: src/appConfigurationOptions.ts
+  blob_sha: 7dc847765aa27dcec8babf5d5a4d0493a2ece3c7
+  retrieved: true

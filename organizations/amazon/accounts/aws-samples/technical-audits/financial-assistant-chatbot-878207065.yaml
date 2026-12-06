@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T08:54:22+00:00'
-evidence_fingerprint: f38a323fc35b44dcdb04cae5d2b7906ce38589972de77f35a9bbf06acec3cd50
+generated_at: '2026-12-06T02:04:57+00:00'
+evidence_fingerprint: 220c2310f74f09991eb491ca9798cb52a90c3e2d2a6b000203c8eca455add1e0
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -44,7 +44,12 @@ analysis:
     seconds.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - JavaScript
+    - Python
+    - CSS
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - '@aws-amplify/ui-react'
@@ -172,7 +177,12 @@ evidence_sources:
   blob_sha: 12aae708175fde345d445b52a738fc99bf1a30f2
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 109795
+    JavaScript: 44600
+    Python: 3473
+    CSS: 2866
+    HTML: 537
 - type: Git tree
   status: captured
   sha: 6d9d077c8be623a10690eaa6b31dd343aa2d14e8

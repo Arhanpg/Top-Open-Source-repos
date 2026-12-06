@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:13:05+00:00'
+evidence_fingerprint: ea269edb91011327c3e0983823fa63750aa9e826d3b52b5fef1e88626e30ad31
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AppService
+  repository_id: 95590642
+  url: https://github.com/Azure/AppService
+  description: Blog posts from the App Service team
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-29T00:02:18Z'
+  stars: 115
+  readme_url: https://github.com/Azure/AppService/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1b2c5254a1e9e4fae9a001886f823736d5efa935
+  manifest_paths:
+  - Gemfile
+  - package.json
+  source_files_inspected:
+  - assets/js/_main.js
+  - assets/js/lunr/lunr-en.js
+  - assets/js/lunr/lunr-gr.js
+  - assets/js/lunr/lunr-store.js
+  repository_tree:
+    status: captured
+    sha: 7dbffb43b81b7e558b9c06a614663047d9cb4c4d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the repository for the team blog. See the GitHub Pages site at azure.github.io/AppService/.
+  why_used: Blog posts from the App Service team
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - JavaScript
+    - SCSS
+    - Python
+    - Ruby
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - npm-run-all
+    - onchange
+    - uglify-js
+    build_and_package_tools:
+    - Bundler manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: assets/js/_main.js,
+    assets/js/lunr/lunr-en.js, assets/js/lunr/lunr-gr.js, assets/js/lunr/lunr-store.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AppService/blob/master/README.md
+  path: README.md
+  blob_sha: 1b2c5254a1e9e4fae9a001886f823736d5efa935
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 211979dd4844a38b7f71fa3224b40ed27c4219a5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: dd78793377d756ddfcbbc106fc9195ef811c0504
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 2351468
+    JavaScript: 220059
+    SCSS: 96470
+    Python: 2999
+    Ruby: 2248
+    Shell: 849
+- type: Git tree
+  status: captured
+  sha: 7dbffb43b81b7e558b9c06a614663047d9cb4c4d
+  truncated: false
+- type: source_file
+  path: assets/js/_main.js
+  blob_sha: 79f974d71bcd47725d7183118c2e4957f7e5cc1f
+  retrieved: true
+- type: source_file
+  path: assets/js/lunr/lunr-en.js
+  blob_sha: 5a5814f338fae2dc7b70b232317dc42829ef0550
+  retrieved: true
+- type: source_file
+  path: assets/js/lunr/lunr-gr.js
+  blob_sha: eb4daaef2394b770de26daa286c9d7ec4298d761
+  retrieved: true
+- type: source_file
+  path: assets/js/lunr/lunr-store.js
+  blob_sha: 660e9f2b23ed6556024b469a32d479677dbcf348
+  retrieved: true

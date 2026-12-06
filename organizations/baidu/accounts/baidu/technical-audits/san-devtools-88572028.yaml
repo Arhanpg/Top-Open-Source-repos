@@ -1,0 +1,210 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:05:45+00:00'
+evidence_fingerprint: 37103b9693e4f231c4f3a0238c85825c1a2103616a46a426ad1ae37a6814ff3f
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/san-devtools
+  repository_id: 88572028
+  url: https://github.com/baidu/san-devtools
+  description: Browser developer tools extension for debugging San.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-10T00:09:54Z'
+  stars: 83
+  readme_url: https://github.com/baidu/san-devtools/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7baf20ad3094164fc6c73e4eddc7d6e048b3bfc3
+  manifest_paths:
+  - package.json
+  - example/package.json
+  - packages/backend/package.json
+  - packages/build-tools/package.json
+  - packages/devtools-pro/package.json
+  - packages/extensions/package.json
+  source_files_inspected:
+  - example/src/store/index.js
+  - packages/backend/src/agents/communication/index.ts
+  - packages/backend/src/agents/component/index.ts
+  - packages/backend/src/agents/profiler/index.ts
+  repository_tree:
+    status: captured
+    sha: a951e5fb0ac914947db4cb05ddd76eb10b14fe22
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Development tool for debugging San.js applications.
+  why_used: Browser developer tools extension for debugging San.
+  core_features:
+  - name: Provide local server command, support remote debugging.
+    description: Provide local server command, support remote debugging.
+    evidence:
+    - README.md#🎉 Features
+  - name: Built in Chrome Devtools for remote debug mobile page.
+    description: Built in Chrome Devtools for remote debug mobile page.
+    evidence:
+    - README.md#🎉 Features
+  - name: Provide Chrome Extension.
+    description: Provide Chrome Extension.
+    evidence:
+    - README.md#🎉 Features
+  - name: Support San Native debugging (waiting for release).
+    description: Support San Native debugging (waiting for release).
+    evidence:
+    - README.md#🎉 Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Less
+    - CSS
+    - HTML
+    - EJS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/plugin-proposal-class-properties'
+    - '@babel/plugin-proposal-export-default-from'
+    - '@babel/plugin-proposal-optional-chaining'
+    - '@babel/plugin-transform-modules-commonjs'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/polyfill'
+    - '@babel/preset-env'
+    - '@babel/preset-typescript'
+    - '@commitlint/cli'
+    - '@commitlint/core'
+    - '@commitlint/travis-cli'
+    - '@ecomfe/eslint-config'
+    - '@ksky521/cz-emoji'
+    - '@types/chrome'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - autoprefixer
+    - babel-cli
+    - babel-eslint
+    - babel-loader
+    - babel-plugin-import
+    - backend
+    - bestzip
+    - clean-webpack-plugin
+    - commitizen
+    - commitlint-config-gitmoji
+    - copy-webpack-plugin
+    - cross-env
+    - css-loader
+    - ejs
+    - ejs-loader
+    - eslint
+    - eslint-plugin-babel
+    - extract-text-webpack-plugin
+    - file-loader
+    - font-awesome
+    - frontend
+    - html-loader
+    - html-webpack-plugin
+    - http-server
+    - husky
+    - jquery
+    - koa-send
+    - less-loader
+    - lint-staged
+    - lodash
+    - mini-css-extract-plugin
+    - moment
+    - optimize-css-assets-webpack-plugin
+    - postcss-loader
+    - raw-loader
+    - san
+    - san-devtools
+    - san-hot-loader
+    - san-loader
+    - san-router
+    - san-store
+    - san-update
+    - shared
+    - style-loader
+    - terser-webpack-plugin
+    - typescript
+    - url-loader
+    - webpack
+    - webpack-bundle-analyzer
+    - webpack-cli
+    - webpack-dev-server
+    - webpack-extension-manifest-plugin
+    - webpack-merge
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/src/store/index.js,
+    packages/backend/src/agents/communication/index.ts, packages/backend/src/agents/component/index.ts, packages/backend/src/agents/profiler/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/san-devtools/blob/master/README.md
+  path: README.md
+  blob_sha: 7baf20ad3094164fc6c73e4eddc7d6e048b3bfc3
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 59f823c320851711e256a02ff12ab39d9128f3be
+  retrieved: true
+- type: manifest
+  path: example/package.json
+  blob_sha: fa3f5040a2d8342713dcc1346e97dbe6d4988ffc
+  retrieved: true
+- type: manifest
+  path: packages/backend/package.json
+  blob_sha: 4f96ad7b0e7b081569635d5401497ef34d6faeed
+  retrieved: true
+- type: manifest
+  path: packages/build-tools/package.json
+  blob_sha: 76e53457a460c69c7be42b1bad68aac780cf7bf6
+  retrieved: true
+- type: manifest
+  path: packages/devtools-pro/package.json
+  blob_sha: 9ac20c34085e1a41c45ff4d8dd5b0a591747035b
+  retrieved: true
+- type: manifest
+  path: packages/extensions/package.json
+  blob_sha: 7e11ae997f022393666392c688956f85c2bc051e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 183395
+    JavaScript: 79097
+    Less: 7577
+    CSS: 2189
+    HTML: 2150
+    EJS: 1317
+- type: Git tree
+  status: captured
+  sha: a951e5fb0ac914947db4cb05ddd76eb10b14fe22
+  truncated: false
+- type: source_file
+  path: example/src/store/index.js
+  blob_sha: aaf23340451866897cfb0f8fdc0af7733856bf92
+  retrieved: true
+- type: source_file
+  path: packages/backend/src/agents/communication/index.ts
+  blob_sha: 7382db2dd0cc9456250597909d836fbba94e54c0
+  retrieved: true
+- type: source_file
+  path: packages/backend/src/agents/component/index.ts
+  blob_sha: 876a41fc07e546b02ddf4b0f23263cebaa1fba4a
+  retrieved: true
+- type: source_file
+  path: packages/backend/src/agents/profiler/index.ts
+  blob_sha: ae34b90adc3fb129b0c04d00b36c13c5d85a0344
+  retrieved: true

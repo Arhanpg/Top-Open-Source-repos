@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T01:59:21+00:00'
+evidence_fingerprint: ed7916e7eea17c3d5fb867b19abdb8892f18fe59b73cff7a0e75e5d30dabbe17
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/Multi-Model-Workflows
+  repository_id: 887594680
+  url: https://github.com/NVIDIA/Multi-Model-Workflows
+  description: Multi-Model Workflows for Automated Visual Understanding
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-17T22:29:55Z'
+  stars: 10
+  readme_url: https://github.com/NVIDIA/Multi-Model-Workflows/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b52575850321bb1d1c45dac7d20736922a9bae34
+  manifest_paths:
+  - docker/requirements.txt
+  source_files_inspected:
+  - app/app_image.py
+  - app/app_video.py
+  repository_tree:
+    status: captured
+    sha: 114a4416524bc8f8ffa3093d37cc808f362eaee6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: numbering=true autoSave=true /vscode-markdown-toc-config -->
+  why_used: Multi-Model Workflows for Automated Visual Understanding
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - openai
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/__init__.py, app/app_image.py,
+    app/app_video.py, cv_nim/__init__.py'
+  setup_and_usage:
+  - '2. Getting Started: As soon as the repository is cloned, run the runner/envsetup.sh file to check'
+  - '2. Getting Started: if the build environment has the necessary dependencies, and the required'
+  - '2. Getting Started: environment variables are set.'
+  - '2. Getting Started: source ${PATH_TO_REPO}/runner/envsetup.sh'
+  - '2. Getting Started: We recommend adding this command to your local ~/.bashrc file, so that every new terminal
+    instance receives this.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/Multi-Model-Workflows/blob/master/README.md
+  path: README.md
+  blob_sha: b52575850321bb1d1c45dac7d20736922a9bae34
+  retrieved: true
+- type: manifest
+  path: docker/requirements.txt
+  blob_sha: 8858ae1f33d146301fb2c83ade74e459dfddb50d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 59028
+    Shell: 3643
+- type: Git tree
+  status: captured
+  sha: 114a4416524bc8f8ffa3093d37cc808f362eaee6
+  truncated: false
+- type: source_file
+  path: app/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: app/app_image.py
+  blob_sha: c7aa97df853da882a09107519b54305e1db27aa9
+  retrieved: true
+- type: source_file
+  path: app/app_video.py
+  blob_sha: ed528248b8d6687855f3400eb223265929a7d1ee
+  retrieved: true
+- type: source_file
+  path: cv_nim/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

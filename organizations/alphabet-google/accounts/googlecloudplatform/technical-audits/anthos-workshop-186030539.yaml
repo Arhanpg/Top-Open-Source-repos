@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T01:56:41+00:00'
+evidence_fingerprint: 1e1c8bcff87e3f1ee76ddd34cb423fe1ea80d8c7d8bfeadbd9dffd13c350bb42
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/anthos-workshop
+  repository_id: 186030539
+  url: https://github.com/GoogleCloudPlatform/anthos-workshop
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-29T00:42:14Z'
+  stars: 140
+  readme_url: https://github.com/GoogleCloudPlatform/anthos-workshop/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0c4b6aa0aa4968b2379396650e032e6d975247e7
+  manifest_paths:
+  - cloud-run/cloud-run/src/Dockerfile
+  - cloud-run/cloud-run/src/go.mod
+  source_files_inspected:
+  - cloud-run/cloud-run/src/main.go
+  - bootstrap-workshop.sh
+  - cleanup-workshop.sh
+  - cloud-run/cloud-run-gke/cleanup-gke-cloud-run.sh
+  repository_tree:
+    status: captured
+    sha: c7d395dc4115bebd165c8af9845e1dcc09087f8d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Kubernetes is the de-facto standard for container orchestration*, and Google Kubernetes Engine (GKE)
+    is a leader in the field of managed Kubernetes offerings. In 2018, Google brought Kubernetes to data centers
+    with a new offering called _GKE On-Prem_, a certified and managed extension of the cloud-based GKE platform.
+    Responding to significant early successes and listening to customer needs, Google has expanded its efforts to
+    enable your modernization effort.
+  why_used: Kubernetes is the de-facto standard for container orchestration*, and Google Kubernetes Engine (GKE)
+    is a leader in the field of managed Kubernetes offerings. In 2018, Google brought Kubernetes to data centers
+    with a new offering called _GKE On-Prem_, a certified and managed extension of the cloud-based GKE platform.
+    Responding to significant early successes and listening to customer needs, Google has expanded its efforts to
+    enable your modernization effort.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Go
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloud-run/cloud-run/src/main.go,
+    bootstrap-workshop.sh, cleanup-workshop.sh, cloud-run/cloud-run-gke/cleanup-gke-cloud-run.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/anthos-workshop/blob/master/README.md
+  path: README.md
+  blob_sha: 0c4b6aa0aa4968b2379396650e032e6d975247e7
+  retrieved: true
+- type: manifest
+  path: cloud-run/cloud-run/src/Dockerfile
+  blob_sha: 266edfcdefa1880b72da846da855858c52dda24d
+  retrieved: true
+- type: manifest
+  path: cloud-run/cloud-run/src/go.mod
+  blob_sha: 2c78c1c9c3c315511fa8344e479462cb084cd987
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 67333
+    Go: 7872
+    Dockerfile: 1013
+- type: Git tree
+  status: captured
+  sha: c7d395dc4115bebd165c8af9845e1dcc09087f8d
+  truncated: false
+- type: source_file
+  path: cloud-run/cloud-run/src/main.go
+  blob_sha: b62bfdf7690080e5ca9ea83c500356196f091ad8
+  retrieved: true
+- type: source_file
+  path: bootstrap-workshop.sh
+  blob_sha: 337e004c96a79a9f2ea793697ad2d010044cba22
+  retrieved: true
+- type: source_file
+  path: cleanup-workshop.sh
+  blob_sha: dc806314f481ae69c0597a45b1dd070aa279265a
+  retrieved: true
+- type: source_file
+  path: cloud-run/cloud-run-gke/cleanup-gke-cloud-run.sh
+  blob_sha: 67d8c088078246637cefea0bca892d2744905572
+  retrieved: true

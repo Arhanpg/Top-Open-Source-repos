@@ -1,10 +1,10 @@
 # Technical audits — aws-controllers-k8s
 
-Updated: 2026-12-05T15:23:53+00:00
+Updated: 2026-12-06T02:23:13+00:00
 
 ## Status counts
 
-- evidence_only: 91
+- evidence_only: 99
 
 ## Repository dossiers
 
@@ -101,3 +101,11 @@ Updated: 2026-12-05T15:23:53+00:00
 | s3control-controller-894111960 | evidence_only | [s3control-controller-894111960.md](s3control-controller-894111960.md) | [s3control-controller-894111960.yaml](s3control-controller-894111960.yaml) |
 | s3files-controller-1210180025 | evidence_only | [s3files-controller-1210180025.md](s3files-controller-1210180025.md) | [s3files-controller-1210180025.yaml](s3files-controller-1210180025.yaml) |
 | s3tables-controller-1256589006 | evidence_only | [s3tables-controller-1256589006.md](s3tables-controller-1256589006.md) | [s3tables-controller-1256589006.yaml](s3tables-controller-1256589006.yaml) |
+| s3vectors-controller-1129284053 | evidence_only | [s3vectors-controller-1129284053.md](s3vectors-controller-1129284053.md) | [s3vectors-controller-1129284053.yaml](s3vectors-controller-1129284053.yaml) |
+| sagemaker-controller-333630838 | evidence_only | [sagemaker-controller-333630838.md](sagemaker-controller-333630838.md) | [sagemaker-controller-333630838.yaml](sagemaker-controller-333630838.yaml) |
+| secretsmanager-controller-644094024 | evidence_only | [secretsmanager-controller-644094024.md](secretsmanager-controller-644094024.md) | [secretsmanager-controller-644094024.yaml](secretsmanager-controller-644094024.yaml) |
+| servicecatalog-controller-610315098 | evidence_only | [servicecatalog-controller-610315098.md](servicecatalog-controller-610315098.md) | [servicecatalog-controller-610315098.yaml](servicecatalog-controller-610315098.yaml) |
+| ses-controller-838617928 | evidence_only | [ses-controller-838617928.md](ses-controller-838617928.md) | [ses-controller-838617928.yaml](ses-controller-838617928.yaml) |
+| sfn-controller-333629276 | evidence_only | [sfn-controller-333629276.md](sfn-controller-333629276.md) | [sfn-controller-333629276.yaml](sfn-controller-333629276.yaml) |
+| sns-controller-333621911 | evidence_only | [sns-controller-333621911.md](sns-controller-333621911.md) | [sns-controller-333621911.yaml](sns-controller-333621911.yaml) |
+| sqs-controller-335385618 | evidence_only | [sqs-controller-335385618.md](sqs-controller-335385618.md) | [sqs-controller-335385618.yaml](sqs-controller-335385618.yaml) |

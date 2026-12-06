@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:02:41+00:00'
+evidence_fingerprint: 2691998d1680cd0d40df799935a6373bd3f639d1b75131cc318a213603f2b4ea
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ATAC
+  repository_id: 454947762
+  url: https://github.com/microsoft/ATAC
+  description: Code accompanying the paper Adversarially Trained Actor Critic for Offline Reinforcement Learning
+    by Ching-An Cheng*, Tengyang Xie*, Nan Jiang, and Alekh Agarwal.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-02T19:24:49Z'
+  stars: 74
+  readme_url: https://github.com/microsoft/ATAC/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 062112cd912d51a955d3f2fb85ff3bf59b9ee186
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - scripts/main.py
+  - src/atac/atac.py
+  - src/atac/garage_tools/rl_utils.py
+  - src/atac/garage_tools/trainer.py
+  repository_tree:
+    status: captured
+    sha: b6ba5eec241d40fc54a1b965d69ba1975fcc3db6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code to reproduce the experimental results of ATAC algorithm in the paper
+    Adversarially Trained Actor Critic for Offline Reinforcement Learning by Ching-An Cheng*, Tengyang Xie*, Nan
+    Jiang, and Alekh Agarwal (https://arxiv.org/abs/2202.02446).
+  why_used: Code accompanying the paper Adversarially Trained Actor Critic for Offline Reinforcement Learning by
+    Ching-An Cheng*, Tengyang Xie*, Nan Jiang, and Alekh Agarwal.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/main.py, src/atac/atac.py,
+    src/atac/garage_tools/rl_utils.py, src/atac/garage_tools/trainer.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ATAC/blob/master/README.md
+  path: README.md
+  blob_sha: 062112cd912d51a955d3f2fb85ff3bf59b9ee186
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: d43a0cbca5579def70c3c81e13ecc0e16e9538a2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 51871
+    Shell: 430
+- type: Git tree
+  status: captured
+  sha: b6ba5eec241d40fc54a1b965d69ba1975fcc3db6
+  truncated: false
+- type: source_file
+  path: scripts/main.py
+  blob_sha: de1db21ed026a87e15bddf7906bba63b4eff4037
+  retrieved: true
+- type: source_file
+  path: src/atac/atac.py
+  blob_sha: f724e5cfacb271bc9e41730222e30918f642a25f
+  retrieved: true
+- type: source_file
+  path: src/atac/garage_tools/rl_utils.py
+  blob_sha: d41169c63f71df9e5400c0f25d752a82972967b0
+  retrieved: true
+- type: source_file
+  path: src/atac/garage_tools/trainer.py
+  blob_sha: 2980e2fb817404b9062e1135e3e848bf25a1332b
+  retrieved: true

@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:12:25+00:00'
+evidence_fingerprint: 0ca24c0cbae2ea766b62592fcce99c2c78d183e39d62a6a8406adca67eafa118
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-eks-irsa-cfn
+  repository_id: 251437972
+  url: https://github.com/awslabs/amazon-eks-irsa-cfn
+  description: 'AWS CloudFormation and CDK Construct Library for IAM Roles for EKS Service Accounts '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-11T00:46:48Z'
+  stars: 19
+  readme_url: https://github.com/awslabs/amazon-eks-irsa-cfn/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 19291f7f3dc9e4ec8d18d765595dc0fc2d1b31ee
+  manifest_paths:
+  - package.json
+  - lambda-packages/identity_provider_handler/package.json
+  - lambda-packages/role_handler/package.json
+  source_files_inspected:
+  - lib/index.ts
+  - lambda-packages/identity_provider_handler/index.js
+  - lambda-packages/role_handler/index.js
+  - lib/cfn.ts
+  repository_tree:
+    status: captured
+    sha: e14b80d72b3a435f04eceb0416e103f45a13bb1f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > This repository has been archived and will no longer receive updates. The functionality
+    it > provides is no longer necessary -- please consider using > EKS Pod Identities > instead of IAM Roles for
+    Service Accounts to allow your Pods to obtain AWS IAM credentials. > Alternatively, you can use CDK''s native
+    > ServiceAccount functionality. > **Use this repository at your own risk as it is no longer being monitored
+    for dependency > vulnerabilities or other security issues.**'
+  why_used: AWS CloudFormation and CDK Construct Library for IAM Roles for EKS Service Accounts
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-cloudformation'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/aws-lambda'
+    - '@aws-cdk/core'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-sdk
+    - aws-sdk-mock
+    - eslint
+    - jest
+    - lambda-tester
+    - nock
+    - standard
+    - ts-jest
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/index.ts, lambda-packages/identity_provider_handler/index.js,
+    lambda-packages/role_handler/index.js, lib/cfn.ts'
+  setup_and_usage:
+  - 'CDK Construct Library usage: Install the Construct Library into your TypeScript project as follows:'
+  - 'CDK Construct Library usage: npm install amazon-eks-irsa-cfn'
+  - 'CDK Construct Library usage: In your source code, import the Construct classes:'
+  - 'CDK Construct Library usage: import { Role, OIDCIdentityProvider } from "amazon-eks-irsa-cfn";'
+  - 'CDK Construct Library usage: Then declare the Constructs in your CDK Stack or Construct. The Role class'
+  - 'CDK Construct Library usage: implements IRole and can be used anywhere an IRole is needed.'
+  - 'CDK Construct Library usage: https://docs.aws.amazon.com/cdk/api/latest/docs/@aws-cdk_aws-iam.Role.html for
+    a'
+  - 'CDK Construct Library usage: list of additional properties that can be supplied when instantiating a Role.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-eks-irsa-cfn/blob/main/README.md
+  path: README.md
+  blob_sha: 19291f7f3dc9e4ec8d18d765595dc0fc2d1b31ee
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 027461fb3cb914decf5d68a335785baa1ca6cc60
+  retrieved: true
+- type: manifest
+  path: lambda-packages/identity_provider_handler/package.json
+  blob_sha: 8566d846cbcd64b843c3dfb2e4f2ee6ea4c7ab8b
+  retrieved: true
+- type: manifest
+  path: lambda-packages/role_handler/package.json
+  blob_sha: 76ac1acb13847a10ed2d2f53be9a1606ccb736e9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 30065
+    TypeScript: 18744
+- type: Git tree
+  status: captured
+  sha: e14b80d72b3a435f04eceb0416e103f45a13bb1f
+  truncated: false
+- type: source_file
+  path: lib/index.ts
+  blob_sha: ed252ef67b23505cf0e579f3c6ebaedd5fa1a4a6
+  retrieved: true
+- type: source_file
+  path: lambda-packages/identity_provider_handler/index.js
+  blob_sha: a1bed0ea24653fafc6b02e33d366b94b5c1b48c3
+  retrieved: true
+- type: source_file
+  path: lambda-packages/role_handler/index.js
+  blob_sha: 76a895488d48821878f8f40c29d013772822cb12
+  retrieved: true
+- type: source_file
+  path: lib/cfn.ts
+  blob_sha: 0343e41363c35959163c33c637f4e99ece9cd1b1
+  retrieved: true

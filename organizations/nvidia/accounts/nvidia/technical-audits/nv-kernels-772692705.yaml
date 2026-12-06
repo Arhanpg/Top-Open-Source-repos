@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:06:32+00:00'
+evidence_fingerprint: 83b8066542ad76449ae353320c051865cbcfc3a5c223af3eb3efc31a3b617e04
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NV-Kernels
+  repository_id: 772692705
+  url: https://github.com/NVIDIA/NV-Kernels
+  description: Ubuntu kernels which are optimized for NVIDIA server systems
+  default_branch: github-actions
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-28T13:05:52Z'
+  stars: 120
+  readme_url: https://github.com/NVIDIA/NV-Kernels/blob/github-actions/README.md
+  readme_path: README.md
+  readme_sha: 9e55259e5bcad5152a95555e8cefba723522f7db
+  manifest_paths:
+  - .github/scripts/requirements.txt
+  source_files_inspected:
+  - .github/scripts/test_validate_pr.py
+  repository_tree:
+    status: captured
+    sha: 632ef1947b9bd645d24aadac5cfa20ab56535d19
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This branch contains GitHub Actions workflows for the NV-Kernels repository.
+  why_used: Ubuntu kernels which are optimized for NVIDIA server systems
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - GitPython
+    - b4
+    - colorama
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/test_validate_pr.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NV-Kernels/blob/github-actions/README.md
+  path: README.md
+  blob_sha: 9e55259e5bcad5152a95555e8cefba723522f7db
+  retrieved: true
+- type: manifest
+  path: .github/scripts/requirements.txt
+  blob_sha: 2061dd82bdfe01d72d2ff198f76485c7454f9655
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 632ef1947b9bd645d24aadac5cfa20ab56535d19
+  truncated: false
+- type: source_file
+  path: .github/scripts/test_validate_pr.py
+  blob_sha: da72c691dc3d9fc1fb673d53a3d146c498441bf5
+  retrieved: true

@@ -1,0 +1,66 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:05:28+00:00'
+evidence_fingerprint: 5f22df2e2d69f6f94eb7b7af75f6202a565d16aeb2db081f0a1eceb27f26850c
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/rules_servicetalk
+  repository_id: 1193931411
+  url: https://github.com/apple/rules_servicetalk
+  description: Bazel rules for Servicetalk
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-02T15:02:04Z'
+  stars: 5
+  readme_url: https://github.com/apple/rules_servicetalk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4edfcf9ed34201d58b2c2682b39c35e3738abf6d
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 7ad38a4b7542b7697ba0aa54024276e783ac6a52
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ServiceTalk is a JVM network application framework with APIs tailored to specific protocols (e.g. HTTP/1.x,
+    HTTP/2.x, etc...) and supports multiple programming paradigms. See the ServiceTalk docs for more information.
+  why_used: Bazel rules for Servicetalk
+  core_features: []
+  technology_stack:
+    languages:
+    - Starlark
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Quick Start: To use rules_servicetalk, add the following to your MODULE.bazel file'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/rules_servicetalk/blob/main/README.md
+  path: README.md
+  blob_sha: 4edfcf9ed34201d58b2c2682b39c35e3738abf6d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Starlark: 79651
+    Java: 9395
+- type: Git tree
+  status: captured
+  sha: 7ad38a4b7542b7697ba0aa54024276e783ac6a52
+  truncated: false

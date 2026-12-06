@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:23:05+00:00'
+evidence_fingerprint: ae6a60d80e46dbcb355a1a9a30ec9b0dad018e7ca7163504d42d54a092d8f9aa
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/sample-cloudkit-privatedb-sync
+  repository_id: 357360636
+  url: https://github.com/apple/sample-cloudkit-privatedb-sync
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-08T21:42:22Z'
+  stars: 194
+  readme_url: https://github.com/apple/sample-cloudkit-privatedb-sync/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 368f6cc653b080937d165c48c41d609eb752ad26
+  manifest_paths: []
+  source_files_inspected:
+  - PrivateSync/Config.swift
+  - PrivateSync/ContentView.swift
+  - PrivateSync/PrivateSyncApp.swift
+  - PrivateSync/ViewModel.swift
+  repository_tree:
+    status: captured
+    sha: 7288fd101bd3cfde631cf3adcacd2b01fddeb168
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project demonstrates using CloudKit Database Subscriptions and push notifications to keep two separate
+    instances of an app in sync. Ideally it is run on both a simulator and a real device, and content changes made
+    on the simulator are received and reflected on the device via CloudKit Subscriptions, similar to the functionality
+    of the Notes or Photos apps.
+  why_used: This project demonstrates using CloudKit Database Subscriptions and push notifications to keep two separate
+    instances of an app in sync. Ideally it is run on both a simulator and a real device, and content changes made
+    on the simulator are received and reflected on the device via CloudKit Subscriptions, similar to the functionality
+    of the Notes or Photos apps.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: PrivateSync/Config.swift,
+    PrivateSync/ContentView.swift, PrivateSync/PrivateSyncApp.swift, PrivateSync/ViewModel.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/sample-cloudkit-privatedb-sync/blob/main/README.md
+  path: README.md
+  blob_sha: 368f6cc653b080937d165c48c41d609eb752ad26
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 16775
+- type: Git tree
+  status: captured
+  sha: 7288fd101bd3cfde631cf3adcacd2b01fddeb168
+  truncated: false
+- type: source_file
+  path: PrivateSync/Config.swift
+  blob_sha: c5df87ae35dcb54ce5a381e9544a13c62295af26
+  retrieved: true
+- type: source_file
+  path: PrivateSync/ContentView.swift
+  blob_sha: 43622bf427e55ce95ed21d67532fe0ba3cc85b34
+  retrieved: true
+- type: source_file
+  path: PrivateSync/PrivateSyncApp.swift
+  blob_sha: 3cd7632de5a9ea8b67b9c83e5ff8b1f912ac9e89
+  retrieved: true
+- type: source_file
+  path: PrivateSync/ViewModel.swift
+  blob_sha: 8d3206b2210c335e313e21937c20befe1cdbdaaf
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T08:59:02+00:00
+- Generated: 2026-12-06T02:08:33+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, HCL, Shell, Batchfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-cdk-lib, aws-cdk.aws_lambda_python_alpha, constructs, google-api-python-client
 - Build/package tools: pip requirements file
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, lambda/lambda-auth/requirements.txt
 - Sampled source files: app.py, lambda/lambda-auth/lambda-authorizer-code.py, lambda/lambda-chat-app/lambda-chatapp-code.py
 - Git tree state: captured
-- Evidence fingerprint: c587592a709c3027c72f182a9b8286a603d53f014b5183a88b605e1b714edfc9
+- Evidence fingerprint: e7994b7a9bd11f957ef49ec0848c2c9a6e14918caae1987396791f4e7bef13ad
 
 ## Unverified / unknown
 

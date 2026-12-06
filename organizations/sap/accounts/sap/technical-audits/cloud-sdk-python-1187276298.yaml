@@ -1,0 +1,199 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:06:49+00:00'
+evidence_fingerprint: 6a5fdb5e65f6d84bb02e0cf39584268caf963b3cb194ec4fbb6f12badd8440b1
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cloud-sdk-python
+  repository_id: 1187276298
+  url: https://github.com/SAP/cloud-sdk-python
+  description: 'The SAP Cloud SDK for Python is the official Python client for SAP BTP services. It simplifies consuming
+    SAP Cloud services through modular interfaces that handle authentication, secrets management, and configuration.
+    Letting developers focus on building applications and agents quickly and easily. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T13:58:14Z'
+  stars: 29
+  readme_url: https://github.com/SAP/cloud-sdk-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 930024f988f24fd5f55c47352d5b9f2e16a09051
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  source_files_inspected:
+  - src/sap_cloud_sdk/__init__.py
+  - src/sap_cloud_sdk/adms/__init__.py
+  repository_tree:
+    status: captured
+    sha: 9c394bd8f18cb5353bb740e7657af682cfb18d9b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This SDK provides consistent interfaces for interacting with foundational services such as object storage,
+    destination management, audit logging, data anonymization, data privacy integration, telemetry, and secure credential
+    handling.
+  why_used: The SAP Cloud SDK for Python is the official Python client for SAP BTP services. It simplifies consuming
+    SAP Cloud services through modular interfaces that handle authentication, secrets management, and configuration.
+    Letting developers focus on building applications and agents quickly and easily.
+  core_features:
+  - name: '**Agent Decorators**'
+    description: '**Agent Decorators**'
+    evidence:
+    - README.md#Key Features
+  - name: '**Agent Gateway**'
+    description: '**Agent Gateway**'
+    evidence:
+    - README.md#Key Features
+  - name: '**Agent Memory**'
+    description: '**Agent Memory**'
+    evidence:
+    - README.md#Key Features
+  - name: '**AI Core Integration**'
+    description: '**AI Core Integration**'
+    evidence:
+    - README.md#Key Features
+  - name: '**Audit Log Service**'
+    description: '**Audit Log Service**'
+    evidence:
+    - README.md#Key Features
+  - name: '**Audit Log NG**'
+    description: '**Audit Log NG**'
+    evidence:
+    - README.md#Key Features
+  - name: '**Destination Service**'
+    description: '**Destination Service**'
+    evidence:
+    - README.md#Key Features
+  - name: '**Document Management Service**'
+    description: '**Document Management Service**'
+    evidence:
+    - README.md#Key Features
+  - name: '**Extensibility**'
+    description: '**Extensibility**'
+    evidence:
+    - README.md#Key Features
+  - name: '**IAS (Identity and Access Service)**'
+    description: '**IAS (Identity and Access Service)**'
+    evidence:
+    - README.md#Key Features
+  - name: '**ObjectStore Service**'
+    description: '**ObjectStore Service**'
+    evidence:
+    - README.md#Key Features
+  - name: '**Secret Resolver**'
+    description: '**Secret Resolver**'
+    evidence:
+    - README.md#Key Features
+  - name: '**Telemetry & Observability**'
+    description: '**Telemetry & Observability**'
+    evidence:
+    - README.md#Key Features
+  - name: '**Data Anonymization Service**'
+    description: '**Data Anonymization Service**'
+    evidence:
+    - README.md#Key Features
+  - name: '**Data Privacy Integration Service**'
+    description: '**Data Privacy Integration Service**'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Python
+    - Gherkin
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyJWT
+    - cachetools
+    - cloudevents
+    - cryptography
+    - grpcio
+    - hatchling
+    - httpx
+    - mcp
+    - minio
+    - opentelemetry-api
+    - opentelemetry-exporter-otlp-proto-grpc
+    - opentelemetry-exporter-otlp-proto-http
+    - opentelemetry-instrumentation-aiohttp-client
+    - opentelemetry-instrumentation-django
+    - opentelemetry-instrumentation-fastapi
+    - opentelemetry-instrumentation-flask
+    - opentelemetry-instrumentation-grpc
+    - opentelemetry-instrumentation-httpx
+    - opentelemetry-instrumentation-langchain
+    - opentelemetry-instrumentation-logging
+    - opentelemetry-instrumentation-requests
+    - opentelemetry-instrumentation-sqlalchemy
+    - opentelemetry-instrumentation-starlette
+    - opentelemetry-sdk
+    - protobuf
+    - protovalidate
+    - pydantic
+    - python-odata
+    - requests
+    - requests-oauthlib
+    - setuptools
+    - traceloop-sdk
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/buf/__init__.py,
+    src/buf/validate/__init__.py, src/sap_cloud_sdk/__init__.py, src/sap_cloud_sdk/adms/__init__.py'
+  setup_and_usage:
+  - 'Usage Guides: Each module has comprehensive usage guides:'
+  - 'Usage Guides: - Data Privacy Integration'
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cloud-sdk-python/blob/main/README.md
+  path: README.md
+  blob_sha: 930024f988f24fd5f55c47352d5b9f2e16a09051
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 9c6f8c77b154d8c3d9b0a88c0cbadc3cf2a9e953
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: c74a4aef51d8c613981995ed09274727b5241e63
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4183141
+    Gherkin: 113222
+    Makefile: 460
+- type: Git tree
+  status: captured
+  sha: 9c394bd8f18cb5353bb740e7657af682cfb18d9b
+  truncated: false
+- type: source_file
+  path: src/buf/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/buf/validate/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/sap_cloud_sdk/__init__.py
+  blob_sha: ab09f6d4d949b341a5e5c13fa61d28eec810f33f
+  retrieved: true
+- type: source_file
+  path: src/sap_cloud_sdk/adms/__init__.py
+  blob_sha: c420626d6c3297bd89d4792fe7c4f346fcae4ede
+  retrieved: true

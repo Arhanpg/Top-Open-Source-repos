@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:12:41+00:00'
+evidence_fingerprint: 044ee2064c9af2e2001cf9bcc0c983026b119fc1cd33d77b4c12e47cf8951269
+repository_metadata:
+  company: Apple
+  account: apple
+  full_name: apple/sample-cloudkit-coredatasync
+  repository_id: 357361878
+  url: https://github.com/apple/sample-cloudkit-coredatasync
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-01T18:31:01Z'
+  stars: 199
+  readme_url: https://github.com/apple/sample-cloudkit-coredatasync/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c2e83cbf8b4b5b7ed2ca0bd35f32b9006a75c735
+  manifest_paths: []
+  source_files_inspected:
+  - CoreDataSync/App/Config.swift
+  - CoreDataSync/App/CoreDataSyncApp.swift
+  - CoreDataSync/Core Data/PersistenceController.swift
+  - CoreDataSync/Views/AddContactView.swift
+  repository_tree:
+    status: captured
+    sha: 4c6cab3a6342f228e2127d7cdcc7408759a2bd0a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project demonstrates using Core Data with NSPersistentCloudKitContainer, which encapsulates the
+    Core Data stack in an application and mirrors persistent stores to a CloudKit private database. Changes made
+    locally are automatically sent to the remote CloudKit database, and remote changes are fetched and brought into
+    local stores across devices through background push notifications.
+  why_used: This project demonstrates using Core Data with NSPersistentCloudKitContainer, which encapsulates the
+    Core Data stack in an application and mirrors persistent stores to a CloudKit private database. Changes made
+    locally are automatically sent to the remote CloudKit database, and remote changes are fetched and brought into
+    local stores across devices through background push notifications.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CoreDataSync/App/Config.swift,
+    CoreDataSync/App/CoreDataSyncApp.swift, CoreDataSync/Core Data/PersistenceController.swift, CoreDataSync/Views/AddContactView.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/apple/sample-cloudkit-coredatasync/blob/main/README.md
+  path: README.md
+  blob_sha: c2e83cbf8b4b5b7ed2ca0bd35f32b9006a75c735
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 10580
+- type: Git tree
+  status: captured
+  sha: 4c6cab3a6342f228e2127d7cdcc7408759a2bd0a
+  truncated: false
+- type: source_file
+  path: CoreDataSync/App/Config.swift
+  blob_sha: a6a4b1ab7eb823d5a033db4e5b7cc7c5ded2a581
+  retrieved: true
+- type: source_file
+  path: CoreDataSync/App/CoreDataSyncApp.swift
+  blob_sha: 3493de1d6a7f52cd6acd879eed9a1416b5510b6e
+  retrieved: true
+- type: source_file
+  path: CoreDataSync/Core Data/PersistenceController.swift
+  blob_sha: 658772c65bcdb27a0dd268d81e53a2956e3fd656
+  retrieved: true
+- type: source_file
+  path: CoreDataSync/Views/AddContactView.swift
+  blob_sha: 55373ef1ceea0c4d59c0306aa6028621825faead
+  retrieved: true

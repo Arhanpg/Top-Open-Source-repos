@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:19:29+00:00'
+evidence_fingerprint: 914582dc88f5ca73ed13df976269d9cf586308fd2a0dd0bc7b39c92c56148225
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdklabs-projen-project-types
+  repository_id: 576069259
+  url: https://github.com/cdklabs/cdklabs-projen-project-types
+  description: Internal projen project types used by the CDK team. No support offered, use at your own risk.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T22:20:41Z'
+  stars: 13
+  readme_url: https://github.com/cdklabs/cdklabs-projen-project-types/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0bfcbda95afa0feb03981cee11a4e464d2a1bb15
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/yarn/index.ts
+  - src/cdk-common-options.ts
+  - src/cdk-construct-library-options.ts
+  repository_tree:
+    status: captured
+    sha: f3445df17709e3d22df8d3c62682f48075ef2e21
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository stores custom project types extended from projen with cdklabs defaults baked in. This
+    is meant to serve as a hook for continuous management of all repos we own. With cdklabs projen types, we can
+    add new configuration as they come up and have it propagate to all repositories using the type.
+  why_used: Internal projen project types used by the CDK team. No support offered, use at your own risk.
+  core_features:
+  - name: cdklabsPublishingDefaults
+    description: cdklabsPublishingDefaults
+    evidence:
+    - README.md#Features
+  - name: releasableCommits
+    description: releasableCommits
+    evidence:
+    - README.md#Features
+  - name: 'Workspace commands: projen build|compile|package|test|upgrade\'
+    description: 'Workspace commands: projen build|compile|package|test|upgrade\'
+    evidence:
+    - README.md#Features
+  - name: 'Workspace run: projen run \'
+    description: 'Workspace run: projen run \'
+    evidence:
+    - README.md#Features
+  - name: Automatic dependency installation\
+    description: Automatic dependency installation\
+    evidence:
+    - README.md#Features
+  - name: projen at any level\
+    description: projen at any level\
+    evidence:
+    - README.md#Features
+  - name: 'vscodeWorkspace: boolean\'
+    description: 'vscodeWorkspace: boolean\'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@jsii/spec'
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-reflect
+    - jsii-rosetta
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    - yaml
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/yarn/index.ts,
+    src/cdk-common-options.ts, src/cdk-construct-library-options.ts'
+  setup_and_usage:
+  - 'Usage: From the command line:'
+  - 'Usage: npx projen new --from cdklabs-projen-project-types cdklabs-construct-lib'
+  - 'Usage: this.cdklabs.addPreApprovedRepo({'
+  - 'Usage: owner: ''conroyka@amazon.com'','
+  - 'Usage: projectType: ProjectType.CDKLABS_MANAGED_CONSTRUCT_LIB,'
+  - 'Usage: npx projen new --from cdklabs-projen-project-types cdklabs-ts-proj'
+  - 'Usage: this.cdklabs.addPreApprovedRepo({'
+  - 'Usage: owner: ''conroyka@amazon.com'','
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdklabs-projen-project-types/blob/main/README.md
+  path: README.md
+  blob_sha: 0bfcbda95afa0feb03981cee11a4e464d2a1bb15
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 77e8c8f14b09b5ade79aa24d33517d4896e4da74
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 238506
+- type: Git tree
+  status: captured
+  sha: f3445df17709e3d22df8d3c62682f48075ef2e21
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 5aa26378624005b8cff1fb73e3551bfa88ed4d75
+  retrieved: true
+- type: source_file
+  path: src/yarn/index.ts
+  blob_sha: cbe416e3e0cfb3f09a84bc9bff44721419bacd50
+  retrieved: true
+- type: source_file
+  path: src/cdk-common-options.ts
+  blob_sha: 3a3ef8bbd1027e446d3162b258a3e25ce10bad05
+  retrieved: true
+- type: source_file
+  path: src/cdk-construct-library-options.ts
+  blob_sha: b6f4cdba28b73678827981791211b77bc0c5417e
+  retrieved: true

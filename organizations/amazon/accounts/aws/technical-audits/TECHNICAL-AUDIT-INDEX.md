@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-05T15:23:55+00:00
+Updated: 2026-12-06T02:23:14+00:00
 
 ## Status counts
 
-- evidence_only: 74
+- evidence_only: 82
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -87,6 +87,14 @@ Updated: 2026-12-05T15:23:55+00:00
 | amazon-s3-encryption-client-java-495546562 | evidence_only | [amazon-s3-encryption-client-java-495546562.md](amazon-s3-encryption-client-java-495546562.md) | [amazon-s3-encryption-client-java-495546562.yaml](amazon-s3-encryption-client-java-495546562.yaml) |
 | amazon-s3-encryption-client-python-1028650315 | evidence_only | [amazon-s3-encryption-client-python-1028650315.md](amazon-s3-encryption-client-python-1028650315.md) | [amazon-s3-encryption-client-python-1028650315.yaml](amazon-s3-encryption-client-python-1028650315.yaml) |
 | amazon-sagemaker-clarify-257690872 | evidence_only | [amazon-sagemaker-clarify-257690872.md](amazon-sagemaker-clarify-257690872.md) | [amazon-sagemaker-clarify-257690872.yaml](amazon-sagemaker-clarify-257690872.yaml) |
+| amazon-sagemaker-examples-107937815 | evidence_only | [amazon-sagemaker-examples-107937815.md](amazon-sagemaker-examples-107937815.md) | [amazon-sagemaker-examples-107937815.yaml](amazon-sagemaker-examples-107937815.yaml) |
+| amazon-sagemaker-examples-community-673538513 | evidence_only | [amazon-sagemaker-examples-community-673538513.md](amazon-sagemaker-examples-community-673538513.md) | [amazon-sagemaker-examples-community-673538513.yaml](amazon-sagemaker-examples-community-673538513.yaml) |
+| amazon-sagemaker-feedback-705882188 | evidence_only | [amazon-sagemaker-feedback-705882188.md](amazon-sagemaker-feedback-705882188.md) | [amazon-sagemaker-feedback-705882188.yaml](amazon-sagemaker-feedback-705882188.yaml) |
+| amazon-sagemaker-operator-for-k8s-221814229 | evidence_only | [amazon-sagemaker-operator-for-k8s-221814229.md](amazon-sagemaker-operator-for-k8s-221814229.md) | [amazon-sagemaker-operator-for-k8s-221814229.yaml](amazon-sagemaker-operator-for-k8s-221814229.yaml) |
+| amazon-ssm-agent-50468899 | evidence_only | [amazon-ssm-agent-50468899.md](amazon-ssm-agent-50468899.md) | [amazon-ssm-agent-50468899.yaml](amazon-ssm-agent-50468899.yaml) |
+| amazon-ssm-agent-selinux-574578031 | evidence_only | [amazon-ssm-agent-selinux-574578031.md](amazon-ssm-agent-selinux-574578031.md) | [amazon-ssm-agent-selinux-574578031.yaml](amazon-ssm-agent-selinux-574578031.yaml) |
+| amazon-ssm-document-language-service-293366546 | evidence_only | [amazon-ssm-document-language-service-293366546.md](amazon-ssm-document-language-service-293366546.md) | [amazon-ssm-document-language-service-293366546.yaml](amazon-ssm-document-language-service-293366546.yaml) |
+| amazon-states-language-service-245539731 | evidence_only | [amazon-states-language-service-245539731.md](amazon-states-language-service-245539731.md) | [amazon-states-language-service-245539731.yaml](amazon-states-language-service-245539731.yaml) |
 | audit-plugin-for-mysql-491703714 | manual_reviewed | [audit-plugin-for-mysql-491703714.md](audit-plugin-for-mysql-491703714.md) | [audit-plugin-for-mysql-491703714.yaml](audit-plugin-for-mysql-491703714.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |

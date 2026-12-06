@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T01:58:25+00:00'
+evidence_fingerprint: cd52e8924bce463ef0faaaa5a8ebd6c2359d8825a676953970461f36fd7b4362
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swift-tools-support-core
+  repository_id: 127018945
+  url: https://github.com/swiftlang/swift-tools-support-core
+  description: Contains common infrastructural code for both SwiftPM and llbuild.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T14:01:58Z'
+  stars: 441
+  readme_url: https://github.com/swiftlang/swift-tools-support-core/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d4371e2df9680905e3766fda701ae1f6a1202130
+  manifest_paths:
+  - CMakeLists.txt
+  - Sources/CMakeLists.txt
+  - cmake/modules/CMakeLists.txt
+  - Sources/TSCBasic/CMakeLists.txt
+  - Sources/TSCclibc/CMakeLists.txt
+  - Sources/TSCLibc/CMakeLists.txt
+  source_files_inspected:
+  - Package.swift
+  - Sources/TSCBasic/Await.swift
+  - Sources/TSCBasic/ByteString.swift
+  - Sources/TSCBasic/Closable.swift
+  repository_tree:
+    status: captured
+    sha: 3be98b02c6ba42bde8e044d2bee6360b87420e35
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: swift-tools-support-core =========================
+  why_used: Contains common infrastructural code for both SwiftPM and llbuild.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C
+    - Python
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, Sources/TSCBasic/Await.swift,
+    Sources/TSCBasic/ByteString.swift, Sources/TSCBasic/Closable.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swift-tools-support-core/blob/main/README.md
+  path: README.md
+  blob_sha: d4371e2df9680905e3766fda701ae1f6a1202130
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 3ef2c7756421e036aa2ab598b7354fde57c42da8
+  retrieved: true
+- type: manifest
+  path: Sources/CMakeLists.txt
+  blob_sha: 18c8abd55ea5eefc3a06976508517d31dcb8a13b
+  retrieved: true
+- type: manifest
+  path: cmake/modules/CMakeLists.txt
+  blob_sha: 477af21039bb9363185098b844136fa8d0321811
+  retrieved: true
+- type: manifest
+  path: Sources/TSCBasic/CMakeLists.txt
+  blob_sha: 6a8616076ac3cdd89f15b514d31cff5165d191fc
+  retrieved: true
+- type: manifest
+  path: Sources/TSCclibc/CMakeLists.txt
+  blob_sha: e28860c281006e947ee4d83fc3abb173209bf4af
+  retrieved: true
+- type: manifest
+  path: Sources/TSCLibc/CMakeLists.txt
+  blob_sha: 76eb4b505236a3a055f50ac816d6ce81d1da7400
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 888669
+    C: 24088
+    Python: 8074
+    CMake: 6207
+    Shell: 994
+- type: Git tree
+  status: captured
+  sha: 3be98b02c6ba42bde8e044d2bee6360b87420e35
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 81e8fc30d13bce96c00452cc9966fbc585afcaec
+  retrieved: true
+- type: source_file
+  path: Sources/TSCBasic/Await.swift
+  blob_sha: 62a4435e8791e576cfdcf8dd480ab695cd4a810d
+  retrieved: true
+- type: source_file
+  path: Sources/TSCBasic/ByteString.swift
+  blob_sha: af4a3b4569bec8bd1d41449bd03dab1be663ad3b
+  retrieved: true
+- type: source_file
+  path: Sources/TSCBasic/Closable.swift
+  blob_sha: 168fcc35de925331d7a4acf7b83ad979c5ccd6ea
+  retrieved: true

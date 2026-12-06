@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:03:53+00:00'
+evidence_fingerprint: f16ffd2f81eda5db63f4aefcf8f2380dafe34a9a291efead45fd60c9678e42d8
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/apigee-anthos-service-mesh-demo
+  repository_id: 483449069
+  url: https://github.com/GoogleCloudPlatform/apigee-anthos-service-mesh-demo
+  description: This demo extends the existing GCP Boutique Shop Microservices demo to show how to use Apigee for
+    exposing internal gRPC services (inside the mesh) as RESTful API to external consumers (outside the mesh).
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-11T20:35:41Z'
+  stars: 40
+  readme_url: https://github.com/GoogleCloudPlatform/apigee-anthos-service-mesh-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fed26bf32665b98d7571a4e70d721e37670b83ef
+  manifest_paths:
+  - orderservice/package.json
+  source_files_inspected:
+  - orderservice/src/index.js
+  - api-ingress/cleanup.sh
+  - api-ingress/deploy.sh
+  - apigee/proxies/Orders-v1/apiproxy/resources/jsc/grpc_error.js
+  repository_tree:
+    status: captured
+    sha: 6064d0780a6992dc99ebe3cff6b41ba28de149a7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo extends the existing GCP Boutique Shop Microservices demo to show how to use Apigee for exposing
+    internal gRPC services (inside the mesh) as RESTful APIs to external consumers (outside the mesh).
+  why_used: This demo extends the existing GCP Boutique Shop Microservices demo to show how to use Apigee for exposing
+    internal gRPC services (inside the mesh) as RESTful API to external consumers (outside the mesh).
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/trace-agent'
+    - '@grpc/grpc-js'
+    - '@grpc/proto-loader'
+    - google-protobuf
+    - pkg
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: orderservice/src/index.js,
+    api-ingress/cleanup.sh, api-ingress/deploy.sh, apigee/proxies/Orders-v1/apiproxy/resources/jsc/grpc_error.js'
+  setup_and_usage:
+  - '(QuickStart) Demo CloudShell setup tutorial: Use the following GCP CloudShell tutorial, and follow the instructions.'
+  - '(QuickStart) Demo CloudShell setup tutorial: [](https://ssh.cloud.google.com/cloudshell/open?cloudshell_git_repo=https://github.com/GoogleCloudPlatform/apigee-anthos-service-mesh-demo&cloudshell_git_branch=main&cloudshell_workspace=.&cloudshell_tutorial=docs/cloudshell-tutorial.md)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/apigee-anthos-service-mesh-demo/blob/main/README.md
+  path: README.md
+  blob_sha: fed26bf32665b98d7571a4e70d721e37670b83ef
+  retrieved: true
+- type: manifest
+  path: orderservice/package.json
+  blob_sha: a3bb7ab37506ea09f8e06dfa35c49a0f019c88df
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 42886
+    JavaScript: 6136
+    HTML: 2559
+    CSS: 2006
+- type: Git tree
+  status: captured
+  sha: 6064d0780a6992dc99ebe3cff6b41ba28de149a7
+  truncated: false
+- type: source_file
+  path: orderservice/src/index.js
+  blob_sha: 046d7b85199f1bc2a1cf4ca2e3650b3ee5bc8859
+  retrieved: true
+- type: source_file
+  path: api-ingress/cleanup.sh
+  blob_sha: 539dacf6efc3325b99f0faccf908a8c8d063c9fe
+  retrieved: true
+- type: source_file
+  path: api-ingress/deploy.sh
+  blob_sha: d99fafeeb814a5dd373f989069a50015334bea75
+  retrieved: true
+- type: source_file
+  path: apigee/proxies/Orders-v1/apiproxy/resources/jsc/grpc_error.js
+  blob_sha: ee995cb5f47b798c917d2aa5893ae4af3fd698bc
+  retrieved: true

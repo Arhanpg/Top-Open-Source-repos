@@ -1,10 +1,10 @@
 # Technical audits — baidu
 
-Updated: 2026-12-05T15:23:50+00:00
+Updated: 2026-12-06T02:23:07+00:00
 
 ## Status counts
 
-- evidence_only: 87
+- evidence_only: 94
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -103,6 +103,13 @@ Updated: 2026-12-05T15:23:50+00:00
 | redis-74560575 | evidence_only | [redis-74560575.md](redis-74560575.md) | [redis-74560575.yaml](redis-74560575.yaml) |
 | rubik-504447693 | evidence_only | [rubik-504447693.md](rubik-504447693.md) | [rubik-504447693.yaml](rubik-504447693.yaml) |
 | runc-170617174 | evidence_only | [runc-170617174.md](runc-170617174.md) | [runc-170617174.yaml](runc-170617174.yaml) |
+| san-66830040 | evidence_only | [san-66830040.md](san-66830040.md) | [san-66830040.yaml](san-66830040.yaml) |
+| san-composition-402340184 | evidence_only | [san-composition-402340184.md](san-composition-402340184.md) | [san-composition-402340184.yaml](san-composition-402340184.yaml) |
+| san-devtools-88572028 | evidence_only | [san-devtools-88572028.md](san-devtools-88572028.md) | [san-devtools-88572028.yaml](san-devtools-88572028.yaml) |
+| san-factory-133775538 | evidence_only | [san-factory-133775538.md](san-factory-133775538.md) | [san-factory-133775538.yaml](san-factory-133775538.yaml) |
+| san-router-58118269 | evidence_only | [san-router-58118269.md](san-router-58118269.md) | [san-router-58118269.yaml](san-router-58118269.yaml) |
+| san-ssr-205780786 | evidence_only | [san-ssr-205780786.md](san-ssr-205780786.md) | [san-ssr-205780786.yaml](san-ssr-205780786.yaml) |
+| san-store-81430106 | evidence_only | [san-store-81430106.md](san-store-81430106.md) | [san-store-81430106.yaml](san-store-81430106.yaml) |
 | senta-139385822 | evidence_only | [senta-139385822.md](senta-139385822.md) | [senta-139385822.yaml](senta-139385822.yaml) |
 | unlimited-ocr-1273138090 | evidence_only | [unlimited-ocr-1273138090.md](unlimited-ocr-1273138090.md) | [unlimited-ocr-1273138090.yaml](unlimited-ocr-1273138090.yaml) |
 | youtube-8m-95624764 | evidence_only | [youtube-8m-95624764.md](youtube-8m-95624764.md) | [youtube-8m-95624764.yaml](youtube-8m-95624764.yaml) |

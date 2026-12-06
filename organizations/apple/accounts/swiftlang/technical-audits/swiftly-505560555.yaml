@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:05:37+00:00'
+evidence_fingerprint: b22419da8c4f8acfdf82feb3f4a29456ad610593ae4b7d1e60184cc24c3da69a
+repository_metadata:
+  company: Apple
+  account: swiftlang
+  full_name: swiftlang/swiftly
+  repository_id: 505560555
+  url: https://github.com/swiftlang/swiftly
+  description: A Swift toolchain installer and manager, written in Swift.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T19:29:14Z'
+  stars: 982
+  readme_url: https://github.com/swiftlang/swiftly/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a4fe22419da71a6f71d9e7875b488529decf9c44
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - Documentation/EmptyFile.swift
+  - Package.swift
+  - Plugins/GenerateCommandModels/plugin.swift
+  - Plugins/GenerateDocsReference/GenerateDocsReference.swift
+  repository_tree:
+    status: captured
+    sha: decd8ee24e5f140a8a46b5669b52698713bdd4a3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: swiftly is a CLI tool for installing, managing, and switching between Swift toolchains, written in Swift.
+    swiftly itself is designed to be extremely easy to install and get running, and its command interface is intended
+    to be flexible while also being simple to use. You can use it with Linux and macOS.
+  why_used: A Swift toolchain installer and manager, written in Swift.
+  core_features:
+  - name: Installing multiple toolchains, including both stable releases and snapshots
+    description: Installing multiple toolchains, including both stable releases and snapshots
+    evidence:
+    - README.md#Features
+  - name: Switching which installed toolchain is active (i.e. which one is discovered via $PATH)
+    description: Switching which installed toolchain is active (i.e. which one is discovered via $PATH)
+    evidence:
+    - README.md#Features
+  - name: Updating installed toolchains to the latest available versions of those toolchains
+    description: Updating installed toolchains to the latest available versions of those toolchains
+    evidence:
+    - README.md#Features
+  - name: Uninstalling installed toolchains
+    description: Uninstalling installed toolchains
+    evidence:
+    - README.md#Features
+  - name: Listing the toolchains that are available to install with the list-available subcommand
+    description: Listing the toolchains that are available to install with the list-available subcommand
+    evidence:
+    - README.md#Features
+  - name: Sharing the preferred toolchain as a project setting with a .swift-version file
+    description: Sharing the preferred toolchain as a project setting with a .swift-version file
+    evidence:
+    - README.md#Features
+  - name: Running a single command on a particular toolchain with the run subcommand
+    description: Running a single command on a particular toolchain with the run subcommand
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    - Dockerfile
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Documentation/EmptyFile.swift,
+    Package.swift, Plugins/GenerateCommandModels/plugin.swift, Plugins/GenerateDocsReference/GenerateDocsReference.swift'
+  setup_and_usage:
+  - 'Installation and Basic Usage: ⚠️ Installation has changed from the 0.3.0 release. See Upgrade from previous
+    below for notes on upgrading from older releases.'
+  - 'Installation and Basic Usage: Install swiftly by going to the Swift Install Page of swift.org and following
+    the instructions there.'
+  - 'Installation and Basic Usage: Once swiftly is installed it will automatically install the latest released toolchain.
+    You can use the familiar toolchain commands right away:'
+  - 'Installation and Basic Usage: Swift version 6.0.3 (swift-6.0.3-RELEASE)'
+  - 'Installation and Basic Usage: Target: x86_64-unknown-linux-gnu'
+  - 'Installation and Basic Usage: Install another toolchain, such as the latest nightly snapshot of the main branch.
+    Use it so that when you run a toolchain command it uses that one.'
+  - 'Installation and Basic Usage: swiftly install main-snapshot'
+  - 'Installation and Basic Usage: swiftly use main-snapshot'
+  limitations:
+  - 'Platform support: swiftly is supported on Linux and macOS. For more detailed information about swiftly''s intended
+    features and implementation, check out the design document.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/swiftlang/swiftly/blob/main/README.md
+  path: README.md
+  blob_sha: a4fe22419da71a6f71d9e7875b488529decf9c44
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 258ffb0e29a1ed759f1d235e215b87153ee814fc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 578644
+    Shell: 7561
+    Dockerfile: 330
+    C: 48
+- type: Git tree
+  status: captured
+  sha: decd8ee24e5f140a8a46b5669b52698713bdd4a3
+  truncated: false
+- type: source_file
+  path: Documentation/EmptyFile.swift
+  blob_sha: bc73e58d9af35d4c020e1ecc8b43db024b495cea
+  retrieved: true
+- type: source_file
+  path: Package.swift
+  blob_sha: e1cad84f589c795eb441668d4d760c183a82a98d
+  retrieved: true
+- type: source_file
+  path: Plugins/GenerateCommandModels/plugin.swift
+  blob_sha: 6e99009648acd2e5dd4e14330f90f010037f7b6f
+  retrieved: true
+- type: source_file
+  path: Plugins/GenerateDocsReference/GenerateDocsReference.swift
+  blob_sha: 9b708c6d090219aff747ca76a3105b68c23214de
+  retrieved: true

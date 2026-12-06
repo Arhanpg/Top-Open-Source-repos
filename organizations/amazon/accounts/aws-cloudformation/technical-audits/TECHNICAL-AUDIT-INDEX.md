@@ -1,10 +1,10 @@
 # Technical audits — aws-cloudformation
 
-Updated: 2026-12-05T15:23:50+00:00
+Updated: 2026-12-06T02:23:08+00:00
 
 ## Status counts
 
-- evidence_only: 103
+- evidence_only: 111
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -114,4 +114,12 @@ Updated: 2026-12-05T15:23:50+00:00
 | aws-cloudformation-resource-providers-ses-184496771 | evidence_only | [aws-cloudformation-resource-providers-ses-184496771.md](aws-cloudformation-resource-providers-ses-184496771.md) | [aws-cloudformation-resource-providers-ses-184496771.yaml](aws-cloudformation-resource-providers-ses-184496771.yaml) |
 | aws-cloudformation-resource-providers-ses-mailmanager-758183626 | evidence_only | [aws-cloudformation-resource-providers-ses-mailmanager-758183626.md](aws-cloudformation-resource-providers-ses-mailmanager-758183626.md) | [aws-cloudformation-resource-providers-ses-mailmanager-758183626.yaml](aws-cloudformation-resource-providers-ses-mailmanager-758183626.yaml) |
 | aws-cloudformation-resource-providers-shield-602300412 | evidence_only | [aws-cloudformation-resource-providers-shield-602300412.md](aws-cloudformation-resource-providers-shield-602300412.md) | [aws-cloudformation-resource-providers-shield-602300412.yaml](aws-cloudformation-resource-providers-shield-602300412.yaml) |
+| aws-cloudformation-resource-providers-sns-193953280 | evidence_only | [aws-cloudformation-resource-providers-sns-193953280.md](aws-cloudformation-resource-providers-sns-193953280.md) | [aws-cloudformation-resource-providers-sns-193953280.yaml](aws-cloudformation-resource-providers-sns-193953280.yaml) |
+| aws-cloudformation-resource-providers-ssm-184497009 | evidence_only | [aws-cloudformation-resource-providers-ssm-184497009.md](aws-cloudformation-resource-providers-ssm-184497009.md) | [aws-cloudformation-resource-providers-ssm-184497009.yaml](aws-cloudformation-resource-providers-ssm-184497009.yaml) |
+| aws-cloudformation-resource-providers-ssm-incidents-337843399 | evidence_only | [aws-cloudformation-resource-providers-ssm-incidents-337843399.md](aws-cloudformation-resource-providers-ssm-incidents-337843399.md) | [aws-cloudformation-resource-providers-ssm-incidents-337843399.yaml](aws-cloudformation-resource-providers-ssm-incidents-337843399.yaml) |
+| aws-cloudformation-resource-providers-sso-268396112 | evidence_only | [aws-cloudformation-resource-providers-sso-268396112.md](aws-cloudformation-resource-providers-sso-268396112.md) | [aws-cloudformation-resource-providers-sso-268396112.yaml](aws-cloudformation-resource-providers-sso-268396112.yaml) |
+| aws-cloudformation-resource-providers-stepfunctions-354077019 | evidence_only | [aws-cloudformation-resource-providers-stepfunctions-354077019.md](aws-cloudformation-resource-providers-stepfunctions-354077019.md) | [aws-cloudformation-resource-providers-stepfunctions-354077019.yaml](aws-cloudformation-resource-providers-stepfunctions-354077019.yaml) |
+| aws-cloudformation-resource-providers-synthetics-244494029 | evidence_only | [aws-cloudformation-resource-providers-synthetics-244494029.md](aws-cloudformation-resource-providers-synthetics-244494029.md) | [aws-cloudformation-resource-providers-synthetics-244494029.yaml](aws-cloudformation-resource-providers-synthetics-244494029.yaml) |
+| aws-cloudformation-resource-providers-timestream-234182153 | evidence_only | [aws-cloudformation-resource-providers-timestream-234182153.md](aws-cloudformation-resource-providers-timestream-234182153.md) | [aws-cloudformation-resource-providers-timestream-234182153.yaml](aws-cloudformation-resource-providers-timestream-234182153.yaml) |
+| aws-cloudformation-resource-providers-transfer-366134877 | evidence_only | [aws-cloudformation-resource-providers-transfer-366134877.md](aws-cloudformation-resource-providers-transfer-366134877.md) | [aws-cloudformation-resource-providers-transfer-366134877.yaml](aws-cloudformation-resource-providers-transfer-366134877.yaml) |
 | github-171341618 | insufficient_evidence | [github-171341618.md](github-171341618.md) | [github-171341618.yaml](github-171341618.yaml) |

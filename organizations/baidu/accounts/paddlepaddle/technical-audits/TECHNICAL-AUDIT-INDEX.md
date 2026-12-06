@@ -1,19 +1,26 @@
 # Technical audits — paddlepaddle
 
-Updated: 2026-12-05T15:23:58+00:00
+Updated: 2026-12-06T02:23:15+00:00
 
 ## Status counts
 
-- evidence_only: 89
+- evidence_only: 96
 
 ## Repository dossiers
 
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
 | anakin-133907444 | evidence_only | [anakin-133907444.md](anakin-133907444.md) | [anakin-133907444.yaml](anakin-133907444.yaml) |
+| any-189339212 | evidence_only | [any-189339212.md](any-189339212.md) | [any-189339212.yaml](any-189339212.yaml) |
 | athena-796574484 | evidence_only | [athena-796574484.md](athena-796574484.md) | [athena-796574484.yaml](athena-796574484.yaml) |
 | autodl-171811851 | evidence_only | [autodl-171811851.md](autodl-171811851.md) | [autodl-171811851.yaml](autodl-171811851.yaml) |
+| awesome-deeplearning-227347371 | evidence_only | [awesome-deeplearning-227347371.md](awesome-deeplearning-227347371.md) | [awesome-deeplearning-227347371.yaml](awesome-deeplearning-227347371.yaml) |
+| benchmark-173032424 | evidence_only | [benchmark-173032424.md](benchmark-173032424.md) | [benchmark-173032424.yaml](benchmark-173032424.yaml) |
+| book-76616099 | evidence_only | [book-76616099.md](book-76616099.md) | [book-76616099.yaml](book-76616099.yaml) |
 | cinn-233520812 | evidence_only | [cinn-233520812.md](cinn-233520812.md) | [cinn-233520812.yaml](cinn-233520812.yaml) |
+| community-296268741 | evidence_only | [community-296268741.md](community-296268741.md) | [community-296268741.yaml](community-296268741.yaml) |
+| continuous-evaluation-125206311 | evidence_only | [continuous-evaluation-125206311.md](continuous-evaluation-125206311.md) | [continuous-evaluation-125206311.yaml](continuous-evaluation-125206311.yaml) |
+| continuous-integration-244790548 | evidence_only | [continuous-integration-244790548.md](continuous-integration-244790548.md) | [continuous-integration-244790548.yaml](continuous-integration-244790548.yaml) |
 | contrib-240230342 | evidence_only | [contrib-240230342.md](contrib-240230342.md) | [contrib-240230342.yaml](contrib-240230342.yaml) |
 | easydata-566306389 | evidence_only | [easydata-566306389.md](easydata-566306389.md) | [easydata-566306389.yaml](easydata-566306389.yaml) |
 | elasticctr-225549581 | evidence_only | [elasticctr-225549581.md](elasticctr-225549581.md) | [elasticctr-225549581.yaml](elasticctr-225549581.yaml) |

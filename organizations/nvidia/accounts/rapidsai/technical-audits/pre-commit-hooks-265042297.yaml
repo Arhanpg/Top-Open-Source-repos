@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T01:59:29+00:00'
+evidence_fingerprint: 6b3cd6cc0ef8495feaf034d5b95ded73385bb2d140133a5c223a4510afcc42b5
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/pre-commit-hooks
+  repository_id: 265042297
+  url: https://github.com/rapidsai/pre-commit-hooks
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T20:05:49Z'
+  stars: 1
+  readme_url: https://github.com/rapidsai/pre-commit-hooks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 02497b18567726e0b98dce8bd476bc55df633d5d
+  manifest_paths:
+  - pyproject.toml
+  - tests/examples/verify-pyproject-license/fail/main/pyproject.toml
+  - tests/examples/verify-pyproject-license/pass/main/pyproject.toml
+  source_files_inspected:
+  - src/rapids_pre_commit_hooks/__init__.py
+  - src/rapids_pre_commit_hooks/hooks/__init__.py
+  - src/rapids_pre_commit_hooks/hooks/alpha_spec.py
+  - src/rapids_pre_commit_hooks/hooks/codeowners.py
+  repository_tree:
+    status: captured
+    sha: 1cb6e57737b517ae982d6ccd5782913ffd59f2cc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains pre-commit hooks used by RAPIDS projects.
+  why_used: This repository contains pre-commit hooks used by RAPIDS projects.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - gitpython
+    - levenshtein
+    - packaging
+    - rich
+    - tomlkit
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/rapids_pre_commit_hooks/__init__.py,
+    src/rapids_pre_commit_hooks/hooks/__init__.py, src/rapids_pre_commit_hooks/hooks/alpha_spec.py, src/rapids_pre_commit_hooks/hooks/codeowners.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/pre-commit-hooks/blob/main/README.md
+  path: README.md
+  blob_sha: 02497b18567726e0b98dce8bd476bc55df633d5d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 093a39b0b3d8dda840b2c60f2a745562811e0efc
+  retrieved: true
+- type: manifest
+  path: tests/examples/verify-pyproject-license/fail/main/pyproject.toml
+  blob_sha: b52293ab0031ef10894524bc1d4903d9e56c00c3
+  retrieved: true
+- type: manifest
+  path: tests/examples/verify-pyproject-license/pass/main/pyproject.toml
+  blob_sha: 2dd1a5431246a477935fb5dcadcdaaea5696ef9e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 683457
+    Shell: 507
+- type: Git tree
+  status: captured
+  sha: 1cb6e57737b517ae982d6ccd5782913ffd59f2cc
+  truncated: false
+- type: source_file
+  path: src/rapids_pre_commit_hooks/__init__.py
+  blob_sha: 5fca0c92bcb5aa03d6098cbfb9a88f6ee77e1740
+  retrieved: true
+- type: source_file
+  path: src/rapids_pre_commit_hooks/hooks/__init__.py
+  blob_sha: d51c4fe1e08967768e21c6c1a0b22bcfbaa9f832
+  retrieved: true
+- type: source_file
+  path: src/rapids_pre_commit_hooks/hooks/alpha_spec.py
+  blob_sha: 916676502bbefb3bbfe1f3f78788629f79b45ab2
+  retrieved: true
+- type: source_file
+  path: src/rapids_pre_commit_hooks/hooks/codeowners.py
+  blob_sha: b10c69e6396f6f8b88478b8e2ceaaef1aa9b0511
+  retrieved: true

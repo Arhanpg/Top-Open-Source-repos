@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:17:13+00:00'
+evidence_fingerprint: 20f3e62c41e495bcd274db022c23a1d47d9c1fd288af282e9202ee1b84ee8746
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/rapids-build-backend
+  repository_id: 770563129
+  url: https://github.com/rapidsai/rapids-build-backend
+  description: RAPIDS-specific wrapper around PEP 517 build backends
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T20:56:51Z'
+  stars: 2
+  readme_url: https://github.com/rapidsai/rapids-build-backend/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6817432fb957e337872682ffcef3d4f0e25f0275
+  manifest_paths:
+  - pyproject.toml
+  - tests/rapids-test-dummy/pyproject.toml
+  - tests/templates/CMakeLists.txt
+  - tests/templates/pyproject.toml
+  - tests/templates/setup.py
+  source_files_inspected:
+  - ci/build_python.sh
+  - ci/build_wheel.sh
+  - ci/check_style.sh
+  - ci/validate_wheel.sh
+  repository_tree:
+    status: captured
+    sha: 062c3aaa809c02d83b1371ff28e9460ead19e8b0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: rapids-build-backend is an adapter around PEP517 builders that provides support for key RAPIDS requirements.
+  why_used: RAPIDS-specific wrapper around PEP 517 build backends
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - CMake
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - packaging
+    - rapids-dependency-file-generator
+    - tomlkit
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/build_python.sh,
+    ci/build_wheel.sh, ci/check_style.sh, ci/validate_wheel.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/rapids-build-backend/blob/main/README.md
+  path: README.md
+  blob_sha: 6817432fb957e337872682ffcef3d4f0e25f0275
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 09c4af0103d0f863a648f1a0eb3d2061338f547e
+  retrieved: true
+- type: manifest
+  path: tests/rapids-test-dummy/pyproject.toml
+  blob_sha: d3e2876ce917275420d1f1cc8b45110ad6740c90
+  retrieved: true
+- type: manifest
+  path: tests/templates/CMakeLists.txt
+  blob_sha: a20052c0602ae4163cfb571772dd852a5037dab6
+  retrieved: true
+- type: manifest
+  path: tests/templates/pyproject.toml
+  blob_sha: 13053ed692ba13a80d069809cdafe9d059f9732c
+  retrieved: true
+- type: manifest
+  path: tests/templates/setup.py
+  blob_sha: 65878b7f90c6fc47509b9a243575139ee5ed0b95
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 60629
+    Shell: 1692
+    CMake: 233
+- type: Git tree
+  status: captured
+  sha: 062c3aaa809c02d83b1371ff28e9460ead19e8b0
+  truncated: false
+- type: source_file
+  path: ci/build_python.sh
+  blob_sha: 7977edba35a27837d467dce3e327bdb0dc36559d
+  retrieved: true
+- type: source_file
+  path: ci/build_wheel.sh
+  blob_sha: 05634ecf5bc3ebcf68c7feae573f50983e38fdc6
+  retrieved: true
+- type: source_file
+  path: ci/check_style.sh
+  blob_sha: 6c82f55f223815488b83e21deb7d85f2a9c39c49
+  retrieved: true
+- type: source_file
+  path: ci/validate_wheel.sh
+  blob_sha: 85aed52f94ccd56ba5fef44ced23b922258e7b06
+  retrieved: true

@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:21:53+00:00'
+evidence_fingerprint: 3a928c467f14422f339d5e70a963e4444da0176d691dca024685a6779cc22e09
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-states-language-service
+  repository_id: 245539731
+  url: https://github.com/aws/amazon-states-language-service
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T23:32:52Z'
+  stars: 45
+  readme_url: https://github.com/aws/amazon-states-language-service/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 826b1446a9ce5255e2f299a44098448b56d15a47
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/asl-utils/index.ts
+  - src/asl-utils/utils/jsonata/index.ts
+  - src/asl-utils/asl/asl.ts
+  - src/asl-utils/asl/definitions.ts
+  repository_tree:
+    status: captured
+    sha: 83e9dd1d2771d2e45c374c3aa51e6c3611451be3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon States Language Service is a wrapper around vscode-json-languageservice. It extends its functionality
+    with validation, completions and snippets specific to amazon states language. It preserves its interface and
+    can be used as a drop-in replacement for it.
+  why_used: Amazon States Language Service is a wrapper around vscode-json-languageservice. It extends its functionality
+    with validation, completions and snippets specific to amazon states language. It preserves its interface and
+    can be used as a drop-in replacement for it.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@apidevtools/json-schema-ref-parser'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/preset-env'
+    - '@types/jest'
+    - '@types/js-yaml'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - babel-jest
+    - eslint
+    - husky
+    - jest
+    - js-yaml
+    - jsonata
+    - lint-staged
+    - lodash
+    - prettier
+    - ts-jest
+    - ts-node
+    - typescript
+    - vscode-json-languageservice
+    - vscode-languageserver
+    - vscode-languageserver-textdocument
+    - vscode-languageserver-types
+    - yaml-language-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/asl-utils/index.ts,
+    src/asl-utils/utils/jsonata/index.ts, src/asl-utils/asl/asl.ts, src/asl-utils/asl/definitions.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-states-language-service/blob/master/README.md
+  path: README.md
+  blob_sha: 826b1446a9ce5255e2f299a44098448b56d15a47
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 3d30839c0d11a9c4ae977f791962befa94d46c0a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 460870
+    JavaScript: 1590
+- type: Git tree
+  status: captured
+  sha: 83e9dd1d2771d2e45c374c3aa51e6c3611451be3
+  truncated: false
+- type: source_file
+  path: src/asl-utils/index.ts
+  blob_sha: 5f1df992fe142fc2347d5f20484f3d7d9d4ccf65
+  retrieved: true
+- type: source_file
+  path: src/asl-utils/utils/jsonata/index.ts
+  blob_sha: dce56963a3705a47a20db85058f02ac0baffc1c5
+  retrieved: true
+- type: source_file
+  path: src/asl-utils/asl/asl.ts
+  blob_sha: 2e9f5e719d8a3447a2aaa858c3e4cf5c18d932a9
+  retrieved: true
+- type: source_file
+  path: src/asl-utils/asl/definitions.ts
+  blob_sha: fa5706114812f5e9baadbb75c56d2970f402aae5
+  retrieved: true

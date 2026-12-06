@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:16:25+00:00'
+evidence_fingerprint: 3d84de0ed5f3429ea71fa8f8173d485bdd91cdaad5ccacff2cae6584e24acaa2
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/continuous_evaluation
+  repository_id: 125206311
+  url: https://github.com/PaddlePaddle/continuous_evaluation
+  description: Macro Continuous Evaluation Platform for Paddle.
+  default_branch: develop
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-11T01:32:24Z'
+  stars: 19
+  readme_url: https://github.com/PaddlePaddle/continuous_evaluation/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 4e7512c3fae06d9b73c3fdf761c8d51189366e09
+  manifest_paths:
+  - Dockerfile
+  - continuous_evaluation_py23/Dockerfile
+  source_files_inspected:
+  - continuous_evaluation_py23/main.py
+  - continuous_evaluation_py23/web/main.py
+  - web/main.py
+  - _config.py
+  repository_tree:
+    status: captured
+    sha: a8803d8702376810ea4c4d13eb076962d57a06d6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Macro Continuous Evaluation Platform for Paddle.
+  why_used: Macro Continuous Evaluation Platform for Paddle.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: continuous_evaluation_py23/main.py,
+    continuous_evaluation_py23/web/main.py, web/main.py, _config.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/continuous_evaluation/blob/develop/README.md
+  path: README.md
+  blob_sha: 4e7512c3fae06d9b73c3fdf761c8d51189366e09
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 21aa3c6b28f7c45b1840cdb811059571aec3a614
+  retrieved: true
+- type: manifest
+  path: continuous_evaluation_py23/Dockerfile
+  blob_sha: 8c27dfb2df9d10f77360898f2d527fe8d24f4caa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 152207
+    Dockerfile: 11059
+    Shell: 1367
+- type: Git tree
+  status: captured
+  sha: a8803d8702376810ea4c4d13eb076962d57a06d6
+  truncated: false
+- type: source_file
+  path: continuous_evaluation_py23/main.py
+  blob_sha: 7bfb95243ede4d7212ba8f4f881d452ec48e22b5
+  retrieved: true
+- type: source_file
+  path: continuous_evaluation_py23/web/main.py
+  blob_sha: 0558c026d35113f70548c340cc7b31fa0b58c291
+  retrieved: true
+- type: source_file
+  path: web/main.py
+  blob_sha: 6e5823eff5037d8928e3aecb21eea877081d925b
+  retrieved: true
+- type: source_file
+  path: _config.py
+  blob_sha: 1f0163d850e62ad715a98ceed4dba27927577503
+  retrieved: true

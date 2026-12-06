@@ -1,0 +1,230 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:13:53+00:00'
+evidence_fingerprint: e5ac43a3ceeaae27572b8ed7dc5e398ae1ccf189e3d0c314b327b9495abc46d3
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cloud-security-services-integration-library
+  repository_id: 147522483
+  url: https://github.com/SAP/cloud-security-services-integration-library
+  description: Integration libraries and samples for authenticating users and clients bound to XSUAA authentication
+    and authorization service or Identity authentication service.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T09:50:18Z'
+  stars: 176
+  readme_url: https://github.com/SAP/cloud-security-services-integration-library/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2192bee8ffe58abb64b3f3b722394378dfb3dd5f
+  manifest_paths:
+  - pom.xml
+  - bom/pom.xml
+  - env/pom.xml
+  - java-api/pom.xml
+  - java-security-core/pom.xml
+  - java-security-it/pom.xml
+  source_files_inspected:
+  - samples/spring-security-basic-auth/src/main/java/sample/spring/xsuaa/Application.java
+  - samples/spring-security-hybrid-usage/src/main/java/sample/spring/security/Application.java
+  - samples/spring-webflux-security-hybrid-usage/src/main/java/sample/spring/webflux/hybrid/Application.java
+  - env/src/main/java/com/sap/cloud/security/config/Environments.java
+  repository_tree:
+    status: captured
+    sha: d192acc407d7539b999f276063bdc10c9175cd87
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository offers a comprehensive set of libraries designed to simplify the integration of SAP Business
+    Technology Platform (SAP BTP) security services (XSUAA and Identity Services). Tailored to support Jakarta EE
+    and Spring Boot applications running on Cloud Foundry or Kubernetes environments. The libraries focus on streamlining
+    OAuth 2.0 access token validation for tokens issued by XSUAA and Identity Services. In addition, it offers a
+    token-client library to easily fetch tokens without cumbersome setup for http requests. Finally, it offers testing
+    utility that mocks Xsuaa and Identity service behaviour and makes it easy to write integration and unit tests.
+  why_used: Integration libraries and samples for authenticating users and clients bound to XSUAA authentication
+    and authorization service or Identity authentication service.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - assertj-core
+    - caffeine
+    - central-publishing-maven-plugin
+    - commons-io
+    - env
+    - hamcrest-all
+    - httpclient
+    - impsort-maven-plugin
+    - jackson-core-asl
+    - jackson-mapper-asl
+    - jacoco-maven-plugin
+    - jakarta.annotation-api
+    - jakarta.servlet-api
+    - java-access-api
+    - java-api
+    - java-bom
+    - java-consumption-api
+    - java-sap-service-operator
+    - java-sap-vcap-services
+    - java-security
+    - java-security-core
+    - java-security-it
+    - java-security-test
+    - jetty-bom
+    - json
+    - junit
+    - junit-bom
+    - junit-jupiter-engine
+    - junit-jupiter-params
+    - junit-vintage-engine
+    - log4j-api
+    - log4j-to-slf4j
+    - logback-classic
+    - logcaptor
+    - maven-failsafe-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-pmd-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - mockito-junit-jupiter
+    - parent
+    - reactor-core
+    - reactor-test
+    - resourceserver-security-spring-boot-3-starter
+    - resourceserver-security-spring-boot-starter
+    - slf4j-api
+    - slf4j-simple
+    - spotbugs-annotations
+    - spotbugs-maven-plugin
+    - spring-aop
+    - spring-beans
+    - spring-boot-dependencies
+    - spring-boot-starter-test
+    - spring-context
+    - spring-core
+    - spring-security
+    - spring-security-3
+    - spring-security-bom
+    - spring-security-jwt
+    - spring-security-oauth2-client
+    - spring-security-oauth2-jose
+    - spring-web
+    - token-client
+    - token-client-spring
+    - token-client-spring-3
+    - wiremock-standalone
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/spring-security-basic-auth/src/main/java/sample/spring/xsuaa/Application.java,
+    samples/spring-security-hybrid-usage/src/main/java/sample/spring/security/Application.java, samples/spring-webflux-security-hybrid-usage/src/main/java/sample/spring/webflux/hybrid/Application.java,
+    env/src/main/java/com/sap/cloud/security/config/Environments.java'
+  setup_and_usage:
+  - 'Usage: Typical web applications consist of a gateway server serving HTML content to the user client and one
+    or more servers behind the gateway providing REST APIs. The gateway server acts as OAuth2 client executing an
+    OAuth2 Authorization Code Flow to retrieve an access token when a new user client session is created. Requests
+    from the user client are cor'
+  - 'Usage: 1. A user accesses the web application using a browser or mobile device which begins a new server session.'
+  - 'Usage: 2. The web application redirects the user client to the OAuth2 server for authentication. In typical
+    SAP Business Technology Platform scenarios, this is handled by an application router. Upon authentication, the
+    web application receives an authorization code from the user client issued by the OAuth2 server.'
+  - 'Usage: 3. An access token is retrieved from the OAuth2 server in exchange for the authorization code.'
+  - 'Usage: 4. The web application uses the access token to access resources on an OAuth2 resource server via a
+    REST API. The OAuth2 resource server validates the token using online or offline validation to restrict access
+    to the API.'
+  - 'Usage: OAuth2 resource servers (as the one in step 4) require libraries for validating access tokens.'
+  - 'Installation: The SAP Cloud Security Services Integration is published to maven central: https://search.maven.org/search?q=com.sap.cloud.security
+    and is available as a Maven dependency. Add the following BOM to your dependency management in your pom.xml:'
+  - 'Installation: com.sap.cloud.security'
+  limitations:
+  - 'SAP BTP Security Services Integration Libraries: This repository offers a comprehensive set of libraries designed
+    to simplify the integration of SAP Business Technology Platform (SAP BTP) security services (XSUAA and Identity
+    Services).'
+  - 'SAP BTP Security Services Integration Libraries: Tailored to support Jakarta EE and Spring Boot applications
+    running on Cloud Foundry or Kubernetes environments.'
+  - 'SAP BTP Security Services Integration Libraries: The libraries focus on streamlining OAuth 2.0 access token
+    validation for tokens issued by XSUAA and Identity Services. In addition, it offers a token-client library to
+    easily fetch tokens without cumbersome setup for http requests. Finally, it offers testing utility that mocks
+    Xsuaa and Identity service behaviour and makes it easy to write integra'
+  - 'SAP BTP Security Services Integration Libraries: > **Supported platform: SAP BTP only**'
+  - 'SAP BTP Security Services Integration Libraries: > These libraries are designed and tested exclusively for
+    applications running on **SAP Business Technology Platform (SAP BTP)** — Cloud Foundry and Kubernetes (Kyma)
+    environments. Service bindings, environment discovery (Environments.getCurrent()), and all documented usage
+    patterns assume that service credentials are injected by the SAP BTP runtim'
+  - 'SAP BTP Security Services Integration Libraries: > Usage outside of SAP BTP (e.g. on-premise, non-SAP cloud,
+    or custom infrastructure) is not supported. Correct behaviour in such environments cannot be guaranteed, and
+    security properties may not hold.'
+  - 'Spring Boot 3.x Compatibility: If your application uses Spring Boot 3.x and you cannot immediately upgrade
+    to Spring Boot 4.x:'
+  - 'Spring Boot 3.x Compatibility: org.springframework.boot'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cloud-security-services-integration-library/blob/main/README.md
+  path: README.md
+  blob_sha: 2192bee8ffe58abb64b3f3b722394378dfb3dd5f
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 1c8f8d082d9220b602d249a062ad3f9ecee745a2
+  retrieved: true
+- type: manifest
+  path: bom/pom.xml
+  blob_sha: 664bba784a9975e4c48f4b6fb81ce7bd43f6d1bc
+  retrieved: true
+- type: manifest
+  path: env/pom.xml
+  blob_sha: bcc7dfd11a0f544d75aa898fc54e09b1289f6768
+  retrieved: true
+- type: manifest
+  path: java-api/pom.xml
+  blob_sha: d90a38df754b9e1915f389fa75741245f6cde75f
+  retrieved: true
+- type: manifest
+  path: java-security-core/pom.xml
+  blob_sha: 57e50620c52d50cf19202e6d8f2e2f2e15e808b5
+  retrieved: true
+- type: manifest
+  path: java-security-it/pom.xml
+  blob_sha: 2ab889dc1721d86e28069e27abec8ee2d1eb7d4c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1586810
+    PowerShell: 4705
+    Shell: 2968
+- type: Git tree
+  status: captured
+  sha: d192acc407d7539b999f276063bdc10c9175cd87
+  truncated: false
+- type: source_file
+  path: samples/spring-security-basic-auth/src/main/java/sample/spring/xsuaa/Application.java
+  blob_sha: c3c8a543f069aa9d77890091c5685a4345fc13af
+  retrieved: true
+- type: source_file
+  path: samples/spring-security-hybrid-usage/src/main/java/sample/spring/security/Application.java
+  blob_sha: d3679e14ce5c827f784171946e60470e02c62047
+  retrieved: true
+- type: source_file
+  path: samples/spring-webflux-security-hybrid-usage/src/main/java/sample/spring/webflux/hybrid/Application.java
+  blob_sha: 5ca3058bfb8e7b95601cf8e4da91943a7897b875
+  retrieved: true
+- type: source_file
+  path: env/src/main/java/com/sap/cloud/security/config/Environments.java
+  blob_sha: 75cd8b5b68e9afcba5047ea9840c0ed3ee5c3a11
+  retrieved: true

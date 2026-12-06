@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-05T15:23:54+00:00
+Updated: 2026-12-06T02:23:14+00:00
 
 ## Status counts
 
-- evidence_only: 74
+- evidence_only: 81
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -87,6 +87,13 @@ Updated: 2026-12-05T15:23:54+00:00
 | luahelper-266700293 | evidence_only | [luahelper-266700293.md](luahelper-266700293.md) | [luahelper-266700293.yaml](luahelper-266700293.yaml) |
 | luapanda-167513093 | evidence_only | [luapanda-167513093.md](luapanda-167513093.md) | [luapanda-167513093.yaml](luapanda-167513093.yaml) |
 | lucy-918091928 | evidence_only | [lucy-918091928.md](lucy-918091928.md) | [lucy-918091928.yaml](lucy-918091928.yaml) |
+| medicalnet-197362533 | evidence_only | [medicalnet-197362533.md](medicalnet-197362533.md) | [medicalnet-197362533.yaml](medicalnet-197362533.yaml) |
+| megastyle-1215568411 | evidence_only | [megastyle-1215568411.md](megastyle-1215568411.md) | [megastyle-1215568411.yaml](megastyle-1215568411.yaml) |
+| memoryforge-1264845901 | evidence_only | [memoryforge-1264845901.md](memoryforge-1264845901.md) | [memoryforge-1264845901.yaml](memoryforge-1264845901.yaml) |
+| metis-152712376 | evidence_only | [metis-152712376.md](metis-152712376.md) | [metis-152712376.yaml](metis-152712376.yaml) |
+| mimicmotion-819291550 | evidence_only | [mimicmotion-819291550.md](mimicmotion-819291550.md) | [mimicmotion-819291550.yaml](mimicmotion-819291550.yaml) |
 | mleaksfinder-47960542 | evidence_only | [mleaksfinder-47960542.md](mleaksfinder-47960542.md) | [mleaksfinder-47960542.yaml](mleaksfinder-47960542.yaml) |
 | mmkv-149111813 | evidence_only | [mmkv-149111813.md](mmkv-149111813.md) | [mmkv-149111813.yaml](mmkv-149111813.yaml) |
+| mobilena-iossdk-415824766 | evidence_only | [mobilena-iossdk-415824766.md](mobilena-iossdk-415824766.md) | [mobilena-iossdk-415824766.yaml](mobilena-iossdk-415824766.yaml) |
+| modernflux-384355482 | evidence_only | [modernflux-384355482.md](modernflux-384355482.md) | [modernflux-384355482.yaml](modernflux-384355482.yaml) |
 | msec-74927215 | evidence_only | [msec-74927215.md](msec-74927215.md) | [msec-74927215.yaml](msec-74927215.yaml) |

@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-05T15:23:52+00:00
+Updated: 2026-12-06T02:23:11+00:00
 
 ## Status counts
 
-- evidence_only: 90
+- evidence_only: 98
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -16,6 +16,14 @@ Updated: 2026-12-05T15:23:52+00:00
 | aaos-sdv-demos-1392426269 | evidence_only | [aaos-sdv-demos-1392426269.md](aaos-sdv-demos-1392426269.md) | [aaos-sdv-demos-1392426269.yaml](aaos-sdv-demos-1392426269.yaml) |
 | aaos-sdv-telemetry-mcg-1260616357 | evidence_only | [aaos-sdv-telemetry-mcg-1260616357.md](aaos-sdv-telemetry-mcg-1260616357.md) | [aaos-sdv-telemetry-mcg-1260616357.yaml](aaos-sdv-telemetry-mcg-1260616357.yaml) |
 | aaos-sdv-telemetry-simulator-1243675816 | evidence_only | [aaos-sdv-telemetry-simulator-1243675816.md](aaos-sdv-telemetry-simulator-1243675816.md) | [aaos-sdv-telemetry-simulator-1243675816.yaml](aaos-sdv-telemetry-simulator-1243675816.yaml) |
+| aarch64-esr-decoder-424674738 | evidence_only | [aarch64-esr-decoder-424674738.md](aarch64-esr-decoder-424674738.md) | [aarch64-esr-decoder-424674738.yaml](aarch64-esr-decoder-424674738.yaml) |
+| aarch64-paging-487987687 | evidence_only | [aarch64-paging-487987687.md](aarch64-paging-487987687.md) | [aarch64-paging-487987687.yaml](aarch64-paging-487987687.yaml) |
+| aarch64-rt-928973681 | evidence_only | [aarch64-rt-928973681.md](aarch64-rt-928973681.md) | [aarch64-rt-928973681.yaml](aarch64-rt-928973681.yaml) |
+| abfs-1398674293 | evidence_only | [abfs-1398674293.md](abfs-1398674293.md) | [abfs-1398674293.yaml](abfs-1398674293.yaml) |
+| abfs-casfs-1398701222 | evidence_only | [abfs-casfs-1398701222.md](abfs-casfs-1398701222.md) | [abfs-casfs-1398701222.yaml](abfs-casfs-1398701222.yaml) |
+| abpackage-91820777 | evidence_only | [abpackage-91820777.md](abpackage-91820777.md) | [abpackage-91820777.yaml](abpackage-91820777.yaml) |
+| abseil-cpp-binary-606252797 | evidence_only | [abseil-cpp-binary-606252797.md](abseil-cpp-binary-606252797.md) | [abseil-cpp-binary-606252797.yaml](abseil-cpp-binary-606252797.yaml) |
+| abstracttext-259457077 | evidence_only | [abstracttext-259457077.md](abstracttext-259457077.md) | [abstracttext-259457077.yaml](abstracttext-259457077.yaml) |
 | accessibility-test-framework-for-android-42338931 | manual_reviewed | [accessibility-test-framework-for-android-42338931.md](accessibility-test-framework-for-android-42338931.md) | [accessibility-test-framework-for-android-42338931.yaml](accessibility-test-framework-for-android-42338931.yaml) |
 | aeux-92198563 | evidence_only | [aeux-92198563.md](aeux-92198563.md) | [aeux-92198563.yaml](aeux-92198563.yaml) |
 | afl-198869255 | evidence_only | [afl-198869255.md](afl-198869255.md) | [afl-198869255.yaml](afl-198869255.yaml) |

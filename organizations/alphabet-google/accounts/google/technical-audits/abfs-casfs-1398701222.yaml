@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:10:57+00:00'
+evidence_fingerprint: 6dcb602fd8764d5e6902b93bf7f464df6f6ba07703d383922e2b4ba90e720882
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/abfs-casfs
+  repository_id: 1398701222
+  url: https://github.com/google/abfs-casfs
+  description: null
+  default_branch: main
+  license_spdx: GPL-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-19T23:31:17Z'
+  stars: 20
+  readme_url: https://github.com/google/abfs-casfs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4f33a00187f9614007d4f54dff8aebecc612d680
+  manifest_paths:
+  - Makefile
+  - api/go.mod
+  source_files_inspected:
+  - api/cmd/args/args.go
+  - api/cmd/args/fstypes.go
+  - api/cmd/arisize/cmd.go
+  - api/cmd/binhash/cmd.go
+  repository_tree:
+    status: captured
+    sha: 7c8d90ad9ca941dfcd2d5bf7fa64993ac4924373
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CASFS - Content-Addressable Storage File-System ===
+  why_used: CASFS - Content-Addressable Storage File-System ===
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Go
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/davecgh/go-spew
+    - github.com/fsnotify/fsnotify
+    - github.com/pkg/xattr
+    - github.com/pmezard/go-difflib
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - go.coder.com/cli
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api/cmd/args/args.go,
+    api/cmd/args/fstypes.go, api/cmd/arisize/cmd.go, api/cmd/binhash/cmd.go'
+  setup_and_usage:
+  - 'Quick start: CACHE_DIR=~/.cache/cas'
+  - 'Quick start: sudo mount -t casfs none $MNT_DIR -o cache=$CACHE_DIR -o local'
+  limitations:
+  - 'Compatibility: We have an upcoming release planned that will fix many compatibility issues for a wider range
+    of kernels. For the current initial release, we have this AI-scripted analysis of compatibility:'
+  - 'Kernel compatibility: CASFS is built out of tree against the headers of the target kernel. The'
+  - 'Kernel compatibility: results below come from compile-and-link checks on x86_64 against the'
+  - 'Kernel compatibility: Ubuntu mainline kernel header packages'
+  - 'Kernel compatibility: (the newest point release of each series as of October 2026). The module was'
+  - 'Kernel compatibility: not loaded or tested on these kernels; a successful build is not a guarantee'
+  - 'Kernel compatibility: of runtime correctness.'
+  - 'Kernel compatibility: - 6.12 (6.12.50, 6.12.113)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/abfs-casfs/blob/main/README.md
+  path: README.md
+  blob_sha: 4f33a00187f9614007d4f54dff8aebecc612d680
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: b01cbcb6fc91cff3b33ec5487a9951db1a8894b4
+  retrieved: true
+- type: manifest
+  path: api/go.mod
+  blob_sha: d418260e3b91e024fa1b10b8de81c75bf58110a6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 336323
+    Go: 287462
+    Shell: 11289
+    Makefile: 4389
+- type: Git tree
+  status: captured
+  sha: 7c8d90ad9ca941dfcd2d5bf7fa64993ac4924373
+  truncated: false
+- type: source_file
+  path: api/cmd/args/args.go
+  blob_sha: 2bdef2457fe57858b83641b64ebce52fbda7a5e8
+  retrieved: true
+- type: source_file
+  path: api/cmd/args/fstypes.go
+  blob_sha: be165adb5e1960d78e0de71b95d8130e8aaa854a
+  retrieved: true
+- type: source_file
+  path: api/cmd/arisize/cmd.go
+  blob_sha: 508a302c8a3a5eb103065885043c22c86d0dacd5
+  retrieved: true
+- type: source_file
+  path: api/cmd/binhash/cmd.go
+  blob_sha: 1e36640863f945be736ac159016233e89fd7afed
+  retrieved: true

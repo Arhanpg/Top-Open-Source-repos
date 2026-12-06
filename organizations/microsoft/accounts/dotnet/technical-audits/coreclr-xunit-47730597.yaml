@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:02:33+00:00'
+evidence_fingerprint: acb1387183fc1c9bd80e09f85d732acd18a5140b89a12ae1b39cdd502f62dfab
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/coreclr.xunit
+  repository_id: 47730597
+  url: https://github.com/dotnet/coreclr.xunit
+  description: xUnit.net runner for CoreCLR unit test projects
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-11-07T15:39:42Z'
+  stars: 18
+  readme_url: https://github.com/dotnet/coreclr.xunit/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c9f0ec5fea2fad4b43053c5b93b87f3cdec00b07
+  manifest_paths: []
+  source_files_inspected:
+  - src/dotnet-test-xunit/BinaryWriterTestDiscoverySink.cs
+  - src/dotnet-test-xunit/BinaryWriterTestExecutionSink.cs
+  - src/dotnet-test-xunit/BinaryWriterTestSink.cs
+  - src/dotnet-test-xunit/CommandLine.cs
+  repository_tree:
+    status: captured
+    sha: a3fdc99254382d61a5594b6a6b546248b30d8682
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This runner supports xUnit.net tests for dotnet 4.5.1+, and dotnet Core 5+ (this includes ASP.NET 5+).
+  why_used: xUnit.net runner for CoreCLR unit test projects
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dotnet-test-xunit/BinaryWriterTestDiscoverySink.cs,
+    src/dotnet-test-xunit/BinaryWriterTestExecutionSink.cs, src/dotnet-test-xunit/BinaryWriterTestSink.cs, src/dotnet-test-xunit/CommandLine.cs'
+  setup_and_usage:
+  - 'Usage: To install this package, ensure your project.json contains the following lines:'
+  - 'Usage: "dotnet-test-xunit": "2.1.0-*"'
+  - 'Usage: "testRunner": "dotnet-test-xunit"'
+  - 'Usage: To run tests from the command line, use the following.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/coreclr.xunit/blob/master/README.md
+  path: README.md
+  blob_sha: c9f0ec5fea2fad4b43053c5b93b87f3cdec00b07
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 100112
+    PowerShell: 3660
+    Shell: 1785
+- type: Git tree
+  status: captured
+  sha: a3fdc99254382d61a5594b6a6b546248b30d8682
+  truncated: false
+- type: source_file
+  path: src/dotnet-test-xunit/BinaryWriterTestDiscoverySink.cs
+  blob_sha: 3b87bfd580eb669a47bc34eae1880b1df957f529
+  retrieved: true
+- type: source_file
+  path: src/dotnet-test-xunit/BinaryWriterTestExecutionSink.cs
+  blob_sha: 63b547a0efe10d88d18f9b5db7911dbfa1c5eccc
+  retrieved: true
+- type: source_file
+  path: src/dotnet-test-xunit/BinaryWriterTestSink.cs
+  blob_sha: 81194ab3c70dcf5d3fc29c8cfba88d4cd60a97a0
+  retrieved: true
+- type: source_file
+  path: src/dotnet-test-xunit/CommandLine.cs
+  blob_sha: 467f0e3a32c248524002bbae2e0dda0714e8344f
+  retrieved: true

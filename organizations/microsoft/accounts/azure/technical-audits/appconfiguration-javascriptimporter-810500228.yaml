@@ -1,0 +1,171 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T01:58:49+00:00'
+evidence_fingerprint: c7ce3ffb17844abcc7c1ceac9b124dd75f5f8feb20c7850801abfa478247381b
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AppConfiguration-JavaScriptImporter
+  repository_id: 810500228
+  url: https://github.com/Azure/AppConfiguration-JavaScriptImporter
+  description: A JavaScript library designed to streamline the process of importing configurations from various
+    sources, such as local files, into Azure App Configuration.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T00:24:24Z'
+  stars: 2
+  readme_url: https://github.com/Azure/AppConfiguration-JavaScriptImporter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a6171b60778d8bc8e69abd69c10996946c7b9f0f
+  manifest_paths:
+  - libraries/azure-app-configuration-importer-file-source/package.json
+  - libraries/azure-app-configuration-importer/package.json
+  - libraries/azure-app-configuration-importer-file-source/examples/package.json
+  - libraries/azure-app-configuration-importer/examples/package.json
+  source_files_inspected:
+  - libraries/azure-app-configuration-importer-file-source/src/index.ts
+  - libraries/azure-app-configuration-importer/src/index.ts
+  - libraries/azure-app-configuration-importer-file-source/src/fileConfigurationSettingsSource.ts
+  - libraries/azure-app-configuration-importer-file-source/src/fileFeatureFlagSource.ts
+  repository_tree:
+    status: captured
+    sha: 85b322139fa1638cbbfa383b27f1123312c86a7d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is for the Azure App Configuration Importer for JavaScript (Node.js & Browser). It contains
+    libraries that enable developers to import their configuration settings from a configuration source to Azure
+    App Configuration service.
+  why_used: A JavaScript library designed to streamline the process of importing configurations from various sources,
+    such as local files, into Azure App Configuration.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/app-configuration'
+    - '@azure/app-configuration-importer'
+    - '@azure/app-configuration-importer-file-source'
+    - '@azure/core-client'
+    - '@azure/core-http'
+    - '@azure/core-paging'
+    - '@azure/core-rest-pipeline'
+    - '@microsoft/api-extractor'
+    - '@rollup/plugin-commonjs'
+    - '@rollup/plugin-inject'
+    - '@rollup/plugin-json'
+    - '@rollup/plugin-multi-entry'
+    - '@rollup/plugin-node-resolve'
+    - '@rollup/plugin-replace'
+    - '@types/chai'
+    - '@types/flat'
+    - '@types/js-yaml'
+    - '@types/lodash'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/nodegit'
+    - '@types/sinon'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - ajv
+    - chai
+    - colors
+    - cross-env
+    - dotenv
+    - eslint
+    - esm
+    - flat
+    - js-yaml
+    - lodash
+    - mocha
+    - mocha-junit-reporter
+    - properties-file
+    - rimraf
+    - rollup
+    - rollup-plugin-commonjs
+    - rollup-plugin-dts
+    - rollup-plugin-node-resolve
+    - rollup-plugin-shim
+    - rollup-plugin-sourcemaps
+    - rollup-plugin-terser
+    - rollup-plugin-typescript2
+    - rxjs
+    - sinon
+    - strip-json-comments
+    - ts-node
+    - tslib
+    - typescript
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: libraries/azure-app-configuration-importer-file-source/src/index.ts,
+    libraries/azure-app-configuration-importer/src/index.ts, libraries/azure-app-configuration-importer-file-source/src/fileConfigurationSettingsSource.ts,
+    libraries/azure-app-configuration-importer-file-source/src/fileFeatureFlagSource.ts'
+  setup_and_usage:
+  - 'Getting started: The readme for each package contains code samples and package information. Each readme is
+    located in its respective folder within /libraries directory.'
+  - 'Getting started: - Azure App Configuration Importer'
+  - 'Getting started: - Azure App Configuration Importer File Source'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AppConfiguration-JavaScriptImporter/blob/main/README.md
+  path: README.md
+  blob_sha: a6171b60778d8bc8e69abd69c10996946c7b9f0f
+  retrieved: true
+- type: manifest
+  path: libraries/azure-app-configuration-importer-file-source/package.json
+  blob_sha: 737bb22e3254cb654790dd88556aa885f63fc074
+  retrieved: true
+- type: manifest
+  path: libraries/azure-app-configuration-importer/package.json
+  blob_sha: 6c4cae118deb49b98f4bd7ea3ea4b7c3c96dc421
+  retrieved: true
+- type: manifest
+  path: libraries/azure-app-configuration-importer-file-source/examples/package.json
+  blob_sha: e03ff6de46f4c37b92abb4f86ed8498dc3aca279
+  retrieved: true
+- type: manifest
+  path: libraries/azure-app-configuration-importer/examples/package.json
+  blob_sha: b42e3454c30d89a664ee5b10941402b0a2c7c8a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 352458
+    JavaScript: 3991
+    Shell: 973
+- type: Git tree
+  status: captured
+  sha: 85b322139fa1638cbbfa383b27f1123312c86a7d
+  truncated: false
+- type: source_file
+  path: libraries/azure-app-configuration-importer-file-source/src/index.ts
+  blob_sha: 755188ebcd3f82929fee21bece79454f87d78c6a
+  retrieved: true
+- type: source_file
+  path: libraries/azure-app-configuration-importer/src/index.ts
+  blob_sha: 41bb3540f47e854536bf90a77b0733f2abc3b215
+  retrieved: true
+- type: source_file
+  path: libraries/azure-app-configuration-importer-file-source/src/fileConfigurationSettingsSource.ts
+  blob_sha: c717305d35894921322c0ebd247991411bb5b8df
+  retrieved: true
+- type: source_file
+  path: libraries/azure-app-configuration-importer-file-source/src/fileFeatureFlagSource.ts
+  blob_sha: ba2c9fa982eb10e4223eea04cd7f3fd317b12684
+  retrieved: true

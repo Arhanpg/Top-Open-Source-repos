@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T09:03:33+00:00
+- Generated: 2026-12-06T02:12:08+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: bd869e316c170542206ebdc0d3e845f5e73fceca1482c7b7bfdee3f9f27c3c5c
+- Evidence fingerprint: a0a6cdb40f0df84a4f4f5bf9bac6495007fbf0e2148db150a37374352777c60a
 
 ## Unverified / unknown
 

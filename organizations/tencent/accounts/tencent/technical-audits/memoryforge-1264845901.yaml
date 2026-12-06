@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:07:13+00:00'
+evidence_fingerprint: 482facdce5bf9195db9f5454bc44bd310c7f6c778e1c78fea857610a4172d1f0
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/MemoryForge
+  repository_id: 1264845901
+  url: https://github.com/Tencent/MemoryForge
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-29T07:45:05Z'
+  stars: 5
+  readme_url: https://github.com/Tencent/MemoryForge/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a38807ecb74dbde7bf10156a0eb7edf8bc7b66b3
+  manifest_paths: []
+  source_files_inspected:
+  - lifelong_synth/configs/initialise_configs.py
+  - lifelong_synth/configs/simulation_quality.py
+  - lifelong_synth/configs/temporal_context.py
+  repository_tree:
+    status: captured
+    sha: 6eb2d2e4b150922301f1958ea30957d078efceb9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Synthesizing Complete Autobiographical Memory Bases from Brief Persona Descriptions**'
+  why_used: '**Synthesizing Complete Autobiographical Memory Bases from Brief Persona Descriptions**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lifelong_synth/__init__.py,
+    lifelong_synth/configs/initialise_configs.py, lifelong_synth/configs/simulation_quality.py, lifelong_synth/configs/temporal_context.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/MemoryForge/blob/main/README.md
+  path: README.md
+  blob_sha: a38807ecb74dbde7bf10156a0eb7edf8bc7b66b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1578125
+- type: Git tree
+  status: captured
+  sha: 6eb2d2e4b150922301f1958ea30957d078efceb9
+  truncated: false
+- type: source_file
+  path: lifelong_synth/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: lifelong_synth/configs/initialise_configs.py
+  blob_sha: a2f3b5777da364d7ae0903a93cf4c0d51ee9a4f4
+  retrieved: true
+- type: source_file
+  path: lifelong_synth/configs/simulation_quality.py
+  blob_sha: ffbc1d0cea375ba368ba73e0a3e91bcc8e87cd47
+  retrieved: true
+- type: source_file
+  path: lifelong_synth/configs/temporal_context.py
+  blob_sha: a06213072227e01691afc6bd5e6d2c6dd879c5b4
+  retrieved: true

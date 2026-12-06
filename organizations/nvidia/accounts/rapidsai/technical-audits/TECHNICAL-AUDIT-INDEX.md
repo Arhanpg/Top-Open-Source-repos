@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-12-05T15:23:53+00:00
+Updated: 2026-12-06T02:23:09+00:00
 
 ## Status counts
 
-- evidence_only: 85
+- evidence_only: 92
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -97,3 +97,10 @@ Updated: 2026-12-05T15:23:53+00:00
 | nvgraph-184614215 | evidence_only | [nvgraph-184614215.md](nvgraph-184614215.md) | [nvgraph-184614215.yaml](nvgraph-184614215.yaml) |
 | nx-cugraph-807226161 | evidence_only | [nx-cugraph-807226161.md](nx-cugraph-807226161.md) | [nx-cugraph-807226161.yaml](nx-cugraph-807226161.yaml) |
 | plotly-dash-rapids-census-demo-248579335 | evidence_only | [plotly-dash-rapids-census-demo-248579335.md](plotly-dash-rapids-census-demo-248579335.md) | [plotly-dash-rapids-census-demo-248579335.yaml](plotly-dash-rapids-census-demo-248579335.yaml) |
+| pre-commit-hooks-265042297 | evidence_only | [pre-commit-hooks-265042297.md](pre-commit-hooks-265042297.md) | [pre-commit-hooks-265042297.yaml](pre-commit-hooks-265042297.yaml) |
+| projects-159727081 | evidence_only | [projects-159727081.md](projects-159727081.md) | [projects-159727081.yaml](projects-159727081.yaml) |
+| ptxcompiler-427097615 | evidence_only | [ptxcompiler-427097615.md](ptxcompiler-427097615.md) | [ptxcompiler-427097615.yaml](ptxcompiler-427097615.yaml) |
+| pynvjitlink-663118722 | evidence_only | [pynvjitlink-663118722.md](pynvjitlink-663118722.md) | [pynvjitlink-663118722.yaml](pynvjitlink-663118722.yaml) |
+| quent-1162795461 | evidence_only | [quent-1162795461.md](quent-1162795461.md) | [quent-1162795461.yaml](quent-1162795461.yaml) |
+| rapids-build-backend-770563129 | evidence_only | [rapids-build-backend-770563129.md](rapids-build-backend-770563129.md) | [rapids-build-backend-770563129.yaml](rapids-build-backend-770563129.yaml) |
+| rapids-cli-861883423 | evidence_only | [rapids-cli-861883423.md](rapids-cli-861883423.md) | [rapids-cli-861883423.yaml](rapids-cli-861883423.yaml) |

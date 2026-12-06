@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:21:05+00:00'
+evidence_fingerprint: 843825fbaf8f0508fa8e66c4839c5225d8ec937805117416c7a50012e485441d
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/git-mirror
+  repository_id: 1002946021
+  url: https://github.com/siemens/git-mirror
+  description: A small utility that allows mirroring external repositories to GitLab, GitHub and possibly more.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2025-07-01T16:43:04Z'
+  stars: 0
+  readme_url: https://github.com/siemens/git-mirror/blob/master/README.md
+  readme_path: README.md
+  readme_sha: eb3157c8cc32a40e0d2636f51d3d4543a2abfa63
+  manifest_paths:
+  - Cargo.toml
+  - Dockerfile
+  source_files_inspected:
+  - src/lib.rs
+  - src/main.rs
+  - src/provider/mod.rs
+  - src/error.rs
+  repository_tree:
+    status: captured
+    sha: b01099da0b5faf1f6f7a8b138e087f52baeeceb9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Git Mirror will watch a GitLab or GitHub groups and keep it in sync with external git repositories.
+  why_used: A small utility that allows mirroring external repositories to GitLab, GitHub and possibly more.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Nix
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - assert_cmd
+    - clap
+    - env_logger
+    - fs2
+    - junit-report
+    - log
+    - openssl-probe
+    - predicates
+    - prometheus
+    - rayon
+    - reqwest
+    - serde
+    - serde_derive
+    - serde_json
+    - serde_yaml
+    - slug
+    - thiserror
+    - time
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lib.rs, src/main.rs,
+    src/provider/mod.rs, src/error.rs'
+  setup_and_usage:
+  - 'Usage: Install git and git-lfs.'
+  - 'Usage: 1. Create group on your gitlab instance or gitlab.com. e.g. mirror-test'
+  - 'Usage: 2. Add a repository you like to sync to. e.g my-project'
+  - 'Usage: 3. Add a description to the project in YAML format containing an origin field. e.g. origin: https://git.example.org/my-project.git'
+  - 'Usage: 4. Execute set the PRIVATE_TOKEN environment variable a personal access token or your private token
+    and execute git-mirror'
+  - 'Usage: export PRIVATE_TOKEN=" "'
+  - 'Usage: git-mirror -g mirror-test'
+  - 'Usage: This will sync the group mirror-test on gitlab.com. If you want to sync a group on a different GitLab
+    instance, use the -u flag.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/git-mirror/blob/master/README.md
+  path: README.md
+  blob_sha: eb3157c8cc32a40e0d2636f51d3d4543a2abfa63
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 43422c55cd66c00ee3692f04219021937473d296
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: bd7ad3d4ca75ae42c2d1d06d5e0b2bd361cff9ca
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 34591
+    Nix: 1095
+    Dockerfile: 521
+- type: Git tree
+  status: captured
+  sha: b01099da0b5faf1f6f7a8b138e087f52baeeceb9
+  truncated: false
+- type: source_file
+  path: src/lib.rs
+  blob_sha: 581f70c31601098aaf83a5c99162df3447795c43
+  retrieved: true
+- type: source_file
+  path: src/main.rs
+  blob_sha: 7bb9bb18c60ce9853dc0437491cae3c236fcb1eb
+  retrieved: true
+- type: source_file
+  path: src/provider/mod.rs
+  blob_sha: 1ec86a8c5225c44acdbb89165b4545856f11c29c
+  retrieved: true
+- type: source_file
+  path: src/error.rs
+  blob_sha: 2fb500afd45bb6ce8eb568c604f2893c8692c0d6
+  retrieved: true

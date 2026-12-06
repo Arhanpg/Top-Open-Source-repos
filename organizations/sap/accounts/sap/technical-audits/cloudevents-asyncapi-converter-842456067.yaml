@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:17:21+00:00'
+evidence_fingerprint: cc3e7357ee3d2cc6e959642d8a61b73888a55222ef057b61f3ac1398fafb12eb
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/cloudevents-asyncapi-converter
+  repository_id: 842456067
+  url: https://github.com/SAP/cloudevents-asyncapi-converter
+  description: CloudEvents payload to AsyncAPI conversion tool for ABAP, written in TypeScript
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-07T07:56:24Z'
+  stars: 4
+  readme_url: https://github.com/SAP/cloudevents-asyncapi-converter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 15326e147decf34e84c9d39b138ad1624c97f5f5
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/index.ts
+  - lib/asyncapi.ts
+  - lib/cloudevents.ts
+  - lib/converter.ts
+  repository_tree:
+    status: captured
+    sha: 304aa7efca0b3f9afdf3a070442a0bed0e2667b6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*Converter for CloudEvents to AsyncAPI* is a Node.js library and CLI application that converts any event
+    payload conforming to the CloudEvents specification into an AsyncAPI catalog which can be used in an ABAP environment
+    to generate an Event Consumption Model.'
+  why_used: CloudEvents payload to AsyncAPI conversion tool for ABAP, written in TypeScript
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - esbuild
+    - jest
+    - jest-esbuild
+    - typescript
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/index.ts, lib/asyncapi.ts,
+    lib/cloudevents.ts, lib/converter.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: The payload converter only generates a rough AsyncAPI catalog solely based on the CloudEvents
+    payload by inferring data types in a naïve manner. Consequently, it exhibits some limitations that require manual
+    adjustments to the payload prior to conversion or to the resulting catalog.'
+  - 'Limitations: * Properties with value null or empty objects {} in the payload are currently rejected by the
+    converter.'
+  - 'Limitations: * String properties are not analyzed with regards to their data format and have none assigned.'
+  - 'Limitations: * Numeric properties always receive the data format decimal by the converter.'
+  - 'Limitations: * Arrays of mixed types are not supported; only the type of the first item is considered.'
+  - 'Limitations: * For compositions of objects, the converter is currently unable to link parent and child schemas
+    through references. Instead, it treats them independently of each other.'
+  - 'Limitations: Suppose your payload has nested schemas like the ComplexCollection below, containing objects of
+    the type Complex.'
+  - 'Limitations: "ComplexCollection": ['
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/cloudevents-asyncapi-converter/blob/main/README.md
+  path: README.md
+  blob_sha: 15326e147decf34e84c9d39b138ad1624c97f5f5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7e57175c2a116b6d69dfe1b78315cdf6225c8ed0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 24999
+    JavaScript: 3068
+- type: Git tree
+  status: captured
+  sha: 304aa7efca0b3f9afdf3a070442a0bed0e2667b6
+  truncated: false
+- type: source_file
+  path: lib/index.ts
+  blob_sha: 8bced6a887ac711221749346a7b342cac9d0f234
+  retrieved: true
+- type: source_file
+  path: lib/asyncapi.ts
+  blob_sha: 13dd592f0b31dce41a3e79f3998f703f496fac9f
+  retrieved: true
+- type: source_file
+  path: lib/cloudevents.ts
+  blob_sha: 1639c2cd889e09e32bf832a47ef09885b8017910
+  retrieved: true
+- type: source_file
+  path: lib/converter.ts
+  blob_sha: 892024f94acfb505b20603e11d5068491314df48
+  retrieved: true

@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:07:29+00:00'
+evidence_fingerprint: 5d822a646415048c4ab9336a911ef6667172948370eb8cb83dc04fcf035342f3
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/apigee-samples
+  repository_id: 586049968
+  url: https://github.com/GoogleCloudPlatform/apigee-samples
+  description: A repo for Apigee X/hybrid samples
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T19:43:46Z'
+  stars: 143
+  readme_url: https://github.com/GoogleCloudPlatform/apigee-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d4c7db1a1ac65f0cfe2f970e95b993f6c4760072
+  manifest_paths:
+  - apigee-mcp/Dockerfile
+  - apigee-mcp/package.json
+  - apiproduct-operations/package.json
+  - authorize-idp-access-tokens/package.json
+  - basic-caching/package.json
+  - basic-quota/package.json
+  source_files_inspected:
+  - apigee-mcp/src/index.ts
+  - cloud-functions/app/app.js
+  - cloud-run/app/app.js
+  - grpc-web/app/cmd/main.go
+  repository_tree:
+    status: captured
+    sha: f8dcabe6c6ea330f88461ce04ea713d2104cc259
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: A repo for Apigee X/hybrid samples
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Jupyter Notebook
+    - JavaScript
+    - TypeScript
+    - Gherkin
+    - Java
+    - Python
+    - Go
+    - Dockerfile
+    - Bicep
+    - XSLT
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cucumber/cucumber'
+    - '@modelcontextprotocol/sdk'
+    - '@types/express'
+    - '@types/js-yaml'
+    - '@types/node'
+    - apickli
+    - apigeelint
+    - axios
+    - express
+    - js-yaml
+    - openapi-types
+    - typescript
+    - zod
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apigee-mcp/src/index.ts,
+    cloud-functions/app/app.js, cloud-run/app/app.js, grpc-web/app/cmd/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/apigee-samples/blob/main/README.md
+  path: README.md
+  blob_sha: d4c7db1a1ac65f0cfe2f970e95b993f6c4760072
+  retrieved: true
+- type: manifest
+  path: apigee-mcp/Dockerfile
+  blob_sha: ec6ec35ac2ad524fef7ed3806882e1fd94fb6d9b
+  retrieved: true
+- type: manifest
+  path: apigee-mcp/package.json
+  blob_sha: f2988ef29e90fa8dd3b396265aa5aef62eb7af4e
+  retrieved: true
+- type: manifest
+  path: apiproduct-operations/package.json
+  blob_sha: 6e8b38a099d6ea2f5f331a7f42a6a6d78d52ae87
+  retrieved: true
+- type: manifest
+  path: authorize-idp-access-tokens/package.json
+  blob_sha: 1a0f328552648d15540c4362f16d8d9b4ebb1f6b
+  retrieved: true
+- type: manifest
+  path: basic-caching/package.json
+  blob_sha: fb31f4d4c37eac5a63d4df8bd0809d9cf3e61cee
+  retrieved: true
+- type: manifest
+  path: basic-quota/package.json
+  blob_sha: 3878f60fb8fd44c4adc0ad1b4c95da523ffe2c58
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 493259
+    Jupyter Notebook: 247647
+    JavaScript: 118736
+    TypeScript: 62053
+    Gherkin: 30657
+    Java: 18332
+    Python: 17680
+    Go: 9336
+    Dockerfile: 7460
+    Bicep: 5900
+    XSLT: 1061
+- type: Git tree
+  status: captured
+  sha: f8dcabe6c6ea330f88461ce04ea713d2104cc259
+  truncated: false
+- type: source_file
+  path: apigee-mcp/src/index.ts
+  blob_sha: b0121165282b426b1da0b83117f3448f197aaded
+  retrieved: true
+- type: source_file
+  path: cloud-functions/app/app.js
+  blob_sha: 7bb2d52645bc0df93baadd5cfb1a5c6b11bde404
+  retrieved: true
+- type: source_file
+  path: cloud-run/app/app.js
+  blob_sha: 815d3d510645dfe946eaa023f57a7cc17d55a391
+  retrieved: true
+- type: source_file
+  path: grpc-web/app/cmd/main.go
+  blob_sha: 1e2d4e449e72552bdf5b760bf84c038efcbf0e7b
+  retrieved: true

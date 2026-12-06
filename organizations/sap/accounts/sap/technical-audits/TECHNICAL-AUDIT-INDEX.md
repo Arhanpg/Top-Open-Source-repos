@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-05T15:23:58+00:00
+Updated: 2026-12-06T02:23:15+00:00
 
 ## Status counts
 
-- evidence_only: 65
+- evidence_only: 72
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -78,6 +78,13 @@ Updated: 2026-12-05T15:23:58+00:00
 | cloud-sdk-305331705 | evidence_only | [cloud-sdk-305331705.md](cloud-sdk-305331705.md) | [cloud-sdk-305331705.yaml](cloud-sdk-305331705.yaml) |
 | cloud-sdk-ios-351311734 | evidence_only | [cloud-sdk-ios-351311734.md](cloud-sdk-ios-351311734.md) | [cloud-sdk-ios-351311734.yaml](cloud-sdk-ios-351311734.yaml) |
 | cloud-sdk-ios-fiori-244403367 | evidence_only | [cloud-sdk-ios-fiori-244403367.md](cloud-sdk-ios-fiori-244403367.md) | [cloud-sdk-ios-fiori-244403367.yaml](cloud-sdk-ios-fiori-244403367.yaml) |
+| cloud-sdk-java-627405210 | evidence_only | [cloud-sdk-java-627405210.md](cloud-sdk-java-627405210.md) | [cloud-sdk-java-627405210.yaml](cloud-sdk-java-627405210.yaml) |
+| cloud-sdk-js-233593348 | evidence_only | [cloud-sdk-js-233593348.md](cloud-sdk-js-233593348.md) | [cloud-sdk-js-233593348.yaml](cloud-sdk-js-233593348.yaml) |
+| cloud-sdk-python-1187276298 | evidence_only | [cloud-sdk-python-1187276298.md](cloud-sdk-python-1187276298.md) | [cloud-sdk-python-1187276298.yaml](cloud-sdk-python-1187276298.yaml) |
+| cloud-security-client-go-269298102 | evidence_only | [cloud-security-client-go-269298102.md](cloud-security-client-go-269298102.md) | [cloud-security-client-go-269298102.yaml](cloud-security-client-go-269298102.yaml) |
+| cloud-security-services-integration-library-147522483 | evidence_only | [cloud-security-services-integration-library-147522483.md](cloud-security-services-integration-library-147522483.md) | [cloud-security-services-integration-library-147522483.yaml](cloud-security-services-integration-library-147522483.yaml) |
+| cloudevents-asyncapi-converter-842456067 | evidence_only | [cloudevents-asyncapi-converter-842456067.md](cloudevents-asyncapi-converter-842456067.md) | [cloudevents-asyncapi-converter-842456067.yaml](cloudevents-asyncapi-converter-842456067.yaml) |
+| clustersecret-operator-631990863 | evidence_only | [clustersecret-operator-631990863.md](clustersecret-operator-631990863.md) | [clustersecret-operator-631990863.yaml](clustersecret-operator-631990863.yaml) |
 | github-358244620 | evidence_only | [github-358244620.md](github-358244620.md) | [github-358244620.yaml](github-358244620.yaml) |
 | infrabox-126344645 | evidence_only | [infrabox-126344645.md](infrabox-126344645.md) | [infrabox-126344645.yaml](infrabox-126344645.yaml) |
 | infrabox-cli-129266255 | evidence_only | [infrabox-cli-129266255.md](infrabox-cli-129266255.md) | [infrabox-cli-129266255.yaml](infrabox-cli-129266255.yaml) |

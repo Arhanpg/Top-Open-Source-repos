@@ -1,10 +1,10 @@
 # Technical audits — swiftlang
 
-Updated: 2026-12-05T15:23:51+00:00
+Updated: 2026-12-06T02:23:06+00:00
 
 ## Status counts
 
-- evidence_only: 78
+- evidence_only: 82
 
 ## Repository dossiers
 
@@ -88,3 +88,7 @@ Updated: 2026-12-05T15:23:51+00:00
 | swift-toolchain-sarif-1327189410 | evidence_only | [swift-toolchain-sarif-1327189410.md](swift-toolchain-sarif-1327189410.md) | [swift-toolchain-sarif-1327189410.yaml](swift-toolchain-sarif-1327189410.yaml) |
 | swift-toolchain-sqlite-838552712 | evidence_only | [swift-toolchain-sqlite-838552712.md](swift-toolchain-sqlite-838552712.md) | [swift-toolchain-sqlite-838552712.yaml](swift-toolchain-sqlite-838552712.yaml) |
 | swift-tools-protocols-1073958854 | evidence_only | [swift-tools-protocols-1073958854.md](swift-tools-protocols-1073958854.md) | [swift-tools-protocols-1073958854.yaml](swift-tools-protocols-1073958854.yaml) |
+| swift-tools-support-core-127018945 | evidence_only | [swift-tools-support-core-127018945.md](swift-tools-support-core-127018945.md) | [swift-tools-support-core-127018945.yaml](swift-tools-support-core-127018945.yaml) |
+| swift-xcode-playground-support-58581999 | evidence_only | [swift-xcode-playground-support-58581999.md](swift-xcode-playground-support-58581999.md) | [swift-xcode-playground-support-58581999.yaml](swift-xcode-playground-support-58581999.yaml) |
+| swiftly-505560555 | evidence_only | [swiftly-505560555.md](swiftly-505560555.md) | [swiftly-505560555.yaml](swiftly-505560555.yaml) |
+| vscode-swift-431062272 | evidence_only | [vscode-swift-431062272.md](vscode-swift-431062272.md) | [vscode-swift-431062272.yaml](vscode-swift-431062272.yaml) |

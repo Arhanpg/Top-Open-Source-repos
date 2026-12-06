@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: insufficient_evidence
+generated_at: '2026-12-06T02:07:05+00:00'
+evidence_fingerprint: 7cb329cce80f18af2fd49a5b1c2a1edbcbbe9ed26d6f8d2e7ff8aef7dddfdfea
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/freeotp-ios
+  repository_id: 104439187
+  url: https://github.com/siemens/freeotp-ios
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2016-11-29T19:34:17Z'
+  stars: 0
+  readme_url: null
+  readme_path: null
+  readme_sha: null
+  manifest_paths: []
+  source_files_inspected:
+  - FreeOTP/AddTokenViewController.swift
+  - FreeOTP/AppDelegate.swift
+  - FreeOTP/CircleProgressView.swift
+  - FreeOTP/EditViewController.swift
+  repository_tree:
+    status: captured
+    sha: 7ff6db4350a5d5439f589b63b8171fb685be2930
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Unknown from inspected evidence
+  why_used: Unknown from inspected evidence
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Objective-C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: FreeOTP/AddTokenViewController.swift,
+    FreeOTP/AppDelegate.swift, FreeOTP/CircleProgressView.swift, FreeOTP/EditViewController.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: null
+  path: null
+  blob_sha: null
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Swift: 82507
+    Objective-C: 244
+- type: Git tree
+  status: captured
+  sha: 7ff6db4350a5d5439f589b63b8171fb685be2930
+  truncated: false
+- type: source_file
+  path: FreeOTP/AddTokenViewController.swift
+  blob_sha: d7e7ea05742d07729469214f28ebc4431c16d88e
+  retrieved: true
+- type: source_file
+  path: FreeOTP/AppDelegate.swift
+  blob_sha: ecbb17780721ea4a341a561c56aa9760d64eb17d
+  retrieved: true
+- type: source_file
+  path: FreeOTP/CircleProgressView.swift
+  blob_sha: 11e4be52891cace2bbfa3a87eca05668f9f7b4ba
+  retrieved: true
+- type: source_file
+  path: FreeOTP/EditViewController.swift
+  blob_sha: 23df035ade9a7932b0403380b5b344d82c336748
+  retrieved: true

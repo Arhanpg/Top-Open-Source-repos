@@ -1,0 +1,269 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:17:37+00:00'
+evidence_fingerprint: ce4c5a97acd7c08d3c094575c1385a12979a2b3a4ec262bf1b7a5a79d11d61ea
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/ghostwire
+  repository_id: 656753609
+  url: https://github.com/siemens/ghostwire
+  description: '[Edgeshark] Virtual communication discovery in container hosts'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T14:58:09Z'
+  stars: 41
+  readme_url: https://github.com/siemens/ghostwire/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ec930df71059b2aed7e7f51df6ec6125d16f735d
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - webui/package.json
+  - deployments/gostwire/Dockerfile
+  - examples/downstream/go.mod
+  - webui/mock/Makefile
+  source_files_inspected:
+  - cmd/gostdump/main.go
+  - cmd/gostwire/main.go
+  - cmd/lsallnifs/main.go
+  - cmd/lsnetdev/main.go
+  repository_tree:
+    status: captured
+    sha: 57edbaa9d7d03041f51a92f614ff48b31a9569a2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**G(h)ostwire** discovers the virtual (or not) network configuration inside _Linux_ hosts – and can
+    be deployed as a REST service or consumed as a Go module. It comes with its unique container engine discovery
+    that auto-discovers multiple container engines in hosts, including engines _inside containers_. Ghostwire not
+    only understands containers, but also Composer projects and Kubernetes pods.'
+  why_used: '[Edgeshark] Virtual communication discovery in container hosts'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - TypeScript
+    - C
+    - MDX
+    - HTML
+    - JavaScript
+    - Dockerfile
+    - Shell
+    - Python
+    - Makefile
+    - Handlebars
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@playwright/test'
+    - '@siemens/ix-icons'
+    - '@svgr/core'
+    - '@types/node'
+    - al.essio.dev/pkg/shellescape
+    - eslint
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - github.com/Azure/go-ansiterm
+    - github.com/BurntSushi/toml
+    - github.com/Masterminds/semver/v3
+    - github.com/Microsoft/go-winio
+    - github.com/Microsoft/hcsshim
+    - github.com/bmatcuk/doublestar/v4
+    - github.com/cenkalti/backoff/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/cilium/ebpf
+    - github.com/containerd/cgroups/v3
+    - github.com/containerd/console
+    - github.com/containerd/containerd/api
+    - github.com/containerd/containerd/v2
+    - github.com/containerd/continuity
+    - github.com/containerd/errdefs
+    - github.com/containerd/errdefs/pkg
+    - github.com/containerd/fifo
+    - github.com/containerd/log
+    - github.com/containerd/log/otel
+    - github.com/containerd/platforms
+    - github.com/containerd/plugin
+    - github.com/containerd/ttrpc
+    - github.com/containerd/typeurl/v2
+    - github.com/containernetworking/cni
+    - github.com/distribution/reference
+    - github.com/docker/cli
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/dustin/go-humanize
+    - github.com/dustinkirkland/golang-petname
+    - github.com/evanphx/json-patch/v5
+    - github.com/felixge/httpsnoop
+    - github.com/gammazero/deque
+    - github.com/gammazero/workerpool
+    - github.com/getkin/kin-openapi
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-task/slim-sprig/v3
+    - github.com/gofrs/flock
+    - github.com/google/go-cmp
+    - github.com/google/nftables
+    - github.com/google/pprof
+    - github.com/google/shlex
+    - github.com/google/uuid
+    - github.com/gorilla/mux
+    - github.com/gorilla/websocket
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/in-toto/attestation
+    - github.com/in-toto/in-toto-golang
+    - github.com/inconshreveable/mousetrap
+    - github.com/jinzhu/copier
+    - github.com/jmoiron/sqlx
+    - github.com/klauspost/compress
+    - github.com/kr/pretty
+    - github.com/kr/text
+    - github.com/lmittmann/tint
+    - github.com/mattn/go-isatty
+    - github.com/mdlayher/devlink
+    - github.com/mdlayher/ethernet
+    - github.com/mdlayher/genetlink
+    - github.com/mdlayher/netlink
+    - github.com/mdlayher/packet
+    - github.com/mdlayher/socket
+    - github.com/miekg/dns
+    - github.com/moby/buildkit
+    - github.com/moby/docker-image-spec
+    - github.com/moby/go-archive
+    - github.com/moby/locker
+    - github.com/moby/moby/api
+    - github.com/moby/moby/client
+    - github.com/moby/patternmatcher
+    - github.com/moby/sys/mountinfo
+    - github.com/moby/sys/sequential
+    - github.com/moby/sys/signal
+    - github.com/moby/sys/user
+    - github.com/moby/sys/userns
+    - github.com/moby/term
+    - github.com/morikuni/aec
+    - github.com/ncruces/go-strftime
+    - github.com/oasdiff/yaml
+    - github.com/oasdiff/yaml3
+    - github.com/ohler55/ojg
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/opencontainers/runtime-spec
+    - github.com/pelletier/go-toml
+    - github.com/pierrec/lz4
+    - github.com/pkg/errors
+    - github.com/planetscale/vtprotobuf
+    - github.com/prometheus-community/pro-bing
+    - github.com/remyoudompheng/bigfft
+    - github.com/rogpeppe/go-internal
+    - github.com/santhosh-tekuri/jsonschema/v6
+    - github.com/secure-systems-lab/go-securesystemslib
+    - github.com/shibumi/go-pathspec
+    - github.com/siemens/ghostwire/v2
+    - github.com/siemens/ieddata
+    - github.com/siemens/mobydig
+    - github.com/siemens/turtlefinder/v2
+    - github.com/sirupsen/logrus
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/thediveo/clippy
+    - github.com/thediveo/cpus
+    - github.com/thediveo/faf
+    - github.com/thediveo/go-mntinfo
+    - github.com/thediveo/go-plugger/v3
+    - github.com/thediveo/ioctl
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/gostdump/main.go,
+    cmd/gostwire/main.go, cmd/lsallnifs/main.go, cmd/lsnetdev/main.go'
+  setup_and_usage:
+  - 'Quick Start: We provide multi-architecture Docker images for linux/amd64 and linux/arm64.'
+  - 'Quick Start: First, ensure that you have the Docker _compose_ plugin v2 installed. For Debian'
+  - 'Quick Start: users it is strongly recommended to install docker-ce instead of docker.io'
+  - 'Quick Start: packages, as these are updated on a regular basis.'
+  - 'Quick Start: Make sure you have a Linux kernel of at least version 4.11 installed, however we'
+  - 'Quick Start: highly recommend at least kernel version 5.6 or later.'
+  - 'Quick Start: wget -q --no-cache -O - \'
+  - 'Quick Start: https://github.com/siemens/ghostwire/raw/main/deployments/wget/docker-compose.yaml \'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/ghostwire/blob/main/README.md
+  path: README.md
+  blob_sha: ec930df71059b2aed7e7f51df6ec6125d16f735d
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: dace669a02b4b024a270faf687a6afc84c18cc0e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: db632dee8f82706044be088ba78e3c385cbc235f
+  retrieved: true
+- type: manifest
+  path: webui/package.json
+  blob_sha: 353829299452b53d67034d7879c1dc4f2e24ec56
+  retrieved: true
+- type: manifest
+  path: deployments/gostwire/Dockerfile
+  blob_sha: 6db5c7a146ddf081e5331c36787f7360237b638f
+  retrieved: true
+- type: manifest
+  path: examples/downstream/go.mod
+  blob_sha: e53bc8317c5e4be0e2d574860add8282ebec8ca1
+  retrieved: true
+- type: manifest
+  path: webui/mock/Makefile
+  blob_sha: 2b54cb8d7b7261c138aa48097d42bd3885d8a0cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 780282
+    TypeScript: 747893
+    C: 236980
+    MDX: 58638
+    HTML: 47371
+    JavaScript: 16087
+    Dockerfile: 11862
+    Shell: 8792
+    Python: 5850
+    Makefile: 5581
+    Handlebars: 883
+    CSS: 381
+- type: Git tree
+  status: captured
+  sha: 57edbaa9d7d03041f51a92f614ff48b31a9569a2
+  truncated: false
+- type: source_file
+  path: cmd/gostdump/main.go
+  blob_sha: e5d03f1dd54689f45b642048b03521ea0eae7443
+  retrieved: true
+- type: source_file
+  path: cmd/gostwire/main.go
+  blob_sha: ecf80096587b36165e267393e9bd7caac0fdcfa5
+  retrieved: true
+- type: source_file
+  path: cmd/lsallnifs/main.go
+  blob_sha: 0a0c079e62ee1f70531fc60852b2b2f7aee50aa0
+  retrieved: true
+- type: source_file
+  path: cmd/lsnetdev/main.go
+  blob_sha: 0aeecd9bc173a20e26cffa84f507507b495e7c84
+  retrieved: true

@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:08:57+00:00'
+evidence_fingerprint: f1fba5de007c59e8ff772e8cdbe615224b24311e93a32004dbeb0e119bedb23b
+repository_metadata:
+  company: Amazon
+  account: cdklabs
+  full_name: cdklabs/cdk-verified-permissions
+  repository_id: 749948310
+  url: https://github.com/cdklabs/cdk-verified-permissions
+  description: Amazon Verified Permissions L2 CDK Constructs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T22:11:43Z'
+  stars: 30
+  readme_url: https://github.com/cdklabs/cdk-verified-permissions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d1c9aaa05b8bcf55df6f12a8a60b1b9d04a6f64d
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/cedar-helpers.ts
+  - src/identity-source.ts
+  - src/policy-store-alias.ts
+  repository_tree:
+    status: captured
+    sha: 906cd1ca1a9cdf47fcdcc32f1f51c88c18bea2d3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the implementation of an L2 CDK Construct for Amazon Verified Permissions
+  why_used: Amazon Verified Permissions L2 CDK Constructs
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@cedar-policy/cedar-wasm'
+    - '@stylistic/eslint-plugin'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - cdklabs-projen-project-types
+    - commit-and-tag-version
+    - constructs
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/cedar-helpers.ts,
+    src/identity-source.ts, src/policy-store-alias.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/cdklabs/cdk-verified-permissions/blob/main/README.md
+  path: README.md
+  blob_sha: d1c9aaa05b8bcf55df6f12a8a60b1b9d04a6f64d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4c9c88a2e8cd77bb2c582b692079026e2d3cf1fe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 167743
+- type: Git tree
+  status: captured
+  sha: 906cd1ca1a9cdf47fcdcc32f1f51c88c18bea2d3
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 496d4632d42982db350359d2da333b60142209aa
+  retrieved: true
+- type: source_file
+  path: src/cedar-helpers.ts
+  blob_sha: 1afbe166768c50c49e38cba6ab5049b83cd5dd39
+  retrieved: true
+- type: source_file
+  path: src/identity-source.ts
+  blob_sha: fe66902cdde96e18bcdc9f63d96c8e58783475ee
+  retrieved: true
+- type: source_file
+  path: src/policy-store-alias.ts
+  blob_sha: 62a1a4ae0718fe2bf27f4cc4f367d5353540c905
+  retrieved: true

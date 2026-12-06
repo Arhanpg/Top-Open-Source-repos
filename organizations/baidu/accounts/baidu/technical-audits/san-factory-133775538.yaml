@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:09:20+00:00'
+evidence_fingerprint: 8308d546ab5638e87627479e660a35cda22dba46c26eeac74c3409343b67aab5
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/san-factory
+  repository_id: 133775538
+  url: https://github.com/baidu/san-factory
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-02T08:43:17Z'
+  stars: 16
+  readme_url: https://github.com/baidu/san-factory/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 015a4972ed33d5c1938ae6b91ce3b9aa71ef9124
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.js
+  repository_tree:
+    status: captured
+    sha: d535f5e6404e0db3640b341bd748ad10365abe7f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 当我们在编写 San 组件的时候，为了方便使用，通常会暴露给使用者组件的构造函数，即采用类似如下的方式编写：
+  why_used: 当我们在编写 San 组件的时候，为了方便使用，通常会暴露给使用者组件的构造函数，即采用类似如下的方式编写：
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - jasmine
+    - jasmine-core
+    - uglify-js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/san-factory/blob/master/README.md
+  path: README.md
+  blob_sha: 015a4972ed33d5c1938ae6b91ce3b9aa71ef9124
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c3773235958696f66a66c0e461f8be7e8f030519
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 532794
+    HTML: 866
+- type: Git tree
+  status: captured
+  sha: d535f5e6404e0db3640b341bd748ad10365abe7f
+  truncated: false
+- type: source_file
+  path: src/index.js
+  blob_sha: 6c06016f68e60888208f696d9b38ae40b83f0d6d
+  retrieved: true

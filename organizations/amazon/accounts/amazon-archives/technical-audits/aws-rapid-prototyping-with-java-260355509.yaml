@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:04:01+00:00'
+evidence_fingerprint: 76501a86fe287b693342807294c27d18e01cb42d426159a052ef660388e77192
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-rapid-prototyping-with-java
+  repository_id: 260355509
+  url: https://github.com/amazon-archives/aws-rapid-prototyping-with-java
+  description: null
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-18T21:41:47Z'
+  stars: 9
+  readme_url: https://github.com/amazon-archives/aws-rapid-prototyping-with-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 37a4370b48ace9ea892d5edb99324b09d1d7b631
+  manifest_paths:
+  - cdk/pom.xml
+  - lambda/pom.xml
+  source_files_inspected:
+  - cdk/src/main/java/com/amazon/aws/prototyping/CdkApp.java
+  - cdk/src/main/java/com/amazon/aws/prototyping/CdkStack.java
+  - lambda/src/main/java/com/amazon/aws/prototyping/apigateway/AbstractFunction.java
+  - lambda/src/main/java/com/amazon/aws/prototyping/apigateway/DocumentDbFunction.java
+  repository_tree:
+    status: captured
+    sha: 255466c43848dcce63bfd08c5328a4ab9f3b461b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a project to experience application development on AWS with the actual minimal implementations!
+  why_used: This is a project to experience application development on AWS with the actual minimal implementations!
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - apigateway
+    - aws-java-sdk-dynamodb
+    - aws-java-sdk-ec2
+    - aws-java-sdk-kinesis
+    - aws-java-sdk-s3
+    - aws-java-sdk-secretsmanager
+    - aws-java-sdk-sns
+    - aws-java-sdk-sqs
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - cdk
+    - commons-collections4
+    - commons-io
+    - commons-lang3
+    - core
+    - docdb
+    - dynamodb
+    - ec2
+    - exec-maven-plugin
+    - httpclient
+    - jackson-databind
+    - jackson-dataformat-cbor
+    - junit
+    - kinesis
+    - lambda
+    - lambda-event-sources
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-shade-plugin
+    - mongodb-driver
+    - mysql-connector-java
+    - rapid-samples
+    - rds
+    - s3
+    - secretsmanager
+    - sns
+    - sqs
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdk/src/main/java/com/amazon/aws/prototyping/CdkApp.java,
+    cdk/src/main/java/com/amazon/aws/prototyping/CdkStack.java, lambda/src/main/java/com/amazon/aws/prototyping/apigateway/AbstractFunction.java,
+    lambda/src/main/java/com/amazon/aws/prototyping/apigateway/DocumentDbFunction.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-rapid-prototyping-with-java/blob/master/README.md
+  path: README.md
+  blob_sha: 37a4370b48ace9ea892d5edb99324b09d1d7b631
+  retrieved: true
+- type: manifest
+  path: cdk/pom.xml
+  blob_sha: 7b6e1e1950ad17dec08a0ba1139f74e3a9f67a84
+  retrieved: true
+- type: manifest
+  path: lambda/pom.xml
+  blob_sha: a3191b18d91b3e069facd13dca8f0f798a6aecdd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 49441
+- type: Git tree
+  status: captured
+  sha: 255466c43848dcce63bfd08c5328a4ab9f3b461b
+  truncated: false
+- type: source_file
+  path: cdk/src/main/java/com/amazon/aws/prototyping/CdkApp.java
+  blob_sha: e34972968a2fd2831e5ec411ea025c494d214a58
+  retrieved: true
+- type: source_file
+  path: cdk/src/main/java/com/amazon/aws/prototyping/CdkStack.java
+  blob_sha: ca19673af8007e1eed76756be48c1d196548f003
+  retrieved: true
+- type: source_file
+  path: lambda/src/main/java/com/amazon/aws/prototyping/apigateway/AbstractFunction.java
+  blob_sha: 7e754b322062af72a39abda63e0eff557a2d9d4b
+  retrieved: true
+- type: source_file
+  path: lambda/src/main/java/com/amazon/aws/prototyping/apigateway/DocumentDbFunction.java
+  blob_sha: dcc81a7f56a50c403672f68a984e3c68f4487706
+  retrieved: true

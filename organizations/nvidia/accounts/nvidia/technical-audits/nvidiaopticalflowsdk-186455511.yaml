@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:17:04+00:00'
+evidence_fingerprint: 79a5c280fe1376f6d73695851faa222b85d88db0f76ee8ed2f030d2dccd9eb79
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NVIDIAOpticalFlowSDK
+  repository_id: 186455511
+  url: https://github.com/NVIDIA/NVIDIAOpticalFlowSDK
+  description: Optical Flow SDK exposes the latest hardware capability of Turing GPUs dedicated to computing the
+    relative motion of pixels between images. The hardware uses sophisticated algorithms to yield highly accurate
+    flow vectors, with robust frame-to-frame intensity variations and tracks the true object motion faster and more
+    accurately.
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-07-07T17:13:35Z'
+  stars: 78
+  readme_url: https://github.com/NVIDIA/NVIDIAOpticalFlowSDK/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d2d3583b34ccfa5013482c4a00f65897ab88f4b3
+  manifest_paths: []
+  source_files_inspected:
+  - nvOpticalFlowCommon.h
+  - nvOpticalFlowCuda.h
+  repository_tree:
+    status: captured
+    sha: 5e2d4aaec4da235655090ad2708d9c5ab15355ca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA GPUs starting with the Turing generation, contain a hardware accelerator(referred to as NVOFA)
+    for computing optical flow and stereo disparity between frames. This works independently of graphics/CUDA cores.
+    With end-to-end optical flow calculation offloaded to NVOFA, the graphics/CUDA cores and the CPU are free for
+    other operations. Optical flow vectors are useful in various use-cases such as object detection and tracking,
+    video frame rate up-conversion, depth estimation, stitching etc. Using flow vectors for object detection has
+    been observed to improve inference accuracy.
+  why_used: Optical Flow SDK exposes the latest hardware capability of Turing GPUs dedicated to computing the relative
+    motion of pixels between images. The hardware uses sophisticated algorithms to yield highly accurate flow vectors,
+    with robust frame-to-frame intensity variations and tracks the true object motion faster and more accurately.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nvOpticalFlowCommon.h,
+    nvOpticalFlowCuda.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NVIDIAOpticalFlowSDK/blob/master/README.md
+  path: README.md
+  blob_sha: d2d3583b34ccfa5013482c4a00f65897ab88f4b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 37753
+- type: Git tree
+  status: captured
+  sha: 5e2d4aaec4da235655090ad2708d9c5ab15355ca
+  truncated: false
+- type: source_file
+  path: nvOpticalFlowCommon.h
+  blob_sha: f0e8e757a4a7266c868d2f01d09b6a72455f7921
+  retrieved: true
+- type: source_file
+  path: nvOpticalFlowCuda.h
+  blob_sha: 6692ab210221af33dda52c76ee54bda8dad392c1
+  retrieved: true

@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:02:57+00:00'
+evidence_fingerprint: 29ccae52ac34af09d25b9f38a37e33083660f90a168061efe5f6028acf437001
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NPPDx
+  repository_id: 1279262943
+  url: https://github.com/NVIDIA/NPPDx
+  description: NVIDIA Pipeline Processing Device Extensions
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-22T07:54:23Z'
+  stars: 18
+  readme_url: https://github.com/NVIDIA/NPPDx/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6595cf50cc255b4f742f554acbc7193f1ae02867
+  manifest_paths:
+  - example/nppdx/CMakeLists.txt
+  source_files_inspected:
+  - example/nppdx/clang_ptx/fused_resize.cpp
+  - example/nppdx/common.hpp
+  - example/nppdx/common/cpu_resize_reference.hpp
+  - example/nppdx/common/cuda_compat/cuda_driver_dynlink.hpp
+  repository_tree:
+    status: captured
+    sha: 31e2ddf64662a48451c055c198f9f1d46bdfc185
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NPPDx is a header-only CUDA C++ library for building image-processing kernels with the NVIDIA Dx programming
+    model. NPPDx lets applications describe image I/O, format conversion, pointwise transforms, area operations,
+    and resize operations as composable C++ types, then execute those operations directly inside user CUDA kernels.
+  why_used: NVIDIA Pipeline Processing Device Extensions
+  core_features:
+  - name: Header-only CUDA C++ API with C++17 support.
+    description: Header-only CUDA C++ API with C++17 support.
+    evidence:
+    - README.md#Features
+  - name: Dx-style operator composition for image-processing descriptions.
+    description: Dx-style operator composition for image-processing descriptions.
+    evidence:
+    - README.md#Features
+  - name: Ingest and exgest operations for reading image data into registers/shared memory and
+    description: Ingest and exgest operations for reading image data into registers/shared memory and
+    evidence:
+    - README.md#Features
+  - name: Register-backed and shared-memory-backed tile processing.
+    description: Register-backed and shared-memory-backed tile processing.
+    evidence:
+    - README.md#Features
+  - name: Texture ingest and surface exgest for CUDA array-based workflows.
+    description: Texture ingest and surface exgest for CUDA array-based workflows.
+    evidence:
+    - README.md#Features
+  - name: Color conversion between RGB and YUV color spaces.
+    description: Color conversion between RGB and YUV color spaces.
+    evidence:
+    - README.md#Features
+  - name: Pointwise operations including gamma transforms and affine channel mapping.
+    description: Pointwise operations including gamma transforms and affine channel mapping.
+    evidence:
+    - README.md#Features
+  - name: Area operations including box blur, Gaussian blur, sharpen, and median.
+    description: Area operations including box blur, Gaussian blur, sharpen, and median.
+    evidence:
+    - README.md#Features
+  - name: Rational resize with nearest, bilinear, bicubic, and Lanczos3 interpolation.
+    description: Rational resize with nearest, bilinear, bicubic, and Lanczos3 interpolation.
+    evidence:
+    - README.md#Features
+  - name: CMake package integration through find_package(nppdx CONFIG).
+    description: CMake package integration through find_package(nppdx CONFIG).
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/nppdx/clang_ptx/fused_resize.cpp,
+    example/nppdx/common.hpp, example/nppdx/common/cpu_resize_reference.hpp, example/nppdx/common/cuda_compat/cuda_driver_dynlink.hpp'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility Entrypoint Requirements: For Clang PTX example builds, cuda_runtime.h must make available the
+    CUDA'
+  - 'Compatibility Entrypoint Requirements: vocabulary that NPPDx headers and device examples use. When using a
+    custom'
+  - 'Compatibility Entrypoint Requirements: cuda_runtime.h, make sure it provides these definitions, either directly
+    or'
+  - 'Compatibility Entrypoint Requirements: through headers included by it:'
+  - 'Compatibility Entrypoint Requirements: - CUDA qualifiers and attributes: __global__, __device__, __host__,'
+  - 'Compatibility Entrypoint Requirements: __forceinline__, __shared__, __device_builtin__, __align__, and'
+  - 'Compatibility Entrypoint Requirements: - Launch built-ins: blockIdx, blockDim, threadIdx, and a dim3'
+  - 'Compatibility Entrypoint Requirements: compatible type or constructor.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NPPDx/blob/main/README.md
+  path: README.md
+  blob_sha: 6595cf50cc255b4f742f554acbc7193f1ae02867
+  retrieved: true
+- type: manifest
+  path: example/nppdx/CMakeLists.txt
+  blob_sha: 0e2bacac34bc08d30a08331813eacbf8b0b1ec28
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1144212
+    Cuda: 228239
+    CMake: 44736
+- type: Git tree
+  status: captured
+  sha: 31e2ddf64662a48451c055c198f9f1d46bdfc185
+  truncated: false
+- type: source_file
+  path: example/nppdx/clang_ptx/fused_resize.cpp
+  blob_sha: 8f69c1583ade923f51858982e2e8d9f11c30fd0d
+  retrieved: true
+- type: source_file
+  path: example/nppdx/common.hpp
+  blob_sha: 8036226cc4b016cd49b03cb591384105a8458abb
+  retrieved: true
+- type: source_file
+  path: example/nppdx/common/cpu_resize_reference.hpp
+  blob_sha: a9bbbb69a4ddaec37c7270d60e1bf5eeda51616a
+  retrieved: true
+- type: source_file
+  path: example/nppdx/common/cuda_compat/cuda_driver_dynlink.hpp
+  blob_sha: 4da98785e418319c6013b1345e229665ae42abf8
+  retrieved: true

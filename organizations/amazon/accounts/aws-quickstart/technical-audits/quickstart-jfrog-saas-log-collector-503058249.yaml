@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T01:57:37+00:00'
+evidence_fingerprint: caf4cadc676324e9e634a426381c48976f42970daf1a0461830936205e371724
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-jfrog-saas-log-collector
+  repository_id: 503058249
+  url: https://github.com/aws-quickstart/quickstart-jfrog-saas-log-collector
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:50:34Z'
+  stars: 0
+  readme_url: https://github.com/aws-quickstart/quickstart-jfrog-saas-log-collector/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 88c6c1862ca19358def9456801a6cdbb2caff400
+  manifest_paths: []
+  source_files_inspected:
+  - cloudInstallerScripts/installSaasLogCollectorService.sh
+  - cloudInstallerScripts/SaasLogCollectorFluentdStart.sh
+  - cloudInstallerScripts/SaasLogCollectorStart.sh
+  repository_tree:
+    status: captured
+    sha: 2a1504eefeda1b9d54badb7da43aa15fbd8c5059
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloudInstallerScripts/installSaasLogCollectorService.sh,
+    cloudInstallerScripts/SaasLogCollectorFluentdStart.sh, cloudInstallerScripts/SaasLogCollectorStart.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-jfrog-saas-log-collector/blob/main/README.md
+  path: README.md
+  blob_sha: 88c6c1862ca19358def9456801a6cdbb2caff400
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 2788
+- type: Git tree
+  status: captured
+  sha: 2a1504eefeda1b9d54badb7da43aa15fbd8c5059
+  truncated: false
+- type: source_file
+  path: cloudInstallerScripts/installSaasLogCollectorService.sh
+  blob_sha: 0d2ab54bab954cca14e5efe7a908e2571bae5390
+  retrieved: true
+- type: source_file
+  path: cloudInstallerScripts/SaasLogCollectorFluentdStart.sh
+  blob_sha: 735faf68e7ae3375027afe7b6705945f93030da8
+  retrieved: true
+- type: source_file
+  path: cloudInstallerScripts/SaasLogCollectorStart.sh
+  blob_sha: 9e6223ad6707c6f82dfc022868e35015bd4348a4
+  retrieved: true

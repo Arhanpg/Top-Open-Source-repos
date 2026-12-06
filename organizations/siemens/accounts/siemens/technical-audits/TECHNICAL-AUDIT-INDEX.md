@@ -1,10 +1,11 @@
 # Technical audits — siemens
 
-Updated: 2026-12-05T15:23:58+00:00
+Updated: 2026-12-06T02:23:05+00:00
 
 ## Status counts
 
-- evidence_only: 77
+- evidence_only: 83
+- insufficient_evidence: 1
 - manual_reviewed: 2
 
 ## Repository dossiers
@@ -72,6 +73,13 @@ Updated: 2026-12-05T15:23:58+00:00
 | evaluation-framework-295666875 | evidence_only | [evaluation-framework-295666875.md](evaluation-framework-295666875.md) | [evaluation-framework-295666875.yaml](evaluation-framework-295666875.yaml) |
 | fact-286522758 | evidence_only | [fact-286522758.md](fact-286522758.md) | [fact-286522758.yaml](fact-286522758.yaml) |
 | fluffi-209495395 | evidence_only | [fluffi-209495395.md](fluffi-209495395.md) | [fluffi-209495395.yaml](fluffi-209495395.yaml) |
+| fossology-25910533 | evidence_only | [fossology-25910533.md](fossology-25910533.md) | [fossology-25910533.yaml](fossology-25910533.yaml) |
+| freeotp-android-102858624 | evidence_only | [freeotp-android-102858624.md](freeotp-android-102858624.md) | [freeotp-android-102858624.yaml](freeotp-android-102858624.yaml) |
+| freeotp-ios-104439187 | insufficient_evidence | [freeotp-ios-104439187.md](freeotp-ios-104439187.md) | [freeotp-ios-104439187.yaml](freeotp-ios-104439187.yaml) |
+| freertos-cell-38241744 | evidence_only | [freertos-cell-38241744.md](freertos-cell-38241744.md) | [freertos-cell-38241744.yaml](freertos-cell-38241744.yaml) |
+| gencmpclient-407515512 | evidence_only | [gencmpclient-407515512.md](gencmpclient-407515512.md) | [gencmpclient-407515512.yaml](gencmpclient-407515512.yaml) |
+| ghostwire-656753609 | evidence_only | [ghostwire-656753609.md](ghostwire-656753609.md) | [ghostwire-656753609.yaml](ghostwire-656753609.yaml) |
+| git-mirror-1002946021 | evidence_only | [git-mirror-1002946021.md](git-mirror-1002946021.md) | [git-mirror-1002946021.yaml](git-mirror-1002946021.yaml) |
 | github-491935418 | evidence_only | [github-491935418.md](github-491935418.md) | [github-491935418.yaml](github-491935418.yaml) |
 | goscans-333107942 | evidence_only | [goscans-333107942.md](goscans-333107942.md) | [goscans-333107942.yaml](goscans-333107942.yaml) |
 | innersourcepatterns-951149338 | evidence_only | [innersourcepatterns-951149338.md](innersourcepatterns-951149338.md) | [innersourcepatterns-951149338.yaml](innersourcepatterns-951149338.yaml) |

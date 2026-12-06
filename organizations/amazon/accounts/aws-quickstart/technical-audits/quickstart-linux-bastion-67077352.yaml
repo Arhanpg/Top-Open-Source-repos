@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:01:13+00:00'
+evidence_fingerprint: edbcefeaa0e0da246f1d57d97cc54a1952e2601383d07a220433ea6d983b5e29
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-linux-bastion
+  repository_id: 67077352
+  url: https://github.com/aws-quickstart/quickstart-linux-bastion
+  description: Linux bastion host
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:50:36Z'
+  stars: 308
+  readme_url: https://github.com/aws-quickstart/quickstart-linux-bastion/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f59862f37908ce77ea4b43dffb471871057279a0
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/auditing_configure.sh
+  - scripts/bastion_bootstrap.sh
+  - scripts/cfn-tools.sh
+  repository_tree:
+    status: captured
+    sha: 02f8b2e8bfa42d0d7206b5504349b6286fab82ee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: Linux bastion host
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/auditing_configure.sh,
+    scripts/bastion_bootstrap.sh, scripts/cfn-tools.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-linux-bastion/blob/main/README.md
+  path: README.md
+  blob_sha: f59862f37908ce77ea4b43dffb471871057279a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 22050
+- type: Git tree
+  status: captured
+  sha: 02f8b2e8bfa42d0d7206b5504349b6286fab82ee
+  truncated: false
+- type: source_file
+  path: scripts/auditing_configure.sh
+  blob_sha: 1800f6655915fca6e71257d95396de9cd5c2b73d
+  retrieved: true
+- type: source_file
+  path: scripts/bastion_bootstrap.sh
+  blob_sha: 804cedec6b03e86762a432810b83755192fec235
+  retrieved: true
+- type: source_file
+  path: scripts/cfn-tools.sh
+  blob_sha: d731c88243a2ba830bd9190f14eacb1be6c8754e
+  retrieved: true

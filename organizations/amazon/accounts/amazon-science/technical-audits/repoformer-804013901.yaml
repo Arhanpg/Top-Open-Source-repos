@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:14:49+00:00'
+evidence_fingerprint: 84a947fc8485ce0dc7049dfd65c95ecb355de52ee234bc2e81dad0d2863caa90
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/Repoformer
+  repository_id: 804013901
+  url: https://github.com/amazon-science/Repoformer
+  description: 'Repoformer: Selective Retrieval for Repository-Level Code Completion (ICML 2024)'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-17T20:59:51Z'
+  stars: 68
+  readme_url: https://github.com/amazon-science/Repoformer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 00d00500263ee8c1139820cc4cf2b30fdc4da9ad
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - cceval/prepare_data.sh
+  - cceval/run_fim_hf.sh
+  - cceval/run_fim_vllm.sh
+  - crosscodelongeval/prepare_data.sh
+  repository_tree:
+    status: captured
+    sha: 8454d0c6b1b751266bdabf8a953298748c7ed34c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the data and inference code of the ICML 2024 paper "[Repoformer: Selective
+    Retrieval for Repository-Level Code Completion.](https://arxiv.org/abs/2403.10059)"'
+  why_used: 'Repoformer: Selective Retrieval for Repository-Level Code Completion (ICML 2024)'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - bitsandbytes
+    - codebleu
+    - datasets
+    - deepspeed
+    - editdistance
+    - fuzzywuzzy
+    - gputil
+    - jsonlines
+    - nltk
+    - numpy
+    - pytorch-lightning
+    - rank-bm25
+    - sacrebleu
+    - scikit-learn
+    - sentencepiece
+    - tensorboard
+    - timeout-decorator
+    - torch
+    - transformers
+    - tree-sitter
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cceval/prepare_data.sh,
+    cceval/run_fim_hf.sh, cceval/run_fim_vllm.sh, crosscodelongeval/prepare_data.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/Repoformer/blob/main/README.md
+  path: README.md
+  blob_sha: 00d00500263ee8c1139820cc4cf2b30fdc4da9ad
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7b361cbbf28414f3ac818f4c1b75cb389c220b4a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 218652
+    Shell: 49761
+- type: Git tree
+  status: captured
+  sha: 8454d0c6b1b751266bdabf8a953298748c7ed34c
+  truncated: false
+- type: source_file
+  path: cceval/prepare_data.sh
+  blob_sha: b0871879f7e06df95b366fbd449d9719f201ae20
+  retrieved: true
+- type: source_file
+  path: cceval/run_fim_hf.sh
+  blob_sha: ab4ef35512a81d020e6388234e7c0a93edef37a9
+  retrieved: true
+- type: source_file
+  path: cceval/run_fim_vllm.sh
+  blob_sha: 59adc4fadf1605286feb8768eeab25bd707bac49
+  retrieved: true
+- type: source_file
+  path: crosscodelongeval/prepare_data.sh
+  blob_sha: 6d42541f21301871563b5e984704e0a769b09643
+  retrieved: true

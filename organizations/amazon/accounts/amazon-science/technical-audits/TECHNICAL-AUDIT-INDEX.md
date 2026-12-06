@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-05T15:23:57+00:00
+Updated: 2026-12-06T02:23:12+00:00
 
 ## Status counts
 
-- evidence_only: 104
+- evidence_only: 112
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -116,3 +116,11 @@ Updated: 2026-12-05T15:23:57+00:00
 | quivela4-809784879 | evidence_only | [quivela4-809784879.md](quivela4-809784879.md) | [quivela4-809784879.yaml](quivela4-809784879.yaml) |
 | quorum-1348145050 | evidence_only | [quorum-1348145050.md](quorum-1348145050.md) | [quorum-1348145050.yaml](quorum-1348145050.yaml) |
 | ragchecker-819435778 | evidence_only | [ragchecker-819435778.md](ragchecker-819435778.md) | [ragchecker-819435778.yaml](ragchecker-819435778.yaml) |
+| ragferee-1086533907 | evidence_only | [ragferee-1086533907.md](ragferee-1086533907.md) | [ragferee-1086533907.yaml](ragferee-1086533907.yaml) |
+| rcawithmissingstructuralknowledgecode-1100738128 | evidence_only | [rcawithmissingstructuralknowledgecode-1100738128.md](rcawithmissingstructuralknowledgecode-1100738128.md) | [rcawithmissingstructuralknowledgecode-1100738128.yaml](rcawithmissingstructuralknowledgecode-1100738128.yaml) |
+| recarena-1230606170 | evidence_only | [recarena-1230606170.md](recarena-1230606170.md) | [recarena-1230606170.yaml](recarena-1230606170.yaml) |
+| refchecker-727181772 | evidence_only | [refchecker-727181772.md](refchecker-727181772.md) | [refchecker-727181772.yaml](refchecker-727181772.yaml) |
+| refined-488248659 | evidence_only | [refined-488248659.md](refined-488248659.md) | [refined-488248659.yaml](refined-488248659.yaml) |
+| repoformer-804013901 | evidence_only | [repoformer-804013901.md](repoformer-804013901.md) | [repoformer-804013901.yaml](repoformer-804013901.yaml) |
+| sage-1121966728 | evidence_only | [sage-1121966728.md](sage-1121966728.md) | [sage-1121966728.yaml](sage-1121966728.yaml) |
+| sop-bench-1147520119 | evidence_only | [sop-bench-1147520119.md](sop-bench-1147520119.md) | [sop-bench-1147520119.yaml](sop-bench-1147520119.yaml) |

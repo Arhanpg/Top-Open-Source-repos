@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:05:53+00:00'
+evidence_fingerprint: 5c3e4ee404399fd26fabe64922f7302820a94bffc1196b4833705f47c7dfb7be
+repository_metadata:
+  company: Baidu
+  account: PaddlePaddle
+  full_name: PaddlePaddle/benchmark
+  repository_id: 173032424
+  url: https://github.com/PaddlePaddle/benchmark
+  description: null
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-07T02:25:20Z'
+  stars: 81
+  readme_url: https://github.com/PaddlePaddle/benchmark/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 374e429178fd4bc93c8e99b22264d9ccbc08e565
+  manifest_paths:
+  - Inference/c++/ernie/CMakeLists.txt
+  - static_graph/CycleGAN/pytorch/requirements.txt
+  - static_graph/CycleGAN/pytorch/docs/Dockerfile
+  source_files_inspected:
+  - api/common/main.py
+  - static_graph/CycleGAN/tensorflow/main.py
+  - static_graph/Detection/pytorch/src/dataset_catalog.py
+  - api/common/__init__.py
+  repository_tree:
+    status: captured
+    sha: 6b2299b6c46d59bc7dd0270e2e35ea6779a2bdf0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 我们对PaddlePaddle的最新版本v1.5.0，在训练性能和显存占用方面进行了基准测试。
+  why_used: 我们对PaddlePaddle的最新版本v1.5.0，在训练性能和显存占用方面进行了基准测试。
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - C++
+    - CMake
+    - MATLAB
+    - TeX
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - dominate
+    - torch
+    - torchvision
+    - visdom
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api/common/main.py,
+    static_graph/CycleGAN/tensorflow/main.py, static_graph/Detection/pytorch/src/dataset_catalog.py, api/common/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/PaddlePaddle/benchmark/blob/master/README.md
+  path: README.md
+  blob_sha: 374e429178fd4bc93c8e99b22264d9ccbc08e565
+  retrieved: true
+- type: manifest
+  path: Inference/c++/ernie/CMakeLists.txt
+  blob_sha: 2244ef765aa65a469bae6eeb6f75fe83239a6787
+  retrieved: true
+- type: manifest
+  path: static_graph/CycleGAN/pytorch/requirements.txt
+  blob_sha: 072d027a2b0a45723c412fdbdd0894dc5f55d283
+  retrieved: true
+- type: manifest
+  path: static_graph/CycleGAN/pytorch/docs/Dockerfile
+  blob_sha: 99cb43db64c9838f20064897def79496d02920b4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1746077
+    Shell: 550545
+    C++: 12270
+    CMake: 7554
+    MATLAB: 2063
+    TeX: 1963
+    Dockerfile: 579
+- type: Git tree
+  status: captured
+  sha: 6b2299b6c46d59bc7dd0270e2e35ea6779a2bdf0
+  truncated: false
+- type: source_file
+  path: api/common/main.py
+  blob_sha: 4f4abfe7b970d187b979116ea7dee15303ab5bf5
+  retrieved: true
+- type: source_file
+  path: static_graph/CycleGAN/tensorflow/main.py
+  blob_sha: b6fbb893f4030ad3332bbfc99d64bc774ed13350
+  retrieved: true
+- type: source_file
+  path: static_graph/Detection/pytorch/src/dataset_catalog.py
+  blob_sha: 01154931bfbd5f4fd4d9c0307f11a4f7f088f707
+  retrieved: true
+- type: source_file
+  path: api/common/__init__.py
+  blob_sha: 847ddc47ac89114f2012bc6b9990a69abfe39fb3
+  retrieved: true

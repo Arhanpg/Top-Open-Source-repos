@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-05T15:23:53+00:00
+Updated: 2026-12-06T02:23:08+00:00
 
 ## Status counts
 
-- evidence_only: 83
+- evidence_only: 91
 
 ## Repository dossiers
 
@@ -60,6 +60,14 @@ Updated: 2026-12-05T15:23:53+00:00
 | amazon-ecr-data-replication-hub-plugin-315723333 | evidence_only | [amazon-ecr-data-replication-hub-plugin-315723333.md](amazon-ecr-data-replication-hub-plugin-315723333.md) | [amazon-ecr-data-replication-hub-plugin-315723333.yaml](amazon-ecr-data-replication-hub-plugin-315723333.yaml) |
 | amazon-ecs-amazon-efs-43520546 | evidence_only | [amazon-ecs-amazon-efs-43520546.md](amazon-ecs-amazon-efs-43520546.md) | [amazon-ecs-amazon-efs-43520546.yaml](amazon-ecs-amazon-efs-43520546.yaml) |
 | amazon-ecs-for-open-application-model-246648395 | evidence_only | [amazon-ecs-for-open-application-model-246648395.md](amazon-ecs-for-open-application-model-246648395.md) | [amazon-ecs-for-open-application-model-246648395.yaml](amazon-ecs-for-open-application-model-246648395.yaml) |
+| amazon-ecs-intellisense-schema-201086172 | evidence_only | [amazon-ecs-intellisense-schema-201086172.md](amazon-ecs-intellisense-schema-201086172.md) | [amazon-ecs-intellisense-schema-201086172.yaml](amazon-ecs-intellisense-schema-201086172.yaml) |
+| amazon-ecs-local-container-endpoints-173167810 | evidence_only | [amazon-ecs-local-container-endpoints-173167810.md](amazon-ecs-local-container-endpoints-173167810.md) | [amazon-ecs-local-container-endpoints-173167810.yaml](amazon-ecs-local-container-endpoints-173167810.yaml) |
+| amazon-ecs-nodejs-microservices-90780553 | evidence_only | [amazon-ecs-nodejs-microservices-90780553.md](amazon-ecs-nodejs-microservices-90780553.md) | [amazon-ecs-nodejs-microservices-90780553.yaml](amazon-ecs-nodejs-microservices-90780553.yaml) |
+| amazon-eks-ami-136244218 | evidence_only | [amazon-eks-ami-136244218.md](amazon-eks-ami-136244218.md) | [amazon-eks-ami-136244218.yaml](amazon-eks-ami-136244218.yaml) |
+| amazon-eks-irsa-cfn-251437972 | evidence_only | [amazon-eks-irsa-cfn-251437972.md](amazon-eks-irsa-cfn-251437972.md) | [amazon-eks-irsa-cfn-251437972.yaml](amazon-eks-irsa-cfn-251437972.yaml) |
+| amazon-eks-serverless-drainer-198470006 | evidence_only | [amazon-eks-serverless-drainer-198470006.md](amazon-eks-serverless-drainer-198470006.md) | [amazon-eks-serverless-drainer-198470006.yaml](amazon-eks-serverless-drainer-198470006.yaml) |
+| amazon-emr-cli-612397727 | evidence_only | [amazon-emr-cli-612397727.md](amazon-emr-cli-612397727.md) | [amazon-emr-cli-612397727.yaml](amazon-emr-cli-612397727.yaml) |
+| amazon-emr-on-eks-custom-image-cli-398078954 | evidence_only | [amazon-emr-on-eks-custom-image-cli-398078954.md](amazon-emr-on-eks-custom-image-cli-398078954.md) | [amazon-emr-on-eks-custom-image-cli-398078954.yaml](amazon-emr-on-eks-custom-image-cli-398078954.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |

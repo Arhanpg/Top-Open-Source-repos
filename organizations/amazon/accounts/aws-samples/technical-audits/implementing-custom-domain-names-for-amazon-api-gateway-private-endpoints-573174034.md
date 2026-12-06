@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T09:07:50+00:00
+- Generated: 2026-12-06T02:15:37+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, HCL, Shell, JavaScript, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-sdk/client-ec2, @aws-sdk/client-route-53, @types/args, @types/aws-lambda, @types/extract-domain, @types/jest, @types/js-yaml, @types/node, @types/prettier, @types/string-hash, @typescript-eslint/eslint-plugin, aws-cdk, aws-cdk-lib, aws-lambda, cdk-nag, constructs, esbuild, eslint, eslint-config-prettier, eslint-config-standard-with-typescript, eslint-plugin-import, eslint-plugin-n, eslint-plugin-prettier, eslint-plugin-promise, extract-domain, js-yaml, npx, parse-domain, prettier, source-map-support, string-hash, ts-command-line-args, ts-node, typescript
 - Build/package tools: Docker build configuration, npm-compatible manifest
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: cdk/package.json, cdk/image/Dockerfile, terraform/docker/Dockerfile
 - Sampled source files: cdk/lib/CRExistResourceCheck.ts, cdk/lib/CRGetVPCEndpointDNS.ts, cdk/lib/FargateService.ts, cdk/lib/Networking.ts
 - Git tree state: captured
-- Evidence fingerprint: 44fb3faef411368adae2d65e89e36a9b2441ecc1b17e2710656d253686a08824
+- Evidence fingerprint: 0b032a494efbb79f8563b722b37bb93d7d2286b86abecf9f5efc5b1a071e901e
 
 ## Unverified / unknown
 

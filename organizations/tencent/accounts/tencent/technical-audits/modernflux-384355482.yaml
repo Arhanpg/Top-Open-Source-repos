@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:21:13+00:00'
+evidence_fingerprint: 35bdca903445944b2d17df29f7ab0e15a544517a8fb2d27effe16e594b85fe99
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/ModernFlux
+  repository_id: 384355482
+  url: https://github.com/Tencent/ModernFlux
+  description: null
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-08T03:40:18Z'
+  stars: 42
+  readme_url: https://github.com/Tencent/ModernFlux/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a7f9579e42d79acf70fcd7019f94f1bcd46b9aca
+  manifest_paths:
+  - Demo/go.mod
+  - Protocol/Makefile
+  - QuaAgent/go.mod
+  - QuaServer/Makefile
+  - Lib/jsoncpp/Makefile
+  - Lib/tinyxml/Makefile
+  source_files_inspected:
+  - Demo/src/main.go
+  - Demo/src/flux/api.go
+  - Demo/src/flux/api_test.go
+  - Demo/src/flux/common.go
+  repository_tree:
+    status: captured
+    sha: 1761b13419e85d679a6759c7792fa8cbae09a07d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 在手游时代后台系统设计经常会遇到以下场景：
+  why_used: 在手游时代后台系统设计经常会遇到以下场景：
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Go
+    - PHP
+    - C
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/go-sql-driver/mysql
+    - github.com/golang/protobuf
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Demo/src/main.go,
+    Demo/src/flux/api.go, Demo/src/flux/api_test.go, Demo/src/flux/common.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/ModernFlux/blob/master/README.md
+  path: README.md
+  blob_sha: a7f9579e42d79acf70fcd7019f94f1bcd46b9aca
+  retrieved: true
+- type: manifest
+  path: Demo/go.mod
+  blob_sha: 0f56cd77c5bf2657044f6cb9156e48734b4a65b7
+  retrieved: true
+- type: manifest
+  path: Protocol/Makefile
+  blob_sha: 1f78a01d037f9b02503719b44a38862355b49834
+  retrieved: true
+- type: manifest
+  path: QuaAgent/go.mod
+  blob_sha: 1de1fba66ff467674803eb51f744d753b446e7a5
+  retrieved: true
+- type: manifest
+  path: QuaServer/Makefile
+  blob_sha: 11a1a65389227733b0a9ed34c0c6bac92b16cfab
+  retrieved: true
+- type: manifest
+  path: Lib/jsoncpp/Makefile
+  blob_sha: ebca9386ec25f211b38bcf27ec0216e8fe5073be
+  retrieved: true
+- type: manifest
+  path: Lib/tinyxml/Makefile
+  blob_sha: d381e1b9295143deacd6d5a086a5461a1e0cf55f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 969540
+    Go: 136927
+    PHP: 69817
+    C: 38835
+    Makefile: 21954
+    Shell: 12367
+- type: Git tree
+  status: captured
+  sha: 1761b13419e85d679a6759c7792fa8cbae09a07d
+  truncated: false
+- type: source_file
+  path: Demo/src/main.go
+  blob_sha: b6eb6deef21fcd337e210bfcdd3223a3909aebed
+  retrieved: true
+- type: source_file
+  path: Demo/src/flux/api.go
+  blob_sha: 5701f377c459fe30988c3c1881947da1c1eee07b
+  retrieved: true
+- type: source_file
+  path: Demo/src/flux/api_test.go
+  blob_sha: 0000ee1e7ea8094b3ced09cfbef7d09a3250e935
+  retrieved: true
+- type: source_file
+  path: Demo/src/flux/common.go
+  blob_sha: 0672a3997322149a8574f6bf82d1dbfa56357cc1
+  retrieved: true

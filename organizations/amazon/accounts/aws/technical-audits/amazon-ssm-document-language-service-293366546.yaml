@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:18:25+00:00'
+evidence_fingerprint: d8a7812faf51d75d3e788905eb414f3b9e8e03f4a098f0f2e7ca608aa31da689
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-ssm-document-language-service
+  repository_id: 293366546
+  url: https://github.com/aws/amazon-ssm-document-language-service
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-10T12:33:02Z'
+  stars: 10
+  readme_url: https://github.com/aws/amazon-ssm-document-language-service/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ee4d877c8641335a6c0b82c46d0bd00ae984af4f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/build-scripts/bundleJsonSchema.ts
+  - src/schema/automation/actions/approve.ts
+  - src/schema/automation/actions/assertAwsResourceProperty.ts
+  - src/schema/automation/actions/branch.ts
+  repository_tree:
+    status: captured
+    sha: e16b47a3fe62f53df5b1e176a6757c96cf865671
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Systems Manager Document Language Service is a wrapper around vscode-json-languageservice, and yaml-language-server.
+    It extends its functionality with validation, completions and snippets specific to AWS Systems Manager (SSM)
+    documents.
+  why_used: AWS Systems Manager Document Language Service is a wrapper around vscode-json-languageservice, and yaml-language-server.
+    It extends its functionality with validation, completions and snippets specific to AWS Systems Manager (SSM)
+    documents.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - circular-dependency-plugin
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-header
+    - eslint-plugin-prettier
+    - glob-parent
+    - terser-webpack-plugin
+    - ts-loader
+    - typescript
+    - vscode-json-languageservice
+    - vscode-languageserver
+    - webpack
+    - webpack-cli
+    - yaml
+    - yaml-language-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/build-scripts/bundleJsonSchema.ts,
+    src/schema/automation/actions/approve.ts, src/schema/automation/actions/assertAwsResourceProperty.ts, src/schema/automation/actions/branch.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-ssm-document-language-service/blob/master/README.md
+  path: README.md
+  blob_sha: ee4d877c8641335a6c0b82c46d0bd00ae984af4f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ab886a1cdc4faa4cf41c0ae2ea37eac0aaaa28c3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 128026
+    JavaScript: 3272
+- type: Git tree
+  status: captured
+  sha: e16b47a3fe62f53df5b1e176a6757c96cf865671
+  truncated: false
+- type: source_file
+  path: src/build-scripts/bundleJsonSchema.ts
+  blob_sha: 516deb30c93a4f79af6ed9992d720fe977bb5d79
+  retrieved: true
+- type: source_file
+  path: src/schema/automation/actions/approve.ts
+  blob_sha: 1288ae295a8a6f64da27a7d77f43e5fb8b9b3e47
+  retrieved: true
+- type: source_file
+  path: src/schema/automation/actions/assertAwsResourceProperty.ts
+  blob_sha: 6b363da3242542ef04739fcdc3fb6749c939e60e
+  retrieved: true
+- type: source_file
+  path: src/schema/automation/actions/branch.ts
+  blob_sha: 731d24928d7e388b3d8c3f2539999b847d1a6f6e
+  retrieved: true

@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:12:49+00:00'
+evidence_fingerprint: c64b617e69390c9523e9ed8a022324db5d7c69aba71ba5ca1f6d123c95fd22a4
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/san-router
+  repository_id: 58118269
+  url: https://github.com/baidu/san-router
+  description: Official Router for San
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-21T03:46:10Z'
+  stars: 40
+  readme_url: https://github.com/baidu/san-router/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1cc419963330b96e483ced5c21d807b19fe3b240
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - website/src/pages/index.js
+  - index.js
+  - babel.config.js
+  - tool/build.js
+  repository_tree:
+    status: captured
+    sha: 82bd8e318e85dfd055416a59cffbd7b22c29e88a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: San 框架的官方 router，支持动态路由，嵌套路由，路由懒加载以及导航守卫等功能。
+  why_used: Official Router for San
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@docusaurus/core'
+    - '@docusaurus/preset-classic'
+    - http-server
+    - jasmine-core
+    - react
+    - react-dom
+    - san
+    - uglify-js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: website/src/pages/index.js,
+    index.js, babel.config.js, tool/build.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/san-router/blob/master/README.md
+  path: README.md
+  blob_sha: 1cc419963330b96e483ced5c21d807b19fe3b240
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: af3989197ee401a2ce0a8b90ee937d9021825bd6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 100065
+    CSS: 916
+    HTML: 799
+- type: Git tree
+  status: captured
+  sha: 82bd8e318e85dfd055416a59cffbd7b22c29e88a
+  truncated: false
+- type: source_file
+  path: website/src/pages/index.js
+  blob_sha: 67ed74634ebe519bd2a29cd44e3361935acf96ef
+  retrieved: true
+- type: source_file
+  path: index.js
+  blob_sha: 3e9c48669ce6c1b755675aea90e0533e7c940327
+  retrieved: true
+- type: source_file
+  path: babel.config.js
+  blob_sha: 0203490a7b36996086e77d65f6f9ba9739d1e70b
+  retrieved: true
+- type: source_file
+  path: tool/build.js
+  blob_sha: f4da5a02e48c52bfa169e1332d990c2dc1e1a678
+  retrieved: true

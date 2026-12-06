@@ -1,10 +1,10 @@
 # Technical audits — apple
 
-Updated: 2026-12-05T15:23:59+00:00
+Updated: 2026-12-06T02:23:05+00:00
 
 ## Status counts
 
-- evidence_only: 89
+- evidence_only: 97
 - insufficient_evidence: 1
 - manual_reviewed: 7
 
@@ -105,6 +105,14 @@ Updated: 2026-12-05T15:23:59+00:00
 | publicsuffix-list-1110822421 | evidence_only | [publicsuffix-list-1110822421.md](publicsuffix-list-1110822421.md) | [publicsuffix-list-1110822421.yaml](publicsuffix-list-1110822421.yaml) |
 | python-apple-fm-sdk-1166946564 | evidence_only | [python-apple-fm-sdk-1166946564.md](python-apple-fm-sdk-1166946564.md) | [python-apple-fm-sdk-1166946564.yaml](python-apple-fm-sdk-1166946564.yaml) |
 | reality-composer-pro-plugin-1260837781 | evidence_only | [reality-composer-pro-plugin-1260837781.md](reality-composer-pro-plugin-1260837781.md) | [reality-composer-pro-plugin-1260837781.yaml](reality-composer-pro-plugin-1260837781.yaml) |
+| realitykitscripting-1260835350 | evidence_only | [realitykitscripting-1260835350.md](realitykitscripting-1260835350.md) | [realitykitscripting-1260835350.yaml](realitykitscripting-1260835350.yaml) |
+| rules-pkl-745600927 | evidence_only | [rules-pkl-745600927.md](rules-pkl-745600927.md) | [rules-pkl-745600927.yaml](rules-pkl-745600927.yaml) |
+| rules-servicetalk-1193931411 | evidence_only | [rules-servicetalk-1193931411.md](rules-servicetalk-1193931411.md) | [rules-servicetalk-1193931411.yaml](rules-servicetalk-1193931411.yaml) |
+| sample-backyard-birds-642222388 | evidence_only | [sample-backyard-birds-642222388.md](sample-backyard-birds-642222388.md) | [sample-backyard-birds-642222388.yaml](sample-backyard-birds-642222388.yaml) |
+| sample-cloudkit-coredatasync-357361878 | evidence_only | [sample-cloudkit-coredatasync-357361878.md](sample-cloudkit-coredatasync-357361878.md) | [sample-cloudkit-coredatasync-357361878.yaml](sample-cloudkit-coredatasync-357361878.yaml) |
+| sample-cloudkit-encryption-357361705 | evidence_only | [sample-cloudkit-encryption-357361705.md](sample-cloudkit-encryption-357361705.md) | [sample-cloudkit-encryption-357361705.yaml](sample-cloudkit-encryption-357361705.yaml) |
+| sample-cloudkit-privatedb-357361804 | evidence_only | [sample-cloudkit-privatedb-357361804.md](sample-cloudkit-privatedb-357361804.md) | [sample-cloudkit-privatedb-357361804.yaml](sample-cloudkit-privatedb-357361804.yaml) |
+| sample-cloudkit-privatedb-sync-357360636 | evidence_only | [sample-cloudkit-privatedb-sync-357360636.md](sample-cloudkit-privatedb-sync-357360636.md) | [sample-cloudkit-privatedb-sync-357360636.yaml](sample-cloudkit-privatedb-sync-357360636.yaml) |
 | streamingsession-1159427075 | evidence_only | [streamingsession-1159427075.md](streamingsession-1159427075.md) | [streamingsession-1159427075.yaml](streamingsession-1159427075.yaml) |
 | swiftusd-1027849444 | evidence_only | [swiftusd-1027849444.md](swiftusd-1027849444.md) | [swiftusd-1027849444.yaml](swiftusd-1027849444.yaml) |
 | swiftusd-ast-answerer-1027849920 | evidence_only | [swiftusd-ast-answerer-1027849920.md](swiftusd-ast-answerer-1027849920.md) | [swiftusd-ast-answerer-1027849920.yaml](swiftusd-ast-answerer-1027849920.yaml) |

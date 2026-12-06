@@ -1,10 +1,10 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-05T15:23:56+00:00
+Updated: 2026-12-06T02:23:07+00:00
 
 ## Status counts
 
-- evidence_only: 100
+- evidence_only: 108
 - insufficient_evidence: 3
 
 ## Repository dossiers
@@ -113,4 +113,12 @@ Updated: 2026-12-05T15:23:56+00:00
 | cfn-ps-microsoft-utilities-671795763 | evidence_only | [cfn-ps-microsoft-utilities-671795763.md](cfn-ps-microsoft-utilities-671795763.md) | [cfn-ps-microsoft-utilities-671795763.yaml](cfn-ps-microsoft-utilities-671795763.yaml) |
 | cfn-ps-microsoft-wapadfs-682312614 | evidence_only | [cfn-ps-microsoft-wapadfs-682312614.md](cfn-ps-microsoft-wapadfs-682312614.md) | [cfn-ps-microsoft-wapadfs-682312614.yaml](cfn-ps-microsoft-wapadfs-682312614.yaml) |
 | cfn-ps-microsoft-wsus-682314751 | evidence_only | [cfn-ps-microsoft-wsus-682314751.md](cfn-ps-microsoft-wsus-682314751.md) | [cfn-ps-microsoft-wsus-682314751.yaml](cfn-ps-microsoft-wsus-682314751.yaml) |
+| cfn-ps-mongodb-atlas-659377026 | evidence_only | [cfn-ps-mongodb-atlas-659377026.md](cfn-ps-mongodb-atlas-659377026.md) | [cfn-ps-mongodb-atlas-659377026.yaml](cfn-ps-mongodb-atlas-659377026.yaml) |
+| cfn-ps-mongodb-atlas-analytics-amazon-sagemaker-integration-659376985 | evidence_only | [cfn-ps-mongodb-atlas-analytics-amazon-sagemaker-integration-659376985.md](cfn-ps-mongodb-atlas-analytics-amazon-sagemaker-integration-659376985.md) | [cfn-ps-mongodb-atlas-analytics-amazon-sagemaker-integration-659376985.yaml](cfn-ps-mongodb-atlas-analytics-amazon-sagemaker-integration-659376985.yaml) |
+| cfn-ps-mongodb-atlas-mean-stack-aws-fargate-integration-659376954 | evidence_only | [cfn-ps-mongodb-atlas-mean-stack-aws-fargate-integration-659376954.md](cfn-ps-mongodb-atlas-mean-stack-aws-fargate-integration-659376954.md) | [cfn-ps-mongodb-atlas-mean-stack-aws-fargate-integration-659376954.yaml](cfn-ps-mongodb-atlas-mean-stack-aws-fargate-integration-659376954.yaml) |
+| cfn-ps-neo4j-682314600 | evidence_only | [cfn-ps-neo4j-682314600.md](cfn-ps-neo4j-682314600.md) | [cfn-ps-neo4j-682314600.yaml](cfn-ps-neo4j-682314600.yaml) |
+| cfn-ps-new-relic-tdp-682295562 | evidence_only | [cfn-ps-new-relic-tdp-682295562.md](cfn-ps-new-relic-tdp-682295562.md) | [cfn-ps-new-relic-tdp-682295562.yaml](cfn-ps-new-relic-tdp-682295562.yaml) |
+| cfn-ps-okta-asa-682314619 | evidence_only | [cfn-ps-okta-asa-682314619.md](cfn-ps-okta-asa-682314619.md) | [cfn-ps-okta-asa-682314619.yaml](cfn-ps-okta-asa-682314619.yaml) |
+| cfn-ps-poly-ccp-682214404 | evidence_only | [cfn-ps-poly-ccp-682214404.md](cfn-ps-poly-ccp-682214404.md) | [cfn-ps-poly-ccp-682214404.yaml](cfn-ps-poly-ccp-682214404.yaml) |
+| cfn-ps-progress-openedge-682288642 | evidence_only | [cfn-ps-progress-openedge-682288642.md](cfn-ps-progress-openedge-682288642.md) | [cfn-ps-progress-openedge-682288642.yaml](cfn-ps-progress-openedge-682288642.yaml) |
 | github-411533239 | evidence_only | [github-411533239.md](github-411533239.md) | [github-411533239.yaml](github-411533239.yaml) |

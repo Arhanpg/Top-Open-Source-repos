@@ -1,0 +1,217 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T01:57:05+00:00'
+evidence_fingerprint: b1922d3bc2b0c32b0f2e5e1ada20813772cec68430f9bd4abab36ce639ac0d96
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/amazon-sagemaker-examples
+  repository_id: 107937815
+  url: https://github.com/aws/amazon-sagemaker-examples
+  description: 'Example 📓 Jupyter notebooks that demonstrate how to build, train, and deploy machine learning models
+    using 🧠 Amazon SageMaker. '
+  default_branch: default
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-14T18:17:30Z'
+  stars: 11027
+  readme_url: https://github.com/aws/amazon-sagemaker-examples/blob/default/README.md
+  readme_path: README.md
+  readme_sha: b6a445e2cf6f27be93816b0ed3d278ef6bf2d676
+  manifest_paths:
+  - Makefile
+  - '      training/sm-remote_function_pytorch_mnist/requirements.txt'
+  - '     model_customization/sm-training_sessions_grpo_gsm8k/requirements.txt'
+  - '   inference/sm-app_autoscaling_realtime_endpoints_inference_components/requirements.txt'
+  - '      training/sm-heterogeneous_clusters_for_model_training/code/requirements.txt'
+  - '      training/sm-scikit_build_your_own_container/container/Dockerfile'
+  source_files_inspected:
+  - '   inference/sm-marketplace_build_model_package_for_listing/src/scoring_logic.py'
+  - '   inference/sm-marketplace_build_model_package_for_listing/src/wsgi.py'
+  - '      training/sm-heterogeneous_clusters_for_model_training/code/dataset_feed_pb2.py'
+  - '      training/sm-heterogeneous_clusters_for_model_training/code/dataset_feed_pb2_grpc.py'
+  repository_tree:
+    status: captured
+    sha: faa356d6f3795b4fe6d0fb5c1bdae87e6b77a537
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Today, Amazon SageMaker is excited to announce the release of SageMaker-Core, a new Python SDK that provides
+    an object-oriented interface for interacting with SageMaker resources such as TrainingJob, Model, and Endpoint.
+    This SDK introduces the resource chaining feature, allowing developers to pass resource objects as parameters,
+    eliminating manual parameter specification and simplifying code management. SageMaker-Core abstracts low-level
+    details like resource state transitions and polling logic, achieving full parity with SageMaker APIs. It also
+    includes usability improvements such as auto code completion, comprehensive documentation, and type hints, enhancing
+    the overall developer experience.
+  why_used: Example 📓 Jupyter notebooks that demonstrate how to build, train, and deploy machine learning models
+    using 🧠 Amazon SageMaker.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - JavaScript
+    - Shell
+    - HTML
+    - Dockerfile
+    - CSS
+    - Batchfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - asttokens
+    - attrs
+    - boto3
+    - botocore
+    - certifi
+    - charset-normalizer
+    - cloudpickle
+    - colorama
+    - comm
+    - datasets
+    - decorator
+    - dill
+    - docker
+    - exceptiongroup
+    - executing
+    - google-pasta
+    - grpcio-tools
+    - idna
+    - importlib-metadata
+    - ipython
+    - ipywidgets
+    - jedi
+    - jmespath
+    - jsonschema
+    - jsonschema-specifications
+    - jupyterlab-widgets
+    - markdown-it-py
+    - matplotlib-inline
+    - mdurl
+    - multiprocess
+    - numpy
+    - packaging
+    - pandas
+    - parso
+    - pathos
+    - pexpect
+    - platformdirs
+    - pox
+    - ppft
+    - prompt-toolkit
+    - protobuf
+    - psutil
+    - ptyprocess
+    - pure-eval
+    - pygments
+    - python-dateutil
+    - pytz
+    - pywin32
+    - pyyaml
+    - referencing
+    - requests
+    - rich
+    - rpds-py
+    - s3transfer
+    - sagemaker
+    - schema
+    - scikit-learn
+    - six
+    - smdebug-rulesconfig
+    - stack-data
+    - tblib
+    - torch
+    - torchvision
+    - tqdm
+    - traitlets
+    - transformers
+    - typing-extensions
+    - tzdata
+    - urllib3
+    - uv
+    - wcwidth
+    - widgetsnbextension
+    - zipp
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files:    inference/sm-marketplace_build_model_package_for_listing/src/scoring_logic.py,    inference/sm-marketplace_build_model_package_for_listing/src/wsgi.py,       training/sm-heterogeneous_clusters_for_model_training/code/dataset_feed_pb2.py,       training/sm-heterogeneous_clusters_for_model_training/code/dataset_feed_pb2_grpc.py'
+  setup_and_usage:
+  - ':computer: Usage: These example notebooks are automatically loaded into SageMaker Notebook Instances.'
+  - ':computer: Usage: They can be accessed by clicking on the SageMaker Examples tab in Jupyter or the SageMaker
+    logo in JupyterLab.'
+  - ':computer: Usage: Although most examples utilize key Amazon SageMaker functionality like distributed, managed
+    training or real-time hosted endpoints, these notebooks can be run outside of Amazon SageMaker Notebook Instances
+    with minimal modification (updating IAM role definition and installing the necessary libraries).'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/amazon-sagemaker-examples/blob/default/README.md
+  path: README.md
+  blob_sha: b6a445e2cf6f27be93816b0ed3d278ef6bf2d676
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: manifest
+  path: '      training/sm-remote_function_pytorch_mnist/requirements.txt'
+  blob_sha: 1dc8c2823013e4c61699fac5619c09477a7122d3
+  retrieved: true
+- type: manifest
+  path: '     model_customization/sm-training_sessions_grpo_gsm8k/requirements.txt'
+  blob_sha: fc6dce7ac997b242c727a43f72d2ebf1f2c3cf5c
+  retrieved: true
+- type: manifest
+  path: '   inference/sm-app_autoscaling_realtime_endpoints_inference_components/requirements.txt'
+  blob_sha: ee4b2a152926576a49e84a73a79f779fcbf72af1
+  retrieved: true
+- type: manifest
+  path: '      training/sm-heterogeneous_clusters_for_model_training/code/requirements.txt'
+  blob_sha: f3fe53f56aea94b86fd11f20a1c5e7cc9c39cedb
+  retrieved: true
+- type: manifest
+  path: '      training/sm-scikit_build_your_own_container/container/Dockerfile'
+  blob_sha: 7a925be0231ba2a3e56413749dae59f351154c1f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1498463
+    Python: 230073
+    JavaScript: 23618
+    Shell: 7579
+    HTML: 5204
+    Dockerfile: 2522
+    CSS: 853
+    Batchfile: 795
+    Makefile: 634
+- type: Git tree
+  status: captured
+  sha: faa356d6f3795b4fe6d0fb5c1bdae87e6b77a537
+  truncated: false
+- type: source_file
+  path: '   inference/sm-marketplace_build_model_package_for_listing/src/scoring_logic.py'
+  blob_sha: b95d64e825fc55eca28465de1060129118f6a1af
+  retrieved: true
+- type: source_file
+  path: '   inference/sm-marketplace_build_model_package_for_listing/src/wsgi.py'
+  blob_sha: 047329adfc97d58b5aaaebcc91a6e84a3ba03b24
+  retrieved: true
+- type: source_file
+  path: '      training/sm-heterogeneous_clusters_for_model_training/code/dataset_feed_pb2.py'
+  blob_sha: 78575b88880a9e09de599adb967ef912eb1c4991
+  retrieved: true
+- type: source_file
+  path: '      training/sm-heterogeneous_clusters_for_model_training/code/dataset_feed_pb2_grpc.py'
+  blob_sha: b37fe7aad69c68314587efd9330834e05c4eae70
+  retrieved: true

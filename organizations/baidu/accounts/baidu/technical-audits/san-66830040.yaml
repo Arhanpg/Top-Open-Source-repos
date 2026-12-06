@@ -1,0 +1,174 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T01:58:33+00:00'
+evidence_fingerprint: d16d62279bf6bbee1b047b4c91a001fedc75dfc8ddb22480cb17e12a70d9e028
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/san
+  repository_id: 66830040
+  url: https://github.com/baidu/san
+  description: A fast, portable, flexible JavaScript component framework
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-15T11:59:18Z'
+  stars: 4735
+  readme_url: https://github.com/baidu/san/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cf546f9daf141a6fd3079e8ea3f8c7e435e0f057
+  manifest_paths:
+  - package.json
+  - example/todos-amd/package.json
+  - example/todos-esnext/package.json
+  - example/todos-store/package.json
+  - example/todos-ts/package.json
+  source_files_inspected:
+  - example/todos-amd/src/app.js
+  - example/todos-ts/src/index.ts
+  - example/todos-amd/src/app-perf.js
+  - example/todos-amd/src/category/Add.js
+  repository_tree:
+    status: captured
+    sha: 17811ba4330255f35b4d0fbae60719181e54d98d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 一个快速、轻量、灵活的 JavaScript 组件框架 A fast, portable, flexible JavaScript component framework.
+  why_used: A fast, portable, flexible JavaScript component framework
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Smarty
+    - TypeScript
+    - HTML
+    - CSS
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/polyfill'
+    - '@babel/preset-env'
+    - '@types/jquery'
+    - '@wdio/cli'
+    - '@wdio/jasmine-framework'
+    - '@wdio/sauce-service'
+    - '@wdio/spec-reporter'
+    - art-template
+    - babel-loader
+    - colors
+    - coveralls
+    - css-loader
+    - ejs
+    - esljs
+    - etpl
+    - file-loader
+    - font-awesome
+    - handlebars
+    - html-loader
+    - html-webpack-plugin
+    - http-server
+    - jasmine-core
+    - jquery
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-jasmine
+    - karma-remap-istanbul
+    - karma-sourcemap-loader
+    - moment
+    - mustache
+    - opener
+    - san
+    - san-anode-cases
+    - san-html-cases
+    - san-loader
+    - san-router
+    - san-store
+    - san-update
+    - source-map
+    - style-loader
+    - swig-templates
+    - ts-loader
+    - typescript
+    - uglify-js
+    - url-loader
+    - watch
+    - webdriverio
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/todos-amd/src/app.js,
+    example/todos-ts/src/index.ts, example/todos-amd/src/app-perf.js, example/todos-amd/src/category/Add.js'
+  setup_and_usage:
+  - '快速开始(Quick Start): const MyApp = san.defineComponent({'
+  - '快速开始(Quick Start): let myApp = new MyApp({'
+  - '快速开始(Quick Start): myApp.attach(document.body);'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/san/blob/master/README.md
+  path: README.md
+  blob_sha: cf546f9daf141a6fd3079e8ea3f8c7e435e0f057
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 6936b7192974ef5dd0f0ddbc781261190a1055d7
+  retrieved: true
+- type: manifest
+  path: example/todos-amd/package.json
+  blob_sha: 5d44c1abf9010654961700f11812c48750830682
+  retrieved: true
+- type: manifest
+  path: example/todos-esnext/package.json
+  blob_sha: cbc877d5501faf787ec93d077f8d6d218e56d6ce
+  retrieved: true
+- type: manifest
+  path: example/todos-store/package.json
+  blob_sha: 2620b7b261f3c8bbaabaa634fae868f9e2aa1a7c
+  retrieved: true
+- type: manifest
+  path: example/todos-ts/package.json
+  blob_sha: 809bd16315bf92c45f927c152670ad6c4db59490
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1681921
+    Smarty: 57300
+    TypeScript: 39508
+    HTML: 23543
+    CSS: 12502
+    Go Template: 3007
+- type: Git tree
+  status: captured
+  sha: 17811ba4330255f35b4d0fbae60719181e54d98d
+  truncated: false
+- type: source_file
+  path: example/todos-amd/src/app.js
+  blob_sha: c079ccc2f76be276d0584b9ddda2692f429ecabd
+  retrieved: true
+- type: source_file
+  path: example/todos-ts/src/index.ts
+  blob_sha: 3454e76b88eea215631abe77694fdccb34ae97d4
+  retrieved: true
+- type: source_file
+  path: example/todos-amd/src/app-perf.js
+  blob_sha: bb5398bc896bd017d0884a1800780e20977dcd25
+  retrieved: true
+- type: source_file
+  path: example/todos-amd/src/category/Add.js
+  blob_sha: 975bfadaf8952f70a0a16fdaa1200292344c5373
+  retrieved: true

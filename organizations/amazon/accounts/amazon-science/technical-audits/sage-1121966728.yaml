@@ -1,0 +1,207 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:18:17+00:00'
+evidence_fingerprint: 1f59101b0616c47719f30733b1af71fd1bd591dc213b37fed24a328637bf1213
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/SAGE
+  repository_id: 1121966728
+  url: https://github.com/amazon-science/SAGE
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-05T23:32:05Z'
+  stars: 22
+  readme_url: https://github.com/amazon-science/SAGE/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ffefa14f061ca9d0c6a7a0a533470d2993284a13
+  manifest_paths:
+  - sage/requirements.txt
+  - sage/setup.py
+  - patches/appworld/experiments/setup.py
+  source_files_inspected:
+  - patches/appworld/src/appworld/cli.py
+  - patches/LLaMA-Factory/src/llamafactory/data/processor/supervised.py
+  - patches/LLaMA-Factory/src/llamafactory/hparams/data_args.py
+  - patches/appworld/experiments/code/skill_library_agent/__init__.py
+  repository_tree:
+    status: captured
+    sha: 1be2e60e0cddfd2f340065784e706e791df9c0a6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the official implementation of **SAGE (Skill Augmented GRPO for self-Evolution)**,
+    introduced in our paper Reinforcement Learning for Self-Improving Agent with Skill Library.
+  why_used: This repository contains the official implementation of **SAGE (Skill Augmented GRPO for self-Evolution)**,
+    introduced in our paper Reinforcement Learning for Self-Improving Agent with Skill Library.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Jsonnet
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - aiohappyeyeballs
+    - aiohttp
+    - aiohttp-cors
+    - aioprometheus
+    - aiosignal
+    - airportsdata
+    - annotated-types
+    - antlr4-python3-runtime
+    - anyio
+    - astor
+    - attrs
+    - blake3
+    - cachetools
+    - certifi
+    - charset-normalizer
+    - click
+    - cloudpickle
+    - cmake
+    - codetiming
+    - colorful
+    - compressed-tensors
+    - cupy-cuda12x
+    - datasets
+    - debugpy
+    - deprecated
+    - depyf
+    - dill
+    - diskcache
+    - distlib
+    - distro
+    - dnspython
+    - docker-pycreds
+    - einops
+    - email-validator
+    - fastapi
+    - fastapi-cli
+    - fastrlock
+    - filelock
+    - frozenlist
+    - fsspec
+    - gguf
+    - gitdb
+    - gitpython
+    - google-api-core
+    - google-auth
+    - googleapis-common-protos
+    - grpcio
+    - h11
+    - hf-xet
+    - httpcore
+    - httptools
+    - httpx
+    - huggingface-hub
+    - hydra-core
+    - idna
+    - importlib-metadata
+    - interegular
+    - jinja2
+    - jiter
+    - joblib
+    - jsonschema
+    - jsonschema-specifications
+    - lark
+    - linkify-it-py
+    - llguidance
+    - llvmlite
+    - lm-format-enforcer
+    - markdown-it-py
+    - markupsafe
+    - mdit-py-plugins
+    - mdurl
+    - memray
+    - mistral-common
+    - mpmath
+    - msgpack
+    - msgspec
+    - multidict
+    - multiprocess
+    - nest-asyncio
+    - networkx
+    - ninja
+    - numba
+    - numpy
+    - nvidia-cublas-cu12
+    - nvidia-cuda-cupti-cu12
+    - nvidia-cuda-nvrtc-cu12
+    - nvidia-cuda-runtime-cu12
+    - nvidia-cudnn-cu12
+    - nvidia-cufft-cu12
+    - nvidia-curand-cu12
+    - nvidia-cusolver-cu12
+    - nvidia-cusparse-cu12
+    - nvidia-ml-py
+    - nvidia-nccl-cu12
+    - nvidia-nvjitlink-cu12
+    - nvidia-nvtx-cu12
+    - omegaconf
+    - openai
+    - opencensus
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: patches/appworld/src/appworld/cli.py,
+    patches/LLaMA-Factory/src/llamafactory/data/processor/supervised.py, patches/LLaMA-Factory/src/llamafactory/hparams/data_args.py,
+    patches/appworld/experiments/code/skill_library_agent/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/SAGE/blob/main/README.md
+  path: README.md
+  blob_sha: ffefa14f061ca9d0c6a7a0a533470d2993284a13
+  retrieved: true
+- type: manifest
+  path: sage/requirements.txt
+  blob_sha: 5c6d1a643714081ddf96da23be840048d463a730
+  retrieved: true
+- type: manifest
+  path: sage/setup.py
+  blob_sha: 9aab68a3e8959317a9fbec484b9623912e633250
+  retrieved: true
+- type: manifest
+  path: patches/appworld/experiments/setup.py
+  blob_sha: afe7843376d1f45e0363b048776591473a7d8bbf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 957973
+    Shell: 7637
+    Jsonnet: 2728
+- type: Git tree
+  status: captured
+  sha: 1be2e60e0cddfd2f340065784e706e791df9c0a6
+  truncated: false
+- type: source_file
+  path: patches/appworld/src/appworld/cli.py
+  blob_sha: 8f59f879da9e35f2424e3735a834c5cdf113c91b
+  retrieved: true
+- type: source_file
+  path: patches/LLaMA-Factory/src/llamafactory/data/processor/supervised.py
+  blob_sha: aee62b25eea446423de3c41fc963bbc8e2adbdce
+  retrieved: true
+- type: source_file
+  path: patches/LLaMA-Factory/src/llamafactory/hparams/data_args.py
+  blob_sha: 92485a35572c0ff00cd004900247ebce980acc7f
+  retrieved: true
+- type: source_file
+  path: patches/appworld/experiments/code/skill_library_agent/__init__.py
+  blob_sha: 5ef334e879bf1c9395cfc257449b551fa5317dda
+  retrieved: true

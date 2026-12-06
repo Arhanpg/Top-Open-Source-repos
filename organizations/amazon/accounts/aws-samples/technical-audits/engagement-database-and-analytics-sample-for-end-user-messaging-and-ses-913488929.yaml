@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-30T16:16:42+00:00'
-evidence_fingerprint: 4ebcc2e3398d106e17b57d781c4da06a48a18e79208a6e696e87134eafd1931f
+generated_at: '2026-12-06T01:57:45+00:00'
+evidence_fingerprint: 4a0a97c041d214590ee1be95a4d8f951e5238af302c9d0c27d288c6d5290f43e
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -43,7 +43,9 @@ analysis:
     the end for some additional guidance.'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - TypeScript
     frameworks_and_libraries: []
     dependencies:
     - '@aws-cdk/aws-glue-alpha'
@@ -92,7 +94,9 @@ evidence_sources:
   blob_sha: dda3eb8490632ad86368838bfc580c0566321980
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 72187
+    TypeScript: 35624
 - type: Git tree
   status: captured
   sha: 3829dbd10d2916c05ab421034c2dd7a4ca93bb60

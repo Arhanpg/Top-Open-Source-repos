@@ -1,0 +1,197 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:01:37+00:00'
+evidence_fingerprint: 8a9ad5cc2fd207a01a4f7a011b132d33684604cb7cb855068d66e5f896bd4c5d
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-ecs-local-container-endpoints
+  repository_id: 173167810
+  url: https://github.com/awslabs/amazon-ecs-local-container-endpoints
+  description: 'A container that provides local versions of the ECS Task Metadata Endpoint and ECS Task IAM Roles
+    Endpoint. '
+  default_branch: mainline
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-31T21:33:12Z'
+  stars: 517
+  readme_url: https://github.com/awslabs/amazon-ecs-local-container-endpoints/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: ee29d0483c832442579973c2262f6a7842374931
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - infra/package.json
+  - integ/Dockerfile
+  source_files_inspected:
+  - main.go
+  - infra/pipeline.ts
+  - integ/credentials/credentials_test.go
+  - integ/metadata/v2_test.go
+  repository_tree:
+    status: captured
+    sha: 7b3c6b4a01c36e8399508a6ca6ec1859d60c5c46
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon ECS Local Container Endpoints ====================================
+  why_used: A container that provides local versions of the ECS Task Metadata Endpoint and ECS Task IAM Roles Endpoint.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - JavaScript
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-codebuild'
+    - '@aws-cdk/aws-codepipeline'
+    - '@aws-cdk/aws-codepipeline-actions'
+    - '@aws-cdk/aws-ec2'
+    - '@aws-cdk/aws-ecr'
+    - '@aws-cdk/aws-ecs'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/core'
+    - '@types/node'
+    - github.com/Microsoft/go-winio
+    - github.com/aws/amazon-ecs-agent/agent
+    - github.com/aws/aws-sdk-go
+    - github.com/awslabs/go-config-generator-for-fluentd-and-fluentbit
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/cihub/seelog
+    - github.com/cilium/ebpf
+    - github.com/containerd/cgroups
+    - github.com/containerd/log
+    - github.com/containernetworking/cni
+    - github.com/containernetworking/plugins
+    - github.com/coreos/go-systemd/v22
+    - github.com/davecgh/go-spew
+    - github.com/distribution/reference
+    - github.com/docker/docker
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/fatih/structs
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/godbus/dbus/v5
+    - github.com/gogo/protobuf
+    - github.com/golang/mock
+    - github.com/golang/protobuf
+    - github.com/google/uuid
+    - github.com/gorilla/mux
+    - github.com/hectane/go-acl
+    - github.com/jmespath/go-jmespath
+    - github.com/matttproud/golang_protobuf_extensions
+    - github.com/moby/term
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/opencontainers/runtime-spec
+    - github.com/pborman/uuid
+    - github.com/peterbourgon/mergemap
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/testify
+    - github.com/vishvananda/netlink
+    - github.com/vishvananda/netns
+    - go.etcd.io/bbolt
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/trace
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - gotest.tools/v3
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, infra/pipeline.ts,
+    integ/credentials/credentials_test.go, integ/metadata/v2_test.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security disclosures: If you think you’ve found a potential security issue, please do not post it in the Issues.
+    Instead, please follow the instructions here or email AWS security directly at aws-security@amazon.com.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-ecs-local-container-endpoints/blob/mainline/README.md
+  path: README.md
+  blob_sha: ee29d0483c832442579973c2262f6a7842374931
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 0d31e2efad917bf9ce92c65a486e0a390723a6c6
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 40ac067b2638ffd1be6c86bb38e75d96de02e8d7
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 4720fdac3eaa72db0848ee2987b59a1e7c0182d9
+  retrieved: true
+- type: manifest
+  path: infra/package.json
+  blob_sha: f33859ed0c06b134ac9646a2ee4392d2a870d2dd
+  retrieved: true
+- type: manifest
+  path: integ/Dockerfile
+  blob_sha: 6ec50138974a55a2d647a8aede6bb5e9ae38681b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 157734
+    Makefile: 6712
+    JavaScript: 4506
+    Shell: 2896
+    Dockerfile: 1190
+- type: Git tree
+  status: captured
+  sha: 7b3c6b4a01c36e8399508a6ca6ec1859d60c5c46
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 2b7540355ad8c48c395b1509e52cd42da05883a7
+  retrieved: true
+- type: source_file
+  path: infra/pipeline.ts
+  blob_sha: 54f56e66370e02204804279ee03d03047ce3366d
+  retrieved: true
+- type: source_file
+  path: integ/credentials/credentials_test.go
+  blob_sha: 88c187ae5b70b9c272f40dd06098923523e3e54c
+  retrieved: true
+- type: source_file
+  path: integ/metadata/v2_test.go
+  blob_sha: 02784906089cfcca0603a42e46a6f0ec9524c6ed
+  retrieved: true

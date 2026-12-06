@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-05T15:23:54+00:00
+Updated: 2026-12-06T02:23:12+00:00
 
 ## Status counts
 
-- evidence_only: 83
+- evidence_only: 90
 
 ## Repository dossiers
 
@@ -60,6 +60,13 @@ Updated: 2026-12-05T15:23:54+00:00
 | connect-event-in-a-box-106721683 | evidence_only | [connect-event-in-a-box-106721683.md](connect-event-in-a-box-106721683.md) | [connect-event-in-a-box-106721683.yaml](connect-event-in-a-box-106721683.yaml) |
 | core-26784827 | evidence_only | [core-26784827.md](core-26784827.md) | [core-26784827.yaml](core-26784827.yaml) |
 | core-setup-59249196 | evidence_only | [core-setup-59249196.md](core-setup-59249196.md) | [core-setup-59249196.yaml](core-setup-59249196.yaml) |
+| coreclr-30092893 | evidence_only | [coreclr-30092893.md](coreclr-30092893.md) | [coreclr-30092893.yaml](coreclr-30092893.yaml) |
+| coreclr-xunit-47730597 | evidence_only | [coreclr-xunit-47730597.md](coreclr-xunit-47730597.md) | [coreclr-xunit-47730597.yaml](coreclr-xunit-47730597.yaml) |
+| corefx-26295345 | evidence_only | [corefx-26295345.md](corefx-26295345.md) | [corefx-26295345.yaml](corefx-26295345.yaml) |
+| corefx-standup-94373329 | evidence_only | [corefx-standup-94373329.md](corefx-standup-94373329.md) | [corefx-standup-94373329.yaml](corefx-standup-94373329.yaml) |
+| corefx-tools-43313931 | evidence_only | [corefx-tools-43313931.md](corefx-tools-43313931.md) | [corefx-tools-43313931.yaml](corefx-tools-43313931.yaml) |
+| corefxlab-29504192 | evidence_only | [corefxlab-29504192.md](corefxlab-29504192.md) | [corefxlab-29504192.yaml](corefxlab-29504192.yaml) |
+| corert-42552143 | evidence_only | [corert-42552143.md](corert-42552143.md) | [corert-42552143.yaml](corert-42552143.yaml) |
 | datagridextensions-61982799 | evidence_only | [datagridextensions-61982799.md](datagridextensions-61982799.md) | [datagridextensions-61982799.yaml](datagridextensions-61982799.yaml) |
 | docker-dotnet-23337905 | evidence_only | [docker-dotnet-23337905.md](docker-dotnet-23337905.md) | [docker-dotnet-23337905.yaml](docker-dotnet-23337905.yaml) |
 | entityframework-apidocs-69378996 | evidence_only | [entityframework-apidocs-69378996.md](entityframework-apidocs-69378996.md) | [entityframework-apidocs-69378996.yaml](entityframework-apidocs-69378996.yaml) |

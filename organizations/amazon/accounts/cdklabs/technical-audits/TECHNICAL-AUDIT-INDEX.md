@@ -1,10 +1,10 @@
 # Technical audits — cdklabs
 
-Updated: 2026-12-05T15:23:51+00:00
+Updated: 2026-12-06T02:23:16+00:00
 
 ## Status counts
 
-- evidence_only: 76
+- evidence_only: 84
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -87,4 +87,12 @@ Updated: 2026-12-05T15:23:51+00:00
 | cdk-ssm-documents-489918926 | evidence_only | [cdk-ssm-documents-489918926.md](cdk-ssm-documents-489918926.md) | [cdk-ssm-documents-489918926.yaml](cdk-ssm-documents-489918926.yaml) |
 | cdk-stacksets-585308402 | evidence_only | [cdk-stacksets-585308402.md](cdk-stacksets-585308402.md) | [cdk-stacksets-585308402.yaml](cdk-stacksets-585308402.yaml) |
 | cdk-triggers-341879329 | evidence_only | [cdk-triggers-341879329.md](cdk-triggers-341879329.md) | [cdk-triggers-341879329.yaml](cdk-triggers-341879329.yaml) |
+| cdk-tweet-queue-155535030 | evidence_only | [cdk-tweet-queue-155535030.md](cdk-tweet-queue-155535030.md) | [cdk-tweet-queue-155535030.yaml](cdk-tweet-queue-155535030.yaml) |
+| cdk-validator-cfnguard-608128360 | evidence_only | [cdk-validator-cfnguard-608128360.md](cdk-validator-cfnguard-608128360.md) | [cdk-validator-cfnguard-608128360.yaml](cdk-validator-cfnguard-608128360.yaml) |
+| cdk-validator-kics-612180475 | evidence_only | [cdk-validator-kics-612180475.md](cdk-validator-kics-612180475.md) | [cdk-validator-kics-612180475.yaml](cdk-validator-kics-612180475.yaml) |
+| cdk-verified-permissions-749948310 | evidence_only | [cdk-verified-permissions-749948310.md](cdk-verified-permissions-749948310.md) | [cdk-verified-permissions-749948310.yaml](cdk-verified-permissions-749948310.yaml) |
+| cdk-verified-permissions-go-924723330 | evidence_only | [cdk-verified-permissions-go-924723330.md](cdk-verified-permissions-go-924723330.md) | [cdk-verified-permissions-go-924723330.yaml](cdk-verified-permissions-go-924723330.yaml) |
+| cdk-watchful-194738138 | evidence_only | [cdk-watchful-194738138.md](cdk-watchful-194738138.md) | [cdk-watchful-194738138.yaml](cdk-watchful-194738138.yaml) |
+| cdklabs-projen-project-types-576069259 | evidence_only | [cdklabs-projen-project-types-576069259.md](cdklabs-projen-project-types-576069259.md) | [cdklabs-projen-project-types-576069259.yaml](cdklabs-projen-project-types-576069259.yaml) |
+| cfn-resources-321299368 | evidence_only | [cfn-resources-321299368.md](cfn-resources-321299368.md) | [cfn-resources-321299368.yaml](cfn-resources-321299368.yaml) |
 | github-744758625 | insufficient_evidence | [github-744758625.md](github-744758625.md) | [github-744758625.yaml](github-744758625.yaml) |

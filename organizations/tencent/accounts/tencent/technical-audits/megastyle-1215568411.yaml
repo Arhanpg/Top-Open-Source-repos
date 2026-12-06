@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:03:37+00:00'
+evidence_fingerprint: 9eb61ca39d4840a1517d7a4a2bf488a98629e81affe399708f8dd531d06ee4a6
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/MegaStyle
+  repository_id: 1215568411
+  url: https://github.com/Tencent/MegaStyle
+  description: MegaStyle, 面向一致性与多样性的可扩展风格数据生成框架
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-27T07:39:48Z'
+  stars: 136
+  readme_url: https://github.com/Tencent/MegaStyle/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 671ac8c1587125263181e8049736a0bd87ad9c46
+  manifest_paths: []
+  source_files_inspected:
+  - comfyui/__init__.py
+  - comfyui/nodes.py
+  - dataset.py
+  - FLUX.1-dev-npu.sh
+  repository_tree:
+    status: captured
+    sha: 121633d5094d66bfa6ce51a327b02a3e266907bc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**MegaStyle++** scales up the style space of MegaStyle through a hierarchical style definition, enabling
+    more fine-grained, diverse, and comprehensive characterization of image styles. Based on this formulation, we
+    construct a large-scale style dataset containing 8M high-quality images and covering 150K overall style identities.'
+  why_used: MegaStyle, 面向一致性与多样性的可扩展风格数据生成框架
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: comfyui/__init__.py,
+    comfyui/nodes.py, dataset.py, FLUX.1-dev-npu.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/MegaStyle/blob/main/README.md
+  path: README.md
+  blob_sha: 671ac8c1587125263181e8049736a0bd87ad9c46
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 110608
+    Shell: 2585
+- type: Git tree
+  status: captured
+  sha: 121633d5094d66bfa6ce51a327b02a3e266907bc
+  truncated: false
+- type: source_file
+  path: comfyui/__init__.py
+  blob_sha: c02a9422c8c4d6da4246693129119f452b268409
+  retrieved: true
+- type: source_file
+  path: comfyui/nodes.py
+  blob_sha: 373793d67e76f732ac3803ef7f74d68eb40d02f0
+  retrieved: true
+- type: source_file
+  path: dataset.py
+  blob_sha: 150793ee14262cd4f4479032d1305c6064fe0486
+  retrieved: true
+- type: source_file
+  path: FLUX.1-dev-npu.sh
+  blob_sha: 15817fe1845c2ea87561b18dbd966e5543295f00
+  retrieved: true

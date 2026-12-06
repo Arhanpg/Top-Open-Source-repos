@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:03:29+00:00'
+evidence_fingerprint: 20b5d8c27b4b05349e8944e75d52fbc05d70e9a8d1fefba6a145502527a843ac
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/freeotp-android
+  repository_id: 102858624
+  url: https://github.com/siemens/freeotp-android
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2017-11-20T08:14:09Z'
+  stars: 0
+  readme_url: https://github.com/siemens/freeotp-android/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c2937f0ff4af98ff47f406ecc6f715a734aae1c6
+  manifest_paths:
+  - build.gradle
+  - app/build.gradle
+  source_files_inspected:
+  - app/src/main/java/com/google/android/apps/authenticator/Base32String.java
+  - app/src/main/java/org/fedorahosted/freeotp/AboutActivity.java
+  - app/src/main/java/org/fedorahosted/freeotp/add/ScanActivity.java
+  - app/src/main/java/org/fedorahosted/freeotp/add/ScanFrameProcessor.java
+  repository_tree:
+    status: captured
+    sha: d944d6c03d1b8fe5c541e6aa429a905b6ad20b6d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: FreeOTP is a two-factor authentication application for systems utilizing one-time password protocols.
+    Tokens can be added easily by scanning a QR code.
+  why_used: FreeOTP is a two-factor authentication application for systems utilizing one-time password protocols.
+    Tokens can be added easily by scanning a QR code.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/src/main/java/com/google/android/apps/authenticator/Base32String.java,
+    app/src/main/java/org/fedorahosted/freeotp/AboutActivity.java, app/src/main/java/org/fedorahosted/freeotp/add/ScanActivity.java,
+    app/src/main/java/org/fedorahosted/freeotp/add/ScanFrameProcessor.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/freeotp-android/blob/master/README.md
+  path: README.md
+  blob_sha: c2937f0ff4af98ff47f406ecc6f715a734aae1c6
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: b077b6c23545268d31f7c8d7dda129d8c8174c0e
+  retrieved: true
+- type: manifest
+  path: app/build.gradle
+  blob_sha: 022ea93de2025b2c067a350d2b4248f8fd99c1fb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 91076
+- type: Git tree
+  status: captured
+  sha: d944d6c03d1b8fe5c541e6aa429a905b6ad20b6d
+  truncated: false
+- type: source_file
+  path: app/src/main/java/com/google/android/apps/authenticator/Base32String.java
+  blob_sha: d5d553130282efa2c12af446815de6b40f534c0e
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/org/fedorahosted/freeotp/AboutActivity.java
+  blob_sha: 22715d8980b63125596ff7e1f0b03a6841fdf90d
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/org/fedorahosted/freeotp/add/ScanActivity.java
+  blob_sha: e1b37565f757e709ee267e9857503d5347780d06
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/org/fedorahosted/freeotp/add/ScanFrameProcessor.java
+  blob_sha: 13b4cd703ca936a87966ed83a3f57dce42e323e4
+  retrieved: true

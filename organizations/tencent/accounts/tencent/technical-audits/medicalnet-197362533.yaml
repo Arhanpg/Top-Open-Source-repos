@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:00:01+00:00'
+evidence_fingerprint: 2f19228344b5b6092bf296f0eb743fb3eb7d556ab7b7a1c1b75e528d1c6dfbdc
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/MedicalNet
+  repository_id: 197362533
+  url: https://github.com/Tencent/MedicalNet
+  description: Many studies have shown that the performance on deep learning is significantly affected by volume
+    of training data. The MedicalNet project provides a series of 3D-ResNet pre-trained models and relative code.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-13T09:10:26Z'
+  stars: 2288
+  readme_url: https://github.com/Tencent/MedicalNet/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d02ea022cd4f8504097a2ceb3051959d56fbc6e5
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - datasets/brains18.py
+  - model.py
+  - models/resnet.py
+  - setting.py
+  repository_tree:
+    status: captured
+    sha: 660703a7e4b976a07d37b7558d28be46e12fcb75
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains a Pytorch implementation of Med3D: Transfer Learning for 3D Medical Image Analysis.
+    Many studies have shown that the performance on deep learning is significantly affected by volume of training
+    data. The MedicalNet project aggregated the dataset with diverse modalities, target organs, and pathologies
+    to to build relatively large datasets. Based on this dataset, a series of 3D-ResNet pre-trained models and corresponding
+    transfer-learning training code are provided.'
+  why_used: Many studies have shown that the performance on deep learning is significantly affected by volume of
+    training data. The MedicalNet project provides a series of 3D-ResNet pre-trained models and relative code.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - argparse
+    - nibabel
+    - numpy
+    - pip
+    - scipy
+    - torch
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: datasets/brains18.py,
+    model.py, models/resnet.py, setting.py'
+  setup_and_usage:
+  - 'Installation: - Install Python 3.7.0'
+  - 'Installation: - pip install -r requirements.txt'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/MedicalNet/blob/master/README.md
+  path: README.md
+  blob_sha: d02ea022cd4f8504097a2ceb3051959d56fbc6e5
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a09faee5d91f5b11df33d22d6aa3bb4cf0fdc8c3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 32945
+- type: Git tree
+  status: captured
+  sha: 660703a7e4b976a07d37b7558d28be46e12fcb75
+  truncated: false
+- type: source_file
+  path: datasets/brains18.py
+  blob_sha: 88b27a5ac650dd3e5ced26a12a77a22877d00d7f
+  retrieved: true
+- type: source_file
+  path: model.py
+  blob_sha: 7aef48432109f672321a92d02a38be78ba6dadfb
+  retrieved: true
+- type: source_file
+  path: models/resnet.py
+  blob_sha: c4f17754767cb4be005ea9d8c67c891cea9e529b
+  retrieved: true
+- type: source_file
+  path: setting.py
+  blob_sha: dacfa48f7bb24d412660ba0f0a4f3e57f7aeea9a
+  retrieved: true

@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:02:09+00:00'
+evidence_fingerprint: d6408d0144d9b809e0e4504904b0a977fc2e737b58ccb9913a1497ffcb1b44c2
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/san-composition
+  repository_id: 402340184
+  url: https://github.com/baidu/san-composition
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-18T10:39:50Z'
+  stars: 32
+  readme_url: https://github.com/baidu/san-composition/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2eb738b070030fd58b1c91a93578626819f6eb80
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.js
+  - .eslintrc.js
+  - example/components.js
+  - example/computed.js
+  repository_tree:
+    status: captured
+    sha: 85170ad449259d2a0534c8e73acd39b8766ed04e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 随着业务的不断发展，前端项目往往变得越来越复杂，过去我们使用 options 定义组件的方式随着功能的迭代可读性可能会越来越差，当我们为组件添加额外功能时，通常需要修改（initData、attached、computed等）多个代码块；而在一些情况下，按功能来组织代码显然更有意义，也更方便细粒度的代码复用。
+  why_used: 随着业务的不断发展，前端项目往往变得越来越复杂，过去我们使用 options 定义组件的方式随着功能的迭代可读性可能会越来越差，当我们为组件添加额外功能时，通常需要修改（initData、attached、computed等）多个代码块；而在一些情况下，按功能来组织代码显然更有意义，也更方便细粒度的代码复用。
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - TypeScript
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/eslint-parser'
+    - '@babel/eslint-plugin'
+    - '@babel/preset-env'
+    - '@ecomfe/eslint-config'
+    - '@rollup/plugin-babel'
+    - '@rollup/plugin-node-resolve'
+    - '@rollup/plugin-replace'
+    - '@web/dev-server'
+    - eslint
+    - jasmine-core
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-jasmine
+    - karma-remap-istanbul
+    - karma-sourcemap-loader
+    - rimraf
+    - rollup
+    - rollup-plugin-terser
+    - san
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, .eslintrc.js,
+    example/components.js, example/computed.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/san-composition/blob/master/README.md
+  path: README.md
+  blob_sha: 2eb738b070030fd58b1c91a93578626819f6eb80
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e5ba64aa07cd90cc822949ba76671c6684bf9a96
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 96036
+    HTML: 19954
+    TypeScript: 1163
+    Smarty: 1142
+- type: Git tree
+  status: captured
+  sha: 85170ad449259d2a0534c8e73acd39b8766ed04e
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: acdb46f086a041f73bd8330c983eb6fe45fda1d8
+  retrieved: true
+- type: source_file
+  path: .eslintrc.js
+  blob_sha: 3ff3332426e97e31a503d9ce68971198a97e9b86
+  retrieved: true
+- type: source_file
+  path: example/components.js
+  blob_sha: 42f070aacdd90f7e53c0a99c99eef7ef53edbf75
+  retrieved: true
+- type: source_file
+  path: example/computed.js
+  blob_sha: cd1ed4744aceac5563f8a3eb974d84ef37a82c27
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T08:54:22+00:00
+- Generated: 2026-12-06T02:04:57+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, JavaScript, Python, CSS, HTML
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-amplify/ui-react, @aws-crypto/sha256-js, @aws-lambda-powertools/parameters, @aws-sdk/client-bedrock-agent-runtime, @aws-sdk/client-bedrock-runtime, @aws-sdk/client-dynamodb, @aws-sdk/client-lambda, @aws-sdk/client-ssm, @aws-sdk/credential-provider-node, @aws-sdk/lib-dynamodb, @aws-sdk/types, @cdklabs/generative-ai-cdk-constructs, @headlessui/react, @langchain/aws, @langchain/community, @langchain/core, @langchain/openai, @radix-ui/react-collapsible, @radix-ui/react-label, @radix-ui/react-navigation-menu, @radix-ui/react-progress, @radix-ui/react-slot, @radix-ui/react-tooltip, @smithy/eventstream-codec, @smithy/protocol-http, @smithy/signature-v4, @smithy/util-utf8, @tabler/icons-react, @tanstack/react-table, @types/aws-lambda, @types/jest, @types/node, @types/react, @types/react-copy-to-clipboard, @types/react-dom, @types/react-typist, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vitejs/plugin-react-swc, autoprefixer, aws-amplify, aws-cdk, aws-cdk-lib, aws-lambda, cdk-nag, class-variance-authority, clsx, constructs, eslint, eslint-plugin-react-hooks, eslint-plugin-react-refresh, framer-motion, jest, langchain, lucide-react, moment, postcss, prettier, prettier-plugin-tailwindcss, react, react-copy-to-clipboard, react-dom, react-router-dom, source-map-support, tailwind-merge, tailwindcss, tailwindcss-animate, ts-jest, ts-node, typescript, vite
 - Build/package tools: npm-compatible manifest
@@ -58,7 +58,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: src/package.json, src/webapp/package.json, src/lib/lambda/package.json
 - Sampled source files: src/lib/lambda/index.js, src/bin/stack.ts, src/jest.config.js, src/lib/backend-stack-aurora.ts
 - Git tree state: captured
-- Evidence fingerprint: f38a323fc35b44dcdb04cae5d2b7906ce38589972de77f35a9bbf06acec3cd50
+- Evidence fingerprint: 220c2310f74f09991eb491ca9798cb52a90c3e2d2a6b000203c8eca455add1e0
 
 ## Unverified / unknown
 

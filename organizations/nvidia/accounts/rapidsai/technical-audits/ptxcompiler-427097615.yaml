@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:06:41+00:00'
+evidence_fingerprint: 5f80f94758a4673f2e6f6eaf58bc5daa22fd0d32a81da493927aaccfb067afb9
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/ptxcompiler
+  repository_id: 427097615
+  url: https://github.com/rapidsai/ptxcompiler
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-15T18:30:03Z'
+  stars: 10
+  readme_url: https://github.com/rapidsai/ptxcompiler/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7b8e7dcea7d7a136e8e604cd5b96444fafd401da
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - ptxcompiler/__init__.py
+  - ptxcompiler/_ptxcompilerlib.cpp
+  - ptxcompiler/_version.py
+  - ptxcompiler/api.py
+  repository_tree:
+    status: captured
+    sha: 8e3ba28aef56ab2fdb804f330212f516a75e48ff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > The final release of this project was v0.8.1. > The core functionality of this project
+    is replaced by the nvjitlink library in CUDA 12+. > Bindings for nvjitlink are available in cuda.core, and for
+    > numba-cuda>=0.16, numba-cuda automatically detects and enables nvjitlink > when needed and available with
+    no explicit configuration. > See https://github.com/rapidsai/ptxcompiler/issues/42 for details.'
+  why_used: '> [!IMPORTANT] > The final release of this project was v0.8.1. > The core functionality of this project
+    is replaced by the nvjitlink library in CUDA 12+. > Bindings for nvjitlink are available in cuda.core, and for
+    > numba-cuda>=0.16, numba-cuda automatically detects and enables nvjitlink > when needed and available with
+    no explicit configuration. > See https://github.com/rapidsai/ptxcompiler/issues/42 for details.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ptxcompiler/__init__.py,
+    ptxcompiler/_ptxcompilerlib.cpp, ptxcompiler/_version.py, ptxcompiler/api.py'
+  setup_and_usage:
+  - 'Installation: python setup.py develop'
+  - 'Installation: python setup.py install'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/ptxcompiler/blob/main/README.md
+  path: README.md
+  blob_sha: 7b8e7dcea7d7a136e8e604cd5b96444fafd401da
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: a133a6dced45d58696bf5800450c2342a2293316
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 122116
+    C++: 9188
+- type: Git tree
+  status: captured
+  sha: 8e3ba28aef56ab2fdb804f330212f516a75e48ff
+  truncated: false
+- type: source_file
+  path: ptxcompiler/__init__.py
+  blob_sha: a1ae5c08ee8625541694aa0893a7b7425b5b5f9c
+  retrieved: true
+- type: source_file
+  path: ptxcompiler/_ptxcompilerlib.cpp
+  blob_sha: 47d13e995b8a39e7a3788f23f90d3966cdc8e91e
+  retrieved: true
+- type: source_file
+  path: ptxcompiler/_version.py
+  blob_sha: 3009ae62a6975dbc27ac559f9973701fe70831b0
+  retrieved: true
+- type: source_file
+  path: ptxcompiler/api.py
+  blob_sha: f4baec8f746dd1633857e9a11e4793241e2ac323
+  retrieved: true

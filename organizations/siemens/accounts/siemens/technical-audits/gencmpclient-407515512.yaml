@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:14:09+00:00'
+evidence_fingerprint: 43724819efe1d8c18a7c97d0315af926299654c67dd423a6b450464698a911d7
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/gencmpclient
+  repository_id: 407515512
+  url: https://github.com/siemens/gencmpclient
+  description: generic CMP [RFC 9810, RFC 9483] client library and CLI, based on OpenSSL
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T15:20:59Z'
+  stars: 16
+  readme_url: https://github.com/siemens/gencmpclient/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6dc3e40e4ba2d79b7495c10fce5998d395f9403c
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - src/credential_loading.c
+  - src/genericCMPClient.c
+  - src/genericCMPClient_util.c
+  - include/credential_loading.h
+  repository_tree:
+    status: captured
+    sha: 5821f449658347d4565be341b0499f9351aabf00
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a generic [Certificate Management Protocol (CMP)](https://www.rfc-editor.org/rfc/rfc9810.html)
+    client library with
+  why_used: generic CMP [RFC 9810, RFC 9483] client library and CLI, based on OpenSSL
+  core_features:
+  - name: OpenSSL 3.0 sufficiently covers the CMPv2 features defined in
+    description: OpenSSL 3.0 sufficiently covers the CMPv2 features defined in
+    evidence:
+    - README.md#CMP features and OpenSSL versions
+  - name: In OpenSSL 3.2, "Get CA Certificates" and "Get Root CA Certificate Update"
+    description: In OpenSSL 3.2, "Get CA Certificates" and "Get Root CA Certificate Update"
+    evidence:
+    - README.md#CMP features and OpenSSL versions
+  - name: In OpenSSL 3.3, support for certificate profiles and
+    description: In OpenSSL 3.3, support for certificate profiles and
+    evidence:
+    - README.md#CMP features and OpenSSL versions
+  - name: In OpenSSL 3.4, "Get Certificate Request Template" and "CRL Update Retrieval" were added.
+    description: In OpenSSL 3.4, "Get Certificate Request Template" and "CRL Update Retrieval" were added.
+    evidence:
+    - README.md#CMP features and OpenSSL versions
+  - name: In OpenSSL 3.5, support for central key generation was added.
+    description: In OpenSSL 3.5, support for central key generation was added.
+    evidence:
+    - README.md#CMP features and OpenSSL versions
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    - Perl
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/credential_loading.c,
+    src/genericCMPClient.c, src/genericCMPClient_util.c, include/credential_loading.h'
+  setup_and_usage:
+  - 'Linux installation: On a Debian or Ubuntu system the prerequisites may be installed simply as follows:'
+  - 'Linux installation: sudo apt install cmake libssl-dev libc-dev linux-libc-dev'
+  - 'Linux installation: while sudo apt install git make gcc wget'
+  - 'Linux installation: usually is not needed as far as these tools are pre-installed.'
+  - 'macOS installation: On macOS the prerequisites may be installed'
+  - 'macOS installation: by executing the following in a terminal:'
+  - 'macOS installation: brew install git make openssl cmake wget perl'
+  - 'macOS installation: For making sure that OpenSSL version 3 is installed:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/gencmpclient/blob/master/README.md
+  path: README.md
+  blob_sha: 6dc3e40e4ba2d79b7495c10fce5998d395f9403c
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 600c93ea01be6b83b4f1d5106bb04bf029403f26
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 293529
+    Makefile: 64757
+    Perl: 57236
+    CMake: 32593
+    Shell: 19619
+- type: Git tree
+  status: captured
+  sha: 5821f449658347d4565be341b0499f9351aabf00
+  truncated: false
+- type: source_file
+  path: src/credential_loading.c
+  blob_sha: e8f56c636f78a808a746a1d34e80193497dd8204
+  retrieved: true
+- type: source_file
+  path: src/genericCMPClient.c
+  blob_sha: 9d1459884950f3d8c912c780b0b775e02caab7af
+  retrieved: true
+- type: source_file
+  path: src/genericCMPClient_util.c
+  blob_sha: 6e6cdfcb85ee1d4d4e4953b1b6e70afe732ea19c
+  retrieved: true
+- type: source_file
+  path: include/credential_loading.h
+  blob_sha: e9704c6732254baf50ab0e753ea86ada29acdd20
+  retrieved: true

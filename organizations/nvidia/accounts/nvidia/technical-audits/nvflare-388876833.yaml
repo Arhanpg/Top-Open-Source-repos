@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:10:10+00:00'
+evidence_fingerprint: 93c89bd5d2aeebb2c528661f43de45471224e281a093ecb895afc348556ee62d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NVFlare
+  repository_id: 388876833
+  url: https://github.com/NVIDIA/NVFlare
+  description: NVIDIA Federated Learning Application Runtime Environment
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-29T02:38:04Z'
+  stars: 1018
+  readme_url: https://github.com/NVIDIA/NVFlare/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 880191c7bd627022b4a0faea253e575376b1fc1d
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - nvflight/setup.py
+  - web/package.json
+  - docs/resources/Dockerfile
+  source_files_inspected:
+  - dev_tools/agent/skills/checks/__main__.py
+  - dev_tools/agent/skills/checks/cli.py
+  - nvflare/cli.py
+  - nvflare/collab/api/app.py
+  repository_tree:
+    status: captured
+    sha: f2511509f993a73b8773058f1e765bc9bc97d0aa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Build federated computing applications that collaborate across organizational and geographic boundaries
+    while each site keeps control of its data and local execution.
+  why_used: NVIDIA Federated Learning Application Runtime Environment
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Astro
+    - C++
+    - Jupyter Notebook
+    - Shell
+    - Standard ML
+    - Open Policy Agent
+    - HTML
+    - TypeScript
+    - CMake
+    - JavaScript
+    - C
+    - Go Template
+    - Rust
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - .
+    - '@astrojs/mdx'
+    - '@astrojs/sitemap'
+    - '@astrojs/tailwind'
+    - '@fontsource-variable/inter'
+    - '@glidejs/glide'
+    - '@tailwindcss/typography'
+    - astro
+    - astro-icon
+    - astro-navbar
+    - astro-seo
+    - flowbite
+    - prismjs
+    - tailwindcss
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dev_tools/agent/skills/checks/__main__.py,
+    dev_tools/agent/skills/checks/cli.py, nvflare/cli.py, nvflare/collab/api/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NVFlare/blob/main/README.md
+  path: README.md
+  blob_sha: 880191c7bd627022b4a0faea253e575376b1fc1d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 65d56a7443e34d6719984082cc43bd7e7769bd01
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 9c558e357c41674e39880abb6c3209e539de42e2
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 5ecca0d2b5c6b0f089eae7998d1db07fd445f840
+  retrieved: true
+- type: manifest
+  path: nvflight/setup.py
+  blob_sha: d184040bd547392cf0540450222e356daf88fdc3
+  retrieved: true
+- type: manifest
+  path: web/package.json
+  blob_sha: 7f561bb2c7ff7b499600cd9fcd1ed85f71b4449b
+  retrieved: true
+- type: manifest
+  path: docs/resources/Dockerfile
+  blob_sha: 1cf81529b85aceeb24d01415f5dc6ddeb119d843
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 27053366
+    Astro: 203998
+    C++: 147947
+    Jupyter Notebook: 135754
+    Shell: 98492
+    Standard ML: 64444
+    Open Policy Agent: 62147
+    HTML: 19229
+    TypeScript: 13747
+    CMake: 6732
+    JavaScript: 5432
+    C: 2513
+    Go Template: 1784
+    Rust: 1103
+    Makefile: 890
+- type: Git tree
+  status: captured
+  sha: f2511509f993a73b8773058f1e765bc9bc97d0aa
+  truncated: false
+- type: source_file
+  path: dev_tools/agent/skills/checks/__main__.py
+  blob_sha: b83a4c5ea371c496092dccb2f789f420b3c4c2a3
+  retrieved: true
+- type: source_file
+  path: dev_tools/agent/skills/checks/cli.py
+  blob_sha: b1894a8ea0bfa6cb850d2dec025b346d93e0c41a
+  retrieved: true
+- type: source_file
+  path: nvflare/cli.py
+  blob_sha: 863f340a0872a65d36f6d8c2d17233ae56f15374
+  retrieved: true
+- type: source_file
+  path: nvflare/collab/api/app.py
+  blob_sha: 398f95fa8b5b7f28bd3b34015d7752835d1c4886
+  retrieved: true

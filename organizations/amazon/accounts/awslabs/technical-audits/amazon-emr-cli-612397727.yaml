@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T02:19:21+00:00'
+evidence_fingerprint: 2067b61e39fee774909d69b97782600e4ca933f10a087bf403688dd57aa30bf3
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/amazon-emr-cli
+  repository_id: 612397727
+  url: https://github.com/awslabs/amazon-emr-cli
+  description: A command-line interface for packaging, deploying, and running your EMR Serverless Spark jobs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-24T17:39:05Z'
+  stars: 47
+  readme_url: https://github.com/awslabs/amazon-emr-cli/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 068e89451351c48a9b186e1a3cecc724884fde9d
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - src/emr_cli/templates/poetry/pyproject.toml
+  - src/emr_cli/templates/pyspark/Dockerfile
+  - src/emr_cli/templates/pyspark/pyproject.toml
+  source_files_inspected:
+  - src/emr_cli/config.py
+  - src/emr_cli/deployments/__init__.py
+  - src/emr_cli/deployments/emr_ec2.py
+  - src/emr_cli/deployments/emr_eks.py
+  repository_tree:
+    status: captured
+    sha: 2ed54acabf15958d8d1321ffde1c1ec93ecdf3bc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: So we're all working on data pipelines every day, but wouldn't be nice to just hit a button and have
+    our code automatically deployed to staging or test accounts? I thought so, too, thats why I created the EMR
+    CLI (emr) that can help you package and deploy your EMR jobs so you don't have to.
+  why_used: A command-line interface for packaging, deploying, and running your EMR Serverless Spark jobs
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - click
+    - importlib-metadata
+    - pandas
+    - pyarrow
+    - pyyaml
+    - rich
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/emr_cli/config.py,
+    src/emr_cli/deployments/__init__.py, src/emr_cli/deployments/emr_ec2.py, src/emr_cli/deployments/emr_eks.py'
+  setup_and_usage:
+  - 'Quick Start: You can use the EMR CLI to take a project from nothing to running in EMR Serverless is 2 steps.'
+  - 'Quick Start: First, let''s install the emr command.'
+  - 'Quick Start: python3 -m pip install -U emr-cli'
+  - 'Quick Start: > **Note** This tutorial assumes you have already setup EMR Serverless and have an EMR Serverless
+    application, job role, and S3 bucket you can use. If not, you can use the emr bootstrap command.'
+  - 'Quick Start: 1. Create a sample project'
+  - 'Quick Start: > 📔 Tip: Use --project-type poetry to create a Poetry project!'
+  - 'Quick Start: You should now have a sample PySpark project in your scratch directory.'
+  - 'Quick Start: │ └── extreme_weather.py'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/amazon-emr-cli/blob/main/README.md
+  path: README.md
+  blob_sha: 068e89451351c48a9b186e1a3cecc724884fde9d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 68b90bc593608b93f179565bf3573f20d58c7b81
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f3166f714ed9e24895991b52883097b1ef0b7cb9
+  retrieved: true
+- type: manifest
+  path: src/emr_cli/templates/poetry/pyproject.toml
+  blob_sha: 2f6ec724707f3a69ae5bd02b2012258806ad9706
+  retrieved: true
+- type: manifest
+  path: src/emr_cli/templates/pyspark/Dockerfile
+  blob_sha: 1abb551f95f7117d781e8c8b03831766b8278e81
+  retrieved: true
+- type: manifest
+  path: src/emr_cli/templates/pyspark/pyproject.toml
+  blob_sha: 54e0bf132db030fb9d02dba50f099094dbc817c8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 76395
+    Dockerfile: 2763
+- type: Git tree
+  status: captured
+  sha: 2ed54acabf15958d8d1321ffde1c1ec93ecdf3bc
+  truncated: false
+- type: source_file
+  path: src/emr_cli/config.py
+  blob_sha: 2acb97a403d0f996a23e3134779e29df91d630e0
+  retrieved: true
+- type: source_file
+  path: src/emr_cli/deployments/__init__.py
+  blob_sha: aab6868150101603a493aa303aa3066a1eee0c59
+  retrieved: true
+- type: source_file
+  path: src/emr_cli/deployments/emr_ec2.py
+  blob_sha: 163afb3d95c86cb5eeca42d972c5ce3c29dfa1c7
+  retrieved: true
+- type: source_file
+  path: src/emr_cli/deployments/emr_eks.py
+  blob_sha: b05f5ad5abb9b3aafdb6a1fea520bdf05ac41206
+  retrieved: true

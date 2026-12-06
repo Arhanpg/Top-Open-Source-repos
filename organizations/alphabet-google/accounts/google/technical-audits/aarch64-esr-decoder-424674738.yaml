@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-06T01:56:33+00:00'
+evidence_fingerprint: 78a9347d6b31c43bf477135cf646a21eecbee2969c9fe39d7f97294b179315e4
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/aarch64-esr-decoder
+  repository_id: 424674738
+  url: https://github.com/google/aarch64-esr-decoder
+  description: A utility for decoding aarch64 ESR register values.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T10:00:55Z'
+  stars: 124
+  readme_url: https://github.com/google/aarch64-esr-decoder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7cc01cd7980cc638cc5f23aca0186dfecb86c264
+  manifest_paths:
+  - Cargo.toml
+  - aarch64-esr-web/Cargo.toml
+  - aarch64-esr-web/package.json
+  - arm-sysregs-json/Cargo.toml
+  - arm-sysregs-xml/Cargo.toml
+  source_files_inspected:
+  - aarch64-esr-web/src/lib.rs
+  - arm-sysregs-json/src/lib.rs
+  - arm-sysregs-xml/src/lib.rs
+  - src/esr/mod.rs
+  repository_tree:
+    status: captured
+    sha: bf7a34054701bbbee2745c4f87c5003567cb617b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A small utility for decoding aarch64 ESR register values.
+  why_used: A utility for decoding aarch64 ESR register values.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - HTML
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@wasm-tool/wasm-pack-plugin'
+    - '@webassemblyjs/ast'
+    - '@webassemblyjs/wasm-edit'
+    - '@webassemblyjs/wasm-parser'
+    - aarch64-esr-decoder
+    - bit_field
+    - console_error_panic_hook
+    - copy-webpack-plugin
+    - quick-xml
+    - rimraf
+    - serde
+    - serde_json
+    - thiserror
+    - wasm-bindgen
+    - wasm-bindgen-test
+    - web-sys
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - Cargo manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aarch64-esr-web/src/lib.rs,
+    arm-sysregs-json/src/lib.rs, arm-sysregs-xml/src/lib.rs, src/esr/mod.rs'
+  setup_and_usage:
+  - 'Usage: Install a Debian package from the'
+  - 'Usage: latest release, install with'
+  - 'Usage: cargo install aarch64-esr-decoder, or'
+  - 'Usage: For the command-line version, just pass the ESR value you''re interested in as a parameter, in'
+  - 'Usage: decimal or hexadecimal:'
+  - 'Usage: $ aarch64-esr-decoder 0x96000050'
+  - 'Usage: ESR 0x00000000000000000000000096000050:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/aarch64-esr-decoder/blob/main/README.md
+  path: README.md
+  blob_sha: 7cc01cd7980cc638cc5f23aca0186dfecb86c264
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: aa45657d818e729978124e71b686c4f61565a953
+  retrieved: true
+- type: manifest
+  path: aarch64-esr-web/Cargo.toml
+  blob_sha: 4071f162ed1cf1a69a58c1adf21a88b45901aede
+  retrieved: true
+- type: manifest
+  path: aarch64-esr-web/package.json
+  blob_sha: 5316046810dc70faee9ee9c0332ec45420b42eb2
+  retrieved: true
+- type: manifest
+  path: arm-sysregs-json/Cargo.toml
+  blob_sha: c10e7c575420a74adc980936e2a61c1755ac7fd5
+  retrieved: true
+- type: manifest
+  path: arm-sysregs-xml/Cargo.toml
+  blob_sha: d6d4e2497688cd576fd9f5f86bd7f7e2c91cb507
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 177302
+    HTML: 3644
+    JavaScript: 2639
+    CSS: 726
+- type: Git tree
+  status: captured
+  sha: bf7a34054701bbbee2745c4f87c5003567cb617b
+  truncated: false
+- type: source_file
+  path: aarch64-esr-web/src/lib.rs
+  blob_sha: b41096a1851612b132ba09211d454548292edec6
+  retrieved: true
+- type: source_file
+  path: arm-sysregs-json/src/lib.rs
+  blob_sha: f99637ea9d5f5a0422574ce2c48f7662b4360e22
+  retrieved: true
+- type: source_file
+  path: arm-sysregs-xml/src/lib.rs
+  blob_sha: 665224fd3b1292f8d5b08cc77a61c2d2dbc138db
+  retrieved: true
+- type: source_file
+  path: src/esr/mod.rs
+  blob_sha: 9205551a8e1e5f9cbebf754dced3b3b139fd5564
+  retrieved: true
