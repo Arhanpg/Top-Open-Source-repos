@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/TensorRT-LLM/blob/main/README.md)
-- README blob SHA: 547e4fedbcbd2f5fd891446014af7db0f261a9ea
-- README bytes captured: 32055
+- README blob SHA: b0329c683705f670beb03a005e51c4e3b0674f9a
+- README bytes captured: 32655
 - README truncated at capture limit: False
 - Repository ID: 679366051
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:54:51+00:00
+- Captured: 2026-12-06T23:14:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -38,6 +38,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Deprecation Policy
 - Telemetry Data Collection
 - Opting Out of Telemetry Data Collection
+- License
 - Useful Links
 
 ## README section evidence excerpts
@@ -62,15 +63,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 176,397,273 |
-| C++ | 33,263,134 |
-| Cuda | 13,568,237 |
-| Groovy | 917,236 |
-| CMake | 420,003 |
-| Shell | 402,322 |
+| Python | 186,245,610 |
+| C++ | 28,095,027 |
+| Cuda | 14,283,586 |
+| C | 6,017,188 |
+| Groovy | 871,531 |
+| CMake | 430,334 |
+| Shell | 391,218 |
 | Jinja | 73,453 |
-| C | 68,106 |
-| Makefile | 35,892 |
+| Makefile | 36,030 |
 | JavaScript | 12,173 |
 | Standard ML | 11,101 |
 
@@ -94,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 15153
-- Forks at capture: 2977
-- Last updated: 2026-11-29T08:30:45Z
-- Last pushed: 2026-11-29T07:40:00Z
+- Stars at capture: 15209
+- Forks at capture: 3003
+- Last updated: 2026-12-06T08:01:09Z
+- Last pushed: 2026-12-06T04:03:37Z
 - Topics: blackwell, cuda, llm-serving, moe, pytorch
 
 ## Required manual review

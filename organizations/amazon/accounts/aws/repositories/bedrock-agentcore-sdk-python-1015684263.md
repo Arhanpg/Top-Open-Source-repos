@@ -6,8 +6,8 @@
 - Repository: [aws/bedrock-agentcore-sdk-python](https://github.com/aws/bedrock-agentcore-sdk-python)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/bedrock-agentcore-sdk-python/blob/main/README.md)
-- README blob SHA: 14afdb2b7969bbc80e4fcabe32e6b5de932d44b1
-- README bytes captured: 11200
+- README blob SHA: 3f860d895d32b24391d52df12483cd6ac74ae634
+- README bytes captured: 11224
 - README truncated at capture limit: False
 - Repository ID: 1015684263
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:48:03+00:00
+- Captured: 2026-12-07T00:36:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,431,101 |
+| Python | 4,716,561 |
 | Jupyter Notebook | 14,455 |
 | Jinja | 2,526 |
 
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 785
-- Forks at capture: 166
-- Last updated: 2026-11-28T01:52:51Z
-- Last pushed: 2026-11-25T19:15:38Z
+- Forks at capture: 173
+- Last updated: 2026-12-03T08:55:51Z
+- Last pushed: 2026-12-03T18:15:10Z
 - Topics: Not supplied
 
 ## Required manual review

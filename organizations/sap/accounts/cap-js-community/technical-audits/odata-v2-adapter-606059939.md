@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T15:03:48+00:00
+- Generated: 2026-12-07T02:08:23+00:00
 
 ## Project purpose
 
@@ -82,7 +82,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, test-hana/_env/package.json, test-postgres/_env/package.json, test/_env/package.json, test-hana/_env/db/package.json
 - Sampled source files: test-hana/_env/srv/server.js, src/build.js, src/index.d.ts, test-hana/_env/app/parameters/webapp/Component.js
 - Git tree state: captured
-- Evidence fingerprint: c0812466a96ed3f6b46da84e3b6455c36fe07f71afb76cdf46c91d7aa54b8226
+- Evidence fingerprint: 123edd1477e54f0ccdbc21fa9802375cf0837f71a0a79a5d67395961869586a9
 
 ## Unverified / unknown
 

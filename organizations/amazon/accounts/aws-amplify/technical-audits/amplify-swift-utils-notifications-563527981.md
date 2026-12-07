@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:05:28+00:00
+- Generated: 2026-12-07T02:21:45+00:00
 
 ## Project purpose
 
@@ -63,7 +63,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Int
 - Manifests: Gemfile
 - Sampled source files: IntegrationTestApp/IntegrationTestApp/ContentView.swift, IntegrationTestApp/IntegrationTestApp/IntegrationTestApp.swift, IntegrationTestApp/IntegrationTestAppUITests/IntegrationTestAppUITests.swift, Package.swift
 - Git tree state: captured
-- Evidence fingerprint: a1479115bb5be11fdbfa523fe0e7df0e349500fc63dd6c00fdf985cb8c6cc98c
+- Evidence fingerprint: 1b97231fb514128b40a39679ff2c7606b901a44f4d197c619a9af8a00e79d4f5
 
 ## Unverified / unknown
 

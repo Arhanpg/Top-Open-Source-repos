@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:19:02+00:00
+- Generated: 2026-12-07T02:20:49+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, mcg/testdata/redis-standalone/Dockerfile, mcg/testdata/redis/Dockerfile
 - Sampled source files: main.go, build-and-run-docker.sh, docs.go, get-coverage.sh
 - Git tree state: captured
-- Evidence fingerprint: 87b41656a0e424da1a92e33e69655e3139f88e12aac40e98fb9834580d7a2f71
+- Evidence fingerprint: 8933583c19449c27e9e45f71ae7bcb5dfea8b1e4405ad38307f7ff757c0a7801
 
 ## Unverified / unknown
 

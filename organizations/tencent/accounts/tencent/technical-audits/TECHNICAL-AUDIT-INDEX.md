@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-06T15:04:14+00:00
+Updated: 2026-12-07T02:24:56+00:00
 
 ## Status counts
 
-- evidence_only: 81
+- evidence_only: 82
 - manual_reviewed: 5
 
 ## Repository dossiers
@@ -97,3 +97,4 @@ Updated: 2026-12-06T15:04:14+00:00
 | mobilena-iossdk-415824766 | evidence_only | [mobilena-iossdk-415824766.md](mobilena-iossdk-415824766.md) | [mobilena-iossdk-415824766.yaml](mobilena-iossdk-415824766.yaml) |
 | modernflux-384355482 | evidence_only | [modernflux-384355482.md](modernflux-384355482.md) | [modernflux-384355482.yaml](modernflux-384355482.yaml) |
 | msec-74927215 | evidence_only | [msec-74927215.md](msec-74927215.md) | [msec-74927215.yaml](msec-74927215.yaml) |
+| narrativesteward-1397060118 | evidence_only | [narrativesteward-1397060118.md](narrativesteward-1397060118.md) | [narrativesteward-1397060118.yaml](narrativesteward-1397060118.yaml) |

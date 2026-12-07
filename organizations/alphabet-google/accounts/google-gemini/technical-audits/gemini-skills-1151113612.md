@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:15:52+00:00
+- Generated: 2026-12-07T02:04:13+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: skills/gemini-omni-flash-api/scripts/upload_file.py, skills/gemini-omni-flash-api/scripts/video/generate_video.py, skills/gemini-omni-flash-api/scripts/video/inspect_video.py, skills/gemini-omni-flash-api/scripts/video/prep_video.py
 - Git tree state: captured
-- Evidence fingerprint: a699c1b1199813b589e0815c05e3c4119f05fce26e91b8d4e0d7bd0fcc591d7a
+- Evidence fingerprint: 4eabfe11bf6484f2c0cf2a4994a3e0506b5ee413a5a704a2ec586ad10aeace44
 
 ## Unverified / unknown
 

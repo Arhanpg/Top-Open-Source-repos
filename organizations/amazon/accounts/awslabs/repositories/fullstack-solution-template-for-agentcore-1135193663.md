@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:06:57+00:00
+- Captured: 2026-12-06T23:43:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,25 +63,25 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 300,406 |
-| TypeScript | 244,946 |
+| Python | 364,654 |
+| TypeScript | 282,630 |
 | HCL | 107,147 |
 | Shell | 16,093 |
-| Dockerfile | 10,002 |
+| Dockerfile | 12,404 |
 | CSS | 5,038 |
 | Makefile | 4,448 |
+| HTML | 4,224 |
 | JavaScript | 912 |
-| HTML | 836 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
-- pyproject.toml (capture: captured) — dependency clues: PyYAML, bedrock-agentcore, boto3, colorama, fullstack-agentcore-solution-template, langchain-aws, langchain-mcp-adapters, langgraph, langgraph-checkpoint-aws, mcp, mypy, pytest, requests, ruff, strands-agents
+- pyproject.toml (capture: captured) — dependency clues: PyYAML, bedrock-agentcore, boto3, colorama, fullstack-agentcore-solution-template, langchain-aws, langchain-mcp-adapters, langgraph, langgraph-checkpoint-aws, mcp, mypy, pytest, qrcode, requests, ruff, strands-agents
 - .mkdocs/Makefile (capture: captured)
 - .mkdocs/requirements.txt (capture: captured) — dependency clues: mkdocs, mkdocs-awesome-nav, mkdocs-material, mkdocstrings-python
-- frontend/package.json (capture: captured) — dependency clues: @eslint/eslintrc, @radix-ui/react-alert-dialog, @radix-ui/react-dialog, @radix-ui/react-progress, @radix-ui/react-select, @radix-ui/react-slot, @shadcn/ui, @tailwindcss/postcss, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/node, @types/react, @types/react-dom, @types/react-syntax-highlighter, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vitejs/plugin-react, aws-amplify, class-variance-authority
+- frontend/package.json (capture: captured) — dependency clues: @babel/runtime, @cloudscape-design/components, @cloudscape-design/design-tokens, @cloudscape-design/global-styles, @eslint/eslintrc, @modelcontextprotocol/ext-apps, @radix-ui/react-alert-dialog, @radix-ui/react-dialog, @radix-ui/react-progress, @radix-ui/react-select, @radix-ui/react-slot, @tailwindcss/postcss, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/node, @types/react, @types/react-dom, @types/react-syntax-highlighter, @typescript-eslint/eslint-plugin
 - infra-cdk/package.json (capture: captured) — dependency clues: @aws-cdk/aws-amplify-alpha, @aws-cdk/aws-lambda-python-alpha, @aws-sdk/client-bedrock-agentcore, @types/jest, @types/node, aws-cdk, aws-cdk-lib, constructs, jest, ts-jest, ts-node, typescript, yaml
 
 - Manifest scan truncated by GitHub: False
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 611
-- Forks at capture: 194
-- Last updated: 2026-11-26T21:43:58Z
-- Last pushed: 2026-11-29T04:33:31Z
+- Stars at capture: 614
+- Forks at capture: 196
+- Last updated: 2026-12-04T16:52:45Z
+- Last pushed: 2026-12-02T14:09:52Z
 - Topics: agent, agentcore, agentic-ai, ai, artificial-intelligence, aws, cdk, full-stack, fullstack, infrastructure-as-code, react, runtime, template
 
 ## Required manual review

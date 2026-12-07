@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T23:07:02+00:00'
-evidence_fingerprint: a4dea5318ff74c84cedb089cac3d4fd4ff71173d78340e601f194fdf0ba42467
+generated_at: '2026-12-07T02:12:42+00:00'
+evidence_fingerprint: ca9ec1a21278fe401b3571554c257566b6410b27bd16caac032c2656110aa28e
 repository_metadata:
   company: Baidu
   account: PaddlePaddle
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-09-16T03:31:50Z'
-  stars: 93442
+  pushed_at: '2026-12-03T07:14:18Z'
+  stars: 93857
   readme_url: https://github.com/PaddlePaddle/PaddleOCR/blob/main/README.md
   readme_path: README.md
-  readme_sha: d3a9c16b6b5672a872d6ad7473ff52aceb7712bb
+  readme_sha: ed5d2ec7b791a45ef8bc1abc874b1e0868f06a5d
   manifest_paths:
   - pyproject.toml
   - requirements.txt
@@ -34,7 +34,7 @@ repository_metadata:
   - paddleocr-js/packages/core/src/pipelines/index.ts
   repository_tree:
     status: captured
-    sha: cc490da4d2a05302463fe9215172929a78d01573
+    sha: 4dd0e1f76eca4a0c591bd7d8f1fa7631a48306c6
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -87,7 +87,6 @@ analysis:
     - Pillow
     - PyYAML
     - aiohttp
-    - albucore
     - albumentations
     - cython
     - fastmcp
@@ -131,15 +130,15 @@ evidence_sources:
 - type: README
   url: https://github.com/PaddlePaddle/PaddleOCR/blob/main/README.md
   path: README.md
-  blob_sha: d3a9c16b6b5672a872d6ad7473ff52aceb7712bb
+  blob_sha: ed5d2ec7b791a45ef8bc1abc874b1e0868f06a5d
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 184dec7f58fcb8ca40c06128adbba7cc1ea9af74
+  blob_sha: 9dab411d0e425cba55db309193895b9cdfc4c5e8
   retrieved: true
 - type: manifest
   path: requirements.txt
-  blob_sha: 5d4f4639cc93eb991c2f3e66c17cbc8c643681ef
+  blob_sha: 445ee07e9a285edda0f77d9c7e6b7a676b08a86c
   retrieved: true
 - type: manifest
   path: setup.py
@@ -155,19 +154,19 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: mcp_server/pyproject.toml
-  blob_sha: be33b0ccfe36f9e60de453aca4ccaff1dfa0ceba
+  blob_sha: 7505b03cc0912b8699fe90e4d7f562ac856d151b
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 4185876
+    Python: 4187790
     C++: 677366
     TypeScript: 356743
-    Shell: 307694
+    Shell: 308930
     Swift: 218043
     Kotlin: 122741
     Go: 62328
     Java: 55080
-    Dockerfile: 45219
+    Dockerfile: 45496
     CMake: 17580
     Cuda: 17006
     Objective-C++: 16522
@@ -181,7 +180,7 @@ evidence_sources:
     Ruby: 1018
 - type: Git tree
   status: captured
-  sha: cc490da4d2a05302463fe9215172929a78d01573
+  sha: 4dd0e1f76eca4a0c591bd7d8f1fa7631a48306c6
   truncated: false
 - type: source_file
   path: api_sdk/typescript/src/index.ts

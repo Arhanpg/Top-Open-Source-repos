@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T01:27:41+00:00
+- Captured: 2026-12-06T22:54:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,8 +71,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,011,258 |
-| Shell | 15,468 |
+| Python | 1,008,303 |
+| Shell | 12,222 |
 | CSS | 79 |
 
 ## Build and dependency manifest paths
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 446
-- Forks at capture: 226
-- Last updated: 2026-11-19T21:10:15Z
-- Last pushed: 2026-10-16T21:18:53Z
+- Stars at capture: 447
+- Forks at capture: 227
+- Last updated: 2026-12-05T01:53:33Z
+- Last pushed: 2026-12-02T23:09:57Z
 - Topics: hacktoberfest
 
 ## Required manual review

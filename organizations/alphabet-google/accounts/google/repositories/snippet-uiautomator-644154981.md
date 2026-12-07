@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T15:13:25+00:00
+- Captured: 2026-12-07T00:10:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,8 +57,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 98,060 |
-| Java | 95,919 |
+| Python | 101,574 |
+| Java | 99,438 |
 
 ## Build and dependency manifest paths
 
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 55
-- Forks at capture: 30
+- Forks at capture: 31
 - Last updated: 2026-11-26T14:20:21Z
-- Last pushed: 2026-11-11T20:05:27Z
+- Last pushed: 2026-12-03T05:29:08Z
 - Topics: android, google, mobly, python, uiautomator
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/gke-autoneg-controller](https://github.com/GoogleCloudPlatform/gke-autoneg-controller)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/gke-autoneg-controller/blob/master/README.md)
-- README blob SHA: ba9309526f65c62d5c80c3bb569d3ce5de104d9f
-- README bytes captured: 15228
+- README blob SHA: 6c2f4c20a08bb0c474d709a35da2ac0e4c2861bc
+- README bytes captured: 16084
 - README truncated at capture limit: False
 - Repository ID: 213744806
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:37:18+00:00
+- Captured: 2026-12-07T00:30:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 152,103 |
+| Go | 167,274 |
 | HCL | 54,569 |
 | Python | 18,695 |
 | Makefile | 5,699 |
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 180
-- Forks at capture: 68
-- Last updated: 2026-11-11T16:53:32Z
-- Last pushed: 2026-11-14T05:29:03Z
+- Stars at capture: 181
+- Forks at capture: 67
+- Last updated: 2026-12-03T20:26:21Z
+- Last pushed: 2026-11-30T08:37:21Z
 - Topics: gclb, gke
 
 ## Required manual review

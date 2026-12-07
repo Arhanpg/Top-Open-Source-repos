@@ -6,8 +6,8 @@
 - Repository: [SAP/project-aegis](https://github.com/SAP/project-aegis)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/project-aegis/blob/main/README.md)
-- README blob SHA: 3528f881abbc5049d41a25b977e001dc76cca35f
-- README bytes captured: 10018
+- README blob SHA: 2ecc66f8955c237ed7f6706b2c94c2ca5cc077b8
+- README bytes captured: 10157
 - README truncated at capture limit: False
 - Repository ID: 1418533246
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:27:56+00:00
+- Captured: 2026-12-06T23:34:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 9
-- Forks at capture: 1
-- Last updated: 2026-11-28T07:37:14Z
-- Last pushed: 2026-11-28T17:30:14Z
+- Stars at capture: 11
+- Forks at capture: 2
+- Last updated: 2026-12-04T14:32:35Z
+- Last pushed: 2026-12-03T10:00:08Z
 - Topics: a2a, agents, ai, ai-safety, ai-security, guardrails, input-sanitization, llm, pii, prompt-injection, python
 
 ## Required manual review

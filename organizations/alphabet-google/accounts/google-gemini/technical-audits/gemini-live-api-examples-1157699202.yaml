@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-28T07:13:33+00:00'
-evidence_fingerprint: e6e72ddb25f9adc24f223e6c4e476734c7a5516719f959cac271c8fc0b5aa317
+generated_at: '2026-12-07T01:58:21+00:00'
+evidence_fingerprint: 2051c00a305ffcf6a8f8b9cc5e52d68bcfce32eb8a446163168848b4cb9e9b6c
 repository_metadata:
   company: Alphabet (Google)
   account: google-gemini
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-23T21:37:04Z'
-  stars: 583
+  pushed_at: '2026-12-02T17:37:26Z'
+  stars: 599
   readme_url: https://github.com/google-gemini/gemini-live-api-examples/blob/main/README.md
   readme_path: README.md
-  readme_sha: a75e762c14782ce0a8c3d26383186c4bcb3ef45a
+  readme_sha: 0c28f374535efee6db66c188563dd24d49fa7b86
   manifest_paths:
   - gemini-live-ephemeral-tokens-websocket/pyproject.toml
   - gemini-live-ephemeral-tokens-websocket/requirements.txt
@@ -33,7 +33,7 @@ repository_metadata:
   - command-line/node/mic.d.ts
   repository_tree:
     status: captured
-    sha: e77fef5335dfff1187279c052845c483f3167e61
+    sha: 18b3dbab4bae644920e35ba7b87d28e57f338b6e
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -45,6 +45,10 @@ analysis:
   core_features:
   - name: '**Multilingual support**:'
     description: '**Multilingual support**:'
+    evidence:
+    - README.md#Key features
+  - name: '**Unified thinking**:'
+    description: '**Unified thinking**:'
     evidence:
     - README.md#Key features
   - name: '**Barge-in**:'
@@ -59,8 +63,12 @@ analysis:
     description: '**Audio transcriptions**:'
     evidence:
     - README.md#Key features
-  - name: '**Proactive audio**:'
-    description: '**Proactive audio**:'
+  - name: '**Proactive audio & video**:'
+    description: '**Proactive audio & video**:'
+    evidence:
+    - README.md#Key features
+  - name: '**Mid-session context updates**:'
+    description: '**Mid-session context updates**:'
     evidence:
     - README.md#Key features
   technology_stack:
@@ -107,15 +115,15 @@ evidence_sources:
 - type: README
   url: https://github.com/google-gemini/gemini-live-api-examples/blob/main/README.md
   path: README.md
-  blob_sha: a75e762c14782ce0a8c3d26383186c4bcb3ef45a
+  blob_sha: 0c28f374535efee6db66c188563dd24d49fa7b86
   retrieved: true
 - type: manifest
   path: gemini-live-ephemeral-tokens-websocket/pyproject.toml
-  blob_sha: 5501da3100467e993158da3eedfc05da492b0d6f
+  blob_sha: 51c20eb1945ed30fcce4b8796b00305ef475c27e
   retrieved: true
 - type: manifest
   path: gemini-live-ephemeral-tokens-websocket/requirements.txt
-  blob_sha: 6ca1b86d9dad9841b3ae1ea552d581b50491f256
+  blob_sha: 056429e26cfb95ba4e0ebc24efee5b75e0183a81
   retrieved: true
 - type: manifest
   path: gemini-live-genai-python-sdk/Dockerfile
@@ -123,35 +131,35 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: gemini-live-genai-python-sdk/requirements.txt
-  blob_sha: 474a6db0cd8a2848b8ac7a7cff7a780ba040fb17
+  blob_sha: c2864bc2beab3bbd9faccb11749eeccb62af0f05
   retrieved: true
 - type: manifest
   path: command-line/node/package.json
-  blob_sha: 959a8acacb05f5cf4651b9c3d24b1c4e8d6853c1
+  blob_sha: 46c591e7e67e8471b5282f4fbb54450e9091f29f
   retrieved: true
 - type: GitHub Languages API
   values:
-    JavaScript: 76776
-    HTML: 46825
-    Python: 42789
-    CSS: 6058
-    TypeScript: 4225
+    JavaScript: 77351
+    HTML: 46956
+    Python: 45575
+    CSS: 6047
+    TypeScript: 4262
     Dockerfile: 833
 - type: Git tree
   status: captured
-  sha: e77fef5335dfff1187279c052845c483f3167e61
+  sha: 18b3dbab4bae644920e35ba7b87d28e57f338b6e
   truncated: false
 - type: source_file
   path: command-line/python/main.py
-  blob_sha: bf524d411c134a250a18a049d3dbcf4540f451f2
+  blob_sha: cdcc43578eefd9af15cb329ac01f8c71106d2b9b
   retrieved: true
 - type: source_file
   path: gemini-live-ephemeral-tokens-websocket/server.py
-  blob_sha: 5c82767fe9aacb2a8bd02cfe85862cc0bba3be49
+  blob_sha: c9b86584ed889960532951e08aed0aab61983140
   retrieved: true
 - type: source_file
   path: gemini-live-genai-python-sdk/main.py
-  blob_sha: 541eca7ed91cff2e50f8301cc2a1d8d5c931e902
+  blob_sha: 1fb8c079cbb872d43205501ffd7f032a607d464c
   retrieved: true
 - type: source_file
   path: command-line/node/mic.d.ts

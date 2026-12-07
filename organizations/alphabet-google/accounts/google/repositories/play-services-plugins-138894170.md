@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T14:50:57+00:00
+- Captured: 2026-12-06T22:20:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 527
-- Forks at capture: 173
+- Forks at capture: 174
 - Last updated: 2026-11-12T16:32:13Z
-- Last pushed: 2026-11-24T00:22:40Z
+- Last pushed: 2026-12-01T00:37:03Z
 - Topics: dependencies, google-play-services, gradle
 
 ## Required manual review

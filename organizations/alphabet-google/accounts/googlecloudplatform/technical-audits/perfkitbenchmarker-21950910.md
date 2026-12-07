@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:04:42+00:00
+- Generated: 2026-12-07T02:20:58+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, Jinja, HTML, Shell, Lua, PowerShell, Dockerfile, Tcl, HCL, R, BitBake, TSQL
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: PyYAML, absl-py, anthropic, beautifulsoup4, blinker, colorlog, google-api-core, google-cloud-core, google-cloud-monitoring, google-genai, immutabledict, jinja2, numpy, openai, packaging, pandas, pint, python-dotenv, pytz, pywinrm, requests, rsa, scipy, seaborn, setuptools, six, timeout-decorator
 - Build/package tools: Docker build configuration, pip requirements file
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, requirements.txt, setup.py, tools/docker_images/Dockerfile, perfkitbenchmarker/data/llm_eval/requirements.txt, perfkitbenchmarker/providers/alicloud/requirements.txt
 - Sampled source files: perfkitbenchmarker/data/docker/agentic/adk-agent/main.py, perfkitbenchmarker/data/llm_eval/main.py, perfkitbenchmarker/scripts/messaging_service_scripts/common/app.py, hooks/lib/check-boilerplate.sh
 - Git tree state: captured
-- Evidence fingerprint: 2fefac211e68d77d725ba8f92b265382c84ed32883b388c072b6890f53f270fe
+- Evidence fingerprint: 5183e2c7b5f7f08f498c2a8f7cc26d86b648f5f16ec6cc77d4709e621cb83cd1
 
 ## Unverified / unknown
 

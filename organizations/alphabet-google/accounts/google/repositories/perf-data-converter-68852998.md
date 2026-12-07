@@ -6,8 +6,8 @@
 - Repository: [google/perf_data_converter](https://github.com/google/perf_data_converter)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/perf_data_converter/blob/master/README.md)
-- README blob SHA: 85c87d48f98973eb4782d46dcd97cc1ccc090ca8
-- README bytes captured: 1830
+- README blob SHA: 62a3aa213bccd9566957a4787b69f935e4d7e21e
+- README bytes captured: 1857
 - README truncated at capture limit: False
 - Repository ID: 68852998
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T14:12:32+00:00
+- Captured: 2026-12-06T22:10:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,8 +61,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 1,325,728 |
-| Starlark | 23,316 |
+| C++ | 1,399,692 |
+| Starlark | 23,212 |
 | Shell | 2,366 |
 | C | 1,467 |
 
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 348
 - Forks at capture: 68
 - Last updated: 2026-11-11T22:27:47Z
-- Last pushed: 2026-11-11T21:27:50Z
+- Last pushed: 2026-12-04T01:33:07Z
 - Topics: Not supplied
 
 ## Required manual review

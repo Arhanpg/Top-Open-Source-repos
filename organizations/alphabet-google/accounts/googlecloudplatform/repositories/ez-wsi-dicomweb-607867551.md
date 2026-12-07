@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T21:24:39+00:00
+- Captured: 2026-12-06T23:42:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,10 +57,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,659,919 |
+| Python | 1,703,753 |
 | Jupyter Notebook | 58,919 |
-| Starlark | 29,822 |
-| Dockerfile | 1,636 |
+| Starlark | 32,548 |
+| Dockerfile | 1,643 |
 | Shell | 1,519 |
 
 ## Build and dependency manifest paths
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - setup.py (capture: captured)
-- ez_wsi_dicomweb/requirements.txt (capture: captured) — dependency clues: absl-py, cachetools, certifi, charset-normalizer, dataclasses-json, google-api-core, google-auth, google-auth-httplib2, google-cloud-core, google-cloud-storage, google-crc32c, google-resumable-media, googleapis-common-protos, httplib2, idna, imagecodecs, marshmallow, mypy-extensions, numpy, opencv-python-headless
+- ez_wsi_dicomweb/requirements.txt (capture: captured) — dependency clues: absl-py, cachetools, certifi, cffi, charset-normalizer, cryptography, dataclasses-json, google-api-core, google-auth, google-auth-httplib2, google-cloud-core, google-cloud-storage, google-crc32c, google-resumable-media, googleapis-common-protos, httplib2, idna, imagecodecs, marshmallow, mypy-extensions
 - test_docker/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 44
+- Stars at capture: 45
 - Forks at capture: 5
-- Last updated: 2026-03-11T05:05:50Z
-- Last pushed: 2026-05-19T18:26:28Z
+- Last updated: 2026-12-02T06:50:32Z
+- Last pushed: 2026-12-04T21:46:13Z
 - Topics: Not supplied
 
 ## Required manual review

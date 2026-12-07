@@ -6,8 +6,8 @@
 - Repository: [awslabs/social-messaging-agent-runtime-toolkit](https://github.com/awslabs/social-messaging-agent-runtime-toolkit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/blob/main/README.md)
-- README blob SHA: 1f75c24458ab7b1a683c646965eb9ed446db1d49
-- README bytes captured: 25522
+- README blob SHA: fd2b26ab13390ea18d0bb8cb5006bc1f1cbf35c5
+- README bytes captured: 25512
 - README truncated at capture limit: False
 - Repository ID: 1398975570
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:22:41+00:00
+- Captured: 2026-12-07T01:18:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,10 +81,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,817,982 |
-| TypeScript | 371,395 |
-| HCL | 319,134 |
-| Makefile | 10,201 |
+| Python | 3,120,604 |
+| HCL | 424,090 |
+| TypeScript | 374,860 |
+| Makefile | 10,475 |
 | JavaScript | 2,957 |
 | Shell | 2,395 |
 | Dockerfile | 2,172 |
@@ -95,7 +95,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
-- pyproject.toml (capture: captured) — dependency clues: boto3, cryptography, pyyaml, rich
+- pyproject.toml (capture: captured) — dependency clues: boto3, cryptography, pyyaml, rich, tzdata
 - socialagent-admin-console/package.json (capture: captured) — dependency clues: @aws-amplify/ui-react, @cloudscape-design/components, @cloudscape-design/global-styles, @cloudscape-design/test-utils-core, @testing-library/jest-dom, @testing-library/react, @types/react, @types/react-dom, @vitejs/plugin-react, aws-amplify, jsdom, react, react-dom, typescript, vite, vitest
 - blueprints/appointment-scheduler/Dockerfile (capture: captured)
 - blueprints/appointment-scheduler/requirements.txt (capture: captured) — dependency clues: aws-opentelemetry-distro, bedrock-agentcore, boto3, strands-agents
@@ -111,9 +111,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 11
-- Forks at capture: 20
-- Last updated: 2026-11-21T15:44:51Z
-- Last pushed: 2026-11-27T17:38:16Z
+- Forks at capture: 26
+- Last updated: 2026-12-04T18:44:05Z
+- Last pushed: 2026-12-04T23:49:44Z
 - Topics: ai-agents, amazon-bedrock, aws, bedrock-agentcore, chatbot, generative-ai, terraform, whatsapp
 
 ## Required manual review

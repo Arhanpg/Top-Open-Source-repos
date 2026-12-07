@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T18:58:32+00:00'
-evidence_fingerprint: 461914d265e81a7ead8bd44443c6536cc69b9ae3cb3950aed8dd0f86bcd0ca1b
+generated_at: '2026-12-07T02:03:25+00:00'
+evidence_fingerprint: d15632484bdcd9cbac89ad16708cd92c9627e25b75cf64c26587936ec40f97f8
 repository_metadata:
   company: SAP
   account: SAP-samples
@@ -15,25 +15,24 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-06-16T16:01:16Z'
+  pushed_at: '2026-12-03T14:58:00Z'
   stars: 10
   readme_url: https://github.com/SAP-samples/btp-abap-cna/blob/main/README.md
   readme_path: README.md
-  readme_sha: 069531fc71bb30b2d7822cc258a48fb66873c68f
-  manifest_paths:
-  - whproxy/package.json
+  readme_sha: 2275d85fa757e2985b40febf3c781e7508bc0e23
+  manifest_paths: []
   source_files_inspected:
   - whproxy/app.js
   - serverless/bonus-calc.js
   repository_tree:
     status: captured
-    sha: fd07688f165b754ebfaffbed21553d9030ec3d07
+    sha: b1b4ad9175ea46c227c9e669148930c1f2206dc2
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: This is a reference application to demonstrate the cloud native capabilities of the ABAP RESTfull Application
-    Programming Model (RAP) leveraging all available runtimes from SAP Business Technology Platform (Cloud Foundry,
-    ABAP and Kyma) and some additional services such as Destination and Event Mesh.
+  purpose: '> All package.json and package-lock.json files in this repository have been renamed to package.txt and
+    package-lock.txt. After cloning the content, please rename them back to their original names and run an npm
+    audit fix --force after npm install.'
   why_used: A sample bonus calculation app,  written in RAP on SAP BTP ABAP Environment, consuming SAP Kyma and
     Cloud Foundry services.
   core_features: []
@@ -43,14 +42,8 @@ analysis:
     - ABAP
     - JavaScript
     frameworks_and_libraries: []
-    dependencies:
-    - axios
-    - body-parser
-    - cors
-    - express
-    - moment
-    build_and_package_tools:
-    - npm-compatible manifest
+    dependencies: []
+    build_and_package_tools: []
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -73,11 +66,7 @@ evidence_sources:
 - type: README
   url: https://github.com/SAP-samples/btp-abap-cna/blob/main/README.md
   path: README.md
-  blob_sha: 069531fc71bb30b2d7822cc258a48fb66873c68f
-  retrieved: true
-- type: manifest
-  path: whproxy/package.json
-  blob_sha: 6603e7a6c7debea35ee266884c68af208e3c26fd
+  blob_sha: 2275d85fa757e2985b40febf3c781e7508bc0e23
   retrieved: true
 - type: GitHub Languages API
   values:
@@ -86,7 +75,7 @@ evidence_sources:
     JavaScript: 3404
 - type: Git tree
   status: captured
-  sha: fd07688f165b754ebfaffbed21553d9030ec3d07
+  sha: b1b4ad9175ea46c227c9e669148930c1f2206dc2
   truncated: false
 - type: source_file
   path: whproxy/app.js

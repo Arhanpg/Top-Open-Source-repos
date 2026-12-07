@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/cloud-sql-proxy-operator](https://github.com/GoogleCloudPlatform/cloud-sql-proxy-operator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cloud-sql-proxy-operator/blob/main/README.md)
-- README blob SHA: 2d8c6e1118fc846e04969a2ca7dc0c3e594d1470
+- README blob SHA: ee87fc87ddbec2d35bd1bb19a617d7a16c641853
 - README bytes captured: 7381
 - README truncated at capture limit: False
 - Repository ID: 526268629
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:23:10+00:00
+- Captured: 2026-12-06T22:20:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 307,464 |
-| Shell | 30,516 |
+| Shell | 31,010 |
 | HCL | 28,003 |
 | Makefile | 23,533 |
 | Dockerfile | 1,134 |
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 121
 - Forks at capture: 20
 - Last updated: 2026-11-11T23:03:23Z
-- Last pushed: 2026-11-29T00:03:51Z
+- Last pushed: 2026-12-04T03:31:40Z
 - Topics: cloud-sql, cloud-sql-proxy, gke, google-kubernetes-engine, kubernetes, libraries
 
 ## Required manual review

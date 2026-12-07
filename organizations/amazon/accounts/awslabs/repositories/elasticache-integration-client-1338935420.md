@@ -6,8 +6,8 @@
 - Repository: [awslabs/elasticache-integration-client](https://github.com/awslabs/elasticache-integration-client)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/elasticache-integration-client/blob/main/README.md)
-- README blob SHA: 5a62ad608efbcb6da72522f1d31896b78a1f7a73
-- README bytes captured: 4059
+- README blob SHA: 65fe45292fb562658a69ebaf84560170cc97b6e9
+- README bytes captured: 4192
 - README truncated at capture limit: False
 - Repository ID: 1338935420
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T21:58:57+00:00
+- Captured: 2026-12-06T23:35:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,21 +57,23 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,062,845 |
-| TypeScript | 480,891 |
-| Python | 478,680 |
+| Java | 1,075,473 |
+| TypeScript | 487,807 |
+| Python | 479,576 |
+| C# | 183,077 |
 | JavaScript | 25,226 |
-| Shell | 3,263 |
+| Shell | 3,274 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- dotnet/Amazon.ElastiCache.Integrations.sln (capture: captured)
 - java/build.gradle.kts (capture: captured)
 - node/package.json (capture: captured) — dependency clues: @arethetypeswrong/cli, @aws-sdk/client-dynamodb, @aws-sdk/core, @aws-sdk/credential-providers, @aws-sdk/nested-clients, @aws/developer-toolkit-elasticache, @eslint/js, @marcbachmann/cel-js, @smithy/core, @smithy/hash-node, @smithy/signature-v4, @smithy/types, @types/node, @vitest/coverage-v8, eslint, prettier, publint, typescript, typescript-eslint, vitest
 - python/pyproject.toml (capture: captured) — dependency clues: boto3, botocore, build, cel-python, cryptography, developer-toolkit-elasticache, mypy, packaging, pytest, pytest-cov, ruff, twine
-- java/smoke/gradle/build.gradle.kts (capture: captured)
-- java/smoke/maven/pom.xml (capture: captured) — dependency clues: aws-elasticache-integration-client, aws-elasticache-integration-client-maven-smoke, exec-maven-plugin
+- dotnet/src/Amazon.ElastiCache.Integrations/Amazon.ElastiCache.Integrations.csproj (capture: captured)
+- dotnet/test/Amazon.ElastiCache.Integrations.Tests/Amazon.ElastiCache.Integrations.Tests.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -82,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 12
+- Stars at capture: 13
 - Forks at capture: 1
-- Last updated: 2026-11-18T14:36:56Z
-- Last pushed: 2026-11-25T19:35:27Z
+- Last updated: 2026-11-30T19:05:54Z
+- Last pushed: 2026-12-04T23:06:50Z
 - Topics: Not supplied
 
 ## Required manual review

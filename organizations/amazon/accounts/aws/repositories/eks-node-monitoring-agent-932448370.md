@@ -6,8 +6,8 @@
 - Repository: [aws/eks-node-monitoring-agent](https://github.com/aws/eks-node-monitoring-agent)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/eks-node-monitoring-agent/blob/main/README.md)
-- README blob SHA: ebc463182ca12660644b7e25fe1dee8d7c2910d2
-- README bytes captured: 7252
+- README blob SHA: 0a3579ecebff069183ac6a52906c537512306aaf
+- README bytes captured: 7660
 - README truncated at capture limit: False
 - Repository ID: 932448370
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:22:16+00:00
+- Captured: 2026-12-07T01:19:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,292,037 |
+| Go | 1,330,555 |
 | Shell | 21,647 |
 | Makefile | 16,844 |
 | Dockerfile | 6,720 |
@@ -97,9 +97,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 99
-- Forks at capture: 57
+- Forks at capture: 59
 - Last updated: 2026-11-17T21:30:35Z
-- Last pushed: 2026-11-25T19:27:35Z
+- Last pushed: 2026-12-05T00:14:04Z
 - Topics: Not supplied
 
 ## Required manual review

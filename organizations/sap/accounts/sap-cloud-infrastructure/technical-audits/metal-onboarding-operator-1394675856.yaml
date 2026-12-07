@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-30T02:03:22+00:00'
-evidence_fingerprint: 9e0773700fed7b643bacdd24c0ff4fe2a0ea447ce0b6655b6bb665640cf2a40f
+generated_at: '2026-12-07T02:08:48+00:00'
+evidence_fingerprint: 2a7957042357a5431582a75a63185ee8279711c054c7bfb1f140294c5dcbd957
 repository_metadata:
   company: SAP
   account: SAP-cloud-infrastructure
@@ -10,15 +10,15 @@ repository_metadata:
   url: https://github.com/SAP-cloud-infrastructure/metal-onboarding-operator
   description: Onboarding operator for the Metal-API
   default_branch: main
-  license_spdx: null
+  license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-27T15:28:21Z'
+  pushed_at: '2026-12-04T18:48:48Z'
   stars: 1
   readme_url: https://github.com/SAP-cloud-infrastructure/metal-onboarding-operator/blob/main/README.md
   readme_path: README.md
-  readme_sha: 1f5b075f17c643cb14d209a9d6962827ed35ba94
+  readme_sha: 9b05ea30fe1af40eaaa132374010b5e8dbb6a1e6
   manifest_paths:
   - Dockerfile
   - go.mod
@@ -31,11 +31,12 @@ repository_metadata:
   - api/v1alpha1/groupversion_info.go
   repository_tree:
     status: captured
-    sha: 047446ef43a9e5270e5408386fff7eab99807278
+    sha: 3e0f2517ed7f576ae156d40416f51c608c891300
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: '// TODO(user): Add simple overview of use/purpose'
+  purpose: 'SPDX-FileCopyrightText: 2026 SAP SE or an SAP affiliate company and metal-onboarding-operator contributors
+    SPDX-License-Identifier: Apache-2.0 -->'
   why_used: Onboarding operator for the Metal-API
   core_features: []
   technology_stack:
@@ -167,11 +168,11 @@ evidence_sources:
 - type: README
   url: https://github.com/SAP-cloud-infrastructure/metal-onboarding-operator/blob/main/README.md
   path: README.md
-  blob_sha: 1f5b075f17c643cb14d209a9d6962827ed35ba94
+  blob_sha: 9b05ea30fe1af40eaaa132374010b5e8dbb6a1e6
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: 74b169dba92b2dbdd6698053bd74e6ca975261b1
+  blob_sha: f292d66515a92136e6eabca11d1c183602ed8886
   retrieved: true
 - type: manifest
   path: go.mod
@@ -179,7 +180,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: 255a926a53dbc1ff488cedfa16c1db494360006c
+  blob_sha: 145881fb46f6e2f4862b0e2d04177218717478ee
   retrieved: true
 - type: manifest
   path: dev/fake-redfish/Dockerfile
@@ -187,23 +188,23 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 96815
-    Makefile: 12519
+    Go: 92339
+    Makefile: 12667
     Shell: 3432
-    Starlark: 2884
-    Dockerfile: 1658
+    Starlark: 3032
+    Dockerfile: 1806
     Go Template: 1478
 - type: Git tree
   status: captured
-  sha: 047446ef43a9e5270e5408386fff7eab99807278
+  sha: 3e0f2517ed7f576ae156d40416f51c608c891300
   truncated: false
 - type: source_file
   path: cmd/main.go
-  blob_sha: 1fbb37f9dbec69f35e0b898883ec142afc76d3bf
+  blob_sha: d73f218146a955683f1fa5eb92a9a6e06bba8a6c
   retrieved: true
 - type: source_file
   path: dev/fake-redfish/main.go
-  blob_sha: fe1c9ee315a65ca46b24148746ffcefcf2b63347
+  blob_sha: 806f4e398670381a14aa12a1e00c06dd36b9ba44
   retrieved: true
 - type: source_file
   path: .devcontainer/post-install.sh
@@ -211,5 +212,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: api/v1alpha1/groupversion_info.go
-  blob_sha: 09dad8fbfb74766c9c0e084819ea9502f72b0cb8
+  blob_sha: c8463886a3b11eb69e26adaf1b5335199569f1cf
   retrieved: true

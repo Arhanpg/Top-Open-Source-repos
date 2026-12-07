@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/media-search-solution](https://github.com/GoogleCloudPlatform/media-search-solution)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/media-search-solution/blob/main/README.md)
-- README blob SHA: 44d8be832ae83a0d2246d5ead4217c71b215dc12
-- README bytes captured: 19807
+- README blob SHA: e164b1d171ea2ac7d03a07a9419899838b24a152
+- README bytes captured: 20978
 - README truncated at capture limit: False
 - Repository ID: 1031702910
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T21:55:56+00:00
+- Captured: 2026-12-07T01:43:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,6 +54,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - **4.1 Updating the prompt:**
 - 5. Cleaning Up a Media File
 - 6. Re-running Media Analysis
+- 7. Upgrading an Existing Deployment to a New Embedding Model
+- Show how many segments need new embeddings
+- Generate and insert them
 
 ## README section evidence excerpts
 
@@ -81,12 +84,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 160,236 |
+| Go | 189,452 |
+| Starlark | 35,825 |
 | HCL | 34,250 |
-| Starlark | 33,218 |
-| TypeScript | 29,847 |
+| TypeScript | 30,842 |
 | Shell | 18,378 |
-| Dockerfile | 6,323 |
+| Dockerfile | 7,201 |
 | CSS | 3,288 |
 | JavaScript | 1,422 |
 | HTML | 1,406 |
@@ -96,7 +99,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/bigquery, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/monitoring, cloud.google.com/go/pubsub, cloud.google.com/go/storage, cloud.google.com/go/trace, github.com/BurntSushi/toml, github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/trace, github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping, github.com/apache/arrow/go/v15, github.com/bytedance/sonic, github.com/bytedance/sonic/loader, github.com/cloudwego/base64x, github.com/cloudwego/iasm
+- go.mod (capture: captured) — dependency clues: cel.dev/expr, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/bigquery, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/monitoring, cloud.google.com/go/pubsub, cloud.google.com/go/pubsub/v2, cloud.google.com/go/storage, cloud.google.com/go/trace, github.com/BurntSushi/toml, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/trace, github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping, github.com/apache/arrow-go/v18, github.com/bytedance/gopkg, github.com/bytedance/sonic, github.com/bytedance/sonic/loader
 - analyze/steps/analysis/Dockerfile (capture: captured)
 - analyze/steps/proxy/Dockerfile (capture: captured)
 - web/apps/media-search/package.json (capture: captured) — dependency clues: @bazel/ibazel, @emotion/react, @emotion/styled, @eslint/js, @mui/icons-material, @mui/material, @types/react, @types/react-dom, @vitejs/plugin-react, @vitejs/plugin-react-swc, axios, eslint, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, react, react-dom, react-drag-drop-files, react-router-dom, tsconfig-to-swcconfig
@@ -111,9 +114,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 13
-- Forks at capture: 5
+- Forks at capture: 6
 - Last updated: 2026-09-04T05:56:57Z
-- Last pushed: 2026-07-02T16:02:29Z
+- Last pushed: 2026-12-03T17:57:14Z
 - Topics: Not supplied
 
 ## Required manual review

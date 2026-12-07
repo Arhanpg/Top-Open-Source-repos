@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:54:37+00:00'
-evidence_fingerprint: 217be7f119c19dfacfe132874e9e37ce3cc81b7c85b31c271854076523cb8770
+generated_at: '2026-12-07T02:11:52+00:00'
+evidence_fingerprint: dc31b77c8ac4c05d1faede129a143f03a1ee38d392168ae50416049b734e69ab
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -66,7 +66,11 @@ analysis:
     evidence:
     - README.md#Key Features
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - Shell
+    - Dockerfile
+    - PowerShell
     frameworks_and_libraries: []
     dependencies:
     - github.com/Masterminds/semver/v3
@@ -167,7 +171,11 @@ evidence_sources:
   blob_sha: 3d600e37a7ac3bb3992f1446811f861588850f14
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 660852
+    Shell: 21585
+    Dockerfile: 14239
+    PowerShell: 9210
 - type: Git tree
   status: captured
   sha: 6250c5fbc77da899697cdc8b5f1ba1fde27e6de7

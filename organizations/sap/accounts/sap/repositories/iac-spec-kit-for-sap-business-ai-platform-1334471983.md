@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:25:02+00:00
+- Captured: 2026-12-06T22:29:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 1
 - Last updated: 2026-11-12T10:28:48Z
-- Last pushed: 2026-11-27T10:25:00Z
+- Last pushed: 2026-12-04T19:13:36Z
 - Topics: ai, business-ai-platform, claude, copilot, iac, llm, sap, sdd, spec-kit, terraform
 
 ## Required manual review

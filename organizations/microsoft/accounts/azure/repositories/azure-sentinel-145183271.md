@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:36:57+00:00
+- Captured: 2026-12-07T01:31:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,9 +56,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | HTML | 23,526,365 |
-| Python | 13,919,848 |
+| Python | 14,289,762 |
 | Jupyter Notebook | 5,537,874 |
-| PowerShell | 3,525,458 |
+| PowerShell | 3,530,820 |
 | C# | 636,244 |
 | TypeScript | 269,909 |
 | Bicep | 208,171 |
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 6274
-- Forks at capture: 3910
-- Last updated: 2026-11-28T14:33:02Z
-- Last pushed: 2026-11-29T04:03:06Z
+- Stars at capture: 6279
+- Forks at capture: 3922
+- Last updated: 2026-12-04T16:48:19Z
+- Last pushed: 2026-12-06T04:02:55Z
 - Topics: cybersecurity, sample-code
 
 ## Required manual review

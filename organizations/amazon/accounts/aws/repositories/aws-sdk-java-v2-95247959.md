@@ -6,8 +6,8 @@
 - Repository: [aws/aws-sdk-java-v2](https://github.com/aws/aws-sdk-java-v2)
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws/aws-sdk-java-v2/blob/master/README.md)
-- README blob SHA: 5867aeff098ed44352c22177b4ddac4dd72c898f
-- README bytes captured: 52976
+- README blob SHA: 46303965f5e5569343be3e2f335028d00781346c
+- README bytes captured: 52972
 - README truncated at capture limit: False
 - Repository ID: 95247959
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:22:33+00:00
+- Captured: 2026-12-06T23:51:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,11 +67,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 38,996,723 |
+| Java | 39,841,586 |
 | Python | 63,038 |
 | Gherkin | 22,313 |
 | Shell | 10,763 |
-| HTML | 5,085 |
+| HTML | 5,589 |
 | CSS | 1,704 |
 | Scilab | 1,326 |
 | Batchfile | 756 |
@@ -82,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - pom.xml (capture: captured) — dependency clues: ${project.artifactId}, ant, aws-sdk-java-pom, build-helper-maven-plugin, build-tools, central-publishing-maven-plugin, checkstyle, jacoco-maven-plugin, japicmp-maven-plugin, maven-archetype-plugin, maven-checkstyle-plugin, maven-compiler-plugin, maven-dependency-plugin, maven-enforcer-plugin, maven-failsafe-plugin, maven-gpg-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-resources-plugin, maven-surefire-plugin
 - archetypes/pom.xml (capture: captured) — dependency clues: archetypes, aws-sdk-java-pom
-- aws-sdk-java/pom.xml (capture: captured) — dependency clues: abusesignal, accessanalyzer, account, accountaccess, accountaccessruntime, acm, acmpca, agentdiscovery, agentregistry, agentregistrycontrol, aiops, amp, amplify, amplifybackend, amplifyuibuilder, apache-client, apigateway, apigatewaymanagementapi, apigatewayv2, apiportal
+- aws-sdk-java/pom.xml (capture: captured) — dependency clues: abusesignal, accessanalyzer, account, accountaccess, accountaccessruntime, acm, acmpca, agentdiscovery, agentregistry, agentregistrycontrol, aiops, amp, amplify, amplifybackend, amplifygen3, amplifyuibuilder, apache-client, apigateway, apigatewaymanagementapi, apigatewayv2
 - bom-internal/pom.xml (capture: captured) — dependency clues: DynamoDBLocal, archunit, archunit-junit5, assertj-core, aws-sdk-java-pom, bom-internal, byte-buddy, checkstyle, commons-cli, commons-codec, commons-io, commons-lang, commons-lang3, equalsverifier, guava, hamcrest-all, hamcrest-core, http2-server, httpclient, httpclient5
-- bom/pom.xml (capture: captured) — dependency clues: abusesignal, accessanalyzer, account, accountaccess, accountaccessruntime, acm, acmpca, agentdiscovery, agentregistry, agentregistrycontrol, aiops, amp, amplify, amplifybackend, amplifyuibuilder, annotations, apache-client, apache5-client, apigateway, apigatewaymanagementapi
+- bom/pom.xml (capture: captured) — dependency clues: abusesignal, accessanalyzer, account, accountaccess, accountaccessruntime, acm, acmpca, agentdiscovery, agentregistry, agentregistrycontrol, aiops, amp, amplify, amplifybackend, amplifygen3, amplifyuibuilder, annotations, apache-client, apache5-client, apigateway
 - build-tools/pom.xml (capture: captured) — dependency clues: build-helper-maven-plugin, build-tools, checkstyle, junit-jupiter, maven-compiler-plugin, maven-deploy-plugin, maven-javadoc-plugin, maven-surefire-plugin, spotbugs
 
 - Manifest scan truncated by GitHub: False
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2633
-- Forks at capture: 1053
-- Last updated: 2026-11-25T10:32:22Z
-- Last pushed: 2026-11-27T22:08:12Z
+- Stars at capture: 2635
+- Forks at capture: 1054
+- Last updated: 2026-12-04T17:47:45Z
+- Last pushed: 2026-12-05T01:07:37Z
 - Topics: amazon, aws, aws-sdk, hacktoberfest, java
 
 ## Required manual review

@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:24:04+00:00'
+evidence_fingerprint: 7b5a6e2420533e32ce52de263725f1d7f473ffd2b92baeebc890f3774cccb26e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AccessorFramework
+  repository_id: 205215545
+  url: https://github.com/microsoft/AccessorFramework
+  description: A C++ SDK for building cyber-physical applications using the Accessor Model
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-02-25T22:22:00Z'
+  stars: 15
+  readme_url: https://github.com/microsoft/AccessorFramework/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 974b5ddba93c1ce58218a58772b34aae75444721
+  manifest_paths:
+  - CMakeLists.txt
+  - test/CMakeLists.txt
+  source_files_inspected:
+  - src/Accessor.cpp
+  - src/AccessorImpl.cpp
+  - src/AccessorImpl.h
+  - src/AtomicAccessorImpl.cpp
+  repository_tree:
+    status: captured
+    sha: e1ccb4eb3e61c51d7750966deac7e09e50925018
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Accessor Framework is a C++ SDK that empowers cyber-physical system application developers to build
+    their applications using the Accessor Model, a component-based programming model originally conceived by researchers
+    at the Industrial Cyber-Physical Systems Center (iCyPhy) at UC Berkeley.
+  why_used: A C++ SDK for building cyber-physical applications using the Accessor Model
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Accessor.cpp,
+    src/AccessorImpl.cpp, src/AccessorImpl.h, src/AtomicAccessorImpl.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AccessorFramework/blob/master/README.md
+  path: README.md
+  blob_sha: 974b5ddba93c1ce58218a58772b34aae75444721
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: a1ef741d5766c95c3b2fc3bc581f918f2e281c23
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: e0ae6ca1bc92fb02056cc2415a8ea11b0dcb232c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 123809
+    CMake: 6950
+- type: Git tree
+  status: captured
+  sha: e1ccb4eb3e61c51d7750966deac7e09e50925018
+  truncated: false
+- type: source_file
+  path: src/Accessor.cpp
+  blob_sha: 065a0be25de2956b492977dc61e12bcd1919ab3f
+  retrieved: true
+- type: source_file
+  path: src/AccessorImpl.cpp
+  blob_sha: 9509cce8d9b10285b4bad4869a89fae02f74d5fa
+  retrieved: true
+- type: source_file
+  path: src/AccessorImpl.h
+  blob_sha: 59683450441cdef2dd8e89e6a0f9c3e4e0ac868a
+  retrieved: true
+- type: source_file
+  path: src/AtomicAccessorImpl.cpp
+  blob_sha: bd4159f519ea58e12b3bea31bb78b93df5fbcd23
+  retrieved: true

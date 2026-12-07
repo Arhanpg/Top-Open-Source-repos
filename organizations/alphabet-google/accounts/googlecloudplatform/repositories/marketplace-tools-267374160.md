@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:54:13+00:00
+- Captured: 2026-12-07T01:40:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,11 +62,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Starlark | 99,778 |
-| Go | 90,033 |
+| Go | 209,529 |
+| Starlark | 101,868 |
 | Shell | 4,120 |
 | Makefile | 2,463 |
-| Dockerfile | 1,364 |
+| Dockerfile | 1,664 |
 | Ruby | 1,171 |
 
 ## Build and dependency manifest paths
@@ -91,8 +91,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 25
 - Forks at capture: 17
-- Last updated: 2026-04-24T04:58:51Z
-- Last pushed: 2026-11-24T19:33:19Z
+- Last updated: 2026-11-30T19:26:27Z
+- Last pushed: 2026-12-03T23:44:48Z
 - Topics: Not supplied
 
 ## Required manual review

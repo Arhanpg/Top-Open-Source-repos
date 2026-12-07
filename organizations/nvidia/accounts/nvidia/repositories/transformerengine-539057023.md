@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:59:38+00:00
+- Captured: 2026-12-06T23:24:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,12 +47,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 11,784,659 |
-| Cuda | 4,561,420 |
-| C++ | 2,208,077 |
-| C | 306,691 |
-| Shell | 89,495 |
-| CMake | 56,634 |
+| Python | 12,261,989 |
+| Cuda | 4,553,658 |
+| C++ | 2,100,766 |
+| C | 260,461 |
+| Shell | 92,034 |
+| CMake | 56,733 |
 | Standard ML | 4,809 |
 
 ## Build and dependency manifest paths
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3621
-- Forks at capture: 908
-- Last updated: 2026-11-28T23:30:42Z
-- Last pushed: 2026-11-27T14:11:27Z
+- Stars at capture: 3631
+- Forks at capture: 912
+- Last updated: 2026-12-06T02:02:25Z
+- Last pushed: 2026-12-05T18:27:31Z
 - Topics: cuda, deep-learning, fp4, fp8, gpu, jax, machine-learning, python, pytorch
 
 ## Required manual review

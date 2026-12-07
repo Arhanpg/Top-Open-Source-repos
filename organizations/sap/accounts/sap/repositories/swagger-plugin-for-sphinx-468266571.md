@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:14:28+00:00
+- Captured: 2026-12-07T00:26:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 7
 - Last updated: 2026-11-12T03:46:49Z
-- Last pushed: 2026-11-28T02:26:12Z
+- Last pushed: 2026-12-05T01:46:32Z
 - Topics: openapi, plugin, sphinx, sphinx-extension, swagger, swagger-ui
 
 ## Required manual review

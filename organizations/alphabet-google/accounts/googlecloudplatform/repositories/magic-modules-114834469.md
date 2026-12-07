@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:51:25+00:00
+- Captured: 2026-12-07T01:36:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -45,14 +45,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go Template | 5,844,013 |
-| Go | 1,866,093 |
-| Python | 215,255 |
-| Shell | 51,198 |
+| Go Template | 6,020,842 |
+| Go | 1,929,659 |
+| Python | 220,561 |
+| Shell | 51,975 |
 | HCL | 22,177 |
 | Starlark | 18,313 |
 | Makefile | 7,928 |
-| Dockerfile | 3,741 |
+| Dockerfile | 3,562 |
 | Kotlin | 789 |
 
 ## Build and dependency manifest paths
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 979
-- Forks at capture: 2607
-- Last updated: 2026-11-25T21:59:24Z
-- Last pushed: 2026-11-25T21:31:56Z
+- Stars at capture: 980
+- Forks at capture: 2612
+- Last updated: 2026-12-05T02:59:01Z
+- Last pushed: 2026-12-05T01:02:46Z
 - Topics: gcp, go, golang, google-cloud, googlecloud, googlecloudplatform, magic-modules, terraform
 
 ## Required manual review

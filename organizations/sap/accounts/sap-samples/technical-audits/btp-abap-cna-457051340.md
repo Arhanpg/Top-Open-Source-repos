@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:58:32+00:00
+- Generated: 2026-12-07T02:03:25+00:00
 
 ## Project purpose
 
-This is a reference application to demonstrate the cloud native capabilities of the ABAP RESTfull Application Programming Model (RAP) leveraging all available runtimes from SAP Business Technology Platform (Cloud Foundry, ABAP and Kyma) and some additional services such as Destination and Event Mesh.
+> All package.json and package-lock.json files in this repository have been renamed to package.txt and package-lock.txt. After cloning the content, please rename them back to their original names and run an npm audit fix --force after npm install.
 
 ## Why this project is used
 
@@ -24,8 +24,8 @@ No separately supported feature list extracted.
 
 - Languages: ABAP CDS, ABAP, JavaScript
 - Frameworks/libraries: Unknown / not established
-- Dependency names: axios, body-parser, cors, express, moment
-- Build/package tools: npm-compatible manifest
+- Dependency names: Unknown / not established
+- Build/package tools: Unknown / not established
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
 - Infrastructure: Unknown / not established
@@ -50,11 +50,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/SAP-samples/btp-abap-cna/blob/main/README.md
-- README SHA: 069531fc71bb30b2d7822cc258a48fb66873c68f
-- Manifests: whproxy/package.json
+- README SHA: 2275d85fa757e2985b40febf3c781e7508bc0e23
+- Manifests: none
 - Sampled source files: whproxy/app.js, serverless/bonus-calc.js
 - Git tree state: captured
-- Evidence fingerprint: 461914d265e81a7ead8bd44443c6536cc69b9ae3cb3950aed8dd0f86bcd0ca1b
+- Evidence fingerprint: d15632484bdcd9cbac89ad16708cd92c9627e25b75cf64c26587936ec40f97f8
 
 ## Unverified / unknown
 

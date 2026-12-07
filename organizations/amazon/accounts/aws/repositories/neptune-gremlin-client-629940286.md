@@ -6,8 +6,8 @@
 - Repository: [aws/neptune-gremlin-client](https://github.com/aws/neptune-gremlin-client)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/neptune-gremlin-client/blob/main/README.md)
-- README blob SHA: faa29aaf675a7360c60878dd55bc30f25b29bc3e
-- README bytes captured: 86916
+- README blob SHA: 7a24f3adeed3badc3be42c1ac1078d20bf55d39e
+- README bytes captured: 90036
 - README truncated at capture limit: False
 - Repository ID: 629940286
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:45:36+00:00
+- Captured: 2026-12-07T01:46:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,16 +84,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 362,735 |
+| Java | 419,103 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pom.xml (capture: captured) — dependency clues: maven-compiler-plugin, neptune-gremlin-client
-- gremlin-client-demo/pom.xml (capture: captured) — dependency clues: airline, aws-lambda-java-core, gremlin-client, gremlin-client-demo, junit, maven-clean-plugin, maven-deploy-plugin, maven-install-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-resources-plugin, maven-shade-plugin, maven-site-plugin, maven-source-plugin, maven-surefire-plugin, slf4j-simple
-- gremlin-client/pom.xml (capture: captured) — dependency clues: amazon-neptune-sigv4-signer, aws-core, central-publishing-maven-plugin, git-commit-id-maven-plugin, gremlin-client, gremlin-driver, jackson-databind, junit, lambda, maven-assembly-plugin, maven-compiler-plugin, maven-gpg-plugin, maven-javadoc-plugin, maven-source-plugin, mockito-core, neptune, neptunedata, retry4j, sdk-core, utils
-- neptune-endpoints-info-lambda/pom.xml (capture: captured) — dependency clues: aws-lambda-java-core, central-publishing-maven-plugin, gremlin-client, junit, maven-clean-plugin, maven-deploy-plugin, maven-gpg-plugin, maven-install-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-resources-plugin, maven-shade-plugin, maven-site-plugin, maven-source-plugin, maven-surefire-plugin, neptune-endpoints-info-lambda
+- pom.xml (capture: captured) — dependency clues: neptune-gremlin-client
+- gremlin-client-demo/pom.xml (capture: captured) — dependency clues: airline, aws-lambda-java-core, gremlin-client, gremlin-client-demo, junit, maven-clean-plugin, maven-compiler-plugin, maven-deploy-plugin, maven-install-plugin, maven-jar-plugin, maven-resources-plugin, maven-shade-plugin, maven-site-plugin, maven-surefire-plugin, slf4j-simple
+- gremlin-client/pom.xml (capture: captured) — dependency clues: amazon-neptune-sigv4-signer, aws-core, central-publishing-maven-plugin, git-commit-id-maven-plugin, gremlin-client, gremlin-driver, jackson-databind, junit, lambda, maven-assembly-plugin, maven-clean-plugin, maven-compiler-plugin, maven-deploy-plugin, maven-gpg-plugin, maven-install-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-resources-plugin, maven-site-plugin, maven-source-plugin
+- neptune-endpoints-info-lambda/pom.xml (capture: captured) — dependency clues: aws-lambda-java-core, central-publishing-maven-plugin, gremlin-client, junit, maven-clean-plugin, maven-compiler-plugin, maven-deploy-plugin, maven-gpg-plugin, maven-install-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-resources-plugin, maven-shade-plugin, maven-site-plugin, maven-source-plugin, maven-surefire-plugin, mockito-core, neptune-endpoints-info-lambda
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -107,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 12
 - Last updated: 2026-08-25T11:20:29Z
-- Last pushed: 2026-11-25T15:35:36Z
+- Last pushed: 2026-12-02T12:08:41Z
 - Topics: amazon-neptune, aws-neptune, gremlin, tinkerpop
 
 ## Required manual review

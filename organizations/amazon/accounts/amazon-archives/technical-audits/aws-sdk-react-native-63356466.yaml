@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:15:37+00:00'
+evidence_fingerprint: 46d52a3341c65fd520bdf4249b2ee57a9f0fa117ad7280bb2b9e734a8f1089a5
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-sdk-react-native
+  repository_id: 63356466
+  url: https://github.com/amazon-archives/aws-sdk-react-native
+  description: AWS SDK for React Native (developer preview)
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-09-14T07:48:28Z'
+  stars: 619
+  readme_url: https://github.com/amazon-archives/aws-sdk-react-native/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a9dca812b7f02a3e44c311617241e0bfb3d2b7cb
+  manifest_paths:
+  - Core/package.json
+  - DynamoDB/package.json
+  - Lambda/package.json
+  - SNS/package.json
+  - TransferUtility/package.json
+  - UserPools/package.json
+  source_files_inspected:
+  - Core/example/app/index.js
+  - Core/src/index.js
+  - DynamoDB/src/index.js
+  - Lambda/src/index.js
+  repository_tree:
+    status: captured
+    sha: c65154b87b33e142e0273d44892a1470eaf3f539
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Attention**: Please use the AWS Amplify library for React Native development of new projects on AWS.'
+  why_used: AWS SDK for React Native (developer preview)
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Java
+    - Objective-C
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk-react-native-core
+    - babel-jest
+    - babel-preset-react-native
+    - jest
+    - react
+    - react-native
+    - react-native-prompt
+    - react-test-renderer
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Core/example/app/index.js,
+    Core/src/index.js, DynamoDB/src/index.js, Lambda/src/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-sdk-react-native/blob/master/README.md
+  path: README.md
+  blob_sha: a9dca812b7f02a3e44c311617241e0bfb3d2b7cb
+  retrieved: true
+- type: manifest
+  path: Core/package.json
+  blob_sha: 876ab19b3e2a6074979ed70c459a04b33db015d6
+  retrieved: true
+- type: manifest
+  path: DynamoDB/package.json
+  blob_sha: 60f780ffd3da7c623d7e0396e25944f069d5e3a6
+  retrieved: true
+- type: manifest
+  path: Lambda/package.json
+  blob_sha: f76f45fb1cc3058f27844bb0a0f45c11385b8356
+  retrieved: true
+- type: manifest
+  path: SNS/package.json
+  blob_sha: 0321f5a378e5c9781d27f7ac85ce374c60f33a3e
+  retrieved: true
+- type: manifest
+  path: TransferUtility/package.json
+  blob_sha: 2a718a4a2b20f9cebae5bfea83dbe33fa8048354
+  retrieved: true
+- type: manifest
+  path: UserPools/package.json
+  blob_sha: 5f93c092d7397c96d67bf1bfc5bd8b15fcff38e9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 169200
+    Java: 123913
+    Objective-C: 118441
+    Python: 9073
+- type: Git tree
+  status: captured
+  sha: c65154b87b33e142e0273d44892a1470eaf3f539
+  truncated: false
+- type: source_file
+  path: Core/example/app/index.js
+  blob_sha: 7abc03e79b2f8ffe70b0d8be7b988ef3c3becc5f
+  retrieved: true
+- type: source_file
+  path: Core/src/index.js
+  blob_sha: 3780e661adf1e2068d37ff72b2a336f9b72c6992
+  retrieved: true
+- type: source_file
+  path: DynamoDB/src/index.js
+  blob_sha: c7b33ce2f753c19ea1551a159f8c18a3550019b8
+  retrieved: true
+- type: source_file
+  path: Lambda/src/index.js
+  blob_sha: 7761b128bddfd9e87e24e3961ffa219390c5b3ba
+  retrieved: true

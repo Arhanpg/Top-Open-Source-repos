@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T08:26:42+00:00
+- Generated: 2026-12-07T02:03:17+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: .github/workflows/markdownlint/md901.js
 - Git tree state: captured
-- Evidence fingerprint: 8451368fa0b561921c031b7f43b789f023bbabc8b002a43100449489b1ee794b
+- Evidence fingerprint: 1f375845fb7c762061c517aa25c123bc36eca9f01005d2bc75001ace8ef48bfa
 
 ## Unverified / unknown
 

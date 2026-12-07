@@ -6,8 +6,8 @@
 - Repository: [aws/bedrock-agentcore-sdk-typescript](https://github.com/aws/bedrock-agentcore-sdk-typescript)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/bedrock-agentcore-sdk-typescript/blob/main/README.md)
-- README blob SHA: 7299141529f0a4d888f961ea5d1295f20d4a8b58
-- README bytes captured: 9880
+- README blob SHA: 7c66b8f6821f883f2d971784d6f8f57013eb4038
+- README bytes captured: 9903
 - README truncated at capture limit: False
 - Repository ID: 1100999807
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:49:51+00:00
+- Captured: 2026-12-07T00:40:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 966,035 |
+| TypeScript | 1,139,332 |
 | JavaScript | 29,705 |
 | Python | 13,543 |
 | HTML | 589 |
@@ -92,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 101
 - Forks at capture: 39
 - Last updated: 2026-11-16T18:15:22Z
-- Last pushed: 2026-11-25T19:15:46Z
+- Last pushed: 2026-12-03T18:15:15Z
 - Topics: Not supplied
 
 ## Required manual review

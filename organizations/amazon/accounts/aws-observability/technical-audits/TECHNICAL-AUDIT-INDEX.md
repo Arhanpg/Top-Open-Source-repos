@@ -1,10 +1,10 @@
 # Technical audits — aws-observability
 
-Updated: 2026-12-06T15:04:12+00:00
+Updated: 2026-12-07T02:24:55+00:00
 
 ## Status counts
 
-- evidence_only: 34
+- evidence_only: 35
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -40,6 +40,7 @@ Updated: 2026-12-06T15:04:12+00:00
 | aws-rum-web-406148973 | evidence_only | [aws-rum-web-406148973.md](aws-rum-web-406148973.md) | [aws-rum-web-406148973.yaml](aws-rum-web-406148973.yaml) |
 | aws-sigv4-proxy-admission-controller-288855626 | evidence_only | [aws-sigv4-proxy-admission-controller-288855626.md](aws-sigv4-proxy-admission-controller-288855626.md) | [aws-sigv4-proxy-admission-controller-288855626.yaml](aws-sigv4-proxy-admission-controller-288855626.yaml) |
 | cdk-aws-observability-accelerator-639370870 | evidence_only | [cdk-aws-observability-accelerator-639370870.md](cdk-aws-observability-accelerator-639370870.md) | [cdk-aws-observability-accelerator-639370870.yaml](cdk-aws-observability-accelerator-639370870.yaml) |
+| cloudwatch-omni-experiments-sdk-python-1465740383 | evidence_only | [cloudwatch-omni-experiments-sdk-python-1465740383.md](cloudwatch-omni-experiments-sdk-python-1465740383.md) | [cloudwatch-omni-experiments-sdk-python-1465740383.yaml](cloudwatch-omni-experiments-sdk-python-1465740383.yaml) |
 | cloudwatch-plugin-otel-go-1388159018 | evidence_only | [cloudwatch-plugin-otel-go-1388159018.md](cloudwatch-plugin-otel-go-1388159018.md) | [cloudwatch-plugin-otel-go-1388159018.yaml](cloudwatch-plugin-otel-go-1388159018.yaml) |
 | github-559009922 | insufficient_evidence | [github-559009922.md](github-559009922.md) | [github-559009922.yaml](github-559009922.yaml) |
 | helm-charts-761293662 | evidence_only | [helm-charts-761293662.md](helm-charts-761293662.md) | [helm-charts-761293662.yaml](helm-charts-761293662.yaml) |

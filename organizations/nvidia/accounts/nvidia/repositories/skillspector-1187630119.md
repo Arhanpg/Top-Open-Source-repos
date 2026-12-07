@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/SkillSpector/blob/main/README.md)
-- README blob SHA: 8f77af406fd00b7dbef1d69fb44f96685c2fcd2a
-- README bytes captured: 78465
+- README blob SHA: 8ec2e9ced08ca1305c908126002e6c1be60394b7
+- README bytes captured: 78377
 - README truncated at capture limit: False
 - Repository ID: 1187630119
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:40:24+00:00
+- Captured: 2026-12-06T22:40:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 12,149,123 |
+| Python | 12,339,302 |
 | TypeScript | 62,788 |
 | JavaScript | 22,248 |
 | YARA | 19,550 |
@@ -118,10 +118,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 28113
-- Forks at capture: 2526
-- Last updated: 2026-11-29T08:56:12Z
-- Last pushed: 2026-11-28T13:38:43Z
+- Stars at capture: 28909
+- Forks at capture: 2618
+- Last updated: 2026-12-06T08:26:09Z
+- Last pushed: 2026-12-04T10:21:36Z
 - Topics: agent-security, agent-skills, agentic-ai, ai-security, claude-code, mcp, prompt-injection, security-scanner, security-tools, security-workflow, supply-chain-security
 
 ## Required manual review

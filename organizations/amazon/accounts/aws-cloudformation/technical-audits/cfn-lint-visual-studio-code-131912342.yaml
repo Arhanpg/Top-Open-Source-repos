@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:16:25+00:00'
+evidence_fingerprint: c6448f1b56a7e03da7722e3a6eab2a73cdd3dd1317b369eacc629d20bb91d3d7
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/cfn-lint-visual-studio-code
+  repository_id: 131912342
+  url: https://github.com/aws-cloudformation/cfn-lint-visual-studio-code
+  description: CloudFormation Linter IDE integration, autocompletion, and documentation
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-06T08:06:42Z'
+  stars: 291
+  readme_url: https://github.com/aws-cloudformation/cfn-lint-visual-studio-code/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f5b58efa33115f79d4ffa5d1b80db19994dd0fa3
+  manifest_paths:
+  - package.json
+  - client/package.json
+  - server/package.json
+  source_files_inspected:
+  - server/src/server.ts
+  - client/src/@types/node-yaml-parser.d.ts
+  - client/src/extension.ts
+  - server/src/cfnServerInit.ts
+  repository_tree:
+    status: captured
+    sha: 2542975efd40ac6379ba8675e0d5fd38ee834f02
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: VS Code CloudFormation Linter uses cfn-lint to lint your CloudFormation templates.
+  why_used: CloudFormation Linter IDE integration, autocompletion, and documentation
+  core_features:
+  - name: Uses cfn-lint to parse the template and show problems with it.
+    description: Uses cfn-lint to parse the template and show problems with it.
+    evidence:
+    - README.md#Features
+  - name: Uses pydot to preview the template as a graph of resources.
+    description: Uses pydot to preview the template as a graph of resources.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/lodash'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/node-fetch'
+    - '@types/vscode'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vscode/test-electron'
+    - eslint
+    - fast-json-patch
+    - glob
+    - lodash
+    - mocha
+    - node-fetch
+    - node-yaml-parser
+    - prettier
+    - semver
+    - typescript
+    - vscode-languageclient
+    - vscode-languageserver
+    - vscode-languageserver-textdocument
+    - vscode-languageserver-types
+    - vscode-uri
+    - yaml-language-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: server/src/server.ts,
+    client/src/@types/node-yaml-parser.d.ts, client/src/extension.ts, server/src/cfnServerInit.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/cfn-lint-visual-studio-code/blob/main/README.md
+  path: README.md
+  blob_sha: f5b58efa33115f79d4ffa5d1b80db19994dd0fa3
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 19f12adfc7d2601fd8a6164cae7974d045834193
+  retrieved: true
+- type: manifest
+  path: client/package.json
+  blob_sha: e875ca1f1eebcef7b969380254994a72db20e58a
+  retrieved: true
+- type: manifest
+  path: server/package.json
+  blob_sha: c3e9ed52f8627ad90236f67db3d6db321ca08464
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 51814
+    TypeScript: 34787
+- type: Git tree
+  status: captured
+  sha: 2542975efd40ac6379ba8675e0d5fd38ee834f02
+  truncated: false
+- type: source_file
+  path: server/src/server.ts
+  blob_sha: 31205567c3b7f6d22f556f5cad411e2aa4f20118
+  retrieved: true
+- type: source_file
+  path: client/src/@types/node-yaml-parser.d.ts
+  blob_sha: 02145bc4faf50be8d551937a7894775ccebd41fe
+  retrieved: true
+- type: source_file
+  path: client/src/extension.ts
+  blob_sha: a56e63aca01a87c6c39f57c8fa6587bd337534fe
+  retrieved: true
+- type: source_file
+  path: server/src/cfnServerInit.ts
+  blob_sha: 1c551e381d3041f091afb7765348c73550ce6d09
+  retrieved: true

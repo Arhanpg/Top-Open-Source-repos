@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T18:50:32+00:00
+- Captured: 2026-12-07T00:20:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 12,444,278 |
+| TypeScript | 12,494,280 |
 | Vue | 232,259 |
 | JavaScript | 56,368 |
 | CSS | 38,325 |
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1998
-- Forks at capture: 817
-- Last updated: 2026-11-22T12:16:47Z
-- Last pushed: 2026-11-19T22:16:55Z
+- Stars at capture: 2001
+- Forks at capture: 820
+- Last updated: 2026-12-04T18:26:28Z
+- Last pushed: 2026-12-05T03:49:41Z
 - Topics: amazon, amazon-q, aws, cdk, cloudformation, codecatalyst, codewhisperer, lambda, s3, serverless, vscode, vscode-extension
 
 ## Required manual review

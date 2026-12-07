@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/cuCollections](https://github.com/NVIDIA/cuCollections)
 - Default branch: dev
 - README: [Open upstream README](https://github.com/NVIDIA/cuCollections/blob/dev/README.md)
-- README blob SHA: e8acd8081c91b6dd88fa2cbb64845e979a3e1642
-- README bytes captured: 55950
+- README blob SHA: d1efb278a5998a84a55a656482b567d88ff06825
+- README bytes captured: 55947
 - README truncated at capture limit: False
 - Repository ID: 226973898
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:08:05+00:00
+- Captured: 2026-12-07T00:39:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,10 +80,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Cuda | 1,528,030 |
-| C++ | 442,995 |
+| Cuda | 1,529,725 |
+| C++ | 443,598 |
 | Shell | 29,726 |
-| CMake | 24,249 |
+| CMake | 27,230 |
 | Python | 6,606 |
 
 ## Build and dependency manifest paths
@@ -105,9 +105,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 679
-- Forks at capture: 128
+- Forks at capture: 127
 - Last updated: 2026-11-19T23:29:13Z
-- Last pushed: 2026-11-26T23:35:25Z
+- Last pushed: 2026-12-02T22:50:07Z
 - Topics: cpp, cpp17, cuda, datastructures, gpu, hashmap, hashset, hashtable
 
 ## Required manual review

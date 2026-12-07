@@ -6,7 +6,7 @@
 - Repository: [aws/aws-secretsmanager-jdbc](https://github.com/aws/aws-secretsmanager-jdbc)
 - Default branch: v2
 - README: [Open upstream README](https://github.com/aws/aws-secretsmanager-jdbc/blob/v2/README.md)
-- README blob SHA: d2c862ccfd5b6cecdc8f3f1c2ce5d2a5d00815df
+- README blob SHA: df314d09187f2fe00700afd28571ea7b2d547fcc
 - README bytes captured: 5596
 - README truncated at capture limit: False
 - Repository ID: 154230371
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T07:28:09+00:00
+- Captured: 2026-12-07T00:13:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,7 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pom.xml (capture: captured) — dependency clues: aws-crt-client, aws-secretsmanager-caching-java, aws-secretsmanager-jdbc, central-publishing-maven-plugin, jackson-databind, jacoco-maven-plugin, junit-jupiter-engine, lombok, maven-checkstyle-plugin, maven-compiler-plugin, maven-gpg-plugin, maven-javadoc-plugin, maven-shade-plugin, maven-source-plugin, maven-surefire-plugin, mockito-core, mockito-junit-jupiter, secretsmanager, slf4j-simple, spotbugs-annotations
+- pom.xml (capture: captured) — dependency clues: aws-crt-client, aws-secretsmanager-caching-java, aws-secretsmanager-jdbc, central-publishing-maven-plugin, jackson-databind, jacoco-maven-plugin, junit-jupiter-engine, lombok, maven-checkstyle-plugin, maven-compiler-plugin, maven-gpg-plugin, maven-javadoc-plugin, maven-shade-plugin, maven-source-plugin, maven-surefire-plugin, mockito-core, mockito-junit-jupiter, netty-nio-client, secretsmanager, slf4j-simple
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -74,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 197
-- Forks at capture: 87
-- Last updated: 2026-11-16T17:56:40Z
-- Last pushed: 2026-11-16T02:17:18Z
+- Stars at capture: 196
+- Forks at capture: 88
+- Last updated: 2026-12-05T00:14:26Z
+- Last pushed: 2026-12-05T00:30:25Z
 - Topics: aws, aws-secrets-manager, jdbc-driver, secret
 
 ## Required manual review

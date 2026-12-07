@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T22:00:56+00:00
+- Captured: 2026-12-07T01:45:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,8 +54,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 199,512 |
-| JavaScript | 28,190 |
+| Java | 273,913 |
+| JavaScript | 38,501 |
 | HTML | 25,968 |
 | HCL | 12,229 |
 | Dockerfile | 6,967 |
@@ -68,7 +68,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - leaderboard/java/memorystore-code-snippets/pom.xml (capture: captured) — dependency clues: caching, google-cloud-core, jedis, junit-bom, junit-jupiter-api, junit-jupiter-params, maven-clean-plugin, maven-compiler-plugin, maven-deploy-plugin, maven-install-plugin, maven-jar-plugin, maven-project-info-reports-plugin, maven-resources-plugin, maven-site-plugin, maven-surefire-plugin, shared-configuration
 - session/java/memorystore-code-snippets/pom.xml (capture: captured) — dependency clues: caching, google-cloud-core, jedis, junit-bom, junit-jupiter-api, junit-jupiter-params, maven-clean-plugin, maven-compiler-plugin, maven-deploy-plugin, maven-install-plugin, maven-jar-plugin, maven-project-info-reports-plugin, maven-resources-plugin, maven-site-plugin, maven-surefire-plugin, shared-configuration
 - caching/java/sample-demo-app/app/Dockerfile (capture: captured)
-- caching/java/sample-demo-app/app/pom.xml (capture: captured) — dependency clues: app, hibernate-validator, jakarta.validation-api, jedis, maven-compiler-plugin, maven-shade-plugin, maven-surefire-plugin, postgresql, shared-configuration, slf4j-api, slf4j-simple, spring-boot-maven-plugin, spring-boot-starter-jdbc, spring-boot-starter-test, spring-boot-starter-thymeleaf, spring-boot-starter-web
+- caching/java/sample-demo-app/app/pom.xml (capture: captured) — dependency clues: app, commons-pool2, google-cloud-secretmanager, hibernate-validator, jakarta.validation-api, jedis, libraries-bom, maven-compiler-plugin, maven-shade-plugin, maven-surefire-plugin, postgresql, shared-configuration, slf4j-api, slf4j-simple, spring-boot-dependencies, spring-boot-maven-plugin, spring-boot-starter-jdbc, spring-boot-starter-test, spring-boot-starter-thymeleaf, spring-boot-starter-web
 - caching/java/sample-demo-app/sample-data/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 3
 - Last updated: 2026-04-05T04:12:15Z
-- Last pushed: 2026-11-18T20:39:07Z
+- Last pushed: 2026-12-01T22:26:51Z
 - Topics: Not supplied
 
 ## Required manual review

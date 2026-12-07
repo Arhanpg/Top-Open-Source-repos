@@ -1,10 +1,10 @@
 # Technical audits — baidu
 
-Updated: 2026-12-06T15:04:16+00:00
+Updated: 2026-12-07T02:24:57+00:00
 
 ## Status counts
 
-- evidence_only: 97
+- evidence_only: 102
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -13,6 +13,7 @@ Updated: 2026-12-06T15:04:16+00:00
 |---|---|---|---|
 | aiqicha-dsh-mcp-legal-oauth-1479152204 | evidence_only | [aiqicha-dsh-mcp-legal-oauth-1479152204.md](aiqicha-dsh-mcp-legal-oauth-1479152204.md) | [aiqicha-dsh-mcp-legal-oauth-1479152204.yaml](aiqicha-dsh-mcp-legal-oauth-1479152204.yaml) |
 | aiqicha-dsh-mcp-oauth-1479151656 | evidence_only | [aiqicha-dsh-mcp-oauth-1479151656.md](aiqicha-dsh-mcp-oauth-1479151656.md) | [aiqicha-dsh-mcp-oauth-1479151656.yaml](aiqicha-dsh-mcp-oauth-1479151656.yaml) |
+| aiqicha-dsh-mcp-tender-oauth-1479152496 | evidence_only | [aiqicha-dsh-mcp-tender-oauth-1479152496.md](aiqicha-dsh-mcp-tender-oauth-1479152496.md) | [aiqicha-dsh-mcp-tender-oauth-1479152496.yaml](aiqicha-dsh-mcp-tender-oauth-1479152496.yaml) |
 | amis-183874244 | manual_reviewed | [amis-183874244.md](amis-183874244.md) | [amis-183874244.yaml](amis-183874244.yaml) |
 | anyq-139385775 | evidence_only | [anyq-139385775.md](anyq-139385775.md) | [anyq-139385775.yaml](anyq-139385775.yaml) |
 | ar-sdk-99781329 | evidence_only | [ar-sdk-99781329.md](ar-sdk-99781329.md) | [ar-sdk-99781329.yaml](ar-sdk-99781329.yaml) |
@@ -112,7 +113,11 @@ Updated: 2026-12-06T15:04:16+00:00
 | san-router-58118269 | evidence_only | [san-router-58118269.md](san-router-58118269.md) | [san-router-58118269.yaml](san-router-58118269.yaml) |
 | san-ssr-205780786 | evidence_only | [san-ssr-205780786.md](san-ssr-205780786.md) | [san-ssr-205780786.yaml](san-ssr-205780786.yaml) |
 | san-store-81430106 | evidence_only | [san-store-81430106.md](san-store-81430106.md) | [san-store-81430106.yaml](san-store-81430106.yaml) |
+| san-update-68356026 | evidence_only | [san-update-68356026.md](san-update-68356026.md) | [san-update-68356026.yaml](san-update-68356026.yaml) |
+| san-website-68011965 | evidence_only | [san-website-68011965.md](san-website-68011965.md) | [san-website-68011965.yaml](san-website-68011965.yaml) |
+| scs-redis-1186842342 | evidence_only | [scs-redis-1186842342.md](scs-redis-1186842342.md) | [scs-redis-1186842342.yaml](scs-redis-1186842342.yaml) |
 | senta-139385822 | evidence_only | [senta-139385822.md](senta-139385822.md) | [senta-139385822.yaml](senta-139385822.yaml) |
+| sgxray-404235372 | evidence_only | [sgxray-404235372.md](sgxray-404235372.md) | [sgxray-404235372.yaml](sgxray-404235372.yaml) |
 | unlimited-ocr-1273138090 | evidence_only | [unlimited-ocr-1273138090.md](unlimited-ocr-1273138090.md) | [unlimited-ocr-1273138090.yaml](unlimited-ocr-1273138090.yaml) |
 | unlimited-svg-1471167766 | evidence_only | [unlimited-svg-1471167766.md](unlimited-svg-1471167766.md) | [unlimited-svg-1471167766.yaml](unlimited-svg-1471167766.yaml) |
 | youtube-8m-95624764 | evidence_only | [youtube-8m-95624764.md](youtube-8m-95624764.md) | [youtube-8m-95624764.yaml](youtube-8m-95624764.yaml) |

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T21:35:31+00:00
+- Captured: 2026-12-07T01:56:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 14
 - Last updated: 2025-06-25T17:46:42Z
-- Last pushed: 2025-04-12T14:50:34Z
+- Last pushed: 2026-12-02T16:59:33Z
 - Topics: azure-cognitive-services, azure-sdk-r, r
 
 ## Required manual review

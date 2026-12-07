@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:56:52+00:00
+- Captured: 2026-12-07T00:23:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,8 +52,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 51,367,156 |
-| Python | 6,656,272 |
+| Jupyter Notebook | 51,367,595 |
+| Python | 6,790,964 |
 | HTML | 1,936,276 |
 | JavaScript | 1,455,330 |
 | TypeScript | 1,225,838 |
@@ -61,13 +61,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | SCSS | 560,144 |
 | Shell | 272,632 |
 | CSS | 248,777 |
-| Dockerfile | 40,570 |
+| Dockerfile | 41,601 |
+| PLpgSQL | 32,919 |
 | Dart | 32,517 |
-| PLpgSQL | 29,501 |
 | C++ | 25,163 |
-| Makefile | 23,018 |
+| HCL | 24,492 |
+| Makefile | 23,825 |
 | CMake | 19,547 |
-| HCL | 15,066 |
 | Ruby | 2,803 |
 | Swift | 2,305 |
 | C | 1,425 |
@@ -83,8 +83,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - agents/adk-gemma-agentops/pyproject.toml (capture: captured) — dependency clues: accelerate, fastapi, google-adk, google-auth, httpx, huggingface-hub, mlx-lm, pytest, pytest-asyncio, python-dotenv, ruff, torch, transformers, uvicorn
 - agents/invoice-processing/pyproject.toml (capture: captured) — dependency clues: google-adk, google-cloud-aiplatform, pdfplumber, pydantic, python-dotenv, pyyaml, vertexai
 - agents/personalized-agent-swarms/pyproject.toml (capture: captured) — dependency clues: google-adk, google-cloud-aiplatform, matplotlib, pandas, python-dotenv, scikit-learn, seaborn
-- agents/self-evolving-ai/pyproject.toml (capture: captured) — dependency clues: cryptography, fastapi, google-adk, google-cloud-aiplatform, google-cloud-bigquery, google-cloud-kms, google-cloud-logging, google-cloud-monitoring, google-genai, numpy, pydantic, uvicorn
-- agents/self-evolving-ai/requirements.txt (capture: captured) — dependency clues: cryptography, fastapi, google-adk, google-cloud-aiplatform, google-cloud-bigquery, google-cloud-kms, google-cloud-logging, google-cloud-monitoring, google-genai, httpx, numpy, pydantic, pytest, pytest-asyncio, uvicorn
+- agents/pooled-multi-tenant-agents/Dockerfile (capture: captured)
+- agents/pooled-multi-tenant-agents/Makefile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 18009
-- Forks at capture: 4543
-- Last updated: 2026-11-29T04:27:15Z
-- Last pushed: 2026-11-27T17:19:16Z
+- Stars at capture: 18040
+- Forks at capture: 4545
+- Last updated: 2026-12-06T06:30:27Z
+- Last pushed: 2026-12-04T16:30:27Z
 - Topics: agents, gcp, gemini, gemini-api, gemini-platform, gen-ai, generative-ai, google, google-cloud, google-gemini, langchain, large-language-models, llm, vertex-ai, vertex-ai-gemini-api, vertexai
 
 ## Required manual review

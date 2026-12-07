@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T09:10:38+00:00
+- Generated: 2026-12-07T02:03:50+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, pyproject.toml
 - Sampled source files: client_tests/cmp_client.py, mock_ca/__init__.py, mock_ca/announcement_handler.py, mock_ca/ca_handler.py
 - Git tree state: captured
-- Evidence fingerprint: fbb81ff6b698c5fc3d24626d6dbfc07c39b7bfab5494a7bf964f8436622f6ac8
+- Evidence fingerprint: 1a969bbd57c19f6302abaf08406ef8e6a71456a6191984bd6abc2ae8573f79df
 
 ## Unverified / unknown
 

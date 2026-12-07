@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:38:50+00:00
+- Captured: 2026-12-06T23:12:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2762
+- Stars at capture: 2761
 - Forks at capture: 166
-- Last updated: 2026-11-26T19:10:30Z
-- Last pushed: 2026-11-25T22:25:37Z
+- Last updated: 2026-12-03T16:14:43Z
+- Last pushed: 2026-12-04T08:53:03Z
 - Topics: aws-lambda, lambda
 
 ## Required manual review

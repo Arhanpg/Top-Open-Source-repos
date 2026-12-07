@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:35:59+00:00
+- Captured: 2026-12-07T01:43:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -112,10 +112,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 374
-- Forks at capture: 77
-- Last updated: 2026-11-23T03:49:24Z
-- Last pushed: 2026-11-23T10:13:37Z
+- Stars at capture: 380
+- Forks at capture: 78
+- Last updated: 2026-12-05T00:23:22Z
+- Last pushed: 2026-11-30T10:31:03Z
 - Topics: aws, mcp, proxy, sigv4
 
 ## Required manual review

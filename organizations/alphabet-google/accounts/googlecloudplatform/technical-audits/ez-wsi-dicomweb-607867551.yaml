@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-26T22:45:09+00:00'
-evidence_fingerprint: 31885fdcb5d625eb4d49453a87b4b67229a4e28c9e49e2c0a4a427954f22e76f
+generated_at: '2026-12-07T02:09:59+00:00'
+evidence_fingerprint: f4f74e600f678a8a6550a0a5032f5bf2089b4f04b62a0f3743bafc6c426496eb
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-05-19T18:26:28Z'
-  stars: 44
+  pushed_at: '2026-12-04T21:46:13Z'
+  stars: 45
   readme_url: https://github.com/GoogleCloudPlatform/EZ-WSI-DICOMweb/blob/main/README.md
   readme_path: README.md
   readme_sha: f767b2068ea42131e6cfef28daa85fd4c7984a2d
@@ -29,7 +29,7 @@ repository_metadata:
   - ez_wsi_dicomweb/credential_factory_test.py
   repository_tree:
     status: captured
-    sha: d10fc21fb713fc7b224156a1080f1ab6428ca6d8
+    sha: e176dbe98ee47d1832ec61609d9b75502a7c8077
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -54,7 +54,9 @@ analysis:
     - absl-py
     - cachetools
     - certifi
+    - cffi
     - charset-normalizer
+    - cryptography
     - dataclasses-json
     - google-api-core
     - google-auth
@@ -71,24 +73,9 @@ analysis:
     - mypy-extensions
     - numpy
     - opencv-python-headless
+    - opentelemetry-api
     - packaging
     - pillow
-    - proto-plus
-    - protobuf
-    - psutil
-    - pyasn1
-    - pyasn1-modules
-    - pydicom
-    - pyparsing
-    - requests
-    - requests-mock
-    - requests-toolbelt
-    - retrying
-    - rsa
-    - six
-    - typing-extensions
-    - typing-inspect
-    - urllib3
     build_and_package_tools:
     - Docker build configuration
     - pip requirements file
@@ -112,26 +99,26 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: setup.py
-  blob_sha: 2f9e18be5d38c763afcbfb29c9eeacdc32d82471
+  blob_sha: aaeb96f158209578a4f7f6c97f60c51ae0656844
   retrieved: true
 - type: manifest
   path: ez_wsi_dicomweb/requirements.txt
-  blob_sha: ce323fb7aea65074c06d4c1ab90dc1a31ac840b1
+  blob_sha: 21e0e7cae57ce5defcc6bbde2a450dc282c3bd8d
   retrieved: true
 - type: manifest
   path: test_docker/Dockerfile
-  blob_sha: 87c423374af6457476b9eee73ebafe9a754c96b9
+  blob_sha: 13f7382e790b9fd28e6cfde7bbddaf2e602111cb
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 1659919
+    Python: 1703753
     Jupyter Notebook: 58919
-    Starlark: 29822
-    Dockerfile: 1636
+    Starlark: 32548
+    Dockerfile: 1643
     Shell: 1519
 - type: Git tree
   status: captured
-  sha: d10fc21fb713fc7b224156a1080f1ab6428ca6d8
+  sha: e176dbe98ee47d1832ec61609d9b75502a7c8077
   truncated: false
 - type: source_file
   path: ez_wsi_dicomweb/__init__.py
@@ -147,5 +134,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: ez_wsi_dicomweb/credential_factory_test.py
-  blob_sha: 03a23971143d3f58788b5f952ac87835f611a502
+  blob_sha: 36dc0de0b355ae68262ee03816c71677f440351b
   retrieved: true

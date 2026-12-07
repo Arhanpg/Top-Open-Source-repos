@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:11:27+00:00'
+evidence_fingerprint: f772c7c3efdba07f54d1f71c599e2cc41f1d7db3f0aaaa9de6962588ddd630e5
+repository_metadata:
+  company: Amazon
+  account: aws-quickstart
+  full_name: aws-quickstart/quickstart-mongodb-atlas
+  repository_id: 293891764
+  url: https://github.com/aws-quickstart/quickstart-mongodb-atlas
+  description: AWS Quick Start Team
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T18:51:10Z'
+  stars: 20
+  readme_url: https://github.com/aws-quickstart/quickstart-mongodb-atlas/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5ea808b09d1ac4f3f1c75012b2b5fbf0eb1a29c2
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/create.taskcat_overrides.sh
+  - scripts/export-aws-env.sh
+  - scripts/export-mongocli-config.py
+  - scripts/launch-new-quickstart.sh
+  repository_tree:
+    status: captured
+    sha: f7ea286d2c44eeb7f9e2228af6aff5e556b0625a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.'
+  why_used: AWS Quick Start Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/create.taskcat_overrides.sh,
+    scripts/export-aws-env.sh, scripts/export-mongocli-config.py, scripts/launch-new-quickstart.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-quickstart/quickstart-mongodb-atlas/blob/main/README.md
+  path: README.md
+  blob_sha: 5ea808b09d1ac4f3f1c75012b2b5fbf0eb1a29c2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 1665
+    Python: 604
+- type: Git tree
+  status: captured
+  sha: f7ea286d2c44eeb7f9e2228af6aff5e556b0625a
+  truncated: false
+- type: source_file
+  path: scripts/create.taskcat_overrides.sh
+  blob_sha: 9570d7d257b787f2346de4b90d366fbc847f7819
+  retrieved: true
+- type: source_file
+  path: scripts/export-aws-env.sh
+  blob_sha: 3f530d5766be09e2e34dae36c7af5336547f881f
+  retrieved: true
+- type: source_file
+  path: scripts/export-mongocli-config.py
+  blob_sha: 28f161a55c01dcbe40339bc6e88945d45e2b956d
+  retrieved: true
+- type: source_file
+  path: scripts/launch-new-quickstart.sh
+  blob_sha: b6c3c75649198ac99948f4eab19dc1c2090dd8b4
+  retrieved: true

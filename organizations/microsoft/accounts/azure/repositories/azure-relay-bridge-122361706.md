@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T06:40:43+00:00
+- Captured: 2026-12-07T01:03:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,9 +89,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 163
-- Forks at capture: 56
+- Forks at capture: 57
 - Last updated: 2026-11-23T10:06:52Z
-- Last pushed: 2025-11-13T14:07:49Z
+- Last pushed: 2026-12-04T12:22:06Z
 - Topics: azure, relay, service-bus
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T20:09:22+00:00
+- Captured: 2026-12-06T22:28:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 428
-- Forks at capture: 253
-- Last updated: 2026-11-20T10:10:48Z
-- Last pushed: 2026-08-19T17:10:10Z
+- Stars at capture: 429
+- Forks at capture: 252
+- Last updated: 2026-11-26T18:06:04Z
+- Last pushed: 2026-12-04T00:59:13Z
 - Topics: automation, avd, azure, azure-virtual-desktop, bicep, desktop, lza, terraform, vdi, virtual
 
 ## Required manual review

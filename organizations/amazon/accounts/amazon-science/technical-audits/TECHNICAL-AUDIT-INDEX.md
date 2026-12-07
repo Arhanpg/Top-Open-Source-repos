@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-06T15:04:13+00:00
+Updated: 2026-12-07T02:24:57+00:00
 
 ## Status counts
 
-- evidence_only: 119
+- evidence_only: 124
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -128,6 +128,11 @@ Updated: 2026-12-06T15:04:13+00:00
 | self-aligned-reward-towards-effective-and-efficient-reasoners-1130723546 | evidence_only | [self-aligned-reward-towards-effective-and-efficient-reasoners-1130723546.md](self-aligned-reward-towards-effective-and-efficient-reasoners-1130723546.md) | [self-aligned-reward-towards-effective-and-efficient-reasoners-1130723546.yaml](self-aligned-reward-towards-effective-and-efficient-reasoners-1130723546.yaml) |
 | self-evolving-agents-double-ratchet-1315639054 | evidence_only | [self-evolving-agents-double-ratchet-1315639054.md](self-evolving-agents-double-ratchet-1315639054.md) | [self-evolving-agents-double-ratchet-1315639054.yaml](self-evolving-agents-double-ratchet-1315639054.yaml) |
 | self-evolving-agents-ratchet-1315637424 | evidence_only | [self-evolving-agents-ratchet-1315637424.md](self-evolving-agents-ratchet-1315637424.md) | [self-evolving-agents-ratchet-1315637424.yaml](self-evolving-agents-ratchet-1315637424.yaml) |
+| sentsr-bench-1271929479 | evidence_only | [sentsr-bench-1271929479.md](sentsr-bench-1271929479.md) | [sentsr-bench-1271929479.yaml](sentsr-bench-1271929479.yaml) |
+| setlexsem-challenge-866766181 | evidence_only | [setlexsem-challenge-866766181.md](setlexsem-challenge-866766181.md) | [setlexsem-challenge-866766181.yaml](setlexsem-challenge-866766181.yaml) |
+| sigext-883253356 | evidence_only | [sigext-883253356.md](sigext-883253356.md) | [sigext-883253356.yaml](sigext-883253356.yaml) |
 | sop-bench-1147520119 | evidence_only | [sop-bench-1147520119.md](sop-bench-1147520119.md) | [sop-bench-1147520119.yaml](sop-bench-1147520119.yaml) |
+| speechworthyllms-938441530 | evidence_only | [speechworthyllms-938441530.md](speechworthyllms-938441530.md) | [speechworthyllms-938441530.yaml](speechworthyllms-938441530.yaml) |
+| spider-1380180426 | evidence_only | [spider-1380180426.md](spider-1380180426.md) | [spider-1380180426.yaml](spider-1380180426.yaml) |
 | swan-1230099901 | evidence_only | [swan-1230099901.md](swan-1230099901.md) | [swan-1230099901.yaml](swan-1230099901.yaml) |
 | swe-polybench-958230624 | evidence_only | [swe-polybench-958230624.md](swe-polybench-958230624.md) | [swe-polybench-958230624.yaml](swe-polybench-958230624.yaml) |

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T07:24:43+00:00
+- Captured: 2026-12-06T23:20:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,13 +72,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 232,741 |
+| Python | 274,421 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- requirements.txt (capture: captured) — dependency clues: absl-py, immutabledict
+- requirements.txt (capture: captured) — dependency clues: absl-py
 - setup.py (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 28
+- Stars at capture: 29
 - Forks at capture: 7
-- Last updated: 2026-11-17T16:07:03Z
-- Last pushed: 2026-11-25T17:11:32Z
+- Last updated: 2026-12-02T19:09:19Z
+- Last pushed: 2026-12-02T19:27:46Z
 - Topics: Not supplied
 
 ## Required manual review

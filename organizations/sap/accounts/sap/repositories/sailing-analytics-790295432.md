@@ -6,8 +6,8 @@
 - Repository: [SAP/sailing-analytics](https://github.com/SAP/sailing-analytics)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/sailing-analytics/blob/main/README.md)
-- README blob SHA: 3f73bcc84804fd163c6fc8012613d8bf2dcb509a
-- README bytes captured: 21548
+- README blob SHA: 17846090f92babf516632f32541f7cba0cdb683a
+- README bytes captured: 21745
 - README truncated at capture limit: False
 - Repository ID: 790295432
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:00:05+00:00
+- Captured: 2026-12-07T00:08:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,14 +72,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 45,013,625 |
+| Java | 45,237,706 |
 | JavaScript | 9,362,628 |
-| HTML | 1,716,820 |
+| HTML | 1,717,214 |
 | Objective-C | 1,301,114 |
-| Shell | 788,905 |
+| Shell | 791,487 |
 | Swift | 385,871 |
 | CSS | 262,356 |
-| Python | 105,842 |
+| Python | 117,279 |
 | Go | 94,974 |
 | Jupyter Notebook | 60,828 |
 | Mustache | 28,546 |
@@ -116,7 +116,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 39
 - Forks at capture: 17
 - Last updated: 2026-11-20T14:49:01Z
-- Last pushed: 2026-11-27T09:55:36Z
+- Last pushed: 2026-12-05T20:24:51Z
 - Topics: analytics, android, gwt, java, osgi, sailing, sap, web
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T23:30:47+00:00'
-evidence_fingerprint: 799a64521f3fe551c89e4ac155c257fc5028dd55d2559a54d97d52f81ff5249c
+generated_at: '2026-12-07T02:17:05+00:00'
+evidence_fingerprint: 703202ccd022af4c8a65b64baa570d35ce323e1f85ba1f66d97ac7a179284ada
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -37,7 +37,9 @@ analysis:
   why_used: This project helps customers to start consuming NYSE Cloud Streaming market data in AWS.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - aws-cdk-lib
@@ -74,7 +76,9 @@ evidence_sources:
   blob_sha: f5fb56ab806cbe275e9320e277525b5e34b01d95
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 11523
+    Shell: 1796
 - type: Git tree
   status: captured
   sha: 9a8b2a182726f485780d1a312a1372d3382054f1

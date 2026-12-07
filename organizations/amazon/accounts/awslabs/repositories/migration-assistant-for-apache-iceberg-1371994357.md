@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:41:54+00:00
+- Captured: 2026-12-07T00:20:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1
+- Stars at capture: 5
 - Forks at capture: 0
-- Last updated: 2026-11-22T21:24:16Z
-- Last pushed: 2026-11-22T21:21:46Z
+- Last updated: 2026-11-25T21:52:21Z
+- Last pushed: 2026-12-01T16:57:58Z
 - Topics: aws, aws-analytics, iceberg, s3tables
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T19:40:55+00:00
+- Captured: 2026-12-07T01:11:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,8 +47,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 8,157,510 |
-| Shell | 229,106 |
+| C | 8,159,797 |
+| Shell | 229,258 |
 | Makefile | 71,982 |
 
 ## Build and dependency manifest paths
@@ -70,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 8
-- Forks at capture: 9
+- Forks at capture: 10
 - Last updated: 2026-11-17T17:04:14Z
-- Last pushed: 2026-11-13T17:37:52Z
+- Last pushed: 2026-12-04T16:18:52Z
 - Topics: Not supplied
 
 ## Required manual review

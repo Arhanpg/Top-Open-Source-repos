@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:08:21+00:00
+- Generated: 2026-12-07T02:14:41+00:00
 
 ## Project purpose
 
-This GitHub repository contains a collection of Custom Industry AI Agent samples presented during the webinar series Reimagine your customer’s business processes with AI Agents. Each numbered folder in the repository corresponds to the code presented in an individual session. Every folder represents a complete, runnable project focused on a specific use case with SAP BTP. To develop a particular project, please follow the instructions provided in the README.md file within that folder.
+> 1. All package.json and package-lock.json files in this repository have been renamed to package.txt and package-lock.txt. After cloning the content, please rename them back to their original names and run an npm audit fix --force after npm install. > 2. All requirements.txt files in this repository have been renamed to requirements.bak. After cloning the content, please rename them back to their original name.
 
 ## Why this project is used
 
@@ -24,8 +24,8 @@ No separately supported feature list extracted.
 
 - Languages: Python, TypeScript, Dockerfile, Procfile
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @a2a-js/sdk, @fastify/sensible, @sap-cloud-sdk/connectivity, @types/node, @types/uuid, PyYAML, a2a-sdk, click, cryptography, deepagents, fastapi, fastify, google-re2, httpx, langchain, langchain-core, langchain-litellm, langchain-mcp-adapters, langgraph, litellm, markdownify, mcp, opentelemetry-instrumentation-starlette, pydantic, python-dotenv, sap-ai-sdk-gen, sap-cloud-sdk, sse-starlette, starlette, tavily-python, tsx, typescript, uuid, uvicorn
-- Build/package tools: Docker build configuration, npm-compatible manifest, pip requirements file
+- Dependency names: Unknown / not established
+- Build/package tools: Docker build configuration
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
 - Infrastructure: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/SAP-samples/btp-agentic-ai-use-cases/blob/main/README.md
-- README SHA: 44ab648aed76890757bc03736a93bd4b293306df
-- Manifests: 20-joule-a2a-code-based-agent/a2a_client_service/package.json, 20-joule-a2a-code-based-agent/deep_research_a2a/app/requirements.txt, 20-joule-a2a-code-based-agent/deep_research_api/app/requirements.txt, 50-project-resource-manager-js/assets/project-resource-management-agent/Dockerfile, 50-project-resource-manager-js/assets/project-resource-management-agent/requirements.txt
+- README SHA: 69feaaef7b5ac03ad5e4489c2fcaf60c5c1bbd1c
+- Manifests: 50-project-resource-manager-js/assets/project-resource-management-agent/Dockerfile
 - Sampled source files: 20-joule-a2a-code-based-agent/a2a_client_service/src/server.ts, 20-joule-a2a-code-based-agent/deep_research_a2a/app/app.py, 20-joule-a2a-code-based-agent/deep_research_api/app/app.py, 50-project-resource-manager-js/assets/project-resource-management-agent/app/main.py
 - Git tree state: captured
-- Evidence fingerprint: 6aeefd65ae5d65b26b33175aec2fe64e4461cffb7e56cfdae6cd1ebb22312065
+- Evidence fingerprint: 54a00936d7e63c1784e0a6c5a7d9bf542153858cded0b625b2e52bc9148d8290
 
 ## Unverified / unknown
 

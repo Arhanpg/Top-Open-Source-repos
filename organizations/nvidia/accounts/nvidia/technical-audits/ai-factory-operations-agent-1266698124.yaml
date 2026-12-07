@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:39:34+00:00'
-evidence_fingerprint: 0f619b6f417146e1e736b80d14e2364102bd2598b3aa88dfd1e7522c48f124c8
+generated_at: '2026-12-07T02:07:51+00:00'
+evidence_fingerprint: 07f0f6b9b72de532c5109c95fd06ed2cd6b9383800923424157f5ae6a7318a87
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -41,7 +41,13 @@ analysis:
   why_used: Deploy AI agents to investigate cluster issues and streamline governed AI factory operations.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - JavaScript
+    - Python
+    - Shell
+    - HTML
+    - Go Template
     frameworks_and_libraries: []
     dependencies:
     - myst-parser
@@ -110,7 +116,13 @@ evidence_sources:
   blob_sha: fe48e2172535d606c4e6277dc04563e1d29d2ccd
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 232789
+    JavaScript: 214990
+    Python: 98608
+    Shell: 30434
+    HTML: 16950
+    Go Template: 8231
 - type: Git tree
   status: captured
   sha: 1c944bc609a0b226e6bb3b32461664cba008fa81

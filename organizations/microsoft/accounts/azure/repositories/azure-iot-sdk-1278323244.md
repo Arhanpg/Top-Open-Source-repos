@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:12:07+00:00
+- Captured: 2026-12-07T00:19:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,13 +59,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 5,323,723 |
-| C# | 1,433,193 |
-| CMake | 233,261 |
-| Shell | 101,885 |
-| PowerShell | 49,748 |
+| C | 6,664,933 |
+| C# | 1,658,247 |
+| CMake | 280,961 |
+| Shell | 101,751 |
+| PowerShell | 54,618 |
 | Python | 20,487 |
-| BitBake | 5,991 |
+| BitBake | 6,227 |
 
 ## Build and dependency manifest paths
 
@@ -88,9 +88,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 4
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2026-11-23T20:17:23Z
-- Last pushed: 2026-11-28T23:54:04Z
+- Last pushed: 2026-12-05T22:47:05Z
 - Topics: Not supplied
 
 ## Required manual review

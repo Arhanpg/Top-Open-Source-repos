@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:23:33+00:00'
+evidence_fingerprint: b0cbf5631db4db7bdd12298adf8eb36fa00e6b8da02640a6d735684e66ddb074
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/sgxray
+  repository_id: 404235372
+  url: https://github.com/baidu/sgxray
+  description: 'SGXRay: a bounded verifier for Intel SGX enclaves'
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-09-10T01:49:26Z'
+  stars: 13
+  readme_url: https://github.com/baidu/sgxray/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 968e045aaaaf43e9de45c91f9c59da018359ff9f
+  manifest_paths:
+  - Dockerfile
+  - models/Cargo.toml
+  - models/Makefile
+  - examples/copytohost/Makefile
+  - examples/getsockopt/Makefile
+  - examples/toctou/Makefile
+  source_files_inspected:
+  - models/src/lib.rs
+  - models/src/smack-rust.c
+  - include/bits/gthr-default.h
+  - include/bits/pthreadtypes.h
+  repository_tree:
+    status: captured
+    sha: e80ccde0ddec4543587f27fef256c125ad976e66
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SGXRay is an automated reasoning tool based on the SMACK verification toolchain that automatically detects
+    SGX enclave bugs rooting from violations of trusted boundaries. It recompiles a given enclave code and starts
+    the analysis from a user-specified enclave function entry. After the analysis, it either finds an invalid pointer
+    handling inside an SGX software stack such as deferencing unchecked pointer inside an enclave, invalid memory
+    deallocation, and time-of-check to time-of-use bugs, or prove the absense of such bugs up to a user-specified
+    loop and recursion bound.
+  why_used: 'SGXRay: a bounded verifier for Intel SGX enclaves'
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Python
+    - C++
+    - Rust
+    - Shell
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cc
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: models/src/lib.rs,
+    models/src/smack-rust.c, include/bits/gthr-default.h, include/bits/pthreadtypes.h'
+  setup_and_usage:
+  - 'Getting Started: For a quick start, please follow a step-by-step tutorial on using SGXRay over one of the demo
+    examples here.'
+  - 'Getting Started: The following figure demonstrates the workflow of SGXRay.'
+  - 'Getting Started: Running SGXRay is a two-step process. The first step is to obtain an LLVM IR file for the
+    application.'
+  - 'Getting Started: The second step is to invoke the SGXRay CLI for verification.'
+  - 'Getting Started: For the first step, we provide two Docker images for each SDK, respectively.'
+  - 'Getting Started: docker pull baiduxlab/sgx-ray-frontend-intel'
+  - 'Getting Started: docker pull baiduxlab/sgx-ray-frontend-oe'
+  - 'Getting Started: The detailed instructions to run the first step can be found here.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/sgxray/blob/develop/README.md
+  path: README.md
+  blob_sha: 968e045aaaaf43e9de45c91f9c59da018359ff9f
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: fc4f0b8f254e8c03ecde802c15b822200c74d670
+  retrieved: true
+- type: manifest
+  path: models/Cargo.toml
+  blob_sha: 7e6757f16f409708ce6df107b2c3f99bdc7a4d77
+  retrieved: true
+- type: manifest
+  path: models/Makefile
+  blob_sha: 58db6376d30ff67b9c477f63833c1784ad666398
+  retrieved: true
+- type: manifest
+  path: examples/copytohost/Makefile
+  blob_sha: 0a191364c29763b776ed38e7f779c222d609029a
+  retrieved: true
+- type: manifest
+  path: examples/getsockopt/Makefile
+  blob_sha: 0a191364c29763b776ed38e7f779c222d609029a
+  retrieved: true
+- type: manifest
+  path: examples/toctou/Makefile
+  blob_sha: 0a191364c29763b776ed38e7f779c222d609029a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 110308
+    Python: 95215
+    C++: 34125
+    Rust: 29888
+    Shell: 16471
+    Makefile: 9956
+    Dockerfile: 520
+- type: Git tree
+  status: captured
+  sha: e80ccde0ddec4543587f27fef256c125ad976e66
+  truncated: false
+- type: source_file
+  path: models/src/lib.rs
+  blob_sha: da6c717348a5b6b293157e5816c288c4e328345f
+  retrieved: true
+- type: source_file
+  path: models/src/smack-rust.c
+  blob_sha: 16e0d833f7f3e96e97a1b573d0075d2441566887
+  retrieved: true
+- type: source_file
+  path: include/bits/gthr-default.h
+  blob_sha: 993a288bb675420d3908517ecbfc268d6ba6dc4c
+  retrieved: true
+- type: source_file
+  path: include/bits/pthreadtypes.h
+  blob_sha: 50c542a44b0918d016c5c5225206e798aeb473c2
+  retrieved: true

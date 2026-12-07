@@ -6,8 +6,8 @@
 - Repository: [aws/bedrock-agentcore-starter-toolkit](https://github.com/aws/bedrock-agentcore-starter-toolkit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/bedrock-agentcore-starter-toolkit/blob/main/README.md)
-- README blob SHA: 8dcabfede35f85e74984d054780e4cb2f9176995
-- README bytes captured: 11552
+- README blob SHA: 29fe939237022fb70a5553532d96b6733bcc7e40
+- README bytes captured: 10396
 - README truncated at capture limit: False
 - Repository ID: 1018391377
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T19:28:56+00:00
+- Captured: 2026-12-07T00:41:57+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Bedrock AgentCore Starter Toolkit curl -LsSf https://astral.sh/uv/install.sh |
+> DEPRECATED: Bedrock AgentCore Starter curl -LsSf https://astral.sh/uv/install.sh |
 
 ### README headings
 
@@ -45,7 +45,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - 🔐 Import Amazon Bedrock Agents to Bedrock AgentCore
 - Installation
 - Recommended: AgentCore CLI
-- Starter Toolkit (Python)
+- Deprecated Starter Toolkit (existing projects only)
 - Install uv if you haven't already
 - Create the virtual environment (requires python 3.10) and activate it
 - Install using uv (recommended)
@@ -58,7 +58,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Project overview: Introduction
 
-> Bedrock AgentCore Starter Toolkit
+> DEPRECATED: Bedrock AgentCore Starter
 
 ### Getting started and usage: Install uv if you haven't already
 
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,402,463 |
+| Python | 4,402,351 |
 | Jupyter Notebook | 162,228 |
 | Jinja | 128,829 |
 | Shell | 2,735 |
@@ -92,9 +92,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 517
-- Forks at capture: 154
+- Forks at capture: 155
 - Last updated: 2026-11-23T16:51:24Z
-- Last pushed: 2026-10-27T19:08:12Z
+- Last pushed: 2026-12-03T18:15:22Z
 - Topics: Not supplied
 
 ## Required manual review

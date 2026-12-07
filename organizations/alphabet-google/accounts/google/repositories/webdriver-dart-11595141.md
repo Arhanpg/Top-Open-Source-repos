@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T20:52:30+00:00
+- Captured: 2026-12-07T01:23:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,9 +68,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 138
-- Forks at capture: 49
+- Forks at capture: 50
 - Last updated: 2026-11-27T11:38:58Z
-- Last pushed: 2026-10-01T16:12:36Z
+- Last pushed: 2026-12-01T16:39:29Z
 - Topics: dart, webdriver
 
 ## Required manual review

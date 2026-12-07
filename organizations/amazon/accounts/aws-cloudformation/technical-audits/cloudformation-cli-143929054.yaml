@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:21:53+00:00'
+evidence_fingerprint: 6adc9f8d4c615c82a9812db5c2a0e46300eb6a92b03ad3830aedd2dda9be8899
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/cloudformation-cli
+  repository_id: 143929054
+  url: https://github.com/aws-cloudformation/cloudformation-cli
+  description: The CloudFormation Provider Development Toolkit allows you to author your own resource providers
+    and modules that can be used by CloudFormation.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T19:04:52Z'
+  stars: 336
+  readme_url: https://github.com/aws-cloudformation/cloudformation-cli/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c2ce507a87a8f26243a11841c4ceb2d98053075e
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/rpdk/core/cli.py
+  - src/rpdk/core/__init__.py
+  - src/rpdk/core/boto_helpers.py
+  - src/rpdk/core/build_image.py
+  repository_tree:
+    status: captured
+    sha: a69d696a119c018ca45eec5603a285940eb55c04
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The CloudFormation CLI (cfn) allows you to author your own resource providers, hooks, and modules that
+    can be used by CloudFormation.
+  why_used: The CloudFormation Provider Development Toolkit allows you to author your own resource providers and
+    modules that can be used by CloudFormation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - coverage
+    - hypothesis
+    - ipdb
+    - ipython
+    - pre-commit
+    - pylint
+    - pytest
+    - pytest-cov
+    - pytest-localserver
+    - pytest-random-order
+    - twine
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/rpdk/core/cli.py,
+    src/rpdk/core/__init__.py, src/rpdk/core/boto_helpers.py, src/rpdk/core/build_image.py'
+  setup_and_usage:
+  - 'Installation: This tool can be installed using pip from the Python Package Index (PyPI). It requires Python
+    3. For resource and hook types, the tool requires at least one language plugin. Language plugins are not needed
+    to create a module type. The language plugins are also available on PyPI and as such can be installed all at
+    once:'
+  - 'Installation: pip install cloudformation-cli cloudformation-cli-java-plugin cloudformation-cli-go-plugin cloudformation-cli-python-plugin
+    cloudformation-cli-typescript-plugin'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/cloudformation-cli/blob/master/README.md
+  path: README.md
+  blob_sha: c2ce507a87a8f26243a11841c4ceb2d98053075e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f8ec4615070d60948357021fa587549ab522339a
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 081c2fd64f5fc736a0d46f7ed97730f994d9fce2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 901043
+- type: Git tree
+  status: captured
+  sha: a69d696a119c018ca45eec5603a285940eb55c04
+  truncated: false
+- type: source_file
+  path: src/rpdk/core/cli.py
+  blob_sha: 3c56cf57100020f89e7e788da20664838db3b1f6
+  retrieved: true
+- type: source_file
+  path: src/rpdk/core/__init__.py
+  blob_sha: 85d7a6cc4aa5409289d6d820a44070ab883b8274
+  retrieved: true
+- type: source_file
+  path: src/rpdk/core/boto_helpers.py
+  blob_sha: 9c3d5e053d69743479eb2161be3ac41b461821b8
+  retrieved: true
+- type: source_file
+  path: src/rpdk/core/build_image.py
+  blob_sha: 7be29d453a21a1ed53739232729bdf04a5e00a70
+  retrieved: true

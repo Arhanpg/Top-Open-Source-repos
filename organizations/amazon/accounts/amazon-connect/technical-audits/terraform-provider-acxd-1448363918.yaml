@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:10:16+00:00'
+evidence_fingerprint: 0495b2213b57e52172cbf8e126c2b9b3eca71dfa774c64a5c5e2dd37fb172366
+repository_metadata:
+  company: Amazon
+  account: amazon-connect
+  full_name: amazon-connect/terraform-provider-acxd
+  repository_id: 1448363918
+  url: https://github.com/amazon-connect/terraform-provider-acxd
+  description: Manage agentic CX designer (ACXD) conversational applications in Amazon Connect Customer as code
+    with Terraform.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T12:28:33Z'
+  stars: 5
+  readme_url: https://github.com/amazon-connect/terraform-provider-acxd/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cd6017cdecfe158d5cfb439e0c90ec887e8b89f4
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - main.go
+  - internal/client/client.go
+  - internal/client/client_test.go
+  - internal/client/credential_leak_test.go
+  repository_tree:
+    status: captured
+    sha: 820179a8dd11ccca5e85c9020d827e054f692c77
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Manage **agentic CX designer** (ACXD) conversational applications in **Amazon Connect Customer** as code.
+  why_used: Manage agentic CX designer (ACXD) conversational applications in Amazon Connect Customer as code with
+    Terraform.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Go Template
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/ProtonMail/go-crypto
+    - github.com/agext/levenshtein
+    - github.com/apparentlymart/go-textseg/v15
+    - github.com/cloudflare/circl
+    - github.com/fatih/color
+    - github.com/golang/protobuf
+    - github.com/google/go-cmp
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-checkpoint
+    - github.com/hashicorp/go-cleanhttp
+    - github.com/hashicorp/go-cty
+    - github.com/hashicorp/go-hclog
+    - github.com/hashicorp/go-multierror
+    - github.com/hashicorp/go-plugin
+    - github.com/hashicorp/go-retryablehttp
+    - github.com/hashicorp/go-uuid
+    - github.com/hashicorp/go-version
+    - github.com/hashicorp/hc-install
+    - github.com/hashicorp/hcl/v2
+    - github.com/hashicorp/logutils
+    - github.com/hashicorp/terraform-exec
+    - github.com/hashicorp/terraform-json
+    - github.com/hashicorp/terraform-plugin-framework
+    - github.com/hashicorp/terraform-plugin-go
+    - github.com/hashicorp/terraform-plugin-log
+    - github.com/hashicorp/terraform-plugin-sdk/v2
+    - github.com/hashicorp/terraform-plugin-testing
+    - github.com/hashicorp/terraform-registry-address
+    - github.com/hashicorp/terraform-svchost
+    - github.com/hashicorp/yamux
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/go-testing-interface
+    - github.com/mitchellh/go-wordwrap
+    - github.com/mitchellh/mapstructure
+    - github.com/mitchellh/reflectwalk
+    - github.com/oklog/run
+    - github.com/vmihailenco/msgpack
+    - github.com/vmihailenco/msgpack/v5
+    - github.com/vmihailenco/tagparser/v2
+    - github.com/zclconf/go-cty
+    - golang.org/x/crypto
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/tools
+    - google.golang.org/appengine
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, internal/client/client.go,
+    internal/client/client_test.go, internal/client/credential_leak_test.go'
+  setup_and_usage:
+  - 'Quick start: You need an ACXD **API token** (acxd_live_…) and Go 1.21 or newer. Getting the token is a one-time'
+  - 'Quick start: console step: SUPPORT.md. No AWS credentials are involved.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-connect/terraform-provider-acxd/blob/main/README.md
+  path: README.md
+  blob_sha: cd6017cdecfe158d5cfb439e0c90ec887e8b89f4
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 7cecb80b5cb72586bc54fdf05a525be71edb18f3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1614743
+    Go Template: 23800
+    Shell: 7917
+    Makefile: 4531
+- type: Git tree
+  status: captured
+  sha: 820179a8dd11ccca5e85c9020d827e054f692c77
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 354cf4aca1b3ae7b7891841bccabf79de563e5e0
+  retrieved: true
+- type: source_file
+  path: internal/client/client.go
+  blob_sha: 86fd53c647db9fea02b8acb0dc2d3175a3a68c60
+  retrieved: true
+- type: source_file
+  path: internal/client/client_test.go
+  blob_sha: c694c29a2ba7bb51ac3ed606f6297432fd71a48f
+  retrieved: true
+- type: source_file
+  path: internal/client/credential_leak_test.go
+  blob_sha: 2ba1c5cd27cea0b8dfbbb2fd5f78977f8aadf544
+  retrieved: true

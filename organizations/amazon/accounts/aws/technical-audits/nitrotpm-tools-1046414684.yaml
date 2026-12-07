@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:35:41+00:00'
-evidence_fingerprint: c57079565b0b84fa715a0ac73cdbd60165f81fbed63d42cdd4eaed80b6a45b56
+generated_at: '2026-12-07T02:04:53+00:00'
+evidence_fingerprint: d7deec9c1c150617322628f2c7908ee018008f008860c6d9cdff5dd82eca766e
 repository_metadata:
   company: Amazon
   account: aws
@@ -38,7 +38,9 @@ analysis:
   why_used: A collection of utilities for working with NitroTPM attestation.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Rust
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - anyhow
@@ -99,7 +101,9 @@ evidence_sources:
   blob_sha: 969db0c177f2f0939e9b07af550d39e84fa7b9d0
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Rust: 79766
+    Dockerfile: 1636
 - type: Git tree
   status: captured
   sha: ee107a4c9dc50f9dd269dbcf41dd22f09f8f92f5

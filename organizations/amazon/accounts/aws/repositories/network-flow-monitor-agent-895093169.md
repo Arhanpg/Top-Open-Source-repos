@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:47:13+00:00
+- Captured: 2026-12-07T01:48:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,11 +61,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 841,571 |
-| Shell | 125,040 |
-| Python | 32,648 |
+| Rust | 842,072 |
+| Shell | 131,417 |
+| Python | 36,524 |
+| HTML | 2,557 |
 | Makefile | 1,732 |
-| Go Template | 1,569 |
+| Go Template | 1,555 |
 | Dockerfile | 406 |
 
 ## Build and dependency manifest paths
@@ -91,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 32
 - Forks at capture: 17
 - Last updated: 2026-11-13T12:40:40Z
-- Last pushed: 2026-11-24T18:41:13Z
+- Last pushed: 2026-12-04T17:01:00Z
 - Topics: agent, aws, flow, monitor, network
 
 ## Required manual review

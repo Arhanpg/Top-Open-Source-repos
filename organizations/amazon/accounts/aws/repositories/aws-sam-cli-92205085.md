@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:16:33+00:00
+- Captured: 2026-12-06T23:45:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 11,955,965 |
+| Python | 11,971,284 |
 | Shell | 40,326 |
 | Java | 5,720 |
 | Ruby | 4,157 |
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 6744
-- Forks at capture: 1266
-- Last updated: 2026-11-26T05:15:01Z
-- Last pushed: 2026-11-27T09:41:53Z
+- Stars at capture: 6743
+- Forks at capture: 1272
+- Last updated: 2026-12-05T02:18:29Z
+- Last pushed: 2026-12-04T09:37:48Z
 - Topics: api-gateway, aws, docker, lambda, python, sam, serverless, serverlessapplicationmodel
 
 ## Required manual review

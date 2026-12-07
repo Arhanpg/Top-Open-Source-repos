@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:59:29+00:00
+- Captured: 2026-12-06T22:11:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 8,003,600 |
+| TypeScript | 8,043,635 |
 | JavaScript | 135,165 |
 | Python | 5,380 |
 | Dockerfile | 340 |
@@ -83,7 +83,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @aws-sdk/client-cloudwatch-logs, @aws-sdk/client-lambda, @biomejs/biome, @rollup/plugin-esm-shim, @rollup/plugin-json, @rollup/plugin-typescript, @tsconfig/node20, @types/argparse, @types/aws-lambda, @typescript/native, argparse, concurrently, dotenv, esbuild, husky, lint-staged, rollup, rollup-plugin-node-externals, ts-node, tsx
+- package.json (capture: captured) — dependency clues: @aws-sdk/client-cloudformation, @aws-sdk/client-cloudwatch-logs, @aws-sdk/client-lambda, @biomejs/biome, @rollup/plugin-esm-shim, @rollup/plugin-json, @rollup/plugin-typescript, @tsconfig/node20, @types/argparse, @types/aws-lambda, @typescript/native, argparse, concurrently, dotenv, esbuild, husky, lint-staged, rollup, rollup-plugin-node-externals, ts-node
 - packages/aws-durable-execution-sdk-js-compute-worker/package.json (capture: captured) — dependency clues: @aws-sdk/client-lambda, @aws-sdk/client-lambda-microvms, @biomejs/biome, @typescript/native, @vitest/coverage-v8, typescript, vitest
 - packages/aws-durable-execution-sdk-js-conformance-tests-otel/package.json (capture: captured) — dependency clues: @aws/durable-execution-sdk-js, @aws/durable-execution-sdk-js-otel, @opentelemetry/api, @rollup/plugin-commonjs, @rollup/plugin-json, @rollup/plugin-node-resolve, @rollup/plugin-typescript, @types/node, @typescript/native, rollup, tslib, typescript, vitest
 - packages/aws-durable-execution-sdk-js-conformance-tests-telemetry/package.json (capture: captured) — dependency clues: @aws-sdk/client-cloudwatch-logs, @aws/durable-execution-sdk-js, @aws/durable-execution-sdk-js-telemetry-exporter, @rollup/plugin-commonjs, @rollup/plugin-json, @rollup/plugin-node-resolve, @rollup/plugin-typescript, @types/node, @typescript/native, rollup, tslib, typescript, vitest
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 86
+- Stars at capture: 87
 - Forks at capture: 37
-- Last updated: 2026-11-11T01:25:22Z
-- Last pushed: 2026-11-29T00:05:47Z
+- Last updated: 2026-12-04T15:30:42Z
+- Last pushed: 2026-12-04T22:52:57Z
 - Topics: Not supplied
 
 ## Required manual review

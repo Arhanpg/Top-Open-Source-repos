@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T23:49:41+00:00
+- Captured: 2026-12-07T01:34:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,12 +58,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 7,508,336 |
-| Python | 194,572 |
-| Shell | 130,080 |
-| Starlark | 99,173 |
-| Mustache | 21,920 |
-| Dockerfile | 17,659 |
+| Go | 8,685,191 |
+| Python | 239,535 |
+| Shell | 155,547 |
+| Starlark | 105,651 |
+| Mustache | 27,884 |
+| Dockerfile | 17,672 |
 | Go Template | 732 |
 
 ## Build and dependency manifest paths
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1937
-- Forks at capture: 362
-- Last updated: 2026-11-20T08:19:49Z
-- Last pushed: 2026-11-06T18:51:30Z
+- Stars at capture: 1949
+- Forks at capture: 368
+- Last updated: 2026-12-05T13:47:20Z
+- Last pushed: 2026-12-01T13:11:59Z
 - Topics: dcgm, dcgm-exporter, gpu, metrics, nvidia, otlp, prometheus, telemetry
 
 ## Required manual review

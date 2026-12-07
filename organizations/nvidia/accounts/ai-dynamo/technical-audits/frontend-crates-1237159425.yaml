@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-30T02:02:10+00:00'
-evidence_fingerprint: ea39a0cec47c31005271b66f9ab1a8349f61bccc65b1c8df87a7c850a5e17293
+generated_at: '2026-12-07T02:13:21+00:00'
+evidence_fingerprint: 063da927bd4375b58274a9e5681e73ca9801f8baae02b76abf3c5003e4edff39
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-29T07:56:01Z'
+  pushed_at: '2026-12-06T04:20:57Z'
   stars: 35
   readme_url: https://github.com/ai-dynamo/frontend-crates/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - decisions/src/lib.rs
   repository_tree:
     status: captured
-    sha: 3e5ef6d8bb21d70ee200ade4d82b4e7ab23506da
+    sha: b9b6c0cfe60a38de3e373d0a02214639060a23a0
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -50,6 +50,7 @@ analysis:
     - JavaScript
     - CSS
     - Shell
+    - RenderScript
     frameworks_and_libraries: []
     dependencies:
     - aho-corasick
@@ -71,15 +72,16 @@ analysis:
     - indexmap
     - ipnet
     - jsonschema
+    - libwebp-sys
     - matroska-demuxer
     - memchr
     - minijinja
     - minijinja-contrib
     - png
     - rayon
+    - realfft
     - reqwest
     - rubato
-    - rustfft
     - serde
     - serde_json
     - serde_yaml
@@ -91,6 +93,7 @@ analysis:
     - tokio-test
     - tracing
     - turbojpeg
+    - unicode-properties
     - url
     - utoipa
     - uuid
@@ -117,11 +120,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Cargo.toml
-  blob_sha: fc7a30147d762b62be3b6a106883b7e3cc54f250
+  blob_sha: 5186c2d3176729857a308d32576d0f9f7b130c2f
   retrieved: true
 - type: manifest
   path: conformance/Cargo.toml
-  blob_sha: 885a28df028e97c3a349cad75e06433e705b38d3
+  blob_sha: 1b67f1783c3f0799384f7beeeeb20dbd1b73472d
   retrieved: true
 - type: manifest
   path: decisions/Cargo.toml
@@ -129,27 +132,28 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: multimodal/Cargo.toml
-  blob_sha: 221550c617daefe291a9c633ae717ebb46ba5de9
+  blob_sha: 7c12de5db81431752aebfc0b41bd0c9dd616d34f
   retrieved: true
 - type: manifest
   path: protocols/Cargo.toml
-  blob_sha: 3b1ec5d9f229cda8cdf8c1ef7bb1d0e495fa6cfd
+  blob_sha: 09e2388b829ffdb54aa2e7dafd3ff989404d21ef
   retrieved: true
 - type: manifest
   path: renderer/Cargo.toml
-  blob_sha: 178e1f8611828835db7a1a111c3130feba14fd94
+  blob_sha: 1c1167fab01e7036fc53196cd73cfb9844b70dd0
   retrieved: true
 - type: GitHub Languages API
   values:
     HTML: 14442465
-    Rust: 9635837
-    Python: 3183247
-    JavaScript: 761090
-    CSS: 98635
-    Shell: 15181
+    Rust: 10154893
+    Python: 3132805
+    JavaScript: 767847
+    CSS: 100916
+    Shell: 15667
+    RenderScript: 1
 - type: Git tree
   status: captured
-  sha: 3e5ef6d8bb21d70ee200ade4d82b4e7ab23506da
+  sha: b9b6c0cfe60a38de3e373d0a02214639060a23a0
   truncated: false
 - type: source_file
   path: conformance/publisher/src/lib.rs

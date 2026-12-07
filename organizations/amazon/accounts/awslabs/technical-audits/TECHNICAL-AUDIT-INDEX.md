@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-06T15:04:15+00:00
+Updated: 2026-12-07T02:24:54+00:00
 
 ## Status counts
 
-- evidence_only: 92
+- evidence_only: 93
 
 ## Repository dossiers
 
@@ -20,6 +20,7 @@ Updated: 2026-12-06T15:04:15+00:00
 | agent-evalkit-1093852726 | evidence_only | [agent-evalkit-1093852726.md](agent-evalkit-1093852726.md) | [agent-evalkit-1093852726.yaml](agent-evalkit-1093852726.yaml) |
 | agent-evaluation-774582281 | evidence_only | [agent-evaluation-774582281.md](agent-evaluation-774582281.md) | [agent-evaluation-774582281.yaml](agent-evaluation-774582281.yaml) |
 | agent-plugins-1150865300 | evidence_only | [agent-plugins-1150865300.md](agent-plugins-1150865300.md) | [agent-plugins-1150865300.yaml](agent-plugins-1150865300.yaml) |
+| agent-skill-for-database-cluster-groups-1474987605 | evidence_only | [agent-skill-for-database-cluster-groups-1474987605.md](agent-skill-for-database-cluster-groups-1474987605.md) | [agent-skill-for-database-cluster-groups-1474987605.yaml](agent-skill-for-database-cluster-groups-1474987605.yaml) |
 | agent-tokenomics-framework-1470746342 | evidence_only | [agent-tokenomics-framework-1470746342.md](agent-tokenomics-framework-1470746342.md) | [agent-tokenomics-framework-1470746342.yaml](agent-tokenomics-framework-1470746342.yaml) |
 | agent-training-kit-1084319032 | evidence_only | [agent-training-kit-1084319032.md](agent-training-kit-1084319032.md) | [agent-training-kit-1084319032.yaml](agent-training-kit-1084319032.yaml) |
 | agentcore-rl-toolkit-1113381446 | evidence_only | [agentcore-rl-toolkit-1113381446.md](agentcore-rl-toolkit-1113381446.md) | [agentcore-rl-toolkit-1113381446.yaml](agentcore-rl-toolkit-1113381446.yaml) |

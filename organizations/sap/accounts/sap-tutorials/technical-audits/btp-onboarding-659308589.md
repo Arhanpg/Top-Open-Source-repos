@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:09:20+00:00
+- Generated: 2026-12-07T02:20:16+00:00
 
 ## Project purpose
 
-This repository is one of several that contain tutorials about SAP technologies. The tutorials are part of the SAP developer pages and can be found here: .
+This repository has been retired. Its tutorial sources and automation have been removed. Repository history is retained for reference.
 
 ## Why this project is used
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/sap-tutorials/btp-onboarding/blob/main/README.md
-- README SHA: 7575db049b52e0f5fd6fa3559e0e3654e45f9ad5
+- README SHA: 8343cc048af523ae072f2c34e9c65b822ed3ca08
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 0e8713ba827644feeab86cde611a7957d4c79a35bf2ecf23100baf073a2c1c24
+- Evidence fingerprint: 9e6bcacdb5db23d42c075afcb7f6ad830ebb067bd5595c19b45636367a8bc51b
 
 ## Unverified / unknown
 

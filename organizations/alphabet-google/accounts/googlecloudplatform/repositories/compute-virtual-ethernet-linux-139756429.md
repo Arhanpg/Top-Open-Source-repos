@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:37:35+00:00
+- Captured: 2026-12-06T22:52:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,8 +76,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 891,486 |
-| SmPL | 117,550 |
+| C | 931,163 |
+| SmPL | 125,055 |
 | Shell | 6,931 |
 | Makefile | 1,234 |
 
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 92
 - Forks at capture: 44
 - Last updated: 2026-10-29T18:33:28Z
-- Last pushed: 2026-10-29T19:00:11Z
+- Last pushed: 2026-12-03T19:00:51Z
 - Topics: Not supplied
 
 ## Required manual review

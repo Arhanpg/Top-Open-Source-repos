@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:26:02+00:00
+- Captured: 2026-12-06T23:03:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,10 +65,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 25,615,050 |
-| TypeScript | 1,712,068 |
+| Python | 25,699,836 |
+| TypeScript | 1,718,699 |
 | Rust | 1,337,833 |
-| JavaScript | 108,847 |
+| JavaScript | 112,366 |
 | HTML | 102,975 |
 | CSS | 58,813 |
 | Shell | 53,964 |
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1739
-- Forks at capture: 357
-- Last updated: 2026-11-29T08:54:53Z
-- Last pushed: 2026-11-29T07:47:18Z
+- Stars at capture: 1894
+- Forks at capture: 373
+- Last updated: 2026-12-06T07:42:50Z
+- Last pushed: 2026-12-06T02:49:43Z
 - Topics: agent-orchestration, ai-agents, ai-coding-assistant, antigravity, claude-code, codex, copilot-cli, cursor-cli, developer-tools, hermes, kimi-cli, kiro, mcp, model-context-protocol, multi-agent-systems, opencode, orchestration, python, tmux
 
 ## Required manual review

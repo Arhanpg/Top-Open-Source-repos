@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:06:54+00:00'
+evidence_fingerprint: a121cedce2ca33899096120778859cc36150e11a6a4439acdc3973a3dbc79b8f
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/san-update
+  repository_id: 68356026
+  url: https://github.com/baidu/san-update
+  description: Object immutable update utility for san solution
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-08T12:50:04Z'
+  stars: 58
+  readme_url: https://github.com/baidu/san-update/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cbab0b03d191e182fa290d1655ed122578f6901d
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.js
+  - src/__tests__/chain.test.js
+  - src/__tests__/fp.test.js
+  - src/__tests__/macro.test.js
+  repository_tree:
+    status: captured
+    sha: 43f4726dd069fb998e7233039d47829971e28394
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 本库来源于diffy-update，在此基础上梳理了API并移除了差异计算功能，使之成为纯粹的对象更新工具，并纳入san体系中
+  why_used: Object immutable update utility for san solution
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@reskript/cli'
+    - '@reskript/cli-lint'
+    - '@reskript/cli-test'
+    - '@reskript/config-lint'
+    - '@rollup/plugin-babel'
+    - '@types/jest'
+    - coveralls
+    - esdoc
+    - esdoc-standard-plugin
+    - husky
+    - rollup
+    - rollup-plugin-clear
+    - rollup-plugin-terser
+    - ts-jest
+    - tsd
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.js, src/__tests__/chain.test.js,
+    src/__tests__/fp.test.js, src/__tests__/macro.test.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/san-update/blob/master/README.md
+  path: README.md
+  blob_sha: cbab0b03d191e182fa290d1655ed122578f6901d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: d466051d861de88e1d59e1de587fff1f52e2c4a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 85988
+    TypeScript: 20131
+- type: Git tree
+  status: captured
+  sha: 43f4726dd069fb998e7233039d47829971e28394
+  truncated: false
+- type: source_file
+  path: src/index.js
+  blob_sha: 71d4dcd087a97c09293e8ca9f3395a7778000560
+  retrieved: true
+- type: source_file
+  path: src/__tests__/chain.test.js
+  blob_sha: c720e89043eea67f03ce87c82c4b94436438c0d6
+  retrieved: true
+- type: source_file
+  path: src/__tests__/fp.test.js
+  blob_sha: 5812933f98e55bad305deca1dafaef2164723e09
+  retrieved: true
+- type: source_file
+  path: src/__tests__/macro.test.js
+  blob_sha: ff90fde44e7306f73611f6e9f5ce37044e1b3278
+  retrieved: true

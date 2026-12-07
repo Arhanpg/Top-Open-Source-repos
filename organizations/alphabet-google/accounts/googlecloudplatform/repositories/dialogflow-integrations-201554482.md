@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:24:21+00:00
+- Captured: 2026-12-06T23:28:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 300,587 |
+| JavaScript | 327,528 |
 | TypeScript | 59,881 |
 | Jupyter Notebook | 54,831 |
 | Go | 35,345 |
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Dockerfile (capture: captured)
 - botlib/package.json (capture: captured) — dependency clues: dialogflow, mocha
-- cm/package.json (capture: captured) — dependency clues: @cmdotcom/text-sdk, dialogflow, express, request
+- cm/package.json (capture: captured) — dependency clues: @cmdotcom/text-sdk, dialogflow, express, mocha, request
 - dialogflow-messenger/package.json (capture: captured) — dependency clues: @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/react, @types/styled-components, axios, parcel-bundler, prettier, react, react-dom, react-scripts, styled-components, typescript, web-vitals
 - kik/package.json (capture: captured) — dependency clues: @kikinteractive/kik, dialogflow, express, mocha, nyc, require
 - salesforce/package.json (capture: captured) — dependency clues: chai, documentation, eslint, lodash, mocha, nyc, pluralize, request, request-promise, xml2js
@@ -92,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 286
 - Forks at capture: 548
 - Last updated: 2026-11-16T18:49:49Z
-- Last pushed: 2026-11-25T21:29:27Z
+- Last pushed: 2026-12-03T14:44:18Z
 - Topics: Not supplied
 
 ## Required manual review

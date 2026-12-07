@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:19:34+00:00
+- Captured: 2026-12-06T22:38:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3665
-- Forks at capture: 1482
-- Last updated: 2026-11-28T06:16:15Z
-- Last pushed: 2026-11-28T20:33:50Z
+- Stars at capture: 3666
+- Forks at capture: 1481
+- Last updated: 2026-12-03T13:52:17Z
+- Last pushed: 2026-12-03T16:44:22Z
 - Topics: android, dotnet, dotnet-maui, dotnetmaui, hacktoberfest, ios, mac-catalyst, macos, windows, winui3
 
 ## Required manual review

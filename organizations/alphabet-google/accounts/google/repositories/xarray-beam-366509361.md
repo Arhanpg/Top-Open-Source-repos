@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:29:19+00:00
+- Captured: 2026-12-07T01:30:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 172
-- Forks at capture: 16
+- Forks at capture: 17
 - Last updated: 2026-11-11T06:21:48Z
-- Last pushed: 2026-10-23T20:19:31Z
+- Last pushed: 2026-12-03T03:22:37Z
 - Topics: beam, dask, xarray, zarr
 
 ## Required manual review

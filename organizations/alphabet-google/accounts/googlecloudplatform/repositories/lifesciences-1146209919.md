@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:48:37+00:00
+- Captured: 2026-12-07T01:32:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,12 +53,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 8,760,938 |
-| HTML | 288,346 |
-| Shell | 129,319 |
+| Python | 11,885,813 |
+| HTML | 368,881 |
+| Shell | 156,598 |
+| HCL | 106,964 |
 | TypeScript | 94,577 |
-| HCL | 88,724 |
-| Dockerfile | 30,060 |
+| Dockerfile | 31,615 |
 | JavaScript | 21,130 |
 | Go Template | 4,375 |
 
@@ -68,10 +68,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - applications/sentinel/Dockerfile (capture: captured)
 - applications/sentinel/pyproject.toml (capture: captured) — dependency clues: a2a-sdk, aiohttp, fastapi, gcsfs, google-adk, google-cloud-agentplatform, google-cloud-aiplatform, google-cloud-logging, google-cloud-storage, google-genai, httpx, opentelemetry-resourcedetector-gcp, pillow, protobuf, pydantic, pydantic-settings, python-dotenv, python-multipart, ruff, starlette
+- applications/open-agentic-science-engine/surface-bridge/pyproject.toml (capture: captured) — dependency clues: pytest
 - applications/open-agentic-science-engine/tools/pyproject.toml (capture: captured) — dependency clues: PyYAML, biopython, chembl-webresource-client, click, gemmi, google-cloud-aiplatform, jinja2, jsonpath-ng, matplotlib, meeko, mistune, networkx, numpy, pandas, prody, pubchempy, rdkit, requests, scikit-learn, scipy
 - applications/open-agentic-science-engine/tools/requirements.txt (capture: captured) — dependency clues: annotated-types, anyio, certifi, cffi, charset-normalizer, click, cryptography, distro, docstring-parser, google-api-core, google-auth, google-cloud-aiplatform, google-cloud-bigquery, google-cloud-core, google-cloud-resource-manager, google-cloud-storage, google-crc32c, google-genai, google-resumable-media, googleapis-common-protos
-- applications/pharma-on-gemini-enterprise/argus-on-gemini-enterprise/Dockerfile (capture: captured)
-- applications/pharma-on-gemini-enterprise/argus-on-gemini-enterprise/pyproject.toml (capture: captured) — dependency clues: a2a-sdk, aiohttp, gcsfs, google-adk, google-cloud-agentplatform, google-cloud-aiplatform, google-cloud-logging, httpx, markdown, matplotlib, mcp, opentelemetry-resourcedetector-gcp, protobuf, python-dotenv, ruff, ty, xhtml2pdf
+- applications/pharma-on-gemini-enterprise/alphagenome-fastq-to-atlas-agent/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -83,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 58
-- Forks at capture: 36
+- Forks at capture: 37
 - Last updated: 2026-11-11T18:44:26Z
-- Last pushed: 2026-11-25T13:14:12Z
+- Last pushed: 2026-12-04T20:23:29Z
 - Topics: Not supplied
 
 ## Required manual review

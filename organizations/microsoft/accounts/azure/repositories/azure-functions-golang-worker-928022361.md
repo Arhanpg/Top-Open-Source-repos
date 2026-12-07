@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-functions-golang-worker](https://github.com/Azure/azure-functions-golang-worker)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/azure-functions-golang-worker/blob/main/README.md)
-- README blob SHA: a67049d9b463a6a3e256bad236c5ca981192dd22
-- README bytes captured: 20361
+- README blob SHA: 05082044c2d505c1259b9c5bdfad2cdea335e6b4
+- README bytes captured: 20435
 - README truncated at capture limit: False
 - Repository ID: 928022361
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T19:50:51+00:00
+- Captured: 2026-12-06T23:29:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -105,7 +105,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 7
 - Last updated: 2026-11-17T16:22:54Z
-- Last pushed: 2026-11-11T20:58:39Z
+- Last pushed: 2026-11-30T22:11:58Z
 - Topics: azure, go, golang, serverless, serverless-functions
 
 ## Required manual review

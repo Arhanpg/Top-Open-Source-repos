@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:11:54+00:00
+- Captured: 2026-12-07T00:41:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,10 +52,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Cython | 22,182,712 |
-| Python | 4,776,973 |
-| C++ | 331,492 |
-| Shell | 86,533 |
+| Cython | 22,298,095 |
+| Python | 4,859,233 |
+| C++ | 333,096 |
+| Shell | 89,687 |
 | PowerShell | 18,860 |
 | Standard ML | 7,141 |
 | C | 4,818 |
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3424
+- Stars at capture: 3428
 - Forks at capture: 355
-- Last updated: 2026-11-29T01:13:20Z
-- Last pushed: 2026-11-29T00:58:00Z
+- Last updated: 2026-12-05T23:17:55Z
+- Last pushed: 2026-12-06T07:59:52Z
 - Topics: Not supplied
 
 ## Required manual review

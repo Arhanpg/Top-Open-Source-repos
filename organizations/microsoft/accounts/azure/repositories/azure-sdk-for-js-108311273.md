@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:32:56+00:00
+- Captured: 2026-12-07T01:19:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,9 +60,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 233,868,650 |
-| JavaScript | 30,121,765 |
-| PowerShell | 1,068,017 |
+| TypeScript | 234,017,754 |
+| JavaScript | 30,225,533 |
+| PowerShell | 1,093,710 |
 | Bicep | 471,933 |
 | Jupyter Notebook | 303,566 |
 | HTML | 23,102 |
@@ -94,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 2302
-- Forks at capture: 1426
-- Last updated: 2026-11-28T15:40:48Z
-- Last pushed: 2026-11-27T23:04:19Z
+- Forks at capture: 1429
+- Last updated: 2026-12-01T11:53:26Z
+- Last pushed: 2026-12-05T16:17:05Z
 - Topics: azure, azure-sdk, browser, hacktoberfest, javascript, nodejs, typescript
 
 ## Required manual review

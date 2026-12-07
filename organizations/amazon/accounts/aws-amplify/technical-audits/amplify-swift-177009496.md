@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:05:14+00:00
+- Generated: 2026-12-07T02:16:17+00:00
 
 ## Project purpose
 
@@ -60,11 +60,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Amp
 ## Evidence and provenance
 
 - README: https://github.com/aws-amplify/amplify-swift/blob/main/README.md
-- README SHA: da067b41cf8d1ce67a88f299e0ccc005c2de7ff1
+- README SHA: 0f5baf2e5efc5f40288b9a1b86880631e56ac68a
 - Manifests: Gemfile, canaries/example/Gemfile, AmplifyPlugins/Auth/Tests/AuthWebAuthnApp/LocalServer/package.json, AmplifyPlugins/Notifications/Push/Tests/PushNotificationHostApp/LocalServer/package.json, AmplifyClients/AmplifyCognitoClient/Tests/IntegrationTests/infra/lambda/custom-sender/package.json
 - Sampled source files: Amplify/Core/Category/Category+Logging.swift, Amplify/Core/Category/Category.swift, Amplify/Core/Category/CategoryType.swift, Amplify/Core/Configuration/AmplifyConfiguration.swift
 - Git tree state: captured
-- Evidence fingerprint: 245b88d7a73f080b6a3619eb036b83477bec7e182e4369fa876f6d7a89b8536c
+- Evidence fingerprint: f436bc4a6ff7fc7bf16175e94081ae145024ea2ed8cf3d3db3b4c55022fdd1ae
 
 ## Unverified / unknown
 

@@ -6,8 +6,8 @@
 - Repository: [awslabs/diagram-as-code](https://github.com/awslabs/diagram-as-code)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/diagram-as-code/blob/main/README.md)
-- README blob SHA: 51135e1a91ac6d24a858080240610ba24e946be2
-- README bytes captured: 4624
+- README blob SHA: 121feec402f8963e26e719c24bdd0a3e66fa342d
+- README bytes captured: 4761
 - README truncated at capture limit: False
 - Repository ID: 760955460
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T19:10:39+00:00
+- Captured: 2026-12-06T23:21:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 478,415 |
+| Go | 483,994 |
 | Shell | 2,362 |
 
 ## Build and dependency manifest paths
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1595
+- Stars at capture: 1598
 - Forks at capture: 110
-- Last updated: 2026-11-19T23:12:14Z
-- Last pushed: 2026-11-04T07:54:35Z
+- Last updated: 2026-12-05T08:03:27Z
+- Last pushed: 2026-12-04T04:04:26Z
 - Topics: aws, diagram-as-code
 
 ## Required manual review

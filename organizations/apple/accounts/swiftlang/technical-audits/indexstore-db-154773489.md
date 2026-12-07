@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T15:01:48+00:00
+- Generated: 2026-12-07T02:01:02+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/IndexStoreDB/CMakeLists.txt, Sources/IndexStoreDB_CIndexStoreDB/CMakeLists.txt, Sources/IndexStoreDB_Core/CMakeLists.txt
 - Sampled source files: Sources/ISDBTestSupport/INPUTS/RelativeWorkingDir/main.c, Sources/ISDBTestSupport/INPUTS/SingleUnit/main.c, Package.swift, Sources/index-dump/index-dump.swift
 - Git tree state: captured
-- Evidence fingerprint: f58ea88b706da1f3eb699085380b4dac7d68c0e6d18cb2ad0890395cd5711d07
+- Evidence fingerprint: 8efde2c8f05011869120f5bbb70d5149aff27ccbac1978987fffffec7e44c18f
 
 ## Unverified / unknown
 

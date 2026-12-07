@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T05:47:55+00:00
+- Captured: 2026-12-06T22:52:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,8 +48,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 162,795 |
-| C | 2,509 |
+| Rust | 183,310 |
+| C | 2,816 |
 | Nix | 792 |
 
 ## Build and dependency manifest paths
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 20
 - Forks at capture: 7
 - Last updated: 2026-11-05T00:08:50Z
-- Last pushed: 2026-11-20T11:18:09Z
+- Last pushed: 2026-12-03T01:04:53Z
 - Topics: Not supplied
 
 ## Required manual review

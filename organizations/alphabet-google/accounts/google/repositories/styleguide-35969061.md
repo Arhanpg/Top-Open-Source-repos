@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T16:13:27+00:00
+- Captured: 2026-12-07T00:23:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 39886
+- Stars at capture: 39907
 - Forks at capture: 12919
-- Last updated: 2026-11-29T06:15:49Z
-- Last pushed: 2026-11-19T17:48:54Z
+- Last updated: 2026-12-06T01:21:37Z
+- Last pushed: 2026-12-05T04:12:42Z
 - Topics: cpplint, style-guide, styleguide
 
 ## Required manual review

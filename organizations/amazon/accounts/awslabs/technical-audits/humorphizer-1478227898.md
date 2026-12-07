@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T09:51:01+00:00
+- Generated: 2026-12-07T02:06:12+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript, HTML
 - Frameworks/libraries: Unknown / not established
 - Dependency names: playwright, tesseract.js
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: skills/humorphizer/scripts/package.json
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 0cf80ec6844ac3ebf051003947836e452049ca7d3a406c7fe0e240b8fd9665ee
+- Evidence fingerprint: e7049039b690200dbd01ee047fb3615daed43d570a3972dece8ea518ce480514
 
 ## Unverified / unknown
 

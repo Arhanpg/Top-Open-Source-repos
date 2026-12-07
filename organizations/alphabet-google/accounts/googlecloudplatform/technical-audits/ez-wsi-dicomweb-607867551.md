@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:45:09+00:00
+- Generated: 2026-12-07T02:09:59+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: Python, Jupyter Notebook, Starlark, Dockerfile, Shell
 - Frameworks/libraries: Unknown / not established
-- Dependency names: absl-py, cachetools, certifi, charset-normalizer, dataclasses-json, google-api-core, google-auth, google-auth-httplib2, google-cloud-core, google-cloud-storage, google-crc32c, google-resumable-media, googleapis-common-protos, httplib2, idna, imagecodecs, marshmallow, mypy-extensions, numpy, opencv-python-headless, packaging, pillow, proto-plus, protobuf, psutil, pyasn1, pyasn1-modules, pydicom, pyparsing, requests, requests-mock, requests-toolbelt, retrying, rsa, six, typing-extensions, typing-inspect, urllib3
+- Dependency names: absl-py, cachetools, certifi, cffi, charset-normalizer, cryptography, dataclasses-json, google-api-core, google-auth, google-auth-httplib2, google-cloud-core, google-cloud-storage, google-crc32c, google-resumable-media, googleapis-common-protos, httplib2, idna, imagecodecs, marshmallow, mypy-extensions, numpy, opencv-python-headless, opentelemetry-api, packaging, pillow
 - Build/package tools: Docker build configuration, pip requirements file
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: setup.py, ez_wsi_dicomweb/requirements.txt, test_docker/Dockerfile
 - Sampled source files: ez_wsi_dicomweb/base_patch.py, ez_wsi_dicomweb/credential_factory.py, ez_wsi_dicomweb/credential_factory_test.py
 - Git tree state: captured
-- Evidence fingerprint: 31885fdcb5d625eb4d49453a87b4b67229a4e28c9e49e2c0a4a427954f22e76f
+- Evidence fingerprint: f4f74e600f678a8a6550a0a5032f5bf2089b4f04b62a0f3743bafc6c426496eb
 
 ## Unverified / unknown
 

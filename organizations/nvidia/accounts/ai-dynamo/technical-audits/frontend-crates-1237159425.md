@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:02:10+00:00
+- Generated: 2026-12-07T02:13:21+00:00
 
 ## Project purpose
 
@@ -22,9 +22,9 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: HTML, Rust, Python, JavaScript, CSS, Shell
+- Languages: HTML, Rust, Python, JavaScript, CSS, Shell, RenderScript
 - Frameworks/libraries: Unknown / not established
-- Dependency names: aho-corasick, anyhow, async-openai, base64, blake3, chrono, derive_builder, dynamo-parsers, dynamo-parsers-v2, dynamo-protocols, dynamo-renderer, dynamo-tokenizers, either, futures, gif, image, indexmap, ipnet, jsonschema, matroska-demuxer, memchr, minijinja, minijinja-contrib, png, rayon, reqwest, rubato, rustfft, serde, serde_json, serde_yaml, sha2, symphonia, tempfile, thiserror, tokio, tokio-test, tracing, turbojpeg, url, utoipa, uuid, xxhash-rust
+- Dependency names: aho-corasick, anyhow, async-openai, base64, blake3, chrono, derive_builder, dynamo-parsers, dynamo-parsers-v2, dynamo-protocols, dynamo-renderer, dynamo-tokenizers, either, futures, gif, image, indexmap, ipnet, jsonschema, libwebp-sys, matroska-demuxer, memchr, minijinja, minijinja-contrib, png, rayon, realfft, reqwest, rubato, serde, serde_json, serde_yaml, sha2, symphonia, tempfile, thiserror, tokio, tokio-test, tracing, turbojpeg, unicode-properties, url, utoipa, uuid, xxhash-rust
 - Build/package tools: Cargo manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cargo.toml, conformance/Cargo.toml, decisions/Cargo.toml, multimodal/Cargo.toml, protocols/Cargo.toml, renderer/Cargo.toml
 - Sampled source files: conformance/publisher/src/lib.rs, conformance/publisher/src/main.rs, conformance/src/lib.rs, decisions/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: ea39a0cec47c31005271b66f9ab1a8349f61bccc65b1c8df87a7c850a5e17293
+- Evidence fingerprint: 063da927bd4375b58274a9e5681e73ca9801f8baae02b76abf3c5003e4edff39
 
 ## Unverified / unknown
 

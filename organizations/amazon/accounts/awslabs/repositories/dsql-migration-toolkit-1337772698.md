@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T19:28:15+00:00
+- Captured: 2026-12-06T23:23:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 21,760,425 |
+| Python | 22,145,434 |
 | Java | 899,904 |
 | Shell | 31,429 |
 | Dockerfile | 7,425 |
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-11T04:54:15Z
-- Last pushed: 2026-11-15T05:49:43Z
+- Last pushed: 2026-12-04T11:00:43Z
 - Topics: aurora-dsql, aws, cdc, database-migrations, debezium, dsql, mysql
 
 ## Required manual review

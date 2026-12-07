@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:10:57+00:00
+- Captured: 2026-12-06T23:49:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,9 +52,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,555,954 |
-| MDX | 438,177 |
-| Shell | 36,407 |
+| Python | 5,755,621 |
+| MDX | 439,495 |
+| Shell | 37,537 |
 | TypeScript | 5,052 |
 | JavaScript | 4,844 |
 | CSS | 4,487 |
@@ -63,7 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- benchmarks/requirements.txt (capture: captured) — dependency clues: boto3, botocore, hypothesis, numpy, pytest, python-dotenv
+- benchmarks/requirements.txt (capture: captured) — dependency clues: anthropic, boto3, botocore, hypothesis, numpy, pytest, python-dotenv
 - byokg-rag/pyproject.toml (capture: captured) — dependency clues: hypothesis, pre-commit, pytest, pytest-cov, pytest-mock
 - docs-site/package.json (capture: captured) — dependency clues: @astrojs/react, @astrojs/starlight, @types/react, @types/react-dom, astro, react, react-dom, sharp
 - lexical-graph/pyproject.toml (capture: captured) — dependency clues: hypothesis, pre-commit, pymupdf, pytest, pytest-asyncio, pytest-cov, pytest-mock
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 471
-- Forks at capture: 114
-- Last updated: 2026-11-29T01:33:54Z
-- Last pushed: 2026-11-28T00:51:00Z
+- Stars at capture: 479
+- Forks at capture: 115
+- Last updated: 2026-12-06T05:38:11Z
+- Last pushed: 2026-12-04T17:49:50Z
 - Topics: amazon-neptune, amazon-opensearch-serverless, graph-database, graphrag, llama-index, mcp, postgresql
 
 ## Required manual review

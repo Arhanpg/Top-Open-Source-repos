@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T22:52:08+00:00
+- Generated: 2026-12-07T01:59:09+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/changeset-formatter.ts, src/deploy.ts, src/event-streaming.ts, src/main.ts
 - Git tree state: captured
-- Evidence fingerprint: a3885f3f65df7c1abc19bfc568774c0506077970da5e2a5301da612832f4371b
+- Evidence fingerprint: a60310aa1276d742b35b609a03550d1506335d00338a2840baaff7d9d4379b03
 
 ## Unverified / unknown
 

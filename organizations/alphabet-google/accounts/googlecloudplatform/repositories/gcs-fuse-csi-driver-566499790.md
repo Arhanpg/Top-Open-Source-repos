@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:46:04+00:00
+- Captured: 2026-12-07T00:10:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,9 +59,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 2,580,467 |
+| Go | 2,681,563 |
 | Shell | 40,722 |
-| Makefile | 19,546 |
+| Makefile | 19,616 |
 | Dockerfile | 9,333 |
 | Python | 8,387 |
 
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - go.mod (capture: captured) — dependency clues: cel.dev/expr, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/longrunning, cloud.google.com/go/monitoring, cloud.google.com/go/profiler, cloud.google.com/go/storage, github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric, github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping, github.com/KimMachineGun/automemlimit, github.com/antlr4-go/antlr/v4, github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cenkalti/backoff/v4, github.com/cespare/xxhash/v2, github.com/cncf/xds/go
 - Makefile (capture: captured)
-- test/go.mod (capture: captured) — dependency clues: cel.dev/expr, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/longrunning, cloud.google.com/go/monitoring, cloud.google.com/go/profiler, cloud.google.com/go/storage, github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric, github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping, github.com/JeffAshton/win_pdh, github.com/KimMachineGun/automemlimit, github.com/Masterminds/semver/v3, github.com/Microsoft/go-winio, github.com/antlr4-go/antlr/v4, github.com/beorn7/perks, github.com/blang/semver/v4
+- test/go.mod (capture: captured) — dependency clues: cel.dev/expr, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/longrunning, cloud.google.com/go/monitoring, cloud.google.com/go/profiler, cloud.google.com/go/storage, cyphar.com/go-pathrs, github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric, github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping, github.com/JeffAshton/win_pdh, github.com/KimMachineGun/automemlimit, github.com/Masterminds/semver/v3, github.com/Microsoft/go-winio, github.com/antlr4-go/antlr/v4, github.com/beorn7/perks
 - cmd/csi_driver/Dockerfile (capture: captured)
 - cmd/metadata_prefetch/Dockerfile (capture: captured)
 - cmd/sidecar_mounter/Dockerfile (capture: captured)
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 169
+- Stars at capture: 170
 - Forks at capture: 69
-- Last updated: 2026-11-12T05:00:01Z
-- Last pushed: 2026-11-25T23:02:59Z
+- Last updated: 2026-12-05T03:21:31Z
+- Last pushed: 2026-12-04T21:04:48Z
 - Topics: Not supplied
 
 ## Required manual review

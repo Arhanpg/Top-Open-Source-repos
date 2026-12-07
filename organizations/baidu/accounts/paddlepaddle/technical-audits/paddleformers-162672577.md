@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T09:13:11+00:00
+- Generated: 2026-12-07T02:01:18+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/PaddlePaddle/PaddleFormers/blob/develop/README.md
-- README SHA: c8e68efc926a886276031bb39a5717726ac9d57c
+- README SHA: 35fc39c1446cb347e8cf5c3b1894d888769dd42e
 - Manifests: Makefile, pyproject.toml, requirements.txt, setup.py, tests/requirements.txt, examples/experiments/ernie_pretrain/requirements.txt
 - Sampled source files: paddleformers/cli/cli.py, paddleformers/cli/train/ernie_pretrain/src/__init__.py, paddleformers/cli/train/ernie_pretrain/src/callbacks/__init__.py, paddleformers/cli/train/ernie_pretrain/src/callbacks/fp8_quant_weight_callback.py
 - Git tree state: captured
-- Evidence fingerprint: d599044e2e8b07f7c40ea81d2b50a66b79f0c1e4727eb916bf38fceefb5ae512
+- Evidence fingerprint: 023fc0f023d2820f05bf778a1d6d56cef658bd9c7be0a39109ba7fab39c4f7d7
 
 ## Unverified / unknown
 

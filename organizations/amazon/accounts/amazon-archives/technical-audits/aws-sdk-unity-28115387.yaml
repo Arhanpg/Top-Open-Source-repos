@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:21:05+00:00'
+evidence_fingerprint: ce22168cd508c90481c97fae30ab7beb2be5bca9c2a10b9fd1afcf0a4f28bb54
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-sdk-unity
+  repository_id: 28115387
+  url: https://github.com/amazon-archives/aws-sdk-unity
+  description: 'ARCHIVED: The aws sdk for unity is now distributed as a part of aws sdk for dotnet:'
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-02-22T23:58:10Z'
+  stars: 105
+  readme_url: https://github.com/amazon-archives/aws-sdk-unity/blob/master/readme.md
+  readme_path: readme.md
+  readme_sha: 8e3344d0cd2abfd8183057d1ff49cf9278787a5c
+  manifest_paths: []
+  source_files_inspected:
+  - Assets/AWSSDK/src/Core/_unity/AWSConfigs.unity.cs
+  - Assets/AWSSDK/src/Core/_unity/UnityInitializer.cs
+  - Assets/AWSSDK/src/Core/Amazon.MissingTypes/_unity/InvalidDataException.cs
+  - Assets/AWSSDK/src/Core/Amazon.MissingTypes/ICloneable.cs
+  repository_tree:
+    status: captured
+    sha: b874416b1a5c513003f55c3b03f2eea75962bc4d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The aws sdk for unity is now distributed as a part of aws sdk for dotnet. Please refer the new repository
+    for more information.
+  why_used: 'ARCHIVED: The aws sdk for unity is now distributed as a part of aws sdk for dotnet:'
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Objective-C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Assets/AWSSDK/src/Core/_unity/AWSConfigs.unity.cs,
+    Assets/AWSSDK/src/Core/_unity/UnityInitializer.cs, Assets/AWSSDK/src/Core/Amazon.MissingTypes/_unity/InvalidDataException.cs,
+    Assets/AWSSDK/src/Core/Amazon.MissingTypes/ICloneable.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-sdk-unity/blob/master/readme.md
+  path: readme.md
+  blob_sha: 8e3344d0cd2abfd8183057d1ff49cf9278787a5c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 7562795
+    Objective-C++: 1311
+- type: Git tree
+  status: captured
+  sha: b874416b1a5c513003f55c3b03f2eea75962bc4d
+  truncated: false
+- type: source_file
+  path: Assets/AWSSDK/src/Core/_unity/AWSConfigs.unity.cs
+  blob_sha: 7c51bdd79851e5e9936816d5c215816c0eed8b06
+  retrieved: true
+- type: source_file
+  path: Assets/AWSSDK/src/Core/_unity/UnityInitializer.cs
+  blob_sha: e4642235271ea85f7171636baa9eba5acd3c4ecf
+  retrieved: true
+- type: source_file
+  path: Assets/AWSSDK/src/Core/Amazon.MissingTypes/_unity/InvalidDataException.cs
+  blob_sha: ca5358cebc995eb597483b96df42a2c39bb817fe
+  retrieved: true
+- type: source_file
+  path: Assets/AWSSDK/src/Core/Amazon.MissingTypes/ICloneable.cs
+  blob_sha: edfe1f96c6c0a03241fee831a7889d7cb2f45f46
+  retrieved: true

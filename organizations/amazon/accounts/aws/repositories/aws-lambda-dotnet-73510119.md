@@ -6,8 +6,8 @@
 - Repository: [aws/aws-lambda-dotnet](https://github.com/aws/aws-lambda-dotnet)
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws/aws-lambda-dotnet/blob/master/README.md)
-- README blob SHA: 74c19286a4ce73409bdb5c26f6ab901c7f1180a2
-- README bytes captured: 16590
+- README blob SHA: f95d5bef0621802949f22c87d981e63b4a75711b
+- README bytes captured: 17427
 - README truncated at capture limit: False
 - Repository ID: 73510119
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:34:26+00:00
+- Captured: 2026-12-06T23:06:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -42,6 +42,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Amazon.Lambda.AspNetCoreServer
 - Amazon.Lambda.TestUtilities
 - Amazon.Lambda.DurableExecution
+- Amazon.Lambda.RuntimeSupport (Runtime Interface Client)
 - Blueprints
 - Dotnet CLI Templates
 - Yeoman (Deprecated)
@@ -62,12 +63,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 8,129,635 |
-| PowerShell | 938,091 |
+| C# | 8,204,386 |
+| PowerShell | 940,949 |
 | HTML | 114,609 |
 | F# | 114,405 |
 | Dockerfile | 39,973 |
-| Shell | 16,296 |
+| Shell | 17,087 |
 | CSS | 12,772 |
 | Python | 5,721 |
 | JavaScript | 2,339 |
@@ -93,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1664
+- Stars at capture: 1665
 - Forks at capture: 509
-- Last updated: 2026-11-24T22:28:13Z
-- Last pushed: 2026-11-24T00:25:40Z
+- Last updated: 2026-12-05T12:31:41Z
+- Last pushed: 2026-12-05T00:30:47Z
 - Topics: aws, aws-apigateway, aws-lambda, netcore, serverless
 
 ## Required manual review

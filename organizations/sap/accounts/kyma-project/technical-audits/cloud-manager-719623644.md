@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:08:42+00:00
+- Generated: 2026-12-07T02:14:09+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: cmd/main.go, e2e/cmd/main.go, e2e/cmd/cloud.go, e2e/cmd/cloudTf.go
 - Git tree state: captured
-- Evidence fingerprint: 552523f703ccd51d51bfe100bb4639c0f907cafca3df553d99317f743a30af26
+- Evidence fingerprint: 928cbeb39bf82f6c597d5dececccdd45f0fed2ad5827837056e4cc74fffb8f84
 
 ## Unverified / unknown
 

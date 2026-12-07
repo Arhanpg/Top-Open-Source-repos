@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-messaging-ai-context](https://github.com/Azure/azure-messaging-ai-context)
 - Default branch: master
 - README: [Open upstream README](https://github.com/Azure/azure-messaging-ai-context/blob/master/README.md)
-- README blob SHA: 0764c807c31c1838690726fd26f521e1ab892974
-- README bytes captured: 1847
+- README blob SHA: 44ce13c0f85071fdea64987dccc2d55bdd5ee9f6
+- README bytes captured: 1887
 - README truncated at capture limit: False
 - Repository ID: 1192061364
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:21:42+00:00
+- Captured: 2026-12-07T00:44:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 2
 - Last updated: 2026-11-19T23:53:08Z
-- Last pushed: 2026-11-28T06:17:17Z
+- Last pushed: 2026-12-04T22:23:47Z
 - Topics: Not supplied
 
 ## Required manual review

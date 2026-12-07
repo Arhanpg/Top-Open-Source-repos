@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T07:50:19+00:00
+- Captured: 2026-12-06T23:34:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,9 +60,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jupyter Notebook | 81,642,223 |
-| Dart | 12,702,292 |
-| C | 6,832,693 |
-| C++ | 2,510,348 |
+| Dart | 12,728,077 |
+| C | 6,866,555 |
+| C++ | 2,515,732 |
 | Python | 95,467 |
 | HTML | 76,985 |
 | JavaScript | 32,535 |
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 3
 - Last updated: 2026-11-24T13:21:16Z
-- Last pushed: 2026-11-24T13:21:11Z
+- Last pushed: 2026-12-04T14:16:36Z
 - Topics: dart, fft, flutter, linear-algebra, machine-learning, ndarray, numpy, scientific-computing, simd, webassembly
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T06:18:27+00:00
+- Captured: 2026-12-06T23:53:08+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 89
 - Forks at capture: 15
 - Last updated: 2026-11-01T04:28:30Z
-- Last pushed: 2026-11-01T04:30:52Z
+- Last pushed: 2026-12-01T09:35:22Z
 - Topics: ast, aws, aws-sdk, aws-sdk-js, javascript, jscodeshift, jscodeshift-codemod, nodejs, recast
 
 ## Required manual review

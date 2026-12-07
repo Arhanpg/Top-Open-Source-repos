@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T22:19:03+00:00
+- Captured: 2026-12-06T23:52:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 548
+- Stars at capture: 549
 - Forks at capture: 49
-- Last updated: 2026-11-17T11:44:00Z
-- Last pushed: 2026-11-20T12:02:57Z
+- Last updated: 2026-11-27T19:17:32Z
+- Last pushed: 2026-11-30T11:35:24Z
 - Topics: dart, dart-build-system, dart-frameworks, dartlang, faas-framework, flutter-backend, flutter-full-stack, functions-as-a-service, serverless
 
 ## Required manual review

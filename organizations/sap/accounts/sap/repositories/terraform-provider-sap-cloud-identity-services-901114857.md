@@ -6,8 +6,8 @@
 - Repository: [SAP/terraform-provider-sap-cloud-identity-services](https://github.com/SAP/terraform-provider-sap-cloud-identity-services)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/terraform-provider-sap-cloud-identity-services/blob/main/README.md)
-- README blob SHA: 082f366b21a283d693aa16cf155b27495dd9593e
-- README bytes captured: 4619
+- README blob SHA: 894f8d61ddd03a7d30721452218e5ff2966e9197
+- README bytes captured: 4943
 - README truncated at capture limit: False
 - Repository ID: 901114857
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:23:28+00:00
+- Captured: 2026-12-07T00:35:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 940,781 |
+| Go | 943,548 |
 | HCL | 11,955 |
 | Go Template | 5,375 |
 | Shell | 1,520 |
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 8
 - Last updated: 2026-11-11T15:55:16Z
-- Last pushed: 2026-11-27T05:27:17Z
+- Last pushed: 2026-12-03T13:03:42Z
 - Topics: authentication, authorization, automation, cloud-identity, cloud-native, sap, security, terraform
 
 ## Required manual review

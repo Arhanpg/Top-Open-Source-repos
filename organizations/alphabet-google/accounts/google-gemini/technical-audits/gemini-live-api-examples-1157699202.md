@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:13:33+00:00
+- Generated: 2026-12-07T01:58:21+00:00
 
 ## Project purpose
 
@@ -20,13 +20,17 @@ Gemini Live provides multimodal realtime agent capabilities. Build voice agents 
 
 - **Multilingual support**:: **Multilingual support**:
   - Evidence: README.md#Key features
+- **Unified thinking**:: **Unified thinking**:
+  - Evidence: README.md#Key features
 - **Barge-in**:: **Barge-in**:
   - Evidence: README.md#Key features
 - **Tool use**:: **Tool use**:
   - Evidence: README.md#Key features
 - **Audio transcriptions**:: **Audio transcriptions**:
   - Evidence: README.md#Key features
-- **Proactive audio**:: **Proactive audio**:
+- **Proactive audio & video**:: **Proactive audio & video**:
+  - Evidence: README.md#Key features
+- **Mid-session context updates**:: **Mid-session context updates**:
   - Evidence: README.md#Key features
 
 ## Technology stack
@@ -55,11 +59,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/google-gemini/gemini-live-api-examples/blob/main/README.md
-- README SHA: a75e762c14782ce0a8c3d26383186c4bcb3ef45a
+- README SHA: 0c28f374535efee6db66c188563dd24d49fa7b86
 - Manifests: gemini-live-ephemeral-tokens-websocket/pyproject.toml, gemini-live-ephemeral-tokens-websocket/requirements.txt, gemini-live-genai-python-sdk/Dockerfile, gemini-live-genai-python-sdk/requirements.txt, command-line/node/package.json
 - Sampled source files: command-line/python/main.py, gemini-live-ephemeral-tokens-websocket/server.py, gemini-live-genai-python-sdk/main.py, command-line/node/mic.d.ts
 - Git tree state: captured
-- Evidence fingerprint: e6e72ddb25f9adc24f223e6c4e476734c7a5516719f959cac271c8fc0b5aa317
+- Evidence fingerprint: 2051c00a305ffcf6a8f8b9cc5e52d68bcfce32eb8a446163168848b4cb9e9b6c
 
 ## Unverified / unknown
 

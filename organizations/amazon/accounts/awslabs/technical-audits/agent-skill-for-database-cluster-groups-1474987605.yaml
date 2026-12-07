@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:22:49+00:00'
+evidence_fingerprint: d1208a0d27a0c6c898eabb81e31039831182535f55c1b5f988d520d48ebe1c61
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/agent-skill-for-database-cluster-groups
+  repository_id: 1474987605
+  url: https://github.com/awslabs/agent-skill-for-database-cluster-groups
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T16:53:51Z'
+  stars: 1
+  readme_url: https://github.com/awslabs/agent-skill-for-database-cluster-groups/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ea729bfaa1ac81efe3afc1749fd144f833d6ad23
+  manifest_paths: []
+  source_files_inspected:
+  - evals/deterministic_checks.py
+  - evals/docs_page_ids.py
+  - evals/test_deterministic_checks.py
+  repository_tree:
+    status: captured
+    sha: 5cc382a1705c2427d69a71dc425a989220cf21c1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A database cluster group for Aurora holds a set of Aurora MySQL DB clusters, called member clusters,
+    that you manage together. The group coordinates upgrades in waves, backups and point-in-time restores, and monitoring
+    across its member clusters. Optional routing gives applications one routing endpoint, with data mappings that
+    send each database or table to a member cluster, and data movement moves data between member clusters online.
+    To learn more, see Overview of database cluster groups for Aurora.
+  why_used: A database cluster group for Aurora holds a set of Aurora MySQL DB clusters, called member clusters,
+    that you manage together. The group coordinates upgrades in waves, backups and point-in-time restores, and monitoring
+    across its member clusters. Optional routing gives applications one routing endpoint, with data mappings that
+    send each database or table to a member cluster, and data movement moves data between member clusters online.
+    To learn more, see Overview of database cluster groups for Aurora.
+  core_features:
+  - name: Answers questions about a database cluster group from its reference pages, and links the AWS documentation
+      page for each topic.
+    description: Answers questions about a database cluster group from its reference pages, and links the AWS documentation
+      page for each topic.
+    evidence:
+    - README.md#What it does
+  - name: Shows where data mappings go, and how to add, change or remove one.
+    description: Shows where data mappings go, and how to add, change or remove one.
+    evidence:
+    - README.md#What it does
+  - name: 'Guides a data move: preconditions, preview, move, monitoring, cutover or cancel, and verification.'
+    description: 'Guides a data move: preconditions, preview, move, monitoring, cutover or cancel, and verification.'
+    evidence:
+    - README.md#What it does
+  - name: Checks whether a statement, join, transaction, driver or ORM works through the routing endpoint, and explains
+      error codes.
+    description: Checks whether a statement, join, transaction, driver or ORM works through the routing endpoint,
+      and explains error codes.
+    evidence:
+    - README.md#What it does
+  - name: Plans group upgrades in waves, group backups and point-in-time restores.
+    description: Plans group upgrades in waves, group backups and point-in-time restores.
+    evidence:
+    - README.md#What it does
+  - name: Asks for your confirmation before every change. See Safety.
+    description: Asks for your confirmation before every change. See Safety.
+    evidence:
+    - README.md#What it does
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evals/deterministic_checks.py,
+    evals/docs_page_ids.py, evals/test_deterministic_checks.py'
+  setup_and_usage:
+  - 'Quick start: - "What would a database cluster group give our three Aurora MySQL clusters, and do our applications
+    have to change?"'
+  - 'Quick start: - "Where do data mappings go, and how do I map the orders database to member cluster shard-2?"'
+  - 'Quick start: - "How do I move collocation tenant_042 to another member cluster and check the result?"'
+  limitations:
+  - 'Security: See CONTRIBUTING.md to report a security issue. Do not open a public issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/agent-skill-for-database-cluster-groups/blob/main/README.md
+  path: README.md
+  blob_sha: ea729bfaa1ac81efe3afc1749fd144f833d6ad23
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 119498
+- type: Git tree
+  status: captured
+  sha: 5cc382a1705c2427d69a71dc425a989220cf21c1
+  truncated: false
+- type: source_file
+  path: evals/deterministic_checks.py
+  blob_sha: 631934cbd9f13df0f1b6c680c8abbafe07ad9269
+  retrieved: true
+- type: source_file
+  path: evals/docs_page_ids.py
+  blob_sha: 4592f8e443a24f1358b58298a441d085ced35ccd
+  retrieved: true
+- type: source_file
+  path: evals/test_deterministic_checks.py
+  blob_sha: f3bb310ce142170110a89ad1d8be3202349e989a
+  retrieved: true

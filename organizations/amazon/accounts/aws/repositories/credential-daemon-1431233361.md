@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:02:29+00:00
+- Captured: 2026-12-07T00:58:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,8 +50,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 2,403,758 |
-| Shell | 39,810 |
+| Rust | 2,580,799 |
+| Shell | 43,614 |
 | Swift | 12,084 |
 | Handlebars | 250 |
 
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 27
-- Forks at capture: 0
-- Last updated: 2026-11-27T21:18:19Z
-- Last pushed: 2026-11-24T11:10:57Z
+- Stars at capture: 141
+- Forks at capture: 3
+- Last updated: 2026-12-06T08:55:01Z
+- Last pushed: 2026-12-01T11:39:13Z
 - Topics: aws, credentials, rust
 
 ## Required manual review

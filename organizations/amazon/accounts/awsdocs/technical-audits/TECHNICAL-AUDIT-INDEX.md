@@ -1,10 +1,10 @@
 # Technical audits — awsdocs
 
-Updated: 2026-12-06T15:04:20+00:00
+Updated: 2026-12-07T02:25:00+00:00
 
 ## Status counts
 
-- evidence_only: 113
+- evidence_only: 118
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -122,6 +122,11 @@ Updated: 2026-12-06T15:04:20+00:00
 | amazon-vpc-user-guide-119724247 | evidence_only | [amazon-vpc-user-guide-119724247.md](amazon-vpc-user-guide-119724247.md) | [amazon-vpc-user-guide-119724247.yaml](amazon-vpc-user-guide-119724247.yaml) |
 | amazon-workdocs-administration-guide-124437212 | evidence_only | [amazon-workdocs-administration-guide-124437212.md](amazon-workdocs-administration-guide-124437212.md) | [amazon-workdocs-administration-guide-124437212.yaml](amazon-workdocs-administration-guide-124437212.yaml) |
 | amazon-workdocs-dev-guide-120380589 | evidence_only | [amazon-workdocs-dev-guide-120380589.md](amazon-workdocs-dev-guide-120380589.md) | [amazon-workdocs-dev-guide-120380589.yaml](amazon-workdocs-dev-guide-120380589.yaml) |
+| amazon-workdocs-user-guide-124431623 | evidence_only | [amazon-workdocs-user-guide-124431623.md](amazon-workdocs-user-guide-124431623.md) | [amazon-workdocs-user-guide-124431623.yaml](amazon-workdocs-user-guide-124431623.yaml) |
+| amazon-workmail-administration-guide-124298528 | evidence_only | [amazon-workmail-administration-guide-124298528.md](amazon-workmail-administration-guide-124298528.md) | [amazon-workmail-administration-guide-124298528.yaml](amazon-workmail-administration-guide-124298528.yaml) |
+| amazon-workmail-user-guide-124431994 | evidence_only | [amazon-workmail-user-guide-124431994.md](amazon-workmail-user-guide-124431994.md) | [amazon-workmail-user-guide-124431994.yaml](amazon-workmail-user-guide-124431994.yaml) |
+| amazon-workspaces-administration-guide-119882040 | evidence_only | [amazon-workspaces-administration-guide-119882040.md](amazon-workspaces-administration-guide-119882040.md) | [amazon-workspaces-administration-guide-119882040.yaml](amazon-workspaces-administration-guide-119882040.yaml) |
+| amazon-workspaces-user-guide-120046735 | evidence_only | [amazon-workspaces-user-guide-120046735.md](amazon-workspaces-user-guide-120046735.md) | [amazon-workspaces-user-guide-120046735.yaml](amazon-workspaces-user-guide-120046735.yaml) |
 | aws-kinesis-video-documentation-117897013 | evidence_only | [aws-kinesis-video-documentation-117897013.md](aws-kinesis-video-documentation-117897013.md) | [aws-kinesis-video-documentation-117897013.yaml](aws-kinesis-video-documentation-117897013.yaml) |
 | github-171341792 | insufficient_evidence | [github-171341792.md](github-171341792.md) | [github-171341792.yaml](github-171341792.yaml) |
 | guidespatternssolutions-196658381 | evidence_only | [guidespatternssolutions-196658381.md](guidespatternssolutions-196658381.md) | [guidespatternssolutions-196658381.yaml](guidespatternssolutions-196658381.yaml) |

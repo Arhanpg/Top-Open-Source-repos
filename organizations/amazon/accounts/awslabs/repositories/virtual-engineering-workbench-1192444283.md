@@ -6,8 +6,8 @@
 - Repository: [awslabs/virtual-engineering-workbench](https://github.com/awslabs/virtual-engineering-workbench)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/virtual-engineering-workbench/blob/main/README.md)
-- README blob SHA: 40d8070a09cca9bfdcac4d604fd3723c51fe8d0a
-- README bytes captured: 29106
+- README blob SHA: c65a456d07128bb370fe3309ca8abda2cd526967
+- README bytes captured: 29117
 - README truncated at capture limit: False
 - Repository ID: 1192444283
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:35:17+00:00
+- Captured: 2026-12-07T01:35:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,16 +92,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 8,279,304 |
-| TypeScript | 3,525,355 |
-| Rust | 260,890 |
-| JavaScript | 222,349 |
+| Python | 8,279,235 |
+| TypeScript | 3,525,625 |
+| Rust | 261,011 |
+| JavaScript | 233,146 |
 | Shell | 110,404 |
+| MDX | 73,336 |
+| CSS | 19,498 |
+| Astro | 14,522 |
 | SCSS | 11,730 |
 | Dockerfile | 2,931 |
 | PowerShell | 1,344 |
 | Jinja | 1,042 |
-| CSS | 867 |
 | HTML | 608 |
 
 ## Build and dependency manifest paths
@@ -113,7 +115,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - backend/requirements.txt (capture: captured) — dependency clues: aws-cdk-lib, aws-cdk.aws-lambda-python-alpha, aws-cdk.aws-pipes-alpha, aws-cdk.aws-pipes-sources-alpha, aws-cdk.aws-pipes-targets-alpha, boto3, cdk-monitoring-constructs, cdk-nag, constructs, typeguard, urllib3
 - cli/Cargo.toml (capture: captured) — dependency clues: anyhow, async-trait, base64, chrono, clap, dirs, jsonwebtoken, open, rand, rayon, reqwest, rsa, serde, serde_json, sha2, socket2, tempfile, thiserror, tokio, tokio-test
 - frontend/requirements.txt (capture: captured) — dependency clues: awscli
-- frontend/infrastructure/package.json (capture: captured) — dependency clues: @aws-lambda-powertools/logger, @aws-lambda-powertools/metrics, @aws-lambda-powertools/parameters, @aws-sdk/client-cloudwatch-logs, @aws-sdk/client-cognito-identity-provider, @aws-sdk/client-ec2, @aws-sdk/client-lambda, @aws-sdk/client-s3, @aws-sdk/client-ssm, @aws-sdk/client-wafv2, @jest/globals, @middy/core, @smithy/util-stream, @stylistic/eslint-plugin, @types/aws-lambda, @types/jest, @types/jsonwebtoken, @types/jwk-to-pem, @types/node, @typescript-eslint/eslint-plugin
+- site/package.json (capture: captured) — dependency clues: @astrojs/starlight, astro
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -124,10 +126,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 41
-- Forks at capture: 14
-- Last updated: 2026-11-10T12:03:18Z
-- Last pushed: 2026-11-27T16:51:15Z
+- Stars at capture: 43
+- Forks at capture: 15
+- Last updated: 2026-12-02T13:48:54Z
+- Last pushed: 2026-12-06T03:56:31Z
 - Topics: Not supplied
 
 ## Required manual review

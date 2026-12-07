@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T16:00:26+00:00
+- Generated: 2026-12-07T02:10:31+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: build.gradle, tableau-connector/Dockerfile
 - Sampled source files: src/main/java/software/amazon/documentdb/jdbc/calcite/adapter/DocumentDbAggregate.java, src/main/java/software/amazon/documentdb/jdbc/calcite/adapter/DocumentDbEnumerable.java, src/main/java/software/amazon/documentdb/jdbc/calcite/adapter/DocumentDbEnumerator.java, src/main/java/software/amazon/documentdb/jdbc/calcite/adapter/DocumentDbFilter.java
 - Git tree state: captured
-- Evidence fingerprint: 18211d101b0e1361d941ee5abaf43722f2ded1a8e8ffc24b75fdfdfb9c62322e
+- Evidence fingerprint: efad36742885327fd26e61ff341398c9090079f86013fe4aeff79754799b3a82
 
 ## Unverified / unknown
 

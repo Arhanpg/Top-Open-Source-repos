@@ -6,8 +6,8 @@
 - Repository: [aws/aws-sdk-rails](https://github.com/aws/aws-sdk-rails)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-sdk-rails/blob/main/README.md)
-- README blob SHA: 8adde33809b8f9e2970e141f60564cf9183ac96f
-- README bytes captured: 8737
+- README blob SHA: 124fae4c0318488ad39746dd85704221166a0f6f
+- README bytes captured: 8910
 - README truncated at capture limit: False
 - Repository ID: 32409894
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:38:32+00:00
+- Captured: 2026-12-07T00:09:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,7 +65,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Ruby | 85,441 |
+| Ruby | 85,702 |
 | HTML | 10,749 |
 | Dockerfile | 2,117 |
 | JavaScript | 939 |
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 614
-- Forks at capture: 63
-- Last updated: 2026-10-08T21:26:36Z
-- Last pushed: 2026-11-23T21:50:41Z
+- Stars at capture: 615
+- Forks at capture: 64
+- Last updated: 2026-12-05T13:17:09Z
+- Last pushed: 2026-12-04T19:35:13Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:32:01+00:00'
-evidence_fingerprint: cd76b47158de57637dfab852de2c8d86cb4a809816d4a46faa67fc54222daead
+generated_at: '2026-12-07T02:02:06+00:00'
+evidence_fingerprint: 576ca6098909573ac3450441bd5fff2dcfa44260f95527a9d438719f2f0af351
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -47,7 +47,14 @@ analysis:
     for a specific aspect/task in this domain.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - C++
+    - C
+    - Cuda
+    - Shell
+    - CMake
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - PyYAML
@@ -114,7 +121,14 @@ evidence_sources:
   blob_sha: 4189a91617c376e05a968fac96bf5e6936e1f9b5
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 2549031
+    C++: 924025
+    C: 400512
+    Cuda: 188628
+    Shell: 47124
+    CMake: 40114
+    Dockerfile: 4336
 - type: Git tree
   status: captured
   sha: fb3c306468655c493ec662b49cc8bbc09b79b2c4

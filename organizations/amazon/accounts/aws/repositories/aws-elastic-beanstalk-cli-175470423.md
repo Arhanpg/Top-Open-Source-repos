@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T22:52:37+00:00
+- Captured: 2026-12-06T22:25:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,10 +67,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 181
+- Stars at capture: 183
 - Forks at capture: 92
-- Last updated: 2026-11-12T16:29:35Z
-- Last pushed: 2026-11-12T15:32:47Z
+- Last updated: 2026-12-02T16:14:11Z
+- Last pushed: 2026-11-30T16:07:18Z
 - Topics: aws, awsebcli, beanstalk, elasticbeanstalk
 
 ## Required manual review

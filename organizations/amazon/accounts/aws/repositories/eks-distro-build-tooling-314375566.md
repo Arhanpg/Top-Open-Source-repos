@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:18:41+00:00
+- Captured: 2026-12-07T01:16:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,9 +81,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 84
-- Forks at capture: 74
+- Forks at capture: 73
 - Last updated: 2026-11-27T18:56:41Z
-- Last pushed: 2026-11-25T22:21:27Z
+- Last pushed: 2026-12-04T21:27:18Z
 - Topics: aws, eks, kubernetes-deployment
 
 ## Required manual review

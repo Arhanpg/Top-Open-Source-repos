@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:07:30+00:00
+- Generated: 2026-12-07T02:12:57+00:00
 
 ## Project purpose
 
@@ -63,7 +63,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: .devcontainer/Dockerfile, go/go.mod, java/build.gradle, java/adapter-core/build.gradle, java/gradle-plugin/build.gradle, java/maven-extension/build.gradle
 - Sampled source files: go/cmd/nbgv-go/main.go, src/nerdbank-gitversioning-rs/cargo-nbgv/src/main.rs, src/nerdbank-gitversioning-rs/nbgv/src/main.rs, src/nerdbank-gitversioning-rs/src/cloud_build_services/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: 8bd78a0d8b2acc2730f9686c6d96d387dd46746fa40882afed66c046aa38f604
+- Evidence fingerprint: 8d7248d40bcf42817311b50c90c6d1b61fd4c5430b256cbcfefca81b9371a70c
 
 ## Unverified / unknown
 

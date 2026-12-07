@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-iot-middleware-freertos](https://github.com/Azure/azure-iot-middleware-freertos)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/azure-iot-middleware-freertos/blob/main/README.md)
-- README blob SHA: 3283b3619a663d3464f4a60037b33c3402e3b44f
-- README bytes captured: 14598
+- README blob SHA: 1d8907ae9f415dccf6b82377f6570506b0f2331f
+- README bytes captured: 14822
 - README truncated at capture limit: False
 - Repository ID: 337522354
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T22:19:39+00:00
+- Captured: 2026-12-07T00:13:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 922,064 |
+| C | 922,106 |
 | TypeScript | 89,775 |
 | CMake | 48,726 |
 | PowerShell | 11,011 |
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 93
+- Stars at capture: 94
 - Forks at capture: 39
-- Last updated: 2026-10-28T21:51:41Z
-- Last pushed: 2026-10-28T21:53:55Z
+- Last updated: 2026-12-03T10:57:11Z
+- Last pushed: 2026-12-02T23:46:47Z
 - Topics: Not supplied
 
 ## Required manual review

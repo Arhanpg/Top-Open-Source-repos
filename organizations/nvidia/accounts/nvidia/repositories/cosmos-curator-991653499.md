@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T09:16:51+00:00
+- Captured: 2026-12-07T00:32:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,9 +65,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 15,023,603 |
-| Shell | 79,037 |
-| Jinja | 28,725 |
+| Python | 17,038,568 |
+| Shell | 79,956 |
+| Jinja | 29,560 |
 | Go Template | 12,989 |
 | JavaScript | 8,058 |
 | CSS | 4,332 |
@@ -77,9 +77,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: attrs, click, fabric, foxglove-schemas-protobuf, huggingface_hub, jinja2, loguru, mcap, multidict, ngcsdk, numpy, protobuf, psutil, pyarrow, pydantic, pyopenssl, pyyaml, requests, rich, tomli
+- pyproject.toml (capture: captured) — dependency clues: attrs, click, fabric, foxglove-schemas-protobuf, huggingface_hub, jinja2, loguru, mcap, multidict, ngcsdk, numpy, nvidia-ncore, protobuf, psutil, pyarrow, pydantic, pyopenssl, pyyaml, requests, rich
 - setup.py (capture: captured)
 - charts/cosmos-curator/Chart.yaml (capture: captured)
+- cosmos_curator/next/recipes/multimodal_split/setup.py (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -90,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 317
-- Forks at capture: 51
-- Last updated: 2026-11-21T06:27:11Z
-- Last pushed: 2026-11-10T20:45:42Z
+- Stars at capture: 328
+- Forks at capture: 52
+- Last updated: 2026-12-06T03:32:24Z
+- Last pushed: 2026-12-02T01:03:27Z
 - Topics: Not supplied
 
 ## Required manual review

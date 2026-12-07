@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:12:32+00:00'
+evidence_fingerprint: 0fd4771f347e14bee1385e84ee4e1327057788773ac4ad9cf9e227d74538a610
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/san-website
+  repository_id: 68011965
+  url: https://github.com/baidu/san-website
+  description: null
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-18T21:19:00Z'
+  stars: 22
+  readme_url: https://github.com/baidu/san-website/blob/master/README.md
+  readme_path: README.md
+  readme_sha: afa46bb7540991767786b9b9486380194cc5d5fc
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - scripts/helpers.js
+  - themes/san/source/js/anime.js
+  - themes/san/source/js/jquery-1.10.2.js
+  - themes/san/source/js/layout_control.js
+  repository_tree:
+    status: captured
+    sha: 2002684f0df96f226ec6a5db829fb1ee39432610
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: San Website ------------
+  why_used: San Website ------------
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - EJS
+    frameworks_and_libraries: []
+    dependencies:
+    - hexo
+    - hexo-deployer-git
+    - hexo-generator-archive
+    - hexo-generator-category
+    - hexo-generator-index
+    - hexo-generator-tag
+    - hexo-renderer-ejs
+    - hexo-renderer-marked
+    - hexo-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/helpers.js,
+    themes/san/source/js/anime.js, themes/san/source/js/jquery-1.10.2.js, themes/san/source/js/layout_control.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/san-website/blob/master/README.md
+  path: README.md
+  blob_sha: afa46bb7540991767786b9b9486380194cc5d5fc
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 574a43a9d8829f52677b361347946eb267ee1fff
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 375560
+    CSS: 41237
+    EJS: 37471
+- type: Git tree
+  status: captured
+  sha: 2002684f0df96f226ec6a5db829fb1ee39432610
+  truncated: false
+- type: source_file
+  path: scripts/helpers.js
+  blob_sha: f2b8f8d0084f01f3fd9e91a585f59d64817794bb
+  retrieved: true
+- type: source_file
+  path: themes/san/source/js/anime.js
+  blob_sha: ac408dda2dc56ae63d74f2128d3f1d8f3463502c
+  retrieved: true
+- type: source_file
+  path: themes/san/source/js/jquery-1.10.2.js
+  blob_sha: 5a814e28f7b56d5bd7121b7b19be1da77fdf48e4
+  retrieved: true
+- type: source_file
+  path: themes/san/source/js/layout_control.js
+  blob_sha: efdb1c68766422f06bd00dcc60519afc3fdd972c
+  retrieved: true

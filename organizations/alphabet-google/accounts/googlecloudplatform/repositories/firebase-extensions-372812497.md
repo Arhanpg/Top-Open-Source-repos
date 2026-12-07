@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:32:20+00:00
+- Captured: 2026-12-06T23:44:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,7 +47,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 905,314 |
+| TypeScript | 934,010 |
 | JavaScript | 46,674 |
 | Java | 34,412 |
 | Shell | 29,291 |
@@ -62,7 +62,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - _emulator/functions/package.json (capture: captured) — dependency clues: firebase-admin, firebase-functions
 - bigquery-firestore-export/functions/package.json (capture: captured) — dependency clues: @google-cloud/bigquery, @google-cloud/bigquery-data-transfer, @google-cloud/firestore, @google-cloud/pubsub, @invertase/firebase-extension-utilities, @types/jest, @types/lodash.mapvalues, concurrently, dotenv, firebase-admin, firebase-functions, firebase-functions-test, jest, lodash.mapvalues, mocked-env, rimraf, ts-jest, typescript
 - firestore-genai-chatbot/functions/package.json (capture: captured) — dependency clues: @genkit-ai/firebase, @genkit-ai/google-genai, @google-ai/generativelanguage, @google-cloud/aiplatform, @google-cloud/vertexai, @google/generative-ai, @types/jest, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, eslint, eslint-config-google, eslint-plugin-import, firebase-admin, firebase-functions, firebase-functions-test, genkit, google-auth-library, google-gax, jest, node-gyp
-- firestore-incremental-capture/functions/package.json (capture: captured) — dependency clues: @google-cloud/bigquery, @google-cloud/cloudbuild, @google-cloud/dataflow, @google-cloud/firestore, @google-cloud/precise-date, @google-cloud/spanner, @types/traverse, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, dotenv, eslint, eslint-config-google, eslint-plugin-import, firebase-admin, firebase-functions, firebase-functions-test, jest, traverse, ts-jest, typescript
+- firestore-incremental-capture/functions/package.json (capture: captured) — dependency clues: @google-cloud/bigquery, @google-cloud/cloudbuild, @google-cloud/dataflow, @google-cloud/firestore, @google-cloud/precise-date, @google-cloud/spanner, @types/traverse, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, dotenv, eslint, eslint-config-google, eslint-plugin-import, firebase-admin, firebase-functions, firebase-functions-test, google-auth-library, jest, traverse, ts-jest
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 124
 - Forks at capture: 68
 - Last updated: 2026-11-13T16:22:40Z
-- Last pushed: 2026-11-25T18:21:21Z
+- Last pushed: 2026-12-04T11:23:59Z
 - Topics: Not supplied
 
 ## Required manual review

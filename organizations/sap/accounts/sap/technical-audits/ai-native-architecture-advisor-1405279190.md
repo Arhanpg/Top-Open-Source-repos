@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T16:04:10+00:00
+- Generated: 2026-12-07T02:19:45+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/package-jwd-skill.sh, scripts/package-jwd-zip.sh, skills/ai-native-architecture-advisor/assets/marked.umd.js, worker/download-proxy.js
+Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/package-jwd-skill.sh, scripts/package-jwd-zip.sh, skills/ai-native-architecture-advisor-jwd/assets/marked.umd.js, skills/ai-native-architecture-advisor/assets/marked.umd.js
 
 ## Setup and usage
 
@@ -48,9 +48,9 @@ No setup information established.
 - README: https://github.com/SAP/ai-native-architecture-advisor/blob/main/README.md
 - README SHA: 00d34c20e845809c134e6862ffa64c7527491a20
 - Manifests: videos/supplier-confirmation/package.json
-- Sampled source files: scripts/package-jwd-skill.sh, scripts/package-jwd-zip.sh, skills/ai-native-architecture-advisor/assets/marked.umd.js, worker/download-proxy.js
+- Sampled source files: scripts/package-jwd-skill.sh, scripts/package-jwd-zip.sh, skills/ai-native-architecture-advisor-jwd/assets/marked.umd.js, skills/ai-native-architecture-advisor/assets/marked.umd.js
 - Git tree state: captured
-- Evidence fingerprint: a9a124ad45d13dd66af7434a061d552b9108c0b3c72a1451b6f52824a270800c
+- Evidence fingerprint: 3ee5c29f7ccbcd4d293f265839ee5ed08c291246de8334e3b28a21ee3a376ce3
 
 ## Unverified / unknown
 

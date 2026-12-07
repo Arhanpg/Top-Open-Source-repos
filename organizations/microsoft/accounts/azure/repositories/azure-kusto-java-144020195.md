@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:15:19+00:00
+- Captured: 2026-12-07T00:31:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 46
 - Forks at capture: 50
 - Last updated: 2026-11-12T06:05:12Z
-- Last pushed: 2026-11-26T14:02:30Z
+- Last pushed: 2026-12-04T05:51:33Z
 - Topics: azure-data-explorer, java, kusto, sdk
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [awslabs/time-addressable-media-store](https://github.com/awslabs/time-addressable-media-store)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/time-addressable-media-store/blob/main/README.md)
-- README blob SHA: 1010e8441db7d10f0f38423184635ce239dc2bdd
-- README bytes captured: 13949
+- README blob SHA: 7e8b7263a49617ed8b64e9148f9833b992ce2b6f
+- README bytes captured: 15075
 - README truncated at capture limit: False
 - Repository ID: 832970942
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T20:59:20+00:00
+- Captured: 2026-12-07T01:30:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,8 +69,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,008,962 |
-| Makefile | 6,209 |
+| Python | 1,078,477 |
+| Makefile | 6,132 |
 
 ## Build and dependency manifest paths
 
@@ -93,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 50
-- Forks at capture: 6
+- Forks at capture: 7
 - Last updated: 2026-11-12T10:46:30Z
-- Last pushed: 2026-11-10T12:32:54Z
+- Last pushed: 2026-12-03T09:04:06Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T07:01:32+00:00
+- Generated: 2026-12-07T02:08:14+00:00
 
 ## Project purpose
 
@@ -60,7 +60,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: build.gradle, lsp/package.json
 - Sampled source files: src/js/codestyle/patchJavaSrc.js, src/js/usersettings/patchUserSettingsJavaSrc.js, src/js/util/string.js, src/main/java/com/sap/cap/cds/intellij/CdsFileType.java
 - Git tree state: captured
-- Evidence fingerprint: d034477f3af72d936db86ab157032a5dbff5edac4f9ebe5da0a9e8b2780c8f72
+- Evidence fingerprint: 88e00d3311508b9e7bb615b8ba130536066e45aa645ce505a55e76481bfb2b55
 
 ## Unverified / unknown
 

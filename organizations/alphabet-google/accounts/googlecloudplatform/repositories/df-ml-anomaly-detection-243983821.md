@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T19:26:14+00:00
+- Captured: 2026-12-06T23:24:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 103,738 |
+| Java | 104,005 |
 | Jupyter Notebook | 9,061 |
 | Shell | 6,134 |
 
@@ -97,8 +97,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 192
 - Forks at capture: 49
-- Last updated: 2026-11-18T09:21:30Z
-- Last pushed: 2026-11-19T16:44:42Z
+- Last updated: 2026-11-30T11:21:30Z
+- Last pushed: 2026-11-30T16:42:32Z
 - Topics: anomaly-detection, bqml, cybersecurity, dataflow, dlp, kmeans-clustering, log, network, pubsub
 
 ## Required manual review

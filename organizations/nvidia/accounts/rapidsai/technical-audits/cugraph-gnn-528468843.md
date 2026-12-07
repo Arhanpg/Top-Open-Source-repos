@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T01:56:20+00:00
+- Generated: 2026-12-07T02:02:14+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/rapidsai/cugraph-gnn/blob/main/README.md
-- README SHA: d0856ce96c89bcb850bfa3d60dbad194192ce180
+- README SHA: 083f0396a7383e2ce05641e72551416858047486
 - Manifests: pyproject.toml, .devcontainer/Dockerfile, cpp/CMakeLists.txt, cpp/bench/CMakeLists.txt, cpp/tests/CMakeLists.txt, python/cugraph-pyg/pyproject.toml
 - Sampled source files: cpp/src/cuda_macros.cpp, cpp/src/cuda_macros.hpp, cpp/src/error.hpp, cpp/src/graph_ops/append_unique.cpp
 - Git tree state: captured
-- Evidence fingerprint: 4ac189a9de5c30468baac50a0c557e92cd38aef394470dd9ee6309cd14bc2369
+- Evidence fingerprint: cba7bfdc9aeae973fd77506457653ad1523d72a530192297f5baad570718d1e8
 
 ## Unverified / unknown
 

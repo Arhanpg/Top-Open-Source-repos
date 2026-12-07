@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/conversational-analytics-prism](https://github.com/GoogleCloudPlatform/conversational-analytics-prism)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/conversational-analytics-prism/blob/main/README.md)
-- README blob SHA: ab030c809d9a00fdf0ef17f340168b81a358101c
-- README bytes captured: 33457
+- README blob SHA: 839364682a72f5476521fb4ead3d838baf82d5b9
+- README bytes captured: 31625
 - README truncated at capture limit: False
 - Repository ID: 1444485051
 - Evidence state: evidence captured; manual review pending
@@ -23,44 +23,44 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T04:09:35+00:00
+- Captured: 2026-12-06T22:58:46+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Copyright 2026 Google LLC **Asynchronous streaming**: When the **uv** (Required: https://astral.sh/uv) Python
+> Copyright 2026 Google LLC uv (installs Python 3.13+
 
 ### README headings
 
 - Prism
-- Project Overview
 - Quick Start
-- 1. Prerequisites
-- 2. Setup
-- a. Configuration file
-- b. Credentials
-- c. Database
-- 3. Running the Application
-- Development Mode
-- Production Mode (Gunicorn)
-- The run queue
+- Prerequisites
+- 1. Create `.env` and Authenticate
+- 2. Set Up PostgreSQL
+- 3. Run the App
+- How Evaluations Run
 - Configuration
-- Database Configuration
-- Server Configuration
-- GCP Project Configuration
-- Agent locations
-- BigQuery Evaluation Export Configuration
-- BigQuery Evaluation Persistence (OLAP Dual-Store)
-- How It Works
-- CLI Backfill Utility
-- Export a specific run:
-- Export all runs for a specific agent:
-- Backfill all completed runs that are missing in BigQuery:
-- Force re-export:
-- Export one run into a dataset other than the configured default:
+- Database
+- Server
+- Google Cloud Projects and Agent Locations
 - Agent Authentication
+- BigQuery Export
+- Export Behavior and Tables
+- Backfill CLI
+- Export a specific run (any status):
+- Export all completed runs for a specific agent:
+- Backfill all completed runs missing from BigQuery:
+- Force re-export (skips the already-exported check):
 - Deployment
-- 1. Docker
-- 2. Cloud Run & Cloud SQL
+- Docker
+- Cloud Run and Cloud SQL
+- IAM Roles
+- Deployment Steps
+- Troubleshooting Cloud SQL Connectivity
+- Testing
+- Unit and Integration Tests
+- Recorded Agent Responses
+- Browser End-to-End Tests
+- Working on Prism
 
 ## README section evidence excerpts
 
@@ -70,13 +70,9 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > Copyright 2026 Google LLC
 
-### Architecture and design: How It Works
+### Technology and requirements: Prerequisites
 
-> **Asynchronous streaming**: When the
-
-### Technology and requirements: 1. Prerequisites
-
-> **uv** (Required: https://astral.sh/uv) Python
+> uv (installs Python 3.13+
 
 ## GitHub language statistics
 
@@ -84,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,153,045 |
+| Python | 3,176,329 |
 | Shell | 30,640 |
 | Dockerfile | 3,080 |
 | Mako | 1,492 |
@@ -106,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 12
+- Stars at capture: 13
 - Forks at capture: 1
-- Last updated: 2026-11-18T22:36:35Z
-- Last pushed: 2026-11-19T18:21:20Z
+- Last updated: 2026-11-24T06:09:33Z
+- Last pushed: 2026-12-04T19:07:53Z
 - Topics: Not supplied
 
 ## Required manual review

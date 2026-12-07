@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:44:45+00:00
+- Captured: 2026-12-07T00:15:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -128,7 +128,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 3
 - Last updated: 2026-11-22T05:07:47Z
-- Last pushed: 2026-11-27T20:34:04Z
+- Last pushed: 2026-12-04T14:57:30Z
 - Topics: amazon-dcv, aws, aws-cdk, fsx-ontap, fsx-windows, media-and-entertainment, post-production, remote-editing, typescript, vfx, virtual-workstations
 
 ## Required manual review

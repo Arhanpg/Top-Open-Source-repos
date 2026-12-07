@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-03T14:22:59+00:00
+- Generated: 2026-12-07T02:22:33+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cus
 - Manifests: none
 - Sampled source files: custommetrics.sh, installer.sh
 - Git tree state: captured
-- Evidence fingerprint: 6dd2eb448f59c9d6135abb6cbaf542cf250201eed71b7f3d8d204c25ca44ce74
+- Evidence fingerprint: e2906416581aa53ccfb74695e163e6b4a4409d8b5802f1f6a8c791f1e33fec8f
 
 ## Unverified / unknown
 

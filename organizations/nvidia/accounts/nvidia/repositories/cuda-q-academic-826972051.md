@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:15:05+00:00
+- Captured: 2026-12-07T00:42:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 423
-- Forks at capture: 123
-- Last updated: 2026-11-26T11:17:57Z
-- Last pushed: 2026-11-25T21:16:33Z
+- Stars at capture: 427
+- Forks at capture: 126
+- Last updated: 2026-12-03T05:45:45Z
+- Last pushed: 2026-12-01T23:30:23Z
 - Topics: ai, ai-for-quantum, cuda-q, hpc, hybrid-quantum-classical, nvidia, parallel-programming, quantum-chemistry, quantum-computing, quantum-education, quantum-error-correction
 
 ## Required manual review

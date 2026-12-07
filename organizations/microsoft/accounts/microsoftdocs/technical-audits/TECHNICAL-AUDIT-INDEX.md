@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-06T15:04:12+00:00
+Updated: 2026-12-07T02:24:59+00:00
 
 ## Status counts
 
-- evidence_only: 99
+- evidence_only: 104
 - insufficient_evidence: 4
 
 ## Repository dossiers
@@ -114,3 +114,8 @@ Updated: 2026-12-06T15:04:12+00:00
 | officedocs-skypeforbusiness-pr-ru-ru-102036670 | evidence_only | [officedocs-skypeforbusiness-pr-ru-ru-102036670.md](officedocs-skypeforbusiness-pr-ru-ru-102036670.md) | [officedocs-skypeforbusiness-pr-ru-ru-102036670.yaml](officedocs-skypeforbusiness-pr-ru-ru-102036670.yaml) |
 | officedocs-skypeforbusiness-pr-zh-cn-102036481 | evidence_only | [officedocs-skypeforbusiness-pr-zh-cn-102036481.md](officedocs-skypeforbusiness-pr-zh-cn-102036481.md) | [officedocs-skypeforbusiness-pr-zh-cn-102036481.yaml](officedocs-skypeforbusiness-pr-zh-cn-102036481.yaml) |
 | officedocs-skypeforbusiness-pr-zh-tw-102036505 | evidence_only | [officedocs-skypeforbusiness-pr-zh-tw-102036505.md](officedocs-skypeforbusiness-pr-zh-tw-102036505.md) | [officedocs-skypeforbusiness-pr-zh-tw-102036505.yaml](officedocs-skypeforbusiness-pr-zh-tw-102036505.yaml) |
+| officedocs-skypeforbusiness-test-pr-de-de-131066597 | evidence_only | [officedocs-skypeforbusiness-test-pr-de-de-131066597.md](officedocs-skypeforbusiness-test-pr-de-de-131066597.md) | [officedocs-skypeforbusiness-test-pr-de-de-131066597.yaml](officedocs-skypeforbusiness-test-pr-de-de-131066597.yaml) |
+| officedocs-skypeforbusiness-test-pr-es-es-131064874 | evidence_only | [officedocs-skypeforbusiness-test-pr-es-es-131064874.md](officedocs-skypeforbusiness-test-pr-es-es-131064874.md) | [officedocs-skypeforbusiness-test-pr-es-es-131064874.yaml](officedocs-skypeforbusiness-test-pr-es-es-131064874.yaml) |
+| officedocs-skypeforbusiness-test-pr-fr-fr-131064928 | evidence_only | [officedocs-skypeforbusiness-test-pr-fr-fr-131064928.md](officedocs-skypeforbusiness-test-pr-fr-fr-131064928.md) | [officedocs-skypeforbusiness-test-pr-fr-fr-131064928.yaml](officedocs-skypeforbusiness-test-pr-fr-fr-131064928.yaml) |
+| officedocs-skypeforbusiness-test-pr-it-it-131064973 | evidence_only | [officedocs-skypeforbusiness-test-pr-it-it-131064973.md](officedocs-skypeforbusiness-test-pr-it-it-131064973.md) | [officedocs-skypeforbusiness-test-pr-it-it-131064973.yaml](officedocs-skypeforbusiness-test-pr-it-it-131064973.yaml) |
+| officedocs-skypeforbusiness-test-pr-ja-jp-131065017 | evidence_only | [officedocs-skypeforbusiness-test-pr-ja-jp-131065017.md](officedocs-skypeforbusiness-test-pr-ja-jp-131065017.md) | [officedocs-skypeforbusiness-test-pr-ja-jp-131065017.yaml](officedocs-skypeforbusiness-test-pr-ja-jp-131065017.yaml) |

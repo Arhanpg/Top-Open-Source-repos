@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T01:55:04+00:00
+- Generated: 2026-12-07T02:12:25+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, .devcontainer/default/Dockerfile, Sources/BuildServerIntegration/CMakeLists.txt, Sources/CCompletionScoring/CMakeLists.txt, Sources/ClangLanguageService/CMakeLists.txt
 - Sampled source files: Package.swift, SourceKitLSPDevUtils/Package.swift, SourceKitLSPDevUtils/Sources/ConfigSchemaGen/ConfigSchemaGen.swift, SourceKitLSPDevUtils/Sources/ConfigSchemaGen/JSONSchema.swift
 - Git tree state: captured
-- Evidence fingerprint: aff2745a70b69f89a13f4042ec93bbd903dfdfac0a7aa8776087ef7686458fee
+- Evidence fingerprint: 45ccd1cdec7df745b5bd3f5482db186b44cd786c894654f47d5f24de6120d040
 
 ## Unverified / unknown
 

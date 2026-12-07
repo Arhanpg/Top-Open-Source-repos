@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:05:17+00:00'
+evidence_fingerprint: 1aa5f3563c769f4fc1e20aafa544357260aef09ac14e2f9588729663ade0047a
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/cfn-lint
+  repository_id: 129005655
+  url: https://github.com/aws-cloudformation/cfn-lint
+  description: CloudFormation Linter
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T08:40:11Z'
+  stars: 2646
+  readme_url: https://github.com/aws-cloudformation/cfn-lint/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b1a07da9a267a61a3765c2e8dcd98b27c5deca8c
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  source_files_inspected:
+  - src/cfnlint/runner/cli.py
+  - src/cfnlint/__init__.py
+  - src/cfnlint/_typing.py
+  - src/cfnlint/api.py
+  repository_tree:
+    status: captured
+    sha: 53d045908e354c320138b4906fafdc2b70d8454f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Validate AWS CloudFormation yaml/json templates against the AWS CloudFormation resource provider schemas
+    and additional checks. Includes checking valid values for resource properties and best practices.
+  why_used: CloudFormation Linter
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cfnlint/runner/cli.py,
+    src/cfnlint/__init__.py, src/cfnlint/_typing.py, src/cfnlint/api.py'
+  setup_and_usage:
+  - 'Basic Usage: - cfn-lint template.yaml'
+  - 'Basic Usage: - cfn-lint -t template.yaml'
+  - 'Basic Usage: Multiple files can be linted by either specifying multiple specific files:'
+  - 'Basic Usage: - cfn-lint template1.yaml template2.yaml'
+  - 'Basic Usage: - cfn-lint -t template1.yaml template2.yaml'
+  - 'Basic Usage: or by using wildcards (globbing):'
+  - 'Basic Usage: Lint all yaml files in path:'
+  - 'Basic Usage: - cfn-lint path/*.yaml'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/cfn-lint/blob/main/README.md
+  path: README.md
+  blob_sha: b1a07da9a267a61a3765c2e8dcd98b27c5deca8c
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f89eb480b23ae5aa0d78b4f50cbeb4dc8cff2a60
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 73bf53fa11a9c6952ac2c69409526528323a0dfc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3648448
+    Shell: 7662
+    Dockerfile: 160
+- type: Git tree
+  status: captured
+  sha: 53d045908e354c320138b4906fafdc2b70d8454f
+  truncated: false
+- type: source_file
+  path: src/cfnlint/runner/cli.py
+  blob_sha: 5eaf0418a429b588821f0030aa93be7a58898c33
+  retrieved: true
+- type: source_file
+  path: src/cfnlint/__init__.py
+  blob_sha: 272ee52a117dea1c3797daead3ded74ae65a1da1
+  retrieved: true
+- type: source_file
+  path: src/cfnlint/_typing.py
+  blob_sha: 1cf8f5c94209bef6ac279f3808fabfa422213005
+  retrieved: true
+- type: source_file
+  path: src/cfnlint/api.py
+  blob_sha: 42b512b09fc25580305f832b85c9e1e87dc449a2
+  retrieved: true

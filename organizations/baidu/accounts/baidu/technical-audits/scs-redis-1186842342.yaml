@@ -1,0 +1,229 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:18:02+00:00'
+evidence_fingerprint: 57b887749f0ffdd5c62340b661387c8fd9ab19f96c915d076930f7af2e1270b0
+repository_metadata:
+  company: Baidu
+  account: baidu
+  full_name: baidu/scs-redis
+  repository_id: 1186842342
+  url: https://github.com/baidu/scs-redis
+  description: Redis-based cloud adaptation powering Baidu AI Cloud's SCS, optimized for large-scale multi-tenant
+    deployments with enhanced HA, reliability and security - battle-tested in production environments.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-27T09:13:10Z'
+  stars: 11
+  readme_url: https://github.com/baidu/scs-redis/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 644285f6a2bf9e45aad710f5eb960e30a3a002de
+  manifest_paths:
+  - Makefile
+  - deps/Makefile
+  - modules/Makefile
+  - src/Makefile
+  - deps/fast_float/Makefile
+  - deps/fpconv/Makefile
+  source_files_inspected:
+  - deps/jemalloc/src/arena.c
+  - deps/jemalloc/src/background_thread.c
+  - deps/jemalloc/src/base.c
+  - deps/jemalloc/src/bin.c
+  repository_tree:
+    status: captured
+    sha: cfc37648a45f32201f8cdc17d7003524bd54892c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This redis-server is based on the open-source version Redis 8.2.1 and adds some enterprise features:'
+  why_used: Redis-based cloud adaptation powering Baidu AI Cloud's SCS, optimized for large-scale multi-tenant deployments
+    with enhanced HA, reliability and security - battle-tested in production environments.
+  core_features:
+  - name: '**String:** Sequences of bytes, including text, serialized objects, and binary arrays used for caching,
+      counters, and bitwise operations.'
+    description: '**String:** Sequences of bytes, including text, serialized objects, and binary arrays used for
+      caching, counters, and bitwise operations.'
+    evidence:
+    - README.md#Redis data types, processing engines, and capabilities
+  - name: '**JSON:** Nested JSON documents that are indexed and searchable using JSONPath expressions and with Redis
+      Query Engine'
+    description: '**JSON:** Nested JSON documents that are indexed and searchable using JSONPath expressions and
+      with Redis Query Engine'
+    evidence:
+    - README.md#Redis data types, processing engines, and capabilities
+  - name: '**Hash:** Field-value maps used to represent basic objects and store groupings of key-value pairs with
+      support for hash field expiration (TTL)'
+    description: '**Hash:** Field-value maps used to represent basic objects and store groupings of key-value pairs
+      with support for hash field expiration (TTL)'
+    evidence:
+    - README.md#Redis data types, processing engines, and capabilities
+  - name: '**Redis Query Engine:** Use Redis as a document database, a vector database, a secondary index, and a
+      search engine. Define indexes for hash and JSON documents '
+    description: '**Redis Query Engine:** Use Redis as a document database, a vector database, a secondary index,
+      and a search engine. Define indexes for hash and JSON documents and then use a rich query language for vector
+      search, full-text search, geospatial queries, and aggregations.'
+    evidence:
+    - README.md#Redis data types, processing engines, and capabilities
+  - name: '**List:** Linked lists of string values used as stacks, queues, and for queue management.'
+    description: '**List:** Linked lists of string values used as stacks, queues, and for queue management.'
+    evidence:
+    - README.md#Redis data types, processing engines, and capabilities
+  - name: '**Set:** Unordered collection of unique strings used for tracking unique items, relations, and common
+      set operations (intersections, unions, differences).'
+    description: '**Set:** Unordered collection of unique strings used for tracking unique items, relations, and
+      common set operations (intersections, unions, differences).'
+    evidence:
+    - README.md#Redis data types, processing engines, and capabilities
+  - name: '**Sorted set:** Collection of unique strings ordered by an associated score used for leaderboards and
+      rate limiters.'
+    description: '**Sorted set:** Collection of unique strings ordered by an associated score used for leaderboards
+      and rate limiters.'
+    evidence:
+    - README.md#Redis data types, processing engines, and capabilities
+  - name: '**Vector set (beta):** Collection of vector embeddings used for semantic similarity search, semantic
+      caching, semantic routing, and Retrieval Augmented Generati'
+    description: '**Vector set (beta):** Collection of vector embeddings used for semantic similarity search, semantic
+      caching, semantic routing, and Retrieval Augmented Generation (RAG).'
+    evidence:
+    - README.md#Redis data types, processing engines, and capabilities
+  - name: '**Geospatial indexes:** Coordinates used for finding nearby points within a given radius or bounding
+      box.'
+    description: '**Geospatial indexes:** Coordinates used for finding nearby points within a given radius or bounding
+      box.'
+    evidence:
+    - README.md#Redis data types, processing engines, and capabilities
+  - name: '**Bitmap:** A set of bit-oriented operations defined on the string type used for efficient set representations
+      and object permissions.'
+    description: '**Bitmap:** A set of bit-oriented operations defined on the string type used for efficient set
+      representations and object permissions.'
+    evidence:
+    - README.md#Redis data types, processing engines, and capabilities
+  - name: '**Bitfield:** Binary-encoded strings that let you set, increment, and get integer values of arbitrary
+      bit length used for limited-range counters, numeric values'
+    description: '**Bitfield:** Binary-encoded strings that let you set, increment, and get integer values of arbitrary
+      bit length used for limited-range counters, numeric values, and multi-level object permissions such as role-based
+      access control (RBAC)'
+    evidence:
+    - README.md#Redis data types, processing engines, and capabilities
+  - name: '**Hyperloglog:** A probabilistic data structure for approximating the cardinality of a set used for analytics
+      such as counting unique visits, form fills, etc.'
+    description: '**Hyperloglog:** A probabilistic data structure for approximating the cardinality of a set used
+      for analytics such as counting unique visits, form fills, etc.'
+    evidence:
+    - README.md#Redis data types, processing engines, and capabilities
+  - name: \***Bloom filter:** A probabilistic data structure to check if a given value is present in a set. Used
+      for fraud detection, ad placement, and unique column (i.e
+    description: \***Bloom filter:** A probabilistic data structure to check if a given value is present in a set.
+      Used for fraud detection, ad placement, and unique column (i.e. username/email/slug) checks.
+    evidence:
+    - README.md#Redis data types, processing engines, and capabilities
+  - name: \***Cuckoo filter:** A probabilistic data structure for checking if a given value is present in a set
+      while also allowing limited counting and deletions used in
+    description: \***Cuckoo filter:** A probabilistic data structure for checking if a given value is present in
+      a set while also allowing limited counting and deletions used in targeted advertising and coupon code validation.
+    evidence:
+    - README.md#Redis data types, processing engines, and capabilities
+  - name: \***t-digest:** A probabilistic data structure used for estimating the percentile of a large dataset without
+      having to store and order all the data points. Used
+    description: \***t-digest:** A probabilistic data structure used for estimating the percentile of a large dataset
+      without having to store and order all the data points. Used for hardware/software monitoring, online gaming,
+      network traffic monitoring, and predictive maintenance.
+    evidence:
+    - README.md#Redis data types, processing engines, and capabilities
+  technology_stack:
+    languages:
+    - C
+    - Tcl
+    - Python
+    - Makefile
+    - Shell
+    - Ruby
+    - C++
+    - Smarty
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deps/jemalloc/src/arena.c,
+    deps/jemalloc/src/background_thread.c, deps/jemalloc/src/base.c, deps/jemalloc/src/bin.c'
+  setup_and_usage:
+  - 'Getting started: If you want to get up and running with Redis quickly without needing to build from source,
+    use one of the following methods:'
+  - 'Getting started: - **Official Redis Docker images (Alpine/Debian)**'
+  - 'Getting started: docker run -d -p 6379:6379 redis:latest'
+  - 'Getting started: - **Redis binary distributions**'
+  - 'Getting started: - **Redis quick start guides**'
+  - 'Getting started: If you prefer to build Redis from source - see instructions below.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/baidu/scs-redis/blob/main/README.md
+  path: README.md
+  blob_sha: 644285f6a2bf9e45aad710f5eb960e30a3a002de
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 13a115b22ad43e5d9e301b0f58a591d24d2e44e5
+  retrieved: true
+- type: manifest
+  path: deps/Makefile
+  blob_sha: 9ce31e73b3e388c0bb6e88a7dd7648dbc060f6b7
+  retrieved: true
+- type: manifest
+  path: modules/Makefile
+  blob_sha: cd2fb23e9b4e1bab1b170fee03177915d1656c9e
+  retrieved: true
+- type: manifest
+  path: src/Makefile
+  blob_sha: 9ddde3990372baa15a843c650be121e7d36ef734
+  retrieved: true
+- type: manifest
+  path: deps/fast_float/Makefile
+  blob_sha: e3acaa50095ee75fc78aa6ef5891b96ef7e1d6bc
+  retrieved: true
+- type: manifest
+  path: deps/fpconv/Makefile
+  blob_sha: 2654888e4e09dd26689b08f0d7342f1357c1db80
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 7622124
+    Tcl: 2628142
+    Python: 187364
+    Makefile: 39449
+    Shell: 24207
+    Ruby: 23536
+    C++: 5987
+    Smarty: 1047
+    JavaScript: 953
+- type: Git tree
+  status: captured
+  sha: cfc37648a45f32201f8cdc17d7003524bd54892c
+  truncated: false
+- type: source_file
+  path: deps/jemalloc/src/arena.c
+  blob_sha: 857b27c52fb09100a121fc1604d6be484861ac93
+  retrieved: true
+- type: source_file
+  path: deps/jemalloc/src/background_thread.c
+  blob_sha: 3bb8d26cd3d6f21b65f23b234ef7a4a9f379d214
+  retrieved: true
+- type: source_file
+  path: deps/jemalloc/src/base.c
+  blob_sha: 7f4d67564b74668c0c8af03fee45a13b84ec8773
+  retrieved: true
+- type: source_file
+  path: deps/jemalloc/src/bin.c
+  blob_sha: fa20458705ac8c63ace5534efcf32858e64e0702
+  retrieved: true

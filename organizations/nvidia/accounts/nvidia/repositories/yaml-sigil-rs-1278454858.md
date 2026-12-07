@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/yaml-sigil-rs](https://github.com/NVIDIA/yaml-sigil-rs)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/yaml-sigil-rs/blob/main/README.md)
-- README blob SHA: 40c017ae2c5b2f9a52440b8c7233d03b232a3b7b
-- README bytes captured: 21407
+- README blob SHA: 9963afe33bae7d109c05f909aff507c8533ed767
+- README bytes captured: 21436
 - README truncated at capture limit: False
 - Repository ID: 1278454858
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T06:00:55+00:00
+- Captured: 2026-12-06T23:42:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 1,351,535 |
+| Rust | 1,355,328 |
 | JavaScript | 23,296 |
 
 ## Build and dependency manifest paths
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3
+- Stars at capture: 4
 - Forks at capture: 7
-- Last updated: 2026-11-03T19:12:01Z
-- Last pushed: 2026-11-12T23:18:12Z
+- Last updated: 2026-12-04T04:28:11Z
+- Last pushed: 2026-12-05T00:54:25Z
 - Topics: Not supplied
 
 ## Required manual review

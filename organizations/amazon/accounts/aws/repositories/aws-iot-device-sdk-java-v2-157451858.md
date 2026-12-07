@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T01:13:18+00:00
+- Captured: 2026-12-06T22:50:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,8 +70,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Java | 1,543,352 |
-| Python | 52,595 |
-| Shell | 11,824 |
+| Python | 49,640 |
+| Shell | 8,072 |
 | Kotlin | 5,922 |
 
 ## Build and dependency manifest paths
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 136
 - Forks at capture: 80
 - Last updated: 2026-11-09T08:13:07Z
-- Last pushed: 2026-10-19T20:39:55Z
+- Last pushed: 2026-12-02T23:09:24Z
 - Topics: hacktoberfest
 
 ## Required manual review

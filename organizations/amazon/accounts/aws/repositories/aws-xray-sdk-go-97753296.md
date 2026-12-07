@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T19:07:20+00:00
+- Captured: 2026-12-07T00:29:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 286
 - Forks at capture: 115
 - Last updated: 2026-11-14T20:47:15Z
-- Last pushed: 2026-11-20T03:48:40Z
+- Last pushed: 2026-12-04T20:02:00Z
 - Topics: aws, aws-xray, go
 
 ## Required manual review

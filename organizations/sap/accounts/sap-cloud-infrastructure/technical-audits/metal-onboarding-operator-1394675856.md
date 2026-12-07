@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:03:22+00:00
+- Generated: 2026-12-07T02:08:48+00:00
 
 ## Project purpose
 
-// TODO(user): Add simple overview of use/purpose
+SPDX-FileCopyrightText: 2026 SAP SE or an SAP affiliate company and metal-onboarding-operator contributors SPDX-License-Identifier: Apache-2.0 -->
 
 ## Why this project is used
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/SAP-cloud-infrastructure/metal-onboarding-operator/blob/main/README.md
-- README SHA: 1f5b075f17c643cb14d209a9d6962827ed35ba94
+- README SHA: 9b05ea30fe1af40eaaa132374010b5e8dbb6a1e6
 - Manifests: Dockerfile, go.mod, Makefile, dev/fake-redfish/Dockerfile
 - Sampled source files: cmd/main.go, dev/fake-redfish/main.go, .devcontainer/post-install.sh, api/v1alpha1/groupversion_info.go
 - Git tree state: captured
-- Evidence fingerprint: 9e0773700fed7b643bacdd24c0ff4fe2a0ea447ce0b6655b6bb665640cf2a40f
+- Evidence fingerprint: 2a7957042357a5431582a75a63185ee8279711c054c7bfb1f140294c5dcbd957
 
 ## Unverified / unknown
 

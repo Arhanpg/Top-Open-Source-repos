@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/gke-fleet-management](https://github.com/GoogleCloudPlatform/gke-fleet-management)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/gke-fleet-management/blob/main/README.md)
-- README blob SHA: 415bb6460cb8759b848224c141d6d269fae1754d
-- README bytes captured: 1999
+- README blob SHA: fb461192e98996acab7d6452c2cf77d031b40149
+- README bytes captured: 2510
 - README truncated at capture limit: False
 - Repository ID: 869808666
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:54:07+00:00
+- Captured: 2026-12-07T00:34:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - gke-fleet-management
 - Repository Structure
+- Archived
 - Get help
 - Disclaimer
 - References
@@ -51,22 +52,22 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 56,046 |
 | HCL | 34,919 |
-| Shell | 5,851 |
-| Dockerfile | 2,357 |
+| Go | 32,090 |
+| Dockerfile | 984 |
+| Shell | 289 |
 | Starlark | 71 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- argocd-clusterprofile-syncer/Dockerfile (capture: captured)
-- argocd-clusterprofile-syncer/go.mod (capture: captured) — dependency clues: github.com/beorn7/perks, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/fsnotify/fsnotify, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-logr/zapr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/gogo/protobuf, github.com/golang/protobuf, github.com/google/btree, github.com/google/gnostic-models, github.com/google/go-cmp, github.com/google/gofuzz, github.com/google/uuid, github.com/josharian/intern
 - fleet-argocd-plugin/Dockerfile (capture: captured)
 - fleet-argocd-plugin/go.mod (capture: captured) — dependency clues: cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/felixge/httpsnoop, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/gogo/protobuf, github.com/golang/groupcache, github.com/golang/protobuf, github.com/google/gnostic-models, github.com/google/go-cmp, github.com/google/gofuzz, github.com/google/s2a-go, github.com/google/uuid
-- fleet-clusterprofile-syncer/Dockerfile (capture: captured)
 - gcp-auth-plugin/Dockerfile (capture: captured)
+- gcp-auth-plugin/go.mod (capture: captured) — dependency clues: cloud.google.com/go/compute/metadata, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/gogo/protobuf, github.com/json-iterator/go, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/x448/float16, go.yaml.in/yaml/v2, golang.org/x/net, golang.org/x/oauth2, golang.org/x/text, gopkg.in/inf.v0, k8s.io/apimachinery, k8s.io/client-go, k8s.io/klog/v2, k8s.io/utils, sigs.k8s.io/json, sigs.k8s.io/randfill, sigs.k8s.io/structured-merge-diff/v6
+- fleet-charts/argocd-mco-plugin/Chart.yaml (capture: captured)
+- fleet-charts/cloud-logging/Chart.yaml (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -78,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 56
-- Forks at capture: 27
-- Last updated: 2026-11-05T23:01:39Z
-- Last pushed: 2026-11-05T22:10:06Z
+- Forks at capture: 26
+- Last updated: 2026-12-03T19:02:01Z
+- Last pushed: 2026-12-05T00:43:15Z
 - Topics: Not supplied
 
 ## Required manual review

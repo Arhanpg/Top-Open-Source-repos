@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:24:42+00:00
+- Captured: 2026-12-07T00:50:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,11 +56,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Cuda | 3,211,843 |
-| C++ | 3,021,790 |
+| Cuda | 3,214,034 |
+| C++ | 3,009,028 |
 | Python | 2,023,060 |
 | C | 1,691,110 |
-| CMake | 918,344 |
+| CMake | 918,367 |
 | Fortran | 849,902 |
 | Makefile | 161,328 |
 | AMPL | 95,606 |
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2559
-- Forks at capture: 488
-- Last updated: 2026-11-27T17:30:53Z
-- Last pushed: 2026-11-24T22:49:13Z
+- Stars at capture: 2568
+- Forks at capture: 489
+- Last updated: 2026-12-06T06:22:04Z
+- Last pushed: 2026-12-03T05:03:26Z
 - Topics: cuda, cudss, cufft, curand, cusolver, cusparse, cutenros, gpu, linear-algebra, mathdx, nppcublas, nvcomp, nvjpeg, nvjpeg2000, nvtiff
 
 ## Required manual review

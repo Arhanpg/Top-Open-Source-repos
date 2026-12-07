@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T22:26:58+00:00
+- Generated: 2026-12-07T02:00:46+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: check_links.py, convert.py, copy_files.py, diff_report.py
 - Git tree state: captured
-- Evidence fingerprint: 36e215961f53d2adb8cc7f780ee23bebf47c11adc07b0523a5f36fc636378afd
+- Evidence fingerprint: bd3c46585d0e5dec2b5c9a15f511011b01670001c372cd923ab97abcf2977f1d
 
 ## Unverified / unknown
 

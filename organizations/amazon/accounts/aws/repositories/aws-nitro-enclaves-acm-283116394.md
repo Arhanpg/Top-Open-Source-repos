@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:13:30+00:00
+- Captured: 2026-12-06T23:24:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,10 +73,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 554,494 |
+| Rust | 556,339 |
 | Shell | 105,773 |
-| TypeScript | 16,395 |
-| JavaScript | 7,732 |
+| TypeScript | 23,970 |
+| JavaScript | 157 |
 
 ## Build and dependency manifest paths
 
@@ -99,9 +99,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 84
-- Forks at capture: 38
+- Forks at capture: 40
 - Last updated: 2026-09-18T16:00:15Z
-- Last pushed: 2026-07-24T10:44:46Z
+- Last pushed: 2026-12-03T11:01:53Z
 - Topics: enclave, nitro, nitro-enclave, pkcs
 
 ## Required manual review

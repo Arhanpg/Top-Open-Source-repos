@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/cortex-framework](https://github.com/GoogleCloudPlatform/cortex-framework)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cortex-framework/blob/main/README.md)
-- README blob SHA: 005c2d843cf9e2e1298cca679326c518a7344e90
-- README bytes captured: 7134
+- README blob SHA: b9c5283747f66d920e1277adad8a4f5c19a16183
+- README bytes captured: 7824
 - README truncated at capture limit: False
 - Repository ID: 1223847012
 - Evidence state: evidence captured; manual review pending
@@ -23,32 +23,34 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T04:21:35+00:00
+- Captured: 2026-12-06T23:02:46+00:00
 
 ### Short excerpt (up to 300 words)
 
-> **Modular deployment and smart
+> Google Cloud Cortex Framework Cortex Framework provides both
 
 ### README headings
 
 - Google Cloud Cortex Framework
-- Key features
-- Supported data sources
+- Overview
+- Key solution features
+- Accelerated data sources
 - Getting started
 - Demo deployment
-- Agentic data product builder
-- Customizing skills
-- Adding new skills
 - Telemetry
-- Opting Out
+- Opting out
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Features and capabilities: Key features
+### Project overview: Overview
 
-> **Modular deployment and smart
+> Google Cloud Cortex Framework
+
+### Features and capabilities: Key solution features
+
+> Cortex Framework provides both
 
 ## GitHub language statistics
 
@@ -56,14 +58,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 2,128,435 |
-| Python | 618,628 |
+| JavaScript | 3,873,858 |
+| Python | 3,523,183 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: google-auth, google-cloud-bigquery, google-cloud-bigquery-reservation, google-cloud-dataform, google-cloud-dataplex, google-cloud-resource-manager, google-cloud-service-usage, google-cloud-storage, jinja2, pydantic, pyyaml
+- pyproject.toml (capture: captured) — dependency clues: google-auth, google-cloud-bigquery, google-cloud-bigquery-analyticshub, google-cloud-bigquery-reservation, google-cloud-datacatalog, google-cloud-dataform, google-cloud-dataplex, google-cloud-discoveryengine, google-cloud-geminidataanalytics, google-cloud-resource-manager, google-cloud-service-usage, google-cloud-storage, jinja2, pydantic, pyyaml, requests, sqlglot
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -74,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 17
-- Forks at capture: 3
-- Last updated: 2026-11-16T18:51:53Z
-- Last pushed: 2026-10-28T15:32:53Z
+- Stars at capture: 19
+- Forks at capture: 4
+- Last updated: 2026-11-30T17:30:12Z
+- Last pushed: 2026-12-01T12:10:41Z
 - Topics: ai-agent, data-analytics, data-foundation, enterprise-ai, google, google-cloud, sap
 
 ## Required manual review

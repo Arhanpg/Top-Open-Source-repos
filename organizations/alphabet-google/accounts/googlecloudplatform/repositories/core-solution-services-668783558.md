@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/core-solution-services](https://github.com/GoogleCloudPlatform/core-solution-services)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/core-solution-services/blob/main/README.md)
-- README blob SHA: 9809f44efd57caecffa72d2480d4a92f1e7948df
-- README bytes captured: 3296
+- README blob SHA: e764840e3bc4fc4d5232f2b5e5c8923c0b121858
+- README bytes captured: 3433
 - README truncated at capture limit: False
 - Repository ID: 668783558
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T04:13:36+00:00
+- Captured: 2026-12-06T23:00:47+00:00
 
 ### Short excerpt (up to 300 words)
 
-> To test the GenAI
+> This project is no To test the GenAI
 
 ### README headings
 
@@ -43,6 +43,10 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> This project is no
 
 ### Getting started and usage: Quickstart (for GENIE)
 
@@ -81,14 +85,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 30
-- Forks at capture: 26
-- Last updated: 2026-06-30T16:44:10Z
-- Last pushed: 2026-06-21T07:26:43Z
+- Forks at capture: 27
+- Last updated: 2026-12-02T00:02:54Z
+- Last pushed: 2026-12-01T23:50:47Z
 - Topics: Not supplied
 
 ## Required manual review

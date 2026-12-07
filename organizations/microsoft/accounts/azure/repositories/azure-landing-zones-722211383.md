@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:18:30+00:00
+- Captured: 2026-12-07T00:40:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,10 +68,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 104
-- Forks at capture: 74
-- Last updated: 2026-11-11T11:49:20Z
-- Last pushed: 2026-11-24T11:44:42Z
+- Stars at capture: 107
+- Forks at capture: 75
+- Last updated: 2026-12-04T09:31:38Z
+- Last pushed: 2026-12-01T12:49:28Z
 - Topics: azure, azure-landing-zones, azurelandingzones
 
 ## Required manual review

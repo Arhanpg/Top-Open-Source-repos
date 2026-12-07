@@ -1,0 +1,208 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:18:33+00:00'
+evidence_fingerprint: 6326d4c715a6bd3645710f471b19feed44356da2a1ca02061e21b470a68e601d
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Accessible-Connect
+  repository_id: 675986760
+  url: https://github.com/microsoft/Accessible-Connect
+  description: Accessible videoconferencing platform focusing on DHH (Deaf and Hard of Hearing).
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-28T04:48:47Z'
+  stars: 2
+  readme_url: https://github.com/microsoft/Accessible-Connect/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 518c0278d1a9d81c30744ade33e99ede5c7ceda7
+  manifest_paths:
+  - package.json
+  - client/package.json
+  - experiment-setup/package.json
+  - server/package.json
+  source_files_inspected:
+  - experiment-setup/src/app.ts
+  - server/src/app.ts
+  - client/src/apis/createParticipant.ts
+  - client/src/apis/getAppConfig.ts
+  repository_tree:
+    status: captured
+    sha: 1127781f001f1ae59a44706bb5e2cd334caeef6f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code for Accessible Connect (also referred as 'Jod'), a Videoconferencing Platform
+    for Mixed Hearing Groups.
+  why_used: Accessible videoconferencing platform focusing on DHH (Deaf and Hard of Hearing).
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/communication-calling'
+    - '@azure/communication-chat'
+    - '@azure/communication-common'
+    - '@azure/communication-identity'
+    - '@azure/communication-react'
+    - '@azure/core-http'
+    - '@craco/craco'
+    - '@emotion/react'
+    - '@emotion/styled'
+    - '@mediapipe/camera_utils'
+    - '@mediapipe/holistic'
+    - '@microsoft/applicationinsights-react-js'
+    - '@microsoft/applicationinsights-web'
+    - '@mui/icons-material'
+    - '@mui/material'
+    - '@mui/styled-engine'
+    - '@tensorflow/tfjs'
+    - '@tensorflow/tfjs-backend-cpu'
+    - '@tensorflow/tfjs-backend-webgl'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/cookie-parser'
+    - '@types/copy-webpack-plugin'
+    - '@types/cors'
+    - '@types/express'
+    - '@types/http-errors'
+    - '@types/jest'
+    - '@types/lodash'
+    - '@types/morgan'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-panelgroup'
+    - '@types/react-resizable'
+    - '@types/supertest'
+    - '@types/uuid'
+    - '@types/webpack-node-externals'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - bson-ext
+    - bufferutil
+    - cookie-parser
+    - copy-webpack-plugin
+    - cors
+    - debug
+    - delay
+    - dotenv
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-flowtype
+    - eslint-plugin-header
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - express
+    - http-errors
+    - husky
+    - jest
+    - jest-junit
+    - mongodb
+    - mongodb-client-encryption
+    - morgan
+    - pino
+    - prettier
+    - pretty-quick
+    - react
+    - react-circular-progressbar
+    - react-dnd
+    - react-dnd-html5-backend
+    - react-dom
+    - react-emojis
+    - react-grid-layout
+    - react-notifications-component
+    - react-rnd
+    - react-router
+    - react-router-dom
+    - react-scripts
+    - react-usestateref
+    - react-webcam
+    - rimraf
+    - serve
+    - socket.io
+    - socket.io-client
+    - softmax-fn
+    - styled-components
+    - supertest
+    - ts-jest
+    - ts-loader
+    - ts-node
+    - ts-node-dev
+    - typescript
+    - utf-8-validate
+    - uuid
+    - web-vitals
+    - webpack
+    - webpack-cli
+    - webpack-node-externals
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: experiment-setup/src/app.ts,
+    server/src/app.ts, client/src/apis/createParticipant.ts, client/src/apis/getAppConfig.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Accessible-Connect/blob/main/README.md
+  path: README.md
+  blob_sha: 518c0278d1a9d81c30744ade33e99ede5c7ceda7
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 08a1e8d870f2cd0cd364c73cced96220ecc47db3
+  retrieved: true
+- type: manifest
+  path: client/package.json
+  blob_sha: ea369f7e78b5a4133ec3c6c52553f45a82634293
+  retrieved: true
+- type: manifest
+  path: experiment-setup/package.json
+  blob_sha: c0506f452f0cbff14ae294bfcfa716192dfc64f6
+  retrieved: true
+- type: manifest
+  path: server/package.json
+  blob_sha: f58ed91ed4dcfda047b0c9303baa478deb049169
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 275157
+    JavaScript: 15544
+    CSS: 7390
+    HTML: 1809
+- type: Git tree
+  status: captured
+  sha: 1127781f001f1ae59a44706bb5e2cd334caeef6f
+  truncated: false
+- type: source_file
+  path: experiment-setup/src/app.ts
+  blob_sha: 6da43707000620310dfe3276a69d0489d0443f61
+  retrieved: true
+- type: source_file
+  path: server/src/app.ts
+  blob_sha: 5de89aeb0a8aa5c472f03a9ce415e9e333973486
+  retrieved: true
+- type: source_file
+  path: client/src/apis/createParticipant.ts
+  blob_sha: a1fc6f7fabf86a8cfc2811b8938673a5cfb1cff2
+  retrieved: true
+- type: source_file
+  path: client/src/apis/getAppConfig.ts
+  blob_sha: 124bc40ebd1e48d09d1cb96ca540883af7cf8257
+  retrieved: true

@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/SkillEvaluator/blob/main/README.md)
-- README blob SHA: d8bb188c8997cd7f1c23c645d86b9263bfcf581d
-- README bytes captured: 16031
+- README blob SHA: 00e494593c3196c1bf9391b137e84019ac2d68c6
+- README bytes captured: 16478
 - README truncated at capture limit: False
 - Repository ID: 1278676884
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:38:01+00:00
+- Captured: 2026-12-06T22:36:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,6 +48,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Support
 - Security
 - Releases
+- Star history
 - License
 
 ## README section evidence excerpts
@@ -72,9 +73,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 26,093,719 |
-| Jinja | 421,031 |
-| Shell | 12,220 |
+| Python | 27,301,749 |
+| Jinja | 426,536 |
+| Shell | 13,015 |
 | Standard ML | 7,245 |
 | JavaScript | 5,341 |
 | Dockerfile | 965 |
@@ -86,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Dockerfile (capture: captured)
 - Makefile (capture: captured)
-- pyproject.toml (capture: captured) — dependency clues: aiohttp, anthropic, bandit, boto3, build, certifi, click, filelock, fsspec, harbor, httpx, idna, jinja2, litellm, markdown-it-py, mcp, msgpack, multidict, oauthlib, openai
+- pyproject.toml (capture: captured) — dependency clues: aiohttp, anthropic, bandit, boto3, build, certifi, click, filelock, fsspec, harbor, httpx, idna, jinja2, json5, litellm, markdown-it-py, mcp, msgpack, multidict, oauthlib
 - fern/package.json (capture: captured) — dependency clues: fern-api
 
 - Manifest scan truncated by GitHub: False
@@ -98,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4655
-- Forks at capture: 576
-- Last updated: 2026-11-29T08:49:19Z
-- Last pushed: 2026-11-28T14:49:07Z
+- Stars at capture: 4836
+- Forks at capture: 502
+- Last updated: 2026-12-06T08:50:51Z
+- Last pushed: 2026-12-05T01:32:02Z
 - Topics: agent-evaluation, agent-plugins, agent-security, agent-skills, agentic-ai, ai-agents, benchmark, ci-templates, claude-code, codex, evaluate, evaluation, harness, plugin, plugin-evaluation, security-scanner, skill-eval, skill-evaluation, skill-evaluator, skills
 
 ## Required manual review

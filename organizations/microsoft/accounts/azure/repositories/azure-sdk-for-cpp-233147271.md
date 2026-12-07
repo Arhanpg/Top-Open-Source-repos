@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:30:31+00:00
+- Captured: 2026-12-07T01:15:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,8 +84,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 12,207,873 |
-| PowerShell | 1,011,678 |
+| C++ | 12,208,241 |
+| PowerShell | 1,013,951 |
 | Rust | 505,185 |
 | CMake | 342,453 |
 | TypeScript | 270,584 |
@@ -118,9 +118,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 206
-- Forks at capture: 181
+- Forks at capture: 180
 - Last updated: 2026-11-23T10:06:53Z
-- Last pushed: 2026-11-27T23:18:44Z
+- Last pushed: 2026-12-05T20:25:40Z
 - Topics: azure, azure-sdk, cpp, hacktoberfest
 
 ## Required manual review

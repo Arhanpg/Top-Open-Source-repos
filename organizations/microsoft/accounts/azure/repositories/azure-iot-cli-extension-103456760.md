@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:10:30+00:00
+- Captured: 2026-12-07T00:07:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 13,191,317 |
+| Python | 13,205,654 |
 | PowerShell | 19,339 |
 | Shell | 1,365 |
 
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 88
 - Forks at capture: 79
 - Last updated: 2026-11-05T17:14:28Z
-- Last pushed: 2026-11-25T23:22:04Z
+- Last pushed: 2026-12-04T18:28:27Z
 - Topics: azure, azure-cli, azure-cli-extension, azure-device-update, azure-iot, azure-iot-automation, azure-iot-central, azure-iot-devops, azure-iot-dps, azure-iot-dt, azure-iot-edge, azure-iot-extension, azure-iothub, cicd, command-line, iot, iot-cli, iot-edge, iot-extension
 
 ## Required manual review

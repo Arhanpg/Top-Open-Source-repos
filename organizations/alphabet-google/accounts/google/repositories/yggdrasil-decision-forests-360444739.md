@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:54:07+00:00
+- Captured: 2026-12-07T01:41:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,9 +70,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 7,165,131 |
-| Python | 1,848,740 |
-| Starlark | 431,164 |
+| C++ | 7,314,627 |
+| Python | 1,852,785 |
+| Starlark | 434,264 |
 | Go | 246,931 |
 | JavaScript | 70,134 |
 | Shell | 51,457 |
@@ -104,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 681
-- Forks at capture: 85
-- Last updated: 2026-11-23T20:55:49Z
-- Last pushed: 2026-11-26T18:34:17Z
+- Stars at capture: 682
+- Forks at capture: 86
+- Last updated: 2026-12-04T18:09:20Z
+- Last pushed: 2026-12-04T16:55:19Z
 - Topics: cart, cli, cpp, decision-forest, decision-trees, distributed-computing, go, gradient-boosting, interpretability, javascript, machine-learning, ml, pypi, python, random-forest, tensorflow
 
 ## Required manual review

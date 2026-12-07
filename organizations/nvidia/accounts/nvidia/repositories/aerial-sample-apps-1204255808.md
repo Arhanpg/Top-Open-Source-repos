@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/aerial-sample-apps](https://github.com/NVIDIA/aerial-sample-apps)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/aerial-sample-apps/blob/main/README.md)
-- README blob SHA: 7f61d9b3f1729147502bc515195b520cfd3454d2
-- README bytes captured: 2416
+- README blob SHA: 918d414f5d6a7e211f8b3d5fd147525fdb2fe8f9
+- README bytes captured: 2930
 - README truncated at capture limit: False
 - Repository ID: 1204255808
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:10:29+00:00
+- Captured: 2026-12-06T23:54:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,23 +52,24 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 204,949 |
-| C++ | 195,694 |
-| Shell | 66,092 |
+| C++ | 1,152,249 |
+| Python | 693,946 |
+| Cuda | 562,109 |
+| Shell | 84,317 |
 | PowerShell | 57,004 |
-| CMake | 8,026 |
-| Dockerfile | 6,732 |
+| CMake | 28,856 |
+| Dockerfile | 13,392 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- asim-mc/CMakeLists.txt (capture: captured)
+- asim-ran/CMakeLists.txt (capture: captured)
+- asim-ran/pyproject.toml (capture: captured) — dependency clues: numpy, pyarrow, pytest, pyyaml
 - dapps/CMakeLists.txt (capture: captured)
-- dapps/applications/prb-power-python/CMakeLists.txt (capture: captured)
-- dapps/applications/prb-power-python/Dockerfile (capture: captured)
-- dapps/applications/prb-power-triton-grpc/CMakeLists.txt (capture: captured)
-- dapps/applications/prb-power-triton-grpc/Dockerfile (capture: captured)
-- dapps/applications/prb-power-triton/CMakeLists.txt (capture: captured)
+- asim-ran/container/Dockerfile (capture: captured)
+- asim-ran/src_ran_ctrl/CMakeLists.txt (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -79,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 28
+- Stars at capture: 29
 - Forks at capture: 7
-- Last updated: 2026-11-07T19:53:31Z
-- Last pushed: 2026-11-25T07:07:48Z
+- Last updated: 2026-12-05T00:26:11Z
+- Last pushed: 2026-12-03T14:01:00Z
 - Topics: Not supplied
 
 ## Required manual review

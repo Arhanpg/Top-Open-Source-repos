@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:05:43+00:00
+- Captured: 2026-12-06T23:51:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 356
-- Forks at capture: 122
+- Forks at capture: 123
 - Last updated: 2026-11-20T15:44:57Z
-- Last pushed: 2026-11-26T16:55:27Z
+- Last pushed: 2026-12-04T00:37:39Z
 - Topics: azure, azure-functions, python, python-worker
 
 ## Required manual review

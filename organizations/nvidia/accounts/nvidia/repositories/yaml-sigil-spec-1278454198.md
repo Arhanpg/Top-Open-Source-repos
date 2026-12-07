@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/yaml-sigil-spec](https://github.com/NVIDIA/yaml-sigil-spec)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/yaml-sigil-spec/blob/main/README.md)
-- README blob SHA: e8c1fe7a9627f24240ea4daf95d7a971f148ee30
-- README bytes captured: 17812
+- README blob SHA: 6fb556d08a9bf7af58228f115e7bf521e54f0ff8
+- README bytes captured: 3271
 - README truncated at capture limit: False
 - Repository ID: 1278454198
 - Evidence state: evidence captured; manual review pending
@@ -23,36 +23,21 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T06:02:19+00:00
+- Captured: 2026-12-06T23:44:21+00:00
 
 ### Short excerpt (up to 300 words)
 
-> YamlSigil.v1alpha1 defines two concrete Verified authenticates only the
+> YamlSigil.v1alpha1 defines two concrete
 
 ### README headings
 
-- `YamlSigil.v1alpha1` Specification
+- YamlSigil
 - tl;dr
 - Summary
-- Artifact Forms
-- YAML Form
-- Protobuf Form
-- The Signature Document
-- Algorithms
-- Conformance Profiles
-- Hard Rules
-- Implementation Note
-- Verifier States
-- APIs
-- DIY Implementations
-- References
-- Security Considerations
-- License
-- Known Deficiencies
-- Open Decisions
-- Future Enhancements
-- Out of Scope
-- Glossary
+- Specification versions
+- Implementations
+- Shared tooling and collections
+- Contributing
 
 ## README section evidence excerpts
 
@@ -62,18 +47,14 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > YamlSigil.v1alpha1 defines two concrete
 
-### Limitations and security: Security Considerations
-
-> Verified authenticates only the
-
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Rust | 301,147 |
-| Dockerfile | 4,115 |
+| Rust | 305,365 |
+| Dockerfile | 4,200 |
 
 ## Build and dependency manifest paths
 
@@ -96,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 5
 - Last updated: 2026-11-03T00:36:49Z
-- Last pushed: 2026-11-03T00:36:47Z
+- Last pushed: 2026-12-04T21:48:12Z
 - Topics: Not supplied
 
 ## Required manual review

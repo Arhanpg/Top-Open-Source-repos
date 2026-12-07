@@ -1,10 +1,10 @@
 # Technical audits — amazon-archives
 
-Updated: 2026-12-06T15:04:09+00:00
+Updated: 2026-12-07T02:25:00+00:00
 
 ## Status counts
 
-- evidence_only: 121
+- evidence_only: 126
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -126,6 +126,11 @@ Updated: 2026-12-06T15:04:09+00:00
 | aws-sdk-arduino-23895974 | evidence_only | [aws-sdk-arduino-23895974.md](aws-sdk-arduino-23895974.md) | [aws-sdk-arduino-23895974.yaml](aws-sdk-arduino-23895974.yaml) |
 | aws-sdk-core-ruby-13282666 | evidence_only | [aws-sdk-core-ruby-13282666.md](aws-sdk-core-ruby-13282666.md) | [aws-sdk-core-ruby-13282666.yaml](aws-sdk-core-ruby-13282666.yaml) |
 | aws-sdk-ios-v1-1151730 | evidence_only | [aws-sdk-ios-v1-1151730.md](aws-sdk-ios-v1-1151730.md) | [aws-sdk-ios-v1-1151730.yaml](aws-sdk-ios-v1-1151730.yaml) |
+| aws-sdk-java-resources-22229686 | evidence_only | [aws-sdk-java-resources-22229686.md](aws-sdk-java-resources-22229686.md) | [aws-sdk-java-resources-22229686.yaml](aws-sdk-java-resources-22229686.yaml) |
+| aws-sdk-java-samples-59681438 | evidence_only | [aws-sdk-java-samples-59681438.md](aws-sdk-java-samples-59681438.md) | [aws-sdk-java-samples-59681438.yaml](aws-sdk-java-samples-59681438.yaml) |
+| aws-sdk-js-apis-17689549 | evidence_only | [aws-sdk-js-apis-17689549.md](aws-sdk-js-apis-17689549.md) | [aws-sdk-js-apis-17689549.yaml](aws-sdk-js-apis-17689549.yaml) |
+| aws-sdk-react-native-63356466 | evidence_only | [aws-sdk-react-native-63356466.md](aws-sdk-react-native-63356466.md) | [aws-sdk-react-native-63356466.yaml](aws-sdk-react-native-63356466.yaml) |
+| aws-sdk-unity-28115387 | evidence_only | [aws-sdk-unity-28115387.md](aws-sdk-unity-28115387.md) | [aws-sdk-unity-28115387.yaml](aws-sdk-unity-28115387.yaml) |
 | bsmobileprovision-10947817 | evidence_only | [bsmobileprovision-10947817.md](bsmobileprovision-10947817.md) | [bsmobileprovision-10947817.yaml](bsmobileprovision-10947817.yaml) |
 | github-171341969 | insufficient_evidence | [github-171341969.md](github-171341969.md) | [github-171341969.yaml](github-171341969.yaml) |
 | template-amazonsoftwarelicense-207914492 | evidence_only | [template-amazonsoftwarelicense-207914492.md](template-amazonsoftwarelicense-207914492.md) | [template-amazonsoftwarelicense-207914492.yaml](template-amazonsoftwarelicense-207914492.yaml) |

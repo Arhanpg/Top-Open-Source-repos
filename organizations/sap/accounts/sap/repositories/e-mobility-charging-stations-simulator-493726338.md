@@ -6,8 +6,8 @@
 - Repository: [SAP/e-mobility-charging-stations-simulator](https://github.com/SAP/e-mobility-charging-stations-simulator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/e-mobility-charging-stations-simulator/blob/main/README.md)
-- README blob SHA: fe85c4055dc05b1655b5c3913bbb7e138ac097c8
-- README bytes captured: 170433
+- README blob SHA: 643e3aac43e6101b1a220adf14efd5b23c987ddf
+- README bytes captured: 170435
 - README truncated at capture limit: False
 - Repository ID: 493726338
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:05:58+00:00
+- Captured: 2026-12-06T22:03:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,21 +80,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 7,766,620 |
-| Python | 221,789 |
-| Vue | 108,332 |
-| CSS | 49,768 |
-| JavaScript | 26,321 |
+| TypeScript | 7,843,872 |
+| Python | 228,227 |
+| Vue | 79,513 |
+| CSS | 51,264 |
+| JavaScript | 28,767 |
 | Shell | 4,175 |
 | Makefile | 2,912 |
 | Dockerfile | 1,833 |
-| HTML | 983 |
+| HTML | 1,037 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @commitlint/cli, @commitlint/config-conventional, @cspell/eslint-plugin, @eslint/js, @mikro-orm/better-sqlite, @mikro-orm/cli, @mikro-orm/core, @mikro-orm/mariadb, @mikro-orm/reflection, @modelcontextprotocol/sdk, @types/node, @types/semver, @types/ws, ajv, ajv-formats, basic-ftp, bufferutil, chalk, cross-env, date-fns
+- package.json (capture: captured) — dependency clues: @commitlint/cli, @commitlint/config-conventional, @cspell/eslint-plugin, @eslint/js, @mikro-orm/better-sqlite, @mikro-orm/cli, @mikro-orm/core, @mikro-orm/mariadb, @mikro-orm/reflection, @modelcontextprotocol/sdk, @prometheus-io/client, @types/node, @types/semver, @types/ws, ajv, ajv-formats, basic-ftp, bufferutil, chalk, cross-env
 - docker/Dockerfile (capture: captured)
 - docker/Makefile (capture: captured)
 - tests/ocpp-server/pyproject.toml (capture: captured) — dependency clues: mypy, ocpp, pytest, pytest-asyncio, pytest-cov, ruff, taskipy, websockets
@@ -110,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 231
+- Stars at capture: 232
 - Forks at capture: 102
-- Last updated: 2026-11-12T16:14:09Z
-- Last pushed: 2026-11-29T01:32:43Z
+- Last updated: 2026-12-04T19:59:17Z
+- Last pushed: 2026-12-06T08:59:41Z
 - Topics: charging-station, load-testing, ocpp, ocpp-j, ocpp16, ocpp20
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T23:04:58+00:00
+- Generated: 2026-12-07T02:13:45+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No setup information established.
 - Manifests: CMakeLists.txt, pyproject.toml, src/CMakeLists.txt, src/dali_executor/CMakeLists.txt
 - Sampled source files: src/config_tools/config_tools.cc, src/config_tools/config_tools.h, src/config_tools/config_tools.test.cc, src/dali_backend.cc
 - Git tree state: captured
-- Evidence fingerprint: ed909743a0467813b39fcb497d1c3f3b933fe4ecae5130334d5601ffcce276ce
+- Evidence fingerprint: 78fa3a2cd7db74af97bfe53abd0899e403b58a8cf9df8311d219fbc148b95963
 
 ## Unverified / unknown
 

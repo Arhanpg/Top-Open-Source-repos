@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/gcc-creative-studio](https://github.com/GoogleCloudPlatform/gcc-creative-studio)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/gcc-creative-studio/blob/main/README.md)
-- README blob SHA: 518d2910db5aa910947922fa3d8e08e79d05f978
-- README bytes captured: 19962
+- README blob SHA: 8cb4dd8d067ad499a4195df8185bca7eb533e9bb
+- README bytes captured: 17988
 - README truncated at capture limit: False
 - Repository ID: 1118374352
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:36:20+00:00
+- Captured: 2026-12-07T00:00:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -44,13 +44,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Technology Stack
 - Infrastructure & Secret Management
 - Dependencies
-- 🛡️ Quality Standards & CI/CD
-- 🎨 Code Style Guidelines
-- 🌿 Branching Model
-- ⚙️ Automated Checks (Pre-commit & GitHub Actions)
 - 🛠️ Contributing
-- Prerequisites for Contributing
-- Local Development
 - Feedback
 - Relevant Terms of Service
 - Responsible Use
@@ -82,10 +76,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| SCSS | 25,484,739 |
-| Python | 3,319,495 |
-| TypeScript | 2,610,383 |
-| HTML | 605,441 |
+| SCSS | 25,518,156 |
+| Python | 4,933,692 |
+| TypeScript | 3,606,657 |
+| HTML | 680,071 |
 | Shell | 123,531 |
 | HCL | 43,870 |
 | JavaScript | 4,555 |
@@ -110,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 166
+- Stars at capture: 170
 - Forks at capture: 420
-- Last updated: 2026-11-27T23:53:45Z
-- Last pushed: 2026-11-27T22:14:02Z
+- Last updated: 2026-12-02T06:20:25Z
+- Last pushed: 2026-12-05T00:13:39Z
 - Topics: chirp, gemini, google-cloud, google-cloud-platform, lyria, nano-banana, veo-3-1, vertex-ai
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/torch-harmonics](https://github.com/NVIDIA/torch-harmonics)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/torch-harmonics/blob/main/README.md)
-- README blob SHA: 1cd1f680c6c24c7226ff6105904c290b035815bf
-- README bytes captured: 28445
+- README blob SHA: a6a6965b666df946b9e6aacb7f479584a7689a06
+- README bytes captured: 30343
 - README truncated at capture limit: False
 - Repository ID: 587447959
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:58:26+00:00
+- Captured: 2026-12-06T23:22:11+00:00
 
 ### Short excerpt (up to 300 words)
 
-> SPDX-FileCopyrightText: Copyright (c) 2022 The main functionality of
+> SPDX-FileCopyrightText: Copyright (c) 2022 torch-harmonics requires Python 3.11
 
 ### README headings
 
@@ -37,16 +37,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Prebuilt wheels
 - PyPI
 - Building from source
-- More about torch-harmonics
+- Docker
+- Getting started
+- a band-limited field: synthesize it from random coefficients
+- analysis recovers the coefficients: to about 1e-6 in float32, or 1e-3 on GPUs that run
+- float32 matmuls in TF32, as NVIDIA's PyTorch containers do by default
+- a learnable DISCO convolution on the same grid
+- Grids
+- Distributed
+- Tutorials
+- Background
 - Spherical harmonics
 - Spherical harmonic transform
 - Discrete Legendre transform
 - Discrete-continuous convolutions on the sphere
 - Spherical (neighborhood) attention
-- Getting started
-- transform data on an equiangular grid
-- Grids
-- Distributed and further reading
 - Benchmarks
 - run full suite on current GPU
 - filter by name or tag
@@ -65,9 +70,9 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > SPDX-FileCopyrightText: Copyright (c) 2022
 
-### Getting started and usage: Getting started
+### Getting started and usage: Installation
 
-> The main functionality of
+> torch-harmonics requires Python 3.11
 
 ## GitHub language statistics
 
@@ -75,8 +80,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 38,229,896 |
-| Python | 2,747,102 |
+| Jupyter Notebook | 44,494,571 |
+| Python | 3,057,778 |
 | Cuda | 976,629 |
 | C++ | 241,278 |
 | C | 7,377 |
@@ -101,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 733
+- Stars at capture: 734
 - Forks at capture: 78
-- Last updated: 2026-11-26T09:55:00Z
-- Last pushed: 2026-11-27T06:32:03Z
+- Last updated: 2026-12-04T10:17:18Z
+- Last pushed: 2026-12-04T16:15:10Z
 - Topics: machine-learning, pytorch, signal-processing, sphere
 
 ## Required manual review

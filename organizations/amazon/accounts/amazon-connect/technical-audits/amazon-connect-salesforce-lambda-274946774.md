@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:04:56+00:00
+- Generated: 2026-12-07T01:58:45+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: sam-app/lambda_functions/log_util.py, sam-app/lambda_functions/salesforce.py, sam-app/lambda_functions/sf_util.py, sam-app/lambda_functions/sfComprehendUtil.py
 - Git tree state: captured
-- Evidence fingerprint: f26c3fa899fc8a85db7f30e7deeaa97d8a01a5b672dfaddbe536239684c37ac1
+- Evidence fingerprint: dbbeb2053cc56e067aad76c73b6eae2bf0e468f8565b271916c459724c1fe2b1
 
 ## Unverified / unknown
 

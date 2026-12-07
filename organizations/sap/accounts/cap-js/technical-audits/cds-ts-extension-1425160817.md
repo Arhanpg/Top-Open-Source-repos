@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:02:50+00:00
+- Generated: 2026-12-07T02:13:53+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No setup information established.
 - Manifests: package.json, test/data/distributedModel/package.json, test/data/runtimeModel/package.json
 - Sampled source files: src/index.js, src/cds-bridge-thread.js, src/cds-resolver-worker.js, src/cql/csn-resolve.js
 - Git tree state: captured
-- Evidence fingerprint: 6e87fefbae6be7d49d1df3799efcad048a39e6b5ad232dee4768a12a61e90acb
+- Evidence fingerprint: 26b39299db4f4ea5832137dacbb21a00516acba62b651c5c3b178ea7b566083f
 
 ## Unverified / unknown
 

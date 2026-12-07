@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T16:17:22+00:00
+- Generated: 2026-12-07T02:17:46+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: TypeScript, Rust, Svelte, Python, JavaScript, WGSL, HTML, Jupyter Notebook, CSS, Shell, Vue
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @embedding-atlas/utils, @embedding-atlas/viewer, @sveltejs/vite-plugin-svelte, @tsconfig/svelte, @types/d3-color, @uwdata/mosaic-core, @uwdata/mosaic-sql, @uwdata/vgplot, @webgpu/types, accelerate, anywidget, click, cryptography, d3-color, duckdb, fast-kde, fastapi, inquirer, litellm, llvmlite, narwhals, pandas, platformdirs, prettier, prettier-plugin-svelte, publint, pyarrow, quickselect, sentence-transformers, simplify-js, stemmer, streamlit-component-lib, svelte, svelte-check, tqdm, typescript, umap-learn, uvicorn, uvloop, vite, vite-plugin-dts, vite-plugin-wasm, vitefu, vitest, websockets
+- Dependency names: @embedding-atlas/utils, @embedding-atlas/viewer, @microsoft/api-extractor, @sveltejs/vite-plugin-svelte, @tsconfig/svelte, @types/d3-color, @uwdata/mosaic-core, @uwdata/mosaic-sql, @uwdata/vgplot, @webgpu/types, accelerate, anywidget, click, cryptography, d3-color, duckdb, fast-kde, fastapi, inquirer, litellm, llvmlite, narwhals, pandas, platformdirs, prettier, prettier-plugin-svelte, publint, pyarrow, quickselect, sentence-transformers, simplify-js, stemmer, streamlit-component-lib, svelte, svelte-check, tqdm, typescript, umap-learn, uvicorn, uvloop, vite, vite-plugin-dts, vite-plugin-wasm, vitefu, vitest, websockets
 - Build/package tools: Cargo manifest, npm-compatible manifest, Python project manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cargo.toml, package.json, pyproject.toml, packages/backend/package.json, packages/backend/pyproject.toml, packages/component/package.json
 - Sampled source files: packages/backend/src/anywidget/index.ts, packages/component/src/lib/embedding_view/worker/index.ts, packages/component/src/lib/index.ts, packages/density-clustering/density_clustering/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: 28bbf1444040d0dbb2870d74e82941146d3b8a1cb80bb4196dbc4fc8effa36f6
+- Evidence fingerprint: 7366144df86a1d944bff26135e681a13dec27678c24c88a9bbb55b3f4c7cbf1f
 
 ## Unverified / unknown
 

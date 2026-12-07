@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:04:54+00:00
+- Captured: 2026-12-06T23:49:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 180
 - Forks at capture: 84
 - Last updated: 2026-11-25T12:42:58Z
-- Last pushed: 2026-11-23T20:57:09Z
+- Last pushed: 2026-11-30T19:06:52Z
 - Topics: azure, azure-functions, python, python3, serverless
 
 ## Required manual review

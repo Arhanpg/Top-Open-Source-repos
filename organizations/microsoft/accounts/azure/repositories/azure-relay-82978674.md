@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T06:38:19+00:00
+- Captured: 2026-12-07T01:02:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 88
 - Forks at capture: 88
 - Last updated: 2026-11-03T17:03:56Z
-- Last pushed: 2026-11-03T17:35:29Z
+- Last pushed: 2026-12-05T20:37:25Z
 - Topics: azure, https, hybrid-connections, relay, websocket
 
 ## Required manual review

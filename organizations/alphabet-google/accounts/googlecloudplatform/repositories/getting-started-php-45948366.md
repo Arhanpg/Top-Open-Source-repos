@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:21:55+00:00
+- Captured: 2026-12-07T00:29:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PHP | 72,274 |
+| PHP | 116,197 |
 | Shell | 7,303 |
 | Dockerfile | 891 |
 
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - authenticate-users/composer.json (capture: captured) — dependency clues: google/auth, google/cloud-core, kelvinmo/simplejwt
-- bookshelf/composer.json (capture: captured) — dependency clues: google/cloud-error-reporting, google/cloud-firestore, google/cloud-logging, google/cloud-storage, laravel/lumen-framework, symfony/css-selector, symfony/dom-crawler
+- bookshelf/composer.json (capture: captured) — dependency clues: ext-fileinfo, google/cloud-firestore, google/cloud-logging, google/cloud-storage, phpunit/phpunit, slim/psr7, slim/slim
 - gce/composer.json (capture: captured) — dependency clues: laravel/lumen-framework
 - sessions/composer.json (capture: captured) — dependency clues: google/cloud-firestore
 - background-processing/app/composer.json (capture: captured) — dependency clues: google/cloud-firestore, google/cloud-pubsub, laravel/lumen-framework
@@ -75,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 120
-- Forks at capture: 88
+- Forks at capture: 87
 - Last updated: 2026-09-20T20:01:32Z
-- Last pushed: 2026-03-12T19:34:47Z
+- Last pushed: 2026-12-03T23:00:29Z
 - Topics: samples
 
 ## Required manual review

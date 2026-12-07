@@ -6,8 +6,8 @@
 - Repository: [awslabs/nx-plugin-for-aws](https://github.com/awslabs/nx-plugin-for-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/nx-plugin-for-aws/blob/main/README.md)
-- README blob SHA: 67e33dd5b4932fffb9218f0d3a28722b2319b3b3
-- README bytes captured: 9784
+- README blob SHA: 2f1f2d537d3c6056e3c5201ba1882b1af6354b8f
+- README bytes captured: 9950
 - README truncated at capture limit: False
 - Repository ID: 901565223
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:55:40+00:00
+- Captured: 2026-12-07T00:36:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,10 +61,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 6,405,377 |
-| Python | 48,591 |
+| TypeScript | 6,549,263 |
+| Python | 48,587 |
 | Shell | 11,126 |
 | JavaScript | 3,091 |
+| Cedar | 960 |
 
 ## Build and dependency manifest paths
 
@@ -84,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 155
-- Forks at capture: 38
-- Last updated: 2026-11-21T06:31:53Z
-- Last pushed: 2026-11-28T02:33:43Z
+- Stars at capture: 157
+- Forks at capture: 39
+- Last updated: 2026-12-05T22:50:55Z
+- Last pushed: 2026-12-05T08:09:12Z
 - Topics: aws, aws-cdk, cloudfront, cloudscape, fastapi, lambda, mcp, nx, productivity, python, react, tanstack, trpc, typescript
 
 ## Required manual review

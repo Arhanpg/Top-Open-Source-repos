@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T09:46:22+00:00
+- Generated: 2026-12-07T02:06:38+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/apple/coreai-models/blob/main/README.md
-- README SHA: 75ef3e230ced489bc886480f5fc85ca2f2bd97ce
+- README SHA: d6404225ffb23ba13bc7e6188da5f51e6fde4af6
 - Manifests: pyproject.toml, python/pyproject.toml
 - Sampled source files: python/src/coreai_models/__init__.py, python/src/coreai_models/_constants.py, python/src/coreai_models/_hf.py, python/src/coreai_models/converter.py
 - Git tree state: captured
-- Evidence fingerprint: a56fd592186b9b9d222970d052bf8c5eb8b67aecd202367aa381ef987a98bb55
+- Evidence fingerprint: 7a6f26fa3498dc9c9d3410da81e3dc07e8a35a16f4949280d8f68bcf78979bf6
 
 ## Unverified / unknown
 

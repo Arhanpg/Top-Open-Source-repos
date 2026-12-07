@@ -6,8 +6,8 @@
 - Repository: [dotnet/WatsonWebserver](https://github.com/dotnet/WatsonWebserver)
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/WatsonWebserver/blob/main/README.md)
-- README blob SHA: 7c2b1786bf691afb3548b223308506d9f6de6d49
-- README bytes captured: 45976
+- README blob SHA: ae059cbc25aec97582dbdeb80e2bb721392e2049
+- README bytes captured: 51510
 - README truncated at capture limit: False
 - Repository ID: 65032440
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Watson is the fastest, easiest way to build scalable RESTful web servers and services in C#.
+Watson is the fastest, easiest way to build scalable RESTful and WebSocket servers and services in C#.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,17 +23,18 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:54:04+00:00
+- Captured: 2026-12-06T23:57:57+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Watson 7 is a Server package: dotnet add WebSocket support is HTTP/1.1-only
+> The four core HTTP Server package: dotnet add WebSocket support is HTTP/1.1-only
 
 ### README headings
 
 - Watson Webserver
 - .NET Foundation
-- What Is New In 7.0
+- What's New In v8.0.1
+- What's New In v8.0.0
 - Performance
 - Install
 - Supported Frameworks
@@ -59,16 +60,15 @@ This is repository-owner metadata, not an independently verified technical summa
 - Protocol matrix
 - Important rules
 - Enable HTTP/2 over TLS
-- Enable HTTP/2 cleartext prior knowledge
-- Enable HTTP/3 and Alt-Svc
+- TLS certificates and chains
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: What Is New In 7.0
+### Project overview: What is emitted
 
-> Watson 7 is a
+> The four core HTTP
 
 ### Getting started and usage: Install
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 3,300,572 |
+| C# | 3,532,507 |
 | Python | 8,414 |
 | Batchfile | 675 |
 | PowerShell | 353 |
@@ -111,11 +111,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 506
+- Stars at capture: 505
 - Forks at capture: 105
-- Last updated: 2026-11-23T19:37:19Z
-- Last pushed: 2026-11-18T19:02:23Z
-- Topics: cloud, dynamic-routes, endpoint, http, http-server, httpresponse, https, https-server, multithreading, nuget, rest, rest-api, restapi, restful, server, stream, watson, watson-webserver, web, webapp
+- Last updated: 2026-12-06T02:52:40Z
+- Last pushed: 2026-12-06T02:29:18Z
+- Topics: cloud, dynamic-routes, endpoint, http, http-server, httpresponse, https, https-server, multithreading, nuget, rest, rest-api, restapi, restful, server, watson, watson-webserver, web, webapp, websockets
 
 ## Required manual review
 

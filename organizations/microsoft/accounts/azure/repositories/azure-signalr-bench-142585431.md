@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-signalr-bench](https://github.com/Azure/azure-signalr-bench)
 - Default branch: v2
 - README: [Open upstream README](https://github.com/Azure/azure-signalr-bench/blob/v2/README.md)
-- README blob SHA: 4e52d330ef7f9b4a9a37ee20158214f1805c2344
-- README bytes captured: 4662
+- README blob SHA: 4f27a522c8b369bf591e9bd01a59aa5b7d2549ee
+- README bytes captured: 10133
 - README truncated at capture limit: False
 - Repository ID: 142585431
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T19:21:08+00:00
+- Captured: 2026-12-07T01:37:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Dependency
 - Steps
 - FAQs
+- Use the perf tool from an AI agent (MCP)
+- Run a pipeline-style batch
+- Test results and upgrades
 - Contributing
 
 ## README section evidence excerpts
@@ -49,8 +52,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 75,521 |
-| Shell | 36,097 |
+| C# | 101,905 |
+| Shell | 41,702 |
 
 ## Build and dependency manifest paths
 
@@ -75,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 33
 - Forks at capture: 19
 - Last updated: 2026-07-24T03:32:14Z
-- Last pushed: 2026-11-23T02:33:07Z
+- Last pushed: 2026-12-02T10:58:23Z
 - Topics: Not supplied
 
 ## Required manual review

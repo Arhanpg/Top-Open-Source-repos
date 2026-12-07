@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-29T15:08:38+00:00'
-evidence_fingerprint: fcdc9938d07587fbc295e124e67e416dd169d34def77ed2ae48d344e8ae43232
+generated_at: '2026-12-07T02:06:49+00:00'
+evidence_fingerprint: 678104daaa9d62191f84b8b234a2be4897451cf9ed7cc8d4c0985b3d94c0daa2
 repository_metadata:
   company: Apple
   account: swiftlang
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: true
   disabled: false
-  pushed_at: '2026-11-29T08:35:33Z'
-  stars: 1250
+  pushed_at: '2026-12-06T09:18:49Z'
+  stars: 1251
   readme_url: https://github.com/swiftlang/llvm-project/blob/next/README.md
   readme_path: README.md
   readme_sha: 5811635868237d7d59cf488c381718e5e29fb78a
@@ -34,7 +34,7 @@ repository_metadata:
   - clang-tools-extra/clang-doc/assets/index.js
   repository_tree:
     status: captured
-    sha: 5d27e9a71d156a9e4fc795a57189aa1e51e6c85b
+    sha: 4729f497af8f739f56d7ac7f76452a8ffed02860
     truncated: true
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -48,6 +48,7 @@ analysis:
     - C++
     - C
     - Assembly
+    - LLVM TableGen
     - MLIR
     - Python
     - Fortran
@@ -80,19 +81,18 @@ analysis:
     - NASL
     - Vim Script
     - Dockerfile
-    - Tree-sitter Query
     - Lua
     - M
     - GDB
     - Nix
+    - MATLAB
     - Rust
     - Cool
-    - MATLAB
     - Linker Script
     - TeX
     - AMPL
-    - Go Template
     - Wolfram Language
+    - Go Template
     - AppleScript
     - POV-Ray SDL
     - DTrace
@@ -140,40 +140,41 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: clang/CMakeLists.txt
-  blob_sha: cf3f00ef3de21fbb30adc8316c519e26b89c4e76
+  blob_sha: cf63bff1e0078fd5530b624d5725223150e67731
   retrieved: true
 - type: manifest
   path: compiler-rt/CMakeLists.txt
-  blob_sha: c57e5a54c6810d4adea07c3844d661386402b0d1
+  blob_sha: 4b41c9e43c607493666a3e2e8703b372d934fdcf
   retrieved: true
 - type: manifest
   path: cross-project-tests/CMakeLists.txt
-  blob_sha: 7ea31466661006993229bd5d8566e7890937b3f0
+  blob_sha: dd3b74bab9fd954a99884f00f23fae536f17b84d
   retrieved: true
 - type: GitHub Languages API
   values:
-    LLVM: 835357728
-    C++: 587384468
-    C: 244418000
-    Assembly: 219407453
-    MLIR: 34743255
-    Python: 18852808
-    Fortran: 15765854
-    FIRRTL: 6569877
-    CMake: 5581806
-    Objective-C: 4805375
-    HLSL: 4416521
-    HTML: 2341637
-    Starlark: 2209576
-    HIP: 1777316
-    Cuda: 1756545
-    Objective-C++: 1398437
+    LLVM: 840015055
+    C++: 589925913
+    C: 244637446
+    Assembly: 222154470
+    LLVM TableGen: 46592214
+    MLIR: 35162514
+    Python: 18904638
+    Fortran: 15858754
+    FIRRTL: 6587474
+    CMake: 5610043
+    Objective-C: 4839528
+    HLSL: 4432115
+    HTML: 2342600
+    Starlark: 2234041
+    HIP: 1786146
+    Cuda: 1774373
+    Objective-C++: 1399739
     SWIG: 418288
     Swift: 394071
     OCaml: 340429
     JavaScript: 294866
-    Makefile: 272601
-    Shell: 265103
+    Makefile: 273136
+    Shell: 265148
     Perl: 183797
     Awk: 127345
     TypeScript: 124052
@@ -184,23 +185,22 @@ evidence_sources:
     Roff: 61032
     Batchfile: 55924
     Mustache: 38258
-    Groovy: 36617
+    Groovy: 36771
     NASL: 35217
     Vim Script: 29360
     Dockerfile: 21896
-    Tree-sitter Query: 14568
     Lua: 13065
-    M: 10852
+    M: 9523
     GDB: 8450
     Nix: 7135
+    MATLAB: 6378
     Rust: 5792
     Cool: 5401
-    MATLAB: 5049
     Linker Script: 4387
     TeX: 2141
     AMPL: 2065
+    Wolfram Language: 1985
     Go Template: 1848
-    Wolfram Language: 1685
     AppleScript: 1429
     POV-Ray SDL: 861
     DTrace: 334
@@ -210,7 +210,7 @@ evidence_sources:
     Mercury: 14
 - type: Git tree
   status: captured
-  sha: 5d27e9a71d156a9e4fc795a57189aa1e51e6c85b
+  sha: 4729f497af8f739f56d7ac7f76452a8ffed02860
   truncated: true
 - type: source_file
   path: flang-rt/lib/runtime/main.cpp

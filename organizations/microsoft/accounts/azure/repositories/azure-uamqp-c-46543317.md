@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T20:35:32+00:00
+- Captured: 2026-12-07T01:47:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 4,109,789 |
+| C | 4,116,633 |
 | C# | 199,664 |
 | C++ | 113,151 |
 | CMake | 33,811 |
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 62
 - Forks at capture: 69
 - Last updated: 2026-11-10T23:20:55Z
-- Last pushed: 2026-11-17T23:17:35Z
+- Last pushed: 2026-12-04T18:06:21Z
 - Topics: amqp, amqp-client, amqp-messages, amqp-protocol, amqp10, amqplib, amqps, azure-uamqp, c
 
 ## Required manual review

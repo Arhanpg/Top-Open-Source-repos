@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T09:01:02+00:00'
-evidence_fingerprint: 1ecf87a4ee2d5349823d2a46e622cf1b896586e62e7d9b52318bfb009d2712ad
+generated_at: '2026-12-07T02:19:06+00:00'
+evidence_fingerprint: b38de6682ed7ceb8cf0d238012ecc31896a227c23ca64632e225e2daa619dc6c
 repository_metadata:
   company: NVIDIA
   account: rapidsai
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-28T01:07:50Z'
+  pushed_at: '2026-12-04T16:58:34Z'
   stars: 16
   readme_url: https://github.com/rapidsai/dependency-file-generator/blob/main/README.md
   readme_path: README.md
-  readme_sha: b4f5b9804fbb6af8e46544fc35e424cf0718e6c5
+  readme_sha: 8132faf7e33c6c435b46968b587aebac44dcd185
   manifest_paths:
   - package.json
   - pyproject.toml
@@ -33,14 +33,16 @@ repository_metadata:
   - src/rapids_dependency_file_generator/_constants.py
   repository_tree:
     status: captured
-    sha: 1dd125a5ab61f73ef7ac3f7d762e0bd23dbb1954
+    sha: d2b78b904397aa2eda6e6bd781d02a381adde779
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: rapids-dependency-file-generator is a Python CLI tool that generates conda environment.yaml files and
-    requirements.txt files from a single YAML file, typically named dependencies.yaml.
-  why_used: rapids-dependency-file-generator is a Python CLI tool that generates conda environment.yaml files and
-    requirements.txt files from a single YAML file, typically named dependencies.yaml.
+  purpose: rapids-dependency-file-generator is a Python CLI tool that generates conda environment, requirements,
+    and constraints files, and updates pyproject.toml and Rattler recipe.yaml files from a single YAML file, typically
+    named dependencies.yaml.
+  why_used: rapids-dependency-file-generator is a Python CLI tool that generates conda environment, requirements,
+    and constraints files, and updates pyproject.toml and Rattler recipe.yaml files from a single YAML file, typically
+    named dependencies.yaml.
   core_features: []
   technology_stack:
     languages:
@@ -87,11 +89,11 @@ evidence_sources:
 - type: README
   url: https://github.com/rapidsai/dependency-file-generator/blob/main/README.md
   path: README.md
-  blob_sha: b4f5b9804fbb6af8e46544fc35e424cf0718e6c5
+  blob_sha: 8132faf7e33c6c435b46968b587aebac44dcd185
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 30511d2d3f4a47445f84625ce0e7cb64acc1d893
+  blob_sha: ba2765831c3a659674b599ce1234c7f7a8f5b218
   retrieved: true
 - type: manifest
   path: pyproject.toml
@@ -115,11 +117,11 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 71331
-    Shell: 3212
+    Python: 98107
+    Shell: 3116
 - type: Git tree
   status: captured
-  sha: 1dd125a5ab61f73ef7ac3f7d762e0bd23dbb1954
+  sha: d2b78b904397aa2eda6e6bd781d02a381adde779
   truncated: false
 - type: source_file
   path: src/rapids_dependency_file_generator/__init__.py
@@ -131,7 +133,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/rapids_dependency_file_generator/_config.py
-  blob_sha: 48edd31978b63abe34aec7589f003f637e564067
+  blob_sha: 01674253958f842687d29df314c4b9b2f35df0b6
   retrieved: true
 - type: source_file
   path: src/rapids_dependency_file_generator/_constants.py

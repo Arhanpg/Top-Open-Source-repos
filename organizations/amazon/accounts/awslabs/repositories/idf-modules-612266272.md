@@ -6,8 +6,8 @@
 - Repository: [awslabs/idf-modules](https://github.com/awslabs/idf-modules)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/idf-modules/blob/main/README.md)
-- README blob SHA: 50a3b9d81760433b416ac0e9c5cb59c86442cda6
-- README bytes captured: 3311
+- README blob SHA: c1e8b6d3e69454327437376a7ccab346554a137f
+- README bytes captured: 3336
 - README truncated at capture limit: False
 - Repository ID: 612266272
 - Evidence state: evidence captured; manual review pending
@@ -23,15 +23,16 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T03:04:54+00:00
+- Captured: 2026-12-06T23:55:33+00:00
 
 ### Short excerpt (up to 300 words)
 
-> IDF is a collection of resuable Infrastructure as Code (IAC) modules that works with SeedFarmer CLI. Please see the DOCS for all things seed-farmer. The
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
 - Industry Dataframework (IDF)
+- ARCHIVED - 2026-12-02
 - General Information
 - Industry-Specific SeedFarmer Module Repositories
 - Modules supported by IDF
@@ -46,9 +47,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Introduction: Industry Dataframework (IDF)
-
-> IDF is a collection of resuable Infrastructure as Code (IAC) modules that works with SeedFarmer CLI. Please see the DOCS for all things seed-farmer. The
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -75,14 +74,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 56
 - Forks at capture: 90
-- Last updated: 2026-09-29T03:28:57Z
-- Last pushed: 2026-10-25T05:09:57Z
+- Last updated: 2026-12-02T16:50:56Z
+- Last pushed: 2026-12-02T15:27:14Z
 - Topics: Not supplied
 
 ## Required manual review

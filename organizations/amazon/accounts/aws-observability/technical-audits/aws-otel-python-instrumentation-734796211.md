@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:05:47+00:00
+- Generated: 2026-12-07T02:11:20+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: too
 - Manifests: Dockerfile, pyproject.toml, aws-opentelemetry-distro/pyproject.toml, cloudwatch-plugin-otel/pyproject.toml, performance-tests/build.gradle.kts, contract-tests/tests/pyproject.toml
 - Sampled source files: tools/cp-utility/src/main.rs, contract-tests/images/applications/cloudwatch-plugin-otel/server.py, aws-opentelemetry-distro/src/amazon/opentelemetry/distro/_aws_attribute_keys.py, aws-opentelemetry-distro/src/amazon/opentelemetry/distro/_aws_metric_attribute_generator.py
 - Git tree state: captured
-- Evidence fingerprint: ecdd954fe6b4c653fcfe6b83f385d48d00363764d812bfadbe5738ae3d528d43
+- Evidence fingerprint: 6521fa36d9f650483df962df2daf229259d9e1e0abde23106c2029cdccbee83b
 
 ## Unverified / unknown
 

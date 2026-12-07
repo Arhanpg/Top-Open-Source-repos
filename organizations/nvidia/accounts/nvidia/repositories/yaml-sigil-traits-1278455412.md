@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/yaml-sigil-traits](https://github.com/NVIDIA/yaml-sigil-traits)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/yaml-sigil-traits/blob/main/README.md)
-- README blob SHA: b78e0913301427f4302cba12185075fe5d7bb3db
-- README bytes captured: 8733
+- README blob SHA: 6a25612edfb87727cdea66a7d33e0bceaae5bd8a
+- README bytes captured: 8762
 - README truncated at capture limit: False
 - Repository ID: 1278455412
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T06:03:42+00:00
+- Captured: 2026-12-06T23:46:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 473,702 |
+| Rust | 473,881 |
 
 ## Build and dependency manifest paths
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 4
 - Last updated: 2026-11-03T17:29:19Z
-- Last pushed: 2026-11-12T21:25:48Z
+- Last pushed: 2026-12-05T00:24:09Z
 - Topics: Not supplied
 
 ## Required manual review

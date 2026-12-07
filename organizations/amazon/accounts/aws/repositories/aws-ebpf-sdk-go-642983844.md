@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:06:34+00:00
+- Captured: 2026-12-06T22:23:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: github.com/davecgh/go-spew, github.com/golang/mock, github.com/pmezard/go-difflib, github.com/stretchr/testify, github.com/vishvananda/netlink, github.com/vishvananda/netns, go.uber.org/multierr, go.uber.org/zap, golang.org/x/mod, golang.org/x/sync, golang.org/x/sys, golang.org/x/tools, golang.org/x/xerrors, gopkg.in/natefinch/lumberjack.v2, gopkg.in/yaml.v3
+- go.mod (capture: captured) — dependency clues: github.com/golang/mock, github.com/stretchr/testify, github.com/vishvananda/netlink, github.com/vishvananda/netns, go.uber.org/multierr, go.uber.org/zap, go.yaml.in/yaml/v3, golang.org/x/sys, gopkg.in/natefinch/lumberjack.v2
 - Makefile (capture: captured)
 - test/go.mod (capture: captured) — dependency clues: github.com/aws/aws-ebpf-sdk-go, github.com/fatih/color, github.com/mattn/go-colorable, github.com/mattn/go-isatty, github.com/vishvananda/netlink, github.com/vishvananda/netns, go.uber.org/multierr, go.uber.org/zap, golang.org/x/sys, gopkg.in/natefinch/lumberjack.v2
 - test/Makefile (capture: captured)
@@ -81,9 +81,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 86
-- Forks at capture: 31
-- Last updated: 2026-11-02T18:00:01Z
-- Last pushed: 2026-11-24T23:14:57Z
+- Forks at capture: 32
+- Last updated: 2026-12-01T22:20:49Z
+- Last pushed: 2026-12-01T22:58:32Z
 - Topics: Not supplied
 
 ## Required manual review

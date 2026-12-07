@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T23:08:21+00:00'
-evidence_fingerprint: 6aeefd65ae5d65b26b33175aec2fe64e4461cffb7e56cfdae6cd1ebb22312065
+generated_at: '2026-12-07T02:14:41+00:00'
+evidence_fingerprint: 54a00936d7e63c1784e0a6c5a7d9bf542153858cded0b625b2e52bc9148d8290
 repository_metadata:
   company: SAP
   account: SAP-samples
@@ -15,17 +15,13 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-10-28T17:57:20Z'
-  stars: 18
+  pushed_at: '2026-12-03T14:06:45Z'
+  stars: 19
   readme_url: https://github.com/SAP-samples/btp-agentic-ai-use-cases/blob/main/README.md
   readme_path: README.md
-  readme_sha: 44ab648aed76890757bc03736a93bd4b293306df
+  readme_sha: 69feaaef7b5ac03ad5e4489c2fcaf60c5c1bbd1c
   manifest_paths:
-  - 20-joule-a2a-code-based-agent/a2a_client_service/package.json
-  - 20-joule-a2a-code-based-agent/deep_research_a2a/app/requirements.txt
-  - 20-joule-a2a-code-based-agent/deep_research_api/app/requirements.txt
   - 50-project-resource-manager-js/assets/project-resource-management-agent/Dockerfile
-  - 50-project-resource-manager-js/assets/project-resource-management-agent/requirements.txt
   source_files_inspected:
   - 20-joule-a2a-code-based-agent/a2a_client_service/src/server.ts
   - 20-joule-a2a-code-based-agent/deep_research_a2a/app/app.py
@@ -33,15 +29,14 @@ repository_metadata:
   - 50-project-resource-manager-js/assets/project-resource-management-agent/app/main.py
   repository_tree:
     status: captured
-    sha: f03730c90e08d0dd5dcd9e58c7ab0a214cdc48e7
+    sha: cff1cf548cf792d491ea9691b992fb6230f048c5
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: This GitHub repository contains a collection of Custom Industry AI Agent samples presented during the
-    webinar series Reimagine your customer’s business processes with AI Agents. Each numbered folder in the repository
-    corresponds to the code presented in an individual session. Every folder represents a complete, runnable project
-    focused on a specific use case with SAP BTP. To develop a particular project, please follow the instructions
-    provided in the README.md file within that folder.
+  purpose: '> 1. All package.json and package-lock.json files in this repository have been renamed to package.txt
+    and package-lock.txt. After cloning the content, please rename them back to their original names and run an
+    npm audit fix --force after npm install. > 2. All requirements.txt files in this repository have been renamed
+    to requirements.bak. After cloning the content, please rename them back to their original name.'
   why_used: Sample Custom Industry AI Agents built with Joule Studio(LCNC), Joule Studio Code Editor(Low-Code),
     SAP Cloud SDK for AI (Pro-Code) and Agent Integration
   core_features: []
@@ -52,45 +47,9 @@ analysis:
     - Dockerfile
     - Procfile
     frameworks_and_libraries: []
-    dependencies:
-    - '@a2a-js/sdk'
-    - '@fastify/sensible'
-    - '@sap-cloud-sdk/connectivity'
-    - '@types/node'
-    - '@types/uuid'
-    - PyYAML
-    - a2a-sdk
-    - click
-    - cryptography
-    - deepagents
-    - fastapi
-    - fastify
-    - google-re2
-    - httpx
-    - langchain
-    - langchain-core
-    - langchain-litellm
-    - langchain-mcp-adapters
-    - langgraph
-    - litellm
-    - markdownify
-    - mcp
-    - opentelemetry-instrumentation-starlette
-    - pydantic
-    - python-dotenv
-    - sap-ai-sdk-gen
-    - sap-cloud-sdk
-    - sse-starlette
-    - starlette
-    - tavily-python
-    - tsx
-    - typescript
-    - uuid
-    - uvicorn
+    dependencies: []
     build_and_package_tools:
     - Docker build configuration
-    - npm-compatible manifest
-    - pip requirements file
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -108,27 +67,11 @@ evidence_sources:
 - type: README
   url: https://github.com/SAP-samples/btp-agentic-ai-use-cases/blob/main/README.md
   path: README.md
-  blob_sha: 44ab648aed76890757bc03736a93bd4b293306df
-  retrieved: true
-- type: manifest
-  path: 20-joule-a2a-code-based-agent/a2a_client_service/package.json
-  blob_sha: 366cf563e2958f75827c38925ffd5f5159395f4f
-  retrieved: true
-- type: manifest
-  path: 20-joule-a2a-code-based-agent/deep_research_a2a/app/requirements.txt
-  blob_sha: 3914c367ada5e311aeb141c178c7d328f2d7da12
-  retrieved: true
-- type: manifest
-  path: 20-joule-a2a-code-based-agent/deep_research_api/app/requirements.txt
-  blob_sha: 6c0df7a2fb5a74f90b3eb186f20e08c413d1744c
+  blob_sha: 69feaaef7b5ac03ad5e4489c2fcaf60c5c1bbd1c
   retrieved: true
 - type: manifest
   path: 50-project-resource-manager-js/assets/project-resource-management-agent/Dockerfile
   blob_sha: 41413456368e27dc113745cce793eb0926cd9676
-  retrieved: true
-- type: manifest
-  path: 50-project-resource-manager-js/assets/project-resource-management-agent/requirements.txt
-  blob_sha: 46139040c96ea694a6d42b54d5cebafae71d7350
   retrieved: true
 - type: GitHub Languages API
   values:
@@ -138,7 +81,7 @@ evidence_sources:
     Procfile: 98
 - type: Git tree
   status: captured
-  sha: f03730c90e08d0dd5dcd9e58c7ab0a214cdc48e7
+  sha: cff1cf548cf792d491ea9691b992fb6230f048c5
   truncated: false
 - type: source_file
   path: 20-joule-a2a-code-based-agent/a2a_client_service/src/server.ts

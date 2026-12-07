@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T01:58:38+00:00'
+evidence_fingerprint: 505b44f491c77d5b9dc44de45887d88786832e4ecc092ac546eeb2c65d4ba6a6
+repository_metadata:
+  company: Amazon
+  account: amazon-archives
+  full_name: amazon-archives/aws-sdk-java-resources
+  repository_id: 22229686
+  url: https://github.com/amazon-archives/aws-sdk-java-resources
+  description: 'ARCHIVED: An object-oriented approach to managing your AWS resources'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2014-12-15T17:30:42Z'
+  stars: 44
+  readme_url: https://github.com/amazon-archives/aws-sdk-java-resources/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e08e03885c70f4d0cd6c4094b895d7e78e501215
+  manifest_paths:
+  - pom.xml
+  - aws-resources-core/pom.xml
+  - aws-resources-ec2/pom.xml
+  - aws-resources-glacier/pom.xml
+  - aws-resources-iam/pom.xml
+  - aws-resources-sns/pom.xml
+  source_files_inspected:
+  - aws-resources-core/src/main/java/com/amazonaws/resources/CustomServiceFactory.java
+  - aws-resources-core/src/main/java/com/amazonaws/resources/internal/ActionContext.java
+  - aws-resources-core/src/main/java/com/amazonaws/resources/internal/ActionResult.java
+  - aws-resources-core/src/main/java/com/amazonaws/resources/internal/ActionUtils.java
+  repository_tree:
+    status: captured
+    sha: 7c5348ca15b95a3f6c979b4729ea449ccbcf4a43
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An object-oriented abstraction over the clients from the [AWS SDK for Java][sdk].
+  why_used: 'ARCHIVED: An object-oriented approach to managing your AWS resources'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk
+    - aws-resources-core
+    - aws-resources-ec2
+    - aws-resources-glacier
+    - aws-resources-iam
+    - aws-resources-parent-pom
+    - aws-resources-sns
+    - junit
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-release-plugin
+    - nexus-staging-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws-resources-core/src/main/java/com/amazonaws/resources/CustomServiceFactory.java,
+    aws-resources-core/src/main/java/com/amazonaws/resources/internal/ActionContext.java, aws-resources-core/src/main/java/com/amazonaws/resources/internal/ActionResult.java,
+    aws-resources-core/src/main/java/com/amazonaws/resources/internal/ActionUtils.java'
+  setup_and_usage:
+  - 'Getting Started: * Download the [latest preview release][releases] or pick it up from Maven:'
+  - 'Getting Started: com.amazonaws.resources'
+  - 'Getting Started: * Read the introduction below.'
+  - 'Getting Started: * Read the [API documentation][api-docs].'
+  - 'Getting Started: * Give us [feedback][issues]!'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-archives/aws-sdk-java-resources/blob/master/README.md
+  path: README.md
+  blob_sha: e08e03885c70f4d0cd6c4094b895d7e78e501215
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 07972bb79338e7722f6939519e39076974ac1eaa
+  retrieved: true
+- type: manifest
+  path: aws-resources-core/pom.xml
+  blob_sha: 3bf4a6eb01f03b747e5acab56ea3df7e5f7772c6
+  retrieved: true
+- type: manifest
+  path: aws-resources-ec2/pom.xml
+  blob_sha: 7c25a3f034f2cc085f45c8452e156c7e8929dc81
+  retrieved: true
+- type: manifest
+  path: aws-resources-glacier/pom.xml
+  blob_sha: 1ebf05d86b0a0fa25dd8f873288a093e4392746d
+  retrieved: true
+- type: manifest
+  path: aws-resources-iam/pom.xml
+  blob_sha: 64ad16215d41b7b6cddee4c2ec596a9ebfe428cd
+  retrieved: true
+- type: manifest
+  path: aws-resources-sns/pom.xml
+  blob_sha: 6b9d289a1f26135b0ffc01b4843f129a05c44ee7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1297239
+- type: Git tree
+  status: captured
+  sha: 7c5348ca15b95a3f6c979b4729ea449ccbcf4a43
+  truncated: false
+- type: source_file
+  path: aws-resources-core/src/main/java/com/amazonaws/resources/CustomServiceFactory.java
+  blob_sha: 490a0c7989c22af30175776c8c18221f593fc829
+  retrieved: true
+- type: source_file
+  path: aws-resources-core/src/main/java/com/amazonaws/resources/internal/ActionContext.java
+  blob_sha: f6221df36bf0dde86d3d7f86c7afb5852deadd06
+  retrieved: true
+- type: source_file
+  path: aws-resources-core/src/main/java/com/amazonaws/resources/internal/ActionResult.java
+  blob_sha: 459ae068426dd9a09286205e1f4bbfbb2e0bab90
+  retrieved: true
+- type: source_file
+  path: aws-resources-core/src/main/java/com/amazonaws/resources/internal/ActionUtils.java
+  blob_sha: c1080a3169d7b715413a680d2a1b39576407d0ac
+  retrieved: true

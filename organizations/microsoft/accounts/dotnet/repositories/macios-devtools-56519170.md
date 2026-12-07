@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:12:22+00:00
+- Captured: 2026-12-06T22:31:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C# | 745,862 |
-| PowerShell | 186,070 |
+| PowerShell | 186,367 |
 | Shell | 148,021 |
 | Python | 17,004 |
 | CMake | 15,442 |
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 27
 - Forks at capture: 33
 - Last updated: 2026-11-11T23:41:27Z
-- Last pushed: 2026-11-26T19:40:35Z
+- Last pushed: 2026-12-03T07:35:16Z
 - Topics: csharp, dotnet, xamarin
 
 ## Required manual review

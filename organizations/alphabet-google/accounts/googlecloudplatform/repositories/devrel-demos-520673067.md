@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:20:22+00:00
+- Captured: 2026-12-06T23:22:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,24 +54,24 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jupyter Notebook | 49,531,132 |
-| Python | 9,450,920 |
-| TypeScript | 1,872,334 |
-| JavaScript | 1,728,668 |
-| Go | 1,166,012 |
-| HTML | 903,542 |
-| Shell | 787,167 |
+| Python | 9,991,275 |
+| TypeScript | 1,954,158 |
+| JavaScript | 1,758,246 |
+| Go | 1,475,414 |
+| Shell | 926,342 |
+| HTML | 919,692 |
 | Java | 494,960 |
 | Dart | 428,415 |
-| CSS | 250,230 |
+| CSS | 279,754 |
 | HCL | 204,480 |
 | Kotlin | 137,640 |
-| Dockerfile | 101,896 |
+| Dockerfile | 105,649 |
 | Go Template | 70,435 |
-| Makefile | 35,686 |
+| Makefile | 50,041 |
+| PLpgSQL | 35,904 |
 | Vue | 29,736 |
 | C++ | 25,582 |
 | CMake | 19,806 |
-| PLpgSQL | 14,662 |
 | Ruby | 8,632 |
 | Jinja | 6,936 |
 | COBOL | 6,257 |
@@ -103,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 416
-- Forks at capture: 200
-- Last updated: 2026-11-28T08:35:12Z
-- Last pushed: 2026-11-25T18:06:13Z
+- Stars at capture: 422
+- Forks at capture: 202
+- Last updated: 2026-12-04T20:27:35Z
+- Last pushed: 2026-12-05T23:04:14Z
 - Topics: Not supplied
 
 ## Required manual review

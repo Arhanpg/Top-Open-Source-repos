@@ -1,10 +1,10 @@
 # Technical audits — aws-quickstart
 
-Updated: 2026-12-06T15:04:11+00:00
+Updated: 2026-12-07T02:25:00+00:00
 
 ## Status counts
 
-- evidence_only: 117
+- evidence_only: 122
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -130,3 +130,8 @@ Updated: 2026-12-06T15:04:11+00:00
 | quickstart-microsoft-sql-fci-fsx-327957242 | evidence_only | [quickstart-microsoft-sql-fci-fsx-327957242.md](quickstart-microsoft-sql-fci-fsx-327957242.md) | [quickstart-microsoft-sql-fci-fsx-327957242.yaml](quickstart-microsoft-sql-fci-fsx-327957242.yaml) |
 | quickstart-microsoft-utilities-57338594 | evidence_only | [quickstart-microsoft-utilities-57338594.md](quickstart-microsoft-utilities-57338594.md) | [quickstart-microsoft-utilities-57338594.yaml](quickstart-microsoft-utilities-57338594.yaml) |
 | quickstart-microsoft-wapadfs-61231696 | evidence_only | [quickstart-microsoft-wapadfs-61231696.md](quickstart-microsoft-wapadfs-61231696.md) | [quickstart-microsoft-wapadfs-61231696.yaml](quickstart-microsoft-wapadfs-61231696.yaml) |
+| quickstart-microsoft-wsus-192402299 | evidence_only | [quickstart-microsoft-wsus-192402299.md](quickstart-microsoft-wsus-192402299.md) | [quickstart-microsoft-wsus-192402299.yaml](quickstart-microsoft-wsus-192402299.yaml) |
+| quickstart-mongodb-55382257 | evidence_only | [quickstart-mongodb-55382257.md](quickstart-mongodb-55382257.md) | [quickstart-mongodb-55382257.yaml](quickstart-mongodb-55382257.yaml) |
+| quickstart-mongodb-atlas-293891764 | evidence_only | [quickstart-mongodb-atlas-293891764.md](quickstart-mongodb-atlas-293891764.md) | [quickstart-mongodb-atlas-293891764.yaml](quickstart-mongodb-atlas-293891764.yaml) |
+| quickstart-mongodb-atlas-analytics-amazon-sagemaker-integration-591070038 | evidence_only | [quickstart-mongodb-atlas-analytics-amazon-sagemaker-integration-591070038.md](quickstart-mongodb-atlas-analytics-amazon-sagemaker-integration-591070038.md) | [quickstart-mongodb-atlas-analytics-amazon-sagemaker-integration-591070038.yaml](quickstart-mongodb-atlas-analytics-amazon-sagemaker-integration-591070038.yaml) |
+| quickstart-mongodb-atlas-mean-stack-aws-fargate-integration-591069986 | evidence_only | [quickstart-mongodb-atlas-mean-stack-aws-fargate-integration-591069986.md](quickstart-mongodb-atlas-mean-stack-aws-fargate-integration-591069986.md) | [quickstart-mongodb-atlas-mean-stack-aws-fargate-integration-591069986.yaml](quickstart-mongodb-atlas-mean-stack-aws-fargate-integration-591069986.yaml) |

@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-06T15:04:20+00:00
+Updated: 2026-12-07T02:24:53+00:00
 
 ## Status counts
 
-- evidence_only: 99
+- evidence_only: 104
 - manual_reviewed: 3
 
 ## Repository dossiers
@@ -26,6 +26,11 @@ Updated: 2026-12-06T15:04:20+00:00
 | aaronlocker-162219743 | evidence_only | [aaronlocker-162219743.md](aaronlocker-162219743.md) | [aaronlocker-162219743.yaml](aaronlocker-162219743.yaml) |
 | abap-sdk-for-azure-124694095 | evidence_only | [abap-sdk-for-azure-124694095.md](abap-sdk-for-azure-124694095.md) | [abap-sdk-for-azure-124694095.yaml](abap-sdk-for-azure-124694095.yaml) |
 | abs-csa-assets-744583961 | evidence_only | [abs-csa-assets-744583961.md](abs-csa-assets-744583961.md) | [abs-csa-assets-744583961.yaml](abs-csa-assets-744583961.yaml) |
+| academiccontent-61397447 | evidence_only | [academiccontent-61397447.md](academiccontent-61397447.md) | [academiccontent-61397447.yaml](academiccontent-61397447.yaml) |
+| acccheckerextensionforvs-32419990 | evidence_only | [acccheckerextensionforvs-32419990.md](acccheckerextensionforvs-32419990.md) | [acccheckerextensionforvs-32419990.yaml](acccheckerextensionforvs-32419990.yaml) |
+| accera-410044642 | evidence_only | [accera-410044642.md](accera-410044642.md) | [accera-410044642.yaml](accera-410044642.yaml) |
+| accessible-connect-675986760 | evidence_only | [accessible-connect-675986760.md](accessible-connect-675986760.md) | [accessible-connect-675986760.yaml](accessible-connect-675986760.yaml) |
+| accessorframework-205215545 | evidence_only | [accessorframework-205215545.md](accessorframework-205215545.md) | [accessorframework-205215545.yaml](accessorframework-205215545.yaml) |
 | aces-1177324361 | evidence_only | [aces-1177324361.md](aces-1177324361.md) | [aces-1177324361.yaml](aces-1177324361.yaml) |
 | acesevals-1177325050 | evidence_only | [acesevals-1177325050.md](acesevals-1177325050.md) | [acesevals-1177325050.yaml](acesevals-1177325050.yaml) |
 | acv-832980398 | evidence_only | [acv-832980398.md](acv-832980398.md) | [acv-832980398.yaml](acv-832980398.yaml) |

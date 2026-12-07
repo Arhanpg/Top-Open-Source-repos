@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:22:46+00:00
+- Captured: 2026-12-06T22:27:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 38
 - Forks at capture: 29
 - Last updated: 2026-11-23T12:46:06Z
-- Last pushed: 2026-11-27T13:25:22Z
+- Last pushed: 2026-12-01T21:50:56Z
 - Topics: commerce-cloud, eclipse-plugin, hacktoberfest, open-source, sap
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:25:26+00:00
+- Captured: 2026-12-06T22:22:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 548,261 |
+| Python | 578,888 |
 | Shell | 5,785 |
 
 ## Build and dependency manifest paths
@@ -108,9 +108,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 346
-- Forks at capture: 92
+- Forks at capture: 93
 - Last updated: 2026-11-19T21:26:54Z
-- Last pushed: 2026-11-29T00:08:39Z
+- Last pushed: 2026-12-04T21:39:35Z
 - Topics: cloud-sql, libraries, python
 
 ## Required manual review

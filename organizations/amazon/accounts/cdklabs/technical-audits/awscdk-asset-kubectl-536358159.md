@@ -6,7 +6,7 @@
 - Default branch: kubectl-v37/main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:00:39+00:00
+- Generated: 2026-12-07T02:11:59+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, layer/Dockerfile
 - Sampled source files: src/index.ts, src/_asset.ts, src/kubectl-layer.ts, .projenrc.ts
 - Git tree state: captured
-- Evidence fingerprint: d4a94787a187ffb17ee966d55d38afbaf5dfd63b93252dc4b1055f1ab9746deb
+- Evidence fingerprint: 6999340344c50cca27a802b4e745b4c8a937af7788f8f31195e3feed553d768a
 
 ## Unverified / unknown
 

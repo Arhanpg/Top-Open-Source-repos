@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T20:44:06+00:00
+- Captured: 2026-12-06T22:51:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -101,8 +101,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MPL-2.0
 - Stars at capture: 1920
 - Forks at capture: 223
-- Last updated: 2026-11-24T23:05:47Z
-- Last pushed: 2026-11-27T08:24:14Z
+- Last updated: 2026-12-05T02:11:37Z
+- Last pushed: 2026-12-04T08:23:29Z
 - Topics: azure, devops, iac, terraform, terraform-azurerm, tool
 
 ## Required manual review

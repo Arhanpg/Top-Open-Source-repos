@@ -6,8 +6,8 @@
 - Repository: [aws/aws-durable-execution-sdk-rust](https://github.com/aws/aws-durable-execution-sdk-rust)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-durable-execution-sdk-rust/blob/main/README.md)
-- README blob SHA: dca96c52f4ce9dce0b19ff5f7ef3a7bcbb26a146
-- README bytes captured: 102596
+- README blob SHA: 747d04df855632af4a5a2dc61009f214a387c2a2
+- README bytes captured: 107048
 - README truncated at capture limit: False
 - Repository ID: 1311326878
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:04:11+00:00
+- Captured: 2026-12-06T22:15:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -40,6 +40,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Operations
 - step
 - Pause after repeated failures (experimental)
+- Act on a pause with `on_pause` (experimental)
 - wait
 - invoke
 - wait_for_condition
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Info fields
 - Isolation
 - Plugins and `tracing`
-- Testing a handler locally
 
 ## README section evidence excerpts
 
@@ -76,9 +76,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 7,053,141 |
+| Rust | 7,265,256 |
 | Shell | 41,960 |
-| Makefile | 4,969 |
+| Makefile | 6,147 |
 | Python | 2,327 |
 
 ## Build and dependency manifest paths
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Makefile (capture: captured)
 - conformance/Cargo.toml (capture: captured) — dependency clues: aws-config, aws-durable-execution-sdk, aws-sdk-dynamodb, serde_json
 - examples/Cargo.toml (capture: captured)
-- telemetry-exporter/Cargo.toml (capture: captured) — dependency clues: aws-durable-execution-sdk, serde, serde_json, test-tracing, tokio, tracing
+- telemetry-exporter/Cargo.toml (capture: captured) — dependency clues: aws-config, aws-durable-execution-sdk, aws-sdk-cloudwatchlogs, aws-sdk-dynamodb, aws-sdk-firehose, aws-sdk-s3, aws-sdk-sqs, aws-smithy-mocks, aws-smithy-types, serde, serde_json, sha2, test-tracing, tokio, tracing
 - conformance/conformance_ext/pyproject.toml (capture: captured) — dependency clues: aws-durable-execution-conformance-tests
 
 - Manifest scan truncated by GitHub: False
@@ -102,9 +102,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 19
-- Forks at capture: 2
-- Last updated: 2026-11-26T17:55:32Z
-- Last pushed: 2026-11-28T01:32:40Z
+- Forks at capture: 3
+- Last updated: 2026-12-02T17:46:20Z
+- Last pushed: 2026-12-04T23:22:11Z
 - Topics: aws-lambda, durable-execution, durable-functions, rust, rust-library
 
 ## Required manual review

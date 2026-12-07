@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/README.md)
-- README blob SHA: 24849e43a6f3a6e73a20373275309343f5d92237
-- README bytes captured: 24433
+- README blob SHA: 81904bdc427125e0e094a5e148435293c7bddedb
+- README bytes captured: 25538
 - README truncated at capture limit: False
 - Repository ID: 1445864628
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:45:24+00:00
+- Captured: 2026-12-07T01:28:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Local-First Privacy and Offline Proof
 - Stability, Troubleshooting, Contributing and Security
 - Release History
-- **v1.3.1** (`Latest`)
+- **v1.3.2** (`Latest`)
+- **v1.3.1**
 - **v1.3.0**
 - **v1.2.0**
 - **v1.1.3**
@@ -86,8 +87,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,844,263 |
-| JavaScript | 24,566 |
+| Python | 1,869,834 |
+| JavaScript | 24,583 |
 | Makefile | 1,680 |
 
 ## Build and dependency manifest paths
@@ -106,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 18
-- Forks at capture: 0
-- Last updated: 2026-11-26T23:32:54Z
-- Last pushed: 2026-11-25T00:41:10Z
+- Stars at capture: 174
+- Forks at capture: 13
+- Last updated: 2026-12-06T09:18:08Z
+- Last pushed: 2026-12-03T16:17:09Z
 - Topics: agent-memory, agent-skills, ai-agents, antigravity, gemini-cli, knowledge-base, knowledge-graph, llm-wiki, markdown, obsidian, okf, open-knowledge-format, python, webgl, wikiskill
 
 ## Required manual review

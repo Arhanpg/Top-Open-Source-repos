@@ -6,15 +6,15 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T09:01:02+00:00
+- Generated: 2026-12-07T02:19:06+00:00
 
 ## Project purpose
 
-rapids-dependency-file-generator is a Python CLI tool that generates conda environment.yaml files and requirements.txt files from a single YAML file, typically named dependencies.yaml.
+rapids-dependency-file-generator is a Python CLI tool that generates conda environment, requirements, and constraints files, and updates pyproject.toml and Rattler recipe.yaml files from a single YAML file, typically named dependencies.yaml.
 
 ## Why this project is used
 
-rapids-dependency-file-generator is a Python CLI tool that generates conda environment.yaml files and requirements.txt files from a single YAML file, typically named dependencies.yaml.
+rapids-dependency-file-generator is a Python CLI tool that generates conda environment, requirements, and constraints files, and updates pyproject.toml and Rattler recipe.yaml files from a single YAML file, typically named dependencies.yaml.
 
 ## Core features
 
@@ -52,11 +52,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/rapidsai/dependency-file-generator/blob/main/README.md
-- README SHA: b4f5b9804fbb6af8e46544fc35e424cf0718e6c5
+- README SHA: 8132faf7e33c6c435b46968b587aebac44dcd185
 - Manifests: package.json, pyproject.toml, docs/Makefile, tests/examples/nested-pyproject/pyproject.toml, tests/examples/overlapping-deps/output/expected/pyproject.toml, tests/examples/pyproject_matrix/output/expected/pyproject.toml
 - Sampled source files: src/rapids_dependency_file_generator/__init__.py, src/rapids_dependency_file_generator/_cli.py, src/rapids_dependency_file_generator/_config.py, src/rapids_dependency_file_generator/_constants.py
 - Git tree state: captured
-- Evidence fingerprint: 1ecf87a4ee2d5349823d2a46e622cf1b896586e62e7d9b52318bfb009d2712ad
+- Evidence fingerprint: b38de6682ed7ceb8cf0d238012ecc31896a227c23ca64632e225e2daa619dc6c
 
 ## Unverified / unknown
 

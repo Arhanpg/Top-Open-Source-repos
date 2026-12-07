@@ -6,7 +6,9 @@
 - Repository: [NVIDIA/aerial-omniverse-digital-twin](https://github.com/NVIDIA/aerial-omniverse-digital-twin)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/aerial-omniverse-digital-twin/blob/main/README.md)
-- README blob SHA: 110b0ffbc62fb7a620f9c51a0e458f13283c74f6
+- README blob SHA: 897eb2c99a3e2dce1bd0087ea3dd839eda20225f
+- README bytes captured: 5041
+- README truncated at capture limit: False
 - Repository ID: 1256498050
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:01:30+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-06T23:52:21+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> NVIDIA Aerial™ Omniverse Digital Twin (AODT) is a collection of frameworks and software tools for next-generation digital twins, enabling cutting-edge research and development of 5G and 6G wireless systems. AODT enables physically accurate simulations of complete 5G and 6G systems, from a single tower to city scale. It incorporates software-defined radio access network (RAN) and user-equipment simulators, along with realistic terrain and object properties. Researchers can use AODT to simulate and build base-station algorithms from site-specific data and train models in real time to improve transmission efficiency. This repository provides the simulation client, Digital Twin worker, 3D viewer, and Docker-based
+> NVIDIA Aerial™ Omniverse™ Digital
 
 ### README headings
 
@@ -34,7 +37,19 @@ This is repository-owner metadata, not an independently verified technical summa
 - Worker
 - Container
 - Viewer
+- License
+- Third-party source
+- Third-party data
+- Retrieved materials
 - NVIDIA AI Aerial™
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> NVIDIA Aerial™ Omniverse™ Digital
 
 ## GitHub language statistics
 
@@ -42,24 +57,26 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,362,522 |
-| C++ | 484,170 |
-| Python | 467,724 |
-| Shell | 13,929 |
-| CMake | 12,411 |
+| Python | 6,329,403 |
+| TypeScript | 1,502,222 |
+| C++ | 1,417,861 |
+| Shell | 135,176 |
+| CMake | 70,674 |
+| C | 38,431 |
+| Jupyter Notebook | 28,606 |
+| Dockerfile | 14,648 |
 | CSS | 4,335 |
-| Dockerfile | 1,978 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - client/CMakeLists.txt (capture: captured)
-- client/pyproject.toml (capture: captured)
-- container/Dockerfile (capture: captured)
-- viewer/Dockerfile (capture: captured)
-- viewer/package.json (capture: captured) — dependency clues: @aws-sdk/client-glue, @react-router/dev, @react-router/node, @react-router/serve, @tailwindcss/vite, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/js-yaml, @types/node, @types/proj4, @types/react, @types/react-dom, @vitest/coverage-v8, @vitest/ui, cesium, cross-env, duckdb, epsg-index, happy-dom
-- client/config/CMakeLists.txt (capture: captured)
+- client/pyproject.toml (capture: captured) — dependency clues: duckdb, matplotlib, pandas, pyiceberg
+- gis/CMakeLists.txt (capture: captured)
+- gis/Dockerfile (capture: captured)
+- gis/pyproject.toml (capture: captured) — dependency clues: boto3, dracopy, numpy, omegaconf, osmium, pillow, pyproj, pytest, pyyaml, rasterio, requests, s2sphere, scipy, shapely, temporalio
+- mobility/pyproject.toml (capture: captured) — dependency clues: black, flake8, gpxpy, mypy, numpy, pylint, pyproj, pytest, pytest-cov, scipy, trimesh, warp-lang
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -70,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 31
+- Stars at capture: 35
 - Forks at capture: 9
-- Last updated: 2026-11-19T18:10:32Z
-- Last pushed: 2026-08-27T15:57:34Z
+- Last updated: 2026-12-04T01:45:12Z
+- Last pushed: 2026-12-02T01:29:58Z
 - Topics: Not supplied
 
 ## Required manual review

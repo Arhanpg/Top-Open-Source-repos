@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T20:52:07+00:00
+- Captured: 2026-12-06T23:01:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,15 +51,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 33,379,266 |
+| C# | 31,536,757 |
 | Jupyter Notebook | 3,910,703 |
 | PowerShell | 80,606 |
 | Smalltalk | 24,020 |
+| Python | 19,048 |
 | JavaScript | 17,448 |
 | Shell | 13,992 |
 | ANTLR | 11,446 |
 | HTML | 4,406 |
-| Python | 2,023 |
 | Dockerfile | 166 |
 
 ## Build and dependency manifest paths
@@ -83,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 798
-- Forks at capture: 553
+- Forks at capture: 554
 - Last updated: 2026-11-28T23:36:36Z
-- Last pushed: 2026-11-26T02:20:45Z
+- Last pushed: 2026-12-06T01:40:50Z
 - Topics: Not supplied
 
 ## Required manual review

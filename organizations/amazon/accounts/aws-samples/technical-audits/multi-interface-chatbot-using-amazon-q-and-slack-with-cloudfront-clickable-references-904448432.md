@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:18:23+00:00
+- Generated: 2026-12-07T02:00:06+00:00
 
 ## Project purpose
 
@@ -37,7 +37,7 @@ This app is a RAG (Retrieval Augmented Generation) chatbot that uses Amazon Q an
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Batchfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-cdk-lib, aws-lambda-powertools, aws_xray_sdk, cdk-nag, constructs, pypandoc, pypandoc_binary
 - Build/package tools: pip requirements file
@@ -65,7 +65,7 @@ No setup information established.
 - Manifests: requirements.txt, lambdas/documentation_processing/requirements.txt, lambdas/metrics/requirements.txt, lambdas/slack_bot/requirements.txt, lambdas/slack_ingest/requirements.txt, lambdas/slack_processing/requirements.txt
 - Sampled source files: app.py, lambdas/documentation_processing/index.py, lambdas/documentation_processing/process.py, lambdas/documentation_processing/s3.py
 - Git tree state: captured
-- Evidence fingerprint: f6f07633d95600bef1810a15a4c514fb8db01acbd9d7233dc00f58e1b69ee74f
+- Evidence fingerprint: 165aa75edec26112d93e083e8d95f81a2a10360ccb6edcb5029498c8ffed4640
 
 ## Unverified / unknown
 

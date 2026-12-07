@@ -6,8 +6,8 @@
 - Repository: [SAP/terraform-btp-sap-btp-role-collection-assignments](https://github.com/SAP/terraform-btp-sap-btp-role-collection-assignments)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/terraform-btp-sap-btp-role-collection-assignments/blob/main/README.md)
-- README blob SHA: 380f444ba85142727efb2d92a1c508014f1023bf
-- README bytes captured: 8986
+- README blob SHA: f353abe1977aeb24e5cd0c13539e6d11a8572f96
+- README bytes captured: 12602
 - README truncated at capture limit: False
 - Repository ID: 1230588462
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:16:16+00:00
+- Captured: 2026-12-07T00:28:45+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The SAP BTP Terraform Role collection assignment by
+> The SAP BTP Terraform Role collection assignment by This module uses the
 
 ### README headings
 
@@ -35,9 +35,11 @@ This is repository-owner metadata, not an independently verified technical summa
 - Motivation
 - ... and so on for every combination
 - Usage
+- Authentication and security
 - Assign role collections to groups
 - Assign role collections to users
 - Origin handling
+- Provider dependency locking
 - Examples
 - Support, Feedback, Contributing
 - Code of Conduct
@@ -60,6 +62,10 @@ Short excerpts are selected from matching upstream README sections. They are sou
 ### Getting started and usage: Examples
 
 > Role collection assignment by
+
+### Limitations and security: Authentication and security
+
+> This module uses the
 
 ## GitHub language statistics
 
@@ -88,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-11-11T16:26:02Z
-- Last pushed: 2026-11-27T07:21:51Z
+- Last pushed: 2026-12-04T09:56:59Z
 - Topics: module, opentofu, terraform
 
 ## Required manual review

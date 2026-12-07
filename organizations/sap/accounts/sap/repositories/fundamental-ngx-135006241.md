@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:10:46+00:00
+- Captured: 2026-12-06T22:08:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 16,431,615 |
+| TypeScript | 16,467,500 |
 | HTML | 4,817,695 |
 | SCSS | 396,792 |
 | JavaScript | 64,935 |
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 298
-- Forks at capture: 150
-- Last updated: 2026-11-23T02:28:46Z
-- Last pushed: 2026-11-27T20:30:15Z
+- Stars at capture: 301
+- Forks at capture: 149
+- Last updated: 2026-12-03T12:43:50Z
+- Last pushed: 2026-12-04T21:52:22Z
 - Topics: angular, angular-components, design-system, fundamentals, ngx, open-source, sap, typescript, ui-components, ui5, ui5-webcomponents, web-components
 
 ## Required manual review

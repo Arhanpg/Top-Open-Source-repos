@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T21:31:23+00:00
+- Captured: 2026-12-07T01:09:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2099
-- Forks at capture: 331
-- Last updated: 2026-11-19T22:17:07Z
-- Last pushed: 2026-11-18T19:59:34Z
+- Stars at capture: 2097
+- Forks at capture: 332
+- Last updated: 2026-12-05T02:17:15Z
+- Last pushed: 2026-12-04T19:46:16Z
 - Topics: aws, baremetal, baremetal-provisioning, docker, eks, k8s, kubernetes, kubernetes-cluster, kubernetes-deployment, tinkerbell, vmware
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:32:32+00:00
+- Captured: 2026-12-07T00:03:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,9 +59,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,601,212 |
-| Jupyter Notebook | 695,415 |
-| Shell | 11,616 |
+| Python | 2,623,203 |
+| Jupyter Notebook | 695,585 |
+| Shell | 11,087 |
 | Dockerfile | 2,172 |
 | Batchfile | 437 |
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4123
-- Forks at capture: 758
-- Last updated: 2026-11-28T16:39:20Z
-- Last pushed: 2026-11-28T09:11:01Z
+- Stars at capture: 4125
+- Forks at capture: 763
+- Last updated: 2026-12-05T02:55:40Z
+- Last pushed: 2026-12-05T18:11:56Z
 - Topics: amazon-athena, amazon-sagemaker-notebook, apache-arrow, apache-parquet, athena, aws, aws-glue, aws-lambda, data-engineering, data-science, emr, etl, glue-catalog, lambda, modin, mysql, pandas, python, ray, redshift
 
 ## Required manual review

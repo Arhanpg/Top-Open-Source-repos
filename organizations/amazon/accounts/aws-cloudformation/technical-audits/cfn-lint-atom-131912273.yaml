@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:10:55+00:00'
+evidence_fingerprint: 1a4108ddade59e994b01cc303bf039d82a2c9765ae9df0d692bc72fd60ad10ee
+repository_metadata:
+  company: Amazon
+  account: aws-cloudformation
+  full_name: aws-cloudformation/cfn-lint-atom
+  repository_id: 131912273
+  url: https://github.com/aws-cloudformation/cfn-lint-atom
+  description: Provides IDE specific integration to cfn-lint
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-02-08T16:13:44Z'
+  stars: 27
+  readme_url: https://github.com/aws-cloudformation/cfn-lint-atom/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 546d476639506783b7e130baa57c9de6a7c94072
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/atom-cfn-lint.js
+  - spec/.eslintrc.js
+  - spec/atom-cfn-lint-spec.js
+  - spec/fixtures/append_rules/PropertiesTagsRequired.py
+  repository_tree:
+    status: captured
+    sha: f5337ce79420267e66adec1bbf851ee743b791df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Provides IDE specific integration to cfn-lint
+  why_used: Provides IDE specific integration to cfn-lint
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - atom-linter
+    - atom-package-deps
+    - babel-eslint
+    - eslint
+    - eslint-config-airbnb-base
+    - eslint-plugin-import
+    - jasmine-fix
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/atom-cfn-lint.js,
+    spec/.eslintrc.js, spec/atom-cfn-lint-spec.js, spec/fixtures/append_rules/PropertiesTagsRequired.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-cloudformation/cfn-lint-atom/blob/master/README.md
+  path: README.md
+  blob_sha: 546d476639506783b7e130baa57c9de6a7c94072
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: d4b6e127e40724c3f8cfc277a5074900af55fa3c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 16738
+- type: Git tree
+  status: captured
+  sha: f5337ce79420267e66adec1bbf851ee743b791df
+  truncated: false
+- type: source_file
+  path: lib/atom-cfn-lint.js
+  blob_sha: 894c23f3962303905016cb1d4cd4c65804ecab5e
+  retrieved: true
+- type: source_file
+  path: spec/.eslintrc.js
+  blob_sha: ea5b10dff624f1c82440edd8b27a8bbc0f888130
+  retrieved: true
+- type: source_file
+  path: spec/atom-cfn-lint-spec.js
+  blob_sha: f2507e11394e9267799ef1f7335df94e2f1882f4
+  retrieved: true
+- type: source_file
+  path: spec/fixtures/append_rules/PropertiesTagsRequired.py
+  blob_sha: b34389091f4d5dfe191b81b0898c41256c5b324b
+  retrieved: true

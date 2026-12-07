@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:19:53+00:00
+- Captured: 2026-12-07T00:32:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,9 +63,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 3,274,289 |
+| Go | 3,284,191 |
 | HCL | 51,461 |
-| Go Template | 48,566 |
+| Go Template | 50,288 |
 | Shell | 1,743 |
 | Makefile | 522 |
 
@@ -86,9 +86,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 125
-- Forks at capture: 34
+- Forks at capture: 33
 - Last updated: 2026-11-12T08:40:37Z
-- Last pushed: 2026-11-27T05:25:23Z
+- Last pushed: 2026-12-03T16:30:17Z
 - Topics: sap-btp, terraform, terraform-provider
 
 ## Required manual review

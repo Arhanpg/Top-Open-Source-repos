@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:11:10+00:00
+- Captured: 2026-12-06T22:03:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,17 +50,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 6,364,703 |
+| Python | 6,748,358 |
 | Jupyter Notebook | 2,938,911 |
-| HCL | 832,844 |
+| HCL | 856,010 |
 | HTML | 480,933 |
 | TypeScript | 449,044 |
-| Shell | 306,050 |
+| Shell | 358,823 |
 | JavaScript | 191,926 |
 | Java | 182,187 |
 | PLSQL | 120,246 |
 | Go | 105,264 |
-| Dockerfile | 70,482 |
+| Dockerfile | 74,813 |
 | C# | 39,095 |
 | SCSS | 27,745 |
 | Makefile | 19,865 |
@@ -92,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 142
 - Forks at capture: 46
 - Last updated: 2026-11-29T00:37:36Z
-- Last pushed: 2026-11-24T19:31:28Z
+- Last pushed: 2026-12-04T18:25:25Z
 - Topics: Not supplied
 
 ## Required manual review

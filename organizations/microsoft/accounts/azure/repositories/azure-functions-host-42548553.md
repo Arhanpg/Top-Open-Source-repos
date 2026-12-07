@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-functions-host](https://github.com/Azure/azure-functions-host)
 - Default branch: dev
 - README: [Open upstream README](https://github.com/Azure/azure-functions-host/blob/dev/README.md)
-- README blob SHA: 1645eed267b8bf9de666ca0dd99d7a1fc1137192
-- README bytes captured: 2708
+- README blob SHA: b65fe978dce21c5c9adf3f121c04f6a98c0c97d4
+- README bytes captured: 1731
 - README truncated at capture limit: False
 - Repository ID: 42548553
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:01:43+00:00
+- Captured: 2026-12-06T23:31:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,11 +48,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 9,281,149 |
+| C# | 9,820,836 |
 | HTML | 152,461 |
 | JavaScript | 36,535 |
 | PowerShell | 14,758 |
-| Dockerfile | 3,983 |
+| Dockerfile | 4,087 |
 | F# | 565 |
 
 ## Build and dependency manifest paths
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2026
 - Forks at capture: 491
 - Last updated: 2026-11-18T23:10:28Z
-- Last pushed: 2026-11-27T02:19:02Z
+- Last pushed: 2026-12-05T08:50:00Z
 - Topics: azure, azure-functions, azure-webjobs-sdk, serverless
 
 ## Required manual review

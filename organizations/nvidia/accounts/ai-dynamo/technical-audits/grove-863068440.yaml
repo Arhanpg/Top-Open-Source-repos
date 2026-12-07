@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-30T02:07:55+00:00'
-evidence_fingerprint: d6e8d65580e03a823870e9238a18811adcd0ee33d1daad9769dfad0a3b4fc48c
+generated_at: '2026-12-07T02:18:50+00:00'
+evidence_fingerprint: a7bb08d9fd8829a84c2c8b8b9acce0ded4d26d04f57e676f1162c5289fc8ac73
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-29T07:46:20Z'
+  pushed_at: '2026-12-04T23:25:07Z'
   stars: 299
   readme_url: https://github.com/ai-dynamo/grove/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - operator/hack/scale-dashboard/app.js
   repository_tree:
     status: captured
-    sha: 9519da5452aa5363156b98c79d6808c1513f4050
+    sha: 9cadf73ed48ff87e8bda358dab24363e459f5600
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -125,7 +125,7 @@ analysis:
     - github.com/inconshreveable/mousetrap
     - github.com/jmoiron/sqlx
     - github.com/json-iterator/go
-    - github.com/kai-scheduler/KAI-scheduler
+    - github.com/kai-scheduler/api
     - github.com/klauspost/compress
     - github.com/lann/builder
     - github.com/lann/ps
@@ -207,11 +207,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: operator/go.mod
-  blob_sha: e8e59d37e129bb1b82744fa0d21d9ce473ae203d
+  blob_sha: fcb8a9bb05be0c8a1c163e05d18627bc83e1e879
   retrieved: true
 - type: manifest
   path: operator/Makefile
-  blob_sha: 240d8848cff4894cc4798beffd94d841b29103d2
+  blob_sha: c13d2cbb7791b91296337db44c4eb722a9c0bffd
   retrieved: true
 - type: manifest
   path: operator/pyproject.toml
@@ -219,18 +219,18 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 5101812
-    Python: 175959
-    Shell: 51462
-    Makefile: 29824
+    Go: 6368576
+    Python: 176220
+    Shell: 63977
+    Makefile: 29792
     JavaScript: 28411
-    Go Template: 7988
+    Go Template: 7286
     CSS: 6631
     HTML: 3617
     Dockerfile: 2679
 - type: Git tree
   status: captured
-  sha: 9519da5452aa5363156b98c79d6808c1513f4050
+  sha: 9cadf73ed48ff87e8bda358dab24363e459f5600
   truncated: false
 - type: source_file
   path: operator/cmd/install-crds/main.go

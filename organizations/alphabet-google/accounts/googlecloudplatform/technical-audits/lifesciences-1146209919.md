@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T01:58:40+00:00
+- Generated: 2026-12-07T02:15:29+00:00
 
 ## Project purpose
 
@@ -22,9 +22,9 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, HTML, Shell, TypeScript, HCL, Dockerfile, JavaScript, Go Template
+- Languages: Python, HTML, Shell, HCL, TypeScript, Dockerfile, JavaScript, Go Template
 - Frameworks/libraries: Unknown / not established
-- Dependency names: PyYAML, a2a-sdk, aiohttp, annotated-types, anyio, certifi, cffi, charset-normalizer, click, cryptography, distro, docstring-parser, fastapi, gcsfs, google-adk, google-api-core, google-auth, google-cloud-agentplatform, google-cloud-aiplatform, google-cloud-bigquery, google-cloud-core, google-cloud-logging, google-cloud-resource-manager, google-cloud-storage, google-crc32c, google-genai, google-resumable-media, googleapis-common-protos, grpc-google-iam-v1, grpcio, grpcio-status, h11, httpcore, httpx, idna, jinja2, jsonpath-ng, markdown, markupsafe, matplotlib, mcp, mistune, numpy, opentelemetry-resourcedetector-gcp, pillow, protobuf, pydantic, pydantic-settings, python-dotenv, python-multipart, requests, starlette, uvicorn, xhtml2pdf, zstandard
+- Dependency names: PyYAML, a2a-sdk, aiohttp, annotated-types, anyio, certifi, cffi, charset-normalizer, click, cryptography, distro, docstring-parser, fastapi, gcsfs, google-adk, google-api-core, google-auth, google-cloud-agentplatform, google-cloud-aiplatform, google-cloud-bigquery, google-cloud-core, google-cloud-logging, google-cloud-resource-manager, google-cloud-storage, google-crc32c, google-genai, google-resumable-media, googleapis-common-protos, grpc-google-iam-v1, grpcio, grpcio-status, h11, httpcore, httpx, idna, jinja2, jsonpath-ng, markupsafe, mistune, numpy, opentelemetry-resourcedetector-gcp, pillow, protobuf, pydantic, pydantic-settings, python-dotenv, python-multipart, requests, starlette, uvicorn, zstandard
 - Build/package tools: Docker build configuration, Python project manifest, pip requirements file
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -51,10 +51,10 @@ No explicit limitations extracted; this does not mean none exist.
 
 - README: https://github.com/GoogleCloudPlatform/LifeSciences/blob/main/README.md
 - README SHA: 3cd28d4725772afaf67c24e4f676ab2fe937b6d7
-- Manifests: applications/sentinel/Dockerfile, applications/sentinel/pyproject.toml, applications/open-agentic-science-engine/tools/pyproject.toml, applications/open-agentic-science-engine/tools/requirements.txt, applications/pharma-on-gemini-enterprise/argus-on-gemini-enterprise/Dockerfile, applications/pharma-on-gemini-enterprise/argus-on-gemini-enterprise/pyproject.toml
+- Manifests: applications/sentinel/Dockerfile, applications/sentinel/pyproject.toml, applications/open-agentic-science-engine/surface-bridge/pyproject.toml, applications/open-agentic-science-engine/tools/pyproject.toml, applications/open-agentic-science-engine/tools/requirements.txt, applications/pharma-on-gemini-enterprise/alphagenome-fastq-to-atlas-agent/Dockerfile
 - Sampled source files: applications/protein-structure-prediction/src/foldrun-analysis-job/foldrun_analysis/main.py, applications/protein-structure-prediction/src/foldrun-viewer/app.py, applications/sentinel/frontend/src/types/index.ts, applications/open-agentic-science-engine/eval/__main__.py
 - Git tree state: captured
-- Evidence fingerprint: 49e708157368d00d25b5e567f0a5142cd424868271c0c4cb36a662e7a28d5997
+- Evidence fingerprint: 9dcd84771bcfec2330c281b20c015a1d34c37d7fd5848c2f293acb95d7b9c299
 
 ## Unverified / unknown
 

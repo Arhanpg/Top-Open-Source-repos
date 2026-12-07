@@ -6,8 +6,8 @@
 - Repository: [awslabs/garnet-framework](https://github.com/awslabs/garnet-framework)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/garnet-framework/blob/main/README.md)
-- README blob SHA: e1fe951f5f6a16251b16b5ea9709483e1b02eb2c
-- README bytes captured: 1920
+- README blob SHA: 76e3b8691da74fca5dec408b0060c032fd9d5c20
+- README bytes captured: 2365
 - README truncated at capture limit: False
 - Repository ID: 695433940
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T21:31:27+00:00
+- Captured: 2026-12-06T23:45:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,9 +32,10 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Garnet Framework
-- [Version 1.6.0](./CHANGELOG.md#160---2026-03-18)
+- [Version 1.7.1](./CHANGELOG.md#171---2026-12-01)
 - Overview
 - Getting Started
+- Deploying
 - Security
 - License
 
@@ -60,14 +61,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 169,723 |
-| JavaScript | 40,551 |
+| TypeScript | 433,424 |
+| JavaScript | 110,179 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/jest, @types/node, aws-cdk, aws-cdk-lib, constructs, jest, source-map-support, ts-jest, ts-node, typescript
+- package.json (capture: captured) — dependency clues: @aws-sdk/client-athena, @aws-sdk/client-cloudformation, @aws-sdk/client-cloudwatch-logs, @aws-sdk/client-glue, @aws-sdk/client-rds, @aws-sdk/client-s3, @eslint/js, @types/jest, @types/node, aws-cdk, aws-cdk-lib, constructs, eslint, jest, source-map-support, ts-jest, ts-node, typescript, typescript-eslint
 - lib/layers/nodejs/package.json (capture: captured) — dependency clues: axios, jsonwebtoken
 
 - Manifest scan truncated by GitHub: False
@@ -79,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 44
+- Stars at capture: 43
 - Forks at capture: 10
-- Last updated: 2026-09-27T16:55:25Z
-- Last pushed: 2026-09-27T16:55:11Z
+- Last updated: 2026-12-05T01:13:28Z
+- Last pushed: 2026-12-01T13:54:10Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [awslabs/filemoverexpress](https://github.com/awslabs/filemoverexpress)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/filemoverexpress/blob/main/README.md)
-- README blob SHA: ca2e7acdd9f6aa79d00858e03ddf69ef251a3086
-- README bytes captured: 7253
+- README blob SHA: 610e02fbcdf21cde92f2f81836fbb65cc60b96be
+- README bytes captured: 8012
 - README truncated at capture limit: False
 - Repository ID: 1199962044
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:04:57+00:00
+- Captured: 2026-12-06T23:41:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -40,6 +40,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Step 3 — Configure File Mover Express
 - Step 4 — Start transferring
 - Documentation
+- Cost
 - Security
 - Contributing
 - License
@@ -67,15 +68,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,461,818 |
-| Go | 1,324,866 |
-| HTML | 203,361 |
+| TypeScript | 1,461,588 |
+| Go | 1,335,285 |
+| HTML | 203,096 |
 | SCSS | 168,822 |
-| JavaScript | 30,636 |
+| JavaScript | 30,748 |
 | NSIS | 16,289 |
 | CSS | 10,458 |
 | Shell | 1,808 |
-| Dockerfile | 580 |
+| Dockerfile | 991 |
 | Makefile | 139 |
 
 ## Build and dependency manifest paths
@@ -98,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 87
-- Forks at capture: 6
-- Last updated: 2026-11-26T07:04:01Z
-- Last pushed: 2026-11-28T03:03:23Z
+- Stars at capture: 91
+- Forks at capture: 7
+- Last updated: 2026-12-05T16:49:05Z
+- Last pushed: 2026-12-05T01:15:39Z
 - Topics: Not supplied
 
 ## Required manual review

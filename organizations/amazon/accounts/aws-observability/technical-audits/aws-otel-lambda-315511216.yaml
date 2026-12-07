@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-27T07:06:09+00:00'
-evidence_fingerprint: 03596ac967d8a14d715d25e54fec0977e0eda0bea34d400dab67bdfb8f675610
+generated_at: '2026-12-07T02:05:42+00:00'
+evidence_fingerprint: eb10076517045f564d06363a2aa2b7c6739fd10ade55e536b14e1ee4d89d8077
 repository_metadata:
   company: Amazon
   account: aws-observability
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-14T03:35:11Z'
+  pushed_at: '2026-12-01T18:37:29Z'
   stars: 178
   readme_url: https://github.com/aws-observability/aws-otel-lambda/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - nodejs/wrapper-adot/src/adot-extension.ts
   repository_tree:
     status: captured
-    sha: c898063b1f7c7580c4baccd4788648a7cd486cf0
+    sha: f8c3b4bb07f6b2e72aab5957eca212fa5a5273a7
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -77,6 +77,7 @@ analysis:
     - github.com/Azure/azure-sdk-for-go/sdk/azidentity
     - github.com/Azure/azure-sdk-for-go/sdk/internal
     - github.com/AzureAD/microsoft-authentication-library-for-go
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp
     - github.com/Microsoft/go-winio
     - github.com/alecthomas/units
     - github.com/aws/aws-sdk-go-v2
@@ -97,6 +98,7 @@ analysis:
     - github.com/aws/aws-sdk-go-v2/service/xray
     - github.com/aws/smithy-go
     - github.com/beorn7/perks
+    - github.com/brunoscheufler/aws-ecs-metadata-go
     - github.com/cenkalti/backoff/v5
     - github.com/cenkalti/backoff/v7
     - github.com/cespare/xxhash/v2
@@ -105,7 +107,7 @@ analysis:
     - github.com/ebitengine/purego
     - github.com/felixge/httpsnoop
     - github.com/foxboron/go-tpm-keyfiles
-    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
     - github.com/go-logr/logr
     - github.com/go-logr/stdr
     - github.com/go-ole/go-ole
@@ -168,8 +170,6 @@ analysis:
     - github.com/spf13/pflag
     - github.com/stretchr/testify
     - github.com/tidwall/gjson
-    - github.com/tidwall/match
-    - github.com/tidwall/pretty
     - gts
     - requests
     - rimraf
@@ -210,7 +210,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: adot/collector/lambdacomponents/go.mod
-  blob_sha: 5c6278cd6c9c8b9da8cc7f6edf0a66b847895149
+  blob_sha: 50babb41066226186f89295e5b980c7d950bce56
   retrieved: true
 - type: manifest
   path: adot/collector/lambdacomponents/Makefile
@@ -226,8 +226,8 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    HCL: 72573
-    Java: 13323
+    HCL: 72517
+    Java: 16399
     Shell: 10263
     Python: 8014
     Go: 4180
@@ -238,7 +238,7 @@ evidence_sources:
     Dockerfile: 112
 - type: Git tree
   status: captured
-  sha: c898063b1f7c7580c4baccd4788648a7cd486cf0
+  sha: f8c3b4bb07f6b2e72aab5957eca212fa5a5273a7
   truncated: false
 - type: source_file
   path: adot/nodejs/sample-apps/aws-sdk/lambda/index.ts
@@ -246,7 +246,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: java/src/main/java/software/amazon/opentelemetry/lambda/AwsLambdaXrayContextAutoConfigurationCustomizerProvider.java
-  blob_sha: dee78929dfd2c9d32cbd3edb31f5eeece05dd78e
+  blob_sha: 003fb7e98c09a5d4dd18bc5d3eb7b2fcbedc9c24
   retrieved: true
 - type: source_file
   path: java/src/main/java/software/amazon/opentelemetry/lambda/AwsOtelTracerProviderConfigurer.java

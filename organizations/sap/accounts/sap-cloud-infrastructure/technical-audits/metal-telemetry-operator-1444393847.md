@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T02:08:58+00:00
+- Generated: 2026-12-07T02:14:25+00:00
 
 ## Project purpose
 
@@ -49,11 +49,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/SAP-cloud-infrastructure/metal-telemetry-operator/blob/main/README.md
-- README SHA: 5517420d59a7dc26abd76599ecd37fb4d3dc73f6
+- README SHA: e282a38b353d30adc63ea45f528a12ec85552ba7
 - Manifests: Dockerfile, go.mod, Makefile, dashboards/go.mod
 - Sampled source files: cmd/main.go, dashboards/bmc-alerts/main.go, dashboards/bmc-detail/main.go, dashboards/bmc-telemetry/main.go
 - Git tree state: captured
-- Evidence fingerprint: 1f6cc36fa55c9df39fe57570baa3a3746297859d4166ec57d965236e50103372
+- Evidence fingerprint: c7b27d946d6140b1233074c0455e46abe99686edb88a1a66eb16d590cbada969
 
 ## Unverified / unknown
 

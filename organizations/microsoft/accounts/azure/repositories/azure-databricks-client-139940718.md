@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T06:11:00+00:00
+- Captured: 2026-12-06T23:05:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 1,104,776 |
+| C# | 1,116,431 |
 
 ## Build and dependency manifest paths
 
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 87
-- Forks at capture: 74
-- Last updated: 2026-08-31T23:45:43Z
-- Last pushed: 2026-11-11T09:54:45Z
+- Stars at capture: 90
+- Forks at capture: 75
+- Last updated: 2026-12-03T10:42:10Z
+- Last pushed: 2026-12-02T20:03:19Z
 - Topics: azure, databricks
 
 ## Required manual review

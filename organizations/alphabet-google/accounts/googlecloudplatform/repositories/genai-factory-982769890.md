@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:55:04+00:00
+- Captured: 2026-12-07T00:21:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,8 +64,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 563,284 |
-| Python | 463,083 |
+| HCL | 565,591 |
+| Python | 471,255 |
 | Shell | 73,226 |
 | Smarty | 21,769 |
 | Dockerfile | 19,290 |
@@ -76,8 +76,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - pyproject.toml (capture: captured) — dependency clues: beautifulsoup4, click
 - ge-agent-platform/1-apps/ge-license/Dockerfile (capture: captured)
-- agent-runtime/1-apps/apps/adk-a2a/requirements.txt (capture: captured) — dependency clues: a2a-sdk, cloudpickle, google-adk, google-cloud-aiplatform, google-cloud-firestore
-- agent-runtime/1-apps/apps/adk/requirements.txt (capture: captured) — dependency clues: cloudpickle, google-adk, google-cloud-aiplatform, google-cloud-firestore, opentelemetry-instrumentation-google-genai
+- agent-runtime/1-apps/apps/adk-a2a/requirements.txt (capture: captured) — dependency clues: a2a-sdk, cloudpickle, google-adk, google-cloud-aiplatform, google-cloud-firestore, google-genai
+- agent-runtime/1-apps/apps/adk/requirements.txt (capture: captured) — dependency clues: cloudpickle, google-adk, google-cloud-aiplatform, google-cloud-firestore, google-genai, opentelemetry-instrumentation-google-genai
 - cloud-run-nl2sql-bq/1-apps/apps/nl2sql/Dockerfile (capture: captured)
 - cloud-run-nl2sql-bq/1-apps/apps/nl2sql/pyproject.toml (capture: captured) — dependency clues: google-adk, google-cloud-bigquery, google-cloud-dataplex, google-cloud-logging, google-cloud-modelarmor, sqlglot, uvicorn
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 191
+- Stars at capture: 192
 - Forks at capture: 40
-- Last updated: 2026-11-28T10:53:08Z
-- Last pushed: 2026-11-26T18:17:28Z
+- Last updated: 2026-11-30T12:03:52Z
+- Last pushed: 2026-12-02T23:04:46Z
 - Topics: ai, cloud-platform, gcp, generative-ai, google-cloud, google-cloud-platform, infrastructure-as-code, platform, security, terraform
 
 ## Required manual review

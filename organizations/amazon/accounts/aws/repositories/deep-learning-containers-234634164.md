@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:07:54+00:00
+- Captured: 2026-12-07T01:01:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,9 +57,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,471,188 |
-| Shell | 431,208 |
-| Dockerfile | 164,532 |
+| Python | 1,616,100 |
+| Shell | 439,235 |
+| Dockerfile | 165,860 |
 | JavaScript | 8,358 |
 | Jinja | 625 |
 | C | 620 |
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1210
+- Stars at capture: 1213
 - Forks at capture: 592
-- Last updated: 2026-11-27T01:09:11Z
-- Last pushed: 2026-11-29T03:57:27Z
+- Last updated: 2026-12-04T13:06:35Z
+- Last pushed: 2026-12-05T20:57:57Z
 - Topics: ai, aws, ml
 
 ## Required manual review

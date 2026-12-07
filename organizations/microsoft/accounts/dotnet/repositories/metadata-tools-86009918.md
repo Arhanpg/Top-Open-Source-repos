@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T23:45:17+00:00
+- Captured: 2026-12-06T22:40:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 54
 - Forks at capture: 38
 - Last updated: 2026-11-04T19:56:40Z
-- Last pushed: 2026-11-23T05:01:59Z
+- Last pushed: 2026-11-30T05:01:25Z
 - Topics: ecma-335, metadata, pe-file, portable, portable-pdb
 
 ## Required manual review

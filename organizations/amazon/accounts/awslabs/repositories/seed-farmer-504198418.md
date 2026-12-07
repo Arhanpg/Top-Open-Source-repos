@@ -6,8 +6,8 @@
 - Repository: [awslabs/seed-farmer](https://github.com/awslabs/seed-farmer)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/seed-farmer/blob/main/README.md)
-- README blob SHA: b36e381fcddec4d7114b48448b50e1297f68fa5e
-- README bytes captured: 2161
+- README blob SHA: 94bd4466ec5a3a869cde1f725070f7b0e1f5b061
+- README bytes captured: 2184
 - README truncated at capture limit: False
 - Repository ID: 504198418
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T19:26:55+00:00
+- Captured: 2026-12-07T01:11:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Seed-Farmer
+- ARCHIVED 2026-12-02
 - Getting Started
 - Development
 
@@ -68,14 +69,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 90
-- Forks at capture: 95
-- Last updated: 2026-10-26T18:12:48Z
-- Last pushed: 2026-10-26T18:12:43Z
+- Forks at capture: 94
+- Last updated: 2026-12-02T16:51:32Z
+- Last pushed: 2026-12-02T15:32:45Z
 - Topics: Not supplied
 
 ## Required manual review

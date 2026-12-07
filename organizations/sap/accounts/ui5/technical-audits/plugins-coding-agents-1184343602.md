@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T15:59:11+00:00
+- Generated: 2026-12-07T02:20:25+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: plugins/ui5-modernization/skills/fix-cyclic-deps/scripts/lib/graph-utils.js, .husky/skip.js, knip.config.js, plugins/ui5-modernization/skills/fix-component-async/scripts/verify-component.js
 - Git tree state: captured
-- Evidence fingerprint: 2331eb5110eb7bab42f64c686a9db9ba94e121ef6144ce81fe8747d150f26513
+- Evidence fingerprint: b95445cbe4088a8a6fdc8f3562e4cc861ece03c93445e5917e236a05d0030967
 
 ## Unverified / unknown
 

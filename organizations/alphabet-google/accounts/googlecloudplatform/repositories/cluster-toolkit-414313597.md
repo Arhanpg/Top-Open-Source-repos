@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/cluster-toolkit](https://github.com/GoogleCloudPlatform/cluster-toolkit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cluster-toolkit/blob/main/README.md)
-- README blob SHA: fc5384f8d35f3eee94ec4b6a7587ae6aea407406
-- README bytes captured: 21356
+- README blob SHA: 5feb5e342f4edef4101a9fd01acde9170fc4d98c
+- README bytes captured: 21473
 - README truncated at capture limit: False
 - Repository ID: 414313597
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:38:38+00:00
+- Captured: 2026-12-06T22:34:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,17 +92,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 3,465,340 |
-| Python | 2,399,941 |
-| HCL | 1,941,206 |
-| Shell | 634,307 |
+| Go | 5,596,867 |
+| Python | 2,598,750 |
+| HCL | 1,949,551 |
+| Shell | 643,231 |
 | HTML | 306,806 |
-| Smarty | 32,005 |
-| Go Template | 31,103 |
+| Go Template | 33,958 |
+| Smarty | 27,206 |
 | JavaScript | 20,616 |
 | Dockerfile | 19,106 |
 | Jinja | 14,399 |
-| Makefile | 11,633 |
+| Makefile | 11,249 |
 | Jupyter Notebook | 3,345 |
 | Perl | 1,136 |
 | CSS | 986 |
@@ -129,9 +129,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 372
-- Forks at capture: 334
+- Forks at capture: 337
 - Last updated: 2026-11-26T09:20:25Z
-- Last pushed: 2026-11-27T17:32:12Z
+- Last pushed: 2026-12-04T14:47:28Z
 - Topics: Not supplied
 
 ## Required manual review

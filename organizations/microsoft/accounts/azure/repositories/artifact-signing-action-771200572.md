@@ -6,8 +6,8 @@
 - Repository: [Azure/artifact-signing-action](https://github.com/Azure/artifact-signing-action)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/artifact-signing-action/blob/main/README.md)
-- README blob SHA: e78dfa1a5407b6cbc0edf120a92d67581c982f1a
-- README bytes captured: 20899
+- README blob SHA: c928c43f993cad23f6bfd88140a95576749f5c8d
+- README bytes captured: 21000
 - README truncated at capture limit: False
 - Repository ID: 771200572
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T07:00:44+00:00
+- Captured: 2026-12-06T22:19:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -107,8 +107,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 142
 - Forks at capture: 26
-- Last updated: 2026-11-22T11:09:26Z
-- Last pushed: 2026-11-16T19:31:43Z
+- Last updated: 2026-12-02T15:33:31Z
+- Last pushed: 2026-12-02T18:59:05Z
 - Topics: Not supplied
 
 ## Required manual review

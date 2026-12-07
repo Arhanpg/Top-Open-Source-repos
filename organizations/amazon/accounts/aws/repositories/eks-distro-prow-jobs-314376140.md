@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:20:28+00:00
+- Captured: 2026-12-07T01:17:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,7 +51,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 35,464 |
+| Go | 35,473 |
 | Shell | 4,092 |
 | Makefile | 1,858 |
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 27
 - Forks at capture: 41
 - Last updated: 2026-11-06T16:48:24Z
-- Last pushed: 2026-11-27T23:09:30Z
+- Last pushed: 2026-12-04T20:04:09Z
 - Topics: aws, eks, kubernetes-deployment, prow
 
 ## Required manual review

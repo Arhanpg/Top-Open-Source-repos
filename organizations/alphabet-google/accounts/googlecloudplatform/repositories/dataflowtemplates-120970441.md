@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:18:21+00:00
+- Captured: 2026-12-06T23:14:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,9 +59,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 23,587,542 |
+| Java | 23,803,782 |
 | HCL | 1,494,352 |
-| Python | 520,227 |
+| Python | 531,216 |
 | PLSQL | 240,388 |
 | Go | 100,706 |
 | JavaScript | 34,339 |
@@ -94,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1318
-- Forks at capture: 1116
-- Last updated: 2026-11-23T00:56:11Z
-- Last pushed: 2026-11-27T21:28:42Z
+- Forks at capture: 1118
+- Last updated: 2026-12-03T09:35:56Z
+- Last pushed: 2026-12-06T04:06:38Z
 - Topics: apache-beam, bigquery, bigtable, dataflow-templates, google-cloud-dataflow, google-cloud-spanner, google-cloud-storage
 
 ## Required manual review

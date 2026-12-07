@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T06:10:19+00:00
+- Captured: 2026-12-07T00:49:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 36
 - Forks at capture: 40
 - Last updated: 2026-10-27T21:56:04Z
-- Last pushed: 2026-11-18T20:42:52Z
+- Last pushed: 2026-12-05T19:55:51Z
 - Topics: arc, automanage, azure, device-management, gitops, iot, linux, machine-configuration, microsoft, server
 
 ## Required manual review

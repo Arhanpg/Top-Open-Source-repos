@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:22:10+00:00'
+evidence_fingerprint: ac8d79390068bdf062dc78abcbe5f79a50a3ad4b09e68e959b4bc4b7b18c66de
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/cfn-ps-sumo-logic-cloudsiem
+  repository_id: 682331170
+  url: https://github.com/aws-ia/cfn-ps-sumo-logic-cloudsiem
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-03T14:43:22Z'
+  stars: 5
+  readme_url: https://github.com/aws-ia/cfn-ps-sumo-logic-cloudsiem/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4518c82c26c78726886bb2a865ecf94e49e1a399
+  manifest_paths:
+  - Makefile
+  - .project_automation/functional_tests/Dockerfile
+  - .project_automation/publication/Dockerfile
+  - .project_automation/static_tests/Dockerfile
+  - templates/apps/sumo-aws-apps/sumologic-app-utils/src/requirements.txt
+  source_files_inspected:
+  - templates/apps/sumo-aws-apps/sumologic-app-utils/src/main.py
+  - templates/apps/sumo-aws-apps/sumologic-app-utils/src/awsorgprocess.py
+  - templates/apps/sumo-aws-apps/sumologic-app-utils/src/firewallmacro.py
+  repository_tree:
+    status: captured
+    sha: de8b7a2ed9b0c3fcb884b0a788502f2f00c1236a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For architectural details, step-by-step instructions, and customization options, see the deployment guide.
+  why_used: For architectural details, step-by-step instructions, and customization options, see the deployment
+    guide.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Shell
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    - certifi
+    - chardet
+    - charset-normalizer
+    - crhelper
+    - idna
+    - mypy-boto3-cloudformation
+    - mypy-boto3-config
+    - mypy-boto3-iam
+    - mypy-boto3-organizations
+    - mypy-boto3-securityhub
+    - mypy-boto3-sns
+    - mypy-boto3-sts
+    - mypy_boto3_guardduty
+    - requests
+    - retrying
+    - six
+    - typing_extensions
+    - urllib3
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: templates/apps/sumo-aws-apps/sumologic-app-utils/src/main.py,
+    templates/apps/sumo-aws-apps/sumologic-app-utils/src/__init__.py, templates/apps/sumo-aws-apps/sumologic-app-utils/src/awsorgprocess.py,
+    templates/apps/sumo-aws-apps/sumologic-app-utils/src/firewallmacro.py'
+  setup_and_usage:
+  - 'Sumo Logic Security Integrations for AWS Organizations—Quick Start: For architectural details, step-by-step
+    instructions, and customization options, see the deployment guide.'
+  - 'Sumo Logic Security Integrations for AWS Organizations—Quick Start: To post feedback, submit feature ideas,
+    or report bugs, use the **Issues** section of this GitHub repo.'
+  - 'Sumo Logic Security Integrations for AWS Organizations—Quick Start: To submit code for this Quick Start, see
+    the AWS Quick Start Contributor''s Kit.'
+  limitations:
+  - 'Sumo Logic Security Integrations for AWS Organizations—Quick Start: For architectural details, step-by-step
+    instructions, and customization options, see the deployment guide.'
+  - 'Sumo Logic Security Integrations for AWS Organizations—Quick Start: To post feedback, submit feature ideas,
+    or report bugs, use the **Issues** section of this GitHub repo.'
+  - 'Sumo Logic Security Integrations for AWS Organizations—Quick Start: To submit code for this Quick Start, see
+    the AWS Quick Start Contributor''s Kit.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/cfn-ps-sumo-logic-cloudsiem/blob/main/README.md
+  path: README.md
+  blob_sha: 4518c82c26c78726886bb2a865ecf94e49e1a399
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 7b0c2aa9578feb0d4247d9e8e1278712c3e113e2
+  retrieved: true
+- type: manifest
+  path: .project_automation/functional_tests/Dockerfile
+  blob_sha: 6ed770737f66fce33a512b38308ad61bfd87e5dc
+  retrieved: true
+- type: manifest
+  path: .project_automation/publication/Dockerfile
+  blob_sha: 5294774881be1b9eb3680dd8d8e63b5575487172
+  retrieved: true
+- type: manifest
+  path: .project_automation/static_tests/Dockerfile
+  blob_sha: e683b0760de6842b071aed4f7910f8b92e6fbd8c
+  retrieved: true
+- type: manifest
+  path: templates/apps/sumo-aws-apps/sumologic-app-utils/src/requirements.txt
+  blob_sha: a4d4ae959a30fe6cdeae3adeea11fe8468e4f097
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 255593
+    HTML: 81569
+    Shell: 8458
+    Makefile: 2825
+    Dockerfile: 899
+- type: Git tree
+  status: captured
+  sha: de8b7a2ed9b0c3fcb884b0a788502f2f00c1236a
+  truncated: false
+- type: source_file
+  path: templates/apps/sumo-aws-apps/sumologic-app-utils/src/main.py
+  blob_sha: 5f252001ab5d0c647265469563de9677b6de3f0f
+  retrieved: true
+- type: source_file
+  path: templates/apps/sumo-aws-apps/sumologic-app-utils/src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: templates/apps/sumo-aws-apps/sumologic-app-utils/src/awsorgprocess.py
+  blob_sha: c6397afd2de557de369c2335bd2e0a33ce05cfc5
+  retrieved: true
+- type: source_file
+  path: templates/apps/sumo-aws-apps/sumologic-app-utils/src/firewallmacro.py
+  blob_sha: b74148e2b0fbd90603699d8fe53d8b5aefa14027
+  retrieved: true

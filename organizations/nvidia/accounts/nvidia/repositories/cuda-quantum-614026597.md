@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:18:18+00:00
+- Captured: 2026-12-07T00:44:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,14 +52,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 17,522,075 |
-| Python | 7,688,468 |
-| MLIR | 1,099,852 |
-| C | 808,716 |
-| CMake | 741,141 |
-| Shell | 545,027 |
+| C++ | 17,563,225 |
+| Python | 7,707,230 |
+| MLIR | 1,099,740 |
+| C | 808,710 |
+| CMake | 741,615 |
+| Shell | 545,430 |
 | Dockerfile | 138,670 |
-| Cuda | 104,477 |
+| Cuda | 104,115 |
 | Roff | 66,687 |
 | Standard ML | 10,334 |
 | Makefile | 891 |
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1211
-- Forks at capture: 503
-- Last updated: 2026-11-27T12:13:35Z
-- Last pushed: 2026-11-28T21:28:48Z
+- Stars at capture: 1214
+- Forks at capture: 508
+- Last updated: 2026-12-04T13:49:21Z
+- Last pushed: 2026-12-05T01:23:53Z
 - Topics: cpp, hacktoberfest, python, quantum, quantum-algorithms, quantum-computing, quantum-machine-learning, quantum-programming-language, unitaryhack
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T19:03:02+00:00
+- Generated: 2026-12-07T02:09:28+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, DemoProject/NPMProject/package.json, src/SIT.Scan.UTest/SITScanUTTestFiles/POM.xml, src/SIT.Scan.UTest/SITScanUTTestFiles/PythonTestProject/pyproject.toml, src/SIT.Scan.UTest/SITScanUTTestFiles/TestDir/package.json, TestFiles/IntegrationTestFiles/SystemTest1stIterationData/Maven/POM.xml
 - Sampled source files: src/SIT.APICommunications.UTest/AttachmentHelperUTest.cs, src/SIT.APICommunications.UTest/DebianJfrogAPICommunicationUTest.cs, src/SIT.APICommunications.UTest/FileInfoExtensionsUTest.cs, src/SIT.APICommunications.UTest/JfrogApicommunicationUTest.cs
 - Git tree state: captured
-- Evidence fingerprint: 547d7cb1f87cca83e3cc008b64588d252c73d263302867c4613d9e3f68b590ef
+- Evidence fingerprint: deaa80431860644d52d06fb9c2899f5986c69a2b461918d571e60e115390e8fa
 
 ## Unverified / unknown
 

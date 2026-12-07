@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T19:56:03+00:00
+- Captured: 2026-12-06T22:22:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,10 +70,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 2583
-- Forks at capture: 1740
-- Last updated: 2026-11-23T14:34:27Z
-- Last pushed: 2026-11-17T22:05:54Z
+- Stars at capture: 2590
+- Forks at capture: 1742
+- Last updated: 2026-12-05T15:26:14Z
+- Last pushed: 2026-12-02T22:06:04Z
 - Topics: hacktoberfest, powershell, powershell-documentation
 
 ## Required manual review

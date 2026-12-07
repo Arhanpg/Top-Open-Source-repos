@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T20:27:07+00:00
+- Captured: 2026-12-07T01:46:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,7 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| F# | 36,115 |
+| F# | 51,880 |
 | Makefile | 128 |
 
 ## Build and dependency manifest paths
@@ -70,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 3
-- Forks at capture: 10
+- Forks at capture: 11
 - Last updated: 2026-09-03T13:34:26Z
-- Last pushed: 2026-11-17T01:24:25Z
+- Last pushed: 2026-12-04T17:10:47Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:27:20+00:00
+- Captured: 2026-12-07T01:08:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,9 +56,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeSpec | 49,487,288 |
-| TypeScript | 2,082,269 |
-| PowerShell | 973,910 |
+| TypeSpec | 49,628,196 |
+| TypeScript | 2,110,273 |
+| PowerShell | 981,451 |
 | HCL | 96,443 |
 | Shell | 10,901 |
 | JavaScript | 9,717 |
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3115
-- Forks at capture: 6037
-- Last updated: 2026-11-28T16:07:40Z
-- Last pushed: 2026-11-29T06:54:43Z
+- Stars at capture: 3127
+- Forks at capture: 6050
+- Last updated: 2026-12-05T16:32:03Z
+- Last pushed: 2026-12-06T06:54:11Z
 - Topics: azure, cloud, openapi, rest, swagger
 
 ## Required manual review

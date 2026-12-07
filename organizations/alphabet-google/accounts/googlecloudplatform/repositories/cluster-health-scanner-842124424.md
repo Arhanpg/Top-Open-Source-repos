@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:36:26+00:00
+- Captured: 2026-12-06T22:32:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,9 +68,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,422,051 |
-| HTML | 50,566 |
-| Smarty | 5,738 |
+| Python | 2,835,273 |
+| HTML | 51,320 |
+| Smarty | 6,746 |
 | Dockerfile | 2,878 |
 | Shell | 529 |
 
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 40
 - Forks at capture: 12
 - Last updated: 2026-11-17T08:10:27Z
-- Last pushed: 2026-11-27T12:17:44Z
+- Last pushed: 2026-12-04T10:24:27Z
 - Topics: gpu, gpu-benchmark, tpu, tpu-benchmarks, tpus
 
 ## Required manual review

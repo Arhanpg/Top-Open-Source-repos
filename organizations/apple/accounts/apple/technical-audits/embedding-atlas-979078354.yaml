@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-30T16:17:22+00:00'
-evidence_fingerprint: 28bbf1444040d0dbb2870d74e82941146d3b8a1cb80bb4196dbc4fc8effa36f6
+generated_at: '2026-12-07T02:17:46+00:00'
+evidence_fingerprint: 7366144df86a1d944bff26135e681a13dec27678c24c88a9bbb55b3f4c7cbf1f
 repository_metadata:
   company: Apple
   account: apple
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-21T18:50:36Z'
-  stars: 5056
+  pushed_at: '2026-12-05T18:28:42Z'
+  stars: 5066
   readme_url: https://github.com/apple/embedding-atlas/blob/main/README.md
   readme_path: README.md
   readme_sha: dff74cad5e7f66e6238f8e852ed3d32551ff18de
@@ -34,7 +34,7 @@ repository_metadata:
   - packages/density-clustering/density_clustering/src/lib.rs
   repository_tree:
     status: captured
-    sha: 9449c3b32963fed291aee3b92f2e714bcbda640b
+    sha: ea5d6ccdd2c70da8d23a98981034d755be0177e4
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -60,6 +60,7 @@ analysis:
     dependencies:
     - '@embedding-atlas/utils'
     - '@embedding-atlas/viewer'
+    - '@microsoft/api-extractor'
     - '@sveltejs/vite-plugin-svelte'
     - '@tsconfig/svelte'
     - '@types/d3-color'
@@ -131,7 +132,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: e24309d7114165f06b1aca0a47b9d233a3d99240
+  blob_sha: 68a50e24a502d5e9cb557bbaaa35d986ebfeda67
   retrieved: true
 - type: manifest
   path: pyproject.toml
@@ -143,32 +144,32 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: packages/backend/pyproject.toml
-  blob_sha: 2cfc1b1eef347909396cca63ad8315a4389c7ebc
+  blob_sha: 9f967955523ccdf1931477cd66d67a7adbbf1493
   retrieved: true
 - type: manifest
   path: packages/component/package.json
-  blob_sha: 8758b05b70cde808506e927bef357021306fed5b
+  blob_sha: 978e28b03717296ad8c39eb623165a3ee158ec4d
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 990959
-    Rust: 778523
-    Svelte: 593596
-    Python: 365745
-    JavaScript: 163757
+    TypeScript: 994891
+    Rust: 819253
+    Svelte: 598130
+    Python: 365973
+    JavaScript: 164026
     WGSL: 73038
     HTML: 35411
     Jupyter Notebook: 5698
     CSS: 4339
-    Shell: 1961
+    Shell: 2923
     Vue: 1560
 - type: Git tree
   status: captured
-  sha: 9449c3b32963fed291aee3b92f2e714bcbda640b
+  sha: ea5d6ccdd2c70da8d23a98981034d755be0177e4
   truncated: false
 - type: source_file
   path: packages/backend/src/anywidget/index.ts
-  blob_sha: a1bd79613e87915ed3f058a05194f3b136fbb669
+  blob_sha: 198a9395b9939bddc2a79d140ac41e8933ccd44e
   retrieved: true
 - type: source_file
   path: packages/component/src/lib/embedding_view/worker/index.ts

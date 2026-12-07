@@ -6,8 +6,8 @@
 - Repository: [google/sequence-layers](https://github.com/google/sequence-layers)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/sequence-layers/blob/main/README.md)
-- README blob SHA: 09d6776a6125634dfdc4ebc7d47212ff55b3d034
-- README bytes captured: 3294
+- README blob SHA: 797b0a9af496aa26572fdbb36535a228d628664b
+- README bytes captured: 3056
 - README truncated at capture limit: False
 - Repository ID: 797357430
 - Evidence state: evidence captured; manual review pending
@@ -23,15 +23,15 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T08:16:43+00:00
+- Captured: 2026-12-06T23:48:45+00:00
 
 ### Short excerpt (up to 300 words)
 
-> A neural network API and library (in JAX, MLX, TF2) to easily create sequence models that execute both layer-by-layer (e.g. teacher-forced training) and step-by-step (e.g.
+> A neural network API and library (in Jax, MLX, and TensorFlow 2) for easy creation of sequence models that can be executed both layer-by-layer (e.g.
 
 ### README headings
 
-- SequenceLayers
+- Sequence Layers
 - Streamable networks, out of the box
 - Goals
 - Citation
@@ -40,9 +40,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Introduction: SequenceLayers
+### Introduction: Sequence Layers
 
-> A neural network API and library (in JAX, MLX, TF2) to easily create sequence models that execute both layer-by-layer (e.g. teacher-forced training) and step-by-step (e.g.
+> A neural network API and library (in Jax, MLX, and TensorFlow 2) for easy creation of sequence models that can be executed both layer-by-layer (e.g.
 
 ## GitHub language statistics
 
@@ -50,8 +50,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,572,857 |
-| Jupyter Notebook | 62,256 |
+| Python | 5,604,083 |
+| Jupyter Notebook | 62,545 |
 
 ## Build and dependency manifest paths
 
@@ -68,10 +68,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 69
+- Stars at capture: 70
 - Forks at capture: 18
-- Last updated: 2026-11-23T14:29:43Z
-- Last pushed: 2026-06-26T23:06:42Z
+- Last updated: 2026-12-05T16:39:39Z
+- Last pushed: 2026-12-03T20:14:19Z
 - Topics: artificial-intelligence, deep-learning, llms, sequence-to-sequence, streaming
 
 ## Required manual review

@@ -1,0 +1,164 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:13:05+00:00'
+evidence_fingerprint: 7be1996bbef6d52432d3f8ef83ab0689cbe87329328c3fc4e993cd05a70f07c6
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Accera
+  repository_id: 410044642
+  url: https://github.com/microsoft/Accera
+  description: Open source cross-platform compiler for compute-intensive loops used in AI algorithms, from Microsoft
+    Research
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-26T04:32:28Z'
+  stars: 119
+  readme_url: https://github.com/microsoft/Accera/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 157978cdf797839c9734b1292452fc59af7490eb
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - .devcontainer/Dockerfile
+  - accera/CMakeLists.txt
+  source_files_inspected:
+  - accera/python/lib/src/main.cpp
+  - tools/benchmarkers/cublas/main.cpp
+  - tools/benchmarkers/rocblas/main.cpp
+  - accera/acc-gpu-runner/src/ACCGPURunnerMain.cpp
+  repository_tree:
+    status: captured
+    sha: f8e4bd48492be60f92f5e92991f3f0ba76c18d6f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Writing highly optimized compute-intensive code in a traditional programming language is strenuous and
+    time-consuming. Not only does it require advanced engineering skills such as fluency in Assembly language, but
+    a deep understanding of computer architecture is also indispensable. Manual optimization of even the simplest
+    numerical algorithms demands a significant engineering effort. Needless to say, a highly optimized numerical
+    code is often prone to bugs, lacks readability, and offers little to no usability. Code maintenance becomes
+    a nightmare resulting in the reimplementation of the same logic every time an architecture level change is introduced.
+  why_used: Open source cross-platform compiler for compute-intensive loops used in AI algorithms, from Microsoft
+    Research
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - JavaScript
+    - Python
+    - MLIR
+    - CMake
+    - Shell
+    - HTML
+    - Dockerfile
+    - C
+    - Batchfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - conan
+    - hatlib
+    - lit
+    - packaging
+    - pandas
+    - py-cpuinfo
+    - pybind11
+    - pytest
+    - setuptools
+    - setuptools_scm
+    - six
+    - termcolor
+    - tomlkit
+    - varname
+    - wheel
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: accera/python/lib/src/main.cpp,
+    tools/benchmarkers/cublas/main.cpp, tools/benchmarkers/rocblas/main.cpp, accera/acc-gpu-runner/src/ACCGPURunnerMain.cpp'
+  setup_and_usage:
+  - 'Quickstart: In this example, we will:'
+  - 'Quickstart: * Implement matrix multiplication with a ReLU activation (matmul + ReLU), commonly used in machine
+    learning algorithms.'
+  - 'Quickstart: * Generate two implementations: a naive algorithm and loop-based transformations.'
+  - 'Quickstart: * Compare the execution time of both implementations.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Accera/blob/main/README.md
+  path: README.md
+  blob_sha: 157978cdf797839c9734b1292452fc59af7490eb
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 5695293a9fbe84a852c5778d78dffcbe0b51d549
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 6402d01bfe2f1d339f998bb0a12ce653716199b7
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 01cf72441cd1f60780c430b297bf5e73bb1119ba
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: c76b08a95f7d743f73222d5ba3c8193e70d34f35
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 95a870e79e47a02524f998530297456764102944
+  retrieved: true
+- type: manifest
+  path: accera/CMakeLists.txt
+  blob_sha: f72de22706632ace10127803fb9a0c25241f4541
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 4369375
+    JavaScript: 1719029
+    Python: 1336444
+    MLIR: 243354
+    CMake: 103717
+    Shell: 26408
+    HTML: 9032
+    Dockerfile: 4921
+    C: 3415
+    Batchfile: 2328
+    CSS: 306
+- type: Git tree
+  status: captured
+  sha: f8e4bd48492be60f92f5e92991f3f0ba76c18d6f
+  truncated: false
+- type: source_file
+  path: accera/python/lib/src/main.cpp
+  blob_sha: 9b1f3c8f6b12dd6736b1787d0ac4218a2b71891d
+  retrieved: true
+- type: source_file
+  path: tools/benchmarkers/cublas/main.cpp
+  blob_sha: e5c5ae0bdc0b6c49a79758eaa6645d93cb35b7ca
+  retrieved: true
+- type: source_file
+  path: tools/benchmarkers/rocblas/main.cpp
+  blob_sha: bbc799d0ecdc81321c29d4ca989a195287295831
+  retrieved: true
+- type: source_file
+  path: accera/acc-gpu-runner/src/ACCGPURunnerMain.cpp
+  blob_sha: a776d7ea4d0ef1fcc62feefc4694fc112f9d0f15
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T20:36:58+00:00
+- Captured: 2026-12-06T22:13:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 2
 - Last updated: 2026-11-09T22:17:32Z
-- Last pushed: 2026-11-09T22:17:29Z
+- Last pushed: 2026-11-30T18:25:09Z
 - Topics: antigravity, claude-code, codex, gemini, gemini-cli, gemini-cli-extension, google-cloud, skills
 
 ## Required manual review

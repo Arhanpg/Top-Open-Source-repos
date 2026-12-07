@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T08:14:19+00:00
+- Captured: 2026-12-06T23:46:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,7 +77,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C++ | 8,452,944 |
-| Python | 203,164 |
+| Python | 207,911 |
 | CMake | 95,244 |
 | Starlark | 19,897 |
 | C | 2,301 |
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 12187
-- Forks at capture: 1402
-- Last updated: 2026-11-28T18:09:48Z
-- Last pushed: 2026-11-27T16:57:53Z
+- Stars at capture: 12196
+- Forks at capture: 1405
+- Last updated: 2026-12-06T04:11:29Z
+- Last pushed: 2026-12-03T07:01:16Z
 - Topics: natural-language-processing, neural-machine-translation, word-segmentation
 
 ## Required manual review

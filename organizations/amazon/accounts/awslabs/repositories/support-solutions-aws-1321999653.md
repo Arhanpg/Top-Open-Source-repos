@@ -6,8 +6,8 @@
 - Repository: [awslabs/support-solutions-aws](https://github.com/awslabs/support-solutions-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/support-solutions-aws/blob/main/README.md)
-- README blob SHA: b2ef768aa58ee2724b9ac7e2414abd3be3e6f1b0
-- README bytes captured: 2661
+- README blob SHA: bf4b1d0d8f2c2ad75774fdebac9d035ea5acece0
+- README bytes captured: 3197
 - README truncated at capture limit: False
 - Repository ID: 1321999653
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:26:17+00:00
+- Captured: 2026-12-07T01:24:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,16 +54,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,503,433 |
-| TypeScript | 352,168 |
-| Shell | 102,490 |
+| Python | 5,491,278 |
+| JavaScript | 1,194,662 |
+| TypeScript | 694,167 |
+| Shell | 107,825 |
 | PowerShell | 61,939 |
 | HCL | 54,692 |
 | Jupyter Notebook | 27,833 |
-| CSS | 3,616 |
+| CSS | 8,296 |
 | Dockerfile | 3,569 |
 | Makefile | 2,603 |
-| HTML | 319 |
+| HTML | 2,333 |
 
 ## Build and dependency manifest paths
 
@@ -74,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - AI-ML/guidance-for-gpu-capacity-planning-on-aws/Makefile (capture: captured)
 - AI-ML/guidance-for-gpu-capacity-planning-on-aws/requirements.txt (capture: captured) — dependency clues: boto3, botocore, urllib3
 - AI-ML/hibernate-ai/requirements.txt (capture: captured) — dependency clues: aws-cdk-lib, constructs
-- AI-ML/well-architected-review-mcp-server-for-sagemaker/Dockerfile (capture: captured)
+- AI-ML/multi-account-quota-agent/package.json (capture: captured) — dependency clues: @eslint/js, eslint, eslint-config-prettier, prettier, typescript, typescript-eslint
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -86,9 +87,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 4
-- Forks at capture: 4
+- Forks at capture: 6
 - Last updated: 2026-11-12T17:26:59Z
-- Last pushed: 2026-11-23T22:37:07Z
+- Last pushed: 2026-12-05T21:39:31Z
 - Topics: Not supplied
 
 ## Required manual review

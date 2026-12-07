@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:03:40+00:00
+- Captured: 2026-12-07T00:16:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 4
 - Last updated: 2026-11-10T23:01:18Z
-- Last pushed: 2026-11-28T14:58:22Z
+- Last pushed: 2026-12-01T20:04:53Z
 - Topics: sap-cns, sap-cs-devops
 
 ## Required manual review

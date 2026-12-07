@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/deploymentmanager-samples](https://github.com/GoogleCloudPlatform/deploymentmanager-samples)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/deploymentmanager-samples/blob/master/README.md)
-- README blob SHA: feb790ab81033883c6c8fa50b80230eaafaa5921
-- README bytes captured: 2415
+- README blob SHA: 9479f53158ca1203eb64900b5aa92b5c4390ff86
+- README bytes captured: 2980
 - README truncated at capture limit: False
 - Repository ID: 31558349
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Deployment Manager samples and templates.
+[DEPRECATED] Deployment Manager samples and templates. See https://cloud.google.com/deployment-manager/docs/deprecations
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T18:48:39+00:00
+- Captured: 2026-12-06T23:20:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 952
+- Stars at capture: 949
 - Forks at capture: 697
-- Last updated: 2026-10-23T18:26:31Z
-- Last pushed: 2026-03-27T11:27:23Z
+- Last updated: 2026-12-05T02:58:21Z
+- Last pushed: 2026-12-01T04:56:37Z
 - Topics: Not supplied
 
 ## Required manual review

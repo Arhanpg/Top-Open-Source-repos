@@ -6,8 +6,8 @@
 - Repository: [SAP/opensearch-otlp-receiver](https://github.com/SAP/opensearch-otlp-receiver)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/opensearch-otlp-receiver/blob/main/README.md)
-- README blob SHA: 1e3692d8f3893eeebf51e9ac0641314143db380a
-- README bytes captured: 8219
+- README blob SHA: 98a8dfaf781dcad93a5053269407b034215a86bd
+- README bytes captured: 10394
 - README truncated at capture limit: False
 - Repository ID: 1244384263
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T01:44:05+00:00
+- Captured: 2026-12-06T23:26:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,6 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Requirements
 - Download and Installation
 - Build from source
+- End-to-end test
 - Install into OpenSearch
 - Quick start with Docker
 - Configuration
@@ -76,8 +77,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 251,058 |
-| Shell | 12,557 |
+| Java | 406,526 |
+| Shell | 15,177 |
+| Python | 14,414 |
 
 ## Build and dependency manifest paths
 
@@ -97,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-11-10T12:02:08Z
-- Last pushed: 2026-11-17T20:39:10Z
+- Last pushed: 2026-12-04T15:24:41Z
 - Topics: apm, grpc, java, logs, metrics, observability, opensearch, opensearch-plugin, opentelemetry, otlp, ss4o, traces
 
 ## Required manual review

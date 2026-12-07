@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:02:32+00:00
+- Captured: 2026-12-06T23:30:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 1,706,462 |
+| C++ | 1,710,717 |
 | C | 121,038 |
 | M4 | 87,395 |
 | Cuda | 25,075 |
@@ -88,9 +88,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 245
-- Forks at capture: 109
+- Forks at capture: 111
 - Last updated: 2026-11-29T00:47:39Z
-- Last pushed: 2026-11-23T22:23:18Z
+- Last pushed: 2026-12-02T10:24:23Z
 - Topics: Not supplied
 
 ## Required manual review

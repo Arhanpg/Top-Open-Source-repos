@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-01T23:18:23+00:00'
-evidence_fingerprint: f6f07633d95600bef1810a15a4c514fb8db01acbd9d7233dc00f58e1b69ee74f
+generated_at: '2026-12-07T02:00:06+00:00'
+evidence_fingerprint: 165aa75edec26112d93e083e8d95f81a2a10360ccb6edcb5029498c8ffed4640
 repository_metadata:
   company: Amazon
   account: aws-samples
@@ -82,7 +82,9 @@ analysis:
     evidence:
     - 'README.md#Notable Features:'
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Batchfile
     frameworks_and_libraries: []
     dependencies:
     - aws-cdk-lib
@@ -138,7 +140,9 @@ evidence_sources:
   blob_sha: 9394556a05490c586f8a74f38f4791ba30324642
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 79477
+    Batchfile: 437
 - type: Git tree
   status: captured
   sha: 88b137b3f87ef19b407b6bb8c1b6654c9b99d467

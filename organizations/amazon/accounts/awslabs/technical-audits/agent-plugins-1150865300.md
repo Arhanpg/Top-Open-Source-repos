@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T18:39:31+00:00
+- Generated: 2026-12-07T02:17:21+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, Shell, JavaScript
+- Languages: Python, Shell, HTML, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: defusedxml
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: plugins/deploy-on-aws/scripts/requirements.txt
 - Sampled source files: plugins/deploy-on-aws/scripts/lib/drawio_url.py, plugins/deploy-on-aws/scripts/lib/fix_icon_colors.py, plugins/deploy-on-aws/scripts/lib/fix_nesting.py, plugins/deploy-on-aws/scripts/lib/fix_step_badges.py
 - Git tree state: captured
-- Evidence fingerprint: de614b156f0ce80da10f6739f16690580f8b745241d4063a9012b460557c608f
+- Evidence fingerprint: 9aa819a73a32fcef03d0ecff24ed91deaf7d0a576fe0f2a0c7eb999994e59f62
 
 ## Unverified / unknown
 

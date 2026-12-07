@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:41:42+00:00
+- Captured: 2026-12-07T01:45:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,11 +65,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 2,430,336 |
+| Go | 2,430,466 |
 | Python | 152,603 |
 | Shell | 145,742 |
 | C | 56,058 |
 | HTML | 34,463 |
+| Makefile | 5,246 |
 | Go Template | 3,937 |
 | Dockerfile | 1,477 |
 | Julia | 1,415 |
@@ -79,6 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - go.mod (capture: captured) — dependency clues: github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/Azure/azure-sdk-for-go/sdk/storage/azblob, github.com/Azure/azure-sdk-for-go/sdk/storage/azdatalake, github.com/Azure/azure-sdk-for-go/sdk/storage/internal, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/JeffreyRichter/enum, github.com/apache/arrow-go/v18, github.com/cpuguy83/go-md2man/v2, github.com/fsnotify/fsnotify, github.com/go-viper/mapstructure/v2, github.com/goccy/go-json, github.com/golang-jwt/jwt/v5, github.com/golang/mock, github.com/google/flatbuffers, github.com/google/uuid, github.com/inconshreveable/mousetrap, github.com/kardianos/osext, github.com/klauspost/compress
+- Makefile (capture: captured)
 - docker/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -90,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 812
-- Forks at capture: 257
-- Last updated: 2026-11-24T23:05:02Z
-- Last pushed: 2026-11-28T10:24:07Z
+- Stars at capture: 811
+- Forks at capture: 259
+- Last updated: 2026-12-05T02:13:08Z
+- Last pushed: 2026-12-05T10:13:09Z
 - Topics: Not supplied
 
 ## Required manual review

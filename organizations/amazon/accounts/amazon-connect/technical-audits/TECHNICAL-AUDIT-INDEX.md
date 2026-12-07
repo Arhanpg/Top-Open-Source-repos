@@ -1,10 +1,10 @@
 # Technical audits — amazon-connect
 
-Updated: 2026-12-06T15:04:18+00:00
+Updated: 2026-12-07T02:24:53+00:00
 
 ## Status counts
 
-- evidence_only: 35
+- evidence_only: 36
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -41,6 +41,7 @@ Updated: 2026-12-06T15:04:18+00:00
 | connect-kvs-consumer-demo-756504437 | evidence_only | [connect-kvs-consumer-demo-756504437.md](connect-kvs-consumer-demo-756504437.md) | [connect-kvs-consumer-demo-756504437.yaml](connect-kvs-consumer-demo-756504437.yaml) |
 | customer-profiles-snippets-314065547 | evidence_only | [customer-profiles-snippets-314065547.md](customer-profiles-snippets-314065547.md) | [customer-profiles-snippets-314065547.yaml](customer-profiles-snippets-314065547.yaml) |
 | github-204069760 | insufficient_evidence | [github-204069760.md](github-204069760.md) | [github-204069760.yaml](github-204069760.yaml) |
+| terraform-provider-acxd-1448363918 | evidence_only | [terraform-provider-acxd-1448363918.md](terraform-provider-acxd-1448363918.md) | [terraform-provider-acxd-1448363918.yaml](terraform-provider-acxd-1448363918.yaml) |
 | touchpoint-1333398781 | evidence_only | [touchpoint-1333398781.md](touchpoint-1333398781.md) | [touchpoint-1333398781.yaml](touchpoint-1333398781.yaml) |
 | touchpoint-android-1412090582 | evidence_only | [touchpoint-android-1412090582.md](touchpoint-android-1412090582.md) | [touchpoint-android-1412090582.yaml](touchpoint-android-1412090582.yaml) |
 | touchpoint-ios-1412089480 | evidence_only | [touchpoint-ios-1412089480.md](touchpoint-ios-1412089480.md) | [touchpoint-ios-1412089480.yaml](touchpoint-ios-1412089480.yaml) |

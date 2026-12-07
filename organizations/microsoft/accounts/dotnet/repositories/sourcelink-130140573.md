@@ -6,8 +6,8 @@
 - Repository: [dotnet/sourcelink](https://github.com/dotnet/sourcelink)
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/sourcelink/blob/main/README.md)
-- README blob SHA: cfee7909bfccf681d3fb364dae0099bfdc4bb739
-- README bytes captured: 17202
+- README blob SHA: fe8c7f00d8e507596ff2a2494701d56626dbfbcd
+- README bytes captured: 18932
 - README truncated at capture limit: False
 - Repository ID: 130140573
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:15:21+00:00
+- Captured: 2026-12-06T23:37:47+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Source Link supports classic Issue when building WPF
+> When building via desktop Issue when building WPF
 
 ### README headings
 
@@ -42,8 +42,11 @@ This is repository-owner metadata, not an independently verified technical summa
 - gitea
 - Multiple providers, repositories with submodules
 - Using Source Link in C++ projects
-- Prerequisites for .NET projects
-- Prerequisites for C++ projects
+- .NET projects
+- MSBuild version requirements
+- Assembly informational version
+- Classic .NET Framework projects
+- C++ projects
 - Known issues
 - PDB distributions
 - .snupkg symbol packages
@@ -56,9 +59,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Technology and requirements: Prerequisites for .NET projects
+### Technology and requirements: MSBuild version requirements
 
-> Source Link supports classic
+> When building via desktop
 
 ### Limitations and security: Known issues
 
@@ -100,8 +103,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 1352
 - Forks at capture: 151
-- Last updated: 2026-11-25T14:00:04Z
-- Last pushed: 2026-11-28T16:25:09Z
+- Last updated: 2026-12-02T15:30:14Z
+- Last pushed: 2026-12-04T18:33:07Z
 - Topics: Not supplied
 
 ## Required manual review

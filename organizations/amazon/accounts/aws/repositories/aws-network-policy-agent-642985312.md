@@ -6,8 +6,8 @@
 - Repository: [aws/aws-network-policy-agent](https://github.com/aws/aws-network-policy-agent)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-network-policy-agent/blob/main/README.md)
-- README blob SHA: feb5ac9509c50d939abde6874ff6b33fed5b6433
-- README bytes captured: 14015
+- README blob SHA: 54974a4fddf2931e33a389e2c4a6cd1690acdd60
+- README bytes captured: 14156
 - README truncated at capture limit: False
 - Repository ID: 642985312
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T21:54:24+00:00
+- Captured: 2026-12-06T23:20:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -38,7 +38,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Network Policy Agent Configuration flags
 - `enable-network-policy`
 - `enable-policy-event-logs`
-- `policy-event-logs-scope`
 - `enable-cloudwatch-logs`
 - `enable-ipv6`
 - `log-level`
@@ -87,8 +86,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,597,849 |
-| C | 97,863 |
+| Go | 1,678,862 |
+| C | 100,890 |
 | Shell | 53,728 |
 | Python | 32,142 |
 | Makefile | 18,917 |
@@ -114,9 +113,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 81
-- Forks at capture: 80
-- Last updated: 2026-11-12T06:20:16Z
-- Last pushed: 2026-11-25T16:46:02Z
+- Forks at capture: 81
+- Last updated: 2026-12-01T22:58:58Z
+- Last pushed: 2026-12-04T22:44:24Z
 - Topics: network-policy
 
 ## Required manual review

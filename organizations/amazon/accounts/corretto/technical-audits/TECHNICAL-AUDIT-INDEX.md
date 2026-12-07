@@ -1,10 +1,10 @@
 # Technical audits — corretto
 
-Updated: 2026-12-06T15:04:12+00:00
+Updated: 2026-12-07T02:25:03+00:00
 
 ## Status counts
 
-- evidence_only: 25
+- evidence_only: 26
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -26,6 +26,7 @@ Updated: 2026-12-06T15:04:12+00:00
 | corretto-25-997559208 | evidence_only | [corretto-25-997559208.md](corretto-25-997559208.md) | [corretto-25-997559208.yaml](corretto-25-997559208.yaml) |
 | corretto-26-1107953521 | evidence_only | [corretto-26-1107953521.md](corretto-26-1107953521.md) | [corretto-26-1107953521.yaml](corretto-26-1107953521.yaml) |
 | corretto-27-1258660146 | evidence_only | [corretto-27-1258660146.md](corretto-27-1258660146.md) | [corretto-27-1258660146.yaml](corretto-27-1258660146.yaml) |
+| corretto-28-1478285172 | evidence_only | [corretto-28-1478285172.md](corretto-28-1478285172.md) | [corretto-28-1478285172.yaml](corretto-28-1478285172.yaml) |
 | corretto-8-156599958 | evidence_only | [corretto-8-156599958.md](corretto-8-156599958.md) | [corretto-8-156599958.yaml](corretto-8-156599958.yaml) |
 | corretto-8-docker-156772930 | evidence_only | [corretto-8-docker-156772930.md](corretto-8-docker-156772930.md) | [corretto-8-docker-156772930.yaml](corretto-8-docker-156772930.yaml) |
 | corretto-docker-264020510 | evidence_only | [corretto-docker-264020510.md](corretto-docker-264020510.md) | [corretto-docker-264020510.yaml](corretto-docker-264020510.yaml) |

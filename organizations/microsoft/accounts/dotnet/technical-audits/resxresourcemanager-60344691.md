@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T16:02:50+00:00
+- Generated: 2026-12-07T02:23:56+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: src/ResXManager.Tests/WebExporterOutput/package.json
 - Sampled source files: src/ResXManager.Tests/WebExporterOutput/src/index.ts, src/Nullable.cs, src/ResXManager.Infrastructure/CultureHelper.cs, src/ResXManager.Infrastructure/CultureKey.cs
 - Git tree state: captured
-- Evidence fingerprint: c00ae4d63e6dc6496374cc30d96e805eac617517b5e7f8d1ec80f0fdcd22a34a
+- Evidence fingerprint: e544d7158c97dbe01cd01e5488c940e6ff9bee5beaac1eb400ebe273fb1f0bc0
 
 ## Unverified / unknown
 

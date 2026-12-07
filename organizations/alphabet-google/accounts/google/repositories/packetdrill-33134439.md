@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T13:35:45+00:00
+- Captured: 2026-12-06T21:58:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 853,331 |
+| C | 854,077 |
 | Yacc | 47,650 |
 | Python | 12,284 |
 | Vim Script | 9,917 |
@@ -82,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: GPL-2.0
 - Stars at capture: 978
-- Forks at capture: 245
-- Last updated: 2026-11-15T16:51:24Z
-- Last pushed: 2026-11-19T04:10:35Z
+- Forks at capture: 246
+- Last updated: 2026-12-04T17:41:30Z
+- Last pushed: 2026-12-03T20:35:09Z
 - Topics: Not supplied
 
 ## Required manual review

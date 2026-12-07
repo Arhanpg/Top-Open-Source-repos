@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T09:28:01+00:00'
-evidence_fingerprint: a2a034443735f4c0934e2c00c6e9cb80ab60d115951922af1b372c619f4e16fd
+generated_at: '2026-12-07T01:59:01+00:00'
+evidence_fingerprint: 289f905482f1508046c55e0db317ab5d01919a7ee497cafb40d85c89d16f5b18
 repository_metadata:
   company: Amazon
   account: aws
@@ -45,7 +45,10 @@ analysis:
     may be required — see the setup scripts in each example directory.'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - PyYAML
@@ -214,7 +217,10 @@ evidence_sources:
   blob_sha: c391e30650d31deb9fa5dd32ea532dc6126ff6c4
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 3129904
+    Jupyter Notebook: 162414
+    Shell: 91624
 - type: Git tree
   status: captured
   sha: 12ab01dad2986eaf70503ddc4304445ca6bdb1bd

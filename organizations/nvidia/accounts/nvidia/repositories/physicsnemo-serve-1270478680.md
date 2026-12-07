@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T20:13:51+00:00
+- Captured: 2026-12-06T22:15:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,15 +67,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,703,527 |
-| Rust | 3,261,567 |
-| C++ | 308,325 |
-| Shell | 119,449 |
-| Cuda | 100,670 |
+| Python | 4,670,608 |
+| Rust | 3,718,929 |
+| C++ | 456,019 |
+| Shell | 123,290 |
+| Cuda | 100,091 |
+| CMake | 58,812 |
 | Go | 56,636 |
-| CMake | 46,702 |
 | Makefile | 10,681 |
 | Ruby | 10,643 |
+| HCL | 7,442 |
+| Dockerfile | 5,185 |
 
 ## Build and dependency manifest paths
 
@@ -100,7 +102,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 4
 - Last updated: 2026-11-04T15:52:14Z
-- Last pushed: 2026-11-20T20:51:39Z
+- Last pushed: 2026-12-04T15:47:51Z
 - Topics: Not supplied
 
 ## Required manual review

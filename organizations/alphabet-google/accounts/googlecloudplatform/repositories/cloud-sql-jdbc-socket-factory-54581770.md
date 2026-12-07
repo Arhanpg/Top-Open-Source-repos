@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:15:58+00:00
+- Captured: 2026-12-06T22:10:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,148,809 |
+| Java | 1,161,066 |
 | Shell | 30,381 |
 | Python | 1,009 |
 | Batchfile | 801 |
@@ -85,8 +85,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 254
 - Forks at capture: 119
-- Last updated: 2026-11-11T18:15:27Z
-- Last pushed: 2026-11-28T23:21:49Z
+- Last updated: 2026-12-02T22:23:36Z
+- Last pushed: 2026-12-05T15:04:20Z
 - Topics: cloud-sql, java, libraries, mysql, postgresql, sql-server
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: develop
 - README: [Open upstream README](https://github.com/google/aaos-sdv-telemetry-mcg/blob/develop/README.md)
 - README blob SHA: 787f76a54186e62177320cb4493c48d8b1aaf730
+- README bytes captured: 5884
+- README truncated at capture limit: False
 - Repository ID: 1260616357
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:25:44+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-07T01:44:12+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Copyright 2024 Google LLC Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. --> The Metrics Configuration Generator (MCG) is a compilation and validation service for SDV telemetry configurations. It functions
+> Copyright 2024 Google LLC To build and run
 
 ### README headings
 
@@ -48,6 +51,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Metrics Configuration
 - Vehicle Signal Catalogs
 - Service Health
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> Copyright 2024 Google LLC
+
+### Technology and requirements: Prerequisites
+
+> To build and run
 
 ## GitHub language statistics
 
@@ -81,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 1
 - Last updated: 2026-11-12T16:17:29Z
-- Last pushed: 2026-11-19T09:19:03Z
+- Last pushed: 2026-12-01T13:23:20Z
 - Topics: Not supplied
 
 ## Required manual review

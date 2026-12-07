@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T02:20:41+00:00'
+evidence_fingerprint: f2280df7001682bb648d3cc5487eded90463add27156d7ca6fe8b4962203bdab
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/NarrativeSteward
+  repository_id: 1397060118
+  url: https://github.com/Tencent/NarrativeSteward
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-26T16:29:34Z'
+  stars: 11
+  readme_url: https://github.com/Tencent/NarrativeSteward/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8a46573f6226b3fbc264e903c8690ce29502dd34
+  manifest_paths:
+  - code/backend/pyproject.toml
+  - code/frontend/package.json
+  source_files_inspected:
+  - code/frontend/src/i18n/dictionaries/index.js
+  - code/frontend/src/i18n/index.js
+  - code/backend/narrative_forge/api/__main__.py
+  - code/backend/narrative_forge/api/app.py
+  repository_tree:
+    status: captured
+    sha: 783486832ba3705dbe329d9ae296db861800266d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**An AI-assisted workspace for creating and playtesting interactive stories.**'
+  why_used: '**An AI-assisted workspace for creating and playtesting interactive stories.**'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@vitejs/plugin-react'
+    - '@xyflow/react'
+    - dagre
+    - deepagents
+    - langchain-core
+    - langchain-openai
+    - openai
+    - pydantic
+    - python-dotenv
+    - react
+    - react-dom
+    - react-markdown
+    - vite
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/frontend/src/i18n/dictionaries/index.js,
+    code/frontend/src/i18n/index.js, code/backend/narrative_forge/api/__main__.py, code/backend/narrative_forge/api/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/NarrativeSteward/blob/main/README.md
+  path: README.md
+  blob_sha: 8a46573f6226b3fbc264e903c8690ce29502dd34
+  retrieved: true
+- type: manifest
+  path: code/backend/pyproject.toml
+  blob_sha: 553d9b1b2c535a4ccb43caf933adb4db27223889
+  retrieved: true
+- type: manifest
+  path: code/frontend/package.json
+  blob_sha: ce3e4f9b8bea2069bdc7275be95f4d8fd70366fc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 886919
+    Python: 865097
+    CSS: 79624
+    HTML: 415
+- type: Git tree
+  status: captured
+  sha: 783486832ba3705dbe329d9ae296db861800266d
+  truncated: false
+- type: source_file
+  path: code/frontend/src/i18n/dictionaries/index.js
+  blob_sha: d8a7a75654e8bf306cc77f7a72e9963478fbb8e9
+  retrieved: true
+- type: source_file
+  path: code/frontend/src/i18n/index.js
+  blob_sha: b505c348d72644223dd55009575a67e017969f14
+  retrieved: true
+- type: source_file
+  path: code/backend/narrative_forge/api/__main__.py
+  blob_sha: 00b00f6c20cca834911e863e477b309a4a480cdf
+  retrieved: true
+- type: source_file
+  path: code/backend/narrative_forge/api/app.py
+  blob_sha: 2df2419dea7fbe4d6e438b079dca2c8fb0981e0e
+  retrieved: true

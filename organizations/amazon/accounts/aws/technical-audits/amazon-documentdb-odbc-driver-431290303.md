@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T16:05:55+00:00
+- Generated: 2026-12-07T02:16:02+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C++, CMake, PowerShell, Shell, C, Batchfile, Dockerfile
+- Languages: C++, CMake, PowerShell, Shell, Power Query, C, Batchfile, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration, Docker build configuration
@@ -51,7 +51,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: src/CMakeLists.txt, docker/linux-environment/Dockerfile, src/odbc-test/CMakeLists.txt, src/odbc/CMakeLists.txt, src/tests/CMakeLists.txt, src/tests/performance/CMakeLists.txt
 - Sampled source files: src/odbc-test/include/complex_type.h, src/odbc-test/include/odbc_test_suite.h, src/odbc-test/include/sql_test_suite_fixture.h, src/odbc-test/include/teamcity/teamcity_messages.h
 - Git tree state: captured
-- Evidence fingerprint: ee25add3a6b8ff16d36bea4aec49c3471fadface8f28d20965837b2116a28279
+- Evidence fingerprint: 1561fd0116f8d3371a637d2bdbe532a6753463aedb44aa39614debcffd75f56e
 
 ## Unverified / unknown
 

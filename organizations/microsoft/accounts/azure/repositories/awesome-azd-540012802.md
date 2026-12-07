@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T20:37:42+00:00
+- Captured: 2026-12-06T22:35:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 582,204 |
+| TypeScript | 552,635 |
 | JavaScript | 142,607 |
 | CSS | 82,253 |
 | PowerShell | 7,309 |
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 277
-- Forks at capture: 175
-- Last updated: 2026-11-22T13:40:04Z
-- Last pushed: 2026-11-26T01:17:39Z
+- Stars at capture: 280
+- Forks at capture: 177
+- Last updated: 2026-12-01T23:22:45Z
+- Last pushed: 2026-12-03T21:59:17Z
 - Topics: awesome-list, azure, bicep-templates, cli, developer-tools, hacktoberfest, templates, terraform-templates
 
 ## Required manual review

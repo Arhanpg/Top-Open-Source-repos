@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T22:17:19+00:00
+- Captured: 2026-12-07T01:56:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 18,001,377 |
+| Python | 18,016,680 |
 | TypeScript | 3,981,586 |
 | HCL | 281,096 |
 | HTML | 105,584 |
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 10712
-- Forks at capture: 2979
-- Last updated: 2026-11-29T08:21:27Z
-- Last pushed: 2026-11-25T18:05:41Z
+- Stars at capture: 10757
+- Forks at capture: 2982
+- Last updated: 2026-12-06T05:07:32Z
+- Last pushed: 2026-12-05T00:24:46Z
 - Topics: adk, agent-samples, agents
 
 ## Required manual review

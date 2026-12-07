@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:01:55+00:00
+- Captured: 2026-12-07T00:14:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,16 +48,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 393,170,673 |
-| C++ | 77,049,545 |
-| C | 40,875,702 |
-| Assembly | 14,016,515 |
-| Objective-C | 1,969,887 |
-| HTML | 1,316,592 |
+| Java | 393,455,614 |
+| C++ | 77,073,374 |
+| C | 40,961,349 |
+| Assembly | 14,021,533 |
+| Objective-C | 1,969,532 |
+| HTML | 1,317,016 |
 | XSLT | 1,150,170 |
-| M4 | 825,223 |
+| M4 | 825,349 |
 | Shell | 688,230 |
-| Python | 332,193 |
+| Python | 334,564 |
 | CMake | 214,772 |
 | JavaScript | 87,531 |
 | Cuda | 51,926 |
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: GPL-2.0
-- Stars at capture: 631
+- Stars at capture: 636
 - Forks at capture: 115
-- Last updated: 2026-11-25T13:17:15Z
-- Last pushed: 2026-11-29T01:05:31Z
+- Last updated: 2026-12-04T17:50:32Z
+- Last pushed: 2026-12-06T01:06:27Z
 - Topics: java, javase, jdk, jse, jvm, open-source, openjdk
 
 ## Required manual review

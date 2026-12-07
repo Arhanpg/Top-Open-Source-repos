@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/opentelemetry-demo](https://github.com/GoogleCloudPlatform/opentelemetry-demo)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/opentelemetry-demo/blob/main/README.md)
-- README blob SHA: be303db2467f6d4450231fd0cf89e359657e7a55
-- README bytes captured: 3210
+- README blob SHA: dac818164e3374e8f6754cc22d28f09b34f569ec
+- README bytes captured: 3224
 - README truncated at capture limit: False
 - Repository ID: 724257870
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T03:52:30+00:00
+- Captured: 2026-12-07T01:57:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,9 +58,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 6,541 |
+| Go | 14,322 |
 | Python | 3,941 |
-| Shell | 3,579 |
+| Shell | 3,605 |
 | Go Template | 3,321 |
 | Makefile | 2,777 |
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 27
 - Forks at capture: 13
 - Last updated: 2026-08-24T14:09:52Z
-- Last pushed: 2026-11-14T17:49:10Z
+- Last pushed: 2026-12-02T20:34:17Z
 - Topics: Not supplied
 
 ## Required manual review

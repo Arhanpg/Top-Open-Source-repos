@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:37:05+00:00
+- Captured: 2026-12-07T01:37:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,8 +92,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 20,334,590 |
-| TypeScript | 11,852,388 |
+| Python | 21,063,883 |
+| TypeScript | 12,004,409 |
 | C# | 197,479 |
 | JavaScript | 126,518 |
 | CSS | 98,078 |
@@ -124,10 +124,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 155
-- Forks at capture: 70
-- Last updated: 2026-11-25T19:56:07Z
-- Last pushed: 2026-11-29T05:57:31Z
+- Stars at capture: 160
+- Forks at capture: 74
+- Last updated: 2026-12-03T23:46:06Z
+- Last pushed: 2026-12-06T06:25:49Z
 - Topics: 2d, 3d, datalake, digital-asset-management, extended-reality, metadata, physical-ai, pipelines, spatial-computing, spatial-data
 
 ## Required manual review

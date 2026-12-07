@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:50:12+00:00
+- Captured: 2026-12-07T01:55:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2
-- Forks at capture: 0
-- Last updated: 2026-11-25T20:27:55Z
-- Last pushed: 2026-11-25T00:23:50Z
+- Stars at capture: 4
+- Forks at capture: 1
+- Last updated: 2026-12-01T22:11:18Z
+- Last pushed: 2026-12-06T05:55:31Z
 - Topics: aws, iam, iam-policy, least-privilege, security, visualization
 
 ## Required manual review

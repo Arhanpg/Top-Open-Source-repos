@@ -6,8 +6,8 @@
 - Repository: [awslabs/operator-for-ai-chips-on-aws](https://github.com/awslabs/operator-for-ai-chips-on-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/operator-for-ai-chips-on-aws/blob/main/README.md)
-- README blob SHA: c22ebf1a341227d8f1d3a46bc3891a89f684746d
-- README bytes captured: 9482
+- README blob SHA: 57488f6788a9cf1c47f0c4879bedf8f0c8f9c8d3
+- README bytes captured: 9480
 - README truncated at capture limit: False
 - Repository ID: 936276303
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:44:55+00:00
+- Captured: 2026-12-07T00:47:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 2
 - Last updated: 2026-09-02T20:03:54Z
-- Last pushed: 2026-11-19T15:58:57Z
+- Last pushed: 2026-12-02T14:33:21Z
 - Topics: Not supplied
 
 ## Required manual review

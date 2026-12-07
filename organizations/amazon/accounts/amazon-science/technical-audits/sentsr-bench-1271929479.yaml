@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-07T01:58:53+00:00'
+evidence_fingerprint: 78143da3a267dc8e516769acab6b3c7fb7f69e2552fbc78bfd37ddc0b838448b
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/SenTSR-Bench
+  repository_id: 1271929479
+  url: https://github.com/amazon-science/SenTSR-Bench
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-27T20:02:29Z'
+  stars: 4
+  readme_url: https://github.com/amazon-science/SenTSR-Bench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 472a569f222f659e71c9fa1e5972ffd67dca113e
+  manifest_paths:
+  - requirements.txt
+  - evaluation/my_ragas/requirements.txt
+  source_files_inspected:
+  - src/chatts_inference.py
+  - src/chatts_injection.py
+  - src/chatts_utils/chatts_server.py
+  - src/chatts_utils/start_chatts_server.sh
+  repository_tree:
+    status: captured
+    sha: d523e2ffa45e8adb58ce6f6fd4825a8c6a9e9b10
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'
+  why_used: '&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - jinja2
+    - jsonlines
+    - langchain
+    - langchain-chroma
+    - langchain-community
+    - langchain-core
+    - langchain-experimental
+    - langchain-openai
+    - langchain-text-splitters
+    - langchainhub
+    - matplotlib
+    - numpy
+    - pandas
+    - ragas
+    - requests
+    - scipy
+    - seaborn
+    - tenacity
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/chatts_inference.py,
+    src/chatts_injection.py, src/chatts_utils/chatts_server.py, src/chatts_utils/start_chatts_server.sh'
+  setup_and_usage:
+  - 'Installation: git clone https://github.com/amazon-science/SenTSR-Bench.git'
+  - 'Installation: conda create -n tsr-env python=3.10'
+  - 'Installation: conda activate tsr-env'
+  - 'Installation: pip install -r requirements.txt'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/SenTSR-Bench/blob/main/README.md
+  path: README.md
+  blob_sha: 472a569f222f659e71c9fa1e5972ffd67dca113e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 14874205dec0f5cedbe9dfe114b002a694bc093e
+  retrieved: true
+- type: manifest
+  path: evaluation/my_ragas/requirements.txt
+  blob_sha: e77766ee96779b93bced004d7295001592b2c78d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 296345
+    Shell: 100227
+    Jinja: 1418
+- type: Git tree
+  status: captured
+  sha: d523e2ffa45e8adb58ce6f6fd4825a8c6a9e9b10
+  truncated: false
+- type: source_file
+  path: src/chatts_inference.py
+  blob_sha: db4b5382f3e699fbbd8e2617000e4666ca9f5101
+  retrieved: true
+- type: source_file
+  path: src/chatts_injection.py
+  blob_sha: 1cdad40b8406507d76c560ef36269b144452ca23
+  retrieved: true
+- type: source_file
+  path: src/chatts_utils/chatts_server.py
+  blob_sha: 15507109b66edcad9a8e1c3876af0f400b674af6
+  retrieved: true
+- type: source_file
+  path: src/chatts_utils/start_chatts_server.sh
+  blob_sha: d9d795d18ee11ad7196ccec73d38c921ac4261b8
+  retrieved: true

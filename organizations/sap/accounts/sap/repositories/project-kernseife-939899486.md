@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:29:57+00:00
+- Captured: 2026-12-06T23:36:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,12 +63,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | CAP CDS | 214,812 |
-| TypeScript | 158,662 |
-| ABAP | 99,575 |
-| ABAP CDS | 36,826 |
+| TypeScript | 163,994 |
+| ABAP | 99,577 |
+| ABAP CDS | 37,005 |
 | HTML | 17,627 |
-| JavaScript | 14,909 |
-| Python | 1,766 |
+| JavaScript | 16,363 |
+| Python | 13,496 |
 
 ## Build and dependency manifest paths
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 100
+- Stars at capture: 102
 - Forks at capture: 25
-- Last updated: 2026-11-26T22:56:43Z
-- Last pushed: 2026-11-28T16:03:03Z
+- Last updated: 2026-12-03T06:48:44Z
+- Last pushed: 2026-12-03T07:55:50Z
 - Topics: abap, clean, clean-core, cloud, cockpit, core, s-4hana, sap, test
 
 ## Required manual review

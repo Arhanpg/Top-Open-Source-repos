@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/data-cloud-plugins](https://github.com/GoogleCloudPlatform/data-cloud-plugins)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/data-cloud-plugins/blob/main/README.md)
-- README blob SHA: b870a6fff5ff23a84fbb4ad5bbca3f8bb6618c5b
-- README bytes captured: 9733
+- README blob SHA: 677fb513ad573a7118beb1497608ee4cff77c5d7
+- README bytes captured: 9882
 - README truncated at capture limit: False
 - Repository ID: 1209716746
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T05:13:35+00:00
+- Captured: 2026-12-06T23:08:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 86
-- Forks at capture: 21
-- Last updated: 2026-11-09T22:26:17Z
-- Last pushed: 2026-11-09T22:26:25Z
+- Stars at capture: 87
+- Forks at capture: 22
+- Last updated: 2026-12-05T23:25:34Z
+- Last pushed: 2026-12-04T22:33:16Z
 - Topics: Not supplied
 
 ## Required manual review

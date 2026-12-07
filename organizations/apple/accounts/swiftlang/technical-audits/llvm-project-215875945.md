@@ -6,7 +6,7 @@
 - Default branch: next
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T15:08:38+00:00
+- Generated: 2026-12-07T02:06:49+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: LLVM, C++, C, Assembly, MLIR, Python, Fortran, FIRRTL, CMake, Objective-C, HLSL, HTML, Starlark, HIP, Cuda, Objective-C++, SWIG, Swift, OCaml, JavaScript, Makefile, Shell, Perl, Awk, TypeScript, Pawn, Jupyter Notebook, Emacs Lisp, CSS, Roff, Batchfile, Mustache, Groovy, NASL, Vim Script, Dockerfile, Tree-sitter Query, Lua, M, GDB, Nix, Rust, Cool, MATLAB, Linker Script, TeX, AMPL, Go Template, Wolfram Language, AppleScript, POV-Ray SDL, DTrace, Limbo, PHP, RPC, Mercury
+- Languages: LLVM, C++, C, Assembly, LLVM TableGen, MLIR, Python, Fortran, FIRRTL, CMake, Objective-C, HLSL, HTML, Starlark, HIP, Cuda, Objective-C++, SWIG, Swift, OCaml, JavaScript, Makefile, Shell, Perl, Awk, TypeScript, Pawn, Jupyter Notebook, Emacs Lisp, CSS, Roff, Batchfile, Mustache, Groovy, NASL, Vim Script, Dockerfile, Lua, M, GDB, Nix, MATLAB, Rust, Cool, Linker Script, TeX, AMPL, Wolfram Language, Go Template, AppleScript, POV-Ray SDL, DTrace, Limbo, PHP, RPC, Mercury
 - Frameworks/libraries: Unknown / not established
 - Dependency names: PyGithub, google-cloud-storage, junitparser
 - Build/package tools: CMake configuration, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: .ci/requirements.txt, bolt/CMakeLists.txt, clang-tools-extra/CMakeLists.txt, clang/CMakeLists.txt, compiler-rt/CMakeLists.txt, cross-project-tests/CMakeLists.txt
 - Sampled source files: flang-rt/lib/runtime/main.cpp, flang/lib/Optimizer/Builder/Runtime/Main.cpp, bolt/utils/dot2html/__main__.py, clang-tools-extra/clang-doc/assets/index.js
 - Git tree state: captured
-- Evidence fingerprint: fcdc9938d07587fbc295e124e67e416dd169d34def77ed2ae48d344e8ae43232
+- Evidence fingerprint: 678104daaa9d62191f84b8b234a2be4897451cf9ed7cc8d4c0985b3d94c0daa2
 
 ## Unverified / unknown
 

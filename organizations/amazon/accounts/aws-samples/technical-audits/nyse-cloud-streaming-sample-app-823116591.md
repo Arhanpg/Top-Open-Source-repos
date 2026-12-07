@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:30:47+00:00
+- Generated: 2026-12-07T02:17:05+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-cdk-lib, boto3, constructs, kafka-python, protobuf
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, client/requirements.txt
 - Sampled source files: app.py, client/nyse-consumer-proto.py, client/sample-consumer.py, client/sample-producer.py
 - Git tree state: captured
-- Evidence fingerprint: 799a64521f3fe551c89e4ac155c257fc5028dd55d2559a54d97d52f81ff5249c
+- Evidence fingerprint: 703202ccd022af4c8a65b64baa570d35ce323e1f85ba1f66d97ac7a179284ada
 
 ## Unverified / unknown
 

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:42:25+00:00'
-evidence_fingerprint: 5b4a2b7ad5276bbe3d1c43179fb1d7db6c10701cd6d695717a4386d08c798ce2
+generated_at: '2026-12-07T02:24:29+00:00'
+evidence_fingerprint: eefb45501260ac690c341b34722c364e62360275ed5ecac2571d021256aa7bc7
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -43,7 +43,17 @@ analysis:
     of NVIDIA GPUs
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C++
+    - C
+    - Python
+    - CMake
+    - Rust
+    - Shell
+    - Cuda
+    - Dockerfile
+    - HCL
+    - Awk
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -99,7 +109,17 @@ evidence_sources:
   blob_sha: f2374c61015b1222dfe3bd9cba108c23f1137e57
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C++: 18740250
+    C: 4544480
+    Python: 3649786
+    CMake: 365167
+    Rust: 313123
+    Shell: 139314
+    Cuda: 38886
+    Dockerfile: 30028
+    HCL: 2036
+    Awk: 1929
 - type: Git tree
   status: captured
   sha: f21d4c906318e5a4382c84d4752cef38842952d3
